@@ -174,7 +174,33 @@ async def crunchnotes_act(page):
     await page.wait_for_timeout(800)
 
 
+async def wall_setup(page):
+    # Fresh context = no Crunch saved, so this is the full, unhidden notes page.
+    await open_page(page, 'app/biology/?preview=test#notes')
+    await tap(page, page.get_by_text('13. Enzymes'), 600)
+    await tap(page, page.get_by_text('Enzymes as catalysts'), 1000)
+
+
+async def wall_act(page):
+    await page.wait_for_timeout(400)
+    await scroll(page, 4000, 2600)  # fast "this is how much you're learning" scroll
+    await page.wait_for_timeout(400)
+
+
+async def landing_setup(page):
+    await page.goto(f'{BASE}/index.html')  # logged out on purpose: shows the "Start studying free" CTAs
+    await page.wait_for_load_state('networkidle')
+    await page.wait_for_timeout(500)
+
+
+async def landing_act(page):
+    await page.wait_for_timeout(1400)
+    await tap(page, page.locator('a[data-track="cta_hero"]'), 1800)  # lands on the sign-up screen; nothing submitted
+
+
 CLIPS = {
+    'wall': (wall_setup, wall_act),
+    'landing': (landing_setup, landing_act),
     'crunch': (crunch_setup, crunch_act),
     'crunchnotes': (crunchnotes_setup, crunchnotes_act),
     'home': (home_setup, home_act),
