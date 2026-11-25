@@ -33,7 +33,8 @@
 
   // What each section is (`tile`) and what using it looks like (`inside`). `open` gets the section to a
   // real example and returns the element to spotlight, which the student can then click and scroll.
-  // `reserve` is the scroller that gets room at its bottom when the card has to sit over the spotlight.
+  // `reserve` is the scroller that gets room at its bottom when the card has to sit over the spotlight;
+  // `dock` places the card itself; `bare` shows the section without the dim.
   // `react` maps clicks inside it to a reply on the card; `leave` tidies up before the next step.
   const SECTIONS = {
     guide: {
@@ -119,6 +120,7 @@
       // The whole Crunch card (heading, grade picker and result), so none of it sits under the dim
       open: () => waitFor(first("#sectionPanel .crunch-settings", "#sectionPanel .crunch-setup")),
       reserve: "#sectionPanel",
+      bare: true, // the Crunch page explains itself; no dim needed
       react: { ".crunch-grades button": "Lower target, bigger cut. Cut points are only hidden: one tap shows them in your notes and flashcards." },
     },
     skills: {
@@ -162,13 +164,14 @@
       <div class="tour-hole" aria-hidden="true"></div>
       <div class="tour-card">
         <div class="tour-card-top">
-          <span class="tour-count" aria-live="polite"></span>
+          <ol class="tour-rail" aria-hidden="true">${steps.map((s) => `<li>${iconHtml(s.icon)}</li>`).join("")}</ol>
+          <span class="tour-count sr-only" aria-live="polite"></span>
           <button type="button" class="tour-skip" data-tour-skip>Skip tour</button>
         </div>
         <h2 id="tourTitle" class="tour-title"></h2>
         <p class="tour-body" aria-live="polite"></p>
         <div class="tour-foot">
-          <ol class="tour-rail" aria-hidden="true">${steps.map((s) => `<li>${iconHtml(s.icon)}</li>`).join("")}</ol>
+          <button type="button" class="tour-alt" data-tour-alt></button>
           <button type="button" class="ob-next tour-next" data-tour-next><span></span>
             <svg class="ob-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </button>
@@ -181,6 +184,8 @@
     const card = root.querySelector(".tour-card");
     const body = root.querySelector(".tour-body");
     const nextBtn = root.querySelector("[data-tour-next]");
+    const altBtn = root.querySelector("[data-tour-alt]");
+    let primary = null, secondary = null; // what the two buttons do on this screen
 
     // One loop eases the spotlight and card toward where they should be. Easing by elapsed time keeps
     // the speed the same at any frame rate, and it follows the target smoothly while the page scrolls.
@@ -263,7 +268,7 @@
       reserved?.classList.add("tour-reserve");
     }
 
-    async function show({ el, count, title, text, next, stepIndex, interactive = false, replies = null, reserve = null, place = null }) {
+    async function show({ el, count, title, text, next, alt = null, stepIndex, interactive = false, replies = null, reserve = null, place = null, big = false, bare = false }) {
       // Fade the old words out, swap them while invisible, then rise the new ones in
       card.classList.add("is-swapping");
       await wait(reducedMotion() ? 0 : 150);
@@ -273,11 +278,17 @@
       setReserve(reserve);
       dock = place;
       root.classList.toggle("is-open", interactive);
+      root.classList.toggle("no-spot", bare); // the section shows as it is, without the dim
+      card.classList.toggle("is-big", big);
       root.querySelector(".tour-count").textContent = count;
       root.querySelector(".tour-title").innerHTML = title;
       body.textContent = text;
-      nextBtn.querySelector("span").textContent = next;
+      nextBtn.querySelector("span").textContent = next.label;
       nextBtn.disabled = false;
+      primary = next.go;
+      secondary = alt?.go || null;
+      altBtn.textContent = alt?.label || "";
+      altBtn.hidden = !alt;
       root.querySelectorAll(".tour-rail li").forEach((li, i) => {
         li.classList.toggle("is-done", stepIndex !== undefined && i < stepIndex);
         li.classList.toggle("is-current", i === stepIndex);
@@ -286,52 +297,78 @@
       nextBtn.focus({ preventScroll: true });
     }
 
-    // intro → (tile → inside) per section → outro
-    const script = [
-      () => show({ count: "Quick tour", title: `Welcome to <em>${subject}</em>.`, text: `Every subject has the same few sections. Here's what each one does, using real ${subject} material.`, next: "Let's go" }),
-    ];
-    steps.forEach((s, i) => {
-      const count = `${i + 1} of ${steps.length}`;
-      script.push(async () => {
-        await openSection("");
-        await show({ el: await waitFor(s.tile, 4000), count, title: s.label, text: s.def.tile, next: s.def.open ? "Show me" : "Next", stepIndex: i });
-      });
-      if (s.def.open) {
-        script.push(async () => {
-          nextBtn.disabled = true;
-          nextBtn.querySelector("span").textContent = "Opening…";
-          await openSection(s.id);
-          const el = await s.def.open();
-          cleanup = s.def.leave || null;
-          await show({ el, count, title: `${s.label} <em>in use</em>`, text: s.def.inside, next: i === steps.length - 1 ? "Finish" : "Next", stepIndex: i, interactive: true, replies: s.def.react, reserve: s.def.reserve, place: s.def.dock });
-        });
-      }
-    });
-    script.push(async () => {
-      await openSection("");
-      root.classList.add("is-last");
-      await show({ count: "Done", title: "You're <em>ready.</em>", text: "Pick any section to start. Your progress saves as you go, and every subject works the same way.", next: "Start studying", stepIndex: steps.length });
+    // The moves: welcome → each feature's tile, where Show me opens it and Next goes to the next tile → done
+    const intro = () => show({
+      count: "Quick tour", title: `Welcome to <em>${subject}</em>.`, big: true,
+      text: "Every subject has the same few sections. Here's a quick look at what each one does.",
+      next: { label: "Let's go", go: () => tile(0) },
     });
 
-    let at = -1;
-    async function advance() {
-      if (busy) return;
+    const after = (i) => (i + 1 < steps.length ? tile(i + 1) : outro());
+
+    async function tile(i) {
+      const s = steps[i];
+      await openSection("");
+      const count = `${i + 1} of ${steps.length}: ${s.label}`;
+      const last = i === steps.length - 1;
+      await show({
+        el: await waitFor(s.tile, 4000), count, title: s.label, text: s.def.tile, stepIndex: i,
+        ...(s.def.open
+          ? { next: { label: "Show me", go: () => inside(i) }, alt: { label: last ? "Finish" : "Next", go: () => after(i) } }
+          : { next: { label: last ? "Finish" : "Next", go: () => after(i) } }),
+      });
+    }
+
+    async function inside(i) {
+      const s = steps[i];
+      nextBtn.disabled = true;
+      nextBtn.querySelector("span").textContent = "Opening…";
+      altBtn.hidden = true;
+      await openSection(s.id);
+      const el = await s.def.open();
+      cleanup = s.def.leave || null;
+      await show({
+        el, count: `${i + 1} of ${steps.length}: ${s.label}`, title: `${s.label} <em>in use</em>`, text: s.def.inside, stepIndex: i,
+        next: { label: i === steps.length - 1 ? "Finish" : "Next", go: () => after(i) },
+        interactive: true, replies: s.def.react, reserve: s.def.reserve, place: s.def.dock, bare: s.def.bare,
+      });
+    }
+
+    async function outro() {
+      await openSection("");
+      root.classList.add("is-last");
+      await show({
+        count: "Done", title: "You're <em>ready.</em>", stepIndex: steps.length,
+        text: "Pick any section to start. Your progress saves as you go, and every subject works the same way.",
+        next: { label: "Start studying", go: end },
+      });
+    }
+
+    // Runs one move at a time: tidies the last screen, then shows the next
+    async function go(move) {
+      if (busy || !move) return;
       busy = true;
       open = false;
       react = null;
       dock = null;
       setReserve(null);
+      root.classList.remove("is-reading");
       try {
         if (cleanup) await cleanup();
         cleanup = null;
-        at += 1;
-        if (at >= script.length) return end();
-        await script[at]();
+        await move();
       } catch (error) {
         console.error("Tour step failed", error);
       } finally {
         busy = false;
       }
+    }
+
+    // Scrolling the spotlit section: the spotlight fades so the page reads clearly, and the card grows
+    function onScrollIntent(event) {
+      if (!open || !target?.contains(event.target) || root.classList.contains("is-reading")) return;
+      root.classList.add("is-reading");
+      card.classList.add("is-big");
     }
 
     async function end() {
@@ -342,6 +379,8 @@
       sessionStorage.removeItem("bb_tour");
       document.removeEventListener("keydown", onKey, true);
       document.removeEventListener("click", onUse, true);
+      document.removeEventListener("wheel", onScrollIntent, true);
+      document.removeEventListener("touchmove", onScrollIntent, true);
       document.body.classList.remove("tour-open");
       root.classList.add("is-exiting");
       setTimeout(() => { cancelAnimationFrame(frame); root.remove(); }, reducedMotion() ? 0 : 360);
@@ -356,11 +395,14 @@
       }
     }
 
-    nextBtn.addEventListener("click", advance);
+    nextBtn.addEventListener("click", () => go(primary));
+    altBtn.addEventListener("click", () => go(secondary));
     root.querySelector("[data-tour-skip]").addEventListener("click", end);
     document.addEventListener("keydown", onKey, true);
     document.addEventListener("click", onUse, true);
-    advance();
+    document.addEventListener("wheel", onScrollIntent, { capture: true, passive: true });
+    document.addEventListener("touchmove", onScrollIntent, { capture: true, passive: true });
+    go(intro);
   }
 
   // Demo only: back to the sign-up screen with a fresh tab state
