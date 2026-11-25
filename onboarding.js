@@ -48,7 +48,6 @@
     { id: "subjects", kicker: "Subjects", icon: "stack" },
     { id: "levels", kicker: "Levels", icon: "layers" },
     { id: "days", kicker: "Study days", icon: "calendar" },
-    { id: "start", kicker: "Start here", icon: "target" },
   ];
 
   // The subjects with full study tools (flashcards, notes, exam questions); the tour runs on one of these.
@@ -79,8 +78,6 @@
       subjects: Array.isArray(initial.subjects) ? [...initial.subjects] : [],
       levels: { ...(initial.levels || {}) },
       studyDays: Array.isArray(initial.studyDays) ? [...initial.studyDays] : [],
-      // The subject they start on is also their priority (shown first when they sign in)
-      startSubject: initial.prioritySubject || "",
     };
     // Teachers aren't in a school year, so they never see that question.
     const steps = STEPS.filter((s) => !(teacher && s.id === "year"));
@@ -131,19 +128,16 @@
 
     const subjectById = (id) => subjects.find((s) => s.id === id);
     const chosenSubjects = () => subjects.filter((s) => answers.subjects.includes(s.id));
-    // Chosen subjects that have the full app; all of them if the student picked none (e.g. only languages).
-    const startOptions = () => {
-      const tourable = subjects.filter((s) => TOUR_SUBJECTS.includes(s.id));
-      const chosen = tourable.filter((s) => answers.subjects.includes(s.id));
-      return chosen.length ? chosen : tourable;
-    };
+    // The tour's subject, picked for them: Biology if they take it, else another full-course subject they take,
+    // else Maths (it has no flashcards or notes yet), else Biology anyway so everyone gets the tour.
+    const TOUR_ORDER = ["biology", ...TOUR_SUBJECTS.filter((id) => id !== "biology" && id !== "maths"), "maths"];
+    const tourSubject = () => TOUR_ORDER.find((id) => answers.subjects.includes(id) && subjectById(id)) || "biology";
 
     function isStepValid(id) {
       if (id === "year") return Boolean(answers.year);
       if (id === "subjects") return answers.subjects.length > 0;
       if (id === "levels") return true;
       if (id === "days") return answers.studyDays.length > 0;
-      if (id === "start") return Boolean(answers.startSubject);
       return true;
     }
 
@@ -156,7 +150,6 @@
         subjects: `${welcome}Which <em>subjects</em> are you taking?`,
         levels: `Which <em>level</em> for each?`,
         days: `Which <em>days</em> will you study?`,
-        start: `Which subject do you want to <em>start</em> with?`,
       }[id];
     }
 
@@ -166,8 +159,6 @@
         subjects: "Pick every one you sit. You can change this later.",
         levels: "Everything starts at Higher. Tap to switch to Ordinary.",
         days: "Choose the days that work. Little and often wins.",
-        start: editing ? "This one goes front and centre when you sign in."
-          : "It goes front and centre, and we'll walk you through it with real questions.",
       }[id];
     }
 
@@ -236,19 +227,6 @@
         <p class="ob-meta"><span class="ob-meta-num">${set.size}</span> day${set.size === 1 ? "" : "s"} a week</p>`;
       }
 
-      if (id === "start") {
-        return `<div class="ob-grid ob-grid-subjects" role="radiogroup" aria-label="Subject to start with">
-          ${startOptions().map((s, i) => {
-            const on = answers.startSubject === s.id;
-            return `<button type="button" class="ob-tile ob-tile-subject ${on ? "is-on" : ""}"
-                role="radio" aria-checked="${on}" data-start="${s.id}" style="--i:${i}">
-              <span class="ob-tile-icon">${icon(s.id)}</span>
-              <span class="ob-tile-label">${escapeText(s.title)}</span>
-              <span class="ob-tick">${icon("check")}</span>
-            </button>`;
-          }).join("")}
-        </div>`;
-      }
       return "";
     }
 
@@ -298,7 +276,7 @@
       if (!panel) return;
       const body = panel.querySelector(".ob-body");
       const active = document.activeElement;
-      const key = active && ["year", "subject", "level", "day", "preset", "start"]
+      const key = active && ["year", "subject", "level", "day", "preset"]
         .map((k) => active.dataset?.[k] ? `[data-${k}="${active.dataset[k]}"]` : "")
         .find(Boolean);
       body.innerHTML = bodyFor(steps[stepIndex].id);
@@ -316,8 +294,6 @@
       stepIndex = target;
       // Keep downstream answers consistent with the subject list.
       answers.subjects = answers.subjects.filter((id) => subjectById(id));
-      const options = startOptions().map((s) => s.id);
-      if (!options.includes(answers.startSubject)) answers.startSubject = options.length === 1 ? options[0] : "";
       renderStep();
     }
 
@@ -331,9 +307,9 @@
         subjects: [...answers.subjects],
         levels,
         studyDays: DAYS.map((d) => d.id).filter((d) => answers.studyDays.includes(d)),
-        prioritySubject: answers.startSubject,
+        prioritySubject: tourSubject(),
         // Only a new account goes on to the tour; editing the plan just saves it
-        ...(!editing && { startSubject: answers.startSubject }),
+        ...(!editing && { startSubject: tourSubject() }),
         completedAt: new Date().toISOString(),
       };
       showDone(result);
@@ -431,10 +407,6 @@
       if (t.dataset.preset) {
         const preset = DAY_PRESETS.find((p) => p.id === t.dataset.preset);
         if (preset) answers.studyDays = [...preset.days];
-        return refreshStep();
-      }
-      if (t.dataset.start) {
-        answers.startSubject = t.dataset.start;
         return refreshStep();
       }
     });

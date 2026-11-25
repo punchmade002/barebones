@@ -5332,7 +5332,7 @@ function repaintCrunchBar() {
 function updateCrunchSetup(setup, patch) {
   const draft = setup.dataset.crunchSetup === "draft";
   if (draft) Object.assign(crunchDraft, patch);
-  else saveCrunchSettings({ ...patch, on: true }, PAGE_SUBJECT);
+  else saveCrunchSettings({ ...patch, on: true, set: true }, PAGE_SUBJECT);
   const s = draft ? crunchDraft : crunchSettings(PAGE_SUBJECT);
   setup.querySelectorAll("[data-crunch-grade]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.crunchGrade === s.grade)));
   const picked = new Set(Object.values(crunchPicks(crunchData(PAGE_SUBJECT), s) || {}).flat());
@@ -5400,7 +5400,8 @@ function bindCrunch() {
       return;
     }
     if (event.target.id !== "crunchOn") return;
-    saveCrunchSettings({ on: event.target.checked }, PAGE_SUBJECT);
+    // `set` keeps the Crunch tile on the subject page once it has been used here (the offer bar only shows while off)
+    saveCrunchSettings({ on: event.target.checked, set: true }, PAGE_SUBJECT);
     event.target.closest(".crunch-settings")?.classList.toggle("is-off", !event.target.checked);
   });
   els.fullNotesBody.addEventListener("click", (event) => {
