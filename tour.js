@@ -69,7 +69,8 @@
       async open() {
         await waitFor("#sectionPanel .chapter-fold");
         click(pick([...document.querySelectorAll("#sectionPanel .chapter-fold")])?.querySelector(".chapter-subs button"));
-        return waitFor("#fullNotesScreen:not(.hidden) .full-notes-card");
+        // The whole notes screen: it's fixed to the viewport, so scrolling the note never moves the spotlight
+        return waitFor("#fullNotesScreen:not(.hidden)");
       },
       react: { ".notes-pager": "Next subsection. Lock each one in with its flashcards." },
       leave: () => shown(document.querySelector("#closeFullNotes")) && click(document.querySelector("#closeFullNotes")),
@@ -171,6 +172,7 @@
     // the speed the same at any frame rate, and it follows the target smoothly while the page scrolls.
     const now = { x: innerWidth / 2, y: innerHeight / 2, w: 0, h: 0, cx: (innerWidth - 380) / 2, cy: innerHeight };
     let last = performance.now();
+    let glideUntil = 0; // ease while moving to a new target, then lock on so scrolling can't make it lag
     let frame = 0;
     function goal() {
       const pad = 8;
@@ -197,8 +199,11 @@
       const dt = Math.min(time - last, 64);
       last = time;
       const to = goal();
-      const k = reducedMotion() ? 1 : 1 - Math.exp(-dt / 95);
+      const ease = reducedMotion() ? 1 : 1 - Math.exp(-dt / 95);
+      // The card always eases (its height changes with its words); the spotlight locks on once it arrives
+      const holeK = time > glideUntil ? 1 : ease;
       for (const key in now) {
+        const k = key === "cx" || key === "cy" ? ease : holeK;
         now[key] += (to[key] - now[key]) * k;
         if (Math.abs(to[key] - now[key]) < 0.3) now[key] = to[key];
       }
@@ -228,6 +233,7 @@
 
     function spotlight(el) {
       target = el || null;
+      glideUntil = performance.now() + 650;
       if (el) el.scrollIntoView({ block: el.offsetHeight > innerHeight * 0.55 ? "start" : "center", behavior: reducedMotion() ? "auto" : "smooth" });
     }
 
