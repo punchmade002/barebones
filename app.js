@@ -1296,7 +1296,7 @@ function showAuthMode(mode) {
     submit.textContent = "Secure my account";
     delete els.legacySetupForm.dataset.locked;
   } else if (mode === "signup") {
-    els.authTitle.textContent = "Start from zero. Build from there.";
+    els.authTitle.textContent = "A new type of study.";
     els.authIntro.textContent = "Make an account to save progress across devices and recover your password.";
   } else if (mode === "details") {
     els.authTitle.textContent = "Your account.";
