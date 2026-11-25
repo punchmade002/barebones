@@ -5305,7 +5305,7 @@ function crunchSettingsPageHtml() {
         <span>Hide the ${crunchWords().unit} I don't need</span>
       </label>
       <div class="crunch-setup" data-crunch-setup="saved">${crunchControlsHtml(data, s)}</div>
-      <p class="crunch-foot">${PAGE_SUBJECT === "maths" ? `Only the skills list changes. It has "${crunchWords().show}" to bring the hidden ones back, faded.` : `Only the notes and flashcards change. Each has "Show crunched points" to bring the hidden ones back, faded.`}</p>
+      ${PAGE_SUBJECT === "maths" ? "" : `<p class="crunch-foot">Only the notes and flashcards change. Each has "Show crunched points" to bring the hidden ones back, faded.</p>`}
     </div>`;
 }
 
