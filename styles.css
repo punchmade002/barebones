@@ -6356,7 +6356,7 @@ body.onboarding-open .timer-widget {
 #fullNotesScreen .full-notes-body .note-block.is-crunched .is-crunched { opacity: 1; }
 #fullNotesScreen .full-notes-body li.is-crunched::marker { color: var(--muted); }
 
-#fullNotesScreen .full-notes-body > .crunch-note:first-child { margin: 0 0 1.25rem; }
+#fullNotesScreen .full-notes-body > .crunch-note:first-child { margin: 0 auto 1.25rem; } /* auto: centred on the notes column */
 
 .crunch-note {
   display: flex;
