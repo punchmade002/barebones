@@ -15,11 +15,13 @@ Lines marked ⚠ stretch the truth a little. That's fine for Instagram, but know
 
 | | You say | On-screen text |
 |---|---|---|
-| ★ | "You are never finishing the Leaving Cert course." | **YOU WON'T FINISH THE COURSE** |
-| | "Stop studying everything. It's why you're behind." | **STOP STUDYING EVERYTHING** |
-| | "Under 200 days. Seven subjects. You're not learning all of that." | **<200 days. 7 subjects.** |
-| | "The Leaving Cert is eating you alive." | **THE LC IS EATING YOU ALIVE** |
-| | "Nobody finishes the course. Nobody." | **NOBODY FINISHES THE COURSE** |
+| ★ | "You're wasting half your study time on 10% of the marks." | **HALF YOUR TIME. 10% OF THE MARKS.** |
+| | "10% of the Biology course gets you over half the paper. And you're learning the other 90%." | **10% OF THE COURSE = 56% OF THE PAPER** |
+| | "If you're learning the whole course, you've already lost." | **LEARNING EVERYTHING = LOSING** ⚠ |
+| | "You're about to burn six months on stuff that'll barely get you a mark." | **6 MONTHS. BARELY A MARK.** ⚠ |
+| | "Stop. Learning. Everything." | **STOP LEARNING EVERYTHING** |
+
+All five use the figures below. The ★ line is literally true for Biology: the last 10% of the paper takes 43% of the study time.
 
 ### 2 · Twist (2.5–4.5 s) · FACE, punch-in
 
@@ -55,11 +57,11 @@ Lines marked ⚠ stretch the truth a little. That's fine for Instagram, but know
 
 | | You say | On-screen text |
 |---|---|---|
-| ★ | "It's ranked against years of real past papers." | **ranked on real past papers** |
+| ★ | "A third of the Biology course gets you nearly 80% on the paper." | **⅓ of the course → 78% of the paper** |
+| | "A fifth of Maths gets you half the paper." | **⅕ of Maths → 50%** |
+| | "Half the Geography course gets you nearly 90%." | **½ of Geography → 89%** |
+| | "It's ranked against years of real past papers." | **ranked on real past papers** |
 | | "Same notes. A quarter of the reading." | **75% of this page: gone** ⚠ |
-| | "Everything that doesn't win marks? Gone." | **no marks = gone** ⚠ |
-| | "Every point scored on what actually comes up." | **scored on what comes up** |
-| | "And if you want something back, it's one tap away." | **one tap to bring it back** |
 
 ### 6 · Free (11.5–13.0 s) · FACE, biggest text after the hook
 
@@ -81,7 +83,40 @@ Lines marked ⚠ stretch the truth a little. That's fine for Instagram, but know
 | | "Send this to the friend who thinks they need to know everything." | **barebones.ie** |
 | | "Send this to your study group before they find it first." | **barebones.ie** |
 
-**★ read-through:** "You are never finishing the Leaving Cert course. Good news: you don't need to. So I built Crunch Mode. Pick the grade you need, and it cuts everything you don't. It's ranked against years of real past papers. And it's free for the next month. Send this to the friend who's still on chapter one."
+**★ read-through:** "You're wasting half your study time on 10% of the marks. Good news: you don't need to. So I built Crunch Mode. Pick the grade you need, and it cuts everything you don't. A third of the Biology course gets you nearly 80% on the paper. And it's free for the next month. Send this to the friend who's still on chapter one."
+
+With the new hook, a twist line that answers it reads better. Try "You don't need those marks." or "Skip them." in place of "Good news: you don't need to."
+
+## Crunch figures: x% of the course → y% of the paper
+
+These come from the app's own Crunch data (the same numbers that drive "% less study"). x is the share of the subject's **study time**. y is the **written-paper** score that study is set to reach, calibrated so it would have hit that score in about 4 of 5 past years, assuming you nail everything you kept.
+
+| Study time | Biology | Geography | Maths (HL) |
+|---|---|---|---|
+| 10% | **56%** | 42% | 29% |
+| 20% | **64%** | 57% | **50%** |
+| 25% | 69% | 63% | 58% |
+| 33% | **78%** | 71% | 67% |
+| 50% | 86% | **89%** | **83%** |
+
+Going the other way, these are the paper scores and the study time each needs:
+
+| Paper score | Biology | Geography | Maths (HL) |
+|---|---|---|---|
+| 50% | 8% | 13% | 20% |
+| 60% | 14% | 21% | 26% |
+| 70% | 25% | 30% | 35% |
+| 80% | 36% | 44% | 43% |
+| 90% | 57% | 50% | 62% |
+
+**The best lines in there:**
+- **Biology:** 10% of the course gets you **over half** the paper.
+- **Biology:** the **last 10%** of the paper (90→100) costs **43%** of your study time. Maths is 38% and Geography 50%.
+- **Biology:** a third of the course gets you **78%**.
+- **Maths:** a fifth gets you **half**, and half gets you **83%**.
+- **Geography:** half the course gets you **89%**.
+
+**Say "the paper", not "your grade".** These are written-paper scores. Biology's investigation (40%), Geography's (20%) and PE's coursework (50%) come on top. PE's curve is flat, so leave it out of the claims (20% of PE only reaches 30%). Recompute with `python3 promo/reel-01/crunch_figures.py` if the Crunch data is regenerated: the numbers move whenever a new paper is tagged.
 
 **Numbers you can safely say** (Biology, with 80% expected on the investigation): H3 → 74% less study, H4 → 91%. For Maths, H4 → 71%. H1 and H2 show the same cut as H3, because for those grades Crunch puts the most valuable material first instead of hiding more, so don't say "a H1 with 74% less study". Crunch exists for **Biology, Geography, PE and Maths** so far, so don't imply every subject has it.
 
