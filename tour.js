@@ -3,9 +3,9 @@
 
   // First-run tour of a subject page. The questionnaire's last step (onboarding.js) stores the
   // chosen subject in sessionStorage.bb_tour and opens /app/<subject>/; here each section tile is
-  // spotlit in turn, then opened on a real chapter (a card flipped, a test started) to show it in use.
+  // spotlit in turn, then opened on a real chapter for the student to try (flip a card, scroll a note).
   // Uses app.js / dashboard.js globals: PAGE_SUBJECT, PAGE_SUBJECT_DATA, getCurrentUser, sectionsFor,
-  // sectionLabel, isAacSection, iconHtml, CRUNCH_FILES, isLocalTourPreview.
+  // sectionLabel, isAacSection, iconHtml, CRUNCH_FILES, closeTestScreen, isLocalTourPreview.
 
   const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
   const reducedMotion = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
@@ -32,21 +32,23 @@
   };
 
   // What each section is (`tile`) and what using it looks like (`inside`). `open` gets the section to a
-  // real example and returns the element to spotlight; `play` then uses it; `leave` tidies up after.
+  // real example and returns the element to spotlight, which the student can then click and scroll.
+  // `react` maps clicks inside it to a reply on the card; `leave` tidies up before the next step.
   const SECTIONS = {
     guide: {
       tile: "How the paper is laid out: every section, its marks, and how long to spend on it.",
-      inside: "Your exam day, question by question: when to start each one so you finish on time.",
+      inside: "Your exam day, question by question: when to start each one so you finish on time. Tap a block on the bar to see that question.",
       open: () => waitFor(first("#examBreakdownContent .bd-day", "#examBreakdownContent .bd-head")),
+      react: { ".bd-bar-seg": "That's the plan for that question, with how long it should take." },
     },
     aac: {
       tile: "Your coursework, broken into stages, with what to hand in for each.",
-      inside: "Each stage of your coursework with what the examiners look for. Work through it in order.",
+      inside: "Each stage of your coursework with what the examiners look for. Scroll to read through it.",
       open: () => waitFor(first("#examBreakdownContent .aac-brief", "#examBreakdownContent .bd-head")),
     },
     flashcards: {
       tile: "Bite-size cards for every topic on the course, chapter by chapter.",
-      inside: "Answer it in your head, then tap Reveal. Mark it learned and your progress bar fills up.",
+      inside: "Answer it in your head, then tap Reveal to flip the card yourself.",
       async open() {
         await waitFor("#subjectOverview details");
         const chapters = [...document.querySelectorAll("#subjectOverview details")]
@@ -54,33 +56,41 @@
         click(pick(chapters)?.querySelector(".chapter-subs button"));
         return waitFor("#flashcardStudy");
       },
-      play: async () => { await wait(1600); click(document.querySelector("#flipCard")); },
+      react: {
+        "#flipCard": "Did you get it? Tap Mark learned if you did, or → for the next card.",
+        "#markLearned": "Learned. It counts toward your progress bar now. Try another with →.",
+        "#nextCard": "New card. Flip it with Reveal when you're ready.",
+        "#prevCard": "Back one. Flip it with Reveal when you're ready.",
+      },
     },
     notes: {
       tile: "Clear notes for every subsection, written to the syllabus.",
-      inside: "Read a subsection here, then lock it in with its flashcards.",
+      inside: "Scroll to read. The arrows either side of the title move between subsections.",
       async open() {
         await waitFor("#sectionPanel .chapter-fold");
         click(pick([...document.querySelectorAll("#sectionPanel .chapter-fold")])?.querySelector(".chapter-subs button"));
         return waitFor("#fullNotesScreen:not(.hidden) .full-notes-card");
       },
+      react: { ".notes-pager": "Next subsection. Lock each one in with its flashcards." },
       leave: () => shown(document.querySelector("#closeFullNotes")) && click(document.querySelector("#closeFullNotes")),
     },
     tests: {
       tile: "Timed tests that mix flashcards with real exam questions.",
-      inside: "A real 10 minute test on one chapter. Answer, finish, and see your score. This one won't be saved.",
+      inside: "A real 10 minute test on one chapter. Pick an answer and try a few. This one won't be saved.",
       async open() {
         click(await waitFor("#testContainer .test-start"));
-        return waitFor("#testScreen:not(.hidden) .test-run");
+        return waitFor("#testScreen:not(.hidden)");
       },
-      async leave() {
-        click(document.querySelector('#testScreen [data-test-action="quit"]'));
-        click(await waitFor('#testScreen [data-test-action="quit-confirm"]', 1500));
+      react: {
+        ".test-option": "Answer picked. Next moves on, and the numbered dots jump to any question.",
+        '[data-test-action="finish"]': "When you finish, every answer is marked and you see your score.",
       },
+      // Discards the test without saving, whatever state the student left it in
+      leave: () => { if (shown(document.querySelector("#testScreen"))) closeTestScreen(); },
     },
     exam: {
       tile: "Every past exam question, sorted by chapter.",
-      inside: "Try the question yourself, then check it against the marking scheme's answer.",
+      inside: "Have a go at the question, then tap Show Model Answer to check it against the marking scheme.",
       async open() {
         await waitFor("#subjectOverview button.overview-chapter-row");
         const rows = [...document.querySelectorAll("#subjectOverview button.overview-chapter-row")]
@@ -90,18 +100,13 @@
         if (header && header.getAttribute("aria-expanded") === "false") click(header);
         return waitFor("#examContainer .exam-group");
       },
-      // Then narrow the spotlight to the first part and open its answer
-      play: async () => {
-        await wait(1800);
-        const btn = document.querySelector("#examContainer .exam-toggle-btn");
-        click(btn);
-        return btn?.closest(".exam-part");
-      },
+      react: { ".exam-toggle-btn": "That's the official marking scheme answer. Every question in the bank has one." },
     },
     crunch: {
       tile: "Short on time? Crunch cuts the course down to what you need for your target grade.",
-      inside: "Pick the grade you're aiming for and see exactly how much of the course that takes.",
+      inside: "Tap the grade you're aiming for and watch how much of the course it cuts.",
       open: () => waitFor("#sectionPanel .crunch-setup"),
+      react: { ".crunch-grades button": "That's how much you can skip for that grade. Crunch hides the rest until you want it." },
     },
     skills: {
       tile: "Step-by-step lessons on the core maths skills, each built from a real exam question.",
@@ -127,6 +132,8 @@
     const subject = PAGE_SUBJECT_DATA.title;
     const steps = buildSteps();
     let target = null; // the spotlit element; null dims the whole page
+    let open = false; // clicks and scrolling reach the spotlit element
+    let react = null; // { selector: reply } for clicks inside it
     let busy = false;
     let cleanup = null;
 
@@ -144,7 +151,7 @@
           <button type="button" class="tour-skip" data-tour-skip>Skip tour</button>
         </div>
         <h2 id="tourTitle" class="tour-title"></h2>
-        <p class="tour-body"></p>
+        <p class="tour-body" aria-live="polite"></p>
         <div class="tour-foot">
           <ol class="tour-rail" aria-hidden="true">${steps.map((s) => `<li>${iconHtml(s.icon)}</li>`).join("")}</ol>
           <button type="button" class="ob-next tour-next" data-tour-next><span></span>
@@ -154,95 +161,130 @@
       </div>`;
     document.body.appendChild(root);
     document.body.classList.add("tour-open");
+    const catcher = root.querySelector(".tour-catch");
     const hole = root.querySelector(".tour-hole");
     const card = root.querySelector(".tour-card");
+    const body = root.querySelector(".tour-body");
     const nextBtn = root.querySelector("[data-tour-next]");
 
-    // Follow the target every frame: sections scroll, load and resize under the spotlight.
+    // One loop eases the spotlight and card toward where they should be. Easing by elapsed time keeps
+    // the speed the same at any frame rate, and it follows the target smoothly while the page scrolls.
+    const now = { x: innerWidth / 2, y: innerHeight / 2, w: 0, h: 0, cx: (innerWidth - 380) / 2, cy: innerHeight };
+    let last = performance.now();
     let frame = 0;
-    (function track() {
+    function goal() {
       const pad = 8;
       const r = target && shown(target) ? target.getBoundingClientRect() : null;
-      const box = r
-        ? { top: Math.max(r.top - pad, 8), left: r.left - pad, bottom: Math.min(r.bottom + pad, innerHeight - 8), right: r.right + pad }
-        : { top: innerHeight / 2, left: innerWidth / 2, bottom: innerHeight / 2, right: innerWidth / 2 };
-      Object.assign(hole.style, {
-        transform: `translate(${box.left}px, ${box.top}px)`,
-        width: `${Math.max(box.right - box.left, 0)}px`,
-        height: `${Math.max(box.bottom - box.top, 0)}px`,
-      });
-      // Card below the spotlight, else above, else docked at the bottom over it (phones, tall targets)
-      const h = card.offsetHeight;
-      const gap = 14;
-      let top;
-      if (!r) top = (innerHeight - h) / 2;
-      else if (innerWidth < 640) top = innerHeight - h - 12;
-      else if (box.bottom + gap + h < innerHeight - 8) top = box.bottom + gap;
-      else if (box.top - gap - h > 8) top = box.top - gap - h;
-      else top = innerHeight - h - 16;
-      const w = card.offsetWidth;
-      const left = r && innerWidth >= 640 ? Math.min(Math.max(box.left, 16), innerWidth - w - 16) : (innerWidth - w) / 2;
-      card.style.transform = `translate(${Math.round(left)}px, ${Math.round(top)}px)`;
-      frame = requestAnimationFrame(track);
-    })();
+      let box = null;
+      if (r) {
+        const top = Math.max(r.top - pad, 8), bottom = Math.min(r.bottom + pad, innerHeight - 8);
+        // Scrolled almost out of view: hold the spotlight where it was rather than collapse it
+        box = bottom - top > 40 ? { x: r.left - pad, y: top, w: r.width + pad * 2, h: bottom - top } : { x: now.x, y: now.y, w: now.w, h: now.h };
+      }
+      const spot = box || { x: innerWidth / 2, y: innerHeight / 2, w: 0, h: 0 };
+      // Card below the spotlight, else above, else over it in a corner (phones, tall targets)
+      const ch = card.offsetHeight, cw = card.offsetWidth, gap = 14;
+      let cy, cx;
+      if (!box) { cy = (innerHeight - ch) / 2; cx = (innerWidth - cw) / 2; }
+      else if (innerWidth < 640) { cy = innerHeight - ch - 12; cx = (innerWidth - cw) / 2; }
+      else if (spot.y + spot.h + gap + ch < innerHeight - 8) { cy = spot.y + spot.h + gap; cx = spot.x; }
+      else if (spot.y - gap - ch > 8) { cy = spot.y - gap - ch; cx = spot.x; }
+      else { cy = innerHeight - ch - 16; cx = innerWidth - cw - 24; }
+      cx = Math.min(Math.max(cx, 16), innerWidth - cw - 16);
+      return { ...spot, cx, cy };
+    }
+    function tick(time) {
+      const dt = Math.min(time - last, 64);
+      last = time;
+      const to = goal();
+      const k = reducedMotion() ? 1 : 1 - Math.exp(-dt / 95);
+      for (const key in now) {
+        now[key] += (to[key] - now[key]) * k;
+        if (Math.abs(to[key] - now[key]) < 0.3) now[key] = to[key];
+      }
+      hole.style.transform = `translate3d(${now.x}px, ${now.y}px, 0)`;
+      hole.style.width = `${now.w}px`;
+      hole.style.height = `${now.h}px`;
+      card.style.transform = `translate3d(${Math.round(now.cx)}px, ${Math.round(now.cy)}px, 0)`;
+      // Cut the same hole out of the click blocker so the spotlit element can be used
+      catcher.style.clipPath = open && now.w > 0
+        ? `polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, ${now.x}px ${now.y}px, ${now.x + now.w}px ${now.y}px, ${now.x + now.w}px ${now.y + now.h}px, ${now.x}px ${now.y + now.h}px, ${now.x}px ${now.y}px)`
+        : "";
+      frame = requestAnimationFrame(tick);
+    }
+    frame = requestAnimationFrame(tick);
+
+    // Clicks inside the spotlight get a reply on the card
+    function onUse(event) {
+      if (!react || !target?.contains(event.target)) return;
+      const hit = Object.keys(react).find((sel) => event.target.closest(sel));
+      if (hit) setTimeout(() => say(react[hit]), 120);
+    }
+    function say(text) {
+      if (body.textContent === text) return;
+      body.classList.add("is-changing");
+      setTimeout(() => { body.textContent = text; body.classList.remove("is-changing"); }, 140);
+    }
 
     function spotlight(el) {
       target = el || null;
-      root.classList.add("is-moving");
-      setTimeout(() => root.classList.remove("is-moving"), 450);
       if (el) el.scrollIntoView({ block: el.offsetHeight > innerHeight * 0.55 ? "start" : "center", behavior: reducedMotion() ? "auto" : "smooth" });
     }
 
-    function show({ el, count, title, body, next, stepIndex }) {
+    async function show({ el, count, title, text, next, stepIndex, interactive = false, replies = null }) {
+      // Fade the old words out, swap them while invisible, then rise the new ones in
+      card.classList.add("is-swapping");
+      await wait(reducedMotion() ? 0 : 150);
       spotlight(el);
+      open = interactive;
+      react = replies;
+      root.classList.toggle("is-open", interactive);
       root.querySelector(".tour-count").textContent = count;
       root.querySelector(".tour-title").innerHTML = title;
-      root.querySelector(".tour-body").textContent = body;
+      body.textContent = text;
       nextBtn.querySelector("span").textContent = next;
+      nextBtn.disabled = false;
       root.querySelectorAll(".tour-rail li").forEach((li, i) => {
         li.classList.toggle("is-done", stepIndex !== undefined && i < stepIndex);
         li.classList.toggle("is-current", i === stepIndex);
       });
-      card.classList.remove("is-in");
-      void card.offsetWidth;
-      card.classList.add("is-in");
+      card.classList.remove("is-swapping");
       nextBtn.focus({ preventScroll: true });
     }
 
     // intro → (tile → inside) per section → outro
     const script = [
-      () => show({ count: "Quick tour", title: `Welcome to <em>${subject}</em>.`, body: `Every subject has the same few sections. Here's what each one does, using real ${subject} material.`, next: "Let's go" }),
+      () => show({ count: "Quick tour", title: `Welcome to <em>${subject}</em>.`, text: `Every subject has the same few sections. Here's what each one does, using real ${subject} material.`, next: "Let's go" }),
     ];
     steps.forEach((s, i) => {
       const count = `${i + 1} of ${steps.length}`;
       script.push(async () => {
         await openSection("");
-        show({ el: await waitFor(s.tile, 4000), count, title: s.label, body: s.def.tile, next: s.def.open ? "Show me" : "Next", stepIndex: i });
+        await show({ el: await waitFor(s.tile, 4000), count, title: s.label, text: s.def.tile, next: s.def.open ? "Show me" : "Next", stepIndex: i });
       });
       if (s.def.open) {
         script.push(async () => {
           nextBtn.disabled = true;
-          root.querySelector(".tour-body").textContent = "Opening…";
+          nextBtn.querySelector("span").textContent = "Opening…";
           await openSection(s.id);
           const el = await s.def.open();
-          nextBtn.disabled = false;
-          show({ el, count, title: `${s.label} <em>in use</em>`, body: s.def.inside, next: i === steps.length - 1 ? "Finish" : "Next", stepIndex: i });
           cleanup = s.def.leave || null;
-          const then = await s.def.play?.();
-          if (then) spotlight(then);
+          await show({ el, count, title: `${s.label} <em>in use</em>`, text: s.def.inside, next: i === steps.length - 1 ? "Finish" : "Next", stepIndex: i, interactive: true, replies: s.def.react });
         });
       }
     });
     script.push(async () => {
       await openSection("");
       root.classList.add("is-last");
-      show({ count: "Done", title: "You're <em>ready.</em>", body: "Pick any section to start. Your progress saves as you go, and every subject works the same way.", next: "Start studying", stepIndex: steps.length });
+      await show({ count: "Done", title: "You're <em>ready.</em>", text: "Pick any section to start. Your progress saves as you go, and every subject works the same way.", next: "Start studying", stepIndex: steps.length });
     });
 
     let at = -1;
     async function advance() {
       if (busy) return;
       busy = true;
+      open = false;
+      react = null;
       try {
         if (cleanup) await cleanup();
         cleanup = null;
@@ -258,23 +300,28 @@
 
     async function end() {
       if (cleanup) await cleanup();
-      cancelAnimationFrame(frame);
+      cleanup = null;
       sessionStorage.removeItem("bb_tour");
       document.removeEventListener("keydown", onKey, true);
+      document.removeEventListener("click", onUse, true);
       document.body.classList.remove("tour-open");
       root.classList.add("is-exiting");
-      setTimeout(() => root.remove(), reducedMotion() ? 0 : 320);
+      setTimeout(() => { cancelAnimationFrame(frame); root.remove(); }, reducedMotion() ? 0 : 360);
     }
 
     function onKey(event) {
       if (event.key === "Escape") { event.preventDefault(); end(); }
-      // Keep keyboard focus inside the tour card
-      if (event.key === "Tab" && !card.contains(document.activeElement)) { event.preventDefault(); nextBtn.focus(); }
+      // Keep keyboard focus in the card or the spotlit element
+      if (event.key === "Tab" && !card.contains(document.activeElement) && !(open && target?.contains(document.activeElement))) {
+        event.preventDefault();
+        nextBtn.focus();
+      }
     }
 
     nextBtn.addEventListener("click", advance);
     root.querySelector("[data-tour-skip]").addEventListener("click", end);
     document.addEventListener("keydown", onKey, true);
+    document.addEventListener("click", onUse, true);
     advance();
   }
 

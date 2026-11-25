@@ -7716,25 +7716,29 @@ body { height: 100vh; height: 100dvh; }
   z-index: 200; /* above the test screen and full notes it spotlights */
   animation: ob-fade-in 0.35s var(--ease) both;
 }
-.tour.is-exiting { opacity: 0; transition: opacity 0.3s var(--ease); }
+.tour.is-exiting { opacity: 0; transition: opacity 0.34s var(--ease); }
 .tour-catch { position: absolute; inset: 0; }
 
-/* The cut-out: a rounded box whose huge shadow is the dimmed page */
+/* The cut-out: a rounded box whose huge shadow is the dimmed page. tour.js moves it every frame,
+   so it has no transitions, and its pulse is a separate ring that only fades (no repaint of the dim). */
 .tour-hole {
   position: absolute;
   top: 0;
   left: 0;
   border-radius: var(--r-md);
-  box-shadow: 0 0 0 200vmax rgba(26, 25, 22, 0.62), 0 0 0 3px var(--accent), 0 0 0 9px rgba(250, 76, 6, 0.22);
+  box-shadow: 0 0 0 200vmax rgba(26, 25, 22, 0.62), 0 0 0 3px var(--accent);
   pointer-events: none;
-  animation: tour-pulse 2.2s ease-in-out infinite;
+  will-change: transform, width, height;
 }
-.tour.is-moving .tour-hole {
-  transition: transform 0.42s var(--ease), width 0.42s var(--ease), height 0.42s var(--ease);
+.tour-hole::after {
+  content: "";
+  position: absolute;
+  inset: -9px;
+  border-radius: calc(var(--r-md) + 9px);
+  box-shadow: 0 0 0 6px rgba(250, 76, 6, 0.28);
+  animation: tour-ring 2.4s ease-in-out infinite;
 }
-@keyframes tour-pulse {
-  50% { box-shadow: 0 0 0 200vmax rgba(26, 25, 22, 0.62), 0 0 0 3px var(--accent), 0 0 0 14px rgba(250, 76, 6, 0.1); }
-}
+@keyframes tour-ring { 50% { opacity: 0.25; } }
 
 .tour-card {
   position: absolute;
@@ -7746,10 +7750,15 @@ body { height: 100vh; height: 100dvh; }
   background: var(--panel);
   box-shadow: 0 24px 60px rgba(26, 25, 22, 0.28), 0 2px 6px rgba(26, 25, 22, 0.08);
 }
-.tour-card.is-in > * { animation: tour-rise 0.36s var(--ease) both; }
-.tour-card.is-in > :nth-child(2) { animation-delay: 40ms; }
-.tour-card.is-in > :nth-child(3) { animation-delay: 80ms; }
-@keyframes tour-rise { from { opacity: 0; transform: translateY(6px); } }
+.tour-card { will-change: transform; }
+/* Words swap while faded out, then rise back in one after another */
+.tour-card > * { transition: opacity 0.22s var(--ease), transform 0.32s var(--ease); }
+.tour-card > :nth-child(2) { transition-delay: 30ms; }
+.tour-card > :nth-child(3) { transition-delay: 60ms; }
+.tour-card.is-swapping > * { opacity: 0; transform: translateY(5px); transition-duration: 0.14s; transition-delay: 0s; }
+.tour-body { transition: opacity 0.14s var(--ease); }
+.tour-body.is-changing { opacity: 0; }
+.tour-next:disabled { opacity: 0.75; cursor: progress; }
 
 .tour-card-top {
   display: flex;

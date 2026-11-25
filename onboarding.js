@@ -55,8 +55,7 @@
     { id: "subjects", kicker: "Subjects", icon: "stack" },
     { id: "levels", kicker: "Levels", icon: "layers" },
     { id: "days", kicker: "Study days", icon: "calendar" },
-    { id: "priority", kicker: "Priority", icon: "target" },
-    { id: "start", kicker: "Start here", icon: "book" },
+    { id: "start", kicker: "Start here", icon: "target" },
   ];
 
   // The subjects with full study tools (flashcards, notes, exam questions); the tour runs on one of these.
@@ -78,7 +77,7 @@
 
   // `editing` reopens the questionnaire from the account menu: answers are
   // prefilled, there's no welcome line, and it can be dismissed without saving.
-  function open({ subjects, username = "", initial = {}, editing = false, onComplete }) {
+  function open({ subjects, username = "", teacher = false, initial = {}, editing = false, onComplete }) {
     const existing = document.getElementById("onboardingScreen");
     if (existing) existing.remove();
 
@@ -87,11 +86,11 @@
       subjects: Array.isArray(initial.subjects) ? [...initial.subjects] : [],
       levels: { ...(initial.levels || {}) },
       studyDays: Array.isArray(initial.studyDays) ? [...initial.studyDays] : [],
-      prioritySubject: initial.prioritySubject || "",
-      startSubject: "",
+      // The subject they start on is also their priority (shown first when they sign in)
+      startSubject: initial.prioritySubject || "",
     };
-    // Editing a saved plan never restarts the tour.
-    const steps = editing ? STEPS.filter((s) => s.id !== "start") : STEPS;
+    // Teachers aren't in a school year, so they never see that question.
+    const steps = STEPS.filter((s) => !(teacher && s.id === "year"));
     let stepIndex = 0;
     let direction = 1;
 
@@ -151,19 +150,19 @@
       if (id === "subjects") return answers.subjects.length > 0;
       if (id === "levels") return true;
       if (id === "days") return answers.studyDays.length > 0;
-      if (id === "priority") return Boolean(answers.prioritySubject);
       if (id === "start") return Boolean(answers.startSubject);
       return true;
     }
 
     function titleFor(id) {
       const first = escapeText(username ? `, ${username}` : "");
+      // The welcome goes on whichever step comes first (subjects, for teachers)
+      const welcome = !editing && id === steps[0].id ? `Welcome${first}. ` : "";
       return {
-        year: editing ? `What <em>year</em> are you in?` : `Welcome${first}. What <em>year</em> are you in?`,
-        subjects: `Which <em>subjects</em> are you taking?`,
+        year: `${welcome}What <em>year</em> are you in?`,
+        subjects: `${welcome}Which <em>subjects</em> are you taking?`,
         levels: `Which <em>level</em> for each?`,
         days: `Which <em>days</em> will you study?`,
-        priority: `What's your <em>biggest priority</em> right now?`,
         start: `Which subject do you want to <em>start</em> with?`,
       }[id];
     }
@@ -174,8 +173,8 @@
         subjects: "Pick every one you sit. You can change this later.",
         levels: "Everything starts at Higher. Tap to switch to Ordinary.",
         days: "Choose the days that work. Little and often wins.",
-        priority: "We'll put this one front and centre when you sign in.",
-        start: "We'll open it and walk you through each section with real questions.",
+        start: editing ? "This one goes front and centre when you sign in."
+          : "It goes front and centre, and we'll walk you through it with real questions.",
       }[id];
     }
 
@@ -244,21 +243,6 @@
         <p class="ob-meta"><span class="ob-meta-num">${set.size}</span> day${set.size === 1 ? "" : "s"} a week</p>`;
       }
 
-      if (id === "priority") {
-        return `<div class="ob-grid ob-grid-subjects" role="radiogroup" aria-label="Priority subject">
-          ${chosenSubjects().map((s, i) => {
-            const on = answers.prioritySubject === s.id;
-            const level = answers.levels[s.id] === "ordinary" ? "Ordinary" : "Higher";
-            return `<button type="button" class="ob-tile ob-tile-subject ob-tile-priority ${on ? "is-on" : ""}"
-                role="radio" aria-checked="${on}" data-priority="${s.id}" style="--i:${i}">
-              <span class="ob-tile-icon">${icon(s.id)}</span>
-              <span class="ob-tile-label">${escapeText(s.title)}</span>
-              <span class="ob-tile-hint">${level}</span>
-              <span class="ob-tick">${icon("target")}</span>
-            </button>`;
-          }).join("")}
-        </div>`;
-      }
       if (id === "start") {
         return `<div class="ob-grid ob-grid-subjects" role="radiogroup" aria-label="Subject to start with">
           ${startOptions().map((s, i) => {
@@ -321,7 +305,7 @@
       if (!panel) return;
       const body = panel.querySelector(".ob-body");
       const active = document.activeElement;
-      const key = active && ["year", "subject", "level", "day", "priority", "preset", "start"]
+      const key = active && ["year", "subject", "level", "day", "preset", "start"]
         .map((k) => active.dataset?.[k] ? `[data-${k}="${active.dataset[k]}"]` : "")
         .find(Boolean);
       body.innerHTML = bodyFor(steps[stepIndex].id);
@@ -339,16 +323,8 @@
       stepIndex = target;
       // Keep downstream answers consistent with the subject list.
       answers.subjects = answers.subjects.filter((id) => subjectById(id));
-      if (!answers.subjects.includes(answers.prioritySubject)) answers.prioritySubject = "";
-      if (steps[stepIndex].id === "priority" && !answers.prioritySubject && answers.subjects.length === 1) {
-        answers.prioritySubject = answers.subjects[0];
-      }
       const options = startOptions().map((s) => s.id);
-      if (!options.includes(answers.startSubject)) answers.startSubject = "";
-      if (steps[stepIndex].id === "start" && !answers.startSubject) {
-        answers.startSubject = options.includes(answers.prioritySubject) ? answers.prioritySubject
-          : options.length === 1 ? options[0] : "";
-      }
+      if (!options.includes(answers.startSubject)) answers.startSubject = options.length === 1 ? options[0] : "";
       renderStep();
     }
 
@@ -362,8 +338,9 @@
         subjects: [...answers.subjects],
         levels,
         studyDays: DAYS.map((d) => d.id).filter((d) => answers.studyDays.includes(d)),
-        prioritySubject: answers.prioritySubject,
-        ...(answers.startSubject && { startSubject: answers.startSubject }),
+        prioritySubject: answers.startSubject,
+        // Only a new account goes on to the tour; editing the plan just saves it
+        ...(!editing && { startSubject: answers.startSubject }),
         completedAt: new Date().toISOString(),
       };
       showDone(result);
@@ -383,7 +360,7 @@
           <h2 id="obTitle" class="ob-title">${editing ? "Plan <em>updated.</em>" : "You're <em>all set.</em>"}</h2>
           <p class="ob-sub">Change any of this later from <b>Study plan</b> in your account menu.</p>
           <div class="ob-summary">
-            <span class="ob-chip" style="--i:0">${icon(year?.icon || "cap")}${escapeText(year?.label || "")}</span>
+            ${year ? `<span class="ob-chip" style="--i:0">${icon(year.icon)}${escapeText(year.label)}</span>` : ""}
             <span class="ob-chip" style="--i:1">${icon("stack")}${result.subjects.length} subject${result.subjects.length === 1 ? "" : "s"}</span>
             <span class="ob-chip" style="--i:2">${icon("calendar")}${escapeText(dayNames.join(" · "))}</span>
             <span class="ob-chip ob-chip-hot" style="--i:3">${icon(priority?.id || "target")}${escapeText(priority?.title || "")} first</span>
@@ -461,10 +438,6 @@
       if (t.dataset.preset) {
         const preset = DAY_PRESETS.find((p) => p.id === t.dataset.preset);
         if (preset) answers.studyDays = [...preset.days];
-        return refreshStep();
-      }
-      if (t.dataset.priority) {
-        answers.prioritySubject = t.dataset.priority;
         return refreshStep();
       }
       if (t.dataset.start) {
