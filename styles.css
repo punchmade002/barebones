@@ -6356,7 +6356,8 @@ body.onboarding-open .timer-widget {
 #fullNotesScreen .full-notes-body .note-block.is-crunched .is-crunched { opacity: 1; }
 #fullNotesScreen .full-notes-body li.is-crunched::marker { color: var(--muted); }
 
-#fullNotesScreen .full-notes-body > .crunch-note:first-child { margin: 0 auto 1.25rem; } /* auto: centred on the notes column */
+/* Centred on the notes column and as wide: its text is 0.92rem, so 68ch is scaled back up to the column's 68ch */
+#fullNotesScreen .full-notes-body > .crunch-note:first-child { margin: 0 auto 1.25rem; max-width: calc(68ch / 0.92); }
 
 .crunch-note {
   display: flex;
