@@ -7813,12 +7813,15 @@ body { height: 100vh; height: 100dvh; }
   width: 24px;
   height: 24px;
   border-radius: var(--r-full);
-  color: var(--line);
+  color: var(--muted);
+  opacity: 0.45;
   transition: color var(--t) var(--ease), background var(--t) var(--ease);
 }
-.tour-rail .tile-icon, .tour-rail svg { width: 15px; height: 15px; display: block; }
-.tour-rail li.is-done { color: var(--accent-edge); }
-.tour-rail li.is-current { color: #fff; background: var(--accent); }
+/* Reset the section-tile icon chip (layout.css) to a bare glyph */
+.tour-rail .tile-icon { display: block; width: auto; height: auto; padding: 0; border-radius: 0; background: none; color: inherit; }
+.tour-rail .tile-icon svg { width: 15px; height: 15px; display: block; }
+.tour-rail li.is-done { color: var(--accent-edge); opacity: 1; }
+.tour-rail li.is-current { color: #fff; background: var(--accent); opacity: 1; }
 
 /* Demo only (?preview=tour) */
 .tour-restart {
