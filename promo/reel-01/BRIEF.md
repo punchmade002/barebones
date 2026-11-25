@@ -1,33 +1,96 @@
-# Reel 01: "Eating you alive"
+# Reel 01: "Crunch"
 
-**Keyword phrase:** Leaving Cert stress / Leaving Cert study app
-**Viewer:** a 6th-year who's panicking about June and doesn't know where to start
+**Keyword phrase:** Leaving Cert study / Crunch Mode
+**Viewer:** a 6th-year who's behind, panicking, and still trying to learn everything
 **Goal:** cold reach and sends (shares are what push a Reel to non-followers)
 **Length:** 15 s · 9:16 · 1080×1920
 
 ## Script
 
-The hook is about the viewer's problem, not the app. The app only shows up at 4 s, as the fix. About 50 words, which is fast, so deliver it like you're annoyed on their behalf. Say each line as a separate take with a one-second pause before and after, so the cuts stay clean.
+Seven beats: problem → twist → Crunch → how → proof → free → share. Pick one line per beat. ★ is my pick, and the ★ lines together come to about 50 words, which fits in 15 s at a fast pace. Say each line as its own take with a one-second pause either side.
 
-| Time | You say | On-screen text | Picture |
-|---|---|---|---|
-| 0.0–2.0 | "The Leaving Cert is **eating you alive**." | **THE LC IS EATING YOU ALIVE** | FACE, tight, dead serious. Start straight on "The", no intro. |
-| 2.0–4.0 | "Seven subjects. Under two hundred days. No plan." | **7 subjects. <200 days. no plan.** | FACE, punch-in (crop 115%) on "No plan." |
-| 4.0–5.5 | "So I cut it down to the **bare bones**." | **cut to the bare bones** | FACE, back out, relaxed. The tone flips here from problem to fix. |
-| 5.5–7.0 | "The content…" | **the content** | `clips/flashcards.mp4` pops up over you (card flips) |
-| 7.0–8.5 | "…past papers with answers…" | **past papers + answers** | `clips/exam.mp4` (ends on Model Answer) |
-| 8.5–10.0 | "…and how far you've got." | **your progress** | `clips/progress.mp4` |
-| 10.0–11.5 | "Free for the next month." | **FREE for a month** | FACE. Biggest text after the hook. |
-| 11.5–15.0 | "Send this to the friend who's losing it." | **barebones.ie** | FACE. Hold the last frame half a second so it loops cleanly. |
+Lines marked ⚠ stretch the truth a little. That's fine for Instagram, but know which ones they are: Crunch *hides* low-value points (one tap brings them back), and it's built so the target grade would have been hit in about 4 of 5 past years. It isn't a guarantee.
 
-**Dates on screen:** the LC is expected to start on 2 June 2027, about 190 days from today (25 Nov 2026), so "under 200 days" is true now and only gets stronger. If you post in the new year, drop the number further ("under 150 days") for more punch. "Free for the next month" is only true for a month after posting, so the caption gives the end date. After that date, archive the Reel or swap the caption.
+### 1 · Hook: their problem (0.0–2.5 s) · FACE, tight, dead serious
 
-**Alternate hooks** for the first 2 s, if you want to film a couple and A/B them (same lines 2–8):
-- "You have under two hundred days and you're on Instagram." (a call-out; very effective, slightly mean)
-- "Six years of school. Three weeks in June. No pressure." (stakes)
-- "Nobody's telling you this, but the Leaving Cert is a memory test." (contrarian; pairs well with flashcards)
+| | You say | On-screen text |
+|---|---|---|
+| ★ | "You are never finishing the Leaving Cert course." | **YOU WON'T FINISH THE COURSE** |
+| | "Stop studying everything. It's why you're behind." | **STOP STUDYING EVERYTHING** |
+| | "Under 200 days. Seven subjects. You're not learning all of that." | **<200 days. 7 subjects.** |
+| | "The Leaving Cert is eating you alive." | **THE LC IS EATING YOU ALIVE** |
+| | "Nobody finishes the course. Nobody." | **NOBODY FINISHES THE COURSE** |
 
-Spare clips: `clips/home.mp4` (all subjects with progress) and `clips/subject.mp4` (Biology hub with the Crunch banner).
+### 2 · Twist (2.5–4.5 s) · FACE, punch-in
+
+| | You say | On-screen text |
+|---|---|---|
+| ★ | "Good news: you don't need to." | **you don't need to** |
+| | "And most of what you're cramming isn't what gets you the grade." | **most of it isn't worth marks** ⚠ |
+| | "Your teachers won't say it, but you don't need the whole course." | **you don't need all of it** |
+| | "The exam only tests a fraction of your notes." | **the exam tests a fraction** |
+| | "Nobody gets a H4 by learning everything. They learn the right bits." | **learn the right bits** |
+
+### 3 · Reveal (4.5–6.0 s) · `clips/crunch.mp4` pops up as **CRUNCH** squeezes in
+
+| | You say | On-screen text |
+|---|---|---|
+| ★ | "So I built Crunch Mode." | **CRUNCH MODE** |
+| | "Meet Crunch Mode." | **CRUNCH MODE** |
+| | "So we built something no other app has." | **only on barebones** |
+| | "That's why barebones has Crunch Mode." | **CRUNCH MODE** |
+| | "So I made the app cut it down for you." | **it cuts it for you** |
+
+### 4 · How it works (6.0–9.0 s) · `clips/crunch.mp4` continues, readout climbs to 91%
+
+| | You say | On-screen text |
+|---|---|---|
+| ★ | "Pick the grade you need, and it cuts everything you don't." | **pick your grade → it cuts the rest** |
+| | "Need a H4? It just cut 91% of Biology." | **H4 = 91% less study** |
+| | "Pick a grade and watch the course shrink." | **watch it shrink** |
+| | "You choose the grade. It chooses what's worth learning." | **you pick the grade** |
+| | "Tell it your target and it bins the rest." | **it bins the rest** ⚠ |
+
+### 5 · Proof (9.0–11.5 s) · `clips/crunchnotes.mp4`, the "Hide crunched points" tap
+
+| | You say | On-screen text |
+|---|---|---|
+| ★ | "It's ranked against years of real past papers." | **ranked on real past papers** |
+| | "Same notes. A quarter of the reading." | **75% of this page: gone** ⚠ |
+| | "Everything that doesn't win marks? Gone." | **no marks = gone** ⚠ |
+| | "Every point scored on what actually comes up." | **scored on what comes up** |
+| | "And if you want something back, it's one tap away." | **one tap to bring it back** |
+
+### 6 · Free (11.5–13.0 s) · FACE, biggest text after the hook
+
+| | You say | On-screen text |
+|---|---|---|
+| ★ | "And it's free for the next month." | **FREE for a month** |
+| | "Free. For a month. Go." | **FREE · 1 MONTH** |
+| | "Costs less than one grind. Actually, it's free for a month." | **cheaper than a grind (free)** |
+| | "It's free until <END DATE>. No excuse." | **FREE until <END DATE>** |
+| | "Zero euro for the next month." | **€0 for a month** |
+
+### 7 · Share (13.0–15.0 s) · FACE, hold the last frame so it loops
+
+| | You say | On-screen text |
+|---|---|---|
+| ★ | "Send this to the friend who's still on chapter one." | **barebones.ie** |
+| | "Send this to whoever sits beside you in study." | **barebones.ie** |
+| | "Send this to the friend who keeps saying 'I'm so behind'." | **barebones.ie** |
+| | "Send this to the friend who thinks they need to know everything." | **barebones.ie** |
+| | "Send this to your study group before they find it first." | **barebones.ie** |
+
+**★ read-through:** "You are never finishing the Leaving Cert course. Good news: you don't need to. So I built Crunch Mode. Pick the grade you need, and it cuts everything you don't. It's ranked against years of real past papers. And it's free for the next month. Send this to the friend who's still on chapter one."
+
+**Numbers you can safely say** (Biology, with 80% expected on the investigation): H3 → 74% less study, H4 → 91%. For Maths, H4 → 71%. H1 and H2 show the same cut as H3, because for those grades Crunch puts the most valuable material first instead of hiding more, so don't say "a H1 with 74% less study". Crunch exists for **Biology, Geography, PE and Maths** so far, so don't imply every subject has it.
+
+**Clips:**
+- `clips/crunch.mp4`: CRUNCH squeeze → grades → **91% LESS STUDY**
+- `clips/crunchnotes.mp4`: the full page faded → "Hide crunched points" → "Crunch Mode hid 75% of this page"
+- Spares: `flashcards.mp4`, `exam.mp4`, `progress.mp4`, `home.mp4`, `subject.mp4`
+
+**Dates:** "Free for the next month" is only true for a month after posting, so the caption gives the end date. After that date, archive the Reel or swap the caption.
 
 ## Filming (phone, front camera)
 
@@ -63,9 +126,9 @@ The send-a-friend ending works on both: shares are a strong signal on TikTok as 
 ## Caption
 
 ```
-Leaving Cert stress? Cut it to the bare bones.
-Free Leaving Cert study app until <END DATE>: flashcards, past paper questions with model answers, and your progress. Nothing else.
-Send this to the friend who's losing it.
+Crunch Mode: cut the Leaving Cert course down to the grade you need.
+Pick your grade and barebones hides the notes you don't need, ranked against real past papers. Biology, Geography, PE and Maths so far. Free until <END DATE>.
+Send this to the friend who's still on chapter one.
 
 #leavingcert #leavingcert2027 #lcstudy #studytips
 ```
