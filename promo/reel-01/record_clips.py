@@ -137,7 +137,46 @@ async def progress_act(page):
     await page.wait_for_timeout(1000)
 
 
+async def crunch_setup(page):
+    await open_page(page, 'app/biology/?preview=test')  # fresh context = Crunch never set up, so the bar shows
+
+
+async def crunch_act(page):
+    await page.wait_for_timeout(1000)
+    await tap(page, page.locator('[data-crunch-go]'), 900)
+    for g in ['H6', 'H5', 'H4']:
+        await tap(page, page.locator('[data-crunch-grade]', has_text=g), 650)
+    for v in range(60, 85, 5):  # slider creeping up, readout ticks to 91%
+        await page.locator('#crunchAac').fill(str(v))
+        await page.wait_for_timeout(180)
+    await page.wait_for_timeout(1600)
+
+
+async def crunchnotes_setup(page):
+    await open_page(page, 'app/biology/?preview=test')
+    await tap(page, page.locator('[data-crunch-go]'), 500)
+    await page.locator('#crunchAac').fill('80')
+    await tap(page, page.locator('[data-crunch-grade]', has_text='H4'), 200)
+    await tap(page, page.locator('[data-crunch-save]'), 800)
+    await open_page(page, 'app/biology/?preview=test#notes')
+    await tap(page, page.get_by_text('13. Enzymes'), 600)
+    await tap(page, page.get_by_text('Enzymes as catalysts'), 1000)
+    await tap(page, page.locator('.crunch-reveal:visible'), 800)  # start with the whole page showing, crunched points faded
+
+
+async def crunchnotes_act(page):
+    await page.wait_for_timeout(1000)
+    await scroll(page, 600, 1800)
+    await scroll(page, -600, 900)
+    await page.wait_for_timeout(300)
+    await tap(page, page.locator('.crunch-reveal:visible'), 1200)
+    await scroll(page, 600, 1800)
+    await page.wait_for_timeout(800)
+
+
 CLIPS = {
+    'crunch': (crunch_setup, crunch_act),
+    'crunchnotes': (crunchnotes_setup, crunchnotes_act),
     'home': (home_setup, home_act),
     'subject': (subject_setup, subject_act),
     'flashcards': (flashcards_setup, flashcards_act),
