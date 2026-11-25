@@ -104,10 +104,10 @@
       react: { ".exam-toggle-btn": "That's the official marking scheme answer. Every question in the bank has one." },
     },
     crunch: {
-      tile: "Short on time? Crunch cuts the course down to what you need for your target grade.",
-      inside: "Tap the grade you're aiming for and watch how much of the course it cuts.",
+      tile: "Crunch ranks every point in your notes by how much it's worth in the exam, then cuts the least valuable ones so you only study what your grade needs.",
+      inside: "Pick the grade you're aiming for. The lowest-value points go first, until what's left is just enough for that grade.",
       open: () => waitFor("#sectionPanel .crunch-setup"),
-      react: { ".crunch-grades button": "That's how much you can skip for that grade. Crunch hides the rest until you want it." },
+      react: { ".crunch-grades button": "Lower target, bigger cut. Cut points are only hidden: one tap shows them in your notes and flashcards." },
     },
     skills: {
       tile: "Step-by-step lessons on the core maths skills, each built from a real exam question.",
