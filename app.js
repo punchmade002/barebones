@@ -1584,6 +1584,7 @@ function startSubjectTour(user, subjectId) {
 // Demo sign-in/up: any details work; the account only lives in this tab
 function startTourPreview(name) {
   const username = String(name || "").trim().toLowerCase() || "student";
+  localStorage.removeItem(CRUNCH_KEY);
   state.usersByName[username] = createEmptyStudyUser(username);
   state.session.currentUser = username;
   els.authPanel.classList.add("hidden");
@@ -5015,7 +5016,8 @@ function bindFullNotesPager() {
 // ── Crunch Mode: hide the note points a student doesn't need for their target grade (CRUNCH_MODE.md) ──
 // window.CRUNCH[subject] (from <subject>-crunch.js) gives each point the written-paper mark at which it is
 // first hidden, keyed "<outcome id>" → "<block>.<point>" ("b" = the block's paragraph).
-const CRUNCH_KEY = "bb-crunch";
+// The tour demo keeps its own Crunch settings (cleared at each demo sign-up), so it starts off and leaves yours alone
+const CRUNCH_KEY = isLocalTourPreview ? "bb-crunch-tour-demo" : "bb-crunch";
 const CRUNCH_GRADES = [["H1", 95], ["H2", 85], ["H3", 75], ["H4", 65], ["H5", 55], ["H6", 45], ["H7", 35], ["H8", 25]];
 let crunchReveal = false; // show hidden points, dimmed
 let crunchPage = { hidden: 0, crunched: 0, total: 0 }; // counted while the page's notes are built
@@ -5304,8 +5306,10 @@ function crunchSettingsPageHtml() {
         <span class="crunch-switch-track" aria-hidden="true"></span>
         <span>Hide the ${crunchWords().unit} I don't need</span>
       </label>
-      <div class="crunch-setup" data-crunch-setup="saved">${crunchControlsHtml(data, s)}</div>
-      ${PAGE_SUBJECT === "maths" ? "" : `<p class="crunch-foot">Only the notes and flashcards change. Each has "Show crunched points" to bring the hidden ones back, faded.</p>`}
+      <div class="crunch-more"><div>
+        <div class="crunch-setup" data-crunch-setup="saved">${crunchControlsHtml(data, s)}</div>
+        ${PAGE_SUBJECT === "maths" ? "" : `<p class="crunch-foot">Only the notes and flashcards change. Each has "Show crunched points" to bring the hidden ones back, faded.</p>`}
+      </div></div>
     </div>`;
 }
 

@@ -116,12 +116,15 @@
     },
     crunch: {
       tile: "Crunch ranks every point in your notes by how much it's worth in the exam, then cuts the least valuable ones so you only study what your grade needs.",
-      inside: "Pick the grade you're aiming for. The lowest-value points go first, until what's left is just enough for that grade.",
+      inside: "Switch on Crunch at the top, then pick the grade you're aiming for. The lowest-value points go first, until what's left is just enough for that grade.",
       // The whole Crunch card (heading, grade picker and result), so none of it sits under the dim
       open: () => waitFor(first("#sectionPanel .crunch-settings", "#sectionPanel .crunch-setup")),
       reserve: "#sectionPanel",
       bare: true, // the Crunch page explains itself; no dim needed
-      react: { ".crunch-grades button": "Lower target, bigger cut. Cut points are only hidden: one tap shows them in your notes and flashcards." },
+      react: {
+        "#crunchOn": "Crunch is on. Now tap the grade you're aiming for.",
+        ".crunch-grades button": "Lower target, bigger cut. Cut points are only hidden: one tap shows them in your notes and flashcards.",
+      },
     },
     skills: {
       tile: "Step-by-step lessons on the core maths skills, each built from a real exam question.",
@@ -324,6 +327,7 @@
       nextBtn.disabled = true;
       nextBtn.querySelector("span").textContent = "Opening…";
       altBtn.hidden = true;
+      if (s.def.bare) root.classList.add("no-spot"); // gone before the section opens, not faded out after
       await openSection(s.id);
       const el = await s.def.open();
       cleanup = s.def.leave || null;

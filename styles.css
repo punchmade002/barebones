@@ -6193,9 +6193,35 @@ body.onboarding-open .timer-widget {
 }
 
 /* The Crunch Mode section: its settings */
-.crunch-settings { display: grid; gap: 1.4rem; }
-.crunch-settings .crunch-setup { transition: opacity var(--t) var(--ease); }
-.crunch-settings.is-off .crunch-setup { opacity: 0.45; }
+.crunch-settings { display: grid; } /* the space under the switch lives in .crunch-more, so it closes with it */
+/* Off: only the switch shows. On: the options slide open beneath it (rows 0fr → 1fr animates the height). */
+.crunch-more {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 0.5s var(--ease), opacity 0.35s var(--ease) 0.1s, visibility 0s;
+}
+.crunch-more > div {
+  display: grid;
+  gap: 1.4rem;
+  min-height: 0;
+  overflow: hidden;
+  /* 1.4rem of space under the switch, plus 6px of room for focus rings and the slider thumb inside the clip */
+  padding: calc(1.4rem + 6px) 6px 6px;
+  margin: -6px;
+  transition: padding 0.45s var(--ease), margin 0.45s var(--ease);
+}
+.crunch-more > div > * { transition: transform 0.5s var(--ease); }
+.crunch-settings.is-off .crunch-more {
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden; /* out of the tab order and screen readers while closed */
+  transition: grid-template-rows 0.45s var(--ease), opacity 0.2s var(--ease), visibility 0s 0.45s;
+}
+.crunch-settings.is-off .crunch-more > div { padding-block: 0; margin-block: 0; }
+.crunch-settings.is-off .crunch-more > div > * { transform: translateY(-10px); }
+@media (prefers-reduced-motion: reduce) {
+  .crunch-more, .crunch-more > div > * { transition: none !important; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .crunch-bar .crunch-setup, .crunch-tile.is-new,
