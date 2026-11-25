@@ -1691,6 +1691,7 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
       ? [...(local.disabledSubjects || [])]
       : [...(remote.disabledSubjects?.length ? remote.disabledSubjects : local.disabledSubjects || [])],
     onboarding: local.onboarding || remote.onboarding || null,
+    ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
   };
 }
 
@@ -1704,6 +1705,7 @@ function serializeStudyUser(user) {
     onboarding: user?.onboarding || null,
     ownCards: user?.ownCards, // left out until the first card, so an empty device can't wipe the synced ones
     testHistory: Array.isArray(user?.testHistory) ? user.testHistory : [],
+    crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)
   };
 }
 
@@ -5035,17 +5037,46 @@ function crunchData(subjectId = selectedSubjectId) {
   return window.CRUNCH?.[crunchOrdinary(subjectId) ? "maths-ordinary" : subjectId] || null;
 }
 
-function crunchSettings(subjectId = selectedSubjectId) {
+// Crunch settings live on the account (user.crunch, synced with the study data) once signed in.
+// This browser's copy is for signed-out use; an account with none yet adopts it once.
+function crunchDeviceSettings() {
   let all = {};
   try { all = JSON.parse(localStorage.getItem(CRUNCH_KEY) || "{}"); } catch {}
-  return { on: false, grade: "H2", aac: 80, ...(all[subjectId] || {}) };
+  return all;
 }
 
+function crunchAll() {
+  const user = getCurrentUser();
+  if (!user) return crunchDeviceSettings();
+  if (!user.crunch) user.crunch = crunchDeviceSettings();
+  return user.crunch;
+}
+
+function crunchSettings(subjectId = selectedSubjectId) {
+  return { on: false, grade: "H2", aac: 80, ...(crunchAll()[subjectId] || {}) };
+}
+
+let crunchSaveTimer = 0;
 function saveCrunchSettings(patch, subjectId = selectedSubjectId) {
-  let all = {};
-  try { all = JSON.parse(localStorage.getItem(CRUNCH_KEY) || "{}"); } catch {}
-  all[subjectId] = { ...crunchSettings(subjectId), ...patch };
-  try { localStorage.setItem(CRUNCH_KEY, JSON.stringify(all)); } catch {}
+  const all = crunchAll();
+  // `at` lets two devices' copies merge per subject, newest first (mergeCrunchSettings)
+  all[subjectId] = { ...crunchSettings(subjectId), ...patch, at: Date.now() };
+  if (!getCurrentUser()) {
+    try { localStorage.setItem(CRUNCH_KEY, JSON.stringify(all)); } catch {}
+    return;
+  }
+  // The grade and AAC controls save on every change; one save once they settle is enough
+  window.clearTimeout(crunchSaveTimer);
+  crunchSaveTimer = window.setTimeout(() => persist(), 400);
+}
+
+// Per subject, the most recently changed settings win (ties go to the first map given)
+function mergeCrunchSettings(...maps) {
+  const merged = {};
+  maps.forEach((map) => Object.entries(map || {}).forEach(([id, settings]) => {
+    if (settings && (!merged[id] || (settings.at || 0) > (merged[id].at || 0))) merged[id] = settings;
+  }));
+  return merged;
 }
 
 // The written-paper mark needed: the AAC is marked separately, so the notes only have to cover the rest.
@@ -5898,7 +5929,12 @@ function loadState() {
 }
 
 function persist(options = {}) {
-  if (isLocalTourPreview) return; // the demo must not leave an account behind
+  // The demo must not leave an account behind: its user lives in this tab only
+  if (isLocalTourPreview) {
+    const demo = getCurrentUser();
+    if (demo) sessionStorage.setItem("bb_tour_user", JSON.stringify(demo));
+    return;
+  }
   localStorage.setItem(storageKey, JSON.stringify(state));
   if (options.sync !== false) scheduleRemoteStudySave();
 }
