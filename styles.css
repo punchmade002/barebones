@@ -7846,6 +7846,12 @@ body { height: 100vh; height: 100dvh; }
 .tour-rail li.is-done { color: var(--accent-edge); opacity: 1; }
 .tour-rail li.is-current { color: #fff; background: var(--accent); opacity: 1; }
 
+/* Room at the bottom of a spotlit scroller while the card sits over it (tour.js sets the height) */
+.tour-reserve {
+  padding-bottom: var(--tour-reserve, 0px) !important;
+  transition: padding-bottom 0.3s var(--ease);
+}
+
 /* Demo only (?preview=tour) */
 .tour-restart {
   position: fixed;

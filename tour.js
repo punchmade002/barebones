@@ -33,6 +33,7 @@
 
   // What each section is (`tile`) and what using it looks like (`inside`). `open` gets the section to a
   // real example and returns the element to spotlight, which the student can then click and scroll.
+  // `reserve` is the scroller that gets room at its bottom when the card has to sit over the spotlight.
   // `react` maps clicks inside it to a reply on the card; `leave` tidies up before the next step.
   const SECTIONS = {
     guide: {
@@ -73,6 +74,7 @@
         return waitFor("#fullNotesScreen:not(.hidden)");
       },
       react: { ".notes-pager": "Next subsection. Lock each one in with its flashcards." },
+      reserve: "#fullNotesBody",
       leave: () => shown(document.querySelector("#closeFullNotes")) && click(document.querySelector("#closeFullNotes")),
     },
     tests: {
@@ -81,6 +83,11 @@
       async open() {
         click(await waitFor("#testContainer .test-start"));
         return waitFor("#testScreen:not(.hidden)");
+      },
+      // Just above the test's own Back / Next bar, right-aligned, so it never covers a control
+      dock(cw, ch) {
+        const foot = document.querySelector("#testScreen .test-foot")?.getBoundingClientRect();
+        return foot && { cx: innerWidth - cw - 24, cy: Math.min(foot.top, innerHeight) - ch - 12 };
       },
       react: {
         ".test-option": "Answer picked. Next moves on, and the numbered dots jump to any question.",
@@ -99,14 +106,19 @@
         click(pick(rows));
         const header = await waitFor("#examContainer .exam-group-header");
         if (header && header.getAttribute("aria-expanded") === "false") click(header);
-        return waitFor("#examContainer .exam-group");
+        await waitFor("#examContainer .exam-group");
+        // The panel the questions scroll in: a fixed frame, so scrolling never slides the spotlight over the text
+        return waitFor("#subjectWorkbench");
       },
+      reserve: "#subjectWorkbench",
       react: { ".exam-toggle-btn": "That's the official marking scheme answer. Every question in the bank has one." },
     },
     crunch: {
       tile: "Crunch ranks every point in your notes by how much it's worth in the exam, then cuts the least valuable ones so you only study what your grade needs.",
       inside: "Pick the grade you're aiming for. The lowest-value points go first, until what's left is just enough for that grade.",
-      open: () => waitFor("#sectionPanel .crunch-setup"),
+      // The whole Crunch card (heading, grade picker and result), so none of it sits under the dim
+      open: () => waitFor(first("#sectionPanel .crunch-settings", "#sectionPanel .crunch-setup")),
+      reserve: "#sectionPanel",
       react: { ".crunch-grades button": "Lower target, bigger cut. Cut points are only hidden: one tap shows them in your notes and flashcards." },
     },
     skills: {
@@ -137,6 +149,8 @@
     let react = null; // { selector: reply } for clicks inside it
     let busy = false;
     let cleanup = null;
+    let reserved = null; // the scroller padded so its content and buttons clear the card
+    let dock = null; // a step's own place for the card
 
     const root = document.createElement("div");
     root.className = "tour";
@@ -187,22 +201,28 @@
       // Card below the spotlight, else above, else over it in a corner (phones, tall targets)
       const ch = card.offsetHeight, cw = card.offsetWidth, gap = 14;
       let cy, cx;
-      if (!box) { cy = (innerHeight - ch) / 2; cx = (innerWidth - cw) / 2; }
+      const docked = box && dock?.(cw, ch);
+      if (docked) ({ cx, cy } = docked);
+      else if (!box) { cy = (innerHeight - ch) / 2; cx = (innerWidth - cw) / 2; }
       else if (innerWidth < 640) { cy = innerHeight - ch - 12; cx = (innerWidth - cw) / 2; }
       else if (spot.y + spot.h + gap + ch < innerHeight - 8) { cy = spot.y + spot.h + gap; cx = spot.x; }
       else if (spot.y - gap - ch > 8) { cy = spot.y - gap - ch; cx = spot.x; }
       else { cy = innerHeight - ch - 16; cx = innerWidth - cw - 24; }
       cx = Math.min(Math.max(cx, 16), innerWidth - cw - 16);
-      return { ...spot, cx, cy };
+      cy = Math.min(Math.max(cy, 8), innerHeight - ch - 8);
+      // Sitting over the spotlight: reserve its height at the bottom of the spotlit scroller
+      const over = box && cy < spot.y + spot.h && cy + ch > spot.y;
+      return { ...spot, cx, cy, reserve: over ? innerHeight - cy + 12 : 0 };
     }
     function tick(time) {
       const dt = Math.min(time - last, 64);
       last = time;
       const to = goal();
+      document.documentElement.style.setProperty("--tour-reserve", `${Math.round(to.reserve)}px`);
       const ease = reducedMotion() ? 1 : 1 - Math.exp(-dt / 95);
       // The card always eases (its height changes with its words); the spotlight locks on once it arrives
       const holeK = time > glideUntil ? 1 : ease;
-      for (const key in now) {
+      for (const key of Object.keys(now)) {
         const k = key === "cx" || key === "cy" ? ease : holeK;
         now[key] += (to[key] - now[key]) * k;
         if (Math.abs(to[key] - now[key]) < 0.3) now[key] = to[key];
@@ -237,13 +257,21 @@
       if (el) el.scrollIntoView({ block: el.offsetHeight > innerHeight * 0.55 ? "start" : "center", behavior: reducedMotion() ? "auto" : "smooth" });
     }
 
-    async function show({ el, count, title, text, next, stepIndex, interactive = false, replies = null }) {
+    function setReserve(selector) {
+      reserved?.classList.remove("tour-reserve");
+      reserved = selector ? document.querySelector(selector) : null;
+      reserved?.classList.add("tour-reserve");
+    }
+
+    async function show({ el, count, title, text, next, stepIndex, interactive = false, replies = null, reserve = null, place = null }) {
       // Fade the old words out, swap them while invisible, then rise the new ones in
       card.classList.add("is-swapping");
       await wait(reducedMotion() ? 0 : 150);
       spotlight(el);
       open = interactive;
       react = replies;
+      setReserve(reserve);
+      dock = place;
       root.classList.toggle("is-open", interactive);
       root.querySelector(".tour-count").textContent = count;
       root.querySelector(".tour-title").innerHTML = title;
@@ -275,7 +303,7 @@
           await openSection(s.id);
           const el = await s.def.open();
           cleanup = s.def.leave || null;
-          await show({ el, count, title: `${s.label} <em>in use</em>`, text: s.def.inside, next: i === steps.length - 1 ? "Finish" : "Next", stepIndex: i, interactive: true, replies: s.def.react });
+          await show({ el, count, title: `${s.label} <em>in use</em>`, text: s.def.inside, next: i === steps.length - 1 ? "Finish" : "Next", stepIndex: i, interactive: true, replies: s.def.react, reserve: s.def.reserve, place: s.def.dock });
         });
       }
     });
@@ -291,6 +319,8 @@
       busy = true;
       open = false;
       react = null;
+      dock = null;
+      setReserve(null);
       try {
         if (cleanup) await cleanup();
         cleanup = null;
@@ -307,6 +337,8 @@
     async function end() {
       if (cleanup) await cleanup();
       cleanup = null;
+      setReserve(null);
+      document.documentElement.style.removeProperty("--tour-reserve");
       sessionStorage.removeItem("bb_tour");
       document.removeEventListener("keydown", onKey, true);
       document.removeEventListener("click", onUse, true);
