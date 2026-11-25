@@ -56,7 +56,11 @@
     { id: "levels", kicker: "Levels", icon: "layers" },
     { id: "days", kicker: "Study days", icon: "calendar" },
     { id: "priority", kicker: "Priority", icon: "target" },
+    { id: "start", kicker: "Start here", icon: "book" },
   ];
+
+  // The subjects with full study tools (flashcards, notes, exam questions); the tour runs on one of these.
+  const TOUR_SUBJECTS = ["biology", "chemistry", "maths", "geography", "business", "history", "pe", "home-economics"];
 
   function icon(name, extraClass = "") {
     const body = ICONS[name] || ICONS.book;
@@ -84,7 +88,10 @@
       levels: { ...(initial.levels || {}) },
       studyDays: Array.isArray(initial.studyDays) ? [...initial.studyDays] : [],
       prioritySubject: initial.prioritySubject || "",
+      startSubject: "",
     };
+    // Editing a saved plan never restarts the tour.
+    const steps = editing ? STEPS.filter((s) => s.id !== "start") : STEPS;
     let stepIndex = 0;
     let direction = 1;
 
@@ -100,14 +107,14 @@
         <span class="ob-blob ob-blob-b"></span>
         <span class="ob-blob ob-blob-c"></span>
       </div>
-      <div class="ob-frame">
+      <div class="ob-frame" style="--steps:${steps.length}">
         <header class="ob-head">
           <div class="ob-head-top">
             <img class="ob-logo" src="design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
             ${editing ? `<button type="button" class="ob-close" data-ob-close aria-label="Close without saving">${icon("close")}</button>` : ""}
           </div>
           <ol class="ob-rail" aria-label="Setup progress">
-            ${STEPS.map((s, i) => `
+            ${steps.map((s, i) => `
               <li class="ob-rail-step" data-rail="${i}">
                 <span class="ob-rail-dot">${icon(s.icon)}</span>
                 <span class="ob-rail-label">${s.kicker}</span>
@@ -132,6 +139,12 @@
 
     const subjectById = (id) => subjects.find((s) => s.id === id);
     const chosenSubjects = () => subjects.filter((s) => answers.subjects.includes(s.id));
+    // Chosen subjects that have the full app; all of them if the student picked none (e.g. only languages).
+    const startOptions = () => {
+      const tourable = subjects.filter((s) => TOUR_SUBJECTS.includes(s.id));
+      const chosen = tourable.filter((s) => answers.subjects.includes(s.id));
+      return chosen.length ? chosen : tourable;
+    };
 
     function isStepValid(id) {
       if (id === "year") return Boolean(answers.year);
@@ -139,6 +152,7 @@
       if (id === "levels") return true;
       if (id === "days") return answers.studyDays.length > 0;
       if (id === "priority") return Boolean(answers.prioritySubject);
+      if (id === "start") return Boolean(answers.startSubject);
       return true;
     }
 
@@ -150,6 +164,7 @@
         levels: `Which <em>level</em> for each?`,
         days: `Which <em>days</em> will you study?`,
         priority: `What's your <em>biggest priority</em> right now?`,
+        start: `Which subject do you want to <em>start</em> with?`,
       }[id];
     }
 
@@ -160,6 +175,7 @@
         levels: "Everything starts at Higher. Tap to switch to Ordinary.",
         days: "Choose the days that work. Little and often wins.",
         priority: "We'll put this one front and centre when you sign in.",
+        start: "We'll open it and walk you through each section with real questions.",
       }[id];
     }
 
@@ -243,17 +259,30 @@
           }).join("")}
         </div>`;
       }
+      if (id === "start") {
+        return `<div class="ob-grid ob-grid-subjects" role="radiogroup" aria-label="Subject to start with">
+          ${startOptions().map((s, i) => {
+            const on = answers.startSubject === s.id;
+            return `<button type="button" class="ob-tile ob-tile-subject ${on ? "is-on" : ""}"
+                role="radio" aria-checked="${on}" data-start="${s.id}" style="--i:${i}">
+              <span class="ob-tile-icon">${icon(s.id)}</span>
+              <span class="ob-tile-label">${escapeText(s.title)}</span>
+              <span class="ob-tick">${icon("check")}</span>
+            </button>`;
+          }).join("")}
+        </div>`;
+      }
       return "";
     }
 
     function renderFooter() {
-      const step = STEPS[stepIndex];
+      const step = steps[stepIndex];
       backBtn.classList.toggle("is-hidden", stepIndex === 0);
       backBtn.tabIndex = stepIndex === 0 ? -1 : 0;
       nextBtn.disabled = !isStepValid(step.id);
       nextBtn.querySelector("span").textContent =
-        stepIndex === STEPS.length - 1 ? "Finish" : "Continue";
-      railFill.style.setProperty("--p", String(stepIndex / (STEPS.length - 1)));
+        stepIndex === steps.length - 1 ? "Finish" : "Continue";
+      railFill.style.setProperty("--p", String(stepIndex / (steps.length - 1)));
       root.querySelectorAll(".ob-rail-step").forEach((el, i) => {
         el.classList.toggle("is-done", i < stepIndex);
         el.classList.toggle("is-current", i === stepIndex);
@@ -261,7 +290,7 @@
     }
 
     function renderStep({ animate = true } = {}) {
-      const step = STEPS[stepIndex];
+      const step = steps[stepIndex];
       const panel = document.createElement("div");
       panel.className = "ob-panel";
       panel.dataset.step = step.id;
@@ -292,10 +321,10 @@
       if (!panel) return;
       const body = panel.querySelector(".ob-body");
       const active = document.activeElement;
-      const key = active && ["year", "subject", "level", "day", "priority", "preset"]
+      const key = active && ["year", "subject", "level", "day", "priority", "preset", "start"]
         .map((k) => active.dataset?.[k] ? `[data-${k}="${active.dataset[k]}"]` : "")
         .find(Boolean);
-      body.innerHTML = bodyFor(STEPS[stepIndex].id);
+      body.innerHTML = bodyFor(steps[stepIndex].id);
       body.classList.add("is-static");
       if (key) body.querySelector(key)?.focus({ preventScroll: true });
       renderFooter();
@@ -303,16 +332,22 @@
 
     function go(delta) {
       const target = stepIndex + delta;
-      if (delta > 0 && !isStepValid(STEPS[stepIndex].id)) return;
-      if (target >= STEPS.length) return finish();
+      if (delta > 0 && !isStepValid(steps[stepIndex].id)) return;
+      if (target >= steps.length) return finish();
       if (target < 0) return;
       direction = delta > 0 ? 1 : -1;
       stepIndex = target;
       // Keep downstream answers consistent with the subject list.
       answers.subjects = answers.subjects.filter((id) => subjectById(id));
       if (!answers.subjects.includes(answers.prioritySubject)) answers.prioritySubject = "";
-      if (STEPS[stepIndex].id === "priority" && !answers.prioritySubject && answers.subjects.length === 1) {
+      if (steps[stepIndex].id === "priority" && !answers.prioritySubject && answers.subjects.length === 1) {
         answers.prioritySubject = answers.subjects[0];
+      }
+      const options = startOptions().map((s) => s.id);
+      if (!options.includes(answers.startSubject)) answers.startSubject = "";
+      if (steps[stepIndex].id === "start" && !answers.startSubject) {
+        answers.startSubject = options.includes(answers.prioritySubject) ? answers.prioritySubject
+          : options.length === 1 ? options[0] : "";
       }
       renderStep();
     }
@@ -328,6 +363,7 @@
         levels,
         studyDays: DAYS.map((d) => d.id).filter((d) => answers.studyDays.includes(d)),
         prioritySubject: answers.prioritySubject,
+        ...(answers.startSubject && { startSubject: answers.startSubject }),
         completedAt: new Date().toISOString(),
       };
       showDone(result);
@@ -352,7 +388,7 @@
             <span class="ob-chip" style="--i:2">${icon("calendar")}${escapeText(dayNames.join(" · "))}</span>
             <span class="ob-chip ob-chip-hot" style="--i:3">${icon(priority?.id || "target")}${escapeText(priority?.title || "")} first</span>
           </div>
-          <button type="button" class="ob-start" data-ob-start><span>${editing ? "Back to studying" : "Start studying"}</span>${icon("arrowRight")}</button>
+          <button type="button" class="ob-start" data-ob-start><span>${editing ? "Back to studying" : result.startSubject ? `Show me ${escapeText(subjectById(result.startSubject)?.title || "")}` : "Start studying"}</span>${icon("arrowRight")}</button>
         </div>`;
       const start = stage.querySelector("[data-ob-start]");
       window.setTimeout(() => start.focus({ preventScroll: true }), 300);
@@ -429,6 +465,10 @@
       }
       if (t.dataset.priority) {
         answers.prioritySubject = t.dataset.priority;
+        return refreshStep();
+      }
+      if (t.dataset.start) {
+        answers.startSubject = t.dataset.start;
         return refreshStep();
       }
     });

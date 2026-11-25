@@ -8,6 +8,10 @@ const isLocalMathsPreview = ["localhost", "127.0.0.1"].includes(window.location.
 // Localhost-only: ?preview=onboarding opens the first-run questionnaire without an account.
 const isLocalOnboardingPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
   && new URLSearchParams(window.location.search).get("preview") === "onboarding";
+// Localhost-only: ?preview=tour is a playable demo of sign-up → questionnaire → subject tour
+// (tour.js). Nothing reaches Supabase or localStorage; the demo user rides in sessionStorage.
+const isLocalTourPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
+  && new URLSearchParams(window.location.search).get("preview") === "tour";
 // Localhost-only: ?preview=test opens the Test tab with a throwaway profile.
 const isLocalTestPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
   && new URLSearchParams(window.location.search).get("preview") === "test";
@@ -358,6 +362,12 @@ if (isLocalOnboardingPreview) {
   const previewUsername = "onboarding-preview";
   state.usersByName[previewUsername] = createEmptyStudyUser(previewUsername);
   state.session.currentUser = previewUsername;
+}
+
+if (isLocalTourPreview) {
+  const demoUser = PAGE_SUBJECT ? JSON.parse(sessionStorage.getItem("bb_tour_user") || "null") : null;
+  if (demoUser) state.usersByName[demoUser.username] = demoUser;
+  state.session.currentUser = demoUser?.username || "";
 }
 
 if (isLocalTestPreview) {
@@ -1082,6 +1092,7 @@ async function handleAuthEvent(event, session) {
 
 async function handleSignIn(event) {
   event.preventDefault();
+  if (isLocalTourPreview) return startTourPreview(els.signInEmail.value.split("@")[0]);
   if (!els.signInForm.reportValidity()) return;
   localStorage.setItem(
     pendingAuthEmailKey,
@@ -1108,6 +1119,7 @@ function welcomeName(user) {
 
 async function handleSignUp(event) {
   event.preventDefault();
+  if (isLocalTourPreview) return startTourPreview(els.signUpUsername.value);
   if (!els.signUpForm.reportValidity()) return;
   if (!passwordsMatch(els.signUpPassword, els.signUpPasswordConfirm)) return;
   const username = accountAuth.normalizeUsername(els.signUpUsername.value);
@@ -1549,9 +1561,34 @@ function showOnboarding(user, { editing = false } = {}) {
       // The preview profile is throwaway; saving it would surface as a legacy account.
       if (!isLocalOnboardingPreview) persist();
       renderAll();
+      if (!editing && result.startSubject) return startSubjectTour(current, result.startSubject);
       if (!editing) window.setTimeout(() => triggerLoginAnimation(welcomeName(current)), 420);
     },
   });
+}
+
+// The questionnaire's last answer: open that subject's page, where tour.js walks through its sections.
+// The study data is saved first so the answers survive the page change.
+function startSubjectTour(user, subjectId) {
+  sessionStorage.setItem("bb_tour", subjectId);
+  if (isLocalTourPreview) sessionStorage.setItem("bb_tour_user", JSON.stringify(user));
+  const saved = isLocalTourPreview || !activeAuthUserId ? Promise.resolve()
+    : accountAuth.saveStudyData(serializeStudyUser(user));
+  saved.catch((error) => console.error(error)).finally(() => {
+    location.href = `app/${subjectId}/${isLocalTourPreview ? "?preview=tour" : ""}`;
+  });
+}
+
+// Demo sign-in/up: any details work; the account only lives in this tab
+function startTourPreview(name) {
+  const username = String(name || "").trim().toLowerCase() || "student";
+  state.usersByName[username] = createEmptyStudyUser(username);
+  state.session.currentUser = username;
+  els.authPanel.classList.add("hidden");
+  document.body.classList.remove("auth-open");
+  setAuthBackgroundInert(false);
+  renderAll();
+  showOnboarding(getCurrentUser());
 }
 
 function findLocalUsername(username) {
@@ -5853,6 +5890,7 @@ function loadState() {
 }
 
 function persist(options = {}) {
+  if (isLocalTourPreview) return; // the demo must not leave an account behind
   localStorage.setItem(storageKey, JSON.stringify(state));
   if (options.sync !== false) scheduleRemoteStudySave();
 }
@@ -6511,6 +6549,8 @@ if (PAGE_SUBJECT) {
 }
 if (isLocalOnboardingPreview) {
   showOnboarding(getCurrentUser());
+} else if (isLocalTourPreview) {
+  if (!PAGE_SUBJECT) showAuthMode("signup");
 } else if (isLocalTestPreview) {
   if (!PAGE_SUBJECT) switchTab("test");
 } else if (!isLocalMathsPreview) {
