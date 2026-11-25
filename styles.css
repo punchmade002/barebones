@@ -7732,7 +7732,11 @@ body { height: 100vh; height: 100dvh; }
   box-shadow: 0 0 0 200vmax rgba(26, 25, 22, 0.62), 0 0 0 3px var(--accent);
   pointer-events: none;
   will-change: transform, width, height;
+  transition: opacity 0.45s var(--ease);
 }
+/* Reading (the student scrolled the section) or a section shown bare: the spotlight fades away */
+.tour.is-reading .tour-hole,
+.tour.no-spot .tour-hole { opacity: 0; }
 .tour-hole::after {
   content: "";
   position: absolute;
@@ -7747,12 +7751,19 @@ body { height: 100vh; height: 100dvh; }
   position: absolute;
   top: 0;
   left: 0;
+  display: flex;
+  flex-direction: column;
   width: min(400px, calc(100vw - 24px));
   padding: 1.1rem 1.2rem 1.05rem;
   border-radius: var(--r-lg);
   background: var(--panel);
   box-shadow: 0 24px 60px rgba(26, 25, 22, 0.28), 0 2px 6px rgba(26, 25, 22, 0.08);
+  transition: width 0.45s var(--ease), padding 0.45s var(--ease);
 }
+/* The welcome and finish cards, and a card whose section is being read: bigger, then back */
+.tour-card.is-big { width: min(540px, calc(100vw - 24px)); padding: 1.6rem 1.7rem 1.5rem; }
+.tour-card.is-big .tour-title { font-size: clamp(1.6rem, 4vw, 2.15rem); }
+.tour-card.is-big .tour-body { font-size: 1.08rem; }
 .tour-card { will-change: transform; }
 /* Words swap while faded out, then rise back in one after another */
 .tour-card > * { transition: opacity 0.22s var(--ease), transform 0.32s var(--ease); }
@@ -7767,14 +7778,7 @@ body { height: 100vh; height: 100dvh; }
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 0.35rem;
-}
-.tour-count {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
+  margin-bottom: 0.6rem;
 }
 .tour-skip {
   width: auto;
@@ -7789,6 +7793,7 @@ body { height: 100vh; height: 100dvh; }
 .tour-skip:hover { color: var(--ink); }
 .tour-title {
   margin: 0 0 0.3rem;
+  transition: font-size 0.45s var(--ease);
   font-size: 1.45rem;
   font-weight: 800;
   line-height: 1.15;
@@ -7805,9 +7810,27 @@ body { height: 100vh; height: 100dvh; }
 .tour-foot {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
+  justify-content: flex-end;
+  gap: 0.6rem;
 }
+/* Next on a feature's tile: skip the demo and go to the next feature */
+.tour-alt {
+  width: auto;
+  min-height: 48px;
+  padding: 0 1.2rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-full);
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.02rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: border-color var(--t) var(--ease), background var(--t) var(--ease);
+}
+.tour-alt:hover { border-color: var(--ink-2); background: var(--panel-2); }
+.tour-alt:focus-visible { outline: 3px solid var(--accent-light); outline-offset: 2px; }
+.tour-alt[hidden] { display: none; }
 .tour-next {
   min-height: 48px; /* a comfortable tap target */
   padding: 0 1.45rem;
@@ -7817,10 +7840,18 @@ body { height: 100vh; height: 100dvh; }
 }
 .tour-next .ob-icon { width: 20px; height: 20px; }
 @media (max-width: 480px) {
-  .tour-foot { flex-wrap: wrap; }
-  .tour-next { flex: 1 1 100%; justify-content: center; min-height: 52px; }
+  .tour-next, .tour-alt { flex: 1 1 0; justify-content: center; min-height: 52px; }
 }
-.tour.is-last .tour-skip { visibility: hidden; }
+
+/* Finish card: words, then the row of features, then one wide Start studying button */
+.tour.is-last .tour-skip { display: none; }
+.tour.is-last .tour-title { order: 1; }
+.tour.is-last .tour-body { order: 2; }
+.tour.is-last .tour-card-top { order: 3; justify-content: center; margin: 0.25rem 0 1.1rem; }
+.tour.is-last .tour-foot { order: 4; }
+.tour.is-last .tour-next { flex: 1 1 100%; justify-content: center; min-height: 58px; font-size: 1.15rem; }
+.tour.is-last .tour-rail li { width: 30px; height: 30px; }
+.tour.is-last .tour-rail .tile-icon svg { width: 18px; height: 18px; }
 
 /* One icon per section: lit while it's shown, faded once seen */
 .tour-rail {

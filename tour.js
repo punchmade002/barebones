@@ -338,7 +338,7 @@
       await openSection("");
       root.classList.add("is-last");
       await show({
-        count: "Done", title: "You're <em>ready.</em>", stepIndex: steps.length,
+        count: "Done", title: "You're <em>ready.</em>", stepIndex: steps.length, big: true,
         text: "Pick any section to start. Your progress saves as you go, and every subject works the same way.",
         next: { label: "Start studying", go: end },
       });
