@@ -65,7 +65,7 @@
     },
     notes: {
       tile: "Clear notes for every subsection, written to the syllabus.",
-      inside: "Scroll to read. The arrows either side of the title move between subsections.",
+      inside: "Scroll to read. The arrows at the sides move between subsections.",
       async open() {
         await waitFor("#sectionPanel .chapter-fold");
         click(pick([...document.querySelectorAll("#sectionPanel .chapter-fold")])?.querySelector(".chapter-subs button"));

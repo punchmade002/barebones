@@ -4,18 +4,11 @@
   // First-run questionnaire shown once after a new account is created.
   // Builds its own DOM; app.js supplies the subject list and persists the answers.
 
-  const ICONS = {
+  // UI glyphs. Subject icons come from dashboard.js's ICONS, the same ones as the subject tiles.
+  const OB_ICONS = {
     compass: '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
     sprout: '<path d="M7 20h10"/><path d="M12 20v-9"/><path d="M12 11C12 7 9.5 5 5 5c0 4 2.5 6 7 6Z"/><path d="M12 11c0-3.5 2.2-6 7-6 0 4-2.4 6-7 6Z"/>',
     summit: '<path d="m3 20 6.5-11 4 6.5L16 12l5 8Z"/><path d="M9.5 9V3l4 1.5-4 1.5"/>',
-    business: '<rect x="2.5" y="7" width="19" height="13" rx="2.5"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M2.5 13h19"/>',
-    pe: '<path d="M22 12h-4l-3 8L9 4l-3 8H2"/>',
-    biology: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
-    geography: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/>',
-    maths: '<path d="M18 7V4H6l6 8-6 8h12v-3"/>',
-    chemistry: '<path d="M9 2v6.5L4.2 17.4A3 3 0 0 0 6.8 22h10.4a3 3 0 0 0 2.6-4.6L15 8.5V2"/><path d="M7.5 2h9"/><path d="M6.5 15h11"/>',
-    "home-economics": '<path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 9.18 0A4 4 0 0 1 18 13.87V21H6Z"/><path d="M6 17h12"/>',
-    history: '<path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4Z"/>',
     book: '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
     check: '<polyline points="20 6 9 17 4 12"/>',
     close: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
@@ -62,7 +55,7 @@
   const TOUR_SUBJECTS = ["biology", "chemistry", "maths", "geography", "business", "history", "pe", "home-economics"];
 
   function icon(name, extraClass = "") {
-    const body = ICONS[name] || ICONS.book;
+    const body = OB_ICONS[name] || (typeof ICONS !== "undefined" && ICONS[name]) || OB_ICONS.book;
     return `<svg class="ob-icon ${extraClass}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
   }
 

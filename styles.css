@@ -7717,6 +7717,9 @@ body { height: 100vh; height: 100dvh; }
   animation: ob-fade-in 0.35s var(--ease) both;
 }
 .tour.is-exiting { opacity: 0; transition: opacity 0.34s var(--ease); }
+/* The wrapper lets clicks through; the blocker (with its hole cut out) and the card take them */
+.tour { pointer-events: none; }
+.tour-catch, .tour-card { pointer-events: auto; }
 .tour-catch { position: absolute; inset: 0; }
 
 /* The cut-out: a rounded box whose huge shadow is the dimmed page. tour.js moves it every frame,
