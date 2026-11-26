@@ -198,7 +198,41 @@ async def landing_act(page):
     await tap(page, page.locator('a[data-track="cta_hero"]'), 1800)  # lands on the sign-up screen; nothing submitted
 
 
+async def grade_setup(page):
+    await open_page(page, 'app/biology/?preview=test')
+    await tap(page, page.locator('[data-crunch-go]'), 400)
+    await page.locator('#crunchAac').fill('80')
+    await tap(page, page.locator('[data-crunch-grade]', has_text='H2'), 600)  # starts on "74% LESS STUDY"
+    await page.evaluate(SCROLL, [230, 1])  # centre the grade chips + readout so the reel needs no crop
+
+
+async def grade_act(page):
+    await page.wait_for_timeout(900)
+    await tap(page, page.locator('[data-crunch-grade]', has_text='H4'), 1800)  # one tap: 74% -> 91%
+
+
+async def faded_setup(page):
+    await crunchnotes_setup(page)  # Crunch H4 saved, notes page with the crunched points shown faded
+
+
+async def faded_act(page):
+    await page.wait_for_timeout(300)
+    await scroll(page, 520, 2600)
+
+
+async def collapse_setup(page):
+    await crunchnotes_setup(page)
+
+
+async def collapse_act(page):
+    await page.wait_for_timeout(500)
+    await tap(page, page.locator('.crunch-reveal:visible'), 1900)  # faded points vanish, "Crunch Mode hid 75% of this page"
+
+
 CLIPS = {
+    'grade': (grade_setup, grade_act),
+    'faded': (faded_setup, faded_act),
+    'collapse': (collapse_setup, collapse_act),
     'wall': (wall_setup, wall_act),
     'landing': (landing_setup, landing_act),
     'crunch': (crunch_setup, crunch_act),

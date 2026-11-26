@@ -2,12 +2,16 @@
   "name": "barebones-reels",
   "private": true,
   "scripts": {
-    "studio": "remotion studio src/index.jsx",
-    "render": "remotion render src/index.jsx Reel01 out/reel-01.mp4"
+    "studio": "remotion studio src/index.tsx",
+    "render": "remotion render src/index.tsx Reel01 out/reel-01.mp4"
   },
   "dependencies": {
+    "@remotion/captions": "4.0.547",
     "@remotion/cli": "^4.0.547",
+    "@remotion/effects": "4.0.547",
     "@remotion/google-fonts": "^4.0.547",
+    "@remotion/media": "4.0.547",
+    "@remotion/transitions": "4.0.547",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remotion": "^4.0.547"
