@@ -5,6 +5,7 @@ import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, Interactive, Track, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
+import {CrunchCourse, FreeOffer, WastedTime} from './Graphics';
 
 const {fontFamily} = loadFont('normal', {weights: ['900'], subsets: ['latin']});
 
@@ -34,14 +35,11 @@ export const Reel01 = () => {
             src={staticFile('take.mp4')}
           />
           <Track name="Cutaways">
-            <Video
-              name="Faded notes"
-              src={staticFile('clips/faded.mp4')}
+            <WastedTime
+              name="Study time grid"
               from={81}
-              trimBefore={6}
               durationInFrames={88}
-              muted
-              style={{position: 'absolute', inset: 0, backgroundColor: '#EDEBE6'}}
+              style={{backgroundColor: '#EDEBE6'}}
             />
           </Track>
           <BrandCaptions
@@ -67,23 +65,11 @@ export const Reel01 = () => {
             src={staticFile('take.mp4')}
           />
           <Track name="Cutaways">
-            <Video
-              name="Grade 74% to 91%"
-              src={staticFile('clips/grade.mp4')}
+            <CrunchCourse
+              name="Course shrinks"
               from={228}
-              trimBefore={0}
-              durationInFrames={76}
-              muted
-              style={{position: 'absolute', inset: 0, backgroundColor: '#EDEBE6'}}
-            />
-            <Video
-              name="Page collapses"
-              src={staticFile('clips/collapse.mp4')}
-              from={304}
-              trimBefore={0}
-              durationInFrames={49}
-              muted
-              style={{position: 'absolute', inset: 0, backgroundColor: '#EDEBE6'}}
+              durationInFrames={125}
+              style={{backgroundColor: '#EDEBE6'}}
             />
           </Track>
           <BrandCaptions
@@ -118,6 +104,14 @@ export const Reel01 = () => {
             src={staticFile('take.mp4')}
             style={{scale: 1.08, transformOrigin: '50% 30%'}}
           />
+          <Track name="Cutaways">
+            <FreeOffer
+              name="Price tag and deadline"
+              from={372}
+              durationInFrames={106}
+              style={{backgroundColor: '#EDEBE6'}}
+            />
+          </Track>
           <BrandCaptions
             name="Free captions"
             style={{position: 'absolute', left: 0, right: 0, bottom: 380}}
