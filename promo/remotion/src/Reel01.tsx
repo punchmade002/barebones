@@ -137,7 +137,7 @@ export const Reel01 = () => {
             // The take ends mid-"for", which was recorded 13 dB quieter than the rest: lift it +10 dB.
             volume={(f) => interpolate(f, [90, 92], [1, 3.2], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
           />
-          <Audio name="End chime" src={staticFile('sfx-mixkit/success.wav')} from={637} volume={0.6} />
+          <Audio name="End chime" src={staticFile('sfx-mixkit/success.wav')} from={637} volume={0.4} />
           <Interactive.Div
             name="End tag"
             style={{position: 'absolute', left: 0, right: 0, top: 1200, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 56, color: '#ffffff'}}

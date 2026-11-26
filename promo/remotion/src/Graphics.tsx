@@ -17,7 +17,7 @@ const snap = Easing.bezier(0.34, 1.56, 0.64, 1); // overshoots slightly, then se
 // A short sound at a frame, kept inside the graphic it belongs to.
 const Sfx: React.FC<{readonly at: number; readonly src: string; readonly volume: number}> = ({at, src, volume}) => (
 	<Sequence from={at} durationInFrames={20} layout="none">
-		<Audio src={staticFile(`sfx-mixkit/${src}.wav`)} volume={volume} />
+		<Audio src={staticFile(`sfx-mixkit/${src}.wav`)} volume={volume * 0.7} />
 	</Sequence>
 );
 
