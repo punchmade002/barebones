@@ -68,7 +68,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="home.css?v=11" />
+<link rel="stylesheet" href="home.css?v=12" />
 <!-- Vercel Web Analytics -->
 <script>
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -139,7 +139,7 @@
               <button type="button" data-keep="10" aria-pressed="false">55%</button>
             </div>
             <div class="cut" aria-hidden="true"><span class="keep" style="width:33%"></span></div>
-            <p class="cut-key" aria-live="polite">Study <b data-keep-out>33%</b> of the course. The rest is hidden.</p>
+            <p class="crunch-sum" aria-live="polite"><span><b data-keep-out>33%</b> of the course</span> <span>for <b class="marks" data-mark-out>75%</b> of the marks</span></p>
           </div>
         </div>
         <p>Tell it the result you need. Crunch Mode uses years of past papers to hide the notes least likely to earn you marks, until what's left just covers your target.</p>
@@ -372,6 +372,7 @@
       crunch.querySelectorAll('[data-keep]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
       crunch.querySelector('.keep').style.width = b.dataset.keep + '%';
       crunch.querySelector('[data-keep-out]').textContent = b.dataset.keep + '%';
+      crunch.querySelector('[data-mark-out]').textContent = b.textContent;
     });
 
   })();
