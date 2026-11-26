@@ -1,6 +1,5 @@
 // Reel 01. Times are frames (30 fps) of the source take IMG_0875.mov (public/take.mp4).
 // Each shot keeps its footage, cutaways and captions on one clock; edit any of them in Remotion Studio.
-import {colorCorrection} from '@remotion/effects/color-correction';
 import {loadFont} from '@remotion/google-fonts/Archivo';
 import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
@@ -19,7 +18,6 @@ export const Reel01 = () => {
           <Video
             name="Hook footage"
             src={staticFile('take.mp4')}
-            effects={[colorCorrection({exposure: 0.1, temperature: -0.15, saturation: 0.92})]}
           />
           <Interactive.Div
             name="Hook title"
@@ -34,7 +32,6 @@ export const Reel01 = () => {
           <Video
             name="Wasted footage"
             src={staticFile('take.mp4')}
-            effects={[colorCorrection({exposure: 0.1, temperature: -0.15, saturation: 0.92})]}
           />
           <Track name="Cutaways">
             <Video
@@ -68,7 +65,6 @@ export const Reel01 = () => {
           <Video
             name="Crunch footage"
             src={staticFile('take.mp4')}
-            effects={[colorCorrection({exposure: 0.1, temperature: -0.15, saturation: 0.92})]}
           />
           <Track name="Cutaways">
             <Video
@@ -120,7 +116,6 @@ export const Reel01 = () => {
           <Video
             name="Free footage"
             src={staticFile('take.mp4')}
-            effects={[colorCorrection({exposure: 0.1, temperature: -0.15, saturation: 0.92})]}
             style={{scale: 1.08, transformOrigin: '50% 30%'}}
           />
           <BrandCaptions
@@ -147,7 +142,6 @@ export const Reel01 = () => {
           <Video
             name="Send to a friend footage"
             src={staticFile('take.mp4')}
-            effects={[colorCorrection({exposure: 0.1, temperature: -0.15, saturation: 0.92})]}
           />
           <Interactive.Div
             name="End tag"
