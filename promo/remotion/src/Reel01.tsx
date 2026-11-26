@@ -1,9 +1,9 @@
 // Reel 01. Times are frames (30 fps) of the source take IMG_0875.mov (public/take.mp4).
 // Each shot keeps its footage, cutaways and captions on one clock; edit any of them in Remotion Studio.
 import {loadFont} from '@remotion/google-fonts/Archivo';
-import {Video} from '@remotion/media';
+import {Audio, Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
-import {AbsoluteFill, Interactive, Track, staticFile} from 'remotion';
+import {AbsoluteFill, Interactive, Track, interpolate, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
 import {CrunchCourse, FreeOffer, WastedTime} from './Graphics';
 
@@ -39,7 +39,6 @@ export const Reel01 = () => {
               name="Study time grid"
               from={81}
               durationInFrames={88}
-              style={{backgroundColor: '#EDEBE6'}}
             />
           </Track>
           <BrandCaptions
@@ -69,7 +68,6 @@ export const Reel01 = () => {
               name="Course shrinks"
               from={228}
               durationInFrames={125}
-              style={{backgroundColor: '#EDEBE6'}}
             />
           </Track>
           <BrandCaptions
@@ -109,7 +107,6 @@ export const Reel01 = () => {
               name="Price tag and deadline"
               from={372}
               durationInFrames={106}
-              style={{backgroundColor: '#EDEBE6'}}
             />
           </Track>
           <BrandCaptions
@@ -136,7 +133,9 @@ export const Reel01 = () => {
           <Video
             name="Send to a friend footage"
             src={staticFile('take.mp4')}
+            volume={(f) => interpolate(f, [94, 100], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
           />
+          <Audio name="End chime" src={staticFile('sfx/success.ogg')} from={622} volume={0.3} />
           <Interactive.Div
             name="End tag"
             style={{position: 'absolute', left: 0, right: 0, bottom: 560, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 56, color: '#ffffff'}}

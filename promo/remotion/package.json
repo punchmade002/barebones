@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "studio": "remotion studio src/index.tsx",
-    "render": "remotion render src/index.tsx Reel01 out/reel-01.mp4"
+    "render": "remotion render src/index.tsx Reel01 out/reel-01.mp4 --color-space=bt709"
   },
   "dependencies": {
     "@remotion/captions": "4.0.547",

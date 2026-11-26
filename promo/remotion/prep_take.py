@@ -1,7 +1,7 @@
 """Turns a phone take into what the Remotion reel reads.
 
     python3 prep_take.py ~/Downloads/IMG_0875.mov
-- public/take.mp4: un-mirrored 1080x1920 H.264, HDR tone-mapped by macOS (avconvert), voice raised to about -16 LUFS
+- public/take.mp4: 1080x1920 H.264 as recorded (front-camera mirror kept), HDR tone-mapped by macOS (avconvert), voice raised to about -16 LUFS
 - src/words.json: whisper word timings [{w, s, e}] in source seconds
 """
 import json
@@ -22,7 +22,7 @@ def main(take):
     subprocess.run(['avconvert', '-s', take, '-p', 'Preset1920x1080', '-o', str(tmp / 'sdr.mp4'), '--replace'],
                    check=True, capture_output=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(tmp / 'sdr.mp4'), '-i', take,
-                    '-map', '0:v:0', '-map', '1:a:1', '-vf', 'hflip', '-c:v', 'libx264', '-crf', '14', '-preset', 'slow',
+                    '-map', '0:v:0', '-map', '1:a:1', '-c:v', 'libx264', '-crf', '14', '-preset', 'slow',
                     '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709',
                     '-af', 'volume=7dB,alimiter=limit=0.84:level=false', '-c:a', 'aac', '-b:a', '192k',
                     str(HERE / 'public/take.mp4')], check=True)
