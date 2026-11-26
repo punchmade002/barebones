@@ -3,13 +3,13 @@
 import {loadFont} from '@remotion/google-fonts/Archivo';
 import {Audio, Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
-import {AbsoluteFill, Interactive, Track, interpolate, staticFile} from 'remotion';
+import {AbsoluteFill, Interactive, Track, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
 import {CrunchCourse, FreeOffer, WastedTime} from './Graphics';
 
 const {fontFamily} = loadFont('normal', {weights: ['900'], subsets: ['latin']});
 
-export const REEL01_FRAMES = 518;
+export const REEL01_FRAMES = 538;
 
 export const Reel01 = () => {
   return (
@@ -22,7 +22,7 @@ export const Reel01 = () => {
           />
           <Interactive.Div
             name="Hook title"
-            style={{position: 'absolute', left: 90, right: 90, bottom: 380, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 84, lineHeight: 1.02, letterSpacing: '-0.02em', textTransform: 'uppercase', color: '#1A1916'}}
+            style={{position: 'absolute', left: 90, right: 90, top: 940, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 84, lineHeight: 1.02, letterSpacing: '-0.02em', textTransform: 'uppercase', color: '#1A1916'}}
           >
             <span style={{background: '#EDEBE6', padding: '0.06em 0.2em', borderRadius: 12, boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>
               The Leaving Cert doesn’t have to <span style={{color: '#fa4c06'}}>ruin your life</span>
@@ -43,7 +43,7 @@ export const Reel01 = () => {
           </Track>
           <BrandCaptions
             name="Wasted captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 380}}
+            style={{position: 'absolute', left: 0, right: 0, top: 940}}
             captions={[
               {text: ' Most', startMs: 2780, endMs: 2830, timestampMs: null, confidence: null},
               {text: ' of', startMs: 2780, endMs: 2920, timestampMs: null, confidence: null},
@@ -72,7 +72,7 @@ export const Reel01 = () => {
           </Track>
           <BrandCaptions
             name="Crunch captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 380}}
+            style={{position: 'absolute', left: 0, right: 0, top: 940}}
             captions={[
               {text: ' I', startMs: 7320, endMs: 7370, timestampMs: null, confidence: null},
               {text: ' built', startMs: 7320, endMs: 7370, timestampMs: null, confidence: null},
@@ -111,7 +111,7 @@ export const Reel01 = () => {
           </Track>
           <BrandCaptions
             name="Free captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 380}}
+            style={{position: 'absolute', left: 0, right: 0, top: 940}}
             captions={[
               {text: ' Best', startMs: 12100, endMs: 12150, timestampMs: null, confidence: null},
               {text: ' bit', startMs: 12150, endMs: 12240, timestampMs: null, confidence: null},
@@ -129,22 +129,22 @@ export const Reel01 = () => {
             ]}
           />
         </TransitionSeries.Sequence>
-        <TransitionSeries.Sequence name="Send to a friend" trimBefore={535} durationInFrames={100}>
+        {/* Runs 20 frames past the take's last word ("for" ends at 635) into the 1 s freeze-frame pad, so it isn't clipped. */}
+        <TransitionSeries.Sequence name="Send to a friend" trimBefore={535} durationInFrames={120}>
           <Video
             name="Send to a friend footage"
             src={staticFile('take.mp4')}
-            volume={(f) => interpolate(f, [94, 100], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
           />
-          <Audio name="End chime" src={staticFile('sfx/success.ogg')} from={622} volume={0.3} />
+          <Audio name="End chime" src={staticFile('sfx/success.ogg')} from={637} volume={0.3} />
           <Interactive.Div
             name="End tag"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 560, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 56, color: '#ffffff'}}
+            style={{position: 'absolute', left: 0, right: 0, top: 1200, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 56, color: '#ffffff'}}
           >
             <span style={{background: '#fa4c06', padding: '0.1em 0.45em', borderRadius: 14}}>barebones.ie</span>
           </Interactive.Div>
           <BrandCaptions
             name="Send to a friend captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 380}}
+            style={{position: 'absolute', left: 0, right: 0, top: 940}}
             captions={[
               {text: ' send', startMs: 17833, endMs: 18040, timestampMs: null, confidence: null},
               {text: ' this', startMs: 18040, endMs: 18290, timestampMs: null, confidence: null},

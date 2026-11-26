@@ -37,7 +37,7 @@ const Window: React.FC<{readonly length: number; readonly children: React.ReactN
 			>
 				{children}
 			</div>
-			<Sfx at={0} src="window-open" volume={0.4} />
+			<Sfx at={0} src="window-open" volume={0.22} />
 			<Sfx at={length - 5} src="window-close" volume={0.3} />
 		</>
 	);
