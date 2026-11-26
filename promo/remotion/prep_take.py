@@ -1,7 +1,8 @@
 """Turns a phone take into what the Remotion reel reads.
 
     python3 prep_take.py ~/Downloads/IMG_0875.mov
-- public/take.mp4: 1080x1920 H.264 as recorded (front-camera mirror kept), HDR tone-mapped by macOS (avconvert), voice raised to about -16 LUFS
+- public/take.mp4: 1080x1920 H.264 as recorded (front-camera mirror kept), HDR tone-mapped by macOS (avconvert), voice raised to about -16 LUFS; 1 s of held frame + silence
+  appended so the last shot never plays at the very end of the file (phones stop recording mid-word)
 - src/words.json: whisper word timings [{w, s, e}] in source seconds
 """
 import json
@@ -22,9 +23,9 @@ def main(take):
     subprocess.run(['avconvert', '-s', take, '-p', 'Preset1920x1080', '-o', str(tmp / 'sdr.mp4'), '--replace'],
                    check=True, capture_output=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(tmp / 'sdr.mp4'), '-i', take,
-                    '-map', '0:v:0', '-map', '1:a:1', '-c:v', 'libx264', '-crf', '14', '-preset', 'slow',
+                    '-map', '0:v:0', '-map', '1:a:1', '-vf', 'tpad=stop_mode=clone:stop_duration=1', '-c:v', 'libx264', '-crf', '14', '-preset', 'slow',
                     '-pix_fmt', 'yuv420p', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709',
-                    '-af', 'volume=7dB,alimiter=limit=0.84:level=false', '-c:a', 'aac', '-b:a', '192k',
+                    '-af', 'volume=7dB,alimiter=limit=0.84:level=false,apad=pad_dur=1', '-c:a', 'aac', '-b:a', '192k',
                     str(HERE / 'public/take.mp4')], check=True)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', take, '-map', '0:a:1', '-ac', '1', '-ar', '16000',
                     str(tmp / 'a.wav')], check=True)
