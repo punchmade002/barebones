@@ -2,7 +2,7 @@
 // Each scene is a connected composition (index.tsx, "Graphics" folder), so it opens on its own in Studio.
 // Keyframes are frames from the scene's start, timed to the voice. The window sits at y 1150–1570:
 // below the captions (top 930) and above Instagram's bottom caption area. Sounds live inside each scene.
-// Sound effects: Kenney Interface/Impact Sounds, CC0 (public/sfx/LICENSE-kenney-CC0.txt).
+// Sound effects: Mixkit free SFX (public/sfx-mixkit/SOURCES.txt; gitignored, the licence bars redistributing the files). Kenney CC0 originals stay in public/sfx.
 import {loadFont} from '@remotion/google-fonts/Archivo';
 import {Audio} from '@remotion/media';
 import React from 'react';
@@ -17,7 +17,7 @@ const snap = Easing.bezier(0.34, 1.56, 0.64, 1); // overshoots slightly, then se
 // A short sound at a frame, kept inside the graphic it belongs to.
 const Sfx: React.FC<{readonly at: number; readonly src: string; readonly volume: number}> = ({at, src, volume}) => (
 	<Sequence from={at} durationInFrames={20} layout="none">
-		<Audio src={staticFile(`sfx/${src}.ogg`)} volume={volume} />
+		<Audio src={staticFile(`sfx-mixkit/${src}.wav`)} volume={volume} />
 	</Sequence>
 );
 
@@ -28,10 +28,12 @@ const Window: React.FC<{readonly length: number; readonly children: React.ReactN
 		<>
 			<div
 				style={{
-					position: 'absolute', left: 110, right: 110, top: 1150, height: 420, overflow: 'hidden',
+					// Drawn at 860×420, shown at 76% around its centre: lands at x 213–867, y 1105–1425, clear of the
+					// TikTok/Instagram right-hand buttons (x > 940) and bottom caption bar (y > 1440).
+					position: 'absolute', left: 110, right: 110, top: 1055, height: 420, overflow: 'hidden',
 					backgroundColor: '#EDEBE6', border: '6px solid #1A1916', borderRadius: 32, boxShadow: '0 30px 80px rgba(0,0,0,0.45)',
 					opacity: interpolate(frame, [0, 2, length - 4, length], [0, 1, 1, 0], clamp),
-					scale: interpolate(frame, [0, 6, length - 4, length], [0.7, 1, 1, 0.85], {...clamp, easing: snap, output: 'perceptual-scale'}),
+					scale: 0.76 * interpolate(frame, [0, 6, length - 4, length], [0.7, 1, 1, 0.85], {...clamp, easing: snap, output: 'perceptual-scale'}),
 					translate: interpolate(frame, [0, 6, length - 4, length], ['0px 160px', '0px 0px', '0px 0px', '0px 120px'], {...clamp, easing: snap}),
 				}}
 			>

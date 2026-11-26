@@ -24,7 +24,7 @@ const BrandCaptionsContent: React.FC<Props> = ({captions, style}) => {
 		<div style={{display: 'flex', justifyContent: 'center', ...style}}>
 			<div
 				style={{
-					maxWidth: 900,
+					maxWidth: 780, // x 150–930: clear of the TikTok/Instagram button column on the right
 					background: '#1A1916',
 					color: '#EDEBE6',
 					fontFamily,

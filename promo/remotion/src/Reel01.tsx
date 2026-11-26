@@ -3,7 +3,7 @@
 import {loadFont} from '@remotion/google-fonts/Archivo';
 import {Audio, Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
-import {AbsoluteFill, Interactive, Track, staticFile} from 'remotion';
+import {AbsoluteFill, Interactive, Track, interpolate, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
 import {CrunchCourse, FreeOffer, WastedTime} from './Graphics';
 
@@ -22,7 +22,7 @@ export const Reel01 = () => {
           />
           <Interactive.Div
             name="Hook title"
-            style={{position: 'absolute', left: 90, right: 90, top: 940, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 84, lineHeight: 1.02, letterSpacing: '-0.02em', textTransform: 'uppercase', color: '#1A1916'}}
+            style={{position: 'absolute', left: 140, right: 140, top: 940, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 72, lineHeight: 1.02, letterSpacing: '-0.02em', textTransform: 'uppercase', color: '#1A1916'}}
           >
             <span style={{background: '#EDEBE6', padding: '0.06em 0.2em', borderRadius: 12, boxDecorationBreak: 'clone', WebkitBoxDecorationBreak: 'clone'}}>
               The Leaving Cert doesn’t have to <span style={{color: '#fa4c06'}}>ruin your life</span>
@@ -134,8 +134,10 @@ export const Reel01 = () => {
           <Video
             name="Send to a friend footage"
             src={staticFile('take.mp4')}
+            // The take ends mid-"for", which was recorded 13 dB quieter than the rest: lift it +10 dB.
+            volume={(f) => interpolate(f, [90, 92], [1, 3.2], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
           />
-          <Audio name="End chime" src={staticFile('sfx/success.ogg')} from={637} volume={0.3} />
+          <Audio name="End chime" src={staticFile('sfx-mixkit/success.wav')} from={637} volume={0.6} />
           <Interactive.Div
             name="End tag"
             style={{position: 'absolute', left: 0, right: 0, top: 1200, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 56, color: '#ffffff'}}
