@@ -23,27 +23,28 @@ import fitz
 sys.path.insert(0, str(Path(__file__).parent))
 from crops import CROP_ZOOM, DATA, PAD, ROOT, content_box, footer_y, lines_of  # noqa: E402
 
-HEADING = re.compile(r'^Question\s+(\d{1,2})\s*$')     # not "Question 7 (continued)" or "Question 16 (a)"
+HEADING = re.compile(r'^Question\s+(\d{1,2})\s*:?$')   # not "Question 7 (continued)" or "Question 16 (a)"
 BARE = re.compile(r'^(\d{1,2})\.?$')
-MARGIN = 80                                             # question numbers sit left of this; mark totals and tables sit right
+# Headings sit left of these; older schemes indent their bare numbers further (up to ~105pt).
+MARGIN = {True: 80, False: 110}
 TOP_Y = 20
 
 
 def find_questions(doc):
     """[{number, segments: [(page_index, y0, y1)]}] in scheme order."""
     pages = [lines_of(page) for page in doc]
-    headed = any(HEADING.match(t) for lines in pages for b, t in lines if b[0] < MARGIN)
+    headed = any(HEADING.match(t) for lines in pages for b, t in lines if b[0] < MARGIN[True])
     questions, current, last = [], None, 0
     for pno, (page, lines) in enumerate(zip(doc, pages)):
         footer = footer_y(page, lines)
         cursor = TOP_Y
         for (x0, y0, _, _), text in lines:
-            if x0 >= MARGIN or y0 >= footer:
+            if x0 >= MARGIN[headed] or y0 >= footer:
                 continue
             m = (HEADING if headed else BARE).match(text)
-            # Older schemes print bare numbers, so only the next number in sequence counts (a
-            # lone "3" at the margin is otherwise a mark total).
-            if not m or int(m.group(1)) != last + 1:
+            # Only the next number in sequence counts (a lone "3" at the margin is otherwise a
+            # mark total); one may be skipped, as 2015 HL prints no "4."
+            if not m or not last < int(m.group(1)) <= last + 2:
                 continue
             if current is not None:
                 current['segments'].append((pno, cursor, y0 - 3))
