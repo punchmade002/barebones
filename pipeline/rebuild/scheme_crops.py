@@ -1,0 +1,120 @@
+"""Crop each question's marking scheme out of the official scheme PDF, like crops.py does for the paper.
+
+The app shows a question's scheme behind its Marking scheme button, as images of the SEC's own
+scheme pages. A question starts at its heading at the left margin ("Question 7" in newer schemes,
+a bare "7" in older ones) and runs to the next question's heading or the end of the scheme; the
+front matter before Question 1 (marking notes, mark conversion tables) belongs to no question.
+
+    python3 pipeline/rebuild/scheme_crops.py biology            # crop every year, then attach
+    python3 pipeline/rebuild/scheme_crops.py biology attach     # only re-attach to the bank
+
+Writes   exam-images/<subject>/<year>/<level>-q<N>-ms-<k>.webp   (public, shown in the app)
+         <DATA>/<subject>/scheme-crops.json                       (manifest; assemble.py reads it)
+and adds schemeImages[] to each matching question in <subject>-exam-questions.js.
+Prints the questions in the bank that got no scheme crop, for review.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+import fitz
+
+sys.path.insert(0, str(Path(__file__).parent))
+from crops import CROP_ZOOM, DATA, PAD, ROOT, content_box, footer_y, lines_of  # noqa: E402
+
+HEADING = re.compile(r'^Question\s+(\d{1,2})\s*$')     # not "Question 7 (continued)" or "Question 16 (a)"
+BARE = re.compile(r'^(\d{1,2})\.?$')
+MARGIN = 80                                             # question numbers sit left of this; mark totals and tables sit right
+TOP_Y = 20
+
+
+def find_questions(doc):
+    """[{number, segments: [(page_index, y0, y1)]}] in scheme order."""
+    pages = [lines_of(page) for page in doc]
+    headed = any(HEADING.match(t) for lines in pages for b, t in lines if b[0] < MARGIN)
+    questions, current, last = [], None, 0
+    for pno, (page, lines) in enumerate(zip(doc, pages)):
+        footer = footer_y(page, lines)
+        cursor = TOP_Y
+        for (x0, y0, _, _), text in lines:
+            if x0 >= MARGIN or y0 >= footer:
+                continue
+            m = (HEADING if headed else BARE).match(text)
+            # Older schemes print bare numbers, so only the next number in sequence counts (a
+            # lone "3" at the margin is otherwise a mark total).
+            if not m or int(m.group(1)) != last + 1:
+                continue
+            if current is not None:
+                current['segments'].append((pno, cursor, y0 - 3))
+                questions.append(current)
+            last = int(m.group(1))
+            current = {'number': last, 'segments': []}
+            cursor = y0 - 3
+        if current is not None:
+            current['segments'].append((pno, cursor, footer))
+    if current is not None:
+        questions.append(current)
+    return questions
+
+
+def crop(subject, wanted):
+    manifest = {}
+    for pdf in sorted((ROOT / 'exam-papers' / subject).glob('*-marking-scheme.pdf')):
+        year, level = pdf.name.split('-')[:2]
+        if f'{year}-{level}' not in wanted:
+            continue                     # a year the bank has no questions from
+        doc = fitz.open(pdf)
+        img_dir = ROOT / 'exam-images' / subject / year
+        img_dir.mkdir(parents=True, exist_ok=True)
+        for q in find_questions(doc):
+            images = []
+            for pno, y0, y1 in q['segments']:
+                page = doc[pno]
+                box = content_box(page, y0, y1)
+                if box is None or box.height < 2 * PAD + 14:
+                    continue
+                name = f'{level}-q{q["number"]}-ms-{len(images) + 1}.webp'
+                page.get_pixmap(matrix=fitz.Matrix(CROP_ZOOM, CROP_ZOOM), clip=box) \
+                    .pil_save(img_dir / name, format='WEBP', quality=78, method=6)
+                images.append(f'exam-images/{subject}/{year}/{name}')
+            manifest[f'{year}-{level}-q{q["number"]}'] = {
+                'scheme': f'exam-papers/{subject}/{pdf.name}',
+                'pages': sorted({p + 1 for p, _, _ in q['segments']}), 'images': images}
+        print(f'{pdf.name:40} {sum(k.startswith(f"{year}-{level}-") for k in manifest):3} questions')
+    path = DATA / subject / 'scheme-crops.json'
+    path.write_text(json.dumps(manifest, indent=1))
+    return manifest
+
+
+def read_bank(subject):
+    text = (ROOT / f'{subject}-exam-questions.js').read_text()
+    head, sep, rest = text.partition('.concat(\n')
+    return head + sep, json.loads(rest.rsplit('\n);', 1)[0])
+
+
+def attach(subject, manifest):
+    bank_path = ROOT / f'{subject}-exam-questions.js'
+    head, bank = read_bank(subject)
+    missing = []
+    for q in bank:
+        key = q['id'].split('-pp-', 1)[1]
+        images = manifest.get(key, {}).get('images')
+        if images:
+            q['schemeImages'] = images
+        else:
+            q.pop('schemeImages', None)
+            missing.append(key)
+    bank_path.write_text(head + json.dumps(bank, indent=1, ensure_ascii=False) + '\n);\n')
+    print(f'{len(bank) - len(missing)}/{len(bank)} questions have scheme crops')
+    if missing:
+        print('no scheme crop:', ' '.join(missing))
+
+
+if __name__ == '__main__':
+    subject = sys.argv[1]
+    if sys.argv[2:] == ['attach']:
+        attach(subject, json.loads((DATA / subject / 'scheme-crops.json').read_text()))
+    else:
+        wanted = {f'{q["year"]}-{q["level"]}' for q in read_bank(subject)[1]}
+        attach(subject, crop(subject, wanted))

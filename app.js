@@ -1503,20 +1503,33 @@ async function activateAuthenticatedSession(session, options = {}) {
     authSnapshot = snapshot;
     localStorage.removeItem(pendingAuthUsernameKey);
     localStorage.removeItem(pendingAuthEmailKey);
-    persist({ sync: false });
-    await accountAuth.saveStudyData(serializeStudyUser(merged));
-    renderAll();
-    hideAuthPanel();
 
-    refreshFeedbackAdmin();
-    if (needsOnboarding(merged, snapshot)) {
-      showOnboarding(merged);
-    } else if (options.animate !== false) {
-      triggerLoginAnimation(welcomeName(merged));
-      // Let the welcome animation (2.5s + 0.6s exit) finish first.
-      checkFeedbackReplies({ delay: 3200 });
-    } else {
-      checkFeedbackReplies();
+    // Signed in from here, so nothing below may surface as a failed sign-in: a retry finds this user
+    // already active and returns early above, which is why only the first attempt ever showed an error.
+    try {
+      try {
+        persist({ sync: false });
+      } catch (error) {
+        console.error("Could not cache study progress on this device", error);
+      }
+      await accountAuth.saveStudyData(serializeStudyUser(merged))
+        .catch((error) => console.error("Could not sync study progress", error));
+      renderAll();
+      hideAuthPanel();
+
+      refreshFeedbackAdmin();
+      if (needsOnboarding(merged, snapshot)) {
+        showOnboarding(merged);
+      } else if (options.animate !== false) {
+        triggerLoginAnimation(welcomeName(merged));
+        // Let the welcome animation (2.5s + 0.6s exit) finish first.
+        checkFeedbackReplies({ delay: 3200 });
+      } else {
+        checkFeedbackReplies();
+      }
+    } catch (error) {
+      console.error("Signed in, but the account view failed to load", error);
+      hideAuthPanel();
     }
   })();
 
