@@ -85,7 +85,7 @@ const SECTION_TABS = { flashcards: "flashcards", tests: "test", exam: "exam" };
 // Signed-out visitors (often from Google) can read these; the rest ask them to sign in.
 const PUBLIC_SECTIONS = new Set(["", "guide", "aac", "notes", "crunch"]);
 const isPublicSection = (id) => PUBLIC_SECTIONS.has(id) || isAacSection(id);
-const EXAM_VIEWS = [["chapter", "By chapter"], ["type", "By type"], ["papers", "Full papers"]];
+const EXAM_VIEWS = [["papers", "Full papers"], ["chapter", "By chapter"], ["type", "By type"]];
 const EXAM_TYPE_LABELS = {
   "short-answer": "Short answer",
   "long-answer": "Long answer",
@@ -96,7 +96,7 @@ const EXAM_TYPE_LABELS = {
   drawn: "Drawing",
 };
 let subjectSection = "";
-let examView = "chapter"; // papers | chapter | type
+let examView = "papers"; // papers | chapter | type
 let examTypeFilter = "";
 let sectionPanelKey = "";
 // Declared up here because a page opened on #guide draws the paper guide during startup.
@@ -2237,7 +2237,7 @@ function renderSectionPanel(locked) {
   panel.querySelectorAll("[data-auth-mode]").forEach((btn) => {
     btn.addEventListener("click", () => showAuthMode(btn.dataset.authMode));
   });
-  if (!locked && ((subjectSection === "exam" && examView === "papers") || subjectSection === "papers")) openExamPapers(PAGE_SUBJECT);
+  if (!locked && typeof openExamPapers === "function" && ((subjectSection === "exam" && examView === "papers") || subjectSection === "papers")) openExamPapers(PAGE_SUBJECT);
   if (subjectSection === "exam" && examView === "type") {
     bindExamAccordions(panel);
     typesetMath(panel);
@@ -2306,9 +2306,13 @@ function openChapterNotes(chapterId, outcomeId = "") {
 }
 
 function setExamView(view) {
+  setExamViewQuietly(view);
+  renderAll();
+}
+
+function setExamViewQuietly(view) {
   examView = view;
   if (view === "chapter") viewMode = "subject-overview";
-  renderAll();
 }
 
 function examViewsHtml() {
@@ -2316,7 +2320,8 @@ function examViewsHtml() {
   const typed = !examPackReady(PAGE_SUBJECT) || examTypeCounts(subjectExamGroups()).length > 0;
   const views = EXAM_VIEWS.filter(([id]) => (id !== "papers" || (typeof hasExamPapers === "function" && hasExamPapers(PAGE_SUBJECT)))
     && (id !== "type" || typed));
-  if (!views.some(([id]) => id === examView)) examView = "chapter";
+  // paper-archive.js loads after app.js's first draw, so only fall back once it can say whether there are papers
+  if (typeof hasExamPapers === "function" && !views.some(([id]) => id === examView)) setExamViewQuietly(views[0][0]);
   const nav = `<div class="exam-views" role="tablist" aria-label="Exam questions">${views.map(([id, label]) => `
     <button type="button" role="tab" class="exam-view ${examView === id ? "active" : ""}" aria-selected="${examView === id}" onclick="setExamView('${id}')">${label}</button>`).join("")}
   </div>`;
@@ -2324,6 +2329,8 @@ function examViewsHtml() {
   if (examView === "type") return `${nav}<div class="section-card">${examTypeHtml()}</div>`;
   return nav;
 }
+
+const newestExamFirst = (a, b) => (b.year || 0) - (a.year || 0) || (a.questionNumber || 0) - (b.questionNumber || 0);
 
 // Every past-paper question for the subject once, each tagged with the kinds of answer its parts ask for
 function subjectExamGroups() {
@@ -2358,8 +2365,7 @@ function examTypeHtml() {
     <button type="button" class="exam-type-chip" aria-pressed="${type === examTypeFilter}" onclick="examTypeFilter='${type}'; renderAll()">
       ${EXAM_TYPE_LABELS[type]} <span>${n}</span>
     </button>`).join("");
-  const shown = groups.filter((g) => examGroupTypes(g).has(examTypeFilter))
-    .sort((a, b) => (b.year || 0) - (a.year || 0) || (a.questionNumber || 0) - (b.questionNumber || 0));
+  const shown = groups.filter((g) => examGroupTypes(g).has(examTypeFilter)).sort(newestExamFirst);
   return `
     <div class="exam-type-chips" aria-label="Question type">${chips}</div>
     <p class="exam-type-note muted small">Newest first. A question is listed when any of its parts is ${escapeHtml(EXAM_TYPE_LABELS[examTypeFilter].toLowerCase())}.</p>
@@ -4198,7 +4204,7 @@ function renderExamSection() {
   if (!chapter) return;
   const allGroups = getExamQuestionsForChapter(chapter);
   const hiddenCount = allGroups.filter(isOffSpecExamGroup).length;
-  const examGroups = showOffSpecExamQuestions ? allGroups : allGroups.filter((group) => !isOffSpecExamGroup(group));
+  const examGroups = (showOffSpecExamQuestions ? allGroups : allGroups.filter((group) => !isOffSpecExamGroup(group))).sort(newestExamFirst);
   const offSpecToggle = hiddenCount
     ? `<button type="button" class="button-secondary exam-offspec-toggle" onclick="showOffSpecExamQuestions = !showOffSpecExamQuestions; renderExamSection();">${showOffSpecExamQuestions ? "Hide" : "Show"} ${plural(hiddenCount, "question")} not on the current course</button>`
     : "";
@@ -4269,12 +4275,13 @@ function examGroupHtml(group) {
     const bodyId = `exam-body-${group.id}`;
     return `
       <div class="exam-group${group.caseStudy ? " exam-group--case-study" : ""}">
-        <button class="exam-group-header" type="button" data-exam-toggle aria-expanded="false" aria-controls="${escapeHtml(bodyId)}" title="${escapeHtml(fullSource)}">
+        <button class="exam-group-header" type="button" data-exam-toggle aria-expanded="true" aria-controls="${escapeHtml(bodyId)}" title="${escapeHtml(fullSource)}">
           <span class="exam-source-tag">${escapeHtml(compactExamSource(group))}</span>
           <span class="exam-group-meta">${escapeHtml(meta)}</span>
           <span class="exam-group-chevron" aria-hidden="true">⌄</span>
         </button>
-        <div class="exam-group-body hidden" id="${escapeHtml(bodyId)}">
+        <div class="exam-group-body" id="${escapeHtml(bodyId)}">
+          ${typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : ""}
           ${contextBox}
           ${renderExamPaperImages(group)}
           ${parts}
@@ -4290,14 +4297,6 @@ function bindExamAccordions(container) {
       const body = document.getElementById(button.getAttribute("aria-controls"));
       if (!body) return;
       const opening = button.getAttribute("aria-expanded") !== "true";
-
-      container.querySelectorAll("[data-exam-toggle][aria-expanded='true']").forEach((openButton) => {
-        if (openButton === button) return;
-        openButton.setAttribute("aria-expanded", "false");
-        const openBody = document.getElementById(openButton.getAttribute("aria-controls"));
-        openBody?.classList.add("hidden");
-      });
-
       button.setAttribute("aria-expanded", String(opening));
       body.classList.toggle("hidden", !opening);
     });

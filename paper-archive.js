@@ -189,6 +189,41 @@ function paperSheet(archive, paper) {
     </button>`;
 }
 
+// ── Marking scheme for one question ──────────────────────
+
+// The scheme PDF a past-paper question was marked from: same year, same level. A question with
+// no level only gets one when that year has a single scheme, so it never opens the wrong level.
+function schemeForGroup(group) {
+  const level = examGroupLevel(group);
+  const schemes = (paperList(group.subject) || []).filter((p) => p.kind === "scheme" && p.year === Number(group.year));
+  const matches = level ? schemes.filter((p) => p.level === level || p.level === "common") : schemes;
+  return matches.length === 1 ? matches[0] : null;
+}
+
+function schemeButtonHtml(group) {
+  if (!group?.year || !hasExamPapers(group.subject)) return "";
+  if (paperList(group.subject) && !schemeForGroup(group)) return "";
+  return `<button type="button" class="button-secondary exam-toggle-btn exam-scheme-btn" onclick="openSchemeForGroup('${escapeHtml(group.id)}', this)">Marking scheme</button>`;
+}
+
+// shortcut: opens the whole scheme at page 1; jump to the question's page once the pipeline records scheme pages
+function openSchemeForGroup(groupId, button) {
+  const group = (window.EXAM_QUESTIONS_DB || []).find((g) => g.id === groupId)
+    || PAGE_SUBJECT_DATA.chapters.flatMap(getExamQuestionsForChapter).find((g) => g.id === groupId);
+  if (!group) return;
+  loadPaperList(group.subject).then(() => {
+    const scheme = schemeForGroup(group);
+    if (scheme) openPaperViewer(scheme);
+    else {
+      button.disabled = true;
+      button.textContent = "No marking scheme for this paper";
+    }
+  }, (error) => {
+    console.error(error);
+    button.textContent = "Marking scheme could not load";
+  });
+}
+
 // ── Viewer ───────────────────────────────────────────────
 
 function loadPdfJs() {
