@@ -373,20 +373,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2015/higher-q3-ms-1.webp",
-   "exam-images/biology/2015/higher-q3-ms-2.webp",
-   "exam-images/biology/2015/higher-q3-ms-3.webp",
-   "exam-images/biology/2015/higher-q3-ms-4.webp",
-   "exam-images/biology/2015/higher-q3-ms-5.webp",
-   "exam-images/biology/2015/higher-q3-ms-6.webp",
-   "exam-images/biology/2015/higher-q3-ms-7.webp",
-   "exam-images/biology/2015/higher-q3-ms-8.webp",
-   "exam-images/biology/2015/higher-q3-ms-9.webp",
-   "exam-images/biology/2015/higher-q3-ms-10.webp",
-   "exam-images/biology/2015/higher-q3-ms-11.webp",
-   "exam-images/biology/2015/higher-q3-ms-12.webp",
-   "exam-images/biology/2015/higher-q3-ms-13.webp",
-   "exam-images/biology/2015/higher-q3-ms-14.webp"
+   "exam-images/biology/2015/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -513,6 +500,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio11-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -598,6 +588,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio25-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -689,6 +682,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio29-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -899,6 +895,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio13-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -1021,6 +1020,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -1144,6 +1146,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio2-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -1378,6 +1383,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio11-s10"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -1569,6 +1577,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio27-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -1761,6 +1772,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio8-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -2013,6 +2027,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio34-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q13-ms-1.webp"
   ]
  },
  {
@@ -2294,6 +2311,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio23-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q14-ms-1.webp",
+   "exam-images/biology/2015/higher-q14-ms-2.webp"
   ]
  },
  {
@@ -2634,6 +2655,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio33-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2015/higher-q15-ms-1.webp",
+   "exam-images/biology/2015/higher-q15-ms-2.webp",
+   "exam-images/biology/2015/higher-q15-ms-3.webp"
   ]
  },
  {
@@ -3330,8 +3356,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2015/ordinary-q6-ms-1.webp",
-   "exam-images/biology/2015/ordinary-q6-ms-2.webp"
+   "exam-images/biology/2015/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -3768,8 +3793,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2015/ordinary-q9-ms-1.webp",
-   "exam-images/biology/2015/ordinary-q9-ms-2.webp"
+   "exam-images/biology/2015/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -6096,8 +6120,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2016/higher-q6-ms-1.webp",
-   "exam-images/biology/2016/higher-q6-ms-2.webp"
+   "exam-images/biology/2016/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -6575,8 +6598,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2016/higher-q9-ms-1.webp",
-   "exam-images/biology/2016/higher-q9-ms-2.webp"
+   "exam-images/biology/2016/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -8364,6 +8386,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -8465,6 +8490,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -8590,6 +8618,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio28-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -8729,6 +8760,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -8822,6 +8856,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio1-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -8886,6 +8923,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio11-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -9018,6 +9058,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio7-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -9179,6 +9222,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio13-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -9353,6 +9399,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio15-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -9599,6 +9648,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -9840,6 +9892,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -10099,6 +10154,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio20-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -10365,6 +10423,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio14-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q13-ms-1.webp"
   ]
  },
  {
@@ -10692,6 +10753,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio27-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q14-ms-1.webp"
   ]
  },
  {
@@ -10999,6 +11063,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2016/ordinary-q15-ms-1.webp"
   ]
  },
  {
@@ -11835,8 +11902,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2017/higher-q6-ms-1.webp",
-   "exam-images/biology/2017/higher-q6-ms-2.webp"
+   "exam-images/biology/2017/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -12295,8 +12361,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2017/higher-q9-ms-1.webp",
-   "exam-images/biology/2017/higher-q9-ms-2.webp"
+   "exam-images/biology/2017/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -17140,8 +17205,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2018/higher-q6-ms-1.webp",
-   "exam-images/biology/2018/higher-q6-ms-2.webp"
+   "exam-images/biology/2018/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -17583,8 +17647,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2018/higher-q9-ms-1.webp",
-   "exam-images/biology/2018/higher-q9-ms-2.webp"
+   "exam-images/biology/2018/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -21809,6 +21872,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio8-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -21918,6 +21984,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio1-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -22007,6 +22076,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -22102,6 +22174,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio16-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -22223,6 +22298,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -22289,6 +22367,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio33-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -22456,6 +22537,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio25-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -22609,6 +22693,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio15-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -22734,6 +22821,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio30-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -22967,6 +23057,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio32-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q10-ms-1.webp",
+   "exam-images/biology/2019/higher-q10-ms-2.webp"
   ]
  },
  {
@@ -23168,6 +23262,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio11-s11"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q11-ms-1.webp",
+   "exam-images/biology/2019/higher-q11-ms-2.webp"
   ]
  },
  {
@@ -23372,6 +23470,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio14-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q12-ms-1.webp",
+   "exam-images/biology/2019/higher-q12-ms-2.webp"
   ]
  },
  {
@@ -23540,6 +23642,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio23-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q13-ms-1.webp",
+   "exam-images/biology/2019/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -23853,6 +23959,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio18-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q14-ms-1.webp",
+   "exam-images/biology/2019/higher-q14-ms-2.webp",
+   "exam-images/biology/2019/higher-q14-ms-3.webp",
+   "exam-images/biology/2019/higher-q14-ms-4.webp"
   ]
  },
  {
@@ -24104,6 +24216,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio24-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/higher-q15-ms-1.webp",
+   "exam-images/biology/2019/higher-q15-ms-2.webp",
+   "exam-images/biology/2019/higher-q15-ms-3.webp"
   ]
  },
  {
@@ -24197,6 +24314,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio8-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -24290,6 +24410,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio16-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -24383,6 +24506,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio30-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -24493,6 +24619,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio23-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -24614,6 +24743,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio31-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -24739,6 +24871,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio7-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -24847,6 +24982,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio14-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -25015,6 +25153,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio8-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -25124,6 +25265,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio29-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -25358,6 +25502,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "question"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q10-ms-1.webp",
+   "exam-images/biology/2019/ordinary-q10-ms-2.webp"
   ]
  },
  {
@@ -25576,6 +25724,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio12-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q11-ms-1.webp",
+   "exam-images/biology/2019/ordinary-q11-ms-2.webp"
   ]
  },
  {
@@ -25746,6 +25898,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q12-ms-1.webp",
+   "exam-images/biology/2019/ordinary-q12-ms-2.webp"
   ]
  },
  {
@@ -26037,6 +26193,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio25-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q13-ms-1.webp",
+   "exam-images/biology/2019/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -26300,6 +26460,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q14-ms-1.webp",
+   "exam-images/biology/2019/ordinary-q14-ms-2.webp"
   ]
  },
  {
@@ -26558,6 +26722,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio33-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2019/ordinary-q15-ms-1.webp",
+   "exam-images/biology/2019/ordinary-q15-ms-2.webp"
   ]
  },
  {
@@ -26667,6 +26835,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -26792,6 +26963,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio2-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -26918,6 +27092,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio11-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -27046,6 +27223,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio11-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -27159,6 +27339,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio18-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -27284,6 +27467,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -27380,6 +27566,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio13-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -27510,6 +27699,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -27620,6 +27812,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio29-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -27874,6 +28069,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio31-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q10-ms-1.webp",
+   "exam-images/biology/2020/higher-q10-ms-2.webp"
   ]
  },
  {
@@ -28064,6 +28263,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio15-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q11-ms-1.webp",
+   "exam-images/biology/2020/higher-q11-ms-2.webp"
   ]
  },
  {
@@ -28225,6 +28428,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio11-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q12-ms-1.webp",
+   "exam-images/biology/2020/higher-q12-ms-2.webp"
   ]
  },
  {
@@ -28463,6 +28670,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio26-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q13-ms-1.webp",
+   "exam-images/biology/2020/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -28759,6 +28970,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio33-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q14-ms-1.webp",
+   "exam-images/biology/2020/higher-q14-ms-2.webp",
+   "exam-images/biology/2020/higher-q14-ms-3.webp"
   ]
  },
  {
@@ -29072,6 +29288,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio30-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/higher-q15-ms-1.webp",
+   "exam-images/biology/2020/higher-q15-ms-2.webp",
+   "exam-images/biology/2020/higher-q15-ms-3.webp"
   ]
  },
  {
@@ -29166,6 +29387,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio27-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -29292,6 +29516,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio6-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -29423,6 +29650,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio34-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -29518,6 +29748,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio27-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -29655,6 +29888,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -29764,6 +30000,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio22-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -29926,6 +30165,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio25-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -30089,6 +30331,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio32-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -30251,6 +30496,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio24-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -30507,6 +30755,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio31-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -30789,6 +31040,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "question"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -31071,6 +31325,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio28-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -31344,6 +31601,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio30-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q13-ms-1.webp"
   ]
  },
  {
@@ -31740,6 +32000,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q14-ms-1.webp"
   ]
  },
  {
@@ -32145,6 +32408,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio23-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2020/ordinary-q15-ms-1.webp"
   ]
  },
  {
@@ -32985,8 +33251,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2021/higher-q7-ms-1.webp",
-   "exam-images/biology/2021/higher-q7-ms-2.webp"
+   "exam-images/biology/2021/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -33410,8 +33675,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2021/higher-q10-ms-1.webp",
-   "exam-images/biology/2021/higher-q10-ms-2.webp"
+   "exam-images/biology/2021/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -35532,9 +35796,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/biology/2021/higher-q17-ms-1.webp",
-   "exam-images/biology/2021/higher-q17-ms-2.webp",
-   "exam-images/biology/2021/higher-q17-ms-3.webp",
-   "exam-images/biology/2021/higher-q17-ms-4.webp"
+   "exam-images/biology/2021/higher-q17-ms-2.webp"
   ]
  },
  {
@@ -36327,8 +36589,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2021/ordinary-q7-ms-1.webp",
-   "exam-images/biology/2021/ordinary-q7-ms-2.webp"
+   "exam-images/biology/2021/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -36814,8 +37075,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2021/ordinary-q10-ms-1.webp",
-   "exam-images/biology/2021/ordinary-q10-ms-2.webp"
+   "exam-images/biology/2021/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -38982,8 +39242,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/biology/2021/ordinary-q17-ms-1.webp",
-   "exam-images/biology/2021/ordinary-q17-ms-2.webp",
-   "exam-images/biology/2021/ordinary-q17-ms-3.webp"
+   "exam-images/biology/2021/ordinary-q17-ms-2.webp"
   ]
  },
  {
@@ -39803,8 +40062,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2022/higher-q7-ms-1.webp",
-   "exam-images/biology/2022/higher-q7-ms-2.webp"
+   "exam-images/biology/2022/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -40241,8 +40499,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2022/higher-q10-ms-1.webp",
-   "exam-images/biology/2022/higher-q10-ms-2.webp"
+   "exam-images/biology/2022/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -42208,9 +42465,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/biology/2022/higher-q17-ms-1.webp",
    "exam-images/biology/2022/higher-q17-ms-2.webp",
    "exam-images/biology/2022/higher-q17-ms-3.webp",
-   "exam-images/biology/2022/higher-q17-ms-4.webp",
-   "exam-images/biology/2022/higher-q17-ms-5.webp",
-   "exam-images/biology/2022/higher-q17-ms-6.webp"
+   "exam-images/biology/2022/higher-q17-ms-4.webp"
   ]
  },
  {
@@ -42308,27 +42563,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2022/ordinary-q1-ms-1.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-2.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-3.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-4.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-5.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-6.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-7.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-8.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-9.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-10.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-11.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-12.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-13.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-14.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-15.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-16.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-17.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-18.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-19.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-20.webp",
-   "exam-images/biology/2022/ordinary-q1-ms-21.webp"
+   "exam-images/biology/2022/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -42425,6 +42660,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio15-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -42552,6 +42790,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio6-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -42641,6 +42882,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -42768,6 +43012,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio35-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -42896,6 +43143,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio27-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -42989,6 +43239,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio2-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -43088,6 +43341,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio32-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -43234,6 +43490,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio15-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -43352,6 +43611,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -43624,6 +43886,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio31-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -43876,6 +44141,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio16-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -44129,6 +44397,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio28-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q13-ms-1.webp",
+   "exam-images/biology/2022/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -44394,6 +44666,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio25-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q14-ms-1.webp",
+   "exam-images/biology/2022/ordinary-q14-ms-2.webp"
   ]
  },
  {
@@ -44658,6 +44934,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio24-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q15-ms-1.webp"
   ]
  },
  {
@@ -45030,6 +45309,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": true,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q16-ms-1.webp",
+   "exam-images/biology/2022/ordinary-q16-ms-2.webp"
   ]
  },
  {
@@ -45434,6 +45717,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "bio27-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/biology/2022/ordinary-q17-ms-1.webp",
+   "exam-images/biology/2022/ordinary-q17-ms-2.webp"
   ]
  },
  {
@@ -46277,8 +46564,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2023/higher-q7-ms-1.webp",
-   "exam-images/biology/2023/higher-q7-ms-2.webp"
+   "exam-images/biology/2023/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -46639,8 +46925,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2023/higher-q10-ms-1.webp",
-   "exam-images/biology/2023/higher-q10-ms-2.webp"
+   "exam-images/biology/2023/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -48461,9 +48746,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/biology/2023/higher-q17-ms-1.webp",
    "exam-images/biology/2023/higher-q17-ms-2.webp",
    "exam-images/biology/2023/higher-q17-ms-3.webp",
-   "exam-images/biology/2023/higher-q17-ms-4.webp",
-   "exam-images/biology/2023/higher-q17-ms-5.webp",
-   "exam-images/biology/2023/higher-q17-ms-6.webp"
+   "exam-images/biology/2023/higher-q17-ms-4.webp"
   ]
  },
  {
@@ -49206,8 +49489,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2023/ordinary-q7-ms-1.webp",
-   "exam-images/biology/2023/ordinary-q7-ms-2.webp"
+   "exam-images/biology/2023/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -49517,8 +49799,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2023/ordinary-q10-ms-1.webp",
-   "exam-images/biology/2023/ordinary-q10-ms-2.webp"
+   "exam-images/biology/2023/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -51577,10 +51858,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/biology/2023/ordinary-q17-ms-1.webp",
    "exam-images/biology/2023/ordinary-q17-ms-2.webp",
    "exam-images/biology/2023/ordinary-q17-ms-3.webp",
-   "exam-images/biology/2023/ordinary-q17-ms-4.webp",
-   "exam-images/biology/2023/ordinary-q17-ms-5.webp",
-   "exam-images/biology/2023/ordinary-q17-ms-6.webp",
-   "exam-images/biology/2023/ordinary-q17-ms-7.webp"
+   "exam-images/biology/2023/ordinary-q17-ms-4.webp"
   ]
  },
  {
@@ -52390,8 +52668,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2024/higher-q7-ms-1.webp",
-   "exam-images/biology/2024/higher-q7-ms-2.webp"
+   "exam-images/biology/2024/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -52619,8 +52896,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2024/higher-q10-ms-1.webp",
-   "exam-images/biology/2024/higher-q10-ms-2.webp"
+   "exam-images/biology/2024/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -54452,9 +54728,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/biology/2024/higher-q17-ms-1.webp",
    "exam-images/biology/2024/higher-q17-ms-2.webp",
    "exam-images/biology/2024/higher-q17-ms-3.webp",
-   "exam-images/biology/2024/higher-q17-ms-4.webp",
-   "exam-images/biology/2024/higher-q17-ms-5.webp",
-   "exam-images/biology/2024/higher-q17-ms-6.webp"
+   "exam-images/biology/2024/higher-q17-ms-4.webp"
   ]
  },
  {
@@ -55183,8 +55457,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2024/ordinary-q7-ms-1.webp",
-   "exam-images/biology/2024/ordinary-q7-ms-2.webp"
+   "exam-images/biology/2024/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -55538,8 +55811,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2024/ordinary-q10-ms-1.webp",
-   "exam-images/biology/2024/ordinary-q10-ms-2.webp"
+   "exam-images/biology/2024/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -57455,9 +57727,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/biology/2024/ordinary-q17-ms-1.webp",
    "exam-images/biology/2024/ordinary-q17-ms-2.webp",
    "exam-images/biology/2024/ordinary-q17-ms-3.webp",
-   "exam-images/biology/2024/ordinary-q17-ms-4.webp",
-   "exam-images/biology/2024/ordinary-q17-ms-5.webp",
-   "exam-images/biology/2024/ordinary-q17-ms-6.webp"
+   "exam-images/biology/2024/ordinary-q17-ms-4.webp"
   ]
  },
  {
@@ -58252,8 +58522,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2025/higher-q7-ms-1.webp",
-   "exam-images/biology/2025/higher-q7-ms-2.webp"
+   "exam-images/biology/2025/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -58488,8 +58757,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2025/higher-q10-ms-1.webp",
-   "exam-images/biology/2025/higher-q10-ms-2.webp"
+   "exam-images/biology/2025/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -61258,8 +61526,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2025/ordinary-q7-ms-1.webp",
-   "exam-images/biology/2025/ordinary-q7-ms-2.webp"
+   "exam-images/biology/2025/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -61682,8 +61949,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2025/ordinary-q10-ms-1.webp",
-   "exam-images/biology/2025/ordinary-q10-ms-2.webp"
+   "exam-images/biology/2025/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -63631,8 +63897,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/biology/2025/ordinary-q17-ms-1.webp",
    "exam-images/biology/2025/ordinary-q17-ms-2.webp",
    "exam-images/biology/2025/ordinary-q17-ms-3.webp",
-   "exam-images/biology/2025/ordinary-q17-ms-4.webp",
-   "exam-images/biology/2025/ordinary-q17-ms-5.webp"
+   "exam-images/biology/2025/ordinary-q17-ms-4.webp"
   ]
  },
  {
@@ -64456,8 +64721,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2026/higher-q7-ms-1.webp",
-   "exam-images/biology/2026/higher-q7-ms-2.webp"
+   "exam-images/biology/2026/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -64714,8 +64978,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/biology/2026/higher-q10-ms-1.webp",
-   "exam-images/biology/2026/higher-q10-ms-2.webp"
+   "exam-images/biology/2026/higher-q10-ms-1.webp"
   ]
  },
  {

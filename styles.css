@@ -2518,6 +2518,20 @@ body.modal-open { overflow: hidden; }
   color: var(--ink-2);
 }
 
+.exam-scheme-wrap {
+  margin: 0 1rem 1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.exam-scheme-wrap img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: #fff;
+  border-radius: 4px;
+}
+
 /* ── Maths worked-solution explorer ─────────── */
 .exam-answer-wrap--maths {
   padding: 0;

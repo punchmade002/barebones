@@ -4242,7 +4242,19 @@ function renderExamSection() {
 }
 
 function examGroupHtml(group) {
-    const schemeBtn = typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : "";
+    const schemeId = `${group.id}-ms`;
+    // Cropped scheme pages open in place like a model answer; otherwise the button opens the scheme PDF
+    const schemeBtn = group.schemeImages?.length
+      ? `<button class="button-secondary exam-toggle-btn" data-show-label="Show marking scheme" data-hide-label="Hide marking scheme"
+          onclick="toggleExamAnswer('${escapeHtml(schemeId)}', this)">Show marking scheme</button>`
+      : typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : "";
+    // Crops are cut at 2x from A4 pages 595pt wide, so width as a share of 1190px keeps every crop at one text size
+    const schemeBlock = group.schemeImages?.length ? `
+      <div class="exam-answer-wrap exam-scheme-wrap hidden" id="ans-${escapeHtml(schemeId)}">
+        <p class="exam-answer-label">Marking scheme</p>
+        ${group.schemeImages.map((src, i) => `<img src="${escapeHtml(src)}" loading="lazy" onload="this.style.width = Math.min(100, this.naturalWidth / 11.9) + '%'"
+          alt="Official marking scheme for ${escapeHtml(compactExamSource(group))}${group.schemeImages.length > 1 ? `, part ${i + 1} of ${group.schemeImages.length}` : ""}" />`).join("")}
+      </div>` : "";
     const lastPart = (group.parts || []).length - 1;
     const parts = (group.parts || []).map((part, pIdx) => {
       const partId = `${group.id}-p${pIdx}`;
@@ -4300,6 +4312,7 @@ function examGroupHtml(group) {
           ${renderExamPaperImages(group)}
           ${parts}
           ${lastPart < 0 && schemeBtn ? `<div class="exam-part">${schemeBtn}</div>` : ""}
+          ${schemeBlock}
           ${appliesToBlock}
         </div>
       </div>`;

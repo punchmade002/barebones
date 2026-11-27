@@ -24,10 +24,17 @@ sys.path.insert(0, str(Path(__file__).parent))
 from crops import CROP_ZOOM, DATA, PAD, ROOT, content_box, footer_y, lines_of  # noqa: E402
 
 HEADING = re.compile(r'^Question\s+(\d{1,2})\s*:?$')   # not "Question 7 (continued)" or "Question 16 (a)"
-BARE = re.compile(r'^(\d{1,2})\.?$')
+BARE = re.compile(r'^Q?(\d{1,2})\.?(\s*\(a\))?$')     # "7", "7.", "Q7", or "7 (a)" opening a question in parts
 # Headings sit left of these; older schemes indent their bare numbers further (up to ~105pt).
 MARGIN = {True: 80, False: 110}
+SECTION = re.compile(r'^Section\s+[A-C]\b', re.I)         # a section banner ends the question above it
+BLANK = re.compile(r'\s*BLANK\s+PAGE\s*', re.I)
+# Running heads some years print at the top of every page ("Higher Level Biology Marking Scheme 2020")
+HEAD = re.compile(r'Marking Scheme|Leaving Certificate', re.I)
+HEAD_ZONE = 90
 TOP_Y = 20
+# Questions printed side by side in one box share its crop (2015 HL sets Q3 and Q4 in two columns).
+SHARED = {'biology': {'2015-higher-q4': '2015-higher-q3'}}
 
 
 def find_questions(doc):
@@ -37,26 +44,41 @@ def find_questions(doc):
     questions, current, last = [], None, 0
     for pno, (page, lines) in enumerate(zip(doc, pages)):
         footer = footer_y(page, lines)
-        cursor = TOP_Y
-        for (x0, y0, _, _), text in lines:
-            if x0 >= MARGIN[headed] or y0 >= footer:
+        head = [b[3] for b, t in lines if b[1] < HEAD_ZONE and HEAD.search(t)]
+        cursor = max(head) + 2 if head else TOP_Y
+        for (x0, y0, _, y1), text in lines:
+            if y0 >= footer or y0 < cursor:
+                continue
+            if SECTION.match(text) and x0 < 300 and current is not None:
+                current['segments'].append((pno, cursor, y0 - 3))
+                questions.append(current)
+                current = None
+                continue
+            if x0 >= MARGIN[headed]:
                 continue
             m = (HEADING if headed else BARE).match(text)
             # Only the next number in sequence counts (a lone "3" at the margin is otherwise a
             # mark total); one may be skipped, as 2015 HL prints no "4."
             if not m or not last < int(m.group(1)) <= last + 2:
                 continue
+            # cut above the whole row: a number can sit a little below the text beside it
+            cut = max(min(b[1] for b, t in lines if t.strip() and b[1] < y1 and b[3] > y0) - 3, cursor)
             if current is not None:
-                current['segments'].append((pno, cursor, y0 - 3))
+                current['segments'].append((pno, cursor, cut))
                 questions.append(current)
             last = int(m.group(1))
             current = {'number': last, 'segments': []}
-            cursor = y0 - 3
+            cursor = cut
         if current is not None:
             current['segments'].append((pno, cursor, footer))
     if current is not None:
         questions.append(current)
     return questions
+
+
+def has_text(text):
+    """False for a blank page, or one holding only its page number and running head."""
+    return re.search(r'[A-Za-z]{3}', HEAD.sub('', BLANK.sub('', text))) is not None
 
 
 def crop(subject, wanted):
@@ -68,12 +90,14 @@ def crop(subject, wanted):
         doc = fitz.open(pdf)
         img_dir = ROOT / 'exam-images' / subject / year
         img_dir.mkdir(parents=True, exist_ok=True)
+        for old in img_dir.glob(f'{level}-q*-ms-*.webp'):
+            old.unlink()                 # a rerun may cut a question into fewer pieces
         for q in find_questions(doc):
             images = []
             for pno, y0, y1 in q['segments']:
                 page = doc[pno]
                 box = content_box(page, y0, y1)
-                if box is None or box.height < 2 * PAD + 14:
+                if box is None or box.height < 2 * PAD + 14 or not has_text(page.get_text(clip=box)):
                     continue
                 name = f'{level}-q{q["number"]}-ms-{len(images) + 1}.webp'
                 page.get_pixmap(matrix=fitz.Matrix(CROP_ZOOM, CROP_ZOOM), clip=box) \
@@ -100,7 +124,7 @@ def attach(subject, manifest):
     missing = []
     for q in bank:
         key = q['id'].split('-pp-', 1)[1]
-        images = manifest.get(key, {}).get('images')
+        images = manifest.get(SHARED.get(subject, {}).get(key, key), {}).get('images')
         if images:
             q['schemeImages'] = images
         else:
