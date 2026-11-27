@@ -4229,6 +4229,8 @@ function renderExamSection() {
 }
 
 function examGroupHtml(group) {
+    const schemeBtn = typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : "";
+    const lastPart = (group.parts || []).length - 1;
     const parts = (group.parts || []).map((part, pIdx) => {
       const partId = `${group.id}-p${pIdx}`;
       const diagramBtn = part.diagram
@@ -4245,7 +4247,7 @@ function examGroupHtml(group) {
           </div>
           ${part.question ? `<p class="exam-question-text">${escapeHtml(part.question)}</p>` : ""}
           ${renderExamPartStatus(group, part)}
-          ${renderExamAnswer(group, part, partId)}
+          ${renderExamAnswer(group, part, partId, pIdx === lastPart ? schemeBtn : "")}
         </div>`;
     }).join("");
 
@@ -4281,10 +4283,10 @@ function examGroupHtml(group) {
           <span class="exam-group-chevron" aria-hidden="true">⌄</span>
         </button>
         <div class="exam-group-body" id="${escapeHtml(bodyId)}">
-          ${typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : ""}
           ${contextBox}
           ${renderExamPaperImages(group)}
           ${parts}
+          ${lastPart < 0 && schemeBtn ? `<div class="exam-part">${schemeBtn}</div>` : ""}
           ${appliesToBlock}
         </div>
       </div>`;
@@ -4303,8 +4305,9 @@ function bindExamAccordions(container) {
   });
 }
 
-function renderExamAnswer(group, part, partId) {
-  if (!part.model && !part.workedSolution) return "";
+// extra: buttons shown beside this part's answer button (the question's marking scheme on its last part)
+function renderExamAnswer(group, part, partId, extra = "") {
+  if (!part.model && !part.workedSolution) return extra ? `<div class="exam-answer-actions">${extra}</div>` : "";
 
   const isMaths = group.subject === "maths";
   const answerLabel = isMaths ? "Worked solution" : "Model Answer";
@@ -4320,10 +4323,12 @@ function renderExamAnswer(group, part, partId) {
       <p class="exam-answer-label">${answerLabel}</p>
       ${answerHtml}
     </div>
-    <button class="button-secondary exam-toggle-btn"
-      data-show-label="${showLabel}"
-      data-hide-label="${hideLabel}"
-      onclick="toggleExamAnswer('${escapeHtml(partId)}', this)">${showLabel}</button>`;
+    <div class="exam-answer-actions">
+      <button class="button-secondary exam-toggle-btn"
+        data-show-label="${showLabel}"
+        data-hide-label="${hideLabel}"
+        onclick="toggleExamAnswer('${escapeHtml(partId)}', this)">${showLabel}</button>${extra}
+    </div>`;
 }
 
 function parseMathsWorkedSolution(rawText) {

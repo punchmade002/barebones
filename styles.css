@@ -2296,6 +2296,12 @@ details[open] > summary::before { transform: rotate(90deg); }
   color: var(--ink);
 }
 
+.exam-answer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 .exam-toggle-btn {
   justify-self: start;
   font-size: 0.82rem;
