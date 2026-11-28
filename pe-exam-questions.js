@@ -6598,11 +6598,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/pe/2024/higher-q18-ms-1.webp",
-   "exam-images/pe/2024/higher-q18-ms-2.webp",
-   "exam-images/pe/2024/higher-q18-ms-3.webp",
-   "exam-images/pe/2024/higher-q18-ms-4.webp",
-   "exam-images/pe/2024/higher-q18-ms-5.webp",
-   "exam-images/pe/2024/higher-q18-ms-6.webp"
+   "exam-images/pe/2024/higher-q18-ms-2.webp"
   ]
  },
  {
@@ -7921,11 +7917,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/pe/2024/ordinary-q18-ms-1.webp",
-   "exam-images/pe/2024/ordinary-q18-ms-2.webp",
-   "exam-images/pe/2024/ordinary-q18-ms-3.webp",
-   "exam-images/pe/2024/ordinary-q18-ms-4.webp",
-   "exam-images/pe/2024/ordinary-q18-ms-5.webp",
-   "exam-images/pe/2024/ordinary-q18-ms-6.webp"
+   "exam-images/pe/2024/ordinary-q18-ms-2.webp"
   ]
  },
  {
@@ -11719,9 +11711,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/pe/2026/higher-q18-ms-1.webp",
-   "exam-images/pe/2026/higher-q18-ms-2.webp",
-   "exam-images/pe/2026/higher-q18-ms-3.webp",
-   "exam-images/pe/2026/higher-q18-ms-4.webp"
+   "exam-images/pe/2026/higher-q18-ms-2.webp"
   ]
  },
  {
@@ -12905,9 +12895,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/pe/2026/ordinary-q18-ms-1.webp",
-   "exam-images/pe/2026/ordinary-q18-ms-2.webp",
-   "exam-images/pe/2026/ordinary-q18-ms-3.webp",
-   "exam-images/pe/2026/ordinary-q18-ms-4.webp"
+   "exam-images/pe/2026/ordinary-q18-ms-2.webp"
   ]
  }
 ]
