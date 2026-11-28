@@ -23,10 +23,14 @@ import fitz
 sys.path.insert(0, str(Path(__file__).parent))
 from crops import CROP_ZOOM, DATA, PAD, ROOT, content_box, footer_y, lines_of  # noqa: E402
 
-HEADING = re.compile(r'^Question\s+(\d{1,2})\s*:?$')   # not "Question 7 (continued)" or "Question 16 (a)"
+# "Question 7", "QUESTION 7:", "QUESTION 10 : Answer any two"; not "Question 7 (continued)" or "Question 16 (a)"
+HEADING = re.compile(r'^Question\s+(\d{1,2})\s*(:.*)?$', re.I)
 BARE = re.compile(r'^Q?(\d{1,2})\.?(\s*\(a\))?$')     # "7", "7.", "Q7", or "7 (a)" opening a question in parts
-# Headings sit left of these; older schemes indent their bare numbers further (up to ~105pt).
-MARGIN = {True: 80, False: 110}
+# Maths heads every page of a question "Q7" (or "Q2 Model Solution – 25") and restarts at Q1 for
+# Paper 2; its contents table lists "Question 1" lines, so only this form counts there.
+PAPER_HEADING = {'maths': re.compile(r'^Q(\d{1,2})(\s|$)')}
+# Headings sit left of this (PE indents them to ~94pt); bare numbers likewise (up to ~105pt).
+MARGIN = 110
 SECTION = re.compile(r'^Section\s+[A-C]\b', re.I)         # a section banner ends the question above it
 BLANK = re.compile(r'\s*BLANK\s+PAGE\s*', re.I)
 # Running heads some years print at the top of every page ("Higher Level Biology Marking Scheme 2020")
@@ -37,11 +41,13 @@ TOP_Y = 20
 SHARED = {'biology': {'2015-higher-q4': '2015-higher-q3'}}
 
 
-def find_questions(doc):
-    """[{number, segments: [(page_index, y0, y1)]}] in scheme order."""
+def find_questions(doc, subject=''):
+    """[{number, paper, segments: [(page_index, y0, y1)]}] in scheme order; paper is 0 unless the
+    subject's scheme holds two papers."""
     pages = [lines_of(page) for page in doc]
-    headed = any(HEADING.match(t) for lines in pages for b, t in lines if b[0] < MARGIN[True])
-    questions, current, last = [], None, 0
+    heading = PAPER_HEADING.get(subject, HEADING)
+    headed = any(heading.match(t) for lines in pages for b, t in lines if b[0] < MARGIN)
+    questions, current, last, paper = [], None, 0, 1 if subject in PAPER_HEADING else 0
     for pno, (page, lines) in enumerate(zip(doc, pages)):
         footer = footer_y(page, lines)
         head = [b[3] for b, t in lines if b[1] < HEAD_ZONE and HEAD.search(t)]
@@ -54,9 +60,11 @@ def find_questions(doc):
                 questions.append(current)
                 current = None
                 continue
-            if x0 >= MARGIN[headed]:
+            if x0 >= MARGIN:
                 continue
-            m = (HEADING if headed else BARE).match(text)
+            m = (heading if headed else BARE).match(text)
+            if m and paper and int(m.group(1)) == 1 and last >= 5:
+                paper, last = paper + 1, 0     # Paper 2 starts again at Q1
             # Only the next number in sequence counts (a lone "3" at the margin is otherwise a
             # mark total); one may be skipped, as 2015 HL prints no "4."
             if not m or not last < int(m.group(1)) <= last + 2:
@@ -67,7 +75,7 @@ def find_questions(doc):
                 current['segments'].append((pno, cursor, cut))
                 questions.append(current)
             last = int(m.group(1))
-            current = {'number': last, 'segments': []}
+            current = {'number': last, 'paper': paper, 'segments': []}
             cursor = cut
         if current is not None:
             current['segments'].append((pno, cursor, footer))
@@ -90,20 +98,21 @@ def crop(subject, wanted):
         doc = fitz.open(pdf)
         img_dir = ROOT / 'exam-images' / subject / year
         img_dir.mkdir(parents=True, exist_ok=True)
-        for old in img_dir.glob(f'{level}-q*-ms-*.webp'):
+        for old in img_dir.glob(f'{level}-*-ms-*.webp'):
             old.unlink()                 # a rerun may cut a question into fewer pieces
-        for q in find_questions(doc):
+        for q in find_questions(doc, subject):
+            qkey = f'p{q["paper"]}-q{q["number"]}' if q['paper'] else f'q{q["number"]}'
             images = []
             for pno, y0, y1 in q['segments']:
                 page = doc[pno]
                 box = content_box(page, y0, y1)
                 if box is None or box.height < 2 * PAD + 14 or not has_text(page.get_text(clip=box)):
                     continue
-                name = f'{level}-q{q["number"]}-ms-{len(images) + 1}.webp'
+                name = f'{level}-{qkey}-ms-{len(images) + 1}.webp'
                 page.get_pixmap(matrix=fitz.Matrix(CROP_ZOOM, CROP_ZOOM), clip=box) \
                     .pil_save(img_dir / name, format='WEBP', quality=78, method=6)
                 images.append(f'exam-images/{subject}/{year}/{name}')
-            manifest[f'{year}-{level}-q{q["number"]}'] = {
+            manifest[f'{year}-{level}-{qkey}'] = {
                 'scheme': f'exam-papers/{subject}/{pdf.name}',
                 'pages': sorted({p + 1 for p, _, _ in q['segments']}), 'images': images}
         print(f'{pdf.name:40} {sum(k.startswith(f"{year}-{level}-") for k in manifest):3} questions')
