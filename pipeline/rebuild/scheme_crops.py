@@ -24,13 +24,16 @@ sys.path.insert(0, str(Path(__file__).parent))
 from crops import CROP_ZOOM, DATA, PAD, ROOT, content_box, footer_y, lines_of  # noqa: E402
 
 # "Question 7", "QUESTION 7:", "QUESTION 10 : Answer any two"; not "Question 7 (continued)" or "Question 16 (a)"
-HEADING = re.compile(r'^Question\s+(\d{1,2})\s*(:.*)?$', re.I)
-BARE = re.compile(r'^Q?(\d{1,2})\.?(\s*\(a\))?$')     # "7", "7.", "Q7", or "7 (a)" opening a question in parts
-# Maths heads every page of a question "Q7" (or "Q2 Model Solution – 25") and restarts at Q1 for
-# Paper 2; its contents table lists "Question 1" lines, so only this form counts there.
-PAPER_HEADING = {'maths': re.compile(r'^Q(\d{1,2})(\s|$)')}
+# ("Question 13 - Answer any two" in PE)
+HEADING = re.compile(r'^Question\s+(?P<n>\d{1,2})\s*([:\-–].*)?$', re.I)
+BARE = re.compile(r'^Q?(?P<n>\d{1,2})\.?(\s*\(a\))?$')     # "7", "7.", "Q7", or "7 (a)" opening a question in parts
+# Maths heads every page of a question "Q7", "Q2 Model Solution – 25" or "P1 Q7" (2023 OL drops the
+# Q for a few: a lone "3"), and restarts at Q1 for Paper 2. Its contents table lists "Question 1"
+# lines, so "Question N" only counts in a scheme with no Q headings (2015).
+PAPER_HEADING = {'maths': re.compile(r'^(?:P(?P<p>[12])\s+)?(?:Q(?=\d)|(?=\d{1,2}$))(?P<n>\d{1,2})(\s|$)')}
 # Headings sit left of this (PE indents them to ~94pt); bare numbers likewise (up to ~105pt).
-MARGIN = 110
+# Maths heads sit at ~63pt and its working is full of lone numbers from ~90pt in.
+MARGIN = {'maths': 75}
 SECTION = re.compile(r'^Section\s+[A-C]\b', re.I)         # a section banner ends the question above it
 BLANK = re.compile(r'\s*BLANK\s+PAGE\s*', re.I)
 # Running heads some years print at the top of every page ("Higher Level Biology Marking Scheme 2020")
@@ -45,8 +48,11 @@ def find_questions(doc, subject=''):
     """[{number, paper, segments: [(page_index, y0, y1)]}] in scheme order; paper is 0 unless the
     subject's scheme holds two papers."""
     pages = [lines_of(page) for page in doc]
+    margin = MARGIN.get(subject, 110)
     heading = PAPER_HEADING.get(subject, HEADING)
-    headed = any(heading.match(t) for lines in pages for b, t in lines if b[0] < MARGIN)
+    if not any(heading.match(t) and not t.isdigit() for lines in pages for b, t in lines if b[0] < margin):
+        heading = HEADING
+    headed = any(heading.match(t) for lines in pages for b, t in lines if b[0] < margin)
     questions, current, last, paper = [], None, 0, 1 if subject in PAPER_HEADING else 0
     for pno, (page, lines) in enumerate(zip(doc, pages)):
         footer = footer_y(page, lines)
@@ -60,21 +66,23 @@ def find_questions(doc, subject=''):
                 questions.append(current)
                 current = None
                 continue
-            if x0 >= MARGIN:
+            if x0 >= margin:
                 continue
             m = (heading if headed else BARE).match(text)
-            if m and paper and int(m.group(1)) == 1 and last >= 5:
-                paper, last = paper + 1, 0     # Paper 2 starts again at Q1
+            if m and paper:
+                printed = int(m.groupdict().get('p') or 0)
+                if printed > paper or (not printed and int(m.group('n')) == 1 and last >= 5):
+                    paper, last = printed or paper + 1, 0     # Paper 2 starts again at Q1
             # Only the next number in sequence counts (a lone "3" at the margin is otherwise a
             # mark total); one may be skipped, as 2015 HL prints no "4."
-            if not m or not last < int(m.group(1)) <= last + 2:
+            if not m or not last < int(m.group('n')) <= last + 2:
                 continue
             # cut above the whole row: a number can sit a little below the text beside it
             cut = max(min(b[1] for b, t in lines if t.strip() and b[1] < y1 and b[3] > y0) - 3, cursor)
             if current is not None:
                 current['segments'].append((pno, cursor, cut))
                 questions.append(current)
-            last = int(m.group(1))
+            last = int(m.group('n'))
             current = {'number': last, 'paper': paper, 'segments': []}
             cursor = cut
         if current is not None:
