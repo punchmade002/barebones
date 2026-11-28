@@ -224,6 +224,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q1-ms-1.webp",
+   "exam-images/history/2006/higher-q1-ms-2.webp",
+   "exam-images/history/2006/higher-q1-ms-3.webp"
   ]
  },
  {
@@ -327,6 +332,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -446,6 +454,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -553,6 +564,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -668,6 +682,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -783,6 +800,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -902,6 +922,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -1021,6 +1044,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -1148,6 +1174,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -1275,6 +1304,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -1390,6 +1422,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -1517,6 +1552,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/higher-q13-ms-1.webp"
   ]
  },
  {
@@ -1787,6 +1825,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q1-ms-1.webp",
+   "exam-images/history/2006/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -2079,6 +2121,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -2423,6 +2468,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -2728,6 +2776,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -3059,6 +3110,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -3390,6 +3444,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -3734,6 +3791,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -4078,6 +4138,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -4449,6 +4512,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -4820,6 +4886,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -5151,6 +5220,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -5495,6 +5567,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2006/ordinary-q13-ms-1.webp"
   ]
  },
  {
@@ -5740,6 +5815,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q1-ms-1.webp",
+   "exam-images/history/2007/higher-q1-ms-2.webp",
+   "exam-images/history/2007/higher-q1-ms-3.webp"
   ]
  },
  {
@@ -5843,6 +5923,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -5962,6 +6045,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -6069,6 +6155,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -6184,6 +6273,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -6299,6 +6391,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -6418,6 +6513,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -6537,6 +6635,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -6664,6 +6765,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -6791,6 +6895,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -6906,6 +7013,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -7033,6 +7143,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/higher-q13-ms-1.webp",
+   "exam-images/history/2007/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -7303,6 +7417,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q1-ms-1.webp",
+   "exam-images/history/2007/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -7595,6 +7713,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -7939,6 +8060,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -8244,6 +8368,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -8575,6 +8702,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -8906,6 +9036,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -9250,6 +9383,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -9594,6 +9730,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -9964,6 +10103,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -10334,6 +10476,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -10665,6 +10810,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -11035,6 +11183,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2007/ordinary-q13-ms-1.webp",
+   "exam-images/history/2007/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -11271,6 +11423,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q1-ms-1.webp",
+   "exam-images/history/2008/higher-q1-ms-2.webp",
+   "exam-images/history/2008/higher-q1-ms-3.webp"
   ]
  },
  {
@@ -11374,6 +11531,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -11493,6 +11653,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -11612,6 +11775,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -11719,6 +11885,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -11834,6 +12003,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -11949,6 +12121,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -12068,6 +12243,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -12187,6 +12365,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -12314,6 +12495,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -12441,6 +12625,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -12556,6 +12743,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/higher-q12-ms-1.webp",
+   "exam-images/history/2008/higher-q12-ms-2.webp"
   ]
  },
  {
@@ -12846,6 +13037,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q1-ms-1.webp",
+   "exam-images/history/2008/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -13138,6 +13333,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -13482,6 +13680,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -13826,6 +14027,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -14131,6 +14335,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -14462,6 +14669,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -14793,6 +15003,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -15137,6 +15350,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -15481,6 +15697,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -15851,6 +16070,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -16221,6 +16443,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -16552,6 +16777,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2008/ordinary-q12-ms-1.webp",
+   "exam-images/history/2008/ordinary-q12-ms-2.webp"
   ]
  },
  {
@@ -16815,6 +17044,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q1-ms-1.webp",
+   "exam-images/history/2009/higher-q1-ms-2.webp",
+   "exam-images/history/2009/higher-q1-ms-3.webp",
+   "exam-images/history/2009/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -16918,6 +17153,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -17037,6 +17275,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -17156,6 +17397,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -17263,6 +17507,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -17378,6 +17625,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -17493,6 +17743,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -17612,6 +17865,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -17731,6 +17987,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -17858,6 +18117,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -17985,6 +18247,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -18100,6 +18365,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/higher-q12-ms-1.webp",
+   "exam-images/history/2009/higher-q12-ms-2.webp"
   ]
  },
  {
@@ -18390,6 +18659,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q1-ms-1.webp",
+   "exam-images/history/2009/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -18682,6 +18955,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -19026,6 +19302,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -19370,6 +19649,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -19675,6 +19957,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -20006,6 +20291,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -20337,6 +20625,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -20681,6 +20972,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -21025,6 +21319,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -21395,6 +21692,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -21765,6 +22065,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -22096,6 +22399,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2009/ordinary-q12-ms-1.webp",
+   "exam-images/history/2009/ordinary-q12-ms-2.webp"
   ]
  },
  {
@@ -22332,6 +22639,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q1-ms-1.webp",
+   "exam-images/history/2010/higher-q1-ms-2.webp",
+   "exam-images/history/2010/higher-q1-ms-3.webp",
+   "exam-images/history/2010/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -22435,6 +22748,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -22554,6 +22870,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -22661,6 +22980,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -22768,6 +23090,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -22883,6 +23208,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -23002,6 +23330,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -23121,6 +23452,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -23248,6 +23582,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -23375,6 +23712,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -23490,6 +23830,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -23617,6 +23960,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/higher-q13-ms-1.webp",
+   "exam-images/history/2010/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -23877,6 +24224,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q1-ms-1.webp",
+   "exam-images/history/2010/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -24169,6 +24520,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -24513,6 +24867,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -24857,6 +25214,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -25162,6 +25522,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -25493,6 +25856,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -25837,6 +26203,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -26181,6 +26550,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -26551,6 +26923,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -26921,6 +27296,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -27252,6 +27630,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -27622,6 +28003,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2010/ordinary-q13-ms-1.webp",
+   "exam-images/history/2010/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -27858,6 +28243,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q1-ms-1.webp",
+   "exam-images/history/2011/higher-q1-ms-2.webp",
+   "exam-images/history/2011/higher-q1-ms-3.webp",
+   "exam-images/history/2011/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -27961,6 +28352,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -28080,6 +28474,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -28199,6 +28596,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -28306,6 +28706,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -28421,6 +28824,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -28540,6 +28946,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -28659,6 +29068,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -28786,6 +29198,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -28913,6 +29328,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -29028,6 +29446,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -29155,6 +29576,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/higher-q13-ms-1.webp",
+   "exam-images/history/2011/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -29415,6 +29840,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q1-ms-1.webp",
+   "exam-images/history/2011/ordinary-q1-ms-2.webp",
+   "exam-images/history/2011/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -29707,6 +30137,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -30051,6 +30484,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -30395,6 +30831,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -30700,6 +31139,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -31031,6 +31473,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -31375,6 +31820,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -31719,6 +32167,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -32089,6 +32540,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -32459,6 +32913,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -32790,6 +33247,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -33160,6 +33620,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2011/ordinary-q13-ms-1.webp",
+   "exam-images/history/2011/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -33396,6 +33860,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q1-ms-1.webp",
+   "exam-images/history/2012/higher-q1-ms-2.webp",
+   "exam-images/history/2012/higher-q1-ms-3.webp",
+   "exam-images/history/2012/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -33499,6 +33969,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -33618,6 +34091,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -33737,6 +34213,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -33844,6 +34323,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -33959,6 +34441,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -34074,6 +34559,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -34193,6 +34681,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -34312,6 +34803,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -34439,6 +34933,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -34566,6 +35063,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -34693,6 +35193,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/higher-q13-ms-1.webp",
+   "exam-images/history/2012/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -34953,6 +35457,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q1-ms-1.webp",
+   "exam-images/history/2012/ordinary-q1-ms-2.webp",
+   "exam-images/history/2012/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -35245,6 +35754,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -35589,6 +36101,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -35933,6 +36448,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -36238,6 +36756,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -36569,6 +37090,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -36900,6 +37424,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -37244,6 +37771,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -37588,6 +38118,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -37958,6 +38491,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -38328,6 +38864,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -38698,6 +39237,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2012/ordinary-q13-ms-1.webp",
+   "exam-images/history/2012/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -38934,6 +39477,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q1-ms-1.webp",
+   "exam-images/history/2013/higher-q1-ms-2.webp",
+   "exam-images/history/2013/higher-q1-ms-3.webp"
   ]
  },
  {
@@ -39037,6 +39585,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -39156,6 +39707,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -39275,6 +39829,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -39382,6 +39939,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -39497,6 +40057,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -39612,6 +40175,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -39731,6 +40297,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -39850,6 +40419,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -39977,6 +40549,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -40104,6 +40679,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -40231,6 +40809,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/higher-q13-ms-1.webp",
+   "exam-images/history/2013/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -40491,6 +41073,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q1-ms-1.webp",
+   "exam-images/history/2013/ordinary-q1-ms-2.webp",
+   "exam-images/history/2013/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -40783,6 +41370,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -41127,6 +41717,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -41471,6 +42064,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -41776,6 +42372,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -42107,6 +42706,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -42438,6 +43040,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -42782,6 +43387,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -43127,6 +43735,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -43497,6 +44108,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -43867,6 +44481,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -44238,6 +44855,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2013/ordinary-q13-ms-1.webp",
+   "exam-images/history/2013/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -44483,6 +45104,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q1-ms-1.webp",
+   "exam-images/history/2014/higher-q1-ms-2.webp",
+   "exam-images/history/2014/higher-q1-ms-3.webp",
+   "exam-images/history/2014/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -44586,6 +45213,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -44705,6 +45335,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -44812,6 +45445,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -44927,6 +45563,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -45031,6 +45670,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -45150,6 +45792,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -45269,6 +45914,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -45396,6 +46044,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -45523,6 +46174,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -45638,6 +46292,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -45765,6 +46422,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/higher-q13-ms-1.webp",
+   "exam-images/history/2014/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -46035,6 +46696,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q1-ms-1.webp",
+   "exam-images/history/2014/ordinary-q1-ms-2.webp",
+   "exam-images/history/2014/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -46327,6 +46993,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -46671,6 +47340,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -46976,6 +47648,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -47307,6 +47982,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -47638,6 +48316,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -47982,6 +48663,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -48327,6 +49011,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -48697,6 +49384,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -49067,6 +49757,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -49398,6 +50091,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -49768,6 +50464,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2014/ordinary-q13-ms-1.webp",
+   "exam-images/history/2014/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -50013,6 +50713,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q1-ms-1.webp",
+   "exam-images/history/2015/higher-q1-ms-2.webp",
+   "exam-images/history/2015/higher-q1-ms-3.webp",
+   "exam-images/history/2015/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -50116,6 +50822,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -50235,6 +50944,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -50333,6 +51045,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -50448,6 +51163,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -50552,6 +51270,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -50671,6 +51392,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -50790,6 +51514,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -50917,6 +51644,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -51044,6 +51774,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -51159,6 +51892,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -51286,6 +52022,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/higher-q13-ms-1.webp",
+   "exam-images/history/2015/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -51556,6 +52296,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q1-ms-1.webp",
+   "exam-images/history/2015/ordinary-q1-ms-2.webp",
+   "exam-images/history/2015/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -51848,6 +52593,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -52192,6 +52940,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -52497,6 +53248,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -52828,6 +53582,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -53159,6 +53916,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -53503,6 +54263,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -53847,6 +54610,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -54217,6 +54983,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -54587,6 +55356,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -54918,6 +55690,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -55288,6 +56063,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2015/ordinary-q13-ms-1.webp",
+   "exam-images/history/2015/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -55551,6 +56330,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q1-ms-1.webp",
+   "exam-images/history/2016/higher-q1-ms-2.webp",
+   "exam-images/history/2016/higher-q1-ms-3.webp",
+   "exam-images/history/2016/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -55654,6 +56439,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -55773,6 +56561,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -55892,6 +56683,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -55999,6 +56793,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -56114,6 +56911,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -56229,6 +57029,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -56348,6 +57151,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -56467,6 +57273,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -56594,6 +57403,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -56709,6 +57521,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -56836,6 +57651,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/higher-q13-ms-1.webp",
+   "exam-images/history/2016/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -57126,6 +57945,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q1-ms-1.webp",
+   "exam-images/history/2016/ordinary-q1-ms-2.webp",
+   "exam-images/history/2016/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -57418,6 +58242,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -57762,6 +58589,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -58106,6 +58936,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -58411,6 +59244,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -58742,6 +59578,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -59073,6 +59912,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -59417,6 +60259,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -59761,6 +60606,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -60131,6 +60979,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -60462,6 +61313,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -60834,6 +61688,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2016/ordinary-q13-ms-1.webp",
+   "exam-images/history/2016/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -61097,6 +61955,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q1-ms-1.webp",
+   "exam-images/history/2017/higher-q1-ms-2.webp",
+   "exam-images/history/2017/higher-q1-ms-3.webp"
   ]
  },
  {
@@ -61200,6 +62063,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -61319,6 +62185,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -61438,6 +62307,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -61545,6 +62417,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -61660,6 +62535,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -61775,6 +62653,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -61894,6 +62775,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -62013,6 +62897,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -62126,6 +63013,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -62241,6 +63131,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -62368,6 +63261,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/higher-q13-ms-1.webp",
+   "exam-images/history/2017/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -62658,6 +63555,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q1-ms-1.webp",
+   "exam-images/history/2017/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -62950,6 +63851,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -63294,6 +64198,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -63638,6 +64545,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -63943,6 +64853,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -64274,6 +65187,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -64605,6 +65521,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -64949,6 +65868,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -65293,6 +66215,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -65663,6 +66588,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -65994,6 +66922,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -66366,6 +67297,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2017/ordinary-q13-ms-1.webp",
+   "exam-images/history/2017/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -66602,6 +67537,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q1-ms-1.webp",
+   "exam-images/history/2018/higher-q1-ms-2.webp",
+   "exam-images/history/2018/higher-q1-ms-3.webp",
+   "exam-images/history/2018/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -66705,6 +67646,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -66824,6 +67768,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -66943,6 +67890,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -67050,6 +68000,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -67165,6 +68118,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -67272,6 +68228,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -67391,6 +68350,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -67504,6 +68466,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -67617,6 +68582,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -67732,6 +68700,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -67859,6 +68830,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/higher-q13-ms-1.webp",
+   "exam-images/history/2018/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -68119,6 +69094,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q1-ms-1.webp",
+   "exam-images/history/2018/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -68411,6 +69390,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -68755,6 +69737,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -69099,6 +70084,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -69404,6 +70392,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -69735,6 +70726,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -70079,6 +71073,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -70423,6 +71420,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -70793,6 +71793,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -71163,6 +72166,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -71494,6 +72500,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -71866,6 +72875,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2018/ordinary-q13-ms-1.webp",
+   "exam-images/history/2018/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -72091,6 +73104,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q1-ms-1.webp",
+   "exam-images/history/2019/higher-q1-ms-2.webp",
+   "exam-images/history/2019/higher-q1-ms-3.webp",
+   "exam-images/history/2019/higher-q1-ms-4.webp"
   ]
  },
  {
@@ -72194,6 +73213,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -72313,6 +73335,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -72420,6 +73445,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -72527,6 +73555,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -72642,6 +73673,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -72761,6 +73795,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -72856,6 +73893,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -72983,6 +74023,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -73110,6 +74153,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -73225,6 +74271,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -73352,6 +74401,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/higher-q13-ms-1.webp",
+   "exam-images/history/2019/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -73612,6 +74665,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q1-ms-1.webp",
+   "exam-images/history/2019/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -73904,6 +74961,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -74248,6 +75308,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -74592,6 +75655,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -74897,6 +75963,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -75228,6 +76297,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -75572,6 +76644,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -75916,6 +76991,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -76286,6 +77364,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -76656,6 +77737,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -76987,6 +78071,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -77359,6 +78446,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2019/ordinary-q13-ms-1.webp",
+   "exam-images/history/2019/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -77622,6 +78713,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q1-ms-1.webp",
+   "exam-images/history/2020/higher-q1-ms-2.webp",
+   "exam-images/history/2020/higher-q1-ms-3.webp",
+   "exam-images/history/2020/higher-q1-ms-4.webp",
+   "exam-images/history/2020/higher-q1-ms-5.webp"
   ]
  },
  {
@@ -77725,6 +78823,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -77844,6 +78945,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -77963,6 +79067,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -78070,6 +79177,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -78185,6 +79295,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -78300,6 +79413,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -78419,6 +79535,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -78514,6 +79633,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
     "offSpec": false,
     "notesRefs": []
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -78641,6 +79763,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -78768,6 +79893,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -78883,6 +80011,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -79173,6 +80304,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q1-ms-1.webp",
+   "exam-images/history/2020/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -79465,6 +80600,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -79809,6 +80947,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -80153,6 +81294,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -80458,6 +81602,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -80789,6 +81936,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -81120,6 +82270,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -81464,6 +82617,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -81808,6 +82964,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -82178,6 +83337,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -82548,6 +83710,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -82881,6 +84046,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2020/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -83144,6 +84312,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q1-ms-1.webp",
+   "exam-images/history/2021/higher-q1-ms-2.webp",
+   "exam-images/history/2021/higher-q1-ms-3.webp",
+   "exam-images/history/2021/higher-q1-ms-4.webp",
+   "exam-images/history/2021/higher-q1-ms-5.webp"
   ]
  },
  {
@@ -83247,6 +84422,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -83366,6 +84544,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -83485,6 +84666,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -83592,6 +84776,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -83707,6 +84894,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -83822,6 +85012,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -83941,6 +85134,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -84060,6 +85256,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -84187,6 +85386,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -84314,6 +85516,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -84429,6 +85634,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/higher-q12-ms-1.webp",
+   "exam-images/history/2021/higher-q12-ms-2.webp"
   ]
  },
  {
@@ -84719,6 +85928,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q1-ms-1.webp",
+   "exam-images/history/2021/ordinary-q1-ms-2.webp",
+   "exam-images/history/2021/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -85011,6 +86225,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -85355,6 +86572,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -85699,6 +86919,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -86004,6 +87227,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -86335,6 +87561,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -86666,6 +87895,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -87010,6 +88242,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -87354,6 +88589,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -87724,6 +88962,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -88094,6 +89335,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -88427,6 +89671,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2021/ordinary-q12-ms-1.webp",
+   "exam-images/history/2021/ordinary-q12-ms-2.webp"
   ]
  },
  {
@@ -88663,6 +89911,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q1-ms-1.webp",
+   "exam-images/history/2022/higher-q1-ms-2.webp",
+   "exam-images/history/2022/higher-q1-ms-3.webp",
+   "exam-images/history/2022/higher-q1-ms-4.webp",
+   "exam-images/history/2022/higher-q1-ms-5.webp",
+   "exam-images/history/2022/higher-q1-ms-6.webp"
   ]
  },
  {
@@ -88766,6 +90022,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -88885,6 +90144,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -89004,6 +90266,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -89111,6 +90376,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -89226,6 +90494,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -89345,6 +90616,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -89464,6 +90738,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -89591,6 +90868,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -89718,6 +90998,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -89833,6 +91116,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -89960,6 +91246,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/higher-q13-ms-1.webp",
+   "exam-images/history/2022/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -90220,6 +91510,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q1-ms-1.webp",
+   "exam-images/history/2022/ordinary-q1-ms-2.webp",
+   "exam-images/history/2022/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -90512,6 +91807,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -90856,6 +92154,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -91200,6 +92501,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -91505,6 +92809,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -91836,6 +93143,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -92180,6 +93490,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -92524,6 +93837,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -92894,6 +94210,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -93264,6 +94583,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -93595,6 +94917,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -93965,6 +95290,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2022/ordinary-q13-ms-1.webp",
+   "exam-images/history/2022/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -94201,6 +95530,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q1-ms-1.webp",
+   "exam-images/history/2023/higher-q1-ms-2.webp",
+   "exam-images/history/2023/higher-q1-ms-3.webp",
+   "exam-images/history/2023/higher-q1-ms-4.webp",
+   "exam-images/history/2023/higher-q1-ms-5.webp"
   ]
  },
  {
@@ -94304,6 +95640,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -94423,6 +95762,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -94542,6 +95884,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -94649,6 +95994,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -94764,6 +96112,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -94883,6 +96234,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -95002,6 +96356,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -95129,6 +96486,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -95242,6 +96602,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -95357,6 +96720,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -95484,6 +96850,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/higher-q13-ms-1.webp",
+   "exam-images/history/2023/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -95744,6 +97114,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q1-ms-1.webp",
+   "exam-images/history/2023/ordinary-q1-ms-2.webp",
+   "exam-images/history/2023/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -96036,6 +97411,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -96380,6 +97758,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -96724,6 +98105,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -97029,6 +98413,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -97499,6 +98886,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -97843,6 +99233,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -98187,6 +99580,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -98557,6 +99953,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -98927,6 +100326,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -99258,6 +100660,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -99628,6 +101033,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2023/ordinary-q13-ms-1.webp",
+   "exam-images/history/2023/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -99891,6 +101300,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q1-ms-1.webp",
+   "exam-images/history/2024/higher-q1-ms-2.webp",
+   "exam-images/history/2024/higher-q1-ms-3.webp",
+   "exam-images/history/2024/higher-q1-ms-4.webp",
+   "exam-images/history/2024/higher-q1-ms-5.webp"
   ]
  },
  {
@@ -99994,6 +101410,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -100113,6 +101532,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -100220,6 +101642,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -100327,6 +101752,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -100442,6 +101870,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -100557,6 +101988,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -100676,6 +102110,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -100795,6 +102232,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -100922,6 +102362,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -101037,6 +102480,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -101164,6 +102610,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/higher-q13-ms-1.webp",
+   "exam-images/history/2024/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -101454,6 +102904,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q1-ms-1.webp",
+   "exam-images/history/2024/ordinary-q1-ms-2.webp",
+   "exam-images/history/2024/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -101746,6 +103201,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -102090,6 +103548,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -102434,6 +103895,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -102739,6 +104203,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -103070,6 +104537,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -103401,6 +104871,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -103745,6 +105218,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -104089,6 +105565,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -104613,6 +106092,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -104944,6 +106426,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -105314,6 +106799,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2024/ordinary-q13-ms-1.webp",
+   "exam-images/history/2024/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -105577,6 +107066,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q1-ms-1.webp",
+   "exam-images/history/2025/higher-q1-ms-2.webp",
+   "exam-images/history/2025/higher-q1-ms-3.webp",
+   "exam-images/history/2025/higher-q1-ms-4.webp",
+   "exam-images/history/2025/higher-q1-ms-5.webp"
   ]
  },
  {
@@ -105680,6 +107176,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -105799,6 +107298,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -105918,6 +107420,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -106025,6 +107530,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -106140,6 +107648,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -106255,6 +107766,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -106374,6 +107888,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -106493,6 +108010,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -106620,6 +108140,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -106735,6 +108258,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -106862,6 +108388,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/higher-q13-ms-1.webp",
+   "exam-images/history/2025/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -107152,6 +108682,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q1-ms-1.webp",
+   "exam-images/history/2025/ordinary-q1-ms-2.webp",
+   "exam-images/history/2025/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -107444,6 +108979,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -107788,6 +109326,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -108132,6 +109673,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -108437,6 +109981,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -108768,6 +110315,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -109099,6 +110649,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -109443,6 +110996,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -109787,6 +111343,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -110311,6 +111870,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -110642,6 +112204,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -111012,6 +112577,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2025/ordinary-q13-ms-1.webp",
+   "exam-images/history/2025/ordinary-q13-ms-2.webp"
   ]
  },
  {
@@ -111257,6 +112826,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q1-ms-1.webp",
+   "exam-images/history/2026/higher-q1-ms-2.webp",
+   "exam-images/history/2026/higher-q1-ms-3.webp",
+   "exam-images/history/2026/higher-q1-ms-4.webp",
+   "exam-images/history/2026/higher-q1-ms-5.webp"
   ]
  },
  {
@@ -111360,6 +112936,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -111479,6 +113058,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -111586,6 +113168,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -111701,6 +113286,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -111816,6 +113404,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -111935,6 +113526,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -112054,6 +113648,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -112181,6 +113778,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -112308,6 +113908,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q11-ms-1.webp"
   ]
  },
  {
@@ -112423,6 +114026,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q12-ms-1.webp"
   ]
  },
  {
@@ -112550,6 +114156,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/higher-q13-ms-1.webp",
+   "exam-images/history/2026/higher-q13-ms-2.webp"
   ]
  },
  {
@@ -112820,6 +114430,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q1-ms-1.webp",
+   "exam-images/history/2026/ordinary-q1-ms-2.webp",
+   "exam-images/history/2026/ordinary-q1-ms-3.webp"
   ]
  },
  {
@@ -113112,6 +114727,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire1-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -113600,6 +115218,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -113905,6 +115526,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire4-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -114236,6 +115860,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -114567,6 +116194,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-ire6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -114911,6 +116541,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur1-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -115255,6 +116888,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur2-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -115625,6 +117261,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur3-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -115995,6 +117634,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur4-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q11-ms-1.webp"
   ]
  },
  {
@@ -116326,6 +117968,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur5-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q12-ms-1.webp"
   ]
  },
  {
@@ -116696,6 +118341,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "hist-eur6-s9"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/history/2026/ordinary-q13-ms-1.webp",
+   "exam-images/history/2026/ordinary-q13-ms-2.webp"
   ]
  }
 ]

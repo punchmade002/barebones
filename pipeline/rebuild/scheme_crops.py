@@ -21,7 +21,8 @@ from pathlib import Path
 import fitz
 
 sys.path.insert(0, str(Path(__file__).parent))
-from crops import CROP_ZOOM, DATA, PAD, ROOT, content_box, footer_y, lines_of  # noqa: E402
+from crops import (CROP_ZOOM, DATA, GEO_BREAK, HIST_TITLES, PAD, ROOT,  # noqa: E402
+                   content_box, footer_y, lines_of, rows_of)
 
 # "Question 7", "QUESTION 7:", "QUESTION 10 : Answer any two"; not "Question 7 (continued)" or "Question 16 (a)"
 # ("Question 13 - Answer any two", "Question 13.  Answer all parts" in PE; Chemistry 2014 HL misprints "QUSESTION 2")
@@ -63,9 +64,126 @@ def scheme_footer(page, lines):
     return min([footer_y(page, lines)] + [y - 2 for y in ys])
 
 
+# Geography numbers three ways (as the bank does, crops.py): Part One's twelve short questions sit
+# in one two-column answer key, so they share a crop of it (number 0, key "partone"); Part Two's
+# "Question 1"-"Question 12" are keyed 101-112 and the options "13."-"24." 113-124.
+GEO_PART_ONE = re.compile(r'^PART ONE', re.I)
+GEO_PART2 = re.compile(r'^(?:Question\s+(?P<n>\d{1,2})\s*([:\-–.].*)?|(?P<a>\d{1,2})A\.\s*.*)$', re.I)  # 2026 OL starts Q9 at "9A."
+GEO_OPTION = re.compile(r'^(?P<n>1[3-9]|2[0-4])\.(\s.*)?$')
+# Instruction banners, the options' shared descriptors, and the Geographical Investigation rubric
+# and topic list after the last question end whatever question is open
+GEO_STOP = re.compile(r'^(PART TWO|SECTION\s+\d|In \d{4} candidates|Questions\s+13\s*[-–]|The following annotations'
+                      r'|Appendix\s+\d|Excessive GI material|Geographical Investigation|Coimisiún|Marcanna Breise)', re.I)
+GEO_PART_TWO = 100
+
+
+def find_geography(doc):
+    questions, current, last = [], None, 0
+    for pno, page in enumerate(doc):
+        lines = lines_of(page)
+        footer = scheme_footer(page, lines)
+        head = [b[3] for b, t in lines if b[1] < HEAD_ZONE and HEAD.search(t)]
+        cursor = max(head) + 2 if head else TOP_Y
+        for (x0, y0, _, y1), text in lines:
+            if y0 >= footer or y0 < cursor:
+                continue
+            number = None
+            if GEO_PART_ONE.match(text) and x0 < 300 and not questions and current is None:
+                number = 0
+            elif ((GEO_STOP.match(text) or GEO_BREAK.match(text)) and x0 < 300
+                  # 2019 prints "Questions 4 to 6 / Attempt ONE question" just under "Question 4"
+                  and not (current and current['page'] == pno and y0 - current['y'] < 60)) \
+                    or (current and current['number'] == 0 and GEO_PART2.match(text)):  # the paper's section banners too
+                if current is not None:
+                    current['segments'].append((pno, cursor, y0 - 3))
+                    questions.append(current)
+                    current = None
+            if x0 < 110 and number is None:
+                m = GEO_PART2.match(text) or GEO_OPTION.match(text)
+                n = int(m.group('n') or m.group('a')) if m and m.groupdict().get('n') or (m and m.groupdict().get('a')) else 0
+                if n and last < n <= last + 2:
+                    number, last = GEO_PART_TWO + n, n
+            if number is None:
+                continue
+            cut = max(min(b[1] for b, t in lines if t.strip() and b[1] < y1 and b[3] > y0) - 3, cursor)
+            if current is not None:
+                current['segments'].append((pno, cursor, cut))
+                questions.append(current)
+            current = {'number': number, 'paper': 0, 'segments': [], 'page': pno, 'y': y0}
+            cursor = cut
+        if current is not None:
+            current['segments'].append((pno, cursor, footer))
+    if current is not None:
+        questions.append(current)
+    return questions
+
+
+# History (Later Modern block only, which always comes first): q1 is the documents-based question,
+# then each topic block is one question, Ireland topic N -> q(1+N), Europe topic N -> q(7+N), as in
+# crops.py. Headers are centred, so there is no margin rule; the Early Modern block ends the scan.
+HIST_SECTION = re.compile(r'^Section\s*(\d)\s*(:|and\b)', re.I)
+HIST_EARLY = re.compile(r'^Early Modern$', re.I)
+# crops.py's topic header, but the title may follow on the same line ("Ireland: Topic 1 Ireland and the Union", 2006 OL)
+HIST_SCHEME_TOPIC = re.compile(r'^(?:Later Modern\s+)?(Ireland|Europe and the wider world)\s*:?\s*Topic\s*(\d)\b\s*(.*)$', re.I)
+
+
+def find_history(doc):
+    found, current = {}, None
+
+    def close(pno, y):
+        nonlocal current
+        if current is not None:
+            current['segments'].append((pno, current.pop('cursor'), y))
+            found[current['number']] = current    # a later block with the same number wins
+            current = None
+
+    for pno, page in enumerate(doc):
+        rows = rows_of(page)
+        footer = scheme_footer(page, rows)
+        head = [b[3] for b, t in rows if b[1] < HEAD_ZONE and HEAD.search(t)]
+        top = max(head) + 2 if head else TOP_Y
+        if current is not None:
+            current['cursor'] = top
+        for i, ((x0, y0, _, _), text) in enumerate(rows):
+            if y0 >= footer or y0 < top:
+                continue
+            if HIST_EARLY.match(text) and found:
+                close(pno, y0 - 3)
+                return sorted(found.values(), key=lambda q: q['number'])
+            s, t = HIST_SECTION.match(text), HIST_SCHEME_TOPIC.match(text)
+            if not (s or t):
+                continue
+            close(pno, y0 - 3)
+            if s and s.group(1) == '1':
+                number = 1
+            elif t:
+                europe, topic = t.group(1)[0] in 'Ee', int(t.group(2))
+                title = (t.group(3) or (rows[i + 1][1] if i + 1 < len(rows) else '')).lower()
+                titled = [n for (sec, name), n in HIST_TITLES.items()
+                          if sec == ('EUR' if europe else 'IRL') and title.startswith(name.lower())]
+                # The printed number wins (2016 OL repeats Topic 4's title under Topic 3); the title
+                # only settles a number printed twice
+                number = (7 if europe else 1) + topic
+                if number in found and titled:
+                    number = (7 if europe else 1) + titled[0]
+            else:
+                continue                         # a Section 2 / Section 3 banner only ends the block above
+            current = {'number': number, 'paper': 0, 'segments': [], 'cursor': y0 - 3}
+        if current is not None:
+            current['segments'].append((pno, current['cursor'], footer))
+    if current is not None:
+        current.pop('cursor', None)
+        found[current['number']] = current
+    return sorted(found.values(), key=lambda q: q['number'])
+
+
 def find_questions(doc, subject=''):
     """[{number, paper, segments: [(page_index, y0, y1)]}] in scheme order; paper is 0 unless the
     subject's scheme holds two papers."""
+    if subject == 'geography':
+        return find_geography(doc)
+    if subject == 'history':
+        return find_history(doc)
     pages = [lines_of(page) for page in doc]
     margin = MARGIN.get(subject, 110)
     heading = PAPER_HEADING.get(subject, HEADING)
@@ -146,15 +264,15 @@ def crop(subject, wanted):
     manifest = {}
     for pdf in sorted((ROOT / 'exam-papers' / subject).glob('*-marking-scheme.pdf')):
         year, level = pdf.name.split('-')[:2]
-        if f'{year}-{level}' not in wanted:
-            continue                     # a year the bank has no questions from
+        if f'{year}-{level}' not in wanted or 'early-modern' in pdf.name:
+            continue                     # a year the bank has no questions from, or History's other period
         doc = fitz.open(pdf)
         img_dir = ROOT / 'exam-images' / subject / year
         img_dir.mkdir(parents=True, exist_ok=True)
         for old in img_dir.glob(f'{level}-*-ms-*.webp'):
             old.unlink()                 # a rerun may cut a question into fewer pieces
         for q in find_questions(doc, subject):
-            qkey = f'p{q["paper"]}-q{q["number"]}' if q['paper'] else f'q{q["number"]}'
+            qkey = 'partone' if q['number'] == 0 else f'p{q["paper"]}-q{q["number"]}' if q['paper'] else f'q{q["number"]}'
             images = []
             for pno, y0, y1 in q['segments']:
                 page = doc[pno]
@@ -186,7 +304,10 @@ def attach(subject, manifest):
     missing = []
     for q in bank:
         key = q['id'].split('-pp-', 1)[1]
-        images = manifest.get(SHARED.get(subject, {}).get(key, key), {}).get('images')
+        key = SHARED.get(subject, {}).get(key, key)
+        if subject == 'geography' and re.fullmatch(r'\d{4}-\w+-q([1-9]|1[0-2])', key):
+            key = key.rsplit('-', 1)[0] + '-partone'    # Part One's short questions share its answer key
+        images = manifest.get(key, {}).get('images')
         if images:
             q['schemeImages'] = images
         else:

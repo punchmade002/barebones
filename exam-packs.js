@@ -5,10 +5,10 @@
 (function () {
   var PACKS = {
     biology: "./biology-exam-questions.js?v=4",
-    history: "./history-exam-questions.js?v=5",
+    history: "./history-exam-questions.js?v=6",
     chemistry: "./chemistry-exam-questions.js?v=3",
     "home-economics": "./home-economics-exam-questions.js?v=2",
-    geography: "./geography-exam-questions.js?v=4",
+    geography: "./geography-exam-questions.js?v=5",
     pe: "./pe-exam-questions.js?v=6",
     maths: "./maths-exam-questions.js?v=3",
   };
