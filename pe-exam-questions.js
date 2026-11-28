@@ -702,6 +702,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "pe-performance-demands-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/pe/2022/higher-q13-ms-1.webp",
+   "exam-images/pe/2022/higher-q13-ms-2.webp",
+   "exam-images/pe/2022/higher-q13-ms-3.webp"
   ]
  },
  {
@@ -3480,6 +3485,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "pe-learning-skill-technique-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/pe/2023/higher-q13-ms-1.webp",
+   "exam-images/pe/2023/higher-q13-ms-2.webp",
+   "exam-images/pe/2023/higher-q13-ms-3.webp",
+   "exam-images/pe/2023/higher-q13-ms-4.webp"
   ]
  },
  {
@@ -4767,6 +4778,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "pe-performance-demands-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/pe/2023/ordinary-q13-ms-1.webp",
+   "exam-images/pe/2023/ordinary-q13-ms-2.webp",
+   "exam-images/pe/2023/ordinary-q13-ms-3.webp"
   ]
  },
  {
