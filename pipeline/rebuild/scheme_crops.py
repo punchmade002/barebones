@@ -52,6 +52,17 @@ CONTENTS_HEADINGS = 5
 SHARED = {'biology': {'2015-higher-q4': '2015-higher-q3'}}
 
 
+# Older schemes' footers ("ATAL Chemistry Marking Scheme 2011 / Page 8", "page 10 of 16") that
+# crops.py's paper footer rule doesn't know
+SCHEME_FOOT = re.compile(r'Marking Scheme|ATAL Chemistry|^Page\s+\d+|page\s+\d+\s+of\s+\d+', re.I)
+FOOT_ZONE = 70
+
+
+def scheme_footer(page, lines):
+    ys = [b[1] for b, t in lines if b[1] > page.rect.height - FOOT_ZONE and SCHEME_FOOT.search(t)]
+    return min([footer_y(page, lines)] + [y - 2 for y in ys])
+
+
 def find_questions(doc, subject=''):
     """[{number, paper, segments: [(page_index, y0, y1)]}] in scheme order; paper is 0 unless the
     subject's scheme holds two papers."""
@@ -66,7 +77,7 @@ def find_questions(doc, subject=''):
     headed = any(n for pno, n in enumerate(counts) if pno not in contents)
     questions, current, last, paper, run = [], None, 0, 1 if subject in PAPER_HEADING else 0, 1
     for pno, (page, lines) in enumerate(zip(doc, pages)):
-        footer = footer_y(page, lines)
+        footer = scheme_footer(page, lines)
         head = [b[3] for b, t in lines if b[1] < HEAD_ZONE and HEAD.search(t) and not BREAK.match(t)]
         cursor = max(head) + 2 if head else TOP_Y
         if headed and pno in contents:
