@@ -4098,23 +4098,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/pe/2023/higher-q18-ms-1.webp",
    "exam-images/pe/2023/higher-q18-ms-2.webp",
    "exam-images/pe/2023/higher-q18-ms-3.webp",
-   "exam-images/pe/2023/higher-q18-ms-4.webp",
-   "exam-images/pe/2023/higher-q18-ms-5.webp",
-   "exam-images/pe/2023/higher-q18-ms-6.webp",
-   "exam-images/pe/2023/higher-q18-ms-7.webp",
-   "exam-images/pe/2023/higher-q18-ms-8.webp",
-   "exam-images/pe/2023/higher-q18-ms-9.webp",
-   "exam-images/pe/2023/higher-q18-ms-10.webp",
-   "exam-images/pe/2023/higher-q18-ms-11.webp",
-   "exam-images/pe/2023/higher-q18-ms-12.webp",
-   "exam-images/pe/2023/higher-q18-ms-13.webp",
-   "exam-images/pe/2023/higher-q18-ms-14.webp",
-   "exam-images/pe/2023/higher-q18-ms-15.webp",
-   "exam-images/pe/2023/higher-q18-ms-16.webp",
-   "exam-images/pe/2023/higher-q18-ms-17.webp",
-   "exam-images/pe/2023/higher-q18-ms-18.webp",
-   "exam-images/pe/2023/higher-q18-ms-19.webp",
-   "exam-images/pe/2023/higher-q18-ms-20.webp"
+   "exam-images/pe/2023/higher-q18-ms-4.webp"
   ]
  },
  {
@@ -5347,10 +5331,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/pe/2023/ordinary-q18-ms-1.webp",
    "exam-images/pe/2023/ordinary-q18-ms-2.webp",
-   "exam-images/pe/2023/ordinary-q18-ms-3.webp",
-   "exam-images/pe/2023/ordinary-q18-ms-4.webp",
-   "exam-images/pe/2023/ordinary-q18-ms-5.webp",
-   "exam-images/pe/2023/ordinary-q18-ms-6.webp"
+   "exam-images/pe/2023/ordinary-q18-ms-3.webp"
   ]
  },
  {
@@ -9278,10 +9259,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/pe/2025/higher-q18-ms-1.webp",
    "exam-images/pe/2025/higher-q18-ms-2.webp",
-   "exam-images/pe/2025/higher-q18-ms-3.webp",
-   "exam-images/pe/2025/higher-q18-ms-4.webp",
-   "exam-images/pe/2025/higher-q18-ms-5.webp",
-   "exam-images/pe/2025/higher-q18-ms-6.webp"
+   "exam-images/pe/2025/higher-q18-ms-3.webp"
   ]
  },
  {
@@ -10625,10 +10603,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/pe/2025/ordinary-q18-ms-1.webp",
-   "exam-images/pe/2025/ordinary-q18-ms-2.webp",
-   "exam-images/pe/2025/ordinary-q18-ms-3.webp",
-   "exam-images/pe/2025/ordinary-q18-ms-4.webp",
-   "exam-images/pe/2025/ordinary-q18-ms-5.webp"
+   "exam-images/pe/2025/ordinary-q18-ms-2.webp"
   ]
  },
  {
