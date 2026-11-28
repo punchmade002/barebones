@@ -2068,8 +2068,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2015/higher-p1-q9-ms-1.webp",
    "exam-images/maths/2015/higher-p1-q9-ms-2.webp",
-   "exam-images/maths/2015/higher-p1-q9-ms-3.webp",
-   "exam-images/maths/2015/higher-p1-q9-ms-4.webp"
+   "exam-images/maths/2015/higher-p1-q9-ms-3.webp"
   ]
  },
  {
@@ -4296,8 +4295,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/maths/2015/higher-p2-q9-ms-3.webp",
    "exam-images/maths/2015/higher-p2-q9-ms-4.webp",
    "exam-images/maths/2015/higher-p2-q9-ms-5.webp",
-   "exam-images/maths/2015/higher-p2-q9-ms-6.webp",
-   "exam-images/maths/2015/higher-p2-q9-ms-7.webp"
+   "exam-images/maths/2015/higher-p2-q9-ms-6.webp"
   ]
  },
  {
@@ -6332,8 +6330,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2015/ordinary-p1-q9-ms-1.webp",
    "exam-images/maths/2015/ordinary-p1-q9-ms-2.webp",
-   "exam-images/maths/2015/ordinary-p1-q9-ms-3.webp",
-   "exam-images/maths/2015/ordinary-p1-q9-ms-4.webp"
+   "exam-images/maths/2015/ordinary-p1-q9-ms-3.webp"
   ]
  },
  {
@@ -8183,9 +8180,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/maths/2015/ordinary-p2-q9-ms-2.webp",
    "exam-images/maths/2015/ordinary-p2-q9-ms-3.webp",
    "exam-images/maths/2015/ordinary-p2-q9-ms-4.webp",
-   "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp",
-   "exam-images/maths/2015/ordinary-p2-q9-ms-6.webp",
-   "exam-images/maths/2015/ordinary-p2-q9-ms-7.webp"
+   "exam-images/maths/2015/ordinary-p2-q9-ms-5.webp"
   ]
  },
  {
@@ -10436,8 +10431,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2016/higher-p1-q9-ms-1.webp",
    "exam-images/maths/2016/higher-p1-q9-ms-2.webp",
-   "exam-images/maths/2016/higher-p1-q9-ms-3.webp",
-   "exam-images/maths/2016/higher-p1-q9-ms-4.webp"
+   "exam-images/maths/2016/higher-p1-q9-ms-3.webp"
   ]
  },
  {
@@ -12598,8 +12592,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2016/higher-p2-q9-ms-1.webp",
    "exam-images/maths/2016/higher-p2-q9-ms-2.webp",
-   "exam-images/maths/2016/higher-p2-q9-ms-3.webp",
-   "exam-images/maths/2016/higher-p2-q9-ms-4.webp"
+   "exam-images/maths/2016/higher-p2-q9-ms-3.webp"
   ]
  },
  {
@@ -14808,8 +14801,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2016/ordinary-p1-q9-ms-1.webp",
    "exam-images/maths/2016/ordinary-p1-q9-ms-2.webp",
-   "exam-images/maths/2016/ordinary-p1-q9-ms-3.webp",
-   "exam-images/maths/2016/ordinary-p1-q9-ms-4.webp"
+   "exam-images/maths/2016/ordinary-p1-q9-ms-3.webp"
   ]
  },
  {
@@ -16946,8 +16938,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2016/ordinary-p2-q9-ms-1.webp",
-   "exam-images/maths/2016/ordinary-p2-q9-ms-2.webp",
-   "exam-images/maths/2016/ordinary-p2-q9-ms-3.webp"
+   "exam-images/maths/2016/ordinary-p2-q9-ms-2.webp"
   ]
  },
  {
@@ -19188,8 +19179,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2017/higher-p1-q9-ms-1.webp",
-   "exam-images/maths/2017/higher-p1-q9-ms-2.webp",
-   "exam-images/maths/2017/higher-p1-q9-ms-3.webp"
+   "exam-images/maths/2017/higher-p1-q9-ms-2.webp"
   ]
  },
  {
@@ -21471,8 +21461,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2017/higher-p2-q9-ms-1.webp",
-   "exam-images/maths/2017/higher-p2-q9-ms-2.webp",
-   "exam-images/maths/2017/higher-p2-q9-ms-3.webp"
+   "exam-images/maths/2017/higher-p2-q9-ms-2.webp"
   ]
  },
  {
@@ -23506,8 +23495,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2017/ordinary-p1-q9-ms-1.webp",
-   "exam-images/maths/2017/ordinary-p1-q9-ms-2.webp",
-   "exam-images/maths/2017/ordinary-p1-q9-ms-3.webp"
+   "exam-images/maths/2017/ordinary-p1-q9-ms-2.webp"
   ]
  },
  {
@@ -25588,8 +25576,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/maths/2017/ordinary-p2-q9-ms-1.webp",
    "exam-images/maths/2017/ordinary-p2-q9-ms-2.webp",
    "exam-images/maths/2017/ordinary-p2-q9-ms-3.webp",
-   "exam-images/maths/2017/ordinary-p2-q9-ms-4.webp",
-   "exam-images/maths/2017/ordinary-p2-q9-ms-5.webp"
+   "exam-images/maths/2017/ordinary-p2-q9-ms-4.webp"
   ]
  },
  {
@@ -27826,8 +27813,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2018/higher-p1-q9-ms-1.webp",
    "exam-images/maths/2018/higher-p1-q9-ms-2.webp",
-   "exam-images/maths/2018/higher-p1-q9-ms-3.webp",
-   "exam-images/maths/2018/higher-p1-q9-ms-4.webp"
+   "exam-images/maths/2018/higher-p1-q9-ms-3.webp"
   ]
  },
  {
@@ -32188,8 +32174,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/maths/2018/ordinary-p1-q9-ms-1.webp",
-   "exam-images/maths/2018/ordinary-p1-q9-ms-2.webp"
+   "exam-images/maths/2018/ordinary-p1-q9-ms-1.webp"
   ]
  },
  {
@@ -36447,8 +36432,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/maths/2019/higher-p1-q9-ms-1.webp",
    "exam-images/maths/2019/higher-p1-q9-ms-2.webp",
    "exam-images/maths/2019/higher-p1-q9-ms-3.webp",
-   "exam-images/maths/2019/higher-p1-q9-ms-4.webp",
-   "exam-images/maths/2019/higher-p1-q9-ms-5.webp"
+   "exam-images/maths/2019/higher-p1-q9-ms-4.webp"
   ]
  },
  {
@@ -40711,8 +40695,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2019/ordinary-p1-q9-ms-1.webp",
-   "exam-images/maths/2019/ordinary-p1-q9-ms-2.webp",
-   "exam-images/maths/2019/ordinary-p1-q9-ms-3.webp"
+   "exam-images/maths/2019/ordinary-p1-q9-ms-2.webp"
   ]
  },
  {
@@ -45283,8 +45266,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2020/higher-p1-q9-ms-1.webp",
    "exam-images/maths/2020/higher-p1-q9-ms-2.webp",
-   "exam-images/maths/2020/higher-p1-q9-ms-3.webp",
-   "exam-images/maths/2020/higher-p1-q9-ms-4.webp"
+   "exam-images/maths/2020/higher-p1-q9-ms-3.webp"
   ]
  },
  {
@@ -47444,8 +47426,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/maths/2020/higher-p2-q9-ms-1.webp",
-   "exam-images/maths/2020/higher-p2-q9-ms-2.webp"
+   "exam-images/maths/2020/higher-p2-q9-ms-1.webp"
   ]
  },
  {
@@ -49778,8 +49759,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2020/ordinary-p1-q9-ms-1.webp",
-   "exam-images/maths/2020/ordinary-p1-q9-ms-2.webp",
-   "exam-images/maths/2020/ordinary-p1-q9-ms-3.webp"
+   "exam-images/maths/2020/ordinary-p1-q9-ms-2.webp"
   ]
  },
  {
@@ -51859,8 +51839,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2020/ordinary-p2-q9-ms-1.webp",
-   "exam-images/maths/2020/ordinary-p2-q9-ms-2.webp",
-   "exam-images/maths/2020/ordinary-p2-q9-ms-3.webp"
+   "exam-images/maths/2020/ordinary-p2-q9-ms-2.webp"
   ]
  },
  {
@@ -57186,8 +57165,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2021/higher-p2-q10-ms-1.webp",
-   "exam-images/maths/2021/higher-p2-q10-ms-2.webp",
-   "exam-images/maths/2021/higher-p2-q10-ms-3.webp"
+   "exam-images/maths/2021/higher-p2-q10-ms-2.webp"
   ]
  },
  {
@@ -59744,8 +59722,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2021/ordinary-p1-q10-ms-1.webp",
    "exam-images/maths/2021/ordinary-p1-q10-ms-2.webp",
-   "exam-images/maths/2021/ordinary-p1-q10-ms-3.webp",
-   "exam-images/maths/2021/ordinary-p1-q10-ms-4.webp"
+   "exam-images/maths/2021/ordinary-p1-q10-ms-3.webp"
   ]
  },
  {
@@ -65167,8 +65144,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2022/higher-p1-q10-ms-1.webp",
-   "exam-images/maths/2022/higher-p1-q10-ms-2.webp",
-   "exam-images/maths/2022/higher-p1-q10-ms-3.webp"
+   "exam-images/maths/2022/higher-p1-q10-ms-2.webp"
   ]
  },
  {
@@ -70606,8 +70582,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   "schemeImages": [
    "exam-images/maths/2022/ordinary-p1-q10-ms-1.webp",
    "exam-images/maths/2022/ordinary-p1-q10-ms-2.webp",
-   "exam-images/maths/2022/ordinary-p1-q10-ms-3.webp",
-   "exam-images/maths/2022/ordinary-p1-q10-ms-4.webp"
+   "exam-images/maths/2022/ordinary-p1-q10-ms-3.webp"
   ]
  },
  {
@@ -76130,8 +76105,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/maths/2023/higher-p1-q10-ms-1.webp",
    "exam-images/maths/2023/higher-p1-q10-ms-2.webp",
    "exam-images/maths/2023/higher-p1-q10-ms-3.webp",
-   "exam-images/maths/2023/higher-p1-q10-ms-4.webp",
-   "exam-images/maths/2023/higher-p1-q10-ms-5.webp"
+   "exam-images/maths/2023/higher-p1-q10-ms-4.webp"
   ]
  },
  {
@@ -81760,8 +81734,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2023/ordinary-p1-q10-ms-1.webp",
-   "exam-images/maths/2023/ordinary-p1-q10-ms-2.webp",
-   "exam-images/maths/2023/ordinary-p1-q10-ms-3.webp"
+   "exam-images/maths/2023/ordinary-p1-q10-ms-2.webp"
   ]
  },
  {
@@ -92201,8 +92174,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2024/ordinary-p1-q10-ms-1.webp",
-   "exam-images/maths/2024/ordinary-p1-q10-ms-2.webp",
-   "exam-images/maths/2024/ordinary-p1-q10-ms-3.webp"
+   "exam-images/maths/2024/ordinary-p1-q10-ms-2.webp"
   ]
  },
  {
@@ -97832,8 +97804,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    "exam-images/maths/2025/higher-p1-q10-ms-1.webp",
    "exam-images/maths/2025/higher-p1-q10-ms-2.webp",
    "exam-images/maths/2025/higher-p1-q10-ms-3.webp",
-   "exam-images/maths/2025/higher-p1-q10-ms-4.webp",
-   "exam-images/maths/2025/higher-p1-q10-ms-5.webp"
+   "exam-images/maths/2025/higher-p1-q10-ms-4.webp"
   ]
  },
  {
@@ -103284,8 +103255,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/maths/2025/ordinary-p1-q10-ms-1.webp",
-   "exam-images/maths/2025/ordinary-p1-q10-ms-2.webp",
-   "exam-images/maths/2025/ordinary-p1-q10-ms-3.webp"
+   "exam-images/maths/2025/ordinary-p1-q10-ms-2.webp"
   ]
  },
  {
