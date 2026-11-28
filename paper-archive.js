@@ -236,7 +236,7 @@ function schemeForGroup(group) {
 function schemeButtonHtml(group) {
   if (!group?.year || !hasExamPapers(group.subject)) return "";
   if (paperList(group.subject) && !schemeForGroup(group)) return "";
-  return `<button type="button" class="button-secondary exam-toggle-btn exam-scheme-btn" onclick="openSchemeForGroup('${escapeHtml(group.id)}', this)">Marking scheme</button>`;
+  return `<button type="button" class="button-secondary exam-toggle-btn exam-scheme-btn" onclick="openSchemeForGroup('${escapeHtml(group.id)}', this)">Open marking scheme</button>`;
 }
 
 // shortcut: opens the whole scheme at page 1; jump to the question's page once the pipeline records scheme pages

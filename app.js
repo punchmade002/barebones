@@ -4241,22 +4241,50 @@ function renderExamSection() {
   typesetMath(els.examContainer);
 }
 
+// A question shown as crops of the paper: one Model answer button listing every part's answer,
+// beside the question's Marking scheme, both across the foot of the paper. key keeps ids unique per view.
+function examCropAnswersHtml(group, key) {
+  const parts = group.parts || [];
+  const isMaths = group.subject === "maths";
+  const answerId = `${key}-ans`;
+  const schemeId = `${key}-ms`;
+  const answerBtn = parts.some((p) => p.model || p.workedSolution)
+    ? `<button class="button-secondary exam-toggle-btn" data-show-label="Show ${isMaths ? "worked solution" : "model answer"}"
+        data-hide-label="Hide ${isMaths ? "worked solution" : "model answer"}"
+        onclick="toggleExamAnswer('${escapeHtml(answerId)}', this)">Show ${isMaths ? "worked solution" : "model answer"}</button>`
+    : "";
+  // Cropped scheme pages open in place like the answers; otherwise the button opens the scheme PDF
+  const schemeBtn = group.schemeImages?.length
+    ? `<button class="button-secondary exam-toggle-btn" data-show-label="Show marking scheme" data-hide-label="Hide marking scheme"
+        onclick="toggleExamAnswer('${escapeHtml(schemeId)}', this)">Show marking scheme</button>`
+    : typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : "";
+  const answers = answerBtn ? `
+    <div class="exam-answer-wrap exam-answers${isMaths ? " exam-answer-wrap--maths" : ""} hidden" id="ans-${escapeHtml(answerId)}">
+      <p class="exam-answer-label">${isMaths ? "Worked solution" : "Model answer"}</p>
+      ${parts.map((part, pIdx) => `
+        <div class="exam-answer-part">
+          <p class="exam-answer-part-head">
+            <span class="exam-answer-part-label">${escapeHtml(part.label || "")}</span>
+            ${part.marks ? `<span class="exam-marks muted small">${part.marks} mark${part.marks === 1 ? "" : "s"}</span>` : ""}
+          </p>
+          ${renderExamPartStatus(group, part)}
+          ${part.model || part.workedSolution ? examAnswerBodyHtml(group, part, `${key}-p${pIdx}`) : ""}
+        </div>`).join("")}
+    </div>` : "";
+  // Crops are cut at 2x from A4 pages 595pt wide, so width as a share of 1190px keeps every crop at one text size
+  const scheme = group.schemeImages?.length ? `
+    <div class="exam-answer-wrap exam-scheme-wrap hidden" id="ans-${escapeHtml(schemeId)}">
+      <p class="exam-answer-label">Marking scheme</p>
+      ${group.schemeImages.map((src, i) => `<img src="${escapeHtml(src)}" loading="lazy" onload="this.style.width = Math.min(100, this.naturalWidth / 11.9) + '%'"
+        alt="Official marking scheme for ${escapeHtml(compactExamSource(group))}${group.schemeImages.length > 1 ? `, part ${i + 1} of ${group.schemeImages.length}` : ""}" />`).join("")}
+    </div>` : "";
+  const bar = answerBtn || schemeBtn ? `<div class="exam-answer-bar">${answerBtn}${schemeBtn}</div>` : "";
+  return `${bar}${answers}${scheme}`;
+}
+
 function examGroupHtml(group) {
-    const schemeId = `${group.id}-ms`;
-    // Cropped scheme pages open in place like a model answer; otherwise the button opens the scheme PDF
-    const schemeBtn = group.schemeImages?.length
-      ? `<button class="button-secondary exam-toggle-btn" data-show-label="Show marking scheme" data-hide-label="Hide marking scheme"
-          onclick="toggleExamAnswer('${escapeHtml(schemeId)}', this)">Show marking scheme</button>`
-      : typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : "";
-    // Crops are cut at 2x from A4 pages 595pt wide, so width as a share of 1190px keeps every crop at one text size
-    const schemeBlock = group.schemeImages?.length ? `
-      <div class="exam-answer-wrap exam-scheme-wrap hidden" id="ans-${escapeHtml(schemeId)}">
-        <p class="exam-answer-label">Marking scheme</p>
-        ${group.schemeImages.map((src, i) => `<img src="${escapeHtml(src)}" loading="lazy" onload="this.style.width = Math.min(100, this.naturalWidth / 11.9) + '%'"
-          alt="Official marking scheme for ${escapeHtml(compactExamSource(group))}${group.schemeImages.length > 1 ? `, part ${i + 1} of ${group.schemeImages.length}` : ""}" />`).join("")}
-      </div>` : "";
-    const lastPart = (group.parts || []).length - 1;
-    const parts = (group.parts || []).map((part, pIdx) => {
+    const cropped = Boolean(group.images?.length);
+    const parts = cropped ? "" : (group.parts || []).map((part, pIdx) => {
       const partId = `${group.id}-p${pIdx}`;
       const diagramBtn = part.diagram
         ? `<button class="button-secondary exam-diagram-btn" onclick="openDiagramModal('${escapeHtml(part.diagram)}')">Show Diagram</button>`
@@ -4272,7 +4300,7 @@ function examGroupHtml(group) {
           </div>
           ${part.question ? `<p class="exam-question-text">${escapeHtml(part.question)}</p>` : ""}
           ${renderExamPartStatus(group, part)}
-          ${renderExamAnswer(group, part, partId, pIdx === lastPart ? schemeBtn : "")}
+          ${renderExamAnswer(group, part, partId)}
         </div>`;
     }).join("");
 
@@ -4310,9 +4338,7 @@ function examGroupHtml(group) {
         <div class="exam-group-body" id="${escapeHtml(bodyId)}">
           ${contextBox}
           ${renderExamPaperImages(group)}
-          ${parts}
-          ${lastPart < 0 && schemeBtn ? `<div class="exam-part">${schemeBtn}</div>` : ""}
-          ${schemeBlock}
+          ${cropped ? examCropAnswersHtml(group, group.id) : parts}
           ${appliesToBlock}
         </div>
       </div>`;
@@ -4331,15 +4357,18 @@ function bindExamAccordions(container) {
   });
 }
 
-// extra: buttons shown beside this part's answer button (the question's marking scheme on its last part)
-function renderExamAnswer(group, part, partId, extra = "") {
-  if (!part.model && !part.workedSolution) return extra ? `<div class="exam-answer-actions">${extra}</div>` : "";
+function examAnswerBodyHtml(group, part, partId) {
+  return group.subject === "maths"
+    ? renderMathsWorkedSolution(part, partId)
+    : `<div class="exam-answer-text">${formatModelAnswer(part.model, group.subject)}</div>`;
+}
+
+function renderExamAnswer(group, part, partId) {
+  if (!part.model && !part.workedSolution) return "";
 
   const isMaths = group.subject === "maths";
   const answerLabel = isMaths ? "Worked solution" : "Model Answer";
-  const answerHtml = isMaths
-    ? renderMathsWorkedSolution(part, partId)
-    : `<div class="exam-answer-text">${formatModelAnswer(part.model, group.subject)}</div>`;
+  const answerHtml = examAnswerBodyHtml(group, part, partId);
   const staticMaths = isMaths && isStaticMathsSolution(part);
   const showLabel = staticMaths ? "Show worked solution" : isMaths ? "Explore worked solution" : "Show Model Answer";
   const hideLabel = isMaths ? "Hide worked solution" : "Hide Model Answer";
@@ -4349,12 +4378,10 @@ function renderExamAnswer(group, part, partId, extra = "") {
       <p class="exam-answer-label">${answerLabel}</p>
       ${answerHtml}
     </div>
-    <div class="exam-answer-actions">
-      <button class="button-secondary exam-toggle-btn"
-        data-show-label="${showLabel}"
-        data-hide-label="${hideLabel}"
-        onclick="toggleExamAnswer('${escapeHtml(partId)}', this)">${showLabel}</button>${extra}
-    </div>`;
+    <button class="button-secondary exam-toggle-btn"
+      data-show-label="${showLabel}"
+      data-hide-label="${hideLabel}"
+      onclick="toggleExamAnswer('${escapeHtml(partId)}', this)">${showLabel}</button>`;
 }
 
 function parseMathsWorkedSolution(rawText) {
@@ -6412,7 +6439,7 @@ function openSectionQuestions(subjectId, sectionIdx, chapterId = '') {
   const questions = sectionQuestions(section).filter((q) => !chapterId || q.chapterId === chapterId);
 
   const questionsHtml = questions.map((group, qi) => {
-    const parts = (group.parts || []).map((part, pIdx) => {
+    const parts = group.images?.length ? examCropAnswersHtml(group, `bq-${qi}`) : (group.parts || []).map((part, pIdx) => {
       const partId = `bq-${qi}-p${pIdx}`;
       const diagramHtml = part.diagram
         ? `<div class="exam-diagram-inline">
