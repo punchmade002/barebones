@@ -24,8 +24,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 from crops import CROP_ZOOM, DATA, PAD, ROOT, content_box, footer_y, lines_of  # noqa: E402
 
 # "Question 7", "QUESTION 7:", "QUESTION 10 : Answer any two"; not "Question 7 (continued)" or "Question 16 (a)"
-# ("Question 13 - Answer any two" in PE)
-HEADING = re.compile(r'^Question\s+(?P<n>\d{1,2})\s*([:\-–].*)?$', re.I)
+# ("Question 13 - Answer any two", "Question 13.  Answer all parts" in PE; Chemistry 2014 HL misprints "QUSESTION 2")
+HEADING = re.compile(r'^Qu[a-z]*tion\s+(?P<n>\d{1,2})\s*([:\-–.].*)?$', re.I)
 BARE = re.compile(r'^Q?(?P<n>\d{1,2})\.?(\s*\(a\))?$')     # "7", "7.", "Q7", or "7 (a)" opening a question in parts
 # Maths heads every page of a question "Q7", "Q2 Model Solution – 25" or "P1 Q7" (2023 OL drops the
 # Q for a few: a lone "3"), and restarts at Q1 for Paper 2. Its contents table lists "Question 1"
@@ -35,11 +35,15 @@ PAPER_HEADING = {'maths': re.compile(r'^(?:P(?P<p>[12])\s+)?(?:Q(?=\d)|(?=\d{1,2
 # Maths heads sit at ~63pt and its working is full of lone numbers from ~90pt in.
 MARGIN = {'maths': 75}
 SECTION = re.compile(r'^Section\s+[A-C]\b', re.I)         # a section banner ends the question above it
+# So do the pages between one paper's marking notes and the next (Maths)
+BREAK = re.compile(r'^(Marking Scheme\s*[–-]\s*Paper|Structure of the marking scheme|Summary of mark allocations'
+                   r'|Detailed marking notes|Instructions$)', re.I)
 BLANK = re.compile(r'\s*BLANK\s+PAGE\s*', re.I)
 # Running heads some years print at the top of every page ("Higher Level Biology Marking Scheme 2020")
 HEAD = re.compile(r'Marking Scheme|Leaving Certificate', re.I)
 HEAD_ZONE = 90
 TOP_Y = 20
+CONTENTS_HEADINGS = 5
 # Questions printed side by side in one box share its crop (2015 HL sets Q3 and Q4 in two columns).
 SHARED = {'biology': {'2015-higher-q4': '2015-higher-q3'}}
 
@@ -52,16 +56,24 @@ def find_questions(doc, subject=''):
     heading = PAPER_HEADING.get(subject, HEADING)
     if not any(heading.match(t) and not t.isdigit() for lines in pages for b, t in lines if b[0] < margin):
         heading = HEADING
-    headed = any(heading.match(t) for lines in pages for b, t in lines if b[0] < margin)
-    questions, current, last, paper = [], None, 0, 1 if subject in PAPER_HEADING else 0
+    # A page listing five or more headings is a contents or mark-summary table, not the questions
+    counts = [sum(bool(heading.match(t)) and not t.isdigit() for b, t in lines if b[0] < margin) for lines in pages]
+    contents = {pno for pno, n in enumerate(counts) if n >= CONTENTS_HEADINGS}
+    headed = any(n for pno, n in enumerate(counts) if pno not in contents)
+    questions, current, last, paper, run = [], None, 0, 1 if subject in PAPER_HEADING else 0, 1
     for pno, (page, lines) in enumerate(zip(doc, pages)):
         footer = footer_y(page, lines)
         head = [b[3] for b, t in lines if b[1] < HEAD_ZONE and HEAD.search(t)]
         cursor = max(head) + 2 if head else TOP_Y
+        if headed and pno in contents:
+            if current is not None:
+                questions.append(current)
+                current = None
+            continue
         for (x0, y0, _, y1), text in lines:
             if y0 >= footer or y0 < cursor:
                 continue
-            if SECTION.match(text) and x0 < 300 and current is not None:
+            if (SECTION.match(text) or BREAK.match(text)) and x0 < 300 and current is not None:
                 current['segments'].append((pno, cursor, y0 - 3))
                 questions.append(current)
                 current = None
@@ -69,10 +81,15 @@ def find_questions(doc, subject=''):
             if x0 >= margin:
                 continue
             m = (heading if headed else BARE).match(text)
+            if m and not headed and not paper and int(m.group('n')) == 1 and last >= 5:
+                questions, current, last = [], None, 0   # that run was the scheme's numbered notes
             if m and paper:
                 printed = int(m.groupdict().get('p') or 0)
-                if printed > paper or (not printed and int(m.group('n')) == 1 and last >= 5):
-                    paper, last = printed or paper + 1, 0     # Paper 2 starts again at Q1
+                if printed and printed != paper:
+                    paper, last = printed, 0
+                elif not printed and int(m.group('n')) == 1 and last >= 5:
+                    run, last = run + 1, 0     # the next paper (or pass) starts again at Q1
+                    paper = run
             # Only the next number in sequence counts (a lone "3" at the margin is otherwise a
             # mark total); one may be skipped, as 2015 HL prints no "4."
             if not m or not last < int(m.group('n')) <= last + 2:
@@ -89,6 +106,18 @@ def find_questions(doc, subject=''):
             current['segments'].append((pno, cursor, footer))
     if current is not None:
         questions.append(current)
+    if paper and run == 4:
+        # 2015 Maths goes through each paper twice: model solutions, then detailed marking notes.
+        # Runs 1-2 are Paper 1 and 3-4 Paper 2; a question's notes join its solution.
+        merged = {}
+        for q in questions:
+            q['paper'] = (q['paper'] + 1) // 2
+            key = (q['paper'], q['number'])
+            if key in merged:
+                merged[key]['segments'] += q['segments']
+            else:
+                merged[key] = q
+        questions = list(merged.values())
     return questions
 
 
