@@ -2183,6 +2183,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "pe-business-enterprise-sport-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/pe/2022/ordinary-q13-ms-1.webp",
+   "exam-images/pe/2022/ordinary-q13-ms-2.webp",
+   "exam-images/pe/2022/ordinary-q13-ms-3.webp"
   ]
  },
  {
