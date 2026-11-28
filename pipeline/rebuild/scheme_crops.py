@@ -35,9 +35,10 @@ PAPER_HEADING = {'maths': re.compile(r'^(?:P(?P<p>[12])\s+)?(?:Q(?=\d)|(?=\d{1,2
 # Maths heads sit at ~63pt and its working is full of lone numbers from ~90pt in.
 MARGIN = {'maths': 75}
 SECTION = re.compile(r'^Section\s+[A-C]\b', re.I)         # a section banner ends the question above it
-# So do the pages between one paper's marking notes and the next (Maths)
+# So do the pages between one paper's marking notes and the next (Maths), and the coursework
+# rubrics after the last question (PE)
 BREAK = re.compile(r'^(Marking Scheme\s*[–-]\s*Paper|Structure of the marking scheme|Summary of mark allocations'
-                   r'|Detailed marking notes|Instructions$)', re.I)
+                   r'|Detailed marking notes|Instructions$|Paper\s+[12]$|Physical Activity Project|Performance Assessment)', re.I)
 BLANK = re.compile(r'\s*BLANK\s+PAGE\s*', re.I)
 # Running heads some years print at the top of every page ("Higher Level Biology Marking Scheme 2020")
 HEAD = re.compile(r'Marking Scheme|Leaving Certificate', re.I)
@@ -63,7 +64,7 @@ def find_questions(doc, subject=''):
     questions, current, last, paper, run = [], None, 0, 1 if subject in PAPER_HEADING else 0, 1
     for pno, (page, lines) in enumerate(zip(doc, pages)):
         footer = footer_y(page, lines)
-        head = [b[3] for b, t in lines if b[1] < HEAD_ZONE and HEAD.search(t)]
+        head = [b[3] for b, t in lines if b[1] < HEAD_ZONE and HEAD.search(t) and not BREAK.match(t)]
         cursor = max(head) + 2 if head else TOP_Y
         if headed and pno in contents:
             if current is not None:
@@ -123,7 +124,8 @@ def find_questions(doc, subject=''):
 
 def has_text(text):
     """False for a blank page, or one holding only its page number and running head."""
-    return re.search(r'[A-Za-z]{3}', HEAD.sub('', BLANK.sub('', text))) is not None
+    text = re.sub(r'Page\s+\d+|ATAL Chemistry', '', HEAD.sub('', BLANK.sub('', text)))
+    return re.search(r'[A-Za-z]{3}', text) is not None
 
 
 def crop(subject, wanted):
