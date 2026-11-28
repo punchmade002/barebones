@@ -36297,9 +36297,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
   ],
   "schemeImages": [
    "exam-images/chemistry/2011/higher-q11-ms-1.webp",
-   "exam-images/chemistry/2011/higher-q11-ms-2.webp",
-   "exam-images/chemistry/2011/higher-q11-ms-3.webp",
-   "exam-images/chemistry/2011/higher-q11-ms-4.webp"
+   "exam-images/chemistry/2011/higher-q11-ms-2.webp"
   ]
  },
  {
@@ -39522,8 +39520,7 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
    }
   ],
   "schemeImages": [
-   "exam-images/chemistry/2012/higher-q9-ms-1.webp",
-   "exam-images/chemistry/2012/higher-q9-ms-2.webp"
+   "exam-images/chemistry/2012/higher-q9-ms-1.webp"
   ]
  },
  {
