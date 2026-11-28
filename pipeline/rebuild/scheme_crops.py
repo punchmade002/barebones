@@ -37,8 +37,11 @@ MARGIN = {'maths': 75}
 SECTION = re.compile(r'^Section\s+[A-C]\b', re.I)         # a section banner ends the question above it
 # So do the pages between one paper's marking notes and the next (Maths), and the coursework
 # rubrics after the last question (PE)
-BREAK = re.compile(r'^(Marking Scheme\s*[–-]\s*Paper|Structure of the marking scheme|Summary of mark allocations'
-                   r'|Detailed marking notes|Instructions$|Paper\s+[12]$|Physical Activity Project|Performance Assessment)', re.I)
+# ("Marking" and "Scheme – Paper 2" can fall on separate lines; a paper's cover starts "Mathematics";
+# the Irish bonus-marks table "Marcanna Breise" follows the questions)
+BREAK = re.compile(r'^((Marking\s+)?Scheme\s*[–-]\s*Paper|Structure of the marking scheme|Summary of mark allocations'
+                   r'|Detailed marking notes|Instructions$|Paper\s+[12]$|Mathematics$|Coimisiún na Scrúduithe Stáit'
+                   r'|Marcanna Breise|(Leaving Certificate\s+)?Physical Activity Project|Performance Assessment)', re.I)
 BLANK = re.compile(r'\s*BLANK\s+PAGE\s*', re.I)
 # Running heads some years print at the top of every page ("Higher Level Biology Marking Scheme 2020")
 HEAD = re.compile(r'Marking Scheme|Leaving Certificate', re.I)
