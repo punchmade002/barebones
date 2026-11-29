@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="./styles.css?v=145" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
-    <link rel="stylesheet" href="./paper-archive.css?v=11" />
+    <link rel="stylesheet" href="./paper-archive.css?v=14" />
     <link rel="stylesheet" href="./layout.css?v=28" />
     <link rel="stylesheet" href="./tilt.css?v=4" />
     <script>
@@ -489,7 +489,10 @@
             <div id="pvText" class="pv-text-layer"></div>
           </div>
         </div>
-        <div class="pv-tools" role="toolbar" aria-label="Markup">
+        <div id="pvTools" class="pv-tools is-collapsed">
+          <button id="pvScheme" class="pv-scheme-btn hidden" type="button" aria-pressed="false" aria-controls="pvSchemePane">Marking scheme</button>
+          <button id="pvToolDock" class="pv-tool pv-dock is-active" type="button" aria-expanded="false" aria-controls="pvToolPanel"></button>
+          <div id="pvToolPanel" class="pv-tool-panel" role="toolbar" aria-label="Markup">
           <div class="pv-toolset">
             <button class="pv-tool is-active" type="button" data-tool="view" title="Move (V)" aria-label="Move" aria-pressed="true">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5v-5a1.5 1.5 0 0 1 3 0V11m0-4.5a1.5 1.5 0 0 1 3 0V14a7 7 0 0 1-7 7h-.6a7 7 0 0 1-5.3-2.4L4.3 15.4a1.6 1.6 0 0 1 2.4-2.1L9 15.5V8.5a1.5 1.5 0 0 1 3 0" /></svg>
@@ -514,10 +517,18 @@
             </button>
             <button id="pvClear" class="pv-act pv-act--text" type="button">Clear<span class="pv-wide"> page</span></button>
           </div>
-          <button id="pvScheme" class="pv-scheme-btn hidden" type="button" aria-pressed="false" aria-controls="pvSchemePane">Marking scheme</button>
+          </div>
         </div>
         <aside id="pvSchemePane" class="pv-scheme hidden" aria-label="Marking scheme">
-          <iframe id="pvSchemeFrame" title="Marking scheme"></iframe>
+          <canvas id="pvSchemePage" class="pv-scheme-page"></canvas>
+          <p id="pvSchemeStatus" class="pv-status hidden" role="status"></p>
+          <button id="pvSchemePrev" class="pv-turn pv-turn--prev" type="button" aria-label="Previous marking scheme page" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+          </button>
+          <button id="pvSchemeNext" class="pv-turn pv-turn--next" type="button" aria-label="Next marking scheme page" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
+          <span id="pvSchemeLabel" class="pv-scheme-label"></span>
         </aside>
         <button id="pvPrev" class="pv-turn pv-turn--prev" type="button" aria-label="Previous page">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
@@ -614,7 +625,7 @@
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=15"></script>
     <script defer src="./app.js?v=171"></script>
-    <script defer src="./paper-archive.js?v=16"></script>
+    <script defer src="./paper-archive.js?v=21"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>
     <script defer src="./tilt.js?v=3"></script>

@@ -7,9 +7,12 @@ front matter before Question 1 (marking notes, mark conversion tables) belongs t
 
     python3 pipeline/rebuild/scheme_crops.py biology            # crop every year, then attach
     python3 pipeline/rebuild/scheme_crops.py biology attach     # only re-attach to the bank
+    python3 pipeline/rebuild/scheme_crops.py biology map        # only rewrite the paper viewer's map
 
 Writes   exam-images/<subject>/<year>/<level>-q<N>-ms-<k>.webp   (public, shown in the app)
          <DATA>/<subject>/scheme-crops.json                       (manifest; assemble.py reads it)
+         exam-images/<subject>/scheme-map.json                     (where each paper page's question starts
+                                                                   in its scheme, for the paper viewer)
 and adds schemeImages[] to each matching question in <subject>-exam-questions.js.
 Prints the questions in the bank that got no scheme crop, for review.
 """
@@ -27,14 +30,14 @@ from crops import (CROP_ZOOM, DATA, GEO_BREAK, HIST_TITLES, PAD, ROOT,  # noqa: 
 # "Question 7", "QUESTION 7:", "QUESTION 10 : Answer any two"; not "Question 7 (continued)" or "Question 16 (a)"
 # ("Question 13 - Answer any two", "Question 13.  Answer all parts" in PE; Chemistry 2014 HL misprints "QUSESTION 2")
 HEADING = re.compile(r'^Qu[a-z]*tion\s+(?P<n>\d{1,2})\s*([:\-–.].*)?$', re.I)
-BARE = re.compile(r'^Q?(?P<n>\d{1,2})\.?(\s*\(a\))?$')     # "7", "7.", "Q7", or "7 (a)" opening a question in parts
+BARE = re.compile(r'^(Q\s?)?(?P<n>\d{1,2})\.?(\s*\(a\))?$')     # "7", "7.", "Q7", "Q 7." (2004-07), or "7 (a)" opening a question in parts
 # Maths heads every page of a question "Q7", "Q2 Model Solution – 25" or "P1 Q7" (2023 OL drops the
 # Q for a few: a lone "3"), and restarts at Q1 for Paper 2. Its contents table lists "Question 1"
 # lines, so "Question N" only counts in a scheme with no Q headings (2015).
 PAPER_HEADING = {'maths': re.compile(r'^(?:P(?P<p>[12])\s+)?(?:Q(?=\d)|(?=\d{1,2}$))(?P<n>\d{1,2})(\s|$)')}
 # Headings sit left of this (PE indents them to ~94pt); bare numbers likewise (up to ~105pt).
-# Maths heads sit at ~63pt and its working is full of lone numbers from ~90pt in.
-MARGIN = {'maths': 75}
+# Maths heads sit at ~63pt (78pt in 2022-23 Foundation) and its working is full of lone numbers from ~90pt in.
+MARGIN = {'maths': 80}
 SECTION = re.compile(r'^Section\s+[A-C]\b', re.I)         # a section banner ends the question above it
 # So do the pages between one paper's marking notes and the next (Maths), and the coursework
 # rubrics after the last question (PE)
@@ -124,11 +127,14 @@ def find_geography(doc):
 HIST_SECTION = re.compile(r'^Section\s*(\d)\s*(:|and\b)', re.I)
 HIST_EARLY = re.compile(r'^Early Modern$', re.I)
 # crops.py's topic header, but the title may follow on the same line ("Ireland: Topic 1 Ireland and the Union", 2006 OL)
-HIST_SCHEME_TOPIC = re.compile(r'^(?:Later Modern\s+)?(Ireland|Europe and the wider world)\s*:?\s*Topic\s*(\d)\b\s*(.*)$', re.I)
+HIST_SCHEME_TOPIC = re.compile(r'^(?:(?:Later|Early) Modern\s+)?(Ireland|Europe and the wider world)\s*:?\s*Topic\s*(\d)\b\s*(.*)$', re.I)
 
 
-def find_history(doc):
+def find_history(doc, early=False):
+    """Later Modern's questions, or with early=True Early Modern's: numbered alike, in the block after
+    the "Early Modern" banner (or the whole of a scheme printed for Early Modern alone)."""
     found, current = {}, None
+    skipping = early and any(HIST_EARLY.match(t) for page in doc for _, t in rows_of(page))
 
     def close(pno, y):
         nonlocal current
@@ -147,7 +153,10 @@ def find_history(doc):
         for i, ((x0, y0, _, _), text) in enumerate(rows):
             if y0 >= footer or y0 < top:
                 continue
-            if HIST_EARLY.match(text) and found:
+            if skipping:
+                skipping = not HIST_EARLY.match(text)
+                continue
+            if HIST_EARLY.match(text) and found and not early:
                 close(pno, y0 - 3)
                 return sorted(found.values(), key=lambda q: q['number'])
             s, t = HIST_SECTION.match(text), HIST_SCHEME_TOPIC.match(text)
@@ -177,13 +186,13 @@ def find_history(doc):
     return sorted(found.values(), key=lambda q: q['number'])
 
 
-def find_questions(doc, subject=''):
+def find_questions(doc, subject='', early=False):
     """[{number, paper, segments: [(page_index, y0, y1)]}] in scheme order; paper is 0 unless the
     subject's scheme holds two papers."""
     if subject == 'geography':
         return find_geography(doc)
     if subject == 'history':
-        return find_history(doc)
+        return find_history(doc, early)
     pages = [lines_of(page) for page in doc]
     margin = MARGIN.get(subject, 110)
     heading = PAPER_HEADING.get(subject, HEADING)
@@ -292,6 +301,136 @@ def crop(subject, wanted):
     return manifest
 
 
+def scheme_key(subject, key):
+    """The scheme-crops.json key that marks a crops.json question key."""
+    key = SHARED.get(subject, {}).get(key, key)
+    if subject == 'geography' and re.fullmatch(r'\d{4}-\w+-q([1-9]|1[0-2])', key):
+        key = key.rsplit('-', 1)[0] + '-partone'    # Part One's short questions share its answer key
+    return key
+
+
+def scheme_for(paper, schemes):
+    """The scheme the app opens beside a public paper (schemeForPaper in paper-archive.js): same year
+    and level, and for History the one printed for the paper's period when they're separate."""
+    year, level = paper.split('-')[:2]
+    found = [f for f in schemes if f.startswith(f'{year}-{level}-') or f.startswith(f'{year}-common-')]
+    period = re.search(r'(early|later)-modern', paper)
+    return next((f for f in found if period and period.group(0) in f), found[0] if found else None)
+
+
+REAL_SHARE = 150    # points of a page: more than a question's last lines carried over
+
+
+def page_question(parts):
+    """The scheme start of the question a student meets on a page, from [(y0, share, start)]."""
+    real = sorted(part for part in parts if part[1] >= REAL_SHARE)
+    return real[0][2] if real else max(parts, key=lambda part: part[1])[2]
+
+
+QUESTION_HEAD = re.compile(r'^Question\s+(\d{1,2})\b')
+
+
+def paper_questions(subject, path):
+    """{number: [(page_index, y0, y1)]} for a public paper outside the bank (crops.json covers the
+    bank's, cut from the raw downloads), found by crops.py's own detector."""
+    import crops
+    if subject == 'maths':
+        # Foundation level heads each question "Question N" at the left margin
+        doc = fitz.open(path)
+        starts = [(int(m.group(1)), pno, b[1]) for pno, page in enumerate(doc)
+                  for b, t in lines_of(page) if b[0] < 80 and (m := QUESTION_HEAD.match(t))]
+        out = {}
+        for i, (n, pno, y) in enumerate(starts):
+            end_p, end_y = (starts[i + 1][1], starts[i + 1][2]) if i + 1 < len(starts) else (len(doc) - 1, doc[-1].rect.height)
+            out[n] = [(p, y if p == pno else 0, end_y if p == end_p else doc[p].rect.height)
+                      for p in range(pno, end_p + 1)]
+        return out
+    # crops.py reads raw downloads by key; point it at the public file for this one call
+    raw_pdf, crops.SUBJECT = crops.paper_pdf, subject
+    crops.paper_pdf = lambda _subject, key: Path(key.removesuffix('-P2'))
+    try:
+        found = crops.find_questions(str(path) + ('-P2' if 'part-two' in path.name else ''))
+    finally:
+        crops.paper_pdf = raw_pdf
+    return {q['number']: q['segments'] for q in (found[1] if isinstance(found, tuple) else found)}
+
+
+def page_map(subject):
+    """{paper file: {scheme: file, at: [[scheme page, y] per paper page]}}: for each page of a public
+    paper, where its question starts in its scheme (1-based page, PDF points from the top). A page's
+    question is the first one down it with a real share of it (not the tail of the one before), else
+    the one filling most of it. Pages before the first question point at it; pages with none after
+    it (blank, end of paper) keep the question before."""
+    from hashlib import md5
+    from crops import paper_pdf
+    folder = ROOT / 'exam-papers' / subject
+    schemes = sorted(f.name for f in folder.glob('*-marking-scheme.pdf'))
+    papers = sorted(f for f in folder.glob('*.pdf') if 'marking-scheme' not in f.name)
+    public = {md5(f.read_bytes()).hexdigest(): f.name for f in papers}
+
+    starts = {}       # (scheme file, early modern?) -> {question key: [scheme page, y]}
+
+    def scheme_starts(name, early):
+        if (name, early) not in starts:
+            year, level = name.split('-')[:2]
+            starts[name, early] = {}
+            try:
+                found = find_questions(fitz.open(folder / name), subject, early)
+            except Exception as error:          # a scanned or malformed scheme maps nothing
+                print(f'{name}: {error}')
+                found = []
+            for q in found:
+                qkey = 'partone' if q['number'] == 0 else f'p{q["paper"]}-q{q["number"]}' if q['paper'] else f'q{q["number"]}'
+                pno, y0, _ = q['segments'][0]
+                starts[name, early].setdefault(f'{year}-{level}-{qkey}', [pno + 1, round(y0)])
+        return starts[name, early]
+
+    # paper file -> page -> [(y0, share of the page, scheme start)]
+    pages = {}
+
+    def add(name, key, segments):
+        scheme = scheme_for(name, schemes)
+        start = scheme and scheme_starts(scheme, 'early-modern' in name).get(scheme_key(subject, key))
+        for page, y0, y1 in segments if start else []:
+            pages.setdefault(name, {}).setdefault(page, []).append((y0, y1 - y0, start))
+
+    files = {}
+    for key, q in json.loads((DATA / subject / 'crops.json').read_text()).items():
+        for seg in q['segments']:
+            raw = seg.get('paper', q['paper'])
+            if raw not in files:
+                files[raw] = (f'{q["year"]}-{q["level"]}-paper-{"one" if raw == "P1" else "two"}.pdf'
+                              if subject == 'maths'      # its crops are cut from the public files themselves
+                              else public.get(md5(paper_pdf(subject, raw).read_bytes()).hexdigest()))
+            if files[raw]:
+                add(files[raw], key, [(seg['page'], seg['y0'], seg['y1'])])
+    for path in papers:
+        year, level = path.name.split('-')[:2]
+        if path.name in pages or not scheme_for(path.name, schemes):
+            continue
+        try:
+            found = paper_questions(subject, path)
+        except Exception as error:
+            print(f'{path.name}: {error}')
+            continue
+        for number, segments in found.items():
+            key = f'{year}-{level}-p1-q{number}' if subject == 'maths' else f'{year}-{level}-q{number}'
+            add(path.name, key, [(p + 1, y0, y1) for p, y0, y1 in segments])
+
+    out = {}
+    for name, by_page in sorted(pages.items()):
+        count = fitz.open(folder / name).page_count
+        at = [page_question(by_page[n]) if n in by_page else None for n in range(1, count + 1)]
+        first = next(i for i, a in enumerate(at) if a)
+        for i in range(count):
+            at[i] = at[i] or (at[first] if i < first else at[i - 1])
+        out[name] = {'scheme': scheme_for(name, schemes), 'at': at}
+    path = ROOT / 'exam-images' / subject / 'scheme-map.json'
+    path.write_text(json.dumps(out, separators=(',', ':')))
+    unmapped = [f.name for f in papers if f.name not in out and scheme_for(f.name, schemes)]
+    print(f'{path.relative_to(ROOT)}: {len(out)} papers' + (f'; no map: {" ".join(unmapped)}' if unmapped else ''))
+
+
 def read_bank(subject):
     text = (ROOT / f'{subject}-exam-questions.js').read_text()
     head, sep, rest = text.partition('.concat(\n')
@@ -303,10 +442,7 @@ def attach(subject, manifest):
     head, bank = read_bank(subject)
     missing = []
     for q in bank:
-        key = q['id'].split('-pp-', 1)[1]
-        key = SHARED.get(subject, {}).get(key, key)
-        if subject == 'geography' and re.fullmatch(r'\d{4}-\w+-q([1-9]|1[0-2])', key):
-            key = key.rsplit('-', 1)[0] + '-partone'    # Part One's short questions share its answer key
+        key = scheme_key(subject, q['id'].split('-pp-', 1)[1])
         images = manifest.get(key, {}).get('images')
         if images:
             q['schemeImages'] = images
@@ -321,8 +457,11 @@ def attach(subject, manifest):
 
 if __name__ == '__main__':
     subject = sys.argv[1]
-    if sys.argv[2:] == ['attach']:
+    if sys.argv[2:] == ['map']:
+        page_map(subject)
+    elif sys.argv[2:] == ['attach']:
         attach(subject, json.loads((DATA / subject / 'scheme-crops.json').read_text()))
     else:
         wanted = {f'{q["year"]}-{q["level"]}' for q in read_bank(subject)[1]}
         attach(subject, crop(subject, wanted))
+        page_map(subject)
