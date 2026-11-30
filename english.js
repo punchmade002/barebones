@@ -13,6 +13,9 @@
   const words = (s) => String(s).toLowerCase().replace(/[’‘]/g, "'").split(/[^a-z0-9']+/).map((w) => w.replace(/^'+|'+$/g, "")).filter(Boolean);
   function nearlySame(a, b) {
     if (a === b) return true;
+    // Donne's old spellings: doubled letters and a final e (sunne / sun, goe / go, deare / dear)
+    const old = (w) => w.replace(/(.)\1/g, "$1").replace(/e$/, "");
+    if (old(a) === old(b)) return true;
     if (Math.min(a.length, b.length) < 3 || Math.abs(a.length - b.length) > 1) return false;
     // two neighbouring letters swapped (centre / center)
     const diff = [...a].flatMap((c, k) => (c === b[k] ? [] : [k]));
