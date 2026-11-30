@@ -4243,21 +4243,38 @@ function renderExamSection() {
 
 // A question shown as crops of the paper: one Model answer button listing every part's answer,
 // beside the question's Marking scheme, both across the foot of the paper. key keeps ids unique per view.
+// The question's own marking scheme crops behind a toggle, as [button, panel]; without crops the
+// button opens the whole scheme PDF
+function examSchemeHtml(group, key) {
+  const schemeId = `${key}-ms`;
+  if (!group.schemeImages?.length) return [typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : "", ""];
+  // Crops are cut at 2x from A4 pages 595pt wide, so width as a share of 1190px keeps every crop at one text size
+  return [`<button class="button-secondary exam-toggle-btn" data-show-label="Show marking scheme" data-hide-label="Hide marking scheme"
+        onclick="toggleExamAnswer('${escapeHtml(schemeId)}', this)">Show marking scheme</button>`, `
+    <div class="exam-answer-wrap exam-scheme-wrap hidden" id="ans-${escapeHtml(schemeId)}">
+      <p class="exam-answer-label">Marking scheme</p>
+      ${group.schemeImages.map((src, i) => `<img src="${escapeHtml(src)}" loading="lazy" onload="this.style.width = Math.min(100, this.naturalWidth / 11.9) + '%'"
+        alt="Official marking scheme for ${escapeHtml(compactExamSource(group))}${group.schemeImages.length > 1 ? `, part ${i + 1} of ${group.schemeImages.length}` : ""}" />`).join("")}
+    </div>`];
+}
+
+// A text-only question's parts carry their own model answers; its scheme crops go under them all
+function examSchemeBarHtml(group, key) {
+  if (!group.schemeImages?.length) return "";
+  const [button, panel] = examSchemeHtml(group, key);
+  return `<div class="exam-answer-bar">${button}</div>${panel}`;
+}
+
 function examCropAnswersHtml(group, key) {
   const parts = group.parts || [];
   const isMaths = group.subject === "maths";
   const answerId = `${key}-ans`;
-  const schemeId = `${key}-ms`;
   const answerBtn = parts.some((p) => p.model || p.workedSolution)
     ? `<button class="button-secondary exam-toggle-btn" data-show-label="Show ${isMaths ? "worked solution" : "model answer"}"
         data-hide-label="Hide ${isMaths ? "worked solution" : "model answer"}"
         onclick="toggleExamAnswer('${escapeHtml(answerId)}', this)">Show ${isMaths ? "worked solution" : "model answer"}</button>`
     : "";
-  // Cropped scheme pages open in place like the answers; otherwise the button opens the scheme PDF
-  const schemeBtn = group.schemeImages?.length
-    ? `<button class="button-secondary exam-toggle-btn" data-show-label="Show marking scheme" data-hide-label="Hide marking scheme"
-        onclick="toggleExamAnswer('${escapeHtml(schemeId)}', this)">Show marking scheme</button>`
-    : typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : "";
+  const [schemeBtn, scheme] = examSchemeHtml(group, key);
   const answers = answerBtn ? `
     <div class="exam-answer-wrap exam-answers${isMaths ? " exam-answer-wrap--maths" : ""} hidden" id="ans-${escapeHtml(answerId)}">
       <p class="exam-answer-label">${isMaths ? "Worked solution" : "Model answer"}</p>
@@ -4270,13 +4287,6 @@ function examCropAnswersHtml(group, key) {
           ${renderExamPartStatus(group, part)}
           ${part.model || part.workedSolution ? examAnswerBodyHtml(group, part, `${key}-p${pIdx}`) : ""}
         </div>`).join("")}
-    </div>` : "";
-  // Crops are cut at 2x from A4 pages 595pt wide, so width as a share of 1190px keeps every crop at one text size
-  const scheme = group.schemeImages?.length ? `
-    <div class="exam-answer-wrap exam-scheme-wrap hidden" id="ans-${escapeHtml(schemeId)}">
-      <p class="exam-answer-label">Marking scheme</p>
-      ${group.schemeImages.map((src, i) => `<img src="${escapeHtml(src)}" loading="lazy" onload="this.style.width = Math.min(100, this.naturalWidth / 11.9) + '%'"
-        alt="Official marking scheme for ${escapeHtml(compactExamSource(group))}${group.schemeImages.length > 1 ? `, part ${i + 1} of ${group.schemeImages.length}` : ""}" />`).join("")}
     </div>` : "";
   const bar = answerBtn || schemeBtn ? `<div class="exam-answer-bar">${answerBtn}${schemeBtn}</div>` : "";
   return `${bar}${answers}${scheme}`;
@@ -4338,7 +4348,7 @@ function examGroupHtml(group) {
         <div class="exam-group-body" id="${escapeHtml(bodyId)}">
           ${contextBox}
           ${renderExamPaperImages(group)}
-          ${cropped ? examCropAnswersHtml(group, group.id) : parts}
+          ${cropped ? examCropAnswersHtml(group, group.id) : parts + examSchemeBarHtml(group, group.id)}
           ${appliesToBlock}
         </div>
       </div>`;
@@ -6480,7 +6490,7 @@ function openSectionQuestions(subjectId, sectionIdx, chapterId = '') {
           <span class="exam-group-meta">${totalMarks ? `${totalMarks} marks` : ""}${group.parts?.length > 1 ? ` · ${group.parts.length} parts` : ""}</span>
           <span class="exam-group-chevron" aria-hidden="true">⌄</span>
         </button>
-        <div class="exam-group-body hidden" id="${bodyId}">${renderExamPaperImages(group)}${parts}</div>
+        <div class="exam-group-body hidden" id="${bodyId}">${renderExamPaperImages(group)}${parts}${group.images?.length ? "" : examSchemeBarHtml(group, `bq-${qi}`)}</div>
       </div>`;
   }).join('');
 

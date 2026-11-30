@@ -186,6 +186,80 @@ def find_history(doc, early=False):
     return sorted(found.values(), key=lambda q: q['number'])
 
 
+# Home Economics numbers its questions afresh in each section: Section A "1."-"14.", Section B
+# "Question 1"-"5" ("1."-"5." in older years), Section C's electives "1.(a)", "2.(a)"...; keyed a1,
+# b3, c2 like the bank's sectiona/b/c ids. A "Section B" banner moves on a section (one of several
+# on a page is a contents list, and doesn't), as does the numbering starting again at 1 where
+# there's none; a restart after Section C (the practical coursework notes) ends the scan. Numbers
+# sit at 28-81pt; sub-items from ~93pt. Papers and schemes alike.
+SECTION_BANNER = re.compile(r'^Section\s+([ABC])$', re.I)
+SECTION_HEAD = re.compile(r'^(?:Question\s+(?P<q>\d{1,2})\b|(?P<n>\d{1,2})\.)')
+SECTION_MARGIN = 90
+# What follows Section C's last question: Home Ec's Food Studies coursework scheme and examiners' appendix
+SECTION_END = re.compile(r'^(Area of Practice|Appendix|Food Studies|Assignment\s+\d|LEAVING CERTIFICATE\s+\d{4}|Coimisiún)', re.I)
+
+
+def find_sectioned(doc):
+    pages = [lines_of(page) for page in doc]
+    contents = [sum(bool(SECTION_BANNER.match(t)) for _, t in lines) > 1 for lines in pages]
+    # With banners to go by, a "1." restarting the count is a list inside a question, except after
+    # Section C; Section B's own first question is headed "1.", "1", or not at all, so a banner
+    # opens its section's question 1 itself.
+    banners = any(not c and any(SECTION_BANNER.match(t) for _, t in lines) for c, lines in zip(contents, pages))
+    questions, current, section, last = [], None, 0, 0
+
+    def start(pno, y, number):
+        nonlocal current
+        if current is not None:
+            current['segments'].append((pno, cursor, y))
+            questions.append(current)
+        current = number and {'number': number, 'paper': 0, 'segments': []}
+
+    for pno, (page, lines) in enumerate(zip(doc, pages)):
+        footer = scheme_footer(page, lines)
+        head = [b[3] for b, t in lines if b[1] < HEAD_ZONE and HEAD.search(t)]
+        cursor = max(head) + 2 if head else TOP_Y
+        for (x0, y0, _, _), text in lines:
+            if y0 >= footer or y0 < cursor:
+                continue
+            if section == 2 and current is not None and SECTION_END.match(text):
+                start(pno, y0 - 3, None)
+                return questions
+            banner = not contents[pno] and SECTION_BANNER.match(text)
+            m = x0 < SECTION_MARGIN and SECTION_HEAD.match(text)
+            n = m and int(m.group('q') or m.group('n'))
+            if banner:
+                section = 'abc'.index(banner.group(1).lower())
+                start(pno, y0 - 3, f'{"abc"[section]}1')
+                last, cursor = 1, y0 - 3
+                continue
+            if n == 1 and last >= 3 and (section == 2 or not banners):
+                if section == 2:
+                    start(pno, y0 - 3, None)
+                    return questions
+                section += 1
+                last = 0
+            if not n or not last < n <= last + 2:
+                continue
+            start(pno, y0 - 3, f'{"abc"[section]}{n}')
+            last, cursor = n, y0 - 3
+        if current is not None:
+            current['segments'].append((pno, cursor, footer))
+    if current is not None:
+        questions.append(current)
+    return questions
+
+
+SECTIONED = {'home-economics'}
+
+
+def qkey_of(q):
+    """A found question's key after year-level: q7, p2-q7 (Maths), partone (Geography), b3 (Home Ec)."""
+    if isinstance(q['number'], str):
+        return q['number']
+    return 'partone' if q['number'] == 0 else f'p{q["paper"]}-q{q["number"]}' if q['paper'] else f'q{q["number"]}'
+
+
 def find_questions(doc, subject='', early=False):
     """[{number, paper, segments: [(page_index, y0, y1)]}] in scheme order; paper is 0 unless the
     subject's scheme holds two papers."""
@@ -193,6 +267,8 @@ def find_questions(doc, subject='', early=False):
         return find_geography(doc)
     if subject == 'history':
         return find_history(doc, early)
+    if subject in SECTIONED:
+        return find_sectioned(doc)
     pages = [lines_of(page) for page in doc]
     margin = MARGIN.get(subject, 110)
     heading = PAPER_HEADING.get(subject, HEADING)
@@ -281,7 +357,7 @@ def crop(subject, wanted):
         for old in img_dir.glob(f'{level}-*-ms-*.webp'):
             old.unlink()                 # a rerun may cut a question into fewer pieces
         for q in find_questions(doc, subject):
-            qkey = 'partone' if q['number'] == 0 else f'p{q["paper"]}-q{q["number"]}' if q['paper'] else f'q{q["number"]}'
+            qkey = qkey_of(q)
             images = []
             for pno, y0, y1 in q['segments']:
                 page = doc[pno]
@@ -297,12 +373,16 @@ def crop(subject, wanted):
                 'pages': sorted({p + 1 for p, _, _ in q['segments']}), 'images': images}
         print(f'{pdf.name:40} {sum(k.startswith(f"{year}-{level}-") for k in manifest):3} questions')
     path = DATA / subject / 'scheme-crops.json'
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(manifest, indent=1))
     return manifest
 
 
 def scheme_key(subject, key):
-    """The scheme-crops.json key that marks a crops.json question key."""
+    """The scheme-crops.json key that marks a crops.json or bank question key."""
+    # Home Ec's bank ids: 2025-HI-sectionb-lipids-Q1 (or -B1) -> 2025-higher-b1
+    if m := re.fullmatch(r'(\d{4})-(HI|OR)-section([abc])-.*-[A-Z](\d{1,2})', key):
+        return f'{m[1]}-{"higher" if m[2] == "HI" else "ordinary"}-{m[3]}{m[4]}'
     key = SHARED.get(subject, {}).get(key, key)
     if subject == 'geography' and re.fullmatch(r'\d{4}-\w+-q([1-9]|1[0-2])', key):
         key = key.rsplit('-', 1)[0] + '-partone'    # Part One's short questions share its answer key
@@ -334,6 +414,8 @@ def paper_questions(subject, path):
     """{number: [(page_index, y0, y1)]} for a public paper outside the bank (crops.json covers the
     bank's, cut from the raw downloads), found by crops.py's own detector."""
     import crops
+    if subject in SECTIONED:
+        return {q['number']: q['segments'] for q in find_sectioned(fitz.open(path))}
     if subject == 'maths':
         # Foundation level heads each question "Question N" at the left margin
         doc = fitz.open(path)
@@ -380,9 +462,8 @@ def page_map(subject):
                 print(f'{name}: {error}')
                 found = []
             for q in found:
-                qkey = 'partone' if q['number'] == 0 else f'p{q["paper"]}-q{q["number"]}' if q['paper'] else f'q{q["number"]}'
                 pno, y0, _ = q['segments'][0]
-                starts[name, early].setdefault(f'{year}-{level}-{qkey}', [pno + 1, round(y0)])
+                starts[name, early].setdefault(f'{year}-{level}-{qkey_of(q)}', [pno + 1, round(y0)])
         return starts[name, early]
 
     # paper file -> page -> [(y0, share of the page, scheme start)]
@@ -395,7 +476,8 @@ def page_map(subject):
             pages.setdefault(name, {}).setdefault(page, []).append((y0, y1 - y0, start))
 
     files = {}
-    for key, q in json.loads((DATA / subject / 'crops.json').read_text()).items():
+    bank_crops = DATA / subject / 'crops.json'
+    for key, q in (json.loads(bank_crops.read_text()) if bank_crops.exists() else {}).items():
         for seg in q['segments']:
             raw = seg.get('paper', q['paper'])
             if raw not in files:
@@ -414,7 +496,8 @@ def page_map(subject):
             print(f'{path.name}: {error}')
             continue
         for number, segments in found.items():
-            key = f'{year}-{level}-p1-q{number}' if subject == 'maths' else f'{year}-{level}-q{number}'
+            key = (f'{year}-{level}-{number}' if isinstance(number, str) else f'{year}-{level}-p1-q{number}'
+                   if subject == 'maths' else f'{year}-{level}-q{number}')
             add(path.name, key, [(p + 1, y0, y1) for p, y0, y1 in segments])
 
     out = {}
@@ -426,6 +509,7 @@ def page_map(subject):
             at[i] = at[i] or (at[first] if i < first else at[i - 1])
         out[name] = {'scheme': scheme_for(name, schemes), 'at': at}
     path = ROOT / 'exam-images' / subject / 'scheme-map.json'
+    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(out, separators=(',', ':')))
     unmapped = [f.name for f in papers if f.name not in out and scheme_for(f.name, schemes)]
     print(f'{path.relative_to(ROOT)}: {len(out)} papers' + (f'; no map: {" ".join(unmapped)}' if unmapped else ''))
@@ -462,6 +546,6 @@ if __name__ == '__main__':
     elif sys.argv[2:] == ['attach']:
         attach(subject, json.loads((DATA / subject / 'scheme-crops.json').read_text()))
     else:
-        wanted = {f'{q["year"]}-{q["level"]}' for q in read_bank(subject)[1]}
+        wanted = {'-'.join(scheme_key(subject, q['id'].split('-pp-', 1)[1]).split('-')[:2]) for q in read_bank(subject)[1]}
         attach(subject, crop(subject, wanted))
         page_map(subject)
