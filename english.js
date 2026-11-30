@@ -1,0 +1,312 @@
+// English sections on /app/english/: Your course (picker), Quotes (learner) and Past questions (Paper 2 bank).
+// Loaded with the English subject pack (subject-packs.js) after english-course.js and english-bank.js.
+// Draws into app.js's section panel and uses its globals (els, subjectSection, getCurrentUser, persist, escapeHtml).
+(function () {
+  const COURSE = window.ENGLISH_COURSE;
+  const BANK = window.ENGLISH_BANK;
+  const esc = (s) => escapeHtml(String(s ?? ""));
+  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "" };
+
+  // ── Quote checking ──────────────────────────
+  // Words are compared without case or punctuation ("/" line breaks and dashes too); a one-letter slip in a
+  // longer word counts as close, so a typo or an old spelling ("goe") doesn't fail a quote the student knows.
+  const words = (s) => String(s).toLowerCase().replace(/[’‘]/g, "'").split(/[^a-z0-9']+/).map((w) => w.replace(/^'+|'+$/g, "")).filter(Boolean);
+  function nearlySame(a, b) {
+    if (a === b) return true;
+    if (Math.min(a.length, b.length) < 3 || Math.abs(a.length - b.length) > 1) return false;
+    let i = 0, j = 0, edits = 0;
+    while (i < a.length && j < b.length) {
+      if (a[i] === b[j]) { i++; j++; continue; }
+      if (++edits > 1) return false;
+      if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; }
+    }
+    return edits + (a.length - i) + (b.length - j) <= 1;
+  }
+  // Longest common subsequence over words, then walk it back to label each word of the quote
+  function checkQuote(target, attempt) {
+    const t = words(target), a = words(attempt);
+    const L = Array.from({ length: t.length + 1 }, () => new Array(a.length + 1).fill(0));
+    for (let i = t.length - 1; i >= 0; i--) for (let j = a.length - 1; j >= 0; j--) {
+      L[i][j] = nearlySame(t[i], a[j]) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    }
+    const out = [], extra = [];
+    let i = 0, j = 0;
+    while (i < t.length) {
+      if (j < a.length && nearlySame(t[i], a[j]) && L[i][j] === L[i + 1][j + 1] + 1) {
+        out.push({ word: t[i], status: t[i] === a[j] ? "ok" : "close", typed: a[j] }); i++; j++;
+      } else if (j < a.length && L[i][j + 1] >= L[i + 1][j]) { extra.push(a[j]); j++; }
+      else { out.push({ word: t[i], status: "missed" }); i++; }
+    }
+    extra.push(...a.slice(j));
+    return { words: out, extra, correct: t.length > 0 && extra.length === 0 && out.every((w) => w.status !== "missed") };
+  }
+
+  // ── Student's picks (user.english, synced with the rest of their study data) ──
+  function mine() {
+    const user = getCurrentUser();
+    if (!user) return { poets: [], comparative: [], quotes: [], learned: {} };
+    user.english = { single: "", poets: [], comparative: [], quotes: [], learned: {}, ...(user.english || {}) };
+    return user.english;
+  }
+  const level = () => (getCurrentUser()?.onboarding?.levels?.english === "ordinary" ? "ordinary" : "higher");
+  const poetsAtLevel = () => COURSE.poets.filter((p) => p[level()].length);
+  const singleText = (id) => COURSE.singleTexts.find((t) => t.id === id);
+  const poet = (id) => COURSE.poets.find((p) => p.id === id);
+  const compText = (id) => COURSE.comparativeTexts.find((t) => t.id === id);
+  const save = () => { persist(); redraw(); };
+  function redraw() {
+    if (!SECTIONS.has(subjectSection)) return;
+    els.sectionPanel.innerHTML = html(subjectSection);
+    els.sectionPanel.querySelector("[data-autofocus]")?.focus();
+  }
+
+  // Every quote source the student has picked, single text first
+  function sources() {
+    const m = mine();
+    return [
+      ...(singleText(m.single) ? [{ id: m.single, title: singleText(m.single).title, kind: "Single text" }] : []),
+      ...m.poets.filter(poet).map((id) => ({ id, title: poet(id).name, kind: "Poet", poems: poet(id)[level()] })),
+      ...m.comparative.filter((id) => compText(id) && id !== m.single).map((id) => ({ id, title: compText(id).title, kind: "Comparative" })),
+    ];
+  }
+  const quotesFor = (id) => [...window.ENGLISH_QUOTES, ...mine().quotes].filter((q) => q.source === id);
+
+  // When a poet came up on the HL paper, from english-bank.js
+  const poetYears = (id) => [...new Set(BANK.poetry.filter((q) => q.poet === id).map((q) => q.year))].sort();
+
+  // ── Your course ─────────────────────────────
+  const chip = (pressed, onclick, label, meta = "") =>
+    `<button type="button" class="exam-type-chip" aria-pressed="${pressed}" onclick="${onclick}">${esc(label)}${meta ? ` <span>${esc(meta)}</span>` : ""}</button>`;
+
+  function courseHtml() {
+    const m = mine(), lvl = level();
+    const texts = COURSE.singleTexts.filter((t) => t.levels.includes(lvl));
+    const poets = poetsAtLevel();
+    const chosenPoets = m.poets.filter((id) => poets.some((p) => p.id === id)).length;
+    const poetHint = lvl === "higher"
+      ? `${chosenPoets} picked. Since 2021, 5 of the 8 poets have come up each year, so 4 poets guarantees one of yours is on the paper.`
+      : "At Ordinary Level you answer on one of the 36 prescribed poems, so pick the poets whose poems you've studied.";
+    const groups = [["novel", "Novels and memoirs"], ["drama", "Drama"], ["film", "Film"]].map(([kind, label]) => `
+      <p class="eng-group">${label}</p>
+      <div class="exam-type-chips">${COURSE.comparativeTexts.filter((t) => t.kind === kind && t.id !== m.single).map((t) =>
+        chip(m.comparative.includes(t.id), `English.toggle('comparative','${t.id}')`, t.title)).join("")}</div>`).join("");
+    const shakespeare = ["othello", "macbeth"].some((id) => m.single === id || m.comparative.includes(id));
+    const warn = lvl === "higher" && (m.single || m.comparative.length) && !shakespeare
+      ? `<p class="eng-warn">At Higher Level you must answer on a Shakespeare play: Othello (single text or comparative) or Macbeth (comparative).</p>` : "";
+    return `
+      <div class="section-card eng-course">
+        <p class="field-hint">${COURSE.year} ${lvl === "higher" ? "Higher" : "Ordinary"} Level course. Change your level in your study plan.</p>
+        <h2>Single text</h2>
+        <p class="field-hint">Paper 2 Section I, 60 marks. Every prescribed text is on the paper with two questions.</p>
+        <div class="exam-type-chips">${texts.map((t) => chip(m.single === t.id, `English.pick('${t.id}')`, t.title, t.author)).join("")}</div>
+        <h2>Poets</h2>
+        <p class="field-hint">${esc(poetHint)}</p>
+        <div class="exam-type-chips">${poets.map((p) => {
+          const ys = poetYears(p.id);
+          const meta = lvl === "higher" ? (ys.length ? `${ys.length}× · last ${ys[ys.length - 1]}` : "new") : `${p.ordinary.length} poem${p.ordinary.length > 1 ? "s" : ""}`;
+          return chip(m.poets.includes(p.id), `English.toggle('poets','${p.id}')`, p.name, meta);
+        }).join("")}</div>
+        <h2>Comparative texts</h2>
+        <p class="field-hint">Paper 2 Section II, 70 marks. Pick the three your class studies (not your single text). Modes: ${esc(COURSE.modes[lvl].join(", "))}.</p>
+        ${warn}${groups}
+        <p class="eng-next"><a class="button-primary" href="${location.pathname}#quotes">Learn quotes</a> <a class="button-secondary" href="${location.pathname}#questions">Past questions</a></p>
+      </div>`;
+  }
+
+  // ── Quotes ──────────────────────────────────
+  function quotesHtml() {
+    const list = sources();
+    if (!list.length) return emptyHtml("Pick your texts and poets first, and their quotes show up here.");
+    if (!list.some((s) => s.id === ui.source)) ui.source = list[0].id;
+    const src = list.find((s) => s.id === ui.source);
+    const tabs = `<div class="exam-views eng-tabs" role="tablist" aria-label="Quote sources">${list.map((s) => `
+      <button type="button" role="tab" class="exam-view ${s.id === ui.source ? "active" : ""}" aria-selected="${s.id === ui.source}" onclick="English.source('${s.id}')">${esc(s.title)}</button>`).join("")}</div>`;
+    let body;
+    if (ui.practice) body = practiceHtml(src);
+    else if (ui.adding) body = addFormHtml(src);
+    else body = quoteListHtml(src);
+    return `${tabs}<div class="section-card">${body}</div>`;
+  }
+
+  function quoteListHtml(src) {
+    const qs = quotesFor(src.id), learned = mine().learned;
+    const done = qs.filter((q) => learned[q.id]).length;
+    const head = `
+      <header class="eng-quotes-head">
+        <div><h2>${esc(src.title)}</h2><p class="field-hint">${qs.length ? `${done} of ${qs.length} learned` : "No quotes yet"}</p></div>
+        <div class="eng-actions">
+          ${qs.length ? `<button type="button" class="button-primary" onclick="English.practise()">Practise</button>` : ""}
+          <button type="button" class="button-secondary" onclick="English.adding(true)">+ Add quote</button>
+        </div>
+      </header>`;
+    if (!qs.length) return `${head}<p class="field-hint">Add the quotes from your class notes. You'll be tested by typing them out.</p>`;
+    // Group by poem / scene, in the order the course lists them
+    const order = src.poems || [];
+    const works = [...new Set(qs.map((q) => q.work || ""))].sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
+    return head + works.map((w) => `
+      ${w ? `<h3 class="eng-work">${esc(w)}</h3>` : ""}
+      <ul class="eng-quote-list">${qs.filter((q) => (q.work || "") === w).map((q) => `
+        <li class="${learned[q.id] ? "is-learned" : ""}">
+          <blockquote>${esc(q.text)}</blockquote>
+          <span class="chapter-row-meta">${learned[q.id] ? `<span class="chapter-row-done">Learned</span> · ` : ""}${esc(q.cue || "")}${q.own ? ` · <button type="button" class="own-card-action is-quiet" onclick="English.remove('${q.id}')">Delete</button>` : ""}</span>
+        </li>`).join("")}</ul>`).join("");
+  }
+
+  function addFormHtml(src) {
+    const work = src.poems
+      ? `<select name="work" class="feedback-textarea" required>${src.poems.map((p) => `<option>${esc(p)}</option>`).join("")}</select>`
+      : `<input name="work" class="feedback-textarea" maxlength="80" placeholder="${src.kind === "Single text" || src.kind === "Comparative" ? "Act 3, Chapter 5…" : ""}" />`;
+    return `
+      <form class="own-card-form" onsubmit="English.add(event)">
+        <strong class="own-card-heading">New quote for ${esc(src.title)}</strong>
+        <label class="own-card-field">${src.poems ? "Poem" : "Where it's from (optional)"} ${work}</label>
+        <label class="own-card-field">Quote
+          <textarea name="text" class="feedback-textarea" rows="3" maxlength="400" required data-autofocus placeholder="Use / for a line break"></textarea>
+        </label>
+        <label class="own-card-field">Prompt to show when you practise (optional)
+          <input name="cue" class="feedback-textarea" maxlength="120" placeholder="Who says it, or what it's about" />
+        </label>
+        <div class="study-controls">
+          <button type="button" class="button-secondary" onclick="English.adding(false)">Cancel</button>
+          <button type="submit" class="button-primary">Save quote</button>
+        </div>
+      </form>`;
+  }
+
+  function practiceHtml(src) {
+    const p = ui.practice, q = p.queue[p.at];
+    if (!q) return `
+      <h2>Round done</h2>
+      <p>You got ${p.right} of ${p.queue.length} word-perfect.</p>
+      <div class="study-controls"><button type="button" class="button-primary" onclick="English.practise()">Go again</button>
+      <button type="button" class="button-secondary" onclick="English.stop()">Back to quotes</button></div>`;
+    const result = p.result;
+    const marked = result ? `<p class="eng-diff">${result.words.map((w) =>
+      w.status === "ok" ? esc(w.word) : w.status === "close" ? `<mark class="eng-close" title="You typed ${esc(w.typed)}">${esc(w.word)}</mark>` : `<mark class="eng-missed">${esc(w.word)}</mark>`).join(" ")}
+      ${result.extra.length ? `<br><span class="field-hint">Extra words: <s>${esc(result.extra.join(" "))}</s></span>` : ""}</p>` : "";
+    return `
+      <header class="study-card-head">
+        <span class="study-card-count">${p.at + 1} / ${p.queue.length}</span>
+        <button type="button" class="own-card-action is-quiet" onclick="English.stop()">Stop</button>
+      </header>
+      <p class="eng-cue"><strong>${esc(q.work || src.title)}</strong>${q.cue ? ` · ${esc(q.cue)}` : ""}</p>
+      ${result ? `
+        <p class="eng-verdict ${result.correct ? "is-right" : ""}">${result.correct ? "Word-perfect. Marked learned." : "Not quite. Missed words are highlighted."}</p>
+        ${marked}
+        <blockquote class="eng-answer">${esc(q.text)}</blockquote>
+        <div class="study-controls">
+          ${result.correct ? "" : `<button type="button" class="button-secondary" onclick="English.retry()">Try again</button>`}
+          <button type="button" class="button-primary" data-autofocus onclick="English.next()">Next</button>
+        </div>` : `
+        <form onsubmit="English.check(event)">
+          <textarea name="attempt" class="feedback-textarea eng-attempt" rows="3" data-autofocus placeholder="Type the quote from memory" onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();this.form.requestSubmit();}"></textarea>
+          <div class="study-controls">
+            <button type="button" class="button-secondary" onclick="English.reveal()">Show me</button>
+            <button type="submit" class="button-primary">Check</button>
+          </div>
+        </form>`}`;
+  }
+
+  // ── Past questions ──────────────────────────
+  const yearsDesc = (a, b) => b.year - a.year;
+  const partsHtml = (parts) => parts.map((p) => `<p>${esc(p)}</p>`).join(`<p class="eng-or">or</p>`);
+  const qItem = (year, body) => `<li><span class="eng-year">${year}</span><div class="eng-q">${body}</div></li>`;
+
+  function questionsHtml() {
+    const m = mine(), lvl = level();
+    const tabs = [["single", "Single text"], ["comparative", "Comparative"], ["poetry", "Poetry"]];
+    const nav = `<div class="exam-views" role="tablist" aria-label="Paper 2 sections">${tabs.map(([id, label]) => `
+      <button type="button" role="tab" class="exam-view ${ui.qTab === id ? "active" : ""}" aria-selected="${ui.qTab === id}" onclick="English.qTab('${id}')">${label}</button>`).join("")}</div>`;
+    const note = `<p class="field-hint">Every Higher Level Paper 2 question, 2001–2026${lvl === "ordinary" ? ". Ordinary Level questions are easier, but these are good practice." : "."}</p>`;
+    let body = "";
+    if (ui.qTab === "single") {
+      const t = singleText(m.single);
+      if (!t) return nav + emptyHtml("Pick your single text to see its past questions.");
+      const own = BANK.single.filter((q) => q.text === t.id).sort(yearsDesc);
+      const others = BANK.single.filter((q) => q.text !== t.id && q.year >= 2023).sort(yearsDesc);
+      body = `
+        <h2>${esc(t.title)}</h2>
+        ${own.length ? `<ol class="eng-qs">${own.map((q) => qItem(q.year, partsHtml(q.parts))).join("")}</ol>`
+          : `<p class="field-hint">${esc(t.title)} hasn't been on a Higher Level paper yet.</p>`}
+        <h2>Recent questions on other texts</h2>
+        <p class="field-hint">Since 2022 most single-text questions follow a template that works for any text. Practise them on ${esc(t.title)}.</p>
+        <ol class="eng-qs">${others.map((q) => qItem(q.year, `<strong>${esc(q.title)}</strong>${partsHtml(q.parts)}`)).join("")}</ol>`;
+    } else if (ui.qTab === "comparative") {
+      const modes = [...new Set([...COURSE.modes.higher, ...BANK.comparative.map((q) => q.mode)])];
+      if (!modes.includes(ui.mode)) ui.mode = modes[0];
+      const qs = BANK.comparative.filter((q) => q.mode === ui.mode).sort(yearsDesc);
+      body = `
+        <div class="exam-type-chips">${modes.map((md) => chip(ui.mode === md, `English.mode('${md}')`, md,
+          COURSE.modes.higher.includes(md) ? "" : "not in 2027")).join("")}</div>
+        <ol class="eng-qs">${qs.map((q) => qItem(q.year, partsHtml(q.parts))).join("")}</ol>`;
+    } else {
+      const picked = m.poets.filter(poet);
+      if (!picked.length) return nav + emptyHtml("Pick your poets to see their past questions.");
+      body = picked.map((id) => {
+        const qs = BANK.poetry.filter((q) => q.poet === id).sort(yearsDesc);
+        return `
+          <h2>${esc(poet(id).name)}</h2>
+          <p class="field-hint">${qs.length ? `On the paper ${qs.length} time${qs.length > 1 ? "s" : ""}: ${qs.map((q) => q.year).sort().join(", ")}.` : "Not on a Higher Level paper yet."}</p>
+          <ol class="eng-qs">${qs.map((q) => qItem(q.year, `<p>${esc(q.q)}</p>`)).join("")}</ol>`;
+      }).join("");
+    }
+    return `${nav}<div class="section-card">${note}${body}</div>`;
+  }
+
+  const emptyHtml = (msg) => `
+    <div class="section-card"><p>${esc(msg)}</p>
+      <p class="eng-next"><a class="button-primary" href="${location.pathname}#course">Choose your course</a></p></div>`;
+
+  // ── Actions (called from inline handlers) ───
+  const SECTIONS = new Set(["course", "quotes", "questions"]);
+  function html(section) {
+    return section === "course" ? courseHtml() : section === "quotes" ? quotesHtml() : questionsHtml();
+  }
+  function startPractice() {
+    const learned = mine().learned;
+    const qs = quotesFor(ui.source);
+    // Not-yet-learned first, each group shuffled
+    const shuffle = (a) => a.map((q) => [Math.random(), q]).sort((x, y) => x[0] - y[0]).map(([, q]) => q);
+    ui.practice = { queue: [...shuffle(qs.filter((q) => !learned[q.id])), ...shuffle(qs.filter((q) => learned[q.id]))], at: 0, right: 0, result: null };
+  }
+
+  window.English = {
+    SECTIONS, html, checkQuote,
+    pick(id) { const m = mine(); m.single = m.single === id ? "" : id; m.comparative = m.comparative.filter((c) => c !== m.single); save(); },
+    toggle(key, id) { const m = mine(); m[key] = m[key].includes(id) ? m[key].filter((x) => x !== id) : [...m[key], id]; save(); },
+    source(id) { ui.source = id; ui.adding = false; ui.practice = null; redraw(); },
+    adding(on) { ui.adding = on; redraw(); },
+    add(event) {
+      event.preventDefault();
+      const f = new FormData(event.target);
+      const text = String(f.get("text") || "").trim();
+      if (!text) return;
+      mine().quotes.push({ id: `own-${Date.now().toString(36)}`, own: true, source: ui.source,
+        work: String(f.get("work") || "").trim(), cue: String(f.get("cue") || "").trim(), text });
+      ui.adding = false;
+      save();
+    },
+    remove(id) {
+      const m = mine();
+      m.quotes = m.quotes.filter((q) => q.id !== id);
+      delete m.learned[id];
+      save();
+    },
+    practise() { startPractice(); redraw(); },
+    stop() { ui.practice = null; redraw(); },
+    check(event) {
+      event.preventDefault();
+      const p = ui.practice, q = p.queue[p.at];
+      p.result = checkQuote(q.text, new FormData(event.target).get("attempt") || "");
+      // A slip on a learned quote puts it back in the to-learn pile
+      if (p.result.correct) { p.right++; mine().learned[q.id] = 1; } else delete mine().learned[q.id];
+      persist();
+      redraw();
+    },
+    reveal() { const p = ui.practice; p.result = checkQuote(p.queue[p.at].text, ""); redraw(); },
+    retry() { ui.practice.result = null; redraw(); },
+    next() { const p = ui.practice; p.at++; p.result = null; redraw(); },
+    qTab(id) { ui.qTab = id; redraw(); },
+    mode(md) { ui.mode = md; redraw(); },
+  };
+})();

@@ -1705,7 +1705,17 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
       : [...(remote.disabledSubjects?.length ? remote.disabledSubjects : local.disabledSubjects || [])],
     onboarding: local.onboarding || remote.onboarding || null,
     ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
+    ...((local.english || remote.english) && { english: mergeEnglish(local.english, remote.english) }),
   };
+}
+
+// This device's picks win; typed quotes and learned marks from both sides are kept, so a device that was
+// offline can't wipe quotes added elsewhere (a quote deleted on one device can come back from the other).
+function mergeEnglish(local, remote) {
+  local = local || {};
+  remote = remote || {};
+  const quotes = new Map([...(remote.quotes || []), ...(local.quotes || [])].map((q) => [q.id, q]));
+  return { ...remote, ...local, quotes: [...quotes.values()], learned: { ...(remote.learned || {}), ...(local.learned || {}) } };
 }
 
 function serializeStudyUser(user) {
@@ -1719,6 +1729,7 @@ function serializeStudyUser(user) {
     ownCards: user?.ownCards, // left out until the first card, so an empty device can't wipe the synced ones
     testHistory: Array.isArray(user?.testHistory) ? user.testHistory : [],
     crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)
+    english: user?.english, // English picks, own quotes and learned quotes (english.js)
   };
 }
 
@@ -2211,7 +2222,8 @@ function renderSubjectPage() {
 function renderSectionPanel(locked) {
   const panel = els.sectionPanel;
   panel.classList.remove("page-shell"); // the page's prebuilt placeholder (scripts/subject-pages.cjs) is drawn over below
-  const show = locked || !subjectSection || ["notes", "exam", "papers", "crunch"].includes(subjectSection);
+  const english = PAGE_SUBJECT === "english" && ENGLISH_SECTIONS.includes(subjectSection);
+  const show = locked || !subjectSection || english || ["notes", "exam", "papers", "crunch"].includes(subjectSection);
   panel.classList.toggle("hidden", !show);
   if (!show) {
     sectionPanelKey = "";
@@ -2244,6 +2256,10 @@ function renderSectionPanel(locked) {
     panel.innerHTML = `<div class="section-card"><div id="papersBody" class="papers-body"></div></div>`;
   } else if (subjectSection === "crunch") {
     panel.innerHTML = crunchSettingsPageHtml();
+  } else if (english) {
+    // english.js and its data come with the English subject pack; the pack's arrival redraws this
+    panel.innerHTML = window.English ? window.English.html(subjectSection) : skeletonHtml("rows");
+    if (!window.English) requestSubjectPack(PAGE_SUBJECT).catch((error) => console.error(error));
   } else {
     panel.innerHTML = examViewsHtml();
   }

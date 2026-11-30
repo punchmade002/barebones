@@ -35,6 +35,9 @@ const ICONS = {
   notes: '<path d="M3 5h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H3z"/><path d="M21 5h-6a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h7z"/>',
   tests: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/>',
   exam: '<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/>',
+  course: '<path d="M4 6h16M4 12h10M4 18h7"/><path d="M15 17l2 2 4-4"/>',
+  quotes: '<path d="M4 11h5v7H4zM4 11c0-3 1.5-5 4-6M14 11h5v7h-5zM14 11c0-3 1.5-5 4-6"/>',
+  questions: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5h.01"/>',
   papers: '<path d="M8 3h8l4 4v12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M16 3v4h4M4 7v13a1 1 0 0 0 1 1h10M10.5 11h6M10.5 14.5h6"/>',
 };
 
@@ -45,7 +48,11 @@ function iconHtml(name) {
 // ── Subject page sections ──
 // scripts/subject-pages.cjs runs this file at build time to write each subject page's tiles
 // and placeholders into its HTML, so they show before the app's scripts have loaded.
-const SECTION_LABELS = { guide: "Paper guide", aac: "AAC guide", flashcards: "Flashcards", notes: "Notes", tests: "Tests", exam: "Exam", papers: "Exam papers", crunch: "Crunch Mode" };
+const SECTION_LABELS = { guide: "Paper guide", aac: "AAC guide", flashcards: "Flashcards", notes: "Notes", tests: "Tests", exam: "Exam", papers: "Exam papers", crunch: "Crunch Mode",
+  course: "Your course", quotes: "Quotes", questions: "Past questions" };
+// English is a personalised course (english.js): the student picks their texts and poets, then learns quotes
+// and works through the Paper 2 questions on them.
+const ENGLISH_SECTIONS = ["course", "quotes", "questions"];
 // Subjects that so far have only their whole past papers (exam-papers.js); each joins the app once
 // scripts/build_exam_papers.py has built its archive. They have paper and AAC guides but no study tools yet.
 const PAPERS_ONLY_SUBJECTS = {
@@ -55,7 +62,8 @@ const PAPERS_ONLY_SUBJECTS = {
 // Maths has no flashcards or notes yet; it keeps its chapter → exam questions view.
 // One AAC section per coursework component in aac-guides.js (none for Maths).
 function sectionsFor(subjectId) {
-  const sections = subjectId in PAPERS_ONLY_SUBJECTS ? ["guide", "aac", "papers"]
+  const sections = subjectId === "english" ? ["guide", ...ENGLISH_SECTIONS, "papers"]
+    : subjectId in PAPERS_ONLY_SUBJECTS ? ["guide", "aac", "papers"]
     : subjectId === "maths" ? ["guide", "aac", "exam"]
     : ["guide", "aac", "flashcards", "notes", "tests", "exam"];
   return sections.flatMap((id) => (id === "aac" ? aacGuidesFor(subjectId).map((a) => a.section) : [id]));

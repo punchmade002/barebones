@@ -9,6 +9,7 @@
 // After adding, removing or renaming topics, re-run: deno run -A scripts/build_subject_index.ts
 (function () {
   var PACKS = {
+    english: ["./english-course.js?v=1", "./english-bank.js?v=1", "./english.js?v=1"],
     business: ["./business-notes.js?v=3"],
     pe: [
       "./pe-content.js?v=1",
