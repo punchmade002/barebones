@@ -158,4 +158,5 @@ window.ENGLISH_QUOTES = [
     ["At the round earth’s imagined corners", "The opening", "At the round earth's imagined corners, blow / Your trumpets, angels,"],
     ["Thou hast made me", "The opening line", "Thou hast made me, and shall thy work decay?"],
   ].map(([work, cue, text]) => ({ source: "donne", work, cue, text })),
-].map((q, i) => ({ id: `${q.source}-${i}`, ...q }));
+// Ids come from the words, not the position, so a student's learned quotes survive edits to this list
+].map((q) => ({ id: `${q.source}:${q.text.toLowerCase().replace(/[^a-z]+/g, "").slice(0, 32)}`, ...q }));
