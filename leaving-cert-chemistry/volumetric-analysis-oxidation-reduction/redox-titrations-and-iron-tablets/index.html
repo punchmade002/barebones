@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Chemistry: Redox titrations and iron tablets Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Redox titrations and iron tablets. The steps convert the titre into the mass of iron in one tablet, then into a percentage of…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Redox titrations and iron tablets. A titration (adding one solution from a burette to a measured volume of another until they…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/volumetric-analysis-oxidation-reduction/redox-titrations-and-iron-tablets/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/volumetric-analysis-oxidation-reduction/redox-titrations-and-iron-tablets/" />
 <meta property="og:title" content="Leaving Cert Chemistry: Redox titrations and iron tablets Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Redox titrations and iron tablets. The steps convert the titre into the mass of iron in one tablet, then into a percentage of…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Redox titrations and iron tablets. A titration (adding one solution from a burette to a measured volume of another until they…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/volumetric-analysis-oxidation-reduction/redox-titrations-and-iron-tablets/#notes",
    "name": "Redox titrations and iron tablets: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Redox titrations and iron tablets. The steps convert the titre into the mass of iron in one tablet, then into a percentage of…",
+   "description": "Leaving Cert Chemistry notes: Redox titrations and iron tablets. A titration (adding one solution from a burette to a measured volume of another until they…",
    "url": "https://barebones.ie/leaving-cert-chemistry/volumetric-analysis-oxidation-reduction/redox-titrations-and-iron-tablets/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -99,20 +99,20 @@
     "Standardising sodium thiosulfate: procedure",
     "Sample calculation: standardising sodium thiosulfate (sample data)",
     "Terms about water and crystals",
-    "Safety",
-    "Aim, hypothesis and chemistry",
+    "Safety in redox titrations",
+    "Investigation: iron in iron tablets, aim and chemistry",
     "Making the tablet solution",
     "Titration of the tablet solution",
     "Why each choice is made",
-    "Sample calculation (sample data)",
-    "Safety",
+    "Sample calculation: iron in a tablet (sample data)",
+    "Safety with iron tablets",
     "Sources of error"
    ],
    "keywords": "Redox titration, Self-indicating, Autocatalysis, Double salt, Efflorescent, Hygroscopic, Deliquescent, Tri-iodide ion, Starch indicator, Tetrathionate ion, Elemental iron, Percentage by mass, Iron(II) sulfate, Iron-deficiency anaemia, Mean mass, Scale factor, Volumetric flask, Hypothesis",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/volumetric-analysis-oxidation-reduction/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -153,47 +153,53 @@
         <h1><span class="np-kicker">Leaving Cert Chemistry · Volumetric Analysis: Oxidation-Reduction</span>Redox titrations and iron tablets</h1>
         <p class="np-meta">24 sections · 18 key terms · Syllabus 4.1.2, 4.1.6</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#redox-titrations">Redox titrations</a></li><li><a href="#potassium-manganate-vii">Potassium manganate(VII)</a></li><li><a href="#reaction-with-iron-ii">Reaction with iron(II)</a></li><li><a href="#end-point-and-reading-the-burette">End point and reading the burette</a></li><li><a href="#acidifying-the-permanganate-titration">Acidifying the permanganate titration</a></li><li><a href="#ammonium-iron-ii-sulfate-as-the-standard">Ammonium iron(II) sulfate as the standard</a></li><li><a href="#why-ammonium-iron-ii-sulfate-is-a-primary-standard">Why ammonium iron(II) sulfate is a primary standard</a></li><li><a href="#standardising-potassium-manganate-vii-procedure">Standardising potassium manganate(VII): procedure</a></li><li><a href="#sample-calculation-standardising-potassium">Sample calculation: standardising potassium manganate(VII) (sample data)</a></li><li><a href="#iodine-and-sodium-thiosulfate-reagents">Iodine and sodium thiosulfate: reagents</a></li><li><a href="#dissolving-iodine-and-the-titration-reaction">Dissolving iodine and the titration reaction</a></li><li><a href="#colour-change-and-the-starch-indicator">Colour change and the starch indicator</a></li><li><a href="#deionised-water-and-uses-of-thiosulfate">Deionised water and uses of thiosulfate</a></li><li><a href="#standardising-sodium-thiosulfate-procedure">Standardising sodium thiosulfate: procedure</a></li><li><a href="#sample-calculation-standardising-sodium">Sample calculation: standardising sodium thiosulfate (sample data)</a></li><li><a href="#terms-about-water-and-crystals">Terms about water and crystals</a></li><li><a href="#safety">Safety</a></li><li><a href="#aim-hypothesis-and-chemistry">Aim, hypothesis and chemistry</a></li><li><a href="#making-the-tablet-solution">Making the tablet solution</a></li><li><a href="#titration-of-the-tablet-solution">Titration of the tablet solution</a></li><li><a href="#why-each-choice-is-made">Why each choice is made</a></li><li><a href="#sample-calculation-sample-data">Sample calculation (sample data)</a></li><li><a href="#safety-2">Safety</a></li><li><a href="#sources-of-error">Sources of error</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#redox-titrations">Redox titrations</a></li><li><a href="#potassium-manganate-vii">Potassium manganate(VII)</a></li><li><a href="#reaction-with-iron-ii">Reaction with iron(II)</a></li><li><a href="#end-point-and-reading-the-burette">End point and reading the burette</a></li><li><a href="#acidifying-the-permanganate-titration">Acidifying the permanganate titration</a></li><li><a href="#ammonium-iron-ii-sulfate-as-the-standard">Ammonium iron(II) sulfate as the standard</a></li><li><a href="#why-ammonium-iron-ii-sulfate-is-a-primary-standard">Why ammonium iron(II) sulfate is a primary standard</a></li><li><a href="#standardising-potassium-manganate-vii-procedure">Standardising potassium manganate(VII): procedure</a></li><li><a href="#sample-calculation-standardising-potassium">Sample calculation: standardising potassium manganate(VII) (sample data)</a></li><li><a href="#iodine-and-sodium-thiosulfate-reagents">Iodine and sodium thiosulfate: reagents</a></li><li><a href="#dissolving-iodine-and-the-titration-reaction">Dissolving iodine and the titration reaction</a></li><li><a href="#colour-change-and-the-starch-indicator">Colour change and the starch indicator</a></li><li><a href="#deionised-water-and-uses-of-thiosulfate">Deionised water and uses of thiosulfate</a></li><li><a href="#standardising-sodium-thiosulfate-procedure">Standardising sodium thiosulfate: procedure</a></li><li><a href="#sample-calculation-standardising-sodium">Sample calculation: standardising sodium thiosulfate (sample data)</a></li><li><a href="#terms-about-water-and-crystals">Terms about water and crystals</a></li><li><a href="#safety-in-redox-titrations">Safety in redox titrations</a></li><li><a href="#investigation-iron-in-iron-tablets-aim-and">Investigation: iron in iron tablets, aim and chemistry</a></li><li><a href="#making-the-tablet-solution">Making the tablet solution</a></li><li><a href="#titration-of-the-tablet-solution">Titration of the tablet solution</a></li><li><a href="#why-each-choice-is-made">Why each choice is made</a></li><li><a href="#sample-calculation-iron-in-a-tablet-sample-data">Sample calculation: iron in a tablet (sample data)</a></li><li><a href="#safety-with-iron-tablets">Safety with iron tablets</a></li><li><a href="#sources-of-error">Sources of error</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="redox-titrations">
       <h2>Redox titrations</h2>
+      <p class="np-lead">A titration (adding one solution from a burette to a measured volume of another until they have exactly reacted) can be used for redox reactions as well as acid–base ones. Here the reaction involves transfer of electrons between an oxidising agent and a reducing agent.</p>
       <ul>
         <li>A redox titration finds the concentration of an oxidising or reducing agent by titrating it against a reducing or oxidising agent of known concentration.</li>
-        <li>The mole ratio used in the calculation comes from the balanced redox equation.</li>
-        <li>The apparatus and technique are the same as in “Acid–base titrations”: pipette, burette, conical flask and white tile, with rough and accurate titrations agreeing within 0.1 cm³.</li>
-        <li>The end point is shown either by the colour of one of the reagents themselves (self-indicating, as with potassium manganate(VII)) or by an indicator (starch in iodine–thiosulfate titrations).</li>
+        <li>The mole ratio used in the calculation comes from the balanced redox equation, so you must be able to write or recall the equation for each reaction.</li>
+        <li>The apparatus and technique are the same as in acid–base titrations: pipette, burette, conical flask and white tile, with rough and accurate titrations agreeing within 0.1 cm³.</li>
+        <li>The end point (the moment the reaction is exactly complete) is shown either by the colour of one of the reagents themselves (self-indicating, as with potassium manganate(VII)) or by an indicator (starch in iodine–thiosulfate titrations).</li>
         <li>The two redox titrations in the specification are potassium manganate(VII) with iron(II), and iodine with sodium thiosulfate.</li>
       </ul>
     </section>
     <section class="np-block" id="potassium-manganate-vii">
       <h2>Potassium manganate(VII)</h2>
+      <p class="np-lead">Potassium manganate(VII) is the oxidising agent in the first redox titration. Its strong colour is useful, but its instability means it can never be made up by weighing alone.</p>
       <ul>
-        <li>Potassium manganate(VII), KMnO₄ (potassium permanganate), is a dark purple solid; its solution is an intense purple and it is a strong oxidising agent.</li>
+        <li>Potassium manganate(VII), KMnO₄ (potassium permanganate), is a dark purple solid; its solution is an intense purple and it is a strong oxidising agent (it readily takes electrons from other substances).</li>
         <li>It is usually used at about 0.01–0.02 mol L⁻¹.</li>
-        <li>It is not a primary standard: it can't be obtained pure, and its solution slowly decomposes in light and in the presence of traces of organic matter, depositing brown MnO₂, so its concentration changes.</li>
-        <li>It is therefore standardised against ammonium iron(II) sulfate shortly before use.</li>
+        <li>It is not a primary standard (a substance pure and stable enough to make a solution of exactly known concentration by weighing): it can't be obtained pure.</li>
+        <li>Its solution slowly decomposes in light and in the presence of traces of organic matter, depositing brown MnO₂, so its concentration changes.</li>
+        <li>It is therefore standardised (its concentration found by titration) against ammonium iron(II) sulfate shortly before use.</li>
       </ul>
     </section>
     <section class="np-block" id="reaction-with-iron-ii">
       <h2>Reaction with iron(II)</h2>
+      <p class="np-lead">In acidic solution, permanganate takes electrons from iron(II). Knowing the half-equations gives the 1 : 5 mole ratio on which every calculation in this subsection rests.</p>
       <ul>
-        <li>In acidic solution MnO₄⁻ is reduced to the almost colourless manganese(II) ion: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l), with manganese changing from +7 to +2.</li>
-        <li>Iron(II) is oxidised: Fe²⁺(aq) → Fe³⁺(aq) + e⁻.</li>
-        <li>Overall: MnO₄⁻(aq) + 5Fe²⁺(aq) + 8H⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l), so MnO₄⁻ : Fe²⁺ = 1 : 5.</li>
+        <li>In acidic solution MnO₄⁻ is reduced (gains electrons) to the almost colourless manganese(II) ion: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l), with manganese changing from +7 to +2 and the solution going from purple to colourless.</li>
+        <li>Iron(II) is oxidised (loses an electron): Fe²⁺(aq) → Fe³⁺(aq) + e⁻.</li>
+        <li>Overall: MnO₄⁻(aq) + 5Fe²⁺(aq) + 8H⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l), so MnO₄⁻ : Fe²⁺ = 1 : 5, because each MnO₄⁻ takes five electrons and each Fe²⁺ gives one.</li>
         <li>The Mn²⁺ ions produced catalyse the reaction (autocatalysis: a product of the reaction is its catalyst), so the first few drops are decolourised slowly and later drops almost at once.</li>
       </ul>
     </section>
     <section class="np-block" id="end-point-and-reading-the-burette">
       <h2>End point and reading the burette</h2>
+      <p class="np-lead">Permanganate acts as its own indicator, which makes the titration simple, but its deep colour changes how you read the burette.</p>
       <ul>
-        <li>Potassium manganate(VII) is self-indicating, so no indicator is added.</li>
+        <li>Potassium manganate(VII) is self-indicating (its own colour shows the end point), so no indicator is added.</li>
         <li>The KMnO₄ goes in the burette; each drop is decolourised while Fe²⁺ remains in the flask.</li>
-        <li>The end point is the first permanent pale pink colour, produced by the first drop of excess MnO₄⁻.</li>
-        <li>The solution is so deeply coloured that the bottom of the meniscus can't be seen, so read the top of the meniscus, consistently for both readings.</li>
+        <li>The end point is the first permanent pale pink colour, produced by the first drop of excess MnO₄⁻ once all the Fe²⁺ has been used up.</li>
+        <li>The solution is so deeply coloured that the bottom of the meniscus (the curved surface of the liquid) can't be seen, so read the top of the meniscus, consistently for both readings.</li>
         <li>Rinse the burette thoroughly after use, because permanganate leaves brown stains of MnO₂ on glass.</li>
       </ul>
     </section>
     <section class="np-block" id="acidifying-the-permanganate-titration">
       <h2>Acidifying the permanganate titration</h2>
+      <p class="np-lead">The reduction of MnO₄⁻ to Mn²⁺ uses up H⁺ ions, so the flask must contain excess acid. The choice of acid matters, because the wrong one reacts with the permanganate or the iron(II).</p>
       <ul>
         <li>Excess dilute sulfuric acid is added to the flask to supply the H⁺ ions needed for the reduction.</li>
         <li>With too little acid, MnO₄⁻ is reduced only to manganese(IV) oxide, forming a brown precipitate: MnO₄⁻ + 2H₂O + 3e⁻ → MnO₂(s) + 4OH⁻, with manganese changing from +7 to +4.</li>
@@ -204,29 +210,32 @@
     </section>
     <section class="np-block" id="ammonium-iron-ii-sulfate-as-the-standard">
       <h2>Ammonium iron(II) sulfate as the standard</h2>
+      <p class="np-lead">To find the concentration of permanganate you need an iron(II) solution of exactly known concentration. Ammonium iron(II) sulfate is the salt used to make it.</p>
       <ul>
         <li>Ammonium iron(II) sulfate hexahydrate, (NH₄)₂SO₄·FeSO₄·6H₂O, also written (NH₄)₂Fe(SO₄)₂·6H₂O, has M = 392 g mol⁻¹ and forms pale green crystals.</li>
         <li>It is a double salt: ammonium sulfate and iron(II) sulfate crystallise together in a fixed ratio in one crystal.</li>
-        <li>Its standard solution is made up as in “<a href="/leaving-cert-chemistry/the-mole-the-chemists-counting-unit/solutions-and-concentration/">Solutions and concentration</a>”, with the crystals dissolved in deionised water and some dilute sulfuric acid added.</li>
-        <li>The acid stops Fe²⁺ being oxidised to Fe³⁺ by dissolved oxygen.</li>
+        <li>Its standard solution (one of accurately known concentration) is made up by dissolving a weighed mass in a volumetric flask, with the crystals dissolved in deionised water and some dilute sulfuric acid added.</li>
+        <li>The acid stops Fe²⁺ being oxidised to Fe³⁺ by dissolved oxygen, which would make the solution weaker than calculated.</li>
       </ul>
     </section>
     <section class="np-block" id="why-ammonium-iron-ii-sulfate-is-a-primary-standard">
       <h2>Why ammonium iron(II) sulfate is a primary standard</h2>
+      <p class="np-lead">A primary standard must give a known amount of substance from a weighed mass. Ammonium iron(II) sulfate does, whereas plain iron(II) sulfate does not.</p>
       <ul>
-        <li>It can be obtained very pure.</li>
-        <li>It is stable in air: the solid is not oxidised by air, does not absorb water and does not lose its water of crystallisation.</li>
+        <li>It can be obtained very pure, so the weighed mass is all the compound.</li>
+        <li>It is stable in air: the solid is not oxidised by air, does not absorb water and does not lose its water of crystallisation (water locked into the crystal), so its formula stays fixed.</li>
         <li>It is soluble and has a high molar mass, so weighing errors are a small percentage of the mass weighed.</li>
         <li>Iron(II) sulfate itself is not used: its crystals are oxidised by air to iron(III) and their water content varies, so a weighed mass does not correspond to a known amount of Fe²⁺.</li>
       </ul>
     </section>
     <section class="np-block" id="standardising-potassium-manganate-vii-procedure">
       <h2>Standardising potassium manganate(VII): procedure</h2>
+      <p class="np-lead">Standardising means titrating permanganate against the standard iron(II) solution to find its true concentration. Do this shortly before the permanganate is used.</p>
       <ul>
-        <li>Pipette 25.0 cm³ of the standard ammonium iron(II) sulfate solution into a conical flask.</li>
-        <li>Add about 20 cm³ of dilute sulfuric acid with a graduated cylinder; its volume does not need to be exact.</li>
-        <li>Titrate with the KMnO₄ solution from the burette, swirling, until one drop gives a permanent pale pink colour.</li>
-        <li>Repeat until two titres agree within 0.1 cm³.</li>
+        <li>1. Pipette 25.0 cm³ of the standard ammonium iron(II) sulfate solution into a conical flask.</li>
+        <li>2. Add about 20 cm³ of dilute sulfuric acid (an excess) with a graduated cylinder; its volume does not need to be exact, because the acid is in excess and is not being measured.</li>
+        <li>3. Titrate with the KMnO₄ solution from the burette, swirling, until one drop gives a permanent pale pink colour.</li>
+        <li>4. Repeat until two titres (the volumes of solution added from the burette) agree within 0.1 cm³.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> pipette with its filler, labelled with the graduation mark at 25.0 cm³.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> graduated cylinder marked in cm³, labelled with the scale used to measure the sulfuric acid.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> burette of purple KMnO₄ above a conical flask on a white tile, labelled with the burette tap and the top of the meniscus.</li>
@@ -234,6 +243,7 @@
     </section>
     <section class="np-block" id="sample-calculation-standardising-potassium">
       <h2>Sample calculation: standardising potassium manganate(VII) (sample data)</h2>
+      <p class="np-lead">The titre gives the moles of permanganate. Dividing the moles of Fe²⁺ by 5 gives the moles of MnO₄⁻, from the 1 : 5 ratio, and then the concentration.</p>
       <ul>
         <li>Data: 25.0 cm³ of 0.0500 mol L⁻¹ ammonium iron(II) sulfate needs a mean titre of 24.4 cm³ of KMnO₄.</li>
         <li>Moles Fe²⁺ = 0.0500 mol L⁻¹ × 0.0250 L = 1.25 × 10⁻³ mol.</li>
@@ -243,16 +253,18 @@
     </section>
     <section class="np-block" id="iodine-and-sodium-thiosulfate-reagents">
       <h2>Iodine and sodium thiosulfate: reagents</h2>
+      <p class="np-lead">The second redox titration uses sodium thiosulfate as the reducing agent and iodine as the oxidising agent. Neither is a primary standard, so each needs care.</p>
       <ul>
         <li>Sodium thiosulfate, Na₂S₂O₃·5H₂O (M = 248 g mol⁻¹), is a colourless crystalline solid and a reducing agent.</li>
         <li>The thiosulfate ion, S₂O₃²⁻, is like a sulfate ion with one oxygen replaced by sulfur; “thio” means sulfur.</li>
         <li>Sodium thiosulfate is not a primary standard: its crystals are efflorescent, losing water of crystallisation to the air, so their exact formula and the mass of thiosulfate are uncertain.</li>
         <li>Its solution is therefore standardised against iodine made from a standard oxidising agent.</li>
-        <li>Iodine is not a primary standard either: it sublimes slowly at room temperature, so it cannot be weighed accurately, and it is almost insoluble in water.</li>
+        <li>Iodine is not a primary standard either: it sublimes slowly at room temperature (turns from solid to vapour), so it cannot be weighed accurately, and it is almost insoluble in water.</li>
       </ul>
     </section>
     <section class="np-block" id="dissolving-iodine-and-the-titration-reaction">
       <h2>Dissolving iodine and the titration reaction</h2>
+      <p class="np-lead">Iodine barely dissolves in water, so it is dissolved with potassium iodide. The resulting red-brown solution is then titrated with thiosulfate.</p>
       <ul>
         <li>Iodine is brought into solution with potassium iodide: I₂ + I⁻ ⇌ I₃⁻.</li>
         <li>The tri-iodide ion is charged, so it dissolves in water; the solution behaves as a solution of iodine and is red-brown.</li>
@@ -263,9 +275,10 @@
     </section>
     <section class="np-block" id="colour-change-and-the-starch-indicator">
       <h2>Colour change and the starch indicator</h2>
+      <p class="np-lead">Unlike permanganate, this titration needs an indicator for a sharp end point. Starch is used, but only at the right moment.</p>
       <ul>
         <li>As thiosulfate is added, the red-brown iodine fades to yellow and then to pale yellow (straw-coloured).</li>
-        <li>At pale yellow, add a few drops of freshly made starch solution, which turns blue-black.</li>
+        <li>At pale yellow, add a few drops of freshly made starch solution, which turns blue-black because of the starch–iodine complex.</li>
         <li>Add thiosulfate drop by drop until the blue-black colour just disappears, leaving a colourless solution: the end point.</li>
         <li>Starch is added only near the end point, because with a lot of iodine present, iodine binds strongly to the starch and is released only slowly, so the colour change would be gradual and the end point inaccurate.</li>
         <li>The pale yellow colour also shows that the end point is close.</li>
@@ -274,24 +287,27 @@
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 18 flashcards on Redox titrations and iron tablets are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="deionised-water-and-uses-of-thiosulfate">
       <h2>Deionised water and uses of thiosulfate</h2>
+      <p class="np-lead">Water quality affects this titration, and thiosulfate's reducing power has uses outside the laboratory.</p>
       <ul>
-        <li>Use deionised water throughout, not tap water: tap water contains dissolved chlorine from water treatment, which oxidises iodide to extra iodine (Cl₂ + 2I⁻ → 2Cl⁻ + I₂).</li>
+        <li>Use deionised water throughout, not tap water: tap water contains dissolved chlorine from water treatment, which oxidises iodide to extra iodine (Cl₂ + 2I⁻ → 2Cl⁻ + I₂), so the titre would be too large.</li>
         <li>Sodium thiosulfate is used to remove excess chlorine from water, reducing it to harmless chloride ions.</li>
         <li>Sodium thiosulfate is the “fixer” (“hypo”) in film photography.</li>
       </ul>
     </section>
     <section class="np-block" id="standardising-sodium-thiosulfate-procedure">
       <h2>Standardising sodium thiosulfate: procedure</h2>
+      <p class="np-lead">Thiosulfate is standardised against iodine that is made fresh from a standardised permanganate solution. Permanganate oxidises iodide to iodine, and the iodine is then titrated.</p>
       <ul>
-        <li>Pipette 25.0 cm³ of standardised KMnO₄ solution into a conical flask and add about 20 cm³ of dilute sulfuric acid.</li>
-        <li>Add an excess of potassium iodide, as solution or solid: the purple colour disappears and red-brown iodine forms: 2MnO₄⁻ + 10I⁻ + 16H⁺ → 2Mn²⁺ + 5I₂ + 8H₂O.</li>
+        <li>1. Pipette 25.0 cm³ of standardised KMnO₄ solution into a conical flask and add about 20 cm³ of dilute sulfuric acid.</li>
+        <li>2. Add an excess of potassium iodide, as solution or solid: the purple colour disappears and red-brown iodine forms: 2MnO₄⁻ + 10I⁻ + 16H⁺ → 2Mn²⁺ + 5I₂ + 8H₂O.</li>
         <li>Potassium iodide is in excess for two reasons: so that all the MnO₄⁻ reacts, producing a known amount of iodine; and so that the iodine stays in solution as I₃⁻.</li>
-        <li>Titrate the liberated iodine with the thiosulfate solution by the starch method described above.</li>
+        <li>3. Titrate the liberated (released) iodine with the thiosulfate solution by the starch method: starch added at pale yellow, end point blue-black to colourless.</li>
         <li>Combined ratio: 2MnO₄⁻ → 5I₂ → 10S₂O₃²⁻, so MnO₄⁻ : S₂O₃²⁻ = 1 : 5.</li>
       </ul>
     </section>
     <section class="np-block" id="sample-calculation-standardising-sodium">
       <h2>Sample calculation: standardising sodium thiosulfate (sample data)</h2>
+      <p class="np-lead">Work through the chain of ratios one step at a time: permanganate to iodine, then iodine to thiosulfate.</p>
       <ul>
         <li>Data: 25.0 cm³ of 0.0200 mol L⁻¹ KMnO₄ liberates iodine that needs a mean titre of 25.3 cm³ of thiosulfate.</li>
         <li>Moles MnO₄⁻ = 0.0200 mol L⁻¹ × 0.0250 L = 5.00 × 10⁻⁴ mol.</li>
@@ -302,6 +318,7 @@
     </section>
     <section class="np-block" id="terms-about-water-and-crystals">
       <h2>Terms about water and crystals</h2>
+      <p class="np-lead">Three words describe how solids behave with water from the air. They explain why some substances can't be primary standards.</p>
       <ul>
         <li>Efflorescent: a hydrated crystal that loses some of its water of crystallisation to the air on standing, e.g. sodium thiosulfate pentahydrate and washing soda (Na₂CO₃·10H₂O).</li>
         <li>Hygroscopic: absorbs water vapour from the air without dissolving, e.g. concentrated sulfuric acid and silica gel.</li>
@@ -309,33 +326,36 @@
         <li>None of these substances can be a primary standard, because the mass weighed does not correspond to a known amount of substance.</li>
       </ul>
     </section>
-    <section class="np-block" id="safety">
-      <h2>Safety</h2>
+    <section class="np-block" id="safety-in-redox-titrations">
+      <h2>Safety in redox titrations</h2>
+      <p class="np-lead">The reagents in these titrations are oxidising, staining or irritant, so protect your eyes, skin and clothes.</p>
       <ul>
         <li>Wear goggles: potassium manganate(VII) is an oxidising agent, is harmful, and stains skin and clothes.</li>
         <li>Dilute sulfuric acid is an irritant; iodine solution stains and is harmful.</li>
-        <li>Use a pipette filler.</li>
+        <li>Use a pipette filler, so that no solution is drawn into the mouth.</li>
       </ul>
     </section>
-    <section class="np-block" id="aim-hypothesis-and-chemistry">
-      <h2>Aim, hypothesis and chemistry</h2>
+    <section class="np-block" id="investigation-iron-in-iron-tablets-aim-and">
+      <h2>Investigation: iron in iron tablets, aim and chemistry</h2>
+      <p class="np-lead">Iron tablets can be analysed by a redox titration. The iron(II) in a dissolved tablet is titrated with standardised permanganate, which gives the mass of iron per tablet.</p>
       <ul>
         <li>Aim: to find the mass of iron in an iron tablet, and the percentage of elemental iron by mass in the tablet, by titration with a standard solution of potassium manganate(VII).</li>
         <li>Iron tablets contain iron as iron(II), commonly as iron(II) sulfate (iron(II) fumarate and iron(II) gluconate are also used), and are prescribed to treat iron-deficiency anaemia.</li>
-        <li>The label usually gives the mass of the iron compound or of iron per tablet.</li>
+        <li>The label usually gives the mass of the iron compound or of iron per tablet, which is the value your result is compared with.</li>
         <li>Equation: MnO₄⁻(aq) + 5Fe²⁺(aq) + 8H⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l), so MnO₄⁻ : Fe²⁺ = 1 : 5.</li>
-        <li>The KMnO₄ solution is first standardised against ammonium iron(II) sulfate, just before use, as described in “Redox titrations”.</li>
+        <li>The KMnO₄ solution is first standardised against ammonium iron(II) sulfate, just before use, because its concentration changes on standing.</li>
         <li>Hypothesis (example): the tablet contains the mass of iron stated on the label, within a few percent.</li>
       </ul>
     </section>
     <section class="np-block" id="making-the-tablet-solution">
       <h2>Making the tablet solution</h2>
+      <p class="np-lead">The tablets must be turned into a solution of known total volume. Only a measured fraction of it is then titrated.</p>
       <ul>
-        <li>Weigh five tablets together accurately and record the mass; dividing by five gives the mean mass of one tablet.</li>
-        <li>Grind the tablets to a fine powder in a mortar and pestle, adding a little dilute sulfuric acid.</li>
-        <li>Transfer the paste to a beaker with dilute sulfuric acid and deionised water, rinsing the mortar and pestle into the beaker, and stir to dissolve.</li>
-        <li>Transfer the solution, including any insoluble material, through a funnel into a 250 cm³ volumetric flask, rinsing the beaker, glass rod and funnel into the flask with deionised water.</li>
-        <li>Make up to the mark with deionised water, with the bottom of the meniscus on the mark at eye level and the last drops added with a dropper; stopper and invert about 20 times.</li>
+        <li>1. Weigh five tablets together accurately and record the mass; dividing by five gives the mean mass of one tablet.</li>
+        <li>2. Grind the tablets to a fine powder in a mortar and pestle, adding a little dilute sulfuric acid.</li>
+        <li>3. Transfer the paste to a beaker with dilute sulfuric acid and deionised water, rinsing the mortar and pestle into the beaker, and stir to dissolve.</li>
+        <li>4. Transfer the solution, including any insoluble material, through a funnel into a 250 cm³ volumetric flask, rinsing the beaker, glass rod and funnel into the flask with deionised water.</li>
+        <li>5. Make up to the mark with deionised water, with the bottom of the meniscus on the mark at eye level and the last drops added with a dropper; stopper and invert about 20 times to mix.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> mortar and pestle holding the tablet powder, labelled with the pestle and the mortar bowl.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> 250 cm³ volumetric flask with a funnel in its neck, labelled with the graduation mark.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> beaker with a glass rod stirring the solution, labelled with the glass rod.</li>
@@ -343,17 +363,19 @@
     </section>
     <section class="np-block" id="titration-of-the-tablet-solution">
       <h2>Titration of the tablet solution</h2>
+      <p class="np-lead">A 25.0 cm³ portion of the tablet solution is titrated with standardised permanganate. This is the same method as the standardisation, with the tablet solution in the flask.</p>
       <ul>
-        <li>Rinse the pipette with deionised water and then with the tablet solution; pipette 25.0 cm³ into a conical flask.</li>
-        <li>Add about 20 cm³ of dilute sulfuric acid (an excess) to the flask.</li>
-        <li>Rinse the burette with deionised water and then with the standard KMnO₄ solution; fill it and read the top of the meniscus.</li>
-        <li>Titrate, swirling, until one drop gives a permanent pale pink colour; no indicator is added.</li>
-        <li>Do a rough titration, then accurate titrations until two agree within 0.1 cm³; titrate soon after making the solution.</li>
+        <li>1. Rinse the pipette with deionised water and then with the tablet solution; pipette 25.0 cm³ into a conical flask.</li>
+        <li>2. Add about 20 cm³ of dilute sulfuric acid (an excess) to the flask.</li>
+        <li>3. Rinse the burette with deionised water and then with the standard KMnO₄ solution; fill it and read the top of the meniscus.</li>
+        <li>4. Titrate, swirling, until one drop gives a permanent pale pink colour; no indicator is added.</li>
+        <li>5. Do a rough titration, then accurate titrations until two agree within 0.1 cm³; titrate soon after making the solution.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> burette of purple KMnO₄ above a conical flask of tablet solution on a white tile, labelled with the burette tap and the top of the meniscus.</li>
       </ul>
     </section>
     <section class="np-block" id="why-each-choice-is-made">
       <h2>Why each choice is made</h2>
+      <p class="np-lead">Each step of the tablet method has a reason. Exams ask for these reasons directly.</p>
       <ul>
         <li>Dilute sulfuric acid is used to dissolve the tablets, stopping Fe²⁺ being oxidised to Fe³⁺ by dissolved oxygen; this would make the result too low, because Fe³⁺ does not react with MnO₄⁻.</li>
         <li>More dilute sulfuric acid is added before each titration to supply the H⁺ ions needed for MnO₄⁻ to be reduced to Mn²⁺; with too little acid, brown MnO₂ forms and the 1 : 5 ratio no longer holds.</li>
@@ -364,22 +386,23 @@
         <li>No indicator is needed because KMnO₄ is self-indicating: the first excess drop colours the solution pink.</li>
       </ul>
     </section>
-    <section class="np-block" id="sample-calculation-sample-data">
-      <h2>Sample calculation (sample data)</h2>
+    <section class="np-block" id="sample-calculation-iron-in-a-tablet-sample-data">
+      <h2>Sample calculation: iron in a tablet (sample data)</h2>
       <p class="np-lead">The steps convert the titre into the mass of iron in one tablet, then into a percentage of the tablet's mass.</p>
       <ul>
         <li>Data: five tablets have a total mass of 1.80 g, a mean of 0.360 g per tablet; 25.0 cm³ portions of the 250 cm³ tablet solution need a mean titre of 11.6 cm³ of 0.0100 mol L⁻¹ KMnO₄.</li>
         <li>Moles MnO₄⁻ = 0.0100 mol L⁻¹ × 0.0116 L = 1.16 × 10⁻⁴ mol.</li>
-        <li>Moles Fe²⁺ in 25.0 cm³ = 5 × 1.16 × 10⁻⁴ mol = 5.80 × 10⁻⁴ mol.</li>
-        <li>Moles Fe²⁺ in 250 cm³ (five tablets) = 5.80 × 10⁻⁴ mol × 10 = 5.80 × 10⁻³ mol; per tablet = 5.80 × 10⁻³ mol ÷ 5 = 1.16 × 10⁻³ mol.</li>
+        <li>Moles Fe²⁺ in 25.0 cm³ = 5 × 1.16 × 10⁻⁴ mol = 5.80 × 10⁻⁴ mol, using the 1 : 5 ratio.</li>
+        <li>Moles Fe²⁺ in 250 cm³ (five tablets) = 5.80 × 10⁻⁴ mol × 10 = 5.80 × 10⁻³ mol, since 25.0 cm³ is one-tenth of 250 cm³; per tablet = 5.80 × 10⁻³ mol ÷ 5 = 1.16 × 10⁻³ mol.</li>
         <li>Mass of iron per tablet = 1.16 × 10⁻³ mol × 56 g mol⁻¹ = 0.06496 g = 65.0 mg.</li>
         <li>Percentage of iron by mass = 0.06496 g ÷ 0.360 g × 100 = 18.0%.</li>
         <li>If the label gives the iron(II) sulfate content instead: mass of FeSO₄ per tablet = 1.16 × 10⁻³ mol × 152 g mol⁻¹ = 0.176 g = 176 mg; iron is 56 ÷ 152 = 36.8% of the mass of FeSO₄.</li>
         <li>Conclusion: compare the result with the label value, calculate the percentage difference, and comment on whether the hypothesis is supported.</li>
       </ul>
     </section>
-    <section class="np-block" id="safety-2">
-      <h2>Safety</h2>
+    <section class="np-block" id="safety-with-iron-tablets">
+      <h2>Safety with iron tablets</h2>
+      <p class="np-lead">Besides the acid and permanganate, the tablets themselves are a hazard.</p>
       <ul>
         <li>Wear goggles: dilute sulfuric acid is an irritant, and KMnO₄ is an oxidising agent that stains skin and clothes.</li>
         <li>Iron tablets are dangerous if swallowed by young children: keep them secure and do not eat them in the laboratory.</li>
@@ -387,14 +410,15 @@
     </section>
     <section class="np-block" id="sources-of-error">
       <h2>Sources of error</h2>
+      <p class="np-lead">Errors push the result in a known direction, so say whether the result would be too low or too high, and why.</p>
       <ul>
         <li>Result too low: Fe²⁺ is oxidised to Fe³⁺ by air before titration, because the solution was not acidified or was left standing too long.</li>
-        <li>Result too low: tablet material is lost while grinding or transferring.</li>
+        <li>Result too low: tablet material is lost while grinding or transferring, so less iron reaches the titration.</li>
         <li>Result too high: overshooting the end point, taking a deep purple colour instead of the first permanent pale pink.</li>
         <li>Result too high: tablets that also contain vitamin C or another reducing agent, which also reacts with MnO₄⁻.</li>
         <li>Other error: too little acid gives brown MnO₂ and an unclear end point.</li>
         <li>Other error: KMnO₄ that has partly decomposed since it was standardised.</li>
-        <li>Other error: a burette or pipette not rinsed with its own solution, as described in “Acid–base titrations”.</li>
+        <li>Other error: a burette or pipette not rinsed with its own solution, as in acid–base titrations.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

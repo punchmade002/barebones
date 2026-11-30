@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Simpson's Diversity Index Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Simpson's Diversity Index. A diversity index is a single number that measures the species diversity of a sample, taking into…" />
+<meta name="description" content="Leaving Cert Biology notes: Simpson's Diversity Index. Counting how many species live in a habitat doesn't tell you the whole story, because a habitat can…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/simpsons-diversity-index/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/simpsons-diversity-index/" />
 <meta property="og:title" content="Leaving Cert Biology: Simpson's Diversity Index Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Simpson's Diversity Index. A diversity index is a single number that measures the species diversity of a sample, taking into…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Simpson's Diversity Index. Counting how many species live in a habitat doesn't tell you the whole story, because a habitat can…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/simpsons-diversity-index/#notes",
    "name": "Simpson's Diversity Index: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Simpson's Diversity Index. A diversity index is a single number that measures the species diversity of a sample, taking into…",
+   "description": "Leaving Cert Biology notes: Simpson's Diversity Index. Counting how many species live in a habitat doesn't tell you the whole story, because a habitat can…",
    "url": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/simpsons-diversity-index/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -85,7 +85,7 @@
    "teaches": [
     "What the index measures (Higher Level only)",
     "Range and interpretation (Higher Level only)",
-    "Method (Higher Level only)",
+    "Method for calculating Ds (Higher Level only)",
     "Worked example 1: an untrampled meadow (sample data) (Higher Level only)",
     "Worked example 2: a trampled path in the same field (sample data) (Higher Level only)",
     "Worked example 3: comparing evenness and richness (sample data) (Higher Level only)",
@@ -95,7 +95,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -136,75 +136,86 @@
         <h1><span class="np-kicker">Leaving Cert Biology · Ecology, Ecosystems and Biodiversity</span>Simpson's Diversity Index</h1>
         <p class="np-meta">7 sections · 6 key terms · Syllabus 3.1.4</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-the-index-measures-higher-level-only">What the index measures (Higher Level only)</a></li><li><a href="#range-and-interpretation-higher-level-only">Range and interpretation (Higher Level only)</a></li><li><a href="#method-higher-level-only">Method (Higher Level only)</a></li><li><a href="#worked-example-1-an-untrampled-meadow-sample-data">Worked example 1: an untrampled meadow (sample data) (Higher Level only)</a></li><li><a href="#worked-example-2-a-trampled-path-in-the-same">Worked example 2: a trampled path in the same field (sample data) (Higher Level only)</a></li><li><a href="#worked-example-3-comparing-evenness-and-richness">Worked example 3: comparing evenness and richness (sample data) (Higher Level only)</a></li><li><a href="#using-the-index-higher-level-only">Using the index (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-the-index-measures-higher-level-only">What the index measures (Higher Level only)</a></li><li><a href="#range-and-interpretation-higher-level-only">Range and interpretation (Higher Level only)</a></li><li><a href="#method-for-calculating-ds-higher-level-only">Method for calculating Ds (Higher Level only)</a></li><li><a href="#worked-example-1-an-untrampled-meadow-sample-data">Worked example 1: an untrampled meadow (sample data) (Higher Level only)</a></li><li><a href="#worked-example-2-a-trampled-path-in-the-same">Worked example 2: a trampled path in the same field (sample data) (Higher Level only)</a></li><li><a href="#worked-example-3-comparing-evenness-and-richness">Worked example 3: comparing evenness and richness (sample data) (Higher Level only)</a></li><li><a href="#using-the-index-higher-level-only">Using the index (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="what-the-index-measures-higher-level-only">
       <h2>What the index measures (Higher Level only)</h2>
+      <p class="np-lead">Counting how many species live in a habitat doesn't tell you the whole story, because a habitat can contain many species yet be almost entirely one of them. Simpson's Diversity Index is a calculation that captures both how many species there are and how evenly they share the individuals.</p>
       <ul>
         <li>A diversity index is a single number that measures the species diversity of a sample, taking into account both the number of species (richness) and how evenly the individuals are spread among them (evenness). Simpson's Diversity Index is the one in the specification.</li>
-        <li>The equation is Ds = 1 − Σn(n − 1) / N(N − 1). Here n is the total number of organisms of a particular species, and N is the total number of organisms of all species in the sample. Σ is the Greek capital letter sigma and means “the sum of”, so n(n − 1) is worked out for each species and the results are added. In words, the sum Σn(n − 1) is divided by N(N − 1), and the answer is subtracted from 1.</li>
+        <li>The equation is Ds = 1 − Σn(n − 1) / N(N − 1). Here n is the total number of organisms of a particular species, and N is the total number of organisms of all species in the sample.</li>
+        <li>Σ is the Greek capital letter sigma and means “the sum of”, so n(n − 1) is worked out for each species and the results are added. In words, the sum Σn(n − 1) is divided by N(N − 1), and the answer is subtracted from 1.</li>
         <li>What it means: Ds is the probability that two individuals picked at random from the sample (the first not put back) belong to different species. Σn(n − 1) / N(N − 1) is the probability that both belong to the same species, and Ds is 1 minus this.</li>
-        <li>It is better than species richness alone because it gives less weight to rare species and shows when a habitat is dominated by one or two species. Two samples with the same species list can have very different Ds values.</li>
+        <li>It is better than species richness alone because it gives less weight to rare species and shows when a habitat is dominated by one or two species. Two samples with the same species list can therefore have very different Ds values.</li>
       </ul>
     </section>
     <section class="np-block" id="range-and-interpretation-higher-level-only">
       <h2>Range and interpretation (Higher Level only)</h2>
+      <p class="np-lead">A Ds value is only useful if you know what a high or low answer means. The value is always a probability, so it sits on a fixed scale from 0 to 1.</p>
       <ul>
         <li>Ds lies between 0 and 1. Ds = 0 when only one species is present, meaning there is no diversity. The closer Ds is to 1, the higher the diversity.</li>
-        <li>For a given number of species, Ds is highest when all the species have equal numbers. A species represented by one individual contributes 1 × 0 = 0 to the sum.</li>
-        <li>A high Ds generally indicates a stable, healthy ecosystem that is more resilient to change. A low Ds indicates domination by a few species, often after disturbance or pollution.</li>
+        <li>For a given number of species, Ds is highest when all the species have equal numbers, because then any two individuals picked are most likely to be from different species.</li>
+        <li>A species represented by one individual contributes 1 × 0 = 0 to the sum, so a species with a single individual adds nothing to Σn(n − 1).</li>
+        <li>A high Ds generally indicates a stable, healthy ecosystem that is more resilient to change (better able to cope with disturbance).</li>
+        <li>A low Ds indicates domination by a few species, often after disturbance or pollution.</li>
       </ul>
     </section>
-    <section class="np-block" id="method-higher-level-only">
-      <h2>Method (Higher Level only)</h2>
+    <section class="np-block" id="method-for-calculating-ds-higher-level-only">
+      <h2>Method for calculating Ds (Higher Level only)</h2>
+      <p class="np-lead">Calculating Ds is a fixed routine, and the safest way to get it right is to lay the working out in a table and follow the same steps every time.</p>
       <ul>
-        <li>1. Draw a table with columns for species, n, n − 1 and n(n − 1).</li>
-        <li>2. Fill in n for each species from the sample.</li>
-        <li>3. Calculate n − 1, then n(n − 1), for each species.</li>
-        <li>4. Add the n column to get N.</li>
-        <li>5. Add the n(n − 1) column to get Σn(n − 1).</li>
-        <li>6. Calculate N(N − 1).</li>
-        <li>7. Divide Σn(n − 1) by N(N − 1).</li>
+        <li>1. Draw a table with columns for species, n, n − 1 and n(n − 1). 2. Fill in n for each species from the sample.</li>
+        <li>3. Calculate n − 1, then n(n − 1), for each species, for example 5 individuals gives 5 × 4 = 20.</li>
+        <li>4. Add the n column to get N, the total number of organisms. 5. Add the n(n − 1) column to get Σn(n − 1).</li>
+        <li>6. Calculate N(N − 1). This is done once, for the whole sample. 7. Divide Σn(n − 1) by N(N − 1).</li>
         <li>8. Subtract the answer from 1 to get Ds.</li>
         <li>9. Give Ds to two decimal places and interpret it, by comparing it with another sample or by saying whether it is near 0 or near 1.</li>
-        <li>Common errors: using n² instead of n(n − 1); forgetting to subtract from 1; working out N(N − 1) for each species instead of once for the whole sample; and rounding too early. Keep four decimal places until the last step.</li>
+        <li>Common errors: using n² instead of n(n − 1); forgetting to subtract from 1; and working out N(N − 1) for each species instead of once for the whole sample.</li>
+        <li>Another common error is rounding too early, which shifts the final answer. Keep four decimal places until the last step.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-1-an-untrampled-meadow-sample-data">
       <h2>Worked example 1: an untrampled meadow (sample data) (Higher Level only)</h2>
+      <p class="np-lead">Here the method is applied to a meadow where no one walks, so the four plant species are fairly evenly spread. The numbers are invented sample data for practice.</p>
       <ul>
         <li>Sample data: daisy 10, dandelion 5, white clover 3, buttercup 2. N = 10 + 5 + 3 + 2 = 20.</li>
         <li>n(n − 1): daisy 10 × 9 = 90; dandelion 5 × 4 = 20; clover 3 × 2 = 6; buttercup 2 × 1 = 2. Σn(n − 1) = 90 + 20 + 6 + 2 = 118.</li>
-        <li>N(N − 1) = 20 × 19 = 380. Σn(n − 1) / N(N − 1) = 118 / 380 = 0.31 (0.3105). Ds = 1 − 0.3105 = 0.69.</li>
+        <li>N(N − 1) = 20 × 19 = 380. Σn(n − 1) / N(N − 1) = 118 / 380 = 0.31 (0.3105). Ds = 1 − 0.3105 = 0.69, which is fairly high, as expected for a meadow with no single dominant species.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 6 flashcards on Simpson's Diversity Index are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="worked-example-2-a-trampled-path-in-the-same">
       <h2>Worked example 2: a trampled path in the same field (sample data) (Higher Level only)</h2>
+      <p class="np-lead">Now the same method is applied to a trampled path in the same field, to show how Ds picks up a difference that a species count would miss. The numbers are invented sample data.</p>
       <ul>
         <li>Sample data: daisy 16, dandelion 2, white clover 1, buttercup 1. N = 20. These are the same four species (the same richness) as example 1.</li>
         <li>n(n − 1): daisy 16 × 15 = 240; dandelion 2 × 1 = 2; clover 1 × 0 = 0; buttercup 1 × 0 = 0. Σn(n − 1) = 242.</li>
         <li>N(N − 1) = 380. 242 / 380 = 0.64 (0.6368). Ds = 1 − 0.6368 = 0.36.</li>
-        <li>Interpretation: both samples have four species and 20 plants, but the path is dominated by one trampling-tolerant species (daisy), so its evenness and its diversity are lower (0.36 against 0.69). Species richness alone would have shown no difference. This links to “<a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/investigation-human-activity-and-species-diversity/">Investigation: human activity and species diversity</a>”.</li>
+        <li>Interpretation: both samples have four species and 20 plants, but the path is dominated by one trampling-tolerant species (daisy), so its evenness and its diversity are lower (0.36 against 0.69).</li>
+        <li>Species richness alone would have shown no difference between the two samples, which is why Ds is the better measure. There is more on this in Investigation: human activity and species diversity.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-3-comparing-evenness-and-richness">
       <h2>Worked example 3: comparing evenness and richness (sample data) (Higher Level only)</h2>
+      <p class="np-lead">These four short samples show the limits of the scale and what happens when richness changes. All the numbers are invented sample data.</p>
       <ul>
         <li>Perfectly even sample: four species with 5 individuals each. N = 20. n(n − 1) = 5 × 4 = 20 for each, so Σn(n − 1) = 80. 80 / 380 = 0.2105. Ds = 0.79, the highest possible for four species and 20 individuals.</li>
-        <li>One species only: 20 individuals of one species. Σn(n − 1) = 20 × 19 = 380; 380 / 380 = 1; Ds = 1 − 1 = 0.</li>
-        <li>A richer sample, e.g. a rocky-shore quadrat: barnacles 12, limpets 8, dog whelks 6, periwinkles 3, beadlet anemone 1. N = 30. n(n − 1): 132, 56, 30, 6, 0; Σn(n − 1) = 224. N(N − 1) = 30 × 29 = 870. 224 / 870 = 0.2575. Ds = 0.74.</li>
+        <li>One species only: 20 individuals of one species. Σn(n − 1) = 20 × 19 = 380; 380 / 380 = 1; Ds = 1 − 1 = 0, which means no diversity.</li>
+        <li>A richer sample, e.g. a rocky-shore quadrat (a square frame used to sample an area): barnacles 12, limpets 8, dog whelks 6, periwinkles 3, beadlet anemone 1. N = 30.</li>
+        <li>For the rocky shore, n(n − 1): 132, 56, 30, 6, 0; Σn(n − 1) = 224. N(N − 1) = 30 × 29 = 870. 224 / 870 = 0.2575. Ds = 0.74.</li>
         <li>A six-species sample: 9, 6, 4, 3, 2, 1. N = 25. n(n − 1): 72, 30, 12, 6, 2, 0; Σ = 122. N(N − 1) = 25 × 24 = 600. 122 / 600 = 0.2033. Ds = 0.80.</li>
       </ul>
     </section>
     <section class="np-block" id="using-the-index-higher-level-only">
       <h2>Using the index (Higher Level only)</h2>
+      <p class="np-lead">Ds is used to turn a sample into a number that can be compared between sites or over time. It is also a simplified measure, so you need to know what it leaves out.</p>
       <ul>
         <li>Uses: comparing the diversity of two habitats or sites, e.g. trampled and untrampled grassland, upstream and downstream of a pollution source, or a native woodland and a conifer plantation.</li>
         <li>Uses: monitoring the same site over time to see whether diversity is falling or recovering, e.g. after bog rewetting or a change in farming, and judging the effect of conservation or human activity.</li>
         <li>Limitations: the index depends on accurate identification and counting. Samples must be large, taken at random and taken by the same method for a fair comparison.</li>
         <li>Limitations: it is hard to count individual plants that grow in clumps, e.g. grasses, so percentage cover is sometimes used instead, which this equation does not take into account.</li>
         <li>Limitations: it treats all species as equally important, so it does not show whether the species are native, rare or invasive, and a sample is a snapshot at one time of year.</li>
-        <li>Other versions of Simpson's index exist in textbooks and websites, e.g. D = Σn(n − 1) / N(N − 1) without subtracting from 1 (where a low value means high diversity), or its reciprocal. The specification uses Ds = 1 − Σn(n − 1) / N(N − 1), and this form should always be used.</li>
+        <li>Other versions of Simpson's index exist in textbooks and websites, e.g. D = Σn(n − 1) / N(N − 1) without subtracting from 1 (where a low value means high diversity), or its reciprocal.</li>
+        <li>The specification uses Ds = 1 − Σn(n − 1) / N(N − 1), and this form should always be used, so that a high value always means high diversity.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">
@@ -247,7 +258,7 @@
           <li><a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/the-niche/">The niche</a></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>6 flashcards</strong> for this section and <strong>25 past exam questions</strong> for the chapter.</p>
+          <p><strong>6 flashcards</strong> for this section and <strong>26 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -260,7 +271,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill Ecology, Ecosystems and Biodiversity.</h2>
-        <p>Reading is step one. In the app, Ecology, Ecosystems and Biodiversity becomes 111 flashcards and 25 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, Ecology, Ecosystems and Biodiversity becomes 111 flashcards and 26 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

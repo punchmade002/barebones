@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Nucleotides, DNA and RNA Notes | barebones</title>
-<meta name="description" content="Leaving Cert Biology notes: Nucleotides, DNA and RNA. Nucleic acids, DNA and RNA, are large molecules (polymers) built from many small units called…" />
+<meta name="description" content="Leaving Cert Biology notes: Nucleotides, DNA and RNA. Cells need a way to store instructions for building and running themselves. They use nucleic acids…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/nucleotides-dna-and-rna/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/nucleotides-dna-and-rna/" />
 <meta property="og:title" content="Leaving Cert Biology: Nucleotides, DNA and RNA Notes | barebones" />
-<meta property="og:description" content="Leaving Cert Biology notes: Nucleotides, DNA and RNA. Nucleic acids, DNA and RNA, are large molecules (polymers) built from many small units called…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Nucleotides, DNA and RNA. Cells need a way to store instructions for building and running themselves. They use nucleic acids…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/nucleotides-dna-and-rna/#notes",
    "name": "Nucleotides, DNA and RNA: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Nucleotides, DNA and RNA. Nucleic acids, DNA and RNA, are large molecules (polymers) built from many small units called…",
+   "description": "Leaving Cert Biology notes: Nucleotides, DNA and RNA. Cells need a way to store instructions for building and running themselves. They use nucleic acids…",
    "url": "https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/nucleotides-dna-and-rna/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -86,6 +86,9 @@
     "Nucleic acids and nucleotides",
     "Joining nucleotides into a strand",
     "DNA: the double helix and base pairing",
+    "Base-pairing calculations",
+    "What DNA does and where it is found",
+    "Discovering the double helix",
     "RNA",
     "DNA and RNA compared"
    ],
@@ -93,7 +96,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -132,67 +135,96 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · DNA, RNA and the Genetic Code</span>Nucleotides, DNA and RNA</h1>
-        <p class="np-meta">5 sections · 10 key terms · Syllabus 1.2.7</p>
+        <p class="np-meta">8 sections · 10 key terms · Syllabus 1.2.7</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#nucleic-acids-and-nucleotides">Nucleic acids and nucleotides</a></li><li><a href="#joining-nucleotides-into-a-strand">Joining nucleotides into a strand</a></li><li><a href="#dna-the-double-helix-and-base-pairing">DNA: the double helix and base pairing</a></li><li><a href="#rna">RNA</a></li><li><a href="#dna-and-rna-compared">DNA and RNA compared</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#nucleic-acids-and-nucleotides">Nucleic acids and nucleotides</a></li><li><a href="#joining-nucleotides-into-a-strand">Joining nucleotides into a strand</a></li><li><a href="#dna-the-double-helix-and-base-pairing">DNA: the double helix and base pairing</a></li><li><a href="#base-pairing-calculations">Base-pairing calculations</a></li><li><a href="#what-dna-does-and-where-it-is-found">What DNA does and where it is found</a></li><li><a href="#discovering-the-double-helix">Discovering the double helix</a></li><li><a href="#rna">RNA</a></li><li><a href="#dna-and-rna-compared">DNA and RNA compared</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="nucleic-acids-and-nucleotides">
       <h2>Nucleic acids and nucleotides</h2>
+      <p class="np-lead">Cells need a way to store instructions for building and running themselves. They use nucleic acids, long molecules made by joining many small units, and the unit that is repeated is the nucleotide. There are four kinds of nucleotide, which differ in their base.</p>
       <ul>
-        <li>Nucleic acids, DNA and RNA, are large molecules (polymers) built from many small units called nucleotides joined in a chain.</li>
+        <li>Nucleic acids, DNA and RNA, are large molecules (polymers) built from many small units called nucleotides joined in a chain, much as beads are threaded on a string.</li>
         <li>DNA is deoxyribonucleic acid; RNA is ribonucleic acid. Both contain the elements carbon, hydrogen, oxygen, nitrogen and phosphorus.</li>
-        <li>Each nucleotide has three parts: a five-carbon (pentose) sugar, a phosphate group, and a nitrogenous base attached to the sugar.</li>
-        <li>The sugar is deoxyribose in DNA and ribose in RNA. Deoxyribose has one fewer oxygen atom than ribose; the name deoxy means without oxygen.</li>
+        <li>Each nucleotide has three parts: a five-carbon (pentose) sugar, a phosphate group, and a nitrogenous base (a nitrogen-containing molecule) attached to the sugar.</li>
+        <li>The sugar is deoxyribose in DNA and ribose in RNA. Deoxyribose has one fewer oxygen atom than ribose, which is where its name comes from: deoxy means an oxygen has been removed.</li>
         <li>Each nucleic acid has four bases. DNA: adenine (A), thymine (T), cytosine (C) and guanine (G). RNA: adenine (A), uracil (U), cytosine (C) and guanine (G); uracil takes the place of thymine.</li>
-        <li>Adenine and guanine are double-ringed bases, called purines; cytosine, thymine and uracil are single-ringed bases, called pyrimidines.</li>
-        <li>A nucleotide is the building block of DNA and RNA, and its base is one letter of the genetic information. The order, or sequence, of bases along a strand carries the information. Modified nucleotides also carry energy, as described in ATP.</li>
+        <li>Adenine and guanine are larger, double-ringed bases, called purines; cytosine, thymine and uracil are smaller, single-ringed bases, called pyrimidines.</li>
+        <li>A nucleotide is the building block of DNA and RNA, and its base is one letter of the genetic information. The order, or sequence, of bases along a strand carries the information, just as the order of letters makes a word.</li>
+        <li>Modified nucleotides also carry energy. There is more on this in ATP.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> one nucleotide drawn as a circle (phosphate) joined to a pentagon (sugar) joined to a rectangle (base), labelled phosphate, deoxyribose or ribose, and nitrogenous base.</li>
       </ul>
     </section>
     <section class="np-block" id="joining-nucleotides-into-a-strand">
       <h2>Joining nucleotides into a strand</h2>
+      <p class="np-lead">One nucleotide holds one letter of information, so to store a whole message the cell must link many of them together. The way they link leaves a strong chain with the bases free to carry the code.</p>
       <ul>
         <li>Nucleotides join by bonds between the sugar of one nucleotide and the phosphate of the next. These bonds are made in condensation reactions, in which a molecule of water is removed for each bond.</li>
-        <li>The repeating sugar–phosphate–sugar–phosphate chain is the sugar–phosphate backbone.</li>
+        <li>The repeating sugar–phosphate–sugar–phosphate chain is the sugar–phosphate backbone. The bonds within it are strong covalent bonds, not hydrogen bonds.</li>
         <li>The bases stick out from the backbone, one per sugar. The backbone is the same in every DNA molecule; only the sequence of bases differs, so the bases carry the information and the backbone gives strength and support.</li>
       </ul>
     </section>
     <section class="np-block" id="dna-the-double-helix-and-base-pairing">
       <h2>DNA: the double helix and base pairing</h2>
+      <p class="np-lead">DNA is not one chain but two, held together in a regular pattern. This shape explains how DNA can store information and be copied accurately.</p>
       <ul>
         <li>DNA is double-stranded: two strands of nucleotides lie side by side, with the sugar–phosphate backbones on the outside and the bases pointing inwards, like the rails and rungs of a ladder.</li>
         <li>The bases pair up: adenine always pairs with thymine (A–T) and cytosine always pairs with guanine (C–G). These are complementary base pairs.</li>
-        <li>Each pair is one purine with one pyrimidine, so every rung is the same width.</li>
-        <li>The bases in a pair are held together by hydrogen bonds: two between A and T, and three between C and G.</li>
+        <li>Each pair is one purine with one pyrimidine, so every rung is the same width and the ladder stays an even shape.</li>
+        <li>The bases in a pair are held together by hydrogen bonds (weak attractions between molecules): two between A and T, and three between C and G.</li>
         <li>Each hydrogen bond is weak, so the strands can be separated, or unzipped, when DNA is copied or read. There are millions of hydrogen bonds, so the molecule as a whole is stable.</li>
         <li>The two linked strands are twisted around each other into a spiral called a double helix, like a twisted ladder.</li>
         <li>Because pairing is fixed, the two strands are complementary: the sequence of one strand decides the sequence of the other. For example, the strand ATGCCTAG pairs with TACGGATC.</li>
-        <li>Base-pairing calculations: in double-stranded DNA the amount of A equals the amount of T, and C equals G. For example, if 20% of the bases in a DNA sample are adenine, then 20% are thymine, leaving 60% shared equally between cytosine and guanine, so each is 30%.</li>
-        <li>Function of DNA: it stores the genetic information (genes) that controls the cell's activities by coding for proteins. It is copied before a cell divides, so each new cell receives the full set, and it is passed from parents to offspring. Genes and proteins are covered in Genes, proteins and traits.</li>
-        <li>In eukaryotic cells, DNA is found mostly in the nucleus, in the chromosomes, with small amounts in mitochondria and chloroplasts. In bacteria, DNA forms a loop in the cytoplasm and is also found in small rings called plasmids.</li>
-        <li>The double-helix model was published by James Watson and Francis Crick in 1953. It was based on X-ray diffraction images of DNA made by Rosalind Franklin, working with Maurice Wilkins.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a short section of DNA drawn as a straight ladder of about four base pairs, labelled sugar (deoxyribose), phosphate, sugar–phosphate backbone, base pairs A–T and C–G, and hydrogen bonds; with a sketch of the twisted double helix.</li>
       </ul>
     </section>
+    <section class="np-block" id="base-pairing-calculations">
+      <h2>Base-pairing calculations</h2>
+      <p class="np-lead">Because A always pairs with T and C always pairs with G, the amounts of the bases in double-stranded DNA are linked. This lets you work out the percentage of every base from just one.</p>
+      <ul>
+        <li>In double-stranded DNA the amount of A equals the amount of T, and the amount of C equals the amount of G, because every A is paired with a T and every C with a G.</li>
+        <li>For example, if 20% of the bases in a DNA sample are adenine, then 20% are thymine. That leaves 60% shared equally between cytosine and guanine, so each is 30%.</li>
+      </ul>
+    </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 10 flashcards on Nucleotides, DNA and RNA are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="what-dna-does-and-where-it-is-found">
+      <h2>What DNA does and where it is found</h2>
+      <p class="np-lead">The order of bases in DNA is the cell's set of instructions. DNA is kept in different places in different kinds of cell.</p>
+      <ul>
+        <li>DNA stores the genetic information (genes) that controls the cell's activities by coding for proteins. There is more on genes and proteins in Genes, proteins and traits.</li>
+        <li>DNA is copied before a cell divides, so each new cell receives the full set of information, which means that it is passed from parents to offspring.</li>
+        <li>In eukaryotic cells (cells with a nucleus), DNA is found mostly in the nucleus, in the chromosomes, with small amounts in mitochondria and chloroplasts.</li>
+        <li>In bacteria, DNA forms a loop in the cytoplasm and is also found in small rings called plasmids.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="discovering-the-double-helix">
+      <h2>Discovering the double helix</h2>
+      <p class="np-lead">The structure of DNA was worked out by combining physical evidence with model building. It is a good example of how scientists build on each other's data.</p>
+      <ul>
+        <li>The double-helix model was published by James Watson and Francis Crick in 1953. It was based on X-ray diffraction images of DNA (patterns made when X-rays pass through DNA, which reveal its shape) made by Rosalind Franklin, working with Maurice Wilkins.</li>
+      </ul>
+    </section>
     <section class="np-block" id="rna">
       <h2>RNA</h2>
+      <p class="np-lead">DNA stays safe in the nucleus, so the cell needs a working copy of its instructions to take out and use. That working copy is RNA, a similar molecule with a few key differences.</p>
       <ul>
         <li>RNA is usually single-stranded: one chain of nucleotides with its own sugar–phosphate backbone. RNA molecules are much shorter than DNA molecules.</li>
         <li>RNA nucleotides contain ribose instead of deoxyribose, and uracil instead of thymine. Uracil pairs with adenine (A–U) whenever RNA pairs with DNA or with another RNA.</li>
         <li>A single strand can fold back on itself where its bases pair up, giving some RNA molecules a fixed shape.</li>
-        <li>RNA uses the information in DNA to make proteins. The three main types are named here only: messenger RNA (mRNA) carries a copy of a gene from the nucleus to a ribosome; transfer RNA (tRNA) brings amino acids to the ribosome; ribosomal RNA (rRNA) forms part of the ribosome. Their roles are covered in DNA Replication, Protein Synthesis and Mutations.</li>
-        <li>RNA is made in the nucleus and works in the cytoplasm. It is found in the nucleus (including the nucleolus), the cytoplasm and the ribosomes.</li>
+        <li>RNA uses the information in DNA to make proteins, so it acts as the go-between for DNA and the protein-making machinery.</li>
+        <li>Three main types of RNA are named here, with no more detail. Messenger RNA (mRNA) carries a copy of a gene from the nucleus to a ribosome (the structure that makes proteins).</li>
+        <li>Transfer RNA (tRNA) brings amino acids to the ribosome; ribosomal RNA (rRNA) forms part of the ribosome. There is more on this in DNA Replication, Protein Synthesis and Mutations.</li>
+        <li>RNA is made in the nucleus and works in the cytoplasm, so it carries information out to where proteins are made. It is found in the nucleus (including the nucleolus), the cytoplasm and the ribosomes.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a short single RNA strand of about four nucleotides, labelled ribose, phosphate, backbone and bases, including uracil.</li>
       </ul>
     </section>
     <section class="np-block" id="dna-and-rna-compared">
       <h2>DNA and RNA compared</h2>
+      <p class="np-lead">Put side by side, DNA and RNA differ in structure, stability and job. The differences fit their roles: DNA is a long-term store and RNA is a short-lived working copy.</p>
       <ul>
-        <li>Strands: DNA is a double-stranded helix; RNA is usually single-stranded.</li>
+        <li>Strands: DNA is a double-stranded helix, which suits long-term storage; RNA is usually single-stranded.</li>
         <li>Sugar: DNA contains deoxyribose; RNA contains ribose.</li>
         <li>Bases: DNA has A, T, C and G; RNA has A, U, C and G, with uracil instead of thymine.</li>
         <li>Pairing: A–T in DNA; A–U in RNA.</li>
-        <li>Size and life span: DNA is very long and stable and is kept for the life of the cell; RNA molecules are shorter and are broken down after use.</li>
+        <li>Size and life span: DNA is very long and stable and is kept for the life of the cell; RNA molecules are shorter and are broken down after use, so each copy is only a temporary message.</li>
         <li>Location: DNA is mainly in the nucleus, with some in mitochondria and chloroplasts; RNA is in the nucleus, the cytoplasm and the ribosomes.</li>
         <li>Function: DNA stores the genetic information; RNA carries and uses that information to make proteins.</li>
       </ul>
@@ -234,7 +266,7 @@
           <li><a href="/leaving-cert-biology/dna-rna-and-the-genetic-code/the-genetic-code/">The genetic code</a></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>10 flashcards</strong> for this section and <strong>4 past exam questions</strong> for the chapter.</p>
+          <p><strong>10 flashcards</strong> for this section and <strong>5 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -247,7 +279,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill DNA, RNA and the Genetic Code.</h2>
-        <p>Reading is step one. In the app, DNA, RNA and the Genetic Code becomes 25 flashcards and 4 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, DNA, RNA and the Genetic Code becomes 25 flashcards and 5 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

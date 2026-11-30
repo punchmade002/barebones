@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>The orbital model and electronic structure | Leaving Cert Chemistry Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: The orbital model and electronic structure. The nucleus is a tiny, dense, positively charged centre of the atom, containing…" />
+<meta name="description" content="Leaving Cert Chemistry notes: The orbital model and electronic structure. The current model of the atom has a tiny nucleus at the centre and electrons…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/atomic-structure-the-bohr-and-orbital-models/the-orbital-model-and-electronic-structure/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/atomic-structure-the-bohr-and-orbital-models/the-orbital-model-and-electronic-structure/" />
 <meta property="og:title" content="The orbital model and electronic structure | Leaving Cert Chemistry Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: The orbital model and electronic structure. The nucleus is a tiny, dense, positively charged centre of the atom, containing…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: The orbital model and electronic structure. The current model of the atom has a tiny nucleus at the centre and electrons…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/atomic-structure-the-bohr-and-orbital-models/the-orbital-model-and-electronic-structure/#notes",
    "name": "The orbital model and electronic structure: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: The orbital model and electronic structure. The nucleus is a tiny, dense, positively charged centre of the atom, containing…",
+   "description": "Leaving Cert Chemistry notes: The orbital model and electronic structure. The current model of the atom has a tiny nucleus at the centre and electrons…",
    "url": "https://barebones.ie/leaving-cert-chemistry/atomic-structure-the-bohr-and-orbital-models/the-orbital-model-and-electronic-structure/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -87,23 +87,34 @@
     "The orbital model compared with the Bohr model",
     "Energy levels and states (Higher Level only)",
     "Electron transitions and photons (Higher Level only)",
-    "The hydrogen emission spectrum (Higher Level only)",
+    "How the hydrogen emission spectrum is produced (Higher Level only)",
+    "The Balmer series and visible lines (Higher Level only)",
+    "Other series and the spacing of lines (Higher Level only)",
     "Why elements give colours",
-    "Flame test method (investigation)",
+    "Flame test: aim, variables and equipment (investigation)",
+    "Flame test: method (investigation)",
+    "Flame test: safety, conclusion and diagrams (investigation)",
     "Flame colours",
     "Line emission spectra",
+    "Spectra of sodium, strontium and copper, and uses",
     "Electrons in main energy levels",
+    "Electron arrangements of the first 20 elements: examples",
+    "Examples continued: potassium and calcium, and the sodium diagram",
     "Stable configurations and ions",
     "Sublevels and orbitals (Higher Level only)",
+    "Which sublevels each level has, and the filling order (Higher Level only)",
     "Filling rules (Higher Level only)",
-    "Writing configurations to element 36 (Higher Level only)",
+    "Writing configurations up to calcium (Higher Level only)",
+    "Writing configurations from scandium to krypton (Higher Level only)",
+    "Exceptions: chromium and copper (Higher Level only)",
+    "Configurations of ions (Higher Level only)",
     "Shapes of s and p orbitals (Higher Level only)"
    ],
    "keywords": "Nucleus, Main energy level, Orbital, Sublevel, Bohr model, Wave-particle duality, Electron transition, Ground state, Excited state, Photon, Quantised energy, Planck's constant (h), Frequency, Line spectrum, Balmer series, Flame test, Non-luminous flame, Line emission spectrum, Spectroscope, Primary data, Secondary data, Volatile, Cobalt-blue glass, Electron configuration, Valence electrons, Noble-gas configuration, Isoelectronic, Aufbau principle, Pauli exclusion principle, Hund's rule, Octet",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/atomic-structure-the-bohr-and-orbital-models/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -142,97 +153,129 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Chemistry · Atomic Structure: The Bohr and Orbital Models</span>The orbital model and electronic structure</h1>
-        <p class="np-meta">15 sections · 31 key terms · Syllabus 1.2.2, 1.2.3, 1.2.4, 1.2.5</p>
+        <p class="np-meta">26 sections · 31 key terms · Syllabus 1.2.2, 1.2.3, 1.2.4, 1.2.5</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-atom-in-the-orbital-model">The atom in the orbital model</a></li><li><a href="#the-orbital-model-compared-with-the-bohr-model">The orbital model compared with the Bohr model</a></li><li><a href="#energy-levels-and-states-higher-level-only">Energy levels and states (Higher Level only)</a></li><li><a href="#electron-transitions-and-photons-higher-level-only">Electron transitions and photons (Higher Level only)</a></li><li><a href="#the-hydrogen-emission-spectrum-higher-level-only">The hydrogen emission spectrum (Higher Level only)</a></li><li><a href="#why-elements-give-colours">Why elements give colours</a></li><li><a href="#flame-test-method-investigation">Flame test method (investigation)</a></li><li><a href="#flame-colours">Flame colours</a></li><li><a href="#line-emission-spectra">Line emission spectra</a></li><li><a href="#electrons-in-main-energy-levels">Electrons in main energy levels</a></li><li><a href="#stable-configurations-and-ions">Stable configurations and ions</a></li><li><a href="#sublevels-and-orbitals-higher-level-only">Sublevels and orbitals (Higher Level only)</a></li><li><a href="#filling-rules-higher-level-only">Filling rules (Higher Level only)</a></li><li><a href="#writing-configurations-to-element-36-higher-level">Writing configurations to element 36 (Higher Level only)</a></li><li><a href="#shapes-of-s-and-p-orbitals-higher-level-only">Shapes of s and p orbitals (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-atom-in-the-orbital-model">The atom in the orbital model</a></li><li><a href="#the-orbital-model-compared-with-the-bohr-model">The orbital model compared with the Bohr model</a></li><li><a href="#energy-levels-and-states-higher-level-only">Energy levels and states (Higher Level only)</a></li><li><a href="#electron-transitions-and-photons-higher-level-only">Electron transitions and photons (Higher Level only)</a></li><li><a href="#how-the-hydrogen-emission-spectrum-is-produced">How the hydrogen emission spectrum is produced (Higher Level only)</a></li><li><a href="#the-balmer-series-and-visible-lines-higher-level">The Balmer series and visible lines (Higher Level only)</a></li><li><a href="#other-series-and-the-spacing-of-lines-higher">Other series and the spacing of lines (Higher Level only)</a></li><li><a href="#why-elements-give-colours">Why elements give colours</a></li><li><a href="#flame-test-aim-variables-and-equipment">Flame test: aim, variables and equipment (investigation)</a></li><li><a href="#flame-test-method-investigation">Flame test: method (investigation)</a></li><li><a href="#flame-test-safety-conclusion-and-diagrams">Flame test: safety, conclusion and diagrams (investigation)</a></li><li><a href="#flame-colours">Flame colours</a></li><li><a href="#line-emission-spectra">Line emission spectra</a></li><li><a href="#spectra-of-sodium-strontium-and-copper-and-uses">Spectra of sodium, strontium and copper, and uses</a></li><li><a href="#electrons-in-main-energy-levels">Electrons in main energy levels</a></li><li><a href="#electron-arrangements-of-the-first-20-elements">Electron arrangements of the first 20 elements: examples</a></li><li><a href="#examples-continued-potassium-and-calcium-and-the">Examples continued: potassium and calcium, and the sodium diagram</a></li><li><a href="#stable-configurations-and-ions">Stable configurations and ions</a></li><li><a href="#sublevels-and-orbitals-higher-level-only">Sublevels and orbitals (Higher Level only)</a></li><li><a href="#which-sublevels-each-level-has-and-the-filling">Which sublevels each level has, and the filling order (Higher Level only)</a></li><li><a href="#filling-rules-higher-level-only">Filling rules (Higher Level only)</a></li><li><a href="#writing-configurations-up-to-calcium-higher-level">Writing configurations up to calcium (Higher Level only)</a></li><li><a href="#writing-configurations-from-scandium-to-krypton">Writing configurations from scandium to krypton (Higher Level only)</a></li><li><a href="#exceptions-chromium-and-copper-higher-level-only">Exceptions: chromium and copper (Higher Level only)</a></li><li><a href="#configurations-of-ions-higher-level-only">Configurations of ions (Higher Level only)</a></li><li><a href="#shapes-of-s-and-p-orbitals-higher-level-only">Shapes of s and p orbitals (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="the-atom-in-the-orbital-model">
       <h2>The atom in the orbital model</h2>
+      <p class="np-lead">The current model of the atom has a tiny nucleus at the centre and electrons arranged around it in energy levels and orbitals. Knowing these four ideas, nucleus, energy level, orbital and capacity, lets you describe any atom.</p>
       <ul>
-        <li>The nucleus is a tiny, dense, positively charged centre of the atom, containing protons and neutrons (see &quot;Atomic structure: the nuclear model&quot;).</li>
-        <li>Electrons surround the nucleus and are arranged in main energy levels, numbered n = 1, 2, 3, 4…</li>
-        <li>The main energy levels increase in energy, and in average distance from the nucleus, as n increases.</li>
-        <li>Within a main energy level, electrons occupy orbitals.</li>
+        <li>The nucleus is a tiny, dense, positively charged centre of the atom, containing protons (positive particles) and neutrons (particles with no charge). There is more on this in Atomic structure: the nuclear model.</li>
+        <li>Electrons (the negatively charged particles) surround the nucleus and are arranged in main energy levels, numbered n = 1, 2, 3, 4…</li>
+        <li>The main energy levels increase in energy, and in average distance from the nucleus, as n increases, so an electron in n = 3 has more energy and is on average further out than one in n = 1.</li>
+        <li>Within a main energy level, electrons occupy orbitals, which are the smaller regions that make up the level.</li>
         <li>An orbital is a region of space around the nucleus in which there is a high probability of finding an electron.</li>
-        <li>Each orbital can hold a maximum of two electrons.</li>
+        <li>Each orbital can hold a maximum of two electrons, so an orbital that is full is holding a pair.</li>
         <li>The maximum number of electrons in main energy level n is 2n²: 2 in n = 1, 8 in n = 2, 18 in n = 3 and 32 in n = 4.</li>
-        <li>Each main energy level is divided into sublevels made of orbitals; the sublevels and how they fill are covered below.</li>
+        <li>Each main energy level is divided into sublevels (smaller groups of orbitals within the level), made of orbitals; the sublevels and how they fill are covered later in this subsection.</li>
       </ul>
     </section>
     <section class="np-block" id="the-orbital-model-compared-with-the-bohr-model">
       <h2>The orbital model compared with the Bohr model</h2>
+      <p class="np-lead">The Bohr model, an older picture of the atom, drew electrons orbiting like planets. The orbital model keeps part of that idea but changes how we describe where an electron is.</p>
       <ul>
         <li>The Bohr model gives electrons fixed circular paths at fixed distances from the nucleus.</li>
-        <li>The orbital model gives no exact path or position for an electron, only its probability of being found in each region.</li>
-        <li>The orbital model keeps the Bohr idea of fixed energy levels.</li>
-        <li>Electrons behave both as particles and as waves, so their exact position and motion cannot both be known; the orbital model therefore describes probability.</li>
+        <li>The orbital model gives no exact path or position for an electron, only the probability of it being found in each region.</li>
+        <li>The orbital model keeps the Bohr idea of fixed energy levels, so electrons can only have certain energies.</li>
+        <li>Electrons behave both as particles and as waves, so their exact position and motion cannot both be known; the orbital model therefore describes probability instead of a path.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> the nucleus at the centre, with fuzzy regions (electron clouds) around it; label the nucleus (protons, neutrons) and the orbitals (electron density). Beside it, draw a Bohr diagram of circular shells for comparison.</li>
       </ul>
     </section>
     <section class="np-block" id="energy-levels-and-states-higher-level-only">
       <h2>Energy levels and states (Higher Level only)</h2>
+      <p class="np-lead">In hydrogen, the single electron cannot have just any energy. This is the idea behind the hydrogen spectrum, and it gives two terms, ground state and excited state, that you must be able to distinguish.</p>
       <ul>
         <li>The electron in a hydrogen atom can exist only in certain allowed energy levels, n = 1, 2, 3…, so its energy is quantised: it can take only certain fixed values.</li>
         <li>The ground state is the lowest energy level available to an electron, which is n = 1 for hydrogen.</li>
-        <li>An excited state is any higher energy level, reached when the atom absorbs energy, for example from heat or an electric discharge.</li>
-        <li>Excited states are unstable, and the electron soon falls back to a lower level.</li>
+        <li>An excited state is any higher energy level, reached when the atom absorbs energy, for example from heat or an electric discharge (a current passed through a gas).</li>
+        <li>Excited states are unstable, so the electron soon falls back to a lower level.</li>
       </ul>
     </section>
     <section class="np-block" id="electron-transitions-and-photons-higher-level-only">
       <h2>Electron transitions and photons (Higher Level only)</h2>
+      <p class="np-lead">When an excited electron drops to a lower level, the atom has to get rid of the energy difference. It does so as light, and the equation Em − En = hf links the size of the drop to the light given out.</p>
       <ul>
         <li>An electron transition is a jump of an electron from one energy level to another.</li>
         <li>When an electron falls from a higher level (energy Em) to a lower level (energy En), the energy difference is emitted as a photon, a packet of light energy.</li>
-        <li>The photon's energy is related to its frequency by Em − En = hf, where h is Planck's constant, 6.626 × 10⁻³⁴ J s, and f is the frequency in hertz (s⁻¹).</li>
+        <li>The photon's energy is related to its frequency (the number of wave cycles per second) by Em − En = hf, where h is Planck's constant, 6.626 × 10⁻³⁴ J s, and f is the frequency in hertz (s⁻¹).</li>
         <li>Light is emitted when electrons fall to lower levels; when electrons jump up to higher levels they absorb energy instead.</li>
         <li>Because the energy levels are fixed, each transition has one definite energy difference, so it emits light of one definite frequency, seen as one line of one colour.</li>
         <li>A larger energy gap gives light of higher frequency and shorter wavelength.</li>
       </ul>
     </section>
-    <section class="np-block" id="the-hydrogen-emission-spectrum-higher-level-only">
-      <h2>The hydrogen emission spectrum (Higher Level only)</h2>
+    <section class="np-block" id="how-the-hydrogen-emission-spectrum-is-produced">
+      <h2>How the hydrogen emission spectrum is produced (Higher Level only)</h2>
+      <p class="np-lead">An emission spectrum is the pattern of light an element gives out when its atoms are excited. Hydrogen's pattern is separate lines, and that is direct evidence for fixed energy levels.</p>
       <ul>
-        <li>An emission spectrum is produced by passing an electric discharge through hydrogen gas at low pressure and viewing the light through a spectroscope or diffraction grating.</li>
+        <li>An emission spectrum is produced by passing an electric discharge through hydrogen gas at low pressure and viewing the light through a spectroscope (an instrument that splits light into its colours) or diffraction grating.</li>
         <li>It is a line spectrum: separate bright coloured lines on a dark background, not the continuous band of colours produced by white light.</li>
         <li>Each line corresponds to one transition from a higher energy level to a lower one.</li>
+        <li>A continuous spectrum would be seen if the electron could have any energy, so the line spectrum is evidence that energy levels are fixed.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-balmer-series-and-visible-lines-higher-level">
+      <h2>The Balmer series and visible lines (Higher Level only)</h2>
+      <p class="np-lead">The lines of hydrogen fall into groups called series, named by the level the electrons fall to. The visible lines are the Balmer series, and each colour comes from a different starting level.</p>
+      <ul>
         <li>The visible lines form the Balmer series, made by electrons falling to n = 2.</li>
         <li>Red line, 656 nm: the electron falls from n = 3 to n = 2.</li>
         <li>Blue-green line, 486 nm: the electron falls from n = 4 to n = 2.</li>
         <li>Blue-violet line, 434 nm: the electron falls from n = 5 to n = 2.</li>
         <li>Violet line, 410 nm: the electron falls from n = 6 to n = 2.</li>
-        <li>Transitions down to n = 1 form the Lyman series, which lies in the ultraviolet.</li>
-        <li>Transitions down to n = 3 form the Paschen series, which lies in the infrared.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="other-series-and-the-spacing-of-lines-higher">
+      <h2>Other series and the spacing of lines (Higher Level only)</h2>
+      <p class="np-lead">Falls to levels other than n = 2 give lines outside the visible region. The spacing of the lines also reflects how the levels are spaced.</p>
+      <ul>
+        <li>Transitions down to n = 1 form the Lyman series, which lies in the ultraviolet (light of higher energy than visible light).</li>
+        <li>Transitions down to n = 3 form the Paschen series, which lies in the infrared (light of lower energy than visible light).</li>
         <li>The lines get closer together at higher energy, because the energy levels themselves get closer together further from the nucleus.</li>
-        <li>A continuous spectrum would be seen if the electron could have any energy, so the line spectrum is evidence that energy levels are fixed.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> an energy-level diagram with levels n = 1 to 6, spaced more closely going up; downward arrows to n = 2 labelled with the four visible lines, plus arrows to n = 1 (ultraviolet) and n = 3 (infrared). Beside it, sketch the line spectrum with the four visible lines labelled.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> an energy-level diagram with levels n = 1 to 6, spaced more closely going up; downward arrows to n = 2 labelled with the four visible lines, plus arrows to n = 1 (ultraviolet) and n = 3 (infrared).</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> beside it, sketch the line spectrum with the four visible lines labelled.</li>
       </ul>
     </section>
     <section class="np-block" id="why-elements-give-colours">
       <h2>Why elements give colours</h2>
+      <p class="np-lead">Hydrogen's lines come from electrons changing level. The same thing happens in every element, which is why heating a compound in a flame makes a colour you can use to identify it.</p>
       <ul>
         <li>Heating an atom in a flame gives energy to its electrons, which move up to higher energy levels.</li>
         <li>The electrons fall back to lower levels and give out the energy as light.</li>
         <li>Each element has its own set of energy levels, so it gives out its own colours of light, which identifies the element.</li>
       </ul>
     </section>
-    <section class="np-block" id="flame-test-method-investigation">
-      <h2>Flame test method (investigation)</h2>
+    <section class="np-block" id="flame-test-aim-variables-and-equipment">
+      <h2>Flame test: aim, variables and equipment (investigation)</h2>
+      <p class="np-lead">A flame test identifies a metal from the colour its salt gives to a flame. A fair test needs the right equipment, and everything except the metal kept the same.</p>
       <ul>
         <li>Aim: to identify the metal in a salt from the colour it gives to a flame.</li>
         <li>Equipment: Bunsen burner; platinum or nichrome wire loop (or wooden splints soaked overnight in deionised water); watch glasses; concentrated hydrochloric acid; samples of the chlorides of the six metals (lithium, sodium, potassium, copper, barium and strontium); deionised water.</li>
-        <li>Independent variable: the metal in the salt being tested.</li>
-        <li>Dependent variable: the colour of the flame.</li>
+        <li>Independent variable (the one you change): the metal in the salt being tested.</li>
+        <li>Dependent variable (the one you observe): the colour of the flame.</li>
         <li>Controlled variables: the same flame, the same amount of salt on the wire, and the same cleaning procedure before every test.</li>
         <li>Control: a clean wire with no salt on it, held in the flame, gives no colour, so any colour seen with a salt comes from the salt.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="flame-test-method-investigation">
+      <h2>Flame test: method (investigation)</h2>
+      <p class="np-lead">The method is four steps, repeated for each salt. The cleaning step matters most, because leftover salt from a previous test would colour the flame and give a wrong result.</p>
+      <ul>
         <li>1. Clean the wire by dipping it in concentrated hydrochloric acid and holding it in the hottest part of a non-luminous (blue) Bunsen flame, with the air hole open, until it gives no colour.</li>
-        <li>2. Dip the wire in the acid again, then into the salt so that a little sticks to it; chlorides are used because they are volatile.</li>
+        <li>2. Dip the wire in the acid again, then into the salt so that a little sticks to it; chlorides are used because they are volatile (they vaporise easily in the flame).</li>
         <li>3. Hold the wire at the edge of the non-luminous flame and note the colour.</li>
         <li>4. Clean the wire again before testing the next salt; if splints are used, use a different splint for each salt.</li>
         <li>Repeats: repeat each test to confirm the colour observed.</li>
         <li>Viewing potassium through cobalt-blue glass filters out the yellow light from any sodium impurity, so the lilac colour can be seen.</li>
-        <li>Safety: wear goggles.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="flame-test-safety-conclusion-and-diagrams">
+      <h2>Flame test: safety, conclusion and diagrams (investigation)</h2>
+      <p class="np-lead">The chemicals and the hot wire are hazards, and the result only means something when it is compared with known colours. Each piece of apparatus also needs a labelled diagram.</p>
+      <ul>
+        <li>Safety: wear goggles, so that no splash or spark reaches the eyes.</li>
         <li>Safety: concentrated hydrochloric acid is corrosive, so wear gloves and use a small volume.</li>
         <li>Safety: barium salts are toxic, so wash hands after handling them and do not ingest them.</li>
-        <li>Safety: keep the hot wire away from the skin.</li>
+        <li>Safety: keep the hot wire away from the skin, because it can burn.</li>
         <li>Conclusion: a flame colour that matches a reference colour in the list of flame colours below identifies the metal in the salt.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a Bunsen burner with a non-luminous (blue) flame, and a wire loop holding the salt at the edge of the flame; label the air hole, the non-luminous flame and the wire loop.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a wooden splint loaded with salt, held at the edge of the flame; label the splint and the salt.</li>
@@ -241,9 +284,10 @@
     </section>
     <section class="np-block" id="flame-colours">
       <h2>Flame colours</h2>
+      <p class="np-lead">Each of the six metals gives its own flame colour. Learn the colour for each, and note the one pair that look alike.</p>
       <ul>
-        <li>Lithium: crimson red.</li>
-        <li>Sodium: bright yellow-orange; the colour is persistent.</li>
+        <li>Lithium: crimson red, which is why it is easily confused with strontium.</li>
+        <li>Sodium: bright yellow-orange; the colour is persistent (it lasts and is strong).</li>
         <li>Potassium: lilac (pale purple).</li>
         <li>Copper: blue-green.</li>
         <li>Barium: pale (apple) green.</li>
@@ -251,16 +295,23 @@
         <li>Lithium and strontium are both red and are hard to tell apart by eye, so their line spectra are used to distinguish them.</li>
       </ul>
     </section>
-    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 31 flashcards on The orbital model and electronic structure are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="line-emission-spectra">
       <h2>Line emission spectra</h2>
+      <p class="np-lead">A flame colour is a mix of light of several wavelengths. Splitting the light with a spectroscope separates it into lines, which gives a more precise way to identify an element.</p>
       <ul>
         <li>A spectroscope splits the light from a flame or electric discharge into its separate colours.</li>
         <li>Each element gives a line emission spectrum: a pattern of bright lines at specific wavelengths on a dark background, unique to that element like a fingerprint.</li>
-        <li>To identify an element, compare the lines from an unknown sample, obtained as primary data from a spectroscope or as secondary data such as a published spectrum, with reference spectra of known elements.</li>
+        <li>To identify an element, compare the lines from an unknown sample, obtained as primary data (your own measurements) from a spectroscope or as secondary data (from another source) such as a published spectrum, with reference spectra of known elements.</li>
         <li>A match of all the lines identifies the element.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 31 flashcards on The orbital model and electronic structure are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="spectra-of-sodium-strontium-and-copper-and-uses">
+      <h2>Spectra of sodium, strontium and copper, and uses</h2>
+      <p class="np-lead">The syllabus names three elements whose line spectra you must be able to use. Their lines explain the flame colours seen, and the same idea is applied in stars and fireworks.</p>
+      <ul>
         <li>Sodium: two very close bright yellow lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its yellow flame.</li>
-        <li>Strontium: several lines, strongest in the red.</li>
+        <li>Strontium: several lines, strongest in the red, so its flame looks red.</li>
         <li>Copper: lines mainly in the green, giving its blue-green flame.</li>
         <li>Line spectra are used to identify elements in samples and in stars.</li>
         <li>Fireworks use metal salts for their colours: strontium for red, barium for green, sodium for yellow and copper for blue-green.</li>
@@ -268,9 +319,18 @@
     </section>
     <section class="np-block" id="electrons-in-main-energy-levels">
       <h2>Electrons in main energy levels</h2>
+      <p class="np-lead">For the first 20 elements, you can write an atom's electrons as a list of numbers, one for each main energy level. The electrons fill from the inside out.</p>
       <ul>
-        <li>Electrons fill the lowest energy levels available first.</li>
+        <li>Electrons fill the lowest energy levels available first, because that is the most stable arrangement.</li>
         <li>For elements 1 to 20, the first main energy level holds up to 2 electrons, the second up to 8 and the third up to 8; the fourth level starts to fill at potassium.</li>
+        <li>The outer-shell (valence) electrons, those in the outermost occupied level, determine the chemical properties of an element.</li>
+        <li>Elements in the same group have the same number of outer electrons, which is why they have similar properties.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="electron-arrangements-of-the-first-20-elements">
+      <h2>Electron arrangements of the first 20 elements: examples</h2>
+      <p class="np-lead">Write the number of electrons in each main energy level, from the inside out, separated by commas. These ten examples show the pattern.</p>
+      <ul>
         <li>Hydrogen (H) 1.</li>
         <li>Helium (He) 2.</li>
         <li>Carbon (C) 2,4.</li>
@@ -279,17 +339,22 @@
         <li>Magnesium (Mg) 2,8,2.</li>
         <li>Chlorine (Cl) 2,8,7.</li>
         <li>Argon (Ar) 2,8,8.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="examples-continued-potassium-and-calcium-and-the">
+      <h2>Examples continued: potassium and calcium, and the sodium diagram</h2>
+      <p class="np-lead">Potassium and calcium show the fourth level beginning to fill, and a shell diagram is a way to draw an arrangement.</p>
+      <ul>
         <li>Potassium (K) 2,8,8,1.</li>
         <li>Calcium (Ca) 2,8,8,2.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a Bohr-style shell diagram for sodium; label the nucleus as 11 protons and 12 neutrons, and label the shells holding 2, 8 and 1 electrons.</li>
-        <li>The outer-shell (valence) electrons determine the chemical properties of an element.</li>
-        <li>Elements in the same group have the same number of outer electrons.</li>
       </ul>
     </section>
     <section class="np-block" id="stable-configurations-and-ions">
       <h2>Stable configurations and ions</h2>
+      <p class="np-lead">Atoms with a full outer energy level are stable. Many atoms reach one by losing or gaining electrons, which turns them into ions (charged particles).</p>
       <ul>
-        <li>A stable electronic configuration has a full outer energy level, as in the noble gases: helium 2, neon 2,8 and argon 2,8,8.</li>
+        <li>A stable electronic configuration has a full outer energy level, as in the noble gases (the very unreactive elements in group 18): helium 2, neon 2,8 and argon 2,8,8.</li>
         <li>Atoms usually reach a full outer level of eight electrons (an octet), or two for the first level.</li>
         <li>Metals in groups 1, 2 and 13 lose electrons to form positive ions with a noble-gas configuration: Na⁺ 2,8; Mg²⁺ 2,8; Al³⁺ 2,8.</li>
         <li>Potassium and calcium ions also have noble-gas configurations: K⁺ 2,8,8; Ca²⁺ 2,8,8.</li>
@@ -300,13 +365,20 @@
     </section>
     <section class="np-block" id="sublevels-and-orbitals-higher-level-only">
       <h2>Sublevels and orbitals (Higher Level only)</h2>
+      <p class="np-lead">A main energy level is split into sublevels, and each sublevel is made of orbitals. The type of sublevel decides how many orbitals it has and so how many electrons it holds.</p>
       <ul>
         <li>A sublevel is a subdivision of a main energy level, made of orbitals of equal energy; the sublevels are s, p, d and f.</li>
-        <li>An s sublevel has 1 orbital, holding 2 electrons.</li>
-        <li>A p sublevel has 3 orbitals, holding 6 electrons.</li>
-        <li>A d sublevel has 5 orbitals, holding 10 electrons.</li>
-        <li>Level 1 contains 1s only.</li>
-        <li>Level 2 contains 2s and 2p.</li>
+        <li>An s sublevel has 1 orbital, holding 2 electrons, because each orbital holds 2.</li>
+        <li>A p sublevel has 3 orbitals, holding 6 electrons, because each orbital holds 2.</li>
+        <li>A d sublevel has 5 orbitals, holding 10 electrons, because 5 × 2 = 10.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="which-sublevels-each-level-has-and-the-filling">
+      <h2>Which sublevels each level has, and the filling order (Higher Level only)</h2>
+      <p class="np-lead">The higher the main energy level, the more types of sublevel it contains. The sublevels fill in order of increasing energy, and this order has a surprise at 4s and 3d.</p>
+      <ul>
+        <li>Level 1 contains 1s only, so it holds just 2 electrons.</li>
+        <li>Level 2 contains 2s and 2p, so it holds 2 + 6 = 8 electrons.</li>
         <li>Level 3 contains 3s, 3p and 3d.</li>
         <li>Level 4 contains 4s, 4p, 4d and 4f.</li>
         <li>The order of filling, from lowest to highest energy, is 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p.</li>
@@ -315,29 +387,49 @@
     </section>
     <section class="np-block" id="filling-rules-higher-level-only">
       <h2>Filling rules (Higher Level only)</h2>
+      <p class="np-lead">Three rules decide how electrons are placed in orbitals. Together they let you draw an orbital (box) diagram and count unpaired electrons.</p>
       <ul>
         <li>Aufbau principle: the filling rule above, applied to orbitals; electrons occupy the lowest-energy orbital available first.</li>
-        <li>Pauli exclusion principle: an orbital holds at most two electrons, and they must have opposite spins, shown as ↑↓.</li>
+        <li>Pauli exclusion principle: an orbital holds at most two electrons, and they must have opposite spins (a property of the electron, like turning in opposite directions), shown as ↑↓.</li>
         <li>Hund's rule: when filling orbitals of equal energy, such as the three 2p orbitals, electrons occupy them singly with parallel spins before any pairing occurs.</li>
         <li>Orbital (box) diagrams show one box per orbital, with arrows for electrons.</li>
-        <li>Nitrogen: 1s ↑↓; 2s ↑↓; 2p ↑ ↑ ↑, giving three unpaired electrons.</li>
-        <li>Oxygen: 1s ↑↓; 2s ↑↓; 2p ↑↓ ↑ ↑, giving two unpaired electrons.</li>
+        <li>Nitrogen: 1s ↑↓; 2s ↑↓; 2p ↑ ↑ ↑, giving three unpaired electrons (electrons alone in an orbital).</li>
+        <li>Oxygen: 1s ↑↓; 2s ↑↓; 2p ↑↓ ↑ ↑, giving two unpaired electrons, because its fourth 2p electron has to pair up with one already in an orbital.</li>
       </ul>
     </section>
-    <section class="np-block" id="writing-configurations-to-element-36-higher-level">
-      <h2>Writing configurations to element 36 (Higher Level only)</h2>
+    <section class="np-block" id="writing-configurations-up-to-calcium-higher-level">
+      <h2>Writing configurations up to calcium (Higher Level only)</h2>
+      <p class="np-lead">The s, p, d notation writes each sublevel followed by its number of electrons as a superscript. Up to calcium the sublevels simply fill in the order given above.</p>
       <ul>
         <li>Notation writes each sublevel followed by its number of electrons as a superscript: sodium 1s² 2s² 2p⁶ 3s¹.</li>
         <li>Chlorine: 1s² 2s² 2p⁶ 3s² 3p⁵.</li>
-        <li>Calcium: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s².</li>
+        <li>Calcium: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s², with 4s filling before 3d because 4s is lower in energy.</li>
         <li>Beyond calcium the 3d sublevel fills.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="writing-configurations-from-scandium-to-krypton">
+      <h2>Writing configurations from scandium to krypton (Higher Level only)</h2>
+      <p class="np-lead">Once 3d starts to fill, the configurations get longer. The 4s sublevel fills before 3d, but the configuration is written with the levels in order.</p>
+      <ul>
         <li>Iron: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s², written in level order rather than filling order.</li>
         <li>Bromine: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁵.</li>
         <li>Krypton, element 36, ends 3d¹⁰ 4s² 4p⁶.</li>
         <li>Noble-gas shorthand replaces the configuration of the previous noble gas with its symbol in square brackets: potassium [Ar] 4s¹; iron [Ar] 3d⁶ 4s².</li>
+      </ul>
+    </section>
+    <section class="np-block" id="exceptions-chromium-and-copper-higher-level-only">
+      <h2>Exceptions: chromium and copper (Higher Level only)</h2>
+      <p class="np-lead">Two elements do not follow the filling order exactly. One electron moves from 4s into 3d, because a half-full or full d sublevel is more stable.</p>
+      <ul>
         <li>Chromium is an exception: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹.</li>
         <li>Copper is an exception: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹.</li>
         <li>The chromium and copper exceptions occur because a half-full or full d sublevel is especially stable.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="configurations-of-ions-higher-level-only">
+      <h2>Configurations of ions (Higher Level only)</h2>
+      <p class="np-lead">To write an ion, take the atom's configuration and remove or add electrons at the outermost sublevel. The result is usually a stable configuration, with full sublevels.</p>
+      <ul>
         <li>Ions, excluding transition metal ions, are written by removing or adding electrons from the outermost sublevel: Na⁺ 1s² 2s² 2p⁶.</li>
         <li>Chloride ion: Cl⁻ 1s² 2s² 2p⁶ 3s² 3p⁶.</li>
         <li>Bromide ion: Br⁻ 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁶.</li>
@@ -347,9 +439,10 @@
     </section>
     <section class="np-block" id="shapes-of-s-and-p-orbitals-higher-level-only">
       <h2>Shapes of s and p orbitals (Higher Level only)</h2>
+      <p class="np-lead">An orbital's shape shows where the electron is most likely to be found. You need only the s and p shapes.</p>
       <ul>
         <li>An s orbital is spherical and centred on the nucleus.</li>
-        <li>The 2s orbital is larger than the 1s orbital.</li>
+        <li>The 2s orbital is larger than the 1s orbital, because it belongs to a higher energy level, further from the nucleus.</li>
         <li>A p orbital is dumbbell-shaped, with two lobes on either side of the nucleus.</li>
         <li>The three p orbitals in a sublevel, px, py and pz, lie at right angles to each other along the x, y and z axes, and have equal energy.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a sphere labelled s, and three dumbbells along the x, y and z axes labelled px, py and pz.</li>

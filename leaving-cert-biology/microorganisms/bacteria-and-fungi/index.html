@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Bacteria and fungi Notes | barebones</title>
-<meta name="description" content="Leaving Cert Biology notes: Bacteria and fungi. Microorganisms are organisms too small to be seen without a microscope, e.g. bacteria, many fungi (such as…" />
+<meta name="description" content="Leaving Cert Biology notes: Bacteria and fungi. Microorganisms are living things so small that you need a microscope to see them. Bacteria and fungi matter…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/microorganisms/bacteria-and-fungi/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/microorganisms/bacteria-and-fungi/" />
 <meta property="og:title" content="Leaving Cert Biology: Bacteria and fungi Notes | barebones" />
-<meta property="og:description" content="Leaving Cert Biology notes: Bacteria and fungi. Microorganisms are organisms too small to be seen without a microscope, e.g. bacteria, many fungi (such as…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Bacteria and fungi. Microorganisms are living things so small that you need a microscope to see them. Bacteria and fungi matter…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/microorganisms/bacteria-and-fungi/#notes",
    "name": "Bacteria and fungi: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Bacteria and fungi. Microorganisms are organisms too small to be seen without a microscope, e.g. bacteria, many fungi (such as…",
+   "description": "Leaving Cert Biology notes: Bacteria and fungi. Microorganisms are living things so small that you need a microscope to see them. Bacteria and fungi matter…",
    "url": "https://barebones.ie/leaving-cert-biology/microorganisms/bacteria-and-fungi/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -84,19 +84,26 @@
    },
    "teaches": [
     "Microorganisms in nutrient cycling",
-    "The bacterial cell",
-    "Bacterial shapes, reproduction and endospores",
-    "Nutrition of bacteria",
+    "The bacterial cell: outer layers",
+    "The bacterial cell: inside the cell",
+    "The bacterial cell: moving, attaching and drawing it",
+    "Bacterial shapes",
+    "Bacterial reproduction and endospores",
+    "Nutrition of bacteria: autotrophs",
+    "Nutrition of bacteria: heterotrophs and oxygen needs",
     "Fungi in general",
-    "Rhizopus",
+    "Yeasts",
+    "Rhizopus: structure",
+    "Rhizopus: spores, nutrition and diagram",
     "Nutrition of fungi",
-    "Distinguishing bacteria and fungi"
+    "Distinguishing bacteria and fungi: cell structure",
+    "Distinguishing bacteria and fungi: nutrition, reproduction, treatment and similarities"
    ],
    "keywords": "Microorganism, Decomposer, Prokaryote, Eukaryote, Autotroph, Heterotroph, Saprophyte, Parasite, Mutualism, Peptidoglycan, Capsule, Nucleoid, Plasmid, Flagellum, Pilus, Binary fission, Endospore, Obligate anaerobe, Facultative anaerobe, Hypha, Mycelium, Chitin, Budding, Stolon, Rhizoid, Sporangium, Columella",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/microorganisms/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -135,137 +142,174 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Microorganisms</span>Bacteria and fungi</h1>
-        <p class="np-meta">8 sections · 27 key terms · Syllabus 3.2.1</p>
+        <p class="np-meta">15 sections · 27 key terms · Syllabus 3.2.1</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#microorganisms-in-nutrient-cycling">Microorganisms in nutrient cycling</a></li><li><a href="#the-bacterial-cell">The bacterial cell</a></li><li><a href="#bacterial-shapes-reproduction-and-endospores">Bacterial shapes, reproduction and endospores</a></li><li><a href="#nutrition-of-bacteria">Nutrition of bacteria</a></li><li><a href="#fungi-in-general">Fungi in general</a></li><li><a href="#rhizopus">Rhizopus</a></li><li><a href="#nutrition-of-fungi">Nutrition of fungi</a></li><li><a href="#distinguishing-bacteria-and-fungi">Distinguishing bacteria and fungi</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#microorganisms-in-nutrient-cycling">Microorganisms in nutrient cycling</a></li><li><a href="#the-bacterial-cell-outer-layers">The bacterial cell: outer layers</a></li><li><a href="#the-bacterial-cell-inside-the-cell">The bacterial cell: inside the cell</a></li><li><a href="#the-bacterial-cell-moving-attaching-and-drawing-it">The bacterial cell: moving, attaching and drawing it</a></li><li><a href="#bacterial-shapes">Bacterial shapes</a></li><li><a href="#bacterial-reproduction-and-endospores">Bacterial reproduction and endospores</a></li><li><a href="#nutrition-of-bacteria-autotrophs">Nutrition of bacteria: autotrophs</a></li><li><a href="#nutrition-of-bacteria-heterotrophs-and-oxygen">Nutrition of bacteria: heterotrophs and oxygen needs</a></li><li><a href="#fungi-in-general">Fungi in general</a></li><li><a href="#yeasts">Yeasts</a></li><li><a href="#rhizopus-structure">Rhizopus: structure</a></li><li><a href="#rhizopus-spores-nutrition-and-diagram">Rhizopus: spores, nutrition and diagram</a></li><li><a href="#nutrition-of-fungi">Nutrition of fungi</a></li><li><a href="#distinguishing-bacteria-and-fungi-cell-structure">Distinguishing bacteria and fungi: cell structure</a></li><li><a href="#distinguishing-bacteria-and-fungi-nutrition">Distinguishing bacteria and fungi: nutrition, reproduction, treatment and similarities</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="microorganisms-in-nutrient-cycling">
       <h2>Microorganisms in nutrient cycling</h2>
+      <p class="np-lead">Microorganisms are living things so small that you need a microscope to see them. Bacteria and fungi matter most for nutrient cycling, because they return the nutrients locked in dead matter to the soil.</p>
       <ul>
         <li>Microorganisms are organisms too small to be seen without a microscope, e.g. bacteria, many fungi (such as yeasts and moulds), protists and viruses.</li>
-        <li>Most microorganisms are harmless or useful; only some are pathogens (see “<a href="/leaving-cert-biology/immunity/pathogens/">Pathogens</a>”).</li>
-        <li>Bacteria and fungi are the main decomposers: they feed on dead organisms, dead leaves, dung and other wastes, breaking down complex organic compounds.</li>
+        <li>Most microorganisms are harmless or useful; only some are pathogens (organisms that cause disease). There is more on this in Pathogens.</li>
+        <li>Bacteria and fungi are the main decomposers: they feed on dead organisms, dead leaves, dung and other wastes, breaking down complex organic compounds (carbon-containing molecules made by living things).</li>
         <li>Decomposers release carbon dioxide (by respiration) and minerals such as ammonium and phosphate into the soil, where plants reuse them.</li>
-        <li>Without decomposers, nutrients would stay locked in dead matter (the cycles are in “<a href="/leaving-cert-biology/nutrient-cycling/the-carbon-cycle/">The carbon cycle</a>” and “<a href="/leaving-cert-biology/nutrient-cycling/the-nitrogen-cycle/">The nitrogen cycle</a>”).</li>
-        <li>Nitrogen-fixing bacteria convert nitrogen gas from the air into a usable form; they live free in soil or in the root nodules of legumes.</li>
-        <li>Nitrifying bacteria convert ammonium to nitrate.</li>
-        <li>Denitrifying bacteria convert nitrate to nitrogen gas.</li>
+        <li>Without decomposers, nutrients would stay locked in dead matter and plants would run out of the minerals they need to grow.</li>
+        <li>Other bacteria carry out particular steps of the nitrogen cycle. Nitrogen-fixing bacteria convert nitrogen gas from the air into a usable form; they live free in soil or in the root nodules (small swellings) of legumes.</li>
+        <li>Nitrifying bacteria convert ammonium to nitrate, a form of nitrogen that plants can take up through their roots.</li>
+        <li>Denitrifying bacteria convert nitrate back to nitrogen gas, returning nitrogen to the air.</li>
       </ul>
     </section>
-    <section class="np-block" id="the-bacterial-cell">
-      <h2>The bacterial cell</h2>
+    <section class="np-block" id="the-bacterial-cell-outer-layers">
+      <h2>The bacterial cell: outer layers</h2>
+      <p class="np-lead">Bacteria are the simplest cells you need to know. Their outer layers shape and protect the cell, and each layer has a different job.</p>
       <ul>
-        <li>Bacteria are single-celled prokaryotes: they have no nucleus and no membrane-bound organelles.</li>
-        <li>Most bacteria are about 1–10 µm long, so they are seen as tiny dots or rods under the light microscope, and their parts need the electron microscope (see “<a href="/leaving-cert-biology/the-unit-of-life-the-cell/prokaryotic-and-eukaryotic-cells/">Prokaryotic and eukaryotic cells</a>”).</li>
+        <li>Bacteria are single-celled prokaryotes, which means they have no nucleus and no membrane-bound organelles (compartments inside the cell, each wrapped in its own membrane).</li>
+        <li>Most bacteria are about 1–10 µm long, so they appear as tiny dots or rods under the light microscope, and seeing their parts needs the electron microscope.</li>
         <li>Cell wall: a rigid layer outside the membrane, made of peptidoglycan, a polymer of sugars and amino acids.</li>
-        <li>The cell wall gives the cell its shape and stops it bursting when water enters by osmosis.</li>
-        <li>Penicillin works by stopping bacteria building their cell wall (see “<a href="/leaving-cert-biology/immunity/acquired-immunity-prevention-and-treatment/">Acquired immunity, prevention and treatment</a>”).</li>
-        <li>Capsule (slime layer): a sticky layer of polysaccharide outside the wall, present in some bacteria.</li>
-        <li>The capsule protects the cell from drying out and from being engulfed by white blood cells, and helps it stick to surfaces such as teeth; bacteria with capsules are often more harmful.</li>
-        <li>Cell membrane: controls what enters and leaves the cell; the enzymes of respiration are on it, because bacteria have no mitochondria.</li>
-        <li>Cytoplasm: the jelly-like contents where most reactions take place; it contains food stores such as granules of glycogen or lipid.</li>
-        <li>Nucleoid: one circular chromosome of DNA lies free in the cytoplasm in a region called the nucleoid.</li>
-        <li>The nucleoid is not enclosed by a membrane and the DNA is not wound around histones; the chromosome carries the genes for all the cell's essential functions.</li>
+        <li>The cell wall gives the cell its shape and stops it bursting when water enters by osmosis (water moving into the cell because it is more concentrated inside).</li>
+        <li>Penicillin works by stopping bacteria building their cell wall, so the weakened cells burst. There is more on this in Acquired immunity, prevention and treatment.</li>
+        <li>Capsule (slime layer): a sticky layer of polysaccharide (a large sugar molecule) outside the wall, present in some bacteria.</li>
+        <li>The capsule protects the cell from drying out and from being engulfed (taken in and destroyed) by white blood cells, and helps it stick to surfaces such as teeth. Bacteria with capsules are often more harmful.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-bacterial-cell-inside-the-cell">
+      <h2>The bacterial cell: inside the cell</h2>
+      <p class="np-lead">Inside the wall, a bacterium has the same basic machinery as any cell, but it is not packaged in organelles. Everything floats in the cytoplasm, or sits on the membrane.</p>
+      <ul>
+        <li>Cell membrane: controls what enters and leaves the cell. The enzymes of respiration are on it, because bacteria have no mitochondria.</li>
+        <li>Cytoplasm: the jelly-like contents where most reactions take place. It contains food stores such as granules of glycogen or lipid.</li>
+        <li>Nucleoid: one circular chromosome of DNA lies free in the cytoplasm in a region called the nucleoid. Bacteria have DNA but no nucleus.</li>
+        <li>The nucleoid is not enclosed by a membrane and the DNA is not wound around histones (proteins that DNA coils around in eukaryotes). The chromosome carries the genes for all the cell's essential functions.</li>
         <li>Plasmids: small extra rings of DNA, separate from the chromosome, which copy themselves independently.</li>
-        <li>Plasmids carry a few genes that are useful in some conditions, e.g. antibiotic resistance, and can be passed from one bacterium to another, even of a different species.</li>
-        <li>Plasmids are used as vectors in genetic engineering (see “<a href="/leaving-cert-biology/genetic-engineering/genetic-engineering/">Genetic engineering</a>”).</li>
+        <li>Plasmids carry a few genes that are useful in some conditions, e.g. antibiotic resistance, and can be passed from one bacterium to another, even of a different species. Plasmids are used as vectors (carriers of new genes) in genetic engineering.</li>
         <li>Ribosomes: small (70S) ribosomes, free in the cytoplasm, where proteins are made.</li>
         <li>Bacterial 70S ribosomes are smaller than the 80S ribosomes in eukaryotic cytoplasm, which is why some antibiotics can block them without harming human cells.</li>
-        <li>Flagellum (plural flagella): a long, whip-like thread, present in some bacteria, that rotates like a propeller to move the cell, e.g. towards food.</li>
-        <li>Pili (fimbriae): short, hair-like threads on the surface of some bacteria that attach them to surfaces and host cells.</li>
-        <li>A longer sex pilus links two bacteria so that a copy of a plasmid can pass between them.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a large labelled bacterial cell (a rod) showing the capsule, cell wall, cell membrane, cytoplasm, nucleoid with its circular chromosome, plasmids, ribosomes, flagellum, pili and a food-storage granule, with a function written beside each label.</li>
       </ul>
     </section>
-    <section class="np-block" id="bacterial-shapes-reproduction-and-endospores">
-      <h2>Bacterial shapes, reproduction and endospores</h2>
+    <section class="np-block" id="the-bacterial-cell-moving-attaching-and-drawing-it">
+      <h2>The bacterial cell: moving, attaching and drawing it</h2>
+      <p class="np-lead">Some bacteria also have threads on their surface. They let the cell swim, stick to things, or swap DNA with another bacterium.</p>
+      <ul>
+        <li>Flagellum (plural flagella): a long, whip-like thread, present in some bacteria, that rotates like a propeller to move the cell, e.g. towards food.</li>
+        <li>Pili (fimbriae): short, hair-like threads on the surface of some bacteria that attach them to surfaces and host cells (the living organisms a bacterium infects).</li>
+        <li>A longer sex pilus links two bacteria so that a copy of a plasmid can pass between them.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> draw a large rod-shaped bacterium. Label capsule, cell wall, cell membrane, cytoplasm, nucleoid with circular chromosome, plasmids, ribosomes, flagellum, pili and a food-storage granule, with a function written beside each label.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="bacterial-shapes">
+      <h2>Bacterial shapes</h2>
+      <p class="np-lead">Bacteria are classified partly by shape, which you can recognise under the microscope. There are four shapes to know, each with a named example.</p>
       <ul>
         <li>Cocci (singular coccus) are spherical: Streptococcus forms chains and Staphylococcus forms clusters.</li>
         <li>Bacilli (singular bacillus) are rod-shaped, e.g. Escherichia coli.</li>
         <li>Spirilla are spiral-shaped.</li>
         <li>Vibrios are comma-shaped, e.g. Vibrio cholerae, which causes cholera.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> the shapes, each labelled: a chain of cocci, a cluster of cocci, a rod (bacillus), a spiral (spirillum) and a comma (vibrio).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="bacterial-reproduction-and-endospores">
+      <h2>Bacterial reproduction and endospores</h2>
+      <p class="np-lead">Bacteria multiply by simple splitting, which is quick and makes identical copies. When conditions turn hostile, some of them form a tough resting structure that lets them survive.</p>
+      <ul>
         <li>Bacteria reproduce asexually by binary fission: the circular chromosome is copied, the cell grows and the two copies move apart.</li>
         <li>The cell then divides in two as a new wall forms across the middle, giving two genetically identical cells.</li>
-        <li>In ideal conditions binary fission can happen as often as every 20 minutes, so populations grow very fast (see growth curves in “<a href="/leaving-cert-biology/microorganisms/microorganisms-in-industry/">Microorganisms in industry</a>”).</li>
-        <li>Variation in bacteria comes only from mutations and from genes passed on plasmids.</li>
+        <li>In ideal conditions binary fission can happen as often as every 20 minutes, so populations grow very fast. There is more on this in Microorganisms in industry.</li>
+        <li>Variation in bacteria comes only from mutations (changes in DNA) and from genes passed on plasmids, because binary fission produces identical cells.</li>
         <li>Some bacteria, e.g. Clostridium and Bacillus, form an endospore when conditions become unfavourable, such as a lack of nutrients or water.</li>
         <li>In an endospore the chromosome and a little cytoplasm are enclosed in a tough, thick wall inside the cell, and the rest of the cell breaks down.</li>
         <li>Endospores survive boiling, drying, freezing and many disinfectants for years; when conditions improve, each grows into one new active bacterium.</li>
-        <li>Endospores are why equipment is sterilised in an autoclave at 121 °C rather than by boiling, and why tetanus can be caught from soil (see “<a href="/leaving-cert-biology/immunity/pathogens/">Pathogens</a>”).</li>
-        <li>An endospore is a survival structure, not a means of reproduction: one cell gives one spore, which gives one cell.</li>
+        <li>Endospores are why equipment is sterilised in an autoclave at 121 °C rather than by boiling, and why tetanus can be caught from soil.</li>
       </ul>
     </section>
-    <section class="np-block" id="nutrition-of-bacteria">
-      <h2>Nutrition of bacteria</h2>
+    <section class="np-block" id="nutrition-of-bacteria-autotrophs">
+      <h2>Nutrition of bacteria: autotrophs</h2>
+      <p class="np-lead">Bacteria feed in many ways. Autotrophs, the first group, make their own food from simple inorganic substances, using either light or chemical energy.</p>
       <ul>
         <li>Autotrophic bacteria make their own food from simple inorganic substances such as carbon dioxide and water.</li>
         <li>Photosynthetic bacteria use light energy, e.g. cyanobacteria, which contain chlorophyll and release oxygen.</li>
         <li>Some other photosynthetic bacteria, such as purple and green sulfur bacteria, use hydrogen sulfide in place of water and release no oxygen.</li>
-        <li>Chemosynthetic bacteria get energy by oxidising inorganic chemicals instead of from light, e.g. nitrifying bacteria in soil.</li>
+        <li>Chemosynthetic bacteria get energy by oxidising inorganic chemicals (adding oxygen to them, which releases energy) instead of from light, e.g. nitrifying bacteria in soil.</li>
         <li>Nitrifying bacteria oxidise ammonium to nitrite and nitrite to nitrate, and use the energy released to make food from carbon dioxide.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="nutrition-of-bacteria-heterotrophs-and-oxygen">
+      <h2>Nutrition of bacteria: heterotrophs and oxygen needs</h2>
+      <p class="np-lead">Most bacteria are heterotrophs: they cannot make food, so they take in food made by other organisms. They also differ in whether they can live with oxygen.</p>
+      <ul>
         <li>Heterotrophic bacteria take in food made by other organisms, and most bacteria are heterotrophic.</li>
-        <li>Saprophytic bacteria feed on dead organic matter; a saprophyte (saprotroph) secretes digestive enzymes out of its cell onto the food, which is extracellular digestion.</li>
-        <li>A saprophyte then absorbs the small soluble products, e.g. sugars and amino acids, through its wall and membrane.</li>
-        <li>Saprophytic bacteria are decomposers, and they also cause food to rot.</li>
-        <li>Parasitic bacteria feed on a living host and harm it, causing disease, e.g. Mycobacterium tuberculosis, which causes tuberculosis (see “<a href="/leaving-cert-biology/immunity/pathogens/">Pathogens</a>”).</li>
-        <li>Mutualistic bacteria live with a host to the benefit of both, e.g. nitrogen-fixing bacteria in clover root nodules and bacteria in the gut (see “<a href="/leaving-cert-biology/investigating-an-ecosystem/biotic-factors-and-relationships/">Biotic factors and relationships</a>” and “<a href="/leaving-cert-biology/microorganisms/the-microbiome/">The microbiome</a>”).</li>
-        <li>Obligate aerobes need oxygen.</li>
-        <li>Obligate anaerobes are killed by oxygen, e.g. Clostridium, which is why tetanus grows in deep wounds.</li>
+        <li>Saprophytic bacteria feed on dead organic matter. A saprophyte (saprotroph) secretes digestive enzymes out of its cell onto the food, which is extracellular digestion.</li>
+        <li>A saprophyte then absorbs the small soluble products, e.g. sugars and amino acids, through its wall and membrane. Saprophytic bacteria are decomposers, and they also cause food to rot.</li>
+        <li>Parasitic bacteria feed on a living host and harm it, causing disease, e.g. Mycobacterium tuberculosis, which causes tuberculosis.</li>
+        <li>Mutualistic bacteria live with a host to the benefit of both, e.g. nitrogen-fixing bacteria in clover root nodules and bacteria in the gut.</li>
+        <li>Obligate aerobes need oxygen to respire.</li>
+        <li>Obligate anaerobes are killed by oxygen, e.g. Clostridium, which is why tetanus grows in deep wounds where oxygen cannot reach.</li>
         <li>Facultative anaerobes respire aerobically when oxygen is present and anaerobically when it is not, e.g. E. coli.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 27 flashcards on Bacteria and fungi are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="fungi-in-general">
       <h2>Fungi in general</h2>
+      <p class="np-lead">Fungi are eukaryotes that look plant-like but are not plants. Most are built from thread-like hyphae, and they spread by spores.</p>
       <ul>
         <li>Fungi are eukaryotes: each cell, or each section of hypha, has nuclei with a nuclear membrane, mitochondria and 80S ribosomes.</li>
         <li>Fungal cell walls are made of chitin, not cellulose.</li>
-        <li>Fungi have no chlorophyll, so they cannot photosynthesise; they store carbohydrate as glycogen and lipid, not starch (kingdom features in “<a href="/leaving-cert-biology/viruses-classification-and-domains-of-life/classification/">Classification</a>”).</li>
-        <li>Most fungi, such as moulds and mushrooms, are made of hyphae (singular hypha): long, branching, thread-like tubes with a wall around cytoplasm containing many nuclei.</li>
-        <li>A mass of hyphae is a mycelium.</li>
+        <li>Fungi have no chlorophyll, so they cannot photosynthesise; they store carbohydrate as glycogen and lipid, not starch.</li>
+        <li>Most fungi, such as moulds and mushrooms, are made of hyphae (singular hypha): long, branching, thread-like tubes with a wall around cytoplasm containing many nuclei. A mass of hyphae is a mycelium.</li>
         <li>Some fungi have cross-walls (septa) dividing the hyphae into cells; Rhizopus has none.</li>
         <li>Mushrooms are the reproductive structures of a mycelium that grows mostly hidden in soil or wood.</li>
-        <li>Yeasts are single-celled fungi, e.g. Saccharomyces cerevisiae (baker's and brewer's yeast), which are oval cells.</li>
-        <li>Yeasts reproduce asexually by budding: a small outgrowth grows from the parent cell, the nucleus divides by mitosis, and the bud separates as a new cell.</li>
-        <li>Yeast can respire aerobically or ferment sugar to ethanol and CO₂ (see “<a href="/leaving-cert-biology/respiration/respiration-as-a-catabolic-process/">Respiration as a catabolic process</a>”).</li>
-        <li>Fungi reproduce by spores, tiny reproductive cells released in great numbers and carried by air, water or animals.</li>
-        <li>Each spore can grow into a new mycelium on a suitable food; fungi also reproduce sexually.</li>
+        <li>Fungi reproduce by spores, tiny reproductive cells released in great numbers and carried by air, water or animals. Each spore can grow into a new mycelium on a suitable food; fungi also reproduce sexually.</li>
       </ul>
     </section>
-    <section class="np-block" id="rhizopus">
-      <h2>Rhizopus</h2>
+    <section class="np-block" id="yeasts">
+      <h2>Yeasts</h2>
+      <p class="np-lead">Yeasts are the exception among fungi, because they are not made of hyphae. Each yeast is a single cell.</p>
+      <ul>
+        <li>Yeasts are single-celled fungi, e.g. Saccharomyces cerevisiae (baker's and brewer's yeast), which are oval cells.</li>
+        <li>Yeasts reproduce asexually by budding: a small outgrowth grows from the parent cell, the nucleus divides by mitosis (copying itself to give two identical nuclei), and the bud separates as a new cell.</li>
+        <li>Yeast can respire aerobically or ferment sugar to ethanol and CO₂, which is why it is used in baking and brewing.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="rhizopus-structure">
+      <h2>Rhizopus: structure</h2>
+      <p class="np-lead">Rhizopus is a mould you can see growing on stale bread. Its body is made of different kinds of hypha, each with a job.</p>
       <ul>
         <li>Rhizopus stolonifer (black bread mould) is a common mould that grows on bread, fruit and other moist, starchy or sugary food.</li>
         <li>Its spores are everywhere in the air, which is why bread left moist and warm goes mouldy within days.</li>
-        <li>Hyphae: the mycelium is made of branched hyphae with no cross-walls, so each hypha is a continuous tube of cytoplasm with many nuclei.</li>
-        <li>The walls of the hyphae contain chitin.</li>
+        <li>Hyphae: the mycelium is made of branched hyphae with no cross-walls, so each hypha is a continuous tube of cytoplasm with many nuclei. The walls of the hyphae contain chitin.</li>
         <li>Stolons are hyphae that grow horizontally over the surface of the food, spreading the mould to new areas; the name stolonifer means “bearing stolons”.</li>
         <li>Rhizoids are short, branched, root-like hyphae that grow down into the food where a stolon touches it.</li>
         <li>Rhizoids are hyphae, not roots: they anchor the mould, secrete digestive enzymes into the food and absorb the products, not water from soil.</li>
         <li>Sporangiophores are upright hyphae that grow up from the stolons, above the rhizoids, each carrying a sporangium at its tip.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="rhizopus-spores-nutrition-and-diagram">
+      <h2>Rhizopus: spores, nutrition and diagram</h2>
+      <p class="np-lead">The upright hyphae carry the spore cases. Spores are how Rhizopus spreads, and the food it grows on is also its only source of nutrients.</p>
+      <ul>
         <li>A sporangium (plural sporangia) is a round spore case at the tip of a sporangiophore, white at first and black when ripe, which gives the mould its black, fuzzy look.</li>
         <li>Inside the sporangium, many spores form around a dome-shaped swelling at the top of the sporangiophore, the columella, which supports the sporangium.</li>
         <li>When the sporangium is ripe, its wall breaks and the spores are released and carried by air currents.</li>
         <li>Each spore that lands on moist food grows into a new hypha and mycelium; this is asexual reproduction, so the offspring are genetically identical.</li>
-        <li>Rhizopus is a saprophyte (see the block on nutrition of fungi below). Being heterotrophic, it cannot make food, so it must grow on its food.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a large labelled drawing of Rhizopus growing on bread, showing the mycelium, hyphae, stolon, rhizoids penetrating the bread, sporangiophores, sporangia (one cut open to show the spores and the columella) and spores being released.</li>
+        <li>Rhizopus is a saprophyte, feeding on dead organic matter. Being heterotrophic, it cannot make food, so it must grow on its food.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> draw Rhizopus on bread. Label mycelium, hyphae, stolon, rhizoids penetrating the bread, sporangiophores, a sporangium cut open (spores, columella) and spores being released.</li>
       </ul>
     </section>
     <section class="np-block" id="nutrition-of-fungi">
       <h2>Nutrition of fungi</h2>
+      <p class="np-lead">Fungi cannot make their own food, so every fungus feeds on organic matter made by other organisms. They differ in whether that food is dead, living or shared.</p>
       <ul>
         <li>All fungi are heterotrophic; none is autotrophic, because fungi have no chlorophyll.</li>
-        <li>Most fungi are saprophytes, feeding on dead organic matter by extracellular digestion.</li>
-        <li>Rhizopus secretes enzymes from its rhizoids and hyphae into bread: amylase digests starch to maltose and glucose.</li>
-        <li>Rhizopus also secretes proteases, which digest proteins to amino acids.</li>
+        <li>Most fungi are saprophytes, feeding on dead organic matter by extracellular digestion (digesting food outside the cell).</li>
+        <li>Rhizopus secretes enzymes from its rhizoids and hyphae into bread: amylase digests starch to maltose and glucose, and proteases digest proteins to amino acids.</li>
         <li>The soluble products diffuse back and are absorbed, then used for respiration and growth.</li>
         <li>Mushrooms and other wood- and leaf-rotting fungi are the main decomposers of the cellulose and woody material of dead plants, which most bacteria cannot break down.</li>
-        <li>Parasitic fungi feed on living hosts and harm them, e.g. athlete's foot in humans and ash dieback in ash trees (see “<a href="/leaving-cert-biology/immunity/pathogens/">Pathogens</a>”).</li>
-        <li>Mutualistic fungi live in partnership with other organisms: mycorrhizal fungi with plant roots, and the fungus in a lichen (see “<a href="/leaving-cert-biology/investigating-an-ecosystem/biotic-factors-and-relationships/">Biotic factors and relationships</a>”).</li>
+        <li>Parasitic fungi feed on living hosts and harm them, e.g. athlete's foot in humans and ash dieback in ash trees.</li>
+        <li>Mutualistic fungi live in partnership with other organisms to the benefit of both: mycorrhizal fungi with plant roots, and the fungus in a lichen.</li>
       </ul>
     </section>
-    <section class="np-block" id="distinguishing-bacteria-and-fungi">
-      <h2>Distinguishing bacteria and fungi</h2>
+    <section class="np-block" id="distinguishing-bacteria-and-fungi-cell-structure">
+      <h2>Distinguishing bacteria and fungi: cell structure</h2>
+      <p class="np-lead">Bacteria and fungi both decompose dead matter, but their cells are built very differently. These contrasts are the first set to learn, as a pair for each feature.</p>
       <ul>
         <li>Cellular nature: bacteria are prokaryotic, with no nucleus and no membrane-bound organelles; fungi are eukaryotic, with nuclei, mitochondria and other membrane-bound organelles.</li>
         <li>DNA: bacteria have one circular chromosome, not wound around histones, plus plasmids; fungi have several linear chromosomes of DNA wound around histones, inside a nucleus.</li>
@@ -273,11 +317,18 @@
         <li>Cell wall: bacteria have peptidoglycan walls; fungi have chitin walls.</li>
         <li>Organisation and size: bacteria are single cells about 1–10 µm long, which grow in colonies but each cell lives independently.</li>
         <li>Most fungi are multicellular, with hyphae that form a mycelium visible to the naked eye, although yeasts are single cells, larger than most bacteria.</li>
-        <li>Nutrition: bacteria can be autotrophic (photosynthetic or chemosynthetic) or heterotrophic (saprophytic, parasitic or mutualistic); fungi are always heterotrophic (saprophytic, parasitic or mutualistic).</li>
         <li>Food stores: bacteria store glycogen or lipid granules; fungi store glycogen and lipid, and neither stores starch.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="distinguishing-bacteria-and-fungi-nutrition">
+      <h2>Distinguishing bacteria and fungi: nutrition, reproduction, treatment and similarities</h2>
+      <p class="np-lead">The other differences are in how they feed, reproduce and respond to drugs. The groups also share some features, so a full comparison includes both.</p>
+      <ul>
+        <li>Nutrition: bacteria can be autotrophic (photosynthetic or chemosynthetic) or heterotrophic (saprophytic, parasitic or mutualistic); fungi are always heterotrophic (saprophytic, parasitic or mutualistic).</li>
         <li>Reproduction: bacteria reproduce by binary fission, and some form endospores for survival; fungi reproduce by spores (moulds) or budding (yeasts), and also sexually.</li>
         <li>Treatment of infections: antibiotics act on bacteria, targeting the peptidoglycan wall or 70S ribosomes, and not on fungi; fungal infections need antifungal drugs.</li>
-        <li>Similarities: both can be decomposers that digest food outside their cells and absorb it; both have cell walls, a cell membrane, cytoplasm, ribosomes and DNA; both include pathogens and many useful species (see “<a href="/leaving-cert-biology/microorganisms/microorganisms-in-industry/">Microorganisms in industry</a>”).</li>
+        <li>Similarities: both can be decomposers that digest food outside their cells and absorb it; both have cell walls, a cell membrane, cytoplasm, ribosomes and DNA.</li>
+        <li>Both groups include pathogens and many useful species. There is more on this in Microorganisms in industry.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Investigation: synthesising benzoic acid | Leaving Cert Chemistry Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Investigation: synthesising benzoic acid. Aim: to prepare benzoic acid by oxidising phenylmethanol (benzyl alcohol, C₆H₅CH₂OH)…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Investigation: synthesising benzoic acid. This experiment makes benzoic acid from an alcohol by oxidation (adding oxygen or…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/reactions-of-organic-compounds/investigation-synthesising-benzoic-acid/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/reactions-of-organic-compounds/investigation-synthesising-benzoic-acid/" />
 <meta property="og:title" content="Investigation: synthesising benzoic acid | Leaving Cert Chemistry Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Investigation: synthesising benzoic acid. Aim: to prepare benzoic acid by oxidising phenylmethanol (benzyl alcohol, C₆H₅CH₂OH)…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Investigation: synthesising benzoic acid. This experiment makes benzoic acid from an alcohol by oxidation (adding oxygen or…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/reactions-of-organic-compounds/investigation-synthesising-benzoic-acid/#notes",
    "name": "Investigation: synthesising benzoic acid: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Investigation: synthesising benzoic acid. Aim: to prepare benzoic acid by oxidising phenylmethanol (benzyl alcohol, C₆H₅CH₂OH)…",
+   "description": "Leaving Cert Chemistry notes: Investigation: synthesising benzoic acid. This experiment makes benzoic acid from an alcohol by oxidation (adding oxygen or…",
    "url": "https://barebones.ie/leaving-cert-chemistry/reactions-of-organic-compounds/investigation-synthesising-benzoic-acid/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -84,7 +84,8 @@
    },
    "teaches": [
     "Aim and chemistry",
-    "Oxidation and isolation",
+    "Oxidation of phenylmethanol",
+    "Isolating the crude benzoic acid",
     "What happens at the acidification stage",
     "Recrystallisation",
     "Melting point and purity",
@@ -96,7 +97,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/reactions-of-organic-compounds/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -135,64 +136,76 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Chemistry · Reactions of Organic Compounds</span>Investigation: synthesising benzoic acid</h1>
-        <p class="np-meta">8 sections · 8 key terms · Syllabus 4.2.9</p>
+        <p class="np-meta">9 sections · 8 key terms · Syllabus 4.2.9</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#aim-and-chemistry">Aim and chemistry</a></li><li><a href="#oxidation-and-isolation">Oxidation and isolation</a></li><li><a href="#what-happens-at-the-acidification-stage">What happens at the acidification stage</a></li><li><a href="#recrystallisation">Recrystallisation</a></li><li><a href="#melting-point-and-purity">Melting point and purity</a></li><li><a href="#sample-yield-calculation">Sample yield calculation</a></li><li><a href="#checking-the-permanganate-is-in-excess-higher">Checking the permanganate is in excess (Higher Level only)</a></li><li><a href="#safety">Safety</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#aim-and-chemistry">Aim and chemistry</a></li><li><a href="#oxidation-of-phenylmethanol">Oxidation of phenylmethanol</a></li><li><a href="#isolating-the-crude-benzoic-acid">Isolating the crude benzoic acid</a></li><li><a href="#what-happens-at-the-acidification-stage">What happens at the acidification stage</a></li><li><a href="#recrystallisation">Recrystallisation</a></li><li><a href="#melting-point-and-purity">Melting point and purity</a></li><li><a href="#sample-yield-calculation">Sample yield calculation</a></li><li><a href="#checking-the-permanganate-is-in-excess-higher">Checking the permanganate is in excess (Higher Level only)</a></li><li><a href="#safety">Safety</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="aim-and-chemistry">
       <h2>Aim and chemistry</h2>
+      <p class="np-lead">This experiment makes benzoic acid from an alcohol by oxidation (adding oxygen or removing hydrogen), then purifies and tests it. Knowing the chemistry first explains every colour change and step in the method.</p>
       <ul>
-        <li>Aim: to prepare benzoic acid by oxidising phenylmethanol (benzyl alcohol, C₆H₅CH₂OH) with potassium permanganate under basic conditions, to purify it by recrystallisation, and to find its melting point and percentage yield.</li>
-        <li>Phenylmethanol is a primary alcohol, so it is oxidised to the carboxylic acid; in the basic solution the acid is present as the benzoate ion, C₆H₅COO⁻.</li>
+        <li>Aim: to prepare benzoic acid by oxidising phenylmethanol (benzyl alcohol, C₆H₅CH₂OH) with potassium permanganate under basic conditions, to purify it by recrystallisation (re-dissolving and crystallising again), and to find its melting point and percentage yield.</li>
+        <li>Phenylmethanol is a primary alcohol (the OH is on a carbon bonded to only one other carbon), so it is oxidised all the way to the carboxylic acid. In the basic solution the acid is present as the benzoate ion, C₆H₅COO⁻.</li>
         <li>Equation under basic conditions: 3C₆H₅CH₂OH + 4MnO₄⁻ → 3C₆H₅COO⁻ + 4MnO₂ + OH⁻ + 4H₂O.</li>
         <li>With potassium shown: 3C₆H₅CH₂OH + 4KMnO₄ → 3C₆H₅COOK + 4MnO₂ + KOH + 4H₂O.</li>
-        <li>The permanganate is reduced to manganese(IV) oxide, MnO₂, a brown solid, so the purple solution turns brown.</li>
-        <li>The mole ratio of phenylmethanol to benzoic acid is 1 : 1.</li>
+        <li>The permanganate is reduced (gains electrons) to manganese(IV) oxide, MnO₂, a brown solid, so the purple solution turns brown. This colour change shows the oxidation is happening.</li>
+        <li>The mole ratio of phenylmethanol to benzoic acid is 1 : 1 (3 : 3 in the equation), so each mole of alcohol can give at most one mole of acid. This ratio is used in the yield calculation.</li>
         <li>Phenylmethanol is a colourless liquid; benzoic acid is a white crystalline solid.</li>
         <li>Benzoic acid (E210) and sodium benzoate (E211) are used as food preservatives.</li>
       </ul>
     </section>
-    <section class="np-block" id="oxidation-and-isolation">
-      <h2>Oxidation and isolation</h2>
+    <section class="np-block" id="oxidation-of-phenylmethanol">
+      <h2>Oxidation of phenylmethanol</h2>
+      <p class="np-lead">The first stage mixes the alcohol with an excess of oxidising agent in basic solution and heats it. Excess permanganate makes sure all the alcohol reacts.</p>
       <ul>
-        <li>Measure 2.0 cm³ of phenylmethanol with a graduated pipette (or burette) into a flask.</li>
-        <li>Its mass is volume × density, using a density of 1.04 g cm⁻³.</li>
-        <li>Add potassium permanganate solution in excess, together with sodium carbonate solution, which makes the mixture basic.</li>
-        <li>Heat under reflux, or in a boiling water bath, for about 20 minutes, swirling; the purple colour fades and a brown precipitate of MnO₂ forms.</li>
-        <li>Cool the flask.</li>
-        <li>In a fume cupboard, add concentrated hydrochloric acid and sodium sulfite solution with swirling until the brown precipitate has dissolved and the mixture is acidic.</li>
+        <li>1. Measure 2.0 cm³ of phenylmethanol with a graduated pipette (or burette), which gives small volumes accurately, into a flask.</li>
+        <li>Its mass is volume × density, using a density of 1.04 g cm⁻³. You need this mass later to find the moles for the yield.</li>
+        <li>2. Add potassium permanganate solution in excess (more than the equation needs), together with sodium carbonate solution, which makes the mixture basic.</li>
+        <li>3. Heat under reflux (boiling with a condenser fitted so vapour returns to the flask), or in a boiling water bath, for about 20 minutes, swirling. The purple colour fades and a brown precipitate of MnO₂ forms.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a flask with a condenser attached above it for reflux, or a flask standing in a beaker of boiling water.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="isolating-the-crude-benzoic-acid">
+      <h2>Isolating the crude benzoic acid</h2>
+      <p class="np-lead">After oxidation the benzoic acid is dissolved as benzoate and mixed with brown MnO₂. Acid turns it into solid benzoic acid and clears the brown solid, so the acid can be filtered off.</p>
+      <ul>
+        <li>1. Cool the flask.</li>
+        <li>2. In a fume cupboard, add concentrated hydrochloric acid and sodium sulfite solution with swirling until the brown precipitate has dissolved and the mixture is acidic.</li>
         <li>The mixture becomes colourless and white crystals of benzoic acid appear.</li>
-        <li>Cool the flask in an ice-water bath so that as much benzoic acid as possible crystallises.</li>
-        <li>Collect the crystals by suction (vacuum) filtration with a Büchner funnel and flask, and wash them with a little ice-cold water.</li>
+        <li>3. Cool the flask in an ice-water bath so that as much benzoic acid as possible crystallises, because it is less soluble in cold water.</li>
+        <li>4. Collect the crystals by suction (vacuum) filtration with a Büchner funnel and flask, and wash them with a little ice-cold water.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a Büchner funnel on a Büchner (side-arm) flask connected to a vacuum pump, with filter paper and crystals.</li>
       </ul>
     </section>
     <section class="np-block" id="what-happens-at-the-acidification-stage">
       <h2>What happens at the acidification stage</h2>
+      <p class="np-lead">Adding hydrochloric acid and sodium sulfite does three separate jobs. Each one removes a problem from the mixture.</p>
       <ul>
-        <li>The hydrochloric acid converts the soluble benzoate into benzoic acid, which is only slightly soluble in cold water and so precipitates: C₆H₅COO⁻(aq) + H⁺(aq) → C₆H₅COOH(s).</li>
-        <li>The hydrochloric acid also neutralises the excess sodium carbonate.</li>
+        <li>The hydrochloric acid converts the soluble benzoate into benzoic acid, which is only slightly soluble in cold water and so precipitates (comes out of solution as a solid): C₆H₅COO⁻(aq) + H⁺(aq) → C₆H₅COOH(s).</li>
+        <li>The hydrochloric acid also neutralises the excess sodium carbonate, the base added earlier.</li>
         <li>In acid, sodium sulfite reduces the brown MnO₂ to soluble, almost colourless Mn²⁺ ions, so the white benzoic acid is not mixed with brown solid: MnO₂ + SO₃²⁻ + 2H⁺ → Mn²⁺ + SO₄²⁻ + H₂O.</li>
         <li>The fume cupboard is needed because concentrated hydrochloric acid gives off HCl fumes, and sulfite in acid can release sulfur dioxide.</li>
       </ul>
     </section>
     <section class="np-block" id="recrystallisation">
       <h2>Recrystallisation</h2>
+      <p class="np-lead">The crude crystals still contain impurities. Recrystallisation purifies them by dissolving them in hot solvent and letting pure crystals form again on cooling, so each step is designed to keep benzoic acid in or out of solution at the right moment.</p>
       <ul>
         <li>Recrystallisation removes impurities from the crude benzoic acid: soluble salts such as KCl, NaCl and MnCl₂, and any insoluble matter.</li>
         <li>Water is a suitable solvent because benzoic acid is very soluble in hot water but only slightly soluble in cold water, while the salt impurities are soluble in both hot and cold water.</li>
-        <li>Dissolve the crude crystals in the minimum volume of boiling water, so that the solution is saturated and as much as possible crystallises on cooling.</li>
-        <li>Filter the hot solution quickly through fluted filter paper in a warmed stemless funnel, to remove insoluble impurities: fluted paper filters fast, and the warm funnel stops benzoic acid crystallising in it.</li>
-        <li>Leave the filtrate to cool slowly to room temperature, then cool it in ice; pure benzoic acid crystallises and the soluble impurities stay in solution.</li>
+        <li>1. Dissolve the crude crystals in the minimum volume of boiling water, so that the solution is saturated (holds as much solute as it can) and as much as possible crystallises on cooling.</li>
+        <li>2. Filter the hot solution quickly through fluted filter paper (folded into pleats) in a warmed stemless funnel, to remove insoluble impurities: fluted paper filters fast, and the warm funnel stops benzoic acid crystallising in it.</li>
+        <li>3. Leave the filtrate (the liquid that passes through the filter) to cool slowly to room temperature, then cool it in ice; pure benzoic acid crystallises and the soluble impurities stay in solution.</li>
         <li>Wait until cooling is complete before filtering, or crystals that are still dissolved will be lost.</li>
-        <li>Collect the crystals by suction filtration and wash them with a little ice-cold water, because warm water would dissolve them.</li>
-        <li>Dry the crystals on a clock glass in air, in a desiccator or in a low oven, then weigh them.</li>
+        <li>4. Collect the crystals by suction filtration and wash them with a little ice-cold water, because warm water would dissolve them.</li>
+        <li>5. Dry the crystals on a clock glass in air, in a desiccator (a sealed container with a drying agent) or in a low oven, then weigh them.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 8 flashcards on Investigation: synthesising benzoic acid are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="melting-point-and-purity">
       <h2>Melting point and purity</h2>
+      <p class="np-lead">A pure solid melts at one sharp temperature, but impurities change this. Measuring the melting point of the recrystallised crystals therefore tells you how pure they are.</p>
       <ul>
-        <li>Seal one end of a capillary tube, push the open end into the dry crystals, and tap the tube so the solid packs at the sealed end.</li>
+        <li>Seal one end of a capillary tube (a very thin glass tube), push the open end into the dry crystals, and tap the tube so the solid packs at the sealed end.</li>
         <li>Place the tube in a melting-point apparatus, an electrically heated metal block with a thermometer; a water bath cannot be used because benzoic acid melts above 100 °C.</li>
         <li>Heat slowly near the expected melting point, and record the temperature at which melting starts and the temperature at which it is complete, the melting range.</li>
         <li>Pure benzoic acid melts sharply at about 122 °C, over a narrow range of 1–2 °C.</li>
@@ -203,6 +216,7 @@
     </section>
     <section class="np-block" id="sample-yield-calculation">
       <h2>Sample yield calculation</h2>
+      <p class="np-lead">Percentage yield compares the mass of benzoic acid you actually made with the most the equation says you could make (the theoretical yield). The worked example below uses sample data.</p>
       <ul>
         <li>Sample data: 2.0 cm³ of phenylmethanol (density 1.04 g cm⁻³) gave 1.65 g of dry recrystallised benzoic acid.</li>
         <li>Mass of phenylmethanol = 2.00 × 1.04 = 2.08 g; M(C₆H₅CH₂OH) = 108 g mol⁻¹, so moles = 2.08 ÷ 108 = 0.0193 mol.</li>
@@ -213,14 +227,16 @@
     </section>
     <section class="np-block" id="checking-the-permanganate-is-in-excess-higher">
       <h2>Checking the permanganate is in excess (Higher Level only)</h2>
+      <p class="np-lead">The yield calculation assumes phenylmethanol is the reagent that runs out. At Higher Level you check this by calculating how much permanganate the reaction needs and comparing it with the amount used.</p>
       <ul>
         <li>From the equation, 3 mol of phenylmethanol need 4 mol of KMnO₄, so for 0.0193 mol of phenylmethanol the KMnO₄ needed = 0.0193 × 4 ÷ 3 = 0.0257 mol.</li>
         <li>M(KMnO₄) = 158 g mol⁻¹, so 0.0257 mol = 4.06 g.</li>
-        <li>Using 5.00 g (0.0316 mol) means KMnO₄ is in excess and phenylmethanol is the limiting reagent, so the yield is calculated from the phenylmethanol; see &quot;Limiting reagents&quot;.</li>
+        <li>Using 5.00 g (0.0316 mol) means KMnO₄ is in excess and phenylmethanol is the limiting reagent (the one that runs out first), so the yield is calculated from the phenylmethanol. There is more on this in Limiting reagents.</li>
       </ul>
     </section>
     <section class="np-block" id="safety">
       <h2>Safety</h2>
+      <p class="np-lead">Several chemicals in this preparation can harm skin or lungs, so protection and a fume cupboard are part of the method.</p>
       <ul>
         <li>Wear goggles and gloves: concentrated hydrochloric acid is corrosive.</li>
         <li>Potassium permanganate is an oxidising agent and stains skin, and phenylmethanol is harmful.</li>

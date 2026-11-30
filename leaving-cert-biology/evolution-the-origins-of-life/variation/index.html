@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Evolution: The Origins of Life – Variation | Leaving Cert Biology Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Evolution: The Origins of Life – Variation. Mutation is the only source of new alleles, so it is the original source of all…" />
+<meta name="description" content="Leaving Cert Biology notes: Evolution: The Origins of Life – Variation. No two members of a species are exactly alike. These differences are called…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/evolution-the-origins-of-life/variation/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/evolution-the-origins-of-life/variation/" />
 <meta property="og:title" content="Evolution: The Origins of Life – Variation | Leaving Cert Biology Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Evolution: The Origins of Life – Variation. Mutation is the only source of new alleles, so it is the original source of all…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Evolution: The Origins of Life – Variation. No two members of a species are exactly alike. These differences are called…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/evolution-the-origins-of-life/variation/#notes",
    "name": "Evolution: The Origins of Life – Variation: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Evolution: The Origins of Life – Variation. Mutation is the only source of new alleles, so it is the original source of all…",
+   "description": "Leaving Cert Biology notes: Evolution: The Origins of Life – Variation. No two members of a species are exactly alike. These differences are called…",
    "url": "https://barebones.ie/leaving-cert-biology/evolution-the-origins-of-life/variation/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -83,16 +83,20 @@
     "name": "Evolution: The Origins of Life – Variation"
    },
    "teaches": [
-    "What variation is",
+    "What variation is, and where it comes from",
+    "Discontinuous and continuous variation",
     "Variation from sexual reproduction",
-    "Variation from mutation",
+    "Mutation: the source of new alleles",
+    "Gene mutations and chromosome mutations",
+    "Effects of mutations, with lactase persistence",
+    "Which mutations are inherited",
     "Sexual reproduction and mutation compared"
    ],
    "keywords": "Variation, Genetic variation, Environmental variation, Discontinuous variation, Continuous variation, Independent assortment, Clone, Mutation, Mutagen, Somatic mutation",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/evolution-the-origins-of-life/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -131,58 +135,94 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Evolution: The Origins of Life</span>Variation</h1>
-        <p class="np-meta">4 sections · 10 key terms · Syllabus 1.5.1</p>
+        <p class="np-meta">8 sections · 10 key terms · Syllabus 1.5.1</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-variation-is">What variation is</a></li><li><a href="#variation-from-sexual-reproduction">Variation from sexual reproduction</a></li><li><a href="#variation-from-mutation">Variation from mutation</a></li><li><a href="#sexual-reproduction-and-mutation-compared">Sexual reproduction and mutation compared</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
-    <section class="np-block" id="what-variation-is">
-      <h2>What variation is</h2>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-variation-is-and-where-it-comes-from">What variation is, and where it comes from</a></li><li><a href="#discontinuous-and-continuous-variation">Discontinuous and continuous variation</a></li><li><a href="#variation-from-sexual-reproduction">Variation from sexual reproduction</a></li><li><a href="#mutation-the-source-of-new-alleles">Mutation: the source of new alleles</a></li><li><a href="#gene-mutations-and-chromosome-mutations">Gene mutations and chromosome mutations</a></li><li><a href="#effects-of-mutations-with-lactase-persistence">Effects of mutations, with lactase persistence</a></li><li><a href="#which-mutations-are-inherited">Which mutations are inherited</a></li><li><a href="#sexual-reproduction-and-mutation-compared">Sexual reproduction and mutation compared</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="what-variation-is-and-where-it-comes-from">
+      <h2>What variation is, and where it comes from</h2>
+      <p class="np-lead">No two members of a species are exactly alike. These differences are called variation, and they have two very different origins: the genes an organism inherits and the conditions it lives in.</p>
       <ul>
         <li>Variation is the differences between individuals of the same species, such as in height, eye colour, blood group or resistance to a disease.</li>
-        <li>Genetic (inherited) variation is caused by differences in alleles and genes, and can be passed to offspring.</li>
-        <li>Environmental (acquired) variation is caused by the conditions an organism lives in, e.g. a scar, a suntan, muscles built by exercise, or a plant's size in poor soil. It is not passed on through the DNA.</li>
-        <li>Most characteristics depend on both: phenotype = genotype + environment (see Key concepts of information transfer).</li>
-        <li>Only genetic variation matters for evolution, because only it can be inherited and acted on by natural selection (see The theory of evolution by natural selection).</li>
-        <li>Discontinuous variation: individuals fall into a few distinct groups with no in-between forms, e.g. the human ABO blood group, round or wrinkled pea seeds, or albinism. It is usually controlled by one or a few genes, with little effect from the environment, and is shown in a bar chart.</li>
-        <li>Continuous variation: individuals show a smooth range between two extremes, e.g. human height, mass, skin colour or leaf length. It is usually controlled by many genes together with the environment. Most individuals are near the middle, giving a bell-shaped (normal) distribution shown in a histogram.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a bar chart of the four ABO blood groups (discontinuous) beside a bell-shaped histogram of height in a class (continuous); label the axes blood group or height class, and number of people.</li>
+        <li>Genetic (inherited) variation is caused by differences in alleles (the different versions of a gene) and genes, so it can be passed to offspring in the DNA.</li>
+        <li>Environmental (acquired) variation is caused by the conditions an organism lives in, e.g. a scar, a suntan, muscles built by exercise, or a plant's size in poor soil. It is not passed on through the DNA, so a parent's exercised muscles do not appear in its children.</li>
+        <li>Most characteristics depend on both causes: phenotype (the observable trait) = genotype (the alleles an organism carries) + environment. For example, height is set by genes but also depends on diet.</li>
+        <li>Only genetic variation matters for evolution, because only it can be inherited and acted on by natural selection (the survival and reproduction of the best-suited individuals).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="discontinuous-and-continuous-variation">
+      <h2>Discontinuous and continuous variation</h2>
+      <p class="np-lead">Traits vary in two patterns. Some sort individuals into a few clear groups, while others spread them along a smooth range. The pattern tells you how many genes are involved and how much the environment matters.</p>
+      <ul>
+        <li>Discontinuous variation: individuals fall into a few distinct groups with no in-between forms, e.g. the human ABO blood group, round or wrinkled pea seeds, or albinism (lack of pigment).</li>
+        <li>Discontinuous traits are usually controlled by one or a few genes, with little effect from the environment, so a person cannot change their blood group by diet or lifestyle. The data are shown in a bar chart, because each group is a separate category.</li>
+        <li>Continuous variation: individuals show a smooth range between two extremes, e.g. human height, mass, skin colour or leaf length.</li>
+        <li>Continuous traits are usually controlled by many genes together with the environment, so there are many small steps between the extremes. Most individuals are near the middle, giving a bell-shaped (normal) distribution shown in a histogram.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a bar chart of the four ABO blood groups (discontinuous) beside a bell-shaped histogram of height in a class (continuous). Labels: blood group or height class on the x-axis; number of people on the y-axis.</li>
       </ul>
     </section>
     <section class="np-block" id="variation-from-sexual-reproduction">
       <h2>Variation from sexual reproduction</h2>
+      <p class="np-lead">Sexual reproduction does not make new genes. It reshuffles the alleles already in the population, and it does so so thoroughly that each offspring is a new combination. Asexual reproduction, with no shuffling, shows what is lost without it.</p>
       <ul>
         <li>Sexual reproduction does not create new alleles. It produces new combinations of existing alleles in every generation, so every offspring (except identical twins) is genetically unique.</li>
-        <li>Independent assortment: which chromosome of each homologous pair enters a gamete is random and independent of the other pairs, so one person can make 2²³, about 8.4 million, different combinations of chromosomes in their gametes. The division itself is explained in Mitosis and meiosis, and Mendel's law of independent assortment in Mendel's Laws.</li>
-        <li>Random fertilisation: any one of the father's millions of sperm types can fertilise any one of the mother's egg types, so two parents can produce about 8.4 million × 8.4 million, about 70 trillion (7 × 10¹³), different combinations of chromosomes, before other sources of variation are counted.</li>
-        <li>Two parents: each offspring combines alleles from two different individuals, so alleles that arose in different family lines come together. The choice of mate also varies.</li>
+        <li>Independent assortment: which chromosome of each homologous pair (the two matching chromosomes, one from each parent) enters a gamete (sex cell) is random and independent of the other pairs. One person can therefore make 2²³, about 8.4 million, different combinations of chromosomes in their gametes.</li>
+        <li>Random fertilisation: any one of the father's millions of sperm types can fertilise any one of the mother's egg types. Two parents can therefore produce about 8.4 million × 8.4 million, about 70 trillion (7 × 10¹³), different combinations of chromosomes, before other sources of variation are counted.</li>
+        <li>Two parents: each offspring combines alleles from two different individuals, so alleles that arose in different family lines come together. The choice of mate also varies, which adds further variety.</li>
         <li>Asexual reproduction has one parent and no gametes. Cells divide by mitosis (bacteria divide by binary fission), so offspring are genetically identical clones, e.g. bacteria, potato tubers and strawberry runners. Their only source of genetic variation is mutation.</li>
-        <li>A population of clones may all be destroyed by the same disease or change in the environment. The potatoes grown in Ireland before the Great Famine were mostly a single variety, the Lumper, propagated from tubers, so the plants were almost genetically identical. When potato blight, caused by Phytophthora infestans, arrived in 1845, none was resistant and the crop failed across the country.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> two homologous pairs (one long, one short, coloured to show the chromosome from the mother and the one from the father) in a cell, the two possible ways they can line up before separating, and the four resulting kinds of gamete; label homologous pair, gamete, maternal chromosome and paternal chromosome.</li>
+        <li>A population of clones may all be destroyed by the same disease or change in the environment, because none has a different allele that could resist it.</li>
+        <li>Example of the risk: the potatoes grown in Ireland before the Great Famine were mostly a single variety, the Lumper, propagated from tubers, so the plants were almost genetically identical. When potato blight, caused by Phytophthora infestans, arrived in 1845, none was resistant and the crop failed across the country.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two homologous pairs (one long, one short, coloured to show the chromosome from the mother and from the father) in a cell, the two possible ways they can line up before separating, and the four resulting kinds of gamete. Labels: homologous pair, gamete, maternal chromosome, paternal chromosome.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="mutation-the-source-of-new-alleles">
+      <h2>Mutation: the source of new alleles</h2>
+      <p class="np-lead">Sexual reproduction can only shuffle alleles that already exist. Mutation is the only source of new alleles, so it is the original source of all genetic variation.</p>
+      <ul>
+        <li>A mutation is a change in the DNA: in the base sequence of a gene (the order of its chemical letters), or in the structure or number of chromosomes.</li>
+        <li>Mutations happen spontaneously, mainly as rare copying errors when DNA is replicated (copied before a cell divides).</li>
+        <li>Mutagens, such as ionising radiation (X-rays, gamma rays), ultraviolet light and certain chemicals, e.g. some in tobacco smoke, increase the rate of mutation.</li>
+        <li>Mutations are random: mutagens change the rate but not the direction. The environment does not cause a mutation that helps the organism adapt, and a need for a change does not make it happen.</li>
+        <li>Each gene mutates rarely, but there are many genes and many individuals, so new mutations arise in every generation.</li>
+        <li>Organisms that reproduce very fast, such as bacteria, accumulate mutations quickly because they pass through so many generations. Antibiotic resistance in bacteria is an example: a mutation that lets a bacterium survive an antibiotic is quickly passed on to its many descendants.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 10 flashcards on Variation are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
-    <section class="np-block" id="variation-from-mutation">
-      <h2>Variation from mutation</h2>
-      <p class="np-lead">Mutation is the only source of new alleles, so it is the original source of all genetic variation.</p>
+    <section class="np-block" id="gene-mutations-and-chromosome-mutations">
+      <h2>Gene mutations and chromosome mutations</h2>
+      <p class="np-lead">Mutations are grouped by the size of the change. A gene mutation alters the letters of one gene, while a chromosome mutation changes a whole stretch of a chromosome, or the number of chromosomes.</p>
       <ul>
-        <li>A mutation is a change in the DNA: in the base sequence of a gene, or in the structure or number of chromosomes.</li>
-        <li>Mutations happen spontaneously, mainly as rare copying errors when DNA is replicated.</li>
-        <li>Mutagens such as ionising radiation (X-rays, gamma rays), ultraviolet light and certain chemicals, e.g. some in tobacco smoke, increase the rate of mutation. Mutations are random: mutagens change the rate but not the direction.</li>
-        <li>Gene (point) mutation: a change in the base sequence of one gene, e.g. one base replaced by another, or a base added or lost. It creates a new allele of that gene. Example: sickle-cell anaemia is caused by a change of a single base in a gene for haemoglobin.</li>
-        <li>Chromosome mutation: a change in the structure of a chromosome, such as a section lost (deletion), copied (duplication), turned around (inversion) or moved to another chromosome (translocation). It affects many genes at once.</li>
-        <li>Changes in chromosome number also cause variation. Down syndrome is caused by an extra copy of chromosome 21 (47 chromosomes in total). In plants, whole extra sets of chromosomes (polyploidy) are common; bread wheat has six sets.</li>
-        <li>Most mutations are neutral (no effect, e.g. in non-coding DNA, or a change that gives the same amino acid) or harmful; a few are beneficial in a particular environment. Chromosome mutations are usually harmful in animals, but polyploidy is often tolerated in plants, and many crop plants are polyploid.</li>
-        <li>Beneficial example, lactase persistence: most mammals stop making lactase, the enzyme that digests milk sugar, after weaning. A mutation in the DNA controlling the lactase gene keeps it switched on in adults.</li>
+        <li>Gene (point) mutation: a change in the base sequence of one gene, e.g. one base replaced by another, or a base added or lost. It creates a new allele of that gene.</li>
+        <li>Example of a gene mutation: sickle-cell anaemia is caused by a change of a single base in a gene for haemoglobin (the oxygen-carrying protein in red blood cells).</li>
+        <li>Chromosome mutation: a change in the structure of a chromosome, such as a section lost (deletion), copied (duplication), turned around (inversion) or moved to another chromosome (translocation). It affects many genes at once, because a chromosome carries many genes.</li>
+        <li>Changes in chromosome number also cause variation. Down syndrome is caused by an extra copy of chromosome 21 (47 chromosomes in total instead of 46). It is a change in number, not one of the four structural changes above.</li>
+        <li>In plants, whole extra sets of chromosomes (polyploidy) are common; bread wheat has six sets.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="effects-of-mutations-with-lactase-persistence">
+      <h2>Effects of mutations, with lactase persistence</h2>
+      <p class="np-lead">A mutation is a random change, so it has no built-in tendency to help or harm. Its effect depends on what the change does and on the environment the organism lives in.</p>
+      <ul>
+        <li>Most mutations are neutral (no effect, e.g. in non-coding DNA, or a change that gives the same amino acid) or harmful; a few are beneficial in a particular environment. So it is false to say a mutation always has a negative effect.</li>
+        <li>Chromosome mutations are usually harmful in animals, but polyploidy is often tolerated in plants, and many crop plants are polyploid.</li>
+        <li>Beneficial example, lactase persistence: most mammals stop making lactase, the enzyme that digests milk sugar, after weaning (when they stop drinking milk). A mutation in the DNA controlling the lactase gene keeps it switched on in adults.</li>
         <li>The lactase mutation became common in populations with a long history of dairy farming, such as northern Europe including Ireland, because adults who could digest milk had an advantage.</li>
-        <li>Only mutations in cells that make gametes (or in a gamete) are inherited. A somatic mutation, e.g. a skin cell damaged by ultraviolet light, affects only the cells descended from it and may cause cancer, but is not passed to offspring.</li>
-        <li>Each gene mutates rarely, but there are many genes and many individuals, so new mutations arise in every generation. Organisms that reproduce very fast, such as bacteria, accumulate mutations quickly (antibiotic resistance is in Evidence for evolution).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="which-mutations-are-inherited">
+      <h2>Which mutations are inherited</h2>
+      <p class="np-lead">A mutation only matters for the next generation if it reaches the gametes. The cell in which it happens decides whether it is inherited.</p>
+      <ul>
+        <li>Only mutations in cells that make gametes (or in a gamete) are inherited, because only gametes join to form the next generation.</li>
+        <li>A mutation in a body cell (a somatic mutation), e.g. a skin cell damaged by ultraviolet light, affects only the cells descended from it and may cause cancer, but is not passed to offspring.</li>
       </ul>
     </section>
     <section class="np-block" id="sexual-reproduction-and-mutation-compared">
       <h2>Sexual reproduction and mutation compared</h2>
+      <p class="np-lead">Both processes produce genetic variation, but in different ways. Set side by side, they show why natural selection needs both.</p>
       <ul>
         <li>What it does: sexual reproduction shuffles existing alleles into new combinations; mutation creates new alleles or new chromosome arrangements.</li>
         <li>How often: sexual reproduction happens in every generation, in every offspring; mutation happens rarely and at random.</li>
-        <li>Effect on the individual: sexual reproduction makes every offspring different, but each allele in the new combination was already present and working in a parent; most mutations are neutral or harmful, and a few are beneficial.</li>
+        <li>Effect on the individual: sexual reproduction makes every offspring different, but each allele in the new combination was already present and working in a parent. Most mutations are neutral or harmful, and a few are beneficial.</li>
         <li>Organisms: sexual reproduction occurs only in sexually reproducing organisms; mutation occurs in all organisms, including those that reproduce asexually.</li>
         <li>Together, mutation supplies new alleles and sexual reproduction spreads them into new combinations, giving the variation on which natural selection acts.</li>
       </ul>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Functional groups, naming and representation | Leaving Cert Chemistry Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Functional groups, naming and representation. Each family is listed with its general formula, ending and first member. Naming…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Functional groups, naming and representation. Organic compounds fall into families, and what decides how a compound behaves is…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/more-families-of-organic-compounds/functional-groups-naming-and-representation/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/more-families-of-organic-compounds/functional-groups-naming-and-representation/" />
 <meta property="og:title" content="Functional groups, naming and representation | Leaving Cert Chemistry Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Functional groups, naming and representation. Each family is listed with its general formula, ending and first member. Naming…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Functional groups, naming and representation. Organic compounds fall into families, and what decides how a compound behaves is…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/more-families-of-organic-compounds/functional-groups-naming-and-representation/#notes",
    "name": "Functional groups, naming and representation: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Functional groups, naming and representation. Each family is listed with its general formula, ending and first member. Naming…",
+   "description": "Leaving Cert Chemistry notes: Functional groups, naming and representation. Organic compounds fall into families, and what decides how a compound behaves is…",
    "url": "https://barebones.ie/leaving-cert-chemistry/more-families-of-organic-compounds/functional-groups-naming-and-representation/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -84,25 +84,35 @@
    },
    "teaches": [
     "Functional groups and homologous series",
-    "Classification table of families",
+    "Classification table: the hydrocarbon families",
+    "Classification table: haloalkanes, alcohols, aldehydes and ketones",
+    "Classification table: carboxylic acids, esters and the carbonyl group",
     "General IUPAC naming rules",
     "Haloalkanes",
-    "Alcohols",
-    "Aldehydes and ketones",
-    "Carboxylic acids",
-    "Esters",
+    "Alcohols: members and naming",
+    "Primary, secondary and tertiary alcohols",
+    "Alcohols: occurrence and uses",
+    "Aldehydes and ketones: members and naming",
+    "Aldehydes and ketones: occurrence and uses",
+    "Carboxylic acids: members and naming",
+    "Carboxylic acids: occurrence and uses",
+    "Esters: formation and naming",
+    "Esters: examples and uses",
     "Four representations of ethanoic acid",
+    "Empirical formula and ethanol shown four ways",
     "Tetrahedral and planar carbon",
     "Counting tetrahedral and planar carbons",
     "Using R",
-    "Structural isomers",
+    "Structural isomers and chain isomers",
+    "Position and functional group isomers",
+    "Isomer sets and how isomers compare",
     "Comparing representations"
    ],
    "keywords": "Functional group, Homologous series, Carbonyl group, Stem, Primary alcohol, Secondary alcohol, Tertiary alcohol, Haloalkane, Carboxyl group, Ester, Molecular formula, Empirical formula, Condensed structural formula, Expanded structural formula, Tetrahedral geometry, Planar geometry, Alkyl group, Structural isomers, Chain isomers, Position isomers, Functional group isomers",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/more-families-of-organic-compounds/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -141,52 +151,65 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Chemistry · More Families of Organic Compounds</span>Functional groups, naming and representation</h1>
-        <p class="np-meta">14 sections · 21 key terms · Syllabus 4.2.2, 4.2.3</p>
+        <p class="np-meta">24 sections · 21 key terms · Syllabus 4.2.2, 4.2.3</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#functional-groups-and-homologous-series">Functional groups and homologous series</a></li><li><a href="#classification-table-of-families">Classification table of families</a></li><li><a href="#general-iupac-naming-rules">General IUPAC naming rules</a></li><li><a href="#haloalkanes">Haloalkanes</a></li><li><a href="#alcohols">Alcohols</a></li><li><a href="#aldehydes-and-ketones">Aldehydes and ketones</a></li><li><a href="#carboxylic-acids">Carboxylic acids</a></li><li><a href="#esters">Esters</a></li><li><a href="#four-representations-of-ethanoic-acid">Four representations of ethanoic acid</a></li><li><a href="#tetrahedral-and-planar-carbon">Tetrahedral and planar carbon</a></li><li><a href="#counting-tetrahedral-and-planar-carbons">Counting tetrahedral and planar carbons</a></li><li><a href="#using-r">Using R</a></li><li><a href="#structural-isomers">Structural isomers</a></li><li><a href="#comparing-representations">Comparing representations</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#functional-groups-and-homologous-series">Functional groups and homologous series</a></li><li><a href="#classification-table-the-hydrocarbon-families">Classification table: the hydrocarbon families</a></li><li><a href="#classification-table-haloalkanes-alcohols">Classification table: haloalkanes, alcohols, aldehydes and ketones</a></li><li><a href="#classification-table-carboxylic-acids-esters-and">Classification table: carboxylic acids, esters and the carbonyl group</a></li><li><a href="#general-iupac-naming-rules">General IUPAC naming rules</a></li><li><a href="#haloalkanes">Haloalkanes</a></li><li><a href="#alcohols-members-and-naming">Alcohols: members and naming</a></li><li><a href="#primary-secondary-and-tertiary-alcohols">Primary, secondary and tertiary alcohols</a></li><li><a href="#alcohols-occurrence-and-uses">Alcohols: occurrence and uses</a></li><li><a href="#aldehydes-and-ketones-members-and-naming">Aldehydes and ketones: members and naming</a></li><li><a href="#aldehydes-and-ketones-occurrence-and-uses">Aldehydes and ketones: occurrence and uses</a></li><li><a href="#carboxylic-acids-members-and-naming">Carboxylic acids: members and naming</a></li><li><a href="#carboxylic-acids-occurrence-and-uses">Carboxylic acids: occurrence and uses</a></li><li><a href="#esters-formation-and-naming">Esters: formation and naming</a></li><li><a href="#esters-examples-and-uses">Esters: examples and uses</a></li><li><a href="#four-representations-of-ethanoic-acid">Four representations of ethanoic acid</a></li><li><a href="#empirical-formula-and-ethanol-shown-four-ways">Empirical formula and ethanol shown four ways</a></li><li><a href="#tetrahedral-and-planar-carbon">Tetrahedral and planar carbon</a></li><li><a href="#counting-tetrahedral-and-planar-carbons">Counting tetrahedral and planar carbons</a></li><li><a href="#using-r">Using R</a></li><li><a href="#structural-isomers-and-chain-isomers">Structural isomers and chain isomers</a></li><li><a href="#position-and-functional-group-isomers">Position and functional group isomers</a></li><li><a href="#isomer-sets-and-how-isomers-compare">Isomer sets and how isomers compare</a></li><li><a href="#comparing-representations">Comparing representations</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="functional-groups-and-homologous-series">
       <h2>Functional groups and homologous series</h2>
+      <p class="np-lead">Organic compounds fall into families, and what decides how a compound behaves is a small group of atoms attached to its carbon skeleton. The members of one family also change gradually from one to the next.</p>
       <ul>
-        <li>A functional group is an atom or group of atoms, attached to the hydrocarbon part of a molecule, that is responsible for the characteristic chemical properties of a family of organic compounds.</li>
-        <li>Examples of functional groups: –OH in alcohols and –COOH in carboxylic acids.</li>
-        <li>The hydrocarbon part, made of C–C and C–H bonds, is fairly unreactive.</li>
-        <li>Reactions take place mainly at the functional group.</li>
+        <li>A functional group is an atom or group of atoms, attached to the hydrocarbon part of a molecule (the part made only of carbon and hydrogen), that is responsible for the characteristic chemical properties of a family of organic compounds.</li>
+        <li>Examples of functional groups are –OH in alcohols and –COOH in carboxylic acids.</li>
+        <li>The hydrocarbon part, made of C–C and C–H bonds, is fairly unreactive, so reactions take place mainly at the functional group.</li>
         <li>Compounds with the same functional group react in the same way; for example, every carboxylic acid fizzes with sodium carbonate.</li>
-        <li>A homologous series is a family of compounds with the same general formula and the same functional group.</li>
-        <li>Each member of a homologous series differs from the next by CH₂, a mass of 14.</li>
-        <li>Members of a homologous series have similar chemical properties and a gradual change in physical properties, such as boiling point rising with chain length.</li>
-        <li>Each family can be written with R for the hydrocarbon part, e.g. R–OH; see below.</li>
+        <li>A homologous series is a family of compounds with the same general formula (one formula, written with n carbons, that fits every member) and the same functional group.</li>
+        <li>Each member of a homologous series differs from the next by CH₂, a mass of 14, so the chain grows one carbon at a time.</li>
+        <li>Members of a homologous series have similar chemical properties, because they share a functional group, and a gradual change (trend) in physical properties, such as boiling point rising with chain length.</li>
+        <li>Each family can be written with R standing for the hydrocarbon part, e.g. R–OH for an alcohol, so that attention falls on the functional group.</li>
       </ul>
     </section>
-    <section class="np-block" id="classification-table-of-families">
-      <h2>Classification table of families</h2>
-      <p class="np-lead">Each family is listed with its general formula, ending and first member. Naming of alkanes, alkenes, alkynes and benzene is in &quot;Groups of hydrocarbons and their properties&quot;.</p>
+    <section class="np-block" id="classification-table-the-hydrocarbon-families">
+      <h2>Classification table: the hydrocarbon families</h2>
+      <p class="np-lead">Each family is listed with its structure, general formula, ending and first member. The first block covers the hydrocarbons, which contain only carbon and hydrogen. There is more on naming alkanes, alkenes, alkynes and benzene in Groups of hydrocarbons and their properties.</p>
       <ul>
-        <li>Alkanes have C–C single bonds only, general formula CₙH₂ₙ₊₂, ending -ane, and first member methane, CH₄.</li>
-        <li>Cycloalkanes are limited to cyclohexane, a ring of six carbons with single bonds, C₆H₁₂.</li>
-        <li>Cyclohexane is named with the prefix cyclo-.</li>
-        <li>Cyclohexane is a saturated, non-polar liquid with a boiling point of 81 °C, used as a solvent.</li>
-        <li>Cycloalkanes have the general formula CₙH₂ₙ, the same as the alkenes.</li>
+        <li>Alkanes have C–C single bonds only, so they are saturated, general formula CₙH₂ₙ₊₂, ending -ane, and first member methane, CH₄.</li>
+        <li>Cycloalkanes are limited to cyclohexane, a ring of six carbons with single bonds, C₆H₁₂, and it is named with the prefix cyclo- (a word-beginning that tells you the carbons form a ring).</li>
+        <li>Cyclohexane is a saturated (single bonds only), non-polar (no charged ends) liquid with a boiling point of 81 °C, used as a solvent (a liquid that dissolves other substances).</li>
+        <li>Cycloalkanes have the general formula CₙH₂ₙ, the same as the alkenes, so a cycloalkane and an alkene with the same number of carbons have the same molecular formula.</li>
         <li>Alkenes have a C=C double bond, general formula CₙH₂ₙ, ending -ene, and first member ethene, C₂H₄.</li>
         <li>Alkynes have a C≡C triple bond, general formula CₙH₂ₙ₋₂, ending -yne, and first member ethyne, C₂H₂.</li>
-        <li>Aromatics are limited to benzene, C₆H₆, a planar ring of six carbons with delocalised electrons.</li>
-        <li>Haloalkanes have a halogen atom, –X (F, Cl, Br, I), in place of H, general formula CₙH₂ₙ₊₁X, prefixes fluoro-, chloro-, bromo- and iodo-, and first member chloromethane, CH₃Cl.</li>
+        <li>Aromatics are limited to benzene, C₆H₆, a planar (flat) ring of six carbons with delocalised electrons (electrons shared around the whole ring instead of sitting in one bond).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="classification-table-haloalkanes-alcohols">
+      <h2>Classification table: haloalkanes, alcohols, aldehydes and ketones</h2>
+      <p class="np-lead">These families are defined by a functional group that replaces a hydrogen or adds oxygen to the carbon chain. For each, learn the group, the general formula, the ending and the first member.</p>
+      <ul>
+        <li>Haloalkanes have a halogen atom, –X (F, Cl, Br, I, the group 17 elements), in place of H, general formula CₙH₂ₙ₊₁X for one halogen, prefixes fluoro-, chloro-, bromo- and iodo-, and first member chloromethane, CH₃Cl.</li>
         <li>Alcohols have a hydroxyl group, –OH, general formula CₙH₂ₙ₊₁OH, ending -ol, and first member methanol, CH₃OH.</li>
-        <li>Aldehydes have a carbonyl group at the end of the chain, –CHO, general formula CₙH₂ₙ₊₁CHO (n = 0, 1, 2 …), i.e. CₙH₂ₙO, ending -al, and first member methanal, HCHO.</li>
+        <li>Aldehydes have a carbonyl group (a carbon double-bonded to oxygen) at the end of the chain, –CHO, general formula CₙH₂ₙ₊₁CHO (n = 0, 1, 2 …), i.e. CₙH₂ₙO, ending -al, and first member methanal, HCHO.</li>
         <li>Ketones have a carbonyl group, C=O, inside the chain, bonded to two carbons, general formula CₙH₂ₙO (n ≥ 3), ending -one, and first member propanone, CH₃COCH₃.</li>
-        <li>Carboxylic acids (monocarboxylic, with one –COOH) have a carboxyl group, –COOH, general formula CₙH₂ₙ₊₁COOH, i.e. CₙH₂ₙO₂, ending -oic acid, and first member methanoic acid, HCOOH.</li>
+        <li>Aldehydes and ketones share the formula CₙH₂ₙO, so the position of the C=O (end or inside the chain) is what tells the two families apart.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="classification-table-carboxylic-acids-esters-and">
+      <h2>Classification table: carboxylic acids, esters and the carbonyl group</h2>
+      <p class="np-lead">The last two families both contain oxygen in a –COO– arrangement. Together with aldehydes and ketones, they all share one feature, the carbonyl group.</p>
+      <ul>
+        <li>Carboxylic acids (monocarboxylic, meaning one –COOH) have a carboxyl group, –COOH, general formula CₙH₂ₙ₊₁COOH, i.e. CₙH₂ₙO₂, ending -oic acid, and first member methanoic acid, HCOOH.</li>
         <li>Esters have an ester group, –COO–, linking two hydrocarbon parts, general formula RCOOR′, CₙH₂ₙO₂ (n ≥ 2), named as alkyl …-oate, and first member methyl methanoate, HCOOCH₃.</li>
+        <li>Carboxylic acids and esters share the formula CₙH₂ₙO₂, so the same molecular formula can belong to an acid or to an ester.</li>
         <li>Aldehydes, ketones, carboxylic acids and esters all contain the carbonyl group, C=O.</li>
       </ul>
     </section>
     <section class="np-block" id="general-iupac-naming-rules">
       <h2>General IUPAC naming rules</h2>
-      <p class="np-lead">Name a compound by working through the steps in order.</p>
+      <p class="np-lead">IUPAC naming is a set of systematic rules that gives each compound one name, built from a stem for the carbon chain, an ending for the functional group and prefixes for anything attached. Work through the steps in order.</p>
       <ul>
         <li>Step 1: find the longest continuous carbon chain that contains the functional group; its number of carbons gives the stem: 1 meth-, 2 eth-, 3 prop-, 4 but-, 5 pent-, 6 hex-.</li>
-        <li>Step 2: add the ending for the functional group (-ol, -al, -one, -oic acid or -oate), or the prefix for a halogen (chloro- and so on).</li>
+        <li>Step 2: add the ending (suffix) for the functional group (-ol, -al, -one, -oic acid or -oate), or the prefix for a halogen (chloro- and so on).</li>
         <li>Step 3: number the chain from the end that gives the functional group the lowest number, and put that number before the ending (butan-2-ol) or before the prefix (2-chlorobutane).</li>
-        <li>Step 4: name and number branches (methyl-, ethyl-) and halogen substituents as prefixes, in alphabetical order.</li>
+        <li>Step 4: name and number branches (side chains of carbon, such as methyl- and ethyl-) and halogen substituents as prefixes, in alphabetical order.</li>
         <li>Use di-, tri- and tetra- for two, three or four of the same group, giving each a number, e.g. 1,2-dichloroethane and 2,2-dimethylpropan-1-ol.</li>
         <li>Numbers are separated from each other by commas and from words by hyphens.</li>
         <li>No number is needed when there is only one possible position: the –CHO and –COOH carbons are always carbon 1, e.g. ethanal and propanoic acid.</li>
@@ -195,93 +218,126 @@
     </section>
     <section class="np-block" id="haloalkanes">
       <h2>Haloalkanes</h2>
+      <p class="np-lead">A haloalkane is an alkane carrying one or more halogen atoms. They are named with the halogen as a prefix, and several have uses, as solvents, as an early anaesthetic and in making PVC.</p>
       <ul>
-        <li>A haloalkane is an alkane in which one or more hydrogen atoms have been replaced by halogen atoms.</li>
-        <li>A chloroalkane is a haloalkane that contains chlorine.</li>
-        <li>Chloromethane CH₃Cl, dichloromethane CH₂Cl₂, trichloromethane CHCl₃ and tetrachloromethane CCl₄ are examples.</li>
-        <li>Chloroethane CH₃CH₂Cl, 1-chloropropane CH₃CH₂CH₂Cl and 2-chloropropane CH₃CHClCH₃ are examples.</li>
-        <li>Other examples: 1-bromobutane CH₃CH₂CH₂CH₂Br, 2-bromo-2-methylpropane (CH₃)₃CBr and 1,2-dichloroethane CH₂ClCH₂Cl are examples.</li>
+        <li>A haloalkane is an alkane in which one or more hydrogen atoms have been replaced by halogen atoms; a chloroalkane is a haloalkane that contains chlorine.</li>
+        <li>Chloromethane CH₃Cl, dichloromethane CH₂Cl₂, trichloromethane CHCl₃ and tetrachloromethane CCl₄ are examples, with one, two, three and four chlorine atoms on one carbon.</li>
+        <li>Further examples, such as chloroethane CH₃CH₂Cl, 1-chloropropane CH₃CH₂CH₂Cl and 2-chloropropane CH₃CHClCH₃ are examples.</li>
+        <li>Other examples, such as 1-bromobutane CH₃CH₂CH₂CH₂Br, 2-bromo-2-methylpropane (CH₃)₃CBr and 1,2-dichloroethane CH₂ClCH₂Cl are examples.</li>
         <li>Naming example: CH₃CH₂CHClCH₃ has a four-carbon chain with Cl on carbon 2, numbered from the nearer end, so it is 2-chlorobutane.</li>
         <li>Dichloromethane is a solvent for oils and grease, e.g. in paint strippers.</li>
-        <li>Trichloromethane (chloroform) was first used as an anaesthetic in 1847 by James Young Simpson in Edinburgh, but it is toxic.</li>
-        <li>Chloroethene is the monomer of PVC.</li>
+        <li>Trichloromethane (chloroform) was first used as an anaesthetic (a drug that stops a patient feeling pain during surgery) in 1847 by James Young Simpson in Edinburgh, but it is toxic (poisonous).</li>
+        <li>Chloroethene is the monomer of PVC, meaning the small molecule that joins in long chains to make the plastic.</li>
       </ul>
     </section>
-    <section class="np-block" id="alcohols">
-      <h2>Alcohols</h2>
+    <section class="np-block" id="alcohols-members-and-naming">
+      <h2>Alcohols: members and naming</h2>
+      <p class="np-lead">Alcohols are compounds with an –OH group on a carbon chain. Their names end in -ol, and the number tells you which carbon carries the –OH.</p>
       <ul>
-        <li>Methanol CH₃OH, ethanol CH₃CH₂OH, propan-1-ol CH₃CH₂CH₂OH, propan-2-ol CH₃CH(OH)CH₃ and butan-1-ol CH₃CH₂CH₂CH₂OH are members.</li>
-        <li>Butan-2-ol CH₃CH₂CH(OH)CH₃, 2-methylpropan-1-ol (CH₃)₂CHCH₂OH and 2-methylpropan-2-ol (CH₃)₃COH are also members.</li>
-        <li>Pentan-1-ol and hexan-1-ol are members too.</li>
+        <li>Members, such as methanol CH₃OH, ethanol CH₃CH₂OH, propan-1-ol CH₃CH₂CH₂OH, propan-2-ol CH₃CH(OH)CH₃ and butan-1-ol CH₃CH₂CH₂CH₂OH are members.</li>
+        <li>Other members, such as butan-2-ol CH₃CH₂CH(OH)CH₃, 2-methylpropan-1-ol (CH₃)₂CHCH₂OH and 2-methylpropan-2-ol (CH₃)₃COH are also members.</li>
+        <li>Pentan-1-ol and hexan-1-ol are members too, such as with five and six carbons.</li>
         <li>Naming: replace the final -e of the alkane by -ol and give the position of the –OH; CH₃CH₂CH(OH)CH₃ is butan-2-ol.</li>
-        <li>With more than one –OH, keep the -e and add -diol or -triol.</li>
-        <li>Propane-1,2,3-triol (glycerol), CH₂(OH)CH(OH)CH₂OH, has three –OH groups.</li>
+        <li>With more than one –OH, keep the -e and add -diol or -triol, so that the name stays easy to say.</li>
+        <li>Propane-1,2,3-triol (glycerol), CH₂(OH)CH(OH)CH₂OH, has three –OH groups and forms the backbone of fats and oils.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="primary-secondary-and-tertiary-alcohols">
+      <h2>Primary, secondary and tertiary alcohols</h2>
+      <p class="np-lead">Alcohols are sorted into three classes according to how many other carbon atoms are bonded to the carbon that carries the –OH.</p>
+      <ul>
         <li>Primary alcohol: the carbon bearing the –OH is attached to at most one other carbon atom (–CH₂OH), e.g. ethanol, propan-1-ol, butan-1-ol and 2-methylpropan-1-ol.</li>
         <li>Methanol, with no other carbon attached, is also treated as primary.</li>
-        <li>Secondary alcohol: the carbon bearing the –OH is attached to two other carbon atoms (&gt;CHOH), e.g. propan-2-ol and butan-2-ol.</li>
+        <li>Secondary alcohol: the carbon bearing the –OH is attached to two other carbon atoms (&gt;CHOH, a carbon with one H and two carbon neighbours), e.g. propan-2-ol and butan-2-ol.</li>
         <li>Tertiary alcohol: the carbon bearing the –OH is attached to three other carbon atoms, e.g. 2-methylpropan-2-ol.</li>
         <li>The class depends on the number of carbons bonded to the carbon with the –OH, not on the number of –OH groups.</li>
-        <li>Ethanol is the alcohol in alcoholic drinks, and is about 40% v/v in spirits such as whiskey.</li>
-        <li>Ethanol is a fuel and a solvent for perfumes, deodorants, hairsprays and varnishes.</li>
-        <li>Methanol is toxic.</li>
-        <li>Propan-2-ol is used in hand sanitisers and as a cleaning solvent.</li>
       </ul>
     </section>
-    <section class="np-block" id="aldehydes-and-ketones">
-      <h2>Aldehydes and ketones</h2>
+    <section class="np-block" id="alcohols-occurrence-and-uses">
+      <h2>Alcohols: occurrence and uses</h2>
+      <p class="np-lead">Alcohols turn up in drinks, fuels and household products, and one of them is dangerous.</p>
       <ul>
-        <li>Aldehydes include methanal HCHO, ethanal CH₃CHO, propanal CH₃CH₂CHO, butanal CH₃CH₂CH₂CHO and 2-methylpropanal (CH₃)₂CHCHO.</li>
+        <li>Ethanol is the alcohol in alcoholic drinks, and is about 40% v/v (40 cm³ of ethanol in every 100 cm³ of drink) in spirits such as whiskey.</li>
+        <li>Ethanol is a fuel and a solvent, such as in perfumes, deodorants, hairsprays and varnishes.</li>
+        <li>Methanol is toxic, so it must not be confused with ethanol.</li>
+        <li>Propan-2-ol is used in hand sanitisers and as a cleaning solvent, for example.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="aldehydes-and-ketones-members-and-naming">
+      <h2>Aldehydes and ketones: members and naming</h2>
+      <p class="np-lead">Both families contain the carbonyl group, C=O. In an aldehyde it is at the end of the chain; in a ketone it is inside the chain, and that difference decides the name.</p>
+      <ul>
+        <li>Aldehydes, for example methanal HCHO, ethanal CH₃CHO, propanal CH₃CH₂CHO, butanal CH₃CH₂CH₂CHO and 2-methylpropanal (CH₃)₂CHCHO.</li>
         <li>The –CHO group is always at the end of the chain, and its carbon is carbon 1.</li>
-        <li>Ketones include propanone CH₃COCH₃, butanone CH₃COCH₂CH₃, pentan-2-one CH₃COCH₂CH₂CH₃, pentan-3-one CH₃CH₂COCH₂CH₃ and 3-methylbutan-2-one CH₃COCH(CH₃)₂.</li>
+        <li>Ketones, for example propanone CH₃COCH₃, butanone CH₃COCH₂CH₃, pentan-2-one CH₃COCH₂CH₂CH₃, pentan-3-one CH₃CH₂COCH₂CH₃ and 3-methylbutan-2-one CH₃COCH(CH₃)₂.</li>
         <li>The C=O of a ketone is inside the chain, so the smallest ketone has three carbons.</li>
         <li>Naming: replace the -e of the alkane by -al for an aldehyde or by -one for a ketone.</li>
         <li>The ketone position is numbered from the nearer end when there is a choice, e.g. pentan-2-one, not pentan-4-one.</li>
-        <li>Methanal in water, called formalin, preserves biological specimens.</li>
-        <li>Ethanal is the first product formed when the body breaks down ethanol.</li>
-        <li>Propanone is a solvent, e.g. in nail varnish remover.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="aldehydes-and-ketones-occurrence-and-uses">
+      <h2>Aldehydes and ketones: occurrence and uses</h2>
+      <p class="np-lead">Each of these carbonyl compounds has a particular role, from preserving specimens to flavouring.</p>
+      <ul>
+        <li>Methanal in water, called formalin (an aqueous solution of methanal), preserves biological specimens.</li>
+        <li>Ethanal is the first product formed when the body breaks down ethanol (the first metabolite, meaning the first substance made in the body's chemical breakdown).</li>
+        <li>Propanone is a solvent, for example in nail varnish remover.</li>
         <li>Benzaldehyde gives the flavour of almonds.</li>
       </ul>
     </section>
-    <section class="np-block" id="carboxylic-acids">
-      <h2>Carboxylic acids</h2>
+    <section class="np-block" id="carboxylic-acids-members-and-naming">
+      <h2>Carboxylic acids: members and naming</h2>
+      <p class="np-lead">Carboxylic acids carry the –COOH group, which is the key to both their names and their behaviour.</p>
       <ul>
-        <li>Members include methanoic acid HCOOH, ethanoic acid CH₃COOH, propanoic acid CH₃CH₂COOH, butanoic acid CH₃CH₂CH₂COOH and 2-methylpropanoic acid (CH₃)₂CHCOOH.</li>
+        <li>Members, for example methanoic acid HCOOH, ethanoic acid CH₃COOH, propanoic acid CH₃CH₂COOH, butanoic acid CH₃CH₂CH₂COOH and 2-methylpropanoic acid (CH₃)₂CHCOOH.</li>
         <li>Pentanoic acid and hexanoic acid are also members.</li>
         <li>Naming: replace the -e of the alkane by -oic acid.</li>
-        <li>The carbon of the –COOH group is counted in the chain as carbon 1, and substituents are numbered from it.</li>
-        <li>CH₃CHClCOOH is 2-chloropropanoic acid, and CH₂ClCOOH is chloroethanoic acid.</li>
+        <li>The carbon of the –COOH group is counted in the chain as carbon 1, and substituents (atoms or groups added to the chain) are numbered from it.</li>
+        <li>CH₃CHClCOOH is 2-chloropropanoic acid, and CH₂ClCOOH is chloroethanoic acid, with no number because the Cl can only be on carbon 2.</li>
         <li>The carboxyl group contains a C=O and an –OH on the same carbon, but it behaves differently from both an alcohol and a ketone.</li>
-        <li>Carboxylic acids are acidic; see &quot;Physical properties and acidity&quot;.</li>
-        <li>Methanoic acid is in the stings of ants and nettles; its old name, formic acid, comes from the Latin for ant, formica.</li>
-        <li>Ethanoic acid gives vinegar its sharp taste; vinegar is about 5% ethanoic acid, usually between 4% and 6%.</li>
-        <li>Ethanoic acid is used as a food flavouring and preservative.</li>
-        <li>Benzoic acid and sodium benzoate are food preservatives.</li>
+        <li>Carboxylic acids are acidic, which is how they differ from alcohols and ketones. There is more on this in Physical properties and acidity.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 21 flashcards on Functional groups, naming and representation are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
-    <section class="np-block" id="esters">
-      <h2>Esters</h2>
+    <section class="np-block" id="carboxylic-acids-occurrence-and-uses">
+      <h2>Carboxylic acids: occurrence and uses</h2>
+      <p class="np-lead">Carboxylic acids occur in nature and in food.</p>
       <ul>
-        <li>Esters are formed when a carboxylic acid reacts with an alcohol, with loss of water: carboxylic acid + alcohol ⇌ ester + water.</li>
-        <li>The reaction is described in &quot;Tests, reaction schemes and preparing an ester&quot;.</li>
+        <li>Methanoic acid is in the stings of ants and nettles; its old name, formic acid, comes from the Latin for ant, formica.</li>
+        <li>Ethanoic acid gives vinegar its sharp taste; vinegar is about 5% ethanoic acid, usually between 4% and 6%.</li>
+        <li>Ethanoic acid is used as a food flavouring and preservative (a substance that stops food spoiling).</li>
+        <li>Benzoic acid and sodium benzoate are food preservatives.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="esters-formation-and-naming">
+      <h2>Esters: formation and naming</h2>
+      <p class="np-lead">An ester is made from a carboxylic acid and an alcohol, and its name records both parents, alcohol part first. There is more on the reaction in Tests, reaction schemes and preparing an ester.</p>
+      <ul>
+        <li>Esters are formed when a carboxylic acid reacts with an alcohol, with loss of water: carboxylic acid + alcohol ⇌ ester + water (⇌ means the reaction is reversible).</li>
         <li>Step 1: split the ester at the single-bonded oxygen into the part from the acid, which contains C=O, and the part from the alcohol.</li>
-        <li>Step 2: name the alcohol part as an alkyl group (methyl, ethyl, propyl and so on) and write it first.</li>
+        <li>Step 2: name the alcohol part as an alkyl group (a hydrocarbon part named methyl, ethyl, propyl and so on) and write it first.</li>
         <li>Step 3: name the acid part by changing -oic acid to -oate; CH₃COOCH₂CH₃, from ethanoic acid and ethanol, is ethyl ethanoate.</li>
-        <li>Esters of methanoic acid are methyl methanoate HCOOCH₃, ethyl methanoate HCOOCH₂CH₃ and propyl methanoate HCOOCH₂CH₂CH₃.</li>
-        <li>Esters of ethanoic acid are methyl ethanoate CH₃COOCH₃, ethyl ethanoate CH₃COOCH₂CH₃ and propyl ethanoate CH₃COOCH₂CH₂CH₃.</li>
-        <li>Esters of propanoic acid are methyl propanoate CH₃CH₂COOCH₃ and ethyl propanoate CH₃CH₂COOCH₂CH₃.</li>
         <li>The condensed formula is written acid part first, as in CH₃COOCH₂CH₃, but the name gives the alcohol part first, as in ethyl ethanoate.</li>
         <li>HCOOC₂H₅ and C₂H₅OOCH are the same compound, ethyl methanoate.</li>
-        <li>Only esters made from monocarboxylic acids and primary alcohols are required.</li>
+        <li>Only esters made from monocarboxylic acids (one –COOH) and primary alcohols (–OH on a carbon with at most one other carbon) are required.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="esters-examples-and-uses">
+      <h2>Esters: examples and uses</h2>
+      <p class="np-lead">Esters of the first few acids and alcohols are the ones to know, and esters have a range of uses, from flavourings and perfumes to solvents.</p>
+      <ul>
+        <li>Esters of methanoic acid, for example, are methyl methanoate HCOOCH₃, ethyl methanoate HCOOCH₂CH₃ and propyl methanoate HCOOCH₂CH₂CH₃.</li>
+        <li>Esters of ethanoic acid, for example, are methyl ethanoate CH₃COOCH₃, ethyl ethanoate CH₃COOCH₂CH₃ and propyl ethanoate CH₃COOCH₂CH₂CH₃.</li>
+        <li>Esters of propanoic acid, for example, are methyl propanoate CH₃CH₂COOCH₃ and ethyl propanoate CH₃CH₂COOCH₂CH₃.</li>
         <li>Esters have sweet, fruity smells and give many fruits and flowers their scent.</li>
         <li>Esters are used as food flavourings and in perfumes.</li>
         <li>Ethyl ethanoate is used as a solvent in glues and in nail varnish remover.</li>
-        <li>Fats and oils are esters of propane-1,2,3-triol; see &quot;Redox and acid–base reactions of organic compounds&quot;.</li>
+        <li>Fats and oils are esters of propane-1,2,3-triol (glycerol). There is more on this in Redox and acid–base reactions of organic compounds.</li>
       </ul>
     </section>
     <section class="np-block" id="four-representations-of-ethanoic-acid">
       <h2>Four representations of ethanoic acid</h2>
-      <p class="np-lead">Ethanoic acid, C₂H₄O₂, is used to show the four ways of representing an organic molecule.</p>
+      <p class="np-lead">Ethanoic acid, C₂H₄O₂, is used to show the four ways of representing an organic molecule. Each shows a different amount of information about the same molecule.</p>
       <ul>
         <li>Molecular formula: the number of atoms of each element in one molecule, e.g. C₂H₄O₂ for ethanoic acid.</li>
         <li>The molecular formula does not show how the atoms are joined.</li>
@@ -290,69 +346,91 @@
         <li>Expanded (full or displayed) structural formula: every atom and every bond is drawn, e.g. ethanoic acid drawn as H₃C with three C–H bonds, joined to a carbon with a C=O double bond and a C–O–H.</li>
         <li>Physical model: a 3D ball-and-stick model, made from a model kit, shows the real spatial arrangement and bond angles.</li>
         <li>Model-kit colours are usually carbon black, hydrogen white, oxygen red and chlorine green.</li>
-        <li>Empirical formula (the simplest ratio of atoms; see &quot;Formulae and balancing equations&quot;) may also be asked.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="empirical-formula-and-ethanol-shown-four-ways">
+      <h2>Empirical formula and ethanol shown four ways</h2>
+      <p class="np-lead">The empirical formula is a fifth way of writing a compound, and ethanol gives a worked example of all the representations side by side.</p>
+      <ul>
+        <li>Empirical formula (the simplest ratio of atoms) may also be asked. There is more on this in Formulae and balancing equations.</li>
         <li>Ethanoic acid, C₂H₄O₂, has empirical formula CH₂O, the same as methanal and glucose.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> ethanol shown four ways, as C₂H₆O, as CH₃CH₂OH, as the expanded structure with all bonds, and as a ball-and-stick sketch.</li>
       </ul>
     </section>
     <section class="np-block" id="tetrahedral-and-planar-carbon">
       <h2>Tetrahedral and planar carbon</h2>
+      <p class="np-lead">The shape around a carbon atom depends on how many groups are bonded to it. Carbon appears in three geometries in this course: tetrahedral, planar and linear.</p>
       <ul>
-        <li>A carbon with four single bonds has its four bonds pointing to the corners of a tetrahedron, with bond angles of 109.5°; this is tetrahedral geometry.</li>
+        <li>A carbon with four single bonds has its four bonds pointing to the corners of a tetrahedron (a pyramid with four triangular faces), with bond angles of 109.5°; this is tetrahedral geometry.</li>
         <li>Every carbon in ethanol and in haloalkanes is tetrahedral.</li>
         <li>A carbon with one double bond (C=C or C=O) and two single bonds has its three bonding groups in a flat triangle, with bond angles of 120°; this is planar (trigonal planar) geometry.</li>
         <li>The C=O carbon in aldehydes, ketones, carboxylic acids and esters is planar.</li>
         <li>Both carbons of ethene are planar, and all six carbons of benzene are planar.</li>
         <li>A carbon with a triple bond, as in ethyne, is linear, with a bond angle of 180°; it is neither tetrahedral nor planar in this classification.</li>
         <li>An expanded formula drawn on paper shows the tetrahedral angles as 90°; only a 3D model or a wedge drawing shows the true shape.</li>
-        <li>The shapes follow from electron-pair repulsion: four bonding groups around carbon spread out tetrahedrally, and three groups spread out in a plane, where a double bond counts as one group; see &quot;Bonding, formulae and shapes&quot;.</li>
+        <li>The shapes follow from electron-pair repulsion: four bonding groups around carbon spread out tetrahedrally, and three groups spread out in a plane, where a double bond counts as one group. There is more on this in Bonding, formulae and shapes.</li>
       </ul>
     </section>
     <section class="np-block" id="counting-tetrahedral-and-planar-carbons">
       <h2>Counting tetrahedral and planar carbons</h2>
       <p class="np-lead">Classify each carbon atom in the molecule. The oxygen that bridges two parts of an ester is not a carbon, so it is not counted.</p>
       <ul>
-        <li>Ethanol CH₃CH₂OH has 2 tetrahedral carbons and 0 planar carbons.</li>
-        <li>Ethanal CH₃CHO and ethanoic acid CH₃COOH each have 1 tetrahedral carbon (the CH₃) and 1 planar carbon (the C=O carbon).</li>
-        <li>Propanone CH₃COCH₃ has 2 tetrahedral carbons and 1 planar carbon.</li>
+        <li>Ethanol CH₃CH₂OH has 2 tetrahedral carbons and 0 planar carbons, because each carbon has four single bonds.</li>
+        <li>Ethanal CH₃CHO and ethanoic acid CH₃COOH each have 1 tetrahedral carbon (the CH₃, with four single bonds) and 1 planar carbon (the C=O carbon).</li>
+        <li>Propanone CH₃COCH₃ has 2 tetrahedral carbons (both CH₃) and 1 planar carbon, because only the middle carbon has the C=O.</li>
         <li>Methyl methanoate HCOOCH₃ has 1 planar carbon (the C=O carbon) and 1 tetrahedral carbon (the CH₃).</li>
-        <li>Ethyl ethanoate CH₃COOCH₂CH₃ has 1 planar carbon (the C=O carbon) and 3 tetrahedral carbons.</li>
-        <li>Methyl propanoate CH₃CH₂COOCH₃ has 1 planar carbon and 3 tetrahedral carbons.</li>
-        <li>Ethene CH₂=CH₂ and benzene C₆H₆ have all their carbons planar.</li>
-        <li>Cyclohexane C₆H₁₂ has all six carbons tetrahedral, so its ring is not flat.</li>
+        <li>Ethyl ethanoate CH₃COOCH₂CH₃ has 1 planar carbon (the C=O carbon) and 3 tetrahedral carbons, because the other three carbons have only single bonds.</li>
+        <li>Methyl propanoate CH₃CH₂COOCH₃ has 1 planar carbon and 3 tetrahedral carbons, because only the C=O carbon is planar.</li>
+        <li>Ethene CH₂=CH₂ and benzene C₆H₆ have all their carbons planar, because every carbon has a double bond.</li>
+        <li>Cyclohexane C₆H₁₂ has all six carbons tetrahedral, so its ring is not flat, unlike benzene.</li>
       </ul>
     </section>
     <section class="np-block" id="using-r">
       <h2>Using R</h2>
+      <p class="np-lead">Writing R for the part of a molecule that doesn't matter lets you show a whole family, or a whole type of reaction, in one formula.</p>
       <ul>
         <li>R stands for an alkyl group, the hydrocarbon part of a molecule, e.g. CH₃– or C₂H₅–, so the formula highlights the functional group.</li>
         <li>R and R′ are used when two hydrocarbon parts may differ.</li>
         <li>General structures: haloalkane R–X; alcohol R–OH; aldehyde R–CHO; ketone R–CO–R′; carboxylic acid R–COOH; ester R–COO–R′.</li>
         <li>In an aldehyde, a carboxylic acid or the acid part of an ester, R may be a hydrogen atom, as in methanal HCHO, methanoic acid HCOOH and methyl methanoate HCOOCH₃.</li>
-        <li>In a ketone both R groups must be carbon groups, and in an ester R′ must be a carbon group.</li>
+        <li>In a ketone both R groups must be carbon groups, and in an ester R′ must be a carbon group, because a ketone's C=O is bonded to two carbons.</li>
         <li>Alcohol classes written with R: primary R–CH₂OH; secondary R₂CHOH; tertiary R₃COH.</li>
         <li>R is used to show a reaction common to a whole family, e.g. RCOOH + NaOH → RCOONa + H₂O.</li>
       </ul>
     </section>
-    <section class="np-block" id="structural-isomers">
-      <h2>Structural isomers</h2>
+    <section class="np-block" id="structural-isomers-and-chain-isomers">
+      <h2>Structural isomers and chain isomers</h2>
+      <p class="np-lead">Isomers are different compounds that share a molecular formula. Structural isomers differ in how the atoms are joined, and the first type differs in the carbon skeleton.</p>
       <ul>
         <li>Structural isomers are compounds with the same molecular formula but different structural formulae, meaning the atoms are joined in a different order.</li>
-        <li>Chain isomers differ in the carbon skeleton, i.e. in branching: butan-1-ol and 2-methylpropan-1-ol (C₄H₁₀O).</li>
+        <li>Chain isomers differ in the carbon skeleton (the chain of carbons), i.e. in branching: butan-1-ol and 2-methylpropan-1-ol (C₄H₁₀O).</li>
         <li>Chain isomers also include butanoic acid and 2-methylpropanoic acid (C₄H₈O₂).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="position-and-functional-group-isomers">
+      <h2>Position and functional group isomers</h2>
+      <p class="np-lead">Two further types of structural isomer: position isomers keep the same functional group but put it in a different place, and functional group isomers belong to different families.</p>
+      <ul>
         <li>Position isomers have the same functional group in different positions: propan-1-ol and propan-2-ol (C₃H₈O).</li>
         <li>Position isomers also include 1-chloropropane and 2-chloropropane (C₃H₇Cl), and pentan-2-one and pentan-3-one (C₅H₁₀O).</li>
         <li>Functional group isomers belong to different families: propanal and propanone (C₃H₆O), and butanal and butanone (C₄H₈O).</li>
         <li>Further functional group isomers are ethanoic acid and methyl methanoate (C₂H₄O₂), and propanoic acid, methyl ethanoate and ethyl methanoate (C₃H₆O₂).</li>
-        <li>Cyclohexane and hex-1-ene (C₆H₁₂) are also functional group isomers.</li>
+        <li>Cyclohexane and hex-1-ene (C₆H₁₂) are also functional group isomers, since a ring and a C=C double bond give the same formula.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="isomer-sets-and-how-isomers-compare">
+      <h2>Isomer sets and how isomers compare</h2>
+      <p class="np-lead">Some formulae have several isomers on the course, and isomers of different types differ in how much their properties change.</p>
+      <ul>
         <li>The four alcohols of formula C₄H₉OH are two primary alcohols, one secondary alcohol and one tertiary alcohol: butan-1-ol and 2-methylpropan-1-ol are primary, butan-2-ol is secondary, and 2-methylpropan-2-ol is tertiary.</li>
-        <li>Esters of formula C₄H₈O₂ on the course are ethyl ethanoate, methyl propanoate and propyl methanoate.</li>
+        <li>Esters of formula C₄H₈O₂ on the course are ethyl ethanoate, methyl propanoate and propyl methanoate; the acids of the same formula are butanoic acid and 2-methylpropanoic acid.</li>
         <li>Chain and position isomers have similar chemical properties but slightly different physical properties.</li>
-        <li>Functional group isomers have very different chemical and physical properties, e.g. ethanoic acid (acidic, bp 118 °C) and methyl methanoate (not acidic, bp 32 °C); see &quot;Physical properties and acidity&quot;.</li>
+        <li>Functional group isomers have very different chemical and physical properties, e.g. ethanoic acid (acidic, boiling point 118 °C) and methyl methanoate (not acidic, boiling point 32 °C). There is more on this in Physical properties and acidity.</li>
       </ul>
     </section>
     <section class="np-block" id="comparing-representations">
       <h2>Comparing representations</h2>
+      <p class="np-lead">Each way of writing a molecule shows something the others hide, so the best choice depends on what you need to show.</p>
       <ul>
         <li>The molecular formula is compact but cannot tell isomers apart: C₂H₆O could be ethanol or another compound.</li>
         <li>The condensed formula shows the order of atoms and the functional group, so it distinguishes isomers, but it does not show bond angles or shape.</li>

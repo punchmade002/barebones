@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Ethics of genetic technologies Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Ethics of genetic technologies. The technique is described in “Nuclear and non-nuclear inheritance”; the UK permitted it by law…" />
+<meta name="description" content="Leaving Cert Biology notes: Ethics of genetic technologies. Genetic technologies raise questions that experiments cannot answer, so exam answers need a…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/genetic-engineering/ethics-of-genetic-technologies/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/genetic-engineering/ethics-of-genetic-technologies/" />
 <meta property="og:title" content="Leaving Cert Biology: Ethics of genetic technologies Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Ethics of genetic technologies. The technique is described in “Nuclear and non-nuclear inheritance”; the UK permitted it by law…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Ethics of genetic technologies. Genetic technologies raise questions that experiments cannot answer, so exam answers need a…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/genetic-engineering/ethics-of-genetic-technologies/#notes",
    "name": "Ethics of genetic technologies: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Ethics of genetic technologies. The technique is described in “Nuclear and non-nuclear inheritance”; the UK permitted it by law…",
+   "description": "Leaving Cert Biology notes: Ethics of genetic technologies. Genetic technologies raise questions that experiments cannot answer, so exam answers need a…",
    "url": "https://barebones.ie/leaving-cert-biology/genetic-engineering/ethics-of-genetic-technologies/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -91,7 +91,9 @@
     "Genetic data: ancestry tests and police access",
     "Genetic data: industry, patents and justice",
     "Genetic data: agriculture",
-    "GM crops",
+    "GM crops: the case for",
+    "GM crops: the case against",
+    "GM crops: Golden Rice",
     "GM animals",
     "Gene therapy and gene editing in humans",
     "Germline editing in humans",
@@ -100,16 +102,20 @@
     "DNA testing: predictive testing for late-onset disease",
     "DNA testing: risk alleles and reproduction",
     "DNA testing: direct-to-consumer tests",
-    "Stem cells: types and therapeutic uses",
+    "Stem cells: types and sources",
+    "Stem cells: therapeutic uses",
     "Cloning",
-    "Stem cells and cloning: the ethical issues",
+    "Embryonic stem cells: the ethical issues",
+    "Adult and iPS stem cells: the ethical issues",
+    "Reproductive cloning: the ethical issues",
+    "Therapeutic cloning: the ethical issues",
     "Bringing it together"
    ],
    "keywords": "Genetic modification (GM), Germline change, Somatic change, Gene flow, Stem cell, Pluripotent, Multipotent, Induced pluripotent stem (iPS) cell, Blastocyst, Reproductive cloning, Therapeutic cloning, Somatic cell nuclear transfer, Preimplantation genetic diagnosis (PGD), Predictive testing, Carrier testing, Direct-to-consumer test",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/genetic-engineering/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -148,120 +154,149 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Genetic Engineering</span>Ethics of genetic technologies</h1>
-        <p class="np-meta">21 sections · 16 key terms · Syllabus 3.3.7</p>
+        <p class="np-meta">27 sections · 16 key terms · Syllabus 3.3.7</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#how-to-discuss-an-ethical-issue">How to discuss an ethical issue</a></li><li><a href="#genetic-data-what-is-special-about-it">Genetic data: what is special about it</a></li><li><a href="#genetic-data-health-and-research">Genetic data: health and research</a></li><li><a href="#genetic-data-insurance-and-employment">Genetic data: insurance and employment</a></li><li><a href="#genetic-data-forensics-and-national-dna-databases">Genetic data: forensics and national DNA databases</a></li><li><a href="#genetic-data-ancestry-tests-and-police-access">Genetic data: ancestry tests and police access</a></li><li><a href="#genetic-data-industry-patents-and-justice">Genetic data: industry, patents and justice</a></li><li><a href="#genetic-data-agriculture">Genetic data: agriculture</a></li><li><a href="#gm-crops">GM crops</a></li><li><a href="#gm-animals">GM animals</a></li><li><a href="#gene-therapy-and-gene-editing-in-humans">Gene therapy and gene editing in humans</a></li><li><a href="#germline-editing-in-humans">Germline editing in humans</a></li><li><a href="#mitochondrial-donation">Mitochondrial donation</a></li><li><a href="#dna-testing-diagnosis-and-carrier-testing">DNA testing: diagnosis and carrier testing</a></li><li><a href="#dna-testing-predictive-testing-for-late-onset">DNA testing: predictive testing for late-onset disease</a></li><li><a href="#dna-testing-risk-alleles-and-reproduction">DNA testing: risk alleles and reproduction</a></li><li><a href="#dna-testing-direct-to-consumer-tests">DNA testing: direct-to-consumer tests</a></li><li><a href="#stem-cells-types-and-therapeutic-uses">Stem cells: types and therapeutic uses</a></li><li><a href="#cloning">Cloning</a></li><li><a href="#stem-cells-and-cloning-the-ethical-issues">Stem cells and cloning: the ethical issues</a></li><li><a href="#bringing-it-together">Bringing it together</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#how-to-discuss-an-ethical-issue">How to discuss an ethical issue</a></li><li><a href="#genetic-data-what-is-special-about-it">Genetic data: what is special about it</a></li><li><a href="#genetic-data-health-and-research">Genetic data: health and research</a></li><li><a href="#genetic-data-insurance-and-employment">Genetic data: insurance and employment</a></li><li><a href="#genetic-data-forensics-and-national-dna-databases">Genetic data: forensics and national DNA databases</a></li><li><a href="#genetic-data-ancestry-tests-and-police-access">Genetic data: ancestry tests and police access</a></li><li><a href="#genetic-data-industry-patents-and-justice">Genetic data: industry, patents and justice</a></li><li><a href="#genetic-data-agriculture">Genetic data: agriculture</a></li><li><a href="#gm-crops-the-case-for">GM crops: the case for</a></li><li><a href="#gm-crops-the-case-against">GM crops: the case against</a></li><li><a href="#gm-crops-golden-rice">GM crops: Golden Rice</a></li><li><a href="#gm-animals">GM animals</a></li><li><a href="#gene-therapy-and-gene-editing-in-humans">Gene therapy and gene editing in humans</a></li><li><a href="#germline-editing-in-humans">Germline editing in humans</a></li><li><a href="#mitochondrial-donation">Mitochondrial donation</a></li><li><a href="#dna-testing-diagnosis-and-carrier-testing">DNA testing: diagnosis and carrier testing</a></li><li><a href="#dna-testing-predictive-testing-for-late-onset">DNA testing: predictive testing for late-onset disease</a></li><li><a href="#dna-testing-risk-alleles-and-reproduction">DNA testing: risk alleles and reproduction</a></li><li><a href="#dna-testing-direct-to-consumer-tests">DNA testing: direct-to-consumer tests</a></li><li><a href="#stem-cells-types-and-sources">Stem cells: types and sources</a></li><li><a href="#stem-cells-therapeutic-uses">Stem cells: therapeutic uses</a></li><li><a href="#cloning">Cloning</a></li><li><a href="#embryonic-stem-cells-the-ethical-issues">Embryonic stem cells: the ethical issues</a></li><li><a href="#adult-and-ips-stem-cells-the-ethical-issues">Adult and iPS stem cells: the ethical issues</a></li><li><a href="#reproductive-cloning-the-ethical-issues">Reproductive cloning: the ethical issues</a></li><li><a href="#therapeutic-cloning-the-ethical-issues">Therapeutic cloning: the ethical issues</a></li><li><a href="#bringing-it-together">Bringing it together</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="how-to-discuss-an-ethical-issue">
       <h2>How to discuss an ethical issue</h2>
+      <p class="np-lead">Genetic technologies raise questions that experiments cannot answer, so exam answers need a method for reasoning about them. Follow the same five steps every time and you will always cover both sides and reach a conclusion.</p>
       <ul>
-        <li>1. Say what the technology does and what is new about it.</li>
+        <li>1. Say what the technology does and what is new about it, so that the reader knows exactly what is being judged.</li>
         <li>2. Identify who is affected: the person tested or treated, relatives, future children, society, other species, and the environment.</li>
-        <li>3. Give arguments for and against, linking each to a principle: autonomy and consent, doing good (beneficence), avoiding harm (non-maleficence), justice and fairness, privacy, and the precautionary principle (see “<a href="/leaving-cert-biology/science-in-society/science-scientists-and-society/">Science, scientists and society</a>”).</li>
-        <li>4. Say what rules or safeguards exist or could be added.</li>
-        <li>5. Reach a justified conclusion.</li>
-        <li>Ethics is decided by reasoning about values informed by evidence: science says what can be done and with what risks, not whether it should be done.</li>
+        <li>3. Give arguments for and against, linking each to a principle: autonomy and consent (people decide for themselves, with full information), doing good (beneficence), avoiding harm (non-maleficence), justice and fairness, privacy, and the precautionary principle.</li>
+        <li>The precautionary principle means taking care when the risks are unknown. There is more on these principles in “<a href="/leaving-cert-biology/science-in-society/science-scientists-and-society/">Science, scientists and society</a>”.</li>
+        <li>4. Say what rules or safeguards exist or could be added, such as laws, consent procedures or ethics committees.</li>
+        <li>5. Reach a justified conclusion, which means a decision that follows from the arguments you have given.</li>
+        <li>Ethics is decided by reasoning about values informed by evidence: science says what can be done and with what risks, not whether it should be done. This is why two people can agree on the science and still disagree on the ethics.</li>
       </ul>
     </section>
     <section class="np-block" id="genetic-data-what-is-special-about-it">
       <h2>Genetic data: what is special about it</h2>
+      <p class="np-lead">Genetic data is the information in a person’s DNA, for example a genome sequence or a test result. It raises ethical problems that ordinary personal data does not, for three reasons.</p>
       <ul>
-        <li>Genetic data is permanent: it cannot be changed like a password.</li>
-        <li>It identifies a person, it predicts some future health risks, and it is shared with relatives, so one person’s test reveals information about family members who did not consent.</li>
+        <li>Genetic data is permanent: it cannot be changed like a password, so once it is leaked the damage cannot be undone.</li>
+        <li>It identifies a person, and it predicts some future health risks, so it is both highly personal and potentially harmful if misused.</li>
+        <li>It is shared with relatives, so one person’s test reveals information about family members who did not consent.</li>
         <li>Under the EU’s General Data Protection Regulation (GDPR, applying since 2018), genetic data is a special category of personal data with extra protection.</li>
       </ul>
     </section>
     <section class="np-block" id="genetic-data-health-and-research">
       <h2>Genetic data: health and research</h2>
+      <p class="np-lead">Researchers can learn far more about disease when they can study many people’s genomes alongside their health records. This benefit has to be set against the risks to the people who donate their data.</p>
       <ul>
-        <li>For: large databases of genomes and health records (biobanks) speed research into the causes and treatments of disease, and allow faster diagnosis of rare diseases (see “<a href="/leaving-cert-biology/genetic-engineering/bioinformatics-genome-databases/">Bioinformatics: genome databases</a>”).</li>
-        <li>Against: there is a risk of data leaks, or of re-identification of people from “anonymous” data.</li>
-        <li>Against: people must give informed consent and know how their data will be used and shared.</li>
-        <li>Against: questions arise about who profits from discoveries made with donated data.</li>
+        <li>For: large databases of genomes and health records (biobanks) speed research into the causes and treatments of disease, and allow faster diagnosis of rare diseases. There is more on this in “<a href="/leaving-cert-biology/genetic-engineering/bioinformatics-genome-databases/">Bioinformatics: genome databases</a>”.</li>
+        <li>Against: there is a risk of data leaks, or of re-identification of people from “anonymous” data, because a genome is so distinctive that removing a name does not always hide who it belongs to.</li>
+        <li>Against: people must give informed consent and know how their data will be used and shared, otherwise their autonomy is not respected.</li>
+        <li>Against: questions arise about who profits from discoveries made with donated data, because the people who donated it may not share in the benefit.</li>
       </ul>
     </section>
     <section class="np-block" id="genetic-data-insurance-and-employment">
       <h2>Genetic data: insurance and employment</h2>
+      <p class="np-lead">Insurers and employers would like to know about a person’s health risks. Genetic data could give them that knowledge, which is why laws now limit its use.</p>
       <ul>
         <li>Risk: insurers or employers could charge more or refuse people with a high genetic risk. This would be unjust, because people don’t choose their genes, and fear of it could stop people having useful tests.</li>
         <li>In Ireland the Disability Act 2005 prohibits the use of genetic test results in insurance, pensions, mortgages and employment.</li>
         <li>In the USA the Genetic Information Nondiscrimination Act (2008) protects against discrimination in health insurance and employment.</li>
-        <li>Argument on the other side: insurers say that if customers know their risk and insurers don’t, pricing becomes unfair.</li>
+        <li>Argument on the other side: insurers say that if customers know their risk and insurers don’t, pricing becomes unfair, because people at high risk could buy cover cheaply.</li>
       </ul>
     </section>
     <section class="np-block" id="genetic-data-forensics-and-national-dna-databases">
       <h2>Genetic data: forensics and national DNA databases</h2>
+      <p class="np-lead">Police can store DNA profiles (the pattern of a person’s DNA used to identify them) from crime scenes and from people they arrest. This helps solve crimes but puts a great deal of personal information in state hands.</p>
       <ul>
         <li>For: national DNA databases solve crimes, including old cases, and clear innocent people.</li>
         <li>Ireland’s database was set up under the Criminal Justice (Forensic Evidence and DNA Database System) Act 2014.</li>
         <li>Against: privacy, especially when profiles are kept of people who were arrested but never convicted.</li>
         <li>In S and Marper v United Kingdom (2008), the European Court of Human Rights ruled that the UK’s keeping of the DNA of people not convicted of any crime breached their right to privacy.</li>
-        <li>Against: groups that are policed more heavily are over-represented on databases.</li>
-        <li>Against: a match can be given too much weight in court (see “<a href="/leaving-cert-biology/genetic-engineering/dna-profiling/">DNA profiling</a>”).</li>
+        <li>Against: groups that are policed more heavily are over-represented on databases, so they are more likely to be matched or wrongly suspected.</li>
+        <li>Against: a match can be given too much weight in court. There is more on this in “<a href="/leaving-cert-biology/genetic-engineering/dna-profiling/">DNA profiling</a>”.</li>
       </ul>
     </section>
     <section class="np-block" id="genetic-data-ancestry-tests-and-police-access">
       <h2>Genetic data: ancestry tests and police access</h2>
+      <p class="np-lead">People send DNA to companies to learn about their ancestry. That data can be used for purposes the customer never intended, and it also exposes their relatives.</p>
       <ul>
-        <li>People send DNA to companies for ancestry tests, and may upload it to public genealogy websites.</li>
+        <li>People send DNA to companies for ancestry tests, and may upload it to public genealogy websites so that they can find relatives.</li>
         <li>In 2018 police in California identified the “Golden State Killer”, Joseph James DeAngelo, by matching crime-scene DNA with distant relatives who had uploaded their DNA to such a website.</li>
-        <li>For: serious crimes were solved. Against: the relatives never consented to police use of their DNA.</li>
+        <li>For: serious crimes were solved. Against: the relatives never consented to police use of their DNA, which shows how one person’s upload can expose others.</li>
         <li>Company data can be hacked or sold: in 2023 a data breach at the testing company 23andMe exposed the ancestry information of millions of customers.</li>
       </ul>
     </section>
     <section class="np-block" id="genetic-data-industry-patents-and-justice">
       <h2>Genetic data: industry, patents and justice</h2>
+      <p class="np-lead">Developing genetic tests and treatments is expensive, and companies protect their investment with patents (legal rights to be the only seller of an invention). The question is whether a part of the human body can be owned.</p>
       <ul>
         <li>For: companies invest in genetic tests and treatments and need patents to recover the cost.</li>
         <li>Against: patenting human genes lets one company control testing and set high prices.</li>
-        <li>In 2013 the US Supreme Court ruled, in the case against Myriad Genetics, which held patents on the BRCA1 and BRCA2 genes (see “<a href="/leaving-cert-biology/cell-division-and-cancer/causes-prevention-and-treatment-of-cancer/">Causes, prevention and treatment of cancer</a>”), that naturally occurring human DNA cannot be patented. After this, other laboratories began offering BRCA tests.</li>
-        <li>Justice: benefits from the genetic resources of poorer countries (e.g. crop varieties, local plants) should be shared with them.</li>
+        <li>In 2013 the US Supreme Court ruled, in the case against Myriad Genetics, which held patents on the BRCA1 and BRCA2 genes (genes linked to breast cancer risk), that naturally occurring human DNA cannot be patented.</li>
+        <li>After this ruling, other laboratories began offering BRCA tests, so patent control had been keeping testing limited. There is more on BRCA genes in “<a href="/leaving-cert-biology/cell-division-and-cancer/causes-prevention-and-treatment-of-cancer/">Causes, prevention and treatment of cancer</a>”.</li>
+        <li>Justice: benefits from the genetic resources of poorer countries (e.g. crop varieties, local plants) should be shared with them, rather than all the profit going to the companies that develop them.</li>
       </ul>
     </section>
     <section class="np-block" id="genetic-data-agriculture">
       <h2>Genetic data: agriculture</h2>
+      <p class="np-lead">Genetic data is also collected on crops and farm animals, and the same questions of access and ownership arise.</p>
       <ul>
-        <li>For: genetic data on crops and livestock speeds the breeding of higher-yielding, disease-resistant varieties.</li>
-        <li>Against: control of seed varieties and their genetic data by a few large companies, and loss of traditional varieties.</li>
+        <li>For: genetic data on crops and livestock speeds the breeding of higher-yielding, disease-resistant varieties, because breeders can pick out useful alleles quickly.</li>
+        <li>Against: control of seed varieties and their genetic data by a few large companies, and loss of traditional varieties, which could leave farmers dependent and food supplies less varied.</li>
       </ul>
     </section>
-    <section class="np-block" id="gm-crops">
-      <h2>GM crops</h2>
+    <section class="np-block" id="gm-crops-the-case-for">
+      <h2>GM crops: the case for</h2>
+      <p class="np-lead">A GM (genetically modified) crop has had a gene from another organism added to its DNA. Supporters see this as a way to grow more food with less damage to the environment.</p>
       <ul>
-        <li>For: higher yields and less crop loss.</li>
-        <li>For: Bt crops need less insecticide spraying, which protects farm workers and other insects (see “<a href="/leaving-cert-biology/genetic-engineering/genetic-engineering/">Genetic engineering</a>”).</li>
-        <li>For: crops can be modified for drought or salt tolerance, or for added nutrition (Golden Rice and vitamin A deficiency). They could help feed a growing population on less land.</li>
+        <li>Higher yields and less crop loss, because the crop resists pests or disease or tolerates harsh conditions.</li>
+        <li>Bt crops (which make a natural insecticide, the Bt toxin) need less insecticide spraying, which protects farm workers and other insects. There is more on this in “<a href="/leaving-cert-biology/genetic-engineering/genetic-engineering/">Genetic engineering</a>”.</li>
+        <li>Crops can be modified for drought or salt tolerance, or for added nutrition, such as Golden Rice, which is designed to help tackle vitamin A deficiency.</li>
+        <li>GM crops could help feed a growing population on less land.</li>
         <li>Major scientific bodies have found approved GM foods to be as safe to eat as their conventional equivalents.</li>
-        <li>Against: genes can spread in pollen to wild relatives or to non-GM and organic crops nearby (gene flow).</li>
-        <li>Against: weeds have evolved resistance to the herbicide glyphosate where herbicide-tolerant crops are sprayed repeatedly, and some insect pests have evolved resistance to Bt toxins (natural selection; see “<a href="/leaving-cert-biology/evolution-the-origins-of-life/the-theory-of-evolution-by-natural-selection/">The theory of evolution by natural selection</a>”).</li>
-        <li>Against: large areas of a single crop reduce biodiversity.</li>
-        <li>Against: patented seed must be bought each year, making farmers dependent on companies.</li>
-        <li>Against: consumers have a right to choose, so the EU requires food containing more than 0.9% GM material to be labelled.</li>
-        <li>Against: some people object that GM is unnatural (“playing God”).</li>
-        <li>Golden Rice: supporters say opposition has delayed a way to save children’s sight and lives. Opponents say vitamin A deficiency is better tackled by a more varied diet and supplements, and that its approval in the Philippines has been challenged in court.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="gm-crops-the-case-against">
+      <h2>GM crops: the case against</h2>
+      <p class="np-lead">Opponents of GM crops raise concerns about the environment, farmers’ independence, people’s right to choose, and whether it is right to modify living things.</p>
+      <ul>
+        <li>Genes can spread in pollen to wild relatives or to non-GM and organic crops nearby, a process called gene flow.</li>
+        <li>Weeds have evolved resistance to the herbicide glyphosate where herbicide-tolerant crops are sprayed repeatedly, and some insect pests have evolved resistance to Bt toxins. This is natural selection: resistant individuals survive and pass on their alleles. There is more on this in “<a href="/leaving-cert-biology/evolution-the-origins-of-life/the-theory-of-evolution-by-natural-selection/">The theory of evolution by natural selection</a>”.</li>
+        <li>Large areas of a single crop reduce biodiversity, because fewer kinds of plant and animal can live there.</li>
+        <li>Patented seed must be bought each year, making farmers dependent on companies.</li>
+        <li>Consumers have a right to choose, so the EU requires food containing more than 0.9% GM material to be labelled.</li>
+        <li>Some people object that GM is unnatural (“playing God”).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="gm-crops-golden-rice">
+      <h2>GM crops: Golden Rice</h2>
+      <p class="np-lead">Golden Rice is an example of a GM crop designed to improve health, and it shows both sides of the debate clearly.</p>
+      <ul>
+        <li>Supporters say opposition has delayed a way to save children’s sight and lives, because vitamin A deficiency can cause blindness and death.</li>
+        <li>Opponents say vitamin A deficiency is better tackled by a more varied diet and supplements.</li>
+        <li>Its approval in the Philippines has been challenged in court.</li>
       </ul>
     </section>
     <section class="np-block" id="gm-animals">
       <h2>GM animals</h2>
+      <p class="np-lead">Animals can also be genetically modified, either to produce more food or to help medical research. Animals feel pain and can escape, so the issues differ from those for crops.</p>
       <ul>
-        <li>For: faster-growing food animals such as AquAdvantage salmon (see “<a href="/leaving-cert-biology/genetic-engineering/genetic-engineering/">Genetic engineering</a>”) need less feed per kilogram of food.</li>
-        <li>For: GM animals model human diseases in medical research.</li>
-        <li>Against: animal welfare (the 3Rs; see “<a href="/leaving-cert-biology/science-in-society/science-scientists-and-society/">Science, scientists and society</a>”).</li>
-        <li>Against: risk to wild populations if GM fish escape and breed.</li>
+        <li>For: faster-growing food animals such as AquAdvantage salmon need less feed per kilogram of food. There is more on this in “<a href="/leaving-cert-biology/genetic-engineering/genetic-engineering/">Genetic engineering</a>”.</li>
+        <li>For: GM animals model human diseases in medical research, so treatments can be studied before they are tried in people.</li>
+        <li>Against: animal welfare, judged using the 3Rs (replace, reduce, refine animal use). There is more on this in “<a href="/leaving-cert-biology/science-in-society/science-scientists-and-society/">Science, scientists and society</a>”.</li>
+        <li>Against: risk to wild populations if GM fish escape and breed, because their modified genes could spread.</li>
         <li>Against: public unease about eating GM animals.</li>
       </ul>
     </section>
     <section class="np-block" id="gene-therapy-and-gene-editing-in-humans">
       <h2>Gene therapy and gene editing in humans</h2>
+      <p class="np-lead">Gene therapy and gene editing change the DNA of a person’s own body cells (somatic cells, those that are not eggs or sperm) to treat disease. Because the change is not inherited, the ethical issues are fewer than for germline editing.</p>
       <ul>
-        <li>For: these can treat or cure serious genetic diseases, e.g. the CRISPR treatment for sickle-cell disease approved in the UK in 2023 (see “<a href="/leaving-cert-biology/genetic-engineering/genetic-engineering/">Genetic engineering</a>”).</li>
-        <li>For: the changes are in the patient’s body cells only, so only a consenting patient is affected.</li>
+        <li>For: these can treat or cure serious genetic diseases, e.g. the CRISPR treatment for sickle-cell disease approved in the UK in 2023. There is more on this in “<a href="/leaving-cert-biology/genetic-engineering/genetic-engineering/">Genetic engineering</a>”.</li>
+        <li>For: the changes are in the patient’s body cells only, so only a consenting patient is affected and nothing is passed on to children.</li>
         <li>Against: long-term risks are not yet known, including edits at the wrong place in the genome.</li>
         <li>Against: treatments are extremely expensive, so access is unequal (justice).</li>
       </ul>
     </section>
-    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 16 flashcards on Ethics of genetic technologies are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="germline-editing-in-humans">
       <h2>Germline editing in humans</h2>
+      <p class="np-lead">Germline editing changes eggs, sperm or embryos (the germline). Every cell of the resulting person carries the change, and so do their descendants, which makes it far more controversial than somatic therapy.</p>
       <ul>
         <li>Changes to eggs, sperm or embryos would be passed to all future generations, who cannot consent.</li>
         <li>In November 2018 the scientist He Jiankui announced in China the birth of twin girls whose embryos he had edited with CRISPR to try to make them resistant to HIV.</li>
@@ -272,9 +307,10 @@
         <li>Germline editing is not allowed in most countries.</li>
       </ul>
     </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 16 flashcards on Ethics of genetic technologies are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="mitochondrial-donation">
       <h2>Mitochondrial donation</h2>
-      <p class="np-lead">The technique is described in “<a href="/leaving-cert-biology/genetic-inheritance/nuclear-and-non-nuclear-inheritance/">Nuclear and non-nuclear inheritance</a>”; the UK permitted it by law in 2015.</p>
+      <p class="np-lead">Some serious diseases are caused by faulty mitochondrial DNA, which a child inherits from the mother’s egg. Mitochondrial donation replaces the faulty mitochondria with a donor’s healthy ones; the UK permitted it by law in 2015. There is more on the technique in “<a href="/leaving-cert-biology/genetic-inheritance/nuclear-and-non-nuclear-inheritance/">Nuclear and non-nuclear inheritance</a>”.</p>
       <ul>
         <li>For: it lets a woman with a mitochondrial disease have a genetically related child free of that disease.</li>
         <li>For: the donor contributes only the mitochondrial DNA (37 genes), not the nuclear DNA that determines the child’s characteristics.</li>
@@ -286,54 +322,65 @@
     </section>
     <section class="np-block" id="dna-testing-diagnosis-and-carrier-testing">
       <h2>DNA testing: diagnosis and carrier testing</h2>
+      <p class="np-lead">DNA testing looks for disease alleles in a person’s DNA, unlike DNA profiling, which identifies people. The ethics depend on what the test is for, so each kind is taken in turn, starting with the most straightforward.</p>
       <ul>
         <li>For: diagnostic testing confirms a diagnosis so that treatment can start.</li>
-        <li>For: carrier testing (e.g. for cystic fibrosis, common in Ireland) informs people’s choices before having children (see “<a href="/leaving-cert-biology/genetic-inheritance/benefits-and-limitations-of-mendelian-genetics/">Benefits and limitations of Mendelian genetics</a>”).</li>
+        <li>For: carrier testing (finding out whether a healthy person carries one copy of a recessive disease allele, e.g. for cystic fibrosis, common in Ireland) informs people’s choices before having children. There is more on this in “<a href="/leaving-cert-biology/genetic-inheritance/benefits-and-limitations-of-mendelian-genetics/">Benefits and limitations of Mendelian genetics</a>”.</li>
         <li>Against: a positive result may reveal that relatives are also carriers, raising questions about whether and how to tell them.</li>
       </ul>
     </section>
     <section class="np-block" id="dna-testing-predictive-testing-for-late-onset">
       <h2>DNA testing: predictive testing for late-onset disease</h2>
+      <p class="np-lead">Predictive testing finds out whether a healthy person will develop a disease later in life. It is most controversial when the disease has no cure.</p>
       <ul>
-        <li>Huntington’s disease is an example of a late-onset disease with no cure. It is dominant, so a child of an affected parent has a 1 in 2 risk.</li>
+        <li>Huntington’s disease is an example of a late-onset disease (one that appears in adulthood) with no cure. It is dominant, so a child of an affected parent has a 1 in 2 risk.</li>
         <li>For: predictive testing gives certainty, and the chance to plan life, career and family.</li>
         <li>Against: a positive result may cause great distress, and many people at risk choose not to be tested.</li>
         <li>Against: the right not to know (autonomy) must be respected.</li>
-        <li>Testing children is usually delayed until they can decide for themselves.</li>
-        <li>Genetic counselling before and after testing is essential.</li>
+        <li>Testing children is usually delayed until they can decide for themselves, because they cannot give informed consent and cannot be helped by knowing early.</li>
+        <li>Genetic counselling before and after testing is essential, so that people understand the choices and are supported with the result.</li>
       </ul>
     </section>
     <section class="np-block" id="dna-testing-risk-alleles-and-reproduction">
       <h2>DNA testing: risk alleles and reproduction</h2>
+      <p class="np-lead">Some alleles only raise the chance of disease rather than guaranteeing it, and tests can also be done on embryos. Both create hard choices.</p>
       <ul>
-        <li>Testing for risk alleles (e.g. BRCA1 and BRCA2; see “<a href="/leaving-cert-biology/cell-division-and-cancer/causes-prevention-and-treatment-of-cancer/">Causes, prevention and treatment of cancer</a>”): a positive result gives a raised risk, not certainty, so people face hard decisions about preventive surgery.</li>
-        <li>A negative result may give false reassurance.</li>
-        <li>Prenatal tests on the foetus and newborn screening are covered in “<a href="/leaving-cert-biology/human-reproduction/prenatal-and-postnatal-care/">Prenatal and postnatal care</a>”.</li>
-        <li>Preimplantation genetic diagnosis (PGD) tests embryos made by IVF (see “<a href="/leaving-cert-biology/human-reproduction/fertility-control-and-infertility/">Fertility control and infertility</a>”) so that only embryos without a serious disease allele are implanted.</li>
+        <li>Testing for risk alleles (e.g. BRCA1 and BRCA2): a positive result gives a raised risk, not certainty, so people face hard decisions about preventive surgery. There is more on this in “<a href="/leaving-cert-biology/cell-division-and-cancer/causes-prevention-and-treatment-of-cancer/">Causes, prevention and treatment of cancer</a>”.</li>
+        <li>A negative result may give false reassurance, because the person can still develop the disease for other reasons.</li>
+        <li>Preimplantation genetic diagnosis (PGD) tests embryos made by IVF (in vitro fertilisation, fertilising eggs outside the body) so that only embryos without a serious disease allele are implanted. Prenatal tests on the foetus and newborn screening belong to “<a href="/leaving-cert-biology/human-reproduction/prenatal-and-postnatal-care/">Prenatal and postnatal care</a>”.</li>
         <li>For: parents avoid passing on a serious disease.</li>
         <li>Against: unused embryos are destroyed, which some people believe is wrong because an embryo has the moral status of a person.</li>
-        <li>Against: there is worry about choosing embryos for non-medical traits (sex, appearance), and concern that it devalues the lives of people living with the condition.</li>
+        <li>Against: there is worry about choosing embryos for non-medical traits (sex, appearance).</li>
+        <li>Against: concern that it devalues the lives of people living with the condition.</li>
       </ul>
     </section>
     <section class="np-block" id="dna-testing-direct-to-consumer-tests">
       <h2>DNA testing: direct-to-consumer tests</h2>
+      <p class="np-lead">Some companies sell genetic tests straight to the public, online, without a doctor’s involvement.</p>
       <ul>
-        <li>For: tests bought online are cheap and convenient, and respect autonomy.</li>
+        <li>For: tests bought online are cheap and convenient, and respect autonomy because people choose to find out for themselves.</li>
         <li>Against: results given without counselling may be misunderstood, and accuracy varies.</li>
         <li>Against: they may reveal unexpected family relationships, e.g. that a parent is not the biological parent.</li>
-        <li>Against: data privacy (see the ancestry tests and police access, above).</li>
+        <li>Against: data privacy, because the company holds the customer’s permanent genetic data. The ancestry tests and police access block above gives an example.</li>
       </ul>
     </section>
-    <section class="np-block" id="stem-cells-types-and-therapeutic-uses">
-      <h2>Stem cells: types and therapeutic uses</h2>
+    <section class="np-block" id="stem-cells-types-and-sources">
+      <h2>Stem cells: types and sources</h2>
+      <p class="np-lead">Stem cells are the body’s raw material for growing and repairing tissue. Their ethics depend on where they come from, so first learn the types and what each can become.</p>
       <ul>
-        <li>A stem cell is an unspecialised cell that can divide by mitosis to make more stem cells, and can differentiate into specialised cell types (see “<a href="/leaving-cert-biology/characteristics-of-life/levels-of-organisation/">Levels of organisation</a>”).</li>
+        <li>A stem cell is an unspecialised cell that can divide by mitosis to make more stem cells, and can differentiate (become specialised) into specialised cell types. There is more on this in “<a href="/leaving-cert-biology/characteristics-of-life/levels-of-organisation/">Levels of organisation</a>”.</li>
         <li>Embryonic stem cells, from the inner cell mass of an embryo about five days old (a blastocyst), are pluripotent: they can become any type of body cell.</li>
         <li>Adult (tissue) stem cells, e.g. in bone marrow, skin and the lining of the gut, are multipotent: they can become only a few related cell types. Bone-marrow stem cells give rise to the blood cells.</li>
         <li>Induced pluripotent stem (iPS) cells are adult body cells (e.g. skin cells) reprogrammed in the laboratory, by switching on a few genes, to behave like embryonic stem cells.</li>
         <li>Shinya Yamanaka first made iPS cells (in mice) in 2006, and shared the 2012 Nobel Prize in Physiology or Medicine with John Gurdon.</li>
-        <li>iPS cells avoid the use of embryos and, made from a patient’s own cells, would not be rejected by the immune system.</li>
-        <li>Therapeutic uses: bone-marrow (stem-cell) transplants already treat leukaemia and some other blood disorders (see “<a href="/leaving-cert-biology/cell-division-and-cancer/causes-prevention-and-treatment-of-cancer/">Causes, prevention and treatment of cancer</a>”).</li>
+        <li>iPS cells avoid the use of embryos and, made from a patient’s own cells, would not be rejected by the immune system, because the cells are recognised as the patient’s own.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="stem-cells-therapeutic-uses">
+      <h2>Stem cells: therapeutic uses</h2>
+      <p class="np-lead">Because stem cells can replace lost or damaged cells, they are used or being tested as treatments for many conditions.</p>
+      <ul>
+        <li>Bone-marrow (stem-cell) transplants already treat leukaemia and some other blood disorders. There is more on this in “<a href="/leaving-cert-biology/cell-division-and-cancer/causes-prevention-and-treatment-of-cancer/">Causes, prevention and treatment of cancer</a>”.</li>
         <li>Skin grown from stem cells treats severe burns.</li>
         <li>Stem-cell treatments are being tested in clinical trials for conditions where cells are lost, e.g. Parkinson’s disease, type 1 diabetes, spinal cord injury, heart damage and some forms of blindness.</li>
         <li>Stem cells grown into tissues are used to test new drugs and to study diseases.</li>
@@ -341,40 +388,62 @@
     </section>
     <section class="np-block" id="cloning">
       <h2>Cloning</h2>
+      <p class="np-lead">A clone is a genetically identical copy. The same laboratory method can be used for two very different purposes, depending on whether the embryo is allowed to grow into an animal.</p>
       <ul>
         <li>A clone is a genetically identical copy.</li>
         <li>Reproductive cloning makes a whole organism by somatic cell nuclear transfer: the nucleus of a body cell is put into an egg cell whose own nucleus has been removed, the egg is stimulated to divide into an embryo, and the embryo is placed in a surrogate mother.</li>
-        <li>Dolly the sheep was born on 5 July 1996 at the Roslin Institute near Edinburgh, Scotland. She was the first mammal cloned from an adult body cell (a cell from the udder).</li>
+        <li>Dolly the sheep was born on 5 July 1996 at the Roslin Institute near Edinburgh, Scotland. She was the first mammal cloned from an adult body cell (a cell from the udder), not an embryo cell.</li>
         <li>Dolly was one success from 277 attempts, and died in 2003 aged six.</li>
-        <li>Therapeutic cloning uses the same method to make an early embryo only to obtain embryonic stem cells that match the patient; the embryo is not implanted.</li>
+        <li>Therapeutic cloning uses the same method to make an early embryo only to obtain embryonic stem cells that match the patient; the embryo is not implanted, so no baby is produced.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> somatic cell nuclear transfer as a flow diagram: body cell from adult A → nucleus removed; egg from female B → its nucleus removed; nucleus of A inserted into the empty egg → embryo; then two arrows: implanted in surrogate mother → clone of A (reproductive cloning), or grown in the laboratory → embryonic stem cells → specialised cells for the patient (therapeutic cloning).</li>
       </ul>
     </section>
-    <section class="np-block" id="stem-cells-and-cloning-the-ethical-issues">
-      <h2>Stem cells and cloning: the ethical issues</h2>
+    <section class="np-block" id="embryonic-stem-cells-the-ethical-issues">
+      <h2>Embryonic stem cells: the ethical issues</h2>
+      <p class="np-lead">Embryonic stem cells can become any type of body cell, but getting them means destroying an embryo. This is why they are ethically controversial.</p>
       <ul>
-        <li>Embryonic stem cells, for: they have the potential to treat many serious diseases and relieve great suffering (beneficence).</li>
-        <li>Embryonic stem cells, for: the embryos used are often spare embryos from IVF that would otherwise be discarded.</li>
-        <li>Embryonic stem cells, against: obtaining the cells destroys an embryo, which those who believe life begins at fertilisation regard as killing a human being.</li>
-        <li>Embryonic stem cells, against: there is concern about creating embryos for research.</li>
-        <li>Adult and iPS cells largely avoid the embryo issue, but have their own concerns: iPS cells may carry a risk of tumours.</li>
+        <li>For: they have the potential to treat many serious diseases and relieve great suffering (beneficence).</li>
+        <li>For: the embryos used are often spare embryos from IVF that would otherwise be discarded.</li>
+        <li>Against: obtaining the cells destroys an embryo, which those who believe life begins at fertilisation regard as killing a human being.</li>
+        <li>Against: there is concern about creating embryos for research.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="adult-and-ips-stem-cells-the-ethical-issues">
+      <h2>Adult and iPS stem cells: the ethical issues</h2>
+      <p class="np-lead">Adult stem cells and iPS cells largely avoid the embryo issue, but they have their own concerns.</p>
+      <ul>
+        <li>iPS cells may carry a risk of tumours.</li>
         <li>Unproven “stem-cell clinics” sell untested, expensive and sometimes harmful treatments to desperate patients.</li>
         <li>Consent is needed from donors of cells and tissues.</li>
-        <li>Reproductive cloning in animals, for: copying valuable farm animals or conserving endangered species.</li>
-        <li>Reproductive cloning in animals, against: low success rates, many failed pregnancies and animal suffering, and clones’ health problems (animal welfare).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="reproductive-cloning-the-ethical-issues">
+      <h2>Reproductive cloning: the ethical issues</h2>
+      <p class="np-lead">Reproductive cloning produces a living animal or, in principle, a person. The arguments differ a great deal between animals and humans.</p>
+      <ul>
+        <li>In animals, for: copying valuable farm animals or conserving endangered species.</li>
+        <li>In animals, against: low success rates, many failed pregnancies and animal suffering, and clones’ health problems (animal welfare).</li>
         <li>Reproductive cloning in humans is almost universally rejected, because of the risk of serious abnormality, the clone’s identity and individuality, and the use of people as means to an end.</li>
         <li>It is prohibited by the Charter of Fundamental Rights of the European Union.</li>
-        <li>Research fraud has also damaged trust in this field (the Hwang Woo-suk case, see “<a href="/leaving-cert-biology/scientific-knowledge/science-as-a-global-enterprise/">Science as a global enterprise</a>”).</li>
-        <li>Therapeutic cloning, for: it produces stem cells that exactly match the patient, so there is no rejection.</li>
-        <li>Therapeutic cloning, against: embryos are created to be destroyed.</li>
-        <li>Therapeutic cloning, against: it needs many donated eggs, and egg donation carries health risks and could exploit poor women if they are paid.</li>
-        <li>Therapeutic cloning, against: it may make reproductive cloning easier.</li>
+        <li>Research fraud has also damaged trust in this field (the Hwang Woo-suk case). There is more on this in “<a href="/leaving-cert-biology/scientific-knowledge/science-as-a-global-enterprise/">Science as a global enterprise</a>”.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="therapeutic-cloning-the-ethical-issues">
+      <h2>Therapeutic cloning: the ethical issues</h2>
+      <p class="np-lead">Therapeutic cloning aims to make stem cells genetically matched to a patient, but it raises the embryo issue again and adds a new problem about eggs.</p>
+      <ul>
+        <li>For: it produces stem cells that exactly match the patient, so there is no rejection.</li>
+        <li>Against: embryos are created to be destroyed.</li>
+        <li>Against: it needs many donated eggs, and egg donation carries health risks and could exploit poor women if they are paid.</li>
+        <li>Against: it may make reproductive cloning easier.</li>
       </ul>
     </section>
     <section class="np-block" id="bringing-it-together">
       <h2>Bringing it together</h2>
+      <p class="np-lead">The separate issues above keep returning to the same few principles, which is why they make a good checklist for any new genetic technology.</p>
       <ul>
-        <li>Common threads in all these issues: consent (including that of relatives and future generations, who cannot consent); privacy of permanent, shared genetic information; fair access to expensive technologies (justice); the precautionary principle where long-term effects are unknown; and the need for laws and independent ethics committees to keep up with fast-changing technology.</li>
+        <li>Common threads in all these issues: consent (including that of relatives and future generations, who cannot consent); privacy of permanent, shared genetic information; and fair access to expensive technologies (justice).</li>
+        <li>Two more threads: the precautionary principle where long-term effects are unknown, and the need for laws and independent ethics committees to keep up with fast-changing technology.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

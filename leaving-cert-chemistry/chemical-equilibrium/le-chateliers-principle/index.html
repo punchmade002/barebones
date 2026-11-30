@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Chemistry: Le Châtelier's principle Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Le Châtelier's principle. Le Châtelier’s principle: if a system at equilibrium is disturbed by a change in concentration…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Le Châtelier's principle. A reaction at equilibrium (reactants turning into products at exactly the rate products turn back…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/chemical-equilibrium/le-chateliers-principle/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/chemical-equilibrium/le-chateliers-principle/" />
 <meta property="og:title" content="Leaving Cert Chemistry: Le Châtelier's principle Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Le Châtelier's principle. Le Châtelier’s principle: if a system at equilibrium is disturbed by a change in concentration…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Le Châtelier's principle. A reaction at equilibrium (reactants turning into products at exactly the rate products turn back…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/chemical-equilibrium/le-chateliers-principle/#notes",
    "name": "Le Châtelier's principle: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Le Châtelier's principle. Le Châtelier’s principle: if a system at equilibrium is disturbed by a change in concentration…",
+   "description": "Leaving Cert Chemistry notes: Le Châtelier's principle. A reaction at equilibrium (reactants turning into products at exactly the rate products turn back…",
    "url": "https://barebones.ie/leaving-cert-chemistry/chemical-equilibrium/le-chateliers-principle/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -90,11 +90,15 @@
     "Catalysts",
     "Everyday and environmental applications",
     "Optimising yield: the Haber process (Higher Level only)",
-    "Optimising yield: other processes (Higher Level only)",
-    "Aim and approach",
-    "Iron(III) chloride and potassium thiocyanate: concentration",
-    "Cobalt(II) chloride: concentration and temperature",
-    "Nitrogen dioxide and dinitrogen tetroxide: temperature (teacher demonstration)",
+    "The Haber process: catalyst and ammonia removal (Higher Level only)",
+    "Optimising yield: the Contact process (Higher Level only)",
+    "Optimising yield: a general method (Higher Level only)",
+    "Investigation: aim and approach",
+    "Investigation: iron(III) chloride and potassium thiocyanate (concentration)",
+    "Diagram: iron(III) thiocyanate tubes",
+    "Investigation: cobalt(II) chloride (concentration and temperature)",
+    "Cobalt(II) chloride: temperature, safety and diagram",
+    "Investigation: nitrogen dioxide and dinitrogen tetroxide (temperature, teacher demonstration)",
     "Digital simulations and secondary data",
     "Evaluating the investigation"
    ],
@@ -102,7 +106,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/chemical-equilibrium/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -141,53 +145,58 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Chemistry · Chemical Equilibrium</span>Le Châtelier's principle</h1>
-        <p class="np-meta">14 sections · 15 key terms · Syllabus 3.3.4, 3.3.5</p>
+        <p class="np-meta">18 sections · 15 key terms · Syllabus 3.3.4, 3.3.5</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-principle">The principle</a></li><li><a href="#changing-the-concentration">Changing the concentration</a></li><li><a href="#changing-the-pressure-reactions-involving-gases">Changing the pressure (reactions involving gases)</a></li><li><a href="#changing-the-temperature">Changing the temperature</a></li><li><a href="#catalysts">Catalysts</a></li><li><a href="#everyday-and-environmental-applications">Everyday and environmental applications</a></li><li><a href="#optimising-yield-the-haber-process-higher-level">Optimising yield: the Haber process (Higher Level only)</a></li><li><a href="#optimising-yield-other-processes-higher-level-only">Optimising yield: other processes (Higher Level only)</a></li><li><a href="#aim-and-approach">Aim and approach</a></li><li><a href="#iron-iii-chloride-and-potassium-thiocyanate">Iron(III) chloride and potassium thiocyanate: concentration</a></li><li><a href="#cobalt-ii-chloride-concentration-and-temperature">Cobalt(II) chloride: concentration and temperature</a></li><li><a href="#nitrogen-dioxide-and-dinitrogen-tetroxide">Nitrogen dioxide and dinitrogen tetroxide: temperature (teacher demonstration)</a></li><li><a href="#digital-simulations-and-secondary-data">Digital simulations and secondary data</a></li><li><a href="#evaluating-the-investigation">Evaluating the investigation</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-principle">The principle</a></li><li><a href="#changing-the-concentration">Changing the concentration</a></li><li><a href="#changing-the-pressure-reactions-involving-gases">Changing the pressure (reactions involving gases)</a></li><li><a href="#changing-the-temperature">Changing the temperature</a></li><li><a href="#catalysts">Catalysts</a></li><li><a href="#everyday-and-environmental-applications">Everyday and environmental applications</a></li><li><a href="#optimising-yield-the-haber-process-higher-level">Optimising yield: the Haber process (Higher Level only)</a></li><li><a href="#the-haber-process-catalyst-and-ammonia-removal">The Haber process: catalyst and ammonia removal (Higher Level only)</a></li><li><a href="#optimising-yield-the-contact-process-higher-level">Optimising yield: the Contact process (Higher Level only)</a></li><li><a href="#optimising-yield-a-general-method-higher-level">Optimising yield: a general method (Higher Level only)</a></li><li><a href="#investigation-aim-and-approach">Investigation: aim and approach</a></li><li><a href="#investigation-iron-iii-chloride-and-potassium">Investigation: iron(III) chloride and potassium thiocyanate (concentration)</a></li><li><a href="#diagram-iron-iii-thiocyanate-tubes">Diagram: iron(III) thiocyanate tubes</a></li><li><a href="#investigation-cobalt-ii-chloride-concentration">Investigation: cobalt(II) chloride (concentration and temperature)</a></li><li><a href="#cobalt-ii-chloride-temperature-safety-and-diagram">Cobalt(II) chloride: temperature, safety and diagram</a></li><li><a href="#investigation-nitrogen-dioxide-and-dinitrogen">Investigation: nitrogen dioxide and dinitrogen tetroxide (temperature, teacher demonstration)</a></li><li><a href="#digital-simulations-and-secondary-data">Digital simulations and secondary data</a></li><li><a href="#evaluating-the-investigation">Evaluating the investigation</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="the-principle">
       <h2>The principle</h2>
+      <p class="np-lead">A reaction at equilibrium (reactants turning into products at exactly the rate products turn back into reactants, so the amounts stay constant) can be disturbed. Le Châtelier’s principle lets you predict how it responds.</p>
       <ul>
         <li>Le Châtelier’s principle: if a system at equilibrium is disturbed by a change in concentration, pressure or temperature, the system responds so as to oppose the change, and a new equilibrium is set up.</li>
-        <li>A shift to the right means more products form until equilibrium is restored; a shift to the left means more reactants form.</li>
-        <li>The principle predicts the direction of the shift, not how fast it happens or how large it is; the change is only partly reversed.</li>
+        <li>A shift to the right means the forward reaction is favoured, so more products form until equilibrium is restored; a shift to the left means more reactants form.</li>
+        <li>The principle predicts the direction of the shift, not how fast it happens or how large it is; the change is only partly reversed, so the system never fully cancels the disturbance.</li>
       </ul>
     </section>
     <section class="np-block" id="changing-the-concentration">
       <h2>Changing the concentration</h2>
+      <p class="np-lead">Concentration (the amount of a substance per unit volume of solution) is the easiest disturbance to picture. The equilibrium shifts to use up whatever has been added, or to replace whatever has been taken away.</p>
       <ul>
         <li>Adding a reactant (or removing a product) shifts the equilibrium to the right, using up some of the added reactant and forming more product.</li>
-        <li>Adding a product (or removing a reactant) shifts the equilibrium to the left.</li>
-        <li>Kc is unchanged: the concentrations adjust until the ratio in the Kc expression is back at its old value.</li>
-        <li>Removing a product as it forms keeps pulling the equilibrium to the right.</li>
-        <li>In esterification, using an excess of ethanol (the cheaper reactant) increases the yield of ester.</li>
-        <li>In Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) (red), adding either reactant deepens the red colour; details are in “Investigation: disturbing an equilibrium”.</li>
+        <li>Adding a product (or removing a reactant) shifts the equilibrium to the left, because the system opposes the extra product by turning some of it back into reactant.</li>
+        <li>Kc (the equilibrium constant, the fixed ratio of product to reactant concentrations in the Kc expression) is unchanged: the concentrations adjust until that ratio is back at its old value.</li>
+        <li>Removing a product as it forms keeps pulling the equilibrium to the right, so the reaction keeps making more product. This is how a yield (the amount of product obtained) is raised.</li>
+        <li>In esterification (an alcohol reacting with an acid to make an ester), using an excess of ethanol, the cheaper reactant, shifts the equilibrium right and increases the yield of ester.</li>
+        <li>In Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) (red), adding either reactant deepens the red colour because more of the red product forms. There is more on this in Investigation: disturbing an equilibrium.</li>
       </ul>
     </section>
     <section class="np-block" id="changing-the-pressure-reactions-involving-gases">
       <h2>Changing the pressure (reactions involving gases)</h2>
+      <p class="np-lead">Pressure only affects equilibria that involve gases, because only gases take up very different volumes depending on how many molecules there are. The equilibrium shifts to the side that exerts less pressure when pressure is raised.</p>
       <ul>
         <li>Increasing the pressure shifts the equilibrium towards the side with fewer moles of gas, because that side exerts the lower pressure; decreasing the pressure shifts it towards the side with more moles of gas.</li>
-        <li>Count only the gas molecules, using the coefficients: N₂(g) + 3H₂(g) ⇌ 2NH₃(g) has 4 mol of gas on the left and 2 mol on the right, so high pressure shifts it to the right, giving more ammonia.</li>
+        <li>Count only the gas molecules, using the coefficients (the numbers in front of each formula): N₂(g) + 3H₂(g) ⇌ 2NH₃(g) has 4 mol of gas on the left and 2 mol on the right, so high pressure shifts it to the right, giving more ammonia.</li>
         <li>If both sides have the same number of moles of gas, pressure has no effect on the position of equilibrium, e.g. H₂(g) + I₂(g) ⇌ 2HI(g), with 2 mol on each side.</li>
-        <li>Compressing H₂ + I₂ ⇌ 2HI makes the purple colour deeper because every concentration, including that of I₂, rises; the percentage of each substance is unchanged.</li>
-        <li>2NO₂(g) (brown) ⇌ N₂O₄(g) (colourless): compressing the mixture in a sealed syringe makes it darker at once, because the concentration rises.</li>
+        <li>Compressing H₂ + I₂ ⇌ 2HI makes the purple colour deeper because every concentration, including that of I₂, rises (the same amount of gas is squeezed into a smaller volume); the percentage of each substance is unchanged.</li>
+        <li>2NO₂(g) (brown) ⇌ N₂O₄(g) (colourless): compressing the mixture in a sealed syringe makes it darker at once, because the concentration of the brown NO₂ rises.</li>
         <li>The darkening then fades as the equilibrium shifts to the right, from 2 mol to 1 mol of gas, but the mixture does not become as pale as before.</li>
         <li>A change of pressure does not change Kc.</li>
       </ul>
     </section>
     <section class="np-block" id="changing-the-temperature">
       <h2>Changing the temperature</h2>
+      <p class="np-lead">Heat behaves like a reactant or a product: an exothermic reaction (one that releases heat, ΔH negative) gives out heat, and an endothermic one (ΔH positive) absorbs it. Changing the temperature moves the equilibrium to oppose the change in heat.</p>
       <ul>
         <li>Raising the temperature shifts the equilibrium in the endothermic direction, which absorbs heat; lowering it shifts the equilibrium in the exothermic direction, which releases heat.</li>
         <li>If the forward reaction is exothermic (ΔH negative), heating shifts the equilibrium to the left and cooling shifts it to the right; the reverse is true if the forward reaction is endothermic.</li>
         <li>Example: 2NO₂(g) ⇌ N₂O₄(g), with ΔH about −57 kJ mol⁻¹. Heating shifts the equilibrium to the left, giving a darker brown mixture with more NO₂.</li>
-        <li>Cooling the same mixture in ice-water shifts the equilibrium to the right, giving a paler mixture.</li>
+        <li>Cooling the same mixture in ice-water shifts the equilibrium to the right, giving a paler mixture because more colourless N₂O₄ forms.</li>
         <li>Temperature is the only one of these disturbances that changes Kc: for an exothermic forward reaction Kc falls as temperature rises; for an endothermic one it rises.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> two sealed tubes of the brown mixture, one in hot water and one in ice-water, each labelled with its colour.</li>
       </ul>
     </section>
     <section class="np-block" id="catalysts">
       <h2>Catalysts</h2>
+      <p class="np-lead">A catalyst (a substance that speeds up a reaction without being used up) is not a disturbance to an equilibrium at all, so it cannot shift one.</p>
       <ul>
         <li>A catalyst does not disturb an equilibrium or change its position, because it speeds up the forward and reverse reactions equally.</li>
         <li>A catalyst lets equilibrium be reached more quickly, so the same yield is obtained in less time.</li>
@@ -196,69 +205,92 @@
     </section>
     <section class="np-block" id="everyday-and-environmental-applications">
       <h2>Everyday and environmental applications</h2>
+      <p class="np-lead">Le Châtelier’s principle explains familiar things, from the fizz in a drink to the damage that extra carbon dioxide does to sea life. In each case, work out what was disturbed and which way the equilibrium moves.</p>
       <ul>
         <li>Fizzy drinks: CO₂(g) ⇌ CO₂(aq). Opening the bottle lowers the pressure of CO₂ above the drink, so the equilibrium shifts to the left and gas bubbles out.</li>
         <li>A cold drink holds more dissolved CO₂.</li>
-        <li>Oceans: CO₂(g) ⇌ CO₂(aq); CO₂(aq) + H₂O(l) ⇌ H₂CO₃(aq); H₂CO₃(aq) + CO₃²⁻(aq) ⇌ 2HCO₃⁻(aq).</li>
+        <li>Oceans: CO₂(g) ⇌ CO₂(aq); CO₂(aq) + H₂O(l) ⇌ H₂CO₃(aq); H₂CO₃(aq) + CO₃²⁻(aq) ⇌ 2HCO₃⁻(aq). Here H₂CO₃ is carbonic acid and CO₃²⁻ is the carbonate ion.</li>
         <li>More CO₂ in the air increases the dissolved CO₂ and carbonic acid; the third equilibrium shifts to the right, using up carbonate ions. This is ocean acidification.</li>
         <li>With less carbonate available, shellfish and corals find it harder to build calcium carbonate shells and skeletons.</li>
-        <li>Indicators: the colour of an acid–base indicator changes because adding acid or base shifts HIn ⇌ H⁺ + In⁻ (see “How indicators work”).</li>
+        <li>Indicators: the colour of an acid–base indicator (a dye that changes colour with acidity) changes because adding acid or base shifts HIn ⇌ H⁺ + In⁻. There is more on this in How indicators work.</li>
       </ul>
     </section>
     <section class="np-block" id="optimising-yield-the-haber-process-higher-level">
       <h2>Optimising yield: the Haber process (Higher Level only)</h2>
+      <p class="np-lead">The Haber process makes ammonia from nitrogen and hydrogen. Le Châtelier’s principle tells you which conditions give the most ammonia at equilibrium, but cost and rate force compromises.</p>
       <ul>
         <li>N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹. Ammonia is used mainly to make fertilisers.</li>
         <li>Pressure: there are 4 mol of gas on the left and 2 mol on the right, so high pressure increases the yield by Le Châtelier’s principle, and also increases the rate because the concentrations are higher.</li>
         <li>In practice a pressure of about 200 atm (range about 150–300 atm) is used as a compromise.</li>
         <li>Higher pressures would give more ammonia, but a plant that can withstand them is very expensive to build and run, and the risk of leaks and explosions increases.</li>
-        <li>Temperature: the forward reaction is exothermic, so a low temperature gives a higher yield at equilibrium.</li>
-        <li>At low temperature the reaction is too slow to be economic.</li>
+        <li>Temperature: the forward reaction is exothermic, so a low temperature gives a higher yield at equilibrium. But at low temperature the reaction is too slow to be economic.</li>
         <li>In practice a compromise of about 400–500 °C (about 450 °C) gives a reasonable yield at a fast enough rate.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-haber-process-catalyst-and-ammonia-removal">
+      <h2>The Haber process: catalyst and ammonia removal (Higher Level only)</h2>
+      <p class="np-lead">Two more features keep the Haber process economic: a catalyst that makes the reaction fast enough, and the removal of ammonia so that the equilibrium keeps moving right.</p>
+      <ul>
         <li>The iron catalyst does not change the yield; it lets equilibrium be approached quickly at the compromise temperature.</li>
-        <li>Ammonia is removed by cooling and liquefying it, and unreacted nitrogen and hydrogen are recycled through the catalyst, so the overall conversion is high.</li>
+        <li>Ammonia is removed by cooling and liquefying it, which keeps pulling the equilibrium to the right, and unreacted nitrogen and hydrogen are recycled through the catalyst, so the overall conversion is high.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="optimising-yield-the-contact-process-higher-level">
+      <h2>Optimising yield: the Contact process (Higher Level only)</h2>
+      <p class="np-lead">The Contact process makes sulfur trioxide, the step on the way to sulfuric acid. It follows the same pattern as the Haber process: Le Châtelier predicts one set of conditions and practice uses another.</p>
+      <ul>
+        <li>Contact process (sulfuric acid manufacture): 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH about −197 kJ mol⁻¹.</li>
+        <li>Le Châtelier predicts high pressure (3 mol of gas on the left, 2 mol on the right) and low temperature for the best yield, because the forward reaction is exothermic.</li>
+        <li>In practice about 450 °C is used as a compromise between yield and rate, with a vanadium(V) oxide (V₂O₅) catalyst.</li>
+        <li>The pressure is only slightly above atmospheric (1–2 atm), because the yield is already very high and extra pressure would cost more than it gains.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 15 flashcards on Le Châtelier's principle are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
-    <section class="np-block" id="optimising-yield-other-processes-higher-level-only">
-      <h2>Optimising yield: other processes (Higher Level only)</h2>
+    <section class="np-block" id="optimising-yield-a-general-method-higher-level">
+      <h2>Optimising yield: a general method (Higher Level only)</h2>
+      <p class="np-lead">For any equilibrium you can choose conditions the same way. First decide what favours the product, then weigh that against practical limits.</p>
       <ul>
-        <li>Contact process (sulfuric acid manufacture): 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH about −197 kJ mol⁻¹.</li>
-        <li>Le Châtelier predicts high pressure (3 mol of gas on the left, 2 mol on the right) and low temperature for the best yield.</li>
-        <li>In practice about 450 °C is used as a compromise between yield and rate, with a vanadium(V) oxide (V₂O₅) catalyst.</li>
-        <li>The pressure is only slightly above atmospheric (1–2 atm), because the yield is already very high and extra pressure would cost more than it gains.</li>
         <li>General method for any equilibrium: for the best yield choose the temperature that favours the exothermic or endothermic direction as needed, the pressure that favours the side with fewer (or more) gas moles, and an excess of a cheap reactant or removal of product.</li>
-        <li>Then weigh these choices against rate, cost, energy use and safety.</li>
+        <li>Then weigh these choices against rate, cost, energy use and safety, because the best conditions for yield are rarely the best for the whole process.</li>
         <li>Sustainability: lower temperatures and pressures save energy and reduce CO₂ emissions, and a good catalyst lets a process run at a lower temperature.</li>
       </ul>
     </section>
-    <section class="np-block" id="aim-and-approach">
-      <h2>Aim and approach</h2>
+    <section class="np-block" id="investigation-aim-and-approach">
+      <h2>Investigation: aim and approach</h2>
+      <p class="np-lead">A reversible reaction that changes colour lets you see the position of equilibrium shift. This investigation tests Le Châtelier’s principle by changing one factor at a time.</p>
       <ul>
         <li>Aim: to investigate how changes in concentration and temperature affect the position of an equilibrium, and to test whether the results agree with Le Châtelier’s principle.</li>
-        <li>Independent variable: the factor deliberately changed, here concentration or temperature.</li>
-        <li>Dependent variable: the colour of the equilibrium mixture, which shows the position of equilibrium; more of the coloured product gives a deeper colour.</li>
-        <li>Controlled variables: the volume of solution, the number of drops added, the observer and the white background.</li>
-        <li>Set up one equilibrium mixture and divide it into equal portions in identical test tubes; keep one tube untouched as a control and change one factor in each of the others.</li>
+        <li>Independent variable (the factor you deliberately change): here concentration or temperature.</li>
+        <li>Dependent variable (what you observe as a result): the colour of the equilibrium mixture, which shows the position of equilibrium; more of the coloured product gives a deeper colour.</li>
+        <li>Controlled variables (kept the same so the test is fair): the volume of solution, the number of drops added, the observer and the white background.</li>
+        <li>Set up one equilibrium mixture and divide it into equal portions in identical test tubes; keep one tube untouched as a control (a comparison with no change) and change one factor in each of the others.</li>
         <li>Compare each tube with the control and record the colour before and after the change.</li>
       </ul>
     </section>
-    <section class="np-block" id="iron-iii-chloride-and-potassium-thiocyanate">
-      <h2>Iron(III) chloride and potassium thiocyanate: concentration</h2>
+    <section class="np-block" id="investigation-iron-iii-chloride-and-potassium">
+      <h2>Investigation: iron(III) chloride and potassium thiocyanate (concentration)</h2>
+      <p class="np-lead">This equilibrium is a good test of concentration changes because the product is strongly coloured. Adding or removing a reactant visibly changes the red colour.</p>
       <ul>
         <li>Equation: Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq). Fe³⁺ (from iron(III) chloride) is yellow, SCN⁻ (from potassium thiocyanate) is colourless, and FeSCN²⁺ is blood-red.</li>
         <li>Method: add about 1 cm³ of 0.1 M iron(III) chloride and 1 cm³ of 0.1 M potassium thiocyanate to about 100 cm³ of deionised water and stir; a pale red solution forms. Diluting it makes the colour changes easy to see.</li>
         <li>Pour equal portions (about 10 cm³) into four test tubes; tube 1 is the control.</li>
-        <li>Tube 2: add a few drops of iron(III) chloride solution; the red deepens, because [Fe³⁺] increases and the equilibrium shifts to the right, forming more FeSCN²⁺.</li>
+        <li>Tube 2: add a few drops of iron(III) chloride solution; the red deepens, because [Fe³⁺] (the concentration of Fe³⁺) increases and the equilibrium shifts to the right, forming more FeSCN²⁺.</li>
         <li>Tube 3: add a few drops of potassium thiocyanate solution; the red deepens, because [SCN⁻] increases and the equilibrium shifts to the right.</li>
-        <li>Tube 4: add a few drops of silver nitrate solution; a white precipitate forms and the red colour fades.</li>
+        <li>Tube 4: add a few drops of silver nitrate solution; a white precipitate (an insoluble solid formed in a solution) forms and the red colour fades.</li>
         <li>Silver ions remove SCN⁻ as insoluble silver thiocyanate, AgSCN, lowering [SCN⁻], so the equilibrium shifts to the left; silver chloride, also white, can form from the chloride ions in the iron(III) chloride.</li>
         <li>Conclusion: adding a reactant shifts the equilibrium to the right; removing a reactant shifts it to the left, as Le Châtelier’s principle predicts.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="diagram-iron-iii-thiocyanate-tubes">
+      <h2>Diagram: iron(III) thiocyanate tubes</h2>
+      <p class="np-lead">A labelled diagram sums up the four tubes and the colour each one shows.</p>
+      <ul>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a row of four test tubes in a rack, labelled control, + FeCl₃, + KSCN and + AgNO₃, showing pale red, deep red, deep red, and pale or colourless with a white precipitate.</li>
       </ul>
     </section>
-    <section class="np-block" id="cobalt-ii-chloride-concentration-and-temperature">
-      <h2>Cobalt(II) chloride: concentration and temperature</h2>
+    <section class="np-block" id="investigation-cobalt-ii-chloride-concentration">
+      <h2>Investigation: cobalt(II) chloride (concentration and temperature)</h2>
+      <p class="np-lead">The cobalt(II) chloride equilibrium shows both concentration and temperature effects, because its two forms are different colours and the forward reaction is endothermic.</p>
       <ul>
         <li>Equation: [Co(H₂O)₆]²⁺(aq) + 4Cl⁻(aq) ⇌ [CoCl₄]²⁻(aq) + 6H₂O(l).</li>
         <li>[Co(H₂O)₆]²⁺ is pink and [CoCl₄]²⁻ is blue; the forward reaction is endothermic.</li>
@@ -266,16 +298,24 @@
         <li>Divide the violet solution into test tubes, keeping one as a control.</li>
         <li>Adding more concentrated hydrochloric acid adds Cl⁻ and turns the solution blue: the equilibrium shifts to the right.</li>
         <li>Adding water turns the solution pink: water is a product, so the equilibrium shifts to the left. Dilution also favours the side with more dissolved ions, here the left, with five ions against one.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="cobalt-ii-chloride-temperature-safety-and-diagram">
+      <h2>Cobalt(II) chloride: temperature, safety and diagram</h2>
+      <p class="np-lead">Because the forward reaction is endothermic, temperature changes move this equilibrium in a predictable direction. The chemicals involved need careful handling.</p>
+      <ul>
         <li>Heating: a tube placed in a beaker of hot water (about 80 °C) turns blue, because heating favours the endothermic forward reaction.</li>
         <li>Cooling: a tube placed in ice-water turns pink, because cooling favours the exothermic reverse reaction.</li>
         <li>The changes reverse when the tubes return to room temperature, showing that the reaction is reversible and still dynamic.</li>
         <li>Because heating shifts this equilibrium to the right, Kc for it increases with temperature.</li>
-        <li>Safety: concentrated hydrochloric acid is corrosive and gives off choking fumes, so wear goggles and gloves and work in a fume cupboard. Cobalt(II) chloride is toxic, may cause cancer and skin allergy, and is harmful to aquatic life, so wear gloves and put waste in the residue container, not the sink.</li>
+        <li>Safety: concentrated hydrochloric acid is corrosive and gives off choking fumes, so wear goggles and gloves and work in a fume cupboard.</li>
+        <li>Safety: cobalt(II) chloride is toxic, may cause cancer and skin allergy, and is harmful to aquatic life, so wear gloves and put waste in the residue container, not the sink.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> three test tubes of the violet mixture, one in a beaker of hot water (blue), one in a beaker of ice-water (pink) and one at room temperature as a control (violet), with a thermometer in each beaker.</li>
       </ul>
     </section>
-    <section class="np-block" id="nitrogen-dioxide-and-dinitrogen-tetroxide">
-      <h2>Nitrogen dioxide and dinitrogen tetroxide: temperature (teacher demonstration)</h2>
+    <section class="np-block" id="investigation-nitrogen-dioxide-and-dinitrogen">
+      <h2>Investigation: nitrogen dioxide and dinitrogen tetroxide (temperature, teacher demonstration)</h2>
+      <p class="np-lead">This gas equilibrium shows a temperature effect directly, because one form is brown and the other is colourless. The teacher performs it because NO₂ is toxic.</p>
       <ul>
         <li>2NO₂(g) ⇌ N₂O₄(g), with the forward reaction exothermic; NO₂ is brown and N₂O₄ is colourless.</li>
         <li>Sealed glass tubes containing the same equilibrium mixture are placed in hot water and in ice-water.</li>
@@ -287,6 +327,7 @@
     </section>
     <section class="np-block" id="digital-simulations-and-secondary-data">
       <h2>Digital simulations and secondary data</h2>
+      <p class="np-lead">Primary data are collected by you in the laboratory; secondary data come from somewhere else, such as a simulation, table or graph. Both can show how an equilibrium responds to a disturbance.</p>
       <ul>
         <li>A digital simulation models the particles of a reversible reaction; the user can add reactant or product, or change the temperature, and watch the numbers of each particle and the forward and reverse rates change until a new equilibrium is set up.</li>
         <li>Simulations show what cannot be seen in the laboratory: both reactions continuing at equal rates at equilibrium, and concentration–time graphs showing the sudden change and the new constant levels.</li>
@@ -298,8 +339,9 @@
     </section>
     <section class="np-block" id="evaluating-the-investigation">
       <h2>Evaluating the investigation</h2>
+      <p class="np-lead">Judging a colour by eye is not exact, so the method is designed to make the comparison fair and the results reliable.</p>
       <ul>
-        <li>Judging colour by eye is subjective: compare each tube with the control against a white background, use the same volume in identical tubes, and have the same observer.</li>
+        <li>Judging colour by eye is subjective (it depends on the observer): compare each tube with the control against a white background, use the same volume in identical tubes, and have the same observer.</li>
         <li>Add the same number of drops to each tube, and allow time for the new equilibrium to set up (the colour stops changing) before recording.</li>
         <li>Concentration changes move the position of equilibrium but do not change Kc; temperature changes both.</li>
         <li>Adding a solution also dilutes the mixture a little, so add only a few drops, or add the same volume of water to the control.</li>

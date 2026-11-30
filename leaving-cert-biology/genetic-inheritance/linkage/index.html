@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Genetic Inheritance – Linkage Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Genetic Inheritance – Linkage. Each chromosome carries many genes in a fixed order along one DNA molecule, and a chromosome…" />
+<meta name="description" content="Leaving Cert Biology notes: Genetic Inheritance – Linkage. Genes that sit on the same chromosome are passed on together, because a chromosome goes into a…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/genetic-inheritance/linkage/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/genetic-inheritance/linkage/" />
 <meta property="og:title" content="Leaving Cert Biology: Genetic Inheritance – Linkage Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Genetic Inheritance – Linkage. Each chromosome carries many genes in a fixed order along one DNA molecule, and a chromosome…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Genetic Inheritance – Linkage. Genes that sit on the same chromosome are passed on together, because a chromosome goes into a…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/genetic-inheritance/linkage/#notes",
    "name": "Genetic Inheritance – Linkage: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Genetic Inheritance – Linkage. Each chromosome carries many genes in a fixed order along one DNA molecule, and a chromosome…",
+   "description": "Leaving Cert Biology notes: Genetic Inheritance – Linkage. Genes that sit on the same chromosome are passed on together, because a chromosome goes into a…",
    "url": "https://barebones.ie/leaving-cert-biology/genetic-inheritance/linkage/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -94,7 +94,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/genetic-inheritance/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -138,65 +138,69 @@
       <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-linkage-is-higher-level-only">What linkage is (Higher Level only)</a></li><li><a href="#how-linkage-affects-independent-assortment-higher">How linkage affects independent assortment (Higher Level only)</a></li><li><a href="#worked-example-test-cross-with-linked-genes">Worked example: test cross with linked genes (Higher Level only)</a></li><li><a href="#worked-example-f1-f1-with-linked-genes-higher">Worked example: F1 × F1 with linked genes (Higher Level only)</a></li><li><a href="#a-real-example-drosophila-melanogaster-higher">A real example: Drosophila melanogaster (Higher Level only)</a></li><li><a href="#recognising-linkage-from-results-higher-level-only">Recognising linkage from results (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="what-linkage-is-higher-level-only">
       <h2>What linkage is (Higher Level only)</h2>
+      <p class="np-lead">Genes that sit on the same chromosome are passed on together, because a chromosome goes into a gamete as one piece. This is called linkage.</p>
       <ul>
-        <li>Each chromosome carries many genes in a fixed order along one DNA molecule, and a chromosome passes into a gamete as one unit, so any two genes on it travel together.</li>
-        <li>All the genes on one chromosome form a linkage group; there are as many linkage groups as there are chromosome pairs.</li>
-        <li>Linked genotypes show the alleles on each chromosome together, with a line or slash for the pair of chromosomes: AB/ab means one chromosome carries A and B and its homologue carries a and b.</li>
+        <li>Each chromosome carries many genes in a fixed order along one DNA molecule, and a chromosome passes into a gamete (a sex cell) as one unit, so any two genes on it travel together.</li>
+        <li>Linked genes are not joined to each other in any special way. They are simply on the same DNA molecule, which is why they are inherited together.</li>
+        <li>All the genes on one chromosome form a linkage group, so there are as many linkage groups as there are chromosome pairs.</li>
+        <li>Linked genotypes show the alleles (versions of a gene) on each chromosome together, with a line or slash for the pair of chromosomes. AB/ab means one chromosome carries A and B and its homologue (the matching chromosome of the pair) carries a and b.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> two vertical bars (a homologous pair), one labelled with A above B, the other with a above b, at matching positions; label “homologous chromosomes”, “linked genes” and “locus”.</li>
       </ul>
     </section>
     <section class="np-block" id="how-linkage-affects-independent-assortment-higher">
       <h2>How linkage affects independent assortment (Higher Level only)</h2>
+      <p class="np-lead">Independent assortment means the alleles of one gene are sorted into gametes without affecting the alleles of another gene. That only works if the genes are on separate chromosomes, so linkage is an exception to it.</p>
       <ul>
-        <li>The Law of Independent Assortment holds only for genes on different chromosomes.</li>
-        <li>Linked genes do not assort independently: the alleles on one chromosome move together into the same gamete when the homologous chromosomes separate in meiosis.</li>
-        <li>A double heterozygote with linked genes, AB/ab, produces only two types of gamete, AB and ab, in equal numbers.</li>
-        <li>An unlinked double heterozygote produces four types (AB, Ab, aB, ab) instead; the gametes Ab and aB (new combinations) are not formed when the genes are linked.</li>
-        <li>Offspring show only (or mostly) the parental combinations of traits; the new combinations seen with unlinked genes are missing (or rare).</li>
-        <li>Linkage gives fewer types of offspring and less variation, and the ratios differ from 9 : 3 : 3 : 1 and 1 : 1 : 1 : 1.</li>
-        <li>In real organisms, linked genes are occasionally separated, so a small number of offspring with new combinations can appear.</li>
-        <li>The reason is crossing over, named here without description; genes are more likely to stay together the closer they lie on the chromosome.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> side by side, (a) unlinked genes: two separate chromosome pairs (A/a on one, B/b on the other) giving four gamete types AB, Ab, aB, ab; (b) linked genes: one chromosome pair, A and B on one homologue, a and b on the other, giving two gamete types AB and ab.</li>
+        <li>The Law of Independent Assortment holds only for genes on different chromosomes. The Law of Segregation still applies to each gene, so linkage is an exception to one law, not a refutation of Mendel.</li>
+        <li>Linked genes do not assort independently: the alleles on one chromosome move together into the same gamete when the homologous chromosomes separate in meiosis (the cell division that makes gametes).</li>
+        <li>A double heterozygote (heterozygous for both genes) with linked genes, AB/ab, produces only two types of gamete, AB and ab, in equal numbers.</li>
+        <li>An unlinked double heterozygote produces four types (AB, Ab, aB, ab) instead. The gametes Ab and aB (new combinations) are not formed when the genes are linked, because A and B stay together on one chromosome.</li>
+        <li>Offspring show only (or mostly) the parental combinations of traits, while the new combinations seen with unlinked genes are missing (or rare).</li>
+        <li>So linkage gives fewer types of offspring and less variation, and the ratios differ from 9 : 3 : 3 : 1 and 1 : 1 : 1 : 1.</li>
+        <li>In real organisms, linked genes are occasionally separated, so a small number of offspring with new combinations can appear. The reason is crossing over, and genes are more likely to stay together the closer they lie on the chromosome.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> side by side, (a) unlinked genes: two chromosome pairs (A/a on one, B/b on the other) giving four gamete types AB, Ab, aB, ab; (b) linked genes: one chromosome pair, A and B on one homologue, a and b on the other, giving two gamete types AB and ab.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-test-cross-with-linked-genes">
       <h2>Worked example: test cross with linked genes (Higher Level only)</h2>
+      <p class="np-lead">A test cross mates an individual of unknown genotype with a homozygous recessive one, so the offspring reveal which gametes it makes. With linked genes, only two kinds of offspring appear.</p>
       <ul>
         <li>Key: A = dominant allele of gene 1, a = recessive; B = dominant allele of gene 2, b = recessive; A and B on the same chromosome.</li>
-        <li>Parents' phenotypes: AB/ab shows both dominant traits; ab/ab shows both recessive traits.</li>
-        <li>Parents' genotypes: AB/ab × ab/ab.</li>
-        <li>Gametes: AB, ab × ab.</li>
-        <li>Offspring genotypes: AB/ab (AaBb) and ab/ab (aabb), 1 : 1.</li>
-        <li>Offspring phenotypes: 1 showing both dominant traits : 1 showing both recessive traits.</li>
-        <li>If the genes were unlinked, the same cross (AaBb × aabb) would give four phenotypes, 1 : 1 : 1 : 1.</li>
-        <li>The arrangement matters: if the double heterozygote has the dominant allele of one gene with the recessive allele of the other on each chromosome (Ab/aB), its gametes are Ab and aB, and the test cross gives 1 Aabb : 1 aaBb, i.e. only the two mixed phenotypes.</li>
-        <li>Always read which alleles are on the same chromosome.</li>
+        <li>Parents' phenotypes: AB/ab shows both dominant traits; ab/ab shows both recessive traits. Parents' genotypes: AB/ab × ab/ab.</li>
+        <li>Gametes: AB, ab × ab. The recessive parent can only give ab, so each offspring's type shows which gamete came from the other parent.</li>
+        <li>Offspring genotypes: AB/ab (AaBb) and ab/ab (aabb), 1 : 1. Offspring phenotypes: 1 showing both dominant traits : 1 showing both recessive traits.</li>
+        <li>If the genes were unlinked, the same cross (AaBb × aabb) would give four phenotypes, 1 : 1 : 1 : 1. Linkage removes the two new combinations.</li>
+        <li>The arrangement matters. If the double heterozygote has the dominant allele of one gene with the recessive allele of the other on each chromosome (Ab/aB), its gametes are Ab and aB, and the test cross gives 1 Aabb : 1 aaBb, i.e. only the two mixed phenotypes.</li>
+        <li>Always read which alleles are on the same chromosome, because AB/ab and Ab/aB are different genotypes that give different offspring.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 3 flashcards on Linkage are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="worked-example-f1-f1-with-linked-genes-higher">
       <h2>Worked example: F1 × F1 with linked genes (Higher Level only)</h2>
+      <p class="np-lead">Crossing two linked double heterozygotes (the F1, or first-generation offspring) shows how linkage changes the familiar dihybrid ratio.</p>
       <ul>
-        <li>AB/ab × AB/ab.</li>
-        <li>Gametes: AB, ab × AB, ab.</li>
+        <li>Parents: AB/ab × AB/ab.</li>
+        <li>Gametes: AB, ab × AB, ab. Each parent makes only two gamete types because the genes are linked.</li>
         <li>Punnett square: AB/AB, AB/ab / AB/ab, ab/ab.</li>
         <li>Offspring genotypes: 1 AABB : 2 AaBb : 1 aabb.</li>
-        <li>Phenotypes: 3 both dominant : 1 both recessive (3 : 1), compared with 9 : 3 : 3 : 1 if the genes were unlinked.</li>
+        <li>Phenotypes: 3 both dominant : 1 both recessive (3 : 1), compared with 9 : 3 : 3 : 1 if the genes were unlinked, because no offspring show a dominant and a recessive trait together.</li>
       </ul>
     </section>
     <section class="np-block" id="a-real-example-drosophila-melanogaster-higher">
       <h2>A real example: Drosophila melanogaster (Higher Level only)</h2>
+      <p class="np-lead">The fruit fly gives a real case of two genes inherited together. Both genes sit on the same chromosome, so the results of a test cross do not match the unlinked pattern.</p>
       <ul>
         <li>In the fruit fly Drosophila melanogaster, the genes for body colour (grey dominant to black) and wing shape (normal wings dominant to vestigial wings) are on the same chromosome.</li>
         <li>A test cross of a fly heterozygous for both (with grey and normal on one chromosome) with a black, vestigial fly gives mostly grey normal-winged and black vestigial-winged offspring, the parental combinations.</li>
-        <li>Only a few grey vestigial or black normal flies appear, not the 1 : 1 : 1 : 1 expected for unlinked genes.</li>
+        <li>Only a few grey vestigial or black normal flies appear, not the 1 : 1 : 1 : 1 expected for unlinked genes, because the genes are usually inherited together.</li>
       </ul>
     </section>
     <section class="np-block" id="recognising-linkage-from-results-higher-level-only">
       <h2>Recognising linkage from results (Higher Level only)</h2>
+      <p class="np-lead">In an exam you may be given offspring results and asked whether the genes are linked. You decide by comparing them with the ratios expected for unlinked genes.</p>
       <ul>
-        <li>A dihybrid cross whose offspring show mainly the parental combinations suggests that the two genes are linked.</li>
-        <li>Fewer phenotype classes than expected, or a ratio far from 9 : 3 : 3 : 1 (F1 × F1) or 1 : 1 : 1 : 1 (test cross), also suggests that the two genes are linked.</li>
+        <li>A dihybrid cross (a cross following two genes) whose offspring show mainly the parental combinations suggests that the two genes are linked.</li>
+        <li>Fewer phenotype classes than expected, or a ratio far from 9 : 3 : 3 : 1 (F1 × F1) or 1 : 1 : 1 : 1 (test cross), also suggests that the two genes are linked, because linked alleles stay together instead of mixing.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">
@@ -238,7 +242,7 @@
           <li><a href="/leaving-cert-biology/genetic-inheritance/benefits-and-limitations-of-mendelian-genetics/">Benefits and limitations of Mendelian genetics</a></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>3 flashcards</strong> for this section and <strong>20 past exam questions</strong> for the chapter.</p>
+          <p><strong>3 flashcards</strong> for this section and <strong>21 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -251,7 +255,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill Genetic Inheritance.</h2>
-        <p>Reading is step one. In the app, Genetic Inheritance becomes 74 flashcards and 20 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, Genetic Inheritance becomes 74 flashcards and 21 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
