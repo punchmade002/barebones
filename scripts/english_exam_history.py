@@ -104,7 +104,7 @@ def year_record(y):
     compar = between(p2, r"SECTION II\s+THE COMPARATIVE STUDY", r"SECTION III")
     heads = sorted((h for m in MODES for h in re.finditer(r"^\s*[A-D]?\s*(?:THE\s+)?(" + m + r")\s*$", compar, re.M)),
                    key=lambda h: h.start())
-    r["comparative"] = [{"mode": h.group(1).title(), "q": squash(compar[h.end(): heads[i + 1].start() if i + 1 < len(heads) else None])}
+    r["comparative"] = [{"mode": h.group(1).title().replace(" Or ", " or ").replace(" And ", " and "), "q": squash(compar[h.end(): heads[i + 1].start() if i + 1 < len(heads) else None])}
                         for i, h in enumerate(heads)]
     r["modes"] = [c["mode"] for c in r["comparative"]]
     unseen = between(p2, r"UNSEEN POEM", r"PRESCRIBED POETRY")

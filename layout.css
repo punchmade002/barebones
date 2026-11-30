@@ -668,3 +668,6 @@ body:not([data-subject]) .auth-close { display: none; }
 .eng-q strong { display: block; margin-bottom: 0.25rem; }
 .eng-or { color: var(--muted); font-size: 0.8rem; font-style: italic; }
 .eng > .exam-type-chips { margin-bottom: 0.5rem; }
+.eng-practice-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.eng-practice-head .field-hint { margin: 0; }
+.eng-practice-head button { width: auto; }

@@ -10,7 +10,8 @@
   // ── Quote checking ──────────────────────────
   // Words are compared without case or punctuation ("/" line breaks and dashes too); a one-letter slip in a
   // longer word counts as close, so a typo or an old spelling ("goe") doesn't fail a quote the student knows.
-  const words = (s) => String(s).toLowerCase().replace(/[’‘]/g, "'").split(/[^a-z0-9']+/).map((w) => w.replace(/^'+|'+$/g, "")).filter(Boolean);
+  const tokens = (s) => String(s).replace(/[’‘]/g, "'").split(/[^A-Za-z0-9']+/).map((w) => w.replace(/^'+|'+$/g, "")).filter(Boolean);
+  const words = (s) => tokens(s).map((w) => w.toLowerCase());
   function nearlySame(a, b) {
     if (a === b) return true;
     // Donne's old spellings: doubled letters and a final e (sunne / sun, goe / go, deare / dear)
@@ -35,13 +36,14 @@
     for (let i = t.length - 1; i >= 0; i--) for (let j = a.length - 1; j >= 0; j--) {
       L[i][j] = nearlySame(t[i], a[j]) ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
     }
+    const shown = tokens(target); // the quote's own capitals, for display
     const out = [], extra = [];
     let i = 0, j = 0;
     while (i < t.length) {
       if (j < a.length && nearlySame(t[i], a[j]) && L[i][j] === L[i + 1][j + 1] + 1) {
-        out.push({ word: t[i], status: t[i] === a[j] ? "ok" : "close", typed: a[j] }); i++; j++;
+        out.push({ word: shown[i], status: t[i] === a[j] ? "ok" : "close", typed: a[j] }); i++; j++;
       } else if (j < a.length && L[i][j + 1] >= L[i + 1][j]) { extra.push(a[j]); j++; }
-      else { out.push({ word: t[i], status: "missed" }); i++; }
+      else { out.push({ word: shown[i], status: "missed" }); i++; }
     }
     extra.push(...a.slice(j));
     return { words: out, extra, correct: t.length > 0 && extra.length === 0 && out.every((w) => w.status !== "missed") };
@@ -125,8 +127,9 @@
     if (!list.length) return emptyHtml("Pick your texts and poets first, and their quotes show up here.");
     if (!list.some((s) => s.id === ui.source)) ui.source = list[0].id;
     const src = list.find((s) => s.id === ui.source);
-    const tabs = `<div class="exam-views eng-tabs" role="tablist" aria-label="Quote sources">${list.map((s) => `
-      <button type="button" role="tab" class="exam-view ${s.id === ui.source ? "active" : ""}" aria-selected="${s.id === ui.source}" onclick="English.source('${s.id}')">${esc(s.title)}</button>`).join("")}</div>`;
+    // The wrapper keeps the panel grid from squashing the scrolling tab bar to nothing
+    const tabs = `<div><div class="exam-views eng-tabs" role="tablist" aria-label="Quote sources">${list.map((s) => `
+      <button type="button" role="tab" class="exam-view ${s.id === ui.source ? "active" : ""}" aria-selected="${s.id === ui.source}" onclick="English.source('${s.id}')">${esc(s.title)}</button>`).join("")}</div></div>`;
     let body;
     if (ui.practice) body = practiceHtml(src);
     else if (ui.adding) body = addFormHtml(src);
@@ -191,14 +194,14 @@
       w.status === "ok" ? esc(w.word) : w.status === "close" ? `<mark class="eng-close" title="You typed ${esc(w.typed)}">${esc(w.word)}</mark>` : `<mark class="eng-missed">${esc(w.word)}</mark>`).join(" ")}
       ${result.extra.length ? `<br><span class="field-hint">Extra words: <s>${esc(result.extra.join(" "))}</s></span>` : ""}</p>` : "";
     return `
-      <header class="study-card-head">
-        <span class="study-card-count">${p.at + 1} / ${p.queue.length}</span>
+      <header class="eng-practice-head">
+        <span class="field-hint">${p.at + 1} of ${p.queue.length}</span>
         <button type="button" class="own-card-action is-quiet" onclick="English.stop()">Stop</button>
       </header>
       <p class="eng-cue"><strong>${esc(q.work || src.title)}</strong>${q.cue ? ` · ${esc(q.cue)}` : ""}</p>
       ${result ? `
-        <p class="eng-verdict ${result.correct ? "is-right" : ""}">${result.correct ? "Word-perfect. Marked learned." : "Not quite. Missed words are highlighted."}</p>
-        ${marked}
+        <p class="eng-verdict ${result.correct ? "is-right" : ""}">${verdict(result, p.revealed)}</p>
+        ${p.revealed ? "" : marked}
         <blockquote class="eng-answer">${esc(q.text)}</blockquote>
         <div class="study-controls">
           ${result.correct ? "" : `<button type="button" class="button-secondary" onclick="English.retry()">Try again</button>`}
@@ -211,6 +214,12 @@
             <button type="submit" class="button-primary">Check</button>
           </div>
         </form>`}`;
+  }
+
+  function verdict(result, revealed) {
+    if (revealed) return "Here it is. It comes back later in the round.";
+    if (result.correct) return result.words.some((w) => w.status === "close") ? "Right, with a spelling slip (dotted). Marked learned." : "Word-perfect. Marked learned.";
+    return result.words.some((w) => w.status === "missed") ? "Not quite. Missed words have a wavy line." : "Nearly: take out the extra words.";
   }
 
   // ── Past questions ──────────────────────────
@@ -309,9 +318,15 @@
       persist();
       redraw();
     },
-    reveal() { const p = ui.practice; p.result = checkQuote(p.queue[p.at].text, ""); redraw(); },
-    retry() { ui.practice.result = null; redraw(); },
-    next() { const p = ui.practice; p.at++; p.result = null; redraw(); },
+    reveal() {
+      const p = ui.practice, q = p.queue[p.at];
+      p.result = checkQuote(q.text, "");
+      p.revealed = true;
+      if (!q.requeued) p.queue.push({ ...q, requeued: true });
+      redraw();
+    },
+    retry() { ui.practice.result = null; ui.practice.revealed = false; redraw(); },
+    next() { const p = ui.practice; p.at++; p.result = null; p.revealed = false; redraw(); },
     qTab(id) { ui.qTab = id; redraw(); },
     mode(md) { ui.mode = md; redraw(); },
   };
