@@ -625,3 +625,46 @@ body:not([data-subject]) .auth-close { display: none; }
 .subject-about-chapters li { break-inside: avoid; padding: 0.15rem 0; }
 .subject-about-chapters a { color: var(--ink-2); text-decoration-color: var(--line); text-underline-offset: 3px; }
 .subject-about-chapters a:hover { color: var(--accent-strong); text-decoration-color: currentColor; }
+
+/* ── English (english.js): course picker, quotes, past questions ── */
+.eng > h2, .eng-quotes-head h2 { margin: 1.4rem 0 0.25rem; font-size: 1.05rem; }
+.eng > h2:first-child, .eng > .field-hint:first-child + h2, .eng-quotes-head h2 { margin-top: 0; }
+.eng > .field-hint { margin: 0 0 0.7rem; max-width: 70ch; }
+.eng-group { margin: 0.9rem 0 0.45rem; color: var(--ink-2); font-size: 0.8rem; font-weight: 650; }
+.eng-warn { margin: 0 0 0.6rem; padding: 0.6rem 0.8rem; border-radius: var(--r-md); background: var(--highlight-orange-soft); color: var(--ink); font-size: 0.88rem; }
+.eng-next { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.5rem 0 0; }
+.eng-next a { width: auto; padding-inline: 1.25rem; text-decoration: none; }
+/* Many sources (single text + up to 8 poets + 3 texts): scroll sideways rather than wrap */
+.eng-tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+
+.eng-quotes-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.5rem; }
+.eng-quotes-head .field-hint { margin: 0.15rem 0 0; }
+.eng-actions { display: flex; gap: 0.5rem; }
+.eng-actions button { width: auto; padding-inline: 1.1rem; }
+.eng-work { margin: 1.2rem 0 0.3rem; color: var(--ink-2); font-size: 0.85rem; font-weight: 650; }
+.eng-quote-list { list-style: none; margin: 0; padding: 0; }
+.eng-quote-list li { padding: 0.6rem 0; border-top: 1px solid var(--line); }
+.eng-quote-list blockquote,
+.eng-answer { margin: 0 0 0.25rem; padding-left: 0.8rem; border-left: 3px solid var(--accent-light); color: var(--ink); font-size: 1rem; line-height: 1.55; }
+.eng-quote-list li.is-learned blockquote { border-left-color: var(--success); }
+
+/* Practice: the attempt is marked like a corrected copybook, wavy underline for a missed word */
+.eng-cue { margin: 0.4rem 0 0.9rem; font-size: 1.05rem; }
+.eng-attempt { width: 100%; min-height: 5.5rem; font-size: 1rem; }
+.eng-verdict { margin: 0 0 0.5rem; font-weight: 650; color: var(--ink-2); }
+.eng-verdict.is-right { color: var(--success); }
+.eng-diff { margin: 0 0 0.9rem; font-size: 1.05rem; line-height: 1.9; }
+.eng-diff mark { background: none; color: inherit; text-underline-offset: 4px; }
+.eng-missed { color: var(--danger) !important; text-decoration: underline wavy var(--danger); }
+.eng-close { text-decoration: underline dotted var(--highlight-orange); text-decoration-thickness: 2px; }
+.eng-diff s { color: var(--muted); }
+.eng-answer { margin-bottom: 1rem; }
+
+/* Past questions: year in its own column so a run of years scans down the left edge */
+.eng-qs { list-style: none; margin: 0 0 0.5rem; padding: 0; }
+.eng-qs li { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: 0.75rem; padding: 0.85rem 0; border-top: 1px solid var(--line); }
+.eng-year { color: var(--accent-strong); font-weight: 700; font-variant-numeric: tabular-nums; }
+.eng-q p { margin: 0 0 0.4rem; max-width: 75ch; line-height: 1.6; }
+.eng-q strong { display: block; margin-bottom: 0.25rem; }
+.eng-or { color: var(--muted); font-size: 0.8rem; font-style: italic; }
+.eng > .exam-type-chips { margin-bottom: 0.5rem; }

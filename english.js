@@ -94,7 +94,7 @@
     const warn = lvl === "higher" && (m.single || m.comparative.length) && !shakespeare
       ? `<p class="eng-warn">At Higher Level you must answer on a Shakespeare play: Othello (single text or comparative) or Macbeth (comparative).</p>` : "";
     return `
-      <div class="section-card eng-course">
+      <div class="section-card eng eng-course">
         <p class="field-hint">${COURSE.year} ${lvl === "higher" ? "Higher" : "Ordinary"} Level course. Change your level in your study plan.</p>
         <h2>Single text</h2>
         <p class="field-hint">Paper 2 Section I, 60 marks. Every prescribed text is on the paper with two questions.</p>
@@ -103,7 +103,7 @@
         <p class="field-hint">${esc(poetHint)}</p>
         <div class="exam-type-chips">${poets.map((p) => {
           const ys = poetYears(p.id);
-          const meta = lvl === "higher" ? (ys.length ? `${ys.length}× · last ${ys[ys.length - 1]}` : "new") : `${p.ordinary.length} poem${p.ordinary.length > 1 ? "s" : ""}`;
+          const meta = lvl === "higher" ? (ys.length ? `${ys.length}×, last ${ys[ys.length - 1]}` : "new") : `${p.ordinary.length} poem${p.ordinary.length > 1 ? "s" : ""}`;
           return chip(m.poets.includes(p.id), `English.toggle('poets','${p.id}')`, p.name, meta);
         }).join("")}</div>
         <h2>Comparative texts</h2>
@@ -125,7 +125,7 @@
     if (ui.practice) body = practiceHtml(src);
     else if (ui.adding) body = addFormHtml(src);
     else body = quoteListHtml(src);
-    return `${tabs}<div class="section-card">${body}</div>`;
+    return `${tabs}<div class="section-card eng">${body}</div>`;
   }
 
   function quoteListHtml(src) {
@@ -250,11 +250,11 @@
           <ol class="eng-qs">${qs.map((q) => qItem(q.year, `<p>${esc(q.q)}</p>`)).join("")}</ol>`;
       }).join("");
     }
-    return `${nav}<div class="section-card">${note}${body}</div>`;
+    return `${nav}<div class="section-card eng">${note}${body}</div>`;
   }
 
   const emptyHtml = (msg) => `
-    <div class="section-card"><p>${esc(msg)}</p>
+    <div class="section-card eng"><p>${esc(msg)}</p>
       <p class="eng-next"><a class="button-primary" href="${location.pathname}#course">Choose your course</a></p></div>`;
 
   // ── Actions (called from inline handlers) ───
