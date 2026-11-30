@@ -14,6 +14,9 @@
   function nearlySame(a, b) {
     if (a === b) return true;
     if (Math.min(a.length, b.length) < 3 || Math.abs(a.length - b.length) > 1) return false;
+    // two neighbouring letters swapped (centre / center)
+    const diff = [...a].flatMap((c, k) => (c === b[k] ? [] : [k]));
+    if (a.length === b.length && diff.length === 2 && diff[1] === diff[0] + 1 && a[diff[0]] === b[diff[1]] && a[diff[1]] === b[diff[0]]) return true;
     let i = 0, j = 0, edits = 0;
     while (i < a.length && j < b.length) {
       if (a[i] === b[j]) { i++; j++; continue; }

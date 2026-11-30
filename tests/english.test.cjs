@@ -19,19 +19,18 @@ test("quote checker forgives case, punctuation and one-letter slips, not missing
   assert.equal(English.checkQuote(target, "Things fall apart; the center cannot hold").correct, true, "US spelling is a near miss");
   const missed = English.checkQuote(target, "Things fall apart the centre cant hold");
   assert.equal(missed.correct, false);
-  assert.deepEqual(missed.words.filter((w) => w.status === "missed").map((w) => w.word), ["cannot"]);
-  assert.deepEqual(missed.extra, ["cant"]);
+  assert.deepEqual(Array.from(missed.words.filter((w) => w.status === "missed").map((w) => w.word)), ["cannot"]);
+  assert.deepEqual(Array.from(missed.extra), ["cant"]);
   assert.equal(English.checkQuote(target, "Things fall apart; the centre cannot hold, man").correct, false);
   assert.equal(English.checkQuote("Busy old fool, unruly sun,", "Busy old fool, unruly sunne").correct, true);
   assert.equal(English.checkQuote(target, "").correct, false);
 });
 
 test("every 2027 Higher Level single text and poet is on the course and in the bank's keys", () => {
-  const higher = course.singleTexts.filter((t) => t.levels.includes("higher")).map((t) => t.id);
+  const higher = Array.from(course.singleTexts.filter((t) => t.levels.includes("higher")).map((t) => t.id));
   assert.deepEqual(higher.sort(), ["dracula", "girl-on-an-altar", "hamnet", "othello", "the-great-gatsby"]);
-  const hlPoets = course.poets.filter((p) => p.higher.length).map((p) => p.id);
+  const hlPoets = Array.from(course.poets.filter((p) => p.higher.length).map((p) => p.id));
   assert.deepEqual(hlPoets.sort(), ["bishop", "dickinson", "donne", "kavanagh", "mahon", "meehan", "rich", "yeats"]);
-  // Each of the eight has been on the paper except none; Meehan is the newest (2023)
   for (const id of hlPoets) assert.ok(bank.poetry.some((q) => q.poet === id), `${id} has past questions`);
   for (const id of ["othello", "the-great-gatsby"]) assert.ok(bank.single.some((q) => q.text === id), `${id} has past questions`);
   assert.equal(course.poets.reduce((n, p) => n + p.ordinary.length, 0), 36, "36 Ordinary Level poems");
