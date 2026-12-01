@@ -8,21 +8,21 @@ import {Audio} from '@remotion/media';
 import React from 'react';
 import {Easing, Img, Interactive, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 
-const {fontFamily} = loadFont('normal', {weights: ['600', '800', '900'], subsets: ['latin']});
+export const {fontFamily} = loadFont('normal', {weights: ['600', '800', '900'], subsets: ['latin']});
 
-const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const out = Easing.bezier(0.16, 1, 0.3, 1);
-const snap = Easing.bezier(0.34, 1.56, 0.64, 1); // overshoots slightly, then settles
+export const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const out = Easing.bezier(0.16, 1, 0.3, 1);
+export const snap = Easing.bezier(0.34, 1.56, 0.64, 1); // overshoots slightly, then settles
 
 // A short sound at a frame, kept inside the graphic it belongs to.
-const Sfx: React.FC<{readonly at: number; readonly src: string; readonly volume: number}> = ({at, src, volume}) => (
+export const Sfx: React.FC<{readonly at: number; readonly src: string; readonly volume: number}> = ({at, src, volume}) => (
 	<Sequence from={at} durationInFrames={20} layout="none">
 		<Audio src={staticFile(`sfx-mixkit/${src}.wav`)} volume={volume * 0.7} />
 	</Sequence>
 );
 
 // The pop-up window every graphic sits in: snaps up from below in 6 frames, drops away in 4.
-const Window: React.FC<{readonly length: number; readonly children: React.ReactNode}> = ({length, children}) => {
+export const Window: React.FC<{readonly length: number; readonly children: React.ReactNode}> = ({length, children}) => {
 	const frame = useCurrentFrame();
 	return (
 		<>
@@ -45,10 +45,10 @@ const Window: React.FC<{readonly length: number; readonly children: React.ReactN
 	);
 };
 
-const title = {position: 'absolute', left: 0, right: 0, textAlign: 'center', fontFamily, fontWeight: 900, letterSpacing: '-0.02em', textTransform: 'uppercase', color: '#1A1916'} as const;
+export const title = {position: 'absolute', left: 0, right: 0, textAlign: 'center', fontFamily, fontWeight: 900, letterSpacing: '-0.02em', textTransform: 'uppercase', color: '#1A1916'} as const;
 
 // A stamp that slams in: big, overshoots small, shakes once.
-const stamp = (frame: number, at: number) => ({
+export const stamp = (frame: number, at: number) => ({
 	opacity: interpolate(frame, [at, at + 1], [0, 1], clamp),
 	scale: interpolate(frame, [at, at + 4, at + 7], [2.2, 0.92, 1], {...clamp, easing: out, output: 'perceptual-scale' as const}),
 	translate: interpolate(frame, [at + 3, at + 5, at + 7, at + 9], ['0px 0px', '-8px 4px', '6px -3px', '0px 0px'], clamp),
@@ -101,7 +101,7 @@ export const WastedTime = Interactive.create({Component: WastedTimeInner, layout
 
 // The CRUNCH banner from the app's subject page: the word stretched to fill its box, "Study less. Score more."
 // and "Only on barebones" beside it (app.js crunch-bar-head, styles.css .crunch-go / .crunch-hero).
-const CrunchBanner: React.FC<{readonly style: React.CSSProperties}> = ({style}) => (
+export const CrunchBanner: React.FC<{readonly style: React.CSSProperties}> = ({style}) => (
 	<div style={{position: 'absolute', display: 'flex', alignItems: 'stretch', gap: 18, padding: 6, backgroundColor: '#1A1916', borderRadius: 20, ...style}}>
 		<svg viewBox="0 -70.4 100 71.6" preserveAspectRatio="none" style={{width: '44%', margin: '8px 0 8px 12px', overflow: 'visible'}}>
 			<text x="0" y="0" textLength="100" lengthAdjust="spacingAndGlyphs" style={{fill: '#fa4c06', fontFamily, fontSize: 100, fontWeight: 900}}>
@@ -186,15 +186,17 @@ export const CrunchCourse = Interactive.create({Component: CrunchCourseInner, la
 
 // ── "it's completely free if you sign up before next Friday" (106 frames) ─────────────────────
 // The price ticks down from €50 and slams onto €0 on "free"; then the deadline card drops in.
-const FreeOfferInner: React.FC = () => {
+// Defaults are Reel 01's timing; Reel 02 passes its own (frames from the graphic's start).
+type FreeOfferTiming = {readonly freeAt?: number; readonly fridayAt?: number; readonly urlAt?: number; readonly length?: number; readonly ticks?: number[]};
+export const FreeOfferInner: React.FC<FreeOfferTiming> = ({freeAt = 28, fridayAt = 60, urlAt, length = 106, ticks = [8, 12, 16, 19, 22, 24, 26]}) => {
 	const frame = useCurrentFrame();
-	const price = Math.round(interpolate(frame, [6, 28], [50, 0], {...clamp, easing: Easing.in(Easing.quad)}));
+	const price = Math.round(interpolate(frame, [Math.max(3, freeAt - 22), freeAt], [50, 0], {...clamp, easing: Easing.in(Easing.quad)}));
 	return (
-		<Window length={106}>
+		<Window length={length}>
 			<div
 				style={{
 					position: 'absolute', left: 30, top: 70, width: 400, height: 240, backgroundColor: '#1A1916', borderRadius: 24,
-					rotate: interpolate(frame, [0, 8, 28, 31, 36], ['-16deg', '-6deg', '-6deg', '-2deg', '-6deg'], {...clamp, easing: out}),
+					rotate: interpolate(frame, [0, Math.min(8, freeAt - 2), freeAt, freeAt + 3, freeAt + 8], ['-16deg', '-6deg', '-6deg', '-2deg', '-6deg'], {...clamp, easing: out}),
 				}}
 			>
 				<div style={{position: 'absolute', left: 28, top: 99, width: 40, height: 40, borderRadius: 20, backgroundColor: '#EDEBE6'}} />
@@ -203,7 +205,7 @@ const FreeOfferInner: React.FC = () => {
 					style={{
 						position: 'absolute', left: 94, top: 64, fontFamily, fontWeight: 900, fontSize: 140, lineHeight: 1, fontVariantNumeric: 'tabular-nums',
 						color: price === 0 ? '#fa4c06' : '#EDEBE6',
-						scale: interpolate(frame, [28, 31, 35], [1, 1.3, 1], {...clamp, easing: out}),
+						scale: interpolate(frame, [freeAt, freeAt + 3, freeAt + 7], [1, 1.3, 1], {...clamp, easing: out}),
 					}}
 				>
 					€{price}
@@ -212,19 +214,33 @@ const FreeOfferInner: React.FC = () => {
 			<div
 				style={{
 					position: 'absolute', left: 470, top: 74, width: 340, borderRadius: 18, overflow: 'hidden', border: '6px solid #1A1916', backgroundColor: '#F7F6F2',
-					opacity: interpolate(frame, [60, 61], [0, 1], clamp),
-					translate: interpolate(frame, [60, 65, 68, 70], ['0px -420px', '0px 12px', '0px -6px', '0px 0px'], {...clamp, easing: out}),
+					opacity: interpolate(frame, [fridayAt, fridayAt + 1], [0, 1], clamp),
+					translate: interpolate(frame, [fridayAt, fridayAt + 5, fridayAt + 8, fridayAt + 10], ['0px -420px', '0px 12px', '0px -6px', '0px 0px'], {...clamp, easing: out}),
 				}}
 			>
 				<div style={{backgroundColor: '#fa4c06', color: '#EDEBE6', fontFamily, fontWeight: 900, fontSize: 28, textAlign: 'center', padding: '10px 0'}}>SIGN UP BEFORE</div>
 				<div style={{fontFamily, fontWeight: 900, fontSize: 74, lineHeight: 1, textAlign: 'center', color: '#1A1916', padding: '28px 0 34px'}}>FRIDAY</div>
 			</div>
-			{[8, 12, 16, 19, 22, 24, 26].map((f) => (
+			{ticks.map((f) => (
 				<Sfx key={f} at={f} src="tick" volume={0.35} />
 			))}
-			<Sfx at={28} src="stamp" volume={0.45} />
-			<Sfx at={29} src="success" volume={0.3} />
-			<Sfx at={64} src="drop" volume={0.5} />
+			<Sfx at={freeAt} src="stamp" volume={0.45} />
+			<Sfx at={freeAt + 1} src="success" volume={0.3} />
+			<Sfx at={fridayAt + 4} src="drop" volume={0.5} />
+			{urlAt === undefined ? null : (
+				<>
+					<div
+						style={{
+							position: 'absolute', left: 0, right: 0, top: 322, display: 'flex', justifyContent: 'center',
+							opacity: interpolate(frame, [urlAt, urlAt + 1], [0, 1], clamp),
+							scale: interpolate(frame, [urlAt, urlAt + 6], [0.6, 1], {...clamp, easing: snap, output: 'perceptual-scale'}),
+						}}
+					>
+						<div style={{fontFamily, fontWeight: 900, fontSize: 64, lineHeight: 1, color: '#ffffff', backgroundColor: '#fa4c06', borderRadius: 16, padding: '10px 30px 14px'}}>barebones.ie</div>
+					</div>
+					<Sfx at={urlAt} src="window-open" volume={0.35} />
+				</>
+			)}
 		</Window>
 	);
 };
