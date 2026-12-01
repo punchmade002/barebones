@@ -359,7 +359,7 @@
   }
 
   window.English = {
-    SECTIONS, html, checkQuote,
+    SECTIONS, html, checkQuote, matchLines,
     pick(id) { const m = mine(); m.single = m.single === id ? "" : id; m.comparative = m.comparative.filter((c) => c !== m.single); save(); },
     toggle(key, id) { const m = mine(); m[key] = m[key].includes(id) ? m[key].filter((x) => x !== id) : [...m[key], id]; save(); },
     source(id) { ui.source = id; ui.adding = false; ui.practice = null; ui.reading = ""; redraw(); },

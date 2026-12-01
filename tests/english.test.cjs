@@ -5,7 +5,7 @@ const path = require("node:path");
 const vm = require("node:vm");
 
 const root = path.resolve(__dirname, "..");
-const context = { escapeHtml: (s) => s };
+const context = { escapeHtml: (s) => s, crypto: globalThis.crypto, TextEncoder };
 context.window = context;
 vm.createContext(context);
 for (const file of ["english-course.js", "english-poems.js", "english-bank.js", "english.js"]) {
@@ -71,4 +71,16 @@ test("poem texts are prescribed poems, and poem quotes appear in them letter for
     assert.ok(poem, `${q.work} has its text, so its quote can be checked`);
     assert.ok(norm(poem.text).includes(norm(q.text)), `"${q.text}" is word for word in ${q.work}`);
   }
+});
+
+test("line fingerprints confirm a line word for word without the poem's text", async () => {
+  const crypto = globalThis.crypto;
+  const fp = async (s) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
+  // A made-up poem; real fingerprints are built the same way from poet|poem|the line's words in lower case
+  context.ENGLISH_LINES = { testpoet: { "Test Poem": { url: "https://example.org", site: "Example", lines: [
+    await fp("testpoet|Test Poem|the grey sea's long slow breath"), null, await fp("testpoet|Test Poem|and o'er the harbour wall"),
+  ] } } };
+  const m = await English.matchLines("testpoet", "Test Poem", ["The grey sea’s long, slow breath —", "Hi", "and over the harbour wall", "And o'er the harbour wall;"]);
+  assert.deepEqual(Array.from(m), [1, null, 0, 3], "case/punctuation ignored, short lines unchecked, a changed word fails");
+  delete context.ENGLISH_LINES;
 });
