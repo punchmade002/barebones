@@ -6,10 +6,10 @@ import {AbsoluteFill, Track, staticFile} from 'remotion';
 import {BrandCaptions} from './BrandCaptions';
 import {CutLine, FreeUntilFriday, GrindsBill, NotesVanish, Ranking, TargetSlider} from './Graphics02';
 
-// The shared pop-up window sits at x 213–867, y 1105–1425 (Graphics.tsx). Reel 02 scales it ×1.237 and shifts it to
-// x 86–895, y 1164–1560: as big as fits under the captions (top 1000), left of Instagram's button column (x ≈ 950+)
-// and above its username/caption area (y ≈ 1560+).
-const GRAPHICS_PLACE = {transformOrigin: '540px 1265px', scale: 1.237, translate: '-50px 97px'} as const;
+// The shared pop-up window sits at x 213–867, y 1105–1425 (Graphics.tsx). Reel 02 scales it ×1.175 and shifts it to
+// x 106–874, y 1215–1590: as big as fits under the captions (bottom-anchored at y 1200, clear of the chin even on the
+// 1.08 punch-in shots), left of Instagram's button column (x ≈ 950+) and above its username/caption area.
+const GRAPHICS_PLACE = {transformOrigin: '540px 1265px', scale: 1.175, translate: '-50px 137px'} as const;
 // A light warm, slightly deeper grade on the footage only (user asked for a more tanned look).
 const TAN = 'sepia(0.22) saturate(1.35) brightness(0.92) contrast(1.04)';
 
@@ -32,7 +32,7 @@ export const Reel02 = () => {
           </AbsoluteFill>
           <BrandCaptions
             name="Hook captions"
-            style={{position: 'absolute', left: 0, right: 0, top: 1000}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
             captions={[
               {text: ' Don’t', startMs: 2470, endMs: 2580, timestampMs: null, confidence: null},
               {text: ' waste', startMs: 2580, endMs: 2860, timestampMs: null, confidence: null},
@@ -60,7 +60,7 @@ export const Reel02 = () => {
           </AbsoluteFill>
           <BrandCaptions
             name="Ranks captions"
-            style={{position: 'absolute', left: 0, right: 0, top: 1000}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
             captions={[
               {text: ' Crunch', startMs: 6680, endMs: 6890, timestampMs: null, confidence: null},
               {text: ' Mode', startMs: 6890, endMs: 7120, timestampMs: null, confidence: null},
@@ -91,7 +91,7 @@ export const Reel02 = () => {
           </AbsoluteFill>
           <BrandCaptions
             name="Cut captions"
-            style={{position: 'absolute', left: 0, right: 0, top: 1000}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
             captions={[
               {text: ' then', startMs: 15910, endMs: 16090, timestampMs: null, confidence: null},
               {text: ' cut', startMs: 16090, endMs: 16310, timestampMs: null, confidence: null, pageBreakAfter: true},
@@ -115,7 +115,7 @@ export const Reel02 = () => {
           </AbsoluteFill>
           <BrandCaptions
             name="Choose captions"
-            style={{position: 'absolute', left: 0, right: 0, top: 1000}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
             captions={[
               {text: ' You', startMs: 20530, endMs: 20710, timestampMs: null, confidence: null},
               {text: ' just', startMs: 20710, endMs: 20910, timestampMs: null, confidence: null},
@@ -141,7 +141,7 @@ export const Reel02 = () => {
           </AbsoluteFill>
           <BrandCaptions
             name="Disappear captions"
-            style={{position: 'absolute', left: 0, right: 0, top: 1000}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
             captions={[
               {text: ' then', startMs: 25130, endMs: 25220, timestampMs: null, confidence: null},
               {text: ' the', startMs: 25220, endMs: 25380, timestampMs: null, confidence: null},
@@ -168,7 +168,7 @@ export const Reel02 = () => {
           </AbsoluteFill>
           <BrandCaptions
             name="Free captions"
-            style={{position: 'absolute', left: 0, right: 0, top: 1000}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
             captions={[
               {text: ' It’s', startMs: 30310, endMs: 30650, timestampMs: null, confidence: null},
               {text: ' free', startMs: 30650, endMs: 30690, timestampMs: null, confidence: null, pageBreakAfter: true},
