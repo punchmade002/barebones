@@ -225,6 +225,12 @@
               <button class="button-primary auth-submit" type="submit">Create account</button>
             </form>
 
+            <form id="checkEmailPanel" class="auth-form hidden" novalidate>
+              <p class="auth-intro">We’ve sent a confirmation link to <strong id="checkEmailAddress"></strong>. Open it, then come back here and press Verified. Can’t find it? Check your spam or junk folder.</p>
+              <button class="button-primary auth-submit" type="submit">Verified</button>
+              <button id="checkEmailRestart" class="auth-text-button" type="button">Wrong email? Start again</button>
+            </form>
+
             <form id="legacySetupForm" class="auth-form hidden" novalidate>
               <div class="legacy-badge">Existing account found</div>
               <p class="legacy-copy">Your progress for <strong id="legacyUsername"></strong> is still here. Add an email and password to secure it.</p>
@@ -635,7 +641,7 @@
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=18"></script>
-    <script defer src="./app.js?v=174"></script>
+    <script defer src="./app.js?v=175"></script>
     <script defer src="./paper-archive.js?v=24"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>
