@@ -425,6 +425,26 @@ were re-marked in the backtest:
   flat part is real choice: two essays may come from Irish topic 1, so most of one European topic (a third of the
   course each) can go. A course of Irish 2 and 3, European 3 and 4 gives 91% at 60%, 72% at 70%.
 
+## Business (2026-12-01)
+- **Graphs.** Subsections: 1 Sonnet agent, 87 links (`drafts/crunch/business/prereq-prompt.md`, catalogue.txt). Four point
+  agents needed a subsection the graph lacked, so `prereqs-2.json` adds ch5-s1 → ch3-s1, ch5-s4 → ch5-s2,
+  ch14-s3 → ch13-s1 and ch19-s2 → ch4-s1, and those four packages were re-rated (first tries in `tmp/first-try/`).
+  Points: 62 packages in 20 Sonnet jobs of 2–4 (`point-prompt.md`, jobs.json), 2 redo jobs. 3,641 items, 2,570 links,
+  428 cost-2 items, 4 loops. ch0 (the Investigative Study) is `LEFT_OUT`: it is the coursework, not the paper.
+  `audit.py` flags ch15-s1 (20 plain items in a row): read, they really are short stand-alone communication facts.
+- **Paper** (`crunch_map.py` "business"): the 2027 HL paper is Q1, a compulsory case study (90 of 300), then any three
+  of Q2-5 (70 each). Every bank paper is the old course (2004-2026 HL, 400: Section 1 best 8 of 10-12 short questions,
+  Section 2 the compulsory ABQ, Section 3 four of 7-8). My call on re-marking: the ABQ is Q1 (0.3); the optional 0.7
+  keeps the old short/long balance (1:3), shorts best 80% as before, long questions best 3 of 4. Off-spec parts
+  (934 of 14,313 HL marks) are skipped (`skipOffSpec`, the Economics/Physics rule). No point tags.
+- **Tuning:** exact 1 / half-life 16 beats the defaults by 3.3 ± 0.3 marks a year over 18 test years (2009-2026), so
+  it is adopted. `crunch_export.js` now applies an adopted `<subject>-tuning.json` (Business is the first subject
+  whose own backtest beat the defaults; with no tags, exact < 1 just shrinks exam value against link value).
+- **Cuts** at a written target of 88/72/55/38%: 38/58/73/84% of study effort (45 h of notes).
+- **App:** `business-crunch.js` (74 KB, 533 flashcards matched), in `CRUNCH_FILES`. AAC = Business Alive Investigative
+  Study 40%. The Crunch panel shows the old-course caveat (`note`, as Physics). Fixed in passing: the Full Notes
+  eyebrow said "Crunch undefined" for every subject since the study-less slider; it now says "Crunch 30% less".
+
 ## Economics (2026-12-01)
 - **Graphs.** Subsections: 1 Sonnet agent, 113 links (`drafts/crunch/economics/prereq-prompt.md`, catalogue.txt; prereqs-2.json
   adds econ9-s4 → econ9-s1 and econ13-s3 → econ13-s1, which two point agents needed and the first graph lacked). Points:
@@ -441,3 +461,18 @@ were re-marked in the backtest:
 - **App:** `economics-crunch.js` (88 KB, 986 flashcards matched), in `CRUNCH_FILES`. AAC = Research Study Report 20%.
   H3 with an 80% research study cuts 42%. At H3, econ1-s1/s2 and both sustainability subsections go entirely: they come
   up often but as short Section A questions (econ3-s1: 54 marks in 13 papers over 78 points), which best 8 of 10 can skip.
+
+## Physics (2026-12-01)
+- **Graphs.** Subsections: 1 Sonnet agent, 187 links (`drafts/crunch/physics/prereq-prompt.md`, catalogue.txt). Points:
+  66 packages in 50 Sonnet jobs (solo above 60 KB, else pairs; `point-prompt.md`, jobs.json), about 6.3M tokens.
+  5,787 items, 6,637 links, 570 cost-2 items (10%), 4 three-point loops. Two agents dropped 14 links to `phy1`
+  (units) items their packages didn't hold: adding phy9-s2/phy10-s3 → phy1-s4 and re-rating would recover them.
+- **Paper** (`crunch_map.py` "physics"): the 2027 HL paper is Q1 compulsory (1/6) and best 5 of 6 (5/6); every old
+  paper (2015-2026 HL) is re-marked that way, as Biology. Off-spec parts are skipped (`skipOffSpec`). Deferred sittings
+  (q101+) are their own papers (2022.5, 2023.5, `sitting_year`), and so is Sample 2 (q201+, 2027.5). The sample papers
+  print 50 marks per question only, so `fill_marks` splits each question's marks over its parts.
+- **Sample weighting (user's call):** the two 2027 samples are the only new-course papers, so each weighs 6 old papers
+  (`weight`, written to data.json as `w`; crunch-score.js multiplies recency by it). That is about half the evidence at
+  the adopted half-life of 50. The app shows an old-course caveat above the controls (`note`, crunch_export.js).
+- **Tuning:** exact 1 / half-life 50 beats the defaults by 4.1 ± 0.5 a year over 11 test years: adopted.
+

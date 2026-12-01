@@ -1,0 +1,660 @@
+{
+ "ch1-s1": [],
+ "ch1-s2": [
+  {
+   "needs": "ch1-s1",
+   "strength": "essential",
+   "why": "uses stakeholder groups and their needs",
+   "confidence": "high"
+  }
+ ],
+ "ch1-s3": [
+  {
+   "needs": "ch1-s1",
+   "strength": "essential",
+   "why": "maps stakeholders, power and interdependence",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch1-s2",
+   "strength": "helpful",
+   "why": "uses stakeholder conflicts when prioritising interests",
+   "confidence": "high"
+  }
+ ],
+ "ch10-s1": [
+  {
+   "needs": "ch8-s2",
+   "strength": "essential",
+   "why": "key partners, activities, resources from the canvas",
+   "confidence": "high"
+  }
+ ],
+ "ch10-s2": [
+  {
+   "needs": "ch8-s2",
+   "strength": "helpful",
+   "why": "canvas cost structure and revenue streams",
+   "confidence": "low"
+  }
+ ],
+ "ch10-s3": [
+  {
+   "needs": "ch10-s2",
+   "strength": "helpful",
+   "why": "start-up and running costs drive finance needs",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch2-s2",
+   "strength": "helpful",
+   "why": "equity finance via shares in companies",
+   "confidence": "low"
+  }
+ ],
+ "ch10-s4": [
+  {
+   "needs": "ch10-s2",
+   "strength": "essential",
+   "why": "forecast uses revenue, costs and profit",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch10-s3",
+   "strength": "helpful",
+   "why": "remedies include sources of finance",
+   "confidence": "high"
+  }
+ ],
+ "ch11-s1": [],
+ "ch11-s2": [
+  {
+   "needs": "ch10-s3",
+   "strength": "essential",
+   "why": "financing expansion uses sources of finance",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch5-s2",
+   "strength": "helpful",
+   "why": "expanding abroad uses market entry methods",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch2-s2",
+   "strength": "helpful",
+   "why": "inorganic growth such as franchising and takeovers",
+   "confidence": "low"
+  }
+ ],
+ "ch11-s3": [
+  {
+   "needs": "ch11-s2",
+   "strength": "helpful",
+   "why": "analyses expansion strategies",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch10-s2",
+   "strength": "helpful",
+   "why": "uses costs and revenue figures",
+   "confidence": "high"
+  }
+ ],
+ "ch11-s4": [
+  {
+   "needs": "ch9-s2",
+   "strength": "essential",
+   "why": "adapting the 7 Ps",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch8-s2",
+   "strength": "essential",
+   "why": "adapting the business model canvas",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch3-s1",
+   "strength": "helpful",
+   "why": "external drivers such as inflation and rates",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch9-s5",
+   "strength": "helpful",
+   "why": "STEEPLE external factors",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch11-s1",
+   "strength": "helpful",
+   "why": "competition as an external driver",
+   "confidence": "low"
+  }
+ ],
+ "ch12-s1": [
+  {
+   "needs": "ch6-s1",
+   "strength": "helpful",
+   "why": "risk-taking in enterprise and entrepreneurship",
+   "confidence": "low"
+  }
+ ],
+ "ch12-s2": [
+  {
+   "needs": "ch12-s1",
+   "strength": "essential",
+   "why": "strategies respond to categories of risk",
+   "confidence": "high"
+  }
+ ],
+ "ch13-s1": [],
+ "ch13-s2": [
+  {
+   "needs": "ch13-s1",
+   "strength": "helpful",
+   "why": "culture and leadership style affect conflict",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch1-s2",
+   "strength": "helpful",
+   "why": "conflict resolution ideas",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch19-s2",
+   "strength": "helpful",
+   "why": "trade unions and industrial action",
+   "confidence": "high"
+  }
+ ],
+ "ch14-s1": [
+  {
+   "needs": "ch19-s1",
+   "strength": "helpful",
+   "why": "equality and anti-discrimination law in recruitment",
+   "confidence": "low"
+  }
+ ],
+ "ch14-s2": [],
+ "ch14-s3": [
+  {
+   "needs": "ch14-s1",
+   "strength": "helpful",
+   "why": "induction follows recruitment and selection",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch14-s2",
+   "strength": "helpful",
+   "why": "training as a motivator",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch13-s1",
+   "strength": "helpful",
+   "why": "leadership and management concepts",
+   "confidence": "high"
+  }
+ ],
+ "ch14-s4": [
+  {
+   "needs": "ch13-s1",
+   "strength": "helpful",
+   "why": "organisational culture and leadership in teams",
+   "confidence": "low"
+  }
+ ],
+ "ch14-s5": [
+  {
+   "needs": "ch19-s1",
+   "strength": "helpful",
+   "why": "employee rights and conditions of employment",
+   "confidence": "low"
+  }
+ ],
+ "ch14-s6": [
+  {
+   "needs": "ch14-s2",
+   "strength": "essential",
+   "why": "wellness impact on motivation",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch13-s1",
+   "strength": "helpful",
+   "why": "culture and leadership role",
+   "confidence": "low"
+  }
+ ],
+ "ch15-s1": [],
+ "ch15-s2": [
+  {
+   "needs": "ch15-s1",
+   "strength": "essential",
+   "why": "modes matched to purposes and barriers",
+   "confidence": "high"
+  }
+ ],
+ "ch16-s1": [
+  {
+   "needs": "ch6-s1",
+   "strength": "helpful",
+   "why": "entrepreneurial and intrapreneurial thinking",
+   "confidence": "high"
+  }
+ ],
+ "ch16-s2": [
+  {
+   "needs": "ch16-s1",
+   "strength": "helpful",
+   "why": "planning for change and resistance",
+   "confidence": "low"
+  }
+ ],
+ "ch16-s3": [
+  {
+   "needs": "ch12-s1",
+   "strength": "essential",
+   "why": "crises arise from categories of risk",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch12-s2",
+   "strength": "helpful",
+   "why": "risk management strategies and insurance",
+   "confidence": "low"
+  }
+ ],
+ "ch17-s1": [],
+ "ch17-s2": [
+  {
+   "needs": "ch17-s1",
+   "strength": "helpful",
+   "why": "consumer rights context for choices",
+   "confidence": "low"
+  }
+ ],
+ "ch17-s3": [
+  {
+   "needs": "ch17-s1",
+   "strength": "helpful",
+   "why": "consumer rights and responsibilities",
+   "confidence": "low"
+  }
+ ],
+ "ch18-s1": [],
+ "ch18-s2": [
+  {
+   "needs": "ch18-s1",
+   "strength": "essential",
+   "why": "risk tolerance applied to saving, investing, borrowing",
+   "confidence": "high"
+  }
+ ],
+ "ch18-s3": [
+  {
+   "needs": "ch18-s1",
+   "strength": "helpful",
+   "why": "financial products fintech changes",
+   "confidence": "high"
+  }
+ ],
+ "ch18-s4": [
+  {
+   "needs": "ch18-s1",
+   "strength": "helpful",
+   "why": "pensions, mortgages and credit products",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch18-s3",
+   "strength": "helpful",
+   "why": "crypto-assets regulation and fraud",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch4-s2",
+   "strength": "helpful",
+   "why": "EU supervision and EU rules",
+   "confidence": "low"
+  }
+ ],
+ "ch19-s1": [],
+ "ch19-s2": [
+  {
+   "needs": "ch19-s1",
+   "strength": "essential",
+   "why": "employee rights unions protect",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch13-s2",
+   "strength": "helpful",
+   "why": "industrial action and dispute resolution",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch4-s1",
+   "strength": "helpful",
+   "why": "how business influences policy (lobbying)",
+   "confidence": "high"
+  }
+ ],
+ "ch19-s3": [
+  {
+   "needs": "ch19-s1",
+   "strength": "helpful",
+   "why": "minimum wage and employment conditions",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch4-s1",
+   "strength": "helpful",
+   "why": "government policy and Budget",
+   "confidence": "low"
+  }
+ ],
+ "ch2-s1": [],
+ "ch2-s2": [
+  {
+   "needs": "ch2-s1",
+   "strength": "helpful",
+   "why": "nationalisation and privatisation use public/private enterprise types",
+   "confidence": "high"
+  }
+ ],
+ "ch2-s3": [
+  {
+   "needs": "ch1-s1",
+   "strength": "helpful",
+   "why": "governance and ESG concern stakeholder interests",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch2-s2",
+   "strength": "helpful",
+   "why": "governance applies to company ownership forms",
+   "confidence": "low"
+  }
+ ],
+ "ch3-s1": [],
+ "ch3-s2": [
+  {
+   "needs": "ch3-s1",
+   "strength": "helpful",
+   "why": "headline measures and trends use economic indicators",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch2-s2",
+   "strength": "helpful",
+   "why": "ownership patterns of firms",
+   "confidence": "low"
+  }
+ ],
+ "ch4-s1": [
+  {
+   "needs": "ch2-s3",
+   "strength": "helpful",
+   "why": "policy and legislation as external regulation",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch3-s1",
+   "strength": "helpful",
+   "why": "government policy responds to economic indicators",
+   "confidence": "low"
+  }
+ ],
+ "ch4-s2": [
+  {
+   "needs": "ch4-s1",
+   "strength": "helpful",
+   "why": "EU law versus national policy and legislation",
+   "confidence": "low"
+  }
+ ],
+ "ch4-s3": [
+  {
+   "needs": "ch4-s2",
+   "strength": "essential",
+   "why": "regulations versus directives and EU decision-makers",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch2-s3",
+   "strength": "helpful",
+   "why": "CSRD reporting builds on ESG and regulation",
+   "confidence": "high"
+  }
+ ],
+ "ch5-s1": [
+  {
+   "needs": "ch4-s2",
+   "strength": "helpful",
+   "why": "EU institutions and single market law",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch3-s1",
+   "strength": "helpful",
+   "why": "economic indicators affecting trade",
+   "confidence": "high"
+  }
+ ],
+ "ch5-s2": [
+  {
+   "needs": "ch5-s1",
+   "strength": "helpful",
+   "why": "trading blocs shape international trade",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch3-s1",
+   "strength": "helpful",
+   "why": "exchange rates affect trading internationally",
+   "confidence": "high"
+  }
+ ],
+ "ch5-s3": [
+  {
+   "needs": "ch5-s2",
+   "strength": "helpful",
+   "why": "international trade and market entry ideas",
+   "confidence": "high"
+  }
+ ],
+ "ch5-s4": [
+  {
+   "needs": "ch5-s3",
+   "strength": "helpful",
+   "why": "globalisation context for foreign investment",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch6-s2",
+   "strength": "helpful",
+   "why": "IDA Ireland role in supporting enterprise",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch3-s2",
+   "strength": "helpful",
+   "why": "foreign-owned firms in the Irish economy",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch5-s2",
+   "strength": "helpful",
+   "why": "transnational profit repatriation",
+   "confidence": "high"
+  }
+ ],
+ "ch6-s1": [],
+ "ch6-s2": [
+  {
+   "needs": "ch6-s1",
+   "strength": "essential",
+   "why": "supports aimed at entrepreneurs and enterprise",
+   "confidence": "high"
+  }
+ ],
+ "ch7-s1": [
+  {
+   "needs": "ch6-s1",
+   "strength": "essential",
+   "why": "innovation, entrepreneurs and intrapreneurs as idea sources",
+   "confidence": "high"
+  }
+ ],
+ "ch7-s2": [
+  {
+   "needs": "ch7-s1",
+   "strength": "helpful",
+   "why": "design thinking develops business ideas",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch6-s1",
+   "strength": "helpful",
+   "why": "innovation competencies used in design thinking",
+   "confidence": "low"
+  }
+ ],
+ "ch7-s3": [
+  {
+   "needs": "ch7-s1",
+   "strength": "essential",
+   "why": "feasibility tests a developed business idea",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch9-s1",
+   "strength": "helpful",
+   "why": "market feasibility uses market research",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch10-s2",
+   "strength": "helpful",
+   "why": "financial feasibility uses costs and revenue",
+   "confidence": "low"
+  }
+ ],
+ "ch8-s1": [
+  {
+   "needs": "ch7-s3",
+   "strength": "helpful",
+   "why": "plan builds on feasibility study findings",
+   "confidence": "high"
+  }
+ ],
+ "ch8-s2": [
+  {
+   "needs": "ch8-s1",
+   "strength": "helpful",
+   "why": "model's role in the business plan",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch10-s2",
+   "strength": "helpful",
+   "why": "canvas cost structure and revenue streams",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch9-s1",
+   "strength": "helpful",
+   "why": "canvas customer segments",
+   "confidence": "high"
+  }
+ ],
+ "ch8-s3": [
+  {
+   "needs": "ch8-s2",
+   "strength": "essential",
+   "why": "business model concept and value",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch2-s2",
+   "strength": "helpful",
+   "why": "franchise as an ownership form",
+   "confidence": "high"
+  }
+ ],
+ "ch8-s4": [
+  {
+   "needs": "ch8-s3",
+   "strength": "essential",
+   "why": "business models like subscription compared with digital ones",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch10-s3",
+   "strength": "helpful",
+   "why": "crowdfunding as a source of finance",
+   "confidence": "high"
+  }
+ ],
+ "ch9-s1": [],
+ "ch9-s2": [
+  {
+   "needs": "ch9-s1",
+   "strength": "essential",
+   "why": "mix is designed around the target market",
+   "confidence": "high"
+  }
+ ],
+ "ch9-s3": [
+  {
+   "needs": "ch9-s2",
+   "strength": "essential",
+   "why": "develops and evaluates the 7 Ps",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch9-s1",
+   "strength": "helpful",
+   "why": "target market and segmentation",
+   "confidence": "high"
+  }
+ ],
+ "ch9-s4": [
+  {
+   "needs": "ch9-s1",
+   "strength": "essential",
+   "why": "digital market research builds on research methods",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch9-s2",
+   "strength": "helpful",
+   "why": "digital marketing methods as promotion",
+   "confidence": "high"
+  }
+ ],
+ "ch9-s5": [
+  {
+   "needs": "ch1-s3",
+   "strength": "essential",
+   "why": "power-interest grid taught for stakeholders",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch9-s2",
+   "strength": "essential",
+   "why": "adjusting marketing mix by quadrant",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch9-s1",
+   "strength": "helpful",
+   "why": "customer segments and target market",
+   "confidence": "low"
+  }
+ ]
+}

@@ -33,7 +33,8 @@ AAC = {"biology": {"name": "Biology in Practice Investigation", "weight": 0.4},
        # PE's coursework is two parts, the Physical Activity Project (20%) and the Performance Assessment (30%)
        "pe": {"name": "coursework (project and performance)", "short": "coursework", "weight": 0.5},
        "physics": {"name": "Physics in Practice Investigation", "weight": 0.4},
-       "economics": {"name": "Research Study Report", "short": "Research study", "weight": 0.2}}
+       "economics": {"name": "Research Study Report", "short": "Research study", "weight": 0.2},
+       "business": {"name": "Business Alive Investigative Study", "short": "Investigative Study", "weight": 0.4}}
 
 
 def geo_track(sid):
@@ -131,11 +132,12 @@ SUBJECTS = {
     "pe": {"groups": {"A": [80 / 250, 10], "B": [50 / 250, None], "C": [120 / 250, 3]},
            "question": lambda q: (q["sectionId"][-1], ""), "track": lambda sid: ""},
     # 2027 paper: Q1 short parts compulsory (50 of 300), then the best 5 of 6 (250). Old papers are re-marked that
-    # way, as Biology's are. Off-spec parts are skipped. Only the two 2027 sample papers are new-course, so each
-    # weighs SAMPLE_WEIGHT old papers (user's call, 2026-12-01); the app says the plan rests on old-course data.
+    # way, as Biology's are. Off-spec parts are skipped. Only the two 2027 sample papers are new-course, and the user
+    # asked for them to count heavily (2026-12-01): each weighs 6 old papers, about half the evidence at the adopted
+    # half-life of 50 (content/crunch/physics-tuning.json). The app says the plan rests on old-course data.
     "physics": {"groups": {"Q1": [1 / 6, None], "rest": [5 / 6, 5 / 6]},
                 "question": lambda q: ("Q1" if q["sectionId"] == "phy-shortParts" else "rest", ""), "track": lambda sid: "",
-                "skipOffSpec": True, "year": lambda q: sitting_year(q), "weight": lambda y: 4 if y >= 2027 else 1},
+                "skipOffSpec": True, "year": lambda q: sitting_year(q), "weight": lambda y: 6 if y >= 2027 else 1},
     # HL (2023+): Section A best 8 of 10 short questions (100 of 400), Section B best 4 of 6 long questions (300).
     # Every paper is re-marked that way by share: old papers (2015-2020: A 9 questions, B 8) answer the same share of
     # each section. Old-course papers weigh half a current one and their off-spec parts are skipped. Their Section B
@@ -157,6 +159,14 @@ SUBJECTS = {
                        "picks": {"elective": [["elective:design", "Home Design and Management"],
                                               ["elective:textiles", "Textiles, Fashion and Design"],
                                               ["elective:social", "Social Studies"]]}},
+    # 2027 HL (300): Q1, a compulsory case study (90), then any three of Q2-5 (70 each). The bank is the old course
+    # (2004-2026, 400): Section 1 best 8 of 10-12 short questions (80), Section 2 the compulsory Applied Business
+    # Question (80), Section 3 four of 7-8 long questions (240). Re-marked the 2027 way: the ABQ is Q1 (0.3); the
+    # optional 0.7 keeps the old short/long balance (1:3), shorts best 80% as before, long questions best 3 of 4.
+    # Off-spec parts (old-syllabus topics the 2025 notes don't have) are skipped. The app says so (crunch_export NOTES).
+    "business": {"groups": {"Q1": [0.3, None], "short": [0.7 / 4, 0.8], "long": [0.7 * 3 / 4, 0.75]},
+                 "question": lambda q: ({"1": "short", "2": "Q1", "3": "long"}[q["sectionId"][-1]], ""),
+                 "track": lambda sid: "", "skipOffSpec": True},
 }
 
 

@@ -47,6 +47,10 @@ SUBJECTS = {
     # Ireland topics 1-6, q8-13 Europe topics 1-6; 100 marks each.
     'history': {'prefix': 'hist', 'default_marks': {'DBQ': 100, 'IRL': 100, 'EUR': 100},
                 'paper': lambda section: {'DBQ': 'Section 1', 'IRL': 'Section 2', 'EUR': 'Section 3'}[section]},
+    # Business (1997 syllabus, examined to 2026): Section 1 short questions q1-15, HL Section 2 the
+    # Applied Business Question (q201, 80 marks), HL Section 3 q301+ (60), OL Section 2 q201+ (75).
+    'business': {'prefix': 'bus', 'default_marks': {'1': 10, '2': 75, '3': 60},
+                 'paper': lambda section: f'Section {section}'},
 }
 
 

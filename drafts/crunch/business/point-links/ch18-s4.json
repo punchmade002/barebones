@@ -1,0 +1,123 @@
+{
+"ch18-s4.0.b": {"cost": 1, "needs": []},
+"ch18-s4.0.0": {"cost": 1, "needs": []},
+"ch18-s4.0.1": {"cost": 1, "needs": []},
+"ch18-s4.0.2": {"cost": 1, "needs": []},
+"ch18-s4.0.3": {"cost": 1, "needs": []},
+"ch18-s4.1.b": {"cost": 1, "needs": []},
+"ch18-s4.1.0": {"cost": 1, "needs": []},
+"ch18-s4.1.1": {"cost": 1, "needs": [
+ {"id": "ch18-s4.1.0", "strength": "essential", "why": "Consumer Protection Code", "confidence": "high"}]},
+"ch18-s4.1.2": {"cost": 1, "needs": [
+ {"id": "ch18-s4.1.1", "strength": "essential", "why": "the revised 2025 Code", "confidence": "high"}]},
+"ch18-s4.1.3": {"cost": 1, "needs": []},
+"ch18-s4.1.4": {"cost": 1, "needs": [
+ {"id": "ch18-s1.5.3", "strength": "helpful", "why": "mortgage as secured borrowing", "confidence": "low"}]},
+"ch18-s4.1.5": {"cost": 2, "needs": [
+ {"id": "ch18-s4.1.4", "strength": "essential", "why": "mortgage lending limits", "confidence": "high"}]},
+"ch18-s4.1.6": {"cost": 2, "needs": [
+ {"id": "ch18-s4.1.4", "strength": "essential", "why": "mortgage lending limits", "confidence": "high"}]},
+"ch18-s4.1.7": {"cost": 1, "needs": []},
+"ch18-s4.2.b": {"cost": 1, "needs": []},
+"ch18-s4.2.0": {"cost": 1, "needs": [
+ {"id": "ch18-s4.0.3", "strength": "helpful", "why": "redress through the Ombudsman", "confidence": "high"}]},
+"ch18-s4.2.1": {"cost": 1, "needs": [
+ {"id": "ch18-s4.2.0", "strength": "essential", "why": "FSPO complaint route", "confidence": "high"}]},
+"ch18-s4.2.2": {"cost": 1, "needs": [
+ {"id": "ch18-s4.2.1", "strength": "essential", "why": "complaining to firm first", "confidence": "high"}]},
+"ch18-s4.2.3": {"cost": 2, "needs": [
+ {"id": "ch18-s4.0.1", "strength": "helpful", "why": "bank failure harms depositors", "confidence": "high"}]},
+"ch18-s4.2.4": {"cost": 1, "needs": [
+ {"id": "ch18-s4.2.3", "strength": "essential", "why": "Deposit Guarantee Scheme", "confidence": "high"},
+ {"id": "ch18-s4.1.7", "strength": "helpful", "why": "authorised institutions", "confidence": "high"}]},
+"ch18-s4.2.5": {"cost": 1, "needs": [
+ {"id": "ch18-s4.2.3", "strength": "helpful", "why": "deposit scheme contrast", "confidence": "high"}]},
+"ch18-s4.3.b": {"cost": 1, "needs": []},
+"ch18-s4.3.0": {"cost": 1, "needs": [
+ {"id": "ch18-s3.3.0", "strength": "helpful", "why": "ECB and national central banks", "confidence": "high"}]},
+"ch18-s4.3.1": {"cost": 1, "needs": []},
+"ch18-s4.3.2": {"cost": 1, "needs": []},
+"ch18-s4.3.3": {"cost": 1, "needs": [
+ {"id": "ch4-s2.7.0", "strength": "helpful", "why": "directive definition", "confidence": "high"},
+ {"id": "ch4-s2.6.0", "strength": "helpful", "why": "regulation definition", "confidence": "high"}]},
+"ch18-s4.3.4": {"cost": 2, "needs": [
+ {"id": "ch18-s4.3.3", "strength": "essential", "why": "directives set minimum standards", "confidence": "high"},
+ {"id": "ch18-s3.0.4", "strength": "helpful", "why": "PSD2 and open banking", "confidence": "low"}]},
+"ch18-s4.3.5": {"cost": 1, "needs": [
+ {"id": "ch18-s3.6.5", "strength": "essential", "why": "MiCA crypto regulation", "confidence": "high"},
+ {"id": "ch18-s4.3.3", "strength": "helpful", "why": "regulation applies directly", "confidence": "high"}]},
+"ch18-s4.3.6": {"cost": 1, "needs": []},
+"ch18-s4.4.b": {"cost": 1, "needs": []},
+"ch18-s4.4.0": {"cost": 2, "needs": [
+ {"id": "ch18-s1.1.0", "strength": "helpful", "why": "inflation reduces buying power", "confidence": "high"},
+ {"id": "ch18-s1.1.4", "strength": "helpful", "why": "charges reduce returns", "confidence": "high"}]},
+"ch18-s4.4.1": {"cost": 1, "needs": [
+ {"id": "ch18-s1.5.6", "strength": "helpful", "why": "variable-rate loans", "confidence": "high"}]},
+"ch18-s4.4.2": {"cost": 1, "needs": [
+ {"id": "ch18-s1.5.1", "strength": "helpful", "why": "credit card high interest", "confidence": "high"},
+ {"id": "ch18-s1.5.4", "strength": "helpful", "why": "buy-now-pay-later", "confidence": "high"}]},
+"ch18-s4.4.3": {"cost": 1, "needs": [
+ {"id": "ch18-s3.6.0", "strength": "helpful", "why": "crypto price volatility", "confidence": "high"},
+ {"id": "ch18-s3.6.3", "strength": "helpful", "why": "limited crypto protection", "confidence": "high"}]},
+"ch18-s4.4.4": {"cost": 1, "needs": [
+ {"id": "ch18-s1.4.3", "strength": "helpful", "why": "spreading investments", "confidence": "low"}]},
+"ch18-s4.5.b": {"cost": 1, "needs": []},
+"ch18-s4.5.0": {"cost": 1, "needs": []},
+"ch18-s4.5.1": {"cost": 2, "needs": [
+ {"id": "ch18-s4.5.0", "strength": "helpful", "why": "2008 banking crisis context", "confidence": "high"}]},
+"ch18-s4.5.2": {"cost": 2, "needs": [
+ {"id": "ch18-s1.5.6", "strength": "helpful", "why": "variable versus tracker rates", "confidence": "low"}]},
+"ch18-s4.5.3": {"cost": 1, "needs": [
+ {"id": "ch18-s4.5.2", "strength": "essential", "why": "tracker-mortgage scandal", "confidence": "high"}]},
+"ch18-s4.5.4": {"cost": 1, "needs": [
+ {"id": "ch18-s4.5.2", "strength": "helpful", "why": "mis-selling example", "confidence": "low"}]},
+"ch18-s4.5.5": {"cost": 1, "needs": []},
+"ch18-s4.6.b": {"cost": 1, "needs": []},
+"ch18-s4.6.0": {"cost": 1, "needs": []},
+"ch18-s4.6.1": {"cost": 1, "needs": [
+ {"id": "ch18-s4.6.0", "strength": "essential", "why": "phishing by email", "confidence": "high"}]},
+"ch18-s4.6.2": {"cost": 1, "needs": []},
+"ch18-s4.6.3": {"cost": 1, "needs": []},
+"ch18-s4.6.4": {"cost": 1, "needs": []},
+"ch18-s4.6.5": {"cost": 1, "needs": []},
+"ch18-s4.6.6": {"cost": 1, "needs": [
+ {"id": "ch18-s4.6.4", "strength": "essential", "why": "identity theft contrast", "confidence": "high"}]},
+"ch18-s4.7.b": {"cost": 1, "needs": []},
+"ch18-s4.7.0": {"cost": 1, "needs": [
+ {"id": "ch18-s4.6.2", "strength": "helpful", "why": "vishing caller asks codes", "confidence": "high"}]},
+"ch18-s4.7.1": {"cost": 1, "needs": [
+ {"id": "ch18-s4.6.0", "strength": "helpful", "why": "phishing scam messages", "confidence": "low"}]},
+"ch18-s4.7.2": {"cost": 1, "needs": []},
+"ch18-s4.7.3": {"cost": 1, "needs": []},
+"ch18-s4.7.4": {"cost": 1, "needs": []},
+"ch18-s4.7.5": {"cost": 2, "needs": [
+ {"id": "ch18-s4.7.3", "strength": "helpful", "why": "quick reporting improves recovery", "confidence": "high"}]},
+"ch18-s4.7.6": {"cost": 2, "needs": [
+ {"id": "ch18-s4.7.2", "strength": "helpful", "why": "multi-factor authentication", "confidence": "high"}]},
+"ch18-s4.8.b": {"cost": 1, "needs": []},
+"ch18-s4.8.0": {"cost": 1, "needs": [
+ {"id": "ch18-s4.5.3", "strength": "helpful", "why": "tracker scandal as ethical failure", "confidence": "high"}]},
+"ch18-s4.8.1": {"cost": 1, "needs": [
+ {"id": "ch18-s4.6.5", "strength": "helpful", "why": "money mules", "confidence": "high"}]},
+"ch18-s4.8.2": {"cost": 1, "needs": [
+ {"id": "ch18-s1.7.2", "strength": "helpful", "why": "green investment claims", "confidence": "high"}]},
+"ch18-s4.8.3": {"cost": 1, "needs": [
+ {"id": "ch18-s4.6.1", "strength": "helpful", "why": "scam texts", "confidence": "high"},
+ {"id": "ch18-s4.6.3", "strength": "helpful", "why": "AI-generated adverts", "confidence": "high"}]},
+"ch18-s4.8.4": {"cost": 1, "needs": [
+ {"id": "ch18-s4.1.2", "strength": "essential", "why": "revised Consumer Protection Code", "confidence": "high"}]},
+"ch18-s4.9.b": {"cost": 1, "needs": []},
+"ch18-s4.9.0": {"cost": 1, "needs": []},
+"ch18-s4.9.1": {"cost": 1, "needs": []},
+"ch18-s4.9.2": {"cost": 1, "needs": []},
+"ch18-s4.9.3": {"cost": 1, "needs": []},
+"ch18-s4.9.4": {"cost": 2, "needs": [
+ {"id": "ch18-s4.7.5", "strength": "helpful", "why": "same Central Bank research", "confidence": "high"}]},
+"ch18-s4.9.5": {"cost": 2, "needs": [
+ {"id": "ch18-s4.9.4", "strength": "essential", "why": "applies to fraud research example", "confidence": "high"},
+ {"id": "ch18-s4.9.0", "strength": "helpful", "why": "four-step method", "confidence": "high"}]},
+"ch18-s4.9.6": {"cost": 2, "needs": []},
+"ch18-s4.9.7": {"cost": 2, "needs": [
+ {"id": "ch18-s4.9.6", "strength": "essential", "why": "payment fraud statistics", "confidence": "high"},
+ {"id": "ch18-s4.6.2", "strength": "helpful", "why": "vishing", "confidence": "high"}]}
+}

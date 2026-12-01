@@ -1,0 +1,129 @@
+TARGET ch17-s3: 3. Protecting personal data and making informed consumer decisions
+[ch17-s3.0.b] Businesses collect personal data all the time, through orders, accounts, loyalty cards and website tracking, and consumers hand it over in exchange for a service. The General Data Protection Regulation (GDPR) is the EU law that controls how that data may be used.
+[ch17-s3.0.0] The GDPR is an EU regulation, which means it is binding law in every member state, including Ireland, without each country having to turn it into national law first (a directive, by contrast, does need that step).
+[ch17-s3.0.1] It is Regulation (EU) 2016/679. It applied from 25 May 2018 and replaced earlier EU data protection rules.
+[ch17-s3.0.2] Its scope is any organisation that processes the personal data of people in the EU, wherever the organisation is based, so a firm outside the EU that sells to EU customers is covered.
+[ch17-s3.0.3] Personal data is any information relating to an identified or identifiable living person, such as a name, email address or location, because each of these can be used to point to a particular individual.
+[ch17-s3.0.4] Special category data, such as health information, has stronger protection and needs an additional condition before it can be processed, because misuse of it can do more harm to the person.
+[ch17-s3.1.b] The GDPR gives different duties to the organisation that decides how data is used and the organisation that handles it on that organisation's behalf. Knowing which is which tells you who carries the main responsibility.
+[ch17-s3.1.0] A data controller decides the purposes (why) and means (how) of processing personal data, so it carries the main responsibility for compliance.
+[ch17-s3.1.1] A data processor handles personal data on the controller's behalf and follows the controller's instructions; it does not decide why the data is collected.
+[ch17-s3.1.2] An online shop is usually the controller for its customers' data, because it decides why the data is collected, for example to deliver orders.
+[ch17-s3.1.3] A business that stores data or sends emails for the shop, using the shop's customer list, is typically a processor, because it acts only on the shop's instructions.
+[ch17-s3.1.4] Controllers must have a written contract with each processor that sets out how the data must be protected.
+[ch17-s3.2.b] An organisation may only process personal data if it has a lawful basis, a legal reason that justifies it. There are six, and consent is only one of them.
+[ch17-s3.2.0] Consent: the person has given clear permission for their data to be used for a specific purpose, such as agreeing to receive a shop's newsletter.
+[ch17-s3.2.1] Contract: processing is necessary to perform a contract with the person, such as using a customer's address to deliver an order they have placed.
+[ch17-s3.2.2] Legal obligation: the law requires the processing, such as keeping records that tax law demands.
+[ch17-s3.2.3] Vital interests, public task and legitimate interests are the other three bases, covering emergencies, public functions and business interests weighed against individual rights.
+[ch17-s3.2.4] Consent must be freely given, specific, informed and unambiguous, shown by a clear positive action, so a pre-ticked box is not valid because the person has done nothing to agree.
+[ch17-s3.2.5] Consent can be withdrawn at any time, and withdrawing it must be as easy as giving it, so a firm cannot make it simple to sign up but hard to opt out.
+[ch17-s3.3.b] Article 5 of the GDPR sets out seven principles that every organisation must follow whenever it processes personal data. They describe good practice from the moment data is collected to the moment it is deleted.
+[ch17-s3.3.0] Lawfulness, fairness and transparency: data is used legally, fairly and in a way that people can understand.
+[ch17-s3.3.1] Purpose limitation: data is collected for specified purposes and is not used in ways incompatible with them, so email addresses given for order updates are not sold for unrelated marketing.
+[ch17-s3.3.2] Data minimisation: only the data needed for the stated purpose is collected, which also reduces the harm if a breach happens.
+[ch17-s3.3.3] Accuracy: data is kept accurate and up to date, and errors are corrected without delay.
+[ch17-s3.3.4] Storage limitation: data is not kept for longer than it is needed.
+[ch17-s3.3.5] Integrity and confidentiality: data is protected against unauthorised access, loss or damage.
+[ch17-s3.3.6] Accountability: the organisation must be able to demonstrate that it complies with these principles, not just claim that it does.
+[ch17-s3.4.b] A data subject is a person whose personal data is held. The GDPR gives data subjects rights they can exercise against any organisation holding their data.
+[ch17-s3.4.0] Right of access: a person can ask for a copy of the personal data an organisation holds about them.
+[ch17-s3.4.1] Right to rectification: inaccurate or incomplete data must be corrected.
+[ch17-s3.4.2] Right to erasure: a person can ask for their data to be deleted in certain circumstances, sometimes called the right to be forgotten. It is not absolute: it applies only in certain circumstances.
+[ch17-s3.4.3] Right to data portability: a person can receive their data in a structured, commonly used format and transfer it to another provider, which makes switching supplier easier.
+[ch17-s3.4.4] Right to object: a person can object to processing, including use for direct marketing (promotional messages sent to named individuals), and that marketing must then stop.
+[ch17-s3.5.b] A personal data breach is a security failure that exposes personal data, such as a lost laptop containing customer records. The GDPR requires organisations to act quickly when one occurs, and it sets significant penalties for failures.
+[ch17-s3.5.0] Under Article 33, a breach must be reported to the supervisory authority (the public body that enforces the GDPR) without undue delay and, where feasible, within 72 hours of becoming aware of it, unless the breach is unlikely to risk individuals.
+[ch17-s3.5.1] Affected individuals must be told without undue delay where the breach is likely to result in a high risk to their rights and freedoms, so that they can protect themselves.
+[ch17-s3.5.2] The Data Protection Commission (DPC) is Ireland's supervisory authority and enforces the GDPR against organisations established in Ireland, including in cross-border cases as lead authority.
+[ch17-s3.5.3] The Data Protection Act 2018 is the Irish Act that gives further effect to the GDPR in Irish law and sets out the powers of the Data Protection Commission.
+[ch17-s3.5.4] The higher tier of fines is up to EUR 20 million or 4% of total worldwide annual turnover of the preceding financial year, whichever is higher, so a large firm cannot treat a fine as a small cost.
+[ch17-s3.5.5] Fines are not the only sanction, because the Commission can also order an organisation to comply or to stop processing.
+[ch17-s3.6.b] The rules give consumers control over their data and require businesses to build privacy into their operations. Each side gains something and each carries a cost or duty.
+[ch17-s3.6.0] Consumers gain rights to see, correct and delete their data, and they can complain to the Data Protection Commission if those rights are not respected.
+[ch17-s3.6.1] Businesses must be transparent in privacy notices, explaining what data they collect, why they collect it and how long they keep it.
+[ch17-s3.6.2] Businesses must consider data protection when designing products and services, which is known as data protection by design, so privacy is built in from the start instead of added later.
+[ch17-s3.6.3] Compliance has costs, such as staff training and data audits, and breaking the rules risks fines, but responsible handling of data builds customer trust.
+[ch17-s3.6.4] Digital tools make this more pressing: online tracking, cookies, targeted advertising, apps and the use of data by AI all depend on collecting personal data, so firms that collect only what they need (data minimisation) and handle it ethically earn more trust.
+[ch17-s3.7.b] Consumers can reduce their exposure to misuse of personal data through simple habits. These are the essential steps to give if asked to outline how a consumer can protect their data.
+[ch17-s3.7.0] Use strong, unique passwords for each account and enable two-factor authentication where it is available, so one stolen password does not unlock every account.
+[ch17-s3.7.1] Review privacy settings on social media and apps, and limit the data you share with them.
+[ch17-s3.7.2] Decline non-essential cookies where the option is offered, since cookies are how many sites track browsing across visits.
+[ch17-s3.7.3] Treat unsolicited messages that ask for personal or payment details with caution, as they may be phishing (fake messages designed to trick you into giving up details).
+[ch17-s3.7.4] Read privacy notices before signing up, and ask for an account and its data to be deleted when it is no longer used.
+[ch17-s3.8.b] A well-informed consumer gets better value, avoids fraud and makes choices that match their values. Applying this to a real news story shows how the rules work in practice.
+[ch17-s3.8.0] Value for money: comparing price, quality and terms helps the consumer avoid paying for avoidable extras.
+[ch17-s3.8.1] Avoiding fraud and scams: checking a seller's identity, reviews and payment security reduces the risk of being defrauded online.
+[ch17-s3.8.2] Sustainability and ethics: considering these as part of a purchase aligns spending with personal values.
+[ch17-s3.8.3] Applying my learning: choose a current Irish news story, check its facts, and use it to show how the rules work, linking it to the consumer right that the story shows being used or breached, and give an informed opinion.
+[ch17-s3.8.4] A checked example is the May 2026 decision in which the DPC fined Permanent TSB (PTSB) EUR 277,500 in total after three data breaches at its contact centre, where people posed as customers to access accounts.
+[ch17-s3.8.5] Of that total, EUR 250,000 was for security failures (Articles 5(1)(f) and 32(1)) and EUR 27,500 was for failing to notify the DPC without undue delay and within 72 hours (Article 33(1)).
+[ch17-s3.8.6] The bank also received a reprimand. The decision is dated 30 April 2026 and was announced on 8 May 2026.
+[ch17-s3.8.7] The PTSB case shows breach notification, security duties and fines at work. In January 2026 it was reported that the DPC was owed over EUR 4 billion in fines imposed since May 2018, which gives context for how much enforcement there has been.
+
+CANDIDATES ch17-s1: 1. Consumer rights, responsibilities and legislation
+[ch17-s1.0.b] Consumer law only makes sense once you know who it protects and what it covers. Irish law gives consumers legal rights that a trader cannot remove by writing them out of a contract.
+[ch17-s1.0.0] A consumer is an individual who buys goods, services or digital content for personal use, not for a business. The trader is the seller.
+[ch17-s1.0.1] Rights are legal entitlements, which means a trader cannot take them away through the small print of a contract.
+[ch17-s1.0.2] Four things can be bought: goods (physical items), services (work or an activity done for the consumer), digital content (for example downloaded files, apps and streams) and digital services (for example cloud storage, streaming and social media platforms).
+[ch17-s1.0.3] Rights come from statutes (Acts of the Oireachtas, which set legal rules). An EU directive must be turned into Irish law, while an EU regulation applies directly. This is why the Consumer Protection Act 2007 'gives effect to' a directive.
+[ch17-s1.1.b] The Consumer Rights Act 2022 is the main Irish statute setting out what consumers are owed for what they buy. It modernised and consolidated older law on the sale of goods and the supply of services.
+[ch17-s1.1.0] The Act is Act No. 37 of 2022. It commenced on 29 November 2022 and applies to goods, digital content and services bought on or after that date.
+[ch17-s1.1.1] It covers goods, services, digital content and digital services, so the consumer has rights whatever is bought, including an app or a streaming subscription.
+[ch17-s1.1.2] Goods must be of satisfactory quality, fit for their purpose and as described by the trader, so a product that is faulty or does not match its description breaches the Act.
+[ch17-s1.1.3] Services must be carried out with reasonable care and skill, and within a reasonable time where no time was agreed, so a trader cannot take indefinitely to finish a job.
+[ch17-s1.1.4] Digital content and digital services must be of satisfactory quality and fit for purpose, and must match what was described when they were sold.
+[ch17-s1.2.b] When goods do not meet the required standard, the Act gives the consumer a sequence of remedies, starting with the quickest and moving on only if that fails.
+[ch17-s1.2.0] The short-term right to reject lets the consumer return faulty goods for a full refund within 30 days. The 30 days run from delivery, or from completion of installation where the trader installs. A shorter period applies to goods that expire or deteriorate quickly.
+[ch17-s1.2.1] In those first 30 days the consumer may instead choose a repair or a replacement, so rejecting the goods is not the only remedy.
+[ch17-s1.2.2] After the short-term period, the consumer normally has the right to a repair or a replacement, which the trader must provide within a reasonable time and without significant inconvenience.
+[ch17-s1.2.3] If a repair or replacement is not possible or fails, the consumer may be entitled to a price reduction or to end the contract (the final right to terminate) and receive a refund.
+[ch17-s1.2.4] A fault that appears within the first 12 months is presumed to have existed at the time of delivery, unless the trader can prove otherwise. After 12 months the consumer must show the fault was there at delivery.
+[ch17-s1.2.5] The CCPC says a consumer can seek a remedy for faulty goods for up to six years, if the goods could reasonably be expected to last that long under normal use, even after a warranty ends.
+[ch17-s1.3.b] Services and digital content cannot be handed back like a kettle, so their remedies focus on putting the problem right and then adjusting the price.
+[ch17-s1.3.0] If a service is not performed with reasonable care and skill, the consumer can require the trader to repeat it or to fix the problem.
+[ch17-s1.3.1] If the trader does not put the problem right, the consumer can seek a price reduction that reflects the value they did not receive.
+[ch17-s1.3.2] Ending the contract is available where the trader's failure is serious, and the consumer then receives an appropriate refund.
+[ch17-s1.3.3] Faulty digital content can be repaired or replaced, and the consumer may be entitled to a price reduction or a refund if this fails.
+[ch17-s1.4.b] Traders often use standard contracts that the consumer cannot negotiate. The law therefore protects consumers from terms that tilt the contract heavily towards the trader.
+[ch17-s1.4.0] A term is unfair if it causes a significant imbalance in the parties' rights and obligations to the detriment of the consumer, contrary to good faith.
+[ch17-s1.4.1] Terms must be transparent, which means written in plain and intelligible language that an ordinary consumer can understand, so that nothing important is buried in jargon.
+[ch17-s1.4.2] An unfair term does not bind the consumer, while the rest of the contract can still stand, so the consumer is freed from the one-sided term without losing the whole deal.
+[ch17-s1.5.b] While the Consumer Rights Act is about the product, the Consumer Protection Act 2007 controls how traders market and sell. It gives effect to an EU directive on unfair commercial practices.
+[ch17-s1.5.0] The Act is Act No. 19 of 2007. It implements the Unfair Commercial Practices Directive (Directive 2005/29/EC).
+[ch17-s1.5.1] A commercial practice is unfair if it is misleading or aggressive, or if it falls short of the standard of care a trader is expected to show towards consumers.
+[ch17-s1.5.2] A misleading action gives the consumer false or deceptive information, such as claiming a product has a feature it does not have.
+[ch17-s1.5.3] A misleading omission hides or leaves out information the consumer needs to make an informed decision, so a consumer might buy without knowing a key condition.
+[ch17-s1.5.4] An aggressive practice uses harassment, coercion or undue influence that significantly restricts a consumer's freedom of choice.
+[ch17-s1.5.5] The Act lists prohibited practices that are always unlawful. Bait advertising is an example: advertising goods at a stated price with no reasonable grounds to believe the trader can supply them at that price.
+[ch17-s1.6.b] The Competition and Consumer Protection Commission (CCPC) is the statutory body that promotes compliance with, and enforces, consumer protection law and competition law in Ireland.
+[ch17-s1.6.0] The CCPC was established on 31 October 2014 under the Competition and Consumer Protection Act 2014, merging the National Consumer Agency and the Competition Authority.
+[ch17-s1.6.1] Its powers include investigating suspected breaches, seeking court orders to stop unlawful practices and prosecuting offences.
+[ch17-s1.6.2] It publishes guidance so that consumers and businesses understand their rights and obligations, which helps to prevent breaches.
+[ch17-s1.6.3] The CCPC deals with wider breaches that affect many consumers and generally does not settle each individual complaint about a single purchase, so an individual should first complain to the seller.
+[ch17-s1.7.b] Promotion is regulated both by law and by an industry code, so that advertisements are honest and fair whether they appear on a billboard or on a phone screen.
+[ch17-s1.7.0] The Advertising Standards Authority (ASA), renamed in 2024 from the Advertising Standards Authority for Ireland (ASAI), is a self-regulatory body. It administers the code of standards for advertising and marketing communications and handles complaints.
+[ch17-s1.7.1] Advertising that is misleading, offensive or unfair can be ruled against, and the advertisement can be withdrawn or changed.
+[ch17-s1.7.2] Comparative advertising must compare products fairly and must not denigrate (run down) competitors.
+[ch17-s1.7.3] Consumers can complain to the ASA about an advertisement, which gives them a route for concerns about promotion.
+[ch17-s1.7.4] The digital angle: online promotion such as influencer posts, targeted ads, fake reviews and hidden fees must still not mislead. The ethical angle: misleading green claims (greenwashing) and exploiting vulnerable consumers go against the fair-dealing aim of the law.
+[ch17-s1.8.b] Rights come with responsibilities, and consumers protect their position by acting sensibly before and after a purchase.
+[ch17-s1.8.0] Keep receipts, order confirmations and warranty documents, because they are evidence of the purchase and of what was agreed.
+[ch17-s1.8.1] Read the terms before buying, particularly the conditions on cancellation, delivery and returns, so there are no surprises later.
+[ch17-s1.8.2] Act promptly when a fault appears, since delay can weaken a claim and make it harder to show that the fault was present at sale.
+[ch17-s1.8.3] Use goods properly and as instructed, since damage caused by misuse is not the trader's responsibility.
+[ch17-s1.8.4] Check the trader's identity and contact details before paying, so there is someone to pursue if things go wrong.
+[ch17-s1.9.b] Redress means getting a problem put right. A consumer should escalate a complaint in order, starting with the simplest and least costly route.
+[ch17-s1.9.0] First, complain to the seller in writing, stating the problem, the remedy wanted and a reasonable deadline for a response, so there is a record.
+[ch17-s1.9.1] Second, use alternative dispute resolution, which means settling a complaint outside the courts using a neutral third party. It is a faster and less formal route than the courts.
+[ch17-s1.9.2] Third, use the Small Claims procedure in the District Court for claims of up to €2,000 (as of 2026). The application fee is €25 (as of 2026), and it can be made online or at the District Court office.
+[ch17-s1.9.3] In Small Claims a Small Claims Registrar (a court clerk) tries to settle the matter before any hearing. Both parties must be based in Ireland, debt claims are excluded, and individuals can take a case without a solicitor.
+[ch17-s1.9.4] Finally, the courts can hear a claim, but cost and time make this the last resort for most consumers.
+[ch17-s1.10.b] Protection depends on where the trader is based, so buying from outside the EU carries greater risk than buying from within it.
+[ch17-s1.10.0] Inside the EU, EU-wide consumer rules apply to purchases from traders in other member states.
+[ch17-s1.10.1] European Consumer Centre Ireland (ECC Ireland) is hosted by the CCPC and is part of the European Consumer Centres Network. It helps Irish consumers with cross-border complaints involving traders in other EU countries.
+[ch17-s1.10.2] The UK left the EU on 31 January 2020 and the transition ended on 31 December 2020. The UK is therefore outside the EU, so EU consumer rules do not automatically apply to purchases from UK traders.
+[ch17-s1.10.3] Purchases from outside the EU may attract customs duty and import VAT, which increase the final cost and can be unexpected.
+[ch17-s1.10.4] Remedies for non-EU purchases can be weaker and harder to enforce, so the consumer may rely on the trader's goodwill or on the protection offered by the payment provider.
+[ch17-s1.10.5] Before buying from outside the EU, a consumer should check the trader's location and its returns policy.
+[ch17-s1.10.6] In short, inside the EU the rights are EU-wide, remedies are enforceable and ECC Ireland helps. Outside the EU the rights may be weaker, enforcement is harder, and customs duty and import VAT may add to the cost.
