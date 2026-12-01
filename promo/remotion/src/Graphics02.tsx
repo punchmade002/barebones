@@ -49,9 +49,9 @@ export const GrindsBill = Interactive.create({Component: GrindsBillInner, layout
 // Biology chapters in Crunch Mode's real order: median written-paper level at which a chapter's note
 // points get hidden (biology-crunch.js; lower = needed for more grades). Top four are #1–#4 of 35,
 // the last two #33 and #34.
-const RANKED = ['Photosynthesis', 'Respiration', 'Plant Reproduction', 'Enzymes', 'Transport in Plants', 'Immunity'];
-const VALUE = [1, 0.95, 0.9, 0.86, 0.22, 0.16];
-const SHUFFLED = [4, 1, 5, 0, 3, 2]; // starting slot of each ranked row
+export const RANKED = ['Photosynthesis', 'Respiration', 'Plant Reproduction', 'Enzymes', 'Transport in Plants', 'Immunity'];
+export const VALUE = [1, 0.95, 0.9, 0.86, 0.22, 0.16];
+export const SHUFFLED = [4, 1, 5, 0, 3, 2]; // starting slot of each ranked row
 const ROW = 44;
 const TOP = 140;
 
