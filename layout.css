@@ -681,3 +681,12 @@ body:not([data-subject]) .auth-close { display: none; }
 .eng-poem-actions { position: sticky; bottom: 0.75rem; }
 .eng-poem-actions button { width: auto; padding-inline: 1.25rem; }
 .eng .exam-type-chips { margin: 0.4rem 0 0.75rem; }
+/* The student's own copy of a poem in copyright: each line marked against the official fingerprints */
+.eng-copy { min-height: 18rem; font-size: 1rem; line-height: 1.6; }
+.eng-copy-check { margin: 0.25rem 0 0; font-weight: 650; color: var(--ink-2); }
+.eng-copy-check.is-right,
+.eng-draft-check.is-right { color: var(--success); }
+.eng-line-mark { margin-left: 0.6rem; font-size: 0.75rem; font-weight: 700; white-space: nowrap; }
+.eng-line-mark.is-exact { color: var(--success); }
+.eng-line-mark.is-off { color: var(--danger); }
+.eng-draft-check { margin: -0.25rem 0 0; min-height: 1.2em; }

@@ -1715,7 +1715,8 @@ function mergeEnglish(local, remote) {
   local = local || {};
   remote = remote || {};
   const quotes = new Map([...(remote.quotes || []), ...(local.quotes || [])].map((q) => [q.id, q]));
-  return { ...remote, ...local, quotes: [...quotes.values()], learned: { ...(remote.learned || {}), ...(local.learned || {}) } };
+  return { ...remote, ...local, quotes: [...quotes.values()], learned: { ...(remote.learned || {}), ...(local.learned || {}) },
+    texts: { ...(remote.texts || {}), ...(local.texts || {}) } };
 }
 
 function serializeStudyUser(user) {
