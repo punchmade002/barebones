@@ -2,14 +2,10 @@
 // lines are cut by trimming each shot. Each shot keeps its footage, graphic and captions on one clock.
 import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
-import {AbsoluteFill, Track, staticFile} from 'remotion';
+import {AbsoluteFill, staticFile} from 'remotion';
 import {BrandCaptions} from '../BrandCaptions';
-import {CutLine, FreeUntilFriday, GrindsBill, NotesVanish, Ranking, TargetSlider} from '../Graphics02';
+import {Choose, CrunchRanks, Cut, Disappear, Free, Grinds, MostLeast} from './Moments';
 
-// The shared pop-up window sits at x 213–867, y 1105–1425 (Graphics.tsx). Reel 02 scales it ×1.175 and shifts it to
-// x 106–874, y 1215–1590: as big as fits under the captions (bottom-anchored at y 1200, clear of the chin even on the
-// 1.08 punch-in shots), left of Instagram's button column (x ≈ 950+) and above its username/caption area.
-const GRAPHICS_PLACE = {transformOrigin: '540px 1265px', scale: 1.175, translate: '-50px 137px'} as const;
 // A light warm, slightly deeper grade on the footage only (user asked for a more tanned look).
 const TAN = 'sepia(0.22) saturate(1.35) brightness(0.92) contrast(1.04)';
 
@@ -25,11 +21,7 @@ export const V5 = () => {
             src={staticFile('take02.mp4')}
             style={{filter: TAN}}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <GrindsBill name="Grinds bill" from={72} durationInFrames={80} />
-          </Track>
-          </AbsoluteFill>
+          <Grinds />
           <BrandCaptions
             name="Hook captions"
             style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
@@ -53,11 +45,8 @@ export const V5 = () => {
             src={staticFile('take02.mp4')}
             style={{scale: 1.08, transformOrigin: '50% 30%', filter: TAN}}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <Ranking name="Chapters ranked" from={198} durationInFrames={123} />
-          </Track>
-          </AbsoluteFill>
+          <CrunchRanks />
+          <MostLeast />
           <BrandCaptions
             name="Ranks captions"
             style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
@@ -84,11 +73,7 @@ export const V5 = () => {
             src={staticFile('take02.mp4')}
             style={{filter: TAN}}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <CutLine name="Cut line" from={476} durationInFrames={50} />
-          </Track>
-          </AbsoluteFill>
+          <Cut />
           <BrandCaptions
             name="Cut captions"
             style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
@@ -108,11 +93,7 @@ export const V5 = () => {
             src={staticFile('take02.mp4')}
             style={{scale: 1.08, transformOrigin: '50% 30%', filter: TAN}}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <TargetSlider name="Target grade slider" from={613} durationInFrames={66} />
-          </Track>
-          </AbsoluteFill>
+          <Choose />
           <BrandCaptions
             name="Choose captions"
             style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
@@ -134,11 +115,7 @@ export const V5 = () => {
             src={staticFile('take02.mp4')}
             style={{filter: TAN}}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <NotesVanish name="Notes vanish" from={751} durationInFrames={82} />
-          </Track>
-          </AbsoluteFill>
+          <Disappear />
           <BrandCaptions
             name="Disappear captions"
             style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
@@ -161,11 +138,7 @@ export const V5 = () => {
             src={staticFile('take02.mp4')}
             style={{scale: 1.08, transformOrigin: '50% 30%', filter: TAN}}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <FreeUntilFriday name="Free until Friday" from={907} durationInFrames={81} />
-          </Track>
-          </AbsoluteFill>
+          <Free />
           <BrandCaptions
             name="Free captions"
             style={{position: 'absolute', left: 0, right: 0, bottom: 720}}

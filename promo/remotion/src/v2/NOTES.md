@@ -1,0 +1,4 @@
+V2 "Graphics-first explainer": bone full-screen graphic stage with the speaker as a circle (x 540, y 1240-1570) under the fixed caption pill; full-frame face only for the first ~1.1 s, then it morphs into the circle on "grinds".
+Per line: "€1,500 / A YEAR OF GRINDS" (labelled estimate) -> CRUNCH word lands big on "this", then shrinks into a header kept to the end of "disappear" -> six Biology rows shuffle, sort, bars fill, MOST/LEAST tags -> dashed cut line, bottom two rows fall away, KEEP tag -> target-grade slider + shrinking study-time bar + TIME SAVED -> notes list, low-value lines vanish, "One tap brings them back" -> FREE / UNTIL NEXT FRIDAY / barebones.ie.
+Scenes swap in place with scale+fade (no windows, no rotation, no old banner). Single global clock, same six cuts as Reel 02.
+Not done: no full-frame face at the sign-off; punch-in shots are not used (uniform circle crop).

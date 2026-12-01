@@ -4,14 +4,12 @@ import {Video} from '@remotion/media';
 import {TransitionSeries} from '@remotion/transitions';
 import {AbsoluteFill, Track, staticFile} from 'remotion';
 import {BrandCaptions} from '../BrandCaptions';
-import {CutLine, FreeUntilFriday, GrindsBill, NotesVanish, Ranking, TargetSlider} from '../Graphics02';
+import {Canvas} from './Canvas';
 
-// The shared pop-up window sits at x 213–867, y 1105–1425 (Graphics.tsx). Reel 02 scales it ×1.175 and shifts it to
-// x 106–874, y 1215–1590: as big as fits under the captions (bottom-anchored at y 1200, clear of the chin even on the
-// 1.08 punch-in shots), left of Instagram's button column (x ≈ 950+) and above its username/caption area.
-const GRAPHICS_PLACE = {transformOrigin: '540px 1265px', scale: 1.175, translate: '-50px 137px'} as const;
-// A light warm, slightly deeper grade on the footage only (user asked for a more tanned look).
 const TAN = 'sepia(0.22) saturate(1.35) brightness(0.92) contrast(1.04)';
+
+// Same framing for every shot: the face is shifted up so the chin sits at about y 750, captions fill the band under it.
+const VIDEO = {translate: '0px -180px', filter: TAN} as const;
 
 export const V4_FRAMES = 482;
 
@@ -23,16 +21,11 @@ export const V4 = () => {
           <Video
             name="Hook footage"
             src={staticFile('take02.mp4')}
-            style={{filter: TAN}}
+            style={VIDEO}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <GrindsBill name="Grinds bill" from={72} durationInFrames={80} />
-          </Track>
-          </AbsoluteFill>
           <BrandCaptions
             name="Hook captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 955}}
             captions={[
               {text: ' Don’t', startMs: 2470, endMs: 2580, timestampMs: null, confidence: null},
               {text: ' waste', startMs: 2580, endMs: 2860, timestampMs: null, confidence: null},
@@ -51,16 +44,11 @@ export const V4 = () => {
           <Video
             name="Ranks footage"
             src={staticFile('take02.mp4')}
-            style={{scale: 1.08, transformOrigin: '50% 30%', filter: TAN}}
+            style={VIDEO}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <Ranking name="Chapters ranked" from={198} durationInFrames={123} />
-          </Track>
-          </AbsoluteFill>
           <BrandCaptions
             name="Ranks captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 955}}
             captions={[
               {text: ' Crunch', startMs: 6680, endMs: 6890, timestampMs: null, confidence: null},
               {text: ' Mode', startMs: 6890, endMs: 7120, timestampMs: null, confidence: null},
@@ -82,16 +70,11 @@ export const V4 = () => {
           <Video
             name="Cut footage"
             src={staticFile('take02.mp4')}
-            style={{filter: TAN}}
+            style={VIDEO}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <CutLine name="Cut line" from={476} durationInFrames={50} />
-          </Track>
-          </AbsoluteFill>
           <BrandCaptions
             name="Cut captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 955}}
             captions={[
               {text: ' then', startMs: 15910, endMs: 16090, timestampMs: null, confidence: null},
               {text: ' cut', startMs: 16090, endMs: 16310, timestampMs: null, confidence: null, pageBreakAfter: true},
@@ -106,16 +89,11 @@ export const V4 = () => {
           <Video
             name="Choose footage"
             src={staticFile('take02.mp4')}
-            style={{scale: 1.08, transformOrigin: '50% 30%', filter: TAN}}
+            style={VIDEO}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <TargetSlider name="Target grade slider" from={613} durationInFrames={66} />
-          </Track>
-          </AbsoluteFill>
           <BrandCaptions
             name="Choose captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 955}}
             captions={[
               {text: ' You', startMs: 20530, endMs: 20710, timestampMs: null, confidence: null},
               {text: ' just', startMs: 20710, endMs: 20910, timestampMs: null, confidence: null},
@@ -132,16 +110,11 @@ export const V4 = () => {
           <Video
             name="Disappear footage"
             src={staticFile('take02.mp4')}
-            style={{filter: TAN}}
+            style={VIDEO}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <NotesVanish name="Notes vanish" from={751} durationInFrames={82} />
-          </Track>
-          </AbsoluteFill>
           <BrandCaptions
             name="Disappear captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 955}}
             captions={[
               {text: ' then', startMs: 25130, endMs: 25220, timestampMs: null, confidence: null},
               {text: ' the', startMs: 25220, endMs: 25380, timestampMs: null, confidence: null},
@@ -159,16 +132,11 @@ export const V4 = () => {
           <Video
             name="Free footage"
             src={staticFile('take02.mp4')}
-            style={{scale: 1.08, transformOrigin: '50% 30%', filter: TAN}}
+            style={VIDEO}
           />
-          <AbsoluteFill style={GRAPHICS_PLACE}>
-          <Track name="Cutaways">
-            <FreeUntilFriday name="Free until Friday" from={907} durationInFrames={81} />
-          </Track>
-          </AbsoluteFill>
           <BrandCaptions
             name="Free captions"
-            style={{position: 'absolute', left: 0, right: 0, bottom: 720}}
+            style={{position: 'absolute', left: 0, right: 0, bottom: 955}}
             captions={[
               {text: ' It’s', startMs: 30310, endMs: 30650, timestampMs: null, confidence: null},
               {text: ' free', startMs: 30650, endMs: 30690, timestampMs: null, confidence: null, pageBreakAfter: true},
@@ -181,6 +149,7 @@ export const V4 = () => {
           />
         </TransitionSeries.Sequence>
       </TransitionSeries>
+      <Canvas />
     </AbsoluteFill>
   );
 };
