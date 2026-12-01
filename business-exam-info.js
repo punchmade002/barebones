@@ -166,6 +166,15 @@ window.EXAM_BREAKDOWN["business"] = {
             "Ignoring the two-step wording and answering only one half"
           ]
         }
+      ],
+      "bank": [
+        {
+          "sectionId": "bus-section2",
+          "numbers": [
+            1
+          ],
+          "level": "higher"
+        }
       ]
     },
     {
@@ -291,6 +300,18 @@ window.EXAM_BREAKDOWN["business"] = {
             "Naming a directive when a regulation is asked for, or the reverse",
             "Impacts with no stakeholder named"
           ]
+        }
+      ],
+      "bank": [
+        {
+          "sectionId": "bus-section1"
+        },
+        {
+          "sectionId": "bus-section3"
+        },
+        {
+          "sectionId": "bus-section2",
+          "level": "ordinary"
         }
       ]
     }

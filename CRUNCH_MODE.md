@@ -424,3 +424,23 @@ were re-marked in the backtest:
 - After: the default course (Irish 1 and 2, European 1 and 2) keeps 99% to 60% less, then 93% at 70%, 78% at 80%. The
   flat part is real choice: two essays may come from Irish topic 1, so most of one European topic (a third of the
   course each) can go. A course of Irish 2 and 3, European 3 and 4 gives 91% at 60%, 72% at 70%.
+
+## Business (2026-12-01)
+- **Graphs.** Subsections: 1 Sonnet agent, 87 links (`drafts/crunch/business/prereq-prompt.md`, catalogue.txt). Four point
+  agents needed a subsection the graph lacked, so `prereqs-2.json` adds ch5-s1 → ch3-s1, ch5-s4 → ch5-s2,
+  ch14-s3 → ch13-s1 and ch19-s2 → ch4-s1, and those four packages were re-rated (first tries in `tmp/first-try/`).
+  Points: 62 packages in 20 Sonnet jobs of 2–4 (`point-prompt.md`, jobs.json), 2 redo jobs. 3,641 items, 2,570 links,
+  428 cost-2 items, 4 loops. ch0 (the Investigative Study) is `LEFT_OUT`: it is the coursework, not the paper.
+  `audit.py` flags ch15-s1 (20 plain items in a row): read, they really are short stand-alone communication facts.
+- **Paper** (`crunch_map.py` "business"): the 2027 HL paper is Q1, a compulsory case study (90 of 300), then any three
+  of Q2-5 (70 each). Every bank paper is the old course (2004-2026 HL, 400: Section 1 best 8 of 10-12 short questions,
+  Section 2 the compulsory ABQ, Section 3 four of 7-8). My call on re-marking: the ABQ is Q1 (0.3); the optional 0.7
+  keeps the old short/long balance (1:3), shorts best 80% as before, long questions best 3 of 4. Off-spec parts
+  (934 of 14,313 HL marks) are skipped (`skipOffSpec`, the Economics/Physics rule). No point tags.
+- **Tuning:** exact 1 / half-life 16 beats the defaults by 3.3 ± 0.3 marks a year over 18 test years (2009-2026), so
+  it is adopted. `crunch_export.js` now applies an adopted `<subject>-tuning.json` (Business is the first subject
+  whose own backtest beat the defaults; with no tags, exact < 1 just shrinks exam value against link value).
+- **Cuts** at a written target of 88/72/55/38%: 38/58/73/84% of study effort (45 h of notes).
+- **App:** `business-crunch.js` (74 KB, 533 flashcards matched), in `CRUNCH_FILES`. AAC = Business Alive Investigative
+  Study 40%. The Crunch panel shows the old-course caveat (`note`, as Physics). Fixed in passing: the Full Notes
+  eyebrow said "Crunch undefined" for every subject since the study-less slider; it now says "Crunch 30% less".

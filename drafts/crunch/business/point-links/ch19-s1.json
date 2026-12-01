@@ -1,0 +1,81 @@
+{
+"ch19-s1.0.b": {"cost": 1, "needs": []},
+"ch19-s1.0.0": {"cost": 1, "needs": []},
+"ch19-s1.0.1": {"cost": 1, "needs": []},
+"ch19-s1.0.2": {"cost": 1, "needs": []},
+"ch19-s1.0.3": {"cost": 1, "needs": []},
+"ch19-s1.1.b": {"cost": 1, "needs": []},
+"ch19-s1.1.0": {"cost": 1, "needs": []},
+"ch19-s1.1.1": {"cost": 1, "needs": [
+ {"id": "ch19-s1.1.0", "strength": "essential", "why": "minimum wage rate", "confidence": "high"}]},
+"ch19-s1.1.2": {"cost": 2, "needs": [
+ {"id": "ch19-s1.1.0", "strength": "essential", "why": "minimum wage rate", "confidence": "high"}]},
+"ch19-s1.1.3": {"cost": 1, "needs": []},
+"ch19-s1.1.4": {"cost": 1, "needs": []},
+"ch19-s1.1.5": {"cost": 1, "needs": [
+ {"id": "ch19-s1.6.0", "strength": "helpful", "why": "WRC hears complaints", "confidence": "high"}]},
+"ch19-s1.2.b": {"cost": 1, "needs": []},
+"ch19-s1.2.0": {"cost": 1, "needs": []},
+"ch19-s1.2.1": {"cost": 1, "needs": []},
+"ch19-s1.2.2": {"cost": 1, "needs": []},
+"ch19-s1.2.3": {"cost": 2, "needs": [
+ {"id": "ch19-s1.2.2", "strength": "helpful", "why": "builds on zero-hours restriction", "confidence": "high"}]},
+"ch19-s1.2.4": {"cost": 1, "needs": []},
+"ch19-s1.2.5": {"cost": 2, "needs": []},
+"ch19-s1.2.6": {"cost": 1, "needs": []},
+"ch19-s1.3.b": {"cost": 1, "needs": []},
+"ch19-s1.3.0": {"cost": 1, "needs": []},
+"ch19-s1.3.1": {"cost": 1, "needs": []},
+"ch19-s1.3.2": {"cost": 1, "needs": [
+ {"id": "ch19-s1.3.1", "strength": "helpful", "why": "hazards and equipment employer provides", "confidence": "low"}]},
+"ch19-s1.3.3": {"cost": 1, "needs": []},
+"ch19-s1.4.b": {"cost": 1, "needs": []},
+"ch19-s1.4.0": {"cost": 1, "needs": []},
+"ch19-s1.4.1": {"cost": 2, "needs": []},
+"ch19-s1.4.2": {"cost": 1, "needs": [
+ {"id": "ch19-s1.4.1", "strength": "essential", "why": "nine protected grounds", "confidence": "high"}]},
+"ch19-s1.4.3": {"cost": 1, "needs": [
+ {"id": "ch19-s1.4.1", "strength": "helpful", "why": "protected grounds", "confidence": "high"}]},
+"ch19-s1.4.4": {"cost": 1, "needs": [
+ {"id": "ch19-s1.4.1", "strength": "helpful", "why": "disability ground", "confidence": "low"}]},
+"ch19-s1.4.5": {"cost": 1, "needs": [
+ {"id": "ch19-s1.6.0", "strength": "helpful", "why": "WRC hears complaints", "confidence": "high"}]},
+"ch19-s1.4.6": {"cost": 1, "needs": []},
+"ch19-s1.5.b": {"cost": 1, "needs": []},
+"ch19-s1.5.0": {"cost": 1, "needs": []},
+"ch19-s1.5.1": {"cost": 2, "needs": []},
+"ch19-s1.5.2": {"cost": 1, "needs": [
+ {"id": "ch19-s1.5.1", "strength": "essential", "why": "redundancy as fair reason", "confidence": "high"}]},
+"ch19-s1.5.3": {"cost": 1, "needs": [
+ {"id": "ch19-s1.5.1", "strength": "helpful", "why": "fair versus unfair dismissal", "confidence": "high"}]},
+"ch19-s1.5.4": {"cost": 1, "needs": []},
+"ch19-s1.5.5": {"cost": 1, "needs": [
+ {"id": "ch19-s1.6.0", "strength": "helpful", "why": "WRC decides redress", "confidence": "high"}]},
+"ch19-s1.6.b": {"cost": 1, "needs": []},
+"ch19-s1.6.0": {"cost": 1, "needs": []},
+"ch19-s1.6.1": {"cost": 1, "needs": [
+ {"id": "ch19-s1.6.0", "strength": "essential", "why": "appeals from WRC decisions", "confidence": "high"}]},
+"ch19-s1.6.2": {"cost": 1, "needs": []},
+"ch19-s1.7.b": {"cost": 1, "needs": []},
+"ch19-s1.7.0": {"cost": 1, "needs": []},
+"ch19-s1.7.1": {"cost": 1, "needs": []},
+"ch19-s1.7.2": {"cost": 1, "needs": []},
+"ch19-s1.8.b": {"cost": 1, "needs": []},
+"ch19-s1.8.0": {"cost": 1, "needs": [
+ {"id": "ch19-s1.0.1", "strength": "helpful", "why": "non-legislative protection", "confidence": "high"}]},
+"ch19-s1.8.1": {"cost": 1, "needs": [
+ {"id": "ch19-s1.0.1", "strength": "helpful", "why": "non-legislative protection", "confidence": "high"}]},
+"ch19-s1.8.2": {"cost": 1, "needs": [
+ {"id": "ch19-s1.0.1", "strength": "helpful", "why": "non-legislative protection", "confidence": "high"}]},
+"ch19-s1.8.3": {"cost": 1, "needs": []},
+"ch19-s1.8.4": {"cost": 1, "needs": [
+ {"id": "ch19-s1.8.3", "strength": "essential", "why": "the grievance code of practice", "confidence": "high"}]},
+"ch19-s1.8.5": {"cost": 1, "needs": []},
+"ch19-s1.9.b": {"cost": 1, "needs": []},
+"ch19-s1.9.0": {"cost": 1, "needs": [
+ {"id": "ch19-s1.0.1", "strength": "helpful", "why": "legislative protection", "confidence": "high"}]},
+"ch19-s1.9.1": {"cost": 1, "needs": [
+ {"id": "ch19-s1.8.1", "strength": "helpful", "why": "collective agreements", "confidence": "high"},
+ {"id": "ch19-s1.0.1", "strength": "helpful", "why": "non-legislative protection", "confidence": "high"}]},
+"ch19-s1.9.2": {"cost": 1, "needs": []}
+}

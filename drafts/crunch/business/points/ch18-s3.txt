@@ -1,0 +1,115 @@
+TARGET ch18-s3: 3. Fintech, Central Bank Digital Currency and crypto-assets
+[ch18-s3.0.b] Fintech (financial technology) is the use of technology to deliver financial services and products to consumers. It is often faster, cheaper or more convenient than traditional providers, and it takes several distinct forms.
+[ch18-s3.0.0] Mobile banking lets customers check balances, move money and pay bills through an app on a phone, so routine banking no longer needs a branch visit.
+[ch18-s3.0.1] Payment apps allow transfers between people and payments in shops and online. They are usually linked to a bank account or card, so they use existing bank money rather than creating a new kind of money.
+[ch18-s3.0.2] Neobanks are digital-only banks with no branches. They rely on an app and online support as their main channel, which keeps their running costs low.
+[ch18-s3.0.3] Robo-advisers use algorithms (sets of automated rules) to build and manage a simple investment portfolio, usually at a lower cost than a human adviser charges.
+[ch18-s3.0.4] Open banking lets a customer give a regulated third party secure access to their bank account data, so that rival services can compete for business. In the EU it rests on the revised Payment Services Directive, PSD2 (Directive (EU) 2015/2366).
+[ch18-s3.0.5] Buy-now-pay-later schemes offer instalment credit at the point of online checkout, which makes borrowing quick but easy to overuse.
+[ch18-s3.0.6] Fintech is the technology and the firms using it, while a neobank is just one type of fintech bank. Open banking is data sharing with the customer's consent, whereas mobile banking is simply an app run by your own bank.
+[ch18-s3.1.b] Fintech changes what consumers can do with their money. A balanced answer sets the gains against the risks, because the same technology that widens access can also leave some people out or expose them to harm.
+[ch18-s3.1.0] Opportunities include lower fees, faster transactions, round-the-clock access and a wider choice of products, because digital providers have lower costs and do not depend on opening hours.
+[ch18-s3.1.1] Financial inclusion: people without a nearby branch or with a thin credit history (little record of borrowing for a lender to judge) may gain access to basic accounts and payments.
+[ch18-s3.1.2] Digital exclusion: older people and those without internet access or confidence with technology can be left behind, because services that move online may no longer be offered in person.
+[ch18-s3.1.3] Fraud and security: customers manage money through devices, which raises the risk of account takeover (a criminal gaining control of an account), phishing (fake messages that trick people into giving away details) and data breaches.
+[ch18-s3.1.4] Weaker protection: a consumer dealing with an unregulated or overseas firm may have little recourse (little chance of getting redress) if something goes wrong.
+[ch18-s3.1.5] Easy credit and gamified investing (apps designed like games, with prompts and rewards) can encourage impulsive spending and risk-taking, so consumers need self-control and financial literacy.
+[ch18-s3.1.6] Ethical angle: fintech depends on personal data, so privacy and the fairness of algorithms matter. The GDPR is the law on how personal data must be handled.
+[ch18-s3.2.b] Technology does not only add new apps. It changes how financial products are processed, priced, delivered and recorded, with effects on both providers and customers.
+[ch18-s3.2.0] Automation cuts the cost of processing applications and can give a lending decision in minutes rather than days, because software replaces manual checking.
+[ch18-s3.2.1] Data analytics lets firms price products and assess creditworthiness (how likely a borrower is to repay) using more information. This can widen access for some customers but exclude other groups.
+[ch18-s3.2.2] Digital channels move service away from branches, cutting costs for providers but reducing personal contact for customers, which matters most to those who prefer face-to-face help.
+[ch18-s3.2.3] Distributed ledger technology is a shared database copied across many computers. It records transactions so that no single computer holds the only copy, and it underpins crypto-assets and some payment systems.
+[ch18-s3.2.4] The ledger is the technology, while a crypto-asset is only one use of it, so the two terms should not be treated as the same thing.
+[ch18-s3.2.5] Fairness: when algorithms decide who gets credit and at what price, the data they use and the way they treat different groups raise ethical questions.
+[ch18-s3.3.b] Money does three jobs: it is a means of payment, a store of value and a unit of account. Cash is issued by the central bank, while the money in a bank account is a claim on a commercial bank. A Central Bank Digital Currency (CBDC) is an electronic form of cash for the digitalised world.
+[ch18-s3.3.0] A CBDC gives consumers the option to use central bank money in a digital format, complementing banknotes and coins rather than replacing them. The central bank for the euro area is the European Central Bank (ECB), working with national central banks such as the Central Bank of Ireland.
+[ch18-s3.3.1] Because a CBDC is a liability of the central bank, holding it carries no credit risk, in the same way that holding cash does. There is no private firm that could fail and leave the holder out of pocket.
+[ch18-s3.3.2] The ECB's digital euro is a proposed CBDC for the euro area, designed to sit alongside cash and give people an additional choice about how to pay.
+[ch18-s3.3.3] The digital euro is in its preparation phase and the ECB has not decided whether to issue it. A pilot is planned for 2027 and a potential first issuance in 2029, but only if the EU adopts the necessary legislation, so these are targets, not fixed dates.
+[ch18-s3.3.4] Advantages: a safe digital payment option available to everyone, less reliance on private payment networks, possibly lower costs and faster settlement, and inclusion for people without bank accounts.
+[ch18-s3.3.5] Disadvantages: privacy concerns if the central bank could see payment data, cyber-security risk for the system, and the cost of building it and changing existing systems.
+[ch18-s3.3.6] Disintermediation (cutting out the middleman) is a risk for banks: if people move large sums into a CBDC, banks lose deposits that fund their lending.
+[ch18-s3.4.b] A CBDC, a stablecoin and a crypto-asset can all be digital, but they differ in who issues them and who is responsible if something goes wrong. A commercial bank balance is different again, because it is a claim on a bank and is covered by the deposit guarantee scheme up to a limit.
+[ch18-s3.4.0] A stablecoin is a crypto-asset whose stability and reliability depend on its issuer's pledge to redeem it at a stated value, and on the credibility and enforceability of that pledge. It is usually backed by reserves the issuer holds.
+[ch18-s3.4.1] A crypto-asset has no single identifiable entity liable for it, so no one is legally responsible for redeeming it or making the holder whole.
+[ch18-s3.4.2] Crypto-asset prices are set by supply and demand on trading platforms, which makes their value volatile (liable to swing sharply).
+[ch18-s3.4.3] Issuer and liability: a CBDC is issued by the central bank and is its liability, a stablecoin rests on a private issuer's pledge, and a crypto-asset has no liable issuer at all.
+[ch18-s3.4.4] Stability: the digital euro would be euro, so its value is the same as cash. A stablecoin aims to hold a stated value but depends on its issuer, and a crypto-asset's price swings.
+[ch18-s3.4.5] Protection: a CBDC carries no credit risk, a stablecoin depends on the issuer and on regulation, and holders of crypto-assets have little recourse if something goes wrong.
+[ch18-s3.4.6] Digital currency is not the same as paying by card or app, which uses existing bank money rather than a new kind of money.
+[ch18-s3.5.b] Digital currency affects each group differently. A good answer names the impact, explains why it happens and says who it affects, and avoids giving the same impact for consumers and for businesses.
+[ch18-s3.5.0] Consumers may gain lower transaction costs, faster settlement (payments completing sooner) and easier access to payments, which can help people without bank accounts.
+[ch18-s3.5.1] Consumers may lose privacy if payment data is collected, which raises the ethical concern of surveillance in digital money.
+[ch18-s3.5.2] Consumers may lose money to scams in unregulated crypto markets, particularly where risky crypto and gamified apps are marketed to young people.
+[ch18-s3.5.3] Businesses may gain faster settlement and possibly lower payment costs. For example, faster settlement means a business receives money sooner, which improves its cash flow.
+[ch18-s3.5.4] Businesses can also reach customers through new digital channels, which widens their market.
+[ch18-s3.5.5] Businesses face cyber-security costs, the cost of changing systems to accept digital payments and the learning cost of training staff.
+[ch18-s3.5.6] Banks and payment firms face competition from fintech firms and from a CBDC, and may need to change their business models to keep customers.
+[ch18-s3.6.b] Crypto-assets can be exciting to buy, but holders face risks that cash and bank deposits do not carry. The EU has responded with regulation of the providers, which brings the sector closer to regulated finance without removing the risks.
+[ch18-s3.6.0] Price volatility: crypto-asset values can swing sharply, so holders can lose most of their money quickly.
+[ch18-s3.6.1] Fraud: fake exchanges, pump-and-dump schemes (where prices are pushed up artificially and then sold off) and phishing aimed at wallet holders target crypto users.
+[ch18-s3.6.2] Loss of access: losing a private key or password can mean permanent loss of the asset, as no institution can restore it.
+[ch18-s3.6.3] Limited protection: crypto holdings are not deposits, so the deposit guarantee scheme does not cover them and there is no guaranteed refund if a provider fails.
+[ch18-s3.6.4] Money laundering and tax evasion risks are why providers are subject to anti-money laundering rules.
+[ch18-s3.6.5] MiCA, the EU Markets in Crypto-Assets Regulation (Regulation (EU) 2023/1114), sets authorisation and conduct rules for crypto-asset service providers and issuers of stablecoin-type tokens. Its stablecoin rules apply from 30 June 2024 and the rest from 30 December 2024.
+[ch18-s3.6.6] The Central Bank of Ireland is Ireland's competent authority under MiCA. MiCA does not remove volatility or guarantee holders' money, so protection remains limited.
+[ch18-s3.6.7] Sustainability: some crypto-assets use large amounts of energy because of proof-of-work mining (computers competing to validate transactions), which compares badly with other systems. Fintech can also reduce paper and branch travel.
+
+CANDIDATES ch18-s1: 1. Saving, investing and borrowing
+[ch18-s1.0.b] A consumer (an individual or household making financial choices) deals with a lender such as a bank or credit union, and money can flow either way. Saving, investing and borrowing all move money over time, but they differ in risk, purpose and the direction the money flows.
+[ch18-s1.0.0] Saving sets money aside in a low-risk, accessible account, usually to keep it safe and available, and earns a modest return in the form of interest. Interest is the price of using money: savers receive it and borrowers pay it.
+[ch18-s1.0.1] Investing puts money into assets such as shares or investment funds, accepting that the value can fall, in return for the chance of higher growth over time. This is why saving protects your capital while investing puts it at risk.
+[ch18-s1.0.2] Borrowing gives a consumer money now in exchange for repaying more later, because the lender charges interest and often fees.
+[ch18-s1.0.3] The direction of the money differs: a saver lends money to a bank, an investor buys a stake in an asset, and a borrower receives money from a lender and owes it back.
+[ch18-s1.0.4] Interest can be simple or compound. With compound interest, interest is added to the balance and then earns interest itself, so growth speeds up over time.
+[ch18-s1.1.b] No product is best on every count, because a higher return usually comes with higher risk, higher cost or money locked away for longer. A consumer weighs several factors together, and each one points to a decision.
+[ch18-s1.1.0] Inflation is a general and sustained rise in prices, which reduces what each unit of money can buy. A return that does not beat inflation leaves the saver with less buying power, so the saver should look for a higher return.
+[ch18-s1.1.1] Risk is the chance that money put aside falls in value or is lost. Deposit accounts carry very little risk, while shares carry much more, which is why a higher return usually means higher risk.
+[ch18-s1.1.2] Interest rate changes alter savings returns and borrowing costs. A variable-rate product moves with rates, so it can cost more after rates rise, while a fixed-rate product does not change for the fixed period.
+[ch18-s1.1.3] Taxes reduce the net return, which is what is left after tax. Deposit interest is taxed through Deposit Interest Retention Tax (DIRT), deducted at source by the bank. Many investment funds pay exit tax, and profits on shares can attract capital gains tax.
+[ch18-s1.1.4] Charges also reduce the net return or raise the cost of borrowing: account fees, management fees, arrangement fees, and early repayment or exit charges.
+[ch18-s1.1.5] The time frame decides suitability. Money needed in the short term should stay accessible, while money not needed for years (the long term) can ride out market falls and benefit from compounding. The medium term sits between the two.
+[ch18-s1.1.6] Liquidity is how quickly money can be withdrawn without penalty. It links time frame to product choice: match the product to when the money is needed, so cash for the short term should be liquid, not tied up.
+[ch18-s1.1.7] Return on investment (ROI) is the gain from an investment compared with its cost, shown as a percentage: (gain divided by cost) multiplied by 100.
+[ch18-s1.1.8] For example, an investment bought for 2,000 euro and worth 2,300 euro gives a gain of 300 euro, so ROI = 300 / 2,000 x 100 = 15 per cent (sample figures).
+[ch18-s1.2.b] A savings rate tells you how fast the number in the account grows, but not whether you can buy more with it. Splitting the return into nominal and real shows the difference.
+[ch18-s1.2.0] Nominal return is the headline growth rate before inflation is taken into account.
+[ch18-s1.2.1] Real return is the growth rate after inflation is deducted, and shows the change in purchasing power. As a working rule, real return is roughly nominal return minus inflation.
+[ch18-s1.2.2] When inflation is higher than the nominal return, the real return is negative, so the saver's money buys less than before even though the balance has grown.
+[ch18-s1.2.3] Comparing nominal returns alone can mislead a consumer, because a product with a higher headline rate may still give the lower real return if other factors, such as charges, are different.
+[ch18-s1.2.4] Sample saver, with sample figures only: Option A pays a nominal 3 per cent, Option B pays a nominal 2 per cent, and inflation is 2.5 per cent.
+[ch18-s1.2.5] Real return is about +0.5 per cent for A and about -0.5 per cent for B, so A grows buying power and B loses it, although both pay interest.
+[ch18-s1.3.b] A headline or flat rate is neither of the fair comparison rates. The annual equivalent rate (AER) is used for savings and the annual percentage rate (APR) for borrowing, because each includes things the headline rate leaves out.
+[ch18-s1.3.0] The AER shows what a savings product pays over one year once the effect of compounding is included, so products that pay interest at different intervals can be compared fairly.
+[ch18-s1.3.1] The APR shows the yearly cost of borrowing as a percentage, including interest and compulsory fees and charges. It is the rate to use for loans, not the plain interest rate.
+[ch18-s1.3.2] A loan with a low headline interest rate can have a higher APR than a rival loan if it carries large fees, because the fees are part of the APR.
+[ch18-s1.3.3] Lenders must show the APR to a borrower before the credit agreement is signed, which is what allows offers to be compared on the same basis.
+[ch18-s1.3.4] Students need to know what AER and APR include and how to use them to compare, not how to calculate them.
+[ch18-s1.4.b] Products differ in how safe the money is, how easily it can be reached and what it can earn. Matching them to the time frame and risk the consumer can accept is the skill.
+[ch18-s1.4.0] Deposit accounts hold money safely with instant-access or notice-based withdrawals (where you must warn the bank before taking money out), but the interest paid is usually low.
+[ch18-s1.4.1] State Savings products are run by the National Treasury Management Agency (NTMA), and the money is placed directly with the Irish Government, so they are backed by the State and suit people who want a secure place for their money.
+[ch18-s1.4.2] Shares give part-ownership of a company, with returns from dividends (a share of profit paid out) and rising share prices. They carry a real chance of losing money, because share prices can fall.
+[ch18-s1.4.3] Investment funds pool money from many investors and spread it across many holdings, so one falling asset has less impact on the whole.
+[ch18-s1.4.4] Pensions save for retirement, usually with tax relief on contributions, which lowers the tax paid. Access before retirement age is generally restricted, so pensions are a long-term product.
+[ch18-s1.5.b] Borrowing products differ in how the money is paid out, how it is repaid and what happens if repayments stop. Choosing between them depends on the purpose, the cost and whether the loan is secured or unsecured.
+[ch18-s1.5.0] An overdraft lets a current account go below zero up to an agreed limit. It is an expensive way to borrow over a long period.
+[ch18-s1.5.1] A credit card gives a revolving credit limit (the limit becomes available again as you repay). Balances not cleared in full each month attract interest, usually at a high rate.
+[ch18-s1.5.2] A personal loan provides a fixed sum repaid in regular instalments over an agreed term, and is often used for cars, home improvements or debt consolidation (combining debts into one). It is usually unsecured, meaning no asset is pledged against it.
+[ch18-s1.5.3] A mortgage is a long-term loan secured on a property, so the lender can repossess the home if repayments are not made. A secured loan is backed by an asset, an unsecured loan is not.
+[ch18-s1.5.4] Buy-now-pay-later schemes split a purchase into instalments at the checkout. They may be interest-free if paid on time, but missed payments and fees can build up quickly. EU rules on this type of credit are being tightened.
+[ch18-s1.5.5] Credit union loans are offered to members of credit unions, which are member-owned financial co-operatives regulated by the Central Bank of Ireland. They are often competitively priced for the borrower.
+[ch18-s1.5.6] A loan can be fixed-rate or variable-rate. A fixed-rate loan protects the borrower from rate rises, while a variable-rate loan may be cheaper at the start and then cost more if rates increase.
+[ch18-s1.6.b] When two products are offered, a clear method stops the consumer being swayed by the headline rate. The same steps work for savings and for loans.
+[ch18-s1.6.0] 1. Start with the purpose and time frame, such as an emergency fund needed at short notice or a house deposit needed in several years.
+[ch18-s1.6.1] 2. Compare the AER for savings or the APR for loans, rather than the headline rate alone, because these include compounding or compulsory charges.
+[ch18-s1.6.2] 3. Check exit terms and charges: early repayment charges on loans, and penalties or restricted access on savings.
+[ch18-s1.6.3] 4. Compare the total cost over the full term, not the headline rate, because fees paid at the start add to what a loan really costs.
+[ch18-s1.6.4] 5. Test affordability: can the consumer keep up repayments if income falls or interest rises?
+[ch18-s1.6.5] Sample loans, with sample figures only: borrowing 10,000 euro over 3 years, Loan X has lower interest but a 400 euro arrangement fee, while Loan Y has slightly higher interest and no fee. The lender's APR, which includes compulsory fees, and the total amount repaid decide which is cheaper.
+[ch18-s1.6.6] For two savings options, compare the real return after inflation as well as the AER, so a product that pays interest but loses buying power is spotted.
+[ch18-s1.7.b] Financial choices affect other people and the wider world, and technology changes how easy they are to make. Each angle gives a further point to weigh when discussing saving, investing and borrowing.
+[ch18-s1.7.0] Responsible lending means lenders regulated by the Central Bank must assess whether a borrower can afford to repay, under the Central Bank's Consumer Protection Code. Responsible borrowing means the consumer takes only what they can repay.
+[ch18-s1.7.1] Easy credit, high-cost credit and buy-now-pay-later aimed at young people raise ethical questions, because they make it simple to take on debt that is hard to repay.
+[ch18-s1.7.2] Ethical and sustainable (green) investment funds let investors consider environmental and social impact as well as return. The trade-off is that sustainable claims need checking, because a fund may describe itself that way without delivering it.
+[ch18-s1.7.3] Apps, online comparison sites and instant online credit make saving and borrowing quicker and more visible. They also make impulsive borrowing and buy-now-pay-later use easier, and products are increasingly bought without face-to-face advice.

@@ -5023,7 +5023,7 @@ function renderFullNotesPage(step = 0) {
   const heading = outcome ? compactText(outcome.title || "") : chapter.title;
   const crunch = crunchFilter() ? crunchSettings() : null;
   els.fullNotesTitle.innerHTML = `
-    <span class="full-notes-eyebrow">Full notes${outcome ? ` · ${escapeHtml(chapter.title)} · ${index + 1} of ${outcomes.length}` : ""}${crunch ? ` · Crunch ${crunch.grade}` : ""}</span>
+    <span class="full-notes-eyebrow">Full notes${outcome ? ` · ${escapeHtml(chapter.title)} · ${index + 1} of ${outcomes.length}` : ""}${crunch ? ` · Crunch ${crunchCutOf(crunchData(selectedSubjectId), crunch)}% less` : ""}</span>
     <span class="full-notes-heading">${escapeHtml(heading)}</span>`;
   const notesHtml = buildFullNotesHtml(chapter, outcome);
   els.fullNotesBody.innerHTML = crunchPageNote() + notesHtml + (next ? `
@@ -5206,7 +5206,7 @@ function crunchPageNote() {
 }
 
 // Subjects with Crunch data. The file loads with the subject page itself: the home shows the Crunch bar or tile.
-const CRUNCH_FILES = { biology: "./biology-crunch.js?v=4", pe: "./pe-crunch.js?v=4", geography: "./geography-crunch.js?v=2", history: "./history-crunch.js?v=3", chemistry: "./chemistry-crunch.js?v=1", "home-economics": "./home-economics-crunch.js?v=2", maths: ["./maths-crunch.js?v=1", "./maths-ordinary-crunch.js?v=1"] };
+const CRUNCH_FILES = { biology: "./biology-crunch.js?v=4", pe: "./pe-crunch.js?v=4", geography: "./geography-crunch.js?v=2", history: "./history-crunch.js?v=3", chemistry: "./chemistry-crunch.js?v=1", "home-economics": "./home-economics-crunch.js?v=2", business: "./business-crunch.js?v=1", maths: ["./maths-crunch.js?v=1", "./maths-ordinary-crunch.js?v=1"] };
 let crunchDraft = null; // the bar's setup before it is saved: { grade, aac }
 let crunchJustSet = false; // the tile's first appearance gets an entrance
 
@@ -5343,6 +5343,7 @@ function crunchPicksHtml(data, s) {
 function crunchControlsHtml(data, s) {
   const max = crunchMaxCut(data, s), cut = crunchCutOf(data, s);
   return `
+    ${data.note ? `<p class="crunch-why">${escapeHtml(data.note)}</p>` : ""}
     ${crunchPicksHtml(data, s)}
     <div class="crunch-field crunch-cut">
       <label class="crunch-label" for="crunchCut">How much less do you want to study?</label>
@@ -6137,7 +6138,8 @@ function getSectionForQuestion(questionId) {
 // A guide section can draw on bank sections with other ids: bank: [{ sectionId, numbers? }]
 function inBreakdownSection(q, section) {
   if (!section.bank) return q.sectionId === section.id;
-  return section.bank.some((b) => b.sectionId === q.sectionId && (!b.numbers || b.numbers.includes(q.questionNumber)));
+  // level: a new-course section that only one level's old questions fit (Business: the Higher ABQ is the new Q1)
+  return section.bank.some((b) => b.sectionId === q.sectionId && (!b.numbers || b.numbers.includes(q.questionNumber)) && (!b.level || b.level === q.level));
 }
 
 function getRecommendedMinutes(subjectId, marks) {

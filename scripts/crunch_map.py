@@ -31,7 +31,8 @@ AAC = {"biology": {"name": "Biology in Practice Investigation", "weight": 0.4},
        "home-economics": {"name": "Food Studies coursework", "short": "coursework", "weight": 0.2,
                           "pickWeight": {"elective:textiles": 0.3}},
        # PE's coursework is two parts, the Physical Activity Project (20%) and the Performance Assessment (30%)
-       "pe": {"name": "coursework (project and performance)", "short": "coursework", "weight": 0.5}}
+       "pe": {"name": "coursework (project and performance)", "short": "coursework", "weight": 0.5},
+       "business": {"name": "Business Alive Investigative Study", "short": "Investigative Study", "weight": 0.4}}
 
 
 def geo_track(sid):
@@ -141,6 +142,14 @@ SUBJECTS = {
                        "picks": {"elective": [["elective:design", "Home Design and Management"],
                                               ["elective:textiles", "Textiles, Fashion and Design"],
                                               ["elective:social", "Social Studies"]]}},
+    # 2027 HL (300): Q1, a compulsory case study (90), then any three of Q2-5 (70 each). The bank is the old course
+    # (2004-2026, 400): Section 1 best 8 of 10-12 short questions (80), Section 2 the compulsory Applied Business
+    # Question (80), Section 3 four of 7-8 long questions (240). Re-marked the 2027 way: the ABQ is Q1 (0.3); the
+    # optional 0.7 keeps the old short/long balance (1:3), shorts best 80% as before, long questions best 3 of 4.
+    # Off-spec parts (old-syllabus topics the 2025 notes don't have) are skipped. The app says so (crunch_export NOTES).
+    "business": {"groups": {"Q1": [0.3, None], "short": [0.7 / 4, 0.8], "long": [0.7 * 3 / 4, 0.75]},
+                 "question": lambda q: ({"1": "short", "2": "Q1", "3": "long"}[q["sectionId"][-1]], ""),
+                 "track": lambda sid: "", "skipOffSpec": True},
 }
 
 
@@ -203,12 +212,19 @@ def higher_questions(subject):
     return [q for q in qs if q.get("level", "higher" if "-HI-" in q["id"] else "") == "higher"]
 
 
-def exam_marks(qs, track):
+def counted(p, cfg):
+    """A part that scores: it has marks, and it isn't off the current spec when the subject skips those."""
+    return p.get("marks") and not (cfg.get("skipOffSpec") and p.get("offSpec"))
+
+
+def exam_marks(qs, cfg):
     """Higher Level past-paper marks and years per subsection; a part tagged to several subsections splits its marks evenly."""
     marks, years = {}, {}
     for q in qs:
         for p in q["parts"]:
-            for refs in variants(p.get("notesRefs") or [], track):
+            if not counted(p, cfg):
+                continue
+            for refs in variants(p.get("notesRefs") or [], cfg["track"]):
                 for r in refs:
                     marks[r] = marks.get(r, 0) + p["marks"] / len(refs)
                     years.setdefault(r, set()).add(q["year"])
@@ -234,6 +250,8 @@ def papers(qs, all_items, pos, tags, cfg):
         if tags and q["id"] not in tags and not cfg.get("paragraphs"):
             untagged.add(q["year"])
         for p in q["parts"]:
+            if not counted(p, cfg):
+                continue
             if cfg.get("paragraphs") and q["id"] not in tags:
                 slots += paragraph_slots(p, all_items, pos, idf, vec)
                 continue
@@ -282,7 +300,7 @@ def main(subject):
     sids = sorted(all_items, key=lambda s: (ch_index[chap(s)], int(s.rsplit("-s", 1)[1])))
     ALL_SIDS[:] = sids
     qs = higher_questions(subject)
-    marks, years = exam_marks(qs, cfg["track"])
+    marks, years = exam_marks(qs, cfg)
     subs, rows = [], []
     for si, sid in enumerate(sids):
         title, its = all_items[sid]
