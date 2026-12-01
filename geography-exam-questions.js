@@ -53,6 +53,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -102,6 +105,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -166,6 +172,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -215,6 +224,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -252,6 +264,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -316,6 +331,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -395,6 +413,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -534,6 +555,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -568,6 +592,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -647,6 +674,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -726,6 +756,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -805,6 +838,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -869,6 +905,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q101-ms-1.webp",
+   "exam-images/geography/2017/higher-q101-ms-2.webp",
+   "exam-images/geography/2017/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -979,6 +1020,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q102-ms-1.webp",
+   "exam-images/geography/2017/higher-q102-ms-2.webp"
   ]
  },
  {
@@ -1118,6 +1163,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q103-ms-1.webp",
+   "exam-images/geography/2017/higher-q103-ms-2.webp",
+   "exam-images/geography/2017/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -1184,6 +1234,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-ireland-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q104-ms-1.webp",
+   "exam-images/geography/2017/higher-q104-ms-2.webp"
   ]
  },
  {
@@ -1294,6 +1348,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q105-ms-1.webp",
+   "exam-images/geography/2017/higher-q105-ms-2.webp"
   ]
  },
  {
@@ -1403,6 +1461,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q106-ms-1.webp",
+   "exam-images/geography/2017/higher-q106-ms-2.webp"
   ]
  },
  {
@@ -1482,6 +1544,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q107-ms-1.webp",
+   "exam-images/geography/2017/higher-q107-ms-2.webp"
   ]
  },
  {
@@ -1547,6 +1613,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q108-ms-1.webp",
+   "exam-images/geography/2017/higher-q108-ms-2.webp"
   ]
  },
  {
@@ -1671,6 +1741,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q109-ms-1.webp",
+   "exam-images/geography/2017/higher-q109-ms-2.webp"
   ]
  },
  {
@@ -1736,6 +1810,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q110-ms-1.webp",
+   "exam-images/geography/2017/higher-q110-ms-2.webp"
   ]
  },
  {
@@ -1875,6 +1953,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q111-ms-1.webp",
+   "exam-images/geography/2017/higher-q111-ms-2.webp"
   ]
  },
  {
@@ -1954,6 +2036,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q112-ms-1.webp",
+   "exam-images/geography/2017/higher-q112-ms-2.webp"
   ]
  },
  {
@@ -1988,6 +2074,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -2022,6 +2111,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -2056,6 +2148,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -2091,6 +2186,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -2125,6 +2223,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -2159,6 +2260,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -2193,6 +2297,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -2227,6 +2334,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -2261,6 +2371,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -2295,6 +2408,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -2329,6 +2445,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -2363,6 +2482,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -2412,6 +2534,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2461,6 +2587,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2512,6 +2642,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2561,6 +2695,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2610,6 +2748,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2674,6 +2816,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2768,6 +2914,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2805,6 +2955,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2839,6 +2993,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -2933,6 +3091,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -3012,6 +3174,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -3061,6 +3227,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2017/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -3156,6 +3326,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q101-ms-2.webp"
   ]
  },
  {
@@ -3297,6 +3471,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q102-ms-2.webp",
+   "exam-images/geography/2017/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -3436,6 +3615,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -3534,6 +3717,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-continental-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -3675,6 +3862,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -3830,6 +4021,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-ireland-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -3924,6 +4119,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -4123,6 +4322,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -4232,6 +4435,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -4356,6 +4563,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -4436,6 +4647,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -4606,6 +4821,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2017/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2017/ordinary-q112-ms-2.webp"
   ]
  },
  {
@@ -4670,6 +4889,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -4719,6 +4941,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -4858,6 +5083,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -4937,6 +5165,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -4992,6 +5223,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -5072,6 +5306,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -5121,6 +5358,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -5185,6 +5425,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -5236,6 +5479,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -5315,6 +5561,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -5394,6 +5643,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -5473,6 +5725,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -5612,6 +5867,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q101-ms-1.webp",
+   "exam-images/geography/2018/higher-q101-ms-2.webp"
   ]
  },
  {
@@ -5755,6 +6014,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q102-ms-1.webp",
+   "exam-images/geography/2018/higher-q102-ms-2.webp",
+   "exam-images/geography/2018/higher-q102-ms-3.webp"
   ]
  },
  {
@@ -5819,6 +6083,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q103-ms-1.webp",
+   "exam-images/geography/2018/higher-q103-ms-2.webp"
   ]
  },
  {
@@ -5886,6 +6154,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q104-ms-1.webp",
+   "exam-images/geography/2018/higher-q104-ms-2.webp"
   ]
  },
  {
@@ -5997,6 +6269,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q105-ms-1.webp",
+   "exam-images/geography/2018/higher-q105-ms-2.webp",
+   "exam-images/geography/2018/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -6078,6 +6355,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q106-ms-1.webp",
+   "exam-images/geography/2018/higher-q106-ms-2.webp"
   ]
  },
  {
@@ -6143,6 +6424,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q107-ms-1.webp",
+   "exam-images/geography/2018/higher-q107-ms-2.webp"
   ]
  },
  {
@@ -6283,6 +6568,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q108-ms-1.webp",
+   "exam-images/geography/2018/higher-q108-ms-2.webp"
   ]
  },
  {
@@ -6442,6 +6731,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q109-ms-1.webp",
+   "exam-images/geography/2018/higher-q109-ms-2.webp"
   ]
  },
  {
@@ -6508,6 +6801,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q110-ms-1.webp",
+   "exam-images/geography/2018/higher-q110-ms-2.webp"
   ]
  },
  {
@@ -6648,6 +6945,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q111-ms-1.webp",
+   "exam-images/geography/2018/higher-q111-ms-2.webp"
   ]
  },
  {
@@ -6759,6 +7060,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q112-ms-1.webp",
+   "exam-images/geography/2018/higher-q112-ms-2.webp"
   ]
  },
  {
@@ -6794,6 +7099,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -6828,6 +7136,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -6862,6 +7173,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -6897,6 +7211,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -6931,6 +7248,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -6965,6 +7285,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -6999,6 +7322,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -7034,6 +7360,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -7069,6 +7398,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -7105,6 +7437,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -7139,6 +7474,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -7173,6 +7511,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -7222,6 +7563,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7271,6 +7616,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7308,6 +7657,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7346,6 +7699,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7399,6 +7756,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7493,6 +7854,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7587,6 +7952,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7681,6 +8050,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7730,6 +8103,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7794,6 +8171,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7888,6 +8269,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -7987,6 +8372,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2018/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -8157,6 +8546,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q101-ms-2.webp"
   ]
  },
  {
@@ -8299,6 +8692,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q102-ms-2.webp",
+   "exam-images/geography/2018/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -8398,6 +8796,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -8492,6 +8894,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -8632,6 +9038,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-continental-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -8729,6 +9139,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -8868,6 +9282,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -9037,6 +9455,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -9191,6 +9613,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-globalisation-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -9300,6 +9726,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -9485,6 +9915,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -9565,6 +9999,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2018/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2018/ordinary-q112-ms-2.webp"
   ]
  },
  {
@@ -9644,6 +10082,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -9693,6 +10134,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -9742,6 +10186,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -9821,6 +10268,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -9888,6 +10338,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -9922,6 +10375,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -10001,6 +10457,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -10080,6 +10539,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -10114,6 +10576,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -10193,6 +10658,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -10272,6 +10740,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -10351,6 +10822,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -10415,6 +10889,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q101-ms-1.webp",
+   "exam-images/geography/2019/higher-q101-ms-2.webp",
+   "exam-images/geography/2019/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -10570,6 +11049,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q102-ms-1.webp",
+   "exam-images/geography/2019/higher-q102-ms-2.webp",
+   "exam-images/geography/2019/higher-q102-ms-3.webp"
   ]
  },
  {
@@ -10664,6 +11148,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q103-ms-1.webp",
+   "exam-images/geography/2019/higher-q103-ms-2.webp"
   ]
  },
  {
@@ -10728,6 +11216,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q104-ms-1.webp",
+   "exam-images/geography/2019/higher-q104-ms-2.webp"
   ]
  },
  {
@@ -10837,6 +11329,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q105-ms-1.webp",
+   "exam-images/geography/2019/higher-q105-ms-2.webp"
   ]
  },
  {
@@ -10961,6 +11457,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q106-ms-1.webp",
+   "exam-images/geography/2019/higher-q106-ms-2.webp"
   ]
  },
  {
@@ -11040,6 +11540,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q107-ms-1.webp",
+   "exam-images/geography/2019/higher-q107-ms-2.webp"
   ]
  },
  {
@@ -11134,6 +11638,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q108-ms-1.webp",
+   "exam-images/geography/2019/higher-q108-ms-2.webp"
   ]
  },
  {
@@ -11258,6 +11766,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q109-ms-1.webp",
+   "exam-images/geography/2019/higher-q109-ms-2.webp"
   ]
  },
  {
@@ -11352,6 +11864,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q110-ms-1.webp",
+   "exam-images/geography/2019/higher-q110-ms-2.webp"
   ]
  },
  {
@@ -11476,6 +11992,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q111-ms-1.webp",
+   "exam-images/geography/2019/higher-q111-ms-2.webp"
   ]
  },
  {
@@ -11570,6 +12090,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q112-ms-1.webp",
+   "exam-images/geography/2019/higher-q112-ms-2.webp"
   ]
  },
  {
@@ -11605,6 +12129,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-globalisation-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -11640,6 +12167,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -11675,6 +12205,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -11709,6 +12242,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -11744,6 +12280,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -11779,6 +12318,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -11816,6 +12358,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -11851,6 +12396,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -11885,6 +12433,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -11920,6 +12471,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -11955,6 +12509,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -11989,6 +12546,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -12046,6 +12606,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12107,6 +12671,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12162,6 +12730,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12217,6 +12789,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12270,6 +12846,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12340,6 +12920,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12434,6 +13018,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12472,6 +13060,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12576,6 +13168,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12680,6 +13276,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12779,6 +13379,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12834,6 +13438,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2019/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -12900,6 +13508,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q101-ms-2.webp",
+   "exam-images/geography/2019/ordinary-q101-ms-3.webp"
   ]
  },
  {
@@ -13042,6 +13655,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q102-ms-2.webp"
   ]
  },
  {
@@ -13142,6 +13759,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -13210,6 +13831,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -13352,6 +13977,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -13493,6 +14122,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -13560,6 +14193,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -13704,6 +14341,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -13787,6 +14428,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -13870,6 +14515,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -13935,6 +14584,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -14091,6 +14744,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2019/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2019/ordinary-q112-ms-2.webp"
   ]
  },
  {
@@ -14170,6 +14827,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14219,6 +14879,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14274,6 +14937,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14323,6 +14989,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14377,6 +15046,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-ireland-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14426,6 +15098,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14505,6 +15180,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14539,6 +15217,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14618,6 +15299,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14697,6 +15381,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14777,6 +15464,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14856,6 +15546,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -14920,6 +15613,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q101-ms-1.webp",
+   "exam-images/geography/2020/higher-q101-ms-2.webp",
+   "exam-images/geography/2020/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -15077,6 +15775,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q102-ms-1.webp",
+   "exam-images/geography/2020/higher-q102-ms-2.webp",
+   "exam-images/geography/2020/higher-q102-ms-3.webp",
+   "exam-images/geography/2020/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -15232,6 +15936,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q103-ms-1.webp",
+   "exam-images/geography/2020/higher-q103-ms-2.webp",
+   "exam-images/geography/2020/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -15298,6 +16007,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q104-ms-1.webp",
+   "exam-images/geography/2020/higher-q104-ms-2.webp",
+   "exam-images/geography/2020/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -15422,6 +16136,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q105-ms-1.webp",
+   "exam-images/geography/2020/higher-q105-ms-2.webp",
+   "exam-images/geography/2020/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -15547,6 +16266,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q106-ms-1.webp",
+   "exam-images/geography/2020/higher-q106-ms-2.webp",
+   "exam-images/geography/2020/higher-q106-ms-3.webp"
   ]
  },
  {
@@ -15612,6 +16336,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q107-ms-1.webp",
+   "exam-images/geography/2020/higher-q107-ms-2.webp"
   ]
  },
  {
@@ -15693,6 +16421,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q108-ms-1.webp",
+   "exam-images/geography/2020/higher-q108-ms-2.webp",
+   "exam-images/geography/2020/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -15833,6 +16566,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q109-ms-1.webp",
+   "exam-images/geography/2020/higher-q109-ms-2.webp"
   ]
  },
  {
@@ -15897,6 +16634,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q110-ms-1.webp",
+   "exam-images/geography/2020/higher-q110-ms-2.webp"
   ]
  },
  {
@@ -16022,6 +16763,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q111-ms-1.webp",
+   "exam-images/geography/2020/higher-q111-ms-2.webp",
+   "exam-images/geography/2020/higher-q111-ms-3.webp"
   ]
  },
  {
@@ -16102,6 +16848,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q112-ms-1.webp",
+   "exam-images/geography/2020/higher-q112-ms-2.webp"
   ]
  },
  {
@@ -16137,6 +16887,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -16172,6 +16925,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -16207,6 +16963,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -16242,6 +17001,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -16277,6 +17039,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -16311,6 +17076,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -16345,6 +17113,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -16380,6 +17151,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -16415,6 +17189,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -16450,6 +17227,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -16485,6 +17265,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -16519,6 +17302,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -16568,6 +17354,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -16617,6 +17407,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -16666,6 +17460,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -16715,6 +17513,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -16764,6 +17566,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -16813,6 +17619,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -16862,6 +17672,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -16898,6 +17712,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -16947,6 +17765,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -17041,6 +17863,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -17135,6 +17961,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -17184,6 +18014,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2020/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -17263,6 +18097,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q101-ms-2.webp"
   ]
  },
  {
@@ -17420,6 +18258,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q102-ms-2.webp",
+   "exam-images/geography/2020/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -17547,6 +18390,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -17643,6 +18490,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -17797,6 +18648,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -17936,6 +18791,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -18060,6 +18919,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -18184,6 +19047,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -18353,6 +19220,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -18463,6 +19334,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -18590,6 +19465,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -18813,6 +19692,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2020/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2020/ordinary-q112-ms-2.webp"
   ]
  },
  {
@@ -18847,6 +19730,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -18911,6 +19798,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -18964,6 +19855,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19028,6 +19923,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19077,6 +19976,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19130,6 +20033,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19209,6 +20116,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19288,6 +20199,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19322,6 +20237,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19401,6 +20320,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19480,6 +20403,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19559,6 +20486,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-partone-ms-1.webp",
+   "exam-images/geography/2021/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -19623,6 +20554,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q101-ms-1.webp",
+   "exam-images/geography/2021/higher-q101-ms-2.webp",
+   "exam-images/geography/2021/higher-q101-ms-3.webp",
+   "exam-images/geography/2021/higher-q101-ms-4.webp"
   ]
  },
  {
@@ -19732,6 +20669,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q102-ms-1.webp",
+   "exam-images/geography/2021/higher-q102-ms-2.webp",
+   "exam-images/geography/2021/higher-q102-ms-3.webp"
   ]
  },
  {
@@ -19871,6 +20813,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q103-ms-1.webp",
+   "exam-images/geography/2021/higher-q103-ms-2.webp",
+   "exam-images/geography/2021/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -19935,6 +20882,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q104-ms-1.webp",
+   "exam-images/geography/2021/higher-q104-ms-2.webp",
+   "exam-images/geography/2021/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -20059,6 +21011,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q105-ms-1.webp",
+   "exam-images/geography/2021/higher-q105-ms-2.webp",
+   "exam-images/geography/2021/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -20200,6 +21157,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-continental-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q106-ms-1.webp",
+   "exam-images/geography/2021/higher-q106-ms-2.webp",
+   "exam-images/geography/2021/higher-q106-ms-3.webp"
   ]
  },
  {
@@ -20265,6 +21227,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q107-ms-1.webp",
+   "exam-images/geography/2021/higher-q107-ms-2.webp",
+   "exam-images/geography/2021/higher-q107-ms-3.webp"
   ]
  },
  {
@@ -20435,6 +21402,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q108-ms-1.webp",
+   "exam-images/geography/2021/higher-q108-ms-2.webp",
+   "exam-images/geography/2021/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -20514,6 +21486,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q109-ms-1.webp",
+   "exam-images/geography/2021/higher-q109-ms-2.webp",
+   "exam-images/geography/2021/higher-q109-ms-3.webp"
   ]
  },
  {
@@ -20578,6 +21555,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q110-ms-1.webp",
+   "exam-images/geography/2021/higher-q110-ms-2.webp",
+   "exam-images/geography/2021/higher-q110-ms-3.webp"
   ]
  },
  {
@@ -20733,6 +21715,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q111-ms-1.webp",
+   "exam-images/geography/2021/higher-q111-ms-2.webp",
+   "exam-images/geography/2021/higher-q111-ms-3.webp"
   ]
  },
  {
@@ -20812,6 +21799,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q112-ms-1.webp",
+   "exam-images/geography/2021/higher-q112-ms-2.webp",
+   "exam-images/geography/2021/higher-q112-ms-3.webp"
   ]
  },
  {
@@ -20846,6 +21838,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -20880,6 +21875,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -20914,6 +21912,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -20948,6 +21949,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -20982,6 +21986,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -21016,6 +22023,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -21050,6 +22060,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -21084,6 +22097,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -21118,6 +22134,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -21152,6 +22171,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -21186,6 +22208,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -21220,6 +22245,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -21269,6 +22297,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21318,6 +22350,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21367,6 +22403,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21404,6 +22444,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21441,6 +22485,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21490,6 +22538,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21554,6 +22606,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21603,6 +22659,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21697,6 +22757,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21780,6 +22844,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21874,6 +22942,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -21908,6 +22980,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2021/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -22017,6 +23093,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q101-ms-2.webp"
   ]
  },
  {
@@ -22188,6 +23268,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q102-ms-2.webp"
   ]
  },
  {
@@ -22344,6 +23428,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -22439,6 +23527,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -22609,6 +23701,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-continental-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -22764,6 +23860,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -22888,6 +23988,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -22982,6 +24086,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -23166,6 +24274,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -23275,6 +24387,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -23474,6 +24590,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -23598,6 +24718,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2021/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2021/ordinary-q112-ms-2.webp"
   ]
  },
  {
@@ -23647,6 +24771,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -23711,6 +24839,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -23790,6 +24922,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -23840,6 +24976,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -23889,6 +25029,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -23968,6 +25112,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -24047,6 +25195,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -24081,6 +25233,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -24136,6 +25292,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -24215,6 +25375,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -24294,6 +25458,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -24373,6 +25541,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-partone-ms-1.webp",
+   "exam-images/geography/2022/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -24438,6 +25610,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q101-ms-1.webp",
+   "exam-images/geography/2022/higher-q101-ms-2.webp",
+   "exam-images/geography/2022/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -24562,6 +25739,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q102-ms-1.webp",
+   "exam-images/geography/2022/higher-q102-ms-2.webp",
+   "exam-images/geography/2022/higher-q102-ms-3.webp",
+   "exam-images/geography/2022/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -24701,6 +25884,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q103-ms-1.webp",
+   "exam-images/geography/2022/higher-q103-ms-2.webp",
+   "exam-images/geography/2022/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -24767,6 +25955,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q104-ms-1.webp",
+   "exam-images/geography/2022/higher-q104-ms-2.webp",
+   "exam-images/geography/2022/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -24922,6 +26115,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q105-ms-1.webp",
+   "exam-images/geography/2022/higher-q105-ms-2.webp",
+   "exam-images/geography/2022/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -25078,6 +26276,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q106-ms-1.webp",
+   "exam-images/geography/2022/higher-q106-ms-2.webp",
+   "exam-images/geography/2022/higher-q106-ms-3.webp"
   ]
  },
  {
@@ -25143,6 +26346,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q107-ms-1.webp",
+   "exam-images/geography/2022/higher-q107-ms-2.webp",
+   "exam-images/geography/2022/higher-q107-ms-3.webp"
   ]
  },
  {
@@ -25222,6 +26430,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q108-ms-1.webp",
+   "exam-images/geography/2022/higher-q108-ms-2.webp",
+   "exam-images/geography/2022/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -25377,6 +26590,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q109-ms-1.webp",
+   "exam-images/geography/2022/higher-q109-ms-2.webp",
+   "exam-images/geography/2022/higher-q109-ms-3.webp"
   ]
  },
  {
@@ -25442,6 +26660,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q110-ms-1.webp",
+   "exam-images/geography/2022/higher-q110-ms-2.webp",
+   "exam-images/geography/2022/higher-q110-ms-3.webp"
   ]
  },
  {
@@ -25583,6 +26806,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q111-ms-1.webp",
+   "exam-images/geography/2022/higher-q111-ms-2.webp",
+   "exam-images/geography/2022/higher-q111-ms-3.webp"
   ]
  },
  {
@@ -25663,6 +26891,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q112-ms-1.webp",
+   "exam-images/geography/2022/higher-q112-ms-2.webp",
+   "exam-images/geography/2022/higher-q112-ms-3.webp"
   ]
  },
  {
@@ -25697,6 +26930,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -25731,6 +26967,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -25765,6 +27004,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -25800,6 +27042,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -25834,6 +27079,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -25869,6 +27117,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -25903,6 +27154,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -25937,6 +27191,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -25971,6 +27228,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -26005,6 +27265,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -26039,6 +27302,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -26073,6 +27339,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -26137,6 +27406,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26188,6 +27461,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26224,6 +27501,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26262,6 +27543,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26311,6 +27596,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26360,6 +27649,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26424,6 +27717,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26473,6 +27770,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26567,6 +27868,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26616,6 +27921,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26710,6 +28019,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26789,6 +28102,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2022/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -26857,6 +28174,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q101-ms-2.webp",
+   "exam-images/geography/2022/ordinary-q101-ms-3.webp"
   ]
  },
  {
@@ -26999,6 +28321,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q102-ms-2.webp",
+   "exam-images/geography/2022/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -27125,6 +28452,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -27193,6 +28524,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -27349,6 +28684,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -27506,6 +28845,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-ireland-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -27574,6 +28917,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -27703,6 +29050,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -27785,6 +29136,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -27867,6 +29222,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -28024,6 +29383,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -28090,6 +29453,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2022/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2022/ordinary-q112-ms-2.webp"
   ]
  },
  {
@@ -28139,6 +29506,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28189,6 +29560,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28238,6 +29613,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28287,6 +29666,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28338,6 +29721,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28406,6 +29793,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28485,6 +29876,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28567,6 +29962,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28646,6 +30045,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28725,6 +30128,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28804,6 +30211,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28886,6 +30297,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-partone-ms-1.webp",
+   "exam-images/geography/2023/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -28950,6 +30365,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q101-ms-1.webp",
+   "exam-images/geography/2023/higher-q101-ms-2.webp",
+   "exam-images/geography/2023/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -29106,6 +30526,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q102-ms-1.webp",
+   "exam-images/geography/2023/higher-q102-ms-2.webp",
+   "exam-images/geography/2023/higher-q102-ms-3.webp",
+   "exam-images/geography/2023/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -29261,6 +30687,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q103-ms-1.webp",
+   "exam-images/geography/2023/higher-q103-ms-2.webp",
+   "exam-images/geography/2023/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -29326,6 +30757,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q104-ms-1.webp",
+   "exam-images/geography/2023/higher-q104-ms-2.webp",
+   "exam-images/geography/2023/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -29481,6 +30917,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q105-ms-1.webp",
+   "exam-images/geography/2023/higher-q105-ms-2.webp",
+   "exam-images/geography/2023/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -29620,6 +31061,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q106-ms-1.webp",
+   "exam-images/geography/2023/higher-q106-ms-2.webp",
+   "exam-images/geography/2023/higher-q106-ms-3.webp"
   ]
  },
  {
@@ -29684,6 +31130,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q107-ms-1.webp",
+   "exam-images/geography/2023/higher-q107-ms-2.webp",
+   "exam-images/geography/2023/higher-q107-ms-3.webp"
   ]
  },
  {
@@ -29838,6 +31289,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q108-ms-1.webp",
+   "exam-images/geography/2023/higher-q108-ms-2.webp",
+   "exam-images/geography/2023/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -29917,6 +31373,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q109-ms-1.webp",
+   "exam-images/geography/2023/higher-q109-ms-2.webp",
+   "exam-images/geography/2023/higher-q109-ms-3.webp"
   ]
  },
  {
@@ -29981,6 +31442,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q110-ms-1.webp",
+   "exam-images/geography/2023/higher-q110-ms-2.webp",
+   "exam-images/geography/2023/higher-q110-ms-3.webp"
   ]
  },
  {
@@ -30060,6 +31526,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q111-ms-1.webp",
+   "exam-images/geography/2023/higher-q111-ms-2.webp",
+   "exam-images/geography/2023/higher-q111-ms-3.webp"
   ]
  },
  {
@@ -30214,6 +31685,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q112-ms-1.webp",
+   "exam-images/geography/2023/higher-q112-ms-2.webp",
+   "exam-images/geography/2023/higher-q112-ms-3.webp"
   ]
  },
  {
@@ -30248,6 +31724,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -30282,6 +31761,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -30316,6 +31798,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -30351,6 +31836,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -30386,6 +31874,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -30421,6 +31912,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -30455,6 +31949,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -30489,6 +31986,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -30523,6 +32023,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -30558,6 +32061,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -30593,6 +32099,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -30628,6 +32137,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -30677,6 +32189,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -30726,6 +32243,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -30775,6 +32297,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -30812,6 +32339,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -30849,6 +32381,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -30913,6 +32450,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -30962,6 +32504,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -31011,6 +32558,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -31105,6 +32657,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -31154,6 +32711,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -31248,6 +32810,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -31342,6 +32909,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2023/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -31409,6 +32981,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q101-ms-2.webp"
   ]
  },
  {
@@ -31477,6 +33053,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q102-ms-2.webp"
   ]
  },
  {
@@ -31546,6 +33126,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q103-ms-2.webp",
+   "exam-images/geography/2023/ordinary-q103-ms-3.webp"
   ]
  },
  {
@@ -31612,6 +33197,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -31681,6 +33270,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -31749,6 +33342,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -31817,6 +33414,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -31883,6 +33484,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -31952,6 +33557,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -32020,6 +33629,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -32089,6 +33702,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -32156,6 +33773,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2023/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2023/ordinary-q112-ms-2.webp"
   ]
  },
  {
@@ -32190,6 +33811,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32239,6 +33864,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32303,6 +33932,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32367,6 +34000,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32416,6 +34053,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32469,6 +34110,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32548,6 +34193,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32582,6 +34231,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32661,6 +34314,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32740,6 +34397,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32819,6 +34480,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32853,6 +34518,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-partone-ms-1.webp",
+   "exam-images/geography/2024/higher-partone-ms-2.webp"
   ]
  },
  {
@@ -32917,6 +34586,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q101-ms-1.webp",
+   "exam-images/geography/2024/higher-q101-ms-2.webp",
+   "exam-images/geography/2024/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -33056,6 +34730,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q102-ms-1.webp",
+   "exam-images/geography/2024/higher-q102-ms-2.webp",
+   "exam-images/geography/2024/higher-q102-ms-3.webp",
+   "exam-images/geography/2024/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -33195,6 +34875,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q103-ms-1.webp",
+   "exam-images/geography/2024/higher-q103-ms-2.webp",
+   "exam-images/geography/2024/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -33259,6 +34944,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q104-ms-1.webp",
+   "exam-images/geography/2024/higher-q104-ms-2.webp",
+   "exam-images/geography/2024/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -33370,6 +35060,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q105-ms-1.webp",
+   "exam-images/geography/2024/higher-q105-ms-2.webp",
+   "exam-images/geography/2024/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -33509,6 +35204,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q106-ms-1.webp",
+   "exam-images/geography/2024/higher-q106-ms-2.webp",
+   "exam-images/geography/2024/higher-q106-ms-3.webp"
   ]
  },
  {
@@ -33573,6 +35273,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q107-ms-1.webp",
+   "exam-images/geography/2024/higher-q107-ms-2.webp",
+   "exam-images/geography/2024/higher-q107-ms-3.webp"
   ]
  },
  {
@@ -33727,6 +35432,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q108-ms-1.webp",
+   "exam-images/geography/2024/higher-q108-ms-2.webp",
+   "exam-images/geography/2024/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -33807,6 +35517,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-globalisation-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q109-ms-1.webp",
+   "exam-images/geography/2024/higher-q109-ms-2.webp",
+   "exam-images/geography/2024/higher-q109-ms-3.webp"
   ]
  },
  {
@@ -33886,6 +35601,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q110-ms-1.webp",
+   "exam-images/geography/2024/higher-q110-ms-2.webp",
+   "exam-images/geography/2024/higher-q110-ms-3.webp"
   ]
  },
  {
@@ -34040,6 +35760,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s8"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q111-ms-1.webp",
+   "exam-images/geography/2024/higher-q111-ms-2.webp",
+   "exam-images/geography/2024/higher-q111-ms-3.webp"
   ]
  },
  {
@@ -34104,6 +35829,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q112-ms-1.webp",
+   "exam-images/geography/2024/higher-q112-ms-2.webp",
+   "exam-images/geography/2024/higher-q112-ms-3.webp"
   ]
  },
  {
@@ -34138,6 +35868,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -34172,6 +35905,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -34206,6 +35942,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -34241,6 +35980,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -34275,6 +36017,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -34309,6 +36054,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -34343,6 +36091,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -34378,6 +36129,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -34412,6 +36166,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -34446,6 +36203,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -34480,6 +36240,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -34515,6 +36278,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -34565,6 +36331,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -34629,6 +36400,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -34678,6 +36454,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -34729,6 +36510,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -34767,6 +36553,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -34816,6 +36607,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -34880,6 +36676,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -34974,6 +36775,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -35023,6 +36829,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -35057,6 +36868,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -35151,6 +36967,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -35246,6 +37067,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-2.webp",
+   "exam-images/geography/2024/ordinary-partone-ms-3.webp"
   ]
  },
  {
@@ -35311,6 +37137,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q101-ms-2.webp"
   ]
  },
  {
@@ -35467,6 +37297,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q102-ms-2.webp",
+   "exam-images/geography/2024/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -35595,6 +37430,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -35661,6 +37500,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -35818,6 +37661,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -35960,6 +37807,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -36027,6 +37878,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -36183,6 +38038,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -36264,6 +38123,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -36329,6 +38192,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -36409,6 +38276,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -36551,6 +38422,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2024/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2024/ordinary-q112-ms-2.webp"
   ]
  },
  {
@@ -36630,6 +38505,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -36694,6 +38572,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -36758,6 +38639,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -36807,6 +38691,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -36856,6 +38743,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -36893,6 +38783,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -36972,6 +38865,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -37051,6 +38947,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -37130,6 +39029,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -37209,6 +39111,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -37288,6 +39193,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -37367,6 +39275,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -37431,6 +39342,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q101-ms-1.webp",
+   "exam-images/geography/2025/higher-q101-ms-2.webp",
+   "exam-images/geography/2025/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -37573,6 +39489,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q102-ms-1.webp",
+   "exam-images/geography/2025/higher-q102-ms-2.webp",
+   "exam-images/geography/2025/higher-q102-ms-3.webp",
+   "exam-images/geography/2025/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -37667,6 +39589,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q103-ms-1.webp",
+   "exam-images/geography/2025/higher-q103-ms-2.webp",
+   "exam-images/geography/2025/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -37733,6 +39660,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q104-ms-1.webp",
+   "exam-images/geography/2025/higher-q104-ms-2.webp",
+   "exam-images/geography/2025/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -37892,6 +39824,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q105-ms-1.webp",
+   "exam-images/geography/2025/higher-q105-ms-2.webp",
+   "exam-images/geography/2025/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -38034,6 +39971,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q106-ms-1.webp",
+   "exam-images/geography/2025/higher-q106-ms-2.webp",
+   "exam-images/geography/2025/higher-q106-ms-3.webp"
   ]
  },
  {
@@ -38100,6 +40042,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q107-ms-1.webp",
+   "exam-images/geography/2025/higher-q107-ms-2.webp",
+   "exam-images/geography/2025/higher-q107-ms-3.webp"
   ]
  },
  {
@@ -38256,6 +40203,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q108-ms-1.webp",
+   "exam-images/geography/2025/higher-q108-ms-2.webp",
+   "exam-images/geography/2025/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -38337,6 +40289,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q109-ms-1.webp",
+   "exam-images/geography/2025/higher-q109-ms-2.webp",
+   "exam-images/geography/2025/higher-q109-ms-3.webp",
+   "exam-images/geography/2025/higher-q109-ms-4.webp"
   ]
  },
  {
@@ -38403,6 +40361,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q110-ms-1.webp",
+   "exam-images/geography/2025/higher-q110-ms-2.webp",
+   "exam-images/geography/2025/higher-q110-ms-3.webp"
   ]
  },
  {
@@ -38544,6 +40507,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q111-ms-1.webp",
+   "exam-images/geography/2025/higher-q111-ms-2.webp",
+   "exam-images/geography/2025/higher-q111-ms-3.webp",
+   "exam-images/geography/2025/higher-q111-ms-4.webp"
   ]
  },
  {
@@ -38626,6 +40595,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q112-ms-1.webp",
+   "exam-images/geography/2025/higher-q112-ms-2.webp",
+   "exam-images/geography/2025/higher-q112-ms-3.webp",
+   "exam-images/geography/2025/higher-q112-ms-4.webp"
   ]
  },
  {
@@ -38660,6 +40635,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -38694,6 +40672,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -38728,6 +40709,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -38763,6 +40747,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -38798,6 +40785,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -38833,6 +40823,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -38867,6 +40860,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -38902,6 +40898,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -38936,6 +40935,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -38970,6 +40972,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -39004,6 +41009,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -39038,6 +41046,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -39074,6 +41085,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39138,6 +41153,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39189,6 +41208,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39238,6 +41261,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39287,6 +41314,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39351,6 +41382,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39445,6 +41480,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39483,6 +41522,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39578,6 +41621,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39627,6 +41674,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39721,6 +41772,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39771,6 +41826,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2025/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -39836,6 +41895,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q101-ms-2.webp",
+   "exam-images/geography/2025/ordinary-q101-ms-3.webp"
   ]
  },
  {
@@ -39961,6 +42025,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q102-ms-2.webp",
+   "exam-images/geography/2025/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -40074,6 +42143,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q103-ms-2.webp",
+   "exam-images/geography/2025/ordinary-q103-ms-3.webp"
   ]
  },
  {
@@ -40140,6 +42214,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -40265,6 +42343,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -40390,6 +42472,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q106-ms-2.webp",
+   "exam-images/geography/2025/ordinary-q106-ms-3.webp"
   ]
  },
  {
@@ -40456,6 +42543,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -40584,6 +42675,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-development-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q108-ms-2.webp",
+   "exam-images/geography/2025/ordinary-q108-ms-3.webp"
   ]
  },
  {
@@ -40665,6 +42761,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -40732,6 +42832,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -40857,6 +42961,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -40938,6 +43046,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2025/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2025/ordinary-q112-ms-2.webp",
+   "exam-images/geography/2025/ordinary-q112-ms-3.webp"
   ]
  },
  {
@@ -40972,6 +43085,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41037,6 +43153,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41086,6 +43205,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-glaciation-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41150,6 +43272,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41215,6 +43340,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41270,6 +43398,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41349,6 +43480,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41428,6 +43562,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41507,6 +43644,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41586,6 +43726,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41665,6 +43808,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41744,6 +43890,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-graph-skills-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-partone-ms-1.webp"
   ]
  },
  {
@@ -41808,6 +43957,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q101-ms-1.webp",
+   "exam-images/geography/2026/higher-q101-ms-2.webp",
+   "exam-images/geography/2026/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -41947,6 +44101,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q102-ms-1.webp",
+   "exam-images/geography/2026/higher-q102-ms-2.webp",
+   "exam-images/geography/2026/higher-q102-ms-3.webp",
+   "exam-images/geography/2026/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -42071,6 +44231,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q103-ms-1.webp",
+   "exam-images/geography/2026/higher-q103-ms-2.webp",
+   "exam-images/geography/2026/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -42136,6 +44301,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q104-ms-1.webp",
+   "exam-images/geography/2026/higher-q104-ms-2.webp",
+   "exam-images/geography/2026/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -42277,6 +44447,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-european-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q105-ms-1.webp",
+   "exam-images/geography/2026/higher-q105-ms-2.webp",
+   "exam-images/geography/2026/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -42416,6 +44591,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-continental-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q106-ms-1.webp",
+   "exam-images/geography/2026/higher-q106-ms-2.webp",
+   "exam-images/geography/2026/higher-q106-ms-3.webp"
   ]
  },
  {
@@ -42480,6 +44660,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q107-ms-1.webp",
+   "exam-images/geography/2026/higher-q107-ms-2.webp",
+   "exam-images/geography/2026/higher-q107-ms-3.webp"
   ]
  },
  {
@@ -42619,6 +44804,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q108-ms-1.webp",
+   "exam-images/geography/2026/higher-q108-ms-2.webp",
+   "exam-images/geography/2026/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -42698,6 +44888,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q109-ms-1.webp",
+   "exam-images/geography/2026/higher-q109-ms-2.webp",
+   "exam-images/geography/2026/higher-q109-ms-3.webp"
   ]
  },
  {
@@ -42777,6 +44972,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q110-ms-1.webp",
+   "exam-images/geography/2026/higher-q110-ms-2.webp",
+   "exam-images/geography/2026/higher-q110-ms-3.webp"
   ]
  },
  {
@@ -42916,6 +45116,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s7"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q111-ms-1.webp",
+   "exam-images/geography/2026/higher-q111-ms-2.webp",
+   "exam-images/geography/2026/higher-q111-ms-3.webp"
   ]
  },
  {
@@ -42980,6 +45185,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q112-ms-1.webp",
+   "exam-images/geography/2026/higher-q112-ms-2.webp",
+   "exam-images/geography/2026/higher-q112-ms-3.webp"
   ]
  },
  {
@@ -43014,6 +45224,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q113-ms-1.webp"
   ]
  },
  {
@@ -43048,6 +45261,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-global-interdependence-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q114-ms-1.webp"
   ]
  },
  {
@@ -43083,6 +45299,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-globalisation-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q115-ms-1.webp"
   ]
  },
  {
@@ -43118,6 +45337,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q116-ms-1.webp"
   ]
  },
  {
@@ -43152,6 +45374,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q117-ms-1.webp"
   ]
  },
  {
@@ -43186,6 +45411,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-geoecology-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q118-ms-1.webp"
   ]
  },
  {
@@ -43220,6 +45448,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q119-ms-1.webp"
   ]
  },
  {
@@ -43254,6 +45485,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q120-ms-1.webp"
   ]
  },
  {
@@ -43288,6 +45522,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-culture-identity-s6"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q121-ms-1.webp"
   ]
  },
  {
@@ -43323,6 +45560,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q122-ms-1.webp"
   ]
  },
  {
@@ -43357,6 +45597,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q123-ms-1.webp"
   ]
  },
  {
@@ -43391,6 +45634,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-option-atmosphere-ocean-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/higher-q124-ms-1.webp"
   ]
  },
  {
@@ -43440,6 +45686,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-plate-tectonics-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43519,6 +45769,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43568,6 +45822,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-sea-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43617,6 +45875,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43666,6 +45928,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43715,6 +45981,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43779,6 +46049,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-mapwork-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43873,6 +46147,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-aerial-photographs-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43911,6 +46189,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -43960,6 +46242,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -44054,6 +46340,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-activities-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -44148,6 +46438,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-weather-climate-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-partone-ms-1.webp",
+   "exam-images/geography/2026/ordinary-partone-ms-2.webp"
   ]
  },
  {
@@ -44214,6 +46508,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-volcanoes-earthquakes-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q101-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q101-ms-2.webp"
   ]
  },
  {
@@ -44281,6 +46579,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rocks-weathering-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q102-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q102-ms-2.webp"
   ]
  },
  {
@@ -44346,6 +46648,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-rivers-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q103-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -44412,6 +46718,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q104-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q104-ms-2.webp"
   ]
  },
  {
@@ -44478,6 +46788,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-region-concept-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q105-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q105-ms-2.webp"
   ]
  },
  {
@@ -44546,6 +46860,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q106-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q106-ms-2.webp"
   ]
  },
  {
@@ -44612,6 +46930,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-eu-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q107-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q107-ms-2.webp"
   ]
  },
  {
@@ -44679,6 +47001,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q108-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q108-ms-2.webp"
   ]
  },
  {
@@ -44746,6 +47072,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-economic-environment-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q109-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q109-ms-2.webp"
   ]
  },
  {
@@ -44811,6 +47141,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q110-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q110-ms-2.webp"
   ]
  },
  {
@@ -44879,6 +47213,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-urban-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q111-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q111-ms-2.webp"
   ]
  },
  {
@@ -44945,6 +47283,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "geo-population-migration-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/geography/2026/ordinary-q112-ms-1.webp",
+   "exam-images/geography/2026/ordinary-q112-ms-2.webp"
   ]
  }
 ]

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Modelling DNA replication and information flow | Leaving Cert Biology Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Modelling DNA replication and information flow. The ribosome works from an mRNA copy of a gene rather than from the DNA itself…" />
+<meta name="description" content="Leaving Cert Biology notes: Modelling DNA replication and information flow. Before a cell divides it must copy all of its DNA, a process called replication…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/dna-replication-protein-synthesis-and-mutations/modelling-dna-replication-and-information-flow/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/dna-replication-protein-synthesis-and-mutations/modelling-dna-replication-and-information-flow/" />
 <meta property="og:title" content="Modelling DNA replication and information flow | Leaving Cert Biology Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Modelling DNA replication and information flow. The ribosome works from an mRNA copy of a gene rather than from the DNA itself…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Modelling DNA replication and information flow. Before a cell divides it must copy all of its DNA, a process called replication…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/dna-replication-protein-synthesis-and-mutations/modelling-dna-replication-and-information-flow/#notes",
    "name": "Modelling DNA replication and information flow: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Modelling DNA replication and information flow. The ribosome works from an mRNA copy of a gene rather than from the DNA itself…",
+   "description": "Leaving Cert Biology notes: Modelling DNA replication and information flow. Before a cell divides it must copy all of its DNA, a process called replication…",
    "url": "https://barebones.ie/leaving-cert-biology/dna-replication-protein-synthesis-and-mutations/modelling-dna-replication-and-information-flow/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -83,16 +83,20 @@
     "name": "Modelling DNA replication and information flow"
    },
    "teaches": [
+    "Where and when DNA replicates (Higher Level only)",
     "How DNA replicates: the model step by step (Higher Level only)",
-    "Semi-conservative replication and the Meselson–Stahl evidence (Higher Level only)",
+    "Three possible models, and semi-conservative replication (Higher Level only)",
+    "The Meselson–Stahl experiment (Higher Level only)",
     "Using the model to predict and count (Higher Level only)",
-    "The flow of genetic information (Higher Level only)"
+    "Counting generations and building a physical model (Higher Level only)",
+    "The flow of genetic information from DNA to protein (Higher Level only)",
+    "Why mRNA is used, and the exception to the flow (Higher Level only)"
    ],
    "keywords": "Semi-conservative replication, Conservative replication, Dispersive replication, Meselson–Stahl experiment, DNA helicase, Replication fork, DNA polymerase, Proofreading, Central dogma, Transcription, Translation, Reverse transcriptase",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/dna-replication-protein-synthesis-and-mutations/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -131,42 +135,53 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · DNA Replication, Protein Synthesis and Mutations</span>Modelling DNA replication and information flow</h1>
-        <p class="np-meta">4 sections · 12 key terms · Syllabus 2.3.4</p>
+        <p class="np-meta">8 sections · 12 key terms · Syllabus 2.3.4</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#how-dna-replicates-the-model-step-by-step-higher">How DNA replicates: the model step by step (Higher Level only)</a></li><li><a href="#semi-conservative-replication-and-the-meselson">Semi-conservative replication and the Meselson–Stahl evidence (Higher Level only)</a></li><li><a href="#using-the-model-to-predict-and-count-higher-level">Using the model to predict and count (Higher Level only)</a></li><li><a href="#the-flow-of-genetic-information-higher-level-only">The flow of genetic information (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#where-and-when-dna-replicates-higher-level-only">Where and when DNA replicates (Higher Level only)</a></li><li><a href="#how-dna-replicates-the-model-step-by-step-higher">How DNA replicates: the model step by step (Higher Level only)</a></li><li><a href="#three-possible-models-and-semi-conservative">Three possible models, and semi-conservative replication (Higher Level only)</a></li><li><a href="#the-meselson-stahl-experiment-higher-level-only">The Meselson–Stahl experiment (Higher Level only)</a></li><li><a href="#using-the-model-to-predict-and-count-higher-level">Using the model to predict and count (Higher Level only)</a></li><li><a href="#counting-generations-and-building-a-physical">Counting generations and building a physical model (Higher Level only)</a></li><li><a href="#the-flow-of-genetic-information-from-dna-to">The flow of genetic information from DNA to protein (Higher Level only)</a></li><li><a href="#why-mrna-is-used-and-the-exception-to-the-flow">Why mRNA is used, and the exception to the flow (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="where-and-when-dna-replicates-higher-level-only">
+      <h2>Where and when DNA replicates (Higher Level only)</h2>
+      <p class="np-lead">Before a cell divides it must copy all of its DNA, a process called replication, so that each new cell gets a complete set of genetic instructions. Knowing where, when and how fast this happens is the starting point for the model.</p>
+      <ul>
+        <li>Replication takes place in the nucleus (the compartment that holds the DNA) during the S phase of interphase, the stage of the cell cycle between divisions when the cell copies its DNA. There is more on this in The cell cycle.</li>
+        <li>In eukaryotes (cells with a nucleus) replication begins at many points along each chromosome at once, so the very long DNA molecules are copied quickly.</li>
+        <li>Bacteria start replication at one point on their circular chromosome, because their DNA is a single, much smaller loop.</li>
+        <li>Replication needs energy, which is supplied by ATP (the cell's energy-carrying molecule) and by the nucleotides themselves as they are added.</li>
+      </ul>
+    </section>
     <section class="np-block" id="how-dna-replicates-the-model-step-by-step-higher">
       <h2>How DNA replicates: the model step by step (Higher Level only)</h2>
+      <p class="np-lead">Replication uses each old strand of DNA as a pattern for a new one, and two key enzymes (proteins that speed up a chemical reaction) do the main jobs. Learn the stages in order and name the enzyme that does each job.</p>
       <ul>
-        <li>Replication takes place in the nucleus during the S phase of interphase (see “<a href="/leaving-cert-biology/cell-division-and-cancer/the-cell-cycle/">The cell cycle</a>”).</li>
-        <li>In eukaryotes replication begins at many points along each chromosome at once, so the very long molecules are copied quickly.</li>
-        <li>Bacteria start replication at one point on their circular chromosome.</li>
-        <li>1. DNA helicase unwinds the double helix and separates the two strands by breaking the hydrogen bonds between complementary bases, forming a Y-shaped replication fork.</li>
-        <li>2. Each exposed strand acts as a template.</li>
-        <li>2. Free DNA nucleotides, made in the cell and present in the nucleus, pair with the exposed bases by complementary base pairing (A–T, C–G).</li>
-        <li>3. DNA polymerase joins each new nucleotide to the growing strand, forming the sugar–phosphate backbone of the new strand.</li>
-        <li>3. DNA polymerase adds nucleotides only where they pair correctly with the template.</li>
-        <li>4. DNA polymerase proofreads each new base pair and removes and replaces most wrongly paired nucleotides; other repair enzymes correct many of the rest.</li>
-        <li>4. A mistake that is not corrected becomes a permanent change in the base sequence, a point mutation (see “<a href="/leaving-cert-biology/dna-replication-protein-synthesis-and-mutations/mutations/">Mutations</a>”).</li>
-        <li>5. Each new DNA molecule, made of one template strand plus its new complementary strand, twists into a double helix.</li>
-        <li>5. The two new molecules are identical to each other and to the original, and remain joined as two sister chromatids at a centromere until they separate at anaphase of mitosis.</li>
-        <li>Replication needs energy, supplied by ATP (see “<a href="/leaving-cert-biology/transfer-molecules/atp/">ATP</a>”) and by the nucleotides themselves as they are added.</li>
+        <li>1. The enzyme DNA helicase unwinds the double helix and separates the two strands by breaking the hydrogen bonds (the weak links) between complementary bases. This opens a Y-shaped replication fork where copying happens.</li>
+        <li>2. Each exposed strand acts as a template, a pattern to copy. Free DNA nucleotides, which are made in the cell and are present in the nucleus, pair with the exposed bases by complementary base pairing (A–T, C–G).</li>
+        <li>3. The enzyme DNA polymerase joins each new nucleotide to the growing strand, forming the sugar–phosphate backbone of the new strand. It adds nucleotides only where they pair correctly with the template, so the copy matches the original.</li>
+        <li>4. DNA polymerase also proofreads: it checks each new base pair and removes and replaces most wrongly paired nucleotides. Other repair enzymes correct many of the rest.</li>
+        <li>A mistake that is not corrected becomes a permanent change in the base sequence, a point mutation (a change to one base in the DNA). There is more on this in Mutations.</li>
+        <li>5. Each new DNA molecule, made of one template strand plus its new complementary strand, twists into a double helix. The two new molecules are identical to each other and to the original.</li>
+        <li>The two new molecules remain joined as two sister chromatids (identical copies of a chromosome) at a centromere, the narrow point where they are held together, until they separate at anaphase of mitosis.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a replication fork, labelled: parent (original) DNA double helix, DNA helicase at the fork, hydrogen bonds being broken, the two template strands, free nucleotides, DNA polymerase adding nucleotides, the new complementary strands, and the two daughter molecules, each with one old strand (dark) and one new strand (light).</li>
       </ul>
     </section>
-    <section class="np-block" id="semi-conservative-replication-and-the-meselson">
-      <h2>Semi-conservative replication and the Meselson–Stahl evidence (Higher Level only)</h2>
+    <section class="np-block" id="three-possible-models-and-semi-conservative">
+      <h2>Three possible models, and semi-conservative replication (Higher Level only)</h2>
+      <p class="np-lead">Once the base-pairing structure of DNA was known, there was more than one way the copying could work. Scientists had to decide between three models, and the one that proved correct is called semi-conservative.</p>
       <ul>
-        <li>Semi-conservative replication: each new DNA molecule contains one strand from the original molecule (conserved) and one newly made strand.</li>
-        <li>Watson and Crick predicted this in 1953 from the base-pairing model (see “<a href="/leaving-cert-biology/biological-reasoning/models/">Models</a>”).</li>
+        <li>Semi-conservative replication: each new DNA molecule contains one strand from the original molecule (conserved, meaning kept) and one newly made strand. This is why it is called half-conserving.</li>
+        <li>Watson and Crick predicted this in 1953 from the base-pairing model, because each strand can act as a template for its partner. There is more on this in Models.</li>
         <li>Conservative replication: the original double helix stays intact, and a completely new molecule is made.</li>
-        <li>Dispersive replication: each new molecule is a patchwork of old and new pieces in both strands.</li>
-        <li>The Meselson–Stahl experiment (Matthew Meselson and Franklin Stahl, 1958) tested the three models.</li>
-        <li>1. They grew the bacterium E. coli for many generations in a medium whose only nitrogen was the heavy isotope ¹⁵N, so all its DNA was “heavy”.</li>
-        <li>2. They moved the bacteria to a medium containing only normal, light ¹⁴N.</li>
+        <li>Dispersive replication: each new molecule is a patchwork of old and new pieces in both strands, so old and new DNA are mixed along each strand.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-meselson-stahl-experiment-higher-level-only">
+      <h2>The Meselson–Stahl experiment (Higher Level only)</h2>
+      <p class="np-lead">In 1958 Matthew Meselson and Franklin Stahl tested the three models by labelling DNA so that old and new strands could be told apart by their weight. Learn the method and the results, because you may be asked to interpret them.</p>
+      <ul>
+        <li>1. They grew the bacterium E. coli for many generations in a medium whose only nitrogen was the heavy isotope ¹⁵N (a heavier form of nitrogen), so all its DNA was “heavy”.</li>
+        <li>2. They moved the bacteria to a medium containing only normal, light ¹⁴N, so any new DNA strand would be built from light nitrogen.</li>
         <li>3. After each generation they extracted the DNA and spun it at high speed in a caesium chloride solution, which forms a density gradient, so DNA settles as a band at a level that matches its density.</li>
-        <li>Before the transfer there is one heavy band.</li>
+        <li>Before the transfer there is one heavy band, because all the DNA is made with ¹⁵N.</li>
         <li>After one generation there is one band of intermediate density, so conservative replication, which would give one heavy and one light band, is ruled out.</li>
-        <li>After two generations there are one intermediate band and one light band, of equal size, so dispersive replication, which would give a single band at every generation, becoming lighter, is ruled out.</li>
+        <li>After two generations there are one intermediate band and one light band, of equal size. This rules out dispersive replication, which would give a single band at every generation, becoming lighter each time.</li>
         <li>Only the semi-conservative model fits both results.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> three centrifuge tubes side by side (generation 0, 1, 2) showing band positions heavy; intermediate; intermediate and light; with a strand diagram under each showing heavy strands dark and light strands pale.</li>
       </ul>
@@ -174,37 +189,50 @@
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 12 flashcards on Modelling DNA replication and information flow are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="using-the-model-to-predict-and-count-higher-level">
       <h2>Using the model to predict and count (Higher Level only)</h2>
+      <p class="np-lead">The semi-conservative model is precise enough to make exact predictions about base sequences and numbers of nucleotides. Because A always pairs with T and C with G, you can work these out step by step.</p>
       <ul>
         <li>Predicting daughter molecules: given a parent molecule with strands ATGCCA and TACGGT, the strands separate.</li>
-        <li>ATGCCA is the template for a new TACGGT, and TACGGT is the template for a new ATGCCA.</li>
+        <li>ATGCCA is the template for a new TACGGT, and TACGGT is the template for a new ATGCCA, because each base can only pair with its partner.</li>
         <li>The two daughter molecules are identical to the parent, each with one old strand and one new strand.</li>
         <li>Counting nucleotides: copying a DNA molecule of 1,000 base pairs makes two new strands of 1,000 nucleotides each, so 2,000 free nucleotides are used.</li>
         <li>If 30% of the parent's bases are adenine, then 30% of the free nucleotides used are A and 30% are T.</li>
-        <li>The remaining free nucleotides are 20% C and 20% G, because A = T and C = G in double-stranded DNA (see “<a href="/leaving-cert-biology/dna-rna-and-the-genetic-code/nucleotides-dna-and-rna/">Nucleotides, DNA and RNA</a>”).</li>
-        <li>Generations: one DNA molecule replicated three times gives 2³ = 8 molecules.</li>
-        <li>In a Meselson–Stahl-type experiment only 2 of these 8 still contain an original heavy strand, because each original strand is kept whole and never broken up.</li>
-        <li>Physical model: build a short double strand from paper or plastic nucleotide pieces in four colours, one per base, that fit only their correct partners.</li>
-        <li>Separate the strands, add free pieces to each, and compare the two products with the original; use two shades for old and new pieces to show semi-conservation.</li>
-        <li>Strength of the physical model: it shows templates, base pairing and identical products.</li>
-        <li>Limitations of the physical model: it is flat and short, and does not show the helix, the enzymes, the energy needed, or the speed and accuracy of copying in cells (models in general are in “<a href="/leaving-cert-biology/biological-reasoning/models/">Models</a>”).</li>
+        <li>The remaining free nucleotides are 20% C and 20% G, because A = T and C = G in double-stranded DNA. There is more on this in Nucleotides, DNA and RNA.</li>
       </ul>
     </section>
-    <section class="np-block" id="the-flow-of-genetic-information-higher-level-only">
-      <h2>The flow of genetic information (Higher Level only)</h2>
-      <p class="np-lead">The ribosome works from an mRNA copy of a gene rather than from the DNA itself, for three reasons.</p>
+    <section class="np-block" id="counting-generations-and-building-a-physical">
+      <h2>Counting generations and building a physical model (Higher Level only)</h2>
+      <p class="np-lead">Two more skills use the model: working out how many molecules exist after several rounds of replication, and building a hands-on model to show how copying works. A good model also has limits that you should be able to name.</p>
       <ul>
-        <li>Genetic information flows from DNA to mRNA to protein: DNA → transcription → mRNA → translation → protein.</li>
-        <li>Replication copies DNA to DNA.</li>
+        <li>Generations: one DNA molecule replicated three times gives 2³ = 8 molecules, because the number of molecules doubles each time.</li>
+        <li>In a Meselson–Stahl-type experiment only 2 of these 8 still contain an original heavy strand, because each original strand is kept whole and never broken up.</li>
+        <li>Physical model: build a short double strand from paper or plastic nucleotide pieces in four colours, one per base, that fit only their correct partners.</li>
+        <li>Separate the strands, add free pieces to each, and compare the two products with the original. Use two shades for old and new pieces to show semi-conservation.</li>
+        <li>Strength of the physical model: it shows templates, base pairing and identical products.</li>
+        <li>Limitations of the physical model: it is flat and short, and does not show the helix, the enzymes, the energy needed, or the speed and accuracy of copying in cells. There is more on this in Models.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-flow-of-genetic-information-from-dna-to">
+      <h2>The flow of genetic information from DNA to protein (Higher Level only)</h2>
+      <p class="np-lead">A gene is a section of DNA that carries the instructions for one protein. The instructions are not used directly: they are first copied into a molecule of RNA, and that copy is then used to build the protein.</p>
+      <ul>
+        <li>Genetic information flows from DNA to mRNA to protein: DNA → transcription → mRNA → translation → protein. Replication, by contrast, copies DNA to DNA.</li>
         <li>Francis Crick called this one-way flow from nucleic acid to protein the “central dogma” of molecular biology.</li>
         <li>Transcription: in the nucleus, the base sequence of one gene is copied into a molecule of messenger RNA (mRNA), using one DNA strand as the template.</li>
-        <li>The mRNA leaves the nucleus through a nuclear pore and travels to a ribosome in the cytoplasm, either free or attached to rough endoplasmic reticulum; the DNA stays in the nucleus.</li>
-        <li>Translation: at the ribosome, the mRNA's codons are read, transfer RNA molecules bring the matching amino acids, and these are joined in the order set by the codons to make a specific polypeptide, which folds into a functional protein (steps and roles in “<a href="/leaving-cert-biology/dna-replication-protein-synthesis-and-mutations/transcription-and-translation/">Transcription and translation</a>”).</li>
+        <li>The mRNA leaves the nucleus through a nuclear pore (a small channel in the nuclear envelope) and travels to a ribosome in the cytoplasm, either free or attached to rough endoplasmic reticulum. The DNA stays in the nucleus.</li>
+        <li>Translation: at the ribosome (the structure that builds proteins), the mRNA's codons (groups of three bases) are read, and transfer RNA molecules bring the matching amino acids.</li>
+        <li>The amino acids are joined in the order set by the codons to make a specific polypeptide (a chain of amino acids), which folds into a functional protein. There is more on this in Transcription and translation.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a eukaryotic cell showing a gene on DNA in the nucleus → transcription → mRNA passing through a nuclear pore → ribosome in the cytoplasm → translation → polypeptide folding into a protein. Label: nucleus, DNA, gene, mRNA, nuclear pore, ribosome, tRNA bringing amino acid, polypeptide.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-mrna-is-used-and-the-exception-to-the-flow">
+      <h2>Why mRNA is used, and the exception to the flow (Higher Level only)</h2>
+      <p class="np-lead">The ribosome works from an mRNA copy of a gene rather than from the DNA itself, for three reasons. There is also one well-known exception to the usual direction of flow.</p>
+      <ul>
         <li>The DNA is kept safe in the nucleus and is not damaged by being used directly.</li>
         <li>Many mRNA copies can be made from one gene, and each is read by many ribosomes, so a lot of protein can be made quickly.</li>
         <li>mRNA is broken down after use, so the cell can switch protein production on and off.</li>
-        <li>Exception: retroviruses such as HIV carry RNA and use the enzyme reverse transcriptase to make DNA from their RNA, so information flows from RNA to DNA (detail in “<a href="/leaving-cert-biology/immunity/viruses-replication/">Viruses: replication</a>”).</li>
+        <li>Exception: retroviruses such as HIV carry RNA and use the enzyme reverse transcriptase to make DNA from their RNA, so information flows from RNA to DNA. There is more on this in Viruses: replication.</li>
         <li>Information never flows from protein back to nucleic acid.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a flow diagram of a eukaryotic cell showing a gene on DNA in the nucleus → transcription → mRNA passing through a nuclear pore → ribosome in the cytoplasm → translation → polypeptide folding into a protein. Label: nucleus, DNA, gene, mRNA, nuclear pore, ribosome, tRNA bringing amino acid, polypeptide.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

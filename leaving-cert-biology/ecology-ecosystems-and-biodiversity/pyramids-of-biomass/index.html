@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Pyramids of biomass Notes | barebones</title>
-<meta name="description" content="Leaving Cert Biology notes: Pyramids of biomass. Biomass is the total mass of living material, usually measured as dry mass (the mass after all water is…" />
+<meta name="description" content="Leaving Cert Biology notes: Pyramids of biomass. Counting organisms ignores how big they are. A pyramid of biomass fixes this by measuring how much living…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/pyramids-of-biomass/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/pyramids-of-biomass/" />
 <meta property="og:title" content="Leaving Cert Biology: Pyramids of biomass Notes | barebones" />
-<meta property="og:description" content="Leaving Cert Biology notes: Pyramids of biomass. Biomass is the total mass of living material, usually measured as dry mass (the mass after all water is…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Pyramids of biomass. Counting organisms ignores how big they are. A pyramid of biomass fixes this by measuring how much living…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/pyramids-of-biomass/#notes",
    "name": "Pyramids of biomass: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Pyramids of biomass. Biomass is the total mass of living material, usually measured as dry mass (the mass after all water is…",
+   "description": "Leaving Cert Biology notes: Pyramids of biomass. Counting organisms ignores how big they are. A pyramid of biomass fixes this by measuring how much living…",
    "url": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/pyramids-of-biomass/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -87,14 +87,15 @@
     "Measuring biomass (Higher Level only)",
     "Comparing the shapes for one food chain (Higher Level only)",
     "Inverted pyramids of biomass (Higher Level only)",
-    "Comparing pyramids of numbers and pyramids of biomass (Higher Level only)",
+    "Comparing pyramids of numbers and pyramids of biomass: similarities and what they measure (Higher Level only)",
+    "Comparing pyramids of numbers and pyramids of biomass: practical limits and judgement (Higher Level only)",
     "Worked example: a woodland food chain (sample data) (Higher Level only)"
    ],
    "keywords": "Biomass, Dry mass, Pyramid of biomass, Standing crop, Inverted pyramid of biomass",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -133,64 +134,81 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Ecology, Ecosystems and Biodiversity</span>Pyramids of biomass</h1>
-        <p class="np-meta">6 sections · 5 key terms · Syllabus 3.1.9</p>
+        <p class="np-meta">7 sections · 5 key terms · Syllabus 3.1.9</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-a-pyramid-of-biomass-is-higher-level-only">What a pyramid of biomass is (Higher Level only)</a></li><li><a href="#measuring-biomass-higher-level-only">Measuring biomass (Higher Level only)</a></li><li><a href="#comparing-the-shapes-for-one-food-chain-higher">Comparing the shapes for one food chain (Higher Level only)</a></li><li><a href="#inverted-pyramids-of-biomass-higher-level-only">Inverted pyramids of biomass (Higher Level only)</a></li><li><a href="#comparing-pyramids-of-numbers-and-pyramids-of">Comparing pyramids of numbers and pyramids of biomass (Higher Level only)</a></li><li><a href="#worked-example-a-woodland-food-chain-sample-data">Worked example: a woodland food chain (sample data) (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-a-pyramid-of-biomass-is-higher-level-only">What a pyramid of biomass is (Higher Level only)</a></li><li><a href="#measuring-biomass-higher-level-only">Measuring biomass (Higher Level only)</a></li><li><a href="#comparing-the-shapes-for-one-food-chain-higher">Comparing the shapes for one food chain (Higher Level only)</a></li><li><a href="#inverted-pyramids-of-biomass-higher-level-only">Inverted pyramids of biomass (Higher Level only)</a></li><li><a href="#comparing-pyramids-of-numbers-and-pyramids-of">Comparing pyramids of numbers and pyramids of biomass: similarities and what they measure (Higher Level only)</a></li><li><a href="#comparing-pyramids-of-numbers-and-pyramids-of-2">Comparing pyramids of numbers and pyramids of biomass: practical limits and judgement (Higher Level only)</a></li><li><a href="#worked-example-a-woodland-food-chain-sample-data">Worked example: a woodland food chain (sample data) (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="what-a-pyramid-of-biomass-is-higher-level-only">
       <h2>What a pyramid of biomass is (Higher Level only)</h2>
+      <p class="np-lead">Counting organisms ignores how big they are. A pyramid of biomass fixes this by measuring how much living material there is at each trophic level (feeding level) of a food chain. There is more on how energy and nutrients pass between levels in Energy and nutrient transfer.</p>
       <ul>
         <li>Biomass is the total mass of living material, usually measured as dry mass (the mass after all water is removed), in a given area or volume at a given time. It is measured in grams per square metre (g/m²) for land, or grams per cubic metre (g/m³) for water.</li>
-        <li>A pyramid of biomass shows the total dry mass of the organisms at each trophic level of a food chain or web, at one time, per unit area. Each level is a horizontal bar whose width is proportional to its biomass, with the producers at the base.</li>
+        <li>A pyramid of biomass shows the total dry mass of the organisms at each trophic level of a food chain or web, at one time, per unit area.</li>
+        <li>Each level is a horizontal bar whose width is proportional to its biomass, with the producers (organisms that make their own food) at the base.</li>
         <li>Dry mass is used because the water content of organisms varies greatly, e.g. lettuce leaves are mostly water and wood much less, and it changes from hour to hour. Fresh (wet) mass would therefore be misleading.</li>
-        <li>Pyramids of biomass are almost always upright, because biomass decreases at each trophic level. Only part of the food eaten becomes the consumer's body; the rest is respired (lost as CO₂ and water), egested or excreted (see “<a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/energy-and-nutrient-transfer/">Energy and nutrient transfer</a>”).</li>
+        <li>Pyramids of biomass are almost always upright, because biomass decreases at each trophic level. Only part of the food eaten becomes the consumer's body; the rest is respired (lost as CO₂ and water), egested (passed out as undigested faeces) or excreted (waste made by the body's own chemistry).</li>
       </ul>
     </section>
     <section class="np-block" id="measuring-biomass-higher-level-only">
       <h2>Measuring biomass (Higher Level only)</h2>
+      <p class="np-lead">Biomass cannot be read off an organism directly, because most of its fresh mass is water. It is measured by drying a sample until only the organic material is left.</p>
       <ul>
-        <li>1. Sample the organisms at each trophic level in a measured area, e.g. a quadrat.</li>
-        <li>2. Dry them in an oven at about 80–100 °C, which is below the temperature at which organic matter burns.</li>
+        <li>1. Sample the organisms at each trophic level in a measured area, e.g. a quadrat (a square frame of known size laid on the ground).</li>
+        <li>2. Dry them in an oven at about 80–100 °C, which is below the temperature at which organic matter burns, so the water is driven off but the organisms' tissue is not destroyed.</li>
         <li>3. Weigh them, return them to the oven and reweigh until the mass stays constant, which means all the water has gone.</li>
-        <li>4. Scale up to the whole area.</li>
+        <li>4. Scale up to the whole area, because the sample covers only a small part of it.</li>
         <li>Drying kills the organisms, so only small samples are taken, and the biomass of large organisms such as trees is estimated from their measurements.</li>
       </ul>
     </section>
     <section class="np-block" id="comparing-the-shapes-for-one-food-chain-higher">
       <h2>Comparing the shapes for one food chain (Higher Level only)</h2>
+      <p class="np-lead">Putting a pyramid of numbers beside a pyramid of biomass for the same food chain shows why the two can look so different. A pyramid of numbers counts individuals; a pyramid of biomass counts the mass of material.</p>
       <ul>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a pyramid of numbers and a pyramid of biomass for the same food chain, oak tree → caterpillars → blue tits → sparrowhawk, drawn side by side. The numbers pyramid has a narrow base for the one tree, while the biomass pyramid is upright, with the widest bar for the tree.</li>
+        <li>In the chain oak tree → caterpillars → blue tits → sparrowhawk, the oak is a single organism, so the numbers pyramid has a narrow base.</li>
+        <li>That one tree holds far more material than all the animals it supports, so the biomass pyramid is upright with the widest bar for the tree.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a pyramid of numbers beside a pyramid of biomass for oak tree → caterpillars → blue tits → sparrowhawk. The numbers pyramid has a narrow base for the one tree; the biomass pyramid is upright, with the widest bar for the tree.</li>
       </ul>
     </section>
-    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 5 flashcards on Pyramids of biomass are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="inverted-pyramids-of-biomass-higher-level-only">
       <h2>Inverted pyramids of biomass (Higher Level only)</h2>
+      <p class="np-lead">Pyramids of biomass are almost always upright, but not always. In some aquatic ecosystems the base can be narrower than the level above it, which is called an inverted pyramid.</p>
       <ul>
-        <li>In some aquatic ecosystems, at certain times, the biomass of the producers (phytoplankton) is smaller than that of the primary consumers (zooplankton) that eat them, so the pyramid is inverted at the base.</li>
-        <li>Reason: phytoplankton are tiny, reproduce very rapidly and are eaten almost as fast as they are produced. At any one moment the standing crop, the biomass present, is therefore small, even though over a year they produce far more biomass than the zooplankton. The pyramid measures the biomass present at one moment, not the rate at which it is produced.</li>
+        <li>In some aquatic ecosystems, at certain times, the biomass of the producers (phytoplankton, tiny floating photosynthetic organisms) is smaller than that of the primary consumers (zooplankton, tiny floating animals) that eat them, so the pyramid is inverted at the base.</li>
+        <li>Reason: phytoplankton are tiny, reproduce very rapidly and are eaten almost as fast as they are produced. At any one moment the standing crop, the biomass present, is therefore small, even though over a year they produce far more biomass than the zooplankton.</li>
+        <li>In other words, the pyramid measures the biomass present at one moment, not the rate at which it is produced. A small, fast-turning-over base can still support a larger mass of consumers.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> an inverted pyramid of biomass for phytoplankton → zooplankton, with the producer bar narrower than the primary consumer bar, labelled.</li>
       </ul>
     </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 5 flashcards on Pyramids of biomass are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="comparing-pyramids-of-numbers-and-pyramids-of">
-      <h2>Comparing pyramids of numbers and pyramids of biomass (Higher Level only)</h2>
+      <h2>Comparing pyramids of numbers and pyramids of biomass: similarities and what they measure (Higher Level only)</h2>
+      <p class="np-lead">Both pyramids are tools for studying how a food chain is built, so they share many features. They differ in what they count, and that decides which gives the truer picture.</p>
       <ul>
         <li>Similarities: both show the trophic levels of a food chain or web as stacked bars with the producers at the base. Both are usually upright, both are measured at one time and change with the seasons, and both rely on sampling.</li>
-        <li>Similarities: both are models that show why there are fewer, or less mass of, top consumers, and both usually leave out decomposers.</li>
+        <li>Similarities: both are models that show why there are fewer, or less mass of, top consumers, and both usually leave out decomposers (organisms that break down dead material).</li>
         <li>What is measured: the number of individuals for pyramids of numbers, against the total dry mass per unit area for pyramids of biomass.</li>
         <li>Size of organisms: pyramids of numbers ignore it, so one tree counts as one. Pyramids of biomass take it into account, so a large tree counts for its full mass. A biomass pyramid therefore gives a truer picture of how much food is available at each level.</li>
         <li>Shape: pyramids of numbers are often inverted or spindle-shaped where one large producer feeds many herbivores or where parasites are involved. Pyramids of biomass are almost always upright on land, including for tree-based chains and parasite chains, and are inverted only in some aquatic ecosystems at some times.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="comparing-pyramids-of-numbers-and-pyramids-of-2">
+      <h2>Comparing pyramids of numbers and pyramids of biomass: practical limits and judgement (Higher Level only)</h2>
+      <p class="np-lead">Neither pyramid is perfect. The practical difficulties, and the things neither shows, decide which one is more useful for a given study of an ecosystem.</p>
+      <ul>
         <li>Ease of collecting data: counting is quicker and does not harm the organisms, for pyramids of numbers. Drying and weighing is slow and destructive, so it needs small samples, and large organisms must be estimated, for pyramids of biomass.</li>
         <li>Drawing to scale: very large differences in numbers, e.g. millions of grass plants and one fox, make pyramids of numbers hard to draw to scale. Biomass values are usually less extreme, so pyramids of biomass are easier to draw to scale.</li>
         <li>What neither shows well is the rate of production over time. Biomass shows only the standing crop, so short-lived, fast-reproducing organisms are under-represented.</li>
         <li>What neither shows well is the energy content. A gram of fat contains about twice the energy of a gram of carbohydrate or protein, so equal biomass does not mean equal energy.</li>
-        <li>Judgement: pyramids of numbers are useful for a quick, non-destructive survey of feeding relationships, especially where the organisms are similar in size. Pyramids of biomass better show the amount of material passing up a food chain and the effect of energy loss, so they are more useful for comparing ecosystems. A pyramid of energy, which shows the energy flowing through each level over a period of time and is never inverted, overcomes the limitations of both.</li>
+        <li>Judgement: pyramids of numbers are useful for a quick, non-destructive survey of feeding relationships, especially where the organisms are similar in size. Pyramids of biomass better show the amount of material passing up a food chain and the effect of energy loss, so they are more useful for comparing ecosystems.</li>
+        <li>A pyramid of energy, which shows the energy flowing through each level over a period of time and is never inverted, overcomes the limitations of both.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-a-woodland-food-chain-sample-data">
       <h2>Worked example: a woodland food chain (sample data) (Higher Level only)</h2>
+      <p class="np-lead">Working through numbers shows how the same food chain gives two different pyramids. The data below are invented for practice, with three trophic levels in one area.</p>
       <ul>
         <li>Sample data (invented for practice) for a woodland food chain in one area: oak trees 1 (total dry biomass 2 000 kg); caterpillars 5 000 (total dry biomass 0.5 kg); blue tits 4 (total dry biomass 0.02 kg).</li>
-        <li>Pyramid of numbers: narrow base (1), very wide caterpillar bar (5 000), narrow top (4), so the pyramid is spindle-shaped.</li>
-        <li>Pyramid of biomass: upright, decreasing from 2 000 kg to 0.5 kg to 0.02 kg (not to scale).</li>
+        <li>Pyramid of numbers: narrow base (1), very wide caterpillar bar (5 000), narrow top (4), so the pyramid is spindle-shaped, wide in the middle and narrow at both ends.</li>
+        <li>Pyramid of biomass: upright, decreasing from 2 000 kg to 0.5 kg to 0.02 kg (not to scale, because the values differ too much to draw accurately).</li>
         <li>Interpretation: the tree is one organism but contains far more material than all the caterpillars, so the pyramid of biomass shows the food available at each level correctly.</li>
       </ul>
     </section>
@@ -233,7 +251,7 @@
           <li><a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/the-niche/">The niche</a></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>5 flashcards</strong> for this section and <strong>25 past exam questions</strong> for the chapter.</p>
+          <p><strong>5 flashcards</strong> for this section and <strong>26 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -246,7 +264,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill Ecology, Ecosystems and Biodiversity.</h2>
-        <p>Reading is step one. In the app, Ecology, Ecosystems and Biodiversity becomes 111 flashcards and 25 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, Ecology, Ecosystems and Biodiversity becomes 111 flashcards and 26 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

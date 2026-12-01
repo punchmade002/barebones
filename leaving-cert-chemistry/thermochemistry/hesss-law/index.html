@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Chemistry: Thermochemistry – Hess's law Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Thermochemistry – Hess's law. Hess's law: if a reaction takes place in a number of stages, the total enthalpy change for the…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Thermochemistry – Hess's law. Some enthalpy changes (ΔH, the heat energy taken in or given out by a reaction) can't be…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/thermochemistry/hesss-law/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/thermochemistry/hesss-law/" />
 <meta property="og:title" content="Leaving Cert Chemistry: Thermochemistry – Hess's law Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Thermochemistry – Hess's law. Hess's law: if a reaction takes place in a number of stages, the total enthalpy change for the…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Thermochemistry – Hess's law. Some enthalpy changes (ΔH, the heat energy taken in or given out by a reaction) can't be…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/thermochemistry/hesss-law/#notes",
    "name": "Thermochemistry – Hess's law: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Thermochemistry – Hess's law. Hess's law: if a reaction takes place in a number of stages, the total enthalpy change for the…",
+   "description": "Leaving Cert Chemistry notes: Thermochemistry – Hess's law. Some enthalpy changes (ΔH, the heat energy taken in or given out by a reaction) can't be…",
    "url": "https://barebones.ie/leaving-cert-chemistry/thermochemistry/hesss-law/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -97,7 +97,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/thermochemistry/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -141,32 +141,35 @@
       <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#hesss-law-higher-level-only">Hess's law (Higher Level only)</a></li><li><a href="#energy-cycles-higher-level-only">Energy cycles (Higher Level only)</a></li><li><a href="#rules-for-combining-equations-higher-level-only">Rules for combining equations (Higher Level only)</a></li><li><a href="#heats-of-formation-higher-level-only">Heats of formation (Higher Level only)</a></li><li><a href="#worked-problem-1-heat-of-formation-of-methane">Worked problem 1: heat of formation of methane (Higher Level only)</a></li><li><a href="#worked-problem-2-heat-of-combustion-of-ethanol">Worked problem 2: heat of combustion of ethanol (Higher Level only)</a></li><li><a href="#worked-problem-3-heat-of-combustion-of-propane">Worked problem 3: heat of combustion of propane (Higher Level only)</a></li><li><a href="#worked-problem-4-heat-of-formation-of-ethyne">Worked problem 4: heat of formation of ethyne (Higher Level only)</a></li><li><a href="#worked-problem-5-combining-equations-higher-level">Worked problem 5: combining equations (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="hesss-law-higher-level-only">
       <h2>Hess's law (Higher Level only)</h2>
+      <p class="np-lead">Some enthalpy changes (ΔH, the heat energy taken in or given out by a reaction) can't be measured directly. Hess's law gets round this by letting us work them out from reactions that can be measured.</p>
       <ul>
         <li>Hess's law: if a reaction takes place in a number of stages, the total enthalpy change for the stages is equal to the enthalpy change if the reaction takes place in one stage.</li>
-        <li>So ΔH depends only on the initial and final states, not on the route taken.</li>
-        <li>It follows from the law of conservation of energy: if two routes between the same reactants and products had different ΔH values, energy could be created by going one way and returning the other.</li>
-        <li>It lets us calculate ΔH for reactions that can't be measured directly, e.g. the formation of methane from carbon and hydrogen, or of carbon monoxide (burning carbon in limited oxygen always gives some CO₂ too).</li>
+        <li>In other words, ΔH depends only on the initial and final states (the reactants you start with and the products you end with), not on the route taken between them.</li>
+        <li>It follows from the law of conservation of energy (energy can't be created or destroyed). If two routes between the same reactants and products had different ΔH values, energy could be created by going one way and returning the other.</li>
+        <li>It lets us calculate ΔH for reactions that can't be measured directly, e.g. the formation of methane from carbon and hydrogen, or of carbon monoxide.</li>
+        <li>Carbon monoxide can't be measured directly because burning carbon in limited oxygen always gives some CO₂ too, so the heat measured would not belong to one reaction only.</li>
         <li>Germain Henri Hess (1802–1850), a Swiss-born chemist who worked in St Petersburg, published the law in 1840.</li>
       </ul>
     </section>
     <section class="np-block" id="energy-cycles-higher-level-only">
       <h2>Energy cycles (Higher Level only)</h2>
+      <p class="np-lead">Hess's law can be drawn as a diagram. An energy cycle puts the unknown ΔH on one side and a route of known ΔH values on the other, so the unknown can be found by adding.</p>
       <ul>
         <li>An energy cycle (Hess cycle) shows the direct route from reactants to products and an indirect route through intermediate substances, with ΔH on each arrow.</li>
-        <li>ΔH for the direct route equals the sum of ΔH along the indirect route.</li>
-        <li>When going along an arrow in the opposite direction, change the sign of its ΔH.</li>
-        <li>Methane cycle: the top arrow is C(s) + 2H₂(g) → CH₄(g) (ΔH = ?); both sides lead down to the combustion products CO₂(g) + 2H₂O(l) (+ O₂).</li>
-        <li>From the elements to the combustion products: ΔH = ΔHc(C) + 2ΔHc(H₂).</li>
-        <li>From methane to the combustion products: ΔH = ΔHc(CH₄).</li>
+        <li>ΔH for the direct route equals the sum of ΔH along the indirect route, because both routes start and end at the same place.</li>
+        <li>When going along an arrow in the opposite direction, change the sign of its ΔH, because the reverse of a reaction has the opposite enthalpy change.</li>
+        <li>Methane cycle: the top arrow is C(s) + 2H₂(g) → CH₄(g) (ΔH = ?), the unknown heat of formation (the ΔH for making a compound from its elements). Both sides lead down to the combustion products CO₂(g) + 2H₂O(l) (+ O₂).</li>
+        <li>From the elements to the combustion products: ΔH = ΔHc(C) + 2ΔHc(H₂). ΔHc is the heat of combustion (the ΔH for burning one mole of a substance in oxygen). From methane to the combustion products: ΔH = ΔHc(CH₄).</li>
         <li>So ΔHf(CH₄) = ΔHc(C) + 2ΔHc(H₂) − ΔHc(CH₄).</li>
-        <li>The same cycle can be modelled as an enthalpy level diagram, with the elements, the compound and the combustion products at different levels and arrows between them.</li>
+        <li>The same cycle can be modelled as an enthalpy level diagram (a diagram where higher means more enthalpy), with the elements, the compound and the combustion products at different levels and arrows between them.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> the triangular Hess cycle for methane with all three arrows labelled with their ΔH values, and the same information as an enthalpy level diagram.</li>
       </ul>
     </section>
     <section class="np-block" id="rules-for-combining-equations-higher-level-only">
       <h2>Rules for combining equations (Higher Level only)</h2>
+      <p class="np-lead">Instead of a diagram, you can work with the equations themselves. You adjust the given equations until they add up to the one you want, and adjust their ΔH values in the same way.</p>
       <ul>
-        <li>Write the target equation first.</li>
+        <li>Write the target equation first, so you know what the final answer must look like.</li>
         <li>Rearrange the given equations so that each substance in the target ends up on the correct side in the correct amount.</li>
         <li>Reverse an equation to put a substance on the other side, and change the sign of its ΔH.</li>
         <li>Multiply an equation by a number to get the right amount, and multiply its ΔH by the same number.</li>
@@ -176,25 +179,26 @@
     </section>
     <section class="np-block" id="heats-of-formation-higher-level-only">
       <h2>Heats of formation (Higher Level only)</h2>
+      <p class="np-lead">Heats of formation give every compound a reference value measured from its elements. With a table of them, you can find the ΔH of any reaction using Hess's law.</p>
       <ul>
-        <li>Standard heat (enthalpy) of formation, ΔHf°: the enthalpy change when one mole of a compound is formed from its elements in their standard states under standard conditions.</li>
+        <li>Standard heat (enthalpy) of formation, ΔHf°: the enthalpy change when one mole of a compound is formed from its elements in their standard states (the usual physical form of each element) under standard conditions.</li>
         <li>Formation equations have exactly one mole of product, so fractions may be needed, e.g. ½N₂(g) + 1½H₂(g) → NH₃(g), ΔHf = −46 kJ mol⁻¹.</li>
-        <li>C(s) + O₂(g) → CO₂(g), ΔHf = −394 kJ mol⁻¹.</li>
-        <li>2C(s) + 3H₂(g) + ½O₂(g) → C₂H₅OH(l), ΔHf = −278 kJ mol⁻¹.</li>
-        <li>The heat of formation of an element in its standard state is zero by definition, as nothing is formed, e.g. O₂(g), H₂(g) and C(graphite).</li>
+        <li>More formation equations: C(s) + O₂(g) → CO₂(g), ΔHf = −394 kJ mol⁻¹, and 2C(s) + 3H₂(g) + ½O₂(g) → C₂H₅OH(l), ΔHf = −278 kJ mol⁻¹.</li>
+        <li>The heat of formation of an element in its standard state is zero by definition, as nothing is formed, e.g. O₂(g), H₂(g) and C(graphite). CO₂ is a compound, so its ΔHf is not zero.</li>
         <li>The heats of formation of CO₂ and H₂O equal the heats of combustion of carbon and hydrogen, which can be measured directly.</li>
         <li>Most heats of formation, e.g. of methane, ethanol or ethanoic acid, can't be measured directly and are found by Hess's law from heats of combustion.</li>
-        <li>From heats of formation: ΔH(reaction) = ΣΔHf(products) − ΣΔHf(reactants), each multiplied by its coefficient.</li>
+        <li>From heats of formation: ΔH(reaction) = ΣΔHf(products) − ΣΔHf(reactants), each multiplied by its coefficient. Σ means the sum of, and the coefficient is the number in front of the substance in the balanced equation.</li>
         <li>This follows from Hess's law, going from reactants to elements and then to products.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-problem-1-heat-of-formation-of-methane">
       <h2>Worked problem 1: heat of formation of methane (Higher Level only)</h2>
+      <p class="np-lead">Methane can't be made cleanly from carbon and hydrogen in a calorimeter (a device that measures heat), but its heat of combustion can be measured. Here the equations are combined to find the heat of formation.</p>
       <ul>
         <li>Target: C(s) + 2H₂(g) → CH₄(g). Given: (a) C(s) + O₂(g) → CO₂(g), ΔH = −394; (b) H₂(g) + ½O₂(g) → H₂O(l), ΔH = −286; (c) CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ mol⁻¹.</li>
-        <li>Keep (a): ΔH = −394.</li>
-        <li>Multiply (b) by 2: 2H₂ + O₂ → 2H₂O, ΔH = −572.</li>
-        <li>Reverse (c): CO₂ + 2H₂O → CH₄ + 2O₂, ΔH = +890.</li>
+        <li>Keep (a), because it already has C on the left as in the target: ΔH = −394.</li>
+        <li>Multiply (b) by 2, because the target needs 2H₂: 2H₂ + O₂ → 2H₂O, ΔH = −572.</li>
+        <li>Reverse (c), because CH₄ must be a product in the target: CO₂ + 2H₂O → CH₄ + 2O₂, ΔH = +890.</li>
         <li>Add the equations: C + 2H₂ + 2O₂ + CO₂ + 2H₂O → CO₂ + 2H₂O + CH₄ + 2O₂; cancelling gives C + 2H₂ → CH₄.</li>
         <li>ΔHf(CH₄) = −394 − 572 + 890 = −76 kJ mol⁻¹; the data-book value is −75 kJ mol⁻¹, and the difference comes from rounding.</li>
       </ul>
@@ -202,35 +206,39 @@
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 6 flashcards on Hess's law are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="worked-problem-2-heat-of-combustion-of-ethanol">
       <h2>Worked problem 2: heat of combustion of ethanol (Higher Level only)</h2>
+      <p class="np-lead">Now the method runs the other way: a heat of combustion (the ΔH for burning one mole of a substance in oxygen) is found from heats of formation using products minus reactants.</p>
       <ul>
-        <li>Equation: C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l); ΔHf: C₂H₅OH(l) −278, CO₂(g) −394, H₂O(l) −286, O₂(g) 0 kJ mol⁻¹.</li>
-        <li>ΣΔHf(products) = 2(−394) + 3(−286) = −788 − 858 = −1646 kJ.</li>
+        <li>Equation: C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l); ΔHf: C₂H₅OH(l) −278, CO₂(g) −394, H₂O(l) −286, O₂(g) 0 kJ mol⁻¹. O₂ is zero because it is an element in its standard state.</li>
+        <li>ΣΔHf(products) = 2(−394) + 3(−286) = −788 − 858 = −1646 kJ. Each ΔHf is multiplied by its coefficient.</li>
         <li>ΣΔHf(reactants) = −278 + 3(0) = −278 kJ.</li>
         <li>ΔH = −1646 − (−278) = −1368 kJ mol⁻¹; the standard value is −1367 kJ mol⁻¹.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-problem-3-heat-of-combustion-of-propane">
       <h2>Worked problem 3: heat of combustion of propane (Higher Level only)</h2>
+      <p class="np-lead">Propane follows the same pattern as ethanol: add up the formation values of the products, subtract those of the reactants, and use the coefficients from the balanced equation.</p>
       <ul>
-        <li>Equation: C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l); ΔHf: C₃H₈ −104, CO₂ −394, H₂O −286 kJ mol⁻¹.</li>
+        <li>Equation: C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l); ΔHf: C₃H₈ −104, CO₂ −394, H₂O −286 kJ mol⁻¹. O₂ is left out of the sum because its ΔHf is zero.</li>
         <li>ΔH = [3(−394) + 4(−286)] − (−104) = −1182 − 1144 + 104 = −2222 kJ mol⁻¹; the standard value is −2220 kJ mol⁻¹.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-problem-4-heat-of-formation-of-ethyne">
       <h2>Worked problem 4: heat of formation of ethyne (Higher Level only)</h2>
+      <p class="np-lead">Ethyne (C₂H₂) is a case where the heat of formation comes out positive. The calculation uses the energy cycle result from earlier: elements to combustion products, minus compound to combustion products.</p>
       <ul>
         <li>Target: 2C(s) + H₂(g) → C₂H₂(g). Given ΔHc: C −394, H₂ −286, C₂H₂ −1300 kJ mol⁻¹.</li>
         <li>ΔHf = 2ΔHc(C) + ΔHc(H₂) − ΔHc(C₂H₂) = 2(−394) + (−286) − (−1300) = −788 − 286 + 1300 = +226 kJ mol⁻¹.</li>
-        <li>The positive value shows ethyne is formed endothermically: it has more enthalpy than its elements, which helps explain why it releases so much energy when burned.</li>
+        <li>The positive value shows ethyne is formed endothermically (heat is taken in): it has more enthalpy than its elements, which helps explain why it releases so much energy when burned.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-problem-5-combining-equations-higher-level">
       <h2>Worked problem 5: combining equations (Higher Level only)</h2>
+      <p class="np-lead">This problem has no formation or combustion data to lean on. You must reverse and multiply the given equations until they add up to the target.</p>
       <ul>
         <li>Target: 2H₂S(g) + SO₂(g) → 3S(s) + 2H₂O(l). Given: (a) H₂(g) + S(s) → H₂S(g), ΔH = −21; (b) S(s) + O₂(g) → SO₂(g), ΔH = −297; (c) H₂(g) + ½O₂(g) → H₂O(l), ΔH = −286 kJ mol⁻¹.</li>
-        <li>Reverse (a) and multiply by 2: 2H₂S → 2H₂ + 2S, ΔH = +42.</li>
-        <li>Reverse (b): SO₂ → S + O₂, ΔH = +297.</li>
-        <li>Multiply (c) by 2: 2H₂ + O₂ → 2H₂O, ΔH = −572.</li>
+        <li>Reverse (a) and multiply by 2, because the target has 2H₂S on the left: 2H₂S → 2H₂ + 2S, ΔH = +42.</li>
+        <li>Reverse (b), because SO₂ is on the left in the target: SO₂ → S + O₂, ΔH = +297.</li>
+        <li>Multiply (c) by 2, because the target has 2H₂O on the right: 2H₂ + O₂ → 2H₂O, ΔH = −572.</li>
         <li>Add and cancel 2H₂ and O₂: 2H₂S + SO₂ → 3S + 2H₂O; ΔH = 42 + 297 − 572 = −233 kJ.</li>
       </ul>
     </section>

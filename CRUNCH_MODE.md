@@ -373,6 +373,58 @@ Published as Biology map v8. The Q2(b) "Prokaryotic" flag was a false alarm: the
     and "Completely hide". It hides crunched skills, shows "N of M skills" per chapter, and has a Crunch line with
     Show crunched skills (faded) and Change (→ app/maths/#crunch).
 
+## Chemistry and Home Economics (2026-11-27)
+Built the History way: Sonnet subsection graphs (2 and 4 batches), then `parts.py` packages rated by Sonnet.
+
+**Chemistry.**
+- Point graph: 6,106 items, 5,509 links, 541 cost-2 items, 2 loops. That came from 97 packages in 41 jobs.
+- Exam data: the bank is the old course (2001–2025 HL). It is re-marked the 2027 way, like Biology: old Q4 (the short questions) is the compulsory Q1 (1/6), and the rest are optional, best 5 in 6.
+- Coursework: the Chemistry in Practice Investigation is 40%.
+- Cuts at written 88/72/55/38% are 31/48/61/74%. That's 65 h of notes, and 1,094 cards are matched.
+- One 2013 off-spec part has no marks and counts as 0.
+
+**Home Economics.**
+- Exam links: the bank predates the exam-bank rebuild, so it has no `level` (the id's `-HI-` says Higher) and no `notesRefs`. Haiku linked all 458 HL questions (1,143 parts) to subsections in 22 batches, the way the rebuild's scan does. `drafts/crunch/home-economics/exam-refs/refs.py` writes `content/crunch/home-economics-exam-refs.json`, and `crunch_map.py` fills missing `notesRefs` from it. Drop the file once the rebuilt bank has its own.
+- Paper structure: A is best 10 of 12–14 (60). B is Q1 (80) plus two of Q2–5 (100). C is one question (80): Q1–3 are Electives 1–3, and Q4 (since 2021) is a Core question anyone may take.
+- Electives: these come from each subsection's syllabus area. 4.x is Home Design and Management, 5.x is Textiles, Fashion and Design, and 6.x is Social Studies; 1–3 are the Core. The subsection graph never links Core to an elective, or one elective to another.
+- Point graph: 10,262 items, 4,329 links, 1,670 cost-2 items, 14 loops. That came from 201 packages in 68 jobs.
+- Starved package: the household appliances intro (`hom-appliances-equipment-s1`) had no subsection prereqs, so its package had no candidates and got 2 links for 42 points. Prereqs were added in `prereqs-1.json` (resource management, personal finance, environmental issues) and the package was re-rated: it now has 10 links. The first try is in `tmp/first-try/`. 21 other subsections still have no prereqs; most are chapter openers.
+- Coursework: Food Studies is 20%. Textiles (Elective 2) students also submit Textiles, Fashion and Design coursework (10%), so `aac.pickWeight` gives them 30% in all, on the same slider (`crunchNeed` in app.js).
+- Textiles paper: Elective 2's Section C is 40 marks, so the paper is out of 280. `groupsByPick` in `crunch_map.py` gives that course its own group shares, and `crunchCourse` (crunch-score.js) uses them when the pick is on.
+- Cuts at 88/72/55/38% are 33/49/66/79%. That's 118 h of notes, and 1,773 cards are matched. At 80% coursework an H4 needs 61% written (59% for Textiles), which cuts 70% of Design, 74% of Textiles and 67% of Social Studies.
+- With the Textiles paper modelled, the per-course curves beat the plain averages: 0.3 vs 0.8 points off at 72% across the 3 electives.
+
+## Study-less slider (2026-11-27, user's call)
+The target-grade picker (H1–H8) and the AAC slider are gone. The student picks how much less to study (a slider in
+5% steps), and Crunch shows the expected paper mark: the level of the last point cut, with its grade (H1 is 90+).
+- `crunchOrder` sorts the course's points least-needed first, with the running share of study time. `crunchAt` walks
+  it to the chosen cut. `crunchMaxCut` stops the slider before the mark falls under 30%. Tests: `tests/crunch-cut.test.cjs`.
+- The H3 "first pass" for H1/H2 is gone: one threshold now. "Completely hide" hides every cut point instead of only
+  those past the old target.
+- Settings store `cut` (default 30). Old `grade` and `aac` values are ignored, so existing students start at 30%.
+- Course picks are one row of dropdowns ("Your course"). History's two topics per section are two dropdowns, and picking
+  the other one's topic swaps them.
+- The AAC weight (including Home Ec's Textiles `pickWeight`) is no longer used by the app: the mark shown is the paper alone.
+
+## History: essay cap and the fixed documents topic (2026-11-28)
+History's default course showed a 99–100% paper mark up to about 85% less study. Two causes, both in how past papers
+were re-marked in the backtest:
+- **Essays per topic.** The best 3 essays could all come from one topic. Knowing a whole topic covers all four of its
+  titles, so one small topic (Irish topic 1 is 14% of the default course) scored 75% of the paper. The marking scheme
+  deducts "three questions from one topic", so groups now take an optional cap: `"essay": [0.75, 3, 2]`, applied in
+  `realPaperScore` (crunch-score.js). The valuation model (`crunchScore`'s `counted`) still has no cap; the backtest
+  calibrates the levels, so only the ranking is slightly off.
+- **The documents question.** It rotates between topics every two years, so in most past years it was on a topic outside
+  the default course and dropped out, leaving an all-essay paper. A 2027 student's documents question is on Irish
+  topic 2 (case studies for 2026-27: the 1885-86 elections, Dublin 1913, the GAA), and that topic has no essays.
+  `docsTopic` in the History config makes `fixed_docs` (crunch_map.py) re-mark every year that way: the 2026 documents
+  question scaled to the year's marks, and no Irish topic 2 essays. Update `docsTopic` when the prescribed topic changes.
+- `data.json` was patched in place (groups and papers only): `crunch_map.py history` currently stops because
+  `hist-eur6-s2` was edited after it was rated.
+- After: the default course (Irish 1 and 2, European 1 and 2) keeps 99% to 60% less, then 93% at 70%, 78% at 80%. The
+  flat part is real choice: two essays may come from Irish topic 1, so most of one European topic (a third of the
+  course each) can go. A course of Irish 2 and 3, European 3 and 4 gives 91% at 60%, 72% at 70%.
+
 ## Economics (2026-12-01)
 - **Graphs.** Subsections: 1 Sonnet agent, 113 links (`drafts/crunch/economics/prereq-prompt.md`, catalogue.txt; prereqs-2.json
   adds econ9-s4 → econ9-s1 and econ13-s3 → econ13-s1, which two point agents needed and the first graph lacked). Points:

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Environmental Chemistry – Water contamination | Leaving Cert Chemistry Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Environmental Chemistry – Water contamination. The BOD test compares the dissolved oxygen in a sample before and after five…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Environmental Chemistry – Water contamination. Water covers most of the planet, yet very little of it can be drunk or used…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/water-contamination/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/water-contamination/" />
 <meta property="og:title" content="Environmental Chemistry – Water contamination | Leaving Cert Chemistry Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Environmental Chemistry – Water contamination. The BOD test compares the dissolved oxygen in a sample before and after five…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Environmental Chemistry – Water contamination. Water covers most of the planet, yet very little of it can be drunk or used…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/water-contamination/#notes",
    "name": "Environmental Chemistry – Water contamination: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Environmental Chemistry – Water contamination. The BOD test compares the dissolved oxygen in a sample before and after five…",
+   "description": "Leaving Cert Chemistry notes: Environmental Chemistry – Water contamination. Water covers most of the planet, yet very little of it can be drunk or used…",
    "url": "https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/water-contamination/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -84,6 +84,7 @@
    },
    "teaches": [
     "Water as a finite resource",
+    "The energy and environmental cost of processing water",
     "Dissolved oxygen and BOD",
     "Investigation: measuring biochemical oxygen demand",
     "Sewage",
@@ -93,13 +94,14 @@
     "Heavy metals",
     "Lead, mercury and cadmium",
     "Microplastics",
-    "Acidification"
+    "Acid rain and other sources of acidification",
+    "Effects of acidification on aquatic life"
    ],
    "keywords": "Biochemical oxygen demand (BOD), Effluent, Eutrophication, Algal bloom, Thermal pollution, Heavy metal, Bioaccumulation, Biomagnification, Microplastic, Acid rain, Desalination",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -138,113 +140,126 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Chemistry · Environmental Chemistry</span>Water contamination</h1>
-        <p class="np-meta">11 sections · 11 key terms · Syllabus 4.3.3</p>
+        <p class="np-meta">13 sections · 11 key terms · Syllabus 4.3.3</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#water-as-a-finite-resource">Water as a finite resource</a></li><li><a href="#dissolved-oxygen-and-bod">Dissolved oxygen and BOD</a></li><li><a href="#investigation-measuring-biochemical-oxygen-demand">Investigation: measuring biochemical oxygen demand</a></li><li><a href="#sewage">Sewage</a></li><li><a href="#agricultural-effluent">Agricultural effluent</a></li><li><a href="#eutrophication">Eutrophication</a></li><li><a href="#industrial-effluent">Industrial effluent</a></li><li><a href="#heavy-metals">Heavy metals</a></li><li><a href="#lead-mercury-and-cadmium">Lead, mercury and cadmium</a></li><li><a href="#microplastics">Microplastics</a></li><li><a href="#acidification">Acidification</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#water-as-a-finite-resource">Water as a finite resource</a></li><li><a href="#the-energy-and-environmental-cost-of-processing">The energy and environmental cost of processing water</a></li><li><a href="#dissolved-oxygen-and-bod">Dissolved oxygen and BOD</a></li><li><a href="#investigation-measuring-biochemical-oxygen-demand">Investigation: measuring biochemical oxygen demand</a></li><li><a href="#sewage">Sewage</a></li><li><a href="#agricultural-effluent">Agricultural effluent</a></li><li><a href="#eutrophication">Eutrophication</a></li><li><a href="#industrial-effluent">Industrial effluent</a></li><li><a href="#heavy-metals">Heavy metals</a></li><li><a href="#lead-mercury-and-cadmium">Lead, mercury and cadmium</a></li><li><a href="#microplastics">Microplastics</a></li><li><a href="#acid-rain-and-other-sources-of-acidification">Acid rain and other sources of acidification</a></li><li><a href="#effects-of-acidification-on-aquatic-life">Effects of acidification on aquatic life</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="water-as-a-finite-resource">
       <h2>Water as a finite resource</h2>
+      <p class="np-lead">Water covers most of the planet, yet very little of it can be drunk or used. Contamination (pollution of water by unwanted substances) removes even more of that small share.</p>
       <ul>
-        <li>About 97.5% of the Earth's water is salt water in the oceans; only about 2.5% is fresh water.</li>
-        <li>Most fresh water is frozen in ice caps and glaciers or lies deep underground, so well under 1% is readily available in rivers, lakes and accessible groundwater.</li>
-        <li>Fresh water is constantly recycled by the water cycle, but the amount available in a place at a time is limited, and demand rises with population, farming and industry.</li>
-        <li>Contamination makes some of the available fresh water unusable.</li>
+        <li>About 97.5% of the Earth's water is salt water in the oceans, which is unsuitable for drinking or farming; only about 2.5% is fresh water.</li>
+        <li>Most fresh water is frozen in ice caps and glaciers or lies deep underground, so well under 1% is readily available in rivers, lakes and accessible groundwater (water held in rock and soil that can be reached by wells).</li>
+        <li>Fresh water is constantly recycled by the water cycle (evaporation, rainfall and run-off), but the amount available in a place at a time is limited, and demand rises with population, farming and industry.</li>
+        <li>Contamination makes some of the available fresh water unusable, so there is even less to share between all these demands.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-energy-and-environmental-cost-of-processing">
+      <h2>The energy and environmental cost of processing water</h2>
+      <p class="np-lead">Making water fit to drink, and cleaning it again after use, takes machinery, chemicals and electricity. Each of these has a cost to the energy supply and to the environment.</p>
+      <ul>
         <li>Processing water has an energy cost: pumping water from sources to treatment plants and on to homes, running treatment plants (mixing, filtration, UV lamps), and treating waste water before it returns to rivers.</li>
-        <li>Processing water also has an environmental impact: chemicals such as aluminium sulfate and chlorine are manufactured and transported, sludge must be disposed of, and abstraction lowers rivers and lakes.</li>
-        <li>Leaking pipes waste treated water and the energy used to treat it.</li>
-        <li>Making fresh water from sea water by desalination, e.g. by reverse osmosis, is possible but uses far more energy than treating fresh water.</li>
-        <li>Conserving water, by fixing leaks and using less, also saves energy and reduces emissions.</li>
+        <li>Processing water also has an environmental impact: chemicals such as aluminium sulfate and chlorine are manufactured and transported, and sludge (the solid waste left after treatment) must be disposed of.</li>
+        <li>Abstraction (taking water out of a river or lake) lowers the level of rivers and lakes, which affects the living things that depend on them.</li>
+        <li>Leaking pipes waste treated water and the energy used to treat it, because water that is lost has already been pumped and cleaned.</li>
+        <li>Making fresh water from sea water by desalination (removing the dissolved salts), e.g. by reverse osmosis, is possible but uses far more energy than treating fresh water.</li>
+        <li>So conserving water, by fixing leaks and using less, also saves energy and reduces emissions.</li>
       </ul>
     </section>
     <section class="np-block" id="dissolved-oxygen-and-bod">
       <h2>Dissolved oxygen and BOD</h2>
+      <p class="np-lead">Fish breathe oxygen that is dissolved in the water, and only a little dissolves. Pollution that feeds bacteria uses that oxygen up, and biochemical oxygen demand (BOD) is the measure of how much.</p>
       <ul>
-        <li>Fish and other aquatic life need oxygen dissolved in the water; clean water at 20 °C holds only about 9 mg L⁻¹ (9 p.p.m.) of dissolved oxygen, and warmer water holds less.</li>
-        <li>When organic matter (sewage, slurry, food waste or dead plants) enters water, aerobic bacteria break it down, using up dissolved oxygen.</li>
-        <li>Biochemical oxygen demand (BOD) is the amount of dissolved oxygen used up by biological (biochemical) action when a water sample is kept in the dark at 20 °C for five days; it is measured in mg L⁻¹ (p.p.m.) of oxygen.</li>
-        <li>A high BOD means a lot of organic pollution: the oxygen is used up, fish die (a fish kill), and when the oxygen is gone anaerobic bacteria take over, producing foul-smelling gases such as hydrogen sulfide (H₂S) and methane.</li>
-        <li>Unpolluted river water has a BOD of only a few mg L⁻¹; raw domestic sewage has a BOD of a few hundred mg L⁻¹ (about 300).</li>
-        <li>Farm wastes such as silage effluent and slurry have a BOD in the thousands to tens of thousands of mg L⁻¹, so a small spill can kill a river.</li>
+        <li>Fish and other aquatic life need oxygen dissolved in the water; clean water at 20 °C holds only about 9 mg L⁻¹ (9 p.p.m., parts per million) of dissolved oxygen, and warmer water holds less.</li>
+        <li>When organic matter (material from living things, such as sewage, slurry, food waste or dead plants) enters water, aerobic bacteria (bacteria that use oxygen) break it down, using up dissolved oxygen.</li>
+        <li>Biochemical oxygen demand (BOD) is the amount of dissolved oxygen used up by biological (biochemical) action when a water sample is kept in the dark at 20 °C for five days. It is measured in mg L⁻¹ (p.p.m.) of oxygen.</li>
+        <li>A high BOD means a lot of organic pollution: the oxygen is used up and fish die (a fish kill). When the oxygen is gone, anaerobic bacteria (which live without oxygen) take over, producing foul-smelling gases such as hydrogen sulfide (H₂S) and methane.</li>
+        <li>Unpolluted river water has a BOD of only a few mg L⁻¹; raw domestic sewage (sewage that has had no treatment) has a BOD of a few hundred mg L⁻¹ (about 300).</li>
+        <li>Farm wastes such as silage effluent (the liquid that drains from stored fermented grass) and slurry (liquid animal manure) have a BOD in the thousands to tens of thousands of mg L⁻¹, so a small spill can kill a river.</li>
       </ul>
     </section>
     <section class="np-block" id="investigation-measuring-biochemical-oxygen-demand">
       <h2>Investigation: measuring biochemical oxygen demand</h2>
-      <p class="np-lead">The BOD test compares the dissolved oxygen in a sample before and after five days of bacterial activity.</p>
+      <p class="np-lead">The BOD test compares the dissolved oxygen in a sample before and after five days of bacterial activity. The conditions are fixed so that the only thing using up oxygen is the bacteria and the results can be compared.</p>
       <ul>
         <li>The sample is kept in the dark because this prevents photosynthesis by algae and plants from adding oxygen.</li>
-        <li>The temperature is fixed at 20 °C because both the solubility of oxygen and the rate of bacterial activity depend on temperature.</li>
+        <li>The temperature is fixed at 20 °C because both the solubility of oxygen (how much dissolves in the water) and the rate of bacterial activity depend on temperature.</li>
         <li>The time is fixed at five days so that results are comparable.</li>
         <li>Step 1: Measure the dissolved oxygen in one bottle of the sample at the start.</li>
-        <li>Step 2: Fill a second bottle completely and seal it, then keep it in the dark at 20 °C for five days.</li>
+        <li>Step 2: Fill a second bottle completely and seal it, so no air can add oxygen, then keep it in the dark at 20 °C for five days.</li>
         <li>Step 3: Measure the dissolved oxygen in the second bottle after five days.</li>
-        <li>Step 4: The BOD is the difference between the two dissolved oxygen readings.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> two labelled BOD bottles, one for the initial dissolved oxygen measurement and one completely filled and sealed for incubation in the dark at 20 °C for five days.</li>
+        <li>Step 4: The BOD is the difference between the two dissolved oxygen readings, because that difference is the oxygen the bacteria used.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two labelled BOD bottles, one for the initial dissolved oxygen measurement and one completely filled and sealed for incubation (keeping the sample under set conditions) in the dark at 20 °C for five days.</li>
       </ul>
     </section>
     <section class="np-block" id="sewage">
       <h2>Sewage</h2>
+      <p class="np-lead">Sewage is waste water from toilets, kitchens and washing. If it is untreated or poorly treated, it harms a river in three different ways.</p>
       <ul>
-        <li>Untreated or poorly treated sewage contains organic matter, which has a high BOD and causes oxygen depletion.</li>
-        <li>Sewage also contains nitrates and phosphates, which cause eutrophication.</li>
+        <li>Untreated or poorly treated sewage contains organic matter, which has a high BOD and causes oxygen depletion (the water losing its dissolved oxygen).</li>
+        <li>Sewage also contains nitrates and phosphates, which cause eutrophication (an overgrowth of algae caused by too many nutrients).</li>
         <li>Sewage contains disease-causing microorganisms, including bacteria such as E. coli and those causing cholera and typhoid, as well as viruses and parasites.</li>
-        <li>Faecal contamination of drinking water or bathing water causes gastrointestinal illness; this is why sewage must be treated before discharge and drinking water disinfected.</li>
+        <li>Faecal contamination (contamination with human or animal faeces) of drinking water or bathing water causes gastrointestinal illness (illness of the stomach and gut); this is why sewage must be treated before discharge and drinking water disinfected.</li>
       </ul>
     </section>
     <section class="np-block" id="agricultural-effluent">
       <h2>Agricultural effluent</h2>
+      <p class="np-lead">Effluent means liquid waste that flows out into the environment. Farms produce several kinds, and each can reach rivers through spills or run-off (water washing over land into streams).</p>
       <ul>
         <li>Agricultural effluent includes animal slurry, silage effluent, milking-parlour washings and run-off of artificial fertilisers.</li>
-        <li>Slurry and silage effluent have a very high BOD and cause fish kills if they reach a river.</li>
+        <li>Slurry and silage effluent have a very high BOD, so they use up the dissolved oxygen and cause fish kills if they reach a river.</li>
         <li>Fertiliser and slurry run-off carry nitrates (NO₃⁻) and phosphates (PO₄³⁻) into water, causing eutrophication.</li>
         <li>Nitrate in drinking water is a health concern, especially for babies, because it can reduce the blood's ability to carry oxygen.</li>
         <li>The EU drinking-water limit for nitrate is 50 mg L⁻¹.</li>
-        <li>Pesticides washed off farmland can contaminate water and are toxic to aquatic life.</li>
+        <li>Pesticides (chemicals that kill pests) washed off farmland can contaminate water and are toxic to aquatic life.</li>
       </ul>
     </section>
     <section class="np-block" id="eutrophication">
       <h2>Eutrophication</h2>
-      <p class="np-lead">Eutrophication is a chain of events that starts with added nutrients and can end with the death of fish.</p>
+      <p class="np-lead">Eutrophication is the enrichment of water with nutrients, especially nitrates and phosphates, leading to excessive growth of algae and plants. It is a chain of events that starts with added nutrients and can end with the death of fish.</p>
       <ul>
         <li>Step 1: Nitrates and phosphates from fertiliser run-off, slurry, sewage and detergents enter a river or lake.</li>
-        <li>Step 2: Algae and aquatic plants grow rapidly, forming an algal bloom that covers the surface and blocks light from plants below.</li>
-        <li>Step 3: The algae die and are decomposed by aerobic bacteria, which use up the dissolved oxygen, so the BOD rises sharply.</li>
-        <li>Living algae growing in light do not use up the oxygen; it is the bacteria decomposing them after they die that do.</li>
+        <li>Step 2: Algae and aquatic plants grow rapidly, forming an algal bloom (a thick layer of algae) that covers the surface and blocks light from plants below.</li>
+        <li>Step 3: The algae die and are decomposed by aerobic bacteria, which use up the dissolved oxygen, so the BOD rises sharply. Living algae growing in light do not use up the oxygen; the bacteria decomposing them after they die do.</li>
         <li>Step 4: Dissolved oxygen falls so low that fish and other animals die, and anaerobic bacteria then produce foul-smelling H₂S.</li>
-        <li>Some algal blooms, e.g. of cyanobacteria (“blue-green algae”), also produce toxins harmful to animals and people.</li>
-        <li>Prevention: controlled use of fertilisers, meaning the right amount at the right time and not before heavy rain, and buffer strips along rivers.</li>
+        <li>Some algal blooms, e.g. of cyanobacteria (&quot;blue-green algae&quot;), also produce toxins harmful to animals and people.</li>
+        <li>Prevention: controlled use of fertilisers, meaning the right amount at the right time and not before heavy rain (which would wash it into rivers), and buffer strips (strips of vegetation) along rivers.</li>
         <li>Prevention: proper storage of slurry and silage, removing phosphates and nitrates in sewage treatment, and phosphate-free detergents.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 11 flashcards on Water contamination are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="industrial-effluent">
       <h2>Industrial effluent</h2>
+      <p class="np-lead">Factories and power stations discharge waste water that can harm water in several ways: poisoning it, changing its pH, using up its oxygen or heating it.</p>
       <ul>
         <li>Industrial effluent can contain toxic chemicals such as heavy metals, solvents and oils.</li>
-        <li>Industrial effluent can contain acids or alkalis that change the pH of the water.</li>
-        <li>Organic waste from industries such as breweries and food processing has a high BOD.</li>
-        <li>Thermal pollution: warm water from power stations and factories holds less dissolved oxygen.</li>
-        <li>Warm water also speeds up the metabolism, and so the oxygen demand, of organisms, so less oxygen is available.</li>
+        <li>Industrial effluent can contain acids or alkalis that change the pH of the water, which harms the organisms living in it.</li>
+        <li>Organic waste from industries such as breweries and food processing has a high BOD, because bacteria use oxygen to break it down.</li>
+        <li>Thermal pollution (pollution by heat): warm water from power stations and factories holds less dissolved oxygen.</li>
+        <li>Warm water also speeds up the metabolism (the chemical reactions of life), and so the oxygen demand, of organisms, so even less oxygen is available.</li>
         <li>Oil forms a film on the surface that stops oxygen dissolving and coats birds and animals.</li>
       </ul>
     </section>
     <section class="np-block" id="heavy-metals">
       <h2>Heavy metals</h2>
+      <p class="np-lead">Heavy metals are dense metals whose ions are poisonous to living things. Their danger lies in how they act inside cells and in how they build up over time.</p>
       <ul>
         <li>Heavy metal ions such as lead (Pb²⁺), mercury (Hg²⁺) and cadmium (Cd²⁺) are toxic even at very low concentrations, in micrograms per litre.</li>
-        <li>Heavy metal ions bind to proteins, particularly to sulfur-containing (–SH) groups in enzymes, changing their shape and stopping them working.</li>
+        <li>Heavy metal ions bind to proteins, particularly to sulfur-containing (–SH) groups in enzymes (the proteins that speed up reactions in cells), changing their shape and stopping them working.</li>
         <li>Heavy metals damage the nervous system, kidneys and liver.</li>
         <li>They are cumulative poisons: the body can't excrete them easily, so they build up in tissues (bioaccumulation).</li>
         <li>Their concentration increases up a food chain (biomagnification), so top predators and people who eat fish are most at risk.</li>
-        <li>Heavy metal ions can be removed from water by precipitation as insoluble compounds, e.g. hydroxides or sulfides, followed by filtration, or by ion exchange.</li>
+        <li>Heavy metal ions can be removed from water by precipitation (turning them into a solid that forms in the water) as insoluble compounds, e.g. hydroxides or sulfides, followed by filtration, or by ion exchange (swapping the metal ions for harmless ions).</li>
       </ul>
     </section>
     <section class="np-block" id="lead-mercury-and-cadmium">
       <h2>Lead, mercury and cadmium</h2>
+      <p class="np-lead">Each of the three metals reaches water from a different source and harms the body in a particular way. Two Japanese disease outbreaks show what the harm can look like.</p>
       <ul>
-        <li>Lead comes from old lead pipes in houses built before about 1970, especially where the water is soft and acidic.</li>
+        <li>Lead comes from old lead pipes in houses built before about 1970, especially where the water is soft and acidic, because such water dissolves lead more readily.</li>
         <li>Lead damages the developing brain and nervous system of children, partly because Pb²⁺ takes the place of Ca²⁺.</li>
         <li>The EU drinking-water limit for lead is 10 µg L⁻¹ (0.010 mg L⁻¹).</li>
         <li>At Minamata, Japan, the Chisso Corporation's chemical factory discharged mercury compounds into the bay.</li>
-        <li>Methylmercury built up in fish and shellfish, and people who ate them suffered severe nervous-system damage, birth defects and deaths.</li>
+        <li>Methylmercury (an organic mercury compound) built up in fish and shellfish, and people who ate them suffered severe nervous-system damage, birth defects and deaths.</li>
         <li>The disease was called Minamata disease and was officially recognised in 1956.</li>
         <li>Cadmium comes from mining and some industries and damages the kidneys and bones.</li>
         <li>Itai-itai disease in Japan was caused by cadmium from mining, which reached river water used for rice fields.</li>
@@ -252,24 +267,32 @@
     </section>
     <section class="np-block" id="microplastics">
       <h2>Microplastics</h2>
+      <p class="np-lead">Plastic that breaks into tiny pieces does not disappear; it spreads through water and into living things. These small pieces are called microplastics.</p>
       <ul>
         <li>Microplastics are pieces of plastic smaller than 5 mm.</li>
         <li>Primary microplastics are made small, e.g. microbeads once used in cosmetics and plastic pellets.</li>
         <li>Secondary microplastics form when larger plastic items break down, e.g. fibres from synthetic clothing in washing machines, tyre and road wear, packaging and bags.</li>
-        <li>Plastics are very unreactive and not biodegradable, so they persist for hundreds of years (see “Addition polymers”).</li>
-        <li>Microplastics are swallowed by plankton, shellfish and fish, blocking feeding and digestion, and they pass up the food chain.</li>
-        <li>Microplastics can carry adsorbed toxic chemicals.</li>
+        <li>Plastics are very unreactive and not biodegradable (bacteria cannot break them down), so they persist for hundreds of years. There is more on this in Addition polymers.</li>
+        <li>Microplastics are swallowed by plankton (tiny drifting organisms), shellfish and fish, blocking feeding and digestion, and they pass up the food chain.</li>
+        <li>Microplastics can carry adsorbed toxic chemicals (chemicals stuck to their surface).</li>
         <li>Microplastics are found in drinking water and food; their long-term effects on human health are still being researched.</li>
       </ul>
     </section>
-    <section class="np-block" id="acidification">
-      <h2>Acidification</h2>
+    <section class="np-block" id="acid-rain-and-other-sources-of-acidification">
+      <h2>Acid rain and other sources of acidification</h2>
+      <p class="np-lead">Acidification is the lowering of the pH of water. Gases from burning fuels dissolve in rain to make acids, and acidic waste water adds to the effect.</p>
       <ul>
         <li>Sulfur dioxide dissolves in rain: SO₂ + H₂O → H₂SO₃.</li>
         <li>Sulfur dioxide and oxygen form sulfuric acid in rain: 2SO₂ + O₂ + 2H₂O → 2H₂SO₄.</li>
         <li>Nitrogen dioxide forms nitric acid in rain: 4NO₂ + O₂ + 2H₂O → 4HNO₃.</li>
         <li>Acidic industrial and mine waste water also lowers the pH of rivers and lakes.</li>
         <li>Normal rain is slightly acidic, with a pH of about 5.6, because of dissolved CO₂; acid rain has a lower pH.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="effects-of-acidification-on-aquatic-life">
+      <h2>Effects of acidification on aquatic life</h2>
+      <p class="np-lead">Low pH harms water life directly, through enzymes, and indirectly, by dissolving substances from rocks, shells and pipes.</p>
+      <ul>
         <li>Enzymes work only in a narrow pH range, so low pH disrupts enzyme activity and the balance of ions in organisms' cells.</li>
         <li>Fish eggs and young fish are most sensitive, and many fish can't survive below about pH 5.</li>
         <li>Acidic water dissolves aluminium compounds from soils and rocks; Al³⁺ ions damage fish gills so that fish can't take in oxygen.</li>

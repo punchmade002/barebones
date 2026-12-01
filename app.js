@@ -8,6 +8,10 @@ const isLocalMathsPreview = ["localhost", "127.0.0.1"].includes(window.location.
 // Localhost-only: ?preview=onboarding opens the first-run questionnaire without an account.
 const isLocalOnboardingPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
   && new URLSearchParams(window.location.search).get("preview") === "onboarding";
+// Localhost-only: ?preview=tour is a playable demo of sign-up → questionnaire → subject tour
+// (tour.js). Nothing reaches Supabase or localStorage; the demo user rides in sessionStorage.
+const isLocalTourPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
+  && new URLSearchParams(window.location.search).get("preview") === "tour";
 // Localhost-only: ?preview=test opens the Test tab with a throwaway profile.
 const isLocalTestPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
   && new URLSearchParams(window.location.search).get("preview") === "test";
@@ -95,7 +99,7 @@ const SECTION_TABS = { flashcards: "flashcards", tests: "test", exam: "exam" };
 // Signed-out visitors (often from Google) can read these; the rest ask them to sign in.
 const PUBLIC_SECTIONS = new Set(["", "guide", "aac", "notes", "crunch"]);
 const isPublicSection = (id) => PUBLIC_SECTIONS.has(id) || isAacSection(id);
-const EXAM_VIEWS = [["chapter", "By chapter"], ["type", "By type"], ["papers", "Full papers"]];
+const EXAM_VIEWS = [["papers", "Full papers"], ["chapter", "By chapter"], ["type", "By type"]];
 const EXAM_TYPE_LABELS = {
   "short-answer": "Short answer",
   "long-answer": "Long answer",
@@ -106,7 +110,7 @@ const EXAM_TYPE_LABELS = {
   drawn: "Drawing",
 };
 let subjectSection = "";
-let examView = "chapter"; // papers | chapter | type
+let examView = "papers"; // papers | chapter | type
 let examTypeFilter = "";
 let sectionPanelKey = "";
 // Declared up here because a page opened on #guide draws the paper guide during startup.
@@ -372,6 +376,12 @@ if (isLocalOnboardingPreview) {
   const previewUsername = "onboarding-preview";
   state.usersByName[previewUsername] = createEmptyStudyUser(previewUsername);
   state.session.currentUser = previewUsername;
+}
+
+if (isLocalTourPreview) {
+  const demoUser = PAGE_SUBJECT ? JSON.parse(sessionStorage.getItem("bb_tour_user") || "null") : null;
+  if (demoUser) state.usersByName[demoUser.username] = demoUser;
+  state.session.currentUser = demoUser?.username || "";
 }
 
 if (isLocalTestPreview) {
@@ -1096,6 +1106,7 @@ async function handleAuthEvent(event, session) {
 
 async function handleSignIn(event) {
   event.preventDefault();
+  if (isLocalTourPreview) return startTourPreview(els.signInEmail.value.split("@")[0]);
   if (!els.signInForm.reportValidity()) return;
   localStorage.setItem(
     pendingAuthEmailKey,
@@ -1122,6 +1133,7 @@ function welcomeName(user) {
 
 async function handleSignUp(event) {
   event.preventDefault();
+  if (isLocalTourPreview) return startTourPreview(els.signUpUsername.value);
   if (!els.signUpForm.reportValidity()) return;
   if (!passwordsMatch(els.signUpPassword, els.signUpPasswordConfirm)) return;
   const username = accountAuth.normalizeUsername(els.signUpUsername.value);
@@ -1298,7 +1310,7 @@ function showAuthMode(mode) {
     submit.textContent = "Secure my account";
     delete els.legacySetupForm.dataset.locked;
   } else if (mode === "signup") {
-    els.authTitle.textContent = "Start from zero. Build from there.";
+    els.authTitle.textContent = "A new type\u00a0of\u00a0study."; // non-breaking: wraps as "A new / type of study."
     els.authIntro.textContent = "Make an account to save progress across devices and recover your password.";
   } else if (mode === "details") {
     els.authTitle.textContent = "Your account.";
@@ -1505,20 +1517,33 @@ async function activateAuthenticatedSession(session, options = {}) {
     authSnapshot = snapshot;
     localStorage.removeItem(pendingAuthUsernameKey);
     localStorage.removeItem(pendingAuthEmailKey);
-    persist({ sync: false });
-    await accountAuth.saveStudyData(serializeStudyUser(merged));
-    renderAll();
-    hideAuthPanel();
 
-    refreshFeedbackAdmin();
-    if (needsOnboarding(merged, snapshot)) {
-      showOnboarding(merged);
-    } else if (options.animate !== false) {
-      triggerLoginAnimation(welcomeName(merged));
-      // Let the welcome animation (2.5s + 0.6s exit) finish first.
-      checkFeedbackReplies({ delay: 3200 });
-    } else {
-      checkFeedbackReplies();
+    // Signed in from here, so nothing below may surface as a failed sign-in: a retry finds this user
+    // already active and returns early above, which is why only the first attempt ever showed an error.
+    try {
+      try {
+        persist({ sync: false });
+      } catch (error) {
+        console.error("Could not cache study progress on this device", error);
+      }
+      await accountAuth.saveStudyData(serializeStudyUser(merged))
+        .catch((error) => console.error("Could not sync study progress", error));
+      renderAll();
+      hideAuthPanel();
+
+      refreshFeedbackAdmin();
+      if (needsOnboarding(merged, snapshot)) {
+        showOnboarding(merged);
+      } else if (options.animate !== false) {
+        triggerLoginAnimation(welcomeName(merged));
+        // Let the welcome animation (2.5s + 0.6s exit) finish first.
+        checkFeedbackReplies({ delay: 3200 });
+      } else {
+        checkFeedbackReplies();
+      }
+    } catch (error) {
+      console.error("Signed in, but the account view failed to load", error);
+      hideAuthPanel();
     }
   })();
 
@@ -1565,9 +1590,35 @@ function showOnboarding(user, { editing = false } = {}) {
       // The preview profile is throwaway; saving it would surface as a legacy account.
       if (!isLocalOnboardingPreview) persist();
       renderAll();
+      if (!editing && result.startSubject) return startSubjectTour(current, result.startSubject);
       if (!editing) window.setTimeout(() => triggerLoginAnimation(welcomeName(current)), 420);
     },
   });
+}
+
+// The questionnaire's last answer: open that subject's page, where tour.js walks through its sections.
+// The study data is saved first so the answers survive the page change.
+function startSubjectTour(user, subjectId) {
+  sessionStorage.setItem("bb_tour", subjectId);
+  if (isLocalTourPreview) sessionStorage.setItem("bb_tour_user", JSON.stringify(user));
+  const saved = isLocalTourPreview || !activeAuthUserId ? Promise.resolve()
+    : accountAuth.saveStudyData(serializeStudyUser(user));
+  saved.catch((error) => console.error(error)).finally(() => {
+    location.href = `app/${subjectId}/${isLocalTourPreview ? "?preview=tour" : ""}`;
+  });
+}
+
+// Demo sign-in/up: any details work; the account only lives in this tab
+function startTourPreview(name) {
+  const username = String(name || "").trim().toLowerCase() || "student";
+  localStorage.removeItem(CRUNCH_KEY);
+  state.usersByName[username] = createEmptyStudyUser(username);
+  state.session.currentUser = username;
+  els.authPanel.classList.add("hidden");
+  document.body.classList.remove("auth-open");
+  setAuthBackgroundInert(false);
+  renderAll();
+  showOnboarding(getCurrentUser());
 }
 
 function findLocalUsername(username) {
@@ -1667,6 +1718,7 @@ function mergeStudyUser(localValue, remoteValue, preferLocal) {
       ? [...(local.disabledSubjects || [])]
       : [...(remote.disabledSubjects?.length ? remote.disabledSubjects : local.disabledSubjects || [])],
     onboarding: local.onboarding || remote.onboarding || null,
+    ...((local.crunch || remote.crunch) && { crunch: mergeCrunchSettings(local.crunch, remote.crunch) }),
   };
 }
 
@@ -1680,6 +1732,7 @@ function serializeStudyUser(user) {
     onboarding: user?.onboarding || null,
     ownCards: user?.ownCards, // left out until the first card, so an empty device can't wipe the synced ones
     testHistory: Array.isArray(user?.testHistory) ? user.testHistory : [],
+    crunch: user?.crunch, // Crunch Mode settings per subject (see crunchSettings)
   };
 }
 
@@ -2211,7 +2264,7 @@ function renderSectionPanel(locked) {
   panel.querySelectorAll("[data-auth-mode]").forEach((btn) => {
     btn.addEventListener("click", () => showAuthMode(btn.dataset.authMode));
   });
-  if (!locked && ((subjectSection === "exam" && examView === "papers") || subjectSection === "papers")) openExamPapers(PAGE_SUBJECT);
+  if (!locked && typeof openExamPapers === "function" && ((subjectSection === "exam" && examView === "papers") || subjectSection === "papers")) openExamPapers(PAGE_SUBJECT);
   if (subjectSection === "exam" && examView === "type") {
     bindExamAccordions(panel);
     typesetMath(panel);
@@ -2280,9 +2333,13 @@ function openChapterNotes(chapterId, outcomeId = "") {
 }
 
 function setExamView(view) {
+  setExamViewQuietly(view);
+  renderAll();
+}
+
+function setExamViewQuietly(view) {
   examView = view;
   if (view === "chapter") viewMode = "subject-overview";
-  renderAll();
 }
 
 function examViewsHtml() {
@@ -2290,7 +2347,8 @@ function examViewsHtml() {
   const typed = !examPackReady(PAGE_SUBJECT) || examTypeCounts(subjectExamGroups()).length > 0;
   const views = EXAM_VIEWS.filter(([id]) => (id !== "papers" || (typeof hasExamPapers === "function" && hasExamPapers(PAGE_SUBJECT)))
     && (id !== "type" || typed));
-  if (!views.some(([id]) => id === examView)) examView = "chapter";
+  // paper-archive.js loads after app.js's first draw, so only fall back once it can say whether there are papers
+  if (typeof hasExamPapers === "function" && !views.some(([id]) => id === examView)) setExamViewQuietly(views[0][0]);
   const nav = `<div class="exam-views" role="tablist" aria-label="Exam questions">${views.map(([id, label]) => `
     <button type="button" role="tab" class="exam-view ${examView === id ? "active" : ""}" aria-selected="${examView === id}" onclick="setExamView('${id}')">${label}</button>`).join("")}
   </div>`;
@@ -2298,6 +2356,8 @@ function examViewsHtml() {
   if (examView === "type") return `${nav}<div class="section-card">${examTypeHtml()}</div>`;
   return nav;
 }
+
+const newestExamFirst = (a, b) => (b.year || 0) - (a.year || 0) || (a.questionNumber || 0) - (b.questionNumber || 0);
 
 // Every past-paper question for the subject once, each tagged with the kinds of answer its parts ask for
 function subjectExamGroups() {
@@ -2332,8 +2392,7 @@ function examTypeHtml() {
     <button type="button" class="exam-type-chip" aria-pressed="${type === examTypeFilter}" onclick="examTypeFilter='${type}'; renderAll()">
       ${EXAM_TYPE_LABELS[type]} <span>${n}</span>
     </button>`).join("");
-  const shown = groups.filter((g) => examGroupTypes(g).has(examTypeFilter))
-    .sort((a, b) => (b.year || 0) - (a.year || 0) || (a.questionNumber || 0) - (b.questionNumber || 0));
+  const shown = groups.filter((g) => examGroupTypes(g).has(examTypeFilter)).sort(newestExamFirst);
   return `
     <div class="exam-type-chips" aria-label="Question type">${chips}</div>
     <p class="exam-type-note muted small">Newest first. A question is listed when any of its parts is ${escapeHtml(EXAM_TYPE_LABELS[examTypeFilter].toLowerCase())}.</p>
@@ -4184,7 +4243,7 @@ function renderExamSection() {
   if (!chapter) return;
   const allGroups = getExamQuestionsForChapter(chapter);
   const hiddenCount = allGroups.filter(isOffSpecExamGroup).length;
-  const examGroups = showOffSpecExamQuestions ? allGroups : allGroups.filter((group) => !isOffSpecExamGroup(group));
+  const examGroups = (showOffSpecExamQuestions ? allGroups : allGroups.filter((group) => !isOffSpecExamGroup(group))).sort(newestExamFirst);
   const offSpecToggle = hiddenCount
     ? `<button type="button" class="button-secondary exam-offspec-toggle" onclick="showOffSpecExamQuestions = !showOffSpecExamQuestions; renderExamSection();">${showOffSpecExamQuestions ? "Hide" : "Show"} ${plural(hiddenCount, "question")} not on the current course</button>`
     : "";
@@ -4208,8 +4267,60 @@ function renderExamSection() {
   typesetMath(els.examContainer);
 }
 
+// A question shown as crops of the paper: one Model answer button listing every part's answer,
+// beside the question's Marking scheme, both across the foot of the paper. key keeps ids unique per view.
+// The question's own marking scheme crops behind a toggle, as [button, panel]; without crops the
+// button opens the whole scheme PDF
+function examSchemeHtml(group, key) {
+  const schemeId = `${key}-ms`;
+  if (!group.schemeImages?.length) return [typeof schemeButtonHtml === "function" ? schemeButtonHtml(group) : "", ""];
+  // Crops are cut at 2x from A4 pages 595pt wide, so width as a share of 1190px keeps every crop at one text size
+  return [`<button class="button-secondary exam-toggle-btn" data-show-label="Show marking scheme" data-hide-label="Hide marking scheme"
+        onclick="toggleExamAnswer('${escapeHtml(schemeId)}', this)">Show marking scheme</button>`, `
+    <div class="exam-answer-wrap exam-scheme-wrap hidden" id="ans-${escapeHtml(schemeId)}">
+      <p class="exam-answer-label">Marking scheme</p>
+      ${group.schemeImages.map((src, i) => `<img src="${escapeHtml(src)}" loading="lazy" onload="this.style.width = Math.min(100, this.naturalWidth / 11.9) + '%'"
+        alt="Official marking scheme for ${escapeHtml(compactExamSource(group))}${group.schemeImages.length > 1 ? `, part ${i + 1} of ${group.schemeImages.length}` : ""}" />`).join("")}
+    </div>`];
+}
+
+// A text-only question's parts carry their own model answers; its scheme crops go under them all
+function examSchemeBarHtml(group, key) {
+  if (!group.schemeImages?.length) return "";
+  const [button, panel] = examSchemeHtml(group, key);
+  return `<div class="exam-answer-bar">${button}</div>${panel}`;
+}
+
+function examCropAnswersHtml(group, key) {
+  const parts = group.parts || [];
+  const isMaths = group.subject === "maths";
+  const answerId = `${key}-ans`;
+  const answerBtn = parts.some((p) => p.model || p.workedSolution)
+    ? `<button class="button-secondary exam-toggle-btn" data-show-label="Show ${isMaths ? "worked solution" : "model answer"}"
+        data-hide-label="Hide ${isMaths ? "worked solution" : "model answer"}"
+        onclick="toggleExamAnswer('${escapeHtml(answerId)}', this)">Show ${isMaths ? "worked solution" : "model answer"}</button>`
+    : "";
+  const [schemeBtn, scheme] = examSchemeHtml(group, key);
+  const answers = answerBtn ? `
+    <div class="exam-answer-wrap exam-answers${isMaths ? " exam-answer-wrap--maths" : ""} hidden" id="ans-${escapeHtml(answerId)}">
+      <p class="exam-answer-label">${isMaths ? "Worked solution" : "Model answer"}</p>
+      ${parts.map((part, pIdx) => `
+        <div class="exam-answer-part">
+          <p class="exam-answer-part-head">
+            <span class="exam-answer-part-label">${escapeHtml(part.label || "")}</span>
+            ${part.marks ? `<span class="exam-marks muted small">${part.marks} mark${part.marks === 1 ? "" : "s"}</span>` : ""}
+          </p>
+          ${renderExamPartStatus(group, part)}
+          ${part.model || part.workedSolution ? examAnswerBodyHtml(group, part, `${key}-p${pIdx}`) : ""}
+        </div>`).join("")}
+    </div>` : "";
+  const bar = answerBtn || schemeBtn ? `<div class="exam-answer-bar">${answerBtn}${schemeBtn}</div>` : "";
+  return `${bar}${answers}${scheme}`;
+}
+
 function examGroupHtml(group) {
-    const parts = (group.parts || []).map((part, pIdx) => {
+    const cropped = Boolean(group.images?.length);
+    const parts = cropped ? "" : (group.parts || []).map((part, pIdx) => {
       const partId = `${group.id}-p${pIdx}`;
       const diagramBtn = part.diagram
         ? `<button class="button-secondary exam-diagram-btn" onclick="openDiagramModal('${escapeHtml(part.diagram)}')">Show Diagram</button>`
@@ -4255,15 +4366,15 @@ function examGroupHtml(group) {
     const bodyId = `exam-body-${group.id}`;
     return `
       <div class="exam-group${group.caseStudy ? " exam-group--case-study" : ""}">
-        <button class="exam-group-header" type="button" data-exam-toggle aria-expanded="false" aria-controls="${escapeHtml(bodyId)}" title="${escapeHtml(fullSource)}">
+        <button class="exam-group-header" type="button" data-exam-toggle aria-expanded="true" aria-controls="${escapeHtml(bodyId)}" title="${escapeHtml(fullSource)}">
           <span class="exam-source-tag">${escapeHtml(compactExamSource(group))}</span>
           <span class="exam-group-meta">${escapeHtml(meta)}</span>
           <span class="exam-group-chevron" aria-hidden="true">⌄</span>
         </button>
-        <div class="exam-group-body hidden" id="${escapeHtml(bodyId)}">
+        <div class="exam-group-body" id="${escapeHtml(bodyId)}">
           ${contextBox}
           ${renderExamPaperImages(group)}
-          ${parts}
+          ${cropped ? examCropAnswersHtml(group, group.id) : parts + examSchemeBarHtml(group, group.id)}
           ${appliesToBlock}
         </div>
       </div>`;
@@ -4276,18 +4387,16 @@ function bindExamAccordions(container) {
       const body = document.getElementById(button.getAttribute("aria-controls"));
       if (!body) return;
       const opening = button.getAttribute("aria-expanded") !== "true";
-
-      container.querySelectorAll("[data-exam-toggle][aria-expanded='true']").forEach((openButton) => {
-        if (openButton === button) return;
-        openButton.setAttribute("aria-expanded", "false");
-        const openBody = document.getElementById(openButton.getAttribute("aria-controls"));
-        openBody?.classList.add("hidden");
-      });
-
       button.setAttribute("aria-expanded", String(opening));
       body.classList.toggle("hidden", !opening);
     });
   });
+}
+
+function examAnswerBodyHtml(group, part, partId) {
+  return group.subject === "maths"
+    ? renderMathsWorkedSolution(part, partId)
+    : `<div class="exam-answer-text">${formatModelAnswer(part.model, group.subject)}</div>`;
 }
 
 function renderExamAnswer(group, part, partId) {
@@ -4295,9 +4404,7 @@ function renderExamAnswer(group, part, partId) {
 
   const isMaths = group.subject === "maths";
   const answerLabel = isMaths ? "Worked solution" : "Model Answer";
-  const answerHtml = isMaths
-    ? renderMathsWorkedSolution(part, partId)
-    : `<div class="exam-answer-text">${formatModelAnswer(part.model, group.subject)}</div>`;
+  const answerHtml = examAnswerBodyHtml(group, part, partId);
   const staticMaths = isMaths && isStaticMathsSolution(part);
   const showLabel = staticMaths ? "Show worked solution" : isMaths ? "Explore worked solution" : "Show Model Answer";
   const hideLabel = isMaths ? "Hide worked solution" : "Hide Model Answer";
@@ -5004,8 +5111,10 @@ function bindFullNotesPager() {
 // ── Crunch Mode: hide the note points a student doesn't need for their target grade (CRUNCH_MODE.md) ──
 // window.CRUNCH[subject] (from <subject>-crunch.js) gives each point the written-paper mark at which it is
 // first hidden, keyed "<outcome id>" → "<block>.<point>" ("b" = the block's paragraph).
-const CRUNCH_KEY = "bb-crunch";
-const CRUNCH_GRADES = [["H1", 95], ["H2", 85], ["H3", 75], ["H4", 65], ["H5", 55], ["H6", 45], ["H7", 35], ["H8", 25]];
+// The tour demo keeps its own Crunch settings (cleared at each demo sign-up), so it starts off and leaves yours alone
+const CRUNCH_KEY = isLocalTourPreview ? "bb-crunch-tour-demo" : "bb-crunch";
+// A paper mark's grade: H1 is 90+, down to H8 under 30
+const crunchMarkGrade = (mark) => `H${Math.min(8, Math.max(1, 10 - Math.floor(mark / 10)))}`;
 let crunchReveal = false; // show hidden points, dimmed
 let crunchPage = { hidden: 0, crunched: 0, total: 0 }; // counted while the page's notes are built
 
@@ -5015,49 +5124,64 @@ const crunchOrdinary = (subjectId) => subjectId === "maths" && getCurrentUser()?
 const crunchGrade = (grade, subjectId = PAGE_SUBJECT || selectedSubjectId) => (crunchOrdinary(subjectId) ? grade.replace("H", "O") : grade);
 // Maths crunches skills on the skills list; the other subjects crunch note points and flashcards
 const crunchWords = (subjectId = PAGE_SUBJECT || selectedSubjectId) => (subjectId === "maths"
-  ? { unit: "skills", show: "Show crunched skills", where: "on the skills list", paper: "across your two papers" }
-  : { unit: "points", show: "Show crunched points", where: "in your notes and flashcards", paper: "on the written paper" });
+  ? { unit: "skills", show: "Show crunched skills", where: "on the skills list", mark: "Expected mark across both papers" }
+  : { unit: "points", show: "Show crunched points", where: "in your notes and flashcards", mark: "Expected paper mark" });
 
 function crunchData(subjectId = selectedSubjectId) {
   return window.CRUNCH?.[crunchOrdinary(subjectId) ? "maths-ordinary" : subjectId] || null;
 }
 
+// Crunch settings live on the account (user.crunch, synced with the study data) once signed in.
+// This browser's copy is for signed-out use; an account with none yet adopts it once.
+function crunchDeviceSettings() {
+  let all = {};
+  try { all = JSON.parse(localStorage.getItem(CRUNCH_KEY) || "{}"); } catch {}
+  return all;
+}
+
+function crunchAll() {
+  const user = getCurrentUser();
+  if (!user) return crunchDeviceSettings();
+  if (!user.crunch) user.crunch = crunchDeviceSettings();
+  return user.crunch;
+}
+
 function crunchSettings(subjectId = selectedSubjectId) {
-  let all = {};
-  try { all = JSON.parse(localStorage.getItem(CRUNCH_KEY) || "{}"); } catch {}
-  return { on: false, grade: "H2", aac: 80, ...(all[subjectId] || {}) };
+  return { on: false, cut: 30, ...(crunchAll()[subjectId] || {}) };
 }
 
+let crunchSaveTimer = 0;
 function saveCrunchSettings(patch, subjectId = selectedSubjectId) {
-  let all = {};
-  try { all = JSON.parse(localStorage.getItem(CRUNCH_KEY) || "{}"); } catch {}
-  all[subjectId] = { ...crunchSettings(subjectId), ...patch };
-  try { localStorage.setItem(CRUNCH_KEY, JSON.stringify(all)); } catch {}
+  const all = crunchAll();
+  // `at` lets two devices' copies merge per subject, newest first (mergeCrunchSettings)
+  all[subjectId] = { ...crunchSettings(subjectId), ...patch, at: Date.now() };
+  if (!getCurrentUser()) {
+    try { localStorage.setItem(CRUNCH_KEY, JSON.stringify(all)); } catch {}
+    return;
+  }
+  // The slider saves on every change; one save once it settles is enough
+  window.clearTimeout(crunchSaveTimer);
+  crunchSaveTimer = window.setTimeout(() => persist(), 400);
 }
 
-// The written-paper mark needed: the AAC is marked separately, so the notes only have to cover the rest.
-function crunchNeed(data, settings) {
-  const grade = (CRUNCH_GRADES.find(([h]) => h === settings.grade) || CRUNCH_GRADES[4])[1];
-  const w = data.aac?.weight || 0;
-  const aac = Math.max(0, Math.min(100, Number(settings.aac) || 0));
-  return w ? (grade - w * aac) / (1 - w) : grade;
+// Per subject, the most recently changed settings win (ties go to the first map given)
+function mergeCrunchSettings(...maps) {
+  const merged = {};
+  maps.forEach((map) => Object.entries(map || {}).forEach(([id, settings]) => {
+    if (settings && (!merged[id] || (settings.at || 0) > (merged[id].at || 0))) merged[id] = settings;
+  }));
+  return merged;
 }
-
-// Most marks first: for an H1 or H2 the course barely shrinks, so the notes start with only what an H3 needs.
-// A lower level means a point earns more marks, so H3's stricter cut-off keeps the highest-value points.
-const CRUNCH_FIRST_PASS = "H3";
-const crunchFirstPass = (s) => s.grade === "H1" || s.grade === "H2";
-const crunchEffective = (s) => (crunchFirstPass(s) ? { ...s, grade: CRUNCH_FIRST_PASS } : s);
 
 // null when Crunch Mode is off (or the subject has no Crunch data); otherwise each point's state:
-// 0 shown, 1 crunched ("Show crunched points" brings it back), 2 gone (low value, with "Completely hide" on).
+// 0 shown, 1 crunched ("Show crunched points" brings it back), 2 gone (with "Completely hide" on).
 // .card(outcomeId, card, notes) gives the same for a flashcard (see crunchCardLevel).
 function crunchFilter(subjectId = selectedSubjectId) {
   const data = crunchData(subjectId), settings = crunchSettings(subjectId);
   if (!data || !settings.on) return null;
-  const core = crunchNeed(data, crunchEffective(settings)), target = crunchNeed(data, settings);
+  const { mark } = crunchAt(data, settings);
   const fix = crunchLevelFor(data, settings);
-  const state = (raw) => { const level = fix(raw); return level == null || level < core ? 0 : settings.hideAll && level >= target ? 2 : 1; };
+  const state = (raw) => { const level = fix(raw); return level == null || level < mark ? 0 : settings.hideAll ? 2 : 1; };
   const filter = (outcomeId, key) => state(data.levels[outcomeId]?.[key]?.[0]);
   filter.card = (outcomeId, card, notes) => state(crunchCardLevel(data, outcomeId, card, notes));
   return filter;
@@ -5108,7 +5232,7 @@ function crunchPageNote() {
 }
 
 // Subjects with Crunch data. The file loads with the subject page itself: the home shows the Crunch bar or tile.
-const CRUNCH_FILES = { biology: "./biology-crunch.js?v=4", pe: "./pe-crunch.js?v=4", geography: "./geography-crunch.js?v=2", history: "./history-crunch.js?v=2", economics: "./economics-crunch.js?v=1", physics: "./physics-crunch.js?v=1", maths: ["./maths-crunch.js?v=1", "./maths-ordinary-crunch.js?v=1"] };
+const CRUNCH_FILES = { biology: "./biology-crunch.js?v=4", pe: "./pe-crunch.js?v=4", geography: "./geography-crunch.js?v=2", history: "./history-crunch.js?v=3", economics: "./economics-crunch.js?v=2", physics: "./physics-crunch.js?v=2", chemistry: "./chemistry-crunch.js?v=1", "home-economics": "./home-economics-crunch.js?v=2", maths: ["./maths-crunch.js?v=1", "./maths-ordinary-crunch.js?v=1"] };
 let crunchDraft = null; // the bar's setup before it is saved: { grade, aac }
 let crunchJustSet = false; // the tile's first appearance gets an entrance
 
@@ -5161,41 +5285,56 @@ function crunchInCourse(data, s) {
   return (sid) => !data.tracks?.[sid] || on.has(data.tracks[sid]);
 }
 
-// Points and study hours hidden at a written-paper target (each point is [level, minutes]), over the student's course
-function crunchStats(data, need, s = null) {
-  let hidden = 0, total = 0, saved = 0, all = 0;
-  const fix = crunchLevelFor(data, s), inCourse = crunchInCourse(data, s);
-  for (const [sid, points] of Object.entries(data.levels)) {
-    if (!inCourse(sid)) continue;
-    for (const [level, minutes] of Object.values(points)) {
-      total++;
-      all += minutes;
-      if (fix(level) >= need) { hidden++; saved += minutes; }
-    }
+// The student's course as [level, minutes] per point, least needed first (each point's level is the paper mark
+// it starts to count at), with the running share of study time: crunchAt walks it to the chosen cut.
+const crunchOrders = new Map();
+function crunchOrder(data, s) {
+  const key = `${data.subject}|${JSON.stringify(crunchPicks(data, s) || "")}`;
+  if (crunchOrders.has(key)) return crunchOrders.get(key);
+  const fix = crunchLevelFor(data, s), inCourse = crunchInCourse(data, s), points = [];
+  for (const [sid, pts] of Object.entries(data.levels)) {
+    if (inCourse(sid)) for (const [level, minutes] of Object.values(pts)) if (level != null) points.push([fix(level), minutes]);
   }
-  return { hidden, total, savedHours: saved / 60, allHours: all / 60 };
+  points.sort((a, b) => b[0] - a[0]);
+  const all = points.reduce((sum, [, m]) => sum + m, 0) || 1;
+  let run = 0;
+  const order = points.map(([level, m]) => [level, (run += m) / all]);
+  crunchOrders.set(key, order);
+  return order;
 }
 
-// Share of the course's study time that Crunch Mode cuts
-const crunchCut = (st) => (st.savedHours > 0 && st.savedHours < st.allHours / 100 ? "<1" : String(Math.round((100 * st.savedHours) / st.allHours)));
+// Cut the least-needed points until `cut`% of the study time is gone: what's left is enough for `mark`% on the paper
+function crunchAt(data, s) {
+  const order = crunchOrder(data, s), want = crunchCutOf(data, s) / 100;
+  if (!want || !order.length) return { mark: Infinity, cut: 0 };
+  const i = order.findIndex(([, share]) => share >= want - 1e-9);
+  const [mark, share] = order[i < 0 ? order.length - 1 : i];
+  return { mark, cut: Math.round(100 * share) };
+}
 
-// The big "% less study"; See how opens the blog post that explains it. Only a target that can't be crunched
-// (out of reach, or met by the AAC alone) gets a line of its own.
+// The slider stops where the paper mark would drop under 30% (in 5% steps)
+function crunchMaxCut(data, s) {
+  const order = crunchOrder(data, s);
+  const i = order.findIndex(([level]) => level < 30);
+  const share = i <= 0 ? (i === 0 ? 0 : 1) : order[i - 1][1];
+  return Math.max(5, Math.min(90, 5 * Math.floor((100 * share) / 5)));
+}
+
+// The saved cut, within what this course allows (a pick can shorten the slider)
+const crunchCutOf = (data, s) => Math.max(0, Math.min(Number(s.cut) || 0, crunchMaxCut(data, s)));
+const crunchMarkText = (mark) => Math.round(Math.max(0, Math.min(100, mark)));
+
+// The cut and what it leaves: the expected paper mark if the student knows every point that's still shown.
+// See how opens the blog post that explains it.
 const CRUNCH_HOW_URL = "blog/how-crunch-mode-works/";
 
 function crunchReadoutHtml(data, s) {
-  const need = crunchNeed(data, crunchEffective(s));
-  const st = crunchStats(data, need, s);
-  const w = crunchWords(), grade = crunchGrade(s.grade);
-  const note = need > 100
-    ? `${grade} needs over 100% ${w.paper}, so nothing can be cut.`
-    : need <= 0
-    ? `Your ${escapeHtml(data.aac?.short || "AAC")} mark alone gets you ${grade}.`
-    : "";
+  const { mark } = crunchAt(data, s), pct = crunchMarkText(mark), w = crunchWords();
   return `
-    <p class="crunch-readout"><span class="crunch-hours">${need > 100 ? 0 : crunchCut(st)}%</span>
-      <span class="crunch-hours-unit">Less study</span></p>
-    ${note ? `<p class="crunch-why">${note}</p>` : ""}
+    <div class="crunch-readout">
+      <p><span class="crunch-big">${crunchCutOf(data, s)}%</span><span class="crunch-big-unit">Less study</span></p>
+      <p class="crunch-mark"><span class="crunch-big">${pct}%</span><span class="crunch-big-unit">${w.mark}<small>${crunchGrade(crunchMarkGrade(pct))}</small></span></p>
+    </div>
     <a class="crunch-how" href="${CRUNCH_HOW_URL}" target="_blank" rel="noopener">See how</a>`;
 }
 
@@ -5209,35 +5348,34 @@ function crunchHideHtml(s) {
     </label>`;
 }
 
-// Optional parts (Geography's elective/option/region, History's topics): what the student studies
+// Optional parts (Geography's elective/option/region, History's two topics): one dropdown per choice, in one row
 function crunchPicksHtml(data, s) {
   const picks = crunchPicks(data, s);
   if (!picks) return "";
-  return Object.entries(data.picks).map(([kind, { label, count, options }]) => `
+  const selects = Object.entries(data.picks).flatMap(([kind, { label, count, options }]) => [].concat(picks[kind]).map((chosen, i) => `
+    <label class="crunch-pick">
+      <span>${escapeHtml(count > 1 ? `${label.replace(/s$/, "")} ${i + 1}` : label)}</span>
+      <select data-crunch-pick="${escapeHtml(kind)}" data-crunch-slot="${i}">
+        ${options.map(([track, name]) => `<option value="${escapeHtml(track)}"${track === chosen ? " selected" : ""}>${escapeHtml(name)}</option>`).join("")}
+      </select>
+    </label>`));
+  return `
     <div class="crunch-field">
-      <span class="crunch-label" id="crunchPick-${kind}">${escapeHtml(label)}${count > 1 ? ` <small>(pick ${count})</small>` : ""}</span>
-      <div class="crunch-picks" role="group" aria-labelledby="crunchPick-${kind}">
-        ${options.map(([track, name]) => `<button type="button" data-crunch-pick="${escapeHtml(track)}" aria-pressed="${[].concat(picks[kind]).includes(track)}">${escapeHtml(name)}</button>`).join("")}
-      </div>
-    </div>`).join("");
+      <span class="crunch-label">Your course</span>
+      <div class="crunch-picks">${selects.join("")}</div>
+    </div>`;
 }
 
 function crunchControlsHtml(data, s) {
+  const max = crunchMaxCut(data, s), cut = crunchCutOf(data, s);
   return `
     ${data.note ? `<p class="crunch-why">${escapeHtml(data.note)}</p>` : ""}
     ${crunchPicksHtml(data, s)}
-    <div class="crunch-field">
-      <span class="crunch-label" id="crunchGradeLabel">Target grade</span>
-      <div class="crunch-grades" role="radiogroup" aria-labelledby="crunchGradeLabel">
-        ${CRUNCH_GRADES.map(([h]) => `<button type="button" role="radio" aria-checked="${h === s.grade}" data-crunch-grade="${h}">${crunchGrade(h)}</button>`).join("")}
-      </div>
+    <div class="crunch-field crunch-cut">
+      <label class="crunch-label" for="crunchCut">How much less do you want to study?</label>
+      <input id="crunchCut" type="range" min="0" max="${max}" step="5" value="${cut}" aria-valuetext="${cut}% less study" style="--fill-n:${cut / max};--steps:${max / 5}">
+      <span class="crunch-ticks" aria-hidden="true"><span>All of it</span><span>${max}% less</span></span>
     </div>
-    ${data.aac ? `
-    <div class="crunch-field crunch-aac">
-      <label class="crunch-label" for="crunchAac">Expected ${escapeHtml(data.aac.short || "AAC")} mark <output id="crunchAacValue" for="crunchAac">${Number(s.aac) || 0}%</output></label>
-      <input id="crunchAac" type="range" min="0" max="100" step="5" value="${Number(s.aac) || 0}" style="--fill-n:${(Number(s.aac) || 0) / 100}">
-      <span class="crunch-ticks" aria-hidden="true"><span>0</span><span>50</span><span>100</span></span>
-    </div>` : ""}
     <div class="crunch-result" aria-live="polite">${crunchReadoutHtml(data, s)}</div>
     ${crunchHideHtml(s)}`;
 }
@@ -5274,9 +5412,8 @@ function crunchBarHtml() {
 function withCrunchTile(tilesHtml) {
   const data = crunchData(PAGE_SUBJECT), s = crunchSettings(PAGE_SUBJECT);
   if (!data || !s.set) return tilesHtml;
-  const need = crunchNeed(data, crunchEffective(s));
-  const grade = crunchGrade(s.grade);
-  const meta = !s.on ? "Off" : need > 100 ? `${grade} · keeps everything` : `${grade} · cuts ${crunchCut(crunchStats(data, need, s))}%`;
+  const pct = crunchMarkText(crunchAt(data, s).mark);
+  const meta = !s.on ? "Off" : `${crunchCutOf(data, s)}% less · ${pct}% paper mark`;
   const tile = `
     <li><a class="section-tile crunch-tile${crunchJustSet ? " is-new" : ""}" href="app/${PAGE_SUBJECT}/#crunch">${iconHtml("crunch")}<span>Crunch Mode<small>${meta}</small></span></a></li>`;
   crunchJustSet = false;
@@ -5294,8 +5431,10 @@ function crunchSettingsPageHtml() {
         <span class="crunch-switch-track" aria-hidden="true"></span>
         <span>Hide the ${crunchWords().unit} I don't need</span>
       </label>
-      <div class="crunch-setup" data-crunch-setup="saved">${crunchControlsHtml(data, s)}</div>
-      <p class="crunch-foot">${PAGE_SUBJECT === "maths" ? `Only the skills list changes. It has "${crunchWords().show}" to bring the hidden ones back, faded.` : `Only the notes and flashcards change. Each has "Show crunched points" to bring the hidden ones back, faded.`}</p>
+      <div class="crunch-more"><div>
+        <div class="crunch-setup" data-crunch-setup="saved">${crunchControlsHtml(data, s)}</div>
+        ${PAGE_SUBJECT === "maths" ? "" : `<p class="crunch-foot">Only the notes and flashcards change. Each has "Show crunched points" to bring the hidden ones back, faded.</p>`}
+      </div></div>
     </div>`;
 }
 
@@ -5304,7 +5443,7 @@ function crunchStateKey() {
   if (!crunchData(PAGE_SUBJECT)) return "";
   if (subjectSection === "crunch") return "ready";
   const s = crunchSettings(PAGE_SUBJECT);
-  return [s.set, s.on, s.grade, s.aac, s.hideAll, JSON.stringify(s.picks || "")].join(",");
+  return [s.set, s.on, s.cut, s.hideAll, JSON.stringify(s.picks || "")].join(",");
 }
 
 function repaintCrunchBar() {
@@ -5315,15 +5454,30 @@ function repaintCrunchBar() {
   if (wasOpen && !crunchDraft) els.sectionPanel.querySelector("[data-crunch-go]")?.focus();
 }
 
+function crunchSetRange(range, value, max) {
+  const cut = Math.max(0, Math.min(max, Number(value) || 0));
+  range.value = cut;
+  range.setAttribute("aria-valuetext", `${cut}% less study`);
+  range.style.setProperty("--fill-n", cut / max);
+  range.style.setProperty("--steps", max / 5);
+  return cut;
+}
+
 function updateCrunchSetup(setup, patch) {
   const draft = setup.dataset.crunchSetup === "draft";
   if (draft) Object.assign(crunchDraft, patch);
-  else saveCrunchSettings({ ...patch, on: true }, PAGE_SUBJECT);
-  const s = draft ? crunchDraft : crunchSettings(PAGE_SUBJECT);
-  setup.querySelectorAll("[data-crunch-grade]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.crunchGrade === s.grade)));
-  const picked = new Set(Object.values(crunchPicks(crunchData(PAGE_SUBJECT), s) || {}).flat());
-  setup.querySelectorAll("[data-crunch-pick]").forEach((b) => b.setAttribute("aria-pressed", String(picked.has(b.dataset.crunchPick))));
-  setup.querySelector(".crunch-result").innerHTML = crunchReadoutHtml(crunchData(PAGE_SUBJECT), s);
+  else saveCrunchSettings({ ...patch, on: true, set: true }, PAGE_SUBJECT);
+  const s = draft ? crunchDraft : crunchSettings(PAGE_SUBJECT), data = crunchData(PAGE_SUBJECT);
+  // A pick changes the course, and with it how far the slider goes
+  if (patch.picks) {
+    const picks = crunchPicks(data, s);
+    setup.querySelectorAll("select[data-crunch-pick]").forEach((sel) => { sel.value = [].concat(picks[sel.dataset.crunchPick])[sel.dataset.crunchSlot]; });
+    const range = setup.querySelector("#crunchCut"), max = crunchMaxCut(data, s);
+    range.max = max;
+    crunchSetRange(range, s.cut, max);
+    setup.querySelector(".crunch-ticks span:last-child").textContent = `${max}% less`;
+  }
+  setup.querySelector(".crunch-result").innerHTML = crunchReadoutHtml(data, s);
   if (!draft) {
     const toggle = document.getElementById("crunchOn");
     if (toggle) toggle.checked = true;
@@ -5345,23 +5499,9 @@ function bindCrunch() {
     if (go) {
       if (crunchDraft) { crunchDraft = null; repaintCrunchBar(); return; }
       const s = crunchSettings(PAGE_SUBJECT);
-      crunchDraft = { grade: s.grade, aac: s.aac, hideAll: Boolean(s.hideAll), picks: crunchPicks(crunchData(PAGE_SUBJECT), s) };
+      crunchDraft = { cut: s.cut, hideAll: Boolean(s.hideAll), picks: crunchPicks(crunchData(PAGE_SUBJECT), s) };
       repaintCrunchBar();
-      panel.querySelector('.crunch-setup [aria-checked="true"]')?.focus();
-      return;
-    }
-    const grade = event.target.closest("[data-crunch-grade]");
-    if (grade) { updateCrunchSetup(grade.closest("[data-crunch-setup]"), { grade: grade.dataset.crunchGrade }); return; }
-    // A pick replaces the kind's only choice, or (History's two topics) the older of the two
-    const pick = event.target.closest("[data-crunch-pick]");
-    if (pick) {
-      const setup = pick.closest("[data-crunch-setup]"), data = crunchData(PAGE_SUBJECT);
-      const track = pick.dataset.crunchPick, kind = track.split(":")[0];
-      const current = crunchPicks(data, setup.dataset.crunchSetup === "draft" ? crunchDraft : crunchSettings(PAGE_SUBJECT));
-      const cur = [].concat(current[kind]);
-      if (cur.includes(track)) return;
-      const next = data.picks[kind].count === 1 ? track : [...cur.slice(1), track];
-      updateCrunchSetup(setup, { picks: { ...current, [kind]: next } });
+      panel.querySelector(".crunch-setup #crunchCut")?.focus();
       return;
     }
     if (event.target.closest("[data-crunch-save]")) {
@@ -5374,19 +5514,29 @@ function bindCrunch() {
     if (event.target.closest("[data-crunch-cancel]")) { crunchDraft = null; repaintCrunchBar(); }
   });
   panel.addEventListener("input", (event) => {
-    if (event.target.id !== "crunchAac") return;
-    const aac = Math.max(0, Math.min(100, Number(event.target.value) || 0));
-    event.target.style.setProperty("--fill-n", aac / 100);
-    document.getElementById("crunchAacValue").textContent = `${aac}%`;
-    updateCrunchSetup(event.target.closest("[data-crunch-setup]"), { aac });
+    if (event.target.id !== "crunchCut") return;
+    const cut = crunchSetRange(event.target, event.target.value, Number(event.target.max));
+    updateCrunchSetup(event.target.closest("[data-crunch-setup]"), { cut });
   });
   panel.addEventListener("change", (event) => {
+    // Picking a course option another dropdown already has (History's two topics) swaps the two
+    const sel = event.target.closest("select[data-crunch-pick]");
+    if (sel) {
+      const setup = sel.closest("[data-crunch-setup]"), kind = sel.dataset.crunchPick, slot = Number(sel.dataset.crunchSlot);
+      const current = crunchPicks(crunchData(PAGE_SUBJECT), setup.dataset.crunchSetup === "draft" ? crunchDraft : crunchSettings(PAGE_SUBJECT));
+      const list = [].concat(current[kind]), other = list.indexOf(sel.value);
+      if (other >= 0 && other !== slot) list[other] = list[slot];
+      list[slot] = sel.value;
+      updateCrunchSetup(setup, { picks: { ...current, [kind]: Array.isArray(current[kind]) ? list : list[0] } });
+      return;
+    }
     if (event.target.matches("[data-crunch-hide]")) {
       updateCrunchSetup(event.target.closest("[data-crunch-setup]"), { hideAll: event.target.checked });
       return;
     }
     if (event.target.id !== "crunchOn") return;
-    saveCrunchSettings({ on: event.target.checked }, PAGE_SUBJECT);
+    // `set` keeps the Crunch tile on the subject page once it has been used here (the offer bar only shows while off)
+    saveCrunchSettings({ on: event.target.checked, set: true }, PAGE_SUBJECT);
     event.target.closest(".crunch-settings")?.classList.toggle("is-off", !event.target.checked);
   });
   els.fullNotesBody.addEventListener("click", (event) => {
@@ -5883,6 +6033,12 @@ function loadState() {
 }
 
 function persist(options = {}) {
+  // The demo must not leave an account behind: its user lives in this tab only
+  if (isLocalTourPreview) {
+    const demo = getCurrentUser();
+    if (demo) sessionStorage.setItem("bb_tour_user", JSON.stringify(demo));
+    return;
+  }
   localStorage.setItem(storageKey, JSON.stringify(state));
   if (options.sync !== false) scheduleRemoteStudySave();
 }
@@ -6330,7 +6486,7 @@ function openSectionQuestions(subjectId, sectionIdx, chapterId = '') {
   const questions = sectionQuestions(section).filter((q) => !chapterId || q.chapterId === chapterId);
 
   const questionsHtml = questions.map((group, qi) => {
-    const parts = (group.parts || []).map((part, pIdx) => {
+    const parts = group.images?.length ? examCropAnswersHtml(group, `bq-${qi}`) : (group.parts || []).map((part, pIdx) => {
       const partId = `bq-${qi}-p${pIdx}`;
       const diagramHtml = part.diagram
         ? `<div class="exam-diagram-inline">
@@ -6361,7 +6517,7 @@ function openSectionQuestions(subjectId, sectionIdx, chapterId = '') {
           <span class="exam-group-meta">${totalMarks ? `${totalMarks} marks` : ""}${group.parts?.length > 1 ? ` · ${group.parts.length} parts` : ""}</span>
           <span class="exam-group-chevron" aria-hidden="true">⌄</span>
         </button>
-        <div class="exam-group-body hidden" id="${bodyId}">${renderExamPaperImages(group)}${parts}</div>
+        <div class="exam-group-body hidden" id="${bodyId}">${renderExamPaperImages(group)}${parts}${group.images?.length ? "" : examSchemeBarHtml(group, `bq-${qi}`)}</div>
       </div>`;
   }).join('');
 
@@ -6541,6 +6697,8 @@ if (PAGE_SUBJECT) {
 }
 if (isLocalOnboardingPreview) {
   showOnboarding(getCurrentUser());
+} else if (isLocalTourPreview) {
+  if (!PAGE_SUBJECT) showAuthMode("signup");
 } else if (isLocalTestPreview) {
   if (!PAGE_SUBJECT) switchTab("test");
 } else if (!isLocalMathsPreview) {

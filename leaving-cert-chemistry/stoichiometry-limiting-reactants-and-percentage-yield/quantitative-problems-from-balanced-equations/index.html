@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Quantitative problems from balanced equations | Leaving Cert Chemistry Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Quantitative problems from balanced equations. Stoichiometry is the study of the quantitative relationships between the…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Quantitative problems from balanced equations. A balanced equation tells you more than which substances react: it tells you…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/stoichiometry-limiting-reactants-and-percentage-yield/quantitative-problems-from-balanced-equations/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/stoichiometry-limiting-reactants-and-percentage-yield/quantitative-problems-from-balanced-equations/" />
 <meta property="og:title" content="Quantitative problems from balanced equations | Leaving Cert Chemistry Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Quantitative problems from balanced equations. Stoichiometry is the study of the quantitative relationships between the…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Quantitative problems from balanced equations. A balanced equation tells you more than which substances react: it tells you…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/stoichiometry-limiting-reactants-and-percentage-yield/quantitative-problems-from-balanced-equations/#notes",
    "name": "Quantitative problems from balanced equations: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Quantitative problems from balanced equations. Stoichiometry is the study of the quantitative relationships between the…",
+   "description": "Leaving Cert Chemistry notes: Quantitative problems from balanced equations. A balanced equation tells you more than which substances react: it tells you…",
    "url": "https://barebones.ie/leaving-cert-chemistry/stoichiometry-limiting-reactants-and-percentage-yield/quantitative-problems-from-balanced-equations/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -96,13 +96,14 @@
     "Gravimetric analysis: calculation, safety and errors",
     "Gravimetric worked example: chloride (sample data)",
     "Gravimetric worked example: sulfate (sample data)",
-    "Combustion analysis (sample data)"
+    "Combustion analysis: the idea",
+    "Combustion analysis: worked example (sample data)"
    ],
    "keywords": "Stoichiometry, Mole ratio, Unit analysis, Density, Gravimetric analysis, Precipitate, Precipitating reagent, Deionised water",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/stoichiometry-limiting-reactants-and-percentage-yield/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -141,141 +142,151 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Chemistry · Stoichiometry: Limiting Reactants and Percentage Yield</span>Quantitative problems from balanced equations</h1>
-        <p class="np-meta">14 sections · 8 key terms · Syllabus 1.4.7</p>
+        <p class="np-meta">15 sections · 8 key terms · Syllabus 1.4.7</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#stoichiometry-and-the-mole">Stoichiometry and the mole</a></li><li><a href="#method-for-calculations-from-an-equation-skills">Method for calculations from an equation (skills)</a></li><li><a href="#worked-example-mass-to-mass">Worked example: mass to mass</a></li><li><a href="#worked-example-mass-to-gas-volume">Worked example: mass to gas volume</a></li><li><a href="#worked-example-gas-volume-to-mass">Worked example: gas volume to mass</a></li><li><a href="#worked-example-a-reactant-needed-and-two-products">Worked example: a reactant needed and two products</a></li><li><a href="#worked-example-liquids-by-density">Worked example: liquids by density</a></li><li><a href="#worked-example-thermal-decomposition">Worked example: thermal decomposition</a></li><li><a href="#simple-unit-analysis">Simple unit analysis</a></li><li><a href="#gravimetric-analysis-definition-and-method">Gravimetric analysis: definition and method</a></li><li><a href="#gravimetric-analysis-calculation-safety-and-errors">Gravimetric analysis: calculation, safety and errors</a></li><li><a href="#gravimetric-worked-example-chloride-sample-data">Gravimetric worked example: chloride (sample data)</a></li><li><a href="#gravimetric-worked-example-sulfate-sample-data">Gravimetric worked example: sulfate (sample data)</a></li><li><a href="#combustion-analysis-sample-data">Combustion analysis (sample data)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#stoichiometry-and-the-mole">Stoichiometry and the mole</a></li><li><a href="#method-for-calculations-from-an-equation-skills">Method for calculations from an equation (skills)</a></li><li><a href="#worked-example-mass-to-mass">Worked example: mass to mass</a></li><li><a href="#worked-example-mass-to-gas-volume">Worked example: mass to gas volume</a></li><li><a href="#worked-example-gas-volume-to-mass">Worked example: gas volume to mass</a></li><li><a href="#worked-example-a-reactant-needed-and-two-products">Worked example: a reactant needed and two products</a></li><li><a href="#worked-example-liquids-by-density">Worked example: liquids by density</a></li><li><a href="#worked-example-thermal-decomposition">Worked example: thermal decomposition</a></li><li><a href="#simple-unit-analysis">Simple unit analysis</a></li><li><a href="#gravimetric-analysis-definition-and-method">Gravimetric analysis: definition and method</a></li><li><a href="#gravimetric-analysis-calculation-safety-and-errors">Gravimetric analysis: calculation, safety and errors</a></li><li><a href="#gravimetric-worked-example-chloride-sample-data">Gravimetric worked example: chloride (sample data)</a></li><li><a href="#gravimetric-worked-example-sulfate-sample-data">Gravimetric worked example: sulfate (sample data)</a></li><li><a href="#combustion-analysis-the-idea">Combustion analysis: the idea</a></li><li><a href="#combustion-analysis-worked-example-sample-data">Combustion analysis: worked example (sample data)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="stoichiometry-and-the-mole">
       <h2>Stoichiometry and the mole</h2>
+      <p class="np-lead">A balanced equation tells you more than which substances react: it tells you how much of each is involved. Using it to predict amounts is the subject of this whole subsection.</p>
       <ul>
-        <li>Stoichiometry is the study of the quantitative relationships between the amounts of reactants and products in a chemical reaction, given by the balanced equation.</li>
-        <li>The coefficients in a balanced equation give the ratio of moles, not of masses; masses must always be converted to moles before the ratio is used.</li>
+        <li>Stoichiometry is the study of the quantitative relationships (the relationships in amounts) between the reactants and products in a chemical reaction, given by the balanced equation.</li>
+        <li>The coefficients (the big numbers written in front of formulae in a balanced equation) give the ratio of moles, not of masses. A mole is the amount of substance containing 6.02 × 10²³ particles.</li>
+        <li>Masses must therefore always be converted to moles before the ratio is used, because equal numbers of moles of different substances have different masses.</li>
       </ul>
     </section>
     <section class="np-block" id="method-for-calculations-from-an-equation-skills">
       <h2>Method for calculations from an equation (skills)</h2>
+      <p class="np-lead">Every quantitative problem on a balanced equation follows the same five steps: equation, convert to moles, use the ratio, convert back, check. Learn the steps in order and the problems all become the same problem.</p>
       <ul>
-        <li>Step 1: Write the balanced equation (see “Balancing equations”).</li>
-        <li>Step 2: Convert the quantity you are given into moles. For a mass, n = m ÷ M.</li>
-        <li>Step 2 for a gas: n = V ÷ 22.4, with V in litres at STP.</li>
-        <li>Step 2 for a solution: n = c × V, with V in litres.</li>
-        <li>Step 3: Use the mole ratio from the equation to find the moles of the substance asked for: moles wanted = moles known × (coefficient of wanted ÷ coefficient of known).</li>
-        <li>Step 4: Convert those moles into the quantity asked for. For a mass, m = n × M.</li>
-        <li>Step 4 for a gas: V = n × 22.4 L at STP.</li>
-        <li>Step 4 for particles: number of particles = n × 6.02 × 10²³.</li>
-        <li>Step 5: Give the answer with units and to a sensible number of significant figures, usually 3, and check that it is reasonable.</li>
+        <li>1. Write the balanced equation. There is more on this in Formulae and balancing equations.</li>
+        <li>2. Convert the quantity you are given into moles. For a mass use n = m ÷ M, where M is the molar mass (the mass of one mole, in g mol⁻¹).</li>
+        <li>2. For a gas, use n = V ÷ 22.4, with V in litres at STP (standard temperature and pressure), because one mole of any gas at STP occupies 22.4 L.</li>
+        <li>2. For a solution, use n = c × V, where c is the concentration in mol L⁻¹ and V is the volume in litres.</li>
+        <li>3. Use the mole ratio from the equation to find the moles of the substance asked for: moles wanted = moles known × (coefficient of wanted ÷ coefficient of known).</li>
+        <li>4. Convert those moles into the quantity asked for. For a mass, m = n × M; for a gas, V = n × 22.4 L at STP.</li>
+        <li>4. For particles (atoms, molecules or ions), number of particles = n × 6.02 × 10²³.</li>
+        <li>5. Give the answer with units and to a sensible number of significant figures, usually 3, and check that it is reasonable.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-mass-to-mass">
       <h2>Worked example: mass to mass</h2>
+      <p class="np-lead">The simplest problem gives the mass of one substance and asks for the masses of others. Moles are the bridge between the two masses.</p>
       <ul>
-        <li>Question: what masses of carbon dioxide and calcium oxide are produced when 25.0 g of calcium carbonate is heated strongly until it decomposes completely?</li>
+        <li>Question: what masses of carbon dioxide and calcium oxide are produced when 25.0 g of calcium carbonate is heated strongly until it decomposes (breaks down) completely?</li>
         <li>Equation: CaCO₃(s) → CaO(s) + CO₂(g); the ratio CaCO₃ : CaO : CO₂ is 1 : 1 : 1.</li>
         <li>Moles of CaCO₃ = 25.0 ÷ 100 = 0.250 mol, using M = 100 g mol⁻¹.</li>
-        <li>Moles of CO₂ = moles of CaO = 0.250 mol.</li>
-        <li>Mass of CO₂ = 0.250 × 44 = 11.0 g.</li>
-        <li>Mass of CaO = 0.250 × 56 = 14.0 g.</li>
-        <li>Check by conservation of mass: 11.0 + 14.0 = 25.0 g, the mass of calcium carbonate.</li>
+        <li>Moles of CO₂ = moles of CaO = 0.250 mol, because the ratio is 1 : 1 : 1.</li>
+        <li>Mass of CO₂ = 0.250 × 44 = 11.0 g, because M of CO₂ is 44 g mol⁻¹.</li>
+        <li>Mass of CaO = 0.250 × 56 = 14.0 g, because M of CaO is 56 g mol⁻¹.</li>
+        <li>Check by conservation of mass (matter is neither created nor destroyed): 11.0 + 14.0 = 25.0 g, the mass of calcium carbonate.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-mass-to-gas-volume">
       <h2>Worked example: mass to gas volume</h2>
+      <p class="np-lead">Gases are usually measured by volume, not mass. Here a mass of solid is converted into moles and then into a gas volume at STP.</p>
       <ul>
         <li>Question: what volume of hydrogen, measured at STP, is produced when 1.20 g of magnesium reacts with excess hydrochloric acid?</li>
         <li>Equation: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g); the ratio Mg : H₂ is 1 : 1.</li>
         <li>Moles of Mg = 1.20 ÷ 24 = 0.0500 mol.</li>
         <li>Moles of H₂ = moles of Mg = 0.0500 mol.</li>
         <li>Volume of H₂ = 0.0500 × 22.4 = 1.12 L, which is 1120 cm³, at STP.</li>
-        <li>“Excess” acid means there is more than enough acid, so all the magnesium reacts and the magnesium decides the amount of hydrogen.</li>
+        <li>'Excess' acid means there is more than enough acid, so all the magnesium reacts and the magnesium decides the amount of hydrogen.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-gas-volume-to-mass">
       <h2>Worked example: gas volume to mass</h2>
+      <p class="np-lead">The same method runs in reverse when you are given a gas volume and asked for a mass. Start by getting the volume into litres.</p>
       <ul>
         <li>Question: what mass of hydrogen peroxide must decompose to give 560 cm³ of oxygen at STP?</li>
         <li>Equation: 2H₂O₂(aq) → 2H₂O(l) + O₂(g); the ratio H₂O₂ : O₂ is 2 : 1.</li>
-        <li>Convert the volume first: 560 cm³ = 0.560 L.</li>
+        <li>Convert the volume first, because 22.4 is in litres: 560 cm³ = 0.560 L.</li>
         <li>Moles of O₂ = 0.560 L ÷ 22.4 L mol⁻¹ = 0.0250 mol.</li>
-        <li>Moles of H₂O₂ = 2 × 0.0250 = 0.0500 mol.</li>
-        <li>Mass of H₂O₂ = 0.0500 × 34 = 1.70 g.</li>
+        <li>Moles of H₂O₂ = 2 × 0.0250 = 0.0500 mol, because two moles of H₂O₂ are needed for each mole of O₂.</li>
+        <li>Mass of H₂O₂ = 0.0500 × 34 = 1.70 g, because M of H₂O₂ is 34 g mol⁻¹.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-a-reactant-needed-and-two-products">
       <h2>Worked example: a reactant needed and two products</h2>
+      <p class="np-lead">One known amount can give several answers, because every substance in the equation is linked to it by its own ratio. Here the known substance is propane, a fuel that burns completely in oxygen.</p>
       <ul>
         <li>Question: 8.80 g of propane burns completely in oxygen; calculate the mass of oxygen needed and the volume of carbon dioxide formed at STP.</li>
         <li>Equation: C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l).</li>
         <li>Moles of C₃H₈ = 8.80 ÷ 44 = 0.200 mol.</li>
-        <li>Moles of O₂ = 5 × 0.200 = 1.00 mol.</li>
-        <li>Mass of O₂ = 1.00 × 32 = 32.0 g.</li>
-        <li>Moles of CO₂ = 3 × 0.200 = 0.600 mol.</li>
+        <li>Moles of O₂ = 5 × 0.200 = 1.00 mol, because the ratio C₃H₈ : O₂ is 1 : 5.</li>
+        <li>Mass of O₂ = 1.00 × 32 = 32.0 g, because M of O₂ is 32 g mol⁻¹.</li>
+        <li>Moles of CO₂ = 3 × 0.200 = 0.600 mol, because the ratio C₃H₈ : CO₂ is 1 : 3.</li>
         <li>Volume of CO₂ = 0.600 × 22.4 = 13.4 L at STP.</li>
-        <li>Reacting gas volumes alone, all measured at the same temperature and pressure, can be found directly from the mole ratio without converting to moles (see “Molar volume and Avogadro's law”).</li>
+        <li>Reacting gas volumes alone, all measured at the same temperature and pressure, can be found directly from the mole ratio without converting to moles. There is more on this in The mole and molar volume.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-liquids-by-density">
       <h2>Worked example: liquids by density</h2>
+      <p class="np-lead">A liquid is usually measured by volume, but the mole method needs a mass. Density, the mass per unit volume, links the two.</p>
       <ul>
-        <li>For a liquid, find the mass from its volume and density first: m = ρ × V.</li>
+        <li>For a liquid, find the mass from its volume and density first: m = ρ × V, where ρ (the Greek letter rho) is the density.</li>
         <li>Question: 5.00 cm³ of ethanol (density 0.789 g cm⁻³) burns completely; what mass of carbon dioxide forms?</li>
         <li>Mass of ethanol = 5.00 × 0.789 = 3.945 g.</li>
         <li>Moles of ethanol = 3.945 ÷ 46 = 0.08576 mol.</li>
         <li>Equation: C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l), so moles of CO₂ = 2 × 0.08576 = 0.1715 mol.</li>
         <li>Mass of CO₂ = 0.1715 × 44 = 7.55 g.</li>
-        <li>Keep an extra figure in intermediate values and round only at the end.</li>
+        <li>Keep an extra figure in intermediate values and round only at the end, so that rounding errors do not build up.</li>
       </ul>
     </section>
-    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 8 flashcards on Quantitative problems from balanced equations are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="worked-example-thermal-decomposition">
       <h2>Worked example: thermal decomposition</h2>
+      <p class="np-lead">In thermal decomposition (breaking a compound down by heating) a solid gives off gas and leaves a different solid behind. You can calculate both the residue (the solid left in the dish) and the gas.</p>
       <ul>
         <li>Question: 8.40 g of sodium hydrogencarbonate is heated until no more gas is given off; equation 2NaHCO₃(s) → Na₂CO₃(s) + H₂O(g) + CO₂(g).</li>
         <li>Moles of NaHCO₃ = 8.40 ÷ 84 = 0.100 mol.</li>
-        <li>Moles of Na₂CO₃ = 0.100 ÷ 2 = 0.0500 mol.</li>
+        <li>Moles of Na₂CO₃ = 0.100 ÷ 2 = 0.0500 mol, because the ratio NaHCO₃ : Na₂CO₃ is 2 : 1.</li>
         <li>Mass of solid residue = 0.0500 × 106 = 5.30 g.</li>
-        <li>Moles of CO₂ = 0.0500 mol.</li>
+        <li>Moles of CO₂ = 0.0500 mol, because the ratio NaHCO₃ : CO₂ is also 2 : 1.</li>
         <li>Volume of CO₂ = 0.0500 × 22.4 = 1.12 L at STP.</li>
       </ul>
     </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 8 flashcards on Quantitative problems from balanced equations are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="simple-unit-analysis">
       <h2>Simple unit analysis</h2>
+      <p class="np-lead">Unit analysis is a way of checking a calculation as you do it: the units tell you whether you have used the right conversion. It also covers the unit conversions you need in these problems.</p>
       <ul>
-        <li>Unit analysis (dimensional analysis): write the units with every number and multiply by conversion factors so that unwanted units cancel, leaving the unit asked for; if the units do not come out right, the method is wrong.</li>
-        <li>3.945 g × (1 mol ÷ 46 g) = 0.08576 mol of ethanol.</li>
-        <li>0.08576 mol ethanol × (2 mol CO₂ ÷ 1 mol ethanol) × (44 g ÷ 1 mol CO₂) = 7.55 g of CO₂.</li>
+        <li>Unit analysis (dimensional analysis): write the units with every number and multiply by conversion factors so that unwanted units cancel, leaving the unit asked for. If the units do not come out right, the method is wrong.</li>
+        <li>3.945 g × (1 mol ÷ 46 g) = 0.08576 mol of ethanol; the grams cancel, leaving moles.</li>
+        <li>0.08576 mol ethanol × (2 mol CO₂ ÷ 1 mol ethanol) × (44 g ÷ 1 mol CO₂) = 7.55 g of CO₂; the mol of ethanol and the mol of CO₂ cancel, leaving grams.</li>
         <li>Volume conversions: 1 L = 1000 cm³ = 1 dm³; 1 m³ = 1000 L.</li>
         <li>Mass conversions: 1 kg = 1000 g; 1 tonne = 1000 kg = 10⁶ g.</li>
         <li>Because the mole ratio is a ratio, masses can be scaled in any consistent unit: 100 g of CaCO₃ gives 56 g of CaO, so 1.00 tonne of CaCO₃ gives 0.560 tonnes of CaO.</li>
-        <li>Common slip: using cm³ in n = V ÷ 22.4; the volume must be in litres.</li>
-        <li>Common slip: using the Mr of the wrong substance.</li>
-        <li>Common slip: forgetting the mole ratio in step 3.</li>
+        <li>Common slip: using cm³ in n = V ÷ 22.4. The volume must be in litres.</li>
+        <li>Common slips: using the Mr (relative molecular mass) of the wrong substance, and forgetting the mole ratio in step 3.</li>
       </ul>
     </section>
     <section class="np-block" id="gravimetric-analysis-definition-and-method">
       <h2>Gravimetric analysis: definition and method</h2>
+      <p class="np-lead">Gravimetric analysis finds how much of a substance is in a sample by weighing. You turn the substance into a solid you can weigh accurately, then work backwards to the original amount.</p>
       <ul>
-        <li>Gravimetric analysis is quantitative analysis by mass: the substance being measured is converted into a pure solid, usually an insoluble precipitate, of known formula, which is separated, dried and weighed.</li>
-        <li>Step 1: Weigh the sample accurately and dissolve it in deionised water.</li>
-        <li>Step 2: Add an excess of the precipitating reagent, e.g. silver nitrate solution for chloride ions or barium chloride solution for sulfate ions, so that all of the ion is precipitated.</li>
-        <li>Silver chloride forms by Ag⁺(aq) + Cl⁻(aq) → AgCl(s), a white precipitate.</li>
-        <li>Barium sulfate forms by Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s), a white precipitate.</li>
-        <li>Step 3: Check that precipitation is complete by adding a drop more reagent to the clear liquid above the settled precipitate; no further cloudiness should appear.</li>
-        <li>Step 4: Filter through a weighed filter paper or weighed sintered-glass crucible, and wash the precipitate with deionised water to remove soluble impurities, which would otherwise add to the mass.</li>
-        <li>Step 5: Dry the precipitate in an oven, cool and weigh; repeat drying and weighing until the mass is constant, so that all water is removed.</li>
+        <li>Gravimetric analysis is quantitative analysis by mass: the substance being measured is converted into a pure solid, usually an insoluble precipitate (a solid that forms in a solution), of known formula, which is separated, dried and weighed.</li>
+        <li>1. Weigh the sample accurately and dissolve it in deionised water (water with its dissolved ions removed, so it adds no ions of its own).</li>
+        <li>2. Add an excess of the precipitating reagent, e.g. silver nitrate solution for chloride ions or barium chloride solution for sulfate ions, so that all of the ion is precipitated.</li>
+        <li>Silver chloride forms by Ag⁺(aq) + Cl⁻(aq) → AgCl(s), a white precipitate. Barium sulfate forms by Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s), a white precipitate.</li>
+        <li>3. Check that precipitation is complete by adding a drop more reagent to the clear liquid above the settled precipitate; no further cloudiness should appear.</li>
+        <li>4. Filter through a weighed filter paper or weighed sintered-glass crucible (a container with a porous glass base), and wash the precipitate with deionised water to remove soluble impurities, which would otherwise add to the mass.</li>
+        <li>5. Dry the precipitate in an oven, cool and weigh; repeat drying and weighing until the mass is constant, so that all water is removed.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> filter funnel with folded filter paper in a conical flask, the precipitate on the paper and a wash bottle of deionised water beside it.</li>
       </ul>
     </section>
     <section class="np-block" id="gravimetric-analysis-calculation-safety-and-errors">
       <h2>Gravimetric analysis: calculation, safety and errors</h2>
+      <p class="np-lead">Once you have the mass of dry precipitate, a short chain of mole calculations gives the amount in the original sample. Knowing which mistakes raise or lower the result lets you judge sources of error.</p>
       <ul>
         <li>Calculation: moles of precipitate → moles of the ion (from the formula) → mass of the ion or of the original compound → percentage of the sample.</li>
         <li>Safety: silver nitrate stains skin and barium compounds are toxic, so wear gloves and goggles.</li>
-        <li>Silver chloride darkens in bright light, so keep it out of direct sunlight.</li>
-        <li>Losing precipitate through the filter paper gives a low result.</li>
-        <li>Not washing the precipitate, or not drying it to constant mass, gives a high result.</li>
+        <li>Silver chloride darkens (turns purple-grey) in bright light, so keep it out of direct sunlight.</li>
+        <li>Losing precipitate through the filter paper gives a low result, because less solid is weighed than was formed.</li>
+        <li>Not washing the precipitate, or not drying it to constant mass, gives a high result, because the extra impurities or water add to the mass.</li>
       </ul>
     </section>
     <section class="np-block" id="gravimetric-worked-example-chloride-sample-data">
       <h2>Gravimetric worked example: chloride (sample data)</h2>
+      <p class="np-lead">Here the precipitate is silver chloride, and the aim is to find how much of an impure sodium chloride sample is chlorine and how pure the sample is. All the numbers are sample data.</p>
       <ul>
         <li>Question: 0.500 g of impure sodium chloride was dissolved and treated with excess silver nitrate solution; the dry silver chloride weighed 1.148 g, with M of AgCl = 143.5 g mol⁻¹.</li>
         <li>Moles of AgCl = 1.148 ÷ 143.5 = 0.00800 mol.</li>
@@ -283,34 +294,41 @@
         <li>Mass of chlorine = 0.00800 × 35.5 = 0.284 g.</li>
         <li>Chlorine in the sample = (0.284 ÷ 0.500) × 100 = 56.8% by mass.</li>
         <li>Mass of NaCl = 0.00800 × 58.5 = 0.468 g.</li>
-        <li>Purity = (0.468 ÷ 0.500) × 100 = 93.6%.</li>
+        <li>Purity (the percentage of the sample that is the compound) = (0.468 ÷ 0.500) × 100 = 93.6%.</li>
       </ul>
     </section>
     <section class="np-block" id="gravimetric-worked-example-sulfate-sample-data">
       <h2>Gravimetric worked example: sulfate (sample data)</h2>
+      <p class="np-lead">The same chain of steps works for sulfate, this time precipitated as barium sulfate from a fertiliser. All the numbers are sample data.</p>
       <ul>
         <li>Question: 1.00 g of a fertiliser containing ammonium sulfate, (NH₄)₂SO₄, gave 1.60 g of dry barium sulfate, with M of BaSO₄ = 233 g mol⁻¹.</li>
         <li>Moles of BaSO₄ = 1.60 ÷ 233 = 6.867 × 10⁻³ mol.</li>
-        <li>Moles of (NH₄)₂SO₄ = moles of BaSO₄ = 6.867 × 10⁻³ mol.</li>
+        <li>Moles of (NH₄)₂SO₄ = moles of BaSO₄ = 6.867 × 10⁻³ mol, because each formula unit contains one sulfate ion.</li>
         <li>Mass of (NH₄)₂SO₄ = 6.867 × 10⁻³ × 132 = 0.906 g.</li>
         <li>Percentage of (NH₄)₂SO₄ in the fertiliser = 90.6%.</li>
       </ul>
     </section>
-    <section class="np-block" id="combustion-analysis-sample-data">
-      <h2>Combustion analysis (sample data)</h2>
+    <section class="np-block" id="combustion-analysis-the-idea">
+      <h2>Combustion analysis: the idea</h2>
+      <p class="np-lead">Combustion analysis finds the formula of an organic compound (one built on carbon) by burning it and weighing what comes off. It works because the carbon and hydrogen all end up in known products.</p>
       <ul>
         <li>When an organic compound of C, H and O burns completely, all its carbon ends up in CO₂ and all its hydrogen in H₂O.</li>
-        <li>The masses of these products give the masses of C and H in the sample, and the oxygen is found by difference.</li>
-        <li>The empirical formula is then found as in “Empirical and molecular formulae”.</li>
+        <li>The masses of these products give the masses of C and H in the sample, and the oxygen is found by difference (the sample mass minus the masses of C and H).</li>
+        <li>The empirical formula (the simplest whole-number ratio of atoms in the compound) is then found as in Formulae and balancing equations.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="combustion-analysis-worked-example-sample-data">
+      <h2>Combustion analysis: worked example (sample data)</h2>
+      <p class="np-lead">This example follows the idea above from masses of products to a molecular formula. All the numbers are sample data.</p>
+      <ul>
         <li>Data: 0.290 g of a compound containing only C, H and O burned completely to give 0.660 g of CO₂ and 0.270 g of H₂O; its Mr is 58.</li>
-        <li>Moles of C = moles of CO₂ = 0.660 ÷ 44 = 0.0150 mol.</li>
+        <li>Moles of C = moles of CO₂ = 0.660 ÷ 44 = 0.0150 mol, because each CO₂ contains one C.</li>
         <li>Mass of C = 0.0150 × 12 = 0.180 g.</li>
-        <li>Moles of H = 2 × moles of H₂O = 2 × (0.270 ÷ 18) = 0.0300 mol.</li>
-        <li>Mass of H = 0.0300 g.</li>
-        <li>Mass of O = 0.290 − 0.180 − 0.0300 = 0.0800 g.</li>
+        <li>Moles of H = 2 × moles of H₂O = 2 × (0.270 ÷ 18) = 0.0300 mol, because each H₂O contains two H. Mass of H = 0.0300 g.</li>
+        <li>Mass of O = 0.290 − 0.180 − 0.0300 = 0.0800 g, found by difference.</li>
         <li>Moles of O = 0.0800 ÷ 16 = 0.00500 mol.</li>
         <li>Ratio C : H : O = 0.0150 : 0.0300 : 0.00500 = 3 : 6 : 1, so the empirical formula is C₃H₆O, with mass 58.</li>
-        <li>Since Mr = 58, the molecular formula is also C₃H₆O, for example propanone.</li>
+        <li>Since Mr = 58, the molecular formula (the actual number of atoms in one molecule) is also C₃H₆O, for example propanone.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

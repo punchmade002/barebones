@@ -40,7 +40,7 @@
     economics: ["./economics-notes.js?v=4", "./economics-test-questions.js?v=1"],
     geography: [
       "./geography-test-questions.js?v=1",
-      "./geography-notes.js?v=26",
+      "./geography-notes.js?v=27",
     ],
   };
   var loaded = new Set();

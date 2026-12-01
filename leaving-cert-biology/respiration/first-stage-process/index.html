@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Respiration – First-stage process Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Respiration – First-stage process. Glycolysis, meaning sugar splitting, is the first stage of both aerobic and anaerobic…" />
+<meta name="description" content="Leaving Cert Biology notes: Respiration – First-stage process. Respiration starts with glycolysis, a short pathway that partly breaks down glucose before…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/respiration/first-stage-process/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/respiration/first-stage-process/" />
 <meta property="og:title" content="Leaving Cert Biology: Respiration – First-stage process Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Respiration – First-stage process. Glycolysis, meaning sugar splitting, is the first stage of both aerobic and anaerobic…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Respiration – First-stage process. Respiration starts with glycolysis, a short pathway that partly breaks down glucose before…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/respiration/first-stage-process/#notes",
    "name": "Respiration – First-stage process: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Respiration – First-stage process. Glycolysis, meaning sugar splitting, is the first stage of both aerobic and anaerobic…",
+   "description": "Leaving Cert Biology notes: Respiration – First-stage process. Respiration starts with glycolysis, a short pathway that partly breaks down glucose before…",
    "url": "https://barebones.ie/leaving-cert-biology/respiration/first-stage-process/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -83,15 +83,17 @@
     "name": "Respiration – First-stage process"
    },
    "teaches": [
-    "Glycolysis (Higher Level only)",
+    "Glycolysis: splitting glucose in five stages (Higher Level only)",
+    "Where glycolysis occurs and what enters it (Higher Level only)",
     "Transfer molecules in glycolysis (Higher Level only)",
-    "Fermentation pathways (Higher Level only)"
+    "Fermentation: regenerating NAD⁺ without oxygen (Higher Level only)",
+    "Which product, when, and why so little energy (Higher Level only)"
    ],
    "keywords": "Glycolysis, Pyruvate, NADH, Regeneration of NAD⁺, Lactic acid fermentation, Alcoholic fermentation",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/respiration/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -130,42 +132,62 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Respiration</span>First-stage process</h1>
-        <p class="np-meta">3 sections · 6 key terms · Syllabus 2.2.4</p>
+        <p class="np-meta">5 sections · 6 key terms · Syllabus 2.2.4</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#glycolysis-higher-level-only">Glycolysis (Higher Level only)</a></li><li><a href="#transfer-molecules-in-glycolysis-higher-level-only">Transfer molecules in glycolysis (Higher Level only)</a></li><li><a href="#fermentation-pathways-higher-level-only">Fermentation pathways (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
-    <section class="np-block" id="glycolysis-higher-level-only">
-      <h2>Glycolysis (Higher Level only)</h2>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#glycolysis-splitting-glucose-in-five-stages">Glycolysis: splitting glucose in five stages (Higher Level only)</a></li><li><a href="#where-glycolysis-occurs-and-what-enters-it-higher">Where glycolysis occurs and what enters it (Higher Level only)</a></li><li><a href="#transfer-molecules-in-glycolysis-higher-level-only">Transfer molecules in glycolysis (Higher Level only)</a></li><li><a href="#fermentation-regenerating-nad-without-oxygen">Fermentation: regenerating NAD⁺ without oxygen (Higher Level only)</a></li><li><a href="#which-product-when-and-why-so-little-energy">Which product, when, and why so little energy (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="glycolysis-splitting-glucose-in-five-stages">
+      <h2>Glycolysis: splitting glucose in five stages (Higher Level only)</h2>
+      <p class="np-lead">Respiration starts with glycolysis, a short pathway that partly breaks down glucose before the cell knows whether oxygen is available. It is the first stage of both aerobic respiration (with oxygen) and anaerobic respiration (without oxygen).</p>
       <ul>
-        <li>Glycolysis, meaning sugar splitting, is the first stage of both aerobic and anaerobic respiration. It takes place in the cytoplasm (cytosol), is controlled by about ten enzymes in sequence, and needs no oxygen.</li>
-        <li>1. Activation: two ATP molecules are used to add phosphate groups to the glucose (C₆), making it more reactive. This is an investment of energy.</li>
+        <li>Glycolysis means 'sugar splitting'. It takes place in the cytoplasm (cytosol, the fluid part of the cell outside the organelles), is controlled by about ten enzymes working in sequence, and needs no oxygen.</li>
+        <li>1. Activation: two ATP molecules are used to add phosphate groups to the glucose (C₆, a six-carbon sugar). This makes the glucose more reactive, so it is an investment of energy that is repaid later.</li>
         <li>2. Splitting: the six-carbon sugar is split into two three-carbon molecules.</li>
-        <li>3. Oxidation: hydrogen, as electrons and protons, is removed from each three-carbon molecule by dehydrogenase enzymes and picked up by NAD⁺, forming NADH. Two NADH are made per glucose.</li>
+        <li>3. Oxidation: hydrogen, as electrons and protons, is removed from each three-carbon molecule by dehydrogenase enzymes and picked up by NAD⁺ (a carrier molecule that accepts hydrogen), forming NADH. Two NADH are made per glucose.</li>
         <li>4. ATP generation: four ATP are made as phosphate groups are transferred to ADP. Net gain: 4 made minus 2 used, so 2 ATP per glucose.</li>
-        <li>5. Product: two molecules of pyruvate (pyruvic acid, C₃) per glucose. Pyruvate still holds most of the energy of the glucose.</li>
-        <li>Summary: glucose + 2 ADP + 2 Pi + 2 NAD⁺ → 2 pyruvate + 2 ATP (net) + 2 NADH. No CO₂ is released in glycolysis.</li>
-        <li>Glycolysis happens in almost every living cell, prokaryotic and eukaryotic, which suggests that it evolved early in the history of life, before there was oxygen in the atmosphere.</li>
+        <li>5. Product: two molecules of pyruvate (pyruvic acid, C₃) per glucose. Pyruvate still holds most of the energy of the glucose, which is why much more energy can be released from it later.</li>
+        <li>Summary: glucose + 2 ADP + 2 Pi + 2 NAD⁺ → 2 pyruvate + 2 ATP (net) + 2 NADH. No CO₂ is released in glycolysis, because the carbons all stay in the two pyruvate molecules.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="where-glycolysis-occurs-and-what-enters-it-higher">
+      <h2>Where glycolysis occurs and what enters it (Higher Level only)</h2>
+      <p class="np-lead">Glycolysis happens in almost every living cell, and it is not limited to glucose from food.</p>
+      <ul>
+        <li>Glycolysis happens in almost every living cell, prokaryotic (no nucleus) and eukaryotic (with a nucleus). This suggests it evolved early in the history of life, before there was oxygen in the atmosphere, which fits with it needing no oxygen.</li>
         <li>Other six-carbon sugars, such as fructose, and the glucose from glycogen or starch enter the same pathway.</li>
       </ul>
     </section>
     <section class="np-block" id="transfer-molecules-in-glycolysis-higher-level-only">
       <h2>Transfer molecules in glycolysis (Higher Level only)</h2>
+      <p class="np-lead">Two transfer molecules, ATP and NAD⁺, carry energy and hydrogen through glycolysis. How each one is used explains why the cell must have a way to carry on without oxygen.</p>
       <ul>
         <li>ATP: two are used to activate the glucose and four are made by transferring phosphate from the sugar molecules directly to ADP. The net 2 ATP is all the energy anaerobic respiration releases per glucose.</li>
-        <li>NAD⁺: the cell has only a small supply. Glycolysis converts NAD⁺ to NADH, so glycolysis stops if NADH is not turned back into NAD⁺.</li>
-        <li>The fate of NADH depends on oxygen. With oxygen, it passes its electrons to the electron transport chain in the mitochondrion (see Second-stage process). Without oxygen, it passes its hydrogen to pyruvate (fermentation, below). Either way, NAD⁺ is regenerated.</li>
+        <li>NAD⁺: the cell has only a small supply. Glycolysis converts NAD⁺ to NADH, so glycolysis stops if NADH is not turned back into NAD⁺, because there would be no NAD⁺ left to accept hydrogen.</li>
+        <li>The fate of NADH depends on oxygen. With oxygen, it passes its electrons to the electron transport chain in the mitochondrion (the organelle where the second stage of respiration happens). There is more on this in Second-stage process.</li>
+        <li>Without oxygen, NADH passes its hydrogen to pyruvate instead, a process called fermentation. Either way, NAD⁺ is regenerated, so glycolysis can carry on.</li>
       </ul>
     </section>
-    <section class="np-block" id="fermentation-pathways-higher-level-only">
-      <h2>Fermentation pathways (Higher Level only)</h2>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 6 flashcards on First-stage process are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="fermentation-regenerating-nad-without-oxygen">
+      <h2>Fermentation: regenerating NAD⁺ without oxygen (Higher Level only)</h2>
+      <p class="np-lead">Without oxygen, pyruvate is not passed to the mitochondrion, and glycolysis would stop if NADH were not turned back into NAD⁺. Fermentation solves this problem, and it works in the cytoplasm.</p>
       <ul>
         <li>When oxygen is absent or too scarce, pyruvate is not passed to the mitochondrion. Instead, in the cytoplasm, NADH passes its hydrogen to pyruvate, or to a product made from it. This regenerates NAD⁺, so glycolysis can keep running and keep making its 2 ATP per glucose.</li>
         <li>The purpose of fermentation is to regenerate NAD⁺, not to make more ATP. No ATP is made after glycolysis.</li>
-        <li>Lactic acid fermentation, in animal muscle cells and in lactic acid bacteria such as those used to make yogurt: pyruvate (C₃) takes hydrogen from NADH and becomes lactic acid (lactate, C₃). This is one step, and no CO₂ is released. Overall: glucose → 2 lactic acid, with a net 2 ATP.</li>
-        <li>Alcoholic (ethanol) fermentation, in yeast and in plant cells short of oxygen, such as waterlogged roots: pyruvate (C₃) first loses one carbon as CO₂, forming a two-carbon compound. This then takes hydrogen from NADH and becomes ethanol (C₂). This is two steps, with one CO₂ released per pyruvate. Overall: glucose → 2 ethanol + 2 CO₂, with a net 2 ATP.</li>
+        <li>Lactic acid fermentation, in animal muscle cells and in lactic acid bacteria such as those used to make yogurt: pyruvate (C₃) takes hydrogen from NADH and becomes lactic acid (lactate, C₃). This is one step, and no CO₂ is released.</li>
+        <li>Overall for lactic acid fermentation: glucose → 2 lactic acid, with a net 2 ATP.</li>
+        <li>Alcoholic (ethanol) fermentation, in yeast and in plant cells short of oxygen, such as waterlogged roots: pyruvate (C₃) first loses one carbon as CO₂, forming a two-carbon compound. This then takes hydrogen from NADH and becomes ethanol (C₂).</li>
+        <li>Alcoholic fermentation is two steps, with one CO₂ released per pyruvate. Overall: glucose → 2 ethanol + 2 CO₂, with a net 2 ATP.</li>
         <li>Lactic acid has three carbons, like pyruvate; ethanol has two, because one carbon is lost as CO₂.</li>
-        <li>The product depends on the organism, and whether fermentation happens depends on conditions. Animals and many bacteria make lactic acid, while yeast and plants make ethanol. Yeast and muscle respire aerobically when oxygen is available and switch to fermentation when it is not (see Investigation: conditions for fermentation).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="which-product-when-and-why-so-little-energy">
+      <h2>Which product, when, and why so little energy (Higher Level only)</h2>
+      <p class="np-lead">Whether fermentation happens, and what it produces, depends on the organism and on the conditions. Fermentation also releases far less energy than aerobic respiration.</p>
+      <ul>
+        <li>The product depends on the organism's enzymes. Animals and many bacteria make lactic acid, while yeast and plants make ethanol.</li>
+        <li>Whether fermentation happens at all depends on conditions. Yeast and muscle respire aerobically when oxygen is available and switch to fermentation when it is not. There is more on the conditions in Investigation: conditions for fermentation.</li>
         <li>Fermentation releases little energy because glucose is only partly broken down. Lactic acid and ethanol still contain much of the original energy; ethanol is a fuel, for example in biofuels.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> glycolysis and fermentation as one flow chart. Glucose (C₆), with 2 ATP used, 4 ATP made and 2 NAD⁺ converted to 2 NADH, gives 2 pyruvate (C₃). Three branches follow. (a) With oxygen: to the mitochondrion, the second stage. (b) No oxygen, in animals and some bacteria: lactic acid (C₃), with NADH converted back to NAD⁺. (c) No oxygen, in yeast and plants: CO₂ is released and ethanol (C₂) is made, with NADH converted back to NAD⁺. Show the NAD⁺ loop returning to glycolysis. Label cytoplasm and mitochondrion.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> flow chart. Glucose (C₆), 2 ATP used, 4 ATP made, 2 NAD⁺ → 2 NADH, gives 2 pyruvate (C₃). Branches: (a) oxygen: mitochondrion; (b) no oxygen, animals, some bacteria: lactic acid (C₃); (c) no oxygen, yeast, plants: CO₂, ethanol (C₂). NADH → NAD⁺ loops to glycolysis. Label cytoplasm, mitochondrion.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

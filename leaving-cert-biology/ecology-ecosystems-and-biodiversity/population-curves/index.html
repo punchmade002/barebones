@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Ecology, Ecosystems and Biodiversity – Population curves | Leaving Cert Biology Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Ecology, Ecosystems and Biodiversity – Population curves. A population curve is a graph of population size (number of…" />
+<meta name="description" content="Leaving Cert Biology notes: Ecology, Ecosystems and Biodiversity – Population curves. Ecologists track how many individuals of a species live in an area…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/population-curves/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/population-curves/" />
 <meta property="og:title" content="Ecology, Ecosystems and Biodiversity – Population curves | Leaving Cert Biology Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Ecology, Ecosystems and Biodiversity – Population curves. A population curve is a graph of population size (number of…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Ecology, Ecosystems and Biodiversity – Population curves. Ecologists track how many individuals of a species live in an area…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/population-curves/#notes",
    "name": "Ecology, Ecosystems and Biodiversity – Population curves: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Ecology, Ecosystems and Biodiversity – Population curves. A population curve is a graph of population size (number of…",
+   "description": "Leaving Cert Biology notes: Ecology, Ecosystems and Biodiversity – Population curves. Ecologists track how many individuals of a species live in an area…",
    "url": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/population-curves/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -85,7 +85,8 @@
    "teaches": [
     "Population curves and their terms (Higher Level only)",
     "J-shaped curve (Higher Level only)",
-    "S-shaped (sigmoid) curve (Higher Level only)",
+    "S-shaped (sigmoid) curve: the four phases (Higher Level only)",
+    "S-curve examples and diagram (Higher Level only)",
     "J- and S-shaped curves compared (Higher Level only)",
     "Changing carrying capacity in Irish ecosystems (Higher Level only)",
     "Predator–prey cycles (Higher Level only)",
@@ -95,7 +96,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/ecology-ecosystems-and-biodiversity/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -134,46 +135,59 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Ecology, Ecosystems and Biodiversity</span>Population curves</h1>
-        <p class="np-meta">7 sections · 12 key terms · Syllabus 3.1.6</p>
+        <p class="np-meta">8 sections · 12 key terms · Syllabus 3.1.6</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#population-curves-and-their-terms-higher-level">Population curves and their terms (Higher Level only)</a></li><li><a href="#j-shaped-curve-higher-level-only">J-shaped curve (Higher Level only)</a></li><li><a href="#s-shaped-sigmoid-curve-higher-level-only">S-shaped (sigmoid) curve (Higher Level only)</a></li><li><a href="#j-and-s-shaped-curves-compared-higher-level-only">J- and S-shaped curves compared (Higher Level only)</a></li><li><a href="#changing-carrying-capacity-in-irish-ecosystems">Changing carrying capacity in Irish ecosystems (Higher Level only)</a></li><li><a href="#predator-prey-cycles-higher-level-only">Predator–prey cycles (Higher Level only)</a></li><li><a href="#human-population-higher-level-only">Human population (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#population-curves-and-their-terms-higher-level">Population curves and their terms (Higher Level only)</a></li><li><a href="#j-shaped-curve-higher-level-only">J-shaped curve (Higher Level only)</a></li><li><a href="#s-shaped-sigmoid-curve-the-four-phases-higher">S-shaped (sigmoid) curve: the four phases (Higher Level only)</a></li><li><a href="#s-curve-examples-and-diagram-higher-level-only">S-curve examples and diagram (Higher Level only)</a></li><li><a href="#j-and-s-shaped-curves-compared-higher-level-only">J- and S-shaped curves compared (Higher Level only)</a></li><li><a href="#changing-carrying-capacity-in-irish-ecosystems">Changing carrying capacity in Irish ecosystems (Higher Level only)</a></li><li><a href="#predator-prey-cycles-higher-level-only">Predator–prey cycles (Higher Level only)</a></li><li><a href="#human-population-higher-level-only">Human population (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="population-curves-and-their-terms-higher-level">
       <h2>Population curves and their terms (Higher Level only)</h2>
+      <p class="np-lead">Ecologists track how many individuals of a species live in an area over time, and a graph is the simplest way to show the pattern. Two terms, biotic potential and environmental resistance, explain why population curves take the shapes they do.</p>
       <ul>
-        <li>A population curve is a graph of population size (number of individuals, on the y-axis) against time (on the x-axis). It is a model of how a population changes, used to explain and predict the effects of limiting factors (see “<a href="/leaving-cert-biology/biological-reasoning/models/">Models</a>”).</li>
-        <li>Biotic potential is the maximum rate at which a population could grow with unlimited resources and no limiting factors.</li>
-        <li>Environmental resistance is the combined effect of all the limiting factors, such as food shortage, predation, disease, competition, lack of space and harsh conditions, that stop a population reaching its biotic potential.</li>
+        <li>A population curve is a graph of population size (number of individuals, on the y-axis) against time (on the x-axis). It is a model of how a population changes, used to explain and predict the effects of limiting factors (things that restrict growth). More in Models.</li>
+        <li>Biotic potential is the maximum rate at which a population could grow with unlimited resources and no limiting factors. It is the growth a species would achieve if nothing held it back.</li>
+        <li>Environmental resistance is the combined effect of all the limiting factors, such as food shortage, predation, disease, competition, lack of space and harsh conditions. Together they stop a population reaching its biotic potential.</li>
       </ul>
     </section>
     <section class="np-block" id="j-shaped-curve-higher-level-only">
       <h2>J-shaped curve (Higher Level only)</h2>
+      <p class="np-lead">When a species meets conditions with nothing holding it back, its numbers do not rise steadily. They take off, and the graph takes a J shape. The catch is that this cannot last.</p>
       <ul>
-        <li>A J-shaped curve shows exponential growth. When resources are unlimited and there is little environmental resistance, the population grows at an ever-increasing rate, because each new generation adds more breeders, e.g. 2, 4, 8, 16, 32. The curve starts slowly, with few breeders, and then rises ever more steeply.</li>
-        <li>Conditions for J-shaped growth: a new habitat with plenty of food and space, few competitors, and no predators or diseases. This often happens when a species arrives in a new area, or after a sudden large supply of nutrients.</li>
-        <li>J-shaped growth cannot continue. Resources eventually run out, or the population damages its environment, and the population usually crashes suddenly in a boom and bust. It often falls below the carrying capacity because the habitat has been damaged.</li>
-        <li>Algal bloom: an algal bloom in a lake enriched with phosphate and nitrate grows explosively in warm, still weather and then dies back, with the decomposing algae using up oxygen. The blue-green algal bloom on Lough Neagh in 2023 is an example (the eutrophication process is in “<a href="/leaving-cert-biology/nutrient-cycling/ethics-and-sustainability-of-nutrient-cycling/">Ethics and sustainability of nutrient cycling</a>”).</li>
-        <li>Zebra mussel: its rapid spread through Lough Derg after it arrived in the 1990s, with no native predators or competitors adapted to it.</li>
-        <li>Rabbits introduced to Australia in 1859, which, with abundant food and few predators, grew into plague numbers.</li>
+        <li>A J-shaped curve shows exponential growth. When resources are unlimited and there is little environmental resistance, the population grows at an ever-increasing rate, because each new generation adds more breeders, e.g. 2, 4, 8, 16, 32.</li>
+        <li>The curve starts slowly, with few breeders, and then rises ever more steeply. It never levels off: a curve that does level off is an S-curve.</li>
+        <li>Conditions for J-shaped growth are a new habitat with plenty of food and space, few competitors, and no predators or diseases. This often happens when a species arrives in a new area, or after a sudden large supply of nutrients.</li>
+        <li>J-shaped growth cannot continue. Resources eventually run out, or the population damages its environment, so the population usually crashes suddenly in a boom and bust. It often falls below the carrying capacity (the population the habitat can support) because the habitat has been damaged.</li>
+        <li>Algal bloom: in a lake enriched with phosphate and nitrate, algae grow explosively in warm, still weather and then die back, the decomposing algae using up oxygen. The blue-green algal bloom on Lough Neagh in 2023 is an example.</li>
+        <li>The nutrient enrichment behind a bloom is called eutrophication. There is more in Ethics and sustainability of nutrient cycling.</li>
+        <li>Zebra mussel: its rapid spread through Lough Derg after it arrived in the 1990s is an example, because it met no native predators or competitors adapted to it.</li>
+        <li>Rabbits introduced to Australia in 1859 are another example. With abundant food and few predators, they grew into plague numbers.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a J-shaped curve of population size against time, rising slowly and then steeply, with a sudden vertical crash at the end; labelled “exponential growth”, “resources unlimited” and “crash”.</li>
       </ul>
     </section>
-    <section class="np-block" id="s-shaped-sigmoid-curve-higher-level-only">
-      <h2>S-shaped (sigmoid) curve (Higher Level only)</h2>
+    <section class="np-block" id="s-shaped-sigmoid-curve-the-four-phases-higher">
+      <h2>S-shaped (sigmoid) curve: the four phases (Higher Level only)</h2>
+      <p class="np-lead">Real environments have limited resources, so growth cannot stay exponential. The result is an S-shaped (sigmoid) curve, which passes through four phases as environmental resistance builds up.</p>
       <ul>
         <li>An S-shaped (sigmoid) curve shows the growth of a population in an environment with limited resources. It has four phases.</li>
         <li>Lag phase: slow growth at first, because there are few individuals to breed, they may still be settling in or reaching breeding age, and they are spread out.</li>
         <li>Exponential (log) phase: rapid growth, because resources are plentiful and there are now many breeders, so births greatly exceed deaths.</li>
-        <li>Deceleration (transitional) phase: growth slows as resources begin to run short and density-dependent factors increase. These are competition for food and space, predation, disease and the build-up of waste. The death rate rises and the birth rate falls.</li>
-        <li>Stationary (plateau) phase: the population levels off at the carrying capacity (K), where births plus immigration equal deaths plus emigration. Births do not stop; they are balanced by deaths. In nature the population fluctuates up and down around K rather than staying exactly level, because there is a time lag between a change in numbers and its effect on resources. For example, a large population overgrazes, then falls, and then the food recovers.</li>
-        <li>Examples: yeast cells growing in a flask of sugar solution.</li>
-        <li>Examples: a population colonising a new habitat, e.g. grey squirrels spreading into a woodland, which rise rapidly and then level off when food (seeds and nuts) limits them.</li>
-        <li>Examples: barnacles settling on a newly cleared rock, which fill the space and then stop increasing.</li>
-        <li>The growth curves of microorganisms in culture, with their decline and survival phases, and their use in industry, are covered in “<a href="/leaving-cert-biology/microorganisms/microorganisms-in-industry/">Microorganisms in industry</a>”.</li>
+        <li>Deceleration (transitional) phase: growth slows as resources begin to run short and density-dependent factors (factors that act more strongly as the population gets more crowded) increase. These are competition for food and space, predation, disease and the build-up of waste. The death rate rises and the birth rate falls.</li>
+        <li>Stationary (plateau) phase: the population levels off at the carrying capacity (K), where births plus immigration equal deaths plus emigration. Births do not stop; they are balanced by deaths.</li>
+        <li>In nature the population fluctuates up and down around K rather than staying exactly level, because there is a time lag between a change in numbers and its effect on resources. For example, a large population overgrazes, then falls, and then the food recovers.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="s-curve-examples-and-diagram-higher-level-only">
+      <h2>S-curve examples and diagram (Higher Level only)</h2>
+      <p class="np-lead">An S-curve is the pattern for a population in an environment with limited resources, because the limited supply eventually holds it back. Three examples show this, from a lab flask to a woodland to a rock shore.</p>
+      <ul>
+        <li>Yeast cells growing in a flask of sugar solution follow an S-curve, because the sugar is a fixed supply that eventually limits them.</li>
+        <li>A population colonising a new habitat follows an S-curve, e.g. grey squirrels spreading into a woodland. They rise rapidly and then level off when food (seeds and nuts) limits them.</li>
+        <li>Barnacles settling on a newly cleared rock fill the space and then stop increasing, because space is the limiting factor. There is more on microbial growth curves in culture, with their decline and survival phases, and their use in industry, in Microorganisms in industry.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> an S-shaped curve with the four phases labelled (lag, exponential, deceleration, stationary), a horizontal dashed line labelled “carrying capacity (K)”, small oscillations about K, and the gap between the J-curve and the S-curve labelled “environmental resistance”.</li>
       </ul>
     </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 12 flashcards on Population curves are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="j-and-s-shaped-curves-compared-higher-level-only">
       <h2>J- and S-shaped curves compared (Higher Level only)</h2>
+      <p class="np-lead">The two curves differ in how much environmental resistance acts on the population, and that depends on how limited the resources are. Each row of the table compares one consequence.</p>
       <ul>
         <li>Resources: unlimited for the J-curve; limited for the S-curve.</li>
         <li>Environmental resistance: little until the crash for the J-curve; increasing as the population grows for the S-curve.</li>
@@ -182,20 +196,22 @@
         <li>Typical of: invasive species, pests and blooms for the J-curve; established populations in balance with their environment for the S-curve.</li>
       </ul>
     </section>
-    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 12 flashcards on Population curves are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="changing-carrying-capacity-in-irish-ecosystems">
       <h2>Changing carrying capacity in Irish ecosystems (Higher Level only)</h2>
+      <p class="np-lead">Carrying capacity (K) is not a fixed number. When a limiting factor changes, K moves, and the population follows it to a new plateau on its S-curve.</p>
       <ul>
-        <li>When a limiting factor improves, K rises and the curve rises to a new, higher plateau. Rewetting a drained bog restores breeding habitat for bog species. A large crop of beech nuts or acorns, a mast year, raises the number of squirrels and wood mice that a woodland can support the following year.</li>
-        <li>When a limiting factor worsens, K falls and the population declines to a new, lower plateau, or to extinction if K falls to zero. Drainage of wet grassland and bogs has lowered the carrying capacity for breeding curlew so far that the population has collapsed (see “<a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/biodiversity-loss-and-conservation/">Biodiversity loss and conservation</a>”).</li>
+        <li>When a limiting factor improves, K rises and the curve rises to a new, higher plateau. Rewetting a drained bog restores breeding habitat for bog species.</li>
+        <li>A large crop of beech nuts or acorns, a mast year, raises the number of squirrels and wood mice that a woodland can support the following year, because food is the limiting factor.</li>
+        <li>When a limiting factor worsens, K falls and the population declines to a lower plateau, or to extinction if K falls to zero. Drainage of wet grassland and bogs has lowered K for breeding curlew so far that the population has collapsed. There is more in Biodiversity loss and conservation.</li>
         <li>The arrival of grey squirrels and squirrelpox has lowered K for red squirrels in eastern Ireland.</li>
         <li>A new predator, or the recovery of a predator, lowers K for its prey. The recovery of the pine marten has reduced grey squirrel populations in the midlands, which in turn has allowed red squirrel numbers to rise towards a higher K.</li>
-        <li>Removing a predator can let a prey population overshoot K. Without wolves, deer in Co. Wicklow increase until they overbrowse. The damaged vegetation then lowers the K of the habitat for deer and for other species, and culling holds them below this level.</li>
-        <li>Density-independent events cause sudden falls at any population size, after which the population climbs back along an S-shaped curve. For example, a severe winter kills many wrens and other small birds, whose numbers then recover over the following years.</li>
+        <li>Removing a predator can let prey overshoot K. Without wolves, deer in Co. Wicklow increase until they overbrowse (damage vegetation by eating too much). The damaged vegetation then lowers the K of the habitat for deer and for other species, and culling holds them below this level.</li>
+        <li>Density-independent events (acting whatever the density) cause sudden falls at any population size, after which the population climbs back along an S-shaped curve. For example, a severe winter kills many wrens and other small birds, whose numbers then recover over following years.</li>
       </ul>
     </section>
     <section class="np-block" id="predator-prey-cycles-higher-level-only">
       <h2>Predator–prey cycles (Higher Level only)</h2>
+      <p class="np-lead">Predators and their prey limit each other, so their numbers move together in repeating cycles rather than settling at one level.</p>
       <ul>
         <li>Predator and prey populations rise and fall in linked cycles, with the predator peak following the prey peak. More prey gives more food for predators, so predators increase; then the prey decrease, the predators starve and decrease, and the prey recover.</li>
         <li>Classic example: the snowshoe hare and the lynx in Canada, from fur-trade records (Hudson's Bay Company) kept over many decades. An Irish link is fox and rabbit numbers.</li>
@@ -204,9 +220,11 @@
     </section>
     <section class="np-block" id="human-population-higher-level-only">
       <h2>Human population (Higher Level only)</h2>
+      <p class="np-lead">Humans are subject to the same rules as other species. Our numbers show how raising carrying capacity can drive J-shaped growth, and how a failing resource can cause a crash.</p>
       <ul>
-        <li>The world's human population has shown J-shaped growth over the last few centuries, because farming, medicine, sanitation and technology have repeatedly raised the carrying capacity of the Earth for humans, though growth is now slowing in many countries. Whether it will level off along an S-curve depends on birth rates and on resources such as food, water and energy.</li>
-        <li>Ireland illustrates a crash when a key resource fails. The population of Ireland reached about 8.2 million in the 1841 census, with many people depending on the potato. Potato blight from 1845 caused the Great Famine, and death and emigration reduced the population sharply (link to “<a href="/leaving-cert-biology/evolution-the-origins-of-life/variation/">Variation</a>”).</li>
+        <li>The world's human population has shown J-shaped growth over the last few centuries, because farming, medicine, sanitation and technology have repeatedly raised the carrying capacity of the Earth for humans, though growth is now slowing in many countries.</li>
+        <li>Whether it will level off along an S-curve depends on birth rates and on resources such as food, water and energy.</li>
+        <li>Ireland illustrates a crash when a key resource fails. The population of Ireland reached about 8.2 million in the 1841 census, with many people depending on the potato. Potato blight from 1845 caused the Great Famine, and death and emigration reduced the population sharply. There is more in Variation.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">
@@ -255,7 +273,7 @@
           <li><a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/the-niche/">The niche</a></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>12 flashcards</strong> for this section and <strong>25 past exam questions</strong> for the chapter.</p>
+          <p><strong>12 flashcards</strong> for this section and <strong>26 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -268,7 +286,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill Ecology, Ecosystems and Biodiversity.</h2>
-        <p>Reading is step one. In the app, Ecology, Ecosystems and Biodiversity becomes 111 flashcards and 25 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, Ecology, Ecosystems and Biodiversity becomes 111 flashcards and 26 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

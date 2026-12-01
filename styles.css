@@ -2301,6 +2301,47 @@ details[open] > summary::before { transform: rotate(90deg); }
   color: var(--ink);
 }
 
+/* Model answer and marking scheme share the foot of a cropped question, edge to edge with the paper */
+.exam-answer-bar {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+  padding: 0 0.6rem 0.9rem;
+}
+
+.exam-answer-bar .exam-toggle-btn {
+  width: 100%;
+  padding-block: 0.6rem;
+  font-size: 0.88rem;
+}
+
+.exam-answers {
+  margin: 0 0.6rem 0.9rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.exam-answers > .exam-answer-label { margin: 0; }
+
+.exam-answer-part { display: grid; gap: 0.35rem; }
+
+.exam-answer-part-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+/* The part markers read a size up from the answer text, so each part is easy to find */
+.exam-answer-part-label {
+  font-size: 1.05rem;
+  font-weight: 750;
+  color: var(--ink);
+}
+
+.exam-answer-wrap--maths.exam-answers { padding: 0.8rem 1rem; }
+
 .exam-toggle-btn {
   justify-self: start;
   font-size: 0.82rem;
@@ -2515,6 +2556,20 @@ body.modal-open { overflow: hidden; }
   font-size: 0.88rem;
   line-height: 1.65;
   color: var(--ink-2);
+}
+
+.exam-scheme-wrap {
+  margin: 0 0.6rem 0.9rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.exam-scheme-wrap img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: #fff;
+  border-radius: 4px;
 }
 
 /* ── Maths worked-solution explorer ─────────── */
@@ -4957,7 +5012,8 @@ body.onboarding-open .timer-widget {
 
 .ob-rail {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr; /* 5 steps when editing a plan, 6 for a new account */
   margin: 0;
   padding: 0;
   list-style: none;
@@ -5016,7 +5072,7 @@ body.onboarding-open .timer-widget {
 .ob-rail-track {
   position: relative;
   height: 4px;
-  margin: -0.4rem 10% 0;
+  margin: -0.4rem calc(50% / var(--steps, 5)) 0;
   border-radius: var(--r-full);
   background: var(--panel-3);
   overflow: hidden;
@@ -6114,9 +6170,11 @@ body.onboarding-open .timer-widget {
 .crunch-field { display: grid; gap: 0.45rem; justify-items: start; }
 .crunch-label { color: var(--muted); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
 
-.crunch-readout { display: flex; align-items: flex-end; gap: 0.75rem; margin: 0; }
+/* Two numbers: how much less, and the paper mark that leaves */
+.crunch-readout { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1.1rem 2.75rem; }
+.crunch-readout p { display: flex; align-items: flex-end; gap: 0.6rem; margin: 0; }
 
-.crunch-hours {
+.crunch-big {
   color: var(--accent-strong);
   font-family: "Archivo", var(--font);
   font-size: clamp(3.4rem, 9vw, 4.75rem);
@@ -6126,7 +6184,10 @@ body.onboarding-open .timer-widget {
   line-height: 0.82;
 }
 
-.crunch-hours-unit { padding-bottom: 0.3rem; color: var(--ink); font-family: "Archivo", var(--font); font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1; text-transform: uppercase; }
+.crunch-big-unit { display: grid; justify-items: start; gap: 0.35rem; max-width: 9ch; padding-bottom: 0.15rem; color: var(--ink); font-family: "Archivo", var(--font); font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 0.95; text-transform: uppercase; }
+.crunch-mark .crunch-big { color: var(--ink); }
+.crunch-mark .crunch-big-unit { max-width: 11ch; }
+.crunch-big-unit small { padding: 0.2rem 0.5rem; border-radius: var(--r-full); background: var(--accent); color: #fffaf5; font-family: var(--font); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.02em; line-height: 1; }
 
 /* See how: a link to the blog post that explains Crunch Mode */
 .crunch-how {
@@ -6160,15 +6221,11 @@ body.onboarding-open .timer-widget {
 .crunch-bar .crunch-foot,
 .crunch-bar .crunch-how { border-color: rgba(237, 235, 230, 0.22); color: #D8D4CB; }
 .crunch-bar .crunch-how:hover { border-color: var(--accent-3); color: var(--accent-3); }
-.crunch-bar .crunch-hours { color: var(--accent-3); }
-.crunch-bar .crunch-hours-unit { color: #F6F4EF; }
+.crunch-bar .crunch-big { color: var(--accent-3); }
+.crunch-bar .crunch-mark .crunch-big,
+.crunch-bar .crunch-big-unit { color: #F6F4EF; }
 .crunch-bar .crunch-why { color: #C9C5BC; }
-.crunch-bar .crunch-grades { background: rgba(237, 235, 230, 0.06); border-color: rgba(237, 235, 230, 0.14); }
-.crunch-bar .crunch-grades button { color: #D8D4CB; }
-.crunch-bar .crunch-grades button:hover { color: var(--accent-3); }
-.crunch-bar .crunch-grades button[aria-checked="true"] { color: #fffaf5; }
-.crunch-bar .crunch-aac { --track: #34312B; --notch: rgba(237, 235, 230, 0.3); }
-.crunch-bar .crunch-aac output { color: var(--accent-3); }
+.crunch-bar .crunch-cut { --track: #34312B; --notch: rgba(237, 235, 230, 0.3); }
 .crunch-bar .crunch-ticks { color: #9C988E; }
 .crunch-bar .button-secondary { background: transparent; border-color: rgba(237, 235, 230, 0.22); color: #EDEBE6; }
 
@@ -6197,9 +6254,35 @@ body.onboarding-open .timer-widget {
 }
 
 /* The Crunch Mode section: its settings */
-.crunch-settings { display: grid; gap: 1.4rem; }
-.crunch-settings .crunch-setup { transition: opacity var(--t) var(--ease); }
-.crunch-settings.is-off .crunch-setup { opacity: 0.45; }
+.crunch-settings { display: grid; } /* the space under the switch lives in .crunch-more, so it closes with it */
+/* Off: only the switch shows. On: the options slide open beneath it (rows 0fr → 1fr animates the height). */
+.crunch-more {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 0.5s var(--ease), opacity 0.35s var(--ease) 0.1s, visibility 0s;
+}
+.crunch-more > div {
+  display: grid;
+  gap: 1.4rem;
+  min-height: 0;
+  overflow: hidden;
+  /* 1.4rem of space under the switch, plus 6px of room for focus rings and the slider thumb inside the clip */
+  padding: calc(1.4rem + 6px) 6px 6px;
+  margin: -6px;
+  transition: padding 0.45s var(--ease), margin 0.45s var(--ease);
+}
+.crunch-more > div > * { transition: transform 0.5s var(--ease); }
+.crunch-settings.is-off .crunch-more {
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden; /* out of the tab order and screen readers while closed */
+  transition: grid-template-rows 0.45s var(--ease), opacity 0.2s var(--ease), visibility 0s 0.45s;
+}
+.crunch-settings.is-off .crunch-more > div { padding-block: 0; margin-block: 0; }
+.crunch-settings.is-off .crunch-more > div > * { transform: translateY(-10px); }
+@media (prefers-reduced-motion: reduce) {
+  .crunch-more, .crunch-more > div > * { transition: none !important; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .crunch-bar .crunch-setup, .crunch-tile.is-new,
@@ -6247,57 +6330,41 @@ body.onboarding-open .timer-widget {
 .crunch-switch input:focus-visible + .crunch-switch-track { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .crunch-setup { --crunch-control-w: min(100%, 38rem); }
-/* Options the student studies (Geography, History) */
-.crunch-picks { display: flex; flex-wrap: wrap; gap: 0.4rem; width: var(--crunch-control-w); }
-.crunch-picks button {
-  width: auto;
-  padding: 0.4rem 0.8rem;
-  background: var(--panel-2);
+/* The student's course (Geography's elective/option/region, History's topics): one row of dropdowns */
+.crunch-picks { display: flex; flex-wrap: wrap; gap: 0.5rem 0.6rem; width: 100%; }
+.crunch-pick { display: grid; flex: 1 1 10rem; gap: 0.2rem; min-width: 0; max-width: 16rem; }
+.crunch-pick span { color: var(--muted); font-size: 0.72rem; font-weight: 600; }
+.crunch-pick select {
+  width: 100%;
+  padding: 0.45rem 2rem 0.45rem 0.75rem;
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--panel-2) no-repeat;
+  /* the chevron, two halves in the text colour */
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: right 1rem center, right 0.7rem center;
+  background-size: 0.3rem 0.3rem;
   border: 1.5px solid var(--line);
-  border-radius: var(--r-full);
-  box-shadow: none;
-  color: var(--ink-2);
-  font-size: 0.85rem;
+  border-radius: var(--r-md);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.88rem;
   font-weight: 600;
-  text-align: left;
+  text-overflow: ellipsis;
+  cursor: pointer;
 }
-.crunch-picks button:hover { border-color: var(--accent-light); background: var(--panel-2); color: var(--accent-strong); transform: none; }
-.crunch-picks button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fffaf5; }
+.crunch-pick select:hover { border-color: var(--accent-light); }
+.crunch-pick select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .crunch-label small { font-weight: 600; letter-spacing: 0; text-transform: none; }
-.crunch-bar .crunch-picks button { background: rgba(237, 235, 230, 0.06); border-color: rgba(237, 235, 230, 0.14); color: #D8D4CB; }
-.crunch-bar .crunch-picks button:hover { border-color: var(--accent-3); color: var(--accent-3); }
-.crunch-bar .crunch-picks button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fffaf5; }
-.crunch-grades {
-  display: flex;
-  width: var(--crunch-control-w);
-  padding: 0.2rem;
-  background: var(--panel-2);
-  border: 1.5px solid var(--line);
-  border-radius: var(--r-full);
-}
+.crunch-bar .crunch-pick span { color: #9C988E; }
+.crunch-bar .crunch-pick select { background-color: rgba(237, 235, 230, 0.06); border-color: rgba(237, 235, 230, 0.14); color: #EDEBE6; }
+.crunch-bar .crunch-pick select:hover { border-color: var(--accent-3); }
+.crunch-bar .crunch-pick option { background: #1F1D1A; color: #EDEBE6; }
 
-.crunch-grades button {
-  flex: 1;
-  width: auto;
-  min-width: 2.4rem;
-  padding: 0.3rem 0.55rem;
-  background: none;
-  border: 0;
-  border-radius: var(--r-full);
-  box-shadow: none;
-  color: var(--ink-2);
-  font-size: 0.82rem;
-  font-weight: 600;
-}
+/* Cut slider: 5% steps with a notch at each one, drawn on the track and inset by half the thumb so notches meet its centre */
+.crunch-cut { --thumb: 1.3rem; --track: var(--panel-3); --notch: rgba(26, 25, 22, 0.3); width: var(--crunch-control-w); justify-items: stretch; }
 
-.crunch-grades button:hover { color: var(--accent-strong); background: none; transform: none; }
-.crunch-grades button[aria-checked="true"] { background: var(--accent); color: #fffaf5; box-shadow: var(--so); }
-
-/* AAC slider: 5% steps with a notch at each one, drawn on the track and inset by half the thumb so notches meet its centre */
-.crunch-aac { --thumb: 1.3rem; --track: var(--panel-3); --notch: rgba(26, 25, 22, 0.3); width: var(--crunch-control-w); justify-items: stretch; }
-.crunch-aac output { margin-left: 0.35rem; color: var(--accent-strong); font-variant-numeric: tabular-nums; letter-spacing: 0; }
-
-.crunch-aac input[type="range"] {
+.crunch-cut input[type="range"] {
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
@@ -6310,26 +6377,26 @@ body.onboarding-open .timer-widget {
   cursor: pointer;
 }
 
-.crunch-aac input[type="range"]::-webkit-slider-runnable-track {
+.crunch-cut input[type="range"]::-webkit-slider-runnable-track {
   height: 0.6rem;
   border-radius: var(--r-full);
   background:
-    repeating-linear-gradient(to right, var(--notch) 0 2px, transparent 2px calc((100% - var(--thumb)) / 20)) calc(var(--thumb) / 2 - 1px) 0 / calc(100% - var(--thumb) + 2px) 100% no-repeat,
+    repeating-linear-gradient(to right, var(--notch) 0 2px, transparent 2px calc((100% - var(--thumb)) / var(--steps, 20))) calc(var(--thumb) / 2 - 1px) 0 / calc(100% - var(--thumb) + 2px) 100% no-repeat,
     linear-gradient(var(--accent), var(--accent)) 0 0 / calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--fill-n, 0)) 100% no-repeat,
     var(--track);
 }
 
-.crunch-aac input[type="range"]::-moz-range-track {
+.crunch-cut input[type="range"]::-moz-range-track {
   height: 0.6rem;
   border-radius: var(--r-full);
   background:
-    repeating-linear-gradient(to right, var(--notch) 0 2px, transparent 2px calc((100% - var(--thumb)) / 20)) calc(var(--thumb) / 2 - 1px) 0 / calc(100% - var(--thumb) + 2px) 100% no-repeat,
+    repeating-linear-gradient(to right, var(--notch) 0 2px, transparent 2px calc((100% - var(--thumb)) / var(--steps, 20))) calc(var(--thumb) / 2 - 1px) 0 / calc(100% - var(--thumb) + 2px) 100% no-repeat,
     var(--track);
 }
 
-.crunch-aac input[type="range"]::-moz-range-progress { height: 0.6rem; border-radius: var(--r-full); background: var(--accent); }
+.crunch-cut input[type="range"]::-moz-range-progress { height: 0.6rem; border-radius: var(--r-full); background: var(--accent); }
 
-.crunch-aac input[type="range"]::-webkit-slider-thumb {
+.crunch-cut input[type="range"]::-webkit-slider-thumb {
   -webkit-appearance: none;
   width: var(--thumb);
   height: var(--thumb);
@@ -6340,7 +6407,7 @@ body.onboarding-open .timer-widget {
   box-shadow: var(--s1);
 }
 
-.crunch-aac input[type="range"]::-moz-range-thumb {
+.crunch-cut input[type="range"]::-moz-range-thumb {
   width: var(--thumb);
   height: var(--thumb);
   box-sizing: border-box;
@@ -6349,9 +6416,9 @@ body.onboarding-open .timer-widget {
   background: #fffaf5;
 }
 
-.crunch-aac input[type="range"]:focus-visible { outline: none; }
-.crunch-aac input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--accent-3); outline-offset: 2px; }
-.crunch-aac input[type="range"]:focus-visible::-moz-range-thumb { outline: 2px solid var(--accent-3); outline-offset: 2px; }
+.crunch-cut input[type="range"]:focus-visible { outline: none; }
+.crunch-cut input[type="range"]:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--accent-3); outline-offset: 2px; }
+.crunch-cut input[type="range"]:focus-visible::-moz-range-thumb { outline: 2px solid var(--accent-3); outline-offset: 2px; }
 
 .crunch-ticks { display: flex; justify-content: space-between; padding-inline: calc(var(--thumb) / 2 - 0.3rem); color: var(--muted); font-size: 0.75rem; font-variant-numeric: tabular-nums; }
 
@@ -6360,7 +6427,10 @@ body.onboarding-open .timer-widget {
 #fullNotesScreen .full-notes-body .note-block.is-crunched .is-crunched { opacity: 1; }
 #fullNotesScreen .full-notes-body li.is-crunched::marker { color: var(--muted); }
 
-#fullNotesScreen .full-notes-body > .crunch-note:first-child { margin: 0 0 1.25rem; }
+/* Centred on the notes column and exactly as wide: the box keeps the notes' text size so its 68ch
+   matches theirs, and only the words inside shrink */
+#fullNotesScreen .full-notes-body > .crunch-note:first-child { margin: 0 auto 1.25rem; font-size: inherit; }
+#fullNotesScreen .full-notes-body > .crunch-note:first-child > * { font-size: 0.92rem; }
 
 .crunch-note {
   display: flex;
@@ -6401,8 +6471,7 @@ body.onboarding-open .timer-widget {
   .crunch-go svg { inset: 0.75rem 1rem 0; width: calc(100% - 2rem); height: calc(100% - 0.75rem); }
   .crunch-bar .crunch-setup { margin-inline: 1rem; }
   .crunch-field { justify-items: stretch; }
-  .crunch-grades { width: 100%; justify-content: space-between; }
-  .crunch-grades button { min-width: 0; flex: 1; padding-inline: 0; }
+  .crunch-pick { max-width: none; }
 }
 
 .notes-enter-next { animation: notes-enter-next 260ms var(--ease) both; }
@@ -7712,3 +7781,206 @@ body { height: 100vh; height: 100dvh; }
 @keyframes skeleton-shimmer { to { background-position: -200% 0; } }
 @media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
 .study-card-footer[aria-hidden="true"] button { opacity: 0.5; pointer-events: none; }
+
+/* ── First-run subject tour (tour.js) ── */
+.tour {
+  position: fixed;
+  inset: 0;
+  z-index: 200; /* above the test screen and full notes it spotlights */
+  animation: ob-fade-in 0.35s var(--ease) both;
+}
+.tour.is-exiting { opacity: 0; transition: opacity 0.34s var(--ease); }
+/* The wrapper lets clicks through; the blocker (with its hole cut out) and the card take them */
+.tour { pointer-events: none; }
+.tour-catch, .tour-card { pointer-events: auto; }
+.tour-catch { position: absolute; inset: 0; }
+
+/* The cut-out: a rounded box whose huge shadow is the dimmed page. tour.js moves it every frame,
+   so it has no transitions, and its pulse is a separate ring that only fades (no repaint of the dim). */
+.tour-hole {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: var(--r-md);
+  box-shadow: 0 0 0 200vmax rgba(26, 25, 22, 0.62), 0 0 0 3px var(--accent);
+  pointer-events: none;
+  will-change: transform, width, height;
+  transition: opacity 0.45s var(--ease);
+}
+/* Reading (the student scrolled the section) or a section shown bare: the spotlight fades away */
+.tour.is-reading .tour-hole,
+.tour.no-spot .tour-hole { opacity: 0; }
+.tour-hole::after {
+  content: "";
+  position: absolute;
+  inset: -9px;
+  border-radius: calc(var(--r-md) + 9px);
+  box-shadow: 0 0 0 6px rgba(250, 76, 6, 0.28);
+  animation: tour-ring 2.4s ease-in-out infinite;
+}
+@keyframes tour-ring { 50% { opacity: 0.25; } }
+
+.tour-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  width: min(400px, calc(100vw - 24px));
+  padding: 1.1rem 1.2rem 1.05rem;
+  border-radius: var(--r-lg);
+  background: var(--panel);
+  box-shadow: 0 24px 60px rgba(26, 25, 22, 0.28), 0 2px 6px rgba(26, 25, 22, 0.08);
+  transition: width 0.45s var(--ease), padding 0.45s var(--ease);
+}
+/* The welcome and finish cards, and a card whose section is being read: bigger, then back */
+.tour-card.is-big { width: min(540px, calc(100vw - 24px)); padding: 1.6rem 1.7rem 1.5rem; }
+.tour-card.is-big .tour-title { font-size: clamp(1.6rem, 4vw, 2.15rem); }
+.tour-card.is-big .tour-body { font-size: 1.08rem; }
+.tour-card { will-change: transform; }
+/* Words swap while faded out, then rise back in one after another */
+.tour-card > * { transition: opacity 0.22s var(--ease), transform 0.32s var(--ease); }
+.tour-card > :nth-child(2) { transition-delay: 30ms; }
+.tour-card > :nth-child(3) { transition-delay: 60ms; }
+.tour-card.is-swapping > * { opacity: 0; transform: translateY(5px); transition-duration: 0.14s; transition-delay: 0s; }
+.tour-body { transition: opacity 0.14s var(--ease); }
+.tour-body.is-changing { opacity: 0; }
+.tour-next:disabled { opacity: 0.75; cursor: progress; }
+
+.tour-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+}
+.tour-skip {
+  width: auto;
+  padding: 0.2rem 0.4rem;
+  border: none;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.tour-skip:hover { color: var(--ink); }
+.tour-title {
+  margin: 0 0 0.3rem;
+  transition: font-size 0.45s var(--ease);
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.tour-title em { font-style: normal; color: var(--accent); }
+.tour-body {
+  margin: 0 0 1rem;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.tour-foot {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+/* Next on a feature's tile: skip the demo and go to the next feature */
+.tour-alt {
+  width: auto;
+  min-height: 48px;
+  padding: 0 1.2rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-full);
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.02rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: border-color var(--t) var(--ease), background var(--t) var(--ease);
+}
+.tour-alt:hover { border-color: var(--ink-2); background: var(--panel-2); }
+.tour-alt:focus-visible { outline: 3px solid var(--accent-light); outline-offset: 2px; }
+.tour-alt[hidden] { display: none; }
+.tour-next {
+  min-height: 48px; /* a comfortable tap target */
+  padding: 0 1.45rem;
+  font-size: 1.02rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.tour-next .ob-icon { width: 20px; height: 20px; }
+@media (max-width: 480px) {
+  .tour-next, .tour-alt { flex: 1 1 0; justify-content: center; min-height: 52px; }
+}
+
+/* Finish card: words, then the row of features, then one wide Start studying button */
+.tour.is-last .tour-skip { display: none; }
+.tour.is-last .tour-title { order: 1; }
+.tour.is-last .tour-body { order: 2; }
+.tour.is-last .tour-card-top { order: 3; justify-content: center; margin: 0.25rem 0 1.1rem; }
+.tour.is-last .tour-foot { order: 4; }
+.tour.is-last .tour-next { flex: 1 1 100%; justify-content: center; min-height: 58px; font-size: 1.15rem; }
+.tour.is-last .tour-rail li { width: 30px; height: 30px; }
+.tour.is-last .tour-rail .tile-icon svg { width: 18px; height: 18px; }
+
+/* One icon per section: lit while it's shown, faded once seen */
+.tour-rail {
+  display: flex;
+  gap: 0.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tour-rail li {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--r-full);
+  color: var(--muted);
+  opacity: 0.45;
+  transition: color var(--t) var(--ease), background var(--t) var(--ease);
+}
+/* Reset the section-tile icon chip (layout.css) to a bare glyph */
+.tour-rail .tile-icon { display: block; width: auto; height: auto; padding: 0; border-radius: 0; background: none; color: inherit; }
+.tour-rail .tile-icon svg { width: 15px; height: 15px; display: block; }
+.tour-rail li.is-done { color: var(--accent-edge); opacity: 1; }
+.tour-rail li.is-current { color: #fff; background: var(--accent); opacity: 1; }
+
+/* Room at the bottom of a spotlit scroller while the card sits over it (tour.js sets the height) */
+.tour-reserve {
+  padding-bottom: var(--tour-reserve, 0px) !important;
+  transition: padding-bottom 0.3s var(--ease);
+}
+
+/* Demo only (?preview=tour) */
+.tour-restart {
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 210;
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.9rem 0.5rem 0.75rem;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-full);
+  background: var(--panel);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 650;
+  box-shadow: 0 6px 18px rgba(26, 25, 22, 0.14);
+  cursor: pointer;
+}
+.tour-restart:hover { border-color: var(--accent); color: var(--accent-strong); }
+.tour-restart svg { width: 16px; height: 16px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tour, .tour *, .tour-hole { animation: none !important; transition: none !important; }
+}

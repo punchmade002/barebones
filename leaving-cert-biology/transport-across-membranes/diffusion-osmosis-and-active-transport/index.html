@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Diffusion, osmosis and active transport | Leaving Cert Biology Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Diffusion, osmosis and active transport. Every cell is surrounded by a cell membrane: a phospholipid bilayer with proteins…" />
+<meta name="description" content="Leaving Cert Biology notes: Diffusion, osmosis and active transport. Every cell has to take in what it needs and get rid of what it doesn't, and the cell…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/transport-across-membranes/diffusion-osmosis-and-active-transport/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/transport-across-membranes/diffusion-osmosis-and-active-transport/" />
 <meta property="og:title" content="Diffusion, osmosis and active transport | Leaving Cert Biology Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Diffusion, osmosis and active transport. Every cell is surrounded by a cell membrane: a phospholipid bilayer with proteins…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Diffusion, osmosis and active transport. Every cell has to take in what it needs and get rid of what it doesn't, and the cell…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/transport-across-membranes/diffusion-osmosis-and-active-transport/#notes",
    "name": "Diffusion, osmosis and active transport: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Diffusion, osmosis and active transport. Every cell is surrounded by a cell membrane: a phospholipid bilayer with proteins…",
+   "description": "Leaving Cert Biology notes: Diffusion, osmosis and active transport. Every cell has to take in what it needs and get rid of what it doesn't, and the cell…",
    "url": "https://barebones.ie/leaving-cert-biology/transport-across-membranes/diffusion-osmosis-and-active-transport/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -88,13 +88,15 @@
     "Osmosis",
     "Osmosis and cells",
     "Active transport",
+    "How a carrier pump works",
+    "The sodium–potassium pump",
     "Distinguishing diffusion, osmosis and active transport"
    ],
    "keywords": "Selectively permeable membrane, Semi-permeable membrane, Fully permeable, Solute, Concentration gradient, Diffusion, Facilitated diffusion, Osmosis, Hypotonic, Hypertonic, Isotonic, Turgid, Turgor pressure, Flaccid, Plasmolysis, Haemolysis, Crenation, Active transport, Carrier protein, Sodium–potassium pump, Aquaporin",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/transport-across-membranes/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -133,70 +135,100 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Transport Across Membranes</span>Diffusion, osmosis and active transport</h1>
-        <p class="np-meta">6 sections · 21 key terms · Syllabus 2.6.1</p>
+        <p class="np-meta">8 sections · 21 key terms · Syllabus 2.6.1</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-membrane-as-a-barrier">The membrane as a barrier</a></li><li><a href="#diffusion">Diffusion</a></li><li><a href="#osmosis">Osmosis</a></li><li><a href="#osmosis-and-cells">Osmosis and cells</a></li><li><a href="#active-transport">Active transport</a></li><li><a href="#distinguishing-diffusion-osmosis-and-active">Distinguishing diffusion, osmosis and active transport</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-membrane-as-a-barrier">The membrane as a barrier</a></li><li><a href="#diffusion">Diffusion</a></li><li><a href="#osmosis">Osmosis</a></li><li><a href="#osmosis-and-cells">Osmosis and cells</a></li><li><a href="#active-transport">Active transport</a></li><li><a href="#how-a-carrier-pump-works">How a carrier pump works</a></li><li><a href="#the-sodium-potassium-pump">The sodium–potassium pump</a></li><li><a href="#distinguishing-diffusion-osmosis-and-active">Distinguishing diffusion, osmosis and active transport</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="the-membrane-as-a-barrier">
       <h2>The membrane as a barrier</h2>
+      <p class="np-lead">Every cell has to take in what it needs and get rid of what it doesn't, and the cell membrane is the gatekeeper that controls this. Understanding what the membrane lets through, and how, explains the three transport processes in this subsection.</p>
       <ul>
-        <li>Every cell is surrounded by a cell membrane: a phospholipid bilayer with proteins scattered through it (the fluid mosaic model). Materials constantly cross it: cells take in oxygen (O₂), glucose, water and ions, and release carbon dioxide (CO₂) and wastes such as urea. This is the transport and transfer of materials across membranes; the same applies to the membranes around organelles.</li>
-        <li>The membrane is selectively permeable: it lets some substances through and not others. Small, non-polar molecules such as oxygen and carbon dioxide pass straight through the bilayer. Water passes through slowly between the phospholipids and quickly through protein water channels (aquaporins). Ions and large polar molecules such as glucose cross only through specific channel or carrier proteins. Large molecules such as proteins and starch cannot cross at all.</li>
-        <li>Terms: a fully permeable barrier lets water and all solutes through, e.g. the plant cell wall; a semi-permeable (partially permeable) barrier lets water and small molecules through but not larger ones, by the size of its pores, e.g. Visking (dialysis) tubing; a selectively permeable membrane is a living membrane, which also controls what crosses using its proteins and can move substances actively.</li>
-        <li>A solution is a solute (e.g. sugar or salt) dissolved in a solvent (water). A concentrated solution has much solute and so a lower concentration of water; a dilute solution has little solute and a higher concentration of water.</li>
+        <li>Every cell is surrounded by a cell membrane: a phospholipid bilayer (a double layer of fat-based molecules) with proteins scattered through it, known as the fluid mosaic model. The membranes around organelles (the small working parts inside a cell) are built the same way.</li>
+        <li>Materials constantly cross the membrane: cells take in oxygen (O₂), glucose, water and ions (charged particles), and release carbon dioxide (CO₂) and wastes such as urea. This is the transport and transfer of materials across membranes.</li>
+        <li>The membrane is selectively permeable: it lets some substances through and not others. Small, non-polar molecules (ones with no electrical charge difference across them) such as oxygen and carbon dioxide pass straight through the bilayer.</li>
+        <li>Water passes through slowly between the phospholipids and quickly through protein water channels (aquaporins). Ions and large polar molecules such as glucose cross only through specific channel or carrier proteins, and large molecules such as proteins and starch cannot cross at all.</li>
+        <li>Three terms for barriers are easy to mix up. Fully permeable lets water and all solutes through, e.g. the plant cell wall. Semi-permeable (partially permeable) lets water and small molecules through but not larger ones, by the size of its pores, e.g. Visking (dialysis) tubing.</li>
+        <li>Selectively permeable describes a living membrane, which controls what crosses using its proteins and, unlike the other two, can move substances actively (using energy).</li>
+        <li>A solution is a solute (e.g. sugar or salt) dissolved in a solvent (water). A concentrated solution has much solute and so a lower concentration of water; a dilute solution has little solute and so a higher concentration of water.</li>
       </ul>
     </section>
     <section class="np-block" id="diffusion">
       <h2>Diffusion</h2>
+      <p class="np-lead">Diffusion is the simplest way for substances to move in and out of cells, and it needs no energy from the cell. It is the baseline against which osmosis and active transport are compared.</p>
       <ul>
-        <li>Diffusion is the net movement of molecules or ions from a region of their higher concentration to a region of their lower concentration, until they are evenly spread. The difference in concentration between two regions is the concentration gradient; diffusion is movement down the gradient.</li>
-        <li>Diffusion is passive: it needs no energy from the cell (no ATP), because it results from the random movement of particles, which have kinetic energy. Individual particles move in all directions; more move from the crowded region than into it, giving the net movement. It happens in gases and liquids, in living and non-living systems, with or without a membrane.</li>
-        <li>Examples: oxygen diffuses from the air in the alveoli into the blood and carbon dioxide diffuses the other way (detail in Gas exchange and the breathing mechanism); carbon dioxide diffuses into a leaf through the stomata and oxygen diffuses out; digested food molecules diffuse from the small intestine into the blood; the scent of perfume spreads through a room (a non-living example).</li>
-        <li>Facilitated diffusion is passive diffusion of ions and polar molecules, such as glucose, down their concentration gradient through specific channel or carrier proteins. It still needs no ATP, e.g. glucose enters red blood cells this way.</li>
-        <li>Factors that increase the rate of diffusion: a steeper concentration gradient, higher temperature (particles move faster), a larger surface area, a shorter distance (thinner barrier), and smaller particles. Exchange surfaces such as alveoli and villi have a large surface area, a thin wall and a steep gradient, kept up by blood flow. Osmosis depends on the same factors (see Investigation: rate of osmosis).</li>
+        <li>Diffusion is the net movement of molecules or ions from a region of their higher concentration to a region of their lower concentration, until they are evenly spread. The difference in concentration between two regions is the concentration gradient, and diffusion is movement down the gradient.</li>
+        <li>Diffusion is passive: it needs no energy from the cell (no ATP, the cell's energy-carrying molecule), because it results from the random movement of particles, which have kinetic (movement) energy.</li>
+        <li>Individual particles move in all directions, but more move from the crowded region than into it, which gives the net movement. It happens in gases and liquids, in living and non-living systems, with or without a membrane.</li>
+        <li>Examples in living things: oxygen diffuses from the air in the alveoli (the air sacs of the lungs) into the blood while carbon dioxide diffuses the other way. There is more on this in Gas exchange and the breathing mechanism.</li>
+        <li>Carbon dioxide diffuses into a leaf through the stomata (pores) while oxygen diffuses out, and digested food molecules diffuse from the small intestine into the blood. A non-living example is the scent of perfume spreading through a room.</li>
+        <li>Facilitated diffusion is passive diffusion of ions and polar molecules, such as glucose, down their concentration gradient through specific channel or carrier proteins. They need the proteins because they cannot cross the bilayer directly; it still needs no ATP, e.g. glucose enters red blood cells this way.</li>
+        <li>Factors that increase the rate of diffusion are a steeper concentration gradient, higher temperature (particles move faster), a larger surface area, a shorter distance (a thinner barrier) and smaller particles.</li>
+        <li>Exchange surfaces such as alveoli and villi (finger-like folds of the small intestine wall) have a large surface area, a thin wall and a steep gradient kept up by blood flow, so diffusion is fast. Osmosis depends on the same factors.</li>
       </ul>
     </section>
     <section class="np-block" id="osmosis">
       <h2>Osmosis</h2>
+      <p class="np-lead">Water crosses membranes by its own process, because it is a small molecule that moves in and out of cells all the time. Osmosis is diffusion of water, and it explains why cells swell and shrink.</p>
       <ul>
         <li>Osmosis is the net movement of water molecules from a region of higher water concentration (a dilute solution) to a region of lower water concentration (a more concentrated solution) across a semi-permeable (selectively permeable) membrane.</li>
         <li>Osmosis is a special case of diffusion: it is the diffusion of water only, and it happens only across a membrane that lets water through but holds back the solute. It is passive and needs no ATP.</li>
-        <li>Why water moves: solute molecules attract water molecules around them, so fewer water molecules are free to move in a concentrated solution. More free water molecules cross the membrane from the dilute side than from the concentrated side, so there is a net flow of water into the concentrated solution, until the concentrations are equal or a pressure, such as that of a cell wall, stops it.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a U-tube (or beaker) divided by a semi-permeable membrane, with dilute solution on one side and concentrated sucrose solution on the other; water molecules shown passing in both directions with a larger arrow towards the concentrated side, sucrose molecules too large to cross, and the liquid level rising on the concentrated side. Label: semi-permeable membrane, water molecule, sucrose molecule, net movement of water.</li>
+        <li>Why water moves: solute molecules attract water molecules around them, so fewer water molecules are free to move in a concentrated solution. More free water molecules cross the membrane from the dilute side than from the concentrated side.</li>
+        <li>This gives a net flow of water into the concentrated solution, until the concentrations are equal or a pressure, such as that of a cell wall, stops it. Water still crosses in both directions; the flow is only greater one way.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a U-tube (or beaker) divided by a semi-permeable membrane, dilute solution one side, concentrated sucrose solution the other; larger arrow of water towards the concentrated side, liquid level rising there. Label: semi-permeable membrane, water molecule, sucrose molecule (too large to cross), net movement of water.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="osmosis-and-cells">
+      <h2>Osmosis and cells</h2>
+      <p class="np-lead">Cells sit in watery surroundings, so osmosis decides whether they gain or lose water. Animal cells and plant cells react differently because plant cells have a cell wall.</p>
+      <ul>
+        <li>Three terms describe the solution outside a cell compared with the cell's contents. Hypotonic means more dilute than the cell, so water enters the cell; hypertonic means more concentrated than the cell, so water leaves it; isotonic means the same concentration, so there is no net movement.</li>
+        <li>Animal cells in a hypotonic solution (e.g. pure water) gain water, swell and may burst, because they have no cell wall to hold them in. Red blood cells bursting is called haemolysis.</li>
+        <li>In a hypertonic solution animal cells lose water and shrink, and red blood cells become shrivelled and spiky (crenated). This is why body fluids must be kept isotonic with cells (osmoregulation). There is more on this in Water.</li>
+        <li>Plant cells in a hypotonic solution take water into the vacuole (the large water-filled sac in the cell). The cytoplasm is pushed against the cell wall, which resists further swelling, so the cell becomes turgid (firm) and doesn't burst. The pressure of the contents against the wall is turgor pressure.</li>
+        <li>Plant cells in a hypertonic solution lose water from the vacuole. The cell becomes flaccid (soft), then the cytoplasm and cell membrane shrink away from the cell wall, which is called plasmolysis.</li>
+        <li>The gap between wall and membrane fills with the outside solution, because the cell wall is fully permeable. Plasmolysis can be reversed (deplasmolysis) if the cell is put back into water before it is damaged.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a plant cell in water (turgid, large vacuole, cytoplasm pressed against wall), in isotonic solution (flaccid) and in concentrated solution (plasmolysed, membrane and cytoplasm pulled from wall). Label: cell wall, cell membrane, vacuole, cytoplasm. Also red blood cells in water (swollen, bursting), isotonic (normal disc) and concentrated solution (crenated).</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 21 flashcards on Diffusion, osmosis and active transport are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
-    <section class="np-block" id="osmosis-and-cells">
-      <h2>Osmosis and cells</h2>
-      <ul>
-        <li>The solution outside a cell is compared with the cell's contents: hypotonic means more dilute than the cell, so water enters the cell; hypertonic means more concentrated than the cell, so water leaves it; isotonic means the same concentration, so there is no net movement.</li>
-        <li>Animal cells in a hypotonic solution (e.g. pure water) gain water, swell and may burst, because they have no cell wall. Red blood cells bursting is haemolysis. In a hypertonic solution they lose water and shrink, and red blood cells become shrivelled and spiky (crenated). This is why body fluids must be kept isotonic with cells (osmoregulation; see Water).</li>
-        <li>Plant cells in a hypotonic solution take in water into the vacuole. The cytoplasm is pushed against the cell wall, which resists further swelling, so the cell becomes turgid (firm) and doesn't burst. The pressure of the contents against the wall is turgor pressure.</li>
-        <li>Plant cells in a hypertonic solution lose water from the vacuole. The cell becomes flaccid (soft), then the cytoplasm and cell membrane shrink away from the cell wall: plasmolysis. The space between wall and membrane fills with the outside solution, because the cell wall is fully permeable. Plasmolysis can be reversed (deplasmolysis) if the cell is put back into water before it is damaged.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a plant cell in water (turgid, with a large vacuole and the cytoplasm pressed against the wall), in an isotonic solution (flaccid), and in a concentrated solution (plasmolysed, with the cell membrane and cytoplasm pulled away from the wall), labelled cell wall, cell membrane, vacuole and cytoplasm. Also draw red blood cells in water (swollen, bursting), in isotonic solution (normal disc) and in concentrated solution (crenated).</li>
-      </ul>
-    </section>
     <section class="np-block" id="active-transport">
       <h2>Active transport</h2>
+      <p class="np-lead">Diffusion and osmosis only move things down a gradient, but cells often need to collect substances that are already scarcer outside than inside. Active transport does this by spending energy.</p>
       <ul>
         <li>Active transport is the movement of molecules or ions across a membrane from a region of lower concentration to a region of higher concentration, against the concentration gradient, using energy from ATP.</li>
-        <li>How it works: 1. The substance binds to a specific carrier protein (a pump) in the membrane.</li>
+        <li>Because it needs ATP, active transport happens only in living cells and depends on respiration (the process that makes ATP). It stops or slows if respiration is stopped, e.g. by lack of oxygen, low temperature or a respiratory poison such as cyanide.</li>
+        <li>Cells that carry out much active transport have many mitochondria (the organelles that make ATP), e.g. root hair cells, cells lining the kidney tubules and cells of the small intestine.</li>
+        <li>Root hair cells take up mineral ions, e.g. nitrate, from soil water in which they are more dilute than in the cell. There is more on this in Transport in Plants.</li>
+        <li>Glucose and amino acids are absorbed from the small intestine into the blood, and reabsorbed from the kidney tubules (the tiny tubes that filter blood) into the blood, by active transport.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="how-a-carrier-pump-works">
+      <h2>How a carrier pump works</h2>
+      <p class="np-lead">Active transport is carried out by carrier proteins in the membrane, which act as pumps. Each pump works in the same four steps.</p>
+      <ul>
+        <li>1. The substance binds to a specific carrier protein (a pump) in the membrane, so each pump moves only the substance it fits.</li>
         <li>2. ATP made in respiration releases energy, which changes the shape of the carrier protein.</li>
         <li>3. The change in shape moves the substance across the membrane and releases it on the other side.</li>
         <li>4. The carrier returns to its original shape, ready to pick up another molecule.</li>
-        <li>Because it needs ATP, active transport happens only in living cells and depends on respiration. It stops or slows if respiration is stopped, e.g. by lack of oxygen, low temperature or a respiratory poison such as cyanide. Cells that carry out much active transport have many mitochondria, e.g. root hair cells, cells lining the kidney tubules and cells of the small intestine.</li>
-        <li>The sodium–potassium pump is a carrier protein in the membranes of animal cells, including nerve cells. It uses one ATP to pump three sodium ions (Na⁺) out of the cell and two potassium ions (K⁺) into it, both against their concentration gradients. It keeps Na⁺ high outside the cell and K⁺ high inside, which nerve cells need in order to carry impulses, and it helps control cell volume.</li>
-        <li>Other examples: root hair cells take up mineral ions, e.g. nitrate, from soil water in which they are more dilute than in the cell (detail in Transport in Plants). Glucose and amino acids are absorbed from the small intestine and reabsorbed from the kidney tubules into the blood (detail in Absorption, transport and storage and The nephron).</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a carrier protein in a phospholipid bilayer, with a molecule binding on the low-concentration side, ATP changing to ADP and Pi and releasing energy, the carrier changing shape, and the molecule released on the high-concentration side. Label: carrier protein, phospholipid bilayer, ATP, and direction of movement against the gradient.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a carrier protein in a phospholipid bilayer, a molecule binding on the low-concentration side, ATP → ADP + Pi releasing energy, carrier changing shape, molecule released on the high-concentration side. Label: carrier protein, phospholipid bilayer, ATP, direction of movement against the gradient.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-sodium-potassium-pump">
+      <h2>The sodium–potassium pump</h2>
+      <p class="np-lead">This carrier pump moves two ions in opposite directions at once. It is found in animal cells and is essential for nerves.</p>
+      <ul>
+        <li>The sodium–potassium pump is a carrier protein in the membranes of animal cells, including nerve cells. It uses one ATP to pump three sodium ions (Na⁺) out of the cell and two potassium ions (K⁺) into it, both against their concentration gradients.</li>
+        <li>It keeps Na⁺ high outside the cell and K⁺ high inside, which nerve cells need in order to carry impulses, and it helps control cell volume.</li>
       </ul>
     </section>
     <section class="np-block" id="distinguishing-diffusion-osmosis-and-active">
       <h2>Distinguishing diffusion, osmosis and active transport</h2>
+      <p class="np-lead">The three processes are easy to confuse, so exams ask you to compare them. Compare them on the same five points each time: energy, direction, what moves, membrane and proteins, and where they happen.</p>
       <ul>
-        <li>Energy: diffusion and osmosis are passive and need no ATP; active transport needs ATP from respiration.</li>
-        <li>Direction: diffusion and osmosis go down a concentration gradient (high to low concentration of the substance moving; for osmosis, the water concentration); active transport goes against it, from low to high.</li>
+        <li>Energy: diffusion and osmosis are passive, so they need no ATP; active transport needs ATP from respiration.</li>
+        <li>Direction: diffusion and osmosis go down a concentration gradient (high to low concentration of the substance moving; for osmosis, the water concentration), whereas active transport goes against it, from low to high.</li>
         <li>What moves: diffusion moves any particle, gases and solutes alike; osmosis moves only water; active transport moves particular solutes, mainly ions and small molecules such as glucose, but not water.</li>
         <li>Membrane and proteins: diffusion can happen with or without a membrane and needs no proteins for small non-polar molecules; osmosis needs a semi-permeable membrane; active transport needs specific carrier proteins in a living membrane.</li>
-        <li>Where: diffusion and osmosis happen in living and non-living systems, e.g. Visking tubing; active transport happens only in living cells.</li>
+        <li>Where: diffusion and osmosis happen in living and non-living systems, e.g. Visking tubing, but active transport happens only in living cells, because it depends on respiration.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

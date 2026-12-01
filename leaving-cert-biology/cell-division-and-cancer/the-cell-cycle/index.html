@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: The cell cycle Notes | barebones</title>
-<meta name="description" content="Leaving Cert Biology notes: The cell cycle. A chromosome is one long DNA molecule wound around proteins, carrying many genes (see 'Chromosome structure and…" />
+<meta name="description" content="Leaving Cert Biology notes: The cell cycle. Before you can follow the cell cycle you need to know what is being copied and shared out: the chromosomes. How…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/the-cell-cycle/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/the-cell-cycle/" />
 <meta property="og:title" content="Leaving Cert Biology: The cell cycle Notes | barebones" />
-<meta property="og:description" content="Leaving Cert Biology notes: The cell cycle. A chromosome is one long DNA molecule wound around proteins, carrying many genes (see 'Chromosome structure and…" />
+<meta property="og:description" content="Leaving Cert Biology notes: The cell cycle. Before you can follow the cell cycle you need to know what is being copied and shared out: the chromosomes. How…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/the-cell-cycle/#notes",
    "name": "The cell cycle: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: The cell cycle. A chromosome is one long DNA molecule wound around proteins, carrying many genes (see 'Chromosome structure and…",
+   "description": "Leaving Cert Biology notes: The cell cycle. Before you can follow the cell cycle you need to know what is being copied and shared out: the chromosomes. How…",
    "url": "https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/the-cell-cycle/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -84,16 +84,18 @@
    },
    "teaches": [
     "Chromosomes and chromosome number",
-    "The cell cycle",
+    "The cell cycle: growth, DNA synthesis and division",
+    "Which cells keep cycling, and how the cycle is controlled",
     "Interphase in detail (Higher Level only)",
     "The stages of mitosis (Higher Level only)",
+    "Identifying stages and the mitotic index (Higher Level only)",
     "Cytokinesis (Higher Level only)"
    ],
    "keywords": "Chromosome, Homologous chromosomes, Diploid (2n), Haploid (n), Cell cycle, Interphase, Checkpoint, Sister chromatids, Mitosis, Cleavage furrow, Cell plate, Mitotic index",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -132,70 +134,93 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Cell Division and Cancer</span>The cell cycle</h1>
-        <p class="np-meta">5 sections · 12 key terms · Syllabus 2.3.1</p>
+        <p class="np-meta">7 sections · 12 key terms · Syllabus 2.3.1</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#chromosomes-and-chromosome-number">Chromosomes and chromosome number</a></li><li><a href="#the-cell-cycle">The cell cycle</a></li><li><a href="#interphase-in-detail-higher-level-only">Interphase in detail (Higher Level only)</a></li><li><a href="#the-stages-of-mitosis-higher-level-only">The stages of mitosis (Higher Level only)</a></li><li><a href="#cytokinesis-higher-level-only">Cytokinesis (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#chromosomes-and-chromosome-number">Chromosomes and chromosome number</a></li><li><a href="#the-cell-cycle-growth-dna-synthesis-and-division">The cell cycle: growth, DNA synthesis and division</a></li><li><a href="#which-cells-keep-cycling-and-how-the-cycle-is">Which cells keep cycling, and how the cycle is controlled</a></li><li><a href="#interphase-in-detail-higher-level-only">Interphase in detail (Higher Level only)</a></li><li><a href="#the-stages-of-mitosis-higher-level-only">The stages of mitosis (Higher Level only)</a></li><li><a href="#identifying-stages-and-the-mitotic-index-higher">Identifying stages and the mitotic index (Higher Level only)</a></li><li><a href="#cytokinesis-higher-level-only">Cytokinesis (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="chromosomes-and-chromosome-number">
       <h2>Chromosomes and chromosome number</h2>
+      <p class="np-lead">Before you can follow the cell cycle you need to know what is being copied and shared out: the chromosomes. How many a cell has, and how they are arranged, decides whether it is diploid or haploid.</p>
       <ul>
-        <li>A chromosome is one long DNA molecule wound around proteins, carrying many genes (see 'Chromosome structure and genes').</li>
-        <li>Between divisions the chromosomes are long, thin and spread out as chromatin. Before division they coil up (condense) and become short and thick, so they can be seen with the light microscope when stained.</li>
-        <li>Homologous chromosomes are a pair of chromosomes of the same size and shape, with the same genes at the same positions, one inherited from each parent; the alleles on them may differ. Human body cells contain 23 such pairs.</li>
-        <li>Diploid (2n): a cell or organism with two sets of chromosomes, so that its chromosomes lie in homologous pairs. Human body (somatic) cells are diploid, 2n = 46.</li>
-        <li>Haploid (n): a cell with one set of chromosomes, one chromosome from each homologous pair. Human gametes (sperm and egg cells) are haploid, n = 23.</li>
-        <li>When two haploid gametes fuse at fertilisation, the zygote is diploid again (23 + 23 = 46), so the chromosome number stays the same from generation to generation.</li>
-        <li>Haploid cells are made by meiosis; mitosis keeps the chromosome number the same (see 'Mitosis and meiosis').</li>
+        <li>A chromosome is one long DNA molecule wound around proteins, carrying many genes (the units of inheritance). There is more on this in Chromosome structure and genes.</li>
+        <li>Between divisions the chromosomes are long, thin and spread out as chromatin (DNA with its proteins). Before division they coil up (condense) and become short and thick, so they can be seen with the light microscope when stained.</li>
+        <li>Homologous chromosomes are a pair of chromosomes of the same size and shape, with the same genes at the same positions, one inherited from each parent; the alleles (versions of a gene) on them may differ. Human body cells contain 23 such pairs.</li>
+        <li>Diploid (2n): a cell or organism with two sets of chromosomes, so that its chromosomes lie in homologous pairs. Human body (somatic) cells are diploid, 2n = 46. The 46 counts chromosomes, not pairs.</li>
+        <li>Haploid (n): a cell with one set of chromosomes, one chromosome from each homologous pair. Human gametes (sperm and egg cells) are haploid, n = 23. Haploid means one complete set, not half a chromosome.</li>
+        <li>When two haploid gametes fuse at fertilisation, the zygote (the first cell of the new organism) is diploid again (23 + 23 = 46), so the chromosome number stays the same from generation to generation.</li>
+        <li>Haploid cells are made by meiosis, a division that halves the chromosome number; mitosis keeps the chromosome number the same. There is more on this in Mitosis and meiosis.</li>
         <li>Each species has its own chromosome number: human 2n = 46, the fruit fly Drosophila 2n = 8, the garden pea 2n = 14. The number does not reflect how complex an organism is.</li>
       </ul>
     </section>
-    <section class="np-block" id="the-cell-cycle">
-      <h2>The cell cycle</h2>
+    <section class="np-block" id="the-cell-cycle-growth-dna-synthesis-and-division">
+      <h2>The cell cycle: growth, DNA synthesis and division</h2>
+      <p class="np-lead">Cells don't just divide and stop: each one lives through a repeating sequence of events called the cell cycle. It shows how a cell prepares for division and then carries it out.</p>
       <ul>
         <li>The cell cycle is the sequence of events in the life of a cell, from the time it is formed by division until it divides itself into two daughter cells.</li>
-        <li>It has three main activities, in this order: growth (the cell makes new proteins and organelles and gets bigger); DNA synthesis (every chromosome is copied); and division (the nucleus divides so that each new nucleus gets one copy of every chromosome, then the cytoplasm divides to give two cells).</li>
-        <li>The phase between divisions, when growth and DNA synthesis happen, is interphase. A cell spends most of its life in interphase, about 90% of the cycle; division is short.</li>
+        <li>It has three main activities, in this order. First, growth: the cell makes new proteins and organelles (the working parts of a cell) and gets bigger.</li>
+        <li>Second, DNA synthesis: every chromosome is copied, so the cell has two copies of its genetic information to hand out.</li>
+        <li>Third, division: the nucleus divides so that each new nucleus gets one copy of every chromosome, then the cytoplasm divides to give two cells.</li>
+        <li>The phase between divisions, when growth and DNA synthesis happen, is interphase. A cell spends most of its life in interphase, about 90% of the cycle, so division is short.</li>
         <li>In many human cells grown in the laboratory, one cycle takes about 24 hours.</li>
-        <li>Interphase is not a resting stage: the cell is very active, carrying out its normal functions as well as preparing to divide.</li>
+        <li>Interphase is not a resting stage. The cell is very active, carrying out its normal functions as well as preparing to divide.</li>
         <li>One cycle, including division, produces two daughter cells, each with the same number and type of chromosomes as the parent cell and genetically identical to it.</li>
-        <li>Not all cells keep cycling. Some leave the cycle once they are specialised and stop dividing, e.g. most mature nerve cells; mature red blood cells have no nucleus and can't divide. Others divide often throughout life, e.g. cells of the skin, the lining of the gut and the bone marrow, and in plants the cells at root and shoot tips (meristems).</li>
-        <li>The cycle is controlled. Proteins inside the cell check at several points (checkpoints) that the cell is large enough, that the DNA has been copied correctly and is undamaged, and that the chromosomes are attached correctly before the cell moves on. Signals from other cells (growth factors) tell it whether to divide.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> the cell cycle as a circle, with a large sector for interphase (labelled cell growth and DNA replication) and a small sector for division (labelled mitosis, then cytokinesis), and an arrow showing the direction of the cycle. Higher Level: also label G1, S and G2 within interphase and the four stages of mitosis within the division sector.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="which-cells-keep-cycling-and-how-the-cycle-is">
+      <h2>Which cells keep cycling, and how the cycle is controlled</h2>
+      <p class="np-lead">Not every cell divides at the same pace, and no cell divides without being told it is safe to. Whether a cell cycles depends on its job and on control checks built into the cycle.</p>
+      <ul>
+        <li>Some cells leave the cycle once they are specialised and stop dividing, for example most mature nerve cells. Mature red blood cells have no nucleus and can't divide.</li>
+        <li>Other cells divide often throughout life, for example cells of the skin, the lining of the gut and the bone marrow, and in plants the cells at root and shoot tips (meristems, regions where growth happens).</li>
+        <li>The cycle is controlled. Proteins inside the cell check at several points (checkpoints) that the cell is large enough, that the DNA has been copied correctly and is undamaged, and that the chromosomes are attached correctly before the cell moves on.</li>
+        <li>Signals from other cells (growth factors, chemical messages) tell a cell whether to divide. There is more on how loss of this control leads to cancer in Cancer.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the cell cycle as a circle. Large sector: interphase (cell growth and DNA replication). Small sector: division (mitosis, then cytokinesis). Arrow for direction. Higher Level: also label G1, S, G2 and the four stages of mitosis.</li>
       </ul>
     </section>
     <section class="np-block" id="interphase-in-detail-higher-level-only">
       <h2>Interphase in detail (Higher Level only)</h2>
+      <p class="np-lead">Interphase is long and busy, and it has three parts: G1, S and G2. Together they prepare the cell so that division can be quick and accurate.</p>
       <ul>
-        <li>Interphase has three parts. G1 (first growth phase): the cell grows, makes proteins (including the enzymes needed to copy DNA) and organelles, and carries out its normal job.</li>
-        <li>S (synthesis) phase: DNA replication, so each chromosome now consists of two identical copies called sister chromatids, joined at the centromere.</li>
-        <li>G2 (second growth phase): further growth and more organelles, e.g. mitochondria; the proteins of the spindle are made, and ATP is stored for division.</li>
-        <li>A cell that stops dividing leaves the cycle from G1 into a non-dividing state (sometimes called G0), e.g. mature nerve cells.</li>
+        <li>G1 (first growth phase): the cell grows, makes proteins (including the enzymes needed to copy DNA) and organelles, and carries out its normal job.</li>
+        <li>S (synthesis) phase: DNA replication, so each chromosome now consists of two identical copies called sister chromatids, joined at the centromere (the narrow point where they are held together).</li>
+        <li>G2 (second growth phase): further growth and more organelles, for example mitochondria. The proteins of the spindle (the fibres that later pull chromosomes apart) are made, and ATP is stored for division.</li>
+        <li>A cell that stops dividing leaves the cycle from G1 into a non-dividing state (sometimes called G0), for example mature nerve cells.</li>
         <li>Throughout interphase the nuclear membrane (envelope) is intact, the nucleolus is visible and the chromosomes are uncoiled as chromatin, so individual chromosomes can't be seen.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 12 flashcards on The cell cycle are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="the-stages-of-mitosis-higher-level-only">
       <h2>The stages of mitosis (Higher Level only)</h2>
+      <p class="np-lead">Mitosis is the division of the nucleus. It runs as one smooth process, but it is split into four stages to make it easier to describe, and each stage has a characteristic look and job.</p>
       <ul>
-        <li>Nuclear division (mitosis) is a continuous process, divided for convenience into four stages in this order: prophase, metaphase, anaphase and telophase. It is followed by cytokinesis.</li>
+        <li>Nuclear division (mitosis) is a continuous process, divided for convenience into four stages in this order: prophase, metaphase, anaphase and telophase. It is followed by cytokinesis, which is division of the cytoplasm and not a stage of mitosis.</li>
         <li>Prophase: the chromosomes condense (shorten and thicken) and become visible, each as two sister chromatids joined at a centromere. The nucleolus disappears, the nuclear membrane breaks down, and spindle fibres (protein tubes called microtubules) begin to form.</li>
         <li>In animal cells, two centrioles move to opposite ends (poles) of the cell and the spindle forms between them. Plant cells have no centrioles but still form a spindle.</li>
         <li>Metaphase: the chromosomes line up singly on the equator (middle) of the spindle; each is attached by its centromere to spindle fibres from both poles.</li>
         <li>Anaphase: the centromeres split and the spindle fibres shorten, pulling the sister chromatids apart to opposite poles, centromere first, which gives a V shape.</li>
-        <li>Once separated, each chromatid is called a chromosome, so each pole now has a full set of identical chromosomes. Energy for the movement comes from ATP (see 'ATP').</li>
+        <li>Once separated, each chromatid is called a chromosome, so each pole now has a full set of identical chromosomes. Energy for the movement comes from ATP, the cell's energy carrier.</li>
         <li>Telophase: the chromosomes reach the poles and uncoil back into chromatin; a nuclear membrane forms around each set; the nucleoli reappear; the spindle breaks down. There are now two nuclei, each genetically identical to the original.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> the four stages of mitosis in an animal cell with 2n = 4 (two homologous pairs, one pair long and one short, shaded to show the two parents' copies), labelled chromosome, sister chromatids, centromere, spindle fibres, centriole, pole, equator, nuclear membrane (breaking down, then re-forming), cell membrane and cleavage furrow at the end of telophase.</li>
-        <li>Identifying stages: in stained cells from a growing root tip (e.g. onion or garlic) viewed at ×400, most cells are in interphase, a nucleus with no visible chromosomes, because interphase is the longest part of the cycle.</li>
-        <li>Dividing cells are identified by the arrangement of their chromosomes: condensed and scattered for prophase; in a line across the middle for metaphase; two groups moving apart for anaphase; two groups at opposite ends, with new nuclei forming, for telophase.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the four stages of mitosis in an animal cell, 2n = 4 (one long and one short homologous pair, shaded to show the two parents). Labels: chromosome, sister chromatids, centromere, spindle fibres, centriole, pole, equator, nuclear membrane (breaking down, re-forming), cell membrane, cleavage furrow (end of telophase).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="identifying-stages-and-the-mitotic-index-higher">
+      <h2>Identifying stages and the mitotic index (Higher Level only)</h2>
+      <p class="np-lead">You can tell which stage a cell is in just by looking at how its chromosomes are arranged under the microscope. Counting dividing cells then tells you how fast a tissue is dividing.</p>
+      <ul>
+        <li>In stained cells from a growing root tip (for example onion or garlic) viewed at ×400, most cells are in interphase, seen as a nucleus with no visible chromosomes, because interphase is the longest part of the cycle.</li>
+        <li>Dividing cells are identified by the arrangement of their chromosomes: condensed and scattered for prophase; in a line across the middle for metaphase.</li>
+        <li>Two groups moving apart is anaphase; two groups at opposite ends, with new nuclei forming, is telophase.</li>
         <li>The mitotic index is the percentage of cells in a sample that are dividing. For example, 24 dividing cells out of 200 gives (24 ÷ 200) × 100 = 12%.</li>
         <li>A high mitotic index shows a tissue that is dividing rapidly, such as a root tip or a tumour.</li>
       </ul>
     </section>
     <section class="np-block" id="cytokinesis-higher-level-only">
       <h2>Cytokinesis (Higher Level only)</h2>
+      <p class="np-lead">After the nucleus has divided, the cell still has to split in two. Cytokinesis divides the cytoplasm, and plant and animal cells do it differently because plant cells have a rigid wall.</p>
       <ul>
         <li>Cytokinesis is the division of the cytoplasm to form two separate daughter cells. It usually starts during late telophase. Organelles such as mitochondria are shared between the two cells.</li>
         <li>In animal cells the cell membrane is pulled inwards around the middle of the cell, forming a groove (cleavage furrow) that deepens until the cell pinches into two.</li>
-        <li>In plant cells the rigid cell wall can't pinch in. Instead, vesicles from the Golgi apparatus collect across the middle of the cell and fuse to form a cell plate, which grows outwards to the sides and becomes the new cell membranes and cell wall between the two cells.</li>
+        <li>In plant cells the rigid cell wall can't pinch in. Instead, vesicles (small membrane sacs) from the Golgi apparatus collect across the middle of the cell and fuse to form a cell plate.</li>
+        <li>The cell plate grows outwards to the sides and becomes the new cell membranes and cell wall between the two cells.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> an animal cell with a cleavage furrow beside a plant cell with a cell plate forming, each labelled.</li>
       </ul>
     </section>
@@ -240,7 +265,7 @@
           <li><a href="/leaving-cert-biology/cell-division-and-cancer/causes-prevention-and-treatment-of-cancer/">Causes, prevention and treatment of cancer</a></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>12 flashcards</strong> for this section and <strong>13 past exam questions</strong> for the chapter.</p>
+          <p><strong>12 flashcards</strong> for this section and <strong>14 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -253,7 +278,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill Cell Division and Cancer.</h2>
-        <p>Reading is step one. In the app, Cell Division and Cancer becomes 43 flashcards and 13 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, Cell Division and Cancer becomes 43 flashcards and 14 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

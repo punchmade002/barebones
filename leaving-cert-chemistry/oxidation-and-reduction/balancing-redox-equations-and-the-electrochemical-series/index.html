@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Balancing redox equations and the electrochemical series | Leaving Cert Chemistry Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Balancing redox equations and the electrochemical series. Matching the electrons lost to the electrons gained fixes the key…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Balancing redox equations and the electrochemical series. Complex redox equations are balanced by making the electrons lost…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/oxidation-and-reduction/balancing-redox-equations-and-the-electrochemical-series/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/oxidation-and-reduction/balancing-redox-equations-and-the-electrochemical-series/" />
 <meta property="og:title" content="Balancing redox equations and the electrochemical series | Leaving Cert Chemistry Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Balancing redox equations and the electrochemical series. Matching the electrons lost to the electrons gained fixes the key…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Balancing redox equations and the electrochemical series. Complex redox equations are balanced by making the electrons lost…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/oxidation-and-reduction/balancing-redox-equations-and-the-electrochemical-series/#notes",
    "name": "Balancing redox equations and the electrochemical series: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Balancing redox equations and the electrochemical series. Matching the electrons lost to the electrons gained fixes the key…",
+   "description": "Leaving Cert Chemistry notes: Balancing redox equations and the electrochemical series. Complex redox equations are balanced by making the electrons lost…",
    "url": "https://barebones.ie/leaving-cert-chemistry/oxidation-and-reduction/balancing-redox-equations-and-the-electrochemical-series/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -83,7 +83,8 @@
     "name": "Balancing redox equations and the electrochemical series"
    },
    "teaches": [
-    "The oxidation-number method (Higher Level only)",
+    "The oxidation-number method: the steps (Higher Level only)",
+    "Why use oxidation numbers (Higher Level only)",
     "Example 1: manganate(VII) and iron(II) (Higher Level only)",
     "Example 2: copper and dilute nitric acid (Higher Level only)",
     "Example 3: manganate(VII) and ethanedioate (Higher Level only)",
@@ -94,7 +95,9 @@
     "Common errors (Higher Level only)",
     "The electrochemical series",
     "Displacement reactions of metals",
-    "Investigation: aim, variables and method",
+    "When displacement does not happen, and how vigorous it is",
+    "Investigation: aim and variables",
+    "Investigation: method",
     "Investigation: results and conclusion",
     "Investigation: safety, sources of error and apparatus",
     "Using secondary data and predictions"
@@ -103,7 +106,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/oxidation-and-reduction/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -142,33 +145,40 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Chemistry · Oxidation and Reduction</span>Balancing redox equations and the electrochemical series</h1>
-        <p class="np-meta">15 sections · 15 key terms · Syllabus 3.5.2, 3.5.3</p>
+        <p class="np-meta">18 sections · 15 key terms · Syllabus 3.5.2, 3.5.3</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-oxidation-number-method-higher-level-only">The oxidation-number method (Higher Level only)</a></li><li><a href="#example-1-manganate-vii-and-iron-ii-higher-level">Example 1: manganate(VII) and iron(II) (Higher Level only)</a></li><li><a href="#example-2-copper-and-dilute-nitric-acid-higher">Example 2: copper and dilute nitric acid (Higher Level only)</a></li><li><a href="#example-3-manganate-vii-and-ethanedioate-higher">Example 3: manganate(VII) and ethanedioate (Higher Level only)</a></li><li><a href="#example-4-iodine-and-thiosulfate-a-fractional">Example 4: iodine and thiosulfate, a fractional oxidation number (Higher Level only)</a></li><li><a href="#example-5-phosphorus-and-nitrate-higher-level-only">Example 5: phosphorus and nitrate (Higher Level only)</a></li><li><a href="#further-equations-higher-level-only">Further equations (Higher Level only)</a></li><li><a href="#checking-with-half-equations-higher-level-only">Checking with half-equations (Higher Level only)</a></li><li><a href="#common-errors-higher-level-only">Common errors (Higher Level only)</a></li><li><a href="#the-electrochemical-series">The electrochemical series</a></li><li><a href="#displacement-reactions-of-metals">Displacement reactions of metals</a></li><li><a href="#investigation-aim-variables-and-method">Investigation: aim, variables and method</a></li><li><a href="#investigation-results-and-conclusion">Investigation: results and conclusion</a></li><li><a href="#investigation-safety-sources-of-error-and">Investigation: safety, sources of error and apparatus</a></li><li><a href="#using-secondary-data-and-predictions">Using secondary data and predictions</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
-    <section class="np-block" id="the-oxidation-number-method-higher-level-only">
-      <h2>The oxidation-number method (Higher Level only)</h2>
-      <p class="np-lead">Matching the electrons lost to the electrons gained fixes the key ratio of the equation; the remaining atoms are then balanced by inspection.</p>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-oxidation-number-method-the-steps-higher">The oxidation-number method: the steps (Higher Level only)</a></li><li><a href="#why-use-oxidation-numbers-higher-level-only">Why use oxidation numbers (Higher Level only)</a></li><li><a href="#example-1-manganate-vii-and-iron-ii-higher-level">Example 1: manganate(VII) and iron(II) (Higher Level only)</a></li><li><a href="#example-2-copper-and-dilute-nitric-acid-higher">Example 2: copper and dilute nitric acid (Higher Level only)</a></li><li><a href="#example-3-manganate-vii-and-ethanedioate-higher">Example 3: manganate(VII) and ethanedioate (Higher Level only)</a></li><li><a href="#example-4-iodine-and-thiosulfate-a-fractional">Example 4: iodine and thiosulfate, a fractional oxidation number (Higher Level only)</a></li><li><a href="#example-5-phosphorus-and-nitrate-higher-level-only">Example 5: phosphorus and nitrate (Higher Level only)</a></li><li><a href="#further-equations-higher-level-only">Further equations (Higher Level only)</a></li><li><a href="#checking-with-half-equations-higher-level-only">Checking with half-equations (Higher Level only)</a></li><li><a href="#common-errors-higher-level-only">Common errors (Higher Level only)</a></li><li><a href="#the-electrochemical-series">The electrochemical series</a></li><li><a href="#displacement-reactions-of-metals">Displacement reactions of metals</a></li><li><a href="#when-displacement-does-not-happen-and-how">When displacement does not happen, and how vigorous it is</a></li><li><a href="#investigation-aim-and-variables">Investigation: aim and variables</a></li><li><a href="#investigation-method">Investigation: method</a></li><li><a href="#investigation-results-and-conclusion">Investigation: results and conclusion</a></li><li><a href="#investigation-safety-sources-of-error-and">Investigation: safety, sources of error and apparatus</a></li><li><a href="#using-secondary-data-and-predictions">Using secondary data and predictions</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="the-oxidation-number-method-the-steps-higher">
+      <h2>The oxidation-number method: the steps (Higher Level only)</h2>
+      <p class="np-lead">Complex redox equations are balanced by making the electrons lost equal the electrons gained. That fixes the key ratio of the equation, and the remaining atoms are then balanced by inspection (by counting atoms and adjusting the numbers in front of the formulas).</p>
       <ul>
-        <li>Recap: oxidation is an increase in oxidation number and reduction is a decrease; the rules for assigning oxidation numbers are in “<a href="/leaving-cert-chemistry/oxidation-and-reduction/oxidation-and-reduction/">Oxidation and reduction</a>”.</li>
-        <li>Step 1: assign oxidation numbers to every atom on both sides.</li>
-        <li>Step 2: identify the elements whose oxidation numbers change: one increases (the species containing it is oxidised and is the reducing agent) and one decreases (that species is reduced and is the oxidising agent).</li>
-        <li>Step 3: work out the change per formula unit, which is the change per atom multiplied by the number of those atoms in the formula; this equals the number of electrons lost or gained.</li>
-        <li>Step 4: choose coefficients for the oxidising and reducing agents, and their products, so that the total increase equals the total decrease, using the lowest common multiple.</li>
-        <li>Step 5: balance the remaining atoms by inspection, leaving oxygen and hydrogen until last.</li>
+        <li>Recap: oxidation is an increase in oxidation number (the charge an atom would have if its bonds were ionic) and reduction is a decrease. There is more on the rules for assigning oxidation numbers in Oxidation and reduction.</li>
+        <li>Step 1: assign oxidation numbers to every atom on both sides, so that you can see which atoms change.</li>
+        <li>Step 2: identify the elements whose oxidation numbers change. One increases, so the species containing it is oxidised and is the reducing agent (it gives away electrons). One decreases, so that species is reduced and is the oxidising agent (it takes electrons).</li>
+        <li>Step 3: work out the change per formula unit, which is the change per atom multiplied by the number of those atoms in the formula. This equals the number of electrons lost or gained.</li>
+        <li>Step 4: choose coefficients (the numbers written in front of formulas) for the oxidising and reducing agents, and their products, so that the total increase equals the total decrease. Use the lowest common multiple, so that electrons lost equal electrons gained.</li>
+        <li>Step 5: balance the remaining atoms by inspection, leaving oxygen and hydrogen until last, because the other atoms are fixed by the electron step.</li>
         <li>Step 5 in acidic solution: add H₂O to balance O, then add H⁺ to balance H.</li>
         <li>Step 6: check that each element balances and that the total charge is the same on both sides.</li>
-        <li>Complex redox equations can't easily be balanced by inspection alone.</li>
-        <li>Matching electrons lost and gained fixes the key ratio first, and the charge check catches mistakes.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-use-oxidation-numbers-higher-level-only">
+      <h2>Why use oxidation numbers (Higher Level only)</h2>
+      <p class="np-lead">Redox equations often have many atoms and charges, so guessing coefficients rarely works. The method gives a fixed order of working with a built-in check.</p>
+      <ul>
+        <li>Complex redox equations can't easily be balanced by inspection alone, because oxygen, hydrogen and charge all have to come out right at once.</li>
+        <li>Matching electrons lost and gained fixes the key ratio first, and the charge check at the end catches mistakes.</li>
         <li>Write every charge correctly, because one wrong charge makes the equation wrong.</li>
       </ul>
     </section>
     <section class="np-block" id="example-1-manganate-vii-and-iron-ii-higher-level">
       <h2>Example 1: manganate(VII) and iron(II) (Higher Level only)</h2>
+      <p class="np-lead">Acidified manganate(VII) (MnO₄⁻, the purple permanganate ion) oxidises iron(II) ions to iron(III). Each step below follows the method in order.</p>
       <ul>
         <li>Unbalanced: MnO₄⁻ + Fe²⁺ + H⁺ → Mn²⁺ + Fe³⁺ + H₂O.</li>
         <li>Mn goes from +7 to +2, a decrease of 5, so Mn is reduced and MnO₄⁻ is the oxidising agent.</li>
         <li>Fe goes from +2 to +3, an increase of 1, so Fe²⁺ is oxidised and is the reducing agent.</li>
-        <li>Equalise: one MnO₄⁻ gains 5 electrons, so 5 Fe²⁺ are needed: MnO₄⁻ + 5Fe²⁺ + H⁺ → Mn²⁺ + 5Fe³⁺ + H₂O.</li>
+        <li>Equalise: one MnO₄⁻ gains 5 electrons, so 5 Fe²⁺ are needed to lose 5: MnO₄⁻ + 5Fe²⁺ + H⁺ → Mn²⁺ + 5Fe³⁺ + H₂O.</li>
         <li>Balance O: there are 4 O on the left, so 4H₂O on the right.</li>
         <li>Balance H: 8 H are in 4H₂O, so 8H⁺ go on the left: MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O.</li>
         <li>Check atoms: Mn 1 = 1, Fe 5 = 5, O 4 = 4, H 8 = 8.</li>
@@ -177,6 +187,7 @@
     </section>
     <section class="np-block" id="example-2-copper-and-dilute-nitric-acid-higher">
       <h2>Example 2: copper and dilute nitric acid (Higher Level only)</h2>
+      <p class="np-lead">Copper metal is oxidised by the nitrate ion (NO₃⁻) in acid, and the nitrate is reduced to nitrogen monoxide, NO. Here the electron changes, 2 and 3, don't match, so you need the lowest common multiple.</p>
       <ul>
         <li>Unbalanced: Cu + NO₃⁻ + H⁺ → Cu²⁺ + NO + H₂O.</li>
         <li>Cu goes from 0 to +2, an increase of 2, so copper is oxidised and is the reducing agent.</li>
@@ -189,6 +200,7 @@
     </section>
     <section class="np-block" id="example-3-manganate-vii-and-ethanedioate-higher">
       <h2>Example 3: manganate(VII) and ethanedioate (Higher Level only)</h2>
+      <p class="np-lead">Here the species being oxidised contains two atoms that change, so the change per atom must be multiplied up. Ethanedioate is C₂O₄²⁻.</p>
       <ul>
         <li>Unbalanced: MnO₄⁻ + C₂O₄²⁻ + H⁺ → Mn²⁺ + CO₂ + H₂O.</li>
         <li>Mn goes from +7 to +2, a decrease of 5, so MnO₄⁻ is reduced and is the oxidising agent.</li>
@@ -196,12 +208,13 @@
         <li>The ethanedioate ion C₂O₄²⁻ is also called oxalate.</li>
         <li>The lowest common multiple of 5 and 2 is 10: 2MnO₄⁻ (gain 10) and 5C₂O₄²⁻ (lose 10) give 2Mn²⁺ and 10CO₂.</li>
         <li>Balance O: the left has 8 + 20 = 28 O, and 10CO₂ holds 20 O, so 8H₂O go on the right.</li>
-        <li>Balance H: 16 H⁺ go on the left: 2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O.</li>
+        <li>Balance H: 16 H⁺ go on the left, to match the 16 H in 8H₂O: 2MnO₄⁻ + 5C₂O₄²⁻ + 16H⁺ → 2Mn²⁺ + 10CO₂ + 8H₂O.</li>
         <li>Check charge: left 2(−1) + 5(−2) + 16(+1) = +4; right 2(+2) = +4.</li>
       </ul>
     </section>
     <section class="np-block" id="example-4-iodine-and-thiosulfate-a-fractional">
       <h2>Example 4: iodine and thiosulfate, a fractional oxidation number (Higher Level only)</h2>
+      <p class="np-lead">Thiosulfate (S₂O₃²⁻) reacts with iodine, and the sulfur ends up with a fractional oxidation number. This is allowed, because an oxidation number is an average over the atoms of that element in the ion.</p>
       <ul>
         <li>Unbalanced: I₂ + S₂O₃²⁻ → I⁻ + S₄O₆²⁻.</li>
         <li>I goes from 0 to −1, so each I gains 1 electron and I₂ gains 2: iodine is reduced and is the oxidising agent.</li>
@@ -214,6 +227,7 @@
     </section>
     <section class="np-block" id="example-5-phosphorus-and-nitrate-higher-level-only">
       <h2>Example 5: phosphorus and nitrate (Higher Level only)</h2>
+      <p class="np-lead">A P₄ molecule has four atoms that all change, so the electron change per formula is large, and the lowest common multiple is 60. This example also has H₂O and H⁺ on opposite sides.</p>
       <ul>
         <li>Unbalanced: P₄ + NO₃⁻ + H₂O → PO₄³⁻ + NO + H⁺.</li>
         <li>P goes from 0 in P₄ to +5 in PO₄³⁻, an increase of 5 per atom, so 20 per P₄ molecule: P₄ is oxidised and is the reducing agent.</li>
@@ -226,19 +240,21 @@
     </section>
     <section class="np-block" id="further-equations-higher-level-only">
       <h2>Further equations (Higher Level only)</h2>
+      <p class="np-lead">These equations use the same method with other common oxidising agents. Some are used in titrations (measured reactions between solutions), and you should know them.</p>
       <ul>
         <li>Manganate(VII) oxidises chloride to chlorine, which is why hydrochloric acid is not used to acidify permanganate titrations: 2MnO₄⁻ + 10Cl⁻ + 16H⁺ → 2Mn²⁺ + 5Cl₂ + 8H₂O.</li>
         <li>In that equation each Mn gains 5 electrons (+7 to +2) and each Cl loses 1 electron (−1 to 0).</li>
         <li>Manganate(VII) oxidises iodide to iodine, which is used to make iodine for thiosulfate titrations: 2MnO₄⁻ + 10I⁻ + 16H⁺ → 2Mn²⁺ + 5I₂ + 8H₂O.</li>
         <li>Dichromate(VI) oxidises iron(II): Cr₂O₇²⁻ + 6Fe²⁺ + 14H⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O.</li>
-        <li>Each Cr falls from +6 to +3, so Cr₂O₇²⁻ gains 6 electrons, and each Fe²⁺ loses 1 electron.</li>
+        <li>Each Cr falls from +6 to +3, so Cr₂O₇²⁻ gains 6 electrons, and each Fe²⁺ loses 1 electron, which is why 6Fe²⁺ are needed.</li>
         <li>Only some atoms of an element may change: in Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O, one S goes from +6 to +4 (gain 2) and the other stays at +6 in CuSO₄, so only that one is counted.</li>
         <li>Copper loses 2 electrons, and the second H₂SO₄ is needed to supply the sulfate for the CuSO₄.</li>
-        <li>The manganate(VII) and iron(II) equation, and the iodine and thiosulfate equation, are the ones used in “Redox titrations”.</li>
+        <li>The manganate(VII) and iron(II) equation, and the iodine and thiosulfate equation, are the ones used in Redox titrations.</li>
       </ul>
     </section>
     <section class="np-block" id="checking-with-half-equations-higher-level-only">
       <h2>Checking with half-equations (Higher Level only)</h2>
+      <p class="np-lead">A half-equation shows only the oxidation or only the reduction, with electrons written in. Building the full equation from two half-equations is an alternative to the oxidation-number method.</p>
       <ul>
         <li>The same equation can be built from half-equations: balance the atom that changes, add H₂O to balance O, add H⁺ to balance H, then add electrons to balance charge.</li>
         <li>The number of electrons in a half-equation equals the change in oxidation number.</li>
@@ -251,49 +267,65 @@
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 15 flashcards on Balancing redox equations and the electrochemical series are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="common-errors-higher-level-only">
       <h2>Common errors (Higher Level only)</h2>
+      <p class="np-lead">These are the mistakes that most often spoil a balanced equation. Each has a simple rule to prevent it.</p>
       <ul>
-        <li>Multiply the change per atom by the number of atoms of that element in the formula: 2 C in C₂O₄²⁻, 2 Cr in Cr₂O₇²⁻, 4 P in P₄, 2 I in I₂.</li>
+        <li>Multiply the change per atom by the number of atoms of that element in the formula: 2 C in C₂O₄²⁻, 2 Cr in Cr₂O₇²⁻, 4 P in P₄, 2 I in I₂. Otherwise the electron count, and so the ratio, is wrong.</li>
         <li>Balance the electron change before adding H₂O and H⁺; adding them first gives wrong ratios.</li>
         <li>Always check charge as well as atoms; an equation can balance in atoms and still be wrong.</li>
-        <li>Spectator ions (K⁺, SO₄²⁻, Na⁺) are left out of ionic equations.</li>
+        <li>Spectator ions (ions that are present but do not change, such as K⁺, SO₄²⁻, Na⁺) are left out of ionic equations.</li>
         <li>Bismuth is element 83, so bismuthate (BiO₃⁻) is outside the first 36 elements and outside the specification.</li>
       </ul>
     </section>
     <section class="np-block" id="the-electrochemical-series">
       <h2>The electrochemical series</h2>
+      <p class="np-lead">Metals differ in how easily they give up electrons. The electrochemical series ranks them so that you can predict which will react with which.</p>
       <ul>
         <li>The electrochemical series is a list of metals (and hydrogen) in order of their tendency to be oxidised, that is, to lose electrons and form positive ions in solution.</li>
         <li>Order, most easily oxidised first: potassium, calcium, sodium, magnesium, aluminium, zinc, iron, lead, hydrogen, copper, silver, gold (K, Ca, Na, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au).</li>
-        <li>A metal high in the series loses electrons easily (M → Mⁿ⁺ + ne⁻), so it is a strong reducing agent; e.g. Mg(s) → Mg²⁺(aq) + 2e⁻ happens more readily than Cu(s) → Cu²⁺(aq) + 2e⁻.</li>
+        <li>A metal high in the series loses electrons easily (M → Mⁿ⁺ + ne⁻), so it is a strong reducing agent (a good electron donor). For example Mg(s) → Mg²⁺(aq) + 2e⁻ happens more readily than Cu(s) → Cu²⁺(aq) + 2e⁻.</li>
         <li>The ions of metals low in the series gain electrons most easily, so they are the better oxidising agents: Ag⁺ and Cu²⁺ are reduced more readily than Mg²⁺ or Zn²⁺.</li>
         <li>Metals near the top corrode most easily; gold and silver at the bottom are found uncombined in nature and resist corrosion, which is why they are used in jewellery.</li>
-        <li>Hydrogen is included as a reference point: metals above hydrogen displace it from dilute acids, e.g. Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g).</li>
-        <li>Copper, silver and gold, below hydrogen, don't react with dilute hydrochloric or sulfuric acid (see “Acid–base reactions”).</li>
+        <li>Hydrogen is included as a reference point: metals above hydrogen displace it from dilute acids, for example Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g).</li>
+        <li>Copper, silver and gold, below hydrogen, don't react with dilute hydrochloric or sulfuric acid. There is more on this in Acids, bases and their reactions.</li>
       </ul>
     </section>
     <section class="np-block" id="displacement-reactions-of-metals">
       <h2>Displacement reactions of metals</h2>
+      <p class="np-lead">In a displacement reaction a more easily oxidised metal pushes a less easily oxidised metal out of solution. You can see it happen, because the new metal appears as a deposit and the colour of the solution changes.</p>
       <ul>
         <li>A displacement reaction of metals: a metal higher in the series displaces a metal lower in the series from a solution of its ions. The higher metal is oxidised (reducing agent); the lower metal's ions are reduced (oxidising agent).</li>
-        <li>Zinc in copper(II) sulfate: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The half-equations for this reaction are those given in “<a href="/leaving-cert-chemistry/oxidation-and-reduction/oxidation-and-reduction/">Oxidation and reduction</a>”.</li>
-        <li>Zinc in copper(II) sulfate: the grey zinc becomes coated with brown copper and the blue colour fades.</li>
-        <li>Magnesium in copper(II) sulfate: Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s); brown copper forms, the blue colour fades and the solution warms, because the reaction is exothermic.</li>
+        <li>Zinc in copper(II) sulfate: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s). The half-equations for this reaction are those given in Oxidation and reduction.</li>
+        <li>Zinc in copper(II) sulfate: the grey zinc becomes coated with brown copper and the blue colour fades, because blue Cu²⁺ ions are used up.</li>
+        <li>Magnesium in copper(II) sulfate: Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s); brown copper forms, the blue colour fades and the solution warms, because the reaction is exothermic (it gives out heat).</li>
         <li>Iron in copper(II) sulfate: Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s); an iron nail becomes coated with pink-brown copper and the solution turns from blue towards pale green (iron(II) ions).</li>
         <li>Copper in silver nitrate: Cu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s); grey-white crystals of silver grow on the copper and the colourless solution turns blue (copper(II) ions).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="when-displacement-does-not-happen-and-how">
+      <h2>When displacement does not happen, and how vigorous it is</h2>
+      <p class="np-lead">The series also tells you when nothing will happen, and how fast a reaction should be.</p>
+      <ul>
         <li>No reaction happens when the metal is lower than the metal ion: copper in zinc sulfate, or copper in sodium chloride solution, where Cu + 2Na⁺ → Cu²⁺ + 2Na does not happen because copper is below sodium and is less easily oxidised.</li>
-        <li>The anions (e.g. SO₄²⁻, NO₃⁻) don't change; they are spectator ions and are left out of the ionic equation.</li>
+        <li>The anions (negative ions, such as SO₄²⁻, NO₃⁻) don't change; they are spectator ions and are left out of the ionic equation.</li>
         <li>The further apart two metals are in the series, the more vigorous the displacement reaction tends to be: magnesium with copper(II) ions reacts faster and releases more heat than iron with copper(II) ions.</li>
       </ul>
     </section>
-    <section class="np-block" id="investigation-aim-variables-and-method">
-      <h2>Investigation: aim, variables and method</h2>
+    <section class="np-block" id="investigation-aim-and-variables">
+      <h2>Investigation: aim and variables</h2>
+      <p class="np-lead">This experiment ranks four metals by testing which of them displace the others from solution. The ranking is then compared with the electrochemical series.</p>
       <ul>
         <li>Aim: to place magnesium, zinc, iron and copper in order of their tendency to be oxidised, using displacement reactions, and to compare the order with the electrochemical series.</li>
-        <li>Independent variable: the metal, and so the metal-ion solution it is placed in.</li>
-        <li>Dependent variable: whether a reaction is seen, shown by a deposit, a colour change or a temperature rise.</li>
-        <li>Controlled variables: the concentration and volume of each solution, the size and surface area of each metal piece, the temperature and the time allowed.</li>
+        <li>Independent variable (the thing you change): the metal, and so the metal-ion solution it is placed in.</li>
+        <li>Dependent variable (the thing you observe): whether a reaction is seen, shown by a deposit, a colour change or a temperature rise.</li>
+        <li>Controlled variables (kept the same so that the test is fair): the concentration and volume of each solution, the size and surface area of each metal piece, the temperature and the time allowed.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-method">
+      <h2>Investigation: method</h2>
+      <p class="np-lead">Each metal is added to the solutions of the other metals' ions, and the observations are recorded in a grid.</p>
+      <ul>
         <li>Step 1: clean each strip of metal (magnesium ribbon, zinc foil, iron nail or wire, copper foil) with sandpaper to remove the oxide layer, which would stop or slow the reaction.</li>
-        <li>Step 2: place the same volume (e.g. about 5 cm³) of each solution, all at the same concentration, in test tubes (or the wells of a spotting tile): magnesium sulfate, zinc sulfate, iron(II) sulfate and copper(II) sulfate.</li>
+        <li>Step 2: place the same volume (e.g. about 5 cm³) of each solution, all at the same concentration, in test tubes (or the wells of a spotting tile, a white tile with small hollows): magnesium sulfate, zinc sulfate, iron(II) sulfate and copper(II) sulfate.</li>
         <li>Step 3: add a piece of each metal to each solution other than its own; a metal in a solution of its own ions acts as a control, because no reaction is possible.</li>
         <li>Step 4: leave for a set time (e.g. 5 minutes), then record any deposit on the metal, change in colour of the solution and temperature change in a results grid.</li>
         <li>Step 5: repeat the experiment to check the observations.</li>
@@ -301,6 +333,7 @@
     </section>
     <section class="np-block" id="investigation-results-and-conclusion">
       <h2>Investigation: results and conclusion</h2>
+      <p class="np-lead">Counting how many displacements each metal causes gives a ranking, which you then compare with the series.</p>
       <ul>
         <li>Sample data (expected): magnesium reacts with zinc, iron(II) and copper(II) ions (3 reactions); zinc reacts with iron(II) and copper(II) ions (2); iron reacts with copper(II) ions (1); copper reacts with none (0).</li>
         <li>Ranking by number of displacements gives Mg &gt; Zn &gt; Fe &gt; Cu, which matches the order in the electrochemical series: magnesium is the most easily oxidised and the strongest reducing agent of the four.</li>
@@ -312,6 +345,7 @@
     </section>
     <section class="np-block" id="investigation-safety-sources-of-error-and">
       <h2>Investigation: safety, sources of error and apparatus</h2>
+      <p class="np-lead">Some of the chemicals are hazardous, and several things can make the results misleading.</p>
       <ul>
         <li>Wear goggles. Copper(II) sulfate is harmful if swallowed, an irritant and toxic to aquatic life; silver nitrate stains skin and is corrosive.</li>
         <li>Collect metal-ion solutions in a waste container rather than pouring them down the sink, because they are harmful to aquatic life.</li>
@@ -324,6 +358,7 @@
     </section>
     <section class="np-block" id="using-secondary-data-and-predictions">
       <h2>Using secondary data and predictions</h2>
+      <p class="np-lead">You can also work out the order of metals from results that someone else collected, and you can use the series to predict reactions without doing them.</p>
       <ul>
         <li>Secondary data are results collected by others, e.g. a table of displacement observations from another class or a data source; they are analysed in the same way, so a metal that displaces another from solution is higher in the series.</li>
         <li>Example: if metal X displaces copper and lead from solutions of their ions but not zinc, X lies between zinc and lead in the series.</li>

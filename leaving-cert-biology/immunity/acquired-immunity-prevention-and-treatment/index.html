@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Acquired immunity, prevention and treatment | Leaving Cert Biology Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Acquired immunity, prevention and treatment. Active immunity: the person's own immune system makes antibodies and memory cells…" />
+<meta name="description" content="Leaving Cert Biology notes: Acquired immunity, prevention and treatment. Acquired immunity is the specific (adaptive) protection a person has against one…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/immunity/acquired-immunity-prevention-and-treatment/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/immunity/acquired-immunity-prevention-and-treatment/" />
 <meta property="og:title" content="Acquired immunity, prevention and treatment | Leaving Cert Biology Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Acquired immunity, prevention and treatment. Active immunity: the person's own immune system makes antibodies and memory cells…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Acquired immunity, prevention and treatment. Acquired immunity is the specific (adaptive) protection a person has against one…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/immunity/acquired-immunity-prevention-and-treatment/#notes",
    "name": "Acquired immunity, prevention and treatment: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Acquired immunity, prevention and treatment. Active immunity: the person's own immune system makes antibodies and memory cells…",
+   "description": "Leaving Cert Biology notes: Acquired immunity, prevention and treatment. Acquired immunity is the specific (adaptive) protection a person has against one…",
    "url": "https://barebones.ie/leaving-cert-biology/immunity/acquired-immunity-prevention-and-treatment/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -85,15 +85,21 @@
    "teaches": [
     "Active and passive immunity",
     "The four ways immunity is acquired",
-    "Vaccination",
-    "Strategies to prevent microbial disease",
-    "Strategies to treat microbial disease"
+    "How vaccination works",
+    "Types of vaccine",
+    "Booster doses and herd immunity",
+    "Jenner, smallpox and weighing up vaccines",
+    "Preventing disease: hygiene, water and food",
+    "Preventing disease: vaccines, vectors, barriers and blood safety",
+    "Preventing disease: sterilisation, isolation and protecting plants and farm animals",
+    "Treating disease: antibiotics",
+    "Treating disease: antivirals, other drugs, antibodies and supportive care"
    ],
    "keywords": "Active immunity, Passive immunity, Vaccine, Booster dose, Herd immunity, Colostrum, Antibiotic, Monoclonal antibody",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/immunity/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -132,93 +138,135 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Immunity</span>Acquired immunity, prevention and treatment</h1>
-        <p class="np-meta">5 sections · 8 key terms · Syllabus 2.4.12</p>
+        <p class="np-meta">11 sections · 8 key terms · Syllabus 2.4.12</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#active-and-passive-immunity">Active and passive immunity</a></li><li><a href="#the-four-ways-immunity-is-acquired">The four ways immunity is acquired</a></li><li><a href="#vaccination">Vaccination</a></li><li><a href="#strategies-to-prevent-microbial-disease">Strategies to prevent microbial disease</a></li><li><a href="#strategies-to-treat-microbial-disease">Strategies to treat microbial disease</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#active-and-passive-immunity">Active and passive immunity</a></li><li><a href="#the-four-ways-immunity-is-acquired">The four ways immunity is acquired</a></li><li><a href="#how-vaccination-works">How vaccination works</a></li><li><a href="#types-of-vaccine">Types of vaccine</a></li><li><a href="#booster-doses-and-herd-immunity">Booster doses and herd immunity</a></li><li><a href="#jenner-smallpox-and-weighing-up-vaccines">Jenner, smallpox and weighing up vaccines</a></li><li><a href="#preventing-disease-hygiene-water-and-food">Preventing disease: hygiene, water and food</a></li><li><a href="#preventing-disease-vaccines-vectors-barriers-and">Preventing disease: vaccines, vectors, barriers and blood safety</a></li><li><a href="#preventing-disease-sterilisation-isolation-and">Preventing disease: sterilisation, isolation and protecting plants and farm animals</a></li><li><a href="#treating-disease-antibiotics">Treating disease: antibiotics</a></li><li><a href="#treating-disease-antivirals-other-drugs">Treating disease: antivirals, other drugs, antibodies and supportive care</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="active-and-passive-immunity">
       <h2>Active and passive immunity</h2>
+      <p class="np-lead">Acquired immunity is the specific (adaptive) protection a person has against one particular pathogen. It can be obtained in two basic ways, depending on who makes the antibodies, and each way can be natural or artificial.</p>
       <ul>
-        <li>Active immunity: the person's own immune system makes antibodies and memory cells in response to an antigen.</li>
-        <li>Active immunity takes days to weeks to develop, but it is long-lasting, often for years or for life, because memory cells remain.</li>
-        <li>Passive immunity: ready-made antibodies from another person or animal are given to the person.</li>
+        <li>Active immunity: the person's own immune system makes antibodies and memory cells (long-lived cells that remember the pathogen) in response to an antigen, the molecule on a pathogen that the immune system recognises as foreign.</li>
+        <li>Active immunity takes days to weeks to develop, because the body has to build its response from scratch. It is long-lasting, often for years or for life, because memory cells remain.</li>
+        <li>Passive immunity: ready-made antibodies from another person or animal are given to the person, so their own immune system does none of the work.</li>
         <li>Passive immunity gives immediate protection but is short-lived, lasting weeks to a few months, because the antibodies are gradually broken down and no memory cells are made.</li>
-        <li>A later infection with the same pathogen triggers a primary response, as if for the first time.</li>
+        <li>Because passive immunity leaves no memory cells, a later infection with the same pathogen triggers a primary response (the slow first-time response), as if for the first time.</li>
         <li>Natural immunity comes from normal life events such as infection, pregnancy and breastfeeding.</li>
         <li>Artificial immunity comes from deliberate medical intervention, such as vaccines and antibody injections.</li>
       </ul>
     </section>
     <section class="np-block" id="the-four-ways-immunity-is-acquired">
       <h2>The four ways immunity is acquired</h2>
+      <p class="np-lead">Combining active or passive with natural or artificial gives four routes to acquired immunity. Each has a typical example, and comparing active with passive is a standard exam question.</p>
       <ul>
         <li>Active natural immunity, by infection: catching a disease and recovering leaves memory cells against that pathogen. For example, most people who have had chickenpox or measles don't get them again.</li>
         <li>Active artificial immunity, by vaccination: a vaccine stimulates the immune system to make antibodies and memory cells without causing the disease, for example the MMR vaccine against measles, mumps and rubella.</li>
-        <li>Passive natural immunity, from the mother: antibodies (IgG) cross the placenta into the fetus during pregnancy.</li>
-        <li>After birth, breast milk, especially the first milk (colostrum), contains antibodies, mainly IgA, that protect the baby's gut and breathing passages.</li>
-        <li>This passive protection lasts for the newborn's first few months, while its own immune system develops.</li>
+        <li>Passive natural immunity, from the mother: antibodies (IgG, the main antibody type in blood) cross the placenta into the fetus during pregnancy, so the baby is born with protection it did not make.</li>
+        <li>After birth, breast milk, especially the first milk (colostrum), contains antibodies, mainly IgA, that protect the baby's gut and breathing passages, where many infections enter.</li>
+        <li>This passive protection lasts for the newborn's first few months, while its own immune system develops. The baby does not make its own memory cells from breast milk.</li>
         <li>Passive artificial immunity, by donor transfer of antibodies: an injection of antibodies collected from donors (human immunoglobulin) or from immunised animals gives instant protection when there is no time for active immunity to develop.</li>
         <li>Examples of passive artificial immunity: tetanus immunoglobulin for an unvaccinated person with a dirty wound; rabies immunoglobulin after a bite from a possibly rabid animal; hepatitis B immunoglobulin for babies born to infected mothers; antivenom, made in horses or sheep, for snake bites.</li>
         <li>Active immunity uses the person's own antibodies and memory cells, starts slowly and lasts long. Passive immunity uses donor antibodies, starts immediately, forms no memory and is short-lived. Active immunity is used for prevention in advance; passive immunity is used for emergency protection or to protect newborns.</li>
       </ul>
     </section>
-    <section class="np-block" id="vaccination">
-      <h2>Vaccination</h2>
+    <section class="np-block" id="how-vaccination-works">
+      <h2>How vaccination works</h2>
+      <p class="np-lead">Vaccination gives active immunity without the danger of catching the disease. It works by letting the immune system practise on a harmless version of the pathogen.</p>
       <ul>
-        <li>A vaccine contains antigens of a pathogen in a form that can't cause disease. Vaccines contain antigens, not antibodies.</li>
+        <li>A vaccine contains antigens of a pathogen in a form that can't cause disease. Vaccines contain antigens, not antibodies, which is why they produce active immunity.</li>
         <li>Given by injection, or by mouth or nasal spray, a vaccine triggers a primary response, so memory cells form.</li>
-        <li>A later infection meets a fast, strong secondary response, and the disease doesn't develop (see Innate and adaptive immunity).</li>
-        <li>Live attenuated vaccines contain a weakened pathogen that reproduces only slightly, e.g. MMR, and BCG against TB.</li>
-        <li>Inactivated vaccines contain a killed pathogen, e.g. the injected polio vaccine and most injected flu vaccines.</li>
-        <li>Toxoid vaccines contain an inactivated toxin, e.g. tetanus and diphtheria vaccines.</li>
-        <li>Subunit vaccines contain only a purified antigen, often made by genetically modified cells, e.g. the hepatitis B and HPV vaccines.</li>
-        <li>mRNA vaccines contain the genetic instructions for a pathogen protein, which the body's cells use to make the antigen, e.g. some COVID-19 vaccines.</li>
-        <li>Viral vector vaccines use a harmless virus that carries an antigen gene (see Viruses).</li>
+        <li>A later infection meets a fast, strong secondary response (the quicker, bigger response of memory cells), and the disease doesn't develop. There is more on this in Innate and adaptive immunity.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="types-of-vaccine">
+      <h2>Types of vaccine</h2>
+      <p class="np-lead">Vaccines differ in what form of the pathogen they contain. Each type is a different way of presenting an antigen safely, and each has typical examples.</p>
+      <ul>
+        <li>Live attenuated vaccines contain a weakened pathogen that reproduces only slightly, so the immune system sees a realistic infection that causes little or no illness, e.g. MMR, and BCG against TB.</li>
+        <li>Inactivated vaccines contain a killed pathogen, which cannot reproduce at all, e.g. the injected polio vaccine and most injected flu vaccines.</li>
+        <li>Toxoid vaccines contain an inactivated toxin (a harmful chemical made by a bacterium), so the body learns to neutralise the toxin, e.g. tetanus and diphtheria vaccines.</li>
+        <li>Subunit vaccines contain only a purified antigen, not the whole pathogen, often made by genetically modified cells, e.g. the hepatitis B and HPV vaccines.</li>
+        <li>mRNA vaccines contain the genetic instructions (messenger RNA) for a pathogen protein, which the body's cells use to make the antigen themselves, e.g. some COVID-19 vaccines.</li>
+        <li>Viral vector vaccines use a harmless virus that carries an antigen gene into body cells, which then make the antigen. There is more on this in Viruses.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="booster-doses-and-herd-immunity">
+      <h2>Booster doses and herd immunity</h2>
+      <p class="np-lead">A single dose may not give lasting protection, and a vaccinated person is not the only one who benefits. Boosters strengthen the individual's immunity, and herd immunity protects the whole community.</p>
+      <ul>
         <li>Booster doses: a second or later dose of the same vaccine produces a secondary response, raising antibody levels and the number of memory cells, so immunity lasts longer, e.g. tetanus boosters.</li>
-        <li>A vaccine booster is active immunity; an injection of donor antibodies is passive.</li>
+        <li>A vaccine booster is active immunity, because the person makes their own antibodies; an injection of donor antibodies is passive.</li>
         <li>Herd immunity: when a high enough proportion of a population is immune, a pathogen can't find enough susceptible hosts to keep spreading, so people who can't be vaccinated are protected indirectly.</li>
         <li>People who can't be vaccinated include newborns, people with weakened immune systems and people allergic to a vaccine component.</li>
-        <li>The proportion needed depends on how infectious the disease is (calculated in Emergence and spread of infectious disease).</li>
+        <li>The proportion needed depends on how infectious the disease is. The calculation is in Emergence and spread of infectious disease.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="jenner-smallpox-and-weighing-up-vaccines">
+      <h2>Jenner, smallpox and weighing up vaccines</h2>
+      <p class="np-lead">Vaccination began as an observation tested in an experiment, and it has since removed a human disease from the world. Like any medical measure it has benefits and some concerns.</p>
+      <ul>
         <li>In 1796 Edward Jenner showed that infecting a boy, James Phipps, with cowpox, a mild disease, protected him from smallpox. The word vaccine comes from vacca, Latin for cow.</li>
         <li>Worldwide vaccination led the World Health Organization to declare smallpox eradicated in 1980, the first human disease to be eradicated.</li>
         <li>Benefits: vaccines prevent illness, disability and death, are cheaper than treatment, and protect others through herd immunity.</li>
-        <li>Concerns: rare side effects, most of them mild, e.g. a sore arm or a low fever. Live vaccines are not given to people with weakened immune systems.</li>
-        <li>Misinformation lowers uptake, and outbreaks follow when coverage falls (the MMR case is in Evaluating evidence).</li>
+        <li>Concerns: rare side effects, most of them mild, e.g. a sore arm or a low fever.</li>
+        <li>Live vaccines are not given to people with weakened immune systems, because even a weakened pathogen could cause disease in them.</li>
+        <li>Misinformation lowers uptake, and outbreaks follow when coverage falls, because herd immunity is lost. The MMR case is in Evaluating evidence.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 8 flashcards on Acquired immunity, prevention and treatment are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
-    <section class="np-block" id="strategies-to-prevent-microbial-disease">
-      <h2>Strategies to prevent microbial disease</h2>
+    <section class="np-block" id="preventing-disease-hygiene-water-and-food">
+      <h2>Preventing disease: hygiene, water and food</h2>
+      <p class="np-lead">Prevention is better than cure, so many strategies work by breaking the chain of transmission before a pathogen reaches a person. These three cut off the routes of contact, water and food.</p>
       <ul>
-        <li>Hygiene: handwashing with soap removes and kills microorganisms on the hands, breaking transmission by contact (the Semmelweis case is in The nature of scientific knowledge).</li>
-        <li>Covering coughs and sneezes and cleaning surfaces also reduce transmission.</li>
+        <li>Hygiene: handwashing with soap removes and kills microorganisms on the hands, breaking transmission by contact. The Semmelweis case is in The nature of scientific knowledge.</li>
+        <li>Covering coughs and sneezes and cleaning surfaces also reduce transmission, because they stop droplets and contaminated surfaces passing pathogens on.</li>
         <li>Clean water and sanitation: treating drinking water by filtering and chlorination, and safely disposing of sewage, stops the spread of waterborne diseases such as cholera.</li>
         <li>Food safety: cooking food thoroughly kills pathogens, e.g. Salmonella in chicken.</li>
         <li>Food safety: refrigeration slows the growth of pathogens.</li>
         <li>Food safety: pasteurisation heats milk to about 72 °C for 15 seconds and then cools it quickly, killing pathogens without spoiling the milk.</li>
-        <li>Food safety: avoiding cross-contamination between raw and cooked food.</li>
-        <li>Vaccination: vaccines given before exposure protect the vaccinated person and, through herd immunity, others (the vaccine types are described in the Vaccination block above).</li>
-        <li>Vector control: insecticide-treated bed nets, insecticide spraying and draining standing water reduce the mosquitoes that carry malaria; controlling ticks reduces Lyme disease.</li>
-        <li>Barrier methods: condoms reduce the spread of sexually transmitted infections such as HIV.</li>
-        <li>Blood safety: donated blood is screened for HIV and hepatitis viruses, and needles are sterile and used once.</li>
-        <li>Sterilisation: autoclaving, which uses steam under pressure at 121 °C, kills microorganisms and spores on equipment.</li>
-        <li>Disinfectants and antiseptics are used on surfaces and skin.</li>
-        <li>Aseptic technique in surgery prevents wound infection.</li>
-        <li>Isolation separates people who are ill. Quarantine separates people, or animals and plants, who may have been exposed until it is clear they are not infected.</li>
-        <li>Contact tracing finds people who have been exposed to a case. Population-level use of isolation and quarantine is described in Emerging diseases and society.</li>
-        <li>In plants and farm animals: resistant varieties and breeds, certified disease-free seed and stock, crop rotation, fungicide sprays (e.g. against potato blight), and good animal housing and hygiene.</li>
-        <li>Prion diseases are prevented by keeping prions out of feed and food (see Pathogens).</li>
+        <li>Food safety: avoiding cross-contamination between raw and cooked food stops pathogens moving from raw food, which may carry them, to food that will not be cooked again.</li>
       </ul>
     </section>
-    <section class="np-block" id="strategies-to-treat-microbial-disease">
-      <h2>Strategies to treat microbial disease</h2>
+    <section class="np-block" id="preventing-disease-vaccines-vectors-barriers-and">
+      <h2>Preventing disease: vaccines, vectors, barriers and blood safety</h2>
+      <p class="np-lead">Other strategies target the carrier of a disease or the route of entry into the body. Each one is matched to how a particular disease spreads.</p>
+      <ul>
+        <li>Vaccination: vaccines given before exposure protect the vaccinated person and, through herd immunity, others. The vaccine types are in the vaccination blocks above.</li>
+        <li>Vector control (a vector is an organism that carries a pathogen between hosts): insecticide-treated bed nets, insecticide spraying and draining standing water reduce the mosquitoes that carry malaria; controlling ticks reduces Lyme disease.</li>
+        <li>Barrier methods: condoms reduce the spread of sexually transmitted infections such as HIV by stopping body fluids passing between partners.</li>
+        <li>Blood safety: donated blood is screened for HIV and hepatitis viruses, and needles are sterile and used once, so blood-borne pathogens are not passed from one person to another.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="preventing-disease-sterilisation-isolation-and">
+      <h2>Preventing disease: sterilisation, isolation and protecting plants and farm animals</h2>
+      <p class="np-lead">Pathogens also spread through equipment, between sick and healthy people, and among crops and livestock. These strategies deal with each of those.</p>
+      <ul>
+        <li>Sterilisation: autoclaving, which uses steam under pressure at 121 °C, kills microorganisms and spores (tough resting forms of bacteria) on equipment.</li>
+        <li>Disinfectants and antiseptics are used on surfaces and skin, to kill or inhibit microorganisms there.</li>
+        <li>Aseptic technique (working so that no microorganisms are introduced) in surgery prevents wound infection.</li>
+        <li>Isolation separates people who are ill. Quarantine separates people, or animals and plants, who may have been exposed until it is clear they are not infected.</li>
+        <li>Contact tracing finds people who have been exposed to a case. Population-level use of isolation and quarantine is in Emerging diseases and society.</li>
+        <li>In plants and farm animals: resistant varieties and breeds, certified disease-free seed and stock, crop rotation, fungicide sprays (e.g. against potato blight), and good animal housing and hygiene.</li>
+        <li>Prion diseases (diseases caused by infectious misfolded proteins) are prevented by keeping prions out of feed and food. There is more on this in Pathogens.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="treating-disease-antibiotics">
+      <h2>Treating disease: antibiotics</h2>
+      <p class="np-lead">Once an infection is established, drugs can treat it. Antibiotics are the main treatment for bacterial disease because bacterial cells differ from human cells in ways a drug can exploit.</p>
       <ul>
         <li>Antibiotics are chemicals, originally made by microorganisms, that kill bacteria or stop them growing, without harming human cells.</li>
         <li>Antibiotics work because they target structures that bacteria have and human cells lack.</li>
-        <li>Penicillin stops bacteria building their peptidoglycan cell wall, so growing bacteria burst.</li>
-        <li>Tetracycline and streptomycin bind to bacterial 70S ribosomes and stop protein synthesis; human cytoplasmic ribosomes are 80S.</li>
-        <li>Antibiotics have no effect on viruses.</li>
+        <li>Penicillin stops bacteria building their peptidoglycan cell wall (the strong mesh around a bacterial cell), so growing bacteria burst.</li>
+        <li>Tetracycline and streptomycin bind to bacterial 70S ribosomes and stop protein synthesis; human cytoplasmic ribosomes are 80S, so human cells are not harmed.</li>
+        <li>Antibiotics have no effect on viruses, because viruses have no cell wall or ribosomes of their own for the drugs to target.</li>
         <li>Responsible antibiotic use: take antibiotics only when prescribed for a bacterial infection, take the full course as directed, and never share them.</li>
-        <li>Unnecessary use selects for resistant bacteria (detail in Emergence and spread of infectious disease).</li>
-        <li>Antiviral drugs interfere with a stage of virus replication inside the host cell, so each is specific to one virus or a few (examples and how they act are in Viruses: replication).</li>
+        <li>Unnecessary use selects for resistant bacteria, because those that survive the drug go on to reproduce. The detail is in Emergence and spread of infectious disease.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="treating-disease-antivirals-other-drugs">
+      <h2>Treating disease: antivirals, other drugs, antibodies and supportive care</h2>
+      <p class="np-lead">Different pathogens need different drugs, and some treatments simply help the body fight on. The drug type must match the type of pathogen.</p>
+      <ul>
+        <li>Antiviral drugs interfere with a stage of virus replication inside the host cell, so each is specific to one virus or a few. Examples and how they act are in Viruses: replication.</li>
         <li>There are far fewer antivirals than antibiotics, because viruses use the host cell's own machinery, which a drug must not damage.</li>
         <li>Antifungal drugs target structures of fungal cells, e.g. clotrimazole cream for athlete's foot and thrush.</li>
         <li>Antiprotozoal drugs treat protist infections, e.g. artemisinin-based drugs for malaria.</li>

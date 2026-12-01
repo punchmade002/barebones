@@ -48,7 +48,15 @@ const viewer = {
   thumbQueue: [],
   thumbBusy: false,
   thumbObserver: null,
+  schemeMap: null,      // this paper's entry in its subject's scheme-map.json
+  schemeFile: null,     // the scheme beside the paper, a page at a time like the paper itself
+  schemeDoc: null,
+  schemePage: 1,
+  schemeAt: null,       // the scheme spot the pane last turned to
+  schemeTask: null,
+  toolsTimer: 0,
 };
+const schemeMaps = {};
 
 const pv = {};
 let pdfjsLoading = null;
@@ -189,6 +197,186 @@ function paperSheet(archive, paper) {
     </button>`;
 }
 
+// ── Marking scheme beside a paper ────────────────────────
+
+// The scheme that marks a paper: same subject, year and level, and for History the one printed for
+// the paper's period in the years its schemes come apart (scheme_for in pipeline/rebuild/scheme_crops.py)
+function schemeForPaper(paper) {
+  if (paper.kind === "scheme") return null;
+  const schemes = (paperList(papersState.subjectId) || []).filter((p) => p.kind === "scheme" && p.year === paper.year
+    && (p.level === paper.level || p.level === "common"));
+  const period = paper.file.match(/(early|later)-modern/)?.[0];
+  return schemes.find((p) => period && p.file.includes(period)) || schemes[0] || null;
+}
+
+// exam-images/<subject>/scheme-map.json (pipeline/rebuild/scheme_crops.py) says, for each page of
+// a paper, where the question on it starts in the scheme: [scheme page, PDF points from its top]
+function loadSchemeMap(subjectId) {
+  schemeMaps[subjectId] ||= fetch(`exam-images/${subjectId}/scheme-map.json`)
+    .then((response) => (response.ok ? response.json() : {}))
+    .catch(() => ({}));
+  return schemeMaps[subjectId];
+}
+
+function schemeSpot() {
+  return viewer.schemeMap?.at[viewer.page - 1] || null;
+}
+
+function togglePaperScheme() {
+  const scheme = schemeForPaper(viewer.paper);
+  if (scheme) setPaperScheme(pv.schemePane.classList.contains("hidden"), scheme);
+}
+
+// Laptops get the scheme beside the paper; narrow screens over it (paper-archive.css)
+function setPaperScheme(open, scheme = null) {
+  pv.root.classList.toggle("has-scheme", open);
+  pv.schemePane.classList.toggle("hidden", !open);
+  pv.scheme.setAttribute("aria-pressed", String(open));
+  pv.scheme.textContent = open ? "Hide marking scheme" : "Marking scheme";
+  if (open) {
+    setToolsOpen(false);
+    loadScheme(scheme);
+  }
+  if (viewer.doc) renderPaperPage();   // the paper refits to its narrower half
+}
+
+async function loadScheme(scheme) {
+  if (viewer.schemeFile === scheme.file) {
+    if (!followScheme(true)) renderSchemePage();
+    return;
+  }
+  closeScheme();
+  viewer.schemeFile = scheme.file;
+  setSchemeStatus("Opening the marking scheme…");
+  try {
+    const pdfjs = await loadPdfJs();
+    const url = new URL(scheme.file, document.baseURI).href;
+    const doc = await pdfjs.getDocument({ url, disableAutoFetch: true, disableStream: true }).promise;
+    if (viewer.schemeFile !== scheme.file) { doc.destroy(); return; }
+    viewer.schemeDoc = doc;
+    setSchemeStatus("");
+    if (!followScheme(true)) showSchemePage(1);
+  } catch (error) {
+    if (viewer.schemeFile !== scheme.file) return;
+    console.error(error);
+    viewer.schemeFile = null;
+    setSchemeStatus("The marking scheme could not be opened here.");
+  }
+}
+
+function closeScheme() {
+  viewer.schemeTask?.cancel();
+  viewer.schemeDoc?.destroy();
+  Object.assign(viewer, { schemeDoc: null, schemeFile: null, schemePage: 1, schemeAt: null });
+  pv.schemeCanvas.width = 0;
+  pv.schemeCanvas.style.width = pv.schemeCanvas.style.height = "0";
+  pv.schemeLabel.textContent = "";
+  pv.schemePrev.disabled = pv.schemeNext.disabled = true;
+}
+
+function setSchemeStatus(text) {
+  pv.schemeStatus.textContent = text;
+  pv.schemeStatus.classList.toggle("hidden", !text);
+}
+
+function showSchemePage(n) {
+  const doc = viewer.schemeDoc;
+  if (!doc) return;
+  const page = Math.min(Math.max(1, n), doc.numPages);
+  viewer.schemePage = page;
+  pv.schemeLabel.textContent = `Marking scheme · page ${page} of ${doc.numPages}`;
+  pv.schemePrev.disabled = page === 1;
+  pv.schemeNext.disabled = page === doc.numPages;
+  renderSchemePage();
+}
+
+// Drawn as the paper is: the whole page fitted to the pane, swapped in once it's ready
+async function renderSchemePage() {
+  const doc = viewer.schemeDoc;
+  const pageNumber = viewer.schemePage;
+  if (!doc || pv.schemePane.classList.contains("hidden")) return;
+  const page = await doc.getPage(pageNumber);
+  if (doc !== viewer.schemeDoc || pageNumber !== viewer.schemePage) return;
+  const base = page.getViewport({ scale: 1 });
+  const style = getComputedStyle(pv.schemePane);
+  const fit = Math.min(
+    (pv.schemePane.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)) / base.width,
+    (pv.schemePane.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom)) / base.height,
+  );
+  const viewport = page.getViewport({ scale: Math.max(0.2, fit) });
+  const ratio = window.devicePixelRatio || 1;
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.floor(viewport.width * ratio);
+  canvas.height = Math.floor(viewport.height * ratio);
+  viewer.schemeTask?.cancel();
+  const task = page.render({
+    canvasContext: canvas.getContext("2d"),
+    viewport,
+    transform: ratio !== 1 ? [ratio, 0, 0, ratio, 0, 0] : null,
+  });
+  viewer.schemeTask = task;
+  try {
+    await task.promise;
+  } catch (error) {
+    if (error?.name !== "RenderingCancelledException") console.error(error);
+    return;
+  }
+  if (doc !== viewer.schemeDoc || pageNumber !== viewer.schemePage) return;
+  pv.schemeCanvas.width = canvas.width;
+  pv.schemeCanvas.height = canvas.height;
+  pv.schemeCanvas.style.width = `${Math.floor(viewport.width)}px`;
+  pv.schemeCanvas.style.height = `${Math.floor(viewport.height)}px`;
+  pv.schemeCanvas.getContext("2d").drawImage(canvas, 0, 0);
+}
+
+// Turn the scheme to the page where the paper's current question starts, but only when that
+// question changes, so a student reading on through a long scheme isn't turned back by every
+// paper page. True when it turned.
+function followScheme(force = false) {
+  const spot = schemeSpot();
+  if (!spot || !viewer.schemeDoc || pv.schemePane.classList.contains("hidden")) return false;
+  const key = spot.join();
+  if (!force && key === viewer.schemeAt) return false;
+  viewer.schemeAt = key;
+  showSchemePage(spot[0]);
+  return true;
+}
+
+// ── Marking scheme for one question ──────────────────────
+
+// The scheme PDF a past-paper question was marked from: same year, same level. A question with
+// no level only gets one when that year has a single scheme, so it never opens the wrong level.
+function schemeForGroup(group) {
+  const level = examGroupLevel(group);
+  const schemes = (paperList(group.subject) || []).filter((p) => p.kind === "scheme" && p.year === Number(group.year));
+  const matches = level ? schemes.filter((p) => p.level === level || p.level === "common") : schemes;
+  return matches.length === 1 ? matches[0] : null;
+}
+
+function schemeButtonHtml(group) {
+  if (!group?.year || !hasExamPapers(group.subject)) return "";
+  if (paperList(group.subject) && !schemeForGroup(group)) return "";
+  return `<button type="button" class="button-secondary exam-toggle-btn exam-scheme-btn" onclick="openSchemeForGroup('${escapeHtml(group.id)}', this)">Open marking scheme</button>`;
+}
+
+// shortcut: opens the whole scheme at page 1; jump to the question's page once the pipeline records scheme pages
+function openSchemeForGroup(groupId, button) {
+  const group = (window.EXAM_QUESTIONS_DB || []).find((g) => g.id === groupId)
+    || PAGE_SUBJECT_DATA.chapters.flatMap(getExamQuestionsForChapter).find((g) => g.id === groupId);
+  if (!group) return;
+  loadPaperList(group.subject).then(() => {
+    const scheme = schemeForGroup(group);
+    if (scheme) openPaperViewer(scheme);
+    else {
+      button.disabled = true;
+      button.textContent = "No marking scheme for this paper";
+    }
+  }, (error) => {
+    console.error(error);
+    button.textContent = "Marking scheme could not load";
+  });
+}
+
 // ── Viewer ───────────────────────────────────────────────
 
 function loadPdfJs() {
@@ -225,6 +413,19 @@ async function openPaperViewer(paper) {
   pv.title.textContent = `${paper.year} · ${levelName} · ${paper.label}`;
   pv.tag.innerHTML = paper.oldCourse ? oldCourseTag() : "";
   pv.open.href = paper.file;
+  setPaperScheme(false);
+  setToolsOpen(false);
+  const scheme = schemeForPaper(paper);
+  pv.scheme.classList.toggle("hidden", !scheme);
+  viewer.schemeMap = null;
+  if (scheme) {
+    loadSchemeMap(papersState.subjectId).then((maps) => {
+      const entry = maps[paper.file.split("/").pop()];
+      if (loadId !== viewer.loadId || !entry || !scheme.file.endsWith(`/${entry.scheme}`)) return;
+      viewer.schemeMap = entry;
+      followScheme(true);
+    });
+  }
   pv.strip.innerHTML = "";
   pv.textLayer.innerHTML = "";
   pv.textLayer.dataset.key = "";
@@ -273,6 +474,7 @@ function closePaperViewer() {
   viewer.thumbQueue = [];
   viewer.doc?.destroy();
   viewer.doc = null;
+  closeScheme();
   pv.root.classList.add("hidden");
   // Back on the archive; refresh its "Your notes" marks
   renderPapersArchive();
@@ -302,6 +504,7 @@ function showPaperPage(n) {
   });
   if (turned) pv.stage.scrollTo(0, 0);
   renderPaperPage();
+  followScheme();
 }
 
 async function renderPaperPage() {
@@ -890,7 +1093,19 @@ function setPaperTool(tool) {
     button.classList.toggle("is-active", active);
     button.setAttribute("aria-pressed", String(active));
   });
+  // .pv-tool, as the viewer root carries data-tool too and would match the dock's own icon
+  const button = pv.tools.querySelector(`.pv-tool[data-tool="${tool}"]`);
+  pv.dock.innerHTML = button.querySelector("svg").outerHTML;
+  pv.dock.setAttribute("aria-label", `Markup tools: ${button.getAttribute("aria-label")}`);
   renderPaperColors();
+}
+
+// The markup tools fold into one circle showing the current tool whenever they're not in use:
+// once the student goes back to the page, leaves them a moment, or opens the scheme
+function setToolsOpen(open) {
+  clearTimeout(viewer.toolsTimer);
+  pv.tools.classList.toggle("is-collapsed", !open);
+  pv.dock.setAttribute("aria-expanded", String(open));
 }
 
 function renderPaperColors() {
@@ -930,6 +1145,15 @@ function initPaperArchive() {
     pageLabel: byId("pvPageLabel"),
     colors: byId("pvColors"),
     zoomFit: byId("pvZoomFit"),
+    scheme: byId("pvScheme"),
+    schemePane: byId("pvSchemePane"),
+    schemeCanvas: byId("pvSchemePage"),
+    schemeStatus: byId("pvSchemeStatus"),
+    schemeLabel: byId("pvSchemeLabel"),
+    schemePrev: byId("pvSchemePrev"),
+    schemeNext: byId("pvSchemeNext"),
+    tools: byId("pvTools"),
+    dock: byId("pvToolDock"),
   });
   if (!pv.root) return;
 
@@ -941,6 +1165,18 @@ function initPaperArchive() {
   pv.zoomFit.addEventListener("click", () => setPaperZoom(1));
   byId("pvUndo").addEventListener("click", undoPaperInk);
   byId("pvClear").addEventListener("click", clearPaperPage);
+  pv.scheme.addEventListener("click", togglePaperScheme);
+  pv.dock.addEventListener("click", () => setToolsOpen(true));
+  pv.schemePrev.addEventListener("click", () => showSchemePage(viewer.schemePage - 1));
+  pv.schemeNext.addEventListener("click", () => showSchemePage(viewer.schemePage + 1));
+  pv.stage.addEventListener("pointerdown", () => setToolsOpen(false));
+  pv.tools.addEventListener("pointerenter", () => clearTimeout(viewer.toolsTimer));
+  pv.tools.addEventListener("pointerleave", () => {
+    clearTimeout(viewer.toolsTimer);
+    viewer.toolsTimer = setTimeout(() => {
+      if (!pv.tools.querySelector(":focus-visible")) setToolsOpen(false);   // keyboard users keep them
+    }, 1500);
+  });
   pv.root.querySelectorAll("[data-tool]").forEach((button) => {
     button.addEventListener("click", () => setPaperTool(button.dataset.tool));
   });
@@ -953,7 +1189,7 @@ function initPaperArchive() {
   window.addEventListener("resize", () => {
     if (pv.root.classList.contains("hidden")) return;
     clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(renderPaperPage, 120);
+    resizeTimer = setTimeout(() => { renderPaperPage(); renderSchemePage(); }, 120);
   });
 
   // Capture phase, so the app's own Escape and arrow-key handlers don't also act underneath
