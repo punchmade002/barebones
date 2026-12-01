@@ -1,0 +1,182 @@
+TARGET econ5-s2: 2. Price elasticity of demand
+[econ5-s2.0.b] A demand curve tells you that quantity falls when price rises. Elasticity tells you by how much, which is what firms and governments need to know before changing a price.
+[econ5-s2.0.0] Elasticity measures how responsive one variable is to a change in another.
+[econ5-s2.0.1] Price elasticity of demand (PED) measures how responsive the quantity demanded of a good is to a change in its price.
+[econ5-s2.0.2] For some goods, quantity demanded changes by a larger percentage than the price does. For others it changes by a smaller percentage. PED measures which is the case.
+[econ5-s2.0.3] The slope of a demand curve depends on the units used (euro or cent, kilos or tonnes), so slope alone cannot be compared across goods. PED is a unit-free ratio of percentages, so it can be compared across goods.
+[econ5-s2.1.b] The SEC marks every PED calculation with one formula, the midpoint form. Learn it in this shape, because Ordinary Level papers print it exactly like this.
+[econ5-s2.1.0] The formula: PED = (ΔQ ÷ ΔP) × ((P₁ + P₂) ÷ (Q₁ + Q₂)). Δ means 'change in'. P₁ and Q₁ are the original price and quantity; P₂ and Q₂ are the new ones.
+[econ5-s2.1.1] Using it: ΔQ = Q₂ − Q₁ and ΔP = P₂ − P₁, keeping their signs. Add the two prices and the two quantities. Multiply ΔQ ÷ ΔP by the sum of the prices ÷ the sum of the quantities.
+[econ5-s2.1.2] Why it works: it is the midpoint (arc) form. Each change is measured against the average of the old and new values, so the answer is the same whichever direction the change is measured. The halves in the two averages cancel, so sums are used.
+[econ5-s2.1.3] Every SEC marking scheme from 2021 to 2026, at both levels, uses this formula, and Ordinary Level papers print it on the paper.
+[econ5-s2.1.4] Some textbooks give a simple percentage form: % change in quantity demanded ÷ % change in price, measured from the original values. It gives a different number for the same data, so do not use it when you are given prices and quantities.
+[econ5-s2.1.5] If a question gives the percentage changes directly, for example 'price rises by 10% and quantity falls by 4%', divide the % change in quantity by the % change in price.
+[econ5-s2.1.6] Demand curves slope downward, so price and quantity move in opposite directions and PED is negative. Many courses quote the absolute value (ignore the sign) when classifying. Show the sign in your working and state which convention you use.
+[econ5-s2.2.b] A PED number means little until you classify it and say what it means for buyers. The size of the number, ignoring the sign, decides the class.
+[econ5-s2.2.0] Calculation steps: 1. Write the formula. 2. Find ΔQ and ΔP with their signs. 3. Find P₁ + P₂ and Q₁ + Q₂. 4. Substitute and multiply out. 5. State the number with its sign, to two decimal places. 6. Say what it means.
+[econ5-s2.2.1] Elastic demand: the size of PED is greater than 1, so quantity demanded changes by a larger percentage than price. Consumers are responsive.
+[econ5-s2.2.2] Inelastic demand: the size of PED is less than 1, so quantity demanded changes by a smaller percentage than price. Consumers are not very responsive.
+[econ5-s2.2.3] Unit elastic demand: the size of PED equals 1, so quantity demanded changes by the same percentage as price.
+[econ5-s2.2.4] Perfectly inelastic demand: PED = 0. Quantity demanded does not change when price changes, so the demand curve is vertical.
+[econ5-s2.2.5] Perfectly elastic demand: PED = infinity (∞). At one price consumers will buy any amount, and at any higher price they buy none, so the demand curve is horizontal.
+[econ5-s2.2.6] Model sentence: 'PED = −1.8. Demand is price elastic: quantity demanded changes by a larger percentage than price.'
+[econ5-s2.2.7] The sign is negative for ordinary goods. Exam answers use the negative sign for normal downward-sloping demand.
+[econ5-s2.3.b] Work through these examples, which use sample data, to practise the six steps with the SEC formula. One is elastic, one inelastic and one unit elastic.
+[econ5-s2.3.0] Elastic example (sample data): price falls from €5 to €4 and quantity demanded rises from 200 to 300. ΔQ = +100 and ΔP = −1. The sum of the prices is 9 and the sum of the quantities is 500.
+[econ5-s2.3.1] PED = (100 ÷ −1) × (9 ÷ 500) = −100 × 0.018 = −1.8. The size is greater than 1, so demand is elastic.
+[econ5-s2.3.2] Inelastic example (sample data): price rises from €20 to €22 and quantity demanded falls from 1,000 to 950. ΔQ = −50 and ΔP = +2. The sums are 42 and 1,950.
+[econ5-s2.3.3] PED = (−50 ÷ 2) × (42 ÷ 1,950) = −25 × 0.0215 = −0.54. The size is less than 1, so demand is inelastic.
+[econ5-s2.3.4] Unit elastic example (sample data): price rises from €10 to €12 and quantity demanded falls from 120 to 100. PED = (−20 ÷ 2) × (22 ÷ 220) = −10 × 0.1 = −1.0. Total revenue stays at €1,200.
+[econ5-s2.3.5] For comparison, the simple percentage form on the elastic data gives +50% ÷ −20% = −2.5. The class is the same but the number differs, which is why you use the SEC formula.
+[econ5-s2.4.b] Elasticity can be shown on a graph. The steepness of a demand curve gives a first idea, but there is a trap: slope and elasticity are not the same thing.
+[econ5-s2.4.0] A steep demand curve is inelastic: the same price change leads to a small change in quantity. A flat demand curve is elastic: the same price change leads to a large change in quantity.
+[econ5-s2.4.1] Special cases: a vertical line is perfectly inelastic (PED = 0), a horizontal line is perfectly elastic (PED = ∞), and a rectangular hyperbola (a curve bowed towards the origin) is unit elastic (PED = 1 at every point).
+[econ5-s2.4.2] Along a straight-line demand curve, PED is not constant. It is higher (more elastic) at high prices and low quantities, and lower (more inelastic) at low prices and high quantities.
+[econ5-s2.4.3] The slope of a straight line is constant, so slope and elasticity are not the same thing. A flat curve is not simply elastic at every point.
+[econ5-s2.4.4] Total revenue (price × quantity) can be shown as a rectangle on the diagram, so the effect of a price change on revenue can be seen.
+[econ5-s2.4.5] Diagram: axes Price (€) on the vertical and Quantity on the horizontal. Draw a steep D (inelastic) and a flat D (elastic) through the same starting point with the same price change marked. Add a vertical line (PED = 0) and a horizontal line (PED = ∞).
+[econ5-s2.5.b] Why is demand for some goods elastic and for others inelastic? Six main factors explain it, and exams ask you to explain them with examples.
+[econ5-s2.5.0] Availability and closeness of substitutes: the more and closer the substitutes, the more elastic demand is, because consumers can switch easily when the price rises.
+[econ5-s2.5.1] Necessity or luxury: necessities such as basic food, home heating and medicine are inelastic, because people must buy them. Luxuries and discretionary goods (ones you can do without) are more elastic.
+[econ5-s2.5.2] Share of income: goods that take a small share of income, such as salt or a newspaper, are inelastic because a price rise is hardly noticed. Goods that take a large share, such as a car or a holiday, are more elastic.
+[econ5-s2.5.3] Habit and addiction: demand for goods such as cigarettes is inelastic, because consumers keep buying despite a price rise.
+[econ5-s2.5.4] Time: demand is more elastic in the long run, because people have time to find substitutes and change habits. It is more inelastic in the short run.
+[econ5-s2.5.5] How the market is defined: demand for a broad category such as food is more inelastic than for one brand of cereal, which has close substitutes.
+[econ5-s2.6.b] Firms care about PED because it tells them what a price change does to their income. Total revenue is what the firm receives from sales, and it depends on both price and quantity.
+[econ5-s2.6.0] Total revenue (TR) = price × quantity sold.
+[econ5-s2.6.1] If demand is elastic (size of PED greater than 1), a price cut raises total revenue, because the percentage rise in quantity is larger than the percentage fall in price. A price rise lowers total revenue.
+[econ5-s2.6.2] If demand is inelastic (size of PED less than 1), a price rise raises total revenue, because the percentage fall in quantity is smaller than the percentage rise in price. A price cut lowers total revenue.
+[econ5-s2.6.3] If demand is unit elastic (size of PED equal to 1), total revenue is unchanged by a price change.
+[econ5-s2.6.4] Summary. Elastic: price up, TR down; price down, TR up. Inelastic: price up, TR up; price down, TR down. Unit elastic: no change either way.
+[econ5-s2.6.5] Check using the elastic sample data: TR before = 5 × 200 = €1,000 and TR after = 4 × 300 = €1,200. The price cut raised TR, as expected for elastic demand.
+[econ5-s2.6.6] Check using the inelastic sample data: TR before = 20 × 1,000 = €20,000 and TR after = 22 × 950 = €20,900. The price rise raised TR, as expected for inelastic demand.
+[econ5-s2.6.7] Limits: the result assumes PED stays the same over the price change and that other things are equal. A firm cares about profit, not just revenue, so costs matter too: a price rise with inelastic demand also cuts quantity and so lowers total cost.
+
+CANDIDATES econ4-s1: 1. Demand, supply and the price mechanism
+[econ4-s1.0.b] Every economy has to decide what to produce, how to produce it and who gets it. In a market economy those decisions are made mainly by buyers and sellers meeting in markets, and two ideas, demand and supply, describe what each side wants.
+[econ4-s1.0.0] A market is any arrangement that brings buyers and sellers of a good, a service or a factor of production (a resource such as labour) together to trade. It need not be a place, because online markets count.
+[econ4-s1.0.1] In a market economy, most decisions on what, how and for whom to produce are made by households and firms responding to prices, with limited government direction. Scarcity (not enough resources to meet every want) forces these choices.
+[econ4-s1.0.2] Demand is the quantity of a good that consumers are willing and able to buy at each price, in a given period, ceteris paribus ('other things being equal', meaning every other influence is held constant).
+[econ4-s1.0.3] 'Able' matters because a want without purchasing power is not demand. A student who wants a car but cannot pay for one is not part of the demand for cars.
+[econ4-s1.0.4] Supply is the quantity of a good that producers are willing and able to offer for sale at each price, in a given period, ceteris paribus.
+[econ4-s1.1.b] Buyers react to price. The law of demand says that the cheaper a good is, the more of it people buy, and the demand curve is the picture of that rule.
+[econ4-s1.1.0] Law of demand: as price falls, quantity demanded rises, and as price rises, quantity demanded falls, ceteris paribus. This is why the demand curve slopes downward.
+[econ4-s1.1.1] Substitution effect: when a good gets cheaper relative to its substitutes (alternative goods that meet the same need), buyers switch towards it, so quantity demanded rises.
+[econ4-s1.1.2] Income effect: a lower price raises real purchasing power (what a given income can buy), so buyers can afford more of the good.
+[econ4-s1.1.3] Diminishing marginal utility: each extra unit of a good gives less extra satisfaction than the one before, so buyers will only take more units if the price is lower.
+[econ4-s1.1.4] A demand schedule is a table of prices and the quantity demanded at each. A demand curve is the graph of that schedule.
+[econ4-s1.1.5] Market demand is the sum of all the individual demands at each price, so it is found by adding every buyer's quantity at that price.
+[econ4-s1.2.b] Sellers react to price in the opposite direction to buyers. The higher the price, the more producers are willing to offer, which gives an upward-sloping supply curve.
+[econ4-s1.2.0] Law of supply: as price rises, quantity supplied rises, and as price falls, quantity supplied falls, ceteris paribus. This is why the supply curve slopes upward.
+[econ4-s1.2.1] A higher price raises the profit on each unit, so existing firms produce more and new firms are attracted into the market.
+[econ4-s1.2.2] Producing more usually raises the cost of each extra unit (rising marginal cost, the cost of one more unit of output), so a higher price is needed to cover it.
+[econ4-s1.2.3] Market supply is the sum of the supplies of all firms at each price.
+[econ4-s1.3.b] Demand and supply only meet at one price. At any other price one side wants more than the other, and the gap pushes the price back towards the point where they agree.
+[econ4-s1.3.0] Equilibrium price is the price at which quantity demanded equals quantity supplied, and the quantity traded there is the equilibrium quantity. On the graph it is where the demand and supply curves cross.
+[econ4-s1.3.1] At equilibrium the market clears (every buyer who wants to buy finds a seller), so there is no tendency for the price to change.
+[econ4-s1.3.2] Surplus (excess supply): at a price above equilibrium, quantity supplied exceeds quantity demanded. Unsold stock builds up, so sellers cut prices. Quantity demanded rises and quantity supplied falls until equilibrium is reached.
+[econ4-s1.3.3] Shortage (excess demand): at a price below equilibrium, quantity demanded exceeds quantity supplied. Buyers compete for the limited stock, so sellers raise prices. Quantity supplied rises and quantity demanded falls until equilibrium is reached.
+[econ4-s1.3.4] The size of a surplus or shortage is the horizontal distance between the supply and demand curves at that price, read as a difference in quantity.
+[econ4-s1.3.5] Only a change in the good's own price causes a movement along a curve. Other factors, such as incomes or costs, shift the whole curve, and that is taught in the notes on changes in demand and supply.
+[econ4-s1.3.6] Diagram: axes Price (€) and Quantity. Downward-sloping D, upward-sloping S, crossing at E with P₀ and Q₀ on the axes (dotted lines). Above P₀ mark P₁ with Qd, Qs and the gap 'Surplus'. Below P₀ mark P₂ with the gap 'Shortage'. Arrows to P₀.
+[econ4-s1.4.b] Exam questions often give a schedule of prices and quantities instead of a graph. You find equilibrium by looking for the price where the two quantities match, then compare the others.
+[econ4-s1.4.0] Sample data (own figures, not real). Price (€): 2, 4, 6, 8, 10. Quantity demanded: 100, 80, 60, 40, 20. Quantity supplied: 20, 40, 60, 80, 100.
+[econ4-s1.4.1] Equilibrium is €6 and a quantity of 60, because that is the only price where quantity demanded equals quantity supplied.
+[econ4-s1.4.2] At €10, quantity supplied is 100 and quantity demanded is 20, so there is a surplus of 80 (100 − 20). Sellers must cut price to clear their stock.
+[econ4-s1.4.3] At €2, quantity demanded is 100 and quantity supplied is 20, so there is a shortage of 80 (100 − 20). Buyers compete, so the price is pushed up.
+[econ4-s1.4.4] The equations behind these figures are Qd = 120 − 10P and Qs = 10P. Setting them equal gives 120 − 10P = 10P, so P = 6.
+[econ4-s1.5.b] Nobody tells firms and households what to do in a market economy. Instead, changing prices pass information and give reasons to act. This process is the price mechanism.
+[econ4-s1.5.0] The price mechanism is the way changes in prices, driven by demand and supply, coordinate the decisions of buyers and sellers without a central planner. Adam Smith called this the 'invisible hand' (Wealth of Nations, 1776).
+[econ4-s1.5.1] Signalling: a rising price tells producers that a good is scarce or in demand, and a falling price tells them demand has weakened.
+[econ4-s1.5.2] Rationing: price shares out a limited supply to those willing and able to pay, so the good is not given out at random or by queue.
+[econ4-s1.5.3] Incentive: higher prices and profits reward firms for supplying more and encourage consumers to economise, while lower prices discourage production and encourage consumption.
+[econ4-s1.5.4] Allocation of resources: through these three functions, resources move towards the goods consumers want most (what to produce), firms choose the cheapest method (how), and goods go to those whose demand is backed by purchasing power (for whom).
+[econ4-s1.5.5] Worked chain: demand rises, so a shortage appears and price rises. The price signals scarcity, higher profit attracts more output, quantity rises, and the shortage closes.
+[econ4-s1.6.b] To analyse the price mechanism critically you must weigh what it does well against where it fails. The strengths come first.
+[econ4-s1.6.0] It responds quickly and automatically to change, because prices move as soon as demand or supply moves.
+[econ4-s1.6.1] It needs no central planner to hold all the information, because prices carry the information about scarcity to everyone.
+[econ4-s1.6.2] It rewards efficiency and innovation, because firms that cut costs or produce what people want earn more profit.
+[econ4-s1.6.3] It gives consumers choice, and resources move to where they are most valued.
+[econ4-s1.7.b] Markets do not always give results that are efficient or fair. These weaknesses are called market failure when the market misallocates resources, and they are the reason governments step in.
+[econ4-s1.7.0] Inequality: the market gives goods to those with money, not those with need, because the price mechanism takes the existing distribution of income as given.
+[econ4-s1.7.1] Externalities (costs or benefits that fall on third parties): the market price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced. Goods with beneficial side effects are under-produced.
+[econ4-s1.7.2] Public goods are non-excludable (you cannot stop people using them) and non-rival (one person's use does not leave less for others), such as street lighting and national defence. They cannot be sold for a price, so the market does not supply them.
+[econ4-s1.7.3] Merit goods, such as education and vaccination, are under-consumed because people undervalue the benefit. Demerit goods are over-consumed.
+[econ4-s1.7.4] Information problems: the model assumes buyers and sellers know prices and quality. In practice they may not, and sellers may exploit this.
+[econ4-s1.7.5] Instability and market power: prices of goods with unpredictable supply can swing, and a firm with market power (the ability to set prices) can restrict output and raise price.
+[econ4-s1.7.6] Governments respond with taxes, subsidies, regulation, public provision and price controls. There is more on these in the Government intervention notes.
+[econ4-s1.8.b] A critical analysis ends with a verdict that the answer has justified. The verdict depends on the conditions in the market.
+[econ4-s1.8.0] The price mechanism works best where markets are competitive, information is good and there are no externalities, because then prices reflect true costs and benefits.
+[econ4-s1.8.1] Where those conditions fail, the market misallocates resources, and outcomes may be judged unfair even when the market clears.
+[econ4-s1.8.2] A well-supported verdict is that the price mechanism is efficient at allocating many goods, but needs government support where markets fail or outcomes are judged unfair.
+[econ4-s1.8.3] Justify the verdict, because stating it without reasons earns little. Name the strength or weakness that decides it, for example externalities for pollution or inequality for housing.
+
+CANDIDATES econ1-s3: 3. Working with economic data
+[econ1-s3.0.b] Before you can use data you need to know what kind it is and where it came from. The kind of data decides how it can be collected, shown and trusted.
+[econ1-s3.0.0] Primary data are collected first-hand for a purpose, for example by a survey, an interview, an experiment or a count by the researcher.
+[econ1-s3.0.1] Secondary data were collected by someone else and are used again. Examples are CSO, Central Bank, Eurostat and ECB publications, newspapers and company reports.
+[econ1-s3.0.2] Primary data are specific, up to date and under the researcher's control, but they are slow, costly and often small in sample.
+[econ1-s3.0.3] Secondary data are quick, cheap and often large and reliable, but they may be out of date, collected for another purpose or defined differently.
+[econ1-s3.0.4] Qualitative data describe opinions, attitudes and reasons, such as why shoppers choose a brand. Quantitative data are numbers, such as prices, quantities, incomes and rates.
+[econ1-s3.0.5] Time-series data follow one variable over time, such as inflation each month. Cross-section data compare many units at one time, such as unemployment in different countries in one year.
+[econ1-s3.0.6] A variable is something that can change, such as price or income. A sample is part of a population studied, and a bigger, random sample is more representative.
+[econ1-s3.1.b] Knowing which body publishes which data saves time and points you to reliable evidence. Official sources follow set definitions and methods.
+[econ1-s3.1.0] The CSO (Central Statistics Office) publishes Irish official statistics on prices, employment, national accounts, population and households. Its online database is PxStat.
+[econ1-s3.1.1] The Central Bank of Ireland publishes bulletins and statistics on banking, credit and the economy. The Department of Finance publishes budget and public finance data.
+[econ1-s3.1.2] The ECB publishes euro area data such as interest rates, inflation and the money supply. Eurostat publishes EU-wide comparable data.
+[econ1-s3.1.3] Other bodies that publish data or research include the ESRI (Economic and Social Research Institute), the Revenue Commissioners, the OECD, the IMF and the World Bank.
+[econ1-s3.1.4] Official sources are generally more reliable because they follow set definitions and methods. Cite the source and the date with every figure.
+[econ1-s3.1.5] Technology collects data through online databases, spreadsheets such as Excel or Google Sheets, downloaded CSV files and online surveys. Without technology you can use a paper questionnaire, interviews or counting.
+[econ1-s3.2.b] Raw data are hard to read. Organising them into a clear table makes patterns visible and prepares them for calculation and charts.
+[econ1-s3.2.0] Put raw data into a table with clear headings, units and a source line. Order the rows by time or size, and add totals, averages and changes in extra columns.
+[econ1-s3.2.1] A frequency table counts how often each value or group occurs. A percentage column shows each group as a share of the total.
+[econ1-s3.2.2] Average (mean) = total of the values ÷ number of values. An outlier (a value far from the pattern) can distort the mean.
+[econ1-s3.2.3] The median is the middle value when the values are ranked. It is less affected by an outlier than the mean.
+[econ1-s3.2.4] A spreadsheet can sort, filter, calculate columns and draw charts automatically. Without technology, do it by hand with a calculator and ruler.
+[econ1-s3.3.b] Each type of chart suits one purpose. Choosing the right one, and labelling it properly, is part of presenting data well.
+[econ1-s3.3.0] A table gives exact values and is best when exact figures matter or there are several variables.
+[econ1-s3.3.1] A line graph shows a trend over time, using time-series data, with time on the horizontal axis.
+[econ1-s3.3.2] A bar chart compares quantities between categories or places at one time, or a few time points. Bars should start at zero.
+[econ1-s3.3.3] A pie chart shows the shares of a whole, with percentages adding to 100%, and works only with few categories.
+[econ1-s3.3.4] A scatter diagram plots two variables against each other, such as income and spending, to see whether they move together.
+[econ1-s3.3.5] Choosing a chart: trend over time means a line graph, comparing categories means a bar chart, shares of a whole means a pie chart, and a relationship between two variables means a scatter diagram.
+[econ1-s3.3.6] Every chart needs a title, labelled axes with units, a scale that starts at a sensible point, a key if there is more than one series, and a source.
+[econ1-s3.3.7] Diagram: line graph of the sample inflation series. Horizontal axis 'Year' (2019 to 2023); vertical axis 'Inflation (% per year)'; one line through 1.0, −0.5, 2.0, 7.5, 6.0; label the 2022 peak; title and source line.
+[econ1-s3.4.b] Every Higher Level paper from 2021 to 2026 asks for at least one of these calculations or a trend comment. Show the formula and finish with the unit.
+[econ1-s3.4.0] Percentage change = (new value − old value) ÷ old value × 100. Always divide by the old (earlier) value, not the new one. Write the % sign, because a mark is deducted if it is missing.
+[econ1-s3.4.1] Sample data: jobs in a town rose from 4,000 to 4,600. Change = 4,600 − 4,000 = 600. Percentage change = 600 ÷ 4,000 × 100 = 15%.
+[econ1-s3.4.2] A fall is a negative change. Sample data: a price falls from €20 to €17. Change = −3, so −3 ÷ 20 × 100 = −15%. Say 'fell by 15%'.
+[econ1-s3.4.3] Percentage-point change = the new rate − the old rate, when both are percentages. Sample data: an unemployment rate rises from 6% to 8%, which is 2 percentage points.
+[econ1-s3.4.4] As a percentage change the same rise is 2 ÷ 6 × 100 = 33.3%. Do not mix the two up, and name which one you calculate.
+[econ1-s3.4.5] A rate or share as a percentage = part ÷ whole × 100. Sample data: savings of €5 bn and disposable income of €40 bn give 5 ÷ 40 × 100 = 12.5%.
+[econ1-s3.4.6] The same percentage change form works for any two readings of an index, such as a property price index: later minus earlier, divided by earlier, times 100.
+[econ1-s3.5.b] These calculations make figures comparable. Each one removes a difference, such as units, population size or price changes.
+[econ1-s3.5.0] An index number sets a base year to 100. Index for another year = (value in that year ÷ value in the base year) × 100. Indices compare change when the units differ.
+[econ1-s3.5.1] Sample data with base year 2020 = 100: values of 80 in 2020, 84 in 2021 and 92 in 2022. Index 2021 = 84 ÷ 80 × 100 = 105. Index 2022 = 92 ÷ 80 × 100 = 115, so 15% above the base year.
+[econ1-s3.5.2] A simple price index is current price ÷ base price × 100, for example 55 ÷ 50 × 100 = 110. The base year is 100, not 0, and 115 means 15% above the base, not 115% higher.
+[econ1-s3.5.3] Per capita = total ÷ population. Sample data: output of €120 bn and a population of 5 million gives €120 bn ÷ 5 m = €24,000 per person. It allows fair comparison between countries or years of different size.
+[econ1-s3.5.4] Nominal values are measured at the prices of the time. Real values are adjusted for price changes, so they show purchasing power. A nominal rise can be a real fall if prices rise faster.
+[econ1-s3.5.5] The approximation is: real change ≈ nominal change − inflation. Sample data: nominal wages rise 4% while prices rise 6%, so real wages change by 4 − 6 = −2% and purchasing power falls.
+[econ1-s3.5.6] To deflate a value, use real value = nominal value ÷ price index × 100. Sample data: pay of €600 when the price index is 120 gives 600 ÷ 120 × 100 = €500 in base-year prices.
+[econ1-s3.5.7] In a spreadsheet, write the formula once (for example a percentage change column) and copy it down the series. Check one value by hand.
+[econ1-s3.6.b] Describing a chart is not enough. Quote figures from the chart, the size of the change and a reason.
+[econ1-s3.6.0] To describe a trend, say what happened, quote start and end values with units and dates, give the size of the change and say whether it rose, fell or was stable.
+[econ1-s3.6.1] Sample data trend comment: inflation rose from 2.0% in 2021 to a peak of 7.5% in 2022, a rise of 5.5 percentage points, then fell to 6.0% in 2023, still above its 2019 level.
+[econ1-s3.6.2] Find the highest and lowest values and the turning points. An outlier is a value far from the pattern, caused by a one-off event, an error or a real shock. Identify and explain it, do not ignore it.
+[econ1-s3.6.3] When you compare two series, such as country against country or one period against another, use the same measure and period.
+[econ1-s3.6.4] To interpret, say what the pattern means for the economy or a group, give a reason that links back to an economic concept, and say what it might mean for policy.
+[econ1-s3.6.5] Correlation is not causation. Two series moving together may be linked by a third factor or by chance, so do not conclude a cause from a chart alone.
+[econ1-s3.6.6] Time periods and base years matter. A trend depends on the start and end dates chosen, and a growth rate depends on the base year.
+[econ1-s3.7.b] Data can mislead even when the arithmetic is right. Judging reliability is part of evaluating evidence.
+[econ1-s3.7.0] Reliable data come from a trusted source, use a clear definition, have a large and representative sample, are recent and can be checked by others.
+[econ1-s3.7.1] Sources of bias include a small or unrepresentative sample, leading questions, missing data, a source with an interest in the result and selective use of figures.
+[econ1-s3.7.2] Limits of data: they may be out of date, revised later, defined differently across countries, or be estimates rather than exact counts.
+[econ1-s3.7.3] A bar chart whose vertical axis does not start at zero exaggerates differences. A line graph may use a shortened axis if it is marked.
+[econ1-s3.7.4] Other misleading features are uneven or unlabelled scales, a very short or hand-picked time period, two different scales on one chart, 3D effects and missing units or source.
+[econ1-s3.7.5] Comparing nominal amounts across years, or total amounts across countries of different size, can mislead. A real value, a rate or a per capita figure is fairer.
+[econ1-s3.8.b] The specification asks you to use data to reach and justify a view on a current issue or policy. This is also the process behind the Research Study.
+[econ1-s3.8.0] Follow the steps in order. State the question, choose and collect suitable data, organise and present it, analyse it by calculating, finding the trend and comparing, interpret what it means, evaluate the limits, reliability and other factors, and conclude with a view.
+[econ1-s3.8.1] Say what further data would help.
+[econ1-s3.8.2] A justified view uses the data as evidence, quoting figures, links them to economic reasoning, weighs the other side and states the limits. Do not state an opinion without data, or data without a conclusion.
+[econ1-s3.8.3] To evaluate a current issue or policy, ask whether the measured value moved as the policy intended, who gained or lost, and what else changed in the same period.
+[econ1-s3.8.4] The Research Study is assessed on collecting and presenting data, analysing it and reaching a justified conclusion. It is worth 20% of the marks and uses the same process.

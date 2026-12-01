@@ -1,0 +1,397 @@
+TARGET phy20-s2: 2. Transistors and semiconductors in the real world
+[phy20-s2.0.b] A thermistor is a resistor whose resistance changes a lot with temperature, which makes it a natural temperature sensor. Its behaviour is the opposite of a metal wire's.
+[phy20-s2.0.0] A thermistor is a resistor made of semiconductor material whose resistance changes significantly with temperature. Draw its circuit symbol as it appears in the SEC Formulae and Tables booklet.
+[phy20-s2.0.1] The usual type, called an NTC thermistor, has a resistance that falls as the temperature rises.
+[phy20-s2.0.2] A thermistor whose resistance rises with temperature also exists (a PTC thermistor). The NTC type is the one the course examines, so a PTC is a one-line mention.
+[phy20-s2.0.3] Sample data, thermistor resistance R (Ω) at temperature θ (°C): 0 → 3200, 20 → 1500, 40 → 760, 60 → 410, 80 → 240. The resistance falls as the temperature rises, and falls more slowly at high temperature.
+[phy20-s2.0.4] To read a resistance at a given temperature, go up from the temperature to the curve and across to the resistance axis. To find the temperature for a given resistance, go the other way. For example, 760 Ω corresponds to 40 °C.
+[phy20-s2.0.5] An ohmmeter is an instrument that measures resistance, so a thermistor's resistance can be measured directly with one.
+[phy20-s2.0.6] Uses: a thermometer (the property that changes is resistance, and the thermometer is most sensitive where the graph is steep), thermostats, temperature alarms, and electronic circuits that switch a heater or fan on or off at a set temperature.
+[phy20-s2.0.7] Diagram: resistance R (vertical) against temperature θ (horizontal). Draw a curve that falls steeply at low temperature and flattens at high temperature, never a straight line.
+[phy20-s2.1.b] In a semiconductor, heat does something useful: it creates charge carriers. In a metal, heat only gets in the way of carriers that are already there. This explains why the two behave in opposite ways.
+[phy20-s2.1.0] A rise in temperature gives more bound electrons enough energy to break free, so the number of electron–hole pairs (charge carriers) increases.
+[phy20-s2.1.1] More carriers means a larger current for the same voltage, so the resistance falls.
+[phy20-s2.1.2] The lattice vibrations (the vibrations of the fixed atoms) also increase, but in a semiconductor the rise in the number of carriers is the bigger effect.
+[phy20-s2.1.3] In a metal wire or filament the number of free electrons hardly changes. The greater lattice vibration causes more collisions, so the resistance rises with temperature.
+[phy20-s2.2.b] An LDR does for light what a thermistor does for heat. It is a sensor whose resistance depends on how bright the light on it is.
+[phy20-s2.2.0] An LDR is a resistor made of semiconductor material whose resistance depends on the intensity of light falling on it.
+[phy20-s2.2.1] Its resistance is high in the dark and falls as the light gets brighter.
+[phy20-s2.2.2] Light gives bound electrons energy to break free, which creates more electron–hole pairs. More carriers means a lower resistance. This is the same idea as the thermistor, with light rather than heat supplying the energy.
+[phy20-s2.2.3] Uses: automatic lights (street lights and security lights that switch on at dusk), light meters, and light-sensing circuits in alarms.
+[phy20-s2.2.4] Diagram: the LDR symbol, a resistor rectangle with two arrows pointing at it.
+[phy20-s2.3.b] An LED is a diode that turns electrical energy into light. It follows all the diode rules you have met, with one extra: it glows when current flows.
+[phy20-s2.3.0] LED stands for light-emitting diode. It emits light when current flows through it in forward bias.
+[phy20-s2.3.1] Principle: the LED is a forward-biased p-n junction. Electrons from the n side cross the junction and recombine with holes from the p side, and each recombination releases energy as a photon (a packet of light). The colour of the light depends on the semiconductor material.
+[phy20-s2.3.2] An LED conducts only when forward biased, so it must be connected the right way round, with the anode to the positive side. Connected the other way round it does nothing, and a series resistor does not change that.
+[phy20-s2.3.3] Uses: indicator lights, displays, torches and lamps, and LED lighting in homes.
+[phy20-s2.3.4] A photodiode is different: it absorbs light and is used in reverse bias, whereas an LED emits light when forward biased.
+[phy20-s2.3.5] Diagram: the LED symbol, the diode symbol with two arrows pointing away from it.
+[phy20-s2.4.b] An LED has almost no resistance once it conducts, so too much current flows and destroys it. A resistor in series with it prevents this.
+[phy20-s2.4.0] An LED is damaged by too large a current, so a resistor is always connected in series with it to limit the current. Never connect an LED directly across a supply.
+[phy20-s2.4.1] Size the resistor with R = (supply voltage − voltage across the LED) ÷ current wanted. The voltage across the LED depends on its colour, so use the value the question gives.
+[phy20-s2.4.2] Sample data: 9.0 V supply; the LED has 2.0 V across it and the current wanted is 10 mA (the transistor's own voltage drop is ignored).
+[phy20-s2.4.3] R = (9.0 − 2.0) ÷ 0.010 = 7.0 ÷ 0.010 = 700 Ω.
+[phy20-s2.5.b] LED lamps are the lower-energy choice for home lighting. For the same amount of light, an LED needs far less power.
+[phy20-s2.5.0] An LED converts a larger share of its electrical energy into light and wastes much less as heat. So for the same light it needs much less power, and LEDs also last longer.
+[phy20-s2.5.1] Sample data: an LED lamp of power 8 W gives the same light as a filament lamp of power 50 W.
+[phy20-s2.5.2] In one hour, energy = power × time. LED: 8 × 3600 = 28 800 J. Filament lamp: 50 × 3600 = 180 000 J.
+[phy20-s2.5.3] The saving is 180 000 − 28 800 = 151 200 J in one hour, which is about 6 times less power.
+[phy20-s2.5.4] Sustainability: lower energy use puts less demand on generating stations. Technology: white LED lamps became possible after the blue LED, which won the 2014 Nobel Prize in Physics for Akasaki, Amano and Nakamura.
+[phy20-s2.5.5] Health: an LED lamp has a much cooler surface than a filament bulb.
+[phy20-s2.6.b] Transistors are the switches that digital circuits are built from. It is built from three layers of semiconductor, joined in the same way as the p-n junction but with a second junction added.
+[phy20-s2.6.0] A transistor is a semiconductor device with three terminals. The type on the course is the bipolar transistor, with three layers n–p–n (n-type, p-type, n-type).
+[phy20-s2.6.1] The three terminals are the collector, the base and the emitter. The circuit symbol has an arrow on the emitter.
+[phy20-s2.6.2] The first transistor was demonstrated in 1947 at Bell Laboratories in the USA by Bardeen, Brattain and Shockley, who shared the 1956 Nobel Prize in Physics.
+[phy20-s2.6.3] Diagram: three layers in a row: n-type (collector), a thin p-type middle layer (base), n-type (emitter). Give each layer a labelled connection.
+[phy20-s2.7.b] A transistor lets a tiny signal control a much larger current, much as a finger on a light switch controls a whole lamp circuit. This makes it an electronic switch with no moving parts.
+[phy20-s2.7.0] A small voltage and current applied at the base controls whether a much larger current flows from the collector to the emitter.
+[phy20-s2.7.1] When the voltage between the base and the emitter is below about 0.6 V (silicon) the transistor is off: practically no current flows from collector to emitter, like an open switch.
+[phy20-s2.7.2] When the base voltage rises to about 0.6 V or more the transistor is on: current flows from collector to emitter, like a closed switch. If a question gives a different value, such as 0.7 V, use that one.
+[phy20-s2.7.3] So a small, changing input from a sensor can switch on a separate output circuit, for example an LED or a lamp, that carries a larger current than the sensor circuit.
+[phy20-s2.7.4] A transistor does not make energy. The energy for the output comes from the supply in the collector circuit.
+[phy20-s2.7.5] Advantages over a mechanical switch: no moving parts, it switches very fast, it is small, and it works automatically from a signal.
+[phy20-s2.8.b] A sensor circuit is just two resistors in series, with the transistor's base wired to the point between them. To use it you need to know how the supply voltage is shared between the two resistors.
+[phy20-s2.8.0] In a series circuit the same current flows through both resistors, so the supply voltage is shared in proportion to their resistances. The component with the larger resistance has the larger share of the voltage.
+[phy20-s2.8.1] Derivation, step 1: the same current I flows through both resistors R₁ and R₂, so V₁ = IR₁ and V₂ = IR₂.
+[phy20-s2.8.2] Step 2: dividing, V₂ ÷ V₁ = IR₂ ÷ IR₁ = R₂ ÷ R₁.
+[phy20-s2.8.3] Step 3: the supply voltage is V = I(R₁ + R₂), so I = V ÷ (R₁ + R₂).
+[phy20-s2.8.4] Step 4: substitute into V₂ = IR₂ to get V₂ = V × R₂ ÷ (R₁ + R₂). The 2025 sample-paper guide calls this the voltage-divider formula.
+[phy20-s2.8.5] The transistor switches on when the voltage across the lower resistor (between the base and the 0 V line) reaches about 0.6 V. The base current is very small, so it is ignored in the calculation.
+[phy20-s2.9.b] The transistor turns on when the voltage across the lower resistor is high enough. So the position of the sensor, upper or lower, decides whether the circuit reacts to light or dark, hot or cold.
+[phy20-s2.9.0] The base voltage rises when the lower resistor's resistance increases or the upper resistor's resistance decreases.
+[phy20-s2.9.1] To switch on when it is dark, put the LDR in the lower position: dark gives high resistance, so a high base voltage. To switch on when it is light, put the LDR in the upper position.
+[phy20-s2.9.2] To switch on when it is hot, put an NTC thermistor in the upper position: hot gives low resistance, so the lower resistor's share rises. To switch on when it is cold, put it in the lower position.
+[phy20-s2.9.3] A common wrong answer swaps the sensor and the fixed resistor. Work it through with this rule and check with a calculation.
+[phy20-s2.9.4] To adjust the switching point, replace the fixed resistor with a variable resistor. A larger upper resistor lowers the base voltage for the same sensor resistance, so the sensor must have a higher resistance to switch the transistor on.
+[phy20-s2.9.5] For a thermistor in the lower position (switching on when cold), reducing the upper resistor makes it switch on at a higher temperature, where its resistance is lower.
+[phy20-s2.10.b] Sample papers ask you to complete or draw a switching circuit. The layout is always the same, and only the sensor and its position change.
+[phy20-s2.10.0] Light-activated switch: supply positive goes to a fixed resistor above and an LDR below, with the base connected to the junction between them. The collector connects to supply positive through the LED and its series resistor, and the emitter goes to 0 V.
+[phy20-s2.10.1] Temperature-activated switch: the same circuit with the thermistor in the upper position (switches on when hot, for example a fire or overheating alarm) or in the lower position (switches on when cold).
+[phy20-s2.10.2] Basic switching circuit: supply positive to the LED and protective resistor in series, to the collector. The emitter goes to the supply negative (0 V) and the input voltage is connected to the base.
+[phy20-s2.10.3] Diagram: label the base, collector and emitter, with the arrow on the emitter, the sensor and fixed resistor in series with the base wired to the junction between them, and the LED with its series resistor in the collector circuit.
+[phy20-s2.11.b] Sensor-circuit questions use the series rule from the earlier block. Work through them in the same order each time: write the formula, substitute, solve, then say what it means.
+[phy20-s2.11.0] Sample data: a 9.0 V supply; a fixed 10 kΩ resistor in the upper position and the thermistor in the lower position; the transistor switches on when the voltage across the thermistor reaches 0.6 V.
+[phy20-s2.11.1] Switch-on resistance: 0.6 = 9.0 × R ÷ (10 000 + R), so 6000 + 0.6R = 9.0R, and R = 6000 ÷ 8.4 = 714 Ω.
+[phy20-s2.11.2] Using the thermistor data in this subsection (760 Ω at 40 °C, 410 Ω at 60 °C), the resistance is at least 714 Ω when the thermistor is cooler than a little above 40 °C. So the LED lights when it cools to just above 40 °C.
+[phy20-s2.11.3] Check: at 40 °C, V = 9.0 × 760 ÷ 10 760 = 0.64 V (on). At 60 °C, V = 9.0 × 410 ÷ 10 410 = 0.35 V (off).
+[phy20-s2.11.4] Finding an LDR resistance, sample data: a 12 V supply; a 4.0 kΩ fixed resistor in series with an LDR; the voltage across the fixed resistor is 3.0 V, so across the LDR it is 9.0 V.
+[phy20-s2.11.5] R_LDR = 4.0 kΩ × 9.0 ÷ 3.0 = 12 kΩ, using V₂ ÷ V₁ = R₂ ÷ R₁.
+[phy20-s2.12.b] The specification asks you to investigate real-world uses of semiconductors using secondary sources, which are sources written by other people. A research brief has a question, a way of judging sources, the key physics, evidence for and against, and a justified conclusion.
+[phy20-s2.12.0] The question: how have semiconductors changed everyday life, and what are the costs and benefits?
+[phy20-s2.12.1] Judge a source by who wrote it (a manufacturer, a university, a standards body, a news site, an encyclopedia) and its date, and whether it is recent.
+[phy20-s2.12.2] Check what evidence or numbers it gives, and whether it names a primary source (the original data).
+[phy20-s2.12.3] Ask whether the author sells something, and whether two independent sources agree.
+[phy20-s2.12.4] Name kinds of source, such as a university page or a manufacturer's page, rather than websites.
+[phy20-s2.12.5] The key physics: a semiconductor's conductivity can be controlled precisely by doping, by voltage (diode, transistor), by light (LDR, solar cell, LED) and by heat (thermistor).
+[phy20-s2.13.b] Each application below uses one of the controls from the key physics, and each is a ready-made piece of evidence for a conclusion.
+[phy20-s2.13.0] Computers and integrated circuits: a transistor is a switch, and switches are the building blocks of digital circuits. An integrated circuit (a chip) puts a very large number of transistors on one small piece of silicon, which made computers, phones and the internet small, cheap and fast.
+[phy20-s2.13.1] LED lighting: an LED lamp uses much less power than a filament bulb for the same light, lasts longer, and gives off far less heat, so it runs much cooler than a filament bulb. It reduces electricity use and allows displays and screens.
+[phy20-s2.13.2] Solar cells: a solar cell is a large p-n junction. Light frees electron–hole pairs near the junction, and the field across the depletion layer pushes electrons to the n side and holes to the p side, so a voltage appears and the cell can drive a current.
+[phy20-s2.13.3] A solar cell converts light directly to electrical energy, with no moving parts and no emissions in use.
+[phy20-s2.13.4] Sensors: thermistors (temperature) and LDRs (light) are used in thermostats, fire and frost alarms, automatic lights, and digital cameras and medical equipment.
+[phy20-s2.13.5] Phone chargers and power supplies contain diodes that let current pass one way.
+[phy20-s2.14.b] A fair brief looks at both sides, then reaches a judgement. Evidence on the cost side is just as important as the benefits.
+[phy20-s2.14.0] Making chips needs very large amounts of energy and very pure materials. Say this as a point to check in a named kind of source, without giving figures.
+[phy20-s2.14.1] Electronic devices become waste (e-waste) containing materials that need careful recycling. Mining the materials has environmental costs, and devices can be replaced too often.
+[phy20-s2.14.2] Ireland connection: a large semiconductor (microchip) manufacturing plant (Intel) operates in Leixlip, Co. Kildare.
+[phy20-s2.14.3] Cross-cutting themes: Technology (computing, communications, medical devices), Health (medical sensors and monitors), and Sustainability (energy saving by LEDs and solar generation, against the costs of manufacture and waste).
+[phy20-s2.14.4] Conclusion pattern: state a judgement, for example that semiconductors bring large energy and convenience benefits but their manufacture and waste must be managed.
+[phy20-s2.14.5] Support the judgement with two pieces of evidence from named kinds of source, and say what you could not check.
+
+CANDIDATES phy20-s1: 1. Doping, the diode and non-ohmic conductors
+[phy20-s1.0.b] Materials differ in how easily current flows through them, and that depends on how many charges are free to move. Semiconductors sit between the two extremes, which is what makes them so useful in electronics.
+[phy20-s1.0.0] A conductor, such as a metal, has many free charge carriers (charges that can move and carry current) and a low resistivity, so current flows easily. An insulator has almost no free carriers and a very high resistivity, so almost no current flows.
+[phy20-s1.0.1] A semiconductor is a material whose resistivity lies between those of a good conductor and a good insulator.
+[phy20-s1.0.2] Silicon and germanium are semiconductors, and silicon is the most widely used. Each atom has four electrons in its outer shell and shares one with each of four neighbours, forming a regular crystal.
+[phy20-s1.0.3] In a pure semiconductor at low temperature, nearly all the outer electrons are held in these shared bonds. There are very few free carriers, so it conducts poorly.
+[phy20-s1.1.b] A pure semiconductor can conduct a little when something gives its bound electrons enough energy to escape. Each escape leaves a gap behind, and the gap matters as much as the electron.
+[phy20-s1.1.0] Heat or light can give a bound electron enough energy to break free from its bond. It leaves behind a gap called a hole. Each freed electron makes one electron–hole pair.
+[phy20-s1.1.1] A hole behaves as a positive charge carrier: a neighbouring bound electron can move into the gap, so the gap moves the opposite way. A hole is not a particle; it is the place where an electron is missing.
+[phy20-s1.1.2] So the charge carriers in a semiconductor are electrons (negative) and holes (positive). In a metal they are electrons only.
+[phy20-s1.1.3] The resistivity of a semiconductor decreases as its temperature rises, because more electron–hole pairs form and more carriers are available. This is the opposite of a metal, whose resistance rises with temperature.
+[phy20-s1.1.4] A pure semiconductor conducts only through the pairs made by heat or light. Adding impurities, called doping, raises its conductivity far more. Older papers call these two cases pure (intrinsic) and doped (extrinsic), so you may meet those words.
+[phy20-s1.2.b] Pure silicon conducts poorly, so makers add a tiny amount of a different element to it. This deliberate contamination is called doping, and the element chosen decides which carrier does most of the conducting.
+[phy20-s1.2.0] Doping is adding a very small amount of a different element (an impurity) to a pure semiconductor crystal to increase its conductivity, which means decreasing its resistivity.
+[phy20-s1.2.1] n-type: dope with an element that has five outer electrons, such as phosphorus or arsenic. Four of its electrons bond with neighbouring silicon atoms; the fifth is only loosely held, so it is free to move.
+[phy20-s1.2.2] In n-type material the extra free electrons are the majority carriers (the more numerous kind). The few holes made by heat are the minority carriers.
+[phy20-s1.2.3] p-type: dope with an element that has three outer electrons, such as boron, aluminium or gallium. It makes only three bonds, which leaves one bond with a missing electron: a hole.
+[phy20-s1.2.4] In p-type material the extra holes are the majority carriers, and the few electrons made by heat are the minority carriers.
+[phy20-s1.2.5] Both types are electrically neutral overall, because a doped atom has equal numbers of protons and electrons. The n stands for negative carriers (electrons) and the p for positive carriers (holes); it does not mean the material is charged.
+[phy20-s1.2.6] Diagram: a silicon crystal as a grid of atoms with bonds drawn as pairs of dots. Draw one version with a phosphorus atom and a spare free electron (n-type), and one with a boron atom and an empty bond marked as a hole (p-type).
+[phy20-s1.3.b] A diode is built from p-type and n-type material joined together. Where they meet, a thin layer forms with almost no free carriers, and this layer decides how the diode behaves.
+[phy20-s1.3.0] A p-n junction is where a piece of p-type and a piece of n-type semiconductor meet in one crystal. It is the basic structure of a diode.
+[phy20-s1.3.1] When they are joined, free electrons from the n side diffuse (spread from where there are many to where there are few) across the junction into the p side and combine with holes. Holes from the p side diffuse across and combine with electrons.
+[phy20-s1.3.2] Electrons leaving the n side leave fixed positive atoms behind (the dopant atoms that lost their spare electron). On the p side the filled holes leave fixed negative atoms. So near the junction the n side is positively charged and the p side negatively charged; everything further away is neutral.
+[phy20-s1.3.3] The depletion layer is the thin region either side of the junction that has been emptied of free charge carriers, because electrons and holes have combined. It is a poor conductor (high resistance), so it acts as an insulating region between the p and n sides.
+[phy20-s1.3.4] The charged layers set up an electric field across the junction that opposes any further diffusion. The layer stops growing when the field balances the diffusion. This field means a minimum voltage, the junction voltage, is needed to push carriers across.
+[phy20-s1.3.5] The depletion layer forms by diffusion and recombination, not by an applied voltage, so it exists with no battery connected.
+[phy20-s1.3.6] Diagram: a p-n junction, p region on the left and n on the right. Shade the depletion layer, put minus signs on its p side and plus signs on its n side, label the rest neutral, and show the field direction.
+[phy20-s1.3.7] Diagram: the structure of a diode, p-type joined to n-type. Label the connection to the p side the anode and the connection to the n side the cathode.
+[phy20-s1.4.b] A diode is useful because it behaves differently depending on which way round it is connected. Bias is just the word for how the supply is connected across it.
+[phy20-s1.4.0] A diode is a component that conducts well in one direction and hardly at all in the other. Its circuit symbol is a triangle with a bar at its tip. The triangle points the way conventional current flows in forward bias.
+[phy20-s1.4.1] The anode is the p side (the triangle) and the cathode is the n side (the bar).
+[phy20-s1.4.2] Forward bias: the anode is connected to the positive terminal of the supply and the cathode to the negative. The applied voltage opposes the field across the junction, so the depletion layer becomes narrower and carriers are pushed towards the junction.
+[phy20-s1.4.3] Below the junction voltage the current is almost zero. Once the applied voltage reaches the junction voltage, the depletion layer is effectively removed and carriers cross the junction freely, so the current rises very steeply for a small further rise in voltage.
+[phy20-s1.4.4] For silicon the junction voltage is typically about 0.6 to 0.7 V; for germanium it is about 0.3 V. In a question or data set, use the junction voltage the data show, which may be a little different.
+[phy20-s1.4.5] Reverse bias: the anode is connected to the negative terminal and the cathode to the positive. The applied voltage adds to the field across the junction, so the depletion layer becomes wider and practically no current flows. A tiny leakage current (microamperes or less) comes from the few minority carriers.
+[phy20-s1.4.6] So a diode allows current in one direction only and blocks it in the other. One use is to protect a circuit against a supply connected the wrong way round.
+[phy20-s1.5.b] A graph of current against voltage shows a diode's behaviour at a glance. Its shape also shows that a diode does not obey Ohm's law, and it explains why a diode needs a resistor in series.
+[phy20-s1.5.0] Forward bias: the graph is flat near zero until the junction voltage, then curves upward ever more steeply. Mark the junction voltage on the voltage axis.
+[phy20-s1.5.1] Reverse bias: almost no current flows, so the graph stays flat along the voltage axis.
+[phy20-s1.5.2] A diode does not obey Ohm's law, because its graph is not a straight line through the origin. Its resistance, V/I, is very large below the junction voltage and falls sharply above it.
+[phy20-s1.5.3] A protective resistor is put in series with a diode because above the junction voltage the diode's own resistance is tiny. A small rise in supply voltage would send a very large current that overheats and destroys the diode, and the resistor limits that current.
+[phy20-s1.5.4] Choose the resistor from R = (supply voltage − junction voltage) ÷ the largest safe current.
+[phy20-s1.5.5] If the diode is connected the wrong way round in such a circuit (reverse bias), the current is almost zero: the diode blocks it.
+[phy20-s1.5.6] Diagram: current I (mA) on the vertical axis against voltage V (V) on the horizontal axis. Forward: flat until the junction voltage, marked on the V axis, then a curve rising steeply. Reverse: a flat line along the V axis at almost zero current.
+[phy20-s1.6.b] Two calculations come from the diode: finding its resistance at a point on the graph, and choosing the protective resistor. Each uses a formula you already know, applied step by step.
+[phy20-s1.6.0] Resistance at a point is R = V/I using that point's own values, with the current converted from mA to A first. It is not the gradient of the graph.
+[phy20-s1.6.1] Sample data, forward-biased silicon diode, V (V) against I (mA): 0 → 0, 0.2 → 0, 0.4 → 0.1, 0.5 → 0.5, 0.6 → 3, 0.65 → 11, 0.70 → 38.
+[phy20-s1.6.2] At 0.5 V: R = V/I = 0.5 ÷ 0.0005 = 1000 Ω. At 0.6 V: R = 0.6 ÷ 0.003 = 200 Ω.
+[phy20-s1.6.3] At 0.70 V: R = 0.70 ÷ 0.038 = 18 Ω (to 2 significant figures).
+[phy20-s1.6.4] The resistance falls from 1000 Ω to 18 Ω, so it is not constant and the diode is not ohmic. The current starts to rise steeply at about 0.5 to 0.6 V, which is the junction voltage estimate for these data.
+[phy20-s1.6.5] Reverse bias, sample data: 0 to −5 V gives a current below 1 µA.
+[phy20-s1.6.6] Protective resistor, sample data: supply 6.0 V, diode voltage about 0.7 V when conducting, largest safe current 20 mA.
+[phy20-s1.6.7] R = (6.0 − 0.7) ÷ 0.020 = 5.3 ÷ 0.020 = 265 Ω.
+[phy20-s1.7.b] This experiment asks how the current through a diode depends on the voltage across it, in forward and in reverse bias, and whether Ohm's law is obeyed. You change the voltage in steps and measure both quantities.
+[phy20-s1.7.0] Apparatus: a d.c. supply (variable, or a fixed supply with a variable resistor to change the voltage across the diode), a silicon diode, a protective resistor in series with it, a milliammeter, a voltmeter, a switch and connecting leads. A microammeter is needed for reverse bias.
+[phy20-s1.7.1] 1. Forward bias: connect the supply, switch, protective resistor, diode and milliammeter in series, with the diode's anode on the positive side. Connect the voltmeter across the diode only.
+[phy20-s1.7.2] 2. Start at 0 V and raise the voltage in small steps (for example 0.1 V), recording V and I at each step.
+[phy20-s1.7.3] 3. Take smaller steps as the current begins to rise, because the graph is steepest there. Never let the current exceed the diode's maximum rating, which is given with the diode.
+[phy20-s1.7.4] Reverse bias: reverse the diode, replace the milliammeter with a microammeter, and remove the protective resistor, because the current is tiny and needs no limiting. Raise the voltage in steps of a volt or so up to a safe value, recording V and I.
+[phy20-s1.7.5] Move the voltmeter across the diode and the microammeter together. The reverse current is only microamperes, so a voltmeter across the diode alone would add its own small current to the ammeter's reading. Across both, the ammeter reads only the diode's current.
+[phy20-s1.7.6] Diagram (forward bias): supply, switch, protective resistor and diode in series with the anode on the positive side, a milliammeter in series, and a voltmeter across the diode only. Label each component.
+[phy20-s1.7.7] Diagram (reverse bias): the same circuit with the diode reversed, a microammeter in place of the milliammeter, no protective resistor, and the voltmeter across the diode and the microammeter together.
+[phy20-s1.8.b] Once the readings are in, you plot them, read off the junction voltage and decide whether Ohm's law is obeyed. Good precautions and an honest account of errors finish the write-up.
+[phy20-s1.8.0] Plot I (vertical) against V (horizontal): a smooth curve for forward bias, and near-zero current for reverse bias.
+[phy20-s1.8.1] Read the junction voltage from the point where the curve leaves the axis and begins to rise steeply. This is an estimate, so say how you found it.
+[phy20-s1.8.2] Calculate V/I at two points to show that the resistance is not constant.
+[phy20-s1.8.3] Conclusion: the curve is not a straight line through the origin, so the diode does not obey Ohm's law. Current is almost zero until the junction voltage and rises steeply after it; in reverse bias it is almost zero.
+[phy20-s1.8.4] Precautions: do not exceed the maximum current; check the diode's direction before switching on; read meters straight on to avoid parallax error; take extra points where the graph is steep.
+[phy20-s1.8.5] Errors: a meter zero error is systematic (it shifts every reading the same way). The limited resolution of a meter at small currents is random. At high current the diode warms and its readings drift, so keep readings brief or let them settle.
+[phy20-s1.9.b] Ohm's law holds for some conductors only. The filament bulb and the diode are the two non-ohmic conductors named on the specification, and they break the law in different ways.
+[phy20-s1.9.0] An ohmic conductor obeys Ohm's law: at constant temperature the current is directly proportional to the voltage, so its I–V graph is a straight line through the origin and V/I is constant.
+[phy20-s1.9.1] A non-ohmic conductor does not obey Ohm's law. Its I–V graph is not a straight line through the origin, so V/I, its resistance, changes.
+[phy20-s1.9.2] A filament bulb contains a thin coil of tungsten wire that the current heats white-hot. As the voltage rises, the current rises less and less steeply, so the graph curves towards the voltage axis.
+[phy20-s1.9.3] Reversing the supply gives the same shape the other way, so the graph is symmetrical about the origin. A bulb works equally well in either direction.
+[phy20-s1.9.4] Resistance at any point is V/I using that point's own values. It is not the gradient of the I–V graph. For the bulb, the resistance at higher voltage is bigger than at lower voltage.
+[phy20-s1.9.5] At low voltage the filament is nearly cold and the graph is nearly straight, so the bulb is nearly ohmic there.
+[phy20-s1.9.6] The bulb's graph is a curve through the origin that flattens, because its resistance rises with current. The diode's graph has almost no current at first and then rises steeply, because its resistance falls with voltage.
+[phy20-s1.9.7] The thermistor and the LDR are also non-ohmic. There is more on these in Transistors and semiconductors in the real world.
+[phy20-s1.10.b] Saying that the resistance changes is not an explanation. To explain the bulb's curved graph you need the chain of cause and effect, from the voltage through to the electrons.
+[phy20-s1.10.0] 1. Increasing the voltage increases the current through the filament.
+[phy20-s1.10.1] 2. The current heats the filament, so its temperature rises.
+[phy20-s1.10.2] 3. At a higher temperature the metal ions (the lattice, the regular arrangement of ions that stays in place) vibrate with larger amplitude.
+[phy20-s1.10.3] 4. The free electrons collide with the vibrating ions more often, so they move less freely: their average drift for the same field is smaller.
+[phy20-s1.10.4] 5. So the resistance rises, and the current is smaller than direct proportionality would give.
+[phy20-s1.10.5] The number of free electrons does not change much, so the rise comes from more collisions, not from fewer carriers.
+[phy20-s1.10.6] Diagram: current I (vertical) against voltage V (horizontal) for a filament bulb. Draw a curve through the origin that bends towards the voltage axis, with the matching curve in the opposite quadrant for reversed polarity.
+[phy20-s1.11.b] This experiment asks whether a filament bulb obeys Ohm's law and how its resistance changes with the voltage across it. The key is to let the filament settle at each reading, because its temperature controls its resistance.
+[phy20-s1.11.0] Apparatus: a d.c. power supply (variable, or fixed with a variable resistor), a filament bulb with its rated voltage given, an ammeter, a voltmeter, a switch and leads.
+[phy20-s1.11.1] 1. Connect the supply, switch, variable resistor (or use a variable supply), bulb and ammeter in series. Connect the voltmeter across the bulb only.
+[phy20-s1.11.2] 2. Start at 0 V and raise the voltage in steps (for example 1 V) up to the bulb's rated voltage, but not above it.
+[phy20-s1.11.3] 3. At each step wait a few seconds for the filament to reach a steady temperature, then record V and I.
+[phy20-s1.11.4] 4. Repeat the readings, or reduce the voltage again and compare, to check that they are consistent.
+[phy20-s1.11.5] Optional extension: reverse the connections to the bulb and repeat, to show that the I–V graph is symmetrical.
+[phy20-s1.11.6] Diagram: supply, switch, variable resistor (or variable supply) and bulb in series, with an ammeter in series and a voltmeter across the bulb only. Label each component.
+[phy20-s1.12.b] The graph and a table of V/I values turn the readings into evidence. Your conclusion must use that evidence and the temperature explanation.
+[phy20-s1.12.0] Plot I (vertical) against V (horizontal) and draw a smooth curve. It is not a straight line, so Ohm's law is not obeyed.
+[phy20-s1.12.1] Calculate R = V/I at each point, using a table. R increases as V increases.
+[phy20-s1.12.2] Conclusion: the bulb is non-ohmic because the filament's temperature rises with the current, which raises its resistance. Quote the resistance at a low voltage and at a high voltage from the table.
+[phy20-s1.12.3] Safety: do not exceed the rated voltage; the glass and filament get hot, so avoid touching the bulb after use; check the meter polarity and ranges.
+[phy20-s1.12.4] Random errors: reading the meters, and small fluctuations in the supply. Systematic errors: a meter zero error, and the voltmeter taking a little current.
+[phy20-s1.12.5] Improvements: repeat each reading, use digital meters, and allow longer for the filament to settle.
+[phy20-s1.13.b] The bulb's resistance is found at each reading from V/I, and the values show how it climbs. Work with the current in amperes.
+[phy20-s1.13.0] Sample data, filament bulb, V (V) against I (mA): 1 → 30, 2 → 55, 3 → 76, 4 → 94, 5 → 110, 6 → 124.
+[phy20-s1.13.1] At 2 V: R = V/I = 2 ÷ 0.055 = 36 Ω.
+[phy20-s1.13.2] At 6 V: R = 6 ÷ 0.124 = 48 Ω.
+[phy20-s1.13.3] All six resistances are 33 Ω, 36 Ω, 39 Ω, 43 Ω, 45 Ω and 48 Ω. The resistance rises with voltage, so the bulb is not ohmic.
+[phy20-s1.13.4] The ratio I ÷ V falls from 30 to 21 mA per volt, so the graph bends towards the voltage axis.
+[phy20-s1.14.b] Secondary data are readings that someone else collected. You analyse them rather than describe how they were taken, and the same steps work for a diode or a bulb.
+[phy20-s1.14.0] Check the units (mA or A, V), the range and the number of points. Do not describe how the data were collected, because you did not collect them.
+[phy20-s1.14.1] Plot I against V, or read the graph supplied. State whether the points lie on a straight line through the origin; if not, say the component is non-ohmic.
+[phy20-s1.14.2] Calculate V/I at several points in a table, converting mA to A first, and say whether it is constant, rises or falls.
+[phy20-s1.14.3] For a diode: find the junction voltage (where the current begins to rise steeply), state the current in reverse bias, and compare the forward resistance below and above the junction voltage.
+[phy20-s1.14.4] For a bulb: describe how R changes with V and explain it with the sequence of temperature, lattice vibration and collisions.
+[phy20-s1.14.5] Write a conclusion that names the component, gives the evidence (two values from the table or graph) and states the reason.
+
+CANDIDATES phy19-s3: 3. Series and parallel circuits
+[phy19-s3.0.b] In a series circuit the components are lined up one after another, so the charge has only one route to follow. That single route fixes how current and p.d. behave.
+[phy19-s3.0.0] In a series circuit the components are connected one after another in a single path, so there is only one route for the charge.
+[phy19-s3.0.1] The current is the same at every point: I = I₁ = I₂ = I₃.
+[phy19-s3.0.2] The p.d. across the source is shared among the components: V = V₁ + V₂ + V₃. A larger resistance gets a larger share of the p.d., because V = IR with the same I.
+[phy19-s3.0.3] The total (effective) resistance is the sum: R = R₁ + R₂ + R₃ + … It is bigger than the biggest single resistance. For n equal resistors of R each, it is nR.
+[phy19-s3.0.4] If one component fails or the switch opens, the single path is broken and the current is zero everywhere.
+[phy19-s3.0.5] Diagram: a cell with three resistors R₁, R₂, R₃ in a single loop, an ammeter in the loop and a voltmeter across each resistor and across the cell.
+[phy19-s3.1.b] In a parallel circuit the charge has a choice of routes. Each route sees the same push from the source, and the current divides between them.
+[phy19-s3.1.0] In a parallel circuit the components are connected on separate branches between the same two points, so charge has more than one route.
+[phy19-s3.1.1] The p.d. across each branch is the same, and equal to the p.d. across the source: V = V₁ = V₂ = V₃.
+[phy19-s3.1.2] The current from the source divides between the branches, and the branch currents add up: I = I₁ + I₂ + I₃. The branch with the smaller resistance carries the larger current, because I = V/R with the same V.
+[phy19-s3.1.3] The total (effective) resistance is given by 1/R = 1/R₁ + 1/R₂ + 1/R₃ + … It is smaller than the smallest single resistance. For n equal resistors of R each, it is R/n.
+[phy19-s3.1.4] Adding another resistor in parallel lowers the total resistance, because the charge has one more route, and so raises the total current.
+[phy19-s3.1.5] For two resistors only: R = R₁R₂/(R₁ + R₂), or product over sum. This does not work for three or more resistors.
+[phy19-s3.1.6] If one branch is broken, the other branches still work, because each has the full p.d. across it.
+[phy19-s3.1.7] Diagram: a cell with three resistors on three branches between the same two junctions, an ammeter in the main wire, an ammeter in each branch and one voltmeter across a branch.
+[phy19-s3.2.b] The rules for series and parallel circuits are not extra facts to memorise. They follow from two ideas: charge is not created or destroyed, and energy is conserved.
+[phy19-s3.2.0] Conservation of charge: charge is not made or destroyed. At a junction the total current flowing in equals the total current flowing out, so I = I₁ + I₂ in a parallel circuit.
+[phy19-s3.2.1] Conservation of energy: each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s) as it goes round a complete loop. Around a series circuit the p.d.s add up to the emf: V = V₁ + V₂ + V₃.
+[phy19-s3.2.2] Together these give the rules: charge gives the same current in series and currents that add in parallel. Energy gives p.d.s that add in series and the same p.d. across parallel branches.
+[phy19-s3.2.3] Each coulomb passes through only one branch, so it gives up the same energy whichever branch it takes. This is why the p.d. across every branch is the same.
+[phy19-s3.3.b] To derive the formula, start from the two conservation ideas and the definition V = IR. The steps give R = R₁ + R₂.
+[phy19-s3.3.0] 1. Draw two resistors R₁ and R₂ in series across a supply. Label the p.d.s V₁ and V₂ and the total p.d. V.
+[phy19-s3.3.1] 2. The same current I passes through both, because charge is conserved. The total p.d. is the sum of the p.d.s across the resistors, because energy is conserved: V = V₁ + V₂.
+[phy19-s3.3.2] 3. Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination of effective resistance R, V = IR.
+[phy19-s3.3.3] 4. Substitute: IR = IR₁ + IR₂.
+[phy19-s3.3.4] 5. Divide by I: R = R₁ + R₂. For three resistors, R = R₁ + R₂ + R₃.
+[phy19-s3.3.5] Layout of a derivation answer: a labelled diagram, the current or p.d. relationship, the substitution with V = IR, then the final formula.
+[phy19-s3.4.b] The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+[phy19-s3.4.0] 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+[phy19-s3.4.1] 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+[phy19-s3.4.2] 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+[phy19-s3.4.3] 4. Substitute: V/R = V/R₁ + V/R₂.
+[phy19-s3.4.4] 5. Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.
+[phy19-s3.5.b] Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+[phy19-s3.5.0] Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+[phy19-s3.5.1] Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+[phy19-s3.5.2] Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+[phy19-s3.5.3] Convert kΩ to Ω before adding.
+[phy19-s3.5.4] Worked example (sample data), 5 Ω and 20 Ω. Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω (or 5 × 20/25 = 4.0 Ω).
+[phy19-s3.5.5] With 10 V across the parallel pair, I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 10/2.5 = 4.0 Ω agrees.
+[phy19-s3.5.6] Three in parallel: 4 Ω, 6 Ω and 12 Ω give 1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω, smaller than 4 Ω.
+[phy19-s3.5.7] A very large resistance in parallel with a small one has almost no effect: a 20 000 Ω voltmeter in parallel with a 2.5 Ω coil gives 2.5 Ω (2 s.f.).
+[phy19-s3.6.b] Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.
+[phy19-s3.6.0] Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.
+[phy19-s3.6.1] Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.
+[phy19-s3.6.2] Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.
+[phy19-s3.6.3] Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.
+[phy19-s3.7.b] A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+[phy19-s3.7.0] 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+[phy19-s3.7.1] 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+[phy19-s3.7.2] The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+[phy19-s3.7.3] Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.
+[phy19-s3.7.4] Total R = 5 + 4.0 = 9.0 Ω, so I = 18/9.0 = 2.0 A. P.d. across the series 5 Ω: 2.0 × 5 = 10 V. P.d. across the pair: 2.0 × 4.0 = 8.0 V. Check: 10 + 8 = 18 V.
+[phy19-s3.7.5] Branch currents: 8.0/20 = 0.40 A and 8.0/5 = 1.6 A. Check: 0.40 + 1.6 = 2.0 A.
+[phy19-s3.7.6] Diagram: a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the total current I, the branch currents and the p.d. across the pair.
+[phy19-s3.8.b] Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+[phy19-s3.8.0] Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+[phy19-s3.8.1] Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+[phy19-s3.8.2] The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+[phy19-s3.8.3] Opening a switch in a series path stops the current in every component.
+[phy19-s3.8.4] For identical bulbs, the bulb carrying more current is brighter. In one bulb in series with two identical bulbs in parallel, the single bulb carries the full current and the other two carry half each. The single bulb is brightest, and the pair are equal and dimmer.
+[phy19-s3.8.5] Removing one identical bulb from a series string puts them all out. Removing one from a parallel arrangement leaves the others at the same brightness.
+[phy19-s3.8.6] Household appliances are wired in parallel because each gets the full supply p.d. and can be switched on and off independently.
+[phy19-s3.8.7] Adding more appliances in parallel increases the total current from the supply, because the total resistance falls.
+[phy19-s3.9.b] The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+[phy19-s3.9.0] Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+[phy19-s3.9.1] Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+[phy19-s3.9.2] Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+[phy19-s3.9.3] Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.
+[phy19-s3.9.4] Diagram: two circuits side by side, (a) two resistors in series and (b) two resistors in parallel, each connected to an ohmmeter (or a supply with an ammeter in series and a voltmeter across the combination). Label every part.
+[phy19-s3.10.b] There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.
+[phy19-s3.10.0] Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.
+[phy19-s3.10.1] Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.
+[phy19-s3.10.2] In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.
+[phy19-s3.10.3] Analysis: calculate the predicted R from the formula and compare it with the measured value. Agreement within the resistors' tolerance (a few per cent) verifies the formulae.
+[phy19-s3.10.4] A graph of measured R against predicted R is a straight line of gradient 1 through the origin.
+[phy19-s3.10.5] Safety: use a low voltage and don't exceed the resistors' current rating, because the resistors may become warm.
+[phy19-s3.10.6] Errors: resistor tolerance (so measure each one first); contact resistance at clips and joints; the ohmmeter's zero error and range; heating of resistors if the current is large; and parallax when reading meters.
+[phy19-s3.11.b] With secondary data you work out what the formula predicts and see how far the measured totals are from it.
+[phy19-s3.11.0] Given a table of individual resistances and measured totals for series and parallel arrangements, calculate each predicted total. Then find the difference between measured and predicted values as a percentage.
+[phy19-s3.11.1] Worked example (sample data): resistors of 10 Ω and 22 Ω, measured separately as 9.9 Ω and 22.1 Ω. Predicted series: 32.0 Ω. Measured: 31.8 Ω, a difference of 0.6%.
+[phy19-s3.11.2] Predicted parallel: 10 × 22/32 = 6.9 Ω (6.875). Measured: 6.8 Ω, a difference of 1.1%. Both are inside a few per cent. Using the separately measured values the predictions are 32.0 Ω and 6.84 Ω.
+[phy19-s3.11.3] Conclusion: if the differences lie within the quoted tolerance, the data support the formulae. A systematic difference (always bigger or always smaller) suggests contact resistance or meter error.
+[phy19-s3.11.4] Evaluate: how many arrangements there were, how the resistors were measured, whether the tolerance is stated, and the precision of the meter.
+
+CANDIDATES phy19-s2: 2. Ohm's law, resistivity and temperature
+[phy19-s2.0.b] Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+[phy19-s2.0.0] Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+[phy19-s2.0.1] The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+[phy19-s2.0.2] In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+[phy19-s2.0.3] A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.
+[phy19-s2.0.4] A variable resistor (rheostat) changes the current by changing the length of wire the current passes through, because a longer length gives a larger resistance.
+[phy19-s2.0.5] The resistance of connecting wires is ignored in circuit diagrams.
+[phy19-s2.0.6] R = V/I is the definition of resistance and applies to any component. It does not mean R is constant. Whether R is constant is what Ohm's law is about.
+[phy19-s2.1.b] For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+[phy19-s2.1.0] Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+[phy19-s2.1.1] Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+[phy19-s2.1.2] An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+[phy19-s2.1.3] A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+[phy19-s2.1.4] Temperature must be constant because a conductor heats up as current passes, and a metal's resistance rises when it is hotter. A large current can make a metal look non-ohmic, so keep the current small and switch off between readings.
+[phy19-s2.2.b] A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+[phy19-s2.2.0] On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+[phy19-s2.2.1] A graph of V against I has gradient R instead, so say which axes you are using.
+[phy19-s2.2.2] Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+[phy19-s2.2.3] Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+[phy19-s2.2.4] Worked example (sample data): a lamp has 6.0 V across it and a current of 0.30 A. R = V/I = 6.0/0.30 = 20 Ω.
+[phy19-s2.2.5] Diagram: a graph of I (A) against V (V) with a straight line through the origin labelled ohmic, gradient = 1/R, and a second, steeper line labelled smaller R.
+[phy19-s2.3.b] The aim is to test whether the current through a resistor is directly proportional to the p.d. across it at constant temperature. Set up the circuit first and decide what you will change and what you will keep the same.
+[phy19-s2.3.0] Question: is the current through a resistor directly proportional to the p.d. across it, at constant temperature?
+[phy19-s2.3.1] Apparatus: a variable d.c. power supply (or a battery with a variable resistor in series), a fixed resistor of known approximate size, an ammeter, a voltmeter, a switch and connecting leads.
+[phy19-s2.3.2] Circuit: the resistor, ammeter, switch and supply in series, with the voltmeter across the resistor only. The voltmeter goes across so that it reads the p.d. between the resistor's two ends.
+[phy19-s2.3.3] Independent variable: the p.d. V across the resistor, changed with the supply or the variable resistor. Dependent variable: the current I.
+[phy19-s2.3.4] Controlled variables: the resistor itself and its temperature.
+[phy19-s2.3.5] Diagram: supply, switch, ammeter and resistor in series, with a voltmeter across the resistor and a variable resistor (rheostat) in series. Label every part and mark the + terminal.
+[phy19-s2.4.b] The readings are taken in equal steps and plotted. The shape of the graph is the evidence for the conclusion.
+[phy19-s2.4.0] 1. Switch on and set a small p.d. 2. Read V and I. 3. Increase V in equal steps, for example 1.0 V to 6.0 V, and record at least six pairs. 4. Switch off between readings so the resistor stays cool.
+[phy19-s2.4.1] Repeat the readings with the p.d. decreasing and average them if time allows.
+[phy19-s2.4.2] Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line. A straight line through the origin shows I ∝ V, which verifies Ohm's law for this resistor.
+[phy19-s2.4.3] The gradient is 1/R, so R = 1/gradient. Compare this with the value on the resistor or with an ohmmeter reading.
+[phy19-s2.4.4] Safety: use a low voltage, don't exceed the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm.
+[phy19-s2.4.5] Errors: the resistor heats and its resistance changes; meter zero errors (check with the circuit off); parallax (reading the meter at an angle); poor connections; and the resistor's stated value is only approximate (a few per cent tolerance).
+[phy19-s2.4.6] The voltmeter takes a very small current, so the ammeter reading is very slightly more than the current in the resistor.
+[phy19-s2.5.b] Secondary data are readings collected by someone else. You judge them by working out whether V/I stays constant.
+[phy19-s2.5.0] Check the units and the claimed temperature before using the data, because Ohm's law only holds at constant temperature.
+[phy19-s2.5.1] For each row work out V/I. If it is constant, within the scatter, the conductor is ohmic. Alternatively plot I against V and see whether the points lie on a straight line through the origin, then find the gradient.
+[phy19-s2.5.2] Worked example (sample data): V = 1.0, 2.0, 3.0, 4.0, 5.0, 6.0 V and I = 21, 43, 64, 85, 107, 128 mA give V/I = 47.6, 46.5, 46.9, 47.1, 46.7, 46.9 Ω. All are about 47 Ω, so the resistor is ohmic.
+[phy19-s2.5.3] From the graph, the gradient is 128 mA/6.0 V = 0.0213 A V⁻¹, so R = 1/0.0213 = 47 Ω.
+[phy19-s2.5.4] Conclusion: state R with its unit and say the data support I ∝ V at constant temperature. If V/I changes steadily with V, the conductor is not ohmic.
+[phy19-s2.5.5] Evaluate the data: how many points there are, how much scatter, whether the temperature is stated, and the precision of the meters.
+[phy19-s2.6.b] Two wires of the same metal can have very different resistances. Resistance depends on the size and shape of the piece, and resistivity is the property of the material itself.
+[phy19-s2.6.0] The resistance of a conductor depends on its material, its length and its cross-sectional area (and its temperature).
+[phy19-s2.6.1] For a given material and temperature, R is directly proportional to the length l (R ∝ l) and inversely proportional to the cross-sectional area A (R ∝ 1/A).
+[phy19-s2.6.2] Resistivity ρ is the constant of proportionality that depends only on the material at a given temperature: R = ρl/A, so ρ = RA/l. R is in ohms (Ω), l in metres (m), A in square metres (m²) and ρ in ohm metres (Ω m).
+[phy19-s2.6.3] Resistance describes a particular piece of wire, and it changes with length and area. Resistivity describes the material and does not change with size or shape. A short thick copper wire and a long thin copper wire have the same resistivity but different resistances.
+[phy19-s2.6.4] A good conductor has a low resistivity, and an insulator has a very high resistivity.
+[phy19-s2.6.5] A rheostat works on R ∝ l: sliding the contact changes the length of wire in the circuit.
+[phy19-s2.7.b] Because area depends on the radius squared, a small change in the diameter makes a big change in resistance. Take care with the area and its units.
+[phy19-s2.7.0] Area of a round wire: A = πr² = πd²/4, with the radius r or diameter d in metres. 1 mm² = 10⁻⁶ m² and 1 mm = 10⁻³ m.
+[phy19-s2.7.1] A thin wire's diameter is measured with a micrometer screw gauge or digital callipers, and its length with a metre stick, with the wire taut and no kinks.
+[phy19-s2.7.2] Doubling the length doubles R. Doubling the diameter makes the area four times as big, so R falls to one quarter. Tripling the diameter makes R one ninth. For combined changes, multiply the factors.
+[phy19-s2.7.3] Method: find A in m², write R = ρl/A, substitute, calculate and give the unit. To find ρ, l or A, rearrange the formula.
+[phy19-s2.7.4] Worked example (sample data): nichrome wire of length 3.0 m and diameter 0.50 mm, ρ = 1.1 × 10⁻⁶ Ω m. r = 0.25 × 10⁻³ m, so A = π(0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m².
+[phy19-s2.7.5] Then R = ρl/A = 1.1 × 10⁻⁶ × 3.0/1.96 × 10⁻⁷ = 17 Ω (2 s.f.).
+[phy19-s2.7.6] Worked example (sample data): copper wire of length 10 m and area 1.5 mm² (1.5 × 10⁻⁶ m²), ρ = 1.7 × 10⁻⁸ Ω m. R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 0.11 Ω.
+[phy19-s2.8.b] Different materials have very different resistivities, and engineers choose a material and shape to suit the job.
+[phy19-s2.8.0] At about room temperature, copper has a resistivity of about 1.7 × 10⁻⁸ Ω m and nichrome about 1.1 × 10⁻⁶ Ω m.
+[phy19-s2.8.1] Nichrome is used for heating elements because its resistivity is high, so a wire of reasonable length has a large resistance.
+[phy19-s2.8.2] To make a large resistance from a metal, use a long, thin wire of high-resistivity material.
+[phy19-s2.8.3] To carry current with little loss, use a short, thick wire of low-resistivity material.
+[phy19-s2.9.b] A metal wire's resistance is not fixed: it changes as the wire warms. This is why Ohm's law needs a constant temperature.
+[phy19-s2.9.0] The resistance of a metallic conductor increases as its temperature increases.
+[phy19-s2.9.1] Reason: at a higher temperature the positive ions vibrate with larger amplitude, so the free electrons collide with them more often. The flow of electrons is hindered more, and the resistance rises. The number of free electrons does not change much with temperature.
+[phy19-s2.9.2] Graph of R (y-axis, Ω) against temperature θ (x-axis, °C): a straight line, over a modest range, with a positive gradient. It does not pass through the origin, and the intercept on the R axis is the resistance at 0 °C.
+[phy19-s2.9.3] R increases linearly with θ but is not directly proportional to θ in °C.
+[phy19-s2.9.4] The gradient is the rate of change of resistance with temperature, in Ω °C⁻¹ (equal to Ω K⁻¹, because a change of 1 °C equals a change of 1 K).
+[phy19-s2.9.5] Using the graph: read R for a chosen temperature, or the temperature for a chosen R. Read R at 0 °C from the intercept. Extend the line only a little beyond the data and say it is an estimate.
+[phy19-s2.9.6] For a thermistor (a semiconductor) the resistance falls as the temperature rises, the opposite of a metal.
+[phy19-s2.9.7] Diagram: a graph of R (Ω) against θ (°C), a straight line sloping up from a positive intercept on the R axis, with a triangle on the line marking the gradient ΔR/Δθ.
+[phy19-s2.10.b] The aim is to find how the resistance of a metal conductor changes with temperature. A water bath lets you change the temperature slowly and measure it with a thermometer.
+[phy19-s2.10.0] Question: how does the resistance of a metallic conductor change as its temperature changes?
+[phy19-s2.10.1] Apparatus: a coil of insulated metal wire (for example copper) that can be put in a liquid, a beaker of water (or oil above 100 °C), a thermometer, a heat source with a heatproof mat, a stirrer, an ohmmeter (or multimeter on resistance) and ice for a 0 °C reading.
+[phy19-s2.10.2] Independent variable: the temperature θ, set by the bath. Dependent variable: the resistance R.
+[phy19-s2.10.3] Controlled variables: the wire (its length, area and material) and the same ohmmeter and range.
+[phy19-s2.10.4] An alternative way to measure R is an ammeter and voltmeter with R = V/I, using a small current to avoid heating the coil. The ohmmeter is simpler.
+[phy19-s2.10.5] Diagram: a beaker of water on a heat source, with a wire coil and a thermometer both in the water, a stirrer, and the coil's two ends connected by leads to an ohmmeter outside. Label wire coil, ohmmeter, thermometer, water and heat source.
+[phy19-s2.11.b] The readings run from 0 °C upwards, and each one needs the coil and the water at the same temperature.
+[phy19-s2.11.0] 1. Connect the coil to the ohmmeter and put the coil and thermometer in the water. 2. Read the resistance and the temperature starting at 0 °C, using ice and water.
+[phy19-s2.11.1] 3. Heat the bath slowly, stirring, and read R at intervals of about 10 °C up to 80 °C or so. Wait a minute at each reading so the coil and water are at the same temperature. 4. Record θ (°C) and R (Ω) in a table.
+[phy19-s2.11.2] Plot R (y-axis, Ω) against θ (x-axis, °C) and draw a straight line of best fit. Conclusion: the resistance of a metallic conductor increases, linearly over this range, with temperature. The gradient is the rate of change of resistance with temperature.
+[phy19-s2.11.3] Safety: hot water and a hot plate can burn, so use tongs or a clamp, wear goggles and keep leads clear of the heat source. Insulate the coil so no current passes through the water, use a low voltage, and stir gently.
+[phy19-s2.11.4] Errors: coil and thermometer not at the same temperature (so stir and wait); heat from the current; poor contact in leads and clips; parallax on the thermometer; the resistance of the leads, a systematic error that adds a constant; and the ohmmeter's zero error.
+[phy19-s2.12.b] With a table of readings you plot the graph, find the gradient and read values from the line.
+[phy19-s2.12.0] Given a table of θ and R, plot R against θ, draw the best-fit line and decide whether the relationship is a straight line.
+[phy19-s2.12.1] Find the gradient from two points far apart on the line, not from table points that are off the line. Give it in Ω °C⁻¹.
+[phy19-s2.12.2] Worked example (sample data): θ = 0, 20, 40, 60, 80 °C and R = 10.0, 10.8, 11.6, 12.4, 13.2 Ω. Gradient = (13.2 − 10.0)/(80 − 0) = 0.040 Ω °C⁻¹, and the intercept is 10.0 Ω.
+[phy19-s2.12.3] From that line, R at 50 °C is 12.0 Ω, and R = 11.2 Ω at 30 °C.
+[phy19-s2.12.4] Second example (sample data): θ = 10, 30, 50, 70, 90 °C and R = 4.40, 4.72, 5.04, 5.36, 5.68 Ω. Gradient = (5.68 − 4.40)/80 = 0.016 Ω °C⁻¹.
+[phy19-s2.12.5] Then R at 0 °C = 4.40 − 10 × 0.016 = 4.24 Ω, by the intercept, and R at 40 °C = 4.88 Ω, by interpolation.
+[phy19-s2.12.6] Evaluate: the range of temperatures, the number of readings, the scatter about the line and the units. If the data show a curve, say that the straight-line description holds only over a limited range.

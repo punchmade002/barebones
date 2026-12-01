@@ -1,0 +1,570 @@
+TARGET phy8-s2: 2. Measuring g: four models
+[phy8-s2.0.b] The acceleration due to gravity, g, can be found in four different ways. Each way is a mathematical model, and checking that the model works is called verifying it.
+[phy8-s2.0.0] A mathematical model of g is a formula that gives g in terms of quantities that can be measured.
+[phy8-s2.0.1] Verifying a model means measuring those quantities and showing they follow the predicted relationship (a straight-line graph through the origin). The value of g found must also agree with the accepted 9.8 m s⁻² within the uncertainty.
+[phy8-s2.0.2] The course requires at least one model verified with primary data (data the student measures) and all four analysed with secondary data (data collected by someone else, given as a table or graph).
+[phy8-s2.0.3] The three models for all students are free fall, g = 2s/t², the gravitational field, g = GM/r², and the pressure of a fluid, g = P/(hρ). The fourth model, the pendulum, is Higher Level only and has its own block below.
+[phy8-s2.0.4] Method for any model: 1. Write the model. 2. Rearrange it into the form y = mx (or y = mx + c) so the graph is a straight line. 3. List the measurements. 4. Tabulate and plot y against x.
+[phy8-s2.0.5] Method for any model, continued: 5. Find the gradient. 6. Calculate g from the gradient. 7. Compare with 9.8 m s⁻². 8. State the sources of error and one improvement.
+[phy8-s2.1.b] Once the data is in, a few checks show how well the model fits and why a graph is better than a single value.
+[phy8-s2.1.0] Percentage difference = |g measured − 9.8| ÷ 9.8 × 100. A small difference, points scattered about the line and an intercept close to zero support the model. A large difference or an intercept far from zero suggests a systematic error (one that shifts every reading the same way).
+[phy8-s2.1.1] Unit check: every model reduces to m s⁻². For 2s/t² it is m ÷ s². For GM/r² it is (N m² kg⁻²) × kg ÷ m² = N kg⁻¹ = m s⁻².
+[phy8-s2.1.2] Unit check for the pressure model: for P/(hρ) it is Pa ÷ (m × kg m⁻³) = (kg m⁻¹ s⁻²) ÷ (kg m⁻²) = m s⁻².
+[phy8-s2.1.3] A graph is better than a single value because it uses all the data, averages out random errors, shows whether the relationship is linear, and reveals a systematic error through the intercept. The value of g comes from the gradient.
+[phy8-s2.1.4] Each model has assumptions, and a model is only as good as its assumptions hold. They are given with each model below.
+[phy8-s2.2.b] If you release an object from rest and time its fall over a measured distance, you can find g. The graph has to be chosen so that it comes out as a straight line.
+[phy8-s2.2.0] An object released from rest falls with constant acceleration g if air resistance is ignored. From s = ut + ½at² with u = 0 and a = g, s = ½gt², so g = 2s/t².
+[phy8-s2.2.1] Graph: s (y-axis, m) against t² (x-axis, s²) is a straight line through the origin with gradient g/2. So g = 2 × gradient.
+[phy8-s2.2.2] A graph of s against t is a curve (a parabola), so it cannot be used directly to check the model.
+[phy8-s2.2.3] Variables: the independent variable (the one you change) is the distance fallen s. The dependent variable (the one you measure) is the time t.
+[phy8-s2.2.4] Controlled variables are the object (the same ball), the release method, the starting position (release from rest) and the timing set-up.
+[phy8-s2.2.5] Assumptions: the acceleration is constant (g the same over the fall), the object starts from rest, air resistance is negligible and the timing is accurate.
+[phy8-s2.3.b] The aim is to time a ball falling through different distances accurately enough to test g = 2s/t². The fall lasts only a fraction of a second, so the timing method is what matters.
+[phy8-s2.3.0] Apparatus: a small, dense, smooth ball (a steel ball bearing); an electromagnet (or a release clamp) at the top to hold and release the ball; an electronic timer (or data logger).
+[phy8-s2.3.1] Apparatus, continued: a trapdoor or pressure plate at the bottom; a metre stick; a retort stand and clamp; a soft landing pad or tray.
+[phy8-s2.3.2] How the timer works: cutting the current to the electromagnet releases the ball and starts the timer. The ball landing on the trapdoor (or pressure plate) opens or closes a switch and stops the timer.
+[phy8-s2.3.3] Alternatives: a light gate just below the release point and another above the plate; a motion sensor above the ball; or video of the fall analysed frame by frame.
+[phy8-s2.3.4] Another alternative: a card (or a 'picket fence' of equally spaced bars) falling through a light gate with a data logger, where the gradient of a speed against time graph is g.
+[phy8-s2.4.b] The procedure is a set of timed drops from different heights, repeated and recorded in a table, with a safe set-up.
+[phy8-s2.4.0] Method: 1. Set up the apparatus and measure s from the bottom of the ball to the plate with the metre stick. 2. Release the ball from rest by switching off the electromagnet and record the time t.
+[phy8-s2.4.1] 3. Repeat at least three times for the same s and take the average t (or the smallest value, as both ways of improving accuracy are accepted). 4. Change s in steps, at least six values, for example 0.30 m to 1.30 m. 5. Calculate t² for each s.
+[phy8-s2.4.2] Table headings: s (m); t (s), repeated values; average t (s); t² (s²); 2s/t² (m s⁻²).
+[phy8-s2.4.3] Safety: keep feet clear of the landing area, catch the ball in a tray or pad, and secure the stand so it doesn't tip.
+[phy8-s2.4.4] Diagram: retort stand with the electromagnet and ball at the top connected to the timer; the metre stick alongside; s marked from the bottom of the ball to the top of the trapdoor (or plate); the trapdoor connected back to the timer; the landing pad.
+[phy8-s2.5.b] Once the times are in, the graph gives g. The size of the error and its pattern tell you how well the model fits and where the experiment falls short.
+[phy8-s2.5.0] Results: plot s (y-axis) against t² (x-axis) and draw a line of best fit through the origin. Gradient = Δs/Δ(t²) = g/2, so g = 2 × gradient. Compare with 9.8 m s⁻².
+[phy8-s2.5.1] Worked (sample data): s = 0.30 to 1.30 m and t² = 0.0610 to 0.2652 s². Gradient = (1.30 − 0.30) ÷ (0.2652 − 0.0610) = 1.00 ÷ 0.2042 = 4.90 m s⁻². So g = 2 × 4.90 = 9.8 m s⁻², a percentage difference of about 0.1%.
+[phy8-s2.5.2] Single-row check: s = 0.70 m and t = 0.378 s give g = 2 × 0.70 ÷ 0.378² = 9.80 m s⁻².
+[phy8-s2.5.3] The object is small, dense and smooth to reduce the effect of air resistance, so its acceleration is closer to g. This reduces air resistance but doesn't remove it.
+[phy8-s2.5.4] Delay in the electromagnet releasing the ball (residual magnetism) or in the trapdoor opening makes t too long. A small piece of paper between the ball and the magnet helps. Read the metre stick without parallax (the apparent shift when you view a scale from an angle).
+[phy8-s2.6.b] Better timing, a sensible range of distances and repeats cut the errors, and secondary data is analysed the same way.
+[phy8-s2.6.0] Use an electronic timer, not a stopwatch, because human reaction time is about 0.2 s, comparable to the fall time of about 0.25 to 0.52 s for s = 0.3 m to 1.3 m.
+[phy8-s2.6.1] Keep s to a few metres at most, since larger distances are hard to measure and align with the plate.
+[phy8-s2.6.2] Repeating and averaging reduces random errors. It doesn't reduce systematic errors such as a timer delay or a mis-measured s.
+[phy8-s2.6.3] Secondary data: a table of s and t is analysed the same way: calculate t², plot, find the gradient, calculate g, find the percentage difference and comment on scatter and intercept.
+[phy8-s2.6.4] A line that cuts the s-axis at a positive or negative value shows a systematic error, such as a wrong zero for s or a constant timing delay.
+[phy8-s2.7.b] The field model gives g from the mass and radius of a body. It can be tested against a direct measurement and against tables of data, but not by changing the height in a school laboratory.
+[phy8-s2.7.0] Model: at a distance r from the centre of a body of mass M, g = GM/r². At the Earth's surface r = R, the radius of the Earth, so g = GM/R². G = 6.67 × 10⁻¹¹ N m² kg⁻².
+[phy8-s2.7.1] Primary-data check at one place: measure g directly (by free fall), calculate GM/R² from published values of G, M and R, and compare the two (percentage difference).
+[phy8-s2.7.2] Steps: 1. Measure g by one of the other experiments. 2. Look up M and R for the Earth and convert to kg and m.
+[phy8-s2.7.3] 3. Calculate GM/R² = 9.81 m s⁻² (with R = 6.371 × 10⁶ m). 4. Compare the two values and comment on the agreement and the data sources.
+[phy8-s2.7.4] The distance dependence cannot be tested in a school laboratory. Raising the apparatus by 100 m changes g by only about 0.003%, far below the uncertainty of the measurement. Use secondary data for the r-dependence instead.
+[phy8-s2.7.5] Assumptions: a spherical body, mass concentrated at the centre, r measured from the centre, other bodies ignored and rotation ignored.
+[phy8-s2.7.6] Errors: the published values of G and M are uncertain. G is hard to measure, so the product GM is known more precisely than either value. Measuring r from the surface instead of the centre gives a wrong result.
+[phy8-s2.8.b] With a table of g at several distances from the Earth's centre, you can check the inverse square law and even find the Earth's mass.
+[phy8-s2.8.0] Plot g (y-axis, m s⁻²) against 1/r² (x-axis, m⁻²). A straight line through the origin shows g ∝ 1/r². The gradient is GM, so M = gradient ÷ G. Compare with the accepted mass of the Earth.
+[phy8-s2.8.1] Worked (sample data): r (×10⁶ m) = 6.4, 7.4, 8.4, 10.4, 12.4 and g (m s⁻²) = 9.72, 7.27, 5.64, 3.68, 2.59. Then 1/r² (×10⁻¹⁴ m⁻²) = 2.441, 1.826, 1.417, 0.925, 0.650.
+[phy8-s2.8.2] Gradient = (9.72 − 2.59) ÷ ((2.441 − 0.650) × 10⁻¹⁴) = 3.98 × 10¹⁴ m³ s⁻², which is GM.
+[phy8-s2.8.3] So M = 3.98 × 10¹⁴ ÷ 6.67 × 10⁻¹¹ = 5.97 × 10²⁴ kg, matching the accepted mass of the Earth. The straight line through the origin verifies g ∝ 1/r².
+[phy8-s2.8.4] For different bodies: with the mass and radius given, calculate GM/R² for each and compare with the g quoted, for example in a table of several planets or moons. Say whether the model fits the data.
+[phy8-s2.8.5] Diagram: graph of g (y-axis, m s⁻²) against 1/r² (x-axis, m⁻²), a straight line through the origin with the gradient labelled GM.
+[phy8-s2.9.b] The pressure at depth in a liquid depends on g, so measuring pressure at different depths gives g. This model needs the density of the liquid.
+[phy8-s2.9.0] Model: the pressure at depth h in a fluid of density ρ is P = hρg, so g = P/(hρ). P is the pressure due to the fluid (gauge pressure) in Pa, h is the depth in m and ρ is the density in kg m⁻³.
+[phy8-s2.9.1] Graph: P (y-axis, Pa) against h (x-axis, m) is a straight line through the origin with gradient ρg. So g = gradient ÷ ρ.
+[phy8-s2.9.2] Variables: the independent variable is the depth h and the dependent variable is the pressure P. The liquid and its density, the temperature and the sensor are controlled.
+[phy8-s2.9.3] Apparatus: a tall transparent cylinder (or tank) of water; a pressure sensor (a gauge, or a data logger probe with a tube); a metre stick or ruler; a tray to catch spills. The density of water, about 1.0 × 10³ kg m⁻³, is taken from a table or the question.
+[phy8-s2.9.4] Method: 1. Fill the cylinder with water. 2. With the probe in the air, zero the sensor (or note the atmospheric reading). 3. Lower the probe to depth h, measured from the surface to the sensing opening. 4. Wait for a steady reading and record P.
+[phy8-s2.10.b] The last method steps, the difference between gauge and absolute pressure, and a diagram complete this model.
+[phy8-s2.10.0] 5. Repeat for at least six depths, for example 0.05 m to 0.30 m. 6. Repeat and average if possible. 7. Plot P against h.
+[phy8-s2.10.1] Gauge versus absolute pressure: g = P/(hρ) needs the pressure due to the liquid only. If the sensor reads absolute pressure (liquid plus atmosphere, about 1.01 × 10⁵ Pa), subtract the atmospheric reading first.
+[phy8-s2.10.2] On a graph of absolute pressure against h the gradient is still ρg and the P-axis intercept is atmospheric pressure.
+[phy8-s2.10.3] Diagram: the cylinder of water with the surface marked; the probe at depth h connected to the data logger; the ruler beside the cylinder; h marked from the surface to the sensing opening.
+[phy8-s2.11.b] The gradient of the pressure against depth graph gives ρg. Pressures in a school cylinder are small, so the quality of the readings matters.
+[phy8-s2.11.0] Worked (sample data): water, h (m) = 0.05, 0.10, 0.15, 0.20, 0.25, 0.30 and P (Pa) = 500, 970, 1480, 1950, 2460, 2930.
+[phy8-s2.11.1] Gradient = (2930 − 500) ÷ (0.30 − 0.05) = 9720 Pa m⁻¹. So g = 9720 ÷ 1.0 × 10³ = 9.7 m s⁻², about 0.8% from 9.8.
+[phy8-s2.11.2] Secondary data, a second liquid (sample data): an oil of density 800 kg m⁻³ with h (m) = 0.10, 0.20, 0.30, 0.40, 0.50 and P (Pa) = 790, 1560, 2370, 3120, 3930.
+[phy8-s2.11.3] For the oil, gradient = (3930 − 790) ÷ 0.40 = 7850 Pa m⁻¹, so g = 7850 ÷ 800 = 9.8 m s⁻².
+[phy8-s2.11.4] Assumptions: the fluid is at rest, its density is the same at all depths (incompressible), g is constant over the depth and the temperature is constant.
+[phy8-s2.11.5] Errors: air bubbles in the tube, the depth measured from the wrong reference, the sensor not zeroed, and a wrong value of ρ (it varies with temperature). Pressures at 0.3 m depth are only a few kilopascals, so the percentage uncertainty in P is larger.
+[phy8-s2.11.6] Precautions: keep the probe still and vertical, remove bubbles, read h at eye level, keep the data logger away from water and mop spills, and secure a glass cylinder.
+[phy8-s2.12.b] Each model measures the same quantity, g, in a different way. Comparing them shows which measurements matter most and why agreement between them is so convincing.
+[phy8-s2.12.0] Free fall: plot s against t², and the gradient is g/2. Gravitational field: plot g against 1/r², and the gradient is GM. Pressure: plot P against h, and the gradient is ρg.
+[phy8-s2.12.1] Free fall measures g directly with apparatus in the laboratory. The field model gives g from tabulated data for any body. The pressure model needs a pressure sensor and the density of the fluid.
+[phy8-s2.12.2] Time is squared in g = 2s/t², so the percentage uncertainty in t counts twice in the percentage uncertainty in g. This is why the timing method matters most, with electronic timing and repeated readings.
+[phy8-s2.12.3] The same quantity g found by independent routes that agree within uncertainty gives much stronger support for g being a single constant than any single measurement. If two routes disagree, look for a systematic error in the assumptions of one of them, such as air resistance or a wrong density.
+[phy8-s2.12.4] Secondary-data question skeleton: 1. State the model and its straight-line form. 2. Calculate the plotted quantity for each row. 3. Plot or describe the graph. 4. Find the gradient using two points far apart on the line.
+[phy8-s2.12.5] Secondary-data question skeleton, continued: 5. Calculate g. 6. Give the percentage difference from 9.8 m s⁻². 7. Comment on scatter and intercept. 8. State one possible source of error.
+[phy8-s2.13.b] A pendulum swings more slowly when it is longer, and the relationship involves g. The formula is given as a model for g, not derived.
+[phy8-s2.13.0] Model: a small bob on a light string of length l, swinging through a small angle, has period T = 2π√(l/g). T is the time for one complete oscillation (to and fro). Squaring gives T² = 4π²l/g, so g = 4π²l/T².
+[phy8-s2.13.1] Graph: T² (y-axis, s²) against l (x-axis, m) is a straight line through the origin with gradient 4π²/g. So g = 4π² ÷ gradient, with 4π² = 39.5. A graph of T against l is a curve.
+[phy8-s2.13.2] Variables: the independent variable is the length l and the dependent variable is the period T. Controlled variables are the bob, the string, the amplitude (small) and the timing method.
+[phy8-s2.13.3] Why a small angle: the formula is only accurate for small angles of swing. For larger angles the period is longer than the formula predicts.
+[phy8-s2.13.4] Unit check: 4π²l/T² has units m ÷ s² = m s⁻². Time is squared here as well, so the percentage uncertainty in T counts twice. This is why 20 oscillations are timed.
+[phy8-s2.13.5] For a pendulum of given length the period changes as g changes, T ∝ 1/√g. A pendulum on the Moon (g ≈ 1.6 m s⁻²) has a period about √(9.8 ÷ 1.6) ≈ 2.5 times that on Earth.
+[phy8-s2.14.b] The aim is to time a pendulum of different lengths accurately. Careful set-up and timing many oscillations keep the errors small.
+[phy8-s2.14.0] Apparatus: a small dense bob (a metal sphere) on a thin, inextensible (non-stretching) string; a retort stand with a clamp.
+[phy8-s2.14.1] Apparatus, continued: a split cork (or two pieces of wood) to hold the string at a fixed point of suspension; a metre stick; a stopwatch; a pointer at the middle of the swing.
+[phy8-s2.14.2] Method: 1. Clamp the string in the split cork so it cannot slip, and measure l from the point of suspension to the centre of the bob.
+[phy8-s2.14.3] Method, continued: 2. Pull the bob aside by a small angle (less than about 10°, a few centimetres) and release it so it swings in a plane.
+[phy8-s2.14.4] Method, continued: 3. Start the stopwatch as the bob passes the equilibrium position (the pointer), counting that as zero. 4. Time 20 complete oscillations and record t. 5. Calculate T = t ÷ 20.
+[phy8-s2.14.5] Method, continued: 6. Change l in steps, at least six values, for example 0.25 m to 0.75 m. 7. Calculate T² and plot T² against l.
+[phy8-s2.15.b] Each choice in the pendulum method, such as timing 20 oscillations, is there to keep the errors small.
+[phy8-s2.15.0] Why time 20 oscillations: the reaction time error in starting and stopping the stopwatch (about 0.2 s) is the same each time, so it is a smaller percentage of a longer time.
+[phy8-s2.15.1] It is also hard to judge when a single oscillation starts and ends. The largest t has the smallest percentage error.
+[phy8-s2.15.2] Why a fixed point of suspension: otherwise the string can slip or the pivot move, so l changes during the swing. Why l is to the centre of the bob: the bob's mass acts as if it were at its centre.
+[phy8-s2.15.3] Table headings: l (m); t for 20 oscillations (s); T = t ÷ 20 (s); T² (s²).
+[phy8-s2.15.4] Safety: secure the stand so it cannot tip and keep the swing area clear.
+[phy8-s2.15.5] Diagram: stand and clamp with the split cork gripping the string at the fixed point of suspension; string and bob; l marked from the bottom of the cork to the centre of the bob; a small swing angle marked; the pointer at the equilibrium position.
+[phy8-s2.16.b] The gradient of the T² against l graph gives g. Errors in l show up as an intercept on the length axis.
+[phy8-s2.16.0] Worked (sample data): l (m) = 0.25, 0.35, 0.45, 0.55, 0.65, 0.75 and t for 20 oscillations (s) = 20.1, 23.7, 26.9, 29.8, 32.4, 34.8. So T = 1.005, 1.185, 1.345, 1.490, 1.620, 1.740 s and T² = 1.010, 1.404, 1.809, 2.220, 2.624, 3.028 s².
+[phy8-s2.16.1] Gradient = (3.028 − 1.010) ÷ (0.75 − 0.25) = 4.04 s² m⁻¹. So g = 4π² ÷ 4.04 = 9.78 m s⁻² ≈ 9.8 m s⁻², a percentage difference of about 0.2%.
+[phy8-s2.16.2] Single-row check: l = 0.45 m and T² = 1.809 give g = 4π² × 0.45 ÷ 1.809 = 9.82 m s⁻².
+[phy8-s2.16.3] Errors: random error in timing, reduced by timing more oscillations and repeating; l not measured to the centre of the bob, or the string stretching (systematic); an amplitude that is too large; the pendulum swinging in an ellipse instead of a plane; air resistance; the string not being light.
+[phy8-s2.16.4] Improvements: use a light gate and data logger to time the period, a longer string for a longer period, careful measurement of l with the metre stick, and a smaller amplitude. A small dense bob reduces air resistance.
+[phy8-s2.16.5] Secondary data: given l and t (or T), calculate T² (and T = t ÷ the number of oscillations), plot T² against l, find the gradient, calculate g = 4π² ÷ gradient, give the percentage difference and comment.
+[phy8-s2.16.6] A line cutting the l-axis at a value x₀ means l was measured too long or too short by x₀, a systematic error.
+
+CANDIDATES phy8-s1: 1. Universal gravitation and field strength
+[phy8-s1.0.b] Gravity is not only the force that pulls things to the ground. Newton showed that every body in the universe attracts every other body, and that one rule gives the size of that pull.
+[phy8-s1.0.0] The law: every body attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between them (between their centres, for spheres).
+[phy8-s1.0.1] In symbols, F = Gm₁m₂/r². F is the gravitational force in newtons (N), m₁ and m₂ are the two masses in kg, r is the distance between their centres in m, and G is the universal gravitational constant.
+[phy8-s1.0.2] G = 6.67 × 10⁻¹¹ N m² kg⁻². It is a constant of nature, with the same value everywhere and for all bodies. Use the value the exam or the Formulae and Tables booklet gives.
+[phy8-s1.0.3] The force is always attractive and acts along the straight line joining the two bodies. It never pushes the bodies apart.
+[phy8-s1.0.4] By Newton's third law, each body pulls on the other with an equal force in the opposite direction, whatever the masses. The Earth pulls on you with the same size of force as you pull on the Earth.
+[phy8-s1.0.5] Spheres such as planets and moons act as if all their mass were at their centre. This is why r is the distance between centres, not between surfaces.
+[phy8-s1.0.6] G is very small, so the force between everyday objects is tiny and unnoticeable. Gravity only matters when at least one body is enormous, such as a planet, a moon or the Sun.
+[phy8-s1.0.7] Diagram: two spheres of masses m₁ and m₂ with centres a distance r apart. Draw an equal and opposite force arrow F on each, along the line joining the centres, pointing towards the other sphere.
+[phy8-s1.1.b] The law tells you what happens to the force when the masses or the distance change. The distance matters most, because it is squared.
+[phy8-s1.1.0] The factors that affect the force are the two masses and the distance between them (and the constant G). Doubling one mass doubles F, so doubling both masses makes F four times larger.
+[phy8-s1.1.1] Inverse square means F ∝ 1/r². Doubling the distance makes the force one quarter, tripling it makes the force one ninth, and halving it makes the force four times larger.
+[phy8-s1.1.2] The force gets weaker with distance but never becomes zero, because 1/r² only gets smaller and smaller. The range of gravity is unlimited.
+[phy8-s1.1.3] A graph of F (N) against r (m) is a curve that falls steeply and then flattens out. It never reaches the r-axis.
+[phy8-s1.1.4] A graph of F against 1/r² is a straight line through the origin, because F = (Gm₁m₂) × (1/r²). Its gradient is Gm₁m₂.
+[phy8-s1.1.5] Diagram: graph of F (y-axis, N) against r (x-axis, m), a decreasing curve that never reaches the r-axis. Mark F at r and F/4 at 2r.
+[phy8-s1.2.b] Gravity is one of the fundamental forces of nature. Comparing it with the electric force explains why it dominates for planets but not for atoms.
+[phy8-s1.2.0] The law of gravitation is one of two inverse square laws among the fundamental forces. The other is the electric (electromagnetic) force between charges, given by Coulomb's law.
+[phy8-s1.2.1] Gravity is the weakest of the four fundamental forces, it is always attractive and it has unlimited range.
+[phy8-s1.2.2] Gravity is negligible between sub-atomic particles because their masses are so small, so F = Gm₁m₂/r² gives a tiny force.
+[phy8-s1.2.3] Gravity matters on the scale of planets, stars and galaxies, because the masses are enormous and the force always attracts, so the effects add up.
+[phy8-s1.3.b] A planet pulls on any mass near it, even without touching. Physicists describe this with a field, and measure it with the field strength g.
+[phy8-s1.3.0] A gravitational field is a region of space in which a mass experiences a force because of the mass of another body. It is a field of force.
+[phy8-s1.3.1] Gravitational field strength g at a point is the force per unit mass that acts on a small mass placed at that point: g = F/m.
+[phy8-s1.3.2] The unit of g is N kg⁻¹, which is the same as m s⁻², the acceleration of free fall (falling with gravity as the only force). g is a vector that points towards the centre of the body creating the field.
+[phy8-s1.3.3] Derivation of g = GM/r²: 1. The force on a small mass m at distance r from the centre of a body of mass M is F = GMm/r². 2. By definition g = F/m. 3. So g = GM/r².
+[phy8-s1.3.4] In g = GM/r², M is the mass of the body producing the field (the planet) and r is the distance from the point to the centre of that body. The small mass m cancels, so g does not depend on m.
+[phy8-s1.3.5] Because g is independent of m, all objects at the same place accelerate at the same rate when only gravity acts. A heavier object feels a larger force but has more inertia (resistance to a change in motion), so F = ma with F = mg gives a = g.
+[phy8-s1.3.6] Air resistance is why a feather falls more slowly than a coin in air. In a vacuum they fall together, at the same rate.
+[phy8-s1.4.b] Because g = GM/r² depends on distance and on the mass of the body, it changes with height and differs from planet to planet. Everyday problems can treat it as constant, because near the ground it hardly changes.
+[phy8-s1.4.0] At the surface of a planet of radius R, g = GM/R². For the Earth, g = 9.8 m s⁻², the value used in this course and by the SEC.
+[phy8-s1.4.1] At a height h above the surface the distance from the centre is r = R + h, so g = GM/(R + h)². g is proportional to 1/r², so it falls with height but never reaches zero.
+[phy8-s1.4.2] At a distance of 2R from the centre (a height R above the surface) g is one quarter of the surface value. At 3R it is one ninth. Always measure r from the centre of the planet, not from the surface.
+[phy8-s1.4.3] Near the Earth's surface the field is effectively uniform. Up to about 30 km g changes by only about 0.9%, and over 100 m by about 0.003%, so g can be taken as 9.8 m s⁻² in everyday problems. Further out the field is radial and decreases with distance.
+[phy8-s1.4.4] g on other bodies: g = GM/R² depends on that body's mass and radius. The Moon's surface g is about 1.6 m s⁻², about one sixth of the Earth's, because the Moon has far less mass.
+[phy8-s1.4.5] Ratio reasoning for planets: if M doubles with R the same, g doubles. If R doubles with M the same, g falls to a quarter.
+[phy8-s1.4.6] The model assumes a spherical body with its mass at the centre and no other bodies nearby. The real g at the Earth's surface differs very slightly from GM/R² because the Earth rotates and is not a perfect sphere.
+[phy8-s1.4.7] Diagram: the Earth with field lines as arrows pointing radially inwards, closer together near the surface and further apart far away. Add a small patch of surface with parallel, evenly spaced downward arrows (uniform field).
+[phy8-s1.5.b] Weight and g are linked by W = mg, which explains why an astronaut weighs less on the Moon. It also explains why astronauts in orbit float even though gravity is still acting.
+[phy8-s1.5.0] Weight is the force of gravity on an object, W = mg, in newtons. Mass is the amount of matter in the object, in kg, and is the same everywhere.
+[phy8-s1.5.1] The same object weighs less on the Moon than on Earth, about one sixth as much, but has the same mass. It weighs less because g is smaller there, not because its mass is smaller.
+[phy8-s1.5.2] Astronauts in a space station float not because g is zero but because they and the station are in free fall around the Earth together. There is no normal reaction (the contact force from a surface) on them.
+[phy8-s1.5.3] g is still about 90% of its surface value at the height of the International Space Station, which orbits at roughly 400 km above the Earth. Using the inverse square law, g there is about 8.7 m s⁻².
+[phy8-s1.6.b] Gravity calculations follow the same steps every time. The commonest mistakes are in unit conversion and in using the wrong distance.
+[phy8-s1.6.0] Method: 1. Write the formula. 2. Convert every quantity to kg and m (km to m: multiply by 10³). 3. Substitute. 4. Give the answer with its unit and 2 or 3 significant figures. For height problems, use r = R + h.
+[phy8-s1.6.1] Worked (sample data): two 1.0 kg masses 1.0 m apart. F = 6.67 × 10⁻¹¹ × 1.0 × 1.0 ÷ 1.0² = 6.67 × 10⁻¹¹ N, which shows how small the force between everyday objects is.
+[phy8-s1.6.2] Worked (sample data): masses 2.0 kg and 3.0 kg, centres 0.50 m apart. F = 6.67 × 10⁻¹¹ × 6.0 ÷ 0.25 = 1.6 × 10⁻⁹ N. At 1.0 m the distance is doubled, so the force is one quarter: 4.0 × 10⁻¹⁰ N.
+[phy8-s1.6.3] Worked, Earth and Moon: M = 5.97 × 10²⁴ kg, m = 7.35 × 10²² kg, distance 3.84 × 10⁸ m (centre to centre). F = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 7.35 × 10²² ÷ (3.84 × 10⁸)² ≈ 2.0 × 10²⁰ N.
+[phy8-s1.6.4] Worked, g at the Earth's surface: g = GM/R² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ (6.371 × 10⁶)² = 9.81 m s⁻². If R is taken as 6.4 × 10⁶ m the answer is 9.7 m s⁻², so the result depends slightly on the data given.
+[phy8-s1.7.b] These examples find g and weight away from the Earth's surface: on the Moon, at a height above the Earth and on a sample planet.
+[phy8-s1.7.0] Worked, g on the Moon: g = 6.67 × 10⁻¹¹ × 7.35 × 10²² ÷ (1.737 × 10⁶)² = 1.6 m s⁻².
+[phy8-s1.7.1] A 60 kg astronaut weighs 60 × 1.62 = 97 N on the Moon and 60 × 9.8 = 588 N on Earth. The mass is 60 kg in both places.
+[phy8-s1.7.2] Worked, 500 km above the Earth: r = 6.371 × 10⁶ + 5.0 × 10⁵ = 6.871 × 10⁶ m, so g = 3.98 × 10¹⁴ ÷ (6.871 × 10⁶)² = 8.43 m s⁻². Here 3.98 × 10¹⁴ m³ s⁻² is GM for the Earth.
+[phy8-s1.7.3] Worked, ratio method: at a height R above the surface r = 2R, so g = 9.8 ÷ 4 = 2.45 m s⁻².
+[phy8-s1.7.4] Worked (sample data): a planet of mass 4.0 × 10²⁴ kg and radius 5.0 × 10⁶ m has g = 6.67 × 10⁻¹¹ × 4.0 × 10²⁴ ÷ (5.0 × 10⁶)² = 10.7 m s⁻².
+[phy8-s1.8.b] A ball thrown upwards comes back down, but a fast enough projectile never returns. Escape velocity is the speed at which the planet's pull can no longer bring it back.
+[phy8-s1.8.0] Escape velocity is the minimum speed at which an object must be projected from the surface of a body so that it escapes the body's gravitational field completely, never to return, with no further propulsion. It just reaches infinite distance with zero speed.
+[phy8-s1.8.1] v_e = √(2GM/r), where M is the mass of the body in kg, r is the distance from its centre in m (R at the surface) and v_e is in m s⁻¹.
+[phy8-s1.8.2] Reasoning, using an energy argument: 1. The energy needed to take a mass m from distance r to infinity is GMm/r (given as a result). 2. Set the kinetic energy at launch equal to this: ½mv² = GMm/r. 3. m cancels, so v² = 2GM/r. 4. v_e = √(2GM/r).
+[phy8-s1.8.3] v_e does not depend on the mass of the escaping object, because m cancels. A heavy rocket and a small probe launched from the same place need the same escape speed, though the heavier one needs more energy. v_e increases with M and decreases with r.
+[phy8-s1.8.4] Scaling: if M doubles, v_e is multiplied by √2. If r doubles, v_e is divided by √2.
+[phy8-s1.9.b] Escape velocity can be found from g and R, and the worked examples show how it changes with the body and the height.
+[phy8-s1.9.0] At the surface GM = gR², so v_e = √(2gR). This gives the escape velocity from g and R without needing G or M.
+[phy8-s1.9.1] Worked, Earth's surface: v_e = √(2 × 3.98 × 10¹⁴ ÷ 6.371 × 10⁶) ≈ 1.12 × 10⁴ m s⁻¹ (about 11.2 km s⁻¹). Worked, Moon's surface: v_e ≈ 2.4 × 10³ m s⁻¹, much smaller because of the Moon's smaller mass.
+[phy8-s1.9.2] Worked, 500 km above the Earth: r = 6.871 × 10⁶ m, so v_e ≈ 1.08 × 10⁴ m s⁻¹, smaller than at the surface because r is larger.
+[phy8-s1.9.3] Worked (sample data): a planet with M = 4.0 × 10²⁴ kg and R = 5.0 × 10⁶ m has v_e ≈ 1.03 × 10⁴ m s⁻¹.
+
+CANDIDATES phy2-s2: 2. The equations of motion
+[phy2-s2.0.b] The three equations of motion are a shortcut for one particular kind of motion: a straight line with an acceleration that never changes. Knowing when they apply, and what each symbol means, comes before using them.
+[phy2-s2.0.0] The three kinematic equations are a model of straight-line motion under constant (uniform) acceleration. The acceleration does not change in size or direction during the motion.
+[phy2-s2.0.1] The symbols are u = initial velocity, v = final velocity, a = acceleration, s = displacement and t = time. All are measured in the same chosen positive direction, so u, v, a and s can each be negative.
+[phy2-s2.0.2] Units are u and v in m s⁻¹, a in m s⁻², s in m and t in s. Convert km h⁻¹, cm and minutes to SI units first.
+[phy2-s2.0.3] The equations do not apply when the acceleration varies, for example a car with a changing engine force, or a falling object once air resistance becomes large. In that case use a graph, with its gradient and area.
+[phy2-s2.0.4] On a velocity–time graph the gradient is the acceleration and the area under the line is the displacement, so for constant acceleration the equations can be read straight from the graph.
+[phy2-s2.0.5] Constant velocity is the special case a = 0. Then v = u and s = ut, which is the same as s = vt.
+[phy2-s2.1.b] There are three equations, and each one leaves out one of the five quantities. The skill is picking the one that matches the data you have.
+[phy2-s2.1.0] v = u + at gives the final velocity from the initial velocity, acceleration and time. It has no s.
+[phy2-s2.1.1] s = ut + ½at² gives the displacement from the initial velocity, acceleration and time. It has no v.
+[phy2-s2.1.2] v² = u² + 2as gives the final velocity from the initial velocity, acceleration and displacement. It has no t.
+[phy2-s2.2.b] To pick the right equation, ask which quantity is neither given nor wanted, then check that the units balance.
+[phy2-s2.2.0] Choose the equation by asking which quantity is neither given nor wanted. If it is s, use v = u + at. If it is v, use s = ut + ½at². If it is t, use v² = u² + 2as.
+[phy2-s2.2.1] Starting from rest means u = 0, so the equations become v = at, s = ½at² and v² = 2as. Coming to rest means v = 0.
+[phy2-s2.2.2] A fourth form for constant acceleration is s = ½(u + v)t. It says displacement = average velocity × time, where the average velocity is (u + v)/2 only when the acceleration is constant. It is used in the derivations.
+[phy2-s2.2.3] A units check catches mistakes, because every term in an equation has the same unit. In v = u + at: m s⁻¹ = m s⁻¹ + (m s⁻²)(s).
+[phy2-s2.2.4] Units check for the other two equations. In s = ut + ½at²: m = (m s⁻¹)(s) + (m s⁻²)(s²). In v² = u² + 2as: m² s⁻² = m² s⁻² + (m s⁻²)(m).
+[phy2-s2.2.5] The number ½ and the 2 have no units. A formula whose terms have different units is wrong.
+[phy2-s2.3.b] Most equation questions can be solved with the same six steps. Following them in order stops the sign and unit mistakes that cost the most marks.
+[phy2-s2.3.0] 1. Draw a sketch and choose the positive direction.
+[phy2-s2.3.1] 2. List u, v, a, s and t. Mark the one you want, and write 0 for "from rest" (u = 0) or "to rest" (v = 0).
+[phy2-s2.3.2] 3. Choose the equation that contains the three known quantities and the wanted one.
+[phy2-s2.3.3] 4. Rearrange, substitute with units and calculate.
+[phy2-s2.3.4] 5. State the answer with its unit, sign and direction.
+[phy2-s2.3.5] 6. Check that it is sensible.
+[phy2-s2.3.6] Wording gives known values: "from rest" means u = 0, "comes to rest" means v = 0, and "uniformly" or "constant" means the acceleration is constant.
+[phy2-s2.4.b] These worked examples show the two most common jobs for the equations: finding an acceleration from a change in velocity, and finding how far something goes while it accelerates.
+[phy2-s2.4.0] To find acceleration from a change in velocity and a time, use v = u + at.
+[phy2-s2.4.1] Worked example (sample data): a plane accelerates uniformly from rest and reaches 250 km h⁻¹ in 30 s. v = 250/3.6 = 69.4 m s⁻¹, so a = (69.4 − 0)/30 = 2.31 m s⁻². As a multiple of g this is 2.31/9.8 = 0.236 g.
+[phy2-s2.4.2] To find displacement while accelerating, use s = ut + ½at² when t is known, and v² = u² + 2as when t is not.
+[phy2-s2.4.3] Worked example (sample data): a trolley with u = 0.50 m s⁻¹ accelerates at 0.80 m s⁻² for 3.0 s. s = 0.50 × 3.0 + ½ × 0.80 × 3.0² = 1.5 + 3.6 = 5.1 m, and v = 0.50 + 0.80 × 3.0 = 2.9 m s⁻¹.
+[phy2-s2.4.4] Check with s = ½(u + v)t = ½ × 3.4 × 3.0 = 5.1 m, which agrees.
+[phy2-s2.4.5] Using v = Δs/Δt here would be wrong when velocity is changing, because Δs/Δt gives only the average velocity.
+[phy2-s2.5.b] Some problems need a little more care: braking has a negative acceleration, motion in two stages passes a velocity from one stage to the next, and a quadratic equation gives two answers of which only one is real.
+[phy2-s2.5.0] For stopping distance or braking acceleration, v = 0, so use v² = u² + 2as. The acceleration comes out negative because it is opposite to the motion.
+[phy2-s2.5.1] Worked example (sample data): a car at 25 m s⁻¹ stops in 50 m with constant braking. 0 = 625 + 2a(50), so a = −6.25 m s⁻², which is 6.25 m s⁻² opposite to the motion. Time: t = (0 − 25)/(−6.25) = 4.0 s.
+[phy2-s2.5.2] In two-stage problems the final velocity of stage 1 is the initial velocity of stage 2. Add the displacements and the times, and draw a velocity–time graph to check.
+[phy2-s2.5.3] Worked example (sample data): a car goes from rest at 2.0 m s⁻² for 5.0 s, then at constant velocity for 8.0 s. Stage 1: v = 2.0 × 5.0 = 10 m s⁻¹ and s₁ = ½ × 2.0 × 25 = 25 m.
+[phy2-s2.5.4] In the same example, stage 2 is at constant velocity: s₂ = 10 × 8.0 = 80 m.
+[phy2-s2.5.5] The total is 105 m in 13 s, so the average speed is 105/13 = 8.1 m s⁻¹.
+[phy2-s2.5.6] When a quadratic in t arises (s = ut + ½at² with s, u and a known), take the positive root that makes physical sense. The other root is a time before the motion began or after the object has returned.
+[phy2-s2.5.7] Worked example (sample data): from rest at 4.0 m s⁻², how long to cover 50 m? 50 = ½ × 4.0 × t², so t² = 25 and t = 5.0 s.
+[phy2-s2.6.b] An object moving freely under gravity has a constant acceleration, so the same three equations solve falling and thrown-up problems. Here g is simply a known acceleration.
+[phy2-s2.6.0] Free-fall problems use a = g = 9.8 m s⁻². Use the value the question gives, because one sample paper also uses 9.81.
+[phy2-s2.6.1] Take down as positive for a falling object, so a = +9.8 m s⁻². Or take up as positive, so a = −9.8 m s⁻². The answer must be consistent with your choice.
+[phy2-s2.6.2] For an object thrown up, v = 0 at the highest point. At that point the acceleration is still 9.8 m s⁻² downwards, so it is not zero.
+[phy2-s2.6.3] Worked example (sample data): a ball is thrown up at 14 m s⁻¹, with up as positive and a = −9.8 m s⁻². At the top v = 0, so 0 = 14² + 2(−9.8)s and s = 196/19.6 = 10 m.
+[phy2-s2.6.4] Time up: 0 = 14 − 9.8t, so t = 1.43 s. The time to return to the thrower's hand is 2 × 1.43 = 2.86 s, and it returns with a speed of 14 m s⁻¹ downward.
+[phy2-s2.6.5] Worked example (sample data): an object is dropped from rest from a height of 20 m, with down as positive. v² = 0 + 2(9.8)(20) = 392, so v = 19.8 m s⁻¹ (3 s.f.), and t = 19.8/9.8 = 2.02 s.
+[phy2-s2.6.6] In free fall with air resistance ignored, all objects have the same acceleration, so the equations do not depend on mass. Air resistance makes this model less accurate for light objects or high speeds, where the model breaks down.
+[phy2-s2.7.b] At Higher Level you must be able to derive the equations, starting from the definition of acceleration or from a velocity–time graph. Every derivation assumes motion in a straight line with constant acceleration.
+[phy2-s2.7.0] To derive v = u + at, start from the definition of acceleration as the rate of change of velocity: a = Δv/Δt = (v − u)/t.
+[phy2-s2.7.1] 1. Multiply both sides by t: at = v − u. 2. Add u to both sides: v = u + at.
+[phy2-s2.7.2] To derive s = ut + ½at² from a velocity–time graph, note that for uniform acceleration the graph is a straight line from u at t = 0 to v at time t. The displacement is the area under the line.
+[phy2-s2.7.3] That area is a rectangle (height u, width t) plus a triangle (base t, height v − u), so s = ut + ½t(v − u). Substituting v − u = at gives s = ut + ½at².
+[phy2-s2.7.4] The same result comes from the average velocity. For uniform acceleration it is (u + v)/2, so s = ½(u + v)t. Substituting v = u + at gives s = ½(2u + at)t = ut + ½at².
+[phy2-s2.8.b] Two routes give the third equation: one squares v = u + at, and the other removes the time.
+[phy2-s2.8.0] Route 1 for v² = u² + 2as: 1. Start with v = u + at. 2. Square both sides: v² = u² + 2uat + a²t².
+[phy2-s2.8.1] Route 1, continued: 3. Take 2a out of the last two terms: v² = u² + 2a(ut + ½at²). 4. The bracket is s, so v² = u² + 2as.
+[phy2-s2.8.2] Route 2 for v² = u² + 2as: from v = u + at write t = (v − u)/a. Substitute in s = ½(u + v)t to get s = (v + u)(v − u)/2a = (v² − u²)/2a, so v² = u² + 2as.
+[phy2-s2.8.3] State the starting definitions (a = (v − u)/t, or the graph), show every algebraic step and end with the required formula. State the assumption of straight-line motion with constant acceleration.
+
+CANDIDATES phy5-s1: 1. Density and pressure
+[phy5-s1.0.b] Density and pressure questions are mostly unit questions in disguise. A few conversions and volume formulas come up every time, so have them ready before you start.
+[phy5-s1.0.0] Mass m is measured in kg. Weight W = mg is a force, measured in N, with g = 9.8 m s⁻². You turn a mass into a weight by multiplying by g.
+[phy5-s1.0.1] Length and volume conversions: 1 m = 100 cm, so 1 m³ = 10⁶ cm³ (1 cm³ = 10⁻⁶ m³). Also 1 litre = 1000 cm³ = 10⁻³ m³, and 1 cm³ = 1 mL.
+[phy5-s1.0.2] Area and mass conversions: 1 m² = 10⁴ cm², so 1 cm² = 10⁻⁴ m². Also 1 kg = 1000 g, and 1 kPa = 1000 Pa.
+[phy5-s1.0.3] Volume formulas: a cuboid (a box shape) has V = l × w × h, a cylinder has V = πr²h, and a sphere has V = (4/3)πr³.
+[phy5-s1.1.b] A kilogram of feathers and a kilogram of lead have the same mass but take up very different amounts of space. Density is the quantity that captures this difference.
+[phy5-s1.1.0] Density is the mass per unit volume of a substance: ρ = m/V, where ρ is the density, m the mass and V the volume. The specification writes the volume as v, but these notes use V so it is not mistaken for velocity.
+[phy5-s1.1.1] Density tells you how much mass is packed into a given volume. Equal volumes of different substances have different masses, and the denser one has the larger mass.
+[phy5-s1.1.2] Density is a property of the substance, not of the size of the sample. A large piece and a small piece of the same substance have different masses but the same density.
+[phy5-s1.1.3] Density is a scalar (it has size but no direction). Its SI unit is kg m⁻³, and g cm⁻³ is also used.
+[phy5-s1.1.4] An object floats in a fluid if its average density is less than the fluid's. There is more on this in Newton's laws and types of force.
+[phy5-s1.2.b] Density questions give you two of the three quantities and ask for the third. The rearrangements and the unit conversion are what you need.
+[phy5-s1.2.0] Rearranging ρ = m/V gives m = ρV and V = m/ρ. Use m = ρV to find the mass of a quantity of water from its volume, and V = m/ρ to find a volume from a mass.
+[phy5-s1.2.1] The conversion is 1 g cm⁻³ = 1000 kg m⁻³, so 2.7 g cm⁻³ = 2700 kg m⁻³. Use g with cm³ together, or kg with m³ together, never a mixture.
+[phy5-s1.2.2] The density of water is about 1000 kg m⁻³ = 1.0 g cm⁻³. Past papers give 997 kg m⁻³, 0.997 g cm⁻³ or 1.0 × 10³ kg m⁻³ in the question, so use the value the question gives you.
+[phy5-s1.2.3] Seawater was given as 1025 kg m⁻³ in the question in 2025 HL. The exam supplies any density you need, so you don't have to remember one.
+[phy5-s1.3.b] Every density calculation follows the same habit. Following it stops the unit slips that cost marks.
+[phy5-s1.3.0] 1. Write the formula, ρ = m/V (or m = ρV, or V = m/ρ).
+[phy5-s1.3.1] 2. Convert to consistent units first: cm³ with g, or m³ with kg.
+[phy5-s1.3.2] 3. Substitute the numbers, calculate, and give the answer with its unit.
+[phy5-s1.3.3] If the weight is given instead of the mass, find the mass first from m = W/g, then use ρ = m/V.
+[phy5-s1.3.4] For a sphere with a given mass and density, find the volume from V = m/ρ, then the radius from r = ∛(3V/4π), which comes from rearranging V = (4/3)πr³.
+[phy5-s1.3.5] Worked example (sample data): a stone has weight 0.49 N and volume 20 cm³. Its mass is m = W/g = 0.49 ÷ 9.8 = 0.050 kg = 50 g. Then ρ = 50 ÷ 20 = 2.5 g cm⁻³ = 2500 kg m⁻³.
+[phy5-s1.3.6] Worked example (sample data): a solid sphere of mass 0.50 kg has density 8000 kg m⁻³. V = 0.50 ÷ 8000 = 6.25 × 10⁻⁵ m³. Then r = ∛(3 × 6.25 × 10⁻⁵ ÷ 4π) = ∛(1.49 × 10⁻⁵) = 0.0246 m = 2.5 cm.
+[phy5-s1.4.b] A regular solid has a shape you can measure, so the volume comes from its dimensions.
+[phy5-s1.4.0] Worked example (sample data): a block 5.0 cm × 4.0 cm × 2.0 cm has mass 108 g. Find its density.
+[phy5-s1.4.1] 1. The volume of a cuboid is V = l × w × h = 5.0 × 4.0 × 2.0 = 40 cm³.
+[phy5-s1.4.2] 2. The mass and volume are already in g and cm³, so no conversion is needed.
+[phy5-s1.4.3] 3. ρ = m/V = 108 ÷ 40 = 2.7 g cm⁻³.
+[phy5-s1.4.4] 4. Convert to SI: 2.7 g cm⁻³ = 2700 kg m⁻³.
+[phy5-s1.5.b] An irregular solid has no formula for its volume, so you find the volume from the water it pushes aside.
+[phy5-s1.5.0] Worked example (sample data): a stone has mass 54.0 g. A measuring cylinder reads 50 cm³ before and 68 cm³ after the stone is lowered in.
+[phy5-s1.5.1] 1. The volume of the stone is the rise in reading, V = 68 − 50 = 18 cm³.
+[phy5-s1.5.2] 2. ρ = m/V = 54.0 ÷ 18 = 3.0 g cm⁻³.
+[phy5-s1.5.3] 3. In SI units, ρ = 3000 kg m⁻³.
+[phy5-s1.6.b] When the density is known, you can find the mass of any volume, or the volume of any mass, by rearranging ρ = m/V.
+[phy5-s1.6.0] Worked example (sample data): find the mass of 2.5 litres of water of density 1000 kg m⁻³.
+[phy5-s1.6.1] 1. Convert the volume to m³: 2.5 litres = 2.5 × 10⁻³ m³.
+[phy5-s1.6.2] 2. Use m = ρV = 1000 × 2.5 × 10⁻³ = 2.5 kg.
+[phy5-s1.7.b] Density is something you measure, not just calculate. You find the mass and the volume separately, using methods that depend on whether the sample is a regular solid, an irregular solid or a liquid.
+[phy5-s1.7.0] Aim: to determine the density of (a) a regular solid, (b) an irregular solid and (c) a liquid, using primary data (your own measurements). Also to show that for one substance m/V is constant.
+[phy5-s1.7.1] The measured quantities are mass and volume, plus length, width, height or diameter for a regular solid. Use the same balance and measuring instrument throughout, keep the temperature constant, and use pure samples (the same liquid for the liquid graph).
+[phy5-s1.7.2] Apparatus: electronic balance, metre stick or ruler, vernier callipers (more precise than a ruler for small lengths), measuring cylinder, displacement (eureka) can, string, beaker, and the objects and liquid.
+[phy5-s1.7.3] Diagram: a measuring cylinder of water with a solid on a string being lowered in, the level before and after labelled; and a regular block on the balance.
+[phy5-s1.8.b] The mass is always found on the balance. What changes is how the volume is found.
+[phy5-s1.8.0] (a) Regular solid: measure the mass on the balance. Measure the length, width and height with the ruler or callipers (or the diameter for a cylinder or sphere) and calculate the volume. Then ρ = m/V. Repeat with other pieces of the same substance and take the average.
+[phy5-s1.8.1] (b) Irregular solid, by displacement: measure its mass. Half-fill a measuring cylinder with water and read the volume. Tie the solid to a string, lower it in completely and read the new volume.
+[phy5-s1.8.2] The volume of the solid is the final reading minus the first reading. Then ρ = m/V.
+[phy5-s1.8.3] Alternative: use a displacement can and collect the displaced water in a measuring cylinder. For a solid that floats, tie a heavy sinker on, find the volume of the sinker alone and of the two together, and subtract.
+[phy5-s1.8.4] (c) Liquid: measure the mass of an empty beaker. Pour in a measured volume of the liquid and read it at the bottom of the meniscus (the curved surface) with your eye level with it. Measure the new total mass.
+[phy5-s1.8.5] The mass of the liquid is the total minus the empty beaker. Then ρ = m/V. Repeat for several volumes, such as 20, 40, 60, 80 and 100 cm³.
+[phy5-s1.9.b] Plotting mass against volume for several samples gives a better value than one measurement, and it shows that density is constant for a substance.
+[phy5-s1.9.0] Plot the mass of the liquid (y-axis, g) against the volume (x-axis, cm³). The graph is a straight line through the origin, which shows that mass is proportional to volume for a given substance. The gradient (rise over run) is the density in g cm⁻³.
+[phy5-s1.9.1] Worked example (sample data): volume (cm³) 20, 40, 60, 80, 100 gives mass (g) 18.1, 35.8, 54.3, 71.9, 90.2. The gradient between the first and last points is (90.2 − 18.1) ÷ (100 − 20) = 72.1 ÷ 80 = 0.90 g cm⁻³ = 900 kg m⁻³.
+[phy5-s1.9.2] If you plot the total mass with the beaker instead, the line has an intercept equal to the mass of the beaker, but the gradient is still the density.
+[phy5-s1.9.3] Precautions: zero or tare the balance; read the meniscus at eye level at the bottom of the curve; dry the solid before weighing; avoid splashing and air bubbles clinging to the solid; read measuring cylinders on a level surface; check the callipers for a zero error; repeat and average.
+[phy5-s1.9.4] A zero error on the balance or callipers is a systematic error (the same error every time). Reading the scale and the meniscus gives random error (it varies from reading to reading).
+[phy5-s1.9.5] Conclusion: state the density found with its unit and compare it with the other pieces of the same substance. Safety: wipe up spills, handle glassware carefully and keep the balance dry.
+[phy5-s1.9.6] Diagram: a graph of mass (g) on the y-axis against volume (cm³) on the x-axis, a straight line through the origin, with the gradient triangle drawn on it.
+[phy5-s1.10.b] A heavy person on snow shoes sinks less than a light person in stilettos. The force matters, but so does the area it is spread over, and pressure combines the two.
+[phy5-s1.10.0] Pressure is the force acting normally (at right angles) per unit area of the surface: P = F/A, where F is the force in N and A is the area in m² over which it acts.
+[phy5-s1.10.1] The unit is the pascal (Pa), and 1 Pa = 1 N m⁻² (one newton per square metre). Pressure is a scalar. Large pressures are usually given in kPa, where 1 kPa = 1000 Pa.
+[phy5-s1.10.2] For a solid resting on a horizontal surface the force is its weight, so P = mg/A, where A is the area in contact with the ground. Convert mass to weight first.
+[phy5-s1.10.3] If an object stands on several contact points, such as a table on four legs, the area is the total of the areas in contact, and the weight is shared between them.
+[phy5-s1.11.b] The force stays the same when you change the area, so the area alone decides how large the pressure is. This is how you reason about it and where it is used.
+[phy5-s1.11.0] For the same force, a smaller area gives a greater pressure and a larger area gives a smaller pressure. The force stays the same; only the area changes.
+[phy5-s1.11.1] A box or brick resting on different faces has the same weight on each face, so the pressure is greatest on the smallest face and least on the largest face.
+[phy5-s1.11.2] A small area gives high pressure, so a knife edge, a nail point, a drawing pin and a stiletto heel concentrate force. A large area gives low pressure, so snow shoes, wide tractor tyres, tank tracks and a wide bag strap spread it out.
+[phy5-s1.11.3] A face area in cm² must be divided by 10⁴ to give m², since 1 cm² = 10⁻⁴ m².
+[phy5-s1.12.b] These examples follow the same steps each time: convert the area to m², find the weight, then divide.
+[phy5-s1.12.0] Worked example (sample data): a crate of mass 60 kg rests on a floor on a base of 0.50 m × 0.40 m. A = 0.50 × 0.40 = 0.20 m². F = mg = 60 × 9.8 = 588 N.
+[phy5-s1.12.1] In the same example, P = 588 ÷ 0.20 = 2940 Pa (2.94 kPa).
+[phy5-s1.12.2] Worked example (sample data): a brick of mass 2 kg is 20 cm × 9 cm × 6 cm, so its weight is 2 × 9.8 = 19.6 N. On the 20 × 9 = 180 cm² face (0.018 m²), P = 19.6 ÷ 0.018 = 1090 Pa.
+[phy5-s1.12.3] On the 20 × 6 = 120 cm² face (0.012 m²), P = 19.6 ÷ 0.012 = 1630 Pa. On the 9 × 6 = 54 cm² face (0.0054 m²), P = 19.6 ÷ 0.0054 = 3630 Pa. The brick presses least on its largest face.
+[phy5-s1.12.4] Worked example (sample data): a person of mass 60 kg has weight 588 N. All the weight on one heel of area 1.0 cm² = 1.0 × 10⁻⁴ m² gives P = 588 ÷ 1.0 × 10⁻⁴ = 5.9 × 10⁶ Pa.
+[phy5-s1.12.5] The same person standing on a flat shoe of area 150 cm² = 0.015 m² gives P = 588 ÷ 0.015 = 3.9 × 10⁴ Pa. Same force, much smaller pressure.
+[phy5-s1.13.b] A fluid is a liquid or a gas. Unlike a solid, a fluid presses on every surface it touches, and the pressure changes in a predictable way with depth.
+[phy5-s1.13.0] A fluid exerts pressure on everything in it and on the walls of its container. At any point in a fluid at rest the pressure acts in all directions, and the force it produces on a surface is at right angles to that surface.
+[phy5-s1.13.1] Pressure in a fluid increases with depth, because a deeper point has more fluid above it pressing down.
+[phy5-s1.13.2] At the same depth in the same fluid the pressure is the same, whatever the shape or width of the container. It depends only on the depth h, the density ρ of the fluid and g, not on the volume of fluid or the area of the base.
+[phy5-s1.13.3] A thin tube and a wide lake of the same depth therefore have the same pressure at the bottom.
+[phy5-s1.13.4] Diagram: a tank of liquid with a point at depth h below the surface and pressure arrows sideways, up and down at that point. Add a second tank of a different shape with the same depth h, labelled 'same pressure at the same depth'.
+[phy5-s1.14.b] The formula for pressure in a liquid comes from the weight of a column of liquid pressing on its base. Exams may ask you to show the steps.
+[phy5-s1.14.0] 1. Take a vertical column of fluid of cross-sectional area A and height h.
+[phy5-s1.14.1] 2. Its volume is Ah, so its mass is ρAh, from m = ρV.
+[phy5-s1.14.2] 3. Its weight is ρAhg, and this is the force on the area A at the bottom of the column.
+[phy5-s1.14.3] 4. P = F/A = ρAhg/A = hρg.
+[phy5-s1.14.4] The derivation assumes the density is constant throughout the fluid. This is a good approximation for a liquid over any depth met in the course. For air it is not valid over large changes in height, because air gets less dense with height.
+[phy5-s1.15.b] Once you have P = hρg you can find the pressure at any depth in a liquid. The depth is the only thing that changes with position.
+[phy5-s1.15.0] P = hρg, where P is the pressure due to the fluid (Pa), h the vertical depth below the surface (m), ρ the density of the fluid (kg m⁻³) and g = 9.8 m s⁻².
+[phy5-s1.15.1] Doubling the depth doubles the pressure due to the liquid (P ∝ h). A liquid twice as dense gives twice the pressure at the same depth (P ∝ ρ).
+[phy5-s1.15.2] Worked example (sample data): water of density 1000 kg m⁻³ at depth 20 m gives P = hρg = 20 × 1000 × 9.8 = 1.96 × 10⁵ Pa. At 10 m, P = 9.8 × 10⁴ Pa, half the pressure at 20 m.
+[phy5-s1.15.3] For a liquid open to the air, the atmosphere presses on the surface, so total pressure = atmospheric pressure + hρg.
+[phy5-s1.15.4] Worked example (sample data): the total pressure at 20 m in a lake open to the air, with atmospheric pressure 1.01 × 10⁵ Pa given in the question, is 1.96 × 10⁵ + 1.01 × 10⁵ = 2.97 × 10⁵ Pa.
+[phy5-s1.15.5] Rearranging P = hρg gives g = P/(hρ). Measuring g this way is in Measuring g: four models. For example, at 20 m in water the pressure due to the water is 1.96 × 10⁵ Pa, so g = 1.96 × 10⁵ ÷ (20 × 1000) = 9.8 m s⁻².
+[phy5-s1.16.b] The air is a fluid too, so it also presses on everything in it. We don't notice it, but it is large.
+[phy5-s1.16.0] Atmospheric pressure is the pressure of the air above you. It exists because the air has weight.
+[phy5-s1.16.1] At sea level it is about 1.0 × 10⁵ Pa. The exam gives the value, for example 101 kPa or 1.01 × 10⁵ Pa.
+[phy5-s1.16.2] It decreases with height, because there is less air above and the air is less dense higher up.
+[phy5-s1.16.3] A barometer is the instrument that measures atmospheric pressure.
+[phy5-s1.16.4] Demonstration that the atmosphere exerts pressure: put a little water in a metal can and heat it so that steam fills the can. Remove the heat and seal the can at once with a tight cap, then let it cool.
+[phy5-s1.16.5] The steam condenses, so the pressure inside falls, and the can is crushed by the atmospheric pressure outside. Removing air from a sealed container with a pump is another accepted way.
+[phy5-s1.16.6] Diagram: a metal can with a cap on a heat source (steam leaving), then the same can sealed and cooling, with arrows showing atmospheric pressure crushing it inwards.
+[phy5-s1.17.b] The rise of pressure with depth has practical consequences, and it is also the reason fluids push upwards on objects.
+[phy5-s1.17.0] Dams are thicker at the bottom, because the pressure there is greater and the wall has to withstand it.
+[phy5-s1.17.1] A submarine or diver must withstand a pressure that increases with depth.
+[phy5-s1.17.2] The pressure difference between the bottom and top of a submerged object is what produces the upthrust (the upward force of a fluid). The details are in Newton's laws and types of force.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.
+
+CANDIDATES phy1-s5: 5. Models in physics
+[phy1-s5.0.b] Real systems are far too complicated to describe completely. Physicists work with models: simplified representations that keep what matters for the question and leave out the rest.
+[phy1-s5.0.0] A model is a simplified representation of a complex system or phenomenon. It can be expressed in words, diagrams, numbers, graphs and equations.
+[phy1-s5.0.1] A model leaves out detail on purpose. It keeps what matters for the question and ignores the rest, which is what makes it useful.
+[phy1-s5.0.2] Every model has underlying assumptions (what is taken to be true or negligible). A model is valid only where its assumptions hold, so stating the assumptions and the range of validity is part of using it.
+[phy1-s5.0.3] One model can have several representations: a sentence ('the force is proportional to the extension'), an equation (F = ks), a table of values, a graph (a straight line through the origin) and a diagram. Each gives the same information in a different way.
+[phy1-s5.0.4] Physical models (a scale model, an analogy, a diagram of field lines) and mathematical models (an equation) both count as models.
+[phy1-s5.0.5] Models are not copies of reality, and they are not simply true or false. They are better or worse for a purpose, judged on how well they describe and predict within their range.
+[phy1-s5.1.b] Models are built, not found. The usual route is from observation to a proposed relationship, and then back to the data to test it.
+[phy1-s5.1.0] 1. Observe a system.
+[phy1-s5.1.1] 2. Identify the quantities that matter.
+[phy1-s5.1.2] 3. Make simplifying assumptions.
+[phy1-s5.1.3] 4. Propose a relationship (a rule, graph or equation) between the quantities.
+[phy1-s5.1.4] 5. Use it to make a prediction, then test the prediction against data.
+[phy1-s5.1.5] Data can suggest a model. Plot the data: a straight line through the origin suggests y is directly proportional to x, and if y against x² is a straight line the model is y ∝ x². The method is in the notes on error and analysing data.
+[phy1-s5.1.6] Choosing what to include is a judgement about what is negligible. A model of a falling object may ignore air resistance for a dense object over a short fall, but not for a feather or a parachute.
+[phy1-s5.2.b] The point of a model is what it lets you do: predict how a system behaves, explain why, and choose between options. Proportional reasoning is the quickest way to use one.
+[phy1-s5.2.0] A model can predict the behaviour of a system. Given the values of some quantities it gives the value of another, or the way one changes when another changes.
+[phy1-s5.2.1] If y ∝ x, doubling x doubles y. If y ∝ x², doubling x multiplies y by 4. If y ∝ 1/x, doubling x halves y.
+[phy1-s5.2.2] If y ∝ 1/x², doubling x divides y by 4 and tripling x divides y by 9. If y ∝ √x, doubling x multiplies y by √2 ≈ 1.4. If y ∝ x³, doubling x multiplies y by 8.
+[phy1-s5.2.3] Sample model: the power output of a wind turbine is proportional to v³ (a sample model, not a checked formula), so doubling v multiplies the power by 2³ = 8. Sample model: intensity from a point source ∝ 1/r², so tripling the distance divides the intensity by 9.
+[phy1-s5.2.4] A model can show that a quantity does not matter, as well as that it does. In the model for escape velocity, the mass of the escaping object does not appear, so a heavy and a light rocket have the same escape velocity.
+[phy1-s5.2.5] A justified prediction states the model, substitutes, gives the prediction with a unit, and says what assumption is being made. Where asked, say what it would take for the prediction to be wrong.
+[phy1-s5.2.6] Use a model to explain a phenomenon, not only to calculate, by linking the cause to the effect in the model's terms. You can also use a model to compare two options and justify the choice with a calculation.
+[phy1-s5.3.b] For each model, know what it represents, its key assumption, one thing it predicts and one limit.
+[phy1-s5.3.0] Newton's laws and the kinematic equations represent the motion of objects. They predict the acceleration from the net force.
+[phy1-s5.3.1] The assumptions are that the object is a point mass, with constant acceleration for the kinematic equations and resistive forces negligible unless included. The limit is that they fail near the speed of light and at the subatomic scale.
+[phy1-s5.3.2] The particle model of heat says matter is made of particles in constant motion, and a hotter object's particles have more energy on average. It predicts how heat flows and how a substance heats. The simple version ignores forces between particles.
+[phy1-s5.3.3] The wave model says energy is carried by a disturbance with wavelength, frequency and speed (v = fλ). It explains reflection, refraction, diffraction and interference. It does not explain the photoelectric effect.
+[phy1-s5.4.b] These models follow the same pattern of representation, assumption, prediction and limit, and one phenomenon can need more than one model.
+[phy1-s5.4.0] The field-line model uses lines to show the direction of the force on a test object, and the closeness of the lines to show the strength. The lines are a way to draw the field, not physical objects.
+[phy1-s5.4.1] The photon model says light and other electromagnetic radiation come in packets of energy, and a photon's energy is hf. It explains the photoelectric effect, but it needs the wave model to describe diffraction.
+[phy1-s5.4.2] Atomic models: Thomson (electrons in a positive sphere), Rutherford (a small dense nucleus), Bohr (electron energy levels) and the quantum-mechanical model (probability).
+[phy1-s5.4.3] The standard model says matter is made of fermions (quarks and leptons) and forces are communicated by bosons.
+[phy1-s5.4.4] The same phenomenon can need different models. Light is modelled as a wave to explain interference and diffraction, and as photons to explain the photoelectric effect. Neither model alone covers everything, and the photon model does not replace the wave model.
+[phy1-s5.5.b] To verify a model is to give evidence to support its truth by predicting, measuring and comparing.
+[phy1-s5.5.0] 'Verify' means to give evidence to support the truth of a statement. A model is verified (supported) when its predictions agree with measurements.
+[phy1-s5.5.1] 1. State the model's prediction, for example a straight line through the origin of y against x.
+[phy1-s5.5.2] 2. Collect data under controlled conditions.
+[phy1-s5.5.3] 3. Compare the data with the prediction, and decide whether the difference is within the uncertainty.
+[phy1-s5.6.b] Good evidence and an agreement within the uncertainty are what make a verification convincing.
+[phy1-s5.6.0] The model's equation says what to plot. The gradient, or the constant ratio from the data, gives the value of a quantity in the model, which can be compared with a value found another way.
+[phy1-s5.6.1] The evidence must be of good quality (reliable, accurate and precise), obtained with integrity (honest recording, all data included), from a safe and fair experiment (one variable changed at a time, the others controlled).
+[phy1-s5.6.2] Agreement means the measured and predicted values differ by less than the combined uncertainty, or the points lie on the predicted line within the error bars, or a predicted ratio or product is constant within the uncertainty.
+[phy1-s5.6.3] Worked example (sample data): s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s. The model s = ½at² predicts s ∝ t². Then s/t² = 0.49, 0.50, 0.50 m s⁻², constant to about 3%, so a ≈ 1.0 m s⁻².
+[phy1-s5.6.4] Worked example (sample data): the predicted value is 0.52 m s⁻² and the measured value is 0.50 m s⁻². The difference of 0.02 m s⁻² is 4% of 0.50. With an estimated uncertainty of 5%, the values agree.
+[phy1-s5.6.5] With secondary data, such as a table in the question, check the same prediction with the same decision rule and give the numbers from the table.
+[phy1-s5.7.b] A mismatch is information, but it does not automatically mean the model is wrong. The order in which you look for the cause matters.
+[phy1-s5.7.0] A mismatch means either the model does not apply (an assumption fails) or the data have an error.
+[phy1-s5.7.1] Check the method first, for example for a systematic error, and then check the model's assumptions.
+[phy1-s5.7.2] A repeated, well-controlled mismatch means the model needs changing.
+[phy1-s5.7.3] A verified model has been supported, not proved. A later test might fail, and the model holds only over the range tested.
+[phy1-s5.7.4] A straight line supports the model only if the quantities plotted are the ones the model says should be linear.
+[phy1-s5.8.b] Models are never finished. Each new measurement can confirm, refine or overturn them, and the best evidence for a model is often something it predicted before anyone saw it.
+[phy1-s5.8.0] Models are modified as more data become available. When a measurement contradicts a prediction, the model is revised (an assumption removed or a term added) or replaced.
+[phy1-s5.8.1] A newer model usually includes the older one as a limiting case. Newtonian mechanics still gives the right answer at everyday speeds even though relativity is the better model near the speed of light.
+[phy1-s5.8.2] Examples of change are the atomic model, from Thomson to Rutherford to Bohr to the quantum-mechanical model of de Broglie, Schrödinger and Heisenberg, and the standard model, which is 'forever being updated'.
+[phy1-s5.8.3] A model that predicts something not yet seen can be tested by looking for it. The Higgs boson was predicted in 1964 and observed at CERN in 2012, which supports the standard model.
+[phy1-s5.8.4] Rival models can coexist until data decide between them. The test is which fits all the data better and which makes testable predictions.
+[phy1-s5.8.5] To evaluate a model, say the range over which it works, how well it fits the data, which assumptions are unrealistic, and what it cannot explain.
+
+CANDIDATES phy12-s1: 1. Travelling waves and their characteristics
+[phy12-s1.0.b] Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A wave is a way of thinking about a disturbance that moves from place to place while the material it moves through stays where it is.
+[phy12-s1.0.0] A wave is a model for a disturbance (a vibration or oscillation) that travels from one place to another. Each particle of the medium (the material the wave moves through) only vibrates about its rest position, while the disturbance moves on.
+[phy12-s1.0.1] A travelling wave transfers energy from the source to other places without transferring matter. This is the key idea of the whole chapter.
+[phy12-s1.0.2] Evidence: a floating cork or duck on water bobs up and down and stays in about the same place as the ripples pass. In a Mexican wave in a stadium, people move up and down but nobody travels round the stadium.
+[phy12-s1.0.3] A wave is started by a vibrating source, such as a hand shaking a rope, a vibrating tuning fork or a vibrating charge (an electric charge that is shaken back and forth).
+[phy12-s1.0.4] Waves model many things: sound, light, water ripples, waves on a rope or spring, seismic waves (waves from earthquakes) and radio waves. The model lets us make predictions about speed, wavelength and behaviour, in words, diagrams and equations.
+[phy12-s1.1.b] Waves fall into two families depending on whether they need something to travel through. Knowing which family a wave belongs to tells you whether it can cross empty space.
+[phy12-s1.1.0] A mechanical wave needs a material medium (a solid, liquid or gas) to travel through, because the disturbance is passed on from particle to particle. Examples are sound, waves on a rope or spring, water ripples and seismic waves.
+[phy12-s1.1.1] An electromagnetic wave needs no medium and can travel through a vacuum (empty space). It is a disturbance of electric and magnetic fields. Examples are light, radio waves, microwaves and X-rays.
+[phy12-s1.1.2] All electromagnetic waves travel at the same speed in a vacuum. This speed is called c.
+[phy12-s1.1.3] Evidence for the difference: sound cannot cross a vacuum, but light from the Sun and stars reaches us across the vacuum of space.
+[phy12-s1.1.4] Radiation is energy transferred by electromagnetic waves, which need no medium. Sunlight is the example: it reaches the Earth through space.
+[phy12-s1.2.b] Waves also differ in the direction the vibration takes compared with the direction the wave travels. This one comparison sorts every wave into a transverse or a longitudinal type.
+[phy12-s1.2.0] In a transverse wave, the vibration of the particles or fields is at right angles (perpendicular) to the direction in which the wave travels. Examples are waves on a stretched rope, and light and all other electromagnetic waves.
+[phy12-s1.2.1] In a longitudinal wave, the vibration of the particles is parallel to the direction in which the wave travels. Examples are sound and a pushed-and-pulled spring (a slinky).
+[phy12-s1.2.2] A transverse wave is a series of crests (the high points) and troughs (the low points). A longitudinal wave is a series of compressions (particles close together, high pressure) and rarefactions (particles spread apart, low pressure).
+[phy12-s1.2.3] A longitudinal wave always needs a medium. A transverse wave may be mechanical, like a wave on a rope, or electromagnetic, like light.
+[phy12-s1.2.4] Only transverse waves can be polarised (have their vibrations restricted to one plane). This is why the difference matters when you study wave behaviour.
+[phy12-s1.2.5] Optional example: earthquake waves include P waves, which are longitudinal, and S waves, which are transverse.
+[phy12-s1.2.6] Diagram: draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vibration at 90° to direction of travel. In the other, a push-pull gives compressions and rarefactions, with both directions parallel.
+[phy12-s1.3.b] To compare waves, physicists use a small set of measurable quantities. Each has a precise definition and an SI unit, and the definitions are often asked for in exams.
+[phy12-s1.3.0] Rest position (equilibrium position) is where a particle sits when no wave passes. Displacement (s or y) is how far a particle is from its rest position at an instant, in a stated direction: positive above, negative below. Unit m.
+[phy12-s1.3.1] A crest is the point of maximum positive displacement and a trough is the point of maximum negative displacement. These apply to transverse waves.
+[phy12-s1.3.2] Amplitude (A) is the maximum displacement from the rest position. Unit m. It is measured from the rest line to a crest or to a trough, not from crest to trough.
+[phy12-s1.3.3] Wavelength (λ) is the distance between two consecutive crests or two consecutive troughs, or between any two successive points in phase (moving the same way together). Unit m. For a longitudinal wave, it is the distance between two consecutive compressions.
+[phy12-s1.3.4] Time period (T) is the time for one complete wave, one full vibration, to pass a point. Unit s.
+[phy12-s1.3.5] Frequency (f) is the number of complete waves (vibrations) passing a point per second. Unit hertz (Hz), where 1 Hz is 1 wave per second, which is 1 s⁻¹.
+[phy12-s1.3.6] Velocity or speed (v) of the wave is the distance the wave travels per second. Unit m s⁻¹. This is not the speed of a vibrating particle, because each particle only vibrates about its rest position.
+[phy12-s1.3.7] Diagram: a smooth sine curve on a rest line, labelled with crest, trough, rest position, amplitude (rest line to crest), wavelength (crest to next crest) and the direction of travel.
+[phy12-s1.4.b] One wave can be drawn in two different ways, and the two graphs look alike but tell you different things. Knowing which axis is which is how you read the right quantity.
+[phy12-s1.4.0] A displacement–distance graph is a snapshot of the whole wave at one instant. The horizontal axis is distance along the wave (m), so the wavelength is read off it.
+[phy12-s1.4.1] A displacement–time graph follows one particle over time. The horizontal axis is time (s), so the time period is read off it.
+[phy12-s1.4.2] Both graphs have displacement (m) on the vertical axis and both show the same amplitude.
+[phy12-s1.4.3] Reading a wavelength from a time axis is wrong, because a time axis measures seconds, not metres. Always check the label on the horizontal axis first.
+[phy12-s1.4.4] Diagram: the two graphs side by side, with axes labelled Distance (m) or Time (s) and Displacement (m). Mark λ on the first graph and T on the second.
+[phy12-s1.5.b] Frequency, period, wavelength and speed are linked by short equations.
+[phy12-s1.5.0] Frequency and period are inverses: T = 1/f, and f = 1/T. T is in s and f in Hz, so a higher frequency means a shorter time period.
+[phy12-s1.5.1] Sample data: f = 50 Hz gives T = 1/50 = 0.020 s, and T = 0.25 s gives f = 1/0.25 = 4.0 Hz.
+[phy12-s1.5.2] The wave equation is v = fλ, with v in m s⁻¹, f in Hz and λ in m. It holds because in one period T the wave moves forward one wavelength, so v = λ/T = fλ.
+[phy12-s1.5.3] For electromagnetic waves in a vacuum the same equation is written c = fλ, where c is the speed of light.
+[phy12-s1.5.4] Rearrangements are λ = v/f and f = v/λ. Use SI units: convert MHz (× 10⁶), GHz (× 10⁹), km, cm and nm (× 10⁻⁹) to Hz and m before substituting.
+[phy12-s1.6.b] With the equations you can find any one of these quantities from the others, and the speed depends on the medium.
+[phy12-s1.6.0] Sample data, rope wave: f = 2.0 Hz and λ = 0.60 m give v = 2.0 × 0.60 = 1.2 m s⁻¹.
+[phy12-s1.6.1] Sample data, sound: take the speed of sound in air as 340 m s⁻¹. A note of 512 Hz has λ = 340/512 = 0.66 m, and a note of 340 Hz has λ = 1.0 m.
+[phy12-s1.6.2] Speed of light in a vacuum: c = 2.998 × 10⁸ m s⁻¹ in the Formulae and Tables booklet, though calculations often use 3.0 × 10⁸ m s⁻¹. Sample data: a 100 MHz radio wave has λ = 3.0 × 10⁸ / 1.0 × 10⁸ = 3.0 m.
+[phy12-s1.6.3] When the source fixes the frequency and the medium changes, the speed and wavelength change together but the frequency does not. Sample data: a 10 Hz wave at 5.0 m s⁻¹ has λ = 0.50 m, and at 3.0 m s⁻¹ has λ = 0.30 m.
+[phy12-s1.7.b] A wave is mainly a way of moving energy, so it matters how much it carries. The amount depends on how large the vibration is.
+[phy12-s1.7.0] The larger the amplitude, the more energy the wave carries, because a bigger vibration at the source puts in more energy.
+[phy12-s1.7.1] Everyday links: a sound wave of larger amplitude is heard as louder, a light wave of larger amplitude is brighter, and a bigger ocean wave carries more energy. Pitch is linked to frequency, not amplitude.
+[phy12-s1.7.2] At a fixed frequency, the energy carried is proportional to the square of the amplitude, E ∝ A². Doubling the amplitude gives four times the energy and tripling it gives nine times. This result is not printed in the Formulae and Tables booklet.
+[phy12-s1.7.3] Sample data: amplitude 2.0 cm to 4.0 cm gives energy × 4, and amplitude 1.0 cm to 3.0 cm gives energy × 9.
+[phy12-s1.7.4] Changing the amplitude does not change the frequency or the wavelength of the wave.
+[phy12-s1.7.5] As a wave spreads out or is absorbed by the medium, its amplitude falls, and so does the energy it carries per unit area. The frequency stays the same.
+[phy12-s1.8.b] The wave model is useful because it turns a picture into numbers. You can read a graph, calculate, and predict what a wave will do.
+[phy12-s1.8.0] Given a wave graph, read off the amplitude, the wavelength or the period, then calculate the frequency and the speed. This lets you describe and compare waves.
+[phy12-s1.8.1] To model means to make justified predictions, describe phenomena and solve problems using words, diagrams, numbers, graphs and equations. A wave graph with its equation does all of these.
+[phy12-s1.8.2] Radio, television and mobile signals are electromagnetic waves, so the wave model supports technology.
+[phy12-s1.8.3] Ultrasound scanning in medicine uses mechanical waves, so the wave model also supports health.
+[phy12-s1.8.4] Ocean waves carry energy that can be used for power, which links the model to sustainability.

@@ -1,0 +1,293 @@
+{
+  "loId": "phy15-s2",
+  "chapterId": "phy15",
+  "subsection": "2. Ultrasound",
+  "syllabusRef": "2.5.3, 2.5 LA",
+  "notes": [
+    {
+      "h": "What ultrasound is",
+      "b": "Ultrasound is sound that is pitched too high for people to hear. It is ordinary sound in every other way, which is why everything you know about sound waves applies to it.",
+      "points": [
+        "Ultrasound is sound with a frequency above the upper limit of human hearing, above about 20 kHz (20 000 Hz). It is not a different kind of wave: it is a longitudinal, mechanical sound wave that needs a medium, and it reflects, refracts, diffracts and interferes like any other sound.",
+        "Medical ultrasound uses frequencies in the megahertz (MHz) range, typically a few MHz and up to about 20 MHz. One MHz is 10⁶ Hz.",
+        "From λ = c/f, a higher frequency gives a shorter wavelength in the same medium. The speed of ultrasound in soft tissue is 1540 m s⁻¹.",
+        "Sample data: at 3.0 MHz, λ = 1540/(3.0 × 10⁶) = 5.1 × 10⁻⁴ m = 0.51 mm. At 15 MHz, λ = 1540/(15 × 10⁶) = 1.0 × 10⁻⁴ m = 0.10 mm.",
+        "Ultrasound is not 'louder' sound. It is simply sound too high-pitched for humans to hear. Infrasound, below 20 Hz, is the other end of the range."
+      ],
+      "tip": "Don't describe ultrasound as very loud sound or as a new kind of wave. It is sound above the range of hearing, above about 20 kHz."
+    },
+    {
+      "h": "Producing and detecting ultrasound",
+      "b": "A device called a transducer makes and receives ultrasound. The frequency used is a trade-off between fine detail and how far the beam can reach.",
+      "points": [
+        "A transducer is a device that converts one form of energy to another. The usual kind uses a piezoelectric crystal: when an alternating voltage is applied across it, it vibrates at that frequency and gives out ultrasound.",
+        "When ultrasound hits the crystal, it vibrates and produces a small alternating voltage. The same crystal can therefore generate and detect ultrasound.",
+        "Ultrasound can be sent as short pulses, very short bursts lasting a few millionths of a second, with the crystal acting as a detector in the long gaps between them.",
+        "High frequency is used for imaging and testing because a shorter wavelength lets a beam show smaller detail. The smallest detail that can be seen is about one wavelength.",
+        "A beam of short wavelength also spreads less by diffraction (the spreading of a wave through a gap), so it can be aimed in a narrow, steady beam.",
+        "The cost is that higher frequencies are absorbed more strongly, so they do not travel as far into the body or a material."
+      ],
+      "tip": "Higher frequency is not better in every way. It gives finer detail but is absorbed more, so it cannot see as deep."
+    },
+    {
+      "h": "The pulse–echo principle",
+      "b": "Scanners, sonar and parking sensors all work the same way. They send out a short pulse of ultrasound and time how long the echo takes to come back.",
+      "points": [
+        "When ultrasound reaches the boundary between two different media, such as two different tissues or metal and a crack, part of it is reflected and part passes on. The reflected pulse, the echo, returns to the transducer.",
+        "The time between sending the pulse and receiving the echo gives the distance to the boundary: d = ct/2.",
+        "Here c is the speed of the ultrasound in the medium, t is the time for the round trip, and the 2 is there because the pulse travels to the boundary and back.",
+        "Worked example (sample data): an echo from an organ boundary returns after 65 μs (65 × 10⁻⁶ s). d = ct/2 = 1540 × 65 × 10⁻⁶/2 = 0.050 m = 5.0 cm.",
+        "The bigger the difference between the two media, the stronger the echo. Boundaries between tissues of different density, such as muscle and bone or fluid and tissue, reflect strongly."
+      ],
+      "tip": "Use d = ct/2, not d = ct, because the pulse goes there and back. Use the medium's speed (1540 m s⁻¹ in soft tissue, 1480 m s⁻¹ in water, 340 m s⁻¹ in air), never the speed of light. The gel removes the air layer, not friction."
+    },
+    {
+      "h": "Gel, scanning and the pulse–echo diagram",
+      "b": "The gel, the scanning direction and the diagram complete the pulse–echo picture.",
+      "points": [
+        "A boundary between air and skin reflects almost all the ultrasound, so a gel is spread on the skin to remove the air gap and let the pulse enter the body.",
+        "A scanner sends pulses along many directions. From the arrival time of each echo it works out the position of the reflecting surface, and from the strength of the echo it sets the brightness on the screen, building a picture.",
+        "Diagram: a transducer (probe) on the skin with a layer of gel, a beam of pulses entering the body, a boundary with an arrow for the pulse out and the echo back, and the distance d marked.",
+        "Or draw a graph of echo strength against time showing a transmitted pulse then echoes at times t₁ and t₂."
+      ]
+    },
+    {
+      "h": "Medical uses of ultrasound",
+      "b": "Doctors use ultrasound to look inside the body and, in some cases, to treat it. Each use has benefits and limits, and an evaluation needs both.",
+      "points": [
+        "Medical imaging: ultrasound scans produce images of soft tissue and organs, such as the heart, liver, kidneys, bladder, tendons and blood vessels, without cutting into the body.",
+        "Pre-natal scans: the same technique images the developing baby in the womb to check its position, growth and development.",
+        "Ultrasound is non-ionising, which means it does not have enough energy to remove electrons from atoms and damage cells as X-rays can.",
+        "At the intensities used in diagnosis there is no established evidence of harm, which is why it is used in pregnancy, with exposure kept as low as reasonably possible."
+      ],
+      "tip": "Say ultrasound is non-ionising with no established evidence of harm at diagnostic levels, not that it is completely safe. Say physiotherapy ultrasound 'is used' to help healing, not that it cures. Lithotripsy uses focused high-energy sound pulses from outside the body; it does not melt stones with heat."
+    },
+    {
+      "h": "Therapy, treatment and limits of ultrasound",
+      "b": "Ultrasound also treats patients, and it has limits that an evaluation must name.",
+      "points": [
+        "Physiotherapy: ultrasound at a therapeutic setting is applied to an injured muscle, tendon or ligament. The tissue absorbs the vibrations, which heat or gently agitate it, and this is used to help healing and ease pain. The evidence that it works better than other treatments is limited and debated.",
+        "Breaking kidney stones (lithotripsy): focused high-energy sound pulses, called shock waves, are aimed from outside the body at a kidney stone and break it into small pieces that can pass out in the urine. This avoids surgery.",
+        "Doppler ultrasound measures the speed of blood flow and detects blockages by the change in frequency of the echoes from moving blood. The physics is in the notes on the Doppler effect.",
+        "Limits: ultrasound is reflected almost completely by bone and by gas-filled organs, such as the lungs and bowel, so it cannot image what lies behind them.",
+        "The image has less detail than from some other methods, the quality depends on the skill of the operator, and a higher frequency gives finer detail but a shallower reach."
+      ]
+    },
+    {
+      "h": "Technological uses of ultrasound",
+      "b": "Outside medicine, the same pulse–echo idea measures distance and finds hidden flaws, and a different effect cleans objects.",
+      "points": [
+        "Sonar and echo-sounding: a ship sends pulses of sound or ultrasound down through water and times the echo from the sea bed, a shoal of fish or a submarine, giving the depth d = ct/2. Sonar stands for sound navigation and ranging.",
+        "Sound is used in water because it travels well there, whereas radio waves and light are absorbed within a short distance.",
+        "Worked example (sample data): in sea water, c = 1480 m s⁻¹, an echo from the sea bed returns after 0.080 s. d = 1480 × 0.080/2 = 59 m.",
+        "Flaw detection (non-destructive testing): pulses of ultrasound are sent into a metal part, such as a weld, a railway rail or an aircraft component.",
+        "A crack or hole inside reflects part of the pulse, so an extra, earlier echo appears before the echo from the back of the part. The part is tested without being cut or damaged.",
+        "Worked example (sample data): the echo from the back wall of a 12 cm block returns after 48 μs, and an extra echo comes after 20 μs.",
+        "The time is proportional to the depth when the speed is the same, so the crack is at 20/48 × 12 = 5.0 cm from the front face."
+      ],
+      "tip": "Ultrasonic cleaning works by bubbles collapsing (cavitation), not because the waves are 'so loud'. In flaw detection the extra echo comes earlier than the back-wall echo, and its time gives the depth."
+    },
+    {
+      "h": "Technological uses: cleaning and distance measurement",
+      "b": "Ultrasound also cleans objects and measures short distances in air.",
+      "points": [
+        "Cleaning: an object such as jewellery, spectacles, surgical instruments or electronic parts is placed in a bath of liquid and ultrasound is passed through the liquid.",
+        "The sound creates tiny bubbles that form and collapse violently, an effect called cavitation, and this shakes dirt from the surface, even in small crevices.",
+        "Distance measurement: ultrasonic sensors, such as car parking sensors and electronic distance meters, send a pulse and time the echo from the nearest object, using d = ct/2 and the speed of sound in air.",
+        "Worked example (sample data): a parking sensor in air, c = 340 m s⁻¹, gets an echo after 3.0 ms. d = 340 × 3.0 × 10⁻³/2 = 0.51 m."
+      ]
+    },
+    {
+      "h": "Safety and the environment",
+      "b": "Ultrasound can reduce harm in some ways and cause it in others. A balanced answer on this specification names both.",
+      "points": [
+        "Noise from sonar in the ocean can disturb whales and dolphins, which use sound to find food and to communicate.",
+        "Ultrasonic cleaning avoids the need for harsh solvents, and flaw detection avoids cutting up parts to check them. Non-destructive testing reduces waste.",
+        "High ultrasound intensities can heat tissue and cause cavitation, which is why exposure in medicine is kept low."
+      ],
+      "tip": "For an 'evaluate' part, give one benefit and one limit or risk, and then a conclusion that follows from them."
+    },
+    {
+      "h": "Bats and dolphins: echolocation in nature",
+      "b": "Sonar copies something animals have done for much longer. Bats and dolphins find their way by pulse–echo.",
+      "points": [
+        "Bats and dolphins use echolocation. They send out short calls or clicks, many of them ultrasonic, and listen for the echoes.",
+        "The time delay and the character of each echo tell them where food and obstacles are, in the dark or in murky water. This is natural pulse–echo, and it is what sonar copies.",
+        "Ultrasound suits them because short wavelengths reflect from small objects, such as insects, and give fine detail."
+      ],
+      "tip": "Link echolocation to the pulse–echo principle: pulse out, echo back, and the delay gives the distance."
+    },
+    {
+      "h": "Investigating ultrasound using secondary sources",
+      "b": "This outcome asks you to research ultrasound from sources other than your own measurements. The skill is judging what you find and reaching a justified conclusion.",
+      "points": [
+        "Secondary sources are made by someone else: textbooks, science websites, health-service and hospital information pages, manufacturers' technical pages, reports and news items, and scientific journals. A primary source would be your own measurements.",
+        "To judge a source, ask: who wrote it, and are they an expert? When was it written, since technology and medical advice change? Is the claim supported by evidence or data? Does the author or company gain from the claim (a bias)? Do two or three independent sources agree?",
+        "Prefer a health-service, university, professional-body or journal source to an advertisement, because it is less likely to be biased.",
+        "How to write the research answer: 1. State the question. 2. Name the sources used and say why they are reliable. 3. Explain the physics (pulse–echo, d = ct/2, frequency and wavelength).",
+        "4. Give the evidence on each side, benefits and limits or risks. 5. Reach a conclusion that follows from the evidence, with a reason."
+      ],
+      "tip": "Expect a scan to be described as pulse and echo, a calculation with d = ct/2 or λ = c/f using values from a data table, an evaluate part with a benefit and a limit, and a question on which source you would trust and why."
+    },
+    {
+      "h": "Worked evaluation and cross-cutting themes",
+      "b": "A worked evaluation shows how to weigh two methods and reach a conclusion.",
+      "points": [
+        "Worked evaluation, ultrasound against X-rays for imaging a baby: ultrasound does not use ionising radiation and gives a live picture of soft tissue, so it is chosen for pregnancy.",
+        "X-rays are absorbed by dense bone, so they show bone well, but they are ionising, so they are avoided where another method works.",
+        "The conclusion depends on what is being imaged: soft tissue or bone.",
+        "Cross-cutting themes: Technology (sonar, flaw detection, parking sensors), Health (scans, therapy and lithotripsy, with benefit weighed against risk and limits), and Sustainability (non-destructive testing reduces waste, and ocean noise harms marine life)."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Ultrasound",
+      "definition": "Sound with a frequency above about 20 kHz, higher than humans can hear; it is a longitudinal mechanical wave like any other sound."
+    },
+    {
+      "term": "Infrasound",
+      "definition": "Sound with a frequency below about 20 Hz, lower than humans can hear."
+    },
+    {
+      "term": "Transducer",
+      "definition": "A device that converts one form of energy to another, such as a piezoelectric crystal that turns voltage into ultrasound and ultrasound into voltage."
+    },
+    {
+      "term": "Piezoelectric crystal",
+      "definition": "A crystal that vibrates when an alternating voltage is applied and produces a small voltage when it is made to vibrate, so it can generate and detect ultrasound."
+    },
+    {
+      "term": "Pulse",
+      "definition": "A very short burst of ultrasound lasting a few millionths of a second, followed by a long gap in which the echo is detected."
+    },
+    {
+      "term": "Echo",
+      "definition": "The part of a pulse reflected at a boundary between two media, returning to the transducer."
+    },
+    {
+      "term": "Pulse–echo method",
+      "definition": "Sending a pulse, timing its echo, and finding the distance to the boundary from d = ct/2."
+    },
+    {
+      "term": "Non-ionising",
+      "definition": "Without enough energy to remove electrons from atoms; ultrasound is non-ionising, while X-rays are ionising."
+    },
+    {
+      "term": "Lithotripsy",
+      "definition": "Breaking kidney stones into small pieces with focused high-energy sound pulses aimed from outside the body."
+    },
+    {
+      "term": "Sonar",
+      "definition": "Sound navigation and ranging: timing echoes of sound pulses in water to find depth or the position of objects."
+    },
+    {
+      "term": "Non-destructive testing",
+      "definition": "Testing a part for hidden flaws, such as cracks, without cutting or damaging it, for example by ultrasonic flaw detection."
+    },
+    {
+      "term": "Cavitation",
+      "definition": "The formation and violent collapse of tiny bubbles in a liquid, which shakes dirt from objects in an ultrasonic cleaning bath."
+    },
+    {
+      "term": "Echolocation",
+      "definition": "Finding food and obstacles by sending out short calls or clicks and listening to the echoes, as bats and dolphins do."
+    },
+    {
+      "term": "Secondary source",
+      "definition": "A source made by someone else, such as a textbook, health-service page or journal, as opposed to your own measurements."
+    },
+    {
+      "term": "Bias",
+      "definition": "A reason a source may favour one view, for example because the author or company gains from the claim."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Ultrasound: frequency range",
+      "definition": "Above about 20 kHz. Medical ultrasound is typically a few MHz and up to about 20 MHz, where 1 MHz is 10⁶ Hz."
+    },
+    {
+      "term": "Pulse–echo distance formula",
+      "definition": "d = ct/2, where c is the speed of ultrasound in the medium and t the round-trip time. The 2 is there because the pulse goes to the boundary and back."
+    },
+    {
+      "term": "Speeds of sound to use with d = ct/2",
+      "definition": "Soft tissue 1540 m s⁻¹, water 1480 m s⁻¹, air 340 m s⁻¹. Never use the speed of light."
+    },
+    {
+      "term": "Why gel is used on the skin for a scan",
+      "definition": "It removes the air layer between probe and skin, because air and skin reflect almost all the ultrasound. It is not for lubrication."
+    },
+    {
+      "term": "Why high frequency is used for imaging",
+      "definition": "A shorter wavelength shows smaller detail and gives a narrower beam, but higher frequencies are absorbed more, so they do not reach as deep."
+    },
+    {
+      "term": "Wavelength of ultrasound in soft tissue (sample data)",
+      "definition": "At 3.0 MHz, λ = 1540/(3.0 × 10⁶) = 0.51 mm. At 15 MHz it is 0.10 mm."
+    },
+    {
+      "term": "Echo from an organ after 65 μs in soft tissue: depth",
+      "definition": "d = 1540 × 65 × 10⁻⁶/2 = 0.050 m = 5.0 cm (sample data)."
+    },
+    {
+      "term": "Sea-bed echo after 0.080 s in sea water: depth",
+      "definition": "d = 1480 × 0.080/2 = 59 m (sample data)."
+    },
+    {
+      "term": "Medical uses of ultrasound: four examples",
+      "definition": "Imaging soft tissue and organs, pre-natal scans, physiotherapy for injured muscle and tendon, and lithotripsy to break kidney stones. Doppler ultrasound measures blood flow."
+    },
+    {
+      "term": "Limits of medical ultrasound",
+      "definition": "It is reflected almost completely by bone and gas-filled organs, gives less detail than some methods, depends on operator skill, and higher frequency means shallower reach."
+    },
+    {
+      "term": "Four technological uses of ultrasound",
+      "definition": "Sonar and echo-sounding, flaw detection in metal parts, ultrasonic cleaning, and distance sensors such as car parking sensors."
+    },
+    {
+      "term": "How ultrasonic flaw detection finds a crack",
+      "definition": "A crack reflects part of the pulse, giving an extra, earlier echo before the back-wall echo; its time gives the depth of the flaw."
+    },
+    {
+      "term": "How ultrasonic cleaning works",
+      "definition": "Sound in a liquid bath creates tiny bubbles that form and collapse violently (cavitation), shaking dirt from the surface and out of crevices."
+    },
+    {
+      "term": "Ultrasound compared with X-rays for imaging a baby",
+      "definition": "Ultrasound is non-ionising and shows live soft tissue, so it is chosen. X-rays show bone but are ionising, so they are avoided where another method works."
+    },
+    {
+      "term": "Five questions for judging a source",
+      "definition": "Who wrote it and are they an expert, when was it written, is it supported by evidence, does the author gain from it (bias), and do independent sources agree."
+    },
+    {
+      "term": "Environmental effect of sonar",
+      "definition": "Sonar noise in the ocean can disturb whales and dolphins, which use sound to find food and to communicate."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Ultrasound is used to scan a baby in the womb. (a) What is ultrasound? (b) Explain how an echo gives the position of the baby's head. (c) Why is gel placed between the probe and the skin?",
+      "model": "(a) Ultrasound is sound with a frequency above the upper limit of human hearing, above about 20 kHz. It is a longitudinal, mechanical sound wave. (b) The probe sends a short pulse of ultrasound into the body. When the pulse reaches a boundary between two different tissues, such as the baby's head and the fluid around it, part of it is reflected as an echo and returns to the probe. The time between sending the pulse and receiving the echo gives the distance to the boundary, d = ct/2, where c is the speed of ultrasound in tissue and the 2 is there because the pulse travels there and back. Pulses sent in many directions build up a picture of the position of the head. (c) Air and skin reflect almost all the ultrasound. The gel removes the air layer between the probe and the skin, so the pulse can enter the body."
+    },
+    {
+      "marks": 6,
+      "prompt": "An ultrasound pulse in soft tissue (speed 1540 m s⁻¹) returns from an organ after 52 μs. Calculate the depth of the organ.",
+      "model": "Use d = ct/2, because the pulse travels to the organ and back. c = 1540 m s⁻¹ and t = 52 μs = 52 × 10⁻⁶ s. d = 1540 × 52 × 10⁻⁶/2 = 0.040 m. The organ is 4.0 cm deep."
+    },
+    {
+      "marks": 8,
+      "prompt": "A ship's echo sounder sends a pulse down and detects the echo from the sea bed 0.120 s later (speed of sound in sea water 1480 m s⁻¹). (a) Calculate the depth. (b) Give one other use of sonar and one effect of sonar on the environment.",
+      "model": "(a) Use d = ct/2, because the pulse goes down and back up. d = 1480 × 0.120/2 = 89 m. (b) Another use of sonar is to find a shoal of fish, or to detect a submarine, by timing the echo from it. An effect on the environment: noise from sonar in the ocean can disturb whales and dolphins, which use sound to find food and to communicate."
+    },
+    {
+      "marks": 8,
+      "prompt": "Compare ultrasound and X-rays for imaging a developing baby. Write a short reasoned conclusion, and say how you would check that the source you used was reliable.",
+      "model": "Ultrasound is non-ionising, so it does not have enough energy to remove electrons from atoms and damage cells. At diagnostic levels there is no established evidence of harm, and it gives a live picture of soft tissue, including the baby's movement. It is limited by bone and gas-filled organs, which reflect almost all of it. X-rays are absorbed by dense bone and show bone well, but they are ionising, so they are avoided where another method works. Conclusion: ultrasound is chosen for imaging a baby because it is non-ionising and shows soft tissue. X-rays suit imaging bone. The conclusion depends on what is being imaged. To check my source: who wrote it and are they an expert, when it was written, whether the claim is supported by evidence, whether the author or company gains from it (a bias), and whether two or three independent sources agree. I would prefer a health-service, university, professional-body or journal source to an advertisement."
+    }
+  ]
+}

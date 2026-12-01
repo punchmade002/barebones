@@ -1,0 +1,273 @@
+{
+  "loId": "phy23-s1",
+  "chapterId": "phy23",
+  "subsection": "1. Flux and the laws of induction",
+  "syllabusRef": "3.6 LA, 3.6.1",
+  "notes": [
+    {
+      "h": "Electromagnetic induction: making a current from a magnetic field",
+      "b": "A current in a wire produces a magnetic field. Michael Faraday discovered the reverse: a changing magnetic field can produce a current. This effect, called electromagnetic induction, is the basis of generators and transformers.",
+      "points": [
+        "Electromagnetic induction is the production of an emf (a potential difference) in a conductor when the magnetic flux linked with it, meaning the magnetic field through it, changes.",
+        "If the conductor is part of a closed circuit, the induced emf drives a current round the circuit. This is called the induced current.",
+        "An emf can be induced in four ways: by moving a magnet relative to a coil, by moving a coil in a magnetic field, by changing the current in a nearby coil, or by turning a coil in a field.",
+        "What matters is the change in flux, not the flux itself. A magnet held still inside a coil induces no emf and no current, however strong the magnet is, because nothing is changing.",
+        "The emf lasts only while the flux is changing. When the movement stops, the emf and the current fall back to zero.",
+        "This is called the generator effect: the kinetic (movement) energy used to change the flux is converted into electrical energy. The last of the four ways above is the basis of the generator, and changing the current in a nearby coil is the basis of the transformer."
+      ],
+      "tip": "If asked to explain electromagnetic induction, say an emf is induced because the magnetic field or flux changes, and give a magnet moving near a coil as the example. Name Faraday if asked who discovered it."
+    },
+    {
+      "h": "Investigation: apparatus for induced emf in a coil",
+      "b": "In this investigation you collect your own measurements (primary data) to find out how a change in magnetic flux through a coil affects the induced emf and the current in the coil.",
+      "points": [
+        "Question being tested: how does a change in the magnetic flux through a coil affect the induced emf and the current in the coil?",
+        "Apparatus: a coil (solenoid) of many turns of insulated copper wire; a centre-zero galvanometer connected to the coil by leads (a very sensitive meter whose zero is in the middle of the scale); a bar magnet.",
+        "A galvanometer is used rather than an ammeter because the induced current is very small and the galvanometer is much more sensitive. Its centre-zero scale also shows the direction of the current.",
+        "A sensitive voltmeter or a data-logger (an instrument that records readings against time) can be used instead of the galvanometer.",
+        "Safety: nothing special is needed, but keep the magnet away from phones, bank cards and electronic equipment.",
+        "Diagram: a bar magnet with N and S poles marked, being moved towards a coil. Label the coil, the galvanometer, the connecting leads and the direction of movement of the magnet."
+      ],
+      "tip": "A diagram earns its place only if it is labelled. Draw the coil connected to the galvanometer, with the magnet and its poles marked and an arrow for the direction of movement."
+    },
+    {
+      "h": "Investigation: method and observations",
+      "b": "The method changes one thing at a time and watches the galvanometer. The pattern of deflections shows that an emf appears only while the flux is changing.",
+      "points": [
+        "1. Push the N pole of the magnet into the coil. The galvanometer needle deflects one way.",
+        "2. Hold the magnet still inside the coil. The needle returns to zero, because the flux is no longer changing.",
+        "3. Pull the magnet out of the coil. The needle deflects the opposite way, so the induced current has reversed.",
+        "4. Repeat steps 1 to 3 with the S pole going in first. All the deflections are reversed compared with the N pole.",
+        "5. Move the magnet faster. The deflection is larger, because the flux changes more quickly.",
+        "6. Use a stronger magnet, or a coil with more turns. The deflection is larger again.",
+        "7. Move a copper rod of similar size in and out of the coil. There is no deflection, because copper is not a magnet and nothing changes the flux through the coil."
+      ],
+      "tip": "Don't say copper blocks the current. The galvanometer stays at zero because the rod does not change the magnetic flux through the coil."
+    },
+    {
+      "h": "Investigation: conclusions, variables and errors",
+      "b": "The observations lead to a conclusion, but a good investigation also controls its variables and checks for sources of error.",
+      "points": [
+        "Conclusion: an emf and a current are induced only while the flux is changing. Reversing the direction of motion, or the pole, reverses the direction of the current.",
+        "The size of the emf increases with the rate of change of flux, so it grows with the speed of the magnet, the strength of the magnet and the number of turns on the coil.",
+        "Variables: change one factor at a time, such as the speed of the magnet, the number of turns or the strength of the magnet. The dependent variable is the galvanometer reading, or the peak emf from a data-logger.",
+        "Control the other factors: use the same coil, the same magnet and the same distance moved each time, so that only the factor you are testing differs.",
+        "To make it quantitative with a data-logger, record the peak emf for coils with different numbers of turns N, using the same magnet at the same speed. A straight line through the origin on a graph of peak emf against N shows emf is proportional to turns.",
+        "Error: moving the magnet by hand gives an uneven speed. Dropping the magnet through the coil from a fixed height, or using a trolley, gives a steadier speed.",
+        "Further errors: the needle moves quickly and is read by eye; stray fields from nearby magnets and equipment; the turns not counted exactly; a zero error on the galvanometer."
+      ],
+      "tip": "When asked for sources of error, give a cause and a fix together, such as an uneven hand speed fixed by dropping the magnet from a set height."
+    },
+    {
+      "h": "Magnetic flux (Higher Level only)",
+      "b": "To put numbers on induction we need a measure of how much magnetic field passes through a coil. This measure is called magnetic flux.",
+      "points": [
+        "Magnetic flux Φ through a surface is the magnetic flux density B multiplied by the area A of the surface, when the field is perpendicular (at right angles) to the surface: Φ = BA.",
+        "B is in tesla (T), A is in m² and Φ is in weber (Wb). So 1 Wb = 1 T m², and 1 T = 1 Wb m⁻². This is why B is also called the flux density, meaning flux per unit area. Flux is a scalar.",
+        "Picture the flux as the number of magnetic field lines passing through the surface. A stronger field (lines closer together) or a larger area gives more flux.",
+        "The flux through a coil changes if B changes, if the area A changes, or if the angle between the field and the coil changes. A coil turned from perpendicular to the field to parallel to it has its flux fall to zero.",
+        "For a coil of N turns, the flux linked with the whole coil is NΦ, which is the flux through each turn multiplied by the number of turns.",
+        "Worked example (sample data): B = 0.20 T is perpendicular to a coil of area 0.030 m². Φ = BA = 0.20 × 0.030 = 6.0 × 10⁻³ Wb."
+      ],
+      "tip": "Don't mix up flux and flux density. B is in tesla and Φ is in weber. Use the area of the coil, not of the magnet, and convert cm² to m² first."
+    },
+    {
+      "h": "Faraday's law (Higher Level only)",
+      "b": "The investigation showed that a faster change gives a larger emf. Faraday's law states this exactly: the emf depends on how quickly the flux changes.",
+      "points": [
+        "Faraday's law: the magnitude of the emf induced in a circuit is proportional to the rate of change of magnetic flux linked with the circuit.",
+        "The rate of change of flux is the flux change divided by the time taken, in Wb s⁻¹. As a unit check, 1 Wb s⁻¹ = 1 V.",
+        "The emf in a coil increases with a stronger magnet or field, more turns, a larger area, and faster relative motion or a faster change. Each of these makes the flux change more quickly, or makes more turns share the change.",
+        "Only relative motion matters. A coil moving into a field and a magnet moving into a coil give the same induced emf.",
+        "A single loop pulled wholly into a uniform field has an emf only while the flux is changing. Once the loop is completely inside the field, the flux is constant, so the emf is zero."
+      ],
+      "tip": "A strong magnet at rest in a coil induces nothing. Always link the size of the emf to the rate of change of flux, not to the size of the flux."
+    },
+    {
+      "h": "Faraday's law as an equation (Higher Level only)",
+      "b": "The law is written as an equation so that we can calculate the emf. For a coil, the average emf also depends on the number of turns.",
+      "points": [
+        "In symbols, E = −dΦ/dt, where dΦ/dt is the rate of change of flux. For a change over a measured time, the average emf is E = −ΔΦ/Δt.",
+        "For a coil of N turns, each turn has the same flux change, so the emfs add up: E = −N ΔΦ/Δt. For a single loop, N = 1.",
+        "The minus sign shows that the induced emf acts to oppose the change in flux, which is Lenz's law. It does not make the emf negative or smaller.",
+        "When a question asks for the size (magnitude) of the emf, drop the minus sign and give a positive value.",
+        "Don't multiply by N twice. Either find the flux through one turn and multiply by N once in the emf, or work with the whole-coil flux NΦ throughout."
+      ],
+      "tip": "The booklet prints Faraday's law as E = −dΦ/dt, which is for a single turn. For a coil of N turns, multiply by N: E = −N ΔΦ/Δt."
+    },
+    {
+      "h": "Calculating induced emf: method and a coil example (Higher Level only)",
+      "b": "Every induced-emf calculation follows the same five steps. Working through them one at a time keeps the units and the number of turns right.",
+      "points": [
+        "1. Find the initial and final flux using Φ = BA, with the area in m². Convert cm² or cm to m² or m first.",
+        "2. Find the change in flux, ΔΦ = final flux − initial flux.",
+        "3. Find the time Δt. For a loop moving into a field, Δt = distance ÷ speed.",
+        "4. Use E = N ΔΦ/Δt for the size of the emf.",
+        "5. If the resistance R of the coil is given, find the current from I = E/R.",
+        "Worked example (sample data): a coil has 200 turns and the flux through each turn rises by 4.0 × 10⁻³ Wb in 0.050 s. E = N ΔΦ/Δt = 200 × 4.0 × 10⁻³ ÷ 0.050 = 16 V."
+      ],
+      "tip": "Set the working out step by step: the formula, the flux, the time, the number of turns, and the answer with its unit."
+    },
+    {
+      "h": "Calculating induced emf: a loop entering a field and a turning coil (Higher Level only)",
+      "b": "Two common situations are a loop moving into a magnetic field and a coil turning from perpendicular to parallel. Both use the same five steps.",
+      "points": [
+        "Loop entering a field (sample data): a square loop of side 0.10 m moves into a field B = 0.50 T at 2.0 m s⁻¹, with the field perpendicular to the loop. Its area is A = 0.10 × 0.10 = 0.010 m².",
+        "The flux at the end is Φ = BA = 0.50 × 0.010 = 5.0 × 10⁻³ Wb. The time taken is Δt = 0.10 ÷ 2.0 = 0.050 s.",
+        "So E = ΔΦ/Δt = 5.0 × 10⁻³ ÷ 0.050 = 0.10 V. If the loop has resistance 0.50 Ω, then I = E/R = 0.10 ÷ 0.50 = 0.20 A.",
+        "Shortcut: for a square or rectangular loop of side length ℓ moving at speed v into a field B, the flux changes at the rate Bℓv, so E = Bℓv. Check: 0.50 × 0.10 × 2.0 = 0.10 V. This is a shortcut only, not a formula from the specification.",
+        "Turning coil (sample data): a coil of 100 turns and area 0.020 m² turns from perpendicular to the field B = 0.30 T to parallel to it in 0.10 s.",
+        "The initial flux is 0.30 × 0.020 = 6.0 × 10⁻³ Wb and the final flux is 0, so ΔΦ = 6.0 × 10⁻³ Wb in magnitude.",
+        "E = N ΔΦ/Δt = 100 × 6.0 × 10⁻³ ÷ 0.10 = 6.0 V."
+      ],
+      "tip": "For a loop entering a field, work out the time from distance ÷ speed. Show the area in m², then the flux, then the time, then the emf."
+    },
+    {
+      "h": "Lenz's law (Higher Level only)",
+      "b": "Faraday's law gives the size of the induced emf. Lenz's law tells us its direction, and it is the reason for the minus sign in the equation.",
+      "points": [
+        "Lenz's law: the direction of an induced current (or emf) is such as to oppose the change that causes it.",
+        "Push the N pole of a magnet into a coil. The induced current makes that end of the coil a N pole, which repels the approaching magnet.",
+        "Pull the N pole away. The induced current now makes that end of the coil a S pole, which attracts the retreating magnet. In both cases the induced current resists the motion.",
+        "Lenz's law is conservation of energy applied to induction. Whoever moves the magnet must do work against the opposing force, and that work becomes the electrical energy of the induced current.",
+        "If the induced current helped the motion instead, the magnet would speed up by itself and energy would be created from nothing, which cannot happen.",
+        "Lenz's law says the induced current opposes the change, not the original field. Pulling a magnet away induces a field that attracts it, which points the same way as the original field."
+      ],
+      "tip": "If asked how Lenz's law follows from conservation of energy, say that otherwise energy would be created. Say what is changing, then say that the induced current opposes that change."
+    },
+    {
+      "h": "Finding the direction of an induced current (Higher Level only)",
+      "b": "Lenz's law gives a short method for finding which way the induced current flows, using the poles it creates.",
+      "points": [
+        "1. Say what is changing: for example, the N pole of a magnet is moving towards the coil.",
+        "2. Say what the induced field must do: it must oppose that change, so the end of the coil nearest the magnet becomes a N pole and repels it.",
+        "3. The direction of the current follows from the pole produced at that end of the coil.",
+        "For an approaching N pole, the near end becomes N. For a receding N pole, the near end becomes S.",
+        "Diagram: a bar magnet's N pole moving towards a coil connected to a galvanometer. Label the direction of motion, the induced N pole at the end of the coil nearest the magnet, and the direction of the induced current."
+      ],
+      "tip": "Describe the induced pole at the end nearest the magnet and say why: it must oppose the movement. A pole drawn without a reason is not a full answer."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Electromagnetic induction",
+      "definition": "The production of an emf in a conductor when the magnetic flux linked with it changes."
+    },
+    {
+      "term": "Induced emf",
+      "definition": "The potential difference produced across a conductor by a changing magnetic flux."
+    },
+    {
+      "term": "Induced current",
+      "definition": "The current driven round a closed circuit by an induced emf."
+    },
+    {
+      "term": "Generator effect",
+      "definition": "The conversion of kinetic energy into electrical energy by changing the magnetic flux through a conductor."
+    },
+    {
+      "term": "(Higher Level) Magnetic flux density (B)",
+      "definition": "The strength of a magnetic field, measured in tesla (T); it is the flux per unit area."
+    },
+    {
+      "term": "Galvanometer",
+      "definition": "A very sensitive meter used to detect small currents; a centre-zero one also shows their direction."
+    },
+    {
+      "term": "Magnetic flux (Φ)",
+      "definition": "(Higher Level) The product of flux density and the area perpendicular to the field, Φ = BA, measured in weber (Wb)."
+    },
+    {
+      "term": "Weber (Wb)",
+      "definition": "(Higher Level) The unit of magnetic flux; 1 Wb = 1 T m²."
+    },
+    {
+      "term": "Faraday's law",
+      "definition": "(Higher Level) The magnitude of the induced emf is proportional to the rate of change of magnetic flux linked with the circuit."
+    },
+    {
+      "term": "Rate of change of flux",
+      "definition": "(Higher Level) The change in flux divided by the time taken, measured in Wb s⁻¹; 1 Wb s⁻¹ = 1 V."
+    },
+    {
+      "term": "Lenz's law",
+      "definition": "(Higher Level) The direction of an induced current is such as to oppose the change that causes it."
+    },
+    {
+      "term": "Flux linked with a coil of N turns",
+      "definition": "(Higher Level) NΦ, the flux through each turn multiplied by the number of turns."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Faraday's discovery in one sentence",
+      "definition": "A changing magnetic field can produce a current, the reverse of a current producing a magnetic field."
+    },
+    {
+      "term": "Induction experiment: what the galvanometer shows",
+      "definition": "Magnet moving in: a deflection one way. Magnet still: zero. Magnet moving out: a deflection the opposite way."
+    },
+    {
+      "term": "Three ways to increase the induced emf in the experiment",
+      "definition": "Move the magnet faster, use a stronger magnet, or use a coil with more turns."
+    },
+    {
+      "term": "Why a galvanometer rather than an ammeter",
+      "definition": "The induced current is very small, so a sensitive galvanometer is needed; a centre-zero scale also shows the direction."
+    },
+    {
+      "term": "Why a copper rod gives no deflection",
+      "definition": "Copper is not a magnet, so moving it does not change the magnetic flux through the coil."
+    },
+    {
+      "term": "Magnetic flux formula and units",
+      "definition": "(Higher Level) Φ = BA, with B in tesla (T), A in m² (perpendicular to the field) and Φ in weber (Wb); 1 Wb = 1 T m²."
+    },
+    {
+      "term": "Faraday's law for a coil of N turns",
+      "definition": "(Higher Level) E = −N ΔΦ/Δt, where ΔΦ/Δt is the rate of change of flux in Wb s⁻¹ and N is the number of turns. The booklet prints E = −dΦ/dt, for one turn."
+    },
+    {
+      "term": "Method for an induced emf calculation",
+      "definition": "(Higher Level) Find the flux before and after with Φ = BA, find ΔΦ, find Δt, calculate E = N ΔΦ/Δt, then find I = E/R if the resistance is given."
+    },
+    {
+      "term": "Meaning of the minus sign in Faraday's law",
+      "definition": "(Higher Level) The induced emf opposes the change in flux, which is Lenz's law. Drop the sign when asked for the size of the emf."
+    },
+    {
+      "term": "Lenz's law and conservation of energy",
+      "definition": "(Higher Level) If the induced current helped the change, energy would be created from nothing; so it opposes the change, and work done against it becomes electrical energy."
+    },
+    {
+      "term": "Induced poles when a N pole approaches or leaves a coil",
+      "definition": "(Higher Level) Approaching: the near end of the coil becomes N and repels the magnet. Leaving: it becomes S and attracts the magnet."
+    },
+    {
+      "term": "Square loop entering a field: shortcut",
+      "definition": "(Higher Level) For a loop of side ℓ moving at speed v into a field B, E = Bℓv."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "A student pushes a bar magnet into a coil connected to a centre-zero galvanometer. State and explain what the galvanometer shows when the magnet is (a) moving into the coil, (b) held still inside the coil, (c) pulled out of the coil.",
+      "model": "(a) The galvanometer deflects in one direction. Moving the magnet changes the magnetic flux through the coil, so an emf is induced and a current flows. (b) The galvanometer reads zero. The magnet is still, so the flux is not changing and no emf or current is induced, however strong the magnet is. (c) The galvanometer deflects in the opposite direction to (a). The flux is changing again, but in the opposite sense, so the induced current reverses."
+    },
+    {
+      "marks": 8,
+      "prompt": "Describe an experiment to show that the size of the induced emf depends on how fast the magnet moves. Include a labelled diagram.",
+      "model": "Diagram: a coil of many turns of insulated copper wire connected by leads to a centre-zero galvanometer, with a bar magnet (N and S poles marked) above the coil and an arrow showing the direction of movement. Method: push the magnet into the coil at a slow, steady speed and note the largest deflection of the galvanometer. Remove the magnet and repeat, pushing it in faster, for example by dropping it from a greater height. The independent variable is the speed of the magnet; the dependent variable is the deflection. Keep the same coil, the same magnet and the same distance moved. Observation: the faster movement gives the larger deflection, so the induced emf increases with the rate at which the flux changes. Reduce error by dropping the magnet from a fixed height rather than moving it by hand, and repeat to check the readings."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) A coil of 250 turns has area 0.040 m². The coil is perpendicular to a magnetic field of flux density 0.30 T and is turned until it is parallel to the field in 0.020 s. (a) Calculate the flux through the coil at the start. (b) Calculate the average emf induced in the coil. (c) The resistance of the coil is 5.0 Ω. Calculate the average current.",
+      "model": "(a) Φ = BA = 0.30 × 0.040 = 1.2 × 10⁻² Wb. (b) The final flux is zero, so the change in flux through each turn is ΔΦ = 1.2 × 10⁻² Wb. E = N ΔΦ/Δt = 250 × 1.2 × 10⁻² ÷ 0.020 = 150 V. (c) I = E/R = 150 ÷ 5.0 = 30 A."
+    },
+    {
+      "marks": 7,
+      "prompt": "(Higher Level) State Lenz's law. A north pole of a magnet is moved toward a coil. State the polarity induced at the end of the coil nearest the magnet and explain how this follows from conservation of energy.",
+      "model": "Lenz's law: the direction of an induced current (or emf) is such as to oppose the change that causes it. The end of the coil nearest the magnet becomes a north pole, so it repels the approaching magnet and opposes its motion. This follows from conservation of energy: work must be done to push the magnet against the repulsion, and this work becomes the electrical energy of the induced current. If the induced pole attracted the magnet instead, the magnet would speed up by itself and energy would be created from nothing, which cannot happen."
+    }
+  ]
+}

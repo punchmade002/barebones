@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Photocells, sensors and X-rays Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Photocells, sensors and X-rays. A photocell puts the photoelectric effect to work. It is a device that turns light into an…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/photocells-sensors-and-x-rays/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/photocells-sensors-and-x-rays/" />
+<meta property="og:title" content="Leaving Cert Physics: Photocells, sensors and X-rays Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Photocells, sensors and X-rays. A photocell puts the photoelectric effect to work. It is a device that turns light into an…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "The Electron, the Photoelectric Effect and X-Rays",
+     "item": "https://barebones.ie/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Photocells, sensors and X-rays",
+     "item": "https://barebones.ie/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/photocells-sensors-and-x-rays/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/photocells-sensors-and-x-rays/#notes",
+   "name": "Photocells, sensors and X-rays: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Photocells, sensors and X-rays. A photocell puts the photoelectric effect to work. It is a device that turns light into an…",
+   "url": "https://barebones.ie/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/photocells-sensors-and-x-rays/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Photocells, sensors and X-rays"
+   },
+   "teaches": [
+    "The photocell: structure",
+    "How a photocell produces a current",
+    "Current against voltage in a photocell",
+    "Counting electrons in a photocell",
+    "Real-life applications of the photoelectric effect",
+    "Research brief: investigating one application from secondary sources",
+    "Links to technology, health and sustainability",
+    "What X-rays are",
+    "The X-ray tube",
+    "What happens at the target: heat and X-rays",
+    "Maximum photon energy, minimum wavelength and electron speed",
+    "Uses and dangers of X-rays",
+    "X-ray production compared with the photoelectric effect"
+   ],
+   "keywords": "Photocell, Photocathode, Photocurrent, Saturation, Stopping voltage, Image intensifier, Photovoltaic effect, Secondary source, X-rays, X-ray tube, Target, Thermionic emission, Ionising radiation, Minimum wavelength",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/">The Electron, the Photoelectric Effect and X-Rays</a></li><li aria-current="page">Photocells, sensors and X-rays</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · The Electron, the Photoelectric Effect and X-Rays</span>Photocells, sensors and X-rays</h1>
+        <p class="np-meta">13 sections · 14 key terms · Syllabus 4.2.3, 4.2.4, 4.2 LA, 4.2.5</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-photocell-structure">The photocell: structure</a></li><li><a href="#how-a-photocell-produces-a-current">How a photocell produces a current</a></li><li><a href="#current-against-voltage-in-a-photocell">Current against voltage in a photocell</a></li><li><a href="#counting-electrons-in-a-photocell">Counting electrons in a photocell</a></li><li><a href="#real-life-applications-of-the-photoelectric-effect">Real-life applications of the photoelectric effect</a></li><li><a href="#research-brief-investigating-one-application-from">Research brief: investigating one application from secondary sources</a></li><li><a href="#links-to-technology-health-and-sustainability">Links to technology, health and sustainability</a></li><li><a href="#what-x-rays-are">What X-rays are</a></li><li><a href="#the-x-ray-tube">The X-ray tube</a></li><li><a href="#what-happens-at-the-target-heat-and-x-rays">What happens at the target: heat and X-rays</a></li><li><a href="#maximum-photon-energy-minimum-wavelength-and">Maximum photon energy, minimum wavelength and electron speed</a></li><li><a href="#uses-and-dangers-of-x-rays">Uses and dangers of X-rays</a></li><li><a href="#x-ray-production-compared-with-the-photoelectric">X-ray production compared with the photoelectric effect</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="the-photocell-structure">
+      <h2>The photocell: structure</h2>
+      <p class="np-lead">A photocell puts the photoelectric effect to work. It is a device that turns light into an electric current, and every part of it has a job.</p>
+      <ul>
+        <li>A photocell (photoelectric cell, or phototube) uses the photoelectric effect to turn light into an electric current. This vacuum type is the one the course describes.</li>
+        <li>An evacuated glass tube has a window that lets the light in, including ultraviolet.</li>
+        <li>The cathode is a metal surface that emits electrons when light falls on it. It is usually curved or a half-cylinder, and often coated with a metal that holds its electrons loosely.</li>
+        <li>The anode is a small rod or wire that collects the electrons. A battery is joined across the two so that the anode is positive.</li>
+        <li>The vacuum is there because electrons would otherwise collide with gas molecules and be scattered, absorbed or slowed on the way to the anode. Air would also spoil the cathode surface.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> an evacuated tube with a large curved cathode facing a window and a small rod anode in front of it. Join the anode through a microammeter and battery to the cathode, positive terminal to the anode. Label vacuum, light, cathode (photocathode), anode, battery, microammeter, photoelectrons.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="how-a-photocell-produces-a-current">
+      <h2>How a photocell produces a current</h2>
+      <p class="np-lead">A photocell works only when light of the right frequency lands on its cathode. Its current then tells you how bright the light is.</p>
+      <ul>
+        <li>1. Light of a frequency above the threshold frequency falls on the cathode.</li>
+        <li>2. Each photon that is absorbed ejects an electron (a photoelectron) from the surface.</li>
+        <li>3. The positive anode attracts the electrons, so they cross the gap and a current flows round the external circuit.</li>
+        <li>4. With no light, or light below the threshold frequency, there is no current, however bright the light.</li>
+        <li>The photocurrent (the number of electrons collected per second) is proportional to the intensity of the light for a fixed frequency above the threshold. So a photocell can measure how bright the light is.</li>
+        <li>The current is very small, microamperes or less, so the output is amplified before it works a switch, alarm or meter. A transistor can act as the switch.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="current-against-voltage-in-a-photocell">
+      <h2>Current against voltage in a photocell</h2>
+      <p class="np-lead">For light of fixed frequency and intensity, the photocurrent depends on the voltage across the cell. The graph has a recognisable shape.</p>
+      <ul>
+        <li>The current rises with the anode voltage and then levels off (saturates) when every electron emitted is collected.</li>
+        <li>Some current flows even with zero voltage, because the electrons leave the cathode with kinetic energy.</li>
+        <li>A small negative (retarding) voltage reduces the current to zero. This is the stopping voltage.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="counting-electrons-in-a-photocell">
+      <h2>Counting electrons in a photocell</h2>
+      <p class="np-lead">Current is charge per second, and every electron carries the same charge e, so a photocurrent can be turned into a number of electrons.</p>
+      <ul>
+        <li>Electrons per second: n per second = I/e. The number in a given time is Q/e, with Q = It.</li>
+        <li>Worked example (sample data): 5.0 µA for 20 s. Q = 5.0 × 10⁻⁶ × 20 = 1.0 × 10⁻⁴ C.</li>
+        <li>Number of electrons = 1.0 × 10⁻⁴ ÷ 1.60 × 10⁻¹⁹ = 6.3 × 10¹⁴.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="real-life-applications-of-the-photoelectric-effect">
+      <h2>Real-life applications of the photoelectric effect</h2>
+      <p class="np-lead">Each of these devices uses the photoelectric effect to turn a change in light into an electrical signal. They are good material for the research brief on applications.</p>
+      <ul>
+        <li>Light-beam sensors: a beam of light shines on a photocell, often a light-sensitive semiconductor device in modern designs. An object or person breaking the beam cuts the current, and a circuit reacts. Automatic doors open, or stop closing, when a person interrupts the beam.</li>
+        <li>Burglar alarms use a beam across a doorway or window, and breaking it sets off the alarm. An invisible infrared beam is used so an intruder cannot see it.</li>
+        <li>Light meters (exposure meters in photography): the photocurrent is proportional to the intensity, so the meter reading shows how bright the scene is, and the camera setting is chosen from it.</li>
+        <li>Automatic lights, such as street lights: the current falls at dusk and a circuit switches the light on. It switches off at dawn.</li>
+        <li>Night-vision devices (image intensifiers): photons from a dim scene strike a photocathode and release electrons. A high voltage accelerates the electrons and focuses them on a screen coated with a phosphor, where each electron makes light, so the picture is brighter than the scene.</li>
+        <li>Thermal-imaging cameras, which sense infrared from warm objects, are a different technology and not a photoelectric device.</li>
+        <li>Solar-powered sensors and solar panels: light frees electrons inside a semiconductor and produces a current. This is the photovoltaic effect in a p–n junction, related to the photocell but not the same, because the electrons are not ejected from a metal surface.</li>
+        <li>Others: control of the flame in central-heating burners, and the soundtrack of films, where a beam of light through a varying track gives a varying current.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="research-brief-investigating-one-application-from">
+      <h2>Research brief: investigating one application from secondary sources</h2>
+      <p class="np-lead">The specification asks you to investigate a real-life application using secondary sources, such as web pages and articles. This is a research brief, not an essay on the history of the effect.</p>
+      <ul>
+        <li>1. The question: for example, how does a night-vision device or an automatic door use the photoelectric effect, and what are its limits?</li>
+        <li>2. Kinds of source: a physics textbook or a university or physics-society web page for the principle, the maker's data sheet or technical page for performance, and a news or encyclopaedia article for context.</li>
+        <li>3. Judge each source: who wrote it and what they know about it, the date, whether it gives evidence or data that a second source can confirm, and whether the writer is selling something.</li>
+        <li>4. The key physics: photon energy E = hf and the threshold frequency.</li>
+        <li>5. Evidence for: the response is instant, there are no moving parts, and the signal is proportional to intensity.</li>
+        <li>6. Evidence against: the light must be above the threshold frequency, ambient light can give false triggers, vacuum photocells are fragile and need a high voltage, and many modern sensors use semiconductors instead.</li>
+        <li>7. Finish with a justified conclusion that weighs the evidence on each side.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="links-to-technology-health-and-sustainability">
+      <h2>Links to technology, health and sustainability</h2>
+      <p class="np-lead">The same devices connect to three themes that run through the course.</p>
+      <ul>
+        <li>Technology: sensors in everyday devices such as automatic doors and light meters.</li>
+        <li>Health and safety: light meters and night vision help in safety, and X-rays and sensors are used in medicine.</li>
+        <li>Sustainability: solar panels are a source of renewable energy, and sensors reduce wasted lighting and heating.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 29 flashcards on Photocells, sensors and X-rays are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="what-x-rays-are">
+      <h2>What X-rays are</h2>
+      <p class="np-lead">X-rays are a form of electromagnetic radiation that is easy to recognise by its very short wavelength and high energy. They were discovered by accident.</p>
+      <ul>
+        <li>X-rays are electromagnetic radiation of very high frequency and very short wavelength, about 10⁻¹¹ to 10⁻⁸ m. Each X-ray photon has a large energy, and they travel at c = 3.0 × 10⁸ m s⁻¹ in a vacuum.</li>
+        <li>They are ionising, which means they can knock electrons off atoms. They pass through soft tissue but are absorbed more by bone.</li>
+        <li>Röntgen discovered them in 1895 while working with a cathode-ray tube, and won the first Nobel Prize in Physics in 1901. There is more on where X-rays sit among the other bands in The electromagnetic spectrum and dispersion.</li>
+        <li>X-rays and gamma rays overlap in wavelength. The difference is how they are made: X-rays by electrons, gamma rays by changes in the nucleus.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-x-ray-tube">
+      <h2>The X-ray tube</h2>
+      <p class="np-lead">To make X-rays you fire fast electrons at a metal target. Each part of the tube has a reason for being there.</p>
+      <ul>
+        <li>Production: a beam of fast electrons strikes a metal target (the anode), and X-rays are produced.</li>
+        <li>A heated cathode (filament) from a low-voltage supply gives off electrons by thermionic emission. It is hot because it is heated, not because of the X-rays.</li>
+        <li>A high voltage, tens of kilovolts, between cathode and anode accelerates the electrons to high speed. The electrons are accelerated by the voltage, not by the heating.</li>
+        <li>An anode with a metal target, usually tungsten, stops the electrons. The X-rays come from the target where the electrons are stopped, not from the cathode.</li>
+        <li>A vacuum in the glass tube means the electrons are not slowed or scattered by gas.</li>
+        <li>A lead casing with a window lets X-rays leave only through the window. Cooling (fins, circulating oil or water, or a copper block behind the target) carries the heat away.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a glass tube with a filament cathode (heater supply) on the left, a target anode on the right, a high-voltage supply across them, a beam between them and X-rays leaving through a window. Label filament, electron beam, high voltage, tungsten target, vacuum, X-rays, lead shielding, cooling fins.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="what-happens-at-the-target-heat-and-x-rays">
+      <h2>What happens at the target: heat and X-rays</h2>
+      <p class="np-lead">Stopping a beam of fast electrons releases a lot of energy, and nearly all of it ends up as heat. This explains much of the tube's design.</p>
+      <ul>
+        <li>At the target the electrons are suddenly slowed and stopped, and their kinetic energy changes into X-ray photons and, mostly, heat. Only about 1% of the energy becomes X-rays, and about 99% becomes heat. Do not say all of it becomes X-rays.</li>
+        <li>So the target is tungsten, which has a very high melting point (about 3400 °C) so it does not melt, and the tube is cooled. A metal of large atomic number gives more X-rays. Copper behind the target carries the heat away.</li>
+        <li>Heating power: the power delivered by the beam is P = IV. Worked example (sample data): a beam current of 10 mA at 30 kV gives P = 10 × 10⁻³ × 3.0 × 10⁴ = 300 W.</li>
+        <li>Of that 300 W, about 297 W is heat and about 3 W is X-rays.</li>
+        <li>The X-rays have a continuous range of wavelengths, from the energy lost in stopping, with a sharp cut-off at the minimum wavelength. Optional extra: narrow peaks at wavelengths characteristic of the target metal.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="maximum-photon-energy-minimum-wavelength-and">
+      <h2>Maximum photon energy, minimum wavelength and electron speed</h2>
+      <p class="np-lead">An electron accelerated through a voltage gains a fixed amount of energy. That sets the most energetic X-ray photon the tube can make, and so the shortest wavelength.</p>
+      <ul>
+        <li>An electron accelerated through a potential difference V gains kinetic energy eV. This is the same calculation as in The electron and thermionic emission.</li>
+        <li>The most energetic X-ray photon carries at most one electron's kinetic energy, so hfmax = eV. That gives fmax = eV/h and λmin = c/fmax = hc/(eV).</li>
+        <li>Worked example (sample data): a tube at 30 kV. Kinetic energy of an electron = 1.60 × 10⁻¹⁹ × 3.0 × 10⁴ = 4.8 × 10⁻¹⁵ J.</li>
+        <li>fmax = 4.8 × 10⁻¹⁵ ÷ 6.63 × 10⁻³⁴ = 7.2 × 10¹⁸ Hz. λmin = 3.0 × 10⁸ ÷ 7.2 × 10¹⁸ = 4.1 × 10⁻¹¹ m.</li>
+        <li>Most X-rays have a longer wavelength, because most of the electrons lose their energy in several steps.</li>
+        <li>Maximum speed of the electrons: ½mv² = eV. At 30 kV, v = √(2 × 4.8 × 10⁻¹⁵ ÷ 9.11 × 10⁻³¹) = 1.0 × 10⁸ m s⁻¹.</li>
+        <li>At this speed, a third of the speed of light, the formula is an approximation, and the exam accepts it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="uses-and-dangers-of-x-rays">
+      <h2>Uses and dangers of X-rays</h2>
+      <p class="np-lead">X-rays are useful because they pass through some materials and not others, and dangerous because they are ionising. Good practice balances the two.</p>
+      <ul>
+        <li>Medical imaging of bones and teeth: a shadow image on film or a detector, because bone absorbs more than soft tissue.</li>
+        <li>CT scans combine many X-ray images by computer. Radiotherapy uses X-rays to destroy cancer cells.</li>
+        <li>Airport baggage scanners use X-rays, and so does industrial inspection, which checks welds and castings for cracks.</li>
+        <li>Danger: X-rays are ionising, so they can damage cells and DNA, burn skin and cause cancer.</li>
+        <li>Safety: lead aprons and lead screens or casing, keeping the exposure short, standing back, using the lowest dose that gives an image, and doing an X-ray only when the benefit outweighs the risk.</li>
+        <li>A lead casing around the tube stops X-rays escaping except through the window.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="x-ray-production-compared-with-the-photoelectric">
+      <h2>X-ray production compared with the photoelectric effect</h2>
+      <p class="np-lead">In the photoelectric effect, radiation goes in and electrons come out. An X-ray tube is the reverse: electrons go in and radiation comes out.</p>
+      <ul>
+        <li>In the photoelectric effect a photon of electromagnetic radiation arrives and an electron leaves the metal. In an X-ray tube fast electrons arrive and photons (X-rays) leave.</li>
+        <li>Energy in the photoelectric effect: the photon's energy frees an electron and gives it kinetic energy, so the photon's energy becomes electron energy.</li>
+        <li>Energy in an X-ray tube: the electron's kinetic energy eV becomes at most one photon of energy hf = eV, and most of the beam's energy (about 99%) becomes heat in the target.</li>
+        <li>Both involve a metal surface, both need the particle model of light (photons carry energy hf), and both obey conservation of energy.</li>
+        <li>Photoelectric effect: the radiation must exceed a threshold frequency, one photon frees one electron, and the output is an electron current.</li>
+        <li>X-ray tube: the electrons must be accelerated by a high voltage in a vacuum, almost all the energy becomes heat, and the output is X-ray photons.</li>
+        <li>In one line: X-ray production uses electrons to produce X-rays, and the photoelectric effect uses radiation (X-rays or light) to produce electrons.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Photocell</dt><dd>A device that uses the photoelectric effect to turn light into an electric current.</dd></div>
+        <div><dt>Photocathode</dt><dd>The metal surface in a photocell, or image intensifier, that emits electrons when light falls on it.</dd></div>
+        <div><dt>Photocurrent</dt><dd>The current of electrons per second collected by the anode of a photocell, proportional to the intensity of the light.</dd></div>
+        <div><dt>Saturation</dt><dd>The levelling off of the photocurrent when every emitted electron is collected.</dd></div>
+        <div><dt>Stopping voltage</dt><dd>The small reverse voltage that reduces the photocurrent to zero.</dd></div>
+        <div><dt>Image intensifier</dt><dd>A night-vision device in which photons release electrons from a photocathode, a high voltage accelerates them, and a phosphor screen turns each electron into light.</dd></div>
+        <div><dt>Photovoltaic effect</dt><dd>Light freeing electrons inside a semiconductor (in a p–n junction) to produce a current, as in a solar panel; related to, not the same as, photoelectric emission from a metal.</dd></div>
+        <div><dt>Secondary source</dt><dd>A source such as a textbook, web page or article that reports information collected by someone else.</dd></div>
+        <div><dt>X-rays</dt><dd>Electromagnetic radiation of very high frequency and very short wavelength, produced when fast electrons are stopped by a metal target.</dd></div>
+        <div><dt>X-ray tube</dt><dd>An evacuated tube in which electrons from a hot cathode are accelerated by a high voltage to strike a metal target and produce X-rays.</dd></div>
+        <div><dt>Target</dt><dd>The metal anode, usually tungsten, that stops the electron beam and gives off X-rays and heat.</dd></div>
+        <div><dt>Thermionic emission</dt><dd>The emission of electrons from the surface of a hot metal; it supplies the electrons in an X-ray tube.</dd></div>
+        <div><dt>Ionising radiation</dt><dd>Radiation, such as X-rays, with enough energy to knock electrons off atoms and so damage cells.</dd></div>
+        <div><dt>Minimum wavelength</dt><dd>The shortest wavelength of the X-rays from a tube, set by the voltage: λmin = hc/(eV).</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>(i) Draw a labelled diagram of a photocell. (ii) Explain how a photocell produces a current when light shines on it. (iii) A photocell carries a current of 4.0 µA for 30 s. Calculate the number of electrons emitted by the cathode.</p><span class="np-marks">9 marks</span></li>
+        <li><p>Describe, with a labelled diagram, how X-rays are produced in an X-ray tube. State two design features that deal with the heat produced, and one safety precaution.</p><span class="np-marks">10 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/the-photoelectric-effect/"><span>Previous</span>The photoelectric effect</a>
+      <a class="next" href="/leaving-cert-physics/atomic-models-and-radioactivity/"><span>Next chapter</span>Atomic Models and Radioactivity</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/">The Electron, the Photoelectric Effect and X-Rays</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/the-electron-and-thermionic-emission/">The electron and thermionic emission</a></li>
+          <li><a href="/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/the-photoelectric-effect/">The photoelectric effect</a></li>
+          <li aria-current="page"><span>Photocells, sensors and X-rays</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>29 flashcards</strong> for this section and <strong>21 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill The Electron, the Photoelectric Effect and X-Rays.</h2>
+        <p>Reading is step one. In the app, The Electron, the Photoelectric Effect and X-Rays becomes 85 flashcards and 21 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

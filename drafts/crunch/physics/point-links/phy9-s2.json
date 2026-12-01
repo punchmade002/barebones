@@ -1,0 +1,1102 @@
+{
+"phy9-s2.0.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.0.0": {
+"cost": 1,
+"needs": [
+{
+"id": "phy8-s1.0.0",
+"strength": "helpful",
+"why": "gravity as an attractive force",
+"confidence": "low"
+}
+]
+},
+"phy9-s2.0.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.0.0",
+"strength": "helpful",
+"why": "meaning of an orbit",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.0.2": {
+"cost": 1,
+"needs": [
+{
+"id": "phy8-s1.0.0",
+"strength": "helpful",
+"why": "gravitational force between bodies",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.4.0",
+"strength": "helpful",
+"why": "force directed towards the centre",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.0.3": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s1.1.4",
+"strength": "essential",
+"why": "definition of period",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.0.4": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s1.0.3",
+"strength": "essential",
+"why": "changing velocity means acceleration",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.3.0",
+"strength": "helpful",
+"why": "acceleration directed to centre",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.0.5": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.0.3",
+"strength": "essential",
+"why": "orbits per day from period",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.1.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.1.0": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.0.2",
+"strength": "essential",
+"why": "gravity pulls towards the centre",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.0.2",
+"strength": "helpful",
+"why": "velocity along the tangent",
+"confidence": "low"
+}
+]
+},
+"phy9-s2.1.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s1.4.5",
+"strength": "essential",
+"why": "straight-line motion along tangent without force",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.1.0",
+"strength": "helpful",
+"why": "falling with sideways velocity",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.1.2": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.1.0",
+"strength": "essential",
+"why": "satellite is in free fall",
+"confidence": "high"
+},
+{
+"id": "phy8-s1.5.2",
+"strength": "helpful",
+"why": "weightlessness from free fall",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.1.3": {
+"cost": 1,
+"needs": [
+{
+"id": "phy8-s1.5.3",
+"strength": "helpful",
+"why": "g about 90% at ISS height",
+"confidence": "high"
+},
+{
+"id": "phy8-s1.4.1",
+"strength": "helpful",
+"why": "g decreases with height",
+"confidence": "low"
+}
+]
+},
+"phy9-s2.1.4": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.1.1",
+"strength": "helpful",
+"why": "velocity along the tangent",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.0.2",
+"strength": "helpful",
+"why": "force towards the centre",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.2.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.2.0": {
+"cost": 1,
+"needs": [
+{
+"id": "phy8-s1.0.1",
+"strength": "essential",
+"why": "gravitational force F = GMm/r²",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.4.1",
+"strength": "essential",
+"why": "centripetal force mv²/r",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.2.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.0",
+"strength": "essential",
+"why": "equating gravity and centripetal force",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.2.2": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.2.0",
+"strength": "essential",
+"why": "gravity equals centripetal force",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.1",
+"strength": "helpful",
+"why": "v² = GM/R step",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.2.3": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.2.2",
+"strength": "essential",
+"why": "continues the derivation",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.2.6",
+"strength": "essential",
+"why": "v = 2πr/T",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.2.4": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "the derived T² formula",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.1.5",
+"strength": "helpful",
+"why": "ω = 2π/T",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.2.5": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s1.3.1",
+"strength": "essential",
+"why": "centripetal acceleration v²/r",
+"confidence": "high"
+},
+{
+"id": "phy8-s1.3.3",
+"strength": "essential",
+"why": "g = GM/r²",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.2.6": {
+"cost": 1,
+"needs": [
+{
+"id": "phy8-s1.6.0",
+"strength": "helpful",
+"why": "r = R + h for height problems",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.0",
+"strength": "helpful",
+"why": "R is centre-to-centre distance",
+"confidence": "low"
+}
+]
+},
+"phy9-s2.2.7": {
+"cost": 1,
+"needs": [
+{
+"id": "phy8-s1.0.2",
+"strength": "essential",
+"why": "units of G",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.3",
+"strength": "helpful",
+"why": "the T² formula being checked",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.3.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.3.0": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "rearranging T² = 4π²R³/GM",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.1",
+"strength": "helpful",
+"why": "v = √(GM/R)",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.3.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "rearranging T² = 4π²R³/GM",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.3.2": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "T² ∝ R³ relationship",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.1",
+"strength": "helpful",
+"why": "speed varies as 1/√R",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.3.3": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "T² formula to choose from",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.1",
+"strength": "essential",
+"why": "v = √(GM/R) formula",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.1.5",
+"strength": "helpful",
+"why": "ω = 2π/T",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.3.4": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.3.3",
+"strength": "essential",
+"why": "earlier steps of the method",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.6",
+"strength": "helpful",
+"why": "R measured from Earth's centre",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.3.5": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.3.6": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.3.0",
+"strength": "essential",
+"why": "formula for orbit radius",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.3.5",
+"strength": "essential",
+"why": "values of G and M_E",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.3.7": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.3.6",
+"strength": "essential",
+"why": "uses the R just found",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.6",
+"strength": "helpful",
+"why": "height = R minus Earth radius",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.4.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.4.0": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s1.3.1",
+"strength": "essential",
+"why": "centripetal acceleration formula",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.1.5",
+"strength": "helpful",
+"why": "ω = 2π/T",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.4.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy8-s1.1.1",
+"strength": "essential",
+"why": "inverse square law scaling",
+"confidence": "high"
+},
+{
+"id": "phy8-s1.4.1",
+"strength": "helpful",
+"why": "g falls with distance from centre",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.4.2": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.4.0",
+"strength": "essential",
+"why": "first value compared",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.4.1",
+"strength": "essential",
+"why": "second value compared",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.4.3": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.5.0",
+"strength": "essential",
+"why": "T² ∝ R³ for planets",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "T² = 4π²R³/GM prediction",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.4.4": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "constant 4π²/GM from the formula",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.4.5": {
+"cost": 1,
+"needs": [
+{
+"id": "phy8-s1.0.1",
+"strength": "essential",
+"why": "law of gravitation F = Gm₁m₂/r²",
+"confidence": "high"
+},
+{
+"id": "phy8-s1.0.4",
+"strength": "helpful",
+"why": "equal and opposite forces",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.4.6": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.3.1",
+"strength": "essential",
+"why": "formula for central mass",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.5.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.5.0": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.5.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.5.0",
+"strength": "helpful",
+"why": "the third law itself",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.5.2": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.5.0",
+"strength": "essential",
+"why": "T² ∝ R³ being verified",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.3.1",
+"strength": "helpful",
+"why": "mass of central body formula",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.5.3": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.5.0",
+"strength": "essential",
+"why": "T² ∝ R³ relationship tested",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.5.4": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "gradient equals 4π²/GM",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.5.3",
+"strength": "helpful",
+"why": "the plot being used",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.5.5": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.5.6": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.5.3",
+"strength": "helpful",
+"why": "T²/R³ ratio method",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.5.7": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.0.1",
+"strength": "helpful",
+"why": "orbits treated as circles",
+"confidence": "low"
+}
+]
+},
+"phy9-s2.6.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.6.0": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.6.1": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.6.2": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.5.3",
+"strength": "essential",
+"why": "T²/R³ method with unit conversion",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.6.0",
+"strength": "essential",
+"why": "data for three planets",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.6.1",
+"strength": "essential",
+"why": "data for Mars and Jupiter",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.6.3": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.5.4",
+"strength": "essential",
+"why": "M = 4π²/(G × gradient)",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.6.2",
+"strength": "essential",
+"why": "uses the mean T²/R³",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.6.4": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.6.5": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.6.4",
+"strength": "essential",
+"why": "data for the four moons",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.5.4",
+"strength": "essential",
+"why": "mass from T²/R³",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.6.6": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.5.3",
+"strength": "essential",
+"why": "plot of T² against R³",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.7.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.7.0": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.7.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.0.3",
+"strength": "helpful",
+"why": "orbits per day from period",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.7.2": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.7.0",
+"strength": "helpful",
+"why": "what low Earth orbit is",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.7.3": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.7.2",
+"strength": "helpful",
+"why": "observation uses of low orbit",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.7.4": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.7.0",
+"strength": "helpful",
+"why": "low orbit definition",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.7.5": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.3.2",
+"strength": "essential",
+"why": "period and speed scale with radius",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.8.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.8.0": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.2.5",
+"strength": "essential",
+"why": "centripetal acceleration equals g",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.3.1",
+"strength": "helpful",
+"why": "a = v²/r",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.8.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.8.0",
+"strength": "essential",
+"why": "uses g and R_E result",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.2.6",
+"strength": "helpful",
+"why": "T = 2πr/v",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.8.2": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.2.1",
+"strength": "essential",
+"why": "v = √(GM/R)",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.3.5",
+"strength": "essential",
+"why": "constants G and M_E",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.6",
+"strength": "helpful",
+"why": "R = R_E + h",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.8.3": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.8.2",
+"strength": "essential",
+"why": "uses the ISS period",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.0.3",
+"strength": "essential",
+"why": "orbits per day, whole orbits",
+"confidence": "high"
+},
+{
+"id": "phy8-s1.4.1",
+"strength": "helpful",
+"why": "g by inverse square at height",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.9.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.9.0": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.0.3",
+"strength": "helpful",
+"why": "meaning of period",
+"confidence": "low"
+}
+]
+},
+"phy9-s2.9.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.9.0",
+"strength": "essential",
+"why": "geostationary orbit definition",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.0.2",
+"strength": "essential",
+"why": "gravity pulls towards Earth's centre",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.9.2": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "period fixes orbital radius",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.9.0",
+"strength": "helpful",
+"why": "24 h period requirement",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.9.3": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.9.0",
+"strength": "helpful",
+"why": "what geostationary means",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.9.4": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.9.0",
+"strength": "helpful",
+"why": "fixed position above Earth",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.10.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.10.0": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.3.0",
+"strength": "essential",
+"why": "radius from period formula",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.9.0",
+"strength": "essential",
+"why": "period of 24 h",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.3.5",
+"strength": "essential",
+"why": "constants G and M_E",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.10.0",
+"strength": "essential",
+"why": "uses R just found",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.2.6",
+"strength": "helpful",
+"why": "height = R minus Earth radius",
+"confidence": "high"
+},
+{
+"id": "phy9-s1.1.5",
+"strength": "helpful",
+"why": "ω = 2π/T",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.10.0",
+"strength": "helpful",
+"why": "same method with different period",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.10.1",
+"strength": "essential",
+"why": "height of the orbit",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.10.4": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.10.0",
+"strength": "essential",
+"why": "same radius method for 12 h",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.10.3",
+"strength": "helpful",
+"why": "signal time h/c",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.10.5": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.2.3",
+"strength": "essential",
+"why": "T² ∝ R³ comparison",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.9.0",
+"strength": "helpful",
+"why": "geostationary needs 24 h",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.11.b": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.11.0": {
+"cost": 1,
+"needs": []
+},
+"phy9-s2.11.1": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.9.0",
+"strength": "essential",
+"why": "geostationary needs 24 h period",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.11.0",
+"strength": "essential",
+"why": "GPS period about 12 h",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.11.2": {
+"cost": 1,
+"needs": [
+{
+"id": "phy9-s2.11.1",
+"strength": "helpful",
+"why": "satellites move across the sky",
+"confidence": "high"
+}
+]
+},
+"phy9-s2.11.3": {
+"cost": 2,
+"needs": [
+{
+"id": "phy9-s2.7.0",
+"strength": "helpful",
+"why": "low Earth orbit details",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.11.0",
+"strength": "helpful",
+"why": "medium Earth orbit details",
+"confidence": "high"
+},
+{
+"id": "phy9-s2.9.0",
+"strength": "helpful",
+"why": "geostationary orbit details",
+"confidence": "high"
+}
+]
+}
+}

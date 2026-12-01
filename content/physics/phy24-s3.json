@@ -1,0 +1,316 @@
+{
+  "loId": "phy24-s3",
+  "chapterId": "phy24",
+  "subsection": "3. Photocells, sensors and X-rays",
+  "syllabusRef": "4.2.3, 4.2.4, 4.2 LA, 4.2.5",
+  "notes": [
+    {
+      "h": "The photocell: structure",
+      "b": "A photocell puts the photoelectric effect to work. It is a device that turns light into an electric current, and every part of it has a job.",
+      "points": [
+        "A photocell (photoelectric cell, or phototube) uses the photoelectric effect to turn light into an electric current. This vacuum type is the one the course describes.",
+        "An evacuated glass tube has a window that lets the light in, including ultraviolet.",
+        "The cathode is a metal surface that emits electrons when light falls on it. It is usually curved or a half-cylinder, and often coated with a metal that holds its electrons loosely.",
+        "The anode is a small rod or wire that collects the electrons. A battery is joined across the two so that the anode is positive.",
+        "The vacuum is there because electrons would otherwise collide with gas molecules and be scattered, absorbed or slowed on the way to the anode. Air would also spoil the cathode surface.",
+        "Diagram: an evacuated tube with a large curved cathode facing a window and a small rod anode in front of it. Join the anode through a microammeter and battery to the cathode, positive terminal to the anode. Label vacuum, light, cathode (photocathode), anode, battery, microammeter, photoelectrons."
+      ],
+      "tip": "A labelled photocell needs the vacuum, the cathode and the anode, with the anode joined to the positive side of the battery. Electrons go from cathode to anode, but the conventional current goes the other way."
+    },
+    {
+      "h": "How a photocell produces a current",
+      "b": "A photocell works only when light of the right frequency lands on its cathode. Its current then tells you how bright the light is.",
+      "points": [
+        "1. Light of a frequency above the threshold frequency falls on the cathode.",
+        "2. Each photon that is absorbed ejects an electron (a photoelectron) from the surface.",
+        "3. The positive anode attracts the electrons, so they cross the gap and a current flows round the external circuit.",
+        "4. With no light, or light below the threshold frequency, there is no current, however bright the light.",
+        "The photocurrent (the number of electrons collected per second) is proportional to the intensity of the light for a fixed frequency above the threshold. So a photocell can measure how bright the light is.",
+        "The current is very small, microamperes or less, so the output is amplified before it works a switch, alarm or meter. A transistor can act as the switch."
+      ],
+      "tip": "A photocell does not conduct in the dark or with light below the threshold frequency. A photocell is a vacuum tube here, not a light-dependent resistor or a solar cell."
+    },
+    {
+      "h": "Current against voltage in a photocell",
+      "b": "For light of fixed frequency and intensity, the photocurrent depends on the voltage across the cell. The graph has a recognisable shape.",
+      "points": [
+        "The current rises with the anode voltage and then levels off (saturates) when every electron emitted is collected.",
+        "Some current flows even with zero voltage, because the electrons leave the cathode with kinetic energy.",
+        "A small negative (retarding) voltage reduces the current to zero. This is the stopping voltage."
+      ]
+    },
+    {
+      "h": "Counting electrons in a photocell",
+      "b": "Current is charge per second, and every electron carries the same charge e, so a photocurrent can be turned into a number of electrons.",
+      "points": [
+        "Electrons per second: n per second = I/e. The number in a given time is Q/e, with Q = It.",
+        "Worked example (sample data): 5.0 µA for 20 s. Q = 5.0 × 10⁻⁶ × 20 = 1.0 × 10⁻⁴ C.",
+        "Number of electrons = 1.0 × 10⁻⁴ ÷ 1.60 × 10⁻¹⁹ = 6.3 × 10¹⁴."
+      ],
+      "tip": "Convert microamperes to amperes first, and show the charge Q = It before you divide by e."
+    },
+    {
+      "h": "Real-life applications of the photoelectric effect",
+      "b": "Each of these devices uses the photoelectric effect to turn a change in light into an electrical signal. They are good material for the research brief on applications.",
+      "points": [
+        "Light-beam sensors: a beam of light shines on a photocell, often a light-sensitive semiconductor device in modern designs. An object or person breaking the beam cuts the current, and a circuit reacts. Automatic doors open, or stop closing, when a person interrupts the beam.",
+        "Burglar alarms use a beam across a doorway or window, and breaking it sets off the alarm. An invisible infrared beam is used so an intruder cannot see it.",
+        "Light meters (exposure meters in photography): the photocurrent is proportional to the intensity, so the meter reading shows how bright the scene is, and the camera setting is chosen from it.",
+        "Automatic lights, such as street lights: the current falls at dusk and a circuit switches the light on. It switches off at dawn.",
+        "Night-vision devices (image intensifiers): photons from a dim scene strike a photocathode and release electrons. A high voltage accelerates the electrons and focuses them on a screen coated with a phosphor, where each electron makes light, so the picture is brighter than the scene.",
+        "Thermal-imaging cameras, which sense infrared from warm objects, are a different technology and not a photoelectric device.",
+        "Solar-powered sensors and solar panels: light frees electrons inside a semiconductor and produces a current. This is the photovoltaic effect in a p–n junction, related to the photocell but not the same, because the electrons are not ejected from a metal surface.",
+        "Others: control of the flame in central-heating burners, and the soundtrack of films, where a beam of light through a varying track gives a varying current."
+      ],
+      "tip": "For an application, name the device, then explain the physics: the light must be above the threshold frequency to eject electrons, and the current is proportional to the intensity. Do not call a solar cell the same device as a vacuum photocell."
+    },
+    {
+      "h": "Research brief: investigating one application from secondary sources",
+      "b": "The specification asks you to investigate a real-life application using secondary sources, such as web pages and articles. This is a research brief, not an essay on the history of the effect.",
+      "points": [
+        "1. The question: for example, how does a night-vision device or an automatic door use the photoelectric effect, and what are its limits?",
+        "2. Kinds of source: a physics textbook or a university or physics-society web page for the principle, the maker's data sheet or technical page for performance, and a news or encyclopaedia article for context.",
+        "3. Judge each source: who wrote it and what they know about it, the date, whether it gives evidence or data that a second source can confirm, and whether the writer is selling something.",
+        "4. The key physics: photon energy E = hf and the threshold frequency.",
+        "5. Evidence for: the response is instant, there are no moving parts, and the signal is proportional to intensity.",
+        "6. Evidence against: the light must be above the threshold frequency, ambient light can give false triggers, vacuum photocells are fragile and need a high voltage, and many modern sensors use semiconductors instead.",
+        "7. Finish with a justified conclusion that weighs the evidence on each side."
+      ],
+      "tip": "State your sources and how you judged them. The brief must say how the application uses the physics and what its limits are."
+    },
+    {
+      "h": "Links to technology, health and sustainability",
+      "b": "The same devices connect to three themes that run through the course.",
+      "points": [
+        "Technology: sensors in everyday devices such as automatic doors and light meters.",
+        "Health and safety: light meters and night vision help in safety, and X-rays and sensors are used in medicine.",
+        "Sustainability: solar panels are a source of renewable energy, and sensors reduce wasted lighting and heating."
+      ]
+    },
+    {
+      "h": "What X-rays are",
+      "b": "X-rays are a form of electromagnetic radiation that is easy to recognise by its very short wavelength and high energy. They were discovered by accident.",
+      "points": [
+        "X-rays are electromagnetic radiation of very high frequency and very short wavelength, about 10⁻¹¹ to 10⁻⁸ m. Each X-ray photon has a large energy, and they travel at c = 3.0 × 10⁸ m s⁻¹ in a vacuum.",
+        "They are ionising, which means they can knock electrons off atoms. They pass through soft tissue but are absorbed more by bone.",
+        "Röntgen discovered them in 1895 while working with a cathode-ray tube, and won the first Nobel Prize in Physics in 1901. There is more on where X-rays sit among the other bands in The electromagnetic spectrum and dispersion.",
+        "X-rays and gamma rays overlap in wavelength. The difference is how they are made: X-rays by electrons, gamma rays by changes in the nucleus."
+      ],
+      "tip": "Describe X-rays as electromagnetic radiation of high energy, high frequency and short wavelength. Gamma rays come from the nucleus, and X-rays come from electrons in an X-ray tube."
+    },
+    {
+      "h": "The X-ray tube",
+      "b": "To make X-rays you fire fast electrons at a metal target. Each part of the tube has a reason for being there.",
+      "points": [
+        "Production: a beam of fast electrons strikes a metal target (the anode), and X-rays are produced.",
+        "A heated cathode (filament) from a low-voltage supply gives off electrons by thermionic emission. It is hot because it is heated, not because of the X-rays.",
+        "A high voltage, tens of kilovolts, between cathode and anode accelerates the electrons to high speed. The electrons are accelerated by the voltage, not by the heating.",
+        "An anode with a metal target, usually tungsten, stops the electrons. The X-rays come from the target where the electrons are stopped, not from the cathode.",
+        "A vacuum in the glass tube means the electrons are not slowed or scattered by gas.",
+        "A lead casing with a window lets X-rays leave only through the window. Cooling (fins, circulating oil or water, or a copper block behind the target) carries the heat away.",
+        "Diagram: a glass tube with a filament cathode (heater supply) on the left, a target anode on the right, a high-voltage supply across them, a beam between them and X-rays leaving through a window. Label filament, electron beam, high voltage, tungsten target, vacuum, X-rays, lead shielding, cooling fins."
+      ],
+      "tip": "Exams ask how the electrons are produced (thermionic emission at the hot cathode), how they are accelerated (a high voltage), why the cathode is hot, why there is a vacuum, and why there is a lead casing. Answer with the reason, not just the part."
+    },
+    {
+      "h": "What happens at the target: heat and X-rays",
+      "b": "Stopping a beam of fast electrons releases a lot of energy, and nearly all of it ends up as heat. This explains much of the tube's design.",
+      "points": [
+        "At the target the electrons are suddenly slowed and stopped, and their kinetic energy changes into X-ray photons and, mostly, heat. Only about 1% of the energy becomes X-rays, and about 99% becomes heat. Do not say all of it becomes X-rays.",
+        "So the target is tungsten, which has a very high melting point (about 3400 °C) so it does not melt, and the tube is cooled. A metal of large atomic number gives more X-rays. Copper behind the target carries the heat away.",
+        "Heating power: the power delivered by the beam is P = IV. Worked example (sample data): a beam current of 10 mA at 30 kV gives P = 10 × 10⁻³ × 3.0 × 10⁴ = 300 W.",
+        "Of that 300 W, about 297 W is heat and about 3 W is X-rays.",
+        "The X-rays have a continuous range of wavelengths, from the energy lost in stopping, with a sharp cut-off at the minimum wavelength. Optional extra: narrow peaks at wavelengths characteristic of the target metal."
+      ],
+      "tip": "The target is tungsten because of its very high melting point, not because it conducts heat well. The tube must deal with heat because most of the beam's energy ends up as heat."
+    },
+    {
+      "h": "Maximum photon energy, minimum wavelength and electron speed",
+      "b": "An electron accelerated through a voltage gains a fixed amount of energy. That sets the most energetic X-ray photon the tube can make, and so the shortest wavelength.",
+      "points": [
+        "An electron accelerated through a potential difference V gains kinetic energy eV. This is the same calculation as in The electron and thermionic emission.",
+        "The most energetic X-ray photon carries at most one electron's kinetic energy, so hfmax = eV. That gives fmax = eV/h and λmin = c/fmax = hc/(eV).",
+        "Worked example (sample data): a tube at 30 kV. Kinetic energy of an electron = 1.60 × 10⁻¹⁹ × 3.0 × 10⁴ = 4.8 × 10⁻¹⁵ J.",
+        "fmax = 4.8 × 10⁻¹⁵ ÷ 6.63 × 10⁻³⁴ = 7.2 × 10¹⁸ Hz. λmin = 3.0 × 10⁸ ÷ 7.2 × 10¹⁸ = 4.1 × 10⁻¹¹ m.",
+        "Most X-rays have a longer wavelength, because most of the electrons lose their energy in several steps.",
+        "Maximum speed of the electrons: ½mv² = eV. At 30 kV, v = √(2 × 4.8 × 10⁻¹⁵ ÷ 9.11 × 10⁻³¹) = 1.0 × 10⁸ m s⁻¹.",
+        "At this speed, a third of the speed of light, the formula is an approximation, and the exam accepts it."
+      ],
+      "tip": "Work in joules and metres: convert kV to V first. Find the electron's kinetic energy, then the maximum frequency, then the minimum wavelength."
+    },
+    {
+      "h": "Uses and dangers of X-rays",
+      "b": "X-rays are useful because they pass through some materials and not others, and dangerous because they are ionising. Good practice balances the two.",
+      "points": [
+        "Medical imaging of bones and teeth: a shadow image on film or a detector, because bone absorbs more than soft tissue.",
+        "CT scans combine many X-ray images by computer. Radiotherapy uses X-rays to destroy cancer cells.",
+        "Airport baggage scanners use X-rays, and so does industrial inspection, which checks welds and castings for cracks.",
+        "Danger: X-rays are ionising, so they can damage cells and DNA, burn skin and cause cancer.",
+        "Safety: lead aprons and lead screens or casing, keeping the exposure short, standing back, using the lowest dose that gives an image, and doing an X-ray only when the benefit outweighs the risk.",
+        "A lead casing around the tube stops X-rays escaping except through the window."
+      ],
+      "tip": "For a danger, name the effect on the body (ionisation of cells, skin burns, cancer). For a safety measure, name the protection and what it does, such as a lead apron absorbing the X-rays."
+    },
+    {
+      "h": "X-ray production compared with the photoelectric effect",
+      "b": "In the photoelectric effect, radiation goes in and electrons come out. An X-ray tube is the reverse: electrons go in and radiation comes out.",
+      "points": [
+        "In the photoelectric effect a photon of electromagnetic radiation arrives and an electron leaves the metal. In an X-ray tube fast electrons arrive and photons (X-rays) leave.",
+        "Energy in the photoelectric effect: the photon's energy frees an electron and gives it kinetic energy, so the photon's energy becomes electron energy.",
+        "Energy in an X-ray tube: the electron's kinetic energy eV becomes at most one photon of energy hf = eV, and most of the beam's energy (about 99%) becomes heat in the target.",
+        "Both involve a metal surface, both need the particle model of light (photons carry energy hf), and both obey conservation of energy.",
+        "Photoelectric effect: the radiation must exceed a threshold frequency, one photon frees one electron, and the output is an electron current.",
+        "X-ray tube: the electrons must be accelerated by a high voltage in a vacuum, almost all the energy becomes heat, and the output is X-ray photons.",
+        "In one line: X-ray production uses electrons to produce X-rays, and the photoelectric effect uses radiation (X-rays or light) to produce electrons."
+      ],
+      "tip": "Say what goes in and what comes out for each. 'The reverse' means the opposite process, not equal energies: an X-ray photon carries at most eV, and most of the electron's energy is lost as heat. Thermionic emission in the tube is caused by heat, not light."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Photocell",
+      "definition": "A device that uses the photoelectric effect to turn light into an electric current."
+    },
+    {
+      "term": "Photocathode",
+      "definition": "The metal surface in a photocell, or image intensifier, that emits electrons when light falls on it."
+    },
+    {
+      "term": "Photocurrent",
+      "definition": "The current of electrons per second collected by the anode of a photocell, proportional to the intensity of the light."
+    },
+    {
+      "term": "Saturation",
+      "definition": "The levelling off of the photocurrent when every emitted electron is collected."
+    },
+    {
+      "term": "Stopping voltage",
+      "definition": "The small reverse voltage that reduces the photocurrent to zero."
+    },
+    {
+      "term": "Image intensifier",
+      "definition": "A night-vision device in which photons release electrons from a photocathode, a high voltage accelerates them, and a phosphor screen turns each electron into light."
+    },
+    {
+      "term": "Photovoltaic effect",
+      "definition": "Light freeing electrons inside a semiconductor (in a p–n junction) to produce a current, as in a solar panel; related to, not the same as, photoelectric emission from a metal."
+    },
+    {
+      "term": "Secondary source",
+      "definition": "A source such as a textbook, web page or article that reports information collected by someone else."
+    },
+    {
+      "term": "X-rays",
+      "definition": "Electromagnetic radiation of very high frequency and very short wavelength, produced when fast electrons are stopped by a metal target."
+    },
+    {
+      "term": "X-ray tube",
+      "definition": "An evacuated tube in which electrons from a hot cathode are accelerated by a high voltage to strike a metal target and produce X-rays."
+    },
+    {
+      "term": "Target",
+      "definition": "The metal anode, usually tungsten, that stops the electron beam and gives off X-rays and heat."
+    },
+    {
+      "term": "Thermionic emission",
+      "definition": "The emission of electrons from the surface of a hot metal; it supplies the electrons in an X-ray tube."
+    },
+    {
+      "term": "Ionising radiation",
+      "definition": "Radiation, such as X-rays, with enough energy to knock electrons off atoms and so damage cells."
+    },
+    {
+      "term": "Minimum wavelength",
+      "definition": "The shortest wavelength of the X-rays from a tube, set by the voltage: λmin = hc/(eV)."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Photocell: parts and the function of each",
+      "definition": "Evacuated tube with a window; cathode that emits electrons when light falls on it; anode, positive, that collects them; battery across them; microammeter to measure the current."
+    },
+    {
+      "term": "How a photocell produces a current: four stages",
+      "definition": "Light above the threshold frequency hits the cathode; each absorbed photon ejects an electron; the positive anode attracts it; a current flows in the circuit. No current below the threshold."
+    },
+    {
+      "term": "Photocell current against voltage",
+      "definition": "The current rises with anode voltage then saturates when all emitted electrons are collected; a small negative voltage (the stopping voltage) reduces it to zero."
+    },
+    {
+      "term": "Electrons collected in a photocell in a given time",
+      "definition": "Number = Q/e with Q = It, where I is in A, t in s, and e = 1.60 × 10⁻¹⁹ C."
+    },
+    {
+      "term": "Applications the exam has accepted",
+      "definition": "Solar panels, burglar alarms, automatic doors, control of burners in central heating, and the soundtrack of films."
+    },
+    {
+      "term": "Night-vision image intensifier: stages",
+      "definition": "Photons strike a photocathode and release electrons; a high voltage accelerates and focuses them on a phosphor screen, where each makes light; the picture is brighter than the scene."
+    },
+    {
+      "term": "Röntgen and X-rays",
+      "definition": "Röntgen discovered X-rays in 1895 working with a cathode-ray tube, and won the first Nobel Prize in Physics in 1901."
+    },
+    {
+      "term": "X-ray tube: function of each part",
+      "definition": "Hot filament cathode emits electrons; high voltage accelerates them; tungsten target stops them; vacuum prevents scattering; lead casing with a window; cooling carries heat away."
+    },
+    {
+      "term": "Why the X-ray target is tungsten",
+      "definition": "Tungsten has a very high melting point (about 3400 °C), so it survives the heat; about 99% of the beam's energy becomes heat and about 1% becomes X-rays."
+    },
+    {
+      "term": "X-ray maximum energy and minimum wavelength",
+      "definition": "hfmax = eV, so fmax = eV/h and λmin = c/fmax = hc/(eV), where V is the tube voltage in volts."
+    },
+    {
+      "term": "X-ray tube: heating power",
+      "definition": "P = IV, with the beam current I in A and the voltage V in V; the answer is in W, mostly heat."
+    },
+    {
+      "term": "Uses of X-rays",
+      "definition": "Medical imaging of bones and teeth, CT scans, radiotherapy, airport baggage scanners, and checking welds and castings for cracks."
+    },
+    {
+      "term": "Dangers of X-rays and safety measures",
+      "definition": "Ionising: damage to cells and DNA, skin burns, cancer. Safety: lead aprons, screens and casing, short exposure, standing back, lowest dose, and only when the benefit outweighs the risk."
+    },
+    {
+      "term": "X-rays compared with gamma rays",
+      "definition": "They overlap in wavelength; X-rays are made by electrons and gamma rays by changes in the nucleus."
+    },
+    {
+      "term": "X-ray production compared with the photoelectric effect",
+      "definition": "X-ray production: electrons produce X-rays. Photoelectric effect: radiation (X-rays or light) produces electrons."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 9,
+      "prompt": "(i) Draw a labelled diagram of a photocell. (ii) Explain how a photocell produces a current when light shines on it. (iii) A photocell carries a current of 4.0 µA for 30 s. Calculate the number of electrons emitted by the cathode.",
+      "model": "(i) Diagram: an evacuated glass tube with a window, containing a curved metal cathode facing the window and a small rod anode in front of it. The anode is joined through a microammeter and a battery to the cathode, with the positive terminal to the anode. Labels: vacuum, light, cathode, anode, battery, microammeter, photoelectrons. (ii) Light of a frequency above the threshold frequency falls on the cathode. Each absorbed photon ejects an electron from the surface. The positive anode attracts the electrons, so they cross the gap and a current flows round the circuit. (iii) Q = It = 4.0 × 10⁻⁶ × 30 = 1.2 × 10⁻⁴ C. Number of electrons = Q/e = 1.2 × 10⁻⁴ ÷ 1.60 × 10⁻¹⁹ = 7.5 × 10¹⁴."
+    },
+    {
+      "marks": 10,
+      "prompt": "Describe, with a labelled diagram, how X-rays are produced in an X-ray tube. State two design features that deal with the heat produced, and one safety precaution.",
+      "model": "Diagram: a glass tube with a filament cathode joined to a low-voltage supply, a target anode, a high-voltage supply across them, a beam of electrons from cathode to target, and X-rays leaving through a window in a lead casing. The heated filament gives off electrons by thermionic emission. A high voltage between cathode and anode accelerates the electrons to high speed in a vacuum, so gas does not scatter them. They strike the metal target and are suddenly stopped, and some of their energy becomes X-rays. About 99% becomes heat, so the target is tungsten, which has a very high melting point, and the tube is cooled by fins or circulating oil. Safety precaution: a lead casing or lead apron absorbs stray X-rays."
+    },
+    {
+      "marks": 10,
+      "prompt": "A voltage of 40 kV is applied across an X-ray tube. Calculate (i) the energy gained by an electron crossing the tube, (ii) the maximum speed of the electron, (iii) the minimum wavelength of the X-rays.",
+      "model": "(i) The electron gains energy eV = 1.60 × 10⁻¹⁹ × 4.0 × 10⁴ = 6.4 × 10⁻¹⁵ J. (ii) ½mv² = eV, so v = √(2 × 6.4 × 10⁻¹⁵ ÷ 9.11 × 10⁻³¹) = 1.2 × 10⁸ m s⁻¹. (iii) The most energetic photon has hfmax = eV, so fmax = 6.4 × 10⁻¹⁵ ÷ 6.63 × 10⁻³⁴ = 9.65 × 10¹⁸ Hz. λmin = c/fmax = 3.0 × 10⁸ ÷ 9.65 × 10¹⁸ = 3.1 × 10⁻¹¹ m."
+    },
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) Explain why X-ray production is described as the reverse of the photoelectric effect. State one difference between the two.",
+      "model": "In the photoelectric effect, radiation (a photon) arrives at a metal and electrons leave. In an X-ray tube, fast electrons arrive at a metal target and photons (X-rays) leave. So X-ray production uses electrons to produce X-rays, while the photoelectric effect uses radiation to produce electrons. The energies are not equal in the two cases. In the photoelectric effect the photon's energy becomes the electron's work function plus its kinetic energy. In the tube the electron's kinetic energy eV becomes at most one photon of energy eV, and most of it (about 99%) becomes heat. One difference: the photoelectric effect has a threshold frequency, but the X-ray tube needs electrons accelerated by a high voltage in a vacuum."
+    },
+    {
+      "marks": 8,
+      "prompt": "Investigate one real-life use of the photoelectric effect, using secondary sources. Name the application, explain the physics, and describe how you would judge the sources and reach a conclusion about its limits.",
+      "model": "Application: a burglar alarm. A beam of light (infrared, so an intruder cannot see it) shines on a photocell across a doorway. Photons of a frequency above the threshold frequency eject electrons from the cathode, and the photocurrent is proportional to the intensity. When someone breaks the beam the current falls, and an amplifier and switch set off the alarm. Sources: a physics textbook for the principle and a maker's technical page for performance, and a news or encyclopaedia article for context. I would judge each by who wrote it, its date, whether it gives evidence that a second source confirms, and whether the writer is selling something. Limits: ambient light can give false triggers, and many modern sensors use semiconductors instead. Conclusion: the application works well because the response is instant and the signal is proportional to intensity, but stray light limits it."
+    }
+  ]
+}

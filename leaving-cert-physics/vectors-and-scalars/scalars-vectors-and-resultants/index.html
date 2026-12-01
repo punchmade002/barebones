@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Scalars, vectors and resultants Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Scalars, vectors and resultants. Some quantities are fully described by a number and a unit. Others also need a direction…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/vectors-and-scalars/scalars-vectors-and-resultants/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/vectors-and-scalars/scalars-vectors-and-resultants/" />
+<meta property="og:title" content="Leaving Cert Physics: Scalars, vectors and resultants Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Scalars, vectors and resultants. Some quantities are fully described by a number and a unit. Others also need a direction…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Vectors and Scalars",
+     "item": "https://barebones.ie/leaving-cert-physics/vectors-and-scalars/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Scalars, vectors and resultants",
+     "item": "https://barebones.ie/leaving-cert-physics/vectors-and-scalars/scalars-vectors-and-resultants/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/vectors-and-scalars/scalars-vectors-and-resultants/#notes",
+   "name": "Scalars, vectors and resultants: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Scalars, vectors and resultants. Some quantities are fully described by a number and a unit. Others also need a direction…",
+   "url": "https://barebones.ie/leaving-cert-physics/vectors-and-scalars/scalars-vectors-and-resultants/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Scalars, vectors and resultants"
+   },
+   "teaches": [
+    "Scalar and vector quantities",
+    "Stating a vector and adding scalars and vectors",
+    "Representing vectors with arrows",
+    "The resultant of vectors along one line",
+    "The resultant of vectors at right angles",
+    "Adding vectors at any angle (Higher Level only)",
+    "Resolving a vector into components (Higher Level only)",
+    "Resolving step by step, and the resultant by components (Higher Level only)",
+    "The resultant by components: method and worked example (Higher Level only)",
+    "Combined velocities: river and boat questions (Higher Level only)",
+    "Forces at an angle (Higher Level only)",
+    "Inclined planes: components of the weight and a worked block (Higher Level only)",
+    "Inclined planes: friction, a car on a hill and a diagram (Higher Level only)",
+    "Investigation: verifying the law of addition of vectors, aim and apparatus (Higher Level only)",
+    "Investigation: verifying the law of addition of vectors, method and results (Higher Level only)",
+    "Investigation: one dimension and secondary data (Higher Level only)"
+   ],
+   "keywords": "Scalar quantity, Vector quantity, Magnitude, Distance, Displacement, Speed, Velocity, Resultant, Net force, Component, Resolving a vector, Head-to-tail method, Parallelogram method, Normal reaction, Equilibrium, Verify",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/vectors-and-scalars/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/vectors-and-scalars/">Vectors and Scalars</a></li><li aria-current="page">Scalars, vectors and resultants</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Vectors and Scalars</span>Scalars, vectors and resultants</h1>
+        <p class="np-meta">16 sections · 16 key terms · Syllabus 1.1 LA, 1.1.4</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#scalar-and-vector-quantities">Scalar and vector quantities</a></li><li><a href="#stating-a-vector-and-adding-scalars-and-vectors">Stating a vector and adding scalars and vectors</a></li><li><a href="#representing-vectors-with-arrows">Representing vectors with arrows</a></li><li><a href="#the-resultant-of-vectors-along-one-line">The resultant of vectors along one line</a></li><li><a href="#the-resultant-of-vectors-at-right-angles">The resultant of vectors at right angles</a></li><li><a href="#adding-vectors-at-any-angle-higher-level-only">Adding vectors at any angle (Higher Level only)</a></li><li><a href="#resolving-a-vector-into-components-higher-level">Resolving a vector into components (Higher Level only)</a></li><li><a href="#resolving-step-by-step-and-the-resultant-by">Resolving step by step, and the resultant by components (Higher Level only)</a></li><li><a href="#the-resultant-by-components-method-and-worked">The resultant by components: method and worked example (Higher Level only)</a></li><li><a href="#combined-velocities-river-and-boat-questions">Combined velocities: river and boat questions (Higher Level only)</a></li><li><a href="#forces-at-an-angle-higher-level-only">Forces at an angle (Higher Level only)</a></li><li><a href="#inclined-planes-components-of-the-weight-and-a">Inclined planes: components of the weight and a worked block (Higher Level only)</a></li><li><a href="#inclined-planes-friction-a-car-on-a-hill-and-a">Inclined planes: friction, a car on a hill and a diagram (Higher Level only)</a></li><li><a href="#investigation-verifying-the-law-of-addition-of">Investigation: verifying the law of addition of vectors, aim and apparatus (Higher Level only)</a></li><li><a href="#investigation-verifying-the-law-of-addition-of-2">Investigation: verifying the law of addition of vectors, method and results (Higher Level only)</a></li><li><a href="#investigation-one-dimension-and-secondary-data">Investigation: one dimension and secondary data (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="scalar-and-vector-quantities">
+      <h2>Scalar and vector quantities</h2>
+      <p class="np-lead">Some quantities are fully described by a number and a unit. Others also need a direction. Physics splits every measurable quantity into these two groups, scalar and vector, because they follow different rules when combined.</p>
+      <ul>
+        <li>A scalar quantity has magnitude (size) only. A vector quantity has both magnitude and direction. These are the two wordings to use whenever a question asks you to distinguish them.</li>
+        <li>Scalar examples: distance, speed, mass, time, energy, work, power, temperature, density, volume, pressure and electric charge. None of these has a direction, so a number and a unit say everything about them.</li>
+        <li>Vector examples: displacement, velocity, acceleration, force (including weight), momentum, electric field strength and magnetic flux density. Each only makes sense with a direction, such as 20 N to the left.</li>
+        <li>Distance (scalar) pairs with displacement (vector). Distance is the length of the path travelled. Displacement is the straight-line change in position, with a direction.</li>
+        <li>Speed (scalar) pairs with velocity (vector). Speed is the magnitude of the velocity, which means it is the velocity with the direction removed.</li>
+        <li>A vector changes whenever its direction changes, even if its size stays the same. The Moon orbiting the Earth at constant speed has a changing velocity because its direction of motion keeps changing.</li>
+        <li>A quantity that seems to have a direction in everyday speech is not automatically a vector. Electric current has a direction round a circuit but is a scalar, and pressure acts in all directions and is a scalar.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="stating-a-vector-and-adding-scalars-and-vectors">
+      <h2>Stating a vector and adding scalars and vectors</h2>
+      <p class="np-lead">A vector answer is incomplete without a direction. This also changes how quantities are added: scalars add as ordinary numbers, vectors do not.</p>
+      <ul>
+        <li>A vector is stated by giving its size, its unit and its direction, for example 20 N to the left, 5 m s⁻¹ due north, or 30 N at 40° above the horizontal. A number alone, such as &quot;force is 20&quot;, is not a full statement of a vector.</li>
+        <li>On a straight line, the direction is given by a sign. Choose one direction as positive, and then a vector in the opposite direction is negative.</li>
+        <li>A scalar is added by ordinary arithmetic: 2 kg + 3 kg = 5 kg. Vectors must be added with their directions taken into account.</li>
+        <li>The size of a resultant (the single vector that has the same effect as all those added) can be smaller than, equal to, or larger than the sizes of the vectors added.</li>
+        <li>Forces of 3 N and 4 N can give 1 N, 5 N or 7 N, or any value between.</li>
+        <li>Adding the magnitudes only works when the vectors point the same way. For 3 N and 4 N at right angles the answer is 5 N, not 7 N.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="representing-vectors-with-arrows">
+      <h2>Representing vectors with arrows</h2>
+      <p class="np-lead">A vector can be drawn as an arrow, which shows its size and its direction at a glance. Scale drawings and every force diagram rely on this.</p>
+      <ul>
+        <li>The length of the arrow is proportional to the magnitude, using a stated scale such as 1 cm = 2 N. The arrowhead shows the direction, and the tail is where the vector starts.</li>
+        <li>In writing, a vector is shown in bold or with an arrow over the letter, F or F⃗. The plain letter F, or |F|, stands for its magnitude only.</li>
+        <li>Label every arrow in a diagram with its name and, where known, its size and unit. An arrow without an arrowhead or a label is incomplete.</li>
+        <li>Two vectors are equal if they have the same magnitude and the same direction, wherever they are drawn. So a vector can be moved across a diagram without turning it or changing its length.</li>
+        <li>The negative of a vector, −A, has the same magnitude and the opposite direction. This is why a vector pointing left is −F when right is chosen as positive.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two arrows from separate starting points, A drawn 3 units long to the right and B drawn 4 units long pointing up. Show the scale, arrowheads on both, and the labels A and B.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-resultant-of-vectors-along-one-line">
+      <h2>The resultant of vectors along one line</h2>
+      <p class="np-lead">Once you can draw vectors, you can combine them. The result is the resultant, and for two special cases (along one line, or at right angles) it needs only simple arithmetic or Pythagoras.</p>
+      <ul>
+        <li>The resultant of two or more vectors is the single vector that has the same effect as all of them together: their vector sum. For forces, it is the net (resultant) force.</li>
+        <li>Vectors added must be the same kind of quantity, forces with forces or velocities with velocities. The resultant has the same unit as the vectors added.</li>
+        <li>Along the same line, choose a positive direction and add with signs. In the same direction the sizes add: 3 N + 4 N = 7 N.</li>
+        <li>In opposite directions you subtract, and the resultant points the way the larger one does: 4 N right and 3 N left give 1 N right.</li>
+        <li>Worked example (sample data): forces of 12 N to the right and 5 N to the left act on a block. Taking right as positive, 12 − 5 = +7, so the resultant is 7 N to the right.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-resultant-of-vectors-at-right-angles">
+      <h2>The resultant of vectors at right angles</h2>
+      <p class="np-lead">When two vectors are at right angles they are the two shorter sides of a right-angled triangle, and the resultant is the longest side.</p>
+      <ul>
+        <li>At right angles, draw the vectors head to tail (the second starts where the first ends). The resultant is the hypotenuse (longest side) of the right-angled triangle, so its magnitude is R = √(A² + B²), by Pythagoras.</li>
+        <li>Its direction is θ = tan⁻¹(B/A), the angle measured from A. Say which vector the angle is measured from, since the angle means nothing without a reference line.</li>
+        <li>Worked example (sample data): a hiker walks 3.0 km east then 4.0 km north. The distance walked is 3.0 + 4.0 = 7.0 km. The displacement is √(3.0² + 4.0²) = 5.0 km at tan⁻¹(4.0/3.0) = 53.1° north of east.</li>
+        <li>This shows why distance (scalar) and displacement (vector) differ: the hiker walked 7.0 km but ended only 5.0 km from the start, and the displacement has a direction.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="adding-vectors-at-any-angle-higher-level-only">
+      <h2>Adding vectors at any angle (Higher Level only)</h2>
+      <p class="np-lead">Most real vectors are not along one line or at right angles. Two drawing methods give the resultant for any angle, and both give the same answer.</p>
+      <ul>
+        <li>Triangle (head-to-tail) method: draw the first vector, then draw the second starting at the head of the first. The resultant goes from the tail of the first to the head of the second.</li>
+        <li>The order does not matter, A + B = B + A, so you get the same resultant whichever vector you draw first.</li>
+        <li>Parallelogram method: draw both vectors from the same point, then complete the parallelogram. The resultant is the diagonal from that starting point, and it is the same resultant as the triangle gives.</li>
+        <li>A scale drawing finds the resultant by measuring. Measure the diagonal with a ruler and the angle with a protractor, then convert the length back to a size using the scale.</li>
+        <li>For more than two vectors, add them one at a time head to tail, or use components (the method in the later blocks). Components are more accurate than a drawing.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the parallelogram for two forces F₁ and F₂ at an angle, with the diagonal labelled R (resultant) and arrowheads on all vectors. Draw the triangle version beside it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="resolving-a-vector-into-components-higher-level">
+      <h2>Resolving a vector into components (Higher Level only)</h2>
+      <p class="np-lead">Resolving is the reverse of finding a resultant. A slanted vector is replaced by two perpendicular vectors, called components, which together have the same effect. This turns a two-dimensional problem into two one-dimensional ones.</p>
+      <ul>
+        <li>Resolving a vector means replacing it with two perpendicular vectors (components) whose sum is the original vector. They are usually along two perpendicular axes, horizontal and vertical or parallel and perpendicular to a surface.</li>
+        <li>For a vector F at an angle θ to the x-axis, the component along x is Fx = F cos θ and the component along y is Fy = F sin θ. Cos goes with the component next to the angle, and sin with the component opposite it.</li>
+        <li>To get back from components: F = √(Fx² + Fy²) and θ = tan⁻¹(Fy/Fx).</li>
+        <li>If the angle φ is measured from the vertical instead, cos and sin swap: the vertical component is F cos φ and the horizontal component is F sin φ.</li>
+        <li>Perpendicular components act independently, so the horizontal component has no effect on the vertical balance of forces or the vertical motion, and vice versa.</li>
+        <li>Signs follow your chosen positive directions, so a component pointing left or down is negative.</li>
+        <li>Worked example (sample data): a force of 50 N acts at 30° above the horizontal. Horizontal component = 50 cos 30° = 43.3 N. Vertical component = 50 sin 30° = 25.0 N. Check: 43.3² + 25.0² = 2500, which is 50².</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> an arrow F at angle θ above a horizontal axis. Add dashed lines to the axes to make a right-angled triangle, and label Fx = F cos θ along the axis and Fy = F sin θ vertical, with arrowheads.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="resolving-step-by-step-and-the-resultant-by">
+      <h2>Resolving step by step, and the resultant by components (Higher Level only)</h2>
+      <p class="np-lead">The method for resolving is the same every time. Once you can resolve, you can add any number of vectors at any angles by adding their components.</p>
+      <ul>
+        <li>Method for resolving: 1. Draw the vector and choose two perpendicular axes.</li>
+        <li>2. Mark the angle θ between the vector and one axis.</li>
+        <li>3. Draw the right-angled triangle with the vector as the hypotenuse.</li>
+        <li>4. The component next to θ is F cos θ, and the component opposite θ is F sin θ.</li>
+        <li>5. Give each component its direction and unit. 6. Check that Fx² + Fy² = F².</li>
+        <li>Worked example (sample data): a velocity of 40 m s⁻¹ at 25° to the horizontal has a horizontal component 40 cos 25° = 36.3 m s⁻¹ and a vertical component 40 sin 25° = 16.9 m s⁻¹.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 31 flashcards on Scalars, vectors and resultants are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="the-resultant-by-components-method-and-worked">
+      <h2>The resultant by components: method and worked example (Higher Level only)</h2>
+      <p class="np-lead">To add vectors at any angle without a scale drawing, resolve each one along the same two axes, add the components, and recombine. This is the exact method, and it includes combined velocities such as a boat in a river.</p>
+      <ul>
+        <li>Method: 1. Resolve each vector along the same two axes. 2. Add the x-components, with signs, to get Rx. 3. Add the y-components to get Ry.</li>
+        <li>4. R = √(Rx² + Ry²). 5. θ = tan⁻¹(Ry/Rx), and state which axis it is measured from. 6. Give the direction in words, for example &quot;12.5° to the water flow&quot;.</li>
+        <li>Use the signs of Rx and Ry to place the angle in the right quadrant (quarter of the plane). If Rx is negative and Ry is positive, the resultant points up and to the left.</li>
+        <li>Worked example (sample data): 8.0 N along the x-axis and 6.0 N at 60° to it. Rx = 8.0 + 6.0 cos 60° = 11.0 N. Ry = 6.0 sin 60° = 5.20 N.</li>
+        <li>In the same example, R = √(11.0² + 5.20²) = 12.2 N, at θ = tan⁻¹(5.20/11.0) = 25.3° from the 8.0 N force.</li>
+        <li>Check by the cosine rule (an optional check, not the main method): R² = 8.0² + 6.0² + 2(8.0)(6.0) cos 60° = 148, so R = 12.2 N.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="combined-velocities-river-and-boat-questions">
+      <h2>Combined velocities: river and boat questions (Higher Level only)</h2>
+      <p class="np-lead">A swimmer or boat in a flowing river has two velocities, and components give the velocity over the ground.</p>
+      <ul>
+        <li>Worked example (sample data): a swimmer heads straight across a river at 1.2 m s⁻¹ and the current is 0.9 m s⁻¹. The resultant velocity is √(1.2² + 0.9²) = 1.5 m s⁻¹, at tan⁻¹(0.9/1.2) = 36.9° from the line across, downstream.</li>
+        <li>Worked example in the style of a boat question (sample data): a boat moves at 3.0 m s⁻¹ at 30° to a water flow of 1.0 m s⁻¹, both measured downstream. Parallel component = 3.0 cos 30° = 2.60 m s⁻¹.</li>
+        <li>In the same boat example, the perpendicular component = 3.0 sin 30° = 1.50 m s⁻¹.</li>
+        <li>Add the flow to the parallel component: 2.60 + 1.0 = 3.60 m s⁻¹. The resultant is √(3.60² + 1.50²) = 3.90 m s⁻¹, at tan⁻¹(1.50/3.60) = 22.6° to the water flow.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="forces-at-an-angle-higher-level-only">
+      <h2>Forces at an angle (Higher Level only)</h2>
+      <p class="np-lead">A push or pull that is not along the surface has two effects. Resolving it shows which part moves the object along and which part changes how hard the surface pushes back.</p>
+      <ul>
+        <li>For an object on a horizontal surface pulled at angle θ above the horizontal, the horizontal component F cos θ pulls it along. The vertical component F sin θ partly lifts it.</li>
+        <li>The normal reaction (the push of the surface on the object, at right angles to the surface) is therefore N = mg − F sin θ for a pull, less than mg. For a downward push at an angle it is N = mg + F sin θ.</li>
+        <li>Worked example (sample data): a 20 kg case is pulled with 60 N at 35° above the horizontal. Horizontal component = 60 cos 35° = 49.1 N. Vertical component = 60 sin 35° = 34.4 N.</li>
+        <li>Weight = 20 × 9.8 = 196 N, so N = 196 − 34.4 = 162 N. If the surface is smooth (no friction), a = 49.1/20 = 2.46 m s⁻², using F_net = ma.</li>
+        <li>Equilibrium means the resultant is zero, so the components in each direction add to zero separately: ΣFx = 0 and ΣFy = 0. Three forces in equilibrium form a closed triangle when drawn head to tail.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="inclined-planes-components-of-the-weight-and-a">
+      <h2>Inclined planes: components of the weight and a worked block (Higher Level only)</h2>
+      <p class="np-lead">On a slope, horizontal and vertical axes are awkward. It is easier to resolve the weight along and at right angles to the slope, so that the motion is along one axis only.</p>
+      <ul>
+        <li>For a slope at angle θ to the horizontal, resolve the weight W = mg into a component parallel to the slope, mg sin θ (down the slope), and a component perpendicular to the slope, mg cos θ (into the slope). Choose axes parallel and perpendicular to the plane.</li>
+        <li>The angle between the weight and the perpendicular to the slope equals the angle of the slope, θ. This is why the perpendicular component is mg cos θ and the parallel one is mg sin θ.</li>
+        <li>There is no acceleration perpendicular to the slope, so the normal reaction is N = mg cos θ, when no other force has a perpendicular component. It is not mg.</li>
+        <li>Along the slope, F_net = mg sin θ − friction if the object slides down, and a = F_net/m. On a smooth slope a = g sin θ, which does not depend on the mass.</li>
+        <li>Worked example (sample data): a 5.0 kg block on a smooth 30° slope. W = 5.0 × 9.8 = 49 N. Down the slope: 49 sin 30° = 24.5 N. Perpendicular: 49 cos 30° = 42.4 N, so N = 42.4 N.</li>
+        <li>In the same example, a = 24.5/5.0 = 4.9 m s⁻² down the slope, which equals g sin 30°.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="inclined-planes-friction-a-car-on-a-hill-and-a">
+      <h2>Inclined planes: friction, a car on a hill and a diagram (Higher Level only)</h2>
+      <p class="np-lead">Friction and a driving force change the sums along the slope, and a labelled diagram shows all the forces.</p>
+      <ul>
+        <li>With friction (sample data): the same block with a friction force of 10 N up the slope has F_net = 24.5 − 10 = 14.5 N down the slope, so a = 14.5/5.0 = 2.9 m s⁻².</li>
+        <li>A car moving at constant speed up a hill has zero resultant force. The driving force equals friction plus mg sin θ, and the normal reaction is mg cos θ.</li>
+        <li>The car's four forces are the weight (vertical), the normal reaction (perpendicular to the slope), friction (down the slope) and the driving force (up the slope).</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a block on a slope with the angle θ marked. Draw weight mg vertical, dashed components mg sin θ (down the slope) and mg cos θ (into the slope), and normal reaction N out of the slope. Mark θ again between mg and the perpendicular.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-verifying-the-law-of-addition-of">
+      <h2>Investigation: verifying the law of addition of vectors, aim and apparatus (Higher Level only)</h2>
+      <p class="np-lead">This experiment tests the idea behind the whole chapter. If a third force balances two others, then the third must be equal in size and opposite in direction to the resultant of those two.</p>
+      <ul>
+        <li>Aim and law: the vector sum (resultant) of two forces is equal in size and opposite in direction to the third force that balances them. Equivalently, the three forces F₁, F₂ and F₃ in equilibrium add to zero as vectors.</li>
+        <li>Apparatus: a ring (or knotted string) joined to three newton balances (spring balances that read force in newtons), with a drawing board and paper under the ring, the balances hooked to pins or fixed points, a protractor, a ruler and a pencil.</li>
+        <li>Three systems of weights and pulleys can replace the balances.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-verifying-the-law-of-addition-of-2">
+      <h2>Investigation: verifying the law of addition of vectors, method and results (Higher Level only)</h2>
+      <p class="np-lead">The method balances two forces with a third, then compares the third force with the drawn resultant of the other two.</p>
+      <ul>
+        <li>Method: 1. Pull the three balances to different positions so the ring rests at the centre of the paper with the strings at different angles. 2. When the ring is stationary, read each force F₁, F₂ and F₃, after checking the zero error of each balance.</li>
+        <li>3. Mark the direction of each string on the paper with pencil dots. 4. Remove the paper and draw the three forces from the ring along those directions. 5. Choose a scale, for example 1 cm = 1 N.</li>
+        <li>6. Draw F₁ and F₂ head to tail (or as a parallelogram), and measure the diagonal (the resultant) and its angle. 7. Compare it with F₃: it should have the same size and the opposite direction. 8. Repeat for different angles and forces.</li>
+        <li>Result: the resultant of F₁ and F₂ equals F₃ in magnitude within the experimental uncertainty and points opposite to F₃, along the same line. The three forces form a closed triangle. Equivalently, the x-components of the three forces add to zero, and so do the y-components.</li>
+        <li>Precautions: zero the balances and read them with the eye level with the pointer, to avoid parallax error. Hold the balances horizontal and in the plane of the paper, and take readings only when the ring is stationary. Measure angles carefully. A zero error is a systematic error.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, with the angles shown. Beside it draw the scale diagram, the parallelogram or triangle.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-one-dimension-and-secondary-data">
+      <h2>Investigation: one dimension and secondary data (Higher Level only)</h2>
+      <p class="np-lead">The law also has to be checked along a straight line, and from readings someone else collected. The method is the same comparison.</p>
+      <ul>
+        <li>One dimension: two balances (or two forces) act along one straight line on a trolley or ring, with a third force balancing them. The resultant of two opposite forces is their difference, in the direction of the larger.</li>
+        <li>Secondary data (readings taken by someone else): given a table of F₁, F₂ and F₃ and the angles between them, resolve the forces into components or draw to scale. Check that the components in each direction add to zero, or that the resultant equals F₃ in size.</li>
+        <li>To decide whether the law is verified, calculate the percentage difference between the calculated resultant and F₃ and compare it with the uncertainty.</li>
+        <li>Worked example (sample data): F₁ = 3.1 N along the x-axis, F₂ = 4.0 N along the y-axis, and the third balance reads F₃ = 5.1 N. The resultant of F₁ and F₂ is √(3.1² + 4.0²) = 5.06 N at tan⁻¹(4.0/3.1) = 52.2° above the x-axis.</li>
+        <li>F₃ = 5.1 N should point opposite to this, at 52.2° below the negative x-axis. The resultant equals F₃ to within 1%, so the law is verified.</li>
+        <li>No graph is needed because the check is a comparison of size and direction. For several trials, an optional graph of calculated resultant (y) against measured F₃ (x) should be a straight line through the origin with gradient 1.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Scalar quantity</dt><dd>A quantity with magnitude (size) only, such as distance, speed, mass or energy.</dd></div>
+        <div><dt>Vector quantity</dt><dd>A quantity with both magnitude and direction, such as displacement, velocity, force or momentum.</dd></div>
+        <div><dt>Magnitude</dt><dd>The size of a quantity, without its direction.</dd></div>
+        <div><dt>Distance</dt><dd>The total length of the path travelled; a scalar.</dd></div>
+        <div><dt>Displacement</dt><dd>The straight-line change in position, with a direction; a vector.</dd></div>
+        <div><dt>Speed</dt><dd>The magnitude of the velocity; a scalar.</dd></div>
+        <div><dt>Velocity</dt><dd>Speed in a stated direction; a vector.</dd></div>
+        <div><dt>Resultant</dt><dd>The single vector that has the same effect as all the vectors added together, their vector sum.</dd></div>
+        <div><dt>Net force</dt><dd>The resultant of all the forces acting on an object.</dd></div>
+        <div><dt>Component</dt><dd>One of two perpendicular vectors whose sum is the original vector.</dd></div>
+        <div><dt>Resolving a vector</dt><dd>Replacing a vector with two perpendicular components that together have the same effect.</dd></div>
+        <div><dt>Head-to-tail method</dt><dd>Drawing the second vector from the head of the first; the resultant runs from the tail of the first to the head of the second.</dd></div>
+        <div><dt>Parallelogram method</dt><dd>Drawing two vectors from the same point and completing the parallelogram; the diagonal is the resultant.</dd></div>
+        <div><dt>Normal reaction</dt><dd>The force of a surface on an object, acting at right angles to the surface.</dd></div>
+        <div><dt>Equilibrium</dt><dd>The state of an object when the resultant force on it is zero.</dd></div>
+        <div><dt>Verify</dt><dd>To compare results with a law and conclude whether they agree within experimental error.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Distinguish between a scalar quantity and a vector quantity. Name one example of each.</p><span class="np-marks">6 marks</span></li>
+        <li><p>A girl walks 60 m due east and then 80 m due north. Find (i) the distance walked, (ii) the magnitude and direction of her displacement.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 6 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/vectors-and-scalars/"><span>Chapter</span>Vectors and Scalars</a>
+      <a class="next" href="/leaving-cert-physics/forces-and-newtons-laws-of-motion/"><span>Next chapter</span>Forces and Newton's Laws of Motion</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/vectors-and-scalars/">Vectors and Scalars</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Scalars, vectors and resultants</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>31 flashcards</strong> for this section and <strong>5 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Vectors and Scalars.</h2>
+        <p>Reading is step one. In the app, Vectors and Scalars becomes 31 flashcards and 5 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

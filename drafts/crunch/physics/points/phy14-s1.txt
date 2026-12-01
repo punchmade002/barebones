@@ -1,0 +1,384 @@
+TARGET phy14-s1: 1. The electromagnetic spectrum and dispersion
+[phy14-s1.0.b] Light, radio waves and X-rays look very different, but they are all the same kind of wave. Together they make up the electromagnetic (EM) spectrum, and the only real differences between them are wavelength and frequency.
+[phy14-s1.0.0] An electromagnetic wave is a transverse wave (the oscillation is at right angles to the direction of travel) made of oscillating electric and magnetic fields. It carries energy and needs no medium, so it can cross empty space.
+[phy14-s1.0.1] In a vacuum every EM wave travels at the same speed, c = 3.0 × 10⁸ m s⁻¹. In air the speed is almost the same.
+[phy14-s1.0.2] The electromagnetic spectrum is the whole family of EM waves arranged in order of wavelength or frequency. It is continuous, so the bands have no sharp edges and neighbouring bands overlap.
+[phy14-s1.0.3] The specification describes the spectrum as a family of radiation travelling at the speed of light as a stream of photons with wave-like properties. A photon is a packet of EM energy.
+[phy14-s1.0.4] The energy of one photon depends on frequency: E = hf, where h = 6.63 × 10⁻³⁴ J s. Higher frequency means more energy per photon, which is why X-rays are far more damaging than radio waves.
+[phy14-s1.0.5] Because c is fixed, c = fλ holds for every EM wave in a vacuum, so higher frequency means shorter wavelength. Use λ in m, f in Hz and c in m s⁻¹.
+[phy14-s1.1.b] The spectrum is divided into seven named bands. You need to put them in order and know that increasing frequency means decreasing wavelength.
+[phy14-s1.1.0] In order of increasing frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Radio has the lowest frequency and gamma rays the highest.
+[phy14-s1.1.1] In order of decreasing wavelength the list is the same, because a longer wavelength means a lower frequency. The two orders are not opposite lists of names; they are the same list read with the other quantity.
+[phy14-s1.1.2] Typical wavelengths (textbook values; the edges are not sharp): radio, longer than about 1 m up to kilometres; microwaves, about 1 mm to 1 m; infrared, about 700 nm to 1 mm.
+[phy14-s1.1.3] Visible light is about 400 nm to 700 nm. Ultraviolet is about 10 nm to 400 nm, X-rays about 0.01 nm to 10 nm, and gamma rays are shorter than about 0.01 nm.
+[phy14-s1.1.4] Prefixes: kHz is 10³ Hz, MHz is 10⁶ Hz, GHz is 10⁹ Hz and THz is 10¹² Hz. A nanometre (nm) is 10⁻⁹ m.
+[phy14-s1.2.b] Visible light is a very narrow slice of the spectrum, the only part the human eye detects. Inside it, each colour has its own wavelength and frequency.
+[phy14-s1.2.0] Visible light runs from about 400 nm (violet) to about 700 nm (red). Using f = c/λ, 700 nm gives a frequency of about 4.3 × 10¹⁴ Hz and 400 nm gives about 7.5 × 10¹⁴ Hz.
+[phy14-s1.2.1] From the longest wavelength to the shortest, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.2.2] Red has the longest wavelength and the lowest frequency. Violet has the shortest wavelength and the highest frequency, so a violet photon carries more energy than a red one.
+[phy14-s1.3.b] The bands are the same kind of wave, so they obey the same wave laws. What changes from band to band is how each is made, detected, absorbed and used.
+[phy14-s1.3.0] All EM waves travel at c in a vacuum, carry energy, and can be reflected, refracted, diffracted (spread out round an edge or through a gap), made to interfere and polarised.
+[phy14-s1.3.1] They differ in how they are produced, how they are detected, how materials absorb them, and what they are used for.
+[phy14-s1.3.2] Diffraction is noticeable only when the wavelength is comparable to the size of the gap or obstacle. This is why long radio waves bend round hills and buildings, while light, with a far smaller wavelength, shows no such bending at everyday scales.
+[phy14-s1.4.b] The parts of the spectrum beyond visible light were found one at a time, by people who looked for effects just past the ends of the visible spectrum.
+[phy14-s1.4.0] In 1800 William Herschel found infrared: a thermometer placed beyond the red end of a prism's spectrum warmed up even though no light was visible there.
+[phy14-s1.4.1] In 1801 Johann Ritter found ultraviolet: silver chloride darkened beyond the violet end of the spectrum.
+[phy14-s1.4.2] In the 1860s James Clerk Maxwell showed that light is an electromagnetic wave and predicted that other EM waves should exist.
+[phy14-s1.4.3] In the late 1880s Heinrich Hertz made and detected radio waves, confirming Maxwell's prediction.
+[phy14-s1.5.b] EM waves are made whenever electric charges accelerate or change energy. Different ways of doing this produce different bands.
+[phy14-s1.5.0] Charges oscillating in a conductor, such as alternating current in a radio aerial or transmitter, produce radio waves and microwaves.
+[phy14-s1.5.1] Hot objects emit a spread of wavelengths, and the hotter the object, the shorter the typical wavelength. Warm everyday objects emit infrared, a hot filament glows, and the Sun is hot enough to emit mostly visible light with infrared and ultraviolet.
+[phy14-s1.5.2] Every object above absolute zero emits infrared radiation. The hotter it is, the more it emits and the shorter the typical wavelength.
+[phy14-s1.5.3] Electrons changing energy level inside atoms emit visible and ultraviolet light, and X-rays when the electrons involved are the inner ones.
+[phy14-s1.5.4] Fast electrons suddenly stopped by a metal target produce X-rays.
+[phy14-s1.5.5] Changes in the nucleus (the tiny central part of an atom) produce gamma rays.
+[phy14-s1.6.b] These two bands have the longest wavelengths, and they carry most of our communications. Their sources are mainly electrical circuits.
+[phy14-s1.6.0] Radio waves are made by transmitter aerials, where charges oscillate, and by natural sources such as stars and galaxies, which radio telescopes study. They are detected by an aerial connected to a receiver.
+[phy14-s1.6.1] Uses of radio waves: radio and television broadcasting, radar, communicating with satellites and spacecraft, and mobile and wireless systems at the short-wavelength end. FM radio broadcasts are at about 88 to 108 MHz.
+[phy14-s1.6.2] Radio waves have wavelengths from metres to kilometres, so they diffract round hills and buildings. At everyday levels they are not a hazard.
+[phy14-s1.6.3] Microwaves are made by a magnetron (the device inside a microwave oven) and by transmitter circuits for phones, Wi-Fi, satellites and radar. They are detected by an aerial and receiver. Wi-Fi uses microwaves at about 2.4 GHz.
+[phy14-s1.6.4] Uses of microwaves: microwave ovens, mobile-phone and Wi-Fi signals, satellite communication and radar. In an oven, water molecules in the food absorb the energy and the food heats.
+[phy14-s1.6.5] The hazard of microwaves is that absorption heats body tissue, which is why the oven door is shielded.
+[phy14-s1.7.b] Infrared is the heat radiation given out by anything warm. Visible light is the narrow band our eyes use, and it is also the basis of much technology.
+[phy14-s1.7.0] Infrared sources are all warm objects: people, fires, radiators, the Sun and filament lamps.
+[phy14-s1.7.1] Uses of infrared: heating and cooking (grills, radiant heaters), TV and other remote controls (an infrared remote typically uses a wavelength of about 940 nm), thermal imaging and night vision, forehead thermometers, and weather-satellite images of cloud and temperature.
+[phy14-s1.7.2] Infrared is detected by a thermometer with a blackened bulb (black absorbs radiation well, so the bulb warms), a thermopile, an infrared camera, a digital camera, or heat-sensitive skin. A phone camera shows a remote control's infrared as a white or purple glow.
+[phy14-s1.7.3] The hazard of infrared is its heating effect, which can cause burns.
+[phy14-s1.7.4] Visible light comes from the Sun, flames, filament lamps, LEDs and other hot or luminous objects. Uses include seeing, photography, optical fibres and lasers.
+[phy14-s1.7.5] Visible light is detected by the retina (the light-sensitive layer at the back of the eye), photographic film, light-dependent resistors, photocells and camera sensors.
+[phy14-s1.7.6] The hazard of visible light is that very bright sources, such as the Sun or lasers, can damage the retina.
+[phy14-s1.8.b] Ultraviolet (UV) lies just beyond violet, with a shorter wavelength and a higher frequency. Each UV photon carries more energy than a visible photon, which makes UV both useful and harmful.
+[phy14-s1.8.0] UV sources are the Sun, UV lamps and tubes, electric arcs such as those in welding, and very hot objects.
+[phy14-s1.8.1] Uses: sterilising water and surfaces (UV kills microbes), fluorescent effects such as security marks on notes that detect forgeries, curing dental fillings and glues, sunbeds, and causing the skin to make vitamin D.
+[phy14-s1.8.2] UV is detected by fluorescent materials (which glow when UV falls on them), photographic film, UV-sensitive paper and sensors.
+[phy14-s1.8.3] Hazards: sunburn, skin ageing, skin cancer and eye damage, because UV photons carry enough energy to damage cells.
+[phy14-s1.8.4] UV is partly ionising: the highest-frequency UV can knock electrons out of atoms.
+[phy14-s1.9.b] These two bands have the shortest wavelengths and the highest frequencies, so their photons carry the most energy. They overlap in wavelength, and the difference between them is where they come from.
+[phy14-s1.9.0] X-rays are made when a beam of fast electrons strikes a metal target, and by some hot cosmic objects. They are detected by photographic film, fluorescent screens, digital detectors and a Geiger–Müller tube.
+[phy14-s1.9.1] Uses of X-rays: imaging bones, airport baggage scanners, checking welds and castings for cracks, and treating cancer. They pass through soft tissue but are absorbed more by bone and denser material, which is why bones show up on an X-ray image.
+[phy14-s1.9.2] Gamma rays come from the nucleus of a radioactive atom, from nuclear reactions and from some cosmic events. They are detected by a Geiger–Müller tube or a scintillation detector.
+[phy14-s1.9.3] Uses of gamma rays: sterilising medical equipment, food irradiation, killing cancer cells (radiotherapy), tracing and imaging in medicine, and finding flaws in metal. Cobalt-60 is a gamma-ray source used for sterilising and food irradiation.
+[phy14-s1.9.4] Both X-rays and gamma rays are ionising, so they damage cells. Gamma rays are also highly penetrating, so they are shielded with thick lead or concrete.
+[phy14-s1.9.5] X-rays and gamma rays overlap in wavelength and frequency. The difference is origin: X-rays come from electrons in atoms or electrons being stopped, gamma rays from the nucleus. Penetration and energy depend on the individual ray, not on its name.
+[phy14-s1.10.b] Some radiation carries enough energy per photon to wreck atoms. This is the dividing line between harmless-at-low-levels and dangerous radiation, and it depends on frequency, not brightness.
+[phy14-s1.10.0] Ionising radiation is radiation whose photons carry enough energy to knock electrons out of atoms and molecules, forming ions (charged particles). This can damage living cells and DNA, and can cause cancer.
+[phy14-s1.10.1] Ionising: X-rays, gamma rays and the highest-frequency ultraviolet. Non-ionising: radio waves, microwaves, infrared and visible light. Ionising ability increases with frequency.
+[phy14-s1.10.2] The reason is photon energy, E = hf. One photon must carry enough energy to free an electron, and many weak photons do not add up to one strong one.
+[phy14-s1.10.3] A very powerful beam of low-frequency radiation, such as a powerful microwave source, does not ionise, though it can still heat tissue. A faint X-ray beam does ionise.
+[phy14-s1.10.4] Safety: limit the time exposed, keep your distance and use shielding (lead for X-rays and gamma rays). For UV, use sunscreen, clothing and sunglasses. Medical X-rays are used only when the benefit outweighs the risk.
+[phy14-s1.10.5] Alpha and beta radiation are particles, not EM waves. Only gamma radiation is part of the EM spectrum.
+[phy14-s1.11.b] These are sample data calculations. Each uses c = fλ, with c = 3.0 × 10⁸ m s⁻¹ and everything converted to hertz and metres first.
+[phy14-s1.11.0] Radio at 100 MHz: convert 100 MHz to 1.0 × 10⁸ Hz. Then λ = c/f = 3.0 × 10⁸ ÷ 1.0 × 10⁸ = 3.0 m.
+[phy14-s1.11.1] Wi-Fi at 2.4 GHz: convert to 2.4 × 10⁹ Hz. Then λ = 3.0 × 10⁸ ÷ 2.4 × 10⁹ = 0.125 m, which is about 0.13 m.
+[phy14-s1.11.2] Visible light of wavelength 500 nm: convert to 5.0 × 10⁻⁷ m. Then f = c/λ = 3.0 × 10⁸ ÷ 5.0 × 10⁻⁷ = 6.0 × 10¹⁴ Hz.
+[phy14-s1.11.3] An X-ray of wavelength 0.10 nm: convert to 1.0 × 10⁻¹⁰ m. Then f = 3.0 × 10⁸ ÷ 1.0 × 10⁻¹⁰ = 3.0 × 10¹⁸ Hz.
+[phy14-s1.12.b] Comparing the energy of one visible and one ultraviolet photon shows why higher frequency means more energy per photon. This is sample data, with h = 6.63 × 10⁻³⁴ J s.
+[phy14-s1.12.0] Visible photon, 500 nm: f = 6.0 × 10¹⁴ Hz from the previous block. E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = 4.0 × 10⁻¹⁹ J.
+[phy14-s1.12.1] Ultraviolet photon, 300 nm = 3.0 × 10⁻⁷ m: f = 3.0 × 10⁸ ÷ 3.0 × 10⁻⁷ = 1.0 × 10¹⁵ Hz.
+[phy14-s1.12.2] Then E = hf = 6.63 × 10⁻³⁴ × 1.0 × 10¹⁵ = 6.6 × 10⁻¹⁹ J.
+[phy14-s1.12.3] The UV photon carries about 1.7 times as much energy as the visible photon, because its frequency is higher. This is why UV can ionise atoms and damage cells, while ordinary visible light cannot ionise.
+[phy14-s1.13.b] Exams often ask you to categorise: put wavelengths or frequencies in order and name the band for each. A short set of comparisons settles most of them.
+[phy14-s1.13.0] Radio waves have longer wavelengths and lower frequencies than visible light.
+[phy14-s1.13.1] Infrared has a longer wavelength than visible light, and ultraviolet has a shorter wavelength than infrared.
+[phy14-s1.13.2] To order a list, convert everything to the same unit and powers of ten, then match each value to its band using the typical ranges. Name the band beside each value.
+[phy14-s1.14.b] Dispersion is what a prism does to white light. It shows that white light is not a plain colourless beam but a mixture of colours.
+[phy14-s1.14.0] Dispersion is the splitting of white light into its constituent colours (a spectrum) because the different colours (wavelengths) are bent by different amounts when they are refracted.
+[phy14-s1.14.1] It shows that white light is a mixture of all the colours of the spectrum. The prism does not add colour.
+[phy14-s1.14.2] The cause is that the refractive index of a transparent material is slightly different for each wavelength. In glass, violet travels slowest and has the largest refractive index, while red travels fastest and has the smallest.
+[phy14-s1.14.3] So violet is bent most and red least when the light is refracted.
+[phy14-s1.14.4] The frequency of each colour does not change in the glass; its speed and wavelength do.
+[phy14-s1.14.5] In a vacuum all colours travel at c, so there is no dispersion in a vacuum.
+[phy14-s1.15.b] A triangular prism spreads white light into a clear spectrum, but a rectangular glass block does not. The difference comes from whether the two faces are parallel.
+[phy14-s1.15.0] In a triangular prism, white light is refracted towards the base on entering the first face and refracted again on leaving the second face, in the same direction. The spread of colours adds up.
+[phy14-s1.15.1] From least to most deviated, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.15.2] A rectangular glass block has parallel faces, so the second refraction undoes the angular spread of the first. All colours leave parallel to each other and to the incident ray, and only a thin coloured edge appears.
+[phy14-s1.15.3] Diagram: a white ray entering a triangular prism, the two refractions marked at the faces, and a spectrum on a screen with the colours named, red nearest the apex side and violet nearest the base.
+[phy14-s1.16.b] Isaac Newton's work in the 1660s settled an argument about where colour comes from: the glass, or the light itself.
+[phy14-s1.16.0] Newton passed sunlight through a small hole and then a prism, making a spectrum on a screen.
+[phy14-s1.16.1] He passed one colour from that spectrum through a second prism and it was not split further. The prism therefore does not create the colours; they are already in the white light.
+[phy14-s1.16.2] A second, inverted prism can recombine the colours into white light.
+[phy14-s1.16.3] Significance: white light is made up of colours, so it is a mixture.
+[phy14-s1.17.b] A rainbow is dispersion by millions of water droplets. Each droplet acts like a tiny prism that also reflects the light back towards you.
+[phy14-s1.17.0] Sunlight enters a raindrop and is refracted and dispersed. It is internally reflected at the back of the drop and refracted again as it leaves.
+[phy14-s1.17.1] Red is bent least and violet most, so the colours leave at slightly different angles and reach the eye from different parts of the sky.
+[phy14-s1.17.2] To see a rainbow, the Sun must be behind the observer (low in the sky) and the rain, or water droplets, must be in front.
+[phy14-s1.17.3] In the primary bow, red is on the outside and violet on the inside. The light returning to the observer makes an angle of about 42° (red) and 40° (violet) with the line through the observer's shadow (the antisolar point, directly opposite the Sun).
+[phy14-s1.17.4] A fainter secondary bow lies outside the main one, and its colours are reversed.
+[phy14-s1.18.b] A prism and raindrops are not the only things that separate colours. Some use refraction and some use diffraction, and the exam accepts a second technique to cause dispersion.
+[phy14-s1.18.0] Dispersion by refraction occurs in a prism, in water droplets (a rainbow, or a garden hose or spray in sunshine) and in cut glass, crystal chandeliers and diamonds, where it gives coloured flashes. A glass ball lens shows coloured edges because different colours have different refractive indices.
+[phy14-s1.18.1] A diffraction grating or a CD separates colours by diffraction (spreading at narrow gaps or lines), which is a different process from refraction. Do not call it refraction.
+[phy14-s1.18.2] Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction.
+[phy14-s1.19.b] The refractive index tells you how much slower light travels in a material than in a vacuum. Because red and violet have slightly different indices, they travel at slightly different speeds in the same glass. This is sample data.
+[phy14-s1.19.0] n = c₁/c₂, where c₁ is the speed of light in a vacuum and c₂ is the speed in the material. Rearranged, c₂ = c₁/n.
+[phy14-s1.19.1] Take n = 1.50 for red and n = 1.53 for violet, with c₁ = 3.0 × 10⁸ m s⁻¹.
+[phy14-s1.19.2] Red: c₂ = 3.0 × 10⁸ ÷ 1.50 = 2.00 × 10⁸ m s⁻¹.
+[phy14-s1.19.3] Violet: c₂ = 3.0 × 10⁸ ÷ 1.53 = 1.96 × 10⁸ m s⁻¹.
+[phy14-s1.19.4] Difference = 3.0 × 10⁸ ÷ 1.50 − 3.0 × 10⁸ ÷ 1.53 = 3.92 × 10⁶ m s⁻¹, which is 3.9 × 10⁶ m s⁻¹ to two significant figures. Red is faster.
+[phy14-s1.19.5] Use the unrounded working for the difference: subtracting the rounded speeds 2.00 × 10⁸ and 1.96 × 10⁸ would give 4.0 × 10⁶ m s⁻¹.
+[phy14-s1.20.b] This demonstration splits a narrow white beam with a prism to find which colour is bent most. These are its aim, apparatus, variables and diagram.
+[phy14-s1.20.0] Aim: to demonstrate that white light is dispersed by a prism and to find which colour is bent most.
+[phy14-s1.20.1] Apparatus: a white-light source (a ray box with a single slit, or a torch with a card with a thin slit), a glass or perspex 60° prism, a white screen (plain paper on card), a darkened room and a ruler.
+[phy14-s1.20.2] Optional apparatus: a protractor, a second identical prism, and a diffraction grating or CD.
+[phy14-s1.20.3] Variables: independent, the colour (wavelength) of the light; dependent, the angle of deviation or position on the screen; controlled, the angle of incidence, the same prism, the same slit width and the same distance to the screen.
+[phy14-s1.20.4] Diagram: the lamp and slit, the narrow white beam, the prism, the spectrum on the screen with the colours in order and the colour bent most and least marked, and the normal and angle of incidence at the first face.
+[phy14-s1.21.b] You observe and measure the spectrum yourself (primary data). Follow the steps in order.
+[phy14-s1.21.0] 1. Darken the room. 2. Direct a narrow white beam onto one face of the prism at a moderate angle (about 40° to the normal).
+[phy14-s1.21.1] 3. Turn the prism slowly until a spectrum appears clearly on the screen. 4. Move the screen back to widen the spectrum and note the colour order.
+[phy14-s1.21.2] 5. Optionally mark and measure the angle of deviation of the red and violet beams from the original direction. 6. Repeat with a different angle of incidence. 7. Optionally place an inverted second prism to recombine the colours.
+[phy14-s1.21.3] 8. As a second technique, repeat with a diffraction grating or CD and compare the spectrum.
+[phy14-s1.22.b] The results show a band of colours, and the conclusion links them to the refractive index. Safety and error points show you can run the demonstration well.
+[phy14-s1.22.0] Observation: a band of colours from red to violet. Violet is nearest the base of the prism and is deviated most, and red is deviated least.
+[phy14-s1.22.1] If you measure angles, a table of deviation for each colour is enough; there is no required graph. Sample data at about 40° incidence: n = 1.50 (red) gives a deviation of 38.5° and n = 1.53 (violet) gives 41.8°, a spread of 3.3°, with violet deviated more.
+[phy14-s1.22.2] Conclusion: white light is a mixture of colours. The prism bends the colours by different amounts because the refractive index depends on wavelength. Violet is bent most and red least.
+[phy14-s1.22.3] Safety: do not look into the beam or the lamp. The lamp and ray box are hot. Keep stray reflected beams away from eye level and take care with mains safety for the ray box. A glass prism can chip, so handle it by the ends.
+[phy14-s1.22.4] Precautions: a narrow slit gives sharper colours, a dark room improves contrast, keep the screen perpendicular to the beam, and keep the prism fixed once it is set.
+[phy14-s1.22.5] Random errors: judging where each colour begins and ends (the colours merge gradually) and reading the protractor. Systematic errors: a protractor misaligned with the incident beam, or an incident beam not along the marked line.
+[phy14-s1.22.6] Improvements: a longer path to the screen, a narrower slit, marking the spectrum edges with pencil, or a camera against a scale.
+
+CANDIDATES phy12-s1: 1. Travelling waves and their characteristics
+[phy12-s1.0.b] Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A wave is a way of thinking about a disturbance that moves from place to place while the material it moves through stays where it is.
+[phy12-s1.0.0] A wave is a model for a disturbance (a vibration or oscillation) that travels from one place to another. Each particle of the medium (the material the wave moves through) only vibrates about its rest position, while the disturbance moves on.
+[phy12-s1.0.1] A travelling wave transfers energy from the source to other places without transferring matter. This is the key idea of the whole chapter.
+[phy12-s1.0.2] Evidence: a floating cork or duck on water bobs up and down and stays in about the same place as the ripples pass. In a Mexican wave in a stadium, people move up and down but nobody travels round the stadium.
+[phy12-s1.0.3] A wave is started by a vibrating source, such as a hand shaking a rope, a vibrating tuning fork or a vibrating charge (an electric charge that is shaken back and forth).
+[phy12-s1.0.4] Waves model many things: sound, light, water ripples, waves on a rope or spring, seismic waves (waves from earthquakes) and radio waves. The model lets us make predictions about speed, wavelength and behaviour, in words, diagrams and equations.
+[phy12-s1.1.b] Waves fall into two families depending on whether they need something to travel through. Knowing which family a wave belongs to tells you whether it can cross empty space.
+[phy12-s1.1.0] A mechanical wave needs a material medium (a solid, liquid or gas) to travel through, because the disturbance is passed on from particle to particle. Examples are sound, waves on a rope or spring, water ripples and seismic waves.
+[phy12-s1.1.1] An electromagnetic wave needs no medium and can travel through a vacuum (empty space). It is a disturbance of electric and magnetic fields. Examples are light, radio waves, microwaves and X-rays.
+[phy12-s1.1.2] All electromagnetic waves travel at the same speed in a vacuum. This speed is called c.
+[phy12-s1.1.3] Evidence for the difference: sound cannot cross a vacuum, but light from the Sun and stars reaches us across the vacuum of space.
+[phy12-s1.1.4] Radiation is energy transferred by electromagnetic waves, which need no medium. Sunlight is the example: it reaches the Earth through space.
+[phy12-s1.2.b] Waves also differ in the direction the vibration takes compared with the direction the wave travels. This one comparison sorts every wave into a transverse or a longitudinal type.
+[phy12-s1.2.0] In a transverse wave, the vibration of the particles or fields is at right angles (perpendicular) to the direction in which the wave travels. Examples are waves on a stretched rope, and light and all other electromagnetic waves.
+[phy12-s1.2.1] In a longitudinal wave, the vibration of the particles is parallel to the direction in which the wave travels. Examples are sound and a pushed-and-pulled spring (a slinky).
+[phy12-s1.2.2] A transverse wave is a series of crests (the high points) and troughs (the low points). A longitudinal wave is a series of compressions (particles close together, high pressure) and rarefactions (particles spread apart, low pressure).
+[phy12-s1.2.3] A longitudinal wave always needs a medium. A transverse wave may be mechanical, like a wave on a rope, or electromagnetic, like light.
+[phy12-s1.2.4] Only transverse waves can be polarised (have their vibrations restricted to one plane). This is why the difference matters when you study wave behaviour.
+[phy12-s1.2.5] Optional example: earthquake waves include P waves, which are longitudinal, and S waves, which are transverse.
+[phy12-s1.2.6] Diagram: draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vibration at 90° to direction of travel. In the other, a push-pull gives compressions and rarefactions, with both directions parallel.
+[phy12-s1.3.b] To compare waves, physicists use a small set of measurable quantities. Each has a precise definition and an SI unit, and the definitions are often asked for in exams.
+[phy12-s1.3.0] Rest position (equilibrium position) is where a particle sits when no wave passes. Displacement (s or y) is how far a particle is from its rest position at an instant, in a stated direction: positive above, negative below. Unit m.
+[phy12-s1.3.1] A crest is the point of maximum positive displacement and a trough is the point of maximum negative displacement. These apply to transverse waves.
+[phy12-s1.3.2] Amplitude (A) is the maximum displacement from the rest position. Unit m. It is measured from the rest line to a crest or to a trough, not from crest to trough.
+[phy12-s1.3.3] Wavelength (λ) is the distance between two consecutive crests or two consecutive troughs, or between any two successive points in phase (moving the same way together). Unit m. For a longitudinal wave, it is the distance between two consecutive compressions.
+[phy12-s1.3.4] Time period (T) is the time for one complete wave, one full vibration, to pass a point. Unit s.
+[phy12-s1.3.5] Frequency (f) is the number of complete waves (vibrations) passing a point per second. Unit hertz (Hz), where 1 Hz is 1 wave per second, which is 1 s⁻¹.
+[phy12-s1.3.6] Velocity or speed (v) of the wave is the distance the wave travels per second. Unit m s⁻¹. This is not the speed of a vibrating particle, because each particle only vibrates about its rest position.
+[phy12-s1.3.7] Diagram: a smooth sine curve on a rest line, labelled with crest, trough, rest position, amplitude (rest line to crest), wavelength (crest to next crest) and the direction of travel.
+[phy12-s1.4.b] One wave can be drawn in two different ways, and the two graphs look alike but tell you different things. Knowing which axis is which is how you read the right quantity.
+[phy12-s1.4.0] A displacement–distance graph is a snapshot of the whole wave at one instant. The horizontal axis is distance along the wave (m), so the wavelength is read off it.
+[phy12-s1.4.1] A displacement–time graph follows one particle over time. The horizontal axis is time (s), so the time period is read off it.
+[phy12-s1.4.2] Both graphs have displacement (m) on the vertical axis and both show the same amplitude.
+[phy12-s1.4.3] Reading a wavelength from a time axis is wrong, because a time axis measures seconds, not metres. Always check the label on the horizontal axis first.
+[phy12-s1.4.4] Diagram: the two graphs side by side, with axes labelled Distance (m) or Time (s) and Displacement (m). Mark λ on the first graph and T on the second.
+[phy12-s1.5.b] Frequency, period, wavelength and speed are linked by short equations.
+[phy12-s1.5.0] Frequency and period are inverses: T = 1/f, and f = 1/T. T is in s and f in Hz, so a higher frequency means a shorter time period.
+[phy12-s1.5.1] Sample data: f = 50 Hz gives T = 1/50 = 0.020 s, and T = 0.25 s gives f = 1/0.25 = 4.0 Hz.
+[phy12-s1.5.2] The wave equation is v = fλ, with v in m s⁻¹, f in Hz and λ in m. It holds because in one period T the wave moves forward one wavelength, so v = λ/T = fλ.
+[phy12-s1.5.3] For electromagnetic waves in a vacuum the same equation is written c = fλ, where c is the speed of light.
+[phy12-s1.5.4] Rearrangements are λ = v/f and f = v/λ. Use SI units: convert MHz (× 10⁶), GHz (× 10⁹), km, cm and nm (× 10⁻⁹) to Hz and m before substituting.
+[phy12-s1.6.b] With the equations you can find any one of these quantities from the others, and the speed depends on the medium.
+[phy12-s1.6.0] Sample data, rope wave: f = 2.0 Hz and λ = 0.60 m give v = 2.0 × 0.60 = 1.2 m s⁻¹.
+[phy12-s1.6.1] Sample data, sound: take the speed of sound in air as 340 m s⁻¹. A note of 512 Hz has λ = 340/512 = 0.66 m, and a note of 340 Hz has λ = 1.0 m.
+[phy12-s1.6.2] Speed of light in a vacuum: c = 2.998 × 10⁸ m s⁻¹ in the Formulae and Tables booklet, though calculations often use 3.0 × 10⁸ m s⁻¹. Sample data: a 100 MHz radio wave has λ = 3.0 × 10⁸ / 1.0 × 10⁸ = 3.0 m.
+[phy12-s1.6.3] When the source fixes the frequency and the medium changes, the speed and wavelength change together but the frequency does not. Sample data: a 10 Hz wave at 5.0 m s⁻¹ has λ = 0.50 m, and at 3.0 m s⁻¹ has λ = 0.30 m.
+[phy12-s1.7.b] A wave is mainly a way of moving energy, so it matters how much it carries. The amount depends on how large the vibration is.
+[phy12-s1.7.0] The larger the amplitude, the more energy the wave carries, because a bigger vibration at the source puts in more energy.
+[phy12-s1.7.1] Everyday links: a sound wave of larger amplitude is heard as louder, a light wave of larger amplitude is brighter, and a bigger ocean wave carries more energy. Pitch is linked to frequency, not amplitude.
+[phy12-s1.7.2] At a fixed frequency, the energy carried is proportional to the square of the amplitude, E ∝ A². Doubling the amplitude gives four times the energy and tripling it gives nine times. This result is not printed in the Formulae and Tables booklet.
+[phy12-s1.7.3] Sample data: amplitude 2.0 cm to 4.0 cm gives energy × 4, and amplitude 1.0 cm to 3.0 cm gives energy × 9.
+[phy12-s1.7.4] Changing the amplitude does not change the frequency or the wavelength of the wave.
+[phy12-s1.7.5] As a wave spreads out or is absorbed by the medium, its amplitude falls, and so does the energy it carries per unit area. The frequency stays the same.
+[phy12-s1.8.b] The wave model is useful because it turns a picture into numbers. You can read a graph, calculate, and predict what a wave will do.
+[phy12-s1.8.0] Given a wave graph, read off the amplitude, the wavelength or the period, then calculate the frequency and the speed. This lets you describe and compare waves.
+[phy12-s1.8.1] To model means to make justified predictions, describe phenomena and solve problems using words, diagrams, numbers, graphs and equations. A wave graph with its equation does all of these.
+[phy12-s1.8.2] Radio, television and mobile signals are electromagnetic waves, so the wave model supports technology.
+[phy12-s1.8.3] Ultrasound scanning in medicine uses mechanical waves, so the wave model also supports health.
+[phy12-s1.8.4] Ocean waves carry energy that can be used for power, which links the model to sustainability.
+
+CANDIDATES phy13-s1: 1. Refraction and total internal reflection
+[phy13-s1.0.b] Light does not always travel in a straight line. When it crosses the boundary between two transparent materials it can change direction, and this bending is called refraction.
+[phy13-s1.0.0] Refraction is the change in direction of a ray of light when it passes from one transparent medium (material) into another, for example from air into glass. It happens because the speed of the light changes at the boundary.
+[phy13-s1.0.1] Angles are measured from the normal, the line at 90° to the boundary at the point where the ray meets it. i is the angle of incidence (in the first medium) and r is the angle of refraction (in the second). Never measure from the surface itself.
+[phy13-s1.0.2] Light slows down when it enters a medium that bends it more (a more optically dense one, such as glass or water compared with air). It then bends towards the normal, so r < i.
+[phy13-s1.0.3] Going the other way, from glass or water into air, light speeds up and bends away from the normal, so r > i. The ray is reversible: it follows the same path in the opposite direction.
+[phy13-s1.0.4] A ray travelling along the normal (i = 0°) is not bent. It goes straight on, with only its speed changing.
+[phy13-s1.0.5] At a boundary some light is also reflected. The weak reflected ray obeys angle of reflection = angle of incidence, and most of the light is transmitted unless total internal reflection occurs.
+[phy13-s1.0.6] Diagram: a ray passing from air into glass. Draw the boundary, the normal, the incident ray with i, the refracted ray bent towards the normal with r, and a weak reflected ray.
+[phy13-s1.1.b] Light bends because it changes speed. The wave picture shows how a change of speed turns the ray, and what happens to the frequency and wavelength.
+[phy13-s1.1.0] The frequency of the light does not change at a boundary, because the source sets it. Only the speed and the wavelength change.
+[phy13-s1.1.1] Since v = fλ and f stays the same, a drop in speed means a shorter wavelength in the denser medium, and a rise in speed means a longer wavelength. The wavelength in air is therefore longer than in glass.
+[phy13-s1.1.2] Wavefronts (lines joining points of the wave that are in step) are closer together in the slower medium, because each wavelength is shorter there.
+[phy13-s1.1.3] When a wavefront meets a boundary at an angle, the part that enters the slower medium first slows first. This turns the wavefront, and so the ray turns with it.
+[phy13-s1.1.4] Diagram: a plane wavefront reaching a boundary at an angle, with wavefronts drawn closer together in the second medium. Show the incident ray and the refracted ray, the normal, and the angles i and r.
+[phy13-s1.2.b] Refraction is not only a lab idea. It explains several things you see every day.
+[phy13-s1.2.0] A straw or pencil looks bent where it enters water, because the light from the part under water bends as it leaves the water.
+[phy13-s1.2.1] A pool looks shallower than it is, because rays from the bottom bend away from the normal as they leave the water.
+[phy13-s1.2.2] Objects seen through a glass block are shifted sideways, because the ray is bent when it enters the block and bent back when it leaves.
+[phy13-s1.3.b] The bending of light follows an exact rule. This rule lets you calculate the angle of refraction, or measure how strongly a material bends light.
+[phy13-s1.3.0] The law of refraction (Snell's law) has two parts. The incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane.
+[phy13-s1.3.1] Also, sin i is proportional to sin r (sin i ∝ sin r), so sin i / sin r is a constant for a given pair of media and a given colour of light.
+[phy13-s1.3.2] The refractive index n of a medium, for light going from air into the medium, is n = sin i / sin r. It is a ratio of two sines, so it has no unit.
+[phy13-s1.3.3] A larger n means the light is bent more towards the normal. For all everyday transparent materials in the course, n is greater than 1, because air is taken as 1.
+[phy13-s1.3.4] Typical values of n for light of a typical visible colour: air 1.00, water 1.33, acrylic (Perspex) 1.49, glass about 1.5, diamond 2.42.
+[phy13-s1.3.5] The value of n depends slightly on the colour of the light, so a quoted value is for a stated colour or is a typical value. The effect on white light is dispersion (colours bent by different amounts).
+[phy13-s1.4.b] There are two calculations. Either you find r from n and i, or you find n from i and r. Set the calculator to degree mode and use the sin⁻¹ key to turn a sine back into an angle.
+[phy13-s1.4.0] Finding r: rearrange to sin r = sin i / n. Worked (sample data): air to glass, n = 1.52, i = 50°.
+[phy13-s1.4.1] sin r = sin 50° ÷ 1.52 = 0.766 ÷ 1.52 = 0.504, so r = 30.3°. The ray bends towards the normal, as expected for n > 1.
+[phy13-s1.4.2] Finding n: worked (sample data) for i = 40° and r = 25°. n = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 = 1.52.
+[phy13-s1.4.3] Glass to air: use sin r = n sin i, because the ratio is inverted. Worked (sample data): n = 1.5, i = 30°, so sin r = 1.5 sin 30° = 0.75 and r = 48.6°. The ray bends away from the normal.
+[phy13-s1.4.4] Give the angle to the nearest 0.1° or 1°, and say which side of the normal the ray bends.
+[phy13-s1.5.b] A rectangular glass block has two parallel faces. The second face undoes the bending of the first, which gives a neat result you can use in the experiment.
+[phy13-s1.5.0] A ray that enters and leaves a glass block emerges parallel to its original direction but shifted sideways.
+[phy13-s1.5.1] This is because the angle inside the block at the second face equals r, so the bending at the first face is undone at the second.
+[phy13-s1.5.2] Diagram: a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (parallel to the incident ray), both normals, and the angles i, r, r, i.
+[phy13-s1.6.b] The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.
+[phy13-s1.6.0] n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.
+[phy13-s1.6.1] With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.
+[phy13-s1.6.2] So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.
+[phy13-s1.6.3] The same factor links wavelengths. With the frequency unchanged, n = λ₁/λ₂, so λ in the medium = λ in air ÷ n. Worked (sample data): 600 nm light in air entering glass of n = 1.5 has λ = 600 ÷ 1.5 = 400 nm.
+[phy13-s1.6.4] Speeds from c₂ = c/n, using c = 3.0 × 10⁸ m s⁻¹: water 3.0 × 10⁸ ÷ 1.33 = 2.26 × 10⁸ m s⁻¹; glass (n = 1.5) 2.0 × 10⁸ m s⁻¹; diamond 3.0 × 10⁸ ÷ 2.42 = 1.24 × 10⁸ m s⁻¹.
+[phy13-s1.6.5] Calculations: the speed in a material from n; n from a measured speed, or from the time taken to cross a known distance; and the difference in speed of two colours when n is different for the two colours.
+[phy13-s1.7.b] Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+[phy13-s1.7.0] Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+[phy13-s1.7.1] The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+[phy13-s1.7.2] Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+[phy13-s1.7.3] There are two conditions for TIR. (a) The light travels from a denser to a less dense medium, for example glass to air. (b) The angle of incidence is greater than C.
+[phy13-s1.7.4] At exactly C the refracted ray skims along the surface. For angles of incidence less than C, most light passes out and a weak reflected ray is also present.
+[phy13-s1.7.5] TIR cannot happen for light going from air into glass, because r is always smaller than i that way, so there is no critical angle.
+[phy13-s1.7.6] A larger n gives a smaller C, so the material and the colour of the light both affect the critical angle, because n depends on both.
+[phy13-s1.7.7] Diagram: three rays from a point in glass meeting a glass-air boundary. (a) i < C: refracted ray bending away from the normal plus a weak reflected ray. (b) i = C: refracted ray along the surface. (c) i > C: total internal reflection. Label the normal and the angles.
+[phy13-s1.8.b] TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.
+[phy13-s1.8.0] Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.
+[phy13-s1.8.1] Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.
+[phy13-s1.8.2] A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.
+[phy13-s1.8.3] An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.
+[phy13-s1.8.4] A lamp under water sends rays in all directions. Rays reaching the surface at less than C leave, and rays at more than C are totally internally reflected back down. So from above, the light comes out of a circular disc.
+[phy13-s1.8.5] A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool.
+[phy13-s1.9.b] The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+[phy13-s1.9.0] n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+[phy13-s1.9.1] Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+[phy13-s1.9.2] Step 2: for light going from glass to air the law gives sin r / sin i = n.
+[phy13-s1.9.3] Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.
+[phy13-s1.9.4] Critical angles: water (n = 1.33) 48.8°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 24.4°.
+[phy13-s1.9.5] n from C: worked (sample data) for C = 40°. n = 1/sin 40° = 1/0.643 = 1.56, and the speed in the material is 3.0 × 10⁸ ÷ 1.56 = 1.9 × 10⁸ m s⁻¹.
+[phy13-s1.9.6] Does TIR occur? Compare the angle of incidence with C. Worked (sample data): glass with n = 1.5, C = 41.8°. At i = 45° inside the glass, 45° > C, so TIR occurs. At i = 30° it does not: r = 48.6°.
+[phy13-s1.9.7] Experiment: from the averaged critical angle C found with the semicircular block, calculate n = 1/sin C.
+[phy13-s1.10.b] The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.
+[phy13-s1.10.0] Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.
+[phy13-s1.10.1] Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.
+[phy13-s1.10.2] Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.
+[phy13-s1.10.3] Area = πr² = π × 2.28² = 16.3 m².
+[phy13-s1.10.4] The diver's circular window in the same pool is the same disc, reversed.
+[phy13-s1.11.b] The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.
+[phy13-s1.11.0] Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.
+[phy13-s1.11.1] Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).
+[phy13-s1.11.2] Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.
+[phy13-s1.11.3] 1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.
+[phy13-s1.11.4] 3. Send a narrow ray into the block at a measured angle i, marking two points on the incident ray and two on the emergent ray. 4. Remove the block and join the emergent marks to the opposite face.
+[phy13-s1.11.5] 5. Join the point of incidence to the point where the ray left the block (the ray inside the glass). 6. Measure r from the normal at the point of incidence with a protractor.
+[phy13-s1.11.6] 7. Repeat for at least six values of i and tabulate. Table headings: i (°); r (°); sin i; sin r; n = sin i / sin r. Safety: a ray box lamp gets hot, and never look into a laser beam or shine it at anyone's eyes.
+[phy13-s1.11.7] Diagram: plan view of the block on paper, with the ray box and narrow beam, the incident ray at angle i to the normal, the ray in the block, the emergent ray, the normal at the point of incidence, marks along each ray, and the protractor measuring r.
+[phy13-s1.12.b] Plotting the right graph turns the results into a straight line, and the gradient gives n. The graph also shows whether the model holds.
+[phy13-s1.12.0] Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, which verifies sin i ∝ sin r. The gradient is n.
+[phy13-s1.12.1] A graph of i against r is a curve, so it is not used. (Putting sin r on the y-axis is also accepted; then n = 1/gradient.)
+[phy13-s1.12.2] Worked (sample data): i = 15°, 30°, 45°, 60°, 70°, 80° and r = 10°, 19°, 28°, 35°, 39°, 41°. sin i = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985; sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.
+[phy13-s1.12.3] Gradient from the end points of the line: (0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.
+[phy13-s1.12.4] Single values of n: 1.49, 1.54, 1.51, 1.51, 1.49, 1.50, with average 1.51. The graph is a straight line through the origin, so sin i ∝ sin r, and n = 1.5 for this glass.
+[phy13-s1.12.5] Sources of error: the protractor can only be read to about ±1° (or ±0.5°), and the percentage error in r is larger for small angles, so i is not chosen too small. Thick ray lines or pin marks, and an imprecise block outline, also add error.
+[phy13-s1.12.6] Further errors: the normal not exactly 90° to the boundary, pins not lined up by eye, and a beam that is not narrow. Precautions: sight along the pins from far away, use a sharp pencil, keep the block still, and repeat and average.
+[phy13-s1.13.b] A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.
+[phy13-s1.13.0] Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.
+[phy13-s1.13.1] 1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.
+[phy13-s1.13.2] 2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.
+[phy13-s1.13.3] 3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).
+[phy13-s1.13.4] 4. Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is C.
+[phy13-s1.13.5] 5. Increase i further. The refracted ray disappears and a bright reflected ray remains, which is total internal reflection. 6. Repeat to average C.
+[phy13-s1.13.6] Observed: below C most light emerges, with a weak reflected ray. At C the emerging ray runs along the flat face. Above C there is no emerging ray and the reflected ray is bright.
+[phy13-s1.13.7] Diagram: the semicircular block with its flat side facing the ray box. Show the ray entering along a radius, striking the flat face at the centre, the normal there, the refracted ray along the flat face at C, and the reflected ray.
+[phy13-s1.14.b] Secondary data are results collected by someone else and given to you. You analyse them the same way as your own, then judge how well they support the model.
+[phy13-s1.14.0] Secondary data are tables of i and r (or of sin i and sin r, or of the speed of light in different materials) given in a question. Calculate sin i and sin r, plot, find the gradient, say what the straight line through the origin shows, and state n.
+[phy13-s1.14.1] Judge the data: points close to a straight line through the origin support the model. Calculate n for each pair and see whether the values agree within the uncertainty. A spread of a few percent from reading the protractor is expected.
+[phy13-s1.14.2] An obviously deviating point at small i has the largest percentage error. Compare the value with the accepted n for the material (glass about 1.5), and give the percentage difference.
+[phy13-s1.15.b] A different measurement also gives n. An object under water seems nearer the surface than it is, and the ratio of the two depths is the refractive index.
+[phy13-s1.15.0] Apparent depth is a second model, not printed in the specification. For an object under a transparent medium viewed from directly above, n = real depth ÷ apparent depth. It applies only to rays nearly perpendicular to the surface.
+[phy13-s1.15.1] Method: put a pin or coin at the bottom of a beaker of water. Move a second pin, in a clamp, above the water until it lines up with the image of the first with no parallax (no relative movement when the eye moves).
+[phy13-s1.15.2] The height of this pin above the surface is the apparent depth, and the real depth is measured from the surface to the object.
+[phy13-s1.15.3] A graph of real depth (y) against apparent depth (x) is a straight line through the origin with gradient n. Worked (sample data): a coin at the bottom of a beaker of water, real depth 12.0 cm, appears at 12.0 ÷ 1.33 = 9.0 cm below the surface.
+[phy13-s1.15.4] Why an object under water appears nearer the surface: rays from the object bend away from the normal as they leave the water. The eye extends those rays backwards in straight lines, so the image appears at a shallower depth.
+[phy13-s1.15.5] Diagram: a ray from an object under water leaving the surface and bending away from the normal. Show the dotted backward extension to the apparent position nearer the surface, the normal, and the real depth and apparent depth.
+
+CANDIDATES phy24-s2: 2. The photoelectric effect
+[phy24-s2.0.b] Shine the right light on a metal and electrons come out of its surface. This simple observation turned out to be impossible to explain with the wave theory of light, and it led to the photon model.
+[phy24-s2.0.0] Light is electromagnetic radiation. All of it travels at c = 3.0 × 10⁸ m s⁻¹ in a vacuum, and its frequency f and wavelength λ are linked by c = fλ.
+[phy24-s2.0.1] The photoelectric effect is the emission (ejection) of electrons from the surface of a material, generally a metal, when light of a suitable frequency falls on it. The electrons emitted are called photoelectrons.
+[phy24-s2.0.2] Ultraviolet light is often needed. Visible light is enough for some metals, namely those that hold their electrons less tightly.
+[phy24-s2.0.3] The effect occurs for most metals, and the minimum frequency that works is different for each metal.
+[phy24-s2.0.4] Intensity means the energy arriving per second per unit area, so a brighter light has a greater intensity. Brightness is intensity, and colour is frequency.
+[phy24-s2.0.5] Heinrich Hertz first saw the effect in 1887. Albert Einstein explained it in 1905 and won the Nobel Prize in Physics in 1921 for it.
+[phy24-s2.1.b] Four observations describe the effect. Each one matters later, because the wave theory gets some of them wrong and the photon model gets them all right.
+[phy24-s2.1.0] Below a certain frequency, called the threshold frequency, no electrons are emitted, however bright the light. Not fewer electrons: none at all.
+[phy24-s2.1.1] Above the threshold frequency, electrons are emitted at once, with no measurable delay (less than about 10⁻⁹ s), even for very dim light.
+[phy24-s2.1.2] The number of electrons emitted per second (the photocurrent) is proportional to the intensity of the light.
+[phy24-s2.1.3] The maximum kinetic energy of the electrons does not depend on the intensity, but it increases with the frequency.
+[phy24-s2.2.b] The specification asks you to verify the effect using data collected by someone else. The data come from a vacuum photocell, and the aim is to see how intensity and frequency each change the emission.
+[phy24-s2.2.0] Question: how do the intensity and the frequency of the light affect the photoelectric emission from a metal?
+[phy24-s2.2.1] The data come from a vacuum photocell: a metal cathode in an evacuated tube with a window for the light, an anode, a microammeter and a reversible variable voltage supply. The frequency is chosen with filters or different lamps. The intensity is changed with the distance or the lamp power.
+[phy24-s2.2.2] Diagram: an evacuated tube with a metal cathode facing a window and an anode. Draw the incident light, a microammeter and a variable supply. Label cathode, anode, window, microammeter, variable supply and incident light.
+[phy24-s2.2.3] To find the maximum kinetic energy, reverse the voltage across the photocell until the photocurrent just falls to zero. The stopping voltage Vs then satisfies eVs = the maximum kinetic energy.
+[phy24-s2.2.4] Worked example (sample data): Vs = 0.81 V gives maximum kinetic energy = 1.60 × 10⁻¹⁹ × 0.81 = 1.3 × 10⁻¹⁹ J, which is 0.81 eV.
+[phy24-s2.3.b] Two sets of sample data, not real measurements, show the effect of intensity and of frequency. Reading them gives the three conclusions the photon model has to explain.
+[phy24-s2.3.0] Sample data A (frequency fixed at 8.0 × 10¹⁴ Hz, above the threshold): relative intensity 1, 2, 3, 4, 5 gives photocurrent 0.8, 1.6, 2.4, 3.2, 4.0 µA. The maximum kinetic energy is 1.62 × 10⁻¹⁹ J for every intensity.
+[phy24-s2.3.1] Analysis of A: current is proportional to intensity (a straight line through the origin) and the kinetic energy is constant. More intense light ejects more electrons per second, not faster ones.
+[phy24-s2.3.2] Sample data B (the same metal, intensity fixed): frequency in 10¹⁴ Hz, maximum kinetic energy in 10⁻¹⁹ J: 4.0 → no current; 5.0 → no current; 6.0 → 0.30; 7.0 → 0.96; 8.0 → 1.62; 9.0 → 2.29.
+[phy24-s2.3.3] Analysis of B: no electrons are emitted below about 5.5 × 10¹⁴ Hz. Above it the kinetic energy rises in a straight line with frequency. At 4.0 × 10¹⁴ Hz, even ten times the lamp's intensity still gives zero current.
+[phy24-s2.3.4] Conclusions: the effect has a threshold frequency; above it the current is proportional to the intensity; the maximum kinetic energy depends on the frequency and not on the intensity.
+[phy24-s2.3.5] To judge the data, ask for the source and how the voltage and current were measured, whether results were repeated, which metal was used and how clean its surface was (an oxide layer changes the result), and whether another source agrees.
+[phy24-s2.4.b] Before Einstein, light was understood as a wave. That theory makes three predictions about the photoelectric effect, and experiments contradict all three.
+[phy24-s2.4.0] In the wave theory, light is a continuous wave. Its energy is spread over the wavefront (the whole front of the wave), and the energy it carries depends on the amplitude, which is the intensity. So any frequency should work if the light is bright enough.
+[phy24-s2.4.1] Prediction one: brighter light, a bigger amplitude, should give the electrons more energy and so a greater maximum kinetic energy. Observed: the energy does not depend on the intensity.
+[phy24-s2.4.2] Prediction two: light of any frequency should eject electrons if it is intense enough, or if given time. Observed: below the threshold frequency there is no emission however intense the light.
+[phy24-s2.4.3] Prediction three: a dim light should take time for an electron to collect enough energy. Observed: emission is at once, even in dim light.
+[phy24-s2.4.4] So the wave theory cannot account for the observed dependence on frequency: the threshold, and the kinetic energy rising with frequency.
+[phy24-s2.5.b] In 1905 Einstein proposed that light arrives in packets of energy. This one idea explains every observation the wave theory could not.
+[phy24-s2.5.0] Light consists of packets of energy called photons. Each photon has energy E = hf, where h is the Planck constant, h = 6.63 × 10⁻³⁴ J s, and f is the frequency. So radiation is a stream of photons with wave-like properties.
+[phy24-s2.5.1] Intensity is the number of photons arriving per second (per unit area) for light of one frequency. The frequency decides the energy of each photon.
+[phy24-s2.5.2] An electron absorbs the energy of one photon only, all of it, at once. Electrons do not collect energy from many photons.
+[phy24-s2.5.3] Threshold: an electron is emitted only if the photon's energy is at least the energy needed to escape the metal. Below the threshold frequency no photon is energetic enough, however many arrive.
+[phy24-s2.5.4] No delay: one photon gives its energy to one electron at once. More intensity: doubling the intensity doubles the number of photons, so it doubles the electrons per second.
+[phy24-s2.5.5] Kinetic energy: it depends on the energy of one photon, so on f. Any photon energy above the minimum needed to escape is kinetic energy.
+[phy24-s2.5.6] So photoelectric emission supports the particle model of light. Light also behaves as a wave, in interference and diffraction, so do not say light is just particles.
+[phy24-s2.6.b] Because each photon has energy hf, you can work out the energy of one photon and count how many arrive or how many electrons leave each second.
+[phy24-s2.6.0] Photon energy is E = hf, or E = hc/λ when the wavelength is given. Worked example (sample data): f = 7.5 × 10¹⁴ Hz gives E = 6.63 × 10⁻³⁴ × 7.5 × 10¹⁴ = 4.97 × 10⁻¹⁹ J.
+[phy24-s2.6.1] From a wavelength of 400 nm, f = c/λ = 3.0 × 10⁸ ÷ 4.00 × 10⁻⁷ = 7.5 × 10¹⁴ Hz. Convert nm to m by multiplying by 10⁻⁹.
+[phy24-s2.6.2] Photons per second from a beam's power: N per second = P ÷ hf, because P is energy per second and each photon carries hf.
+[phy24-s2.6.3] Worked example (sample data): a 2.0 mW beam of wavelength 400 nm gives 2.0 × 10⁻³ ÷ 4.97 × 10⁻¹⁹ = 4.0 × 10¹⁵ photons per second.
+[phy24-s2.6.4] Electrons per second from a photocurrent: n per second = I ÷ e, because current is charge per second and each electron carries e.
+[phy24-s2.6.5] Worked example (sample data): a photocurrent of 0.16 µA is 1.6 × 10⁻⁷ ÷ 1.60 × 10⁻¹⁹ = 1.0 × 10¹² electrons per second.
+[phy24-s2.6.6] Compared with 4.0 × 10¹⁵ photons per second, about 1 photon in 4000 (0.025%) ejects an electron. Most photons are reflected or absorbed without freeing an electron, so do not say each photon always ejects one.
+[phy24-s2.7.b] The photon model turns into one equation by asking where each photon's energy goes: some frees the electron and the rest becomes its kinetic energy.
+[phy24-s2.7.0] The work function Φ of a metal is the minimum energy needed to remove an electron from its surface. It is different for each metal and is measured in joules or electronvolts.
+[phy24-s2.7.1] The threshold frequency f₀ is the lowest frequency that causes emission. A photon of frequency f₀ has just enough energy, so Φ = hf₀. The matching threshold wavelength is λ₀ = c/f₀.
+[phy24-s2.7.2] Conservation of energy: the photon's energy goes partly to free the electron and the rest is kinetic energy, so hf = Φ + ½mv²max, that is E = Φ + ½mv²max.
+[phy24-s2.7.3] Electrons freed at the surface keep the most energy. Those from deeper in the metal lose some on the way out, so ½mv²max is the largest value.
+[phy24-s2.7.4] Reading the equation: if hf < Φ there is no emission; if hf = Φ the electrons have zero kinetic energy; if hf > Φ the kinetic energy is hf − Φ. So ½mv²max = hf − hf₀ = h(f − f₀).
+[phy24-s2.7.5] Symbols: h the Planck constant (J s); f the frequency of the incident radiation (Hz); Φ the work function (J); m the electron mass (9.11 × 10⁻³¹ kg); vmax the maximum speed (m s⁻¹).
+[phy24-s2.7.6] Units: 1 eV = 1.60 × 10⁻¹⁹ J. Work functions are often given in eV, so convert to J first by multiplying by 1.60 × 10⁻¹⁹, or convert everything to eV by dividing by 1.60 × 10⁻¹⁹.
+[phy24-s2.8.b] Plotting maximum kinetic energy against frequency turns the equation into a straight line, and the line shows h, the threshold frequency and the work function at a glance.
+[phy24-s2.8.0] From ½mv²max = hf − Φ, a graph of maximum kinetic energy (y, in J) against frequency (x, in Hz) is a straight line. Its gradient is h, its intercept on the frequency axis is f₀, and its intercept on the energy axis is −Φ.
+[phy24-s2.8.1] The line begins at f₀, because there is no emission below it. Metals with different Φ give parallel lines with the same gradient h, and the line for a smaller Φ lies to the left.
+[phy24-s2.8.2] Diagram: axes labelled Frequency f (Hz) and Maximum kinetic energy (J). Draw a straight line starting on the f axis at f₀, with a dashed extension below to −Φ. Label gradient = h.
+[phy24-s2.8.3] Graphs for intensity (frequency above f₀): photocurrent against intensity is a straight line through the origin, and maximum kinetic energy against intensity is a horizontal line. Below f₀, photocurrent is zero.
+[phy24-s2.8.4] Analysing sample data B: the points lie on a straight line. The gradient from 6.0 to 9.0 × 10¹⁴ Hz is (2.29 − 0.30) × 10⁻¹⁹ ÷ 3.0 × 10¹⁴ = 6.6 × 10⁻³⁴ J s, equal to the Planck constant h.
+[phy24-s2.8.5] The line meets the frequency axis at f₀ = 5.5 × 10¹⁴ Hz, the threshold frequency. Extended back to zero frequency, it meets the energy axis at −Φ = −3.7 × 10⁻¹⁹ J.
+[phy24-s2.9.b] All four worked examples below use one metal with a work function of 2.30 eV (sample data). Each shows a different question the equation can answer.
+[phy24-s2.9.0] Threshold: Φ = 2.30 × 1.60 × 10⁻¹⁹ = 3.68 × 10⁻¹⁹ J. f₀ = Φ/h = 3.68 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 5.55 × 10¹⁴ Hz. λ₀ = 3.0 × 10⁸ ÷ 5.55 × 10¹⁴ = 5.4 × 10⁻⁷ m (540 nm, green light).
+[phy24-s2.9.1] Light of wavelength 400 nm: f = c/λ = 7.5 × 10¹⁴ Hz and hf = 4.97 × 10⁻¹⁹ J. So ½mv²max = 4.97 × 10⁻¹⁹ − 3.68 × 10⁻¹⁹ = 1.29 × 10⁻¹⁹ J.
+[phy24-s2.9.2] Then vmax = √(2 × 1.29 × 10⁻¹⁹ ÷ 9.11 × 10⁻³¹) = 5.3 × 10⁵ m s⁻¹. In eV: 1.29 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 0.81 eV.
+[phy24-s2.9.3] Light of wavelength 600 nm: f = 5.0 × 10¹⁴ Hz is below f₀ = 5.55 × 10¹⁴ Hz, and hf = 3.3 × 10⁻¹⁹ J is less than 3.68 × 10⁻¹⁹ J. No electrons are emitted, however intense the light.
+[phy24-s2.9.4] Frequency for electrons of maximum kinetic energy 1.0 × 10⁻¹⁹ J: hf = 3.68 × 10⁻¹⁹ + 1.0 × 10⁻¹⁹ = 4.68 × 10⁻¹⁹ J, so f = 4.68 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 7.06 × 10¹⁴ Hz.
+[phy24-s2.10.b] Both release electrons from a metal, so they are easy to confuse. The difference is where the energy comes from.
+[phy24-s2.10.0] Both release electrons from a metal surface, and in both an electron must receive enough energy to escape from the metal.
+[phy24-s2.10.1] Thermionic emission: the energy comes from heat, because the metal is heated. The electrons leave over a range of energies that rises with temperature. There is no threshold frequency of light, and it needs no light.
+[phy24-s2.10.2] The photoelectric effect: the energy comes from electromagnetic radiation (photons). The metal need not be hot, there is a threshold frequency, and each electron takes the energy of one photon.
+[phy24-s2.10.3] In one line: thermionic emission is caused by heat, and the photoelectric effect is caused by light (electromagnetic radiation).

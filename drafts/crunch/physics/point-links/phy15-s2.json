@@ -1,0 +1,127 @@
+{
+"phy15-s2.0.b": {"cost": 1, "needs": []},
+"phy15-s2.0.0": {"cost": 1, "needs": [
+  {"id": "phy15-s1.0.6", "strength": "helpful", "why": "hearing range 20 Hz to 20 kHz", "confidence": "high"},
+  {"id": "phy15-s1.4.0", "strength": "helpful", "why": "longitudinal wave idea", "confidence": "high"}]},
+"phy15-s2.0.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.0.0", "strength": "helpful", "why": "ultrasound frequency range", "confidence": "high"}]},
+"phy15-s2.0.2": {"cost": 1, "needs": [
+  {"id": "phy15-s1.5.4", "strength": "essential", "why": "uses c = fλ", "confidence": "high"}]},
+"phy15-s2.0.3": {"cost": 1, "needs": [
+  {"id": "phy15-s2.0.2", "strength": "essential", "why": "uses λ = c/f with 1540 m/s", "confidence": "high"},
+  {"id": "phy15-s2.0.1", "strength": "helpful", "why": "MHz means 10^6 Hz", "confidence": "high"}]},
+"phy15-s2.0.4": {"cost": 1, "needs": [
+  {"id": "phy15-s1.0.6", "strength": "helpful", "why": "infrasound and ultrasound limits", "confidence": "high"}]},
+"phy15-s2.1.b": {"cost": 1, "needs": []},
+"phy15-s2.1.0": {"cost": 1, "needs": []},
+"phy15-s2.1.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.1.0", "strength": "essential", "why": "piezoelectric crystal transducer", "confidence": "high"}]},
+"phy15-s2.1.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.1.1", "strength": "helpful", "why": "crystal detects as well as generates", "confidence": "high"}]},
+"phy15-s2.1.3": {"cost": 1, "needs": [
+  {"id": "phy15-s2.0.2", "strength": "helpful", "why": "higher frequency gives shorter wavelength", "confidence": "high"}]},
+"phy15-s2.1.4": {"cost": 1, "needs": [
+  {"id": "phy15-s1.7.0", "strength": "essential", "why": "diffraction depends on wavelength versus gap", "confidence": "high"}]},
+"phy15-s2.1.5": {"cost": 1, "needs": [
+  {"id": "phy15-s2.1.3", "strength": "helpful", "why": "trade-off with detail from high frequency", "confidence": "low"}]},
+"phy15-s2.2.b": {"cost": 1, "needs": []},
+"phy15-s2.2.0": {"cost": 1, "needs": [
+  {"id": "phy15-s1.6.0", "strength": "helpful", "why": "reflection of sound as echo", "confidence": "high"}]},
+"phy15-s2.2.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.0", "strength": "essential", "why": "echo from boundary timing", "confidence": "high"}]},
+"phy15-s2.2.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.1", "strength": "essential", "why": "explains terms of d = ct/2", "confidence": "high"}]},
+"phy15-s2.2.3": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.1", "strength": "essential", "why": "uses d = ct/2", "confidence": "high"}]},
+"phy15-s2.2.4": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.0", "strength": "essential", "why": "partial reflection at boundaries", "confidence": "high"}]},
+"phy15-s2.3.b": {"cost": 1, "needs": []},
+"phy15-s2.3.0": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.0", "strength": "helpful", "why": "reflection at a boundary", "confidence": "high"}]},
+"phy15-s2.3.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.1", "strength": "essential", "why": "echo time gives distance", "confidence": "high"},
+  {"id": "phy15-s2.2.4", "strength": "helpful", "why": "echo strength depends on boundary", "confidence": "high"}]},
+"phy15-s2.3.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.1", "strength": "helpful", "why": "distance d from echo time", "confidence": "high"},
+  {"id": "phy15-s2.3.0", "strength": "helpful", "why": "role of the gel", "confidence": "high"}]},
+"phy15-s2.3.3": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.1", "strength": "helpful", "why": "echo times give distances", "confidence": "high"}]},
+"phy15-s2.4.b": {"cost": 1, "needs": []},
+"phy15-s2.4.0": {"cost": 1, "needs": [
+  {"id": "phy15-s2.3.1", "strength": "helpful", "why": "scanner builds an image from echoes", "confidence": "high"}]},
+"phy15-s2.4.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.4.0", "strength": "helpful", "why": "ultrasound imaging of soft tissue", "confidence": "high"}]},
+"phy15-s2.4.2": {"cost": 1, "needs": []},
+"phy15-s2.4.3": {"cost": 1, "needs": [
+  {"id": "phy15-s2.4.2", "strength": "helpful", "why": "non-ionising nature", "confidence": "high"}]},
+"phy15-s2.5.b": {"cost": 1, "needs": []},
+"phy15-s2.5.0": {"cost": 1, "needs": []},
+"phy15-s2.5.1": {"cost": 1, "needs": []},
+"phy15-s2.5.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.0", "strength": "helpful", "why": "echoes from moving blood", "confidence": "low"}]},
+"phy15-s2.5.3": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.4", "strength": "essential", "why": "strong reflection at dense boundaries", "confidence": "high"}]},
+"phy15-s2.5.4": {"cost": 1, "needs": [
+  {"id": "phy15-s2.1.3", "strength": "essential", "why": "high frequency gives finer detail", "confidence": "high"},
+  {"id": "phy15-s2.1.5", "strength": "essential", "why": "high frequency absorbed, shallower reach", "confidence": "high"}]},
+"phy15-s2.6.b": {"cost": 1, "needs": []},
+"phy15-s2.6.0": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.1", "strength": "essential", "why": "depth from d = ct/2", "confidence": "high"}]},
+"phy15-s2.6.1": {"cost": 1, "needs": []},
+"phy15-s2.6.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.6.0", "strength": "essential", "why": "uses d = ct/2 for echo sounding", "confidence": "high"}]},
+"phy15-s2.6.3": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.0", "strength": "helpful", "why": "pulses reflect at boundaries", "confidence": "high"}]},
+"phy15-s2.6.4": {"cost": 1, "needs": [
+  {"id": "phy15-s2.6.3", "strength": "essential", "why": "pulses sent into metal part", "confidence": "high"},
+  {"id": "phy15-s2.2.0", "strength": "essential", "why": "partial reflection at a crack", "confidence": "high"}]},
+"phy15-s2.6.5": {"cost": 1, "needs": [
+  {"id": "phy15-s2.6.4", "strength": "helpful", "why": "back-wall and flaw echoes", "confidence": "high"}]},
+"phy15-s2.6.6": {"cost": 2, "needs": [
+  {"id": "phy15-s2.6.5", "strength": "essential", "why": "uses the given echo data", "confidence": "high"},
+  {"id": "phy15-s2.2.1", "strength": "helpful", "why": "depth proportional to echo time", "confidence": "high"}]},
+"phy15-s2.7.b": {"cost": 1, "needs": []},
+"phy15-s2.7.0": {"cost": 1, "needs": []},
+"phy15-s2.7.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.7.0", "strength": "essential", "why": "ultrasonic cleaning bath", "confidence": "high"}]},
+"phy15-s2.7.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.1", "strength": "essential", "why": "uses d = ct/2", "confidence": "high"},
+  {"id": "phy15-s1.5.2", "strength": "helpful", "why": "speed of sound in air", "confidence": "high"}]},
+"phy15-s2.7.3": {"cost": 1, "needs": [
+  {"id": "phy15-s2.7.2", "strength": "essential", "why": "parking sensor distance method", "confidence": "high"}]},
+"phy15-s2.8.b": {"cost": 1, "needs": []},
+"phy15-s2.8.0": {"cost": 1, "needs": [
+  {"id": "phy15-s2.6.0", "strength": "helpful", "why": "sonar uses sound pulses", "confidence": "high"}]},
+"phy15-s2.8.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.7.0", "strength": "helpful", "why": "ultrasonic cleaning", "confidence": "high"},
+  {"id": "phy15-s2.6.3", "strength": "helpful", "why": "flaw detection method", "confidence": "high"}]},
+"phy15-s2.8.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.7.1", "strength": "essential", "why": "cavitation explained", "confidence": "high"}]},
+"phy15-s2.9.b": {"cost": 1, "needs": []},
+"phy15-s2.9.0": {"cost": 1, "needs": [
+  {"id": "phy15-s2.2.0", "strength": "helpful", "why": "pulse and echo idea", "confidence": "high"}]},
+"phy15-s2.9.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.9.0", "strength": "essential", "why": "echolocation by bats and dolphins", "confidence": "high"}]},
+"phy15-s2.9.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.1.3", "strength": "essential", "why": "short wavelength gives fine detail", "confidence": "high"}]},
+"phy15-s2.10.b": {"cost": 1, "needs": []},
+"phy15-s2.10.0": {"cost": 1, "needs": []},
+"phy15-s2.10.1": {"cost": 2, "needs": []},
+"phy15-s2.10.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.10.1", "strength": "helpful", "why": "bias as a judging criterion", "confidence": "high"}]},
+"phy15-s2.10.3": {"cost": 2, "needs": [
+  {"id": "phy15-s2.10.1", "strength": "helpful", "why": "reliable sources judgement", "confidence": "high"},
+  {"id": "phy15-s2.2.1", "strength": "helpful", "why": "pulse-echo physics d = ct/2", "confidence": "high"}]},
+"phy15-s2.10.4": {"cost": 1, "needs": [
+  {"id": "phy15-s2.10.3", "strength": "essential", "why": "continues the numbered answer steps", "confidence": "high"}]},
+"phy15-s2.11.b": {"cost": 1, "needs": []},
+"phy15-s2.11.0": {"cost": 2, "needs": [
+  {"id": "phy15-s2.4.2", "strength": "essential", "why": "ultrasound is non-ionising", "confidence": "high"},
+  {"id": "phy15-s2.4.1", "strength": "helpful", "why": "pre-natal scanning", "confidence": "high"}]},
+"phy15-s2.11.1": {"cost": 1, "needs": [
+  {"id": "phy15-s2.4.2", "strength": "essential", "why": "ionising versus non-ionising", "confidence": "high"}]},
+"phy15-s2.11.2": {"cost": 1, "needs": [
+  {"id": "phy15-s2.11.0", "strength": "helpful", "why": "ultrasound choice for soft tissue", "confidence": "high"},
+  {"id": "phy15-s2.11.1", "strength": "helpful", "why": "X-rays show bone", "confidence": "high"}]},
+"phy15-s2.11.3": {"cost": 1, "needs": []}
+}

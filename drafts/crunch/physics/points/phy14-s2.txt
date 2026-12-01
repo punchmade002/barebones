@@ -1,0 +1,413 @@
+TARGET phy14-s2: 2. Solar irradiance
+[phy14-s2.0.b] Sunlight delivers energy to every surface it falls on. Irradiance measures how concentrated that energy delivery is: how much power lands on each square metre.
+[phy14-s2.0.0] Irradiance is the power of radiation falling on a surface per unit area. For sunlight it is the solar power falling on each square metre, and in everyday language it is called the intensity of the radiation.
+[phy14-s2.0.1] I = P/A, where I is the irradiance in W m⁻² (watts per square metre), P is the radiant power falling on the surface in W (J s⁻¹) and A is the area in m² of the surface, facing the Sun (perpendicular to the rays).
+[phy14-s2.0.2] Irradiance is not the total power and not the energy. The same irradiance on twice the area gives twice the power, because power = irradiance × area.
+[phy14-s2.0.3] Keep three quantities apart: irradiance (W m⁻²), power (W) and energy (J).
+[phy14-s2.1.b] Rearranging I = P/A lets you find the power landing on a surface, and multiplying by time gives the energy. Units must be converted first.
+[phy14-s2.1.0] Rearranged, P = IA. The energy received in a time t is E = Pt = IAt, with E in J and t in s.
+[phy14-s2.1.1] Convert before substituting: kW to W (× 1000), minutes and hours to seconds, and kWh to J (1 kWh = 3.6 × 10⁶ J). One hour is 3600 s.
+[phy14-s2.1.2] Also convert areas to m²: a result in W m⁻² needs the area in square metres, not cm² or km².
+[phy14-s2.2.b] Scientists need one reference value for the Sun's irradiance. This is the solar constant, measured above the atmosphere where nothing has yet absorbed or scattered the light.
+[phy14-s2.2.0] The solar constant is the solar irradiance at the top of the Earth's atmosphere at the Earth's average distance from the Sun, on a surface facing the Sun: 1.36 kW m⁻², or 1360 W m⁻².
+[phy14-s2.2.1] A good definition in words: the energy per second per square metre falling normally (at right angles) on the Earth's atmosphere or surface. Exam papers state the value in the question or give it in the data.
+[phy14-s2.2.2] At the ground the irradiance is smaller than the solar constant, because of absorption, scattering, cloud and the angle of the Sun.
+[phy14-s2.2.3] The Sun radiates in all directions, so the irradiance falls as the distance from the Sun grows. This is why other planets receive different amounts.
+[phy14-s2.2.4] The Sun's energy comes from nuclear fusion in its core.
+[phy14-s2.3.b] These sample data calculations show the standard steps: find the area, find the power with P = IA, then the energy with E = Pt after converting time to seconds.
+[phy14-s2.3.0] A garden 5.0 m by 8.0 m has area A = 5.0 × 8.0 = 40 m².
+[phy14-s2.3.1] With I = 1360 W m⁻², P = IA = 1360 × 40 = 5.44 × 10⁴ W.
+[phy14-s2.3.2] Over 6 hours, t = 6 × 3600 = 21 600 s. E = Pt = 5.44 × 10⁴ × 21 600 = 1.18 × 10⁹ J.
+[phy14-s2.3.3] A roof of area 25 m² at I = 1360 W m⁻² receives P = 1360 × 25 = 3.4 × 10⁴ W, which is 34 kW.
+[phy14-s2.3.4] Time to deliver energy: a solar cell delivers 4.0 W and a device needs 7.2 kJ to charge. Convert 7.2 kJ to 7200 J, then t = E/P = 7200 ÷ 4.0 = 1800 s, which is 30 minutes.
+[phy14-s2.4.b] A solar panel does not turn all the sunlight that hits it into electricity. Efficiency says what fraction becomes useful output.
+[phy14-s2.4.0] Efficiency = useful power out ÷ power in, usually shown as a percentage. For a panel, useful power out = efficiency × I × A.
+[phy14-s2.4.1] Sample data: a panel of area 1.6 m² in sunlight of irradiance 800 W m⁻² has power in = 800 × 1.6 = 1280 W.
+[phy14-s2.4.2] With efficiency 20%, useful power out = 0.20 × 1280 = 256 W.
+[phy14-s2.4.3] Time to give a 0.50 kWh battery 1.8 × 10⁶ J: t = E/P = 1.8 × 10⁶ ÷ 256 = 7.0 × 10³ s, about 2 hours.
+[phy14-s2.4.4] Panels are rated at standard test conditions of 1000 W m⁻² irradiance, so their rated output is for a bright, clear-sky case.
+[phy14-s2.5.b] The Sun's rays are parallel. If they meet a surface at a slant, the same beam is spread over a larger area, so the irradiance on that surface drops.
+[phy14-s2.5.0] For a surface whose normal (the line at right angles to it) makes an angle θ with the Sun's rays, I = I₀ cos θ, where I₀ is the irradiance on a surface facing the Sun.
+[phy14-s2.5.1] Sample data: take I₀ = 1000 W m⁻² and a panel whose normal is 40° from the Sun's rays. I = 1000 × cos 40° = 1000 × 0.766 = 766 W m⁻².
+[phy14-s2.5.2] Tilting a panel towards the Sun, or pointing it in the right direction, brings θ closer to 0° and raises the irradiance on it.
+[phy14-s2.5.3] Diagram: parallel rays arriving at a tilted surface, the normal line, the angle θ between the normal and the rays, and the same beam shown covering a larger area on the tilted surface than on a surface facing the Sun.
+[phy14-s2.6.b] Latitude, the distance north or south of the equator, changes how high the Sun climbs. A high Sun means a more direct beam and a higher irradiance.
+[phy14-s2.6.0] Near the equator the Sun is nearly overhead at noon, so the light is nearly perpendicular and the irradiance is highest.
+[phy14-s2.6.1] At higher latitudes, including Ireland (about 51° to 55° N), the Sun is lower in the sky, so the light is spread over a larger area and also passes through more atmosphere. Near the poles the irradiance is lowest.
+[phy14-s2.6.2] Model values, not measurements: equinox, noon, clear sky, I₀ = 1000 W m⁻² on a surface facing the Sun, horizontal ground, irradiance = I₀ cos(latitude).
+[phy14-s2.6.3] Latitude 0°: 1000 W m⁻². Latitude 30°: 866 W m⁻². Latitude 52°: 616 W m⁻². Latitude 70°: 342 W m⁻².
+[phy14-s2.6.4] The trend is a steady fall in irradiance as latitude increases.
+[phy14-s2.7.b] The same place gets very different sunlight in summer and winter, and in the morning and at noon. Both effects come from the angle of the Sun and the length of the day.
+[phy14-s2.7.0] The Earth's axis is tilted at about 23.4° to its orbit. In summer in Ireland the Sun is higher in the sky and the days are longer, so more energy arrives per day. In winter it is lower and the days are shorter.
+[phy14-s2.7.1] The seasons are caused by the tilt, not by the Earth's distance from the Sun. The Earth is closest to the Sun in early January.
+[phy14-s2.7.2] Model values for latitude 53° N (about Dublin): the Sun's noon altitude is 90° − 53° + 23.4° = 60.4° at the summer solstice and 90° − 53° − 23.4° = 13.6° at the winter solstice.
+[phy14-s2.7.3] Horizontal irradiance = I₀ sin(altitude), with I₀ = 1000 W m⁻². Summer: 1000 × sin 60.4° = 869 W m⁻². Winter: 1000 × sin 13.6° = 235 W m⁻².
+[phy14-s2.7.4] Through the day, irradiance rises from sunrise to a peak near solar noon and falls to zero at night.
+[phy14-s2.8.b] Even at noon with the Sun overhead, the ground receives less than the solar constant. The air and the weather take some of the energy before it arrives.
+[phy14-s2.8.0] Gases and particles in the atmosphere absorb and scatter sunlight and clouds reflect it, so the irradiance at the ground is less than the solar constant.
+[phy14-s2.8.1] A low Sun means a longer path through the air, so more is lost. A clear sky near noon gives the most, and heavy cloud cuts it sharply.
+[phy14-s2.8.2] Cloud cover, snow reflecting light, dust and haze also change what a panel or a plant receives. The panel's tilt and direction change the angle too.
+[phy14-s2.9.b] Sunlight is not one kind of radiation. It is a mixture of parts of the electromagnetic spectrum, and the atmosphere treats each part differently.
+[phy14-s2.9.0] Roughly half of the energy arriving at the top of the atmosphere is infrared, about two-fifths is visible light and under a tenth is ultraviolet. These fractions are approximate.
+[phy14-s2.9.1] Ozone in the upper atmosphere absorbs most of the ultraviolet, including nearly all the most harmful UV.
+[phy14-s2.9.2] Chlorofluorocarbons (CFCs) thinned the ozone layer. The Montreal Protocol of 1987 was an international agreement that phased them out.
+[phy14-s2.9.3] Almost all X-rays and gamma rays from space are absorbed high in the atmosphere, so telescopes for these are placed in space.
+[phy14-s2.10.b] The Earth is warmed by sunlight, and also by the way the air holds some of the heat back. This is the greenhouse effect, and it is a separate matter from the ozone layer.
+[phy14-s2.10.0] The Earth absorbs sunlight and radiates infrared. Gases such as carbon dioxide, methane and water vapour absorb infrared and re-radiate some of it back, warming the surface.
+[phy14-s2.10.1] Without the greenhouse effect the Earth would be much colder. More greenhouse gases warm it further, which is climate change.
+[phy14-s2.10.2] Greenhouse gases absorb infrared, while ozone absorbs ultraviolet, so the two are separate problems.
+[phy14-s2.11.b] Nearly all life on Earth depends on the Sun, directly or indirectly. Its energy drives food, weather and the temperatures that let living things survive.
+[phy14-s2.11.0] Photosynthesis: plants, algae and some bacteria use light energy to make glucose and oxygen from carbon dioxide and water. Chlorophyll absorbs mostly red and blue light and reflects green.
+[phy14-s2.11.1] Photosynthesis stores solar energy as chemical energy and is the start of nearly all food chains. Fossil fuels and biomass are stored solar energy from ancient and living plants; photosynthesis also releases oxygen into the air.
+[phy14-s2.11.2] The Sun heats the Earth unevenly, more at the equator, and this drives winds, ocean currents and the water cycle. Wind, wave and hydroelectric energy are therefore ultimately solar-driven.
+[phy14-s2.11.3] With the greenhouse effect, sunlight keeps the Earth warm enough for liquid water.
+[phy14-s2.11.4] Day length and season affect living things: flowering, leaf fall, animal breeding, migration and hibernation respond to changes in light and temperature.
+[phy14-s2.12.b] UV in sunlight is both helpful and harmful. A balanced answer gives both sides.
+[phy14-s2.12.0] UV in sunlight makes vitamin D in the skin, which is needed for healthy bones.
+[phy14-s2.12.1] Too much UV causes sunburn, premature skin ageing, eye damage (cataracts, clouding of the eye lens) and skin cancer.
+[phy14-s2.12.2] Protection: shade, clothing, hats, sunglasses, sunscreen, and avoiding the midday Sun.
+[phy14-s2.12.3] People in Ireland get a lower irradiance than people in sunnier countries, but they can still burn in summer.
+[phy14-s2.13.b] Solar energy can be collected directly. Different technologies suit different jobs, and all of them face the same limit: sunlight varies.
+[phy14-s2.13.0] Photovoltaic (PV) panels convert light directly into electricity. Solar thermal panels heat water. Passive solar design uses south-facing windows (in Ireland, the northern hemisphere) to warm buildings.
+[phy14-s2.13.1] Advantages: solar energy is renewable, there is no fuel and no emissions in use, and running costs are low.
+[phy14-s2.13.2] Limits: irradiance varies with time of day, season and cloud, so storage or backup is needed. Panels have an upfront cost, their manufacture and disposal use materials and energy, and large power needs large areas.
+[phy14-s2.13.3] A panel's output depends on irradiance, area, efficiency and angle. A south-facing roof at a slope in Ireland (roughly 30° to 40°) captures more over a year than a flat or north-facing one.
+[phy14-s2.14.b] This outcome is investigated with secondary sources: data and evidence collected and published by someone else, such as books, agencies, data tables, graphs and articles. You judge and use them rather than measuring anything yourself.
+[phy14-s2.14.0] Start with a testable question, for example: how does solar irradiance change with latitude and season, and what does that mean for life or solar panels in Ireland?
+[phy14-s2.14.1] Good kinds of source: national meteorological and energy agencies (for example Met Éireann and SEAI), space agencies (for example NASA), health bodies (for example the WHO, on UV), the IPCC (on climate), and textbooks and peer-reviewed papers. Blogs, adverts and social media are weaker.
+[phy14-s2.14.2] To judge a source, ask who wrote it and why (expertise, funding, bias), how recent it is, whether it gives data and says how they were collected, whether other sources agree, and whether it is primary or secondary.
+[phy14-s2.14.3] Cross-check two sources, and note the units and the date of each.
+[phy14-s2.15.b] Once you have the data, you analyse it with the physics, weigh the evidence on each side, and reach a conclusion you can defend.
+[phy14-s2.15.0] Tabulate the data and plot irradiance (W m⁻²) against time, month or latitude. Describe the shape and pick out maxima and minima. Check units, since W m⁻² is not the same as kWh m⁻² per day.
+[phy14-s2.15.1] Say what the data cannot show, for example that it covers a single site, one year, or clear-sky model values.
+[phy14-s2.15.2] Use the physics: I = P/A, E = Pt, the angle effect (I = I₀ cos θ) and the effect of the atmosphere on sunlight.
+[phy14-s2.15.3] Weigh the evidence on each side, for example solar PV in Ireland. For: renewable, falling cost, works in diffuse light. Against: lower irradiance than southern Europe, cloud, a winter minimum, the need for storage, and the area needed.
+[phy14-s2.15.4] A justified conclusion answers the question, gives two pieces of evidence with numbers or trends, and says how reliable the sources are and what is still uncertain.
+[phy14-s2.15.5] Report structure: the question; sources used and why they are trusted; the data or evidence (a table or graph described in words); analysis using the physics; conclusion; limitations; references listed.
+
+CANDIDATES phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy14-s1: 1. The electromagnetic spectrum and dispersion
+[phy14-s1.0.b] Light, radio waves and X-rays look very different, but they are all the same kind of wave. Together they make up the electromagnetic (EM) spectrum, and the only real differences between them are wavelength and frequency.
+[phy14-s1.0.0] An electromagnetic wave is a transverse wave (the oscillation is at right angles to the direction of travel) made of oscillating electric and magnetic fields. It carries energy and needs no medium, so it can cross empty space.
+[phy14-s1.0.1] In a vacuum every EM wave travels at the same speed, c = 3.0 × 10⁸ m s⁻¹. In air the speed is almost the same.
+[phy14-s1.0.2] The electromagnetic spectrum is the whole family of EM waves arranged in order of wavelength or frequency. It is continuous, so the bands have no sharp edges and neighbouring bands overlap.
+[phy14-s1.0.3] The specification describes the spectrum as a family of radiation travelling at the speed of light as a stream of photons with wave-like properties. A photon is a packet of EM energy.
+[phy14-s1.0.4] The energy of one photon depends on frequency: E = hf, where h = 6.63 × 10⁻³⁴ J s. Higher frequency means more energy per photon, which is why X-rays are far more damaging than radio waves.
+[phy14-s1.0.5] Because c is fixed, c = fλ holds for every EM wave in a vacuum, so higher frequency means shorter wavelength. Use λ in m, f in Hz and c in m s⁻¹.
+[phy14-s1.1.b] The spectrum is divided into seven named bands. You need to put them in order and know that increasing frequency means decreasing wavelength.
+[phy14-s1.1.0] In order of increasing frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Radio has the lowest frequency and gamma rays the highest.
+[phy14-s1.1.1] In order of decreasing wavelength the list is the same, because a longer wavelength means a lower frequency. The two orders are not opposite lists of names; they are the same list read with the other quantity.
+[phy14-s1.1.2] Typical wavelengths (textbook values; the edges are not sharp): radio, longer than about 1 m up to kilometres; microwaves, about 1 mm to 1 m; infrared, about 700 nm to 1 mm.
+[phy14-s1.1.3] Visible light is about 400 nm to 700 nm. Ultraviolet is about 10 nm to 400 nm, X-rays about 0.01 nm to 10 nm, and gamma rays are shorter than about 0.01 nm.
+[phy14-s1.1.4] Prefixes: kHz is 10³ Hz, MHz is 10⁶ Hz, GHz is 10⁹ Hz and THz is 10¹² Hz. A nanometre (nm) is 10⁻⁹ m.
+[phy14-s1.2.b] Visible light is a very narrow slice of the spectrum, the only part the human eye detects. Inside it, each colour has its own wavelength and frequency.
+[phy14-s1.2.0] Visible light runs from about 400 nm (violet) to about 700 nm (red). Using f = c/λ, 700 nm gives a frequency of about 4.3 × 10¹⁴ Hz and 400 nm gives about 7.5 × 10¹⁴ Hz.
+[phy14-s1.2.1] From the longest wavelength to the shortest, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.2.2] Red has the longest wavelength and the lowest frequency. Violet has the shortest wavelength and the highest frequency, so a violet photon carries more energy than a red one.
+[phy14-s1.3.b] The bands are the same kind of wave, so they obey the same wave laws. What changes from band to band is how each is made, detected, absorbed and used.
+[phy14-s1.3.0] All EM waves travel at c in a vacuum, carry energy, and can be reflected, refracted, diffracted (spread out round an edge or through a gap), made to interfere and polarised.
+[phy14-s1.3.1] They differ in how they are produced, how they are detected, how materials absorb them, and what they are used for.
+[phy14-s1.3.2] Diffraction is noticeable only when the wavelength is comparable to the size of the gap or obstacle. This is why long radio waves bend round hills and buildings, while light, with a far smaller wavelength, shows no such bending at everyday scales.
+[phy14-s1.4.b] The parts of the spectrum beyond visible light were found one at a time, by people who looked for effects just past the ends of the visible spectrum.
+[phy14-s1.4.0] In 1800 William Herschel found infrared: a thermometer placed beyond the red end of a prism's spectrum warmed up even though no light was visible there.
+[phy14-s1.4.1] In 1801 Johann Ritter found ultraviolet: silver chloride darkened beyond the violet end of the spectrum.
+[phy14-s1.4.2] In the 1860s James Clerk Maxwell showed that light is an electromagnetic wave and predicted that other EM waves should exist.
+[phy14-s1.4.3] In the late 1880s Heinrich Hertz made and detected radio waves, confirming Maxwell's prediction.
+[phy14-s1.5.b] EM waves are made whenever electric charges accelerate or change energy. Different ways of doing this produce different bands.
+[phy14-s1.5.0] Charges oscillating in a conductor, such as alternating current in a radio aerial or transmitter, produce radio waves and microwaves.
+[phy14-s1.5.1] Hot objects emit a spread of wavelengths, and the hotter the object, the shorter the typical wavelength. Warm everyday objects emit infrared, a hot filament glows, and the Sun is hot enough to emit mostly visible light with infrared and ultraviolet.
+[phy14-s1.5.2] Every object above absolute zero emits infrared radiation. The hotter it is, the more it emits and the shorter the typical wavelength.
+[phy14-s1.5.3] Electrons changing energy level inside atoms emit visible and ultraviolet light, and X-rays when the electrons involved are the inner ones.
+[phy14-s1.5.4] Fast electrons suddenly stopped by a metal target produce X-rays.
+[phy14-s1.5.5] Changes in the nucleus (the tiny central part of an atom) produce gamma rays.
+[phy14-s1.6.b] These two bands have the longest wavelengths, and they carry most of our communications. Their sources are mainly electrical circuits.
+[phy14-s1.6.0] Radio waves are made by transmitter aerials, where charges oscillate, and by natural sources such as stars and galaxies, which radio telescopes study. They are detected by an aerial connected to a receiver.
+[phy14-s1.6.1] Uses of radio waves: radio and television broadcasting, radar, communicating with satellites and spacecraft, and mobile and wireless systems at the short-wavelength end. FM radio broadcasts are at about 88 to 108 MHz.
+[phy14-s1.6.2] Radio waves have wavelengths from metres to kilometres, so they diffract round hills and buildings. At everyday levels they are not a hazard.
+[phy14-s1.6.3] Microwaves are made by a magnetron (the device inside a microwave oven) and by transmitter circuits for phones, Wi-Fi, satellites and radar. They are detected by an aerial and receiver. Wi-Fi uses microwaves at about 2.4 GHz.
+[phy14-s1.6.4] Uses of microwaves: microwave ovens, mobile-phone and Wi-Fi signals, satellite communication and radar. In an oven, water molecules in the food absorb the energy and the food heats.
+[phy14-s1.6.5] The hazard of microwaves is that absorption heats body tissue, which is why the oven door is shielded.
+[phy14-s1.7.b] Infrared is the heat radiation given out by anything warm. Visible light is the narrow band our eyes use, and it is also the basis of much technology.
+[phy14-s1.7.0] Infrared sources are all warm objects: people, fires, radiators, the Sun and filament lamps.
+[phy14-s1.7.1] Uses of infrared: heating and cooking (grills, radiant heaters), TV and other remote controls (an infrared remote typically uses a wavelength of about 940 nm), thermal imaging and night vision, forehead thermometers, and weather-satellite images of cloud and temperature.
+[phy14-s1.7.2] Infrared is detected by a thermometer with a blackened bulb (black absorbs radiation well, so the bulb warms), a thermopile, an infrared camera, a digital camera, or heat-sensitive skin. A phone camera shows a remote control's infrared as a white or purple glow.
+[phy14-s1.7.3] The hazard of infrared is its heating effect, which can cause burns.
+[phy14-s1.7.4] Visible light comes from the Sun, flames, filament lamps, LEDs and other hot or luminous objects. Uses include seeing, photography, optical fibres and lasers.
+[phy14-s1.7.5] Visible light is detected by the retina (the light-sensitive layer at the back of the eye), photographic film, light-dependent resistors, photocells and camera sensors.
+[phy14-s1.7.6] The hazard of visible light is that very bright sources, such as the Sun or lasers, can damage the retina.
+[phy14-s1.8.b] Ultraviolet (UV) lies just beyond violet, with a shorter wavelength and a higher frequency. Each UV photon carries more energy than a visible photon, which makes UV both useful and harmful.
+[phy14-s1.8.0] UV sources are the Sun, UV lamps and tubes, electric arcs such as those in welding, and very hot objects.
+[phy14-s1.8.1] Uses: sterilising water and surfaces (UV kills microbes), fluorescent effects such as security marks on notes that detect forgeries, curing dental fillings and glues, sunbeds, and causing the skin to make vitamin D.
+[phy14-s1.8.2] UV is detected by fluorescent materials (which glow when UV falls on them), photographic film, UV-sensitive paper and sensors.
+[phy14-s1.8.3] Hazards: sunburn, skin ageing, skin cancer and eye damage, because UV photons carry enough energy to damage cells.
+[phy14-s1.8.4] UV is partly ionising: the highest-frequency UV can knock electrons out of atoms.
+[phy14-s1.9.b] These two bands have the shortest wavelengths and the highest frequencies, so their photons carry the most energy. They overlap in wavelength, and the difference between them is where they come from.
+[phy14-s1.9.0] X-rays are made when a beam of fast electrons strikes a metal target, and by some hot cosmic objects. They are detected by photographic film, fluorescent screens, digital detectors and a Geiger–Müller tube.
+[phy14-s1.9.1] Uses of X-rays: imaging bones, airport baggage scanners, checking welds and castings for cracks, and treating cancer. They pass through soft tissue but are absorbed more by bone and denser material, which is why bones show up on an X-ray image.
+[phy14-s1.9.2] Gamma rays come from the nucleus of a radioactive atom, from nuclear reactions and from some cosmic events. They are detected by a Geiger–Müller tube or a scintillation detector.
+[phy14-s1.9.3] Uses of gamma rays: sterilising medical equipment, food irradiation, killing cancer cells (radiotherapy), tracing and imaging in medicine, and finding flaws in metal. Cobalt-60 is a gamma-ray source used for sterilising and food irradiation.
+[phy14-s1.9.4] Both X-rays and gamma rays are ionising, so they damage cells. Gamma rays are also highly penetrating, so they are shielded with thick lead or concrete.
+[phy14-s1.9.5] X-rays and gamma rays overlap in wavelength and frequency. The difference is origin: X-rays come from electrons in atoms or electrons being stopped, gamma rays from the nucleus. Penetration and energy depend on the individual ray, not on its name.
+[phy14-s1.10.b] Some radiation carries enough energy per photon to wreck atoms. This is the dividing line between harmless-at-low-levels and dangerous radiation, and it depends on frequency, not brightness.
+[phy14-s1.10.0] Ionising radiation is radiation whose photons carry enough energy to knock electrons out of atoms and molecules, forming ions (charged particles). This can damage living cells and DNA, and can cause cancer.
+[phy14-s1.10.1] Ionising: X-rays, gamma rays and the highest-frequency ultraviolet. Non-ionising: radio waves, microwaves, infrared and visible light. Ionising ability increases with frequency.
+[phy14-s1.10.2] The reason is photon energy, E = hf. One photon must carry enough energy to free an electron, and many weak photons do not add up to one strong one.
+[phy14-s1.10.3] A very powerful beam of low-frequency radiation, such as a powerful microwave source, does not ionise, though it can still heat tissue. A faint X-ray beam does ionise.
+[phy14-s1.10.4] Safety: limit the time exposed, keep your distance and use shielding (lead for X-rays and gamma rays). For UV, use sunscreen, clothing and sunglasses. Medical X-rays are used only when the benefit outweighs the risk.
+[phy14-s1.10.5] Alpha and beta radiation are particles, not EM waves. Only gamma radiation is part of the EM spectrum.
+[phy14-s1.11.b] These are sample data calculations. Each uses c = fλ, with c = 3.0 × 10⁸ m s⁻¹ and everything converted to hertz and metres first.
+[phy14-s1.11.0] Radio at 100 MHz: convert 100 MHz to 1.0 × 10⁸ Hz. Then λ = c/f = 3.0 × 10⁸ ÷ 1.0 × 10⁸ = 3.0 m.
+[phy14-s1.11.1] Wi-Fi at 2.4 GHz: convert to 2.4 × 10⁹ Hz. Then λ = 3.0 × 10⁸ ÷ 2.4 × 10⁹ = 0.125 m, which is about 0.13 m.
+[phy14-s1.11.2] Visible light of wavelength 500 nm: convert to 5.0 × 10⁻⁷ m. Then f = c/λ = 3.0 × 10⁸ ÷ 5.0 × 10⁻⁷ = 6.0 × 10¹⁴ Hz.
+[phy14-s1.11.3] An X-ray of wavelength 0.10 nm: convert to 1.0 × 10⁻¹⁰ m. Then f = 3.0 × 10⁸ ÷ 1.0 × 10⁻¹⁰ = 3.0 × 10¹⁸ Hz.
+[phy14-s1.12.b] Comparing the energy of one visible and one ultraviolet photon shows why higher frequency means more energy per photon. This is sample data, with h = 6.63 × 10⁻³⁴ J s.
+[phy14-s1.12.0] Visible photon, 500 nm: f = 6.0 × 10¹⁴ Hz from the previous block. E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = 4.0 × 10⁻¹⁹ J.
+[phy14-s1.12.1] Ultraviolet photon, 300 nm = 3.0 × 10⁻⁷ m: f = 3.0 × 10⁸ ÷ 3.0 × 10⁻⁷ = 1.0 × 10¹⁵ Hz.
+[phy14-s1.12.2] Then E = hf = 6.63 × 10⁻³⁴ × 1.0 × 10¹⁵ = 6.6 × 10⁻¹⁹ J.
+[phy14-s1.12.3] The UV photon carries about 1.7 times as much energy as the visible photon, because its frequency is higher. This is why UV can ionise atoms and damage cells, while ordinary visible light cannot ionise.
+[phy14-s1.13.b] Exams often ask you to categorise: put wavelengths or frequencies in order and name the band for each. A short set of comparisons settles most of them.
+[phy14-s1.13.0] Radio waves have longer wavelengths and lower frequencies than visible light.
+[phy14-s1.13.1] Infrared has a longer wavelength than visible light, and ultraviolet has a shorter wavelength than infrared.
+[phy14-s1.13.2] To order a list, convert everything to the same unit and powers of ten, then match each value to its band using the typical ranges. Name the band beside each value.
+[phy14-s1.14.b] Dispersion is what a prism does to white light. It shows that white light is not a plain colourless beam but a mixture of colours.
+[phy14-s1.14.0] Dispersion is the splitting of white light into its constituent colours (a spectrum) because the different colours (wavelengths) are bent by different amounts when they are refracted.
+[phy14-s1.14.1] It shows that white light is a mixture of all the colours of the spectrum. The prism does not add colour.
+[phy14-s1.14.2] The cause is that the refractive index of a transparent material is slightly different for each wavelength. In glass, violet travels slowest and has the largest refractive index, while red travels fastest and has the smallest.
+[phy14-s1.14.3] So violet is bent most and red least when the light is refracted.
+[phy14-s1.14.4] The frequency of each colour does not change in the glass; its speed and wavelength do.
+[phy14-s1.14.5] In a vacuum all colours travel at c, so there is no dispersion in a vacuum.
+[phy14-s1.15.b] A triangular prism spreads white light into a clear spectrum, but a rectangular glass block does not. The difference comes from whether the two faces are parallel.
+[phy14-s1.15.0] In a triangular prism, white light is refracted towards the base on entering the first face and refracted again on leaving the second face, in the same direction. The spread of colours adds up.
+[phy14-s1.15.1] From least to most deviated, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.15.2] A rectangular glass block has parallel faces, so the second refraction undoes the angular spread of the first. All colours leave parallel to each other and to the incident ray, and only a thin coloured edge appears.
+[phy14-s1.15.3] Diagram: a white ray entering a triangular prism, the two refractions marked at the faces, and a spectrum on a screen with the colours named, red nearest the apex side and violet nearest the base.
+[phy14-s1.16.b] Isaac Newton's work in the 1660s settled an argument about where colour comes from: the glass, or the light itself.
+[phy14-s1.16.0] Newton passed sunlight through a small hole and then a prism, making a spectrum on a screen.
+[phy14-s1.16.1] He passed one colour from that spectrum through a second prism and it was not split further. The prism therefore does not create the colours; they are already in the white light.
+[phy14-s1.16.2] A second, inverted prism can recombine the colours into white light.
+[phy14-s1.16.3] Significance: white light is made up of colours, so it is a mixture.
+[phy14-s1.17.b] A rainbow is dispersion by millions of water droplets. Each droplet acts like a tiny prism that also reflects the light back towards you.
+[phy14-s1.17.0] Sunlight enters a raindrop and is refracted and dispersed. It is internally reflected at the back of the drop and refracted again as it leaves.
+[phy14-s1.17.1] Red is bent least and violet most, so the colours leave at slightly different angles and reach the eye from different parts of the sky.
+[phy14-s1.17.2] To see a rainbow, the Sun must be behind the observer (low in the sky) and the rain, or water droplets, must be in front.
+[phy14-s1.17.3] In the primary bow, red is on the outside and violet on the inside. The light returning to the observer makes an angle of about 42° (red) and 40° (violet) with the line through the observer's shadow (the antisolar point, directly opposite the Sun).
+[phy14-s1.17.4] A fainter secondary bow lies outside the main one, and its colours are reversed.
+[phy14-s1.18.b] A prism and raindrops are not the only things that separate colours. Some use refraction and some use diffraction, and the exam accepts a second technique to cause dispersion.
+[phy14-s1.18.0] Dispersion by refraction occurs in a prism, in water droplets (a rainbow, or a garden hose or spray in sunshine) and in cut glass, crystal chandeliers and diamonds, where it gives coloured flashes. A glass ball lens shows coloured edges because different colours have different refractive indices.
+[phy14-s1.18.1] A diffraction grating or a CD separates colours by diffraction (spreading at narrow gaps or lines), which is a different process from refraction. Do not call it refraction.
+[phy14-s1.18.2] Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction.
+[phy14-s1.19.b] The refractive index tells you how much slower light travels in a material than in a vacuum. Because red and violet have slightly different indices, they travel at slightly different speeds in the same glass. This is sample data.
+[phy14-s1.19.0] n = c₁/c₂, where c₁ is the speed of light in a vacuum and c₂ is the speed in the material. Rearranged, c₂ = c₁/n.
+[phy14-s1.19.1] Take n = 1.50 for red and n = 1.53 for violet, with c₁ = 3.0 × 10⁸ m s⁻¹.
+[phy14-s1.19.2] Red: c₂ = 3.0 × 10⁸ ÷ 1.50 = 2.00 × 10⁸ m s⁻¹.
+[phy14-s1.19.3] Violet: c₂ = 3.0 × 10⁸ ÷ 1.53 = 1.96 × 10⁸ m s⁻¹.
+[phy14-s1.19.4] Difference = 3.0 × 10⁸ ÷ 1.50 − 3.0 × 10⁸ ÷ 1.53 = 3.92 × 10⁶ m s⁻¹, which is 3.9 × 10⁶ m s⁻¹ to two significant figures. Red is faster.
+[phy14-s1.19.5] Use the unrounded working for the difference: subtracting the rounded speeds 2.00 × 10⁸ and 1.96 × 10⁸ would give 4.0 × 10⁶ m s⁻¹.
+[phy14-s1.20.b] This demonstration splits a narrow white beam with a prism to find which colour is bent most. These are its aim, apparatus, variables and diagram.
+[phy14-s1.20.0] Aim: to demonstrate that white light is dispersed by a prism and to find which colour is bent most.
+[phy14-s1.20.1] Apparatus: a white-light source (a ray box with a single slit, or a torch with a card with a thin slit), a glass or perspex 60° prism, a white screen (plain paper on card), a darkened room and a ruler.
+[phy14-s1.20.2] Optional apparatus: a protractor, a second identical prism, and a diffraction grating or CD.
+[phy14-s1.20.3] Variables: independent, the colour (wavelength) of the light; dependent, the angle of deviation or position on the screen; controlled, the angle of incidence, the same prism, the same slit width and the same distance to the screen.
+[phy14-s1.20.4] Diagram: the lamp and slit, the narrow white beam, the prism, the spectrum on the screen with the colours in order and the colour bent most and least marked, and the normal and angle of incidence at the first face.
+[phy14-s1.21.b] You observe and measure the spectrum yourself (primary data). Follow the steps in order.
+[phy14-s1.21.0] 1. Darken the room. 2. Direct a narrow white beam onto one face of the prism at a moderate angle (about 40° to the normal).
+[phy14-s1.21.1] 3. Turn the prism slowly until a spectrum appears clearly on the screen. 4. Move the screen back to widen the spectrum and note the colour order.
+[phy14-s1.21.2] 5. Optionally mark and measure the angle of deviation of the red and violet beams from the original direction. 6. Repeat with a different angle of incidence. 7. Optionally place an inverted second prism to recombine the colours.
+[phy14-s1.21.3] 8. As a second technique, repeat with a diffraction grating or CD and compare the spectrum.
+[phy14-s1.22.b] The results show a band of colours, and the conclusion links them to the refractive index. Safety and error points show you can run the demonstration well.
+[phy14-s1.22.0] Observation: a band of colours from red to violet. Violet is nearest the base of the prism and is deviated most, and red is deviated least.
+[phy14-s1.22.1] If you measure angles, a table of deviation for each colour is enough; there is no required graph. Sample data at about 40° incidence: n = 1.50 (red) gives a deviation of 38.5° and n = 1.53 (violet) gives 41.8°, a spread of 3.3°, with violet deviated more.
+[phy14-s1.22.2] Conclusion: white light is a mixture of colours. The prism bends the colours by different amounts because the refractive index depends on wavelength. Violet is bent most and red least.
+[phy14-s1.22.3] Safety: do not look into the beam or the lamp. The lamp and ray box are hot. Keep stray reflected beams away from eye level and take care with mains safety for the ray box. A glass prism can chip, so handle it by the ends.
+[phy14-s1.22.4] Precautions: a narrow slit gives sharper colours, a dark room improves contrast, keep the screen perpendicular to the beam, and keep the prism fixed once it is set.
+[phy14-s1.22.5] Random errors: judging where each colour begins and ends (the colours merge gradually) and reading the protractor. Systematic errors: a protractor misaligned with the incident beam, or an incident beam not along the marked line.
+[phy14-s1.22.6] Improvements: a longer path to the screen, a narrower slit, marking the spectrum edges with pencil, or a camera against a scale.
+
+CANDIDATES phy11-s2: 2. Heat pumps, efficiency, U-values and insulation
+[phy11-s2.0.b] Heat flows by itself from hot to cold, never the other way. A heat pump is a device that forces it the other way, which is how a fridge keeps its inside colder than your kitchen.
+[phy11-s2.0.0] Heat flows naturally from a hotter to a colder region. A heat pump is a device that transfers energy from a colder region to a warmer one, a means of transferring heat from a cold region to a warm region.
+[phy11-s2.0.1] To do this it needs an energy input (work), usually electrical energy driving a compressor (a pump that squeezes a gas).
+[phy11-s2.0.2] A heat pump is a closed system of pipes containing a circulating fluid called the refrigerant. It has four parts: an evaporator, a compressor, a condenser and an expansion valve (a narrow valve or restriction).
+[phy11-s2.0.3] Energy balance: the heat delivered to the warm region equals the heat taken from the cold region plus the work done by the compressor, by conservation of energy. A heat pump does not create energy, it moves it.
+[phy11-s2.1.b] The refrigerant goes round the loop in a fixed order, absorbing heat where it evaporates and releasing it where it condenses. Each part changes the refrigerant's pressure, temperature or state to make that possible.
+[phy11-s2.1.0] 1. Evaporator (in the cold region, such as inside a fridge or in outside air): the refrigerant, a low-pressure liquid at a low temperature, evaporates and absorbs latent heat (the energy needed to change state) from its surroundings, which cool.
+[phy11-s2.1.1] 2. Compressor: the gas is compressed. Work is done on it, so its pressure and temperature rise to a temperature above that of the warm region.
+[phy11-s2.1.2] 3. Condenser (in the warm region, such as the coils at the back of a fridge or a radiator in a room): the hot, high-pressure gas condenses to a liquid and releases its latent heat to the surroundings, which warm.
+[phy11-s2.1.3] 4. Expansion valve: the liquid is forced through a narrow valve, so its pressure and temperature fall. It returns to the evaporator and the cycle repeats.
+[phy11-s2.1.4] The refrigerant absorbs and releases a large amount of energy at nearly constant temperature as it changes state, so a small mass can move a large amount of energy.
+[phy11-s2.1.5] The energy absorbed in evaporating a mass m is Q = ml, where l is its specific latent heat of vaporisation. There is more on this in Latent heat and heat problems.
+[phy11-s2.1.6] Diagram: a closed loop with arrows in the order evaporator, compressor, condenser, expansion valve, back to evaporator.
+[phy11-s2.1.7] Label the cold region with 'heat absorbed' at the evaporator, the warm region with 'heat released' at the condenser, 'work in' at the compressor, the low-pressure and high-pressure sides, and the liquid and gas.
+[phy11-s2.2.b] Not every liquid would work in a heat pump. The refrigerant has to move a lot of energy and evaporate at low temperatures. Once those properties are clear, the everyday uses make sense.
+[phy11-s2.2.0] A good refrigerant has a high specific latent heat of vaporisation, so each kilogram moves a lot of energy. It also has a low boiling point, so it evaporates at the low temperatures inside a fridge or in cold outside air.
+[phy11-s2.2.1] It also helps if the refrigerant is volatile (evaporates easily) with weak forces between its molecules, which is another way of saying it boils at a low temperature.
+[phy11-s2.2.2] A refrigerator or freezer takes heat from the inside and releases it into the room, which is why the back of a fridge is warm. An air-conditioner is the same, with the room as the cold region.
+[phy11-s2.2.3] A home heat pump takes heat from the outside air or the ground, even when it is cold, and delivers it indoors. Some units can run in reverse to heat or cool a building.
+[phy11-s2.2.4] A fridge with its door left open does not cool a room. The heat released at the back is more than the heat taken from the inside, because it includes the compressor's work, so the room warms slightly.
+[phy11-s2.2.5] Extension, not on the specification: the coefficient of performance of a heat pump used for heating is the heat delivered divided by the electrical energy used.
+[phy11-s2.2.6] It can be greater than 1, because most of the delivered energy was taken from outside. This does not break energy conservation, and it is not a percentage efficiency.
+[phy11-s2.3.b] Heat pump questions combine two earlier formulas: Q = ml for the refrigerant evaporating, and Q = mcΔθ for the cooling of the air or water. All figures here are sample data.
+[phy11-s2.3.0] Sample data: the refrigerant has l = 2.0 × 10⁵ J kg⁻¹ (an invented value, not a real refrigerant) and absorbs 8000 J as it evaporates. Using m = Q/l, m = 8000 / 2.0 × 10⁵ = 0.040 kg.
+[phy11-s2.3.1] The air in a fridge of volume 0.50 m³ has mass = density × volume = 1.23 × 0.50 = 0.615 kg (density of air 1.23 kg m⁻³).
+[phy11-s2.3.2] Fall in air temperature = Q / (mc) = 8000 / (0.615 × 1005) = 8000 / 618 = 12.9 K, with c for air = 1005 J kg⁻¹ K⁻¹. The air cools by about 13 °C. Use the values a question gives.
+[phy11-s2.3.3] Sample data: a fridge cools 1.5 kg of water from 28 °C to 6 °C in 600 s. The energy removed is Q = mcΔθ = 1.5 × 4180 × 22 = 1.379 × 10⁵ J, using c for water = 4180 J kg⁻¹ K⁻¹.
+[phy11-s2.3.4] The rate of removal of heat is energy divided by time = 1.379 × 10⁵ / 600 = 230 W. This is the rate of heat removal, not the electrical power the fridge uses, unless the question says so.
+[phy11-s2.3.5] Extension, sample data: a heat pump uses 1.0 kW of electrical power and delivers 3.0 kW of heat. Coefficient of performance = 3.0 / 1.0 = 3, and the other 2.0 kW is taken from outside.
+[phy11-s2.4.b] No machine turns all the energy it receives into the job you want. Efficiency measures what fraction of the input ends up as useful output, and the rest is waste.
+[phy11-s2.4.0] Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ is the input power (as printed in the specification). Equivalently, efficiency (%) = (useful energy out ÷ total energy in) × 100, over the same time.
+[phy11-s2.4.1] Efficiency has no unit. It is a percentage, or a decimal between 0 and 1. For a machine or appliance it can never exceed 100%, because the energy out cannot exceed the energy in.
+[phy11-s2.4.2] Energy is conserved: energy in = useful energy out + wasted energy. The wasted energy is usually released as heat (and sometimes sound) to the surroundings, where it is no longer useful. It is not destroyed.
+[phy11-s2.4.3] So the input power = useful output power + wasted power.
+[phy11-s2.4.4] Main sources of waste: friction in moving parts (heat and sound), the heating effect of a current in a resistor (I²R), heat lost through poor insulation, and air resistance.
+[phy11-s2.4.5] For electrical devices, the input power of an appliance is P = VI. The heat lost in the coil of a motor or drill is I²R, which is waste, not useful output.
+[phy11-s2.5.b] Efficiency questions come in a few standard types. Convert to SI units first, then follow the formula step by step. All figures here are sample data.
+[phy11-s2.5.0] Units: power is in watts (W = J s⁻¹) and energy in joules (J).
+[phy11-s2.5.1] 1 kilowatt-hour (kWh) is the energy used by a 1 kW device in 1 hour: 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J. Convert kWh to joules, kW to W and minutes to seconds before calculating.
+[phy11-s2.5.2] From power: a motor takes 600 W and delivers 450 W of useful output. Efficiency = 450 × 100 / 600 = 75%, and the wasted power = 600 − 450 = 150 W.
+[phy11-s2.5.3] From energy (a kettle): a 2.0 kW kettle heats 1.0 kg of water from 20 °C to 100 °C in 200 s.
+[phy11-s2.5.4] Useful energy = mcΔθ = 1.0 × 4180 × 80 = 3.344 × 10⁵ J, and energy supplied = Pt = 2000 × 200 = 4.0 × 10⁵ J.
+[phy11-s2.5.5] Efficiency of the kettle = 3.344 × 10⁵ × 100 / 4.0 × 10⁵ = 83.6% ≈ 84%.
+[phy11-s2.6.b] Three more kinds of efficiency question: a solar panel, two machines in series, and everyday devices.
+[phy11-s2.6.0] Solar panel: irradiance 800 W m⁻² and panel area 1.6 m² give a power falling on the panel of 800 × 1.6 = 1280 W. With efficiency 20%, useful output = 0.20 × 1280 = 256 W. Use the irradiance the question gives.
+[phy11-s2.6.1] Two stages in series: a motor of efficiency 80% drives a pump of efficiency 90%. The overall efficiency is the product of the two as decimals: 0.80 × 0.90 = 0.72, so 72%.
+[phy11-s2.6.2] Real-life contexts include a crane or lift (useful output = work done in lifting ÷ time), an electric kettle, a drill or motor, a solar panel, and an LED against a filament lamp.
+[phy11-s2.7.b] Improving efficiency means cutting the waste, so the same useful output needs less input. Less energy used also means lower cost and, where fuel is burned, fewer carbon dioxide emissions.
+[phy11-s2.7.0] Lubricate moving parts, so there is less friction. Add insulation or a lid so less heat escapes, for example a lid, or a fire closer to the water, for a pit that heats water with hot stones.
+[phy11-s2.7.1] Replace a filament lamp, which gives out most of its energy as heat, with an LED, which uses less power for the same light. Use a heat pump rather than direct electric heating. Switch devices off rather than leaving them on standby. Insulate a house.
+[phy11-s2.7.2] For the same useful output, a higher efficiency needs less input: Pᵢ = P₀ × 100 / efficiency (%). The saving in power is Pᵢ(old) − Pᵢ(new), and the energy saved is that power × time, in joules or in kWh.
+[phy11-s2.7.3] Sample data: a heater must deliver 2100 W of useful heat. At 70% efficiency it needs 2100 × 100 / 70 = 3000 W. At 90% it needs 2100 × 100 / 90 = 2333 W. The saving = 667 W ≈ 0.67 kW.
+[phy11-s2.7.4] Sample data: replacing a 60 W filament lamp with a 9 W LED of the same light output saves 51 W.
+[phy11-s2.7.5] In 5.0 h (18 000 s) that is 51 × 18 000 = 9.18 × 10⁵ J. In kWh: 0.051 kW × 5.0 h = 0.255 kWh, and 0.255 × 3.6 × 10⁶ = 9.18 × 10⁵ J.
+[phy11-s2.7.6] Diagram: an energy flow diagram with an arrow for the input energy splitting into one arrow for the useful output and one for the wasted energy (as heat). Label each arrow, with arrow widths in proportion.
+[phy11-s2.8.b] The U-value tells you how easily heat passes through a wall, roof, window or door. A low U-value means a good insulator.
+[phy11-s2.8.0] The specification's wording is: the U-value is the rate of transfer of heat through a material. Learn this wording and write it out in full.
+[phy11-s2.8.1] Standard definition: the U-value (thermal transmittance) of a structure (a wall, roof, floor, window or door) is the rate of heat transfer through 1 m² of it for a temperature difference of 1 K between its two sides.
+[phy11-s2.8.2] The unit of U-value is W m⁻² K⁻¹ (watts per square metre per kelvin).
+[phy11-s2.8.3] A low U-value means a good insulator, with little heat lost per m² per kelvin. A high U-value means a poor insulator. Halving U halves the heat loss for the same area and temperature difference.
+[phy11-s2.8.4] A U-value is a rate (power per area per kelvin), not an amount of heat. Do not confuse it with specific heat capacity, which is an energy per kg per kelvin.
+[phy11-s2.8.5] U-values describe heat loss through a structure. They do not include air leakage and ventilation.
+[phy11-s2.9.b] The specification prints no U-value formula, but the unit gives you one. The units W m⁻² K⁻¹ tell you to multiply the U-value by the area and the temperature difference to get watts.
+[phy11-s2.9.0] Built from the unit: P = UAΔθ, where P is the rate of heat loss in W, U is the U-value in W m⁻² K⁻¹ and A is the area in m².
+[phy11-s2.9.1] Δθ is the temperature difference between the inside and the outside in K (a difference in °C is the same number).
+[phy11-s2.9.2] Check by units: (W m⁻² K⁻¹) × m² × K = W. The energy lost in a time t is E = UAΔθt, and the rate of heat loss per square metre is UΔθ.
+[phy11-s2.9.3] Δθ is the difference between inside and outside. It is not the average of the two. Use the total area if the question says 'both doors' or 'all the windows'.
+[phy11-s2.9.4] Heat loss grows with the area, with the temperature difference and with the U-value. Upgrading a structure saves power (U₁ − U₂)AΔθ and energy (U₁ − U₂)AΔθt.
+[phy11-s2.10.b] These worked examples apply P = UAΔθ to a wall, a window and a whole house. All figures are sample data.
+[phy11-s2.10.0] Sample data: a wall of area 25 m², inside 20 °C, outside 4 °C (Δθ = 16 K). Before: U = 1.5, so P = 1.5 × 25 × 16 = 600 W.
+[phy11-s2.10.1] After: U = 0.30, so P = 0.30 × 25 × 16 = 120 W. The saving is 480 W.
+[phy11-s2.10.2] Energy saved in one hour = 480 × 3600 = 1.728 × 10⁶ J ≈ 1.73 × 10⁶ J (= 0.48 kWh).
+[phy11-s2.10.3] Sample data: U = 0.25 W m⁻² K⁻¹ and a temperature difference of 14 K give a heat loss per m² of 0.25 × 14 = 3.5 W (3.5 W m⁻²).
+[phy11-s2.10.4] Sample data (not real window values): a window of area 2.0 m² with Δθ = 15 K. Single glazing, U = 4.8: P = 4.8 × 2.0 × 15 = 144 W.
+[phy11-s2.10.5] Double glazing, U = 2.0: P = 2.0 × 2.0 × 15 = 60 W. The saving is 84 W.
+[phy11-s2.10.6] Whole house: the total heat loss is the sum of UAΔθ over all the walls, roof, floor, windows and doors, plus the heat lost by air leakage and ventilation.
+[phy11-s2.10.7] To keep the inside at a steady temperature the heating must supply power equal to the heat loss, for example 600 W for the wall above.
+[phy11-s2.11.b] Insulating a home is a research question: how does it change energy consumption, and how sustainable is it? The investigation uses secondary sources (reports, data and websites by others), not measurements by the student. First you need to know where the heat goes and what each measure targets.
+[phy11-s2.11.0] A house loses heat by conduction through walls, roof, floor, windows and doors. It also loses heat by convection and air leakage (draughts through gaps, and warm air rising and escaping through the roof) and by radiation, especially through windows.
+[phy11-s2.11.1] Roof or attic insulation: a thick layer of mineral wool or similar fibre or foam in the attic floor. It traps air (a poor conductor) and stops warm air rising and escaping.
+[phy11-s2.11.2] Wall insulation: a cavity wall has its cavity filled with insulating beads, foam or mineral wool, so the air cannot circulate and conduction is reduced. A solid wall is insulated with boards (for example polystyrene or mineral wool boards) fixed to the inside or outside.
+[phy11-s2.11.3] Polystyrene insulates because it traps air in small pockets.
+[phy11-s2.11.4] Single glazing has one pane. Double glazing has two panes with a sealed gap filled with air or argon, and triple glazing has three panes and two gaps.
+[phy11-s2.11.5] More panes with narrow gaps lower the U-value because the gas in the gap is a poor conductor and a narrow gap limits convection.
+[phy11-s2.11.6] A special coating on a window can reduce radiation, and draught-proofing strips around doors and windows reduce air leakage.
+[phy11-s2.11.7] Other measures: floor insulation, reflective foil behind a radiator (reflects radiation back into the room), thick curtains and a lagged hot-water cylinder (one wrapped in insulation).
+[phy11-s2.12.b] A good evaluation weighs the energy saved against the costs, including the energy used to make the insulation. Ireland rates the energy performance of homes on a scale that insulation can improve.
+[phy11-s2.12.0] The Building Energy Rating (BER) is a rating for a home from A (most efficient) to G (least efficient) that describes its energy performance. In Ireland it is administered by the Sustainable Energy Authority of Ireland (SEAI). Better insulation improves the rating.
+[phy11-s2.12.1] SEAI runs grants for home energy upgrades. Ireland's Building Regulations include a part on the conservation of fuel and energy (Technical Guidance Document L) that sets standards for new buildings.
+[phy11-s2.12.2] Benefits: less energy used for the same temperature, and lower bills. There are lower carbon dioxide emissions where the heating uses fossil fuels, and a warmer, drier home helps health by reducing damp and mould.
+[phy11-s2.12.3] Insulation also reduces energy poverty (households unable to heat their home affordably), and heat pumps work best in well-insulated homes. These link to the three themes: sustainability (energy and emissions), health (warmth and damp) and technology (materials and heat pumps).
+[phy11-s2.12.4] Embodied energy is the energy used to extract, manufacture, transport and install a material. Polystyrene is made from oil and mineral wool is made in furnaces. Sheep's wool and recycled paper are other insulating materials, with different embodied energies.
+[phy11-s2.12.5] A good evaluation compares the energy saved over the life of the insulation with its embodied energy.
+[phy11-s2.12.6] Limitations: the upfront cost and the payback time (payback = cost ÷ saving per year), and disruption. There is also the embodied energy and disposal of the materials, and the need for ventilation in a well-sealed home (fresh air, damp and health).
+[phy11-s2.12.7] The rebound effect means some households use the saving to heat to a higher temperature, so less energy is saved than predicted. The saving measured in real homes is often less than predicted.
+[phy11-s2.13.b] Research on insulation relies on secondary sources, and sources vary in how far they can be trusted. The physics gives you a way to check what a source claims and to build a justified conclusion.
+[phy11-s2.13.0] Check who published the source and why: a government agency such as SEAI, a university, an independent group, or a manufacturer selling a product. Check the date, because regulations, prices and technologies change.
+[phy11-s2.13.1] Check whether it gives measured data or a model prediction, and the sample size and the conditions. Check whether it gives units and defines terms (U-value against thermal resistance, kWh against MJ), and whether two or more independent sources agree.
+[phy11-s2.13.2] Use the physics as evidence: estimate the saving from UAΔθ before and after, convert the power to energy per day or year, and compare with the cost in the source. A numerical estimate beats a general statement.
+[phy11-s2.13.3] To reach a justified conclusion, state the evidence for (savings, health, emissions) and against (cost, embodied energy, ventilation, rebound). Weigh them with numbers where available.
+[phy11-s2.13.4] Say which measure gives the biggest saving for the least cost or embodied energy, and state what you are unsure of.
+[phy11-s2.13.5] The physics here (heat loss, U-values, insulation and efficiency) underlies a home-energy investigation. The year's brief is covered in the Physics in Practice notes.

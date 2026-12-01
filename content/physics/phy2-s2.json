@@ -1,0 +1,251 @@
+{
+  "loId": "phy2-s2",
+  "chapterId": "phy2",
+  "subsection": "2. The equations of motion",
+  "syllabusRef": "1.1.3, 1.1 LA",
+  "notes": [
+    {
+      "h": "When the equations apply",
+      "b": "The three equations of motion are a shortcut for one particular kind of motion: a straight line with an acceleration that never changes. Knowing when they apply, and what each symbol means, comes before using them.",
+      "points": [
+        "The three kinematic equations are a model of straight-line motion under constant (uniform) acceleration. The acceleration does not change in size or direction during the motion.",
+        "The symbols are u = initial velocity, v = final velocity, a = acceleration, s = displacement and t = time. All are measured in the same chosen positive direction, so u, v, a and s can each be negative.",
+        "Units are u and v in m s⁻¹, a in m s⁻², s in m and t in s. Convert km h⁻¹, cm and minutes to SI units first.",
+        "The equations do not apply when the acceleration varies, for example a car with a changing engine force, or a falling object once air resistance becomes large. In that case use a graph, with its gradient and area.",
+        "On a velocity–time graph the gradient is the acceleration and the area under the line is the displacement, so for constant acceleration the equations can be read straight from the graph.",
+        "Constant velocity is the special case a = 0. Then v = u and s = ut, which is the same as s = vt."
+      ],
+      "tip": "The equations work only for constant acceleration. Don't use them for a skydiver whose acceleration is falling, or for any motion where the velocity–time graph is curved."
+    },
+    {
+      "h": "The three equations",
+      "b": "There are three equations, and each one leaves out one of the five quantities. The skill is picking the one that matches the data you have.",
+      "points": [
+        "v = u + at gives the final velocity from the initial velocity, acceleration and time. It has no s.",
+        "s = ut + ½at² gives the displacement from the initial velocity, acceleration and time. It has no v.",
+        "v² = u² + 2as gives the final velocity from the initial velocity, acceleration and displacement. It has no t."
+      ]
+    },
+    {
+      "h": "Choosing an equation and checking units",
+      "b": "To pick the right equation, ask which quantity is neither given nor wanted, then check that the units balance.",
+      "points": [
+        "Choose the equation by asking which quantity is neither given nor wanted. If it is s, use v = u + at. If it is v, use s = ut + ½at². If it is t, use v² = u² + 2as.",
+        "Starting from rest means u = 0, so the equations become v = at, s = ½at² and v² = 2as. Coming to rest means v = 0.",
+        "A fourth form for constant acceleration is s = ½(u + v)t. It says displacement = average velocity × time, where the average velocity is (u + v)/2 only when the acceleration is constant. It is used in the derivations.",
+        "A units check catches mistakes, because every term in an equation has the same unit. In v = u + at: m s⁻¹ = m s⁻¹ + (m s⁻²)(s).",
+        "Units check for the other two equations. In s = ut + ½at²: m = (m s⁻¹)(s) + (m s⁻²)(s²). In v² = u² + 2as: m² s⁻² = m² s⁻² + (m s⁻²)(m).",
+        "The number ½ and the 2 have no units. A formula whose terms have different units is wrong."
+      ],
+      "tip": "The 2025 sample papers include \"check by unit analysis\" and \"predict the change\" parts, which suit questions such as what happens to s if u or a doubles. The booklet prints the equations of motion, so practise choosing the right one."
+    },
+    {
+      "h": "A method for solving problems",
+      "b": "Most equation questions can be solved with the same six steps. Following them in order stops the sign and unit mistakes that cost the most marks.",
+      "points": [
+        "1. Draw a sketch and choose the positive direction.",
+        "2. List u, v, a, s and t. Mark the one you want, and write 0 for \"from rest\" (u = 0) or \"to rest\" (v = 0).",
+        "3. Choose the equation that contains the three known quantities and the wanted one.",
+        "4. Rearrange, substitute with units and calculate.",
+        "5. State the answer with its unit, sign and direction.",
+        "6. Check that it is sensible.",
+        "Wording gives known values: \"from rest\" means u = 0, \"comes to rest\" means v = 0, and \"uniformly\" or \"constant\" means the acceleration is constant."
+      ],
+      "tip": "Write the substitution with brackets: ½at² means ½ × a × t², with t squared first, not (½at)². Convert km h⁻¹ by dividing by 3.6, not by 60 or 1000."
+    },
+    {
+      "h": "Finding acceleration and displacement",
+      "b": "These worked examples show the two most common jobs for the equations: finding an acceleration from a change in velocity, and finding how far something goes while it accelerates.",
+      "points": [
+        "To find acceleration from a change in velocity and a time, use v = u + at.",
+        "Worked example (sample data): a plane accelerates uniformly from rest and reaches 250 km h⁻¹ in 30 s. v = 250/3.6 = 69.4 m s⁻¹, so a = (69.4 − 0)/30 = 2.31 m s⁻². As a multiple of g this is 2.31/9.8 = 0.236 g.",
+        "To find displacement while accelerating, use s = ut + ½at² when t is known, and v² = u² + 2as when t is not.",
+        "Worked example (sample data): a trolley with u = 0.50 m s⁻¹ accelerates at 0.80 m s⁻² for 3.0 s. s = 0.50 × 3.0 + ½ × 0.80 × 3.0² = 1.5 + 3.6 = 5.1 m, and v = 0.50 + 0.80 × 3.0 = 2.9 m s⁻¹.",
+        "Check with s = ½(u + v)t = ½ × 3.4 × 3.0 = 5.1 m, which agrees.",
+        "Using v = Δs/Δt here would be wrong when velocity is changing, because Δs/Δt gives only the average velocity."
+      ],
+      "tip": "Examiners ask for the acceleration of a vehicle from a velocity in km h⁻¹ and a time, sometimes as a multiple of g. Convert to m s⁻¹ before substituting."
+    },
+    {
+      "h": "Stopping, two-stage motion and quadratics",
+      "b": "Some problems need a little more care: braking has a negative acceleration, motion in two stages passes a velocity from one stage to the next, and a quadratic equation gives two answers of which only one is real.",
+      "points": [
+        "For stopping distance or braking acceleration, v = 0, so use v² = u² + 2as. The acceleration comes out negative because it is opposite to the motion.",
+        "Worked example (sample data): a car at 25 m s⁻¹ stops in 50 m with constant braking. 0 = 625 + 2a(50), so a = −6.25 m s⁻², which is 6.25 m s⁻² opposite to the motion. Time: t = (0 − 25)/(−6.25) = 4.0 s.",
+        "In two-stage problems the final velocity of stage 1 is the initial velocity of stage 2. Add the displacements and the times, and draw a velocity–time graph to check.",
+        "Worked example (sample data): a car goes from rest at 2.0 m s⁻² for 5.0 s, then at constant velocity for 8.0 s. Stage 1: v = 2.0 × 5.0 = 10 m s⁻¹ and s₁ = ½ × 2.0 × 25 = 25 m.",
+        "In the same example, stage 2 is at constant velocity: s₂ = 10 × 8.0 = 80 m.",
+        "The total is 105 m in 13 s, so the average speed is 105/13 = 8.1 m s⁻¹.",
+        "When a quadratic in t arises (s = ut + ½at² with s, u and a known), take the positive root that makes physical sense. The other root is a time before the motion began or after the object has returned.",
+        "Worked example (sample data): from rest at 4.0 m s⁻², how long to cover 50 m? 50 = ½ × 4.0 × t², so t² = 25 and t = 5.0 s."
+      ],
+      "tip": "Don't take the square root of each term separately in v² = u² + 2as. Use v = √(u² + 2as), and decide the sign of v from the physical situation, because the square root gives ±."
+    },
+    {
+      "h": "Free fall",
+      "b": "An object moving freely under gravity has a constant acceleration, so the same three equations solve falling and thrown-up problems. Here g is simply a known acceleration.",
+      "points": [
+        "Free-fall problems use a = g = 9.8 m s⁻². Use the value the question gives, because one sample paper also uses 9.81.",
+        "Take down as positive for a falling object, so a = +9.8 m s⁻². Or take up as positive, so a = −9.8 m s⁻². The answer must be consistent with your choice.",
+        "For an object thrown up, v = 0 at the highest point. At that point the acceleration is still 9.8 m s⁻² downwards, so it is not zero.",
+        "Worked example (sample data): a ball is thrown up at 14 m s⁻¹, with up as positive and a = −9.8 m s⁻². At the top v = 0, so 0 = 14² + 2(−9.8)s and s = 196/19.6 = 10 m.",
+        "Time up: 0 = 14 − 9.8t, so t = 1.43 s. The time to return to the thrower's hand is 2 × 1.43 = 2.86 s, and it returns with a speed of 14 m s⁻¹ downward.",
+        "Worked example (sample data): an object is dropped from rest from a height of 20 m, with down as positive. v² = 0 + 2(9.8)(20) = 392, so v = 19.8 m s⁻¹ (3 s.f.), and t = 19.8/9.8 = 2.02 s.",
+        "In free fall with air resistance ignored, all objects have the same acceleration, so the equations do not depend on mass. Air resistance makes this model less accurate for light objects or high speeds, where the model breaks down."
+      ],
+      "tip": "Keep one positive direction throughout. A ball thrown up and caught at the same level has a final velocity equal to its initial speed, with the opposite sign. s is displacement, so s = 0 when it returns to the start."
+    },
+    {
+      "h": "Deriving v = u + at and s = ut + ½at² (Higher Level only)",
+      "b": "At Higher Level you must be able to derive the equations, starting from the definition of acceleration or from a velocity–time graph. Every derivation assumes motion in a straight line with constant acceleration.",
+      "points": [
+        "To derive v = u + at, start from the definition of acceleration as the rate of change of velocity: a = Δv/Δt = (v − u)/t.",
+        "1. Multiply both sides by t: at = v − u. 2. Add u to both sides: v = u + at.",
+        "To derive s = ut + ½at² from a velocity–time graph, note that for uniform acceleration the graph is a straight line from u at t = 0 to v at time t. The displacement is the area under the line.",
+        "That area is a rectangle (height u, width t) plus a triangle (base t, height v − u), so s = ut + ½t(v − u). Substituting v − u = at gives s = ut + ½at².",
+        "The same result comes from the average velocity. For uniform acceleration it is (u + v)/2, so s = ½(u + v)t. Substituting v = u + at gives s = ½(2u + at)t = ut + ½at²."
+      ]
+    },
+    {
+      "h": "Deriving v² = u² + 2as (Higher Level only)",
+      "b": "Two routes give the third equation: one squares v = u + at, and the other removes the time.",
+      "points": [
+        "Route 1 for v² = u² + 2as: 1. Start with v = u + at. 2. Square both sides: v² = u² + 2uat + a²t².",
+        "Route 1, continued: 3. Take 2a out of the last two terms: v² = u² + 2a(ut + ½at²). 4. The bracket is s, so v² = u² + 2as.",
+        "Route 2 for v² = u² + 2as: from v = u + at write t = (v − u)/a. Substitute in s = ½(u + v)t to get s = (v + u)(v − u)/2a = (v² − u²)/2a, so v² = u² + 2as.",
+        "State the starting definitions (a = (v − u)/t, or the graph), show every algebraic step and end with the required formula. State the assumption of straight-line motion with constant acceleration."
+      ],
+      "tip": "Marks go for the starting equation, the correct intermediate steps and the final expression, and one mark is lost if you don't state the final expression. Don't write v² = u² + a²t²: the middle term 2uat is not zero."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Uniform (constant) acceleration",
+      "definition": "Acceleration that does not change in size or direction, so the velocity changes by equal amounts in equal times."
+    },
+    {
+      "term": "Initial velocity (u)",
+      "definition": "The velocity at the start of the time interval, in m s⁻¹."
+    },
+    {
+      "term": "Final velocity (v)",
+      "definition": "The velocity at the end of the time interval, in m s⁻¹."
+    },
+    {
+      "term": "Kinematic equations",
+      "definition": "Three equations, v = u + at, s = ut + ½at² and v² = u² + 2as, that describe straight-line motion with constant acceleration."
+    },
+    {
+      "term": "Positive direction",
+      "definition": "The direction chosen as positive; every quantity is given a sign relative to it and the choice must be kept throughout a problem."
+    },
+    {
+      "term": "Free fall",
+      "definition": "Motion under gravity alone, ignoring air resistance, with constant acceleration g = 9.8 m s⁻² downwards."
+    },
+    {
+      "term": "Average velocity under constant acceleration",
+      "definition": "Half the sum of the initial and final velocities, (u + v)/2, true only when the acceleration is constant."
+    },
+    {
+      "term": "Unit analysis",
+      "definition": "Checking an equation by confirming that every term has the same unit."
+    },
+    {
+      "term": "From rest",
+      "definition": "Starting with zero velocity, so u = 0."
+    },
+    {
+      "term": "Comes to rest",
+      "definition": "Ending with zero velocity, so v = 0."
+    },
+    {
+      "term": "Derive",
+      "definition": "To show how an equation follows from definitions or a graph, with each algebraic step written out (Higher Level only)."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "The three equations of motion",
+      "definition": "v = u + at; s = ut + ½at²; v² = u² + 2as, for straight-line motion with constant acceleration."
+    },
+    {
+      "term": "Meaning and units of u, v, a, s and t",
+      "definition": "u = initial velocity (m s⁻¹), v = final velocity (m s⁻¹), a = acceleration (m s⁻²), s = displacement (m), t = time (s)."
+    },
+    {
+      "term": "Which equation has no s, no v and no t?",
+      "definition": "No s: v = u + at. No v: s = ut + ½at². No t: v² = u² + 2as."
+    },
+    {
+      "term": "Six-step method for equation problems",
+      "definition": "Sketch and choose the positive direction; list u, v, a, s, t; choose the equation; rearrange and substitute with units; state the answer with unit and direction; check it is sensible."
+    },
+    {
+      "term": "Equations from rest",
+      "definition": "With u = 0 they become v = at, s = ½at² and v² = 2as."
+    },
+    {
+      "term": "When do the equations of motion not apply?",
+      "definition": "When the acceleration varies in size or direction, for example a skydiver as air resistance grows; use a graph instead."
+    },
+    {
+      "term": "Value of g used in free-fall problems",
+      "definition": "g = 9.8 m s⁻²; use the value the question gives, because one sample paper uses 9.81."
+    },
+    {
+      "term": "Velocity and acceleration at the top of a thrown-up ball's flight",
+      "definition": "The velocity is zero for an instant, but the acceleration is still 9.8 m s⁻² downwards."
+    },
+    {
+      "term": "Car at 25 m s⁻¹ stops in 50 m: acceleration and time",
+      "definition": "From v² = u² + 2as, a = −6.25 m s⁻²; t = (0 − 25)/(−6.25) = 4.0 s (sample data)."
+    },
+    {
+      "term": "Ball thrown up at 14 m s⁻¹: maximum height and time to return",
+      "definition": "Height = 196/19.6 = 10 m; time up 1.43 s, so 2.86 s to return, at 14 m s⁻¹ downward (sample data, up positive)."
+    },
+    {
+      "term": "Convert 250 km h⁻¹ to m s⁻¹",
+      "definition": "Divide by 3.6: 250/3.6 = 69.4 m s⁻¹ (sample data)."
+    },
+    {
+      "term": "Average velocity under constant acceleration and the displacement formula using it",
+      "definition": "Average velocity = (u + v)/2, so s = ½(u + v)t."
+    },
+    {
+      "term": "Derive v = u + at (Higher Level only)",
+      "definition": "Start from a = Δv/Δt = (v − u)/t, so at = v − u, so v = u + at; assume straight-line motion with constant acceleration."
+    },
+    {
+      "term": "Derive s = ut + ½at² from a velocity–time graph (Higher Level only)",
+      "definition": "Displacement is the area: a rectangle ut plus a triangle ½t(v − u); substituting v − u = at gives s = ut + ½at²."
+    },
+    {
+      "term": "Derive v² = u² + 2as (Higher Level only)",
+      "definition": "Square v = u + at to get v² = u² + 2uat + a²t², take out 2a to get v² = u² + 2a(ut + ½at²), and the bracket is s."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "A van travelling at 12 m s⁻¹ accelerates uniformly at 1.5 m s⁻² for 6.0 s. Calculate (i) its final velocity, (ii) the distance it travels in the 6.0 s.",
+      "model": "Known: u = 12 m s⁻¹, a = 1.5 m s⁻², t = 6.0 s, taking the direction of motion as positive. (i) v = u + at = 12 + 1.5 × 6.0 = 21 m s⁻¹ in the direction of motion. (ii) s = ut + ½at² = 12 × 6.0 + ½ × 1.5 × 6.0² = 72 + 27 = 99 m."
+    },
+    {
+      "marks": 6,
+      "prompt": "A cyclist moving at 11 m s⁻¹ brakes uniformly and stops in 22 m. Calculate her acceleration and the time to stop.",
+      "model": "Take the direction of motion as positive. Known: u = 11 m s⁻¹, v = 0, s = 22 m. There is no t, so use v² = u² + 2as: 0 = 11² + 2a(22), so 0 = 121 + 44a and a = −121/44 = −2.75 m s⁻², which is 2.75 m s⁻² opposite to the motion. Then use v = u + at: 0 = 11 − 2.75t, so t = 11/2.75 = 4.0 s."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) A particle moves in a straight line with constant acceleration a, changing its velocity from u to v in time t. Derive the equation s = ut + ½at² for its displacement s, using a velocity–time graph.",
+      "model": "Assume straight-line motion with constant acceleration. The velocity–time graph is a straight line from u at time 0 to v at time t, with time on the horizontal axis and velocity on the vertical axis. The displacement s is the area under the line. This area is a rectangle of height u and width t, which is ut, plus a triangle of base t and height (v − u), which is ½t(v − u). So s = ut + ½t(v − u). From the definition of acceleration, a = (v − u)/t, so v − u = at. Substituting gives s = ut + ½t(at) = ut + ½at²."
+    },
+    {
+      "marks": 6,
+      "prompt": "A ball is thrown straight up at 18 m s⁻¹. Calculate the maximum height it reaches and the time it takes to return to its starting point. (g = 9.8 m s⁻².)",
+      "model": "Take up as positive, so u = +18 m s⁻¹ and a = −9.8 m s⁻². At the highest point v = 0. Using v² = u² + 2as: 0 = 18² + 2(−9.8)s, so s = 324/19.6 = 16.5 m. The time to return to the start is twice the time to the top. From v = u + at, the time up is 18/9.8, so the total is 2 × 18/9.8 = 3.67 s."
+    }
+  ]
+}

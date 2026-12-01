@@ -2,6 +2,38 @@
 window.EXAM_PAPER_LISTS = window.EXAM_PAPER_LISTS || {};
 window.EXAM_PAPER_LISTS["physics"] = [
  {
+  "year": 2027,
+  "level": "higher",
+  "kind": "papers",
+  "label": "Sample 1",
+  "file": "exam-papers/physics/2027-higher-sample-1.pdf",
+  "oldCourse": false
+ },
+ {
+  "year": 2027,
+  "level": "higher",
+  "kind": "papers",
+  "label": "Sample 2",
+  "file": "exam-papers/physics/2027-higher-sample-2.pdf",
+  "oldCourse": false
+ },
+ {
+  "year": 2027,
+  "level": "ordinary",
+  "kind": "papers",
+  "label": "Sample 1",
+  "file": "exam-papers/physics/2027-ordinary-sample-1.pdf",
+  "oldCourse": false
+ },
+ {
+  "year": 2027,
+  "level": "ordinary",
+  "kind": "papers",
+  "label": "Sample 2",
+  "file": "exam-papers/physics/2027-ordinary-sample-2.pdf",
+  "oldCourse": false
+ },
+ {
   "year": 2026,
   "level": "higher",
   "kind": "papers",
@@ -123,6 +155,14 @@ window.EXAM_PAPER_LISTS["physics"] = [
  },
  {
   "year": 2023,
+  "level": "higher",
+  "kind": "scheme",
+  "label": "Marking scheme \u00b7 Deferred sitting",
+  "file": "exam-papers/physics/2023-higher-marking-scheme-deferred-sitting.pdf",
+  "oldCourse": true
+ },
+ {
+  "year": 2023,
   "level": "ordinary",
   "kind": "papers",
   "label": "Exam paper",
@@ -159,6 +199,14 @@ window.EXAM_PAPER_LISTS["physics"] = [
   "kind": "scheme",
   "label": "Marking scheme",
   "file": "exam-papers/physics/2022-higher-marking-scheme.pdf",
+  "oldCourse": true
+ },
+ {
+  "year": 2022,
+  "level": "higher",
+  "kind": "scheme",
+  "label": "Marking scheme \u00b7 Deferred sitting",
+  "file": "exam-papers/physics/2022-higher-marking-scheme-deferred-sitting.pdf",
   "oldCourse": true
  },
  {

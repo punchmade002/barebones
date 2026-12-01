@@ -1,0 +1,397 @@
+TARGET phy13-s3: 3. Optics in technology and medicine
+[phy13-s3.0.b] This outcome asks you to research how optics is used in technology and medicine, not just to recall facts. You work from information collected by others and build an argument from it.
+[phy13-s3.0.0] Secondary sources are information collected by others: textbooks, encyclopaedias, websites, journal articles, news reports, manufacturers' material, reports from health services and standards bodies, and videos. Primary data are what the student measures.
+[phy13-s3.0.1] An investigation has a question (for example, how does an optical fibre carry a signal, and what are its advantages over a copper cable?), a short list of sources, the key physics, evidence for and against, and a conclusion that answers the question and is justified by the evidence.
+[phy13-s3.0.2] Use at least two independent sources for a key claim, and compare them. Note where they differ and why, and quote the source and date.
+[phy13-s3.0.3] Convert any data to SI units and note the conditions, so that figures from different sources can be compared fairly.
+[phy13-s3.0.4] The physics of refraction, total internal reflection and lenses is applied here, not re-derived. There is more on this in Refraction and total internal reflection and in Lenses.
+[phy13-s3.1.b] Not every source deserves the same trust. A good investigation says why it trusts each source, and separates facts that can be checked from claims that cannot.
+[phy13-s3.1.0] Who wrote it, and what is their expertise? A health service, a university, a peer-reviewed journal, a standards body or a textbook is more reliable than an anonymous post, a social media video or an advertisement.
+[phy13-s3.1.1] When was it written? Technology and medical advice date, so a recent source is usually better.
+[phy13-s3.1.2] Does it give evidence and data, not only claims, and is it balanced?
+[phy13-s3.1.3] Does the author gain from the claim? A manufacturer or a clinic selling a product has a reason to praise it.
+[phy13-s3.1.4] Do other independent sources agree?
+[phy13-s3.1.5] A risk or benefit with a number and a source is evidence. An unsupported claim such as it is safe or it is the best is opinion.
+[phy13-s3.1.6] If you quote a percentage (success rate, complication rate, data rate), it must come from a source you can name. Do not state one as fact without it.
+[phy13-s3.2.b] An optical fibre carries information as light along a thin strand of glass. Total internal reflection keeps the light inside, even when the fibre bends.
+[phy13-s3.2.0] An optical fibre is a thin strand of very pure glass (or plastic) with a central core surrounded by cladding of lower refractive index. Light entering the end of the core travels along it by repeated total internal reflection at the core-cladding boundary.
+[phy13-s3.2.1] TIR needs light going from the higher n (core) to the lower n (cladding), with the angle of incidence at the boundary greater than the critical angle. Rays enter nearly along the axis, so they strike the wall at a large angle of incidence.
+[phy13-s3.2.2] A fibre can be bent gently without light leaking out. A very sharp bend makes the angle of incidence smaller than C, and light escapes.
+[phy13-s3.2.3] The cladding gives the lower-n boundary needed for TIR. It also protects the core's surface from scratches, dirt and moisture, and stops light leaking between neighbouring fibres where they touch.
+[phy13-s3.2.4] To send a signal, electrical signals (telephone, internet, TV) are converted by a laser or LED to pulses of light, usually invisible near-infrared. The light travels along the fibre, and a photodetector at the far end converts the pulses back to an electrical signal.
+[phy13-s3.2.5] There is no electric current in the glass: the signal is light pulses.
+[phy13-s3.2.6] Diagram: a labelled cross-section of a fibre with the core, the cladding, and a ray zigzagging by TIR along the core. Mark the angle of incidence at the core-cladding boundary and note that it is greater than the critical angle.
+[phy13-s3.3.b] Light in glass travels more slowly than in a vacuum, which sets how long a signal takes to cross a cable. The calculation also works in reverse to find n.
+[phy13-s3.3.0] Light travels in glass at c/n. For n = 1.5 (sample data) this is 3.0 × 10⁸ ÷ 1.5 = 2.0 × 10⁸ m s⁻¹.
+[phy13-s3.3.1] Time = distance ÷ speed. Worked (sample data): over 3000 km (3.0 × 10⁶ m) the time is 3.0 × 10⁶ ÷ 2.0 × 10⁸ = 0.015 s, which is 15 ms.
+[phy13-s3.3.2] Finding n: worked (sample data) for a cable 5500 km long and a signal time of 28 ms. The speed is v = 5.5 × 10⁶ ÷ 0.028 = 1.96 × 10⁸ m s⁻¹.
+[phy13-s3.3.3] Then n = c ÷ v = 3.0 × 10⁸ ÷ 1.96 × 10⁸ = 1.53.
+[phy13-s3.4.b] A fair evaluation weighs what fibre does better than copper cable against what it costs and where it falls short. It also names real uses.
+[phy13-s3.4.0] Advantages over copper cable: a very large carrying capacity, because light has a very high frequency, which allows very high data rates. Signals also lose little strength (low attenuation), so they travel far before amplification.
+[phy13-s3.4.1] Fibres are not affected by electromagnetic interference and there is no crosstalk between fibres. They are thin and light, so many fit in one cable, and they are hard to tap without detection, so they are secure. There is no electrical hazard or sparks.
+[phy13-s3.4.2] Disadvantages: the cost of installation and equipment (lasers, detectors, splicing). Fibre is fragile when bent sharply or stretched, and needs specialist joining.
+[phy13-s3.4.3] Signals still weaken, so amplifiers or repeaters are needed over very long routes, and they need power. Light cannot carry electrical power to the receiver, and connecting to homes (the last stretch) can be expensive.
+[phy13-s3.4.4] Uses: telecommunications and broadband, cable television, undersea and transatlantic cables, networks inside buildings, endoscopes, lighting and decoration, and sensors.
+[phy13-s3.4.5] Health link: fibre broadband supports telehealth. Sustainability link: fibres have a very long life and are light, but the cable has glass and plastic parts that are hard to recycle, and the equipment uses electricity.
+[phy13-s3.5.b] An endoscope uses optical fibres to let a doctor look inside the body without a large operation. It is a direct use of total internal reflection in medicine.
+[phy13-s3.5.0] An endoscope is a narrow flexible tube containing two bundles of optical fibres. It is passed into the body through a natural opening (the mouth, for the stomach) or a small cut (keyhole surgery).
+[phy13-s3.5.1] One bundle carries light from an external source into the body to light up the inside. This bundle need not keep the fibres in order.
+[phy13-s3.5.2] The other is a coherent bundle, in which the fibres have the same order at both ends. It carries the image back to an eyepiece or camera, and each fibre carries one point of the picture by TIR.
+[phy13-s3.5.3] Many endoscopes also have a channel for instruments, to take a small tissue sample (biopsy) or perform surgery, and a channel for water or air.
+[phy13-s3.5.4] Benefits: smaller cuts, lower infection risk, shorter recovery than open surgery, and diagnosis without a large operation.
+[phy13-s3.5.5] Limits and risks: the image is made of the number of fibres, so detail is limited. There is a risk of perforation or infection if the instrument is not properly cleaned, sedation is often needed, and the equipment is costly.
+[phy13-s3.5.6] Diagram: a labelled endoscope showing the light source and illuminating bundle, the imaging bundle to an eyepiece or camera, the instrument channel, and the tip in the body.
+[phy13-s3.6.b] The eye works like a camera with a lens that can change shape. Each part has a job in forming a sharp image on the retina.
+[phy13-s3.6.0] The cornea (the clear front surface) does most of the bending of light. The lens makes fine adjustments of focus.
+[phy13-s3.6.1] The iris controls the size of the pupil and so the amount of light entering. The retina at the back has light-sensitive cells, and the optic nerve takes the signal to the brain.
+[phy13-s3.6.2] The image on the retina is real and inverted, and the brain interprets it as upright.
+[phy13-s3.6.3] Accommodation is the change in the shape of the lens to focus on near or far objects. The ciliary muscle does this by acting on the suspensory ligaments that hold the lens.
+[phy13-s3.6.4] When the ciliary muscle contracts, the suspensory ligaments slacken and the lens becomes thicker (more curved). A thicker lens has a shorter focal length and brings near objects into focus.
+[phy13-s3.6.5] When the muscle relaxes, the ligaments pull the lens thinner (flatter). A thinner lens has a longer focal length and focuses distant objects.
+[phy13-s3.6.6] The normal near point is about 25 cm, the nearest distance at which a normal eye can see clearly. The far point is at infinity for a relaxed eye.
+[phy13-s3.6.7] Diagram: a labelled eye showing the cornea, lens, iris, pupil, retina and optic nerve.
+[phy13-s3.7.b] If the eye focuses light in the wrong place, the image is blurred. A lens placed in front of the eye shifts the focus back onto the retina.
+[phy13-s3.7.0] Short sight (myopia): distant objects are blurred, because the eye focuses light from a distant object in front of the retina. The eyeball is too long, or the lens too strong.
+[phy13-s3.7.1] A diverging (concave) lens corrects it. It spreads the rays slightly so that the image forms further back, on the retina.
+[phy13-s3.7.2] Long sight (hyperopia, hypermetropia): near objects are blurred, because light from a near object would focus behind the retina. The eyeball is too short, or the lens too weak.
+[phy13-s3.7.3] A converging (convex) lens corrects it. It bends the rays inwards so that the image forms on the retina.
+[phy13-s3.7.4] Presbyopia: with age the lens becomes stiffer and the near point moves further away. Reading glasses (converging lenses) correct it.
+[phy13-s3.7.5] Contact lenses and glasses correct by the same refraction. The choice (comfort, cost, convenience, risk of infection with contact lenses) is a health and technology evaluation.
+[phy13-s3.7.6] A stronger lens has a shorter focal length. Calculations of lens power are not needed.
+[phy13-s3.7.7] Diagram: two small ray diagrams. Short sight with the image in front of the retina, corrected by a diverging lens so the image is on the retina; long sight with the image behind the retina, corrected by a converging lens.
+[phy13-s3.8.b] A camera forms a small real image on a light-sensitive surface. The lens formula tells you how to focus it.
+[phy13-s3.8.0] A camera has a converging lens (or lens system), an aperture (diaphragm) controlling how much light enters, a shutter controlling how long light enters, and a light-sensitive surface. This is a digital sensor, or in older cameras, film.
+[phy13-s3.8.1] The image is real, inverted and (for objects further than twice the focal length) diminished, and is formed on the sensor.
+[phy13-s3.8.2] Using 1/f = 1/u + 1/v: for a nearer object the image distance v is larger, so the lens is moved further from the sensor to focus. A phone camera adjusts its lens position.
+[phy13-s3.8.3] A larger aperture lets in more light, which is useful in dim conditions, but a smaller aperture gives a larger range of distances in focus (depth of field).
+[phy13-s3.8.4] A longer exposure lets in more light but blurs moving objects.
+[phy13-s3.8.5] Technology and health links: digital sensors, mobile phone cameras, and medical photography and imaging.
+[phy13-s3.8.6] Diagram: a labelled camera showing the lens, aperture, shutter and sensor, with a ray diagram of an inverted real image of a distant arrow on the sensor.
+[phy13-s3.9.b] A microscope makes small, close objects look bigger by using lenses in two stages. The simplest case is a single lens used as a magnifying glass.
+[phy13-s3.9.0] A magnifying glass (simple microscope) is a converging lens with the object inside the focal length. It gives an upright, magnified virtual image. Uses include reading, inspecting small objects, and jewellers.
+[phy13-s3.9.1] A compound microscope has two converging lenses. The objective has a very short focal length. The object is placed just outside its focal length, and it forms a real, inverted, magnified image.
+[phy13-s3.9.2] The eyepiece acts as a magnifying glass on that image and forms a final virtual, magnified image.
+[phy13-s3.9.3] Uses: biology, medicine (cells, blood samples, disease diagnosis), and materials science.
+[phy13-s3.9.4] Diagram: a labelled compound microscope showing the objective, the eyepiece, the intermediate real image and the final virtual image.
+[phy13-s3.10.b] A telescope makes distant objects appear larger and brighter. Like a microscope it uses two converging lenses, but arranged for far-away objects.
+[phy13-s3.10.0] The objective of a refracting telescope has a long focal length. It forms a real, inverted, diminished image of a distant object close to its focal point.
+[phy13-s3.10.1] The eyepiece, a magnifying glass, forms a magnified virtual image of that image.
+[phy13-s3.10.2] A larger diameter objective collects more light, so fainter objects can be seen.
+[phy13-s3.10.3] A microscope magnifies small, close objects, while a telescope makes distant objects appear larger and brighter. The final image is virtual in both.
+[phy13-s3.10.4] Diagram: a labelled refracting telescope showing the objective, the eyepiece and the intermediate image.
+[phy13-s3.11.b] Short sight and long sight can come from the shape of the cornea, which does most of the focusing. Laser surgery changes that shape, so it is refraction applied to medicine.
+[phy13-s3.11.0] Laser eye surgery (for example LASIK or PRK) uses a laser to remove a very thin layer of tissue and change the curvature of the cornea. Light is then focused on the retina, and glasses or contact lenses may no longer be needed.
+[phy13-s3.11.1] For short sight the centre of the cornea is flattened, which gives it less bending power. For long sight the cornea is made steeper, which gives it more bending power.
+[phy13-s3.11.2] Treatment uses an ultraviolet excimer laser. Its short-wavelength light, of wavelength 193 nm, removes tissue very precisely without heating the surrounding tissue.
+[phy13-s3.11.3] In LASIK a thin flap of the cornea is cut and lifted (by a blade or a laser), the laser reshapes the tissue underneath, and the flap is replaced. In PRK the surface layer is removed first and no flap is made.
+[phy13-s3.11.4] The change in focus is a refraction effect, because the cornea's curvature changes how much light is bent. It uses refraction and lenses, not new physics.
+[phy13-s3.11.5] The laser is simply a narrow beam of light of one wavelength.
+[phy13-s3.12.b] A fair judgement of laser surgery weighs its benefits against its risks for a particular person, using evidence from reliable sources.
+[phy13-s3.12.0] Benefits: less need for glasses or contact lenses, treatment that is usually quick, and good outcomes for most people.
+[phy13-s3.12.1] Risks and limits: it is permanent and cannot be undone. Some people have dry eyes, glare or halos at night, or under- or over-correction, and a few have serious complications.
+[phy13-s3.12.2] It is not suitable for everyone, because the prescription should be stable and the cornea thick enough. It is also costly, and usually private.
+[phy13-s3.12.3] Ethical and health considerations: informed consent, the long-term outcomes, cost and access, and the need for medical assessment first.
+[phy13-s3.12.4] These are qualitative points. Any figure for success or complication rates must come from a cited source.
+[phy13-s3.12.5] A justified conclusion weighs these for a particular person and states the limits of the evidence.
+[phy13-s3.13.b] A written investigation follows a fixed order, and the strongest answers compare technologies on the same points.
+[phy13-s3.13.0] Structure: (1) the question; (2) sources used, judged for reliability; (3) the physics involved, in your own words and with a labelled diagram; (4) evidence for and against, with numbers where a source gives them; (5) a conclusion that states the finding and its limits.
+[phy13-s3.13.1] Apply the cross-cutting themes: Technology (the devices and how they work), Health (medical use, risks and benefits) and Sustainability (materials, energy, lifetime, waste). Give one point on each where it applies, for example endoscopes reduce recovery time, and fibres have low signal loss.
+[phy13-s3.13.2] Optical fibre against copper or radio links: compare capacity, loss, cost and interference.
+[phy13-s3.13.3] Endoscopy against open surgery: compare risk, recovery, cost and detail.
+[phy13-s3.13.4] Laser surgery against glasses or contact lenses: compare convenience, cost, permanence and risk.
+[phy13-s3.13.5] A good conclusion states which option the evidence supports, why, and what the limits are. For example, fibre is better for high capacity over long distance, but copper is still used for the last short stretch where cost matters.
+
+CANDIDATES phy13-s1: 1. Refraction and total internal reflection
+[phy13-s1.0.b] Light does not always travel in a straight line. When it crosses the boundary between two transparent materials it can change direction, and this bending is called refraction.
+[phy13-s1.0.0] Refraction is the change in direction of a ray of light when it passes from one transparent medium (material) into another, for example from air into glass. It happens because the speed of the light changes at the boundary.
+[phy13-s1.0.1] Angles are measured from the normal, the line at 90° to the boundary at the point where the ray meets it. i is the angle of incidence (in the first medium) and r is the angle of refraction (in the second). Never measure from the surface itself.
+[phy13-s1.0.2] Light slows down when it enters a medium that bends it more (a more optically dense one, such as glass or water compared with air). It then bends towards the normal, so r < i.
+[phy13-s1.0.3] Going the other way, from glass or water into air, light speeds up and bends away from the normal, so r > i. The ray is reversible: it follows the same path in the opposite direction.
+[phy13-s1.0.4] A ray travelling along the normal (i = 0°) is not bent. It goes straight on, with only its speed changing.
+[phy13-s1.0.5] At a boundary some light is also reflected. The weak reflected ray obeys angle of reflection = angle of incidence, and most of the light is transmitted unless total internal reflection occurs.
+[phy13-s1.0.6] Diagram: a ray passing from air into glass. Draw the boundary, the normal, the incident ray with i, the refracted ray bent towards the normal with r, and a weak reflected ray.
+[phy13-s1.1.b] Light bends because it changes speed. The wave picture shows how a change of speed turns the ray, and what happens to the frequency and wavelength.
+[phy13-s1.1.0] The frequency of the light does not change at a boundary, because the source sets it. Only the speed and the wavelength change.
+[phy13-s1.1.1] Since v = fλ and f stays the same, a drop in speed means a shorter wavelength in the denser medium, and a rise in speed means a longer wavelength. The wavelength in air is therefore longer than in glass.
+[phy13-s1.1.2] Wavefronts (lines joining points of the wave that are in step) are closer together in the slower medium, because each wavelength is shorter there.
+[phy13-s1.1.3] When a wavefront meets a boundary at an angle, the part that enters the slower medium first slows first. This turns the wavefront, and so the ray turns with it.
+[phy13-s1.1.4] Diagram: a plane wavefront reaching a boundary at an angle, with wavefronts drawn closer together in the second medium. Show the incident ray and the refracted ray, the normal, and the angles i and r.
+[phy13-s1.2.b] Refraction is not only a lab idea. It explains several things you see every day.
+[phy13-s1.2.0] A straw or pencil looks bent where it enters water, because the light from the part under water bends as it leaves the water.
+[phy13-s1.2.1] A pool looks shallower than it is, because rays from the bottom bend away from the normal as they leave the water.
+[phy13-s1.2.2] Objects seen through a glass block are shifted sideways, because the ray is bent when it enters the block and bent back when it leaves.
+[phy13-s1.3.b] The bending of light follows an exact rule. This rule lets you calculate the angle of refraction, or measure how strongly a material bends light.
+[phy13-s1.3.0] The law of refraction (Snell's law) has two parts. The incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane.
+[phy13-s1.3.1] Also, sin i is proportional to sin r (sin i ∝ sin r), so sin i / sin r is a constant for a given pair of media and a given colour of light.
+[phy13-s1.3.2] The refractive index n of a medium, for light going from air into the medium, is n = sin i / sin r. It is a ratio of two sines, so it has no unit.
+[phy13-s1.3.3] A larger n means the light is bent more towards the normal. For all everyday transparent materials in the course, n is greater than 1, because air is taken as 1.
+[phy13-s1.3.4] Typical values of n for light of a typical visible colour: air 1.00, water 1.33, acrylic (Perspex) 1.49, glass about 1.5, diamond 2.42.
+[phy13-s1.3.5] The value of n depends slightly on the colour of the light, so a quoted value is for a stated colour or is a typical value. The effect on white light is dispersion (colours bent by different amounts).
+[phy13-s1.4.b] There are two calculations. Either you find r from n and i, or you find n from i and r. Set the calculator to degree mode and use the sin⁻¹ key to turn a sine back into an angle.
+[phy13-s1.4.0] Finding r: rearrange to sin r = sin i / n. Worked (sample data): air to glass, n = 1.52, i = 50°.
+[phy13-s1.4.1] sin r = sin 50° ÷ 1.52 = 0.766 ÷ 1.52 = 0.504, so r = 30.3°. The ray bends towards the normal, as expected for n > 1.
+[phy13-s1.4.2] Finding n: worked (sample data) for i = 40° and r = 25°. n = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 = 1.52.
+[phy13-s1.4.3] Glass to air: use sin r = n sin i, because the ratio is inverted. Worked (sample data): n = 1.5, i = 30°, so sin r = 1.5 sin 30° = 0.75 and r = 48.6°. The ray bends away from the normal.
+[phy13-s1.4.4] Give the angle to the nearest 0.1° or 1°, and say which side of the normal the ray bends.
+[phy13-s1.5.b] A rectangular glass block has two parallel faces. The second face undoes the bending of the first, which gives a neat result you can use in the experiment.
+[phy13-s1.5.0] A ray that enters and leaves a glass block emerges parallel to its original direction but shifted sideways.
+[phy13-s1.5.1] This is because the angle inside the block at the second face equals r, so the bending at the first face is undone at the second.
+[phy13-s1.5.2] Diagram: a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (parallel to the incident ray), both normals, and the angles i, r, r, i.
+[phy13-s1.6.b] The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.
+[phy13-s1.6.0] n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.
+[phy13-s1.6.1] With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.
+[phy13-s1.6.2] So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.
+[phy13-s1.6.3] The same factor links wavelengths. With the frequency unchanged, n = λ₁/λ₂, so λ in the medium = λ in air ÷ n. Worked (sample data): 600 nm light in air entering glass of n = 1.5 has λ = 600 ÷ 1.5 = 400 nm.
+[phy13-s1.6.4] Speeds from c₂ = c/n, using c = 3.0 × 10⁸ m s⁻¹: water 3.0 × 10⁸ ÷ 1.33 = 2.26 × 10⁸ m s⁻¹; glass (n = 1.5) 2.0 × 10⁸ m s⁻¹; diamond 3.0 × 10⁸ ÷ 2.42 = 1.24 × 10⁸ m s⁻¹.
+[phy13-s1.6.5] Calculations: the speed in a material from n; n from a measured speed, or from the time taken to cross a known distance; and the difference in speed of two colours when n is different for the two colours.
+[phy13-s1.7.b] Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+[phy13-s1.7.0] Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+[phy13-s1.7.1] The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+[phy13-s1.7.2] Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+[phy13-s1.7.3] There are two conditions for TIR. (a) The light travels from a denser to a less dense medium, for example glass to air. (b) The angle of incidence is greater than C.
+[phy13-s1.7.4] At exactly C the refracted ray skims along the surface. For angles of incidence less than C, most light passes out and a weak reflected ray is also present.
+[phy13-s1.7.5] TIR cannot happen for light going from air into glass, because r is always smaller than i that way, so there is no critical angle.
+[phy13-s1.7.6] A larger n gives a smaller C, so the material and the colour of the light both affect the critical angle, because n depends on both.
+[phy13-s1.7.7] Diagram: three rays from a point in glass meeting a glass-air boundary. (a) i < C: refracted ray bending away from the normal plus a weak reflected ray. (b) i = C: refracted ray along the surface. (c) i > C: total internal reflection. Label the normal and the angles.
+[phy13-s1.8.b] TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.
+[phy13-s1.8.0] Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.
+[phy13-s1.8.1] Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.
+[phy13-s1.8.2] A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.
+[phy13-s1.8.3] An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.
+[phy13-s1.8.4] A lamp under water sends rays in all directions. Rays reaching the surface at less than C leave, and rays at more than C are totally internally reflected back down. So from above, the light comes out of a circular disc.
+[phy13-s1.8.5] A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool.
+[phy13-s1.9.b] The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+[phy13-s1.9.0] n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+[phy13-s1.9.1] Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+[phy13-s1.9.2] Step 2: for light going from glass to air the law gives sin r / sin i = n.
+[phy13-s1.9.3] Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.
+[phy13-s1.9.4] Critical angles: water (n = 1.33) 48.8°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 24.4°.
+[phy13-s1.9.5] n from C: worked (sample data) for C = 40°. n = 1/sin 40° = 1/0.643 = 1.56, and the speed in the material is 3.0 × 10⁸ ÷ 1.56 = 1.9 × 10⁸ m s⁻¹.
+[phy13-s1.9.6] Does TIR occur? Compare the angle of incidence with C. Worked (sample data): glass with n = 1.5, C = 41.8°. At i = 45° inside the glass, 45° > C, so TIR occurs. At i = 30° it does not: r = 48.6°.
+[phy13-s1.9.7] Experiment: from the averaged critical angle C found with the semicircular block, calculate n = 1/sin C.
+[phy13-s1.10.b] The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.
+[phy13-s1.10.0] Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.
+[phy13-s1.10.1] Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.
+[phy13-s1.10.2] Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.
+[phy13-s1.10.3] Area = πr² = π × 2.28² = 16.3 m².
+[phy13-s1.10.4] The diver's circular window in the same pool is the same disc, reversed.
+[phy13-s1.11.b] The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.
+[phy13-s1.11.0] Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.
+[phy13-s1.11.1] Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).
+[phy13-s1.11.2] Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.
+[phy13-s1.11.3] 1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.
+[phy13-s1.11.4] 3. Send a narrow ray into the block at a measured angle i, marking two points on the incident ray and two on the emergent ray. 4. Remove the block and join the emergent marks to the opposite face.
+[phy13-s1.11.5] 5. Join the point of incidence to the point where the ray left the block (the ray inside the glass). 6. Measure r from the normal at the point of incidence with a protractor.
+[phy13-s1.11.6] 7. Repeat for at least six values of i and tabulate. Table headings: i (°); r (°); sin i; sin r; n = sin i / sin r. Safety: a ray box lamp gets hot, and never look into a laser beam or shine it at anyone's eyes.
+[phy13-s1.11.7] Diagram: plan view of the block on paper, with the ray box and narrow beam, the incident ray at angle i to the normal, the ray in the block, the emergent ray, the normal at the point of incidence, marks along each ray, and the protractor measuring r.
+[phy13-s1.12.b] Plotting the right graph turns the results into a straight line, and the gradient gives n. The graph also shows whether the model holds.
+[phy13-s1.12.0] Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, which verifies sin i ∝ sin r. The gradient is n.
+[phy13-s1.12.1] A graph of i against r is a curve, so it is not used. (Putting sin r on the y-axis is also accepted; then n = 1/gradient.)
+[phy13-s1.12.2] Worked (sample data): i = 15°, 30°, 45°, 60°, 70°, 80° and r = 10°, 19°, 28°, 35°, 39°, 41°. sin i = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985; sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.
+[phy13-s1.12.3] Gradient from the end points of the line: (0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.
+[phy13-s1.12.4] Single values of n: 1.49, 1.54, 1.51, 1.51, 1.49, 1.50, with average 1.51. The graph is a straight line through the origin, so sin i ∝ sin r, and n = 1.5 for this glass.
+[phy13-s1.12.5] Sources of error: the protractor can only be read to about ±1° (or ±0.5°), and the percentage error in r is larger for small angles, so i is not chosen too small. Thick ray lines or pin marks, and an imprecise block outline, also add error.
+[phy13-s1.12.6] Further errors: the normal not exactly 90° to the boundary, pins not lined up by eye, and a beam that is not narrow. Precautions: sight along the pins from far away, use a sharp pencil, keep the block still, and repeat and average.
+[phy13-s1.13.b] A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.
+[phy13-s1.13.0] Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.
+[phy13-s1.13.1] 1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.
+[phy13-s1.13.2] 2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.
+[phy13-s1.13.3] 3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).
+[phy13-s1.13.4] 4. Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is C.
+[phy13-s1.13.5] 5. Increase i further. The refracted ray disappears and a bright reflected ray remains, which is total internal reflection. 6. Repeat to average C.
+[phy13-s1.13.6] Observed: below C most light emerges, with a weak reflected ray. At C the emerging ray runs along the flat face. Above C there is no emerging ray and the reflected ray is bright.
+[phy13-s1.13.7] Diagram: the semicircular block with its flat side facing the ray box. Show the ray entering along a radius, striking the flat face at the centre, the normal there, the refracted ray along the flat face at C, and the reflected ray.
+[phy13-s1.14.b] Secondary data are results collected by someone else and given to you. You analyse them the same way as your own, then judge how well they support the model.
+[phy13-s1.14.0] Secondary data are tables of i and r (or of sin i and sin r, or of the speed of light in different materials) given in a question. Calculate sin i and sin r, plot, find the gradient, say what the straight line through the origin shows, and state n.
+[phy13-s1.14.1] Judge the data: points close to a straight line through the origin support the model. Calculate n for each pair and see whether the values agree within the uncertainty. A spread of a few percent from reading the protractor is expected.
+[phy13-s1.14.2] An obviously deviating point at small i has the largest percentage error. Compare the value with the accepted n for the material (glass about 1.5), and give the percentage difference.
+[phy13-s1.15.b] A different measurement also gives n. An object under water seems nearer the surface than it is, and the ratio of the two depths is the refractive index.
+[phy13-s1.15.0] Apparent depth is a second model, not printed in the specification. For an object under a transparent medium viewed from directly above, n = real depth ÷ apparent depth. It applies only to rays nearly perpendicular to the surface.
+[phy13-s1.15.1] Method: put a pin or coin at the bottom of a beaker of water. Move a second pin, in a clamp, above the water until it lines up with the image of the first with no parallax (no relative movement when the eye moves).
+[phy13-s1.15.2] The height of this pin above the surface is the apparent depth, and the real depth is measured from the surface to the object.
+[phy13-s1.15.3] A graph of real depth (y) against apparent depth (x) is a straight line through the origin with gradient n. Worked (sample data): a coin at the bottom of a beaker of water, real depth 12.0 cm, appears at 12.0 ÷ 1.33 = 9.0 cm below the surface.
+[phy13-s1.15.4] Why an object under water appears nearer the surface: rays from the object bend away from the normal as they leave the water. The eye extends those rays backwards in straight lines, so the image appears at a shallower depth.
+[phy13-s1.15.5] Diagram: a ray from an object under water leaving the surface and bending away from the normal. Show the dotted backward extension to the apparent position nearer the surface, the normal, and the real depth and apparent depth.
+
+CANDIDATES phy13-s2: 2. Lenses
+[phy13-s2.0.b] A lens is a shaped piece of transparent material that bends light to bring it together or spread it out. A handful of terms describe every lens and are used in every ray diagram.
+[phy13-s2.0.0] A lens is a piece of transparent material (glass or plastic) with curved surfaces. It changes the direction of light by refraction at both surfaces.
+[phy13-s2.0.1] A converging (convex) lens is thicker at the centre than at the edges. It brings a beam of parallel rays together (converges) to a point.
+[phy13-s2.0.2] A diverging (concave) lens is thinner at the centre than at the edges. It spreads a parallel beam out (diverges), so the rays seem to come from a point on the near side of the lens.
+[phy13-s2.0.3] The principal axis is the line through the centre of the lens at right angles to it. The optical centre is the centre point of the lens, and a ray through it passes straight on.
+[phy13-s2.0.4] The principal focus (focal point, F) of a converging lens is the point on the axis where rays parallel to the axis meet after refraction. This is a real focus, because the rays actually meet there.
+[phy13-s2.0.5] The principal focus of a diverging lens is the point from which rays parallel to the axis seem to come after refraction. This is a virtual focus, because the rays only appear to come from it.
+[phy13-s2.0.6] The focal length f is the distance from the optical centre to the principal focus. A lens has a focal point on both sides at the same distance f, because light can come from either side.
+[phy13-s2.0.7] A thicker, more strongly curved converging lens has a shorter focal length and bends light more.
+[phy13-s2.1.b] The bending at the two curved surfaces adds up to a net inward or outward turn of the light. A simple picture with small prisms shows why.
+[phy13-s2.1.0] A convex lens can be thought of as lots of small prisms with their thick ends together. They bend the rays towards the axis.
+[phy13-s2.1.1] A concave lens can be thought of as prisms with their thin ends together, which bend rays away from the axis.
+[phy13-s2.1.2] Each ray bends towards the normal on entering the glass and away from it on leaving.
+[phy13-s2.1.3] Diagram: a convex lens with three parallel rays refracted to meet at F, and a concave lens with three parallel rays spreading out with dotted lines back to F. Label the lens, principal axis, optical centre, F and f.
+[phy13-s2.2.b] A ray diagram finds where the image of an object forms, how big it is, and whether it is upright or inverted, real or virtual. Only the tip of the image is needed, because the rest lies directly below it on the axis.
+[phy13-s2.2.0] Draw the object as an arrow standing on the principal axis. Two rays are enough to fix the image, but three are drawn as a check.
+[phy13-s2.2.1] Ray 1: a ray from the tip of the object parallel to the principal axis, which is refracted through the principal focus on the far side.
+[phy13-s2.2.2] Ray 2: a ray through the optical centre, which goes straight on.
+[phy13-s2.2.3] Ray 3: a ray through the principal focus on the near side, which emerges parallel to the principal axis.
+[phy13-s2.2.4] The image of the tip is where the rays (or their extensions) meet.
+[phy13-s2.2.5] Conventions: draw the lens as a vertical line with arrowheads showing the type (or a lens shape), and mark the focal points F on both sides (and 2F if useful). Put arrowheads on every ray, show extended rays as dotted lines, and use a ruler.
+[phy13-s2.2.6] Rays are drawn as if all the bending happens in one plane through the centre of the lens, a thin-lens simplification.
+[phy13-s2.2.7] Diagram: converging lens, object beyond 2F (for example at u = 2.5f). Draw three rays and the real, inverted, diminished image between F and 2F on the far side.
+[phy13-s2.3.b] When the object is inside the focal point of a converging lens, the rays no longer meet. A diverging lens always does this. In both cases you find the image by extending rays backwards.
+[phy13-s2.3.0] Converging lens, virtual image: the object is inside F. The rays diverge after the lens, and their dotted backward extensions meet to give an upright, magnified virtual image behind the object on the same side.
+[phy13-s2.3.1] Diverging lens ray 1: a ray parallel to the axis is refracted so that it appears to come from the principal focus on the near (object) side.
+[phy13-s2.3.2] Diverging lens ray 2: a ray through the optical centre goes straight on.
+[phy13-s2.3.3] Diverging lens ray 3: a ray directed towards the focus on the far side emerges parallel to the axis.
+[phy13-s2.3.4] The image is where the rays seem to meet, so the backward extensions are dotted. For a diverging lens, the object can be anywhere and the image is virtual, upright and diminished, between the lens and the near focal point.
+[phy13-s2.3.5] Diagram: converging lens with the object inside F, three rays diverging after the lens, and dotted backward extensions meeting at the upright, magnified virtual image. Add a second diagram for a diverging lens with the dotted virtual image.
+[phy13-s2.4.b] A scale diagram turns a ray diagram into a measurement. You can read the image distance straight off the drawing and check it with the formula.
+[phy13-s2.4.0] Choose a scale, for example 1 cm on the paper for 5 cm. Draw the lens and axis, mark F at the scaled focal length, and place the object at the scaled distance u.
+[phy13-s2.4.1] Draw two rays from the tip of the object. Read the image distance v from the diagram and multiply by the scale.
+[phy13-s2.4.2] Worked (sample data): converging lens f = 10 cm, object 3.0 cm tall at u = 25 cm, scale 1 : 5. The image distance on the diagram is about 3.3 cm × 5 = 16.7 cm.
+[phy13-s2.4.3] Check with the formula: v = 1/(1/10 − 1/25) = 16.7 cm. The image height is 3.0 × 16.7/25 = 2.0 cm, inverted and diminished.
+[phy13-s2.5.b] Every image is either real or virtual. The difference decides whether you can catch the image on a screen.
+[phy13-s2.5.0] A real image is formed where rays actually meet. It can be shown on a screen, and it is inverted for a single lens.
+[phy13-s2.5.1] A virtual image is formed where rays only appear to meet, because they seem to come from it when traced back. It cannot be shown on a screen but can be seen by looking through the lens, and for a lens it is upright.
+[phy13-s2.5.2] For a lens, a magnified virtual image is formed only when the object is inside f. This is the magnifying glass.
+[phy13-s2.5.3] Do not mix up the image distance (a length along the axis) with the image size (height).
+[phy13-s2.5.4] As an object moves in from far away towards a converging lens, the image on the far side moves away from the lens and gets bigger.
+[phy13-s2.6.b] The position of the object decides the kind of image a converging lens makes. A diverging lens is simpler, because it gives one kind of image for every position.
+[phy13-s2.6.0] Converging lens, u greater than 2f: the image is real, inverted and diminished, between f and 2f on the far side. This is the camera case.
+[phy13-s2.6.1] u = 2f: real, inverted, the same size, at 2f.
+[phy13-s2.6.2] u between f and 2f: real, inverted, magnified, beyond 2f. This is the projector case.
+[phy13-s2.6.3] u = f: the rays leave parallel and no image forms, because the image is at infinity.
+[phy13-s2.6.4] u less than f: virtual, upright, magnified, on the same side as the object and further from the lens than the object. This is the magnifying glass.
+[phy13-s2.6.5] Diverging lens: for any object position, the image is virtual, upright, diminished and on the same side as the object, between the lens and the principal focus. A diverging lens cannot form a real image of a real object.
+[phy13-s2.7.b] Magnification says how much bigger or smaller the image is than the object. The specification does not name it, but it describes the image size and past questions have asked for it.
+[phy13-s2.7.0] The magnification m is the ratio of the image height to the object height. For a single thin lens, m = v/u in size, using the distances without signs.
+[phy13-s2.7.1] A value of m greater than 1 means a magnified image, and less than 1 means a diminished image.
+[phy13-s2.7.2] Whether the image is upright or inverted is stated separately, from the diagram.
+[phy13-s2.8.b] One formula links the focal length, the object distance and the image distance for any thin lens. To use it you need a rule for signs, so that real and virtual images come out differently.
+[phy13-s2.8.0] The lens formula is 1/f = 1/u + 1/v, where f is the focal length, u the object distance and v the image distance, all measured from the lens. The same formula serves converging and diverging lenses.
+[phy13-s2.8.1] These notes use the real is positive convention. Distances to real objects and real images are positive, and distances to virtual images are negative. The booklet prints 1/f = 1/u + 1/v and m = v/u with no sign convention, and this convention fits that form.
+[phy13-s2.8.2] The focal length f is positive for a converging lens (real focus) and negative for a diverging lens (virtual focus). So for a real object, u is always positive.
+[phy13-s2.8.3] For a converging lens with a real image, u, v and f are all positive.
+[phy13-s2.8.4] For a virtual image from a converging lens (u less than f), v comes out negative. The negative sign tells you the image is virtual and on the same side as the object, and |v| is its distance from the lens.
+[phy13-s2.8.5] For a diverging lens f is negative, so v is always negative and the image is virtual.
+[phy13-s2.8.6] Use this convention throughout. A different convention such as Cartesian would change the formula to 1/v − 1/u = 1/f, which is not the formula in the specification.
+[phy13-s2.9.b] The formula gives 1/v, not v, so the last step is easy to forget. Follow the same routine each time.
+[phy13-s2.9.0] Routine: write 1/f = 1/u + 1/v; rearrange for the unknown (1/v = 1/f − 1/u); substitute values in the same unit (cm or m) with signs; work out the reciprocal; invert to get the distance; state what the sign shows (real or virtual, which side).
+[phy13-s2.9.1] Worked (sample data): converging lens f = 15 cm, u = 25 cm. 1/v = 1/15 − 1/25 = 0.0667 − 0.0400 = 0.0267, so v = 37.5 cm. The image is real, and m = 37.5/25 = 1.5 (magnified, inverted).
+[phy13-s2.9.2] Worked (sample data): converging lens f = 15 cm, u = 10 cm (inside f). 1/v = 1/15 − 1/10 = −0.0333, so v = −30 cm. The image is virtual, 30 cm from the lens on the object side, and m = 30/10 = 3 (magnified, upright).
+[phy13-s2.9.3] Worked (sample data): diverging lens f = −20 cm, u = 30 cm. 1/v = −1/20 − 1/30 = −0.0833, so v = −12 cm. The image is virtual, 12 cm from the lens on the object side, diminished (m = 12/30 = 0.4) and upright.
+[phy13-s2.9.4] Checks: v must be positive for u greater than f in a converging lens. |v| is never larger than u for a diverging lens, because the image is closer to the lens than the object.
+[phy13-s2.9.5] Where a marking scheme gives u and v as positive in an experiment, that is the same convention for a real image.
+[phy13-s2.10.b] The aim is to test whether a thin converging lens gives the same f for different pairs of u and v. The image must be real so that it can be caught on a screen.
+[phy13-s2.10.0] Independent variable: the object distance u, changed in steps and always greater than f. Dependent variable: the image distance v, found when the image on the screen is sharp.
+[phy13-s2.10.1] Controlled: the lens (one lens), the object (a lit cross-wire or arrow), the darkness of the room, the height of the object, and the centres of the lens and screen.
+[phy13-s2.10.2] Apparatus: a converging lens (f about 10 to 20 cm), a lens holder, an illuminated object (a lamp-box with a cross-wire, or an arrow cut into a card), a white screen, an optical bench or metre stick, and a lens clamp.
+[phy13-s2.10.3] Find f roughly first. Focus a distant object (a window or far wall) on a sheet of paper and measure the distance from lens to paper. This lets you choose u greater than f, and it checks the value found later.
+[phy13-s2.10.4] If u is less than f a virtual image forms, which cannot be shown on a screen.
+[phy13-s2.10.5] 1. Set up the apparatus in line on the bench. 2. Place the object at a measured distance u from the lens (for example u = 20, 25, 30, 40, 50, 60 cm for f = 15 cm).
+[phy13-s2.10.6] 3. Move the screen until a sharp image forms. 4. Measure v from the lens to the screen with a metre stick. 5. Repeat for each u, moving the lens or object to change u, and record the values in a table.
+[phy13-s2.10.7] Diagram: the lamp-box or object on the left, the lens holder in the middle, the screen on the right, all on the bench in line along the principal axis at the same height. Mark u from object to lens and v from lens to screen.
+[phy13-s2.11.b] There are two ways to analyse the results: calculate f for each pair, or plot a graph. Both test the model, and the graph is the stronger check.
+[phy13-s2.11.0] Table headings: u (cm); v (cm); 1/u (cm⁻¹); 1/v (cm⁻¹); f = uv/(u+v) (cm).
+[phy13-s2.11.1] Analysis A: for each pair calculate f = uv/(u + v), from 1/f = 1/u + 1/v. If the values agree within the uncertainty the model is verified. Find the average f and compare it with the approximate f.
+[phy13-s2.11.2] Analysis B: plot 1/v (y-axis) against 1/u (x-axis). A straight line of gradient −1 verifies the model. It cuts both axes at 1/f, so f = 1/intercept.
+[phy13-s2.11.3] Worked (sample data): u = 20.0, 25.0, 30.0, 40.0, 50.0, 60.0 cm; v = 59.5, 37.8, 30.2, 23.8, 21.6, 19.9 cm. f = 14.97, 15.05, 15.05, 14.92, 15.08, 14.94 cm, with average f = 15.0 cm, which agrees with the approximate value of 15 cm.
+[phy13-s2.11.4] Graph values: 1/u = 0.0500, 0.0400, 0.0333, 0.0250, 0.0200, 0.0167 cm⁻¹; 1/v = 0.0168, 0.0265, 0.0331, 0.0420, 0.0463, 0.0503 cm⁻¹. Gradient from the end points = (0.0503 − 0.0168) ÷ (0.0167 − 0.0500) = −1.01, which is about −1.
+[phy13-s2.11.5] The line crosses the axes at about 0.0667 cm⁻¹, so f = 1/0.0667 = 15.0 cm.
+[phy13-s2.12.b] The readings are only as good as your judgement of a sharp image and your measurements along the bench. Knowing the main errors tells you which precautions to take.
+[phy13-s2.12.0] Sources of error: judging when the image is sharp, because it stays acceptably sharp over a few millimetres of screen movement. The holder may not be at the lens centre, the lens and object may not be at the same height, and reading the metre stick adds parallax error.
+[phy13-s2.12.1] Precautions: move the screen back and forth through the sharpest position and take the middle of the range.
+[phy13-s2.12.2] Repeat and average, darken the room, use a bright object, and use at least six values of u, both between f and 2f and greater than 2f.
+[phy13-s2.12.3] Safety: the lamp gets hot, so don't look directly at the bulb or leave a lens in sunlight.
+[phy13-s2.13.b] A diverging lens only makes virtual images of real objects, so they cannot be caught on a screen. The verification therefore uses data collected by someone else and given in a table.
+[phy13-s2.13.0] Secondary data are collected by someone else and supplied, such as a table, a graph or a published value. Primary data are the measurements you make with the apparatus.
+[phy13-s2.13.1] Secondary data cannot be improved by repeating the experiment, and the uncertainty of the readings is not known.
+[phy13-s2.13.2] The image distance is given as a negative number because the image is virtual, using the convention in these notes.
+[phy13-s2.13.3] Method: for each pair calculate 1/u + 1/v (the value is negative), then f = 1/(1/u + 1/v). The model is verified if the values of f agree (negative, with the same value) within the uncertainty.
+[phy13-s2.13.4] Or plot 1/v (y) against 1/u (x): a straight line of gradient −1 with intercept 1/f (negative).
+[phy13-s2.13.5] Worked (sample data): u = 10.0, 20.0, 30.0, 40.0, 50.0 cm; v = −6.6, −10.1, −12.1, −13.2, −14.4 cm. f = uv/(u + v) = −19.4, −20.4, −20.3, −19.7, −20.2 cm, average −20.0 cm. The values agree, so the model fits f = −20 cm.
+[phy13-s2.13.6] Graph values: 1/u = 0.100, 0.0500, 0.0333, 0.0250, 0.0200 cm⁻¹; 1/v = −0.152, −0.0990, −0.0826, −0.0758, −0.0694 cm⁻¹. Gradient = (−0.0694 − (−0.152)) ÷ (0.0200 − 0.100) = 0.0826 ÷ (−0.0800) = −1.03, about −1. The intercept on the 1/v axis is −0.050 cm⁻¹, so f = −20 cm.
+[phy13-s2.14.b] Once the numbers are analysed, you still have to say how far they support the model. Secondary data can be judged but not improved.
+[phy13-s2.14.0] Evaluating the data: agreement within a few percent supports the model. The smallest |v| values have the largest percentage uncertainty, and a systematic shift in all f values suggests a systematic error such as measuring from the wrong reference.
+[phy13-s2.14.1] Secondary data for a converging lens are analysed the same way as primary data: state what is calculated, what agrees and what the graph shows.
+[phy13-s2.14.2] How v could be found in practice: by locating the virtual image with a pin and the no-parallax method. The question will give the data.
+
+CANDIDATES phy1-s1: 1. How science works and science in society
+[phy1-s1.0.b] Science is a way of building knowledge about the physical world from evidence. Knowing what kind of knowledge it produces, and what it cannot do, helps you judge any claim that says 'science shows'.
+[phy1-s1.0.0] Scientific knowledge is built from evidence: observations and measurements that anyone can check. Theories and models then explain that evidence, and they can be tested against new evidence.
+[phy1-s1.0.1] An observation is what is measured or seen, such as 'the trolley took 2.3 s'. An explanation (a theory or model) says why. A theory is a well-tested explanation, not a guess.
+[phy1-s1.0.2] A law is a pattern stated, usually as an equation, for example F = ma. A theory or model explains why the pattern holds, so the two do different jobs.
+[phy1-s1.0.3] Scientific knowledge is reliable but not fixed. It is open to revision when new evidence appears. 'Tentative' does not mean 'weak': well-tested ideas such as the laws of motion have survived many tests.
+[phy1-s1.0.4] A scientific statement must be testable: some possible observation could show it is wrong. A claim that nothing could ever contradict is not a scientific claim.
+[phy1-s1.0.5] Science has limits. It can describe and predict the physical world, but it cannot by itself decide what society should do, because that is a value judgement. Measurements and models also have limits.
+[phy1-s1.1.b] Because scientific knowledge can be revised, ideas change as evidence builds up. The path is rarely a straight line, and rarely the work of one person.
+[phy1-s1.1.0] The process of science is often complex and iterative (it repeats and loops back), following many different paths. There is no single fixed 'scientific method' made of set steps.
+[phy1-s1.1.1] Ideas are modified or abandoned when new experimental evidence does not fit them. New evidence can come from better instruments as well as from new theories.
+[phy1-s1.1.2] Newtonian mechanics is valid in many circumstances, but it breaks down for objects moving close to the speed of light (3.0 × 10⁸ m s⁻¹ in a vacuum) and for objects at the subatomic scale. There, quantum mechanics is the better model.
+[phy1-s1.1.3] This does not make Newtonian mechanics wrong. It is a model valid in a range, and it remains the right tool for everyday speeds and sizes.
+[phy1-s1.1.4] Discoveries build on one another. Oersted observed in 1820 that an electric current deflects a compass needle, and Faraday discovered electromagnetic induction in 1831. Together they linked electricity and magnetism.
+[phy1-s1.1.5] Several scientists often contribute to one idea, and credit is shared over many years. A single 'eureka' moment is rare, so don't claim a particular scientist worked alone.
+[phy1-s1.2.b] The model of the atom is the clearest example of an idea changing as evidence arrived. Each step kept what the evidence supported and replaced what it did not. The detailed physics is in the notes on atomic models.
+[phy1-s1.2.0] Thomson: the atom contains electrons, which were discovered in 1897. His 'plum pudding' picture put the electrons inside a positive sphere.
+[phy1-s1.2.1] Rutherford (nuclear model, 1911): the atom has a small, dense, positively charged nucleus with electrons around it. His evidence was that when alpha particles were fired at thin gold foil, most passed straight through but a few were deflected through large angles.
+[phy1-s1.2.2] Bohr (1913): electrons are in fixed energy levels. This explained the line spectrum of hydrogen (the set of separate bright lines in the light it gives out).
+[phy1-s1.2.3] de Broglie (1924): matter has wave properties. Schrödinger (1926) and Heisenberg (1927) then developed the quantum-mechanical model, in which an electron's position is described by probability and cannot be known exactly.
+[phy1-s1.2.4] The standard model of particle physics is described by the specification as 'forever being updated', so it is a current model that is still being tested and extended. It is described in more detail in the notes on the standard model.
+[phy1-s1.2.5] The Higgs boson was predicted in 1964 and observed at CERN in 2012. This shows a model predicting something that was later confirmed by evidence.
+[phy1-s1.3.b] Science works because its results can be checked by anyone, anywhere. Five habits make that possible, and together they let scientists in different countries build on each other's work.
+[phy1-s1.3.0] Openness: scientists publish their methods and data so that others can examine, repeat and challenge them.
+[phy1-s1.3.1] Clear communication: agreed terms, units and formats mean that results have the same meaning everywhere.
+[phy1-s1.3.2] International conventions, such as the SI system of units (the name Système International dates from 1960), let scientists in any country compare measurements directly.
+[phy1-s1.3.3] Peer review: before a result is published in a scientific journal, independent experts in the field check the methods, evidence and conclusions. This catches mistakes and weak reasoning, but it is not a guarantee that a paper is correct.
+[phy1-s1.3.4] Reproducibility: other scientists, with different equipment and in different places, can obtain the same result by following the published method. A result that cannot be reproduced is not accepted as established.
+[phy1-s1.3.5] International collaboration: some projects are too large or expensive for one country, so many countries share equipment, data and cost. CERN, the international research organisation in Europe that runs the Large Hadron Collider (a particle accelerator), is an example.
+[phy1-s1.4.b] Research means finding out what the evidence says about a question, not collecting facts that agree with you. A clear sequence keeps it fair and lets a reader check your work.
+[phy1-s1.4.0] 1. Define the question you are trying to answer.
+[phy1-s1.4.1] 2. Find a range of sources, not just one.
+[phy1-s1.4.2] 3. Record each source as you go, so you can find it again.
+[phy1-s1.4.3] 4. Compare what the sources say and note where they disagree.
+[phy1-s1.4.4] 5. Write an evidence-based summary in your own words, with references.
+[phy1-s1.4.5] Reference every source so a reader can find it. Using someone else's words or data without credit is plagiarism, and it breaks scientific integrity.
+[phy1-s1.5.b] Not every source is equally trustworthy. Before relying on one, you need to know what kind it is and ask a few standard questions about it.
+[phy1-s1.5.0] A primary source reports the original work, for example a research paper or a data set from the measurement itself.
+[phy1-s1.5.1] A secondary source reports on other people's work, for example a textbook, an encyclopaedia or a news article. Secondary data means data collected by someone else.
+[phy1-s1.5.2] Ask who produced the source and what their expertise is, because expertise in the field makes the claims more trustworthy.
+[phy1-s1.5.3] Ask what evidence it gives (data, method, references) and whether it is up to date, since older evidence may have been replaced.
+[phy1-s1.5.4] Ask whether it has been peer reviewed or checked, who paid for it or gains from it, and whether other independent sources agree.
+[phy1-s1.5.5] A source may lack detail: a summary can leave out the method, sample size or uncertainty. Say whether a source lacks detail or shows bias, and how that limits what you can conclude.
+[phy1-s1.6.b] Once a source passes the first checks, you judge the evidence itself on three tests. The same tests apply to a table or graph of secondary data.
+[phy1-s1.6.0] Relevance: does the evidence answer your question and apply to your situation? Accurate evidence about the wrong thing is not useful.
+[phy1-s1.6.1] Accuracy: are the measurements and numbers correct, and are they given with their uncertainty?
+[phy1-s1.6.2] Bias: is the evidence presented fairly, or is it one-sided?
+[phy1-s1.6.3] For secondary data in a table or graph, ask where it came from and how it was measured.
+[phy1-s1.6.4] Ask about the sample, the units and the range, because these show whether the data fit your question.
+[phy1-s1.6.5] Ask whether the uncertainty is given and whether the data are consistent with other data. Data that agree with independent data are more trustworthy.
+[phy1-s1.7.b] Bias bends evidence towards a conclusion chosen in advance. It comes in several named forms, it shows up in how information is presented, and you can take steps to reduce your own.
+[phy1-s1.7.0] Funding or conflict-of-interest bias: the people who paid for the work, or who gain from the result, may shape what is reported.
+[phy1-s1.7.1] Selective use of evidence ('cherry-picking'): choosing only the results that support one view.
+[phy1-s1.7.2] Confirmation bias: favouring evidence that fits what you already believe.
+[phy1-s1.7.3] Sampling bias: using a sample that is not representative of the whole group.
+[phy1-s1.7.4] In presentation, look for loaded or emotive language, graphs with a truncated or stretched axis, percentages given without the numbers behind them, and a single story used as if it were typical.
+[phy1-s1.7.5] To reduce your own bias, use several independent sources, include sources that disagree, and record all the evidence, not only what supports your view.
+[phy1-s1.8.b] News stories and adverts often make claims about science. Taking the claim apart into claim and evidence shows whether the argument holds up.
+[phy1-s1.8.0] Separate the claim from the evidence. Then check whether the evidence really supports the claim, and check the original source if one is named.
+[phy1-s1.8.1] Look for correlation presented as cause, an unrepresentative sample, a missing comparison, and a number given without context.
+[phy1-s1.8.2] Correlation is not causation: two quantities rising together does not show that one causes the other. A controlled experiment or a mechanism is needed.
+[phy1-s1.8.3] Headlines and 'scientists say' can overstate the evidence. The original paper often states the limits.
+[phy1-s1.8.4] Pseudoscience (claims that look scientific but are not) tends to be untestable, relies on anecdotes or authority instead of evidence, and avoids peer review.
+[phy1-s1.8.5] Worked example (sample data): a site claims 'houses with solar panels use 40% less electricity, so panels cut use by 40%'.
+[phy1-s1.8.6] To test the solar claim, ask who ran the study and paid for it, and how many houses were studied and how they were chosen.
+[phy1-s1.8.7] Also ask whether the houses were otherwise similar, and whether the figure was measured or estimated.
+[phy1-s1.9.b] The specification asks you to research and present what a scientist contributed and what changed because of it. A good answer covers the work and the consequences, good and bad.
+[phy1-s1.9.0] A discovery is finding something that was already there. An invention is making something new. The specification asks about both, so say which applies.
+[phy1-s1.9.1] To research a scientist, find out what they found or invented, how the work was done, who else was involved, what changed in society as a result, and any harm as well as benefit.
+[phy1-s1.9.2] Faraday's discovery of electromagnetic induction is the basis of electrical generators and transformers.
+[phy1-s1.9.3] Marie Curie studied radioactivity and won the Nobel Prize in Physics (1903, shared) and in Chemistry (1911).
+[phy1-s1.9.4] Ernest Walton, an Irish physicist born in Dungarvan, carried out the first artificial splitting of the atom in 1932 with John Cockcroft. They shared the Nobel Prize in Physics in 1951.
+[phy1-s1.9.5] When you present findings to an audience, give a clear claim, evidence, balance and references. Balance means including a drawback or limit, not only the benefits.
+[phy1-s1.10.b] Science supplies options, but society decides which ones to use. Four kinds of consideration help you weigh a technology, and three themes run through the whole course.
+[phy1-s1.10.0] Economic: cost and who pays, for example the cost of generating electricity.
+[phy1-s1.10.1] Social: effects on people and communities, for example access to medical imaging.
+[phy1-s1.10.2] Sustainability: effects on the environment and on future generations, for example carbon emissions of power stations.
+[phy1-s1.10.3] Ethical: right and wrong in how a technology is used, for example who owns the data a technology collects, or whether it may be used for weapons.
+[phy1-s1.10.4] The cross-cutting themes each have physics examples. Technology: the generator, or the transistor as a switch. Health: X-rays and the safety of radioactive emissions. Sustainability: energy sources and heat losses from homes, and nuclear fission and fusion for electricity generation.
+[phy1-s1.10.5] To weigh a decision about a technology, give at least two benefits and two drawbacks, say who is affected, and say what evidence would change your mind.

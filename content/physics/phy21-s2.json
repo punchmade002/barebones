@@ -1,0 +1,329 @@
+{
+  "loId": "phy21-s2",
+  "chapterId": "phy21",
+  "subsection": "2. Fuses, circuit breakers and mains safety",
+  "syllabusRef": "3.3.1, 3.3 LA",
+  "notes": [
+    {
+      "h": "The mains supply and its three wires",
+      "b": "The safety devices in this subsection all sit in the wiring that brings mains electricity to an appliance. To see what each one does, you first need the supply and its three wires.",
+      "points": [
+        "The mains supply to a home in Ireland is alternating current (a.c., current that keeps reversing direction) at a nominal 230 V. A question may give a different value, such as 220 V, so use the value in the question.",
+        "The live wire (brown) carries the current from the supply to the appliance and is at the high voltage. The neutral wire (blue) carries the current back to the supply and is at a voltage close to that of Earth.",
+        "The earth wire (green and yellow stripes) is a safety wire that carries no current in normal use.",
+        "Household appliances are connected in parallel across the supply. Each appliance then has the full 230 V across it, and each can be switched on and off independently of the others.",
+        "The distribution board (the consumer unit, or fuse box) divides the supply into separate circuits. The electricity meter measures the energy used in kilowatt-hours.",
+        "Diagram: a three-pin plug as a labelled sketch. Label the live (brown), neutral (blue) and earth (green and yellow) wires, the fuse in the live line, and the cable grip."
+      ],
+      "tip": "Questions have asked you to name the wires on a plug diagram and say what the fuse does. Learn the colours: live is brown, neutral is blue and earth is green and yellow."
+    },
+    {
+      "h": "What can go wrong: overload, short circuit and earth fault",
+      "b": "Mains electricity can harm a building through too much current and can harm a person through a fault that makes a metal casing live. Each danger needs its own kind of protection.",
+      "points": [
+        "Overload: too many appliances, or an appliance drawing too much power, on one circuit makes the total current larger than the cables can carry safely. The cables overheat because of the heating effect (P = I²R), which can melt the insulation and cause a fire.",
+        "Short circuit: a fault gives the current a path of very low resistance between live and neutral, for example when damaged insulation lets the live wire touch the neutral wire. By I = V/R, a very small resistance gives a very large current, so the wires heat up very quickly.",
+        "Earth fault: damaged insulation lets the live wire touch the metal casing of an appliance, so the casing becomes live (at the mains voltage).",
+        "Someone who touches a live casing while standing on the ground gives the current a path through the body to Earth. This is an electric shock, and a current through the body can be dangerous.",
+        "Damp skin has a lower resistance than dry skin, so more current flows through it at the same voltage.",
+        "So two kinds of protection are needed: fuses and MCBs protect the wiring and appliance against too much current, and earthing and the RCD protect people against a current that leaks to Earth."
+      ],
+      "tip": "A fuse works because of the heating effect, not because of too high a voltage. A fuse or MCB does not protect a person from shock: it responds to a large current, and the RCD is what protects people."
+    },
+    {
+      "h": "How a fuse works",
+      "b": "A fuse is a deliberate weak point in a circuit. When the current gets too big, the fuse melts first and switches the appliance off before the wires can overheat.",
+      "points": [
+        "A fuse is a short, thin piece of wire (or a strip) of a metal with a low melting point, inside a small cartridge. It is connected in series with the appliance, so all the current to the appliance passes through it.",
+        "The fuse wire is thinner than the other wires, so its resistance is greater and it heats up more (P = I²R). Up to its rating, the heat it produces is lost to its surroundings as fast as it is made.",
+        "If the current is greater than its rating, the wire gets hot enough to melt (the fuse \"blows\"). This breaks the circuit and stops the current, so the appliance is switched off and the wires are saved from overheating and fire.",
+        "The current rating of a fuse is the largest current it can carry without melting: a 3 A fuse blows when the current is greater than 3 A. A larger overcurrent makes it melt more quickly.",
+        "A blown fuse must be replaced by a new fuse of the same rating, after the fault is found.",
+        "A fuse is not a switch and does not detect leakage to Earth: it responds only to a large current in the live wire. Alone it does not reliably protect a person from electric shock."
+      ],
+      "tip": "Say that the thin wire heats up and melts when the current is too high, which breaks the circuit. Do not say that the fuse blows when the voltage is too high."
+    },
+    {
+      "h": "Where the fuse goes",
+      "b": "A fuse only helps if it cuts the appliance off from the dangerous wire. That is why its position in the circuit matters as well as its rating.",
+      "points": [
+        "A fuse is fitted in series, in the live wire. When it blows, the appliance is disconnected from the live supply.",
+        "If the fuse were in the neutral wire, the appliance would still be connected to the live wire after the fuse blew, and its parts would remain at the high voltage. The fuse is never placed in the earth wire.",
+        "Fuses are used in the three-pin plug of an appliance, where the fuse protects the appliance and its flex (its cable). Ordinary fuses can also be used in the distribution board, where MCBs are now the usual device.",
+        "Diagram: a circuit with a fuse in series in the live line to a heater, a switch, and the neutral line returning. Mark the live, the neutral, the fuse symbol and the direction of the current."
+      ],
+      "tip": "A question has asked which wire holds the plug fuse and what colour it is: the live wire, which is brown."
+    },
+    {
+      "h": "Choosing a fuse rating",
+      "b": "A fuse must carry the appliance's normal current without blowing, yet blow if the current becomes too high. The rating is a current in amperes, so the first step is to work out the appliance's normal current.",
+      "points": [
+        "1. Find the normal current of the appliance, I = P/V, from its power rating and the mains voltage.",
+        "2. Choose the standard fuse with the smallest rating that is greater than this current. Plug fuses named in past papers are 3 A, 5 A and 13 A.",
+        "3. The fuse then does not blow in normal use, but it blows if the current becomes too high.",
+        "If the fuse rating is too low, it blows in normal use. If it is too high, a fault could let a current well above what the appliance's flex can carry flow before the fuse blows, so the flex could overheat and the fuse would not protect it.",
+        "Never replace a fuse by a wire, foil or a higher-rated fuse, because none of these would melt at the right current.",
+        "The maximum power through a 13 A plug is P = VI = 13 × 230 = 2990 W, which is about 3.0 kW. An appliance of higher power, such as a cooker, is connected to its own circuit and not through a 13 A plug."
+      ],
+      "tip": "A fuse rating is a current in amperes, not watts, so find I = P/V first. Choose the smallest standard rating above the normal current, not the largest. A 2500 W appliance on 230 V needs 10.9 A, so of 3 A, 5 A and 13 A choose 13 A."
+    },
+    {
+      "h": "Worked example: fuse ratings for four appliances",
+      "b": "Each calculation finds the normal current with I = P/V and then picks the smallest of 3 A, 5 A and 13 A that is above it. The powers are sample data and the supply is 230 V.",
+      "points": [
+        "A 40 W lamp: I = 40 / 230 = 0.17 A, so a 3 A fuse.",
+        "A 920 W toaster: I = 920 / 230 = 4.0 A, so a 5 A fuse. A 3 A fuse would blow in normal use.",
+        "An 1800 W heater: I = 1800 / 230 = 7.8 A, so a 13 A fuse. Both 3 A and 5 A are below 7.8 A.",
+        "A 2500 W electric fire: I = 2500 / 230 = 10.9 A, so a 13 A fuse.",
+        "For the 1800 W heater, a 3 A fuse blows as soon as it is switched on, and a 5 A fuse is also too low. The 13 A fuse is the smallest of the three above 7.8 A."
+      ]
+    },
+    {
+      "h": "Worked example: the 13 A plug limit",
+      "b": "The 13 A fuse sets a ceiling on the power an appliance can draw through an ordinary plug. This sample-data example shows an appliance that is just over it.",
+      "points": [
+        "Maximum power through a 13 A plug on 230 V: P = VI = 13 × 230 = 2990 W, which is about 3.0 kW.",
+        "Sample data: a 3.2 kW appliance at 230 V would need I = 3200 / 230 = 13.9 A.",
+        "13.9 A is above 13 A, so it could not be run safely through a 13 A plug fuse."
+      ]
+    },
+    {
+      "h": "Circuit breakers and the MCB",
+      "b": "A circuit breaker does the fuse's job of cutting off a circuit when the current is too high, but it can be switched back on instead of being thrown away. The miniature circuit breaker (MCB) is the version used in the distribution board.",
+      "points": [
+        "A circuit breaker is an automatic switch that opens (trips) and breaks the circuit when the current is greater than a set value. It does not melt, so after the fault is cleared it is reset by flicking a switch back on, and nothing has to be replaced.",
+        "A miniature circuit breaker (MCB) is a circuit breaker in the distribution board that protects one circuit of the house, for example the lighting circuit. Each MCB has a current rating chosen to suit the cables in its circuit.",
+        "In an electromagnetic circuit breaker the current passes through the coil of an electromagnet. Above the rating, the magnetic force pulls a small iron piece (the armature), which releases the latch holding the switch closed, so the contacts spring open and break the circuit.",
+        "An MCB also has a bimetallic strip (two metals bonded together that expand by different amounts). A moderate overcurrent for a longer time heats the strip, which bends and trips the switch, while the magnetic part acts quickly for a large current such as a short circuit.",
+        "Advantages of an MCB over a fuse: it can be reset instead of replaced, and it acts more quickly and more accurately at its rating (it is more sensitive to current). The disadvantage is that it costs more than a fuse.",
+        "Both the fuse and the MCB protect the wiring and appliance from too much current. They respond to the size of the current in the live wire and do not detect a small leakage current to Earth.",
+        "In this subsection \"circuit breaker\" means a device that trips and resets. The SEC has called a fuse a type of circuit breaker, and has accepted MCB, RCD and trip switch as circuit breakers in the distribution board, so read the question to see which device is meant."
+      ],
+      "tip": "A fuse is replaced and a circuit breaker is reset, so the two words are not the same. A question has asked for an advantage of an MCB over a fuse: it can be reset and it is more sensitive."
+    },
+    {
+      "h": "Earthing",
+      "b": "Earthing protects a person from an appliance whose metal casing has become live. It does this in two steps: it keeps the casing safe, and it makes the fuse or MCB operate.",
+      "points": [
+        "Earthing means connecting the metal casing of an appliance to Earth through the earth wire, which is joined to the earth pin at the plug and to the Earth at the house. It has a very low resistance, and in normal use no current flows in it.",
+        "If the live wire touches the metal casing, a large current flows through the casing and the low-resistance earth wire to Earth. It is greater than the rating of the fuse or MCB, so the fuse blows (or the MCB trips) and the supply is cut off.",
+        "Meanwhile the casing stays at a voltage close to that of Earth, so a person touching it receives little or no current. Without the earth wire, the casing would stay live and the person would provide the path to Earth.",
+        "The earth wire gives the fault current a path of lower resistance than the person's body, so most of the current goes through the earth wire and not through the person.",
+        "Appliances with a metal casing, such as a washing machine, a cooker, a kettle with a metal body or a metal-cased heater, need an earth wire.",
+        "A double-insulated appliance is marked with a square within a square. All its metal parts are covered by plastic that cannot become live, so it does not need an earth wire, and its plug often has only two wires (live and neutral).",
+        "Earthing works together with the fuse or MCB and does not replace them. The earth pin and wire must never be removed.",
+        "Diagram: an appliance with a metal casing and the live wire touching the casing in a fault. Draw the earth wire from the casing to Earth and the fuse in the live line. Label \"fault current\", \"casing stays safe\" and \"fuse blows\"."
+      ],
+      "tip": "The earth wire carries no current in normal use, but the neutral wire does, so do not say the earth wire completes the circuit. Earthing alone does not cut off the supply: explain both steps, the fault current to Earth and the fuse or MCB operating."
+    },
+    {
+      "h": "The RCD",
+      "b": "A fuse or MCB cannot detect the small leak of current that passes through a person who touches a live part. The residual current device (RCD) is built to detect exactly that.",
+      "points": [
+        "An RCD is a safety device in the distribution board (or built into a socket or a plug) that protects people from electric shock and reduces the risk of fire. It is also called an RCB or ELCB.",
+        "In a healthy circuit, the live current going to the appliance equals the neutral current returning. If some current leaks to Earth, for example through a person touching a live part, the live current is greater than the neutral current. The RCD continuously compares the two.",
+        "Both wires pass through a coil arrangement on the same iron core. Equal and opposite currents have magnetic effects that cancel, so nothing is detected. If the live current exceeds the neutral current, the difference (the residual current) operates the switch and cuts off the supply.",
+        "A domestic RCD is rated 30 mA (0.030 A): it trips if the difference between the live and neutral currents is greater than 30 mA.",
+        "A leakage of a few tens of milliamps through a person is dangerous, but it is far smaller than the rating of any fuse or MCB, so neither would operate. An RCD detects a leakage of this size.",
+        "A fuse or MCB responds to a large current in the live wire (an overload or short circuit). An RCD responds to a small difference between the live and neutral currents (a leak to Earth).",
+        "An RCD does not protect against an overload or a short circuit between live and neutral, because the two currents remain equal. So it works with a fuse or MCB, not in place of one."
+      ],
+      "tip": "An RCD is triggered by a small difference between the live and neutral currents, not by a large current. Don't describe the 30 mA rating as cutting off at 30 mA total current; it means the supply is cut off if the two currents differ by more than 30 mA."
+    },
+    {
+      "h": "The RCD test button and where an RCD matters",
+      "b": "An RCD that has silently stopped working gives no protection, so every RCD has a way to check it.",
+      "points": [
+        "Every RCD has a test button. Pressing it makes a small current flow that bypasses the coil on one side, so the two currents differ, and a working RCD trips. It is used to check that the RCD is working properly.",
+        "An RCD is specially important where electricity is used near water or outdoors, such as a garden tool or a bathroom."
+      ],
+      "tip": "Past questions have asked for the function of the test button: it checks that the RCD works."
+    },
+    {
+      "h": "Summary of safety devices",
+      "b": "Each device guards against a different fault, which is why a home uses several of them together.",
+      "points": [
+        "Fuse: melts, is found in the plug, protects the wiring and appliance from too much current, and is replaced after use.",
+        "MCB: trips, is found in the distribution board, protects a circuit's wiring from too much current, and is reset.",
+        "Earth wire: carries a fault current to Earth, keeps the casing safe and makes the fuse or MCB operate.",
+        "RCD: compares the live and neutral currents, trips at about 30 mA, protects people from shock, and is reset.",
+        "Everyday safety: do not overload sockets, replace damaged flexes and plugs, keep appliances away from water, and do not touch a switch with wet hands. Damaged flexes and wrongly wired plugs cause most accidents with appliances."
+      ],
+      "tip": "Questions have asked you to name safety devices. A fuse, circuit breaker, MCB or RCD is an answer, and it helps to say what each one does."
+    },
+    {
+      "h": "Worked example: short-circuit and earth-fault currents",
+      "b": "A fault can give the current a path of very low resistance. This sample-data example uses I = V/R to show why the fuse blows almost at once.",
+      "points": [
+        "Sample data: a fault gives a path of 0.50 Ω between live and neutral on 230 V.",
+        "I = V/R = 230 / 0.50 = 460 A, far above the 13 A rating, so the fuse blows almost at once. Without a fuse the cable would overheat quickly.",
+        "Sample data: live touches the casing and the fault path through the earth wire to Earth has a resistance of 0.50 Ω.",
+        "Fault current I = 230 / 0.50 = 460 A, much greater than 13 A, so the fuse blows and the supply is cut off."
+      ]
+    },
+    {
+      "h": "Worked example: will an RCD trip?",
+      "b": "The RCD compares the two currents, so the calculation is a subtraction. The trip level is 30 mA, so convert the difference to milliamps.",
+      "points": [
+        "Sample data: the live current is 8.00 A and the neutral current is 7.95 A.",
+        "The difference is 8.00 − 7.95 = 0.05 A = 50 mA. This is greater than 30 mA, so the RCD trips.",
+        "Sample data: now the currents are 8.00 A and 7.99 A. The difference is 0.01 A = 10 mA.",
+        "10 mA is less than 30 mA, so the RCD does not trip."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Live wire",
+      "definition": "The brown wire that carries current from the supply to the appliance and is at the high voltage."
+    },
+    {
+      "term": "Neutral wire",
+      "definition": "The blue wire that carries current back to the supply, at a voltage close to that of Earth."
+    },
+    {
+      "term": "Earth wire",
+      "definition": "The green and yellow safety wire that carries no current in normal use and gives a fault current a low-resistance path to Earth."
+    },
+    {
+      "term": "Distribution board",
+      "definition": "The consumer unit in a house that divides the supply into separate circuits."
+    },
+    {
+      "term": "Overload",
+      "definition": "Too many appliances, or an appliance drawing too much power, on one circuit, so the current is larger than the cables can carry safely."
+    },
+    {
+      "term": "Short circuit",
+      "definition": "A fault that gives the current a path of very low resistance between live and neutral, so the current is very large."
+    },
+    {
+      "term": "Earth fault",
+      "definition": "A fault in which the live wire touches the metal casing of an appliance, making the casing live."
+    },
+    {
+      "term": "Fuse",
+      "definition": "A thin wire of low melting point in series in the live wire that melts and breaks the circuit when the current is above its rating."
+    },
+    {
+      "term": "Fuse rating",
+      "definition": "The largest current a fuse can carry without melting, in amperes."
+    },
+    {
+      "term": "Circuit breaker",
+      "definition": "An automatic switch that trips and breaks the circuit when the current is above a set value, and can be reset."
+    },
+    {
+      "term": "MCB",
+      "definition": "A miniature circuit breaker: a resettable device in the distribution board that protects one circuit from too much current."
+    },
+    {
+      "term": "Earthing",
+      "definition": "Connecting the metal casing of an appliance to Earth through the low-resistance earth wire."
+    },
+    {
+      "term": "Double insulation",
+      "definition": "Covering all of an appliance's metal parts with plastic that cannot become live, shown by a square within a square, so no earth wire is needed."
+    },
+    {
+      "term": "RCD",
+      "definition": "A residual current device that cuts off the supply when the live and neutral currents differ by more than its rating."
+    },
+    {
+      "term": "Residual current",
+      "definition": "The difference between the current in the live wire and the current in the neutral wire, which is the current leaking to Earth."
+    },
+    {
+      "term": "Bimetallic strip",
+      "definition": "Two metals bonded together that expand by different amounts, so the strip bends when heated."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Fuse: how it works",
+      "definition": "The thin fuse wire has a greater resistance and heats more. If the current exceeds its rating the wire melts, breaking the circuit and switching the appliance off."
+    },
+    {
+      "term": "Why the fuse is in the live wire",
+      "definition": "When it blows, the appliance is disconnected from the live supply. In the neutral wire the appliance would stay connected to live and its parts would stay at the high voltage."
+    },
+    {
+      "term": "Choosing a fuse: three steps",
+      "definition": "Find I = P/V, choose the smallest standard fuse with a rating above that current (3 A, 5 A or 13 A), so it does not blow in normal use but blows if the current is too high."
+    },
+    {
+      "term": "Maximum power through a 13 A plug",
+      "definition": "P = VI = 13 × 230 = 2990 W, about 3.0 kW. A higher-power appliance such as a cooker has its own circuit."
+    },
+    {
+      "term": "Wire colours in a plug",
+      "definition": "Live is brown, neutral is blue and earth is green and yellow."
+    },
+    {
+      "term": "Fuse rating too low or too high",
+      "definition": "Too low and it blows in normal use. Too high and a fault current above what the flex can carry could flow before it blows, so the flex could overheat."
+    },
+    {
+      "term": "MCB against fuse: two advantages and one disadvantage",
+      "definition": "An MCB can be reset instead of replaced and acts more quickly and accurately at its rating. It costs more than a fuse."
+    },
+    {
+      "term": "Electromagnetic circuit breaker: how it trips",
+      "definition": "A current above the rating makes the electromagnet pull the armature, releasing the latch so the contacts spring open and break the circuit."
+    },
+    {
+      "term": "Earthing: two steps",
+      "definition": "A fault current flows through the low-resistance earth wire to Earth and makes the fuse blow or MCB trip, while the casing stays near Earth voltage so a person is not shocked."
+    },
+    {
+      "term": "Double-insulated appliance",
+      "definition": "Marked with a square within a square, its metal parts are covered by plastic that cannot become live, so it needs no earth wire."
+    },
+    {
+      "term": "RCD: how it works",
+      "definition": "It compares the live and neutral currents. If the live current is greater, because of a leak to Earth, the difference operates a switch and cuts off the supply."
+    },
+    {
+      "term": "RCD rating",
+      "definition": "A domestic RCD is rated 30 mA: it trips if the live and neutral currents differ by more than 0.030 A."
+    },
+    {
+      "term": "RCD against fuse or MCB",
+      "definition": "A fuse or MCB responds to a large current in the live wire. An RCD responds to a small difference between live and neutral currents, so it protects people."
+    },
+    {
+      "term": "Why an RCD does not replace a fuse",
+      "definition": "In an overload or a short circuit between live and neutral the two currents stay equal, so the RCD does not trip and a fuse or MCB is still needed."
+    },
+    {
+      "term": "RCD test button",
+      "definition": "Pressing it makes a small current bypass the coil on one side so the currents differ, and a working RCD trips. It checks that the RCD works."
+    },
+    {
+      "term": "Three dangers of mains electricity",
+      "definition": "Overload (cables overheat), short circuit (very large current through a low-resistance path) and earth fault (a live casing that can shock a person)."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 7,
+      "prompt": "A toaster is rated 920 W and is used on a 230 V supply. (i) Calculate the current it draws. (ii) Which fuse should be fitted in its plug, 3 A, 5 A or 13 A? Justify your answer. (iii) Describe how the fuse protects the toaster's flex.",
+      "model": "(i) I = P/V = 920 / 230 = 4.0 A. (ii) A 5 A fuse. It is the smallest of the three above the normal current of 4.0 A. A 3 A fuse would blow in normal use, and a 13 A fuse is much higher than needed, so a fault current of up to 13 A could flow and overheat the flex before the fuse blows. (iii) The fuse wire is thin, so it heats more than the flex. If the current is too high the wire melts, which breaks the circuit and stops the current, so the flex does not overheat."
+    },
+    {
+      "marks": 6,
+      "prompt": "The metal casing of a washing machine becomes live because the live wire has come loose inside. Explain how the earth wire and the fuse make the machine safe.",
+      "model": "The earth wire connects the metal casing to Earth and has a very low resistance. When the live wire touches the casing, a large fault current flows through the casing and the earth wire to Earth. This current is greater than the rating of the fuse, so the fuse blows and the supply is cut off. While the fault current flows, the casing stays at a voltage close to that of Earth, so a person touching it is not shocked. Without the earth wire the casing would stay live and the person would provide the path to Earth."
+    },
+    {
+      "marks": 6,
+      "prompt": "State two differences between an MCB and an RCD in the way they protect a household circuit.",
+      "model": "The MCB trips when the current in the circuit is too high, in an overload or short circuit, and it protects the wiring. The RCD trips when the live and neutral currents differ by more than 30 mA, which means a leak to Earth, and it protects people from electric shock. A further difference is that the RCD has a test button to check that it works."
+    },
+    {
+      "marks": 8,
+      "prompt": "A student says that the fuse and the RCD do the same job and that one of them is unnecessary. Evaluate this statement.",
+      "model": "The statement is wrong, because they protect against different faults. A leakage of 40 mA through a person is dangerous but far below the 13 A of a plug fuse, so the fuse would not blow. The RCD compares the live and neutral currents. Here the difference is 40 mA, greater than 30 mA, so it trips and cuts off the supply. However, the RCD does not respond to an overload or a short circuit between live and neutral, because the two currents are equal, so a fuse or MCB is still needed to protect the wiring. Both are needed."
+    }
+  ]
+}

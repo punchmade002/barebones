@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Units, dimensions and orders of magnitude | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Units, dimensions and orders of magnitude. Every physical quantity is measured in a unit. Physics uses one agreed system, so…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/" />
+<meta property="og:title" content="Units, dimensions and orders of magnitude | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Units, dimensions and orders of magnitude. Every physical quantity is measured in a unit. Physics uses one agreed system, so…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "The Nature of Science",
+     "item": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Units, dimensions and orders of magnitude",
+     "item": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/#notes",
+   "name": "Units, dimensions and orders of magnitude: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Units, dimensions and orders of magnitude. Every physical quantity is measured in a unit. Physics uses one agreed system, so…",
+   "url": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Units, dimensions and orders of magnitude"
+   },
+   "teaches": [
+    "SI, base units and derived units",
+    "Writing quantities and units correctly",
+    "Prefixes, powers of ten and converting units",
+    "Converting speeds",
+    "Significant figures",
+    "Dimensions and unit analysis",
+    "Using unit analysis to evaluate a claim",
+    "Order of magnitude and estimates",
+    "Is the answer reasonable?"
+   ],
+   "keywords": "SI, Base unit, Derived unit, Dimensionless, Prefix, Standard form, Significant figures, False precision, Dimensions, Homogeneity, Unit analysis, Order of magnitude, Estimate, Newton, Joule, Watt, Pascal",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/the-nature-of-science/">The Nature of Science</a></li><li aria-current="page">Units, dimensions and orders of magnitude</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · The Nature of Science</span>Units, dimensions and orders of magnitude</h1>
+        <p class="np-meta">9 sections · 17 key terms · Syllabus U2 LA, U4b.1, U4b LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#si-base-units-and-derived-units">SI, base units and derived units</a></li><li><a href="#writing-quantities-and-units-correctly">Writing quantities and units correctly</a></li><li><a href="#prefixes-powers-of-ten-and-converting-units">Prefixes, powers of ten and converting units</a></li><li><a href="#converting-speeds">Converting speeds</a></li><li><a href="#significant-figures">Significant figures</a></li><li><a href="#dimensions-and-unit-analysis">Dimensions and unit analysis</a></li><li><a href="#using-unit-analysis-to-evaluate-a-claim">Using unit analysis to evaluate a claim</a></li><li><a href="#order-of-magnitude-and-estimates">Order of magnitude and estimates</a></li><li><a href="#is-the-answer-reasonable">Is the answer reasonable?</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="si-base-units-and-derived-units">
+      <h2>SI, base units and derived units</h2>
+      <p class="np-lead">Every physical quantity is measured in a unit. Physics uses one agreed system, so that any equation can be used without conversion factors, and every other unit is built from a small set of base units.</p>
+      <ul>
+        <li>SI (Système International) is the agreed international system of units. Using it lets physicists everywhere compare measurements and substitute into equations without conversion factors.</li>
+        <li>Fundamental (base) units are defined independently of other units. The SI base units are the metre (m, length), kilogram (kg, mass), second (s, time), ampere (A, electric current), kelvin (K, temperature), mole (mol, amount of substance) and candela (cd, luminous intensity).</li>
+        <li>Leaving Certificate Physics uses m, kg, s, A and K. The mole and candela are listed for completeness.</li>
+        <li>Derived units are combinations of base units, found from a defining equation. Examples: speed m s⁻¹ and acceleration m s⁻².</li>
+        <li>Derived units with special names include the newton N = kg m s⁻², the joule J = N m = kg m² s⁻², the watt W = J s⁻¹ = kg m² s⁻³ and the pascal Pa = N m⁻² = kg m⁻¹ s⁻².</li>
+        <li>Also hertz Hz = s⁻¹, coulomb C = A s, volt V = J C⁻¹ = kg m² s⁻³ A⁻¹ and ohm Ω = V A⁻¹.</li>
+        <li>Some derived units have special names (N, J, W, Pa, Hz, C, V, Ω). Others do not, such as m s⁻¹, kg m⁻³ and J kg⁻¹ K⁻¹.</li>
+        <li>The newton is not a base unit. It is derived, and equals kg m s⁻².</li>
+      </ul>
+    </section>
+    <section class="np-block" id="writing-quantities-and-units-correctly">
+      <h2>Writing quantities and units correctly</h2>
+      <p class="np-lead">A quantity and its unit are different things, and exam marks depend on writing both properly. A few conventions apply everywhere.</p>
+      <ul>
+        <li>A quantity is the physical property, such as velocity with symbol v. The unit is the standard it is measured against, here m s⁻¹. A calculation line gives the symbol of the quantity with its value and unit.</li>
+        <li>Write units with negative indices (m s⁻¹, not m/s) and a space between units (kg m s⁻²).</li>
+        <li>Symbols named after people have a capital letter (N, J, W, Pa, Hz, C, V, Ω). The others do not (m, kg, s).</li>
+        <li>Ratios of like quantities, such as efficiency, percentage and refractive index, have no unit. They are dimensionless. Angles in radians are also treated as dimensionless.</li>
+        <li>Give the unit with every final answer. A number alone loses a mark.</li>
+        <li>Don't attach a unit to a ratio such as efficiency or refractive index.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="prefixes-powers-of-ten-and-converting-units">
+      <h2>Prefixes, powers of ten and converting units</h2>
+      <p class="np-lead">Prefixes give multiples of units, and equations need base SI units. So almost every calculation begins with a conversion, and mistakes here cost marks in every topic.</p>
+      <ul>
+        <li>SI prefixes: tera T 10¹², giga G 10⁹, mega M 10⁶, kilo k 10³, centi c 10⁻², milli m 10⁻³, micro μ 10⁻⁶, nano n 10⁻⁹, pico p 10⁻¹². Femto f is 10⁻¹⁵, the typical size of a nucleus.</li>
+        <li>Standard form is a × 10ⁿ with 1 ≤ a &lt; 10. To multiply or divide, multiply or divide the numbers and add or subtract the indices.</li>
+        <li>Convert to base SI units before substituting: g to kg, km to m, cm to m, ms to s, minutes and hours to s, cm³ to m³, nm to m, and mA to A.</li>
+        <li>Convert with a chain: multiply by a conversion fraction equal to 1, such as 1000 m ÷ 1 km. Check that the units cancel to leave the one you need.</li>
+        <li>For squared and cubed units the conversion factor is also squared or cubed. 1 cm² = 10⁻⁴ m², 1 cm³ = 10⁻⁶ m³, and 1 g cm⁻³ = 10³ kg m⁻³.</li>
+        <li>Sample conversions: 250 g = 0.250 kg; 450 nm = 4.50 × 10⁻⁷ m; 12 mA = 1.2 × 10⁻² A; 91.5 MHz = 9.15 × 10⁷ Hz; 5.0 cm³ = 5.0 × 10⁻⁶ m³; 30 minutes = 1800 s.</li>
+        <li>Time: 1 minute = 60 s, 1 hour = 3600 s and 1 day = 86 400 s.</li>
+        <li>Do not confuse m (metre) with ms (millisecond): 5 ms is 0.005 s, while speed is written m s⁻¹ with a space.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="converting-speeds">
+      <h2>Converting speeds</h2>
+      <p class="np-lead">Speeds are often given in km h⁻¹, but equations need m s⁻¹. One factor does the conversion in both directions.</p>
+      <ul>
+        <li>1 km h⁻¹ = 1000 ÷ 3600 m s⁻¹ = (1/3.6) m s⁻¹.</li>
+        <li>To convert km h⁻¹ to m s⁻¹, divide by 3.6. To convert m s⁻¹ to km h⁻¹, multiply by 3.6.</li>
+        <li>Sample data: 72 km h⁻¹ = 72 ÷ 3.6 = 20 m s⁻¹, and 250 km h⁻¹ = 250 ÷ 3.6 = 69.4 m s⁻¹, which is 69 m s⁻¹ to two significant figures.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="significant-figures">
+      <h2>Significant figures</h2>
+      <p class="np-lead">The number of significant figures in an answer tells the reader how precisely it is known. Too many digits claim precision the data cannot support, and too few lose accuracy.</p>
+      <ul>
+        <li>Counting: all non-zero digits count, and so do zeros between non-zero digits. Zeros at the end after a decimal point count (0.250 has three). Leading zeros do not (0.0025 has two).</li>
+        <li>Trailing zeros before an implied decimal point are ambiguous, so use standard form: 2.5 × 10³ has two significant figures and 2.50 × 10³ has three. 0.00305 has three.</li>
+        <li>Decimal places and significant figures are different. 0.0305 has three significant figures but four decimal places.</li>
+        <li>For multiplication and division, give the answer to the same number of significant figures as the least precise quantity. For addition and subtraction, give the same number of decimal places as the least precise value.</li>
+        <li>Sample data: f = c ÷ λ = 3.0 × 10⁸ ÷ 4.50 × 10⁻⁷ = 6.667 × 10¹⁴ Hz. The data have two (c) and three (λ) significant figures, so the answer is 6.7 × 10¹⁴ Hz.</li>
+        <li>Do not round in the middle of a calculation. Keep the extra digits and round only the final answer. To round, look at the next digit: 5 or more rounds up.</li>
+        <li>Counts (25 oscillations) and defined factors (1000, 60) are exact and do not limit significant figures. Constants are used to at least the precision of the data, for example g = 9.8 m s⁻² and c = 3.0 × 10⁸ m s⁻¹.</li>
+        <li>Two or three significant figures is usually appropriate. More digits than the data support is false precision.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 32 flashcards on Units, dimensions and orders of magnitude are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="dimensions-and-unit-analysis">
+      <h2>Dimensions and unit analysis</h2>
+      <p class="np-lead">Every quantity is built from a few basic dimensions. Checking that both sides of an equation have the same dimensions is a fast test that can show an equation is wrong.</p>
+      <ul>
+        <li>The basic dimensions are length [L], mass [M], time [T], current [I] and temperature [Θ]. Velocity is [L T⁻¹], acceleration [L T⁻²], force [M L T⁻²] and energy [M L² T⁻²]. Using the dimensions or the base units gives the same analysis.</li>
+        <li>Homogeneity: both sides of a correct equation have the same dimensions (units). Only quantities with the same dimensions can be added or subtracted, and the argument of a function such as sin or ln is dimensionless.</li>
+        <li>To check an equation, substitute the units of each quantity, simplify to base units and compare the two sides. If they do not match, the equation is wrong.</li>
+        <li>Worked check: in s = ut + ½at², ut has units m s⁻¹ × s = m and ½at² has units m s⁻² × s² = m. Both sides are m, so the equation is consistent.</li>
+        <li>Worked check: in v = u + at², at² has units m s⁻² × s² = m, but v is in m s⁻¹, so the equation is not consistent.</li>
+        <li>Other consistent equations: E = mc² gives kg × (m s⁻¹)² = kg m² s⁻² = J. P = Fv gives kg m s⁻² × m s⁻¹ = kg m² s⁻³ = W. p = F/A gives kg m s⁻² ÷ m² = kg m⁻¹ s⁻² = Pa.</li>
+        <li>You can also find the unit of a quantity from its defining equation. The spring constant k from F = ks gives N m⁻¹, and density from ρ = m/V gives kg m⁻³.</li>
+        <li>The symbol T can mean the period (in seconds) or a tension (in newtons). Use the unit symbol for the check and say which quantity you mean.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="using-unit-analysis-to-evaluate-a-claim">
+      <h2>Using unit analysis to evaluate a claim</h2>
+      <p class="np-lead">Unit analysis can test a formula you have never seen before. It tells you whether the formula can be right, but not whether it must be.</p>
+      <ul>
+        <li>To evaluate a student's formula, work out the unit on each side and say whether the claim is valid, showing the numbers.</li>
+        <li>Sample claim: the period of a pendulum is T = 2π√(g/l). Here g ÷ l has units (m s⁻²) ÷ m = s⁻², so the square root is s⁻¹, which is not the unit of a period (s).</li>
+        <li>The form T = 2π√(l/g) has √(m ÷ m s⁻²) = √(s²) = s, so it is consistent.</li>
+        <li>Sample claim: the speed of a wave on a string is v = √(F ÷ μ), with tension F in newtons and mass per unit length μ in kg m⁻¹.</li>
+        <li>Then F ÷ μ = (kg m s⁻²) ÷ (kg m⁻¹) = m² s⁻², and the square root is m s⁻¹, a speed. The formula passes the check.</li>
+        <li>Unit analysis can also suggest the form of a relationship, such as the powers of l and g that give a period in seconds. It gives the dependence, not the numerical factor.</li>
+        <li>A units check cannot prove an equation is right. It can only show it is wrong or consistent, because pure numbers such as ½, 2 and 2π are invisible to it, as are wrong powers of a dimensionless quantity.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="order-of-magnitude-and-estimates">
+      <h2>Order of magnitude and estimates</h2>
+      <p class="np-lead">Often you only need to know roughly how big a quantity is. Order of magnitude is the nearest power of ten, and it is the quickest check that an answer is sensible.</p>
+      <ul>
+        <li>Two quantities are of the same order of magnitude if they are within a factor of about ten. 4 × 10⁸ and 6 × 10⁸ are the same order even though they differ by 50%.</li>
+        <li>To write an estimate, round each quantity to one significant figure, calculate, and state the result as a power of ten.</li>
+        <li>To make an estimate, break the problem into steps, use known sizes and multiply. The aim is to be within a factor of ten.</li>
+        <li>Approximate sizes: speed of light 3.0 × 10⁸ m s⁻¹; g 9.8 m s⁻²; radius of the Earth about 6.4 × 10⁶ m; distance from the Earth to the Sun about 1.5 × 10¹¹ m.</li>
+        <li>More approximate sizes: radius of an atom about 10⁻¹⁰ m; radius of a nucleus about 10⁻¹⁵ m; a person's mass about 70 kg.</li>
+        <li>Also about: density of air 1.2 kg m⁻³ at room temperature, density of water 1000 kg m⁻³, and about 3 × 10⁷ seconds in a year (365 × 24 × 3600 = 3.15 × 10⁷).</li>
+        <li>Sample estimate: air in a classroom 8 m × 6 m × 3 m = 144 m³, which is about 10² m³. Multiplying by 1.2 kg m⁻³ gives about 170 kg, which is about 10² kg.</li>
+        <li>The ratio of two quantities shows how many orders of magnitude apart they are. An atom's radius (about 10⁻¹⁰ m) and a nucleus's (about 10⁻¹⁵ m) have a ratio of 10⁵, which is five orders of magnitude.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="is-the-answer-reasonable">
+      <h2>Is the answer reasonable?</h2>
+      <p class="np-lead">A calculator will give a number whatever you type in. Comparing it with an estimate, and checking its unit, catches the common slips before they cost marks.</p>
+      <ul>
+        <li>Compare the calculated value with an estimated order of magnitude or a known value. If it is out by many powers of ten, check the units and the arithmetic.</li>
+        <li>Common slips are forgetting to convert g to kg or cm to m, using mm in place of m, and dividing instead of multiplying.</li>
+        <li>An answer in the wrong unit signals an error. So does a speed of 10⁸ m s⁻¹ for a car, or a mass of 10⁻⁶ kg for a car.</li>
+        <li>Sample check: a car of mass 1000 kg at 20 m s⁻¹ has kinetic energy ½ × 1000 × 20² = 2.0 × 10⁵ J. An answer of 2.0 × 10⁸ J would be out by 10³, because the mass was used in g, not kg.</li>
+        <li>To evaluate an answer, combine both checks: use unit analysis and an order-of-magnitude estimate together, then say in a sentence why the answer is or is not reasonable.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>SI</dt><dd>The Système International, the agreed international system of units that lets measurements be compared and substituted into equations without conversion factors.</dd></div>
+        <div><dt>Base unit</dt><dd>A fundamental SI unit defined independently of other units: m, kg, s, A, K, mol and cd.</dd></div>
+        <div><dt>Derived unit</dt><dd>A unit made by combining base units, found from a defining equation, such as N = kg m s⁻².</dd></div>
+        <div><dt>Dimensionless</dt><dd>Having no unit, as with a ratio of like quantities such as efficiency or refractive index.</dd></div>
+        <div><dt>Prefix</dt><dd>A symbol placed before a unit to show a power of ten, such as k for 10³ or μ for 10⁻⁶.</dd></div>
+        <div><dt>Standard form</dt><dd>A number written as a × 10ⁿ with 1 ≤ a &lt; 10.</dd></div>
+        <div><dt>Significant figures</dt><dd>The digits of a number that carry meaning about its precision, excluding leading zeros.</dd></div>
+        <div><dt>False precision</dt><dd>Giving more digits than the data can support.</dd></div>
+        <div><dt>Dimensions</dt><dd>The basic quantities length [L], mass [M], time [T], current [I] and temperature [Θ] that every quantity is built from.</dd></div>
+        <div><dt>Homogeneity</dt><dd>The requirement that both sides of a correct equation have the same dimensions (units).</dd></div>
+        <div><dt>Unit analysis</dt><dd>Substituting the units of each quantity into an equation and comparing both sides to test whether it is consistent.</dd></div>
+        <div><dt>Order of magnitude</dt><dd>The nearest power of ten to a quantity.</dd></div>
+        <div><dt>Estimate</dt><dd>A rough value found by rounding each quantity to one significant figure, aiming to be within a factor of ten.</dd></div>
+        <div><dt>Newton</dt><dd>The derived unit of force, N = kg m s⁻².</dd></div>
+        <div><dt>Joule</dt><dd>The derived unit of energy, J = N m = kg m² s⁻².</dd></div>
+        <div><dt>Watt</dt><dd>The derived unit of power, W = J s⁻¹ = kg m² s⁻³.</dd></div>
+        <div><dt>Pascal</dt><dd>The derived unit of pressure, Pa = N m⁻² = kg m⁻¹ s⁻².</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A car travels at 90 km h⁻¹. (i) Convert this speed to m s⁻¹. (ii) The car has a mass of 1.2 × 10³ kg; calculate its kinetic energy, to an appropriate number of significant figures.</p><span class="np-marks">6 marks</span></li>
+        <li><p>A student suggests that the force needed to stop a mass m moving at speed v in a distance s is F = mv/s. Use unit analysis to decide whether this is possible, and say what a correct form might be.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/the-nature-of-science/error-and-analysing-data/"><span>Previous</span>Error and analysing data</a>
+      <a class="next" href="/leaving-cert-physics/the-nature-of-science/models-in-physics/"><span>Next</span>Models in physics</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/the-nature-of-science/">The Nature of Science</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/the-nature-of-science/how-science-works-and-science-in-society/">How science works and science in society</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/questions-hypotheses-and-designing-investigations/">Questions, hypotheses and designing investigations</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/error-and-analysing-data/">Error and analysing data</a></li>
+          <li aria-current="page"><span>Units, dimensions and orders of magnitude</span></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/models-in-physics/">Models in physics</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/the-physics-in-practice-investigation/">The Physics in Practice Investigation</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>32 flashcards</strong> for this section and <strong>3 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill The Nature of Science.</h2>
+        <p>Reading is step one. In the app, The Nature of Science becomes 187 flashcards and 3 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,346 @@
+{
+  "loId": "phy15-s1",
+  "chapterId": "phy15",
+  "subsection": "1. Sound: wave nature, pitch and loudness",
+  "syllabusRef": "2.5.1, 2.5 LA, 2.5.2",
+  "notes": [
+    {
+      "h": "Sound as a vibration that travels",
+      "b": "Every sound starts with something vibrating. The vibration is passed through the surrounding material as a wave, and that wave carries energy to your ear.",
+      "points": [
+        "Every sound has a source that vibrates, such as a loudspeaker cone, a guitar string, the prongs of a tuning fork or vocal cords. The vibrating source pushes and pulls on the nearby particles of the medium (the material the sound travels through: air, water or a solid).",
+        "Those particles pass the vibration on to their neighbours, so a disturbance travels outward as a wave. The particles only vibrate about their rest positions and do not travel with the wave.",
+        "The wave carries energy from the source to the listener's ear, where it makes the ear drum vibrate.",
+        "The frequency of the sound equals the frequency of the source's vibration, because the source sets the pace. Frequency is the number of complete vibrations per second, measured in hertz (Hz).",
+        "In air, sound travels as alternating regions of higher pressure (compressions, where the particles are squeezed together) and lower pressure (rarefactions, where they are spread apart).",
+        "A microphone responds to these pressure changes and changes them into a varying voltage, which is why it can feed a sound wave to an oscilloscope.",
+        "Human hearing covers about 20 Hz to 20 kHz, and this range narrows with age. Frequencies below it are infrasound, and frequencies above it are ultrasound."
+      ],
+      "tip": "Don't write that the air itself travels from the source to your ear. Only the vibration and its energy travel; each particle just moves back and forth about its rest position."
+    },
+    {
+      "h": "Sound is a mechanical wave",
+      "b": "A mechanical wave is a wave that needs material to travel through. Sound is one, and this is the main difference between sound and light.",
+      "points": [
+        "A mechanical wave can only travel through a material medium, because it is passed on from particle to particle. Sound is a mechanical wave, so it cannot travel through a vacuum (empty space).",
+        "Electromagnetic waves, such as light, do not need a medium, so they travel through a vacuum. This is why sunlight reaches the Earth but no sound from the Sun does.",
+        "It is also why you can still see an object in a vacuum that you cannot hear."
+      ],
+      "tip": "Sound cannot travel through space, so you would hear nothing there. Don't say a vacuum 'absorbs' sound; there are simply no particles to pass the vibration on."
+    },
+    {
+      "h": "Investigation: showing that sound needs a medium",
+      "b": "The bell jar experiment tests the idea directly. A ringing bell is placed in a sealed jar, and the air is pumped out while you listen.",
+      "points": [
+        "Aim: to show that sound needs air (a medium) to travel through.",
+        "Apparatus: an electric bell and a battery, a bell jar on a base plate with a seal, and a vacuum pump.",
+        "Method: 1. Hang the ringing bell inside the jar on thin wires or a thread, or rest it on a foam pad, so the vibration cannot travel to the outside through a solid support.",
+        "2. Switch the bell on and listen to it through the jar. 3. Switch on the pump and slowly remove the air, listening as the air is removed. 4. Let the air back in and listen again.",
+        "Observation: the sound gets fainter and then cannot be heard, although the bell can still be seen ringing. When air is let back in, the sound returns."
+      ],
+      "tip": "Past Ordinary Level papers asked for this experiment. Give the apparatus (bell jar, electric bell, vacuum pump), the method (switch on the pump), and the observation (the sound fades as the air leaves while the bell can still be seen)."
+    },
+    {
+      "h": "Sound needs a medium: conclusion, errors and safety",
+      "b": "The results show that sound needs a medium. Read the sources of error and the safety point before you write the experiment up.",
+      "points": [
+        "Conclusion: sound needs a medium (the air), so it is a mechanical wave. The bell still being visible shows that light does not need a medium.",
+        "Sources of error: the bell cannot be silenced completely if its vibration travels through its mounting or the jar base to the outside. A good seal and a soft mounting reduce this. A pump never removes all the air, so the sound becomes very faint rather than totally absent.",
+        "Safety: the glass jar is under the pressure of the outside air once it is evacuated, so use a jar designed for it and never one that is chipped or cracked.",
+        "Diagram: bell jar on a base plate with the seal, an electric bell hanging inside on a thread, and a tube to the vacuum pump. Labels: bell jar, electric bell, thread, base plate, seal, 'to vacuum pump'."
+      ]
+    },
+    {
+      "h": "Sound is a longitudinal wave",
+      "b": "Waves are either longitudinal or transverse, depending on how the particles move compared with the way the wave travels. Sound is longitudinal, and this has a useful consequence for what sound can and cannot do.",
+      "points": [
+        "In a longitudinal wave the particles vibrate parallel to (back and forth along) the direction in which the wave travels. This is why a sound wave in air is a series of compressions and rarefactions.",
+        "In a transverse wave the vibration is at right angles to the direction of travel. Sound cannot be a transverse wave in air or in any fluid.",
+        "Polarisation is the restriction of a transverse wave to vibrate in a single plane. Sound waves cannot be polarised because their vibrations are along the direction of travel, so there is no sideways direction to select.",
+        "Light can be polarised, which shows that light is transverse.",
+        "Sound can show reflection (bouncing off a surface), refraction (changing direction at a boundary), diffraction (spreading through a gap) and interference (waves combining), but not polarisation.",
+        "Diagram: a spring (slinky) or a row of dots showing a sound wave in air, with a compression and a rarefaction labelled, an arrow for the direction of travel, and the direction of particle vibration marked parallel to it."
+      ],
+      "tip": "Give the right reason when asked why sound cannot be polarised: it is longitudinal. 'It needs a medium' is not the reason. A sine curve drawn for sound is a graph of pressure (or displacement) against distance or time, not the actual motion of the particles."
+    },
+    {
+      "h": "The speed of sound in different media",
+      "b": "How fast sound travels depends on what it is travelling through. It does not depend on how high or how loud the note is.",
+      "points": [
+        "The speed of a sound wave depends on the medium, not on its frequency or loudness. In the same medium at the same temperature, a high note and a low note travel at the same speed, which is why a band's notes arrive together.",
+        "Sound generally travels faster in solids than in liquids, and faster in liquids than in gases. The particles are closer together and more strongly bound in a solid, so vibrations pass between them more quickly.",
+        "Speed of sound in air: 340 m s⁻¹ is the value used in most SEC questions, and 330 and 343 m s⁻¹ also appear. The question gives the value to use.",
+        "Speed of sound in water: 1480 m s⁻¹. Speed of sound in soft tissue: 1540 m s⁻¹, the average value used in medical ultrasound.",
+        "For a sound wave, c = fλ, where c is the speed of sound in m s⁻¹, f is the frequency in Hz and λ is the wavelength in m.",
+        "When sound moves from one medium into another, its frequency stays the same, because the source sets it. Its speed and wavelength both change."
+      ],
+      "tip": "A louder or higher sound is not faster. When sound enters a new medium, say that the speed and wavelength change and the frequency does not. Use the speed the question gives."
+    },
+    {
+      "h": "Evidence of wave behaviour: reflection",
+      "b": "A wave can bounce off a surface. Sound does this too, and you hear the result as an echo.",
+      "points": [
+        "Sound reflects from hard, smooth surfaces. An echo is a sound reflected from a surface and heard after the original sound. The angle of incidence equals the angle of reflection, as with any wave.",
+        "Echoes are heard in a large hall or from a cliff or wall.",
+        "Timing the return of a pulse of sound gives the distance to the surface, d = ct/2. The 2 is there because the sound travels to the surface and back.",
+        "Sample data: a clap's echo from a wall returns after 0.20 s, so d = 340 × 0.20/2 = 34 m.",
+        "Soft, rough materials absorb sound instead of reflecting it, which is why curtains and carpets deaden a room.",
+        "Reflection on its own does not prove that sound is a wave, because a bouncing ball reflects too. The interference result below is the real test."
+      ],
+      "tip": "Don't use reflection as your proof that sound is a wave. Use interference, which a stream of particles cannot show."
+    },
+    {
+      "h": "Evidence of wave behaviour: diffraction",
+      "b": "Diffraction is the spreading out of a wave as it passes through a gap or around an obstacle. How much a wave spreads depends on its wavelength compared with the size of the gap.",
+      "points": [
+        "Diffraction is greatest when the gap or obstacle is about the same size as the wavelength, or smaller.",
+        "Sound has wavelengths of about 17 mm (at 20 kHz) to 17 m (at 20 Hz) in air, from λ = c/f with c = 340 m s⁻¹. For 20 kHz, 340/20 000 = 0.017 m, and for 20 Hz, 340/20 = 17 m.",
+        "These wavelengths are the same size as doorways and windows, so sound spreads out strongly when it passes through a doorway. This is why you can hear a person speaking round a corner or in the next room even when you cannot see them.",
+        "Light has a wavelength of about 400 to 700 nm, thousands of times smaller than a doorway, so light shows no noticeable diffraction there and travels in straight lines. This is why you cannot see round a corner.",
+        "Sample data: a 340 Hz sound has λ = 340/340 = 1.0 m, about the width of a doorway."
+      ],
+      "tip": "Always compare the wavelength with the size of the gap. Light is not diffracted at a doorway because its wavelength is far smaller than the gap, not because light is not a wave."
+    },
+    {
+      "h": "Evidence of wave behaviour: interference",
+      "b": "Interference is the best evidence that sound is a wave. When two waves meet, they combine, and the result depends on whether they arrive in step.",
+      "points": [
+        "Interference is the effect when two waves meet and combine at a point. Where the waves arrive in step, the sound is louder (constructive interference). Where they arrive out of step, the sound is quieter (destructive interference).",
+        "Interference is the test of a wave, because particles do not cancel each other out like this.",
+        "In one line: constructive where the two waves arrive in step, with a path difference (the difference in the distances they travelled) of a whole number of wavelengths. Destructive where they are out of step, with a path difference of a half wavelength or an odd number of half wavelengths."
+      ],
+      "tip": "Asked for an experiment to show that sound is a wave, describe two sources, movement relative to them, and the loud and quiet positions you observe as interference."
+    },
+    {
+      "h": "Investigation: interference of sound",
+      "b": "Two experiments show interference of sound. One uses two loudspeakers and the other uses a single tuning fork.",
+      "points": [
+        "Two loudspeakers. Aim: to show that sound waves undergo interference. Apparatus: a signal generator, two loudspeakers connected to the same generator, and a metre rule or tape. Connected this way, the speakers emit the same frequency in step, so they are two coherent sources (sources with a fixed phase relationship).",
+        "Method: 1. Place the loudspeakers about 1 m apart facing the same direction. 2. Set a steady note on the generator, around 1 kHz.",
+        "3. Walk slowly along a line parallel to the speakers, a few metres in front of them, or move a microphone connected to an oscilloscope along the line. 4. Note the positions where the sound is loud and where it is quiet.",
+        "Observation: the loudness alternates between loud and nearly silent positions as you move along the line. Conclusion: sound waves from the two speakers interfere, so sound is a wave.",
+        "Precautions: reflections from walls cause extra interference, so use a large room or an open space. Keep the volume comfortable and keep your head height the same.",
+        "Tuning fork. Apparatus: a tuning fork struck gently on a rubber pad, never on a hard bench. Method: hold the vibrating fork close to your ear and slowly rotate it about its stem through a full turn.",
+        "Observation: the loudness rises and falls as the fork turns. Explanation: the two prongs vibrate in opposite directions and act like two sources, so their waves interfere constructively in some directions and destructively in others.",
+        "Diagram: top view of two loudspeakers side by side with arcs of wavefronts overlapping, 'loud' positions on a line in front where the arcs meet crest to crest, and 'quiet' positions between them. Label the generator joined to both speakers."
+      ],
+      "tip": "Examiners have asked for either the tuning fork turned near the ear or the two loudspeakers. For the Higher Level 'experiment to show sound is a wave' the answer needs two coherent sources, movement relative to them, and interference observed."
+    },
+    {
+      "h": "Evidence of wave behaviour: refraction",
+      "b": "Waves change direction when they cross from one medium into another. For sound, the cause is a change of speed.",
+      "points": [
+        "Refraction is the change in direction of a wave when it passes from one medium to another, caused by the change in the wave's speed. For sound, the speed changes when it passes between media, for example from water to air or from cool air to warm air.",
+        "A sound wave refracts towards the normal (the line at right angles to the boundary) when it passes into a medium where it travels slower. It refracts away from the normal when it passes into a medium where it travels faster.",
+        "So sound going from water (1480 m s⁻¹) into air (340 m s⁻¹) bends towards the normal, because its speed is lower in air.",
+        "The frequency does not change on refraction. The wavelength changes in proportion to the speed, from λ = c/f.",
+        "Diagram: a ray or wavefront diagram of a sound wave going from water into air. Draw the normal, the boundary labelled 'water' and 'air', the incident ray making a larger angle with the normal than the refracted ray, and label the angles i and r."
+      ],
+      "tip": "Give the cause of refraction as a change of speed. In a water-to-air diagram the ray bends towards the normal in the air."
+    },
+    {
+      "h": "Pitch and frequency",
+      "b": "Pitch is how high or low a note sounds. It is linked to a single property of the wave: its frequency.",
+      "points": [
+        "Pitch is how high or low a note sounds to the ear. A higher frequency gives a higher pitch and a lower frequency a lower pitch. Pitch is a sensation, while frequency is the physical quantity measured in Hz.",
+        "Pitch depends on frequency alone, not on the amplitude and not on the speed of the wave. A change of frequency in one medium changes the wavelength (λ = c/f) but not the speed.",
+        "Music example: pressing a guitar string against a fret shortens the vibrating part, which raises its frequency and so the pitch. Concert pitch A is 440 Hz. There is more on this in the notes on stationary waves on strings.",
+        "To read the frequency from an oscilloscope trace, find the period T, the time for one complete wave. Read it along the time axis using the time-base setting (time per division). Then f = 1/T.",
+        "More waves across the screen at the same time-base setting means a higher frequency and a higher pitch.",
+        "Worked example (sample data): one complete wave takes 4.0 divisions with the time-base at 2.0 ms per division. T = 4.0 × 2.0 ms = 8.0 ms = 0.0080 s, f = 1/0.0080 = 125 Hz, and λ = c/f = 340/125 = 2.7 m.",
+        "Doubling the frequency to 250 Hz halves T to 4.0 ms and halves λ to 1.4 m."
+      ],
+      "tip": "Pitch is frequency and loudness is amplitude. A high-pitched sound is not necessarily loud, and changing the frequency does not change the loudness. Convert the time to seconds before using f = 1/T."
+    },
+    {
+      "h": "Loudness and amplitude",
+      "b": "Loudness is how strong a sound seems to the ear. On this course it is linked to a single property of the wave: its amplitude.",
+      "points": [
+        "Loudness is how loud a sound seems to the ear. It depends on the amplitude of the sound wave (the maximum pressure change from the rest value, shown as the height of the trace on an oscilloscope). A larger amplitude gives a louder sound.",
+        "A larger amplitude means the wave carries more energy each second to the ear, which is why a very loud sound can hurt the ear.",
+        "Loudness depends on the amplitude only if the listener or microphone stays at the same distance from the source. The amplitude falls as the sound spreads out, so a sound is quieter far from the source even though the source's amplitude is the same.",
+        "A change in amplitude changes the loudness but not the pitch. A change in frequency changes the pitch but, for the same amplitude, not the amplitude. They can be changed independently.",
+        "This specification uses no unit for loudness. The only measure used here is the amplitude of the wave."
+      ],
+      "tip": "Past questions test whether you can separate the two: changing the frequency changes the pitch, not the loudness. Link loudness to amplitude, not to speed or frequency."
+    },
+    {
+      "h": "Investigation: relating pitch and loudness to the wave",
+      "b": "A signal generator, loudspeaker, microphone and oscilloscope let you change one property of a sound at a time and watch the trace. This shows which wave property goes with which sensation.",
+      "points": [
+        "Aim: to relate the pitch of a sound to its frequency and the loudness to its amplitude. Apparatus: a signal generator with a frequency control and an amplitude (volume) control, a loudspeaker, a microphone, an oscilloscope (or a computer or phone app that shows the waveform) and connecting leads.",
+        "Method: 1. Connect the generator to the loudspeaker. 2. Connect the microphone to the oscilloscope and keep it at a fixed distance from the loudspeaker. 3. Set a sine wave and listen.",
+        "4. Raise the frequency in steps, for example 250 Hz, 500 Hz and 1000 Hz, at the same amplitude. Listen to the pitch and read the period from the trace each time.",
+        "5. Set a fixed frequency and raise the amplitude in steps, listening to the loudness and reading the height of the trace each time."
+      ],
+      "tip": "Expect the new-style parts that ask you to describe an experiment and explain what the data show, quoting numbers from the data. Say that the data are secondary and state a conclusion that links pitch to frequency and loudness to amplitude."
+    },
+    {
+      "h": "Pitch and loudness investigation: results, errors and secondary data",
+      "b": "The readings link pitch to frequency and loudness to amplitude. Errors, precautions and secondary data complete the write-up.",
+      "points": [
+        "Observations: a higher frequency gives a higher pitch, with the waves on the screen closer together (smaller period). A higher amplitude gives a louder sound and a taller trace, with the same pitch (the same number of waves across the screen).",
+        "Conclusion: pitch is related to frequency and loudness to amplitude. Variables: independent (frequency, then amplitude), dependent (pitch, then loudness, read from the trace), controlled (microphone distance, the setting of the other control, the room).",
+        "Errors and precautions: judging loudness by ear is subjective, so use the trace height as the measure. A loudspeaker and a room do not respond equally at every frequency, so check the trace height rather than assume it.",
+        "Background noise and wall reflections change the reading. Keep the volume safe for hearing.",
+        "Secondary data (data collected by someone else) are analysed the same way. Find the period, then f = 1/T, and compare amplitudes by comparing heights. State a conclusion linking pitch to frequency and loudness to amplitude, and say the data are secondary.",
+        "Diagram: signal generator connected by leads to a loudspeaker, and a microphone a fixed distance from the loudspeaker connected to an oscilloscope. Label each part and 'fixed distance'.",
+        "Also draw two traces, with axes 'time' and 'microphone voltage' and the period T marked: one pair with different frequency and the same height, one pair with the same frequency and different heights."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Mechanical wave",
+      "definition": "A wave that can only travel through a material medium, because it is passed on by the particles of the medium."
+    },
+    {
+      "term": "Longitudinal wave",
+      "definition": "A wave in which the particles vibrate parallel to the direction in which the wave travels."
+    },
+    {
+      "term": "Compression",
+      "definition": "A region of a sound wave where the particles are squeezed together and the pressure is higher."
+    },
+    {
+      "term": "Rarefaction",
+      "definition": "A region of a sound wave where the particles are spread apart and the pressure is lower."
+    },
+    {
+      "term": "Polarisation",
+      "definition": "The restriction of a transverse wave to vibrate in a single plane; sound cannot be polarised because it is longitudinal."
+    },
+    {
+      "term": "Echo",
+      "definition": "A sound reflected from a surface and heard after the original sound."
+    },
+    {
+      "term": "Diffraction",
+      "definition": "The spreading out of a wave as it passes through a gap or around an obstacle, greatest when the gap is about the size of the wavelength or smaller."
+    },
+    {
+      "term": "Interference",
+      "definition": "The effect when two waves meet and combine, giving louder sound where they arrive in step and quieter sound where they arrive out of step."
+    },
+    {
+      "term": "Constructive interference",
+      "definition": "Waves arrive in step, so the combined sound is louder."
+    },
+    {
+      "term": "Destructive interference",
+      "definition": "Waves arrive out of step, so the combined sound is quieter."
+    },
+    {
+      "term": "Coherent sources",
+      "definition": "Sources that emit the same frequency in step, such as two loudspeakers connected to the same signal generator."
+    },
+    {
+      "term": "Refraction",
+      "definition": "The change in direction of a wave when it passes from one medium to another, caused by the change in its speed."
+    },
+    {
+      "term": "Pitch",
+      "definition": "How high or low a note sounds; it depends on the frequency of the sound wave."
+    },
+    {
+      "term": "Loudness",
+      "definition": "How loud a sound seems to the ear; it depends on the amplitude of the sound wave."
+    },
+    {
+      "term": "Amplitude",
+      "definition": "The maximum pressure change of a sound wave from its rest value, shown as the height of the trace on an oscilloscope."
+    },
+    {
+      "term": "Frequency",
+      "definition": "The number of complete vibrations per second, measured in hertz (Hz); the frequency of a sound equals that of its source."
+    },
+    {
+      "term": "Period",
+      "definition": "The time for one complete wave, read from the time axis of an oscilloscope trace; f = 1/T."
+    },
+    {
+      "term": "Infrasound",
+      "definition": "Sound with a frequency below about 20 Hz, under the range of human hearing."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Range of human hearing",
+      "definition": "About 20 Hz to 20 kHz, narrowing with age. Below it is infrasound and above it is ultrasound."
+    },
+    {
+      "term": "Speed of sound: values used",
+      "definition": "In air 340 m s⁻¹ (330 and 343 also appear), in water 1480 m s⁻¹, in soft tissue 1540 m s⁻¹. The question gives the value to use."
+    },
+    {
+      "term": "Order of speed of sound in solids, liquids and gases",
+      "definition": "Generally fastest in solids, then liquids, then gases, because the particles are closer together and more strongly bound in a solid."
+    },
+    {
+      "term": "Wave equation for sound",
+      "definition": "c = fλ, where c is the speed in m s⁻¹, f the frequency in Hz and λ the wavelength in m. In a new medium the frequency stays the same and speed and wavelength change."
+    },
+    {
+      "term": "Bell jar experiment: observation and conclusion",
+      "definition": "The sound fades as the air is pumped out although the bell is still seen ringing, and returns when air is let back in. So sound needs a medium and is a mechanical wave."
+    },
+    {
+      "term": "Why sound cannot be polarised",
+      "definition": "Sound is longitudinal, so its vibrations are along the direction of travel and there is no sideways direction to select."
+    },
+    {
+      "term": "Why sound is diffracted at a doorway but light is not",
+      "definition": "Sound wavelengths (about 17 mm to 17 m) are the size of the doorway, but light (about 400 to 700 nm) is thousands of times smaller than the gap."
+    },
+    {
+      "term": "Two-loudspeaker interference experiment: method in brief",
+      "definition": "Two speakers from one generator about 1 m apart, a steady note near 1 kHz, and walk along a parallel line noting loud and quiet positions. This shows interference."
+    },
+    {
+      "term": "Tuning fork interference experiment",
+      "definition": "Hold the struck fork near your ear and rotate it. The loudness rises and falls because the two prongs vibrate in opposite directions and act like two interfering sources."
+    },
+    {
+      "term": "Path difference for constructive and destructive interference",
+      "definition": "Constructive: a whole number of wavelengths. Destructive: a half wavelength or an odd number of half wavelengths."
+    },
+    {
+      "term": "Refraction of sound from water into air",
+      "definition": "The sound slows from 1480 to 340 m s⁻¹, so it bends towards the normal. The frequency is unchanged and the wavelength is smaller."
+    },
+    {
+      "term": "Reading frequency from an oscilloscope trace",
+      "definition": "Read the period T from the time-base (time per division times divisions per wave), then f = 1/T. Example: 4.0 divisions at 2.0 ms per division gives T = 8.0 ms and f = 125 Hz."
+    },
+    {
+      "term": "What changes pitch and what changes loudness",
+      "definition": "Frequency changes the pitch and amplitude changes the loudness, and each can be changed without the other."
+    },
+    {
+      "term": "Echo distance formula",
+      "definition": "d = ct/2, where the 2 is there because the sound travels to the surface and back. A 0.20 s echo at 340 m s⁻¹ gives 34 m."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Describe an experiment to show that sound needs a medium to travel through. Include a labelled diagram, the result you would see and the conclusion.",
+      "model": "Diagram: a bell jar on a base plate with a seal, an electric bell hanging inside on a thread, and a tube to a vacuum pump, labelled 'to vacuum pump'. Method: hang the ringing electric bell inside the jar on a thread or foam pad so its vibration cannot reach the outside through a solid support. Switch on the bell and listen to it through the jar. Switch on the pump and slowly remove the air, listening as it goes. Then let the air back in. Observation: the sound gets fainter and then cannot be heard, although the bell can still be seen ringing, and the sound returns when air is let back in. Conclusion: sound needs a medium (the air) to travel through, so it is a mechanical wave. The bell remaining visible shows that light does not need a medium. Sources of error: the pump never removes all the air, so the sound becomes very faint rather than totally absent, and sound can leak through the mounting."
+    },
+    {
+      "marks": 6,
+      "prompt": "A person standing at a doorway can hear a conversation in the next room but cannot see the speakers. Explain this using the wavelengths of sound and light.",
+      "model": "Diffraction is the spreading out of a wave as it passes through a gap, and it is greatest when the gap is about the same size as the wavelength or smaller. Sound waves in air have wavelengths from about 17 mm to 17 m (λ = c/f with c = 340 m s⁻¹), the same size as a doorway. For example, a 340 Hz sound has λ = 340/340 = 1.0 m. So sound spreads out strongly through the doorway and reaches the listener round the corner. Light has a wavelength of about 400 to 700 nm, thousands of times smaller than the doorway, so it shows no noticeable diffraction and travels in straight lines. The listener cannot see the speakers, but can hear them."
+    },
+    {
+      "marks": 8,
+      "prompt": "A signal generator is connected to a loudspeaker and a microphone feeds an oscilloscope. The time-base is 5.0 ms per division and one wave takes up 3.0 divisions. (a) Find the frequency. (b) The generator amplitude is then doubled with no other change. What happens to the sound and to the trace?",
+      "model": "(a) The period is the time for one wave: T = 3.0 × 5.0 ms = 15 ms = 0.015 s. The frequency is f = 1/T = 1/0.015 = 67 Hz. (b) Doubling the amplitude makes the sound louder, because loudness depends on the amplitude of the wave. The trace becomes taller (twice the height). The number of waves across the screen stays the same, so the frequency and therefore the pitch are unchanged. A change of amplitude changes the loudness but not the pitch."
+    },
+    {
+      "marks": 6,
+      "prompt": "Describe an experiment to show that sound waves undergo interference, and explain what you observe.",
+      "model": "Connect two loudspeakers to the same signal generator, so they emit the same frequency in step (two coherent sources). Place them about 1 m apart facing the same direction and set a steady note of around 1 kHz. Walk slowly along a line parallel to the speakers, a few metres in front of them, or move a microphone connected to an oscilloscope along the line, and note where the sound is loud and where it is quiet. Observation: the loudness alternates between loud and nearly silent positions. Explanation: where the waves from the two speakers arrive in step, with a path difference of a whole number of wavelengths, they interfere constructively and the sound is loud. Where they arrive out of step, with a path difference of a half wavelength or an odd number of half wavelengths, they interfere destructively and the sound is quiet. Interference is a property of waves, so this shows that sound is a wave. Use a large room or open space to reduce reflections from walls. Diagram: two speakers side by side joined to a generator, overlapping arcs of wavefronts, and loud and quiet positions on a line in front."
+    }
+  ]
+}

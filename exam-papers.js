@@ -41,6 +41,14 @@ window.EXAM_PAPERS = {
     "papers": 8,
     "list": "exam-papers/construction-studies/papers.js?v=2746c52c"
   },
+  "economics": {
+    "course": "2019 specification",
+    "firstExamined": 2021,
+    "from": 2015,
+    "to": 2026,
+    "papers": 24,
+    "list": "exam-papers/economics/papers.js?v=fe7f6a08"
+  },
   "english": {
     "course": "current syllabus",
     "firstExamined": 2001,
@@ -109,9 +117,9 @@ window.EXAM_PAPERS = {
     "course": "2025 specification",
     "firstExamined": 2027,
     "from": 2002,
-    "to": 2026,
-    "papers": 52,
-    "list": "exam-papers/physics/papers.js?v=db4cbf87"
+    "to": 2027,
+    "papers": 56,
+    "list": "exam-papers/physics/papers.js?v=3e16b596"
   },
   "spanish": {
     "course": "current syllabus",

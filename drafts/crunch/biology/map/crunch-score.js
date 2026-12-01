@@ -24,7 +24,7 @@
     const at = new Int32Array(D.items.length).fill(-1);
     let n = 0;
     keep.forEach((k, i) => { if (k) at[i] = n++; });
-    const papers = (D.papers || []).map(p => ({ year: p.year, qs: p.qs.filter(q => on(q.need))
+    const papers = (D.papers || []).map(p => ({ year: p.year, ...(p.w ? { w: p.w } : {}), qs: p.qs.filter(q => on(q.need))
       .map(q => ({ ...q, slots: q.slots.map(([m, k, o]) => [m, k, o.filter(i => keep[i]).map(i => at[i])]).filter(x => x[2].length) }))
       .filter(q => q.slots.length) }));
     return { ...D, items: D.items.filter((_, i) => keep[i]), links: D.links.filter(([a, b]) => keep[a] && keep[b]).map(([a, b, e]) => [at[a], at[b], e]),
@@ -171,7 +171,8 @@
     const nNew = isNew.reduce((a, b) => a + b, 0);
     const rho = !papers.length ? 1 : !nNew ? 0 : P.newShare == null ? nNew / N : P.newShare; // no new-course content, no share for it
     const lastYear = Math.max(0, ...papers.map(p => p.year));
-    const pw = papers.map(p => Math.pow(0.5, (lastYear - p.year) / P.halfLife));
+    // w: a paper's extra weight on top of recency (Physics' 2027 sample papers, the only new-course papers)
+    const pw = papers.map(p => (p.w ?? 1) * Math.pow(0.5, (lastYear - p.year) / P.halfLife));
     const pwSum = pw.reduce((a, b) => a + b, 0) || 1;
     const slots = [], questions = [], pointSlots = Array.from({ length: N }, () => []);
     const paperQs = papers.map(() => []);

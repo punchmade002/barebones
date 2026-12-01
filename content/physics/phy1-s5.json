@@ -1,0 +1,259 @@
+{
+  "loId": "phy1-s5",
+  "chapterId": "phy1",
+  "subsection": "5. Models in physics",
+  "syllabusRef": "U4.1–U4.2, U4 LA",
+  "notes": [
+    {
+      "h": "What a model is",
+      "b": "Real systems are far too complicated to describe completely. Physicists work with models: simplified representations that keep what matters for the question and leave out the rest.",
+      "points": [
+        "A model is a simplified representation of a complex system or phenomenon. It can be expressed in words, diagrams, numbers, graphs and equations.",
+        "A model leaves out detail on purpose. It keeps what matters for the question and ignores the rest, which is what makes it useful.",
+        "Every model has underlying assumptions (what is taken to be true or negligible). A model is valid only where its assumptions hold, so stating the assumptions and the range of validity is part of using it.",
+        "One model can have several representations: a sentence ('the force is proportional to the extension'), an equation (F = ks), a table of values, a graph (a straight line through the origin) and a diagram. Each gives the same information in a different way.",
+        "Physical models (a scale model, an analogy, a diagram of field lines) and mathematical models (an equation) both count as models.",
+        "Models are not copies of reality, and they are not simply true or false. They are better or worse for a purpose, judged on how well they describe and predict within their range."
+      ],
+      "tip": "A model is not 'wrong' because it is simplified. Judge it by its range and its predictions."
+    },
+    {
+      "h": "Generating a model",
+      "b": "Models are built, not found. The usual route is from observation to a proposed relationship, and then back to the data to test it.",
+      "points": [
+        "1. Observe a system.",
+        "2. Identify the quantities that matter.",
+        "3. Make simplifying assumptions.",
+        "4. Propose a relationship (a rule, graph or equation) between the quantities.",
+        "5. Use it to make a prediction, then test the prediction against data.",
+        "Data can suggest a model. Plot the data: a straight line through the origin suggests y is directly proportional to x, and if y against x² is a straight line the model is y ∝ x². The method is in the notes on error and analysing data.",
+        "Choosing what to include is a judgement about what is negligible. A model of a falling object may ignore air resistance for a dense object over a short fall, but not for a feather or a parachute."
+      ]
+    },
+    {
+      "h": "Using a model to predict and explain",
+      "b": "The point of a model is what it lets you do: predict how a system behaves, explain why, and choose between options. Proportional reasoning is the quickest way to use one.",
+      "points": [
+        "A model can predict the behaviour of a system. Given the values of some quantities it gives the value of another, or the way one changes when another changes.",
+        "If y ∝ x, doubling x doubles y. If y ∝ x², doubling x multiplies y by 4. If y ∝ 1/x, doubling x halves y.",
+        "If y ∝ 1/x², doubling x divides y by 4 and tripling x divides y by 9. If y ∝ √x, doubling x multiplies y by √2 ≈ 1.4. If y ∝ x³, doubling x multiplies y by 8.",
+        "Sample model: the power output of a wind turbine is proportional to v³ (a sample model, not a checked formula), so doubling v multiplies the power by 2³ = 8. Sample model: intensity from a point source ∝ 1/r², so tripling the distance divides the intensity by 9.",
+        "A model can show that a quantity does not matter, as well as that it does. In the model for escape velocity, the mass of the escaping object does not appear, so a heavy and a light rocket have the same escape velocity.",
+        "A justified prediction states the model, substitutes, gives the prediction with a unit, and says what assumption is being made. Where asked, say what it would take for the prediction to be wrong.",
+        "Use a model to explain a phenomenon, not only to calculate, by linking the cause to the effect in the model's terms. You can also use a model to compare two options and justify the choice with a calculation."
+      ],
+      "tip": "In 'justified prediction' questions, state the assumption and the unit, and quote the numbers you used."
+    },
+    {
+      "h": "Models from the course: motion, heat and waves",
+      "b": "For each model, know what it represents, its key assumption, one thing it predicts and one limit.",
+      "points": [
+        "Newton's laws and the kinematic equations represent the motion of objects. They predict the acceleration from the net force.",
+        "The assumptions are that the object is a point mass, with constant acceleration for the kinematic equations and resistive forces negligible unless included. The limit is that they fail near the speed of light and at the subatomic scale.",
+        "The particle model of heat says matter is made of particles in constant motion, and a hotter object's particles have more energy on average. It predicts how heat flows and how a substance heats. The simple version ignores forces between particles.",
+        "The wave model says energy is carried by a disturbance with wavelength, frequency and speed (v = fλ). It explains reflection, refraction, diffraction and interference. It does not explain the photoelectric effect."
+      ],
+      "tip": "Newtonian mechanics explains the motion of objects from planets to helium atoms in a container. Never call it 'wrong' or 'disproved'. It is an excellent model for everyday situations."
+    },
+    {
+      "h": "Models from the course: fields, light, atoms and particles",
+      "b": "These models follow the same pattern of representation, assumption, prediction and limit, and one phenomenon can need more than one model.",
+      "points": [
+        "The field-line model uses lines to show the direction of the force on a test object, and the closeness of the lines to show the strength. The lines are a way to draw the field, not physical objects.",
+        "The photon model says light and other electromagnetic radiation come in packets of energy, and a photon's energy is hf. It explains the photoelectric effect, but it needs the wave model to describe diffraction.",
+        "Atomic models: Thomson (electrons in a positive sphere), Rutherford (a small dense nucleus), Bohr (electron energy levels) and the quantum-mechanical model (probability).",
+        "The standard model says matter is made of fermions (quarks and leptons) and forces are communicated by bosons.",
+        "The same phenomenon can need different models. Light is modelled as a wave to explain interference and diffraction, and as photons to explain the photoelectric effect. Neither model alone covers everything, and the photon model does not replace the wave model."
+      ]
+    },
+    {
+      "h": "Verifying a model: the method",
+      "b": "To verify a model is to give evidence to support its truth by predicting, measuring and comparing.",
+      "points": [
+        "'Verify' means to give evidence to support the truth of a statement. A model is verified (supported) when its predictions agree with measurements.",
+        "1. State the model's prediction, for example a straight line through the origin of y against x.",
+        "2. Collect data under controlled conditions.",
+        "3. Compare the data with the prediction, and decide whether the difference is within the uncertainty."
+      ],
+      "tip": "'Verify' needs numbers from the data, not just words. Show that a ratio or product stays constant, and say 'supports', not 'proves'."
+    },
+    {
+      "h": "Verifying a model: evidence and worked examples",
+      "b": "Good evidence and an agreement within the uncertainty are what make a verification convincing.",
+      "points": [
+        "The model's equation says what to plot. The gradient, or the constant ratio from the data, gives the value of a quantity in the model, which can be compared with a value found another way.",
+        "The evidence must be of good quality (reliable, accurate and precise), obtained with integrity (honest recording, all data included), from a safe and fair experiment (one variable changed at a time, the others controlled).",
+        "Agreement means the measured and predicted values differ by less than the combined uncertainty, or the points lie on the predicted line within the error bars, or a predicted ratio or product is constant within the uncertainty.",
+        "Worked example (sample data): s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s. The model s = ½at² predicts s ∝ t². Then s/t² = 0.49, 0.50, 0.50 m s⁻², constant to about 3%, so a ≈ 1.0 m s⁻².",
+        "Worked example (sample data): the predicted value is 0.52 m s⁻² and the measured value is 0.50 m s⁻². The difference of 0.02 m s⁻² is 4% of 0.50. With an estimated uncertainty of 5%, the values agree.",
+        "With secondary data, such as a table in the question, check the same prediction with the same decision rule and give the numbers from the table."
+      ]
+    },
+    {
+      "h": "When data and model disagree",
+      "b": "A mismatch is information, but it does not automatically mean the model is wrong. The order in which you look for the cause matters.",
+      "points": [
+        "A mismatch means either the model does not apply (an assumption fails) or the data have an error.",
+        "Check the method first, for example for a systematic error, and then check the model's assumptions.",
+        "A repeated, well-controlled mismatch means the model needs changing.",
+        "A verified model has been supported, not proved. A later test might fail, and the model holds only over the range tested.",
+        "A straight line supports the model only if the quantities plotted are the ones the model says should be linear."
+      ]
+    },
+    {
+      "h": "Changing, extending and evaluating models",
+      "b": "Models are never finished. Each new measurement can confirm, refine or overturn them, and the best evidence for a model is often something it predicted before anyone saw it.",
+      "points": [
+        "Models are modified as more data become available. When a measurement contradicts a prediction, the model is revised (an assumption removed or a term added) or replaced.",
+        "A newer model usually includes the older one as a limiting case. Newtonian mechanics still gives the right answer at everyday speeds even though relativity is the better model near the speed of light.",
+        "Examples of change are the atomic model, from Thomson to Rutherford to Bohr to the quantum-mechanical model of de Broglie, Schrödinger and Heisenberg, and the standard model, which is 'forever being updated'.",
+        "A model that predicts something not yet seen can be tested by looking for it. The Higgs boson was predicted in 1964 and observed at CERN in 2012, which supports the standard model.",
+        "Rival models can coexist until data decide between them. The test is which fits all the data better and which makes testable predictions.",
+        "To evaluate a model, say the range over which it works, how well it fits the data, which assumptions are unrealistic, and what it cannot explain."
+      ],
+      "tip": "On 'evaluate a claim' questions, test at least two data points against the model, give the numbers and state the size of the difference."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Model",
+      "definition": "A simplified representation of a complex system or phenomenon, which can be words, diagrams, numbers, graphs or equations."
+    },
+    {
+      "term": "Assumption",
+      "definition": "Something a model takes to be true or negligible, which limits where the model is valid."
+    },
+    {
+      "term": "Range of validity",
+      "definition": "The conditions over which a model's assumptions hold and its predictions can be trusted."
+    },
+    {
+      "term": "Mathematical model",
+      "definition": "A model expressed as an equation that links quantities."
+    },
+    {
+      "term": "Physical model",
+      "definition": "A model such as a scale model, an analogy or a diagram of field lines."
+    },
+    {
+      "term": "Prediction",
+      "definition": "The value, or the change, that a model gives for a quantity in a stated situation."
+    },
+    {
+      "term": "Direct proportion",
+      "definition": "A relationship in which doubling one quantity doubles the other, shown by a straight line through the origin."
+    },
+    {
+      "term": "Inverse square relationship",
+      "definition": "A relationship y ∝ 1/x², in which doubling x divides y by 4."
+    },
+    {
+      "term": "Verify",
+      "definition": "To give evidence to support the truth of a statement."
+    },
+    {
+      "term": "Limiting case",
+      "definition": "A situation in which a newer model reduces to an older one, as relativity does to Newtonian mechanics at everyday speeds."
+    },
+    {
+      "term": "Wave model",
+      "definition": "A model in which energy is carried by a disturbance with wavelength, frequency and speed."
+    },
+    {
+      "term": "Photon model",
+      "definition": "A model in which electromagnetic radiation comes in packets of energy, each of energy hf."
+    },
+    {
+      "term": "Field-line model",
+      "definition": "A way of drawing a field in which line direction shows the direction of the force and line closeness shows the strength."
+    },
+    {
+      "term": "Particle model of heat",
+      "definition": "A model in which matter is made of particles in constant motion, hotter objects having particles with more energy on average."
+    },
+    {
+      "term": "Standard model",
+      "definition": "The model in which matter is made of fermions (quarks and leptons) and forces are communicated by bosons."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Five ways to represent one model",
+      "definition": "Words, an equation, a table of values, a graph and a diagram. For F = ks: a sentence, the equation, a table, a straight line through the origin and a diagram."
+    },
+    {
+      "term": "Steps in generating a model",
+      "definition": "Observe, identify the quantities that matter, make simplifying assumptions, propose a relationship, make a prediction, and test it against data."
+    },
+    {
+      "term": "Effect of doubling x on y",
+      "definition": "y ∝ x: ×2. y ∝ x²: ×4. y ∝ 1/x: ×½. y ∝ 1/x²: ÷4. y ∝ √x: ×√2 ≈ 1.4. y ∝ x³: ×8."
+    },
+    {
+      "term": "Tripling the distance from a point source",
+      "definition": "If intensity ∝ 1/r² (sample model), tripling r divides the intensity by 9."
+    },
+    {
+      "term": "Logic of verifying a model",
+      "definition": "State the prediction, collect data under controlled conditions, compare, and decide whether the difference is within the uncertainty."
+    },
+    {
+      "term": "What counts as agreement",
+      "definition": "Measured and predicted values differ by less than the combined uncertainty, points lie on the predicted line within error bars, or a ratio or product is constant within the uncertainty."
+    },
+    {
+      "term": "Sample verification of s ∝ t²",
+      "definition": "s/t² = 0.49, 0.50 and 0.50 m s⁻² (sample data), constant to about 3%, so the model s = ½at² is supported with a ≈ 1.0 m s⁻²."
+    },
+    {
+      "term": "Meaning of a mismatch",
+      "definition": "Either the model does not apply or the data have an error. Check the method first, then the assumptions."
+    },
+    {
+      "term": "Newton's laws: assumption and limit",
+      "definition": "Assumption: the object is a point mass, with constant acceleration for the kinematic equations. Limit: they fail near the speed of light and at the subatomic scale."
+    },
+    {
+      "term": "Wave model and photon model: limits",
+      "definition": "The wave model explains reflection, refraction, diffraction and interference but not the photoelectric effect. The photon model explains the photoelectric effect but needs the wave model for diffraction."
+    },
+    {
+      "term": "Why Newtonian mechanics is still used",
+      "definition": "It gives the right answer at everyday speeds, and the newer model reduces to it as a limiting case."
+    },
+    {
+      "term": "Prediction that confirmed a model",
+      "definition": "The Higgs boson was predicted in 1964 and observed at CERN in 2012, supporting the standard model."
+    },
+    {
+      "term": "How to evaluate a model",
+      "definition": "Give its range, how well it fits the data, which assumptions are unrealistic and what it cannot explain."
+    },
+    {
+      "term": "A justified prediction needs",
+      "definition": "The model, the substitution, the prediction with its unit, and the assumption being made."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Explain what is meant by a model in physics. Give one assumption made by the kinematic equations for motion and say what happens when it does not hold.",
+      "model": "A model is a simplified representation of a complex system or phenomenon. It can be expressed in words, diagrams, numbers, graphs or equations. It leaves out detail on purpose and keeps what matters, and it is valid only where its assumptions hold. The kinematic equations assume constant acceleration in a straight line. If the acceleration changes, the equations no longer apply, and the model must be modified or a different one used."
+    },
+    {
+      "marks": 8,
+      "prompt": "A model says that the intensity of a lamp's light is inversely proportional to the square of the distance from the lamp. A student measures the intensity at 1.0 m and 2.0 m. (i) What does the model predict for the ratio of the two intensities? (ii) The measured intensity at 2.0 m is 26% of the intensity at 1.0 m. Does the data support the model? Justify your answer.",
+      "model": "(i) If intensity ∝ 1/r², doubling the distance from 1.0 m to 2.0 m divides the intensity by 2² = 4. The model predicts that the intensity at 2.0 m is 1/4, or 25%, of the intensity at 1.0 m. (ii) The measured value is 26%. The difference from the prediction is 1 percentage point, which is 4% of 25%. With an estimated uncertainty of about 5%, the measured and predicted values agree. The data therefore support the model, within the range tested. They do not prove it."
+    },
+    {
+      "marks": 8,
+      "prompt": "Newton's laws of motion are used to design cars and spacecraft. Explain why they are still taught even though relativity and quantum mechanics are better models in some situations.",
+      "model": "Newtonian mechanics is a model with assumptions, and it is valid in many circumstances. It breaks down for objects moving close to the speed of light and at the subatomic scale, where relativity and quantum mechanics are the better models. At everyday speeds and sizes it gives the right answer, and it is simpler to use. The newer models reduce to Newtonian mechanics as a limiting case in that range. A model is judged on how well it describes and predicts within its range, so Newtonian mechanics is not wrong, and it is the right tool for cars and spacecraft."
+    },
+    {
+      "marks": 8,
+      "prompt": "Describe how a student could verify that the distance travelled from rest by a trolley is directly proportional to the square of the time. State what is plotted, what the graph should look like, and how the student decides whether the model is supported.",
+      "model": "The model is s = ½at², so s should be proportional to t². The student measures s for several times t, with other variables controlled, and repeats the readings. She plots s on the vertical axis against t² on the horizontal axis. If the model holds, the points lie on a straight line through the origin, with gradient ½a. She draws a line of best fit and checks that the points lie close to it, within the uncertainty. If they do, the data support the model. She should say 'supports', not 'proves', and state the range of times tested."
+    }
+  ]
+}

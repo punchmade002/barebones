@@ -35,9 +35,10 @@ STOP_MARKERS = ('Answerbook for Section C', 'Acknowledg', 'Copyright notice', 'B
                 'Start each question on a new page', 'Do not write on this page',
                 'There is no examination material on this page', 'Do not hand this question paper up',
                 'supplied in a separate', 'is supplied separately',
-                'Questions for Section C are supplied separately', 'Space for extra work',
+                'Questions for Section C are supplied separately', 'Space for extra work', 'Page for extra work',
                 'Indicate clearly the question number', 'PART TWO are supplied separately',
-                'Do not hand this up', 'This document will not be returned')
+                'Do not hand this up', 'This document will not be returned',
+                'Optional additional page')
 STOP_LINES = ('Instructions',)  # whole-line markers (the answerbook's Section C instructions page)
 BACK_COVER = re.compile(r'Leaving Certificate\s*[–-]\s*(Higher|Ordinary)')  # "The Leaving Certificate – Ordinary Level"
 ANCHOR = re.compile(r'^(\d{1,2})(\.?)(\s|$)')
@@ -63,8 +64,23 @@ def geo_section(number):
     return 'core' if n <= 6 else 'elective' if n <= 12 else 'option'
 ANCHOR_SLACK = 8        # question numbers sit at the paper's left margin; numbered sub-items are indented
 SECTION = re.compile(r'^Section\s+([ABC])\b')
+# Physics prints a centred "SECTION A (120 MARKS)" header; Section A (experiments) runs to Q4 or Q5.
+PHY_SECTION = re.compile(r'^SECTION\s+([AB])\s*\(')
+# The 2015-2020 Economics papers print "SECTION A (100 marks)" and restart Section B at "1.";
+# that section is keyed 100+N (shown as N % 100), like Geography's Part Two.
+ECON_SECTION = re.compile(r'^SECTION\s+([AB])\s*\(\s*\d+\s*marks\s*\)', re.I)
+ECON_PART_B = 100
+PHY_BANNER = re.compile(r'SECTION\s+[AB]\s*\([^)]*\)|Answer \w+ questions? from this section\.?|Each question carries \d+ marks\.?', re.I)
+
+
+def PHY_QUESTION_TEXT(text):
+    """True if a Physics crop holds anything besides a section banner and its instructions."""
+    return bool(re.search(r'[A-Za-z0-9]', PHY_BANNER.sub('', text)))
 FOOTER = re.compile(r'^(Page \d+ of \d+|\[OVER\]|Leaving Certificate Examination.*|Leaving Certificate,?\s*\d{4}.*|(Biology|Chemistry|Physical Education|Geography)\s*[–-].*[Ll]evel.*'
                     r'|Sections? [ABC].*|\d{1,2})$')
+
+
+VARIANT_OFFSET = {'deferred': 100, 'sample-1': 100, 'sample-2': 200}
 
 
 def paper_pdf(subject, paper):
@@ -220,7 +236,9 @@ def find_questions(paper):
     if SUBJECT == 'history':
         return find_history(paper)
     doc = fitz.open(paper_pdf(SUBJECT, paper))
-    anchor = HEADED if SUBJECT == 'pe' else ANCHOR
+    econ_old = SUBJECT == 'economics' and int(paper[:4]) < 2021
+    anchor = HEADED if SUBJECT == 'pe' or (SUBJECT == 'economics' and not econ_old) or 'sample' in paper else ANCHOR   # sample papers print "Question 1"
+    in_b = False
     margins = [min((b[0] for b, t in lines_of(page) if b[0] < 80 and (m := ANCHOR.match(t)) and m.group(2)),
                    default=None) for page in doc]
     doc_margin = min((m for m in margins if m is not None), default=57)
@@ -240,8 +258,10 @@ def find_questions(paper):
         for (x0, y0, _, _), text in lines:
             if y0 >= limit:
                 continue
-            s = SECTION.match(text)
-            if s and x0 < 300:
+            s = SECTION.match(text) or (SUBJECT == 'physics' and PHY_SECTION.match(text)) or (econ_old and ECON_SECTION.match(text))
+            if econ_old and s:
+                in_b = s.group(1).upper() == 'B'
+            if s and (x0 < 300 or SUBJECT == 'physics'):
                 events.append((y0, 'section', s.group(1)))
             if SUBJECT == 'geography' and GEO_BREAK.match(text):
                 if not events or events[-1][1] != 'section':
@@ -262,12 +282,16 @@ def find_questions(paper):
                     events.append((y0, 'anchor', num))
                     last = max(last, num)
                 continue
+            if SUBJECT == 'economics':      # 2025 HL prints "Question 1 2" (split span)
+                text = re.sub(r'^(Question\s+\d)\s(\d)\b', r'\1\2', text)
             a = anchor.match(text)
+            num = int(a.group(1)) + (ECON_PART_B if in_b else 0) if a else None
             # A number with no full stop only counts if it is the next question (the 2022 OL
             # paper prints "12" without one); otherwise it is a table value or a label.
-            if a and x0 <= margin + ANCHOR_SLACK and (a.group(2) or int(a.group(1)) == last + 1):
-                events.append((y0, 'anchor', int(a.group(1))))
-                last = max(last, int(a.group(1)))
+            # The 2015-2020 Economics papers always print "N."; a bare digit there is a diagram label.
+            if a and x0 <= margin + ANCHOR_SLACK and (a.group(2) or (num == last + 1 and not econ_old)):
+                events.append((y0, 'anchor', num))
+                last = max(last, num)
         cursor = TOP_Y
         for y, kind, value in events:
             if kind == 'section':
@@ -338,6 +362,9 @@ def main(subject, papers):
 
     for paper in papers:
         year, level = paper.split('-')[:2]
+        # A second sitting of the same year/level (Physics deferred, sample 1/2) is keyed q101+ / q201+,
+        # as Geography's Part Two is, so every tool keeps its <year>-<level>-q<N> key; students see N % 100.
+        offset = VARIANT_OFFSET.get(paper.split('-', 2)[2] if paper.count('-') >= 2 else '', 0)
         doc, questions = find_questions(paper)
         # a question the detector missed can be supplied entirely by an override
         found = {q['number'] for q in questions}
@@ -350,7 +377,8 @@ def main(subject, papers):
         img_dir = ROOT / 'exam-images' / subject / year
         img_dir.mkdir(parents=True, exist_ok=True)
         for q in questions:
-            key = f'{year}-{level}-q{q["number"]}'
+            number = q['number'] + offset
+            key = f'{year}-{level}-q{number}'
             segments = [{'paper': paper, 'page': p + 1, 'y0': round(a, 1), 'y1': round(b, 1)}
                         for p, a, b in q['segments']]
             segments = overrides.get(key, segments)
@@ -360,16 +388,23 @@ def main(subject, papers):
                 box = content_box(page, seg['y0'], seg['y1'])
                 if box is None or box.height < 2 * PAD + 14:
                     continue
+                if subject == 'physics' and not PHY_QUESTION_TEXT(page.get_text(clip=box)):
+                    continue                 # only the next section's banner and instructions
+                if subject == 'economics' and int(year) < 2021 and not re.search(
+                        r'[A-Za-z]{3,}', re.sub(r'SECTION\s+[AB]\s*\(continued\)', '', page.get_text(clip=box), flags=re.I)):
+                    continue                 # only the "SECTION A (continued)" page header
                 seg['box'] = [round(v, 1) for v in box]
-                name = f'{level}-q{q["number"]}-{len(images) + 1}.webp'
+                name = f'{level}-q{number}-{len(images) + 1}.webp'
                 pix = page.get_pixmap(matrix=fitz.Matrix(CROP_ZOOM, CROP_ZOOM), clip=box)
                 pix.pil_save(img_dir / name, format='WEBP', quality=82, method=6)
                 images.append(f'exam-images/{subject}/{year}/{name}')
                 text.append(page.get_text(clip=box))
             (DATA / subject / 'text' / f'{key}.txt').write_text('\n'.join(text))
-            section = geo_section(q['number']) if subject == 'geography' else q['section']
+            section = geo_section(q['number']) if subject == 'geography' else q['section'] or 'B'  # samples have no sections
+            if subject == 'economics' and int(year) < 2021:
+                section = 'A' if q['number'] < ECON_PART_B else 'B'
             manifest[key] = {'year': int(year), 'level': level, 'paper': paper,
-                             'number': q['number'], 'section': section,
+                             'number': number, 'section': section,
                              'segments': segments, 'images': images,
                              **({'alternative': True} if q.get('alternative') else {})}
             print(f'{key:22} sec {q["section"]}  pages {[s["page"] for s in segments]}  '

@@ -1,0 +1,82 @@
+{
+"phy12-s2.0.b": {"cost": 1, "needs": []},
+"phy12-s2.0.0": {"cost": 1, "needs": []},
+"phy12-s2.0.1": {"cost": 1, "needs": [{"id": "phy12-s1.3.5", "strength": "helpful", "why": "meaning of frequency", "confidence": "high"}]},
+"phy12-s2.0.2": {"cost": 1, "needs": [
+ {"id": "phy12-s2.0.0", "strength": "essential", "why": "natural frequency", "confidence": "high"},
+ {"id": "phy12-s2.0.1", "strength": "essential", "why": "driving frequency", "confidence": "high"},
+ {"id": "phy12-s1.3.2", "strength": "helpful", "why": "amplitude definition", "confidence": "high"}]},
+"phy12-s2.0.3": {"cost": 2, "needs": [{"id": "phy12-s2.0.2", "strength": "essential", "why": "resonance, large amplitude at match", "confidence": "high"}]},
+"phy12-s2.0.4": {"cost": 1, "needs": [{"id": "phy12-s2.0.2", "strength": "essential", "why": "resonance at natural frequency", "confidence": "high"}]},
+"phy12-s2.0.5": {"cost": 1, "needs": [
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "peak at resonance", "confidence": "high"},
+ {"id": "phy12-s1.3.2", "strength": "helpful", "why": "amplitude axis", "confidence": "high"}]},
+"phy12-s2.1.b": {"cost": 1, "needs": []},
+"phy12-s2.1.0": {"cost": 1, "needs": [{"id": "phy12-s2.0.5", "strength": "essential", "why": "resonance peak shape", "confidence": "high"}]},
+"phy12-s2.1.1": {"cost": 1, "needs": [{"id": "phy12-s2.1.0", "strength": "essential", "why": "damping and sharpness of resonance", "confidence": "high"}]},
+"phy12-s2.1.2": {"cost": 1, "needs": [{"id": "phy12-s2.0.2", "strength": "essential", "why": "resonance amplifies vibration", "confidence": "high"}]},
+"phy12-s2.1.3": {"cost": 1, "needs": [
+ {"id": "phy12-s2.1.0", "strength": "essential", "why": "damping reduces amplitude", "confidence": "high"},
+ {"id": "phy12-s2.1.2", "strength": "helpful", "why": "harmful resonance", "confidence": "high"}]},
+"phy12-s2.2.b": {"cost": 1, "needs": []},
+"phy12-s2.2.0": {"cost": 1, "needs": [{"id": "phy12-s2.0.0", "strength": "helpful", "why": "natural frequency of a fork", "confidence": "high"}]},
+"phy12-s2.2.1": {"cost": 1, "needs": [
+ {"id": "phy12-s2.2.0", "strength": "essential", "why": "the fork set-up", "confidence": "high"},
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "resonance needs equal frequencies", "confidence": "high"}]},
+"phy12-s2.2.2": {"cost": 1, "needs": [{"id": "phy12-s2.0.1", "strength": "helpful", "why": "driver", "confidence": "low"}]},
+"phy12-s2.2.3": {"cost": 1, "needs": [
+ {"id": "phy12-s2.2.2", "strength": "essential", "why": "the pendulum set-up", "confidence": "high"},
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "resonance at natural frequency", "confidence": "high"}]},
+"phy12-s2.2.4": {"cost": 1, "needs": []},
+"phy12-s2.2.5": {"cost": 1, "needs": [
+ {"id": "phy12-s2.2.0", "strength": "essential", "why": "fork apparatus", "confidence": "high"},
+ {"id": "phy12-s2.2.2", "strength": "essential", "why": "pendulum apparatus", "confidence": "high"}]},
+"phy12-s2.3.b": {"cost": 1, "needs": []},
+"phy12-s2.3.0": {"cost": 1, "needs": [{"id": "phy12-s2.0.2", "strength": "helpful", "why": "what resonance is", "confidence": "high"}]},
+"phy12-s2.3.1": {"cost": 1, "needs": []},
+"phy12-s2.3.2": {"cost": 2, "needs": [{"id": "phy12-s2.3.1", "strength": "helpful", "why": "kinds of source judged", "confidence": "high"}]},
+"phy12-s2.3.3": {"cost": 1, "needs": [{"id": "phy12-s2.3.2", "strength": "essential", "why": "criteria for judging sources", "confidence": "high"}]},
+"phy12-s2.3.4": {"cost": 2, "needs": [{"id": "phy12-s2.3.2", "strength": "helpful", "why": "judging each source", "confidence": "high"}]},
+"phy12-s2.4.b": {"cost": 1, "needs": []},
+"phy12-s2.4.0": {"cost": 1, "needs": [
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "body resonates with strings", "confidence": "high"},
+ {"id": "phy12-s2.0.0", "strength": "helpful", "why": "natural frequencies", "confidence": "high"}]},
+"phy12-s2.4.1": {"cost": 1, "needs": [{"id": "phy12-s2.0.2", "strength": "essential", "why": "tube resonates", "confidence": "high"}]},
+"phy12-s2.4.2": {"cost": 2, "needs": [
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "absorbs energy at matching frequency", "confidence": "high"},
+ {"id": "phy12-s1.1.1", "strength": "helpful", "why": "radio waves are electromagnetic", "confidence": "low"}]},
+"phy12-s2.4.3": {"cost": 1, "needs": [{"id": "phy12-s2.0.2", "strength": "essential", "why": "matching natural and driving frequency", "confidence": "high"}]},
+"phy12-s2.4.4": {"cost": 1, "needs": [{"id": "phy12-s2.4.2", "strength": "helpful", "why": "MRI example", "confidence": "low"}]},
+"phy12-s2.5.b": {"cost": 1, "needs": []},
+"phy12-s2.5.0": {"cost": 1, "needs": [
+ {"id": "phy12-s2.0.3", "strength": "essential", "why": "amplitude grows at resonance", "confidence": "high"},
+ {"id": "phy12-s2.0.0", "strength": "helpful", "why": "natural frequency of glass", "confidence": "high"}]},
+"phy12-s2.5.1": {"cost": 2, "needs": [
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "building resonates with ground shaking", "confidence": "high"},
+ {"id": "phy12-s2.1.0", "strength": "helpful", "why": "dampers remove energy", "confidence": "high"}]},
+"phy12-s2.5.2": {"cost": 2, "needs": [{"id": "phy12-s2.1.3", "strength": "essential", "why": "avoid frequency or add damping", "confidence": "high"}]},
+"phy12-s2.5.3": {"cost": 1, "needs": [{"id": "phy12-s2.5.1", "strength": "helpful", "why": "protecting buildings from resonance", "confidence": "low"}]},
+"phy12-s2.6.b": {"cost": 1, "needs": []},
+"phy12-s2.6.0": {"cost": 1, "needs": [{"id": "phy12-s2.0.2", "strength": "helpful", "why": "resonance claim", "confidence": "high"}]},
+"phy12-s2.6.1": {"cost": 2, "needs": [
+ {"id": "phy12-s2.6.0", "strength": "essential", "why": "the bridge and resonance claim", "confidence": "high"},
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "contrast with simple resonance", "confidence": "high"}]},
+"phy12-s2.6.2": {"cost": 1, "needs": [{"id": "phy12-s2.6.1", "strength": "essential", "why": "expert correction of the story", "confidence": "high"}]},
+"phy12-s2.6.3": {"cost": 1, "needs": []},
+"phy12-s2.6.4": {"cost": 1, "needs": [
+ {"id": "phy12-s2.6.3", "strength": "essential", "why": "the bridge swaying", "confidence": "high"},
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "resonance-type response", "confidence": "high"}]},
+"phy12-s2.6.5": {"cost": 1, "needs": [
+ {"id": "phy12-s2.1.0", "strength": "essential", "why": "damping removes energy", "confidence": "high"},
+ {"id": "phy12-s2.6.4", "strength": "helpful", "why": "cause of Millennium Bridge sway", "confidence": "high"}]},
+"phy12-s2.7.b": {"cost": 1, "needs": []},
+"phy12-s2.7.0": {"cost": 1, "needs": [{"id": "phy12-s2.0.2", "strength": "essential", "why": "the resonance claim being tested", "confidence": "high"}]},
+"phy12-s2.7.1": {"cost": 1, "needs": [{"id": "phy12-s2.7.0", "strength": "helpful", "why": "microwave oven frequency", "confidence": "low"}]},
+"phy12-s2.7.2": {"cost": 1, "needs": [{"id": "phy12-s2.3.2", "strength": "essential", "why": "evaluating source reliability", "confidence": "high"}]},
+"phy12-s2.8.b": {"cost": 1, "needs": []},
+"phy12-s2.8.0": {"cost": 1, "needs": [
+ {"id": "phy12-s2.0.2", "strength": "essential", "why": "definition of resonance", "confidence": "high"},
+ {"id": "phy12-s2.1.2", "strength": "helpful", "why": "useful and harmful resonance", "confidence": "high"}]},
+"phy12-s2.8.1": {"cost": 1, "needs": [{"id": "phy12-s2.6.2", "strength": "helpful", "why": "Tacoma story corrected", "confidence": "high"}]},
+"phy12-s2.8.2": {"cost": 1, "needs": [{"id": "phy12-s2.4.4", "strength": "essential", "why": "Technology and Health themes", "confidence": "high"}]}
+}

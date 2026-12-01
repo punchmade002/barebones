@@ -1,0 +1,247 @@
+TARGET econ8-s5: 5. Market concentration and competition regulation
+[econ8-s5.0.b] Market concentration shows how much of a market is controlled by a few firms. The Herfindahl-Hirschman index (HHI) turns the shares of all the firms into one number.
+[econ8-s5.0.0] Market concentration shows how much of a market's output or sales is controlled by a few firms. The more concentrated the market, the more market power the large firms hold.
+[econ8-s5.0.1] HHI = s₁² + s₂² + s₃² + … for all firms, where s is each firm's market share as a percentage (a whole number). In other words, square each firm's share and add the squares.
+[econ8-s5.0.2] The range is from near 0 (a very large number of tiny firms) up to 10,000 for a monopoly: one firm with a 100% share gives 100² = 10,000.
+[econ8-s5.0.3] With n firms of equal size, HHI = 10,000 ÷ n. Four equal firms give 2,500.
+[econ8-s5.0.4] Squaring gives much more weight to big firms than small ones. This is why HHI is a better measure of power than just counting the firms.
+[econ8-s5.1.b] A calculation question gives shares in a table or chart. Follow the same steps each time and show the working line by line. All numbers below are sample data.
+[econ8-s5.1.0] Step 1: read each firm's share from the table or chart, in %. Step 2: square each share. Step 3: add the squares.
+[econ8-s5.1.1] Step 4: compare the total with the benchmark. Step 5: state whether the market is competitive or concentrated and give a reason.
+[econ8-s5.1.2] Example 1 (sample data): four firms with shares 40%, 30%, 20% and 10%. HHI = 40² + 30² + 20² + 10² = 1,600 + 900 + 400 + 100 = 3,000.
+[econ8-s5.1.3] Example 2 (sample data): ten firms of 10% each. HHI = 10 × 10² = 1,000, which is a much less concentrated market.
+[econ8-s5.1.4] Example 3 (sample data): three firms with shares 60%, 30% and 10%. HHI = 3,600 + 900 + 100 = 4,600. A monopoly gives 10,000.
+[econ8-s5.1.5] If a chart groups small firms as others, or gives only the top firms, use the shares given and ignore the group, because its effect on the total is small. Say so in the answer.
+[econ8-s5.1.6] Merger effect (optional): if two firms with shares a and b merge, HHI rises by 2 × a × b. Sample data: merging a 10% firm and a 5% firm raises HHI by 2 × 10 × 5 = 100.
+[econ8-s5.2.b] A number is useful only when compared with a benchmark. The papers give just one line.
+[econ8-s5.2.0] An HHI greater than 2,500 means a highly concentrated market. The 2025 paper attributes this line to the European Commission and the US Department of Justice. It applies even to a figure that has fallen from the monopoly maximum, such as a fall from 10,000 that still sits above 2,500.
+[econ8-s5.2.1] Papers ask you to choose competitive, moderately concentrated or highly concentrated, but give no bands below 2,500. Write: above 2,500, highly concentrated. For lower values, say the market is less concentrated and give a reason.
+[econ8-s5.2.2] A common textbook convention, which is not stated in the exam papers, is below 1,500 unconcentrated, 1,500 to 2,500 moderately concentrated and above 2,500 highly concentrated. Competition authorities' own thresholds differ and change over time, so do not quote any.
+[econ8-s5.2.3] Justify with more than the number: the market is dominated by a few firms, and the top two or three firms hold a large share (quote the shares given).
+[econ8-s5.2.4] Interpreting a change: a falling HHI means the market has become less concentrated, with more firms entering or large firms losing share. A rising HHI means the reverse.
+[econ8-s5.2.5] Sample data: shares of 50%, 30%, 10%, 5% and 5% give 2,500 + 900 + 100 + 25 + 25 = 3,550. This is above 2,500, so the market is highly concentrated, and two firms hold 80%.
+[econ8-s5.3.b] The concentration ratio is a simpler measure than the HHI. It only looks at the biggest firms.
+[econ8-s5.3.0] The n-firm concentration ratio (CRₙ) is the sum of the market shares of the n largest firms. For example, CR₃ is the share of the three largest firms. A high concentration ratio is a key feature of an oligopoly.
+[econ8-s5.3.1] Sample data: shares of 40, 30, 20 and 10 give CR₂ = 70% and CR₃ = 90%.
+[econ8-s5.3.2] Advantage: it is simple to calculate and understand.
+[econ8-s5.3.3] Limit: it ignores the shares of firms outside the top n, and how the shares are spread among the top firms. CR₂ = 70% is the same whether the split is 35 and 35 or 60 and 10, which the HHI does reflect.
+[econ8-s5.4.b] The HHI is only as good as the data and the market definition behind it. Knowing the limits helps you evaluate any HHI result.
+[econ8-s5.4.0] Market share is measured as a firm's sales (revenue) or output as a percentage of total sales in the market, in a stated year.
+[econ8-s5.4.1] Sources: published reports of the regulator, the CSO, company annual reports, trade bodies and market research. Data must be for the same period and the same market, and shares must add to about 100%.
+[econ8-s5.4.2] The market must be defined clearly: which product, which place and which period. A local market may be more concentrated than the national one.
+[econ8-s5.4.3] The HHI ignores imports and international competition, and ignores potential entrants and how easy entry is.
+[econ8-s5.4.4] It says nothing about behaviour: a market with a high HHI may still be competitive, and one with a low HHI may have a cartel. Shares can change quickly and data may be out of date.
+[econ8-s5.5.b] A concentrated market is not automatically bad. Evaluation weighs the possible harm to consumers against the possible benefits.
+[econ8-s5.5.0] Possible harm: higher prices, less choice, lower quality or less innovation, supernormal profit, barriers to entry, and a risk of collusion because few firms can coordinate easily.
+[econ8-s5.5.1] Possible benefits: economies of scale and lower costs, profits to fund research and development, the ability to compete internationally, stable prices, and secure employment.
+[econ8-s5.5.2] What decides the outcome: whether firms compete or collude, barriers to entry (potential entrants can discipline firms even in a concentrated market), how large economies of scale are, and regulation.
+[econ8-s5.5.3] Effect of entry: a new entrant, such as a new health insurer, can lower the HHI, put pressure on prices and profit margins, increase choice and innovation, and risk a price war. Incumbents (existing firms) may merge or exit.
+[econ8-s5.6.b] Competition authorities exist because concentrated markets may not correct themselves. This block explains what regulators worry about.
+[econ8-s5.6.0] When a few firms control a market they can restrict output and raise price above the competitive level. Consumers pay more and get less, which is exploitation. Research and development, quantity and choice may also fall.
+[econ8-s5.6.1] Anti-competitive practices include cartels (price fixing, market sharing, limiting output and bid rigging), abuse of a dominant position, and mergers that reduce competition.
+[econ8-s5.6.2] Abuse of a dominant position includes charging unfair prices, selling below cost to drive out rivals, and tying or exclusive deals.
+[econ8-s5.6.3] Barriers stop entry, so markets may not correct themselves. This is why governments set laws and appoint authorities to protect competition.
+[econ8-s5.6.4] Concentration alone is not illegal. Dominance and large size are not unlawful, but abusing dominance, forming cartels and certain mergers are.
+[econ8-s5.7.b] In Ireland, competition law is enforced by one body, the CCPC. It works alongside sector regulators.
+[econ8-s5.7.0] Irish competition law is the Competition Act 2002 (as amended). It prohibits agreements between firms that prevent, restrict or distort competition, such as price fixing and market sharing, and prohibits abuse of a dominant position. These parallel the EU rules.
+[econ8-s5.7.1] The Competition and Consumer Protection Commission (CCPC) enforces competition law and consumer protection law. It investigates suspected breaches, can bring cases to court, and reviews mergers above the thresholds, which firms must notify to it.
+[econ8-s5.7.2] On mergers the CCPC may clear a merger, clear it subject to conditions, or block it.
+[econ8-s5.7.3] Cartels, for example price fixing or market sharing between competitors, are a criminal offence in Ireland, as well as a civil breach.
+[econ8-s5.7.4] Measures to discourage anti-competitive practices: effective enforcement, heavy fines, imprisonment for serious cartels, merger control, lower barriers to entry, public information on prices and encouraging whistleblowing (people reporting wrongdoing).
+[econ8-s5.7.5] Regulation of a monopoly can reduce prices and increase choice and quality, but may reduce investment. Sector regulators, such as the Commission for Regulation of Utilities, also promote competition in their sectors.
+[econ8-s5.8.b] Where a case affects trade between EU member states, the European Commission takes over. It has strong powers over firms of any size and nationality.
+[econ8-s5.8.0] The European Commission (its competition department) enforces EU competition rules where trade between member states is affected. EU rules prohibit anti-competitive agreements and cartels (Article 101 of the Treaty on the Functioning of the European Union) and abuse of a dominant position (Article 102).
+[econ8-s5.8.1] Merger control: mergers with an EU dimension must be notified to the Commission, which may clear them, clear them with conditions, or prohibit them.
+[econ8-s5.8.2] Siemens and Alstom's proposed merger of train manufacturers was blocked. Reasons: exploitation of consumers, higher prices, reduced research and development, and reduced quantity and choice. The European Commission also prohibited Ryanair's takeover of Aer Lingus in 2007 and again in 2013.
+[econ8-s5.8.3] Fines: the Commission can fine firms found in breach. Daimler, Volvo/Renault, Iveco, DAF and MAN were fined €2.93 billion in 2016 for colluding in a price-fixing cartel, the trucks cartel.
+[econ8-s5.8.4] State aid control: EU rules ban a member state from giving aid to firms that distorts competition, unless an exception applies. In 2016 the European Commission found that Ireland had given Apple illegal State aid, and in 2024 the EU Court of Justice upheld that decision.
+[econ8-s5.8.5] The CCPC handles competition cases in Ireland, and the Commission those with an EU-wide effect.
+[econ8-s5.9.b] Competition policy protects consumers, but it has limits. A good answer states the problem, names the authority and its power, gives one case and judges.
+[econ8-s5.9.0] Benefits: lower prices, wider choice, innovation, deterrence of cartels, and fairness to smaller firms and consumers.
+[econ8-s5.9.1] Limits: cartels are secret and hard to prove, investigations are slow and costly, and fines may be smaller than the gains. Large global firms are hard to regulate.
+[econ8-s5.9.2] Blocking a merger may prevent economies of scale or a firm's survival, and regulators may lack resources.
+[econ8-s5.9.3] Answer shape: state the problem (the harm to consumers), name the authority and its power, give one case, and judge whether it is effective.
+
+CANDIDATES econ8-s1: 1. Market structures and their features
+[econ8-s1.0.b] Real markets are too complicated to analyse in full. Economists build simplified models so they can see cause and effect, and market structures are models of the competition in a market.
+[econ8-s1.0.0] A model is a simplified picture of how part of the economy works, built on stated assumptions. It leaves out detail so that cause and effect can be seen. Models change one variable and hold others constant (ceteris paribus).
+[econ8-s1.0.1] A market structure is a model of the type of competition in a market. It describes the features that decide how firms behave: number of firms, type of product, ease of entry, information available and power over price.
+[econ8-s1.0.2] Economists group markets into four structures: perfect competition, monopolistic competition, oligopoly and monopoly. They run from the most competition (perfect competition) to the least (monopoly). The two in between are called imperfect competition.
+[econ8-s1.0.3] Why models help: they make a complex economy manageable, they allow the effect of a change (a new firm, a cost rise) to be predicted and shown on a diagram, and they give a benchmark (perfect competition) for judging real markets.
+[econ8-s1.0.4] Models point to solutions. High concentration and high prices suggest competition policy and regulation, a natural monopoly suggests price regulation, and barriers to entry suggest deregulation or removing the barrier. An over-competitive market of tiny firms may lack the scale to compete with imports or to invest.
+[econ8-s1.0.5] Limits: the assumptions (perfect knowledge, identical goods, rational profit maximisers) are unrealistic, real markets lie between the models, and the conclusions hold only if the assumptions roughly hold. Models cannot capture everything, such as innovation or the behaviour of rivals.
+[econ8-s1.1.b] Seven features decide which structure a market fits. Check each one in turn and you can classify any market.
+[econ8-s1.1.0] Number and size of firms: many small firms, many firms, a few large firms, or one firm.
+[econ8-s1.1.1] Type of product: identical (homogeneous) or differentiated, meaning close substitutes that differ in brand, quality, location or service.
+[econ8-s1.1.2] Barriers to entry: obstacles that make it hard or impossible for new firms to enter, such as legal rights, high cost or control of resources. Free entry and exit means there are none.
+[econ8-s1.1.3] Information: whether buyers and sellers know prices, products and profits, which may be perfect, reasonable or limited.
+[econ8-s1.1.4] Control over price: a price taker must accept the market price. A price maker can set price (or quantity, but not both) because it faces a downward-sloping demand curve.
+[econ8-s1.1.5] Competition: price competition (cutting price) or non-price competition (advertising, branding, quality, service, loyalty schemes, guarantees, promotions).
+[econ8-s1.1.6] Profit in the long run: normal profit only (the minimum reward needed to stay in business) in perfect and monopolistic competition, or supernormal profit (profit above normal) possible in monopoly and oligopoly.
+[econ8-s1.2.b] Perfect competition is the benchmark model, with the most competition possible. Almost no real market matches it, but it shows what an ideal outcome would look like.
+[econ8-s1.2.0] Features: many buyers, so none can affect price, and many sellers, each a price taker. Goods are homogeneous, so there is no advertising. There is free entry and exit and perfect knowledge of prices, products and profits.
+[econ8-s1.2.1] Firms aim to maximise profit (where MC = MR) and minimise costs. There is no collusion (secret agreements between firms), and supply of factors of production is elastic at existing prices.
+[econ8-s1.2.2] The firm faces a horizontal (perfectly elastic) demand curve at the market price, so D = AR = MR. The firm can sell as much as it likes at that price and nothing at a higher price.
+[econ8-s1.2.3] Realism: very few markets match all the assumptions. The closest are farm produce and open-air markets, such as the outdoor flower market in Stoneybatter, Dublin. Irish milk was once closer to perfect competition.
+[econ8-s1.2.4] Real markets today have brand names, advertising, a few large firms and imperfect information.
+[econ8-s1.2.5] Critique: as a benchmark it shows the best outcome, with a low price, efficiency, normal profit and no waste on advertising. But it assumes away product variety, economies of scale and innovation, so it does not describe most markets.
+[econ8-s1.3.b] A monopoly is the opposite extreme to perfect competition. One firm supplies the whole market and barriers keep rivals out.
+[econ8-s1.3.0] Features: one seller, so the firm is the industry and the sole supplier. Barriers to entry stop new firms entering.
+[econ8-s1.3.1] The firm is a price maker. It can control price or quantity supplied, but not both, and it faces a downward-sloping demand curve, so to sell more it must cut price.
+[econ8-s1.3.2] The aim is to maximise profit where MC = MR, and supernormal profit can last into the long run because barriers keep new firms out.
+[econ8-s1.3.3] A pure monopoly (one firm and no substitute at all) is rare. Economists speak of monopoly power, a large market share and the ability to set prices. A legal monopoly exists where the law gives one firm the sole right.
+[econ8-s1.3.4] Realism: the model suits utilities and networks, such as an electricity line or a railway. But most monopolies face some competition from substitutes (a railway competes with buses and cars), and technology and regulation can open monopoly markets.
+[econ8-s1.3.5] One example is the plan to end ESB Networks' monopoly on electricity lines.
+[econ8-s1.4.b] Monopolistic competition combines many firms with products that are not identical. It describes everyday markets such as cafés and hairdressers.
+[econ8-s1.4.0] Features: many buyers and many sellers, and differentiated products that are close substitutes. There are no barriers to entry and exit, and consumers and firms have reasonable knowledge of prices and profits.
+[econ8-s1.4.1] Each firm aims to maximise profit (MC = MR). Because its product is differentiated, it has some control over its own price and faces a downward-sloping demand curve.
+[econ8-s1.4.2] There is heavy non-price competition, such as advertising, branding and special offers like an early bird special.
+[econ8-s1.4.3] Realism: this is the structure of most service industries and is close to everyday experience. The SEC examples are restaurants, takeaways, hair and beauty, coffee shops and gyms.
+[econ8-s1.4.4] Critique: it is realistic about product variety and branding. But free entry is not always true (high rents and licences are barriers), and the simple model does not show how large firms in a differentiated market behave.
+[econ8-s1.5.b] Oligopoly is the structure of many concentrated Irish markets. Its key feature is not just that there are few firms, but that they depend on each other.
+[econ8-s1.5.0] A few large firms dominate the market, giving a high concentration ratio (a few firms hold most of the output). Firms are interdependent, so each firm's decision depends on the likely reaction of its rivals.
+[econ8-s1.5.1] There are barriers to entry, such as high start-up costs, brand loyalty, economies of scale and regulation. Products may be identical or differentiated.
+[econ8-s1.5.2] Firms avoid price wars (rounds of price cutting) and prefer non-price competition, so prices tend to be rigid. Collusion, explicit or tacit, is possible, and supernormal profit is possible in the long run.
+[econ8-s1.5.3] Realism: Irish examples include banking, electricity supply, supermarkets, mobile phones, broadband, insurance and health insurance.
+[econ8-s1.5.4] Critique: there is no single model of oligopoly behaviour, because competition, collusion and price leadership all occur. Outcomes are harder to predict than in the other structures.
+[econ8-s1.5.5] The kinked demand curve explains price rigidity but not how the price is set in the first place.
+[econ8-s1.6.b] The structures differ in a small set of features. Read across the rows to see competition fall from perfect competition to monopoly.
+[econ8-s1.6.0] Number of firms: many (perfect competition); many (monopolistic competition); few (oligopoly); one (monopoly).
+[econ8-s1.6.1] Product: identical; differentiated close substitutes; identical or differentiated; one product with no close substitute.
+[econ8-s1.6.2] Barriers to entry: none; none; significant; very high or complete.
+[econ8-s1.6.3] Control over price: price taker; some; some, but interdependent; price maker.
+[econ8-s1.6.4] Demand curve facing the firm: horizontal; downward-sloping and fairly elastic; downward-sloping (kinked in one model); downward-sloping (the market demand).
+[econ8-s1.6.5] Non-price competition: none; heavy; heavy; little needed.
+[econ8-s1.6.6] Long-run profit: normal; normal; supernormal possible; supernormal possible.
+[econ8-s1.6.7] Efficiency: perfect competition produces at minimum average cost. The other three produce above minimum average cost, and monopolistic competition has excess capacity (spare capacity).
+[econ8-s1.7.b] As competition falls, outcomes get worse for consumers, and a market can move between structures over time. Naming Irish examples shows you can apply the models.
+[econ8-s1.7.0] As competition falls from perfect competition towards monopoly, price tends to rise and output to fall.
+[econ8-s1.7.1] The structure of a market can change. The Irish milk market moved from closer to perfect competition towards differentiated products and a few large sellers, and Irish electricity supply moved from one firm to a few.
+[econ8-s1.7.2] Monopoly examples: Irish Rail, Irish Water and An Post. Monopolistic competition: takeaway outlets, restaurants, hair and beauty, coffee shops and gyms. Oligopoly: banking, electricity supply, supermarkets and health insurance.
+[econ8-s1.7.3] Perfect competition: no Irish industry matches fully. The closest are farm produce and open-air markets.
+[econ8-s1.7.4] Market definition matters. A firm may be a monopoly in a local market (the only shop in a village) and one of many in the national market, so say which market is meant.
+[econ8-s1.7.5] Exam answer shape: state the structure, then give one reason in terms of the features, for example banking is an oligopoly because a few large firms dominate it.
+
+CANDIDATES econ8-s3: 3. Monopoly
+[econ8-s3.0.b] A monopoly is a market with one seller. Having no rivals gives the firm power over price, but demand still limits what it can charge.
+[econ8-s3.0.0] A monopoly exists when there is only one firm in the industry: the firm is the industry and the sole supplier of a good or service in the market.
+[econ8-s3.0.1] The firm has monopoly power and is a price maker. It can control price or quantity supplied, but not both. If it sets the price, the demand curve decides how much is bought. If it sets the quantity, the demand curve decides the price.
+[econ8-s3.0.2] It faces the whole market demand curve, which slopes downwards, so to sell more it must lower its price. AR (= demand) is downward-sloping and MR lies below AR, because the lower price applies to every unit sold.
+[econ8-s3.0.3] Barriers to entry stop new firms entering, so a monopoly can earn supernormal profit (profit above normal) in both the short run and the long run. The firm aims to maximise profit where MC = MR, with MC rising.
+[econ8-s3.0.4] A pure monopoly is rare. Irish examples are Irish Rail (Iarnród Éireann), Irish Water (now Uisce Éireann), An Post and ESB Networks' control of electricity lines. A firm in a small market, such as the only shop in a village, may also be a monopoly.
+[econ8-s3.1.b] A monopoly keeps its profit only if rivals cannot enter. Barriers to entry are the obstacles that stop them, and several are examined.
+[econ8-s3.1.0] Legal or statutory monopoly: the government gives one firm the sole right to produce a good or supply a service, a legal restriction on competition.
+[econ8-s3.1.1] Patents and copyright give the sole right to a product or process for a period, such as a new drug. Without this protection, inventors might not invent.
+[econ8-s3.1.2] Ownership or control of raw materials or an essential resource: a firm with the sole right to the available raw materials, such as an oil exploration company, can stop others producing.
+[econ8-s3.1.3] Economies of scale and high capital cost: the capital needed is so large that only one firm can raise it, and a new entrant would face higher unit costs. This leads to a natural monopoly.
+[econ8-s3.1.4] Mergers and takeovers: a firm merges with or buys rivals until it is the only supplier.
+[econ8-s3.1.5] Collusion, trade agreements and cartels: firms agree to stop others supplying a segment of the market. This is illegal in Ireland and the EU.
+[econ8-s3.1.6] Limit pricing and unfair practices: selling at exceptionally low prices to drive out or deter entrants, or intimidation and threats, such as in the supply of illegal drugs.
+[econ8-s3.1.7] Network effects: the value of a product rises as more people use it, so new entrants struggle to attract users. A social platform is an example.
+[econ8-s3.2.b] A monopoly picks the output where MC = MR, but it charges the price buyers will pay at that output. That gap between price and cost is its profit.
+[econ8-s3.2.0] Equilibrium output is where MC = MR, with MC rising. The price is read off the demand (AR) curve at that output, not off the MR or MC curve. This is why the monopoly price is above MC.
+[econ8-s3.2.1] Supernormal profit = (AR − AC) × Q, shown as the rectangle between the price and AC at that output. Because of barriers, supernormal profit lasts in the long run, so the long-run diagram is the same as the short-run one.
+[econ8-s3.2.2] A monopoly can make a loss in the short run if AC is above AR at every output. In the long run it leaves the market unless its position improves.
+[econ8-s3.2.3] Diagram: Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it (twice as steep for a straight-line demand), rising MC and U-shaped AC. Mark E, Q₁, P₁ on AR and C₁ on AC, and shade supernormal profit (SNP).
+[econ8-s3.2.4] The 11 labels to include: price axis, quantity axis, P₁, Q₁, C₁, E, D/AR, MR, MC, AC and SNP.
+[econ8-s3.2.5] Explanation points: equilibrium at E where MC = MR; produces Q₁; sells at P₁; costs at level C₁; supernormal profit as AR > AC; inefficient as costs are not at the minimum point of the AC curve.
+[econ8-s3.2.6] The monopolist is productively inefficient (not at the minimum of AC) and allocatively inefficient (price is above MC), so it wastes scarce resources.
+[econ8-s3.3.b] These sample numbers show why the monopoly produces 3 units at €14. All figures are sample data.
+[econ8-s3.3.0] Sample data: demand is P = €20 − €2 × Q and fixed costs are €10. At outputs 1 to 6 the price (AR) is €18, 16, 14, 12, 10 and 8, and TR is €18, 32, 42, 48, 50 and 48.
+[econ8-s3.3.1] MR is the change in TR for each extra unit: €18, 14, 10, 6, 2 and −2. MC is €8, 6, 8, 10, 12 and 14, and TC is €18, 24, 32, 42, 54 and 68.
+[econ8-s3.3.2] The third unit adds MR of €10 and MC of €8, so it adds to profit. The fourth adds MR of €6 and MC of €10, so it reduces profit. The best output is 3 units.
+[econ8-s3.3.3] Price is read from demand at 3 units: €14. AC is €32 ÷ 3 = €10.67. Supernormal profit = (€14 − €10.67) × 3 = €10, which equals TR €42 minus TC €32.
+[econ8-s3.3.4] Profit is lower at 2 units (€8), 4 units (€6), 5 units (a loss of €4) and 6 units (a loss of €20).
+[econ8-s3.4.b] The same diagram can be used to show what happens when demand or costs change. Because rivals cannot enter, a monopoly's profit is not competed away.
+[econ8-s3.4.0] A rise in demand shifts D = AR and MR to the right. MC = MR at a higher output, so output rises and the price usually rises, and supernormal profit rises.
+[econ8-s3.4.1] A fall in demand does the reverse. Output and price fall, and supernormal profit shrinks or becomes a loss.
+[econ8-s3.4.2] A rise in costs, for example a per-unit tax or higher wages, shifts MC (and AC) up. MC meets MR at a lower output, so price rises, output falls and supernormal profit falls. A fall in costs has the opposite effect.
+[econ8-s3.4.3] Because there is no entry, a rise in profit is not competed away. This differs from perfect competition.
+[econ8-s3.4.4] Diagram: draw the same monopoly diagram with a second demand (D₂, MR₂) or second cost curves (MC₂, AC₂), the new equilibrium E₂, and the old and new price and quantity labelled.
+[econ8-s3.5.b] Putting the two extremes side by side shows what monopoly costs consumers. The comparison assumes both face the same costs.
+[econ8-s3.5.0] A monopoly produces less and charges a higher price than a firm in perfect competition. Perfect competition produces where price equals MC. The monopolist produces where MC = MR, which is at a lower output, then charges the higher price on the demand curve.
+[econ8-s3.5.1] In the sample data, the monopolist produces 3 units at €14. Perfect competition under the same costs would produce 4 units at €12.
+[econ8-s3.5.2] Profit: perfect competition earns normal profit in the long run, while monopoly earns supernormal profit.
+[econ8-s3.5.3] Efficiency: perfect competition is productively and allocatively efficient in the long run. Monopoly is neither.
+[econ8-s3.5.4] Qualification: the comparison assumes the same costs. A monopoly may have lower costs because of economies of scale, so the outcome for price may differ.
+[econ8-s3.6.b] Monopoly is not always bad for consumers. A good evaluation gives one benefit and one cost, each explained.
+[econ8-s3.6.0] Advantages: economies of scale, with cost savings that may be passed on as lower prices. Supply of an essential service is guaranteed where profit is low, such as bus services in areas of low population.
+[econ8-s3.6.1] Further advantages: secure employment and better pay, and less use of scarce resources because there is less duplication and no wasteful advertising, as with train tracks and the electricity grid.
+[econ8-s3.6.2] Supernormal profit funds research and development, and patents protect inventors. Quality and safety can be standardised where the monopoly is heavily regulated.
+[econ8-s3.6.3] Disadvantages: higher prices and exploitation of consumers, and fewer goods produced than under perfect competition. Choice is limited.
+[econ8-s3.6.4] Further disadvantages: inefficient use of scarce resources (not at the minimum of AC), less incentive to innovate and improve, and risk of supply problems if one firm has production difficulties. A monopoly may also lobby against rivals.
+[econ8-s3.6.5] Judgement: the balance depends on whether the monopoly is regulated, whether it is natural, and how much it invests.
+[econ8-s3.7.b] In some industries, one firm really is the cheapest way to serve everyone. Splitting the market would only raise costs.
+[econ8-s3.7.0] A natural monopoly arises where fixed costs, such as building a network, are so high that one firm can supply the whole market at a lower average cost than two or more firms could. Average cost keeps falling as output rises over the whole range of demand.
+[econ8-s3.7.1] Examples are railway track and the electricity grid, where duplication would be wasteful.
+[econ8-s3.7.2] Because competition cannot work, the usual response is regulation of price and quality, or public ownership.
+[econ8-s3.7.3] Technology and policy can change this. A plan is to end ESB Networks' monopoly on electricity lines between renewable generators and large business users.
+[econ8-s3.8.b] A monopoly with market power can sometimes charge different customers different prices for the same product. This is price discrimination, and the SEC asks it in the monopoly context.
+[econ8-s3.8.0] Price discrimination is when a firm charges a different price for the same product to different consumers and the difference is not due to a difference in the cost of production.
+[econ8-s3.8.1] Examples: reduced-price cinema or sporting tickets for teenagers and pensioners, Netflix or Spotify charging different subscription prices in different countries, airlines charging more for a seat nearer the departure date, and banks offering lower mortgage rates to new customers.
+[econ8-s3.8.2] Condition 1: the firm must have some monopoly power, otherwise rivals would undercut the higher price.
+[econ8-s3.8.3] Condition 2: it must be able to separate the market into groups with different price elasticities of demand. The group with more inelastic demand is charged more, and pensioners and students are more elastic.
+[econ8-s3.8.4] Condition 3: the groups must be kept apart so that resale (buying cheap and selling dear) is not possible.
+[econ8-s3.8.5] Consumer characteristics that allow it: ignorance (unaware the product is cheaper elsewhere), indifference (the difference is too small to mind) and attitude (believing it is worth paying more, or preferring to pay than do without).
+[econ8-s3.8.6] Effect: the firm earns more revenue and supernormal profit. Consumers in the elastic group pay less and may get access they would not otherwise have, while consumers in the inelastic group pay more.
+[econ8-s3.8.7] This is third-degree price discrimination, charging different groups of consumers different prices.
+
+CANDIDATES econ7-s3: 3. Regulation in the Irish economy
+[econ7-s3.0.b] Regulation is a different tool from a tax or subsidy. Instead of changing prices, it sets rules that firms must follow, and a public body checks that they do.
+[econ7-s3.0.0] Regulation is a set of rules, backed by law, that governs how firms and markets behave. It is enforced by a public body called a regulator.
+[econ7-s3.0.1] It differs from a tax or subsidy, which change prices. Regulation sets standards and conditions on what firms may do.
+[econ7-s3.0.2] It is one way the government corrects market failure (when the market gives a poor outcome) and protects consumers, workers and the environment.
+[econ7-s3.0.3] Forms of regulation: standards for safety and quality; licensing (a firm must be authorised to operate); and rules on competition, such as merger approval and bans on cartels and abuse of dominance.
+[econ7-s3.0.4] More forms: price and revenue regulation for monopoly infrastructure; information duties such as labelling and fair advertising; conduct rules and reporting for firms such as banks; and penalties and fines for breaking the rules.
+[econ7-s3.1.b] Regulation is justified where unregulated markets leave some people badly placed or harm others. Each reason below links to a market failure or a vulnerable group.
+[econ7-s3.1.0] Protect consumers from exploitation, fraud, scams and misleading information, because consumers are at a disadvantage when the seller knows more.
+[econ7-s3.1.1] Prevent anti-competitive behaviour and the growth of monopoly power, such as cartels (firms agreeing to fix prices), abuse of a dominant position, and mergers that reduce competition.
+[econ7-s3.1.2] Protect the vulnerable, such as children and addicts. Regulation of gambling, for example, aims to protect under-18s and people at risk of debt.
+[econ7-s3.1.3] Control natural monopolies and essential services. Where one firm supplies a network, such as electricity lines or water, a regulator sets or approves prices so consumers are not overcharged, and checks quality and investment.
+[econ7-s3.1.4] Set health, safety and product standards, so consumers are protected from substandard and unsafe products.
+[econ7-s3.1.5] Protect the environment and deal with negative externalities, such as emissions and waste, where the pollution cost falls on third parties.
+[econ7-s3.1.6] Protect financial stability and savings, with rules on how banks lend, hold capital and treat customers, so that failures do not cause a financial crisis and customers' money is safe.
+[econ7-s3.1.7] Provide fairness at work, for example in the gig economy (short-term, app-based work), where regulation can set employment conditions.
+[econ7-s3.2.b] Each regulator covers one part of the economy. Learn the name and what it regulates, because exams ask which body covers which market.
+[econ7-s3.2.0] The Competition and Consumer Protection Commission (CCPC) enforces competition law and consumer protection law in Ireland and reviews mergers that meet the notification rules.
+[econ7-s3.2.1] The Commission for Regulation of Utilities (CRU) regulates the electricity and gas markets and water and wastewater services. It sets or approves network prices and charges, licenses companies and protects customers. It was formerly the Commission for Energy Regulation.
+[econ7-s3.2.2] The Commission for Communications Regulation (ComReg) regulates electronic communications (telephone and broadband), radio spectrum and postal services.
+[econ7-s3.2.3] The Central Bank of Ireland regulates banks and other financial firms, including consumer protection in financial services. It contributes to financial stability, to the Eurosystem's monetary policy, and to payment, settlement and currency systems.
+[econ7-s3.2.4] KBC Bank Ireland was fined by the Central Bank over the tracker mortgage scandal, an example of the Central Bank enforcing consumer protection.
+[econ7-s3.2.5] The Health Insurance Authority (HIA) regulates the private health insurance market.
+[econ7-s3.2.6] Others: Commission for Aviation Regulation (airport charges at Dublin Airport), Coimisiún na Meán (media and online safety), Residential Tenancies Board (rented homes), Environmental Protection Agency (environment), Health and Safety Authority (workplace safety), Food Safety Authority of Ireland (food) and Data Protection Commission (data protection).
+[econ7-s3.2.7] Ombudsmen handle complaints, and the government appoints regulators and ombudsmen to oversee private industries.
+[econ7-s3.3.b] The Central Bank of Ireland and the ECB (the euro area's central bank) are linked but are separate bodies with different jobs. Knowing the split avoids a common mix-up.
+[econ7-s3.3.0] The ECB sets monetary policy (control of interest rates and money) for the whole euro area. The Central Bank of Ireland contributes to that policy and supervises Irish financial firms.
+[econ7-s3.3.1] Since its 2021 strategy review, the ECB's aim is inflation of 2% over the medium term, and the aim is symmetric, so inflation below and above 2% are both undesirable.
+[econ7-s3.3.2] Older exam answers, before 2021, word the aim as below, but close to, 2%. Use the 2% wording for current answers.
+[econ7-s3.3.3] The Central Bank's duties include consumer protection in financial services, contributing to Eurosystem monetary policy, financial stability, payment, settlement and currency systems, and providing independent economic advice and statistics.
+[econ7-s3.4.b] Many rules that govern Irish markets are made at EU level, not in Dublin. They apply across the Single Market (the EU's shared market), so firms face one set of standards.
+[econ7-s3.4.0] EU regulations apply directly in every member state. EU directives must be written into national law by each member state.
+[econ7-s3.4.1] Competition: the European Commission can block mergers, fine cartels and act against abuse of dominance.
+[econ7-s3.4.2] Other areas: product safety and standards, consumer rights, and data protection through the GDPR (the EU's data protection regulation), which in Ireland is enforced by the Data Protection Commission.
+[econ7-s3.4.3] Financial regulation: banking rules, the ECB's role in supervising large banks, and the Central Bank of Ireland's role in national supervision.
+[econ7-s3.4.4] Advantages: one set of rules makes trade easier, protection operates on a larger scale, and enforcement against multinational firms is stronger. Limit: the Irish government and regulators have less freedom to set rules to suit the Irish economy.
+[econ7-s3.5.b] Deregulation is the opposite move to regulation. Instead of adding rules, the government removes barriers so that new firms can enter a market.
+[econ7-s3.5.0] Deregulation occurs when the laws that prohibit new firms from entering a market are removed. Its aim is more competition. It does not mean no rules.
+[econ7-s3.5.1] Reasons a government deregulates: more consumer choice (non-price competition), lower prices (price competition), greater efficiency and less waste, more research and development, and less state involvement so the government can focus on essential services.
+[econ7-s3.5.2] Risks: new entrants may cherry-pick profitable customers, quality or safety may fall, and a few large firms may still dominate, so regulation of competition is still needed. Essential services may be cut in areas that are not profitable.
+[econ7-s3.5.3] Irish electricity supply moved from a state monopoly (one firm in 2005) to an oligopoly (a few firms) of several suppliers by 2019.
+[econ7-s3.5.4] The government plans to end ESB Networks' monopoly on electricity lines, so private firms can install lines between renewable generators and large business users.
+[econ7-s3.5.5] Effects of that plan: more demand for labour in installation, maintenance and regulation (the CRU), lower connection costs and more renewable supply for large users, but possible job losses in ESB Networks and short-term infrastructure costs passed on.
+[econ7-s3.5.6] Privatisation sells the state firm, while deregulation opens the market to new firms. A government may choose privatisation instead to raise revenue, end taxpayer funding of loss-making services, improve efficiency and reduce its involvement.
+[econ7-s3.6.b] A regulator needs real powers and independence to do its job. These are what separate a regulator from a government department.
+[econ7-s3.6.0] Powers: license firms, set standards, set or approve prices for monopoly networks, investigate complaints, require information, fine or penalise firms that break the rules, and approve or block mergers.
+[econ7-s3.6.1] Independence: regulators are independent of both the firms and the government, so decisions are based on rules and evidence rather than political or industry pressure.
+[econ7-s3.6.2] Price regulation of a natural monopoly (such as water): the regulator approves the revenue the firm may collect and the structure of tariffs. This protects customers from abuse of monopoly power while the firm can still invest in the network.
+[econ7-s3.7.b] Regulation can protect people, but it also has costs. Judging it means comparing the outcome with the aim and the cost.
+[econ7-s3.7.0] Benefits: it protects consumers and workers, improves safety and trust, keeps markets competitive, supports financial stability and deals with externalities.
+[econ7-s3.7.1] Costs: compliance costs for firms (staff, paperwork, reporting), which may be passed on in higher prices or deter small firms and new businesses. Running the regulator also costs taxpayers.
+[econ7-s3.7.2] Over-regulation reduces flexibility and investment, and may drive firms to other countries. For the gig economy, companies might relocate, reduce investment or cut flexible work, and pass higher costs to consumers.
+[econ7-s3.7.3] Water (a natural monopoly): for regulation, fair prices, clean water, investment and protection of the environment. Against, the case for letting the market set prices and leaving funds free for innovation.
+[econ7-s3.8.b] Regulation fails when it is too weak, captured by the industry, poorly enforced or out of date.
+[econ7-s3.8.0] Under-regulation lets risk build up, for example in finance, where weak rules allow risk to grow unseen. The Irish banking crisis of 2008 is widely linked to weak financial regulation.
+[econ7-s3.8.1] Regulatory capture means the regulator comes to act in the interests of the industry it regulates, through close contact or staff moving between the regulator and firms, so it protects firms more than consumers.
+[econ7-s3.8.2] Enforcement gaps: rules work only if monitored and penalties are large enough to deter. Small fines can be treated as a cost of doing business, and smaller regulators have limited staff.
+[econ7-s3.8.3] Information gaps: the regulator knows less than the firm about its costs, so it may set prices too high or too low. Rules also lag behind new technology such as digital platforms and online gambling.
+[econ7-s3.8.4] To judge effectiveness, compare the outcome with the aim (are consumers better protected, are prices fair, did complaints fall?), the cost, and whether firms comply.

@@ -1,0 +1,284 @@
+{
+  "loId": "phy1-s4",
+  "chapterId": "phy1",
+  "subsection": "4. Units, dimensions and orders of magnitude",
+  "syllabusRef": "U2 LA, U4b.1, U4b LA",
+  "notes": [
+    {
+      "h": "SI, base units and derived units",
+      "b": "Every physical quantity is measured in a unit. Physics uses one agreed system, so that any equation can be used without conversion factors, and every other unit is built from a small set of base units.",
+      "points": [
+        "SI (Système International) is the agreed international system of units. Using it lets physicists everywhere compare measurements and substitute into equations without conversion factors.",
+        "Fundamental (base) units are defined independently of other units. The SI base units are the metre (m, length), kilogram (kg, mass), second (s, time), ampere (A, electric current), kelvin (K, temperature), mole (mol, amount of substance) and candela (cd, luminous intensity).",
+        "Leaving Certificate Physics uses m, kg, s, A and K. The mole and candela are listed for completeness.",
+        "Derived units are combinations of base units, found from a defining equation. Examples: speed m s⁻¹ and acceleration m s⁻².",
+        "Derived units with special names include the newton N = kg m s⁻², the joule J = N m = kg m² s⁻², the watt W = J s⁻¹ = kg m² s⁻³ and the pascal Pa = N m⁻² = kg m⁻¹ s⁻².",
+        "Also hertz Hz = s⁻¹, coulomb C = A s, volt V = J C⁻¹ = kg m² s⁻³ A⁻¹ and ohm Ω = V A⁻¹.",
+        "Some derived units have special names (N, J, W, Pa, Hz, C, V, Ω). Others do not, such as m s⁻¹, kg m⁻³ and J kg⁻¹ K⁻¹.",
+        "The newton is not a base unit. It is derived, and equals kg m s⁻²."
+      ],
+      "tip": "The kilogram is the SI base unit of mass, so convert grams to kilograms before substituting into an equation."
+    },
+    {
+      "h": "Writing quantities and units correctly",
+      "b": "A quantity and its unit are different things, and exam marks depend on writing both properly. A few conventions apply everywhere.",
+      "points": [
+        "A quantity is the physical property, such as velocity with symbol v. The unit is the standard it is measured against, here m s⁻¹. A calculation line gives the symbol of the quantity with its value and unit.",
+        "Write units with negative indices (m s⁻¹, not m/s) and a space between units (kg m s⁻²).",
+        "Symbols named after people have a capital letter (N, J, W, Pa, Hz, C, V, Ω). The others do not (m, kg, s).",
+        "Ratios of like quantities, such as efficiency, percentage and refractive index, have no unit. They are dimensionless. Angles in radians are also treated as dimensionless.",
+        "Give the unit with every final answer. A number alone loses a mark.",
+        "Don't attach a unit to a ratio such as efficiency or refractive index."
+      ]
+    },
+    {
+      "h": "Prefixes, powers of ten and converting units",
+      "b": "Prefixes give multiples of units, and equations need base SI units. So almost every calculation begins with a conversion, and mistakes here cost marks in every topic.",
+      "points": [
+        "SI prefixes: tera T 10¹², giga G 10⁹, mega M 10⁶, kilo k 10³, centi c 10⁻², milli m 10⁻³, micro μ 10⁻⁶, nano n 10⁻⁹, pico p 10⁻¹². Femto f is 10⁻¹⁵, the typical size of a nucleus.",
+        "Standard form is a × 10ⁿ with 1 ≤ a < 10. To multiply or divide, multiply or divide the numbers and add or subtract the indices.",
+        "Convert to base SI units before substituting: g to kg, km to m, cm to m, ms to s, minutes and hours to s, cm³ to m³, nm to m, and mA to A.",
+        "Convert with a chain: multiply by a conversion fraction equal to 1, such as 1000 m ÷ 1 km. Check that the units cancel to leave the one you need.",
+        "For squared and cubed units the conversion factor is also squared or cubed. 1 cm² = 10⁻⁴ m², 1 cm³ = 10⁻⁶ m³, and 1 g cm⁻³ = 10³ kg m⁻³.",
+        "Sample conversions: 250 g = 0.250 kg; 450 nm = 4.50 × 10⁻⁷ m; 12 mA = 1.2 × 10⁻² A; 91.5 MHz = 9.15 × 10⁷ Hz; 5.0 cm³ = 5.0 × 10⁻⁶ m³; 30 minutes = 1800 s.",
+        "Time: 1 minute = 60 s, 1 hour = 3600 s and 1 day = 86 400 s.",
+        "Do not confuse m (metre) with ms (millisecond): 5 ms is 0.005 s, while speed is written m s⁻¹ with a space."
+      ],
+      "tip": "Mixing prefixes is a common slip. 5 mm is 5 × 10⁻³ m, not 5 × 10³ m, and 1 cm² is 10⁻⁴ m², not 10⁻² m². Also keep m (milli) distinct from M (mega)."
+    },
+    {
+      "h": "Converting speeds",
+      "b": "Speeds are often given in km h⁻¹, but equations need m s⁻¹. One factor does the conversion in both directions.",
+      "points": [
+        "1 km h⁻¹ = 1000 ÷ 3600 m s⁻¹ = (1/3.6) m s⁻¹.",
+        "To convert km h⁻¹ to m s⁻¹, divide by 3.6. To convert m s⁻¹ to km h⁻¹, multiply by 3.6.",
+        "Sample data: 72 km h⁻¹ = 72 ÷ 3.6 = 20 m s⁻¹, and 250 km h⁻¹ = 250 ÷ 3.6 = 69.4 m s⁻¹, which is 69 m s⁻¹ to two significant figures."
+      ],
+      "tip": "The conversion from km h⁻¹ is a division by 3.6. Many students multiply instead."
+    },
+    {
+      "h": "Significant figures",
+      "b": "The number of significant figures in an answer tells the reader how precisely it is known. Too many digits claim precision the data cannot support, and too few lose accuracy.",
+      "points": [
+        "Counting: all non-zero digits count, and so do zeros between non-zero digits. Zeros at the end after a decimal point count (0.250 has three). Leading zeros do not (0.0025 has two).",
+        "Trailing zeros before an implied decimal point are ambiguous, so use standard form: 2.5 × 10³ has two significant figures and 2.50 × 10³ has three. 0.00305 has three.",
+        "Decimal places and significant figures are different. 0.0305 has three significant figures but four decimal places.",
+        "For multiplication and division, give the answer to the same number of significant figures as the least precise quantity. For addition and subtraction, give the same number of decimal places as the least precise value.",
+        "Sample data: f = c ÷ λ = 3.0 × 10⁸ ÷ 4.50 × 10⁻⁷ = 6.667 × 10¹⁴ Hz. The data have two (c) and three (λ) significant figures, so the answer is 6.7 × 10¹⁴ Hz.",
+        "Do not round in the middle of a calculation. Keep the extra digits and round only the final answer. To round, look at the next digit: 5 or more rounds up.",
+        "Counts (25 oscillations) and defined factors (1000, 60) are exact and do not limit significant figures. Constants are used to at least the precision of the data, for example g = 9.8 m s⁻² and c = 3.0 × 10⁸ m s⁻¹.",
+        "Two or three significant figures is usually appropriate. More digits than the data support is false precision."
+      ],
+      "tip": "Don't give a final answer to six significant figures because the calculator shows them. Show supporting work and units."
+    },
+    {
+      "h": "Dimensions and unit analysis",
+      "b": "Every quantity is built from a few basic dimensions. Checking that both sides of an equation have the same dimensions is a fast test that can show an equation is wrong.",
+      "points": [
+        "The basic dimensions are length [L], mass [M], time [T], current [I] and temperature [Θ]. Velocity is [L T⁻¹], acceleration [L T⁻²], force [M L T⁻²] and energy [M L² T⁻²]. Using the dimensions or the base units gives the same analysis.",
+        "Homogeneity: both sides of a correct equation have the same dimensions (units). Only quantities with the same dimensions can be added or subtracted, and the argument of a function such as sin or ln is dimensionless.",
+        "To check an equation, substitute the units of each quantity, simplify to base units and compare the two sides. If they do not match, the equation is wrong.",
+        "Worked check: in s = ut + ½at², ut has units m s⁻¹ × s = m and ½at² has units m s⁻² × s² = m. Both sides are m, so the equation is consistent.",
+        "Worked check: in v = u + at², at² has units m s⁻² × s² = m, but v is in m s⁻¹, so the equation is not consistent.",
+        "Other consistent equations: E = mc² gives kg × (m s⁻¹)² = kg m² s⁻² = J. P = Fv gives kg m s⁻² × m s⁻¹ = kg m² s⁻³ = W. p = F/A gives kg m s⁻² ÷ m² = kg m⁻¹ s⁻² = Pa.",
+        "You can also find the unit of a quantity from its defining equation. The spring constant k from F = ks gives N m⁻¹, and density from ρ = m/V gives kg m⁻³.",
+        "The symbol T can mean the period (in seconds) or a tension (in newtons). Use the unit symbol for the check and say which quantity you mean."
+      ],
+      "tip": "Dimension symbols such as [M] are shorthand. An exam answer can use units (kg, m, s) instead."
+    },
+    {
+      "h": "Using unit analysis to evaluate a claim",
+      "b": "Unit analysis can test a formula you have never seen before. It tells you whether the formula can be right, but not whether it must be.",
+      "points": [
+        "To evaluate a student's formula, work out the unit on each side and say whether the claim is valid, showing the numbers.",
+        "Sample claim: the period of a pendulum is T = 2π√(g/l). Here g ÷ l has units (m s⁻²) ÷ m = s⁻², so the square root is s⁻¹, which is not the unit of a period (s).",
+        "The form T = 2π√(l/g) has √(m ÷ m s⁻²) = √(s²) = s, so it is consistent.",
+        "Sample claim: the speed of a wave on a string is v = √(F ÷ μ), with tension F in newtons and mass per unit length μ in kg m⁻¹.",
+        "Then F ÷ μ = (kg m s⁻²) ÷ (kg m⁻¹) = m² s⁻², and the square root is m s⁻¹, a speed. The formula passes the check.",
+        "Unit analysis can also suggest the form of a relationship, such as the powers of l and g that give a period in seconds. It gives the dependence, not the numerical factor.",
+        "A units check cannot prove an equation is right. It can only show it is wrong or consistent, because pure numbers such as ½, 2 and 2π are invisible to it, as are wrong powers of a dimensionless quantity."
+      ],
+      "tip": "For 'evaluate the validity' questions, work out the units on each side, show the working, and finish with a clear verdict: consistent or not."
+    },
+    {
+      "h": "Order of magnitude and estimates",
+      "b": "Often you only need to know roughly how big a quantity is. Order of magnitude is the nearest power of ten, and it is the quickest check that an answer is sensible.",
+      "points": [
+        "Two quantities are of the same order of magnitude if they are within a factor of about ten. 4 × 10⁸ and 6 × 10⁸ are the same order even though they differ by 50%.",
+        "To write an estimate, round each quantity to one significant figure, calculate, and state the result as a power of ten.",
+        "To make an estimate, break the problem into steps, use known sizes and multiply. The aim is to be within a factor of ten.",
+        "Approximate sizes: speed of light 3.0 × 10⁸ m s⁻¹; g 9.8 m s⁻²; radius of the Earth about 6.4 × 10⁶ m; distance from the Earth to the Sun about 1.5 × 10¹¹ m.",
+        "More approximate sizes: radius of an atom about 10⁻¹⁰ m; radius of a nucleus about 10⁻¹⁵ m; a person's mass about 70 kg.",
+        "Also about: density of air 1.2 kg m⁻³ at room temperature, density of water 1000 kg m⁻³, and about 3 × 10⁷ seconds in a year (365 × 24 × 3600 = 3.15 × 10⁷).",
+        "Sample estimate: air in a classroom 8 m × 6 m × 3 m = 144 m³, which is about 10² m³. Multiplying by 1.2 kg m⁻³ gives about 170 kg, which is about 10² kg.",
+        "The ratio of two quantities shows how many orders of magnitude apart they are. An atom's radius (about 10⁻¹⁰ m) and a nucleus's (about 10⁻¹⁵ m) have a ratio of 10⁵, which is five orders of magnitude."
+      ]
+    },
+    {
+      "h": "Is the answer reasonable?",
+      "b": "A calculator will give a number whatever you type in. Comparing it with an estimate, and checking its unit, catches the common slips before they cost marks.",
+      "points": [
+        "Compare the calculated value with an estimated order of magnitude or a known value. If it is out by many powers of ten, check the units and the arithmetic.",
+        "Common slips are forgetting to convert g to kg or cm to m, using mm in place of m, and dividing instead of multiplying.",
+        "An answer in the wrong unit signals an error. So does a speed of 10⁸ m s⁻¹ for a car, or a mass of 10⁻⁶ kg for a car.",
+        "Sample check: a car of mass 1000 kg at 20 m s⁻¹ has kinetic energy ½ × 1000 × 20² = 2.0 × 10⁵ J. An answer of 2.0 × 10⁸ J would be out by 10³, because the mass was used in g, not kg.",
+        "To evaluate an answer, combine both checks: use unit analysis and an order-of-magnitude estimate together, then say in a sentence why the answer is or is not reasonable."
+      ],
+      "tip": "Don't leave a unit as J/kg if you are writing with negative indices. Write J kg⁻¹. In questions, quote the numbers from the data and show supporting work and units."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "SI",
+      "definition": "The Système International, the agreed international system of units that lets measurements be compared and substituted into equations without conversion factors."
+    },
+    {
+      "term": "Base unit",
+      "definition": "A fundamental SI unit defined independently of other units: m, kg, s, A, K, mol and cd."
+    },
+    {
+      "term": "Derived unit",
+      "definition": "A unit made by combining base units, found from a defining equation, such as N = kg m s⁻²."
+    },
+    {
+      "term": "Dimensionless",
+      "definition": "Having no unit, as with a ratio of like quantities such as efficiency or refractive index."
+    },
+    {
+      "term": "Prefix",
+      "definition": "A symbol placed before a unit to show a power of ten, such as k for 10³ or μ for 10⁻⁶."
+    },
+    {
+      "term": "Standard form",
+      "definition": "A number written as a × 10ⁿ with 1 ≤ a < 10."
+    },
+    {
+      "term": "Significant figures",
+      "definition": "The digits of a number that carry meaning about its precision, excluding leading zeros."
+    },
+    {
+      "term": "False precision",
+      "definition": "Giving more digits than the data can support."
+    },
+    {
+      "term": "Dimensions",
+      "definition": "The basic quantities length [L], mass [M], time [T], current [I] and temperature [Θ] that every quantity is built from."
+    },
+    {
+      "term": "Homogeneity",
+      "definition": "The requirement that both sides of a correct equation have the same dimensions (units)."
+    },
+    {
+      "term": "Unit analysis",
+      "definition": "Substituting the units of each quantity into an equation and comparing both sides to test whether it is consistent."
+    },
+    {
+      "term": "Order of magnitude",
+      "definition": "The nearest power of ten to a quantity."
+    },
+    {
+      "term": "Estimate",
+      "definition": "A rough value found by rounding each quantity to one significant figure, aiming to be within a factor of ten."
+    },
+    {
+      "term": "Newton",
+      "definition": "The derived unit of force, N = kg m s⁻²."
+    },
+    {
+      "term": "Joule",
+      "definition": "The derived unit of energy, J = N m = kg m² s⁻²."
+    },
+    {
+      "term": "Watt",
+      "definition": "The derived unit of power, W = J s⁻¹ = kg m² s⁻³."
+    },
+    {
+      "term": "Pascal",
+      "definition": "The derived unit of pressure, Pa = N m⁻² = kg m⁻¹ s⁻²."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "SI base units used in LC Physics",
+      "definition": "Metre (m, length), kilogram (kg, mass), second (s, time), ampere (A, current) and kelvin (K, temperature). Mole and candela are also base units."
+    },
+    {
+      "term": "Newton, joule, watt and pascal in base units",
+      "definition": "N = kg m s⁻²; J = kg m² s⁻²; W = kg m² s⁻³; Pa = kg m⁻¹ s⁻²."
+    },
+    {
+      "term": "Coulomb, volt and ohm in other units",
+      "definition": "C = A s; V = J C⁻¹ = kg m² s⁻³ A⁻¹; Ω = V A⁻¹."
+    },
+    {
+      "term": "The SI prefixes and their factors",
+      "definition": "T 10¹², G 10⁹, M 10⁶, k 10³, c 10⁻², m 10⁻³, μ 10⁻⁶, n 10⁻⁹, p 10⁻¹²."
+    },
+    {
+      "term": "Converting km h⁻¹ and m s⁻¹",
+      "definition": "Divide by 3.6 to go from km h⁻¹ to m s⁻¹, and multiply by 3.6 to go back. Sample data: 72 km h⁻¹ = 20 m s⁻¹."
+    },
+    {
+      "term": "Converting squared and cubed units",
+      "definition": "1 cm² = 10⁻⁴ m²; 1 cm³ = 10⁻⁶ m³; 1 g cm⁻³ = 10³ kg m⁻³."
+    },
+    {
+      "term": "Time conversions",
+      "definition": "1 minute = 60 s; 1 hour = 3600 s; 1 day = 86 400 s."
+    },
+    {
+      "term": "Rules for significant figures in calculations",
+      "definition": "Multiplying or dividing: same significant figures as the least precise quantity. Adding or subtracting: same decimal places as the least precise value. Round only the final answer."
+    },
+    {
+      "term": "Significant figures in 4500 and 0.00305",
+      "definition": "4500 is ambiguous (4.5 × 10³ has two, 4.50 × 10³ has three). 0.00305 has three."
+    },
+    {
+      "term": "Method for checking an equation by units",
+      "definition": "Substitute the units of each quantity, simplify to base units and compare the two sides. If they differ, the equation is wrong."
+    },
+    {
+      "term": "What unit analysis cannot detect",
+      "definition": "Pure numbers such as ½, 2 and 2π, and wrong powers of a dimensionless quantity. It can show an equation is wrong but not that it is right."
+    },
+    {
+      "term": "Unit of the spring constant and of density",
+      "definition": "From F = ks, the spring constant has unit N m⁻¹. From ρ = m/V, density has unit kg m⁻³."
+    },
+    {
+      "term": "Size of an atom and a nucleus",
+      "definition": "The radius of an atom is about 10⁻¹⁰ m and of a nucleus about 10⁻¹⁵ m, a ratio of 10⁵ (five orders of magnitude)."
+    },
+    {
+      "term": "Estimating a quantity",
+      "definition": "Break the problem into steps, round each quantity to one significant figure, multiply, and state the answer as a power of ten."
+    },
+    {
+      "term": "Common causes of an unreasonable answer",
+      "definition": "Forgetting to convert g to kg or cm to m, using mm in place of m, and dividing instead of multiplying."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "A car travels at 90 km h⁻¹. (i) Convert this speed to m s⁻¹. (ii) The car has a mass of 1.2 × 10³ kg; calculate its kinetic energy, to an appropriate number of significant figures.",
+      "model": "(i) To go from km h⁻¹ to m s⁻¹, divide by 3.6: 90 ÷ 3.6 = 25 m s⁻¹. (ii) Kinetic energy = ½mv². Substituting: ½ × 1.2 × 10³ kg × (25 m s⁻¹)² = ½ × 1200 × 625 = 3.75 × 10⁵ J. The data have two significant figures, so the answer is 3.8 × 10⁵ J. The unit is the joule, J = kg m² s⁻²."
+    },
+    {
+      "marks": 8,
+      "prompt": "A student suggests that the force needed to stop a mass m moving at speed v in a distance s is F = mv/s. Use unit analysis to decide whether this is possible, and say what a correct form might be.",
+      "model": "The unit of force is the newton, N = kg m s⁻². For the student's formula, mv ÷ s has units kg m s⁻¹ ÷ m = kg s⁻¹. This is not kg m s⁻², so the formula cannot be correct. Try mv²/s: the units are kg m² s⁻² ÷ m = kg m s⁻², which is the newton, so this form could be valid. Unit analysis cannot find a numerical factor such as ½, so it shows only that the form is possible, not that it is right."
+    },
+    {
+      "marks": 6,
+      "prompt": "Estimate, to the nearest order of magnitude, the number of seconds in a human lifetime of 80 years. Show your steps.",
+      "model": "There are about 3 × 10⁷ seconds in a year (365 × 24 × 3600 = 3.15 × 10⁷). Multiplying by 80 years gives about 80 × 3 × 10⁷ = 2.4 × 10⁹ s. Using 3.15 × 10⁷ gives 2.5 × 10⁹ s. Rounded to the nearest power of ten, the answer is about 10⁹ s."
+    },
+    {
+      "marks": 6,
+      "prompt": "A calculation gives the mass of a pencil as 1.4 kg. Explain why this is not reasonable and give a likely cause.",
+      "model": "A pencil has a mass of the order of 10⁻² kg, a few grams. An answer of 1.4 kg is about 100 times too large, so it is not reasonable. A likely cause is that a mass in grams was used as if it were in kilograms, or that a power of ten was slipped somewhere. Checking the units and converting g to kg before substituting would catch the error."
+    }
+  ]
+}

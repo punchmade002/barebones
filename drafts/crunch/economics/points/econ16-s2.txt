@@ -1,0 +1,164 @@
+TARGET econ16-s2: 2. Ireland and a less-developed country: the IHDI
+[econ16-s2.0.b] Income per head says little about whether people live long, healthy, educated lives. The Human Development Index (HDI) combines three dimensions into one number to give a fuller profile of welfare.
+[econ16-s2.0.0] The HDI is a composite index (one number built from several measures) published by the United Nations Development Programme (UNDP) in its annual Human Development Report. It measures average achievement in three dimensions of human development.
+[econ16-s2.0.1] Health, meaning a long and healthy life, is measured by life expectancy at birth.
+[econ16-s2.0.2] Education (knowledge) is measured by two figures: mean years of schooling (the average years completed by adults) and expected years of schooling (the years a child entering school can expect to receive).
+[econ16-s2.0.3] Standard of living is measured by gross national income (GNI) per capita, in purchasing power parity (PPP) terms and constant international dollars of a stated base year. The HDI uses the logarithm of income, so extra income counts for less at higher levels.
+[econ16-s2.0.4] The HDI gives a better profile of welfare than GDP because it includes health and education, which GDP leaves out. GDP only measures the value of output.
+[econ16-s2.1.b] Each dimension is first turned into a score between 0 and 1, and the three scores are then combined. The result places a country in a group.
+[econ16-s2.1.0] Each dimension index = (actual − minimum) ÷ (maximum − minimum). Source: UNDP HDR Technical Notes.
+[econ16-s2.1.1] UNDP's minimum and maximum values are life expectancy 20 to 85 years, expected years of schooling 0 to 18, mean years of schooling 0 to 15 and GNI per capita 100 to 75,000 US dollars (PPP).
+[econ16-s2.1.2] The HDI is the geometric mean of the three dimension indices. A weakness in one dimension cannot be fully covered by strength in another. This is the standard UNDP form.
+[econ16-s2.1.3] HDI values run from 0 to 1, and closer to 1 is higher. UNDP groups countries as very high (0.800 and above), high (0.700 to 0.799), medium (0.550 to 0.699) and low (below 0.550) human development.
+[econ16-s2.1.4] Example in sample data, life expectancy index: for Country H with life expectancy 82 years, (82 − 20) ÷ (85 − 20) = 62 ÷ 65 = 0.954. For Country L with 62 years, (62 − 20) ÷ 65 = 42 ÷ 65 = 0.646.
+[econ16-s2.2.b] Exam questions give a table of HDI data and ask you to read it. A fixed method keeps the answer clear.
+[econ16-s2.2.0] UNDP tables list rank, HDI value, life expectancy at birth, mean years of schooling, expected years of schooling and GNI per capita (PPP). Read the column heading, because the two education measures are different. They may also carry the UN's Sustainable Development Goal (SDG) numbers.
+[econ16-s2.2.1] Rank 1 is the best, so a smaller rank number is a better position. A move from rank 3 to rank 2 is an improvement of 1 place. Value and rank are different: the HDI value can rise while the rank stays the same.
+[econ16-s2.2.2] Method: (1) state what is measured and the year; (2) compare HDI values and ranks; (3) compare each component; (4) say which gap is biggest; (5) give a reason.
+[econ16-s2.2.3] Changes over time: difference = later value − earlier value, and percentage change = (later − earlier) ÷ earlier × 100. For ranks, say how many places the country moved.
+[econ16-s2.2.4] To improve its HDI a country must raise at least one of life expectancy, schooling or income. A fall in life expectancy lowers the HDI, because the health dimension falls.
+[econ16-s2.2.5] Worked example in sample data: Country L's HDI rises from 0.500 to 0.550, a rise of 0.050 or 10% (0.050 ÷ 0.500 × 100). Its rank moves from 150 to 140, an improvement of 10 places.
+[econ16-s2.3.b] The HDI is an average, so it hides how achievements are shared. The IHDI corrects for this by marking each dimension down when it is spread unequally.
+[econ16-s2.3.0] The IHDI adjusts each dimension's average downward according to how unequally it is spread among people, for life expectancy, schooling and income.
+[econ16-s2.3.1] If there were no inequality, the IHDI would equal the HDI. The more unequal the distribution, the lower the IHDI is below the HDI. So the IHDI is always lower than or equal to the HDI.
+[econ16-s2.3.2] The adjustment uses an inequality measure called the Atkinson index, calculated for each dimension from household survey and life-table data, and the three are combined.
+[econ16-s2.3.3] UNDP describes the HDI as the potential human development a country could reach with no inequality, and the IHDI as the actual level once inequality is allowed for.
+[econ16-s2.3.4] Loss due to inequality (%) = (HDI − IHDI) ÷ HDI × 100. A bigger loss means more inequality in health, education and income. This is the standard UNDP form.
+[econ16-s2.3.5] Example in sample data: Country H, HDI 0.940 and IHDI 0.890, loses 0.050 ÷ 0.940 × 100 = 5.3%. Country L, HDI 0.520 and IHDI 0.380, loses 0.140 ÷ 0.520 × 100 = 26.9%.
+[econ16-s2.3.6] The Gini coefficient measures only income inequality. The IHDI also captures inequality in health and education.
+[econ16-s2.4.b] The syllabus asks you to compare Ireland with a less-developed country. This block gives the method and a worked comparison using sample data, so that you can use the figures an exam gives you.
+[econ16-s2.4.0] Ireland is in the very high human development group, with high life expectancy, many years of schooling and a high GNI per capita. This block gives no real figure for Ireland.
+[econ16-s2.4.1] A typical less-developed country has a low or medium HDI, shorter life expectancy, fewer years of schooling and much lower GNI per capita.
+[econ16-s2.4.2] Choose any low or medium HDI country the question gives, and use only the figures in the question.
+[econ16-s2.4.3] Method: set out the HDI and IHDI for each country side by side, calculate the gap, then the loss from inequality, and explain what drives the difference.
+[econ16-s2.4.4] Sample comparison 1: Country H (HDI 0.940, IHDI 0.890) against Country L (HDI 0.520, IHDI 0.380). The gap in HDI is 0.940 − 0.520 = 0.420, and the gap in IHDI is 0.890 − 0.380 = 0.510, so the gap widens when inequality is counted.
+[econ16-s2.4.5] Loss due to inequality is 5.3% for H and 26.9% for L. Country L is poorer and less equal, so inequality removes a much larger share of its human development.
+[econ16-s2.4.6] Analysis: the gaps exist because of the features of less-developed countries and their causes, covered below.
+[econ16-s2.5.b] A second comparison looks inside the HDI at each component. It shows where the gap between the two countries is largest and where policy would matter most.
+[econ16-s2.5.0] Compare each component: life expectancy, schooling and GNI per capita.
+[econ16-s2.5.1] Sample comparison 2: Country H has life expectancy 82 years, mean schooling 12 years and GNI per capita 60,000 US dollars (PPP). Country L has 62 years, 5 years and 2,500 US dollars.
+[econ16-s2.5.2] The gaps are 20 years of life expectancy, 7 years of schooling and 57,500 US dollars of income, which is 24 times (60,000 ÷ 2,500).
+[econ16-s2.5.3] Because the HDI uses log income, a very large income gap (24 times in the sample data) becomes a much smaller gap in the income index.
+[econ16-s2.5.4] In index terms, the life expectancy index is 0.954 for H and 0.646 for L. The largest gap in index terms shows where policy matters most.
+[econ16-s2.5.5] Analysis: policies that would lift Country L's weakest dimension, and what Ireland's high scores rest on, namely high income per head, universal schooling, a developed health system, trade and FDI.
+[econ16-s2.6.b] Less-developed countries share a set of features, and each one helps explain a low HDI. These features appear in several past papers.
+[econ16-s2.6.0] Low income per head and widespread poverty, so there is low demand for goods and services.
+[econ16-s2.6.1] Poor health: low life expectancy, famine and disease, high child mortality, and poor water and sanitation.
+[econ16-s2.6.2] Low education and literacy, which leave an unskilled workforce.
+[econ16-s2.6.3] High population growth rates.
+[econ16-s2.6.4] A large primary sector (farming and mining) and dependence on a few export crops or minerals, which exposes the country to price swings.
+[econ16-s2.7.b] Other features concern the economy's structure, its debts and the way it is governed. Together with income and health, they keep human development low.
+[econ16-s2.7.0] Poor infrastructure and lack of capital, which keep productivity low.
+[econ16-s2.7.1] High foreign debt, with repayments using up government revenue. The debt is often owed in foreign currency.
+[econ16-s2.7.2] Weak institutions: corruption, political instability, a large informal sector (work outside official records) and weak labour protection.
+[econ16-s2.7.3] Exploitation by multinationals or by elites: low wages, damage to the environment and control over key exports.
+[econ16-s2.7.4] Gender inequality: girls and women have less access to education and paid work.
+[econ16-s2.8.b] The causes of low human development link back to the factors of production. Governments can act on them, but each policy needs a mechanism and has limits.
+[econ16-s2.8.0] Causes include little capital, low human capital and technology, and low productivity and wages. Debt, conflict, climate shocks and weak governance add to them.
+[econ16-s2.8.1] Policies a government can use: invest in education (primary, secondary and tertiary, and keep girls in school), and invest in healthcare and clean water, which raises life expectancy.
+[econ16-s2.8.2] Promote growth through infrastructure, support for small firms and entrepreneurship, and attracting investment.
+[econ16-s2.8.3] Reduce inequality (progressive taxes, social protection, a fairer distribution of income), tackle corruption and improve governance, and promote gender equality.
+[econ16-s2.8.4] Each policy needs a mechanism. For example, more schooling raises mean years of schooling and productivity, so incomes rise too.
+[econ16-s2.8.5] Limits: money and capacity are scarce, results take years, and donors may be needed.
+[econ16-s2.9.b] The HDI is a useful summary, but it leaves things out. A good evaluation names what is missing and says what to use alongside it.
+[econ16-s2.9.0] It has only three dimensions, so it leaves out the environment and sustainability, political freedom and human rights, safety, and the quality of education and health.
+[econ16-s2.9.1] It is an average for a country, so it hides regional and gender gaps. The IHDI deals only with inequality between individuals in the three dimensions.
+[econ16-s2.9.2] Income is shown by GNI per capita, which hides the hidden economy and unpaid work.
+[econ16-s2.9.3] Equal weights and a fixed choice of maximum and minimum values are a judgement.
+[econ16-s2.9.4] Data quality: poorer countries may have less reliable data, and survey data for the IHDI is not available for every country.
+[econ16-s2.9.5] The HDI and income are closely linked, so the HDI may add less to GNI per capita than it seems.
+[econ16-s2.9.6] Evaluation: the IHDI is a better guide to the lives of ordinary people than the HDI, but both leave out the environment, so they should be used with other measures.
+
+CANDIDATES econ16-s1: 1. Profiling countries and the sources of growth
+[econ16-s1.0.b] To profile a country or a household you need two different measures. Income is what is earned over a period, while wealth is what is owned at a moment in time.
+[econ16-s1.0.0] Income is a flow: what a person, household or country earns over a period, such as wages, profit, rent, interest and transfers. Wealth is a stock: the value of assets owned (property, savings, pensions, shares, business assets) minus debts, at a point in time.
+[econ16-s1.0.1] Wealth matters because it gives security, the ability to borrow and a chance to pass assets on. It is generally more unequally shared than income.
+[econ16-s1.0.2] Some households are asset-rich but income-poor, such as a retired owner of a valuable house with a small pension. So a profile needs both income and wealth.
+[econ16-s1.0.3] Sources that publish this data include the CSO (the Survey on Income and Living Conditions and household finance data), Eurostat, the World Bank, the OECD and the United Nations Development Programme (UNDP).
+[econ16-s1.1.b] A country's total income says little about how well off its people are. To compare countries you need income per person, adjusted for what money buys.
+[econ16-s1.1.0] A country's income is measured by national income (GNI or GDP). Income per head (per capita) = national income ÷ population. GNI per capita is used for comparison, because totals ignore population size: a big country with a small income per head can look richer.
+[econ16-s1.1.1] Worked example in sample data: GNI €300bn and population 5.0 million give GNI per capita = €300bn ÷ 5m = €60,000.
+[econ16-s1.1.2] If GNI rises to €330bn (up 10%) and population to 5.5 million (up 10%), GNI per capita is €330bn ÷ 5.5m = €60,000 again. The economy is bigger, but income per head has not risen.
+[econ16-s1.1.3] Purchasing power parity (PPP) adjusts income for price differences between countries, so that a unit of income buys the same basket of goods. It is shown in 'international dollars'. Without it, converting at exchange rates understates living standards where prices are low.
+[econ16-s1.1.4] For Ireland, GNI per capita is used rather than GDP per capita. GDP includes profits sent abroad by multinationals, while GNI is nearer the income that stays with residents.
+[econ16-s1.1.5] GNI per capita is not the same as average wages or disposable income, and a higher total GNI does not mean higher income per head until you check the population.
+[econ16-s1.2.b] Countries are grouped by income so that they can be compared and so that policy and aid can be aimed where they are needed. Groups are useful but rough.
+[econ16-s1.2.0] The World Bank classifies countries into four income groups by GNI per capita: low, lower-middle, upper-middle and high income. The thresholds are revised each year, so none is given here.
+[econ16-s1.2.1] The United Nations also lists least developed countries (LDCs), identified by low income, weak human assets (health and education) and economic vulnerability. The SEC uses 'less developed' and 'least developed' to mean poorer countries with low living standards.
+[econ16-s1.2.2] Developed countries have high income per head, a large services and industrial base, high life expectancy and schooling. Less-developed countries have low income, a large primary sector (farming and mining) and poor infrastructure, health and education.
+[econ16-s1.2.3] Limits of income groups: one average hides inequality, and a single cut-off puts countries close to the line in different groups.
+[econ16-s1.3.b] Income per head is an average, so it cannot show whether income is shared evenly. The Lorenz curve and the Gini coefficient measure how equally income is distributed.
+[econ16-s1.3.0] Three measures profile equality: the Lorenz curve, the Gini coefficient and the quintile share ratio (the income share of the top 20% divided by the share of the bottom 20%).
+[econ16-s1.3.1] On the Lorenz diagram a 45° line shows perfect equality and the Lorenz curve lies below it. The further the curve bows away from the line, the more unequal the country.
+[econ16-s1.3.2] Gini = A ÷ (A + B), where A is the area between the 45° line and the curve and B is the area below the curve. This is the standard textbook form.
+[econ16-s1.3.3] A more bowed curve (lower and further from the 45° line) belongs to the more unequal country and has the higher Gini. Gini is written from 0 (perfect equality) to 1 (one person has everything).
+[econ16-s1.3.4] A lower Gini means more equal. A high Gini means high inequality, not high average income, so a rich country can have a high or a low Gini.
+[econ16-s1.3.5] Comparing the Gini before and after taxes and transfers shows what the tax and welfare system does to inequality.
+[econ16-s1.3.6] Diagram: vertical axis 'Cumulative % of income', horizontal axis 'Cumulative % of households (poorest to richest)'. Draw the 45° line of perfect equality and two Lorenz curves below it, labelling the more bowed one as the more unequal country.
+[econ16-s1.4.b] A Gini can be estimated from income shares. This example in sample data compares two countries, P and Q, using five equal groups of households from poorest to richest.
+[econ16-s1.4.0] Country P: income shares of 8%, 12%, 17%, 23% and 40%. Cumulative shares are 8, 20, 37, 60 and 100.
+[econ16-s1.4.1] Country Q: income shares of 4%, 9%, 14%, 23% and 50%. Cumulative shares are 4, 13, 27, 50 and 100.
+[econ16-s1.4.2] Adding the trapezoid areas under each Lorenz curve gives about 0.35 for P and about 0.288 for Q. Then Gini ≈ 1 − 2 × area, so P ≈ 1 − 2 × 0.35 = 0.30 and Q ≈ 1 − 2 × 0.288 = 0.42.
+[econ16-s1.4.3] This is an approximate (five-group) Gini. Q has the higher Gini, so Q is the more unequal country.
+[econ16-s1.4.4] Quintile share ratios agree: P is 40 ÷ 8 = 5 and Q is 50 ÷ 4 = 12.5. The top 20% of Q have 12.5 times the income share of the bottom 20%, against 5 times in P.
+[econ16-s1.5.b] Inequality of income is only part of the picture. A full profile of a country adds poverty, wealth and wider measures.
+[econ16-s1.5.0] The at-risk-of-poverty rate is the share of people below 60% of the median income (the middle income). The CSO publishes it.
+[econ16-s1.5.1] Wealth inequality is usually measured by the share of total wealth held by the top 10% or the top 1%. It is generally greater than income inequality.
+[econ16-s1.5.2] A full profile uses all three: income per head (the level), wealth (the stock) and equality (the distribution). For a wider picture, add the Human Development Index (HDI), which includes health and education.
+[econ16-s1.6.b] Countries are not uniform. A region (part of a country or the EU) can be profiled by the same measures: income per head, disposable income, unemployment, deprivation and equality.
+[econ16-s1.6.0] Within Ireland, income per head is highest in the Dublin and Eastern region. Regions in the north-west, border, midlands and west generally have lower incomes and fewer jobs.
+[econ16-s1.6.1] Ireland's three NUTS 2 regions (the EU's statistical regions) are Northern and Western, Southern, and Eastern and Midland. The CSO publishes regional income data (County Incomes and Regional GDP).
+[econ16-s1.6.2] Regional GDP per head in Ireland is distorted where multinational activity is concentrated, so regional disposable income is a safer guide to what households have.
+[econ16-s1.6.3] Regions differ because of the concentration of jobs, higher-skill sectors and infrastructure, access to markets, the population and age profile, investment and FDI (foreign direct investment), and rural or urban location.
+[econ16-s1.6.4] Regional policy in Ireland aims at balanced growth. The National Planning Framework (Project Ireland 2040) and investment in infrastructure in the west and border regions are part of it. No figures are given.
+[econ16-s1.6.5] Evaluation: regional averages mask inequality within a region, and commuting and online work blur regional borders.
+[econ16-s1.7.b] The EU profiles its regions so that it can direct money to the poorer ones. The method is to compare each region's income with the EU average.
+[econ16-s1.7.0] Eurostat compares regional GDP per head, adjusted for prices, with the EU average.
+[econ16-s1.7.1] EU cohesion policy puts regions into three groups: 'less developed' (below 75% of the EU average), 'transition' (75% to 100%) and 'more developed' (above 100%).
+[econ16-s1.7.2] It directs structural funds, such as the European Regional Development Fund and the Cohesion Fund, to the poorer regions, so that they can catch up with richer ones.
+[econ16-s1.8.b] Growth and development are related but different. Growth is about more output, while development is about better lives and a changing society.
+[econ16-s1.8.0] Economic growth is an increase in a country's real output or income over time (real GDP or real GNI, per head when comparing living standards). It means an expansion of the economy's productive capacity.
+[econ16-s1.8.1] Economic development is growth together with improvements in people's lives and in the structure of society, such as better education, healthcare, infrastructure and living standards. Growth can happen without a fundamental change in how society is organised, but development involves such change.
+[econ16-s1.8.2] Growth is measured by the percentage change in real GDP or GNI (per capita). Development is measured by wider indicators, such as the HDI.
+[econ16-s1.8.3] Growth does not guarantee development. The gains may be unequal or go to a few, the benefits may be spent on imports, or they may be lost to environmental damage.
+[econ16-s1.9.b] Labour is the human effort used in production. A bigger workforce raises output, but only more productive workers raise output per person.
+[econ16-s1.9.0] Labour supply can grow through higher participation (more women and older people in work), immigration and a young population. Ireland's labour force has grown on all of these.
+[econ16-s1.9.1] More labour raises total output, but growth of output per person needs labour to become more productive.
+[econ16-s1.9.2] Labour productivity is output per worker, or per hour worked. Higher productivity raises output, wages and living standards, makes firms more competitive and helps growth when labour is scarce.
+[econ16-s1.9.3] In less-developed countries low labour productivity, caused by little capital, technology, education and training, keeps wages low. A surplus of labour and weak protections also push wages down.
+[econ16-s1.10.b] Capital means the machines, buildings and infrastructure used to make goods. More capital lets each worker produce more.
+[econ16-s1.10.0] Physical capital is the machinery, equipment, buildings and infrastructure (roads, ports, broadband and electricity) used in production. It is not money.
+[econ16-s1.10.1] Investment adds to the capital stock. This raises the economy's productive capacity (the production possibility frontier shifts outward) and each worker's output, which is called capital deepening.
+[econ16-s1.10.2] Capital is financed from domestic saving, borrowing, government investment and foreign direct investment. A country with low savings and little FDI struggles to build capital.
+[econ16-s1.10.3] Infrastructure lowers costs and draws in further investment. Poor infrastructure does the opposite.
+[econ16-s1.10.4] Capital wears out (depreciation), so some investment only replaces worn-out capital and does not add to the stock.
+[econ16-s1.11.b] Machines are only as useful as the people who use them. Human capital is the skills, knowledge and health of the workforce, and it drives growth by raising what each worker can produce.
+[econ16-s1.11.0] Human capital is the knowledge, skills, training and health of the workforce. It does not simply mean 'people'.
+[econ16-s1.11.1] Education, training and health care raise productivity, innovation and the ability to use technology, so output per worker rises.
+[econ16-s1.11.2] In Ireland, free post-primary education from 1967 and the expansion of higher education built a skilled workforce that attracted FDI.
+[econ16-s1.11.3] Costs and limits: education takes years to pay back, there is a 'brain drain' if skilled workers emigrate, and education must match the skills the economy needs.
+[econ16-s1.12.b] Technology is the knowledge and methods used to turn inputs into output. Better technology means more can be made from the same labour and capital.
+[econ16-s1.12.0] Technology covers machines, software and processes. It produces more with the same inputs, which is higher productivity, and it creates new goods and industries.
+[econ16-s1.12.1] Sources include domestic research and development (R&D), education, and technology brought by multinational firms (technology transfer) and by trade.
+[econ16-s1.12.2] Risks: technology can replace some jobs and widen income gaps between skilled and unskilled workers. Its benefits depend on workers having the skills to use it.
+[econ16-s1.13.b] Beyond the factors of production, growth also depends on how the economy is run and on whether it can be sustained.
+[econ16-s1.13.0] Good institutions, meaning stable and honest government, rule of law and secure property rights, encourage investment. Corruption and instability deter it.
+[econ16-s1.13.1] Trade and openness give access to larger markets, specialisation and imported technology. Ireland is a small, open economy.
+[econ16-s1.13.2] Foreign direct investment brings capital, technology and skills and creates jobs.
+[econ16-s1.13.3] Natural resources and enterprise also matter, as does a stable macroeconomic environment (low inflation and sound public finances).
+[econ16-s1.13.4] Sustainable growth does not use up resources or damage the environment to the cost of future generations.
+[econ16-s1.13.5] The Environmental Kuznets Curve is the idea that environmental damage first rises as income per head rises, then falls after a turning point. It is not automatic: some damage, such as carbon emissions, keeps rising, and it depends on policy.
+[econ16-s1.14.b] Ireland shows how policy and the factors of production combine. A protected, slow economy became a fast-growing, open one.
+[econ16-s1.14.0] Until the late 1950s the economy was protected and growth was slow, with high emigration.
+[econ16-s1.14.1] 1958: Economic Development and the First Programme for Economic Expansion changed policy towards openness, exports and attracting FDI.
+[econ16-s1.14.2] 1967: free post-primary education was introduced, which raised human capital.
+[econ16-s1.14.3] 1973: Ireland joined the European Economic Community (now the EU), giving access to a larger market and EU funds.
+[econ16-s1.14.4] From the mid-1990s to 2007, the 'Celtic Tiger' period brought fast growth, driven by FDI, a young and growing educated workforce, EU membership and exports.
+[econ16-s1.14.5] 2008: the credit and property boom ended in the financial crisis and a recession.
+[econ16-s1.14.6] Since the recovery, growth has been led by exports and multinational activity. Irish GDP overstates growth in living standards, so GNI* and other measures are used.
+[econ16-s1.14.7] Ireland has a productivity gap between the multinational sector and the domestic sector. Closing it is a goal for policy.
+[econ16-s1.15.b] Growth is usually seen as good, but it has costs. A judgement weighs the two.
+[econ16-s1.15.0] Benefits: more jobs and incomes, higher living standards, more tax revenue to fund services, lower poverty, a better balance of payments if growth is export-led, and more investment.
+[econ16-s1.15.1] Costs: inflationary pressure, use of scarce resources and environmental damage, and labour shortages.
+[econ16-s1.15.2] Further costs are an uneven distribution of gains (higher inequality), pressure on infrastructure and housing, regional and urban-rural gaps, and changing expectations of the State.
+[econ16-s1.15.3] Judgement: the net effect depends on whether growth is shared and sustainable.

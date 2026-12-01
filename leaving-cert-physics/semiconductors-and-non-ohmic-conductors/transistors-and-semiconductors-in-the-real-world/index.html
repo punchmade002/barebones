@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Transistors and semiconductors in the real world | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Transistors and semiconductors in the real world. A thermistor is a resistor whose resistance changes a lot with temperature…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/transistors-and-semiconductors-in-the-real-world/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/transistors-and-semiconductors-in-the-real-world/" />
+<meta property="og:title" content="Transistors and semiconductors in the real world | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Transistors and semiconductors in the real world. A thermistor is a resistor whose resistance changes a lot with temperature…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Semiconductors and Non-Ohmic Conductors",
+     "item": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Transistors and semiconductors in the real world",
+     "item": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/transistors-and-semiconductors-in-the-real-world/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/transistors-and-semiconductors-in-the-real-world/#notes",
+   "name": "Transistors and semiconductors in the real world: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Transistors and semiconductors in the real world. A thermistor is a resistor whose resistance changes a lot with temperature…",
+   "url": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/transistors-and-semiconductors-in-the-real-world/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Transistors and semiconductors in the real world"
+   },
+   "teaches": [
+    "The thermistor and its resistance–temperature graph",
+    "Why a thermistor's resistance falls as it warms",
+    "The LDR (light-dependent resistor)",
+    "The LED (light-emitting diode)",
+    "Protecting an LED with a series resistor",
+    "LED compared with a filament bulb",
+    "The transistor: structure and symbol",
+    "The transistor as a switch",
+    "Voltage sharing between two resistors in series",
+    "Where to put the sensor in a switching circuit",
+    "Circuit diagrams for sensor switches",
+    "Worked calculations: sensor circuits",
+    "Research brief: the question and judging sources",
+    "Research brief: benefits of semiconductors",
+    "Research brief: costs, Ireland and the conclusion"
+   ],
+   "keywords": "Thermistor, NTC thermistor, LDR (light-dependent resistor), LED (light-emitting diode), Photon, Transistor, Collector, base and emitter, Electronic switch, Integrated circuit, Voltage-divider formula, E-waste, Secondary source",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/">Semiconductors and Non-Ohmic Conductors</a></li><li aria-current="page">Transistors and semiconductors in the real world</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Semiconductors and Non-Ohmic Conductors</span>Transistors and semiconductors in the real world</h1>
+        <p class="np-meta">15 sections · 12 key terms · Syllabus 3.3 LA, 3.3.2</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-thermistor-and-its-resistance-temperature">The thermistor and its resistance–temperature graph</a></li><li><a href="#why-a-thermistors-resistance-falls-as-it-warms">Why a thermistor's resistance falls as it warms</a></li><li><a href="#the-ldr-light-dependent-resistor">The LDR (light-dependent resistor)</a></li><li><a href="#the-led-light-emitting-diode">The LED (light-emitting diode)</a></li><li><a href="#protecting-an-led-with-a-series-resistor">Protecting an LED with a series resistor</a></li><li><a href="#led-compared-with-a-filament-bulb">LED compared with a filament bulb</a></li><li><a href="#the-transistor-structure-and-symbol">The transistor: structure and symbol</a></li><li><a href="#the-transistor-as-a-switch">The transistor as a switch</a></li><li><a href="#voltage-sharing-between-two-resistors-in-series">Voltage sharing between two resistors in series</a></li><li><a href="#where-to-put-the-sensor-in-a-switching-circuit">Where to put the sensor in a switching circuit</a></li><li><a href="#circuit-diagrams-for-sensor-switches">Circuit diagrams for sensor switches</a></li><li><a href="#worked-calculations-sensor-circuits">Worked calculations: sensor circuits</a></li><li><a href="#research-brief-the-question-and-judging-sources">Research brief: the question and judging sources</a></li><li><a href="#research-brief-benefits-of-semiconductors">Research brief: benefits of semiconductors</a></li><li><a href="#research-brief-costs-ireland-and-the-conclusion">Research brief: costs, Ireland and the conclusion</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="the-thermistor-and-its-resistance-temperature">
+      <h2>The thermistor and its resistance–temperature graph</h2>
+      <p class="np-lead">A thermistor is a resistor whose resistance changes a lot with temperature, which makes it a natural temperature sensor. Its behaviour is the opposite of a metal wire's.</p>
+      <ul>
+        <li>A thermistor is a resistor made of semiconductor material whose resistance changes significantly with temperature. Draw its circuit symbol as it appears in the SEC Formulae and Tables booklet.</li>
+        <li>The usual type, called an NTC thermistor, has a resistance that falls as the temperature rises.</li>
+        <li>A thermistor whose resistance rises with temperature also exists (a PTC thermistor). The NTC type is the one the course examines, so a PTC is a one-line mention.</li>
+        <li>Sample data, thermistor resistance R (Ω) at temperature θ (°C): 0 → 3200, 20 → 1500, 40 → 760, 60 → 410, 80 → 240. The resistance falls as the temperature rises, and falls more slowly at high temperature.</li>
+        <li>To read a resistance at a given temperature, go up from the temperature to the curve and across to the resistance axis. To find the temperature for a given resistance, go the other way. For example, 760 Ω corresponds to 40 °C.</li>
+        <li>An ohmmeter is an instrument that measures resistance, so a thermistor's resistance can be measured directly with one.</li>
+        <li>Uses: a thermometer (the property that changes is resistance, and the thermometer is most sensitive where the graph is steep), thermostats, temperature alarms, and electronic circuits that switch a heater or fan on or off at a set temperature.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> resistance R (vertical) against temperature θ (horizontal). Draw a curve that falls steeply at low temperature and flattens at high temperature, never a straight line.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-a-thermistors-resistance-falls-as-it-warms">
+      <h2>Why a thermistor's resistance falls as it warms</h2>
+      <p class="np-lead">In a semiconductor, heat does something useful: it creates charge carriers. In a metal, heat only gets in the way of carriers that are already there. This explains why the two behave in opposite ways.</p>
+      <ul>
+        <li>A rise in temperature gives more bound electrons enough energy to break free, so the number of electron–hole pairs (charge carriers) increases.</li>
+        <li>More carriers means a larger current for the same voltage, so the resistance falls.</li>
+        <li>The lattice vibrations (the vibrations of the fixed atoms) also increase, but in a semiconductor the rise in the number of carriers is the bigger effect.</li>
+        <li>In a metal wire or filament the number of free electrons hardly changes. The greater lattice vibration causes more collisions, so the resistance rises with temperature.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-ldr-light-dependent-resistor">
+      <h2>The LDR (light-dependent resistor)</h2>
+      <p class="np-lead">An LDR does for light what a thermistor does for heat. It is a sensor whose resistance depends on how bright the light on it is.</p>
+      <ul>
+        <li>An LDR is a resistor made of semiconductor material whose resistance depends on the intensity of light falling on it.</li>
+        <li>Its resistance is high in the dark and falls as the light gets brighter.</li>
+        <li>Light gives bound electrons energy to break free, which creates more electron–hole pairs. More carriers means a lower resistance. This is the same idea as the thermistor, with light rather than heat supplying the energy.</li>
+        <li>Uses: automatic lights (street lights and security lights that switch on at dusk), light meters, and light-sensing circuits in alarms.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the LDR symbol, a resistor rectangle with two arrows pointing at it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-led-light-emitting-diode">
+      <h2>The LED (light-emitting diode)</h2>
+      <p class="np-lead">An LED is a diode that turns electrical energy into light. It follows all the diode rules you have met, with one extra: it glows when current flows.</p>
+      <ul>
+        <li>LED stands for light-emitting diode. It emits light when current flows through it in forward bias.</li>
+        <li>Principle: the LED is a forward-biased p-n junction. Electrons from the n side cross the junction and recombine with holes from the p side, and each recombination releases energy as a photon (a packet of light). The colour of the light depends on the semiconductor material.</li>
+        <li>An LED conducts only when forward biased, so it must be connected the right way round, with the anode to the positive side. Connected the other way round it does nothing, and a series resistor does not change that.</li>
+        <li>Uses: indicator lights, displays, torches and lamps, and LED lighting in homes.</li>
+        <li>A photodiode is different: it absorbs light and is used in reverse bias, whereas an LED emits light when forward biased.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the LED symbol, the diode symbol with two arrows pointing away from it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="protecting-an-led-with-a-series-resistor">
+      <h2>Protecting an LED with a series resistor</h2>
+      <p class="np-lead">An LED has almost no resistance once it conducts, so too much current flows and destroys it. A resistor in series with it prevents this.</p>
+      <ul>
+        <li>An LED is damaged by too large a current, so a resistor is always connected in series with it to limit the current. Never connect an LED directly across a supply.</li>
+        <li>Size the resistor with R = (supply voltage − voltage across the LED) ÷ current wanted. The voltage across the LED depends on its colour, so use the value the question gives.</li>
+        <li>Sample data: 9.0 V supply; the LED has 2.0 V across it and the current wanted is 10 mA (the transistor's own voltage drop is ignored).</li>
+        <li>R = (9.0 − 2.0) ÷ 0.010 = 7.0 ÷ 0.010 = 700 Ω.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="led-compared-with-a-filament-bulb">
+      <h2>LED compared with a filament bulb</h2>
+      <p class="np-lead">LED lamps are the lower-energy choice for home lighting. For the same amount of light, an LED needs far less power.</p>
+      <ul>
+        <li>An LED converts a larger share of its electrical energy into light and wastes much less as heat. So for the same light it needs much less power, and LEDs also last longer.</li>
+        <li>Sample data: an LED lamp of power 8 W gives the same light as a filament lamp of power 50 W.</li>
+        <li>In one hour, energy = power × time. LED: 8 × 3600 = 28 800 J. Filament lamp: 50 × 3600 = 180 000 J.</li>
+        <li>The saving is 180 000 − 28 800 = 151 200 J in one hour, which is about 6 times less power.</li>
+        <li>Sustainability: lower energy use puts less demand on generating stations. Technology: white LED lamps became possible after the blue LED, which won the 2014 Nobel Prize in Physics for Akasaki, Amano and Nakamura.</li>
+        <li>Health: an LED lamp has a much cooler surface than a filament bulb.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-transistor-structure-and-symbol">
+      <h2>The transistor: structure and symbol</h2>
+      <p class="np-lead">Transistors are the switches that digital circuits are built from. It is built from three layers of semiconductor, joined in the same way as the p-n junction but with a second junction added.</p>
+      <ul>
+        <li>A transistor is a semiconductor device with three terminals. The type on the course is the bipolar transistor, with three layers n–p–n (n-type, p-type, n-type).</li>
+        <li>The three terminals are the collector, the base and the emitter. The circuit symbol has an arrow on the emitter.</li>
+        <li>The first transistor was demonstrated in 1947 at Bell Laboratories in the USA by Bardeen, Brattain and Shockley, who shared the 1956 Nobel Prize in Physics.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> three layers in a row: n-type (collector), a thin p-type middle layer (base), n-type (emitter). Give each layer a labelled connection.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-transistor-as-a-switch">
+      <h2>The transistor as a switch</h2>
+      <p class="np-lead">A transistor lets a tiny signal control a much larger current, much as a finger on a light switch controls a whole lamp circuit. This makes it an electronic switch with no moving parts.</p>
+      <ul>
+        <li>A small voltage and current applied at the base controls whether a much larger current flows from the collector to the emitter.</li>
+        <li>When the voltage between the base and the emitter is below about 0.6 V (silicon) the transistor is off: practically no current flows from collector to emitter, like an open switch.</li>
+        <li>When the base voltage rises to about 0.6 V or more the transistor is on: current flows from collector to emitter, like a closed switch. If a question gives a different value, such as 0.7 V, use that one.</li>
+        <li>So a small, changing input from a sensor can switch on a separate output circuit, for example an LED or a lamp, that carries a larger current than the sensor circuit.</li>
+        <li>A transistor does not make energy. The energy for the output comes from the supply in the collector circuit.</li>
+        <li>Advantages over a mechanical switch: no moving parts, it switches very fast, it is small, and it works automatically from a signal.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 31 flashcards on Transistors and semiconductors in the real world are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="voltage-sharing-between-two-resistors-in-series">
+      <h2>Voltage sharing between two resistors in series</h2>
+      <p class="np-lead">A sensor circuit is just two resistors in series, with the transistor's base wired to the point between them. To use it you need to know how the supply voltage is shared between the two resistors.</p>
+      <ul>
+        <li>In a series circuit the same current flows through both resistors, so the supply voltage is shared in proportion to their resistances. The component with the larger resistance has the larger share of the voltage.</li>
+        <li>Derivation, step 1: the same current I flows through both resistors R₁ and R₂, so V₁ = IR₁ and V₂ = IR₂.</li>
+        <li>Step 2: dividing, V₂ ÷ V₁ = IR₂ ÷ IR₁ = R₂ ÷ R₁.</li>
+        <li>Step 3: the supply voltage is V = I(R₁ + R₂), so I = V ÷ (R₁ + R₂).</li>
+        <li>Step 4: substitute into V₂ = IR₂ to get V₂ = V × R₂ ÷ (R₁ + R₂). The 2025 sample-paper guide calls this the voltage-divider formula.</li>
+        <li>The transistor switches on when the voltage across the lower resistor (between the base and the 0 V line) reaches about 0.6 V. The base current is very small, so it is ignored in the calculation.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="where-to-put-the-sensor-in-a-switching-circuit">
+      <h2>Where to put the sensor in a switching circuit</h2>
+      <p class="np-lead">The transistor turns on when the voltage across the lower resistor is high enough. So the position of the sensor, upper or lower, decides whether the circuit reacts to light or dark, hot or cold.</p>
+      <ul>
+        <li>The base voltage rises when the lower resistor's resistance increases or the upper resistor's resistance decreases.</li>
+        <li>To switch on when it is dark, put the LDR in the lower position: dark gives high resistance, so a high base voltage. To switch on when it is light, put the LDR in the upper position.</li>
+        <li>To switch on when it is hot, put an NTC thermistor in the upper position: hot gives low resistance, so the lower resistor's share rises. To switch on when it is cold, put it in the lower position.</li>
+        <li>A common wrong answer swaps the sensor and the fixed resistor. Work it through with this rule and check with a calculation.</li>
+        <li>To adjust the switching point, replace the fixed resistor with a variable resistor. A larger upper resistor lowers the base voltage for the same sensor resistance, so the sensor must have a higher resistance to switch the transistor on.</li>
+        <li>For a thermistor in the lower position (switching on when cold), reducing the upper resistor makes it switch on at a higher temperature, where its resistance is lower.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="circuit-diagrams-for-sensor-switches">
+      <h2>Circuit diagrams for sensor switches</h2>
+      <p class="np-lead">Sample papers ask you to complete or draw a switching circuit. The layout is always the same, and only the sensor and its position change.</p>
+      <ul>
+        <li>Light-activated switch: supply positive goes to a fixed resistor above and an LDR below, with the base connected to the junction between them. The collector connects to supply positive through the LED and its series resistor, and the emitter goes to 0 V.</li>
+        <li>Temperature-activated switch: the same circuit with the thermistor in the upper position (switches on when hot, for example a fire or overheating alarm) or in the lower position (switches on when cold).</li>
+        <li>Basic switching circuit: supply positive to the LED and protective resistor in series, to the collector. The emitter goes to the supply negative (0 V) and the input voltage is connected to the base.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> label the base, collector and emitter, with the arrow on the emitter, the sensor and fixed resistor in series with the base wired to the junction between them, and the LED with its series resistor in the collector circuit.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-calculations-sensor-circuits">
+      <h2>Worked calculations: sensor circuits</h2>
+      <p class="np-lead">Sensor-circuit questions use the series rule from the earlier block. Work through them in the same order each time: write the formula, substitute, solve, then say what it means.</p>
+      <ul>
+        <li>Sample data: a 9.0 V supply; a fixed 10 kΩ resistor in the upper position and the thermistor in the lower position; the transistor switches on when the voltage across the thermistor reaches 0.6 V.</li>
+        <li>Switch-on resistance: 0.6 = 9.0 × R ÷ (10 000 + R), so 6000 + 0.6R = 9.0R, and R = 6000 ÷ 8.4 = 714 Ω.</li>
+        <li>Using the thermistor data in this subsection (760 Ω at 40 °C, 410 Ω at 60 °C), the resistance is at least 714 Ω when the thermistor is cooler than a little above 40 °C. So the LED lights when it cools to just above 40 °C.</li>
+        <li>Check: at 40 °C, V = 9.0 × 760 ÷ 10 760 = 0.64 V (on). At 60 °C, V = 9.0 × 410 ÷ 10 410 = 0.35 V (off).</li>
+        <li>Finding an LDR resistance, sample data: a 12 V supply; a 4.0 kΩ fixed resistor in series with an LDR; the voltage across the fixed resistor is 3.0 V, so across the LDR it is 9.0 V.</li>
+        <li>R_LDR = 4.0 kΩ × 9.0 ÷ 3.0 = 12 kΩ, using V₂ ÷ V₁ = R₂ ÷ R₁.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="research-brief-the-question-and-judging-sources">
+      <h2>Research brief: the question and judging sources</h2>
+      <p class="np-lead">The specification asks you to investigate real-world uses of semiconductors using secondary sources, which are sources written by other people. A research brief has a question, a way of judging sources, the key physics, evidence for and against, and a justified conclusion.</p>
+      <ul>
+        <li>The question: how have semiconductors changed everyday life, and what are the costs and benefits?</li>
+        <li>Judge a source by who wrote it (a manufacturer, a university, a standards body, a news site, an encyclopedia) and its date, and whether it is recent.</li>
+        <li>Check what evidence or numbers it gives, and whether it names a primary source (the original data).</li>
+        <li>Ask whether the author sells something, and whether two independent sources agree.</li>
+        <li>Name kinds of source, such as a university page or a manufacturer's page, rather than websites.</li>
+        <li>The key physics: a semiconductor's conductivity can be controlled precisely by doping, by voltage (diode, transistor), by light (LDR, solar cell, LED) and by heat (thermistor).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="research-brief-benefits-of-semiconductors">
+      <h2>Research brief: benefits of semiconductors</h2>
+      <p class="np-lead">Each application below uses one of the controls from the key physics, and each is a ready-made piece of evidence for a conclusion.</p>
+      <ul>
+        <li>Computers and integrated circuits: a transistor is a switch, and switches are the building blocks of digital circuits. An integrated circuit (a chip) puts a very large number of transistors on one small piece of silicon, which made computers, phones and the internet small, cheap and fast.</li>
+        <li>LED lighting: an LED lamp uses much less power than a filament bulb for the same light, lasts longer, and gives off far less heat, so it runs much cooler than a filament bulb. It reduces electricity use and allows displays and screens.</li>
+        <li>Solar cells: a solar cell is a large p-n junction. Light frees electron–hole pairs near the junction, and the field across the depletion layer pushes electrons to the n side and holes to the p side, so a voltage appears and the cell can drive a current.</li>
+        <li>A solar cell converts light directly to electrical energy, with no moving parts and no emissions in use.</li>
+        <li>Sensors: thermistors (temperature) and LDRs (light) are used in thermostats, fire and frost alarms, automatic lights, and digital cameras and medical equipment.</li>
+        <li>Phone chargers and power supplies contain diodes that let current pass one way.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="research-brief-costs-ireland-and-the-conclusion">
+      <h2>Research brief: costs, Ireland and the conclusion</h2>
+      <p class="np-lead">A fair brief looks at both sides, then reaches a judgement. Evidence on the cost side is just as important as the benefits.</p>
+      <ul>
+        <li>Making chips needs very large amounts of energy and very pure materials. Say this as a point to check in a named kind of source, without giving figures.</li>
+        <li>Electronic devices become waste (e-waste) containing materials that need careful recycling. Mining the materials has environmental costs, and devices can be replaced too often.</li>
+        <li>Ireland connection: a large semiconductor (microchip) manufacturing plant (Intel) operates in Leixlip, Co. Kildare.</li>
+        <li>Cross-cutting themes: Technology (computing, communications, medical devices), Health (medical sensors and monitors), and Sustainability (energy saving by LEDs and solar generation, against the costs of manufacture and waste).</li>
+        <li>Conclusion pattern: state a judgement, for example that semiconductors bring large energy and convenience benefits but their manufacture and waste must be managed.</li>
+        <li>Support the judgement with two pieces of evidence from named kinds of source, and say what you could not check.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Thermistor</dt><dd>A resistor made of semiconductor material whose resistance changes significantly with temperature.</dd></div>
+        <div><dt>NTC thermistor</dt><dd>The usual type of thermistor, whose resistance falls as its temperature rises.</dd></div>
+        <div><dt>LDR (light-dependent resistor)</dt><dd>A semiconductor resistor whose resistance is high in the dark and falls as the light falling on it gets brighter.</dd></div>
+        <div><dt>LED (light-emitting diode)</dt><dd>A diode that emits light when current flows through it in forward bias, as electrons and holes recombine at the junction.</dd></div>
+        <div><dt>Photon</dt><dd>A packet of light energy, released when an electron and a hole recombine in an LED.</dd></div>
+        <div><dt>Transistor</dt><dd>A three-terminal semiconductor device (collector, base, emitter) in which a small base voltage controls a larger current from collector to emitter.</dd></div>
+        <div><dt>Collector, base and emitter</dt><dd>The three terminals of a bipolar n–p–n transistor, where the base is the thin p-type middle layer.</dd></div>
+        <div><dt>Electronic switch</dt><dd>A transistor used so that a small base voltage turns a larger current on or off, with no moving parts.</dd></div>
+        <div><dt>Integrated circuit</dt><dd>A chip that puts a very large number of transistors on one small piece of silicon.</dd></div>
+        <div><dt>Voltage-divider formula</dt><dd>For two resistors R₁ and R₂ in series across a supply V, the voltage across R₂ is V₂ = V × R₂ ÷ (R₁ + R₂).</dd></div>
+        <div><dt>E-waste</dt><dd>Discarded electronic devices, which contain materials that need careful recycling.</dd></div>
+        <div><dt>Secondary source</dt><dd>A source written by someone else, such as a university page or an encyclopedia, as opposed to data you collected yourself.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Explain why the resistance of a thermistor decreases when its temperature rises and why a metal wire behaves differently. Sketch the graph of resistance against temperature for the thermistor.</p><span class="np-marks">8 marks</span></li>
+        <li><p>A student wants an LED that comes on when it is dark. Draw a circuit using a transistor, an LDR, a fixed resistor, an LED with a series resistor and a 9 V supply, and explain how it works.</p><span class="np-marks">10 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/doping-the-diode-and-non-ohmic-conductors/"><span>Previous</span>Doping, the diode and non-ohmic conductors</a>
+      <a class="next" href="/leaving-cert-physics/electrical-energy-power-and-safety/"><span>Next chapter</span>Electrical Energy, Power and Safety</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/">Semiconductors and Non-Ohmic Conductors</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/doping-the-diode-and-non-ohmic-conductors/">Doping, the diode and non-ohmic conductors</a></li>
+          <li aria-current="page"><span>Transistors and semiconductors in the real world</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>31 flashcards</strong> for this section and <strong>7 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Semiconductors and Non-Ohmic Conductors.</h2>
+        <p>Reading is step one. In the app, Semiconductors and Non-Ohmic Conductors becomes 66 flashcards and 7 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

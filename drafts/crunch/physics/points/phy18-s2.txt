@@ -1,0 +1,376 @@
+TARGET phy18-s2: 2. Electric fields and potential
+[phy18-s2.0.b] Two charges push or pull on each other across empty space. The electric field is the model physics uses to explain this: the first charge changes the space around it, and the second charge reacts to that change.
+[phy18-s2.0.0] An electric field is the region of space around a charged object in which another charged object experiences a force. The first charge sets up the field, and the second feels the force from the field at its own position.
+[phy18-s2.0.1] A charge does not feel its own field; it feels the field made by the other charges. Without a second charge there is still a field, because the field belongs to the charge that makes it.
+[phy18-s2.0.2] The electric field is a vector field: at each point it has a size (magnitude) and a direction. By convention, the direction of the field at a point is the direction of the force on a small positive charge placed there.
+[phy18-s2.0.3] A positive charge in the field is pushed in the direction of the field. A negative charge is pushed in the opposite direction to the field, so the force on an electron points against the field arrow.
+[phy18-s2.0.4] The test charge is small so that it does not disturb the field it is measuring; the field is not caused by the test charge.
+[phy18-s2.0.5] Compared with gravity: both are fields of force that act across empty space and have a size and direction at each point.
+[phy18-s2.0.6] Gravitational field strength is force per unit mass (g = F/m) and always points towards the mass. Electric field strength is force per unit charge and points away from positive charges and towards negative charges, so electric forces can push or pull.
+[phy18-s2.1.b] The field exists everywhere around a charge, but to compare fields you need a number. Electric field strength measures how big the force is per unit of charge at a point.
+[phy18-s2.1.0] Electric field strength (E) at a point is the force per unit (positive) charge acting on a small charge placed at that point.
+[phy18-s2.1.1] Its unit is the newton per coulomb (N C⁻¹), which is a force divided by a charge. It is also correct to write volt per metre (V m⁻¹), because the two units are the same thing: 1 N C⁻¹ = 1 V m⁻¹.
+[phy18-s2.1.2] E is a vector pointing in the direction of the force on a positive charge.
+[phy18-s2.1.3] The field strength at a point depends on the charges that make the field and on the position, not on the size of the small charge placed there, because the small charge cancels in force divided by charge.
+[phy18-s2.1.4] A larger field strength means a larger force on the same charge.
+[phy18-s2.2.b] At Higher Level the definition of field strength becomes a formula, and the same formula rearranged gives the force on any charge placed in a known field.
+[phy18-s2.2.0] Formula: E = F/q. E is the field strength in N C⁻¹, F is the force on the charge in N, and q is the (small test) charge in C.
+[phy18-s2.2.1] Force on a charge in a field: F = qE. The force on a positive charge is in the direction of E; on a negative charge it is opposite to E. This is the form used when finding the force on an electron, which has charge −1.60 × 10⁻¹⁹ C.
+[phy18-s2.2.2] Worked example (sample data): a charge of +2.0 nC feels a force of 3.0 × 10⁻⁵ N at a point. E = F/q = 3.0 × 10⁻⁵/2.0 × 10⁻⁹ = 1.5 × 10⁴ N C⁻¹, in the direction of the force.
+[phy18-s2.2.3] Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field.
+[phy18-s2.3.b] The simplest field is the one around a single point charge or a charged sphere. It is the same in every direction, and it gets weaker as you move away.
+[phy18-s2.3.0] The field of a point charge (or of a charged sphere, outside it) is radial: the field lines point directly away from a positive charge and directly towards a negative charge. The size of the field falls as the distance increases.
+[phy18-s2.3.1] The field strength is inversely proportional to d², so doubling the distance divides E by 4, and it is directly proportional to the charge Q. This follows from Coulomb's law, which is also an inverse square law.
+[phy18-s2.3.2] The direction is away from the sphere or point charge if it is positive, and towards it if it is negative.
+[phy18-s2.3.3] For a charged sphere, d is measured from the centre of the sphere, not from its surface: for a point at a distance x from the surface of a sphere of radius r, d = r + x. A sphere of diameter 10 cm has r = 5 cm.
+[phy18-s2.3.4] Outside the sphere the field is the same as if all the charge were at the centre.
+[phy18-s2.3.5] Fields from more than one charge add as vectors: the field at a point is the vector sum of the fields from each charge there. Two fields in the same direction add; two in opposite directions subtract, and the larger one wins; at right angles they combine as a vector.
+[phy18-s2.4.b] Putting Coulomb's law into E = F/q gives a formula for the field of a point charge.
+[phy18-s2.4.0] Formula: E = (1/4πε₀)(Q/d²). It comes from putting the force from Coulomb's law, F = (1/4πε₀)(Qq/d²), into E = F/q, where the test charge q cancels. Here Q is the charge making the field and d is the distance from it.
+[phy18-s2.4.1] With 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻², the field is E = 8.99 × 10⁹ × Q/d², with Q in coulombs and d in metres. The force on a charge q placed in this field is F = qE, which agrees with Coulomb's law.
+[phy18-s2.4.2] Worked example (sample data): E at 0.20 m from a point charge of +5.0 nC. E = 8.99 × 10⁹ × 5.0 × 10⁻⁹/(0.20)² = 1.1 × 10³ N C⁻¹, directed away from the charge. At 0.40 m the field is a quarter of this: 2.8 × 10² N C⁻¹.
+[phy18-s2.4.3] Worked example (sample data): a metal sphere of diameter 10 cm carries +4.0 µC. For a point 2.0 cm from its surface, d = 5.0 + 2.0 = 7.0 cm = 0.070 m. E = 8.99 × 10⁹ × 4.0 × 10⁻⁶/(0.070)² = 7.3 × 10⁶ N C⁻¹, radially outwards.
+[phy18-s2.5.b] The same formula lets you find an unknown charge and add the fields of two charges.
+[phy18-s2.5.0] Finding a charge (sample data): E = 1.5 × 10³ N C⁻¹ at 0.10 m from a point charge.
+[phy18-s2.5.1] Q = E d² × 4πε₀ = 1.5 × 10³ × (0.10)²/8.99 × 10⁹ = 1.7 × 10⁻⁹ C, so about 1.7 nC. Decide the sign from the direction of the field.
+[phy18-s2.5.2] Two point charges: find E from each charge, then add if the fields point the same way and subtract if they point in opposite directions.
+[phy18-s2.5.3] Worked example (sample data): a point X lies between a +2.0 nC and a −2.0 nC charge, each 0.10 m from X.
+[phy18-s2.5.4] Each gives E = 8.99 × 10⁹ × 2.0 × 10⁻⁹/(0.10)² = 1.8 × 10³ N C⁻¹, and both point from + towards − (the same direction), so E = 3.6 × 10³ N C⁻¹ towards the negative charge.
+[phy18-s2.5.5] At a point beyond the two charges the contributions oppose, so you subtract them instead.
+[phy18-s2.6.b] Field lines are a drawing convention that shows both the direction and the relative strength of a field. They are a model, not real lines in space.
+[phy18-s2.6.0] A field line shows the direction in which a small positive charge would move if it were free to move. Draw an arrowhead on every line, because without one the direction is lost.
+[phy18-s2.6.1] Field lines start on positive charges and end on negative charges. Lines never cross, because the field at a point has only one direction.
+[phy18-s2.6.2] The tangent to a field line at a point gives the direction of the field at that point.
+[phy18-s2.6.3] Closer lines mean a stronger field and lines further apart mean a weaker field. The spacing shows relative strength only.
+[phy18-s2.6.4] Field lines meet the surface of a conductor at right angles in a static situation.
+[phy18-s2.7.b] Exam questions ask you to draw the field around charges, and each pattern has a recognisable shape.
+[phy18-s2.7.0] Isolated positive point charge or positively charged sphere: straight radial lines pointing outwards, evenly spaced around it and further apart at larger distances. An isolated negative charge has the same pattern with the arrows pointing inwards.
+[phy18-s2.7.1] Two opposite charges (+ and −): lines curve from the positive charge to the negative charge, close together between the two charges (a stronger field) and spreading out at the sides.
+[phy18-s2.7.2] Two like charges (+ and +, or − and −): lines curve away from each other and do not join. Midway between equal charges the field is zero (a neutral point), where the lines from each are bent away.
+[phy18-s2.7.3] Two oppositely charged parallel plates: straight, parallel, equally spaced lines from the positive plate to the negative plate. This is a uniform field, one with the same size and direction at every point, and the lines bulge outwards slightly at the edges where the field is not uniform.
+[phy18-s2.7.4] A small positive charge near a large charged sphere: the field lines near the surface look straight and parallel but are radial overall.
+[phy18-s2.8.b] Each diagram needs arrows showing the direction of the field.
+[phy18-s2.8.0] Diagram: a small circle marked + with 8 straight lines radiating outwards with arrowheads; a second sketch of − with the arrows pointing inwards.
+[phy18-s2.8.1] Diagram: + and − circles side by side with curved lines running from + to −, arrowheads pointing away from + and towards −.
+[phy18-s2.8.2] Diagram: two + circles with curved lines pushing away from each other, with the neutral point marked midway between them.
+[phy18-s2.8.3] Diagram: two horizontal plates, + on top and − below, with evenly spaced vertical arrows pointing down from the + plate to the − plate, bulging slightly at the edges.
+[phy18-s2.9.b] You can make a field pattern visible with a simple experiment. Small insulating grains line up along the field lines in an oil bath, which shows the shape of the field between two electrodes.
+[phy18-s2.9.0] Aim: to show the field pattern between charged electrodes.
+[phy18-s2.9.1] 1. Pour castor oil (or another insulating oil) into a shallow dish and sprinkle semolina or grass seeds on top.
+[phy18-s2.9.2] 2. Place two metal electrodes in the oil and connect them to a high voltage supply of several kilovolts, which the teacher controls.
+[phy18-s2.9.3] 3. Switch on and watch. The seeds line up along the field lines, so the pattern becomes visible.
+[phy18-s2.9.4] Different shaped electrodes (a point and a plate, two points, two parallel plates) give different patterns. The lines run from the positive electrode to the negative one.
+[phy18-s2.9.5] Diagram: a dish of oil with semolina on it, two electrodes labelled + and −, the high voltage supply connected to them, and the seed lines drawn between the electrodes.
+[phy18-s2.10.b] Moving a charge through a field takes work or releases it, just as lifting a mass in gravity does. Electric potential difference measures that energy per unit charge.
+[phy18-s2.10.0] Electric potential difference (V) between two points is the work done per unit charge in moving a positive charge from one point to the other.
+[phy18-s2.10.1] Its unit is the volt (V), which is the joule per coulomb: 1 V = 1 J C⁻¹. So 1 volt means that 1 joule of work is done in moving 1 coulomb of charge between the two points.
+[phy18-s2.10.2] Moving a positive charge against the direction of the field requires work to be done on it, so it gains electric potential energy and goes to a higher potential. Moving it in the direction of the field, the field does the work and the charge goes to a lower potential.
+[phy18-s2.10.3] Potential is a scalar, so it has no direction. The potential of a point is its potential difference from a chosen zero, which for an isolated charge is a point infinitely far away and in practice is earth. Only differences between points matter in calculations.
+[phy18-s2.10.4] In a uniform field between parallel plates, the potential falls from the positive plate to the negative plate, so the positive plate is at the higher potential.
+[phy18-s2.10.5] Comparison with gravity: raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the electric field gives it electric potential energy. A higher potential for a positive charge is like a greater height.
+[phy18-s2.10.6] The same relationship is used for circuits: the potential difference across a component is the energy transferred per coulomb passing through it.
+[phy18-s2.11.b] At Higher Level the definition of potential difference is written as a formula and used to find the work done on a charge or the potential difference between two points.
+[phy18-s2.11.0] Formula: V = W/q. V is the potential difference in volts (V), W is the work done in joules (J) and q is the charge in coulombs (C). Rearranged, W = qV and q = W/V.
+[phy18-s2.11.1] Worked example (sample data): 0.60 J of work moves 0.20 C between two points. V = W/q = 0.60/0.20 = 3.0 V.
+[phy18-s2.11.2] Worked example (sample data): the work done moving 3.0 µC through 4.0 V is W = qV = 12 µJ. Equally, 12 µJ for 3.0 µC gives 4.0 V.
+
+CANDIDATES phy18-s1: 1. Coulomb's law
+[phy18-s1.0.b] Charged objects push or pull on each other without touching. To describe that force with a simple rule, physics replaces each object with a point charge and measures charge in coulombs.
+[phy18-s1.0.0] Like charges repel and unlike charges attract. This is a non-contact force, which means the two charged objects exert it across the gap between them without touching.
+[phy18-s1.0.1] Charge is written q or Q and measured in coulombs (C). The charge of an electron is −e and of a proton is +e, where e = 1.60 × 10⁻¹⁹ C.
+[phy18-s1.0.2] A point charge is a charged object so small, compared with its distance from other charges, that all its charge can be treated as sitting at one point. This is the model the specification asks you to use.
+[phy18-s1.0.3] A charged sphere acts like a point charge at its centre for points outside it, so distances are measured from the centre of the sphere.
+[phy18-s1.0.4] The coulomb is a very large amount of charge for static electricity, so the charges you meet are tiny fractions of it: micro (µC, 10⁻⁶ C), nano (nC, 10⁻⁹ C) and pico (pC, 10⁻¹² C).
+[phy18-s1.1.b] Coulomb's law tells you how the size of the force between two point charges depends on the charges and on the distance between them. It is the rule behind every electrostatic force in this course.
+[phy18-s1.1.0] Coulomb's law: the force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them. In symbols, F ∝ q₁q₂/d².
+[phy18-s1.1.1] The force acts along the straight line joining the two charges, so its direction is always along that line.
+[phy18-s1.1.2] The two charges exert forces on each other that are equal in size and opposite in direction (a Newton's third law pair), even if the charges are different sizes. The larger charge does not feel the larger force.
+[phy18-s1.1.3] For like charges the force is repulsion: each charge is pushed along the line, away from the other charge. For unlike charges it is attraction: each charge is pulled along the line, towards the other charge.
+[phy18-s1.1.4] Diagram: two small circles labelled q₁ and q₂ a distance d apart on a line, with arrows showing equal and opposite forces: pointing apart for like charges, pointing together for unlike charges.
+[phy18-s1.2.b] Coulomb's law is an example of an inverse square law, one of the most common patterns in physics. Knowing how the force scales lets you answer many questions without a calculator.
+[phy18-s1.2.0] An inverse square law is one in which a quantity is proportional to 1/d². When the distance doubles, the force falls to one quarter (÷4); when it triples, the force falls to one ninth (÷9); when it halves, the force becomes four times larger (×4).
+[phy18-s1.2.1] The force is directly proportional to each charge, so doubling one charge doubles the force, and doubling both charges makes the force four times larger (×4).
+[phy18-s1.2.2] Combined changes are found by multiplying the factors. For example, one charge doubled and the distance tripled gives a force of 2 × (1/9) = 2/9 of the original.
+[phy18-s1.2.3] The force never becomes exactly zero at any finite distance, but it becomes very small at large distances because 1/d² keeps shrinking.
+[phy18-s1.2.4] A graph of F against d is a curve that falls steeply and then flattens out, never touching the d axis. A graph of F against 1/d² is a straight line through the origin, so the law can be checked from data.
+[phy18-s1.2.5] Newton's law of universal gravitation, F = Gm₁m₂/r², is the other inverse square law you need. Coulomb's law is the electrostatic example.
+[phy18-s1.2.6] Diagram: a graph of force F (N) on the vertical axis against distance d (m) on the horizontal axis, a curve falling steeply then levelling off, with F, F/4 and F/9 marked at d, 2d and 3d.
+[phy18-s1.3.b] Coulomb's law and Newton's law of gravitation have the same mathematical form, but the forces behave very differently. Comparing them is a common way to test whether you understand both.
+[phy18-s1.3.0] Similarities: both forces act across empty space without contact, both are inverse square laws, both depend on a product (of masses or of charges), and both act along the line joining the two bodies.
+[phy18-s1.3.1] Gravity is always attractive, but the electrostatic force can attract or repel, because there are two kinds of charge but only one kind of mass.
+[phy18-s1.3.2] Gravity depends on mass, but the electrostatic force depends on charge.
+[phy18-s1.3.3] For charged particles the electrostatic force is vastly stronger than the gravitational force: for an electron and a proton it is about 10³⁹ times larger.
+[phy18-s1.3.4] Large objects are usually neutral overall, so their positive and negative charges cancel and gravity dominates at large scales.
+[phy18-s1.3.5] The constants show the difference in strength. G = 6.67 × 10⁻¹¹ N m² kg⁻² is tiny, and the constant in Coulomb's law is far larger (given in the Higher Level block below).
+[phy18-s1.4.b] At Higher Level the proportionality becomes an equation with a constant, so you can calculate the actual force in newtons. The method is always: convert units, substitute, then decide the direction from the signs.
+[phy18-s1.4.0] Formula: F = (1/4πε₀)(q₁q₂/d²). F is the force in newtons (N), q₁ and q₂ are the charges in coulombs (C), d is the distance between the charges in metres (m), and ε₀ is the permittivity of free space.
+[phy18-s1.4.1] ε₀ = 8.85 × 10⁻¹² F m⁻¹, so the constant 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻² (about 9.0 × 10⁹). The law as written is for charges in a vacuum; air gives almost the same result.
+[phy18-s1.4.2] Use the sizes of the charges, without their signs, to find the size of the force, then decide attraction or repulsion from the signs. A negative answer is confusing, so keep signs out of the formula.
+[phy18-s1.4.3] Method for a force: 1. write the law; 2. convert to coulombs and metres; 3. substitute; 4. calculate; 5. give the answer in newtons with its direction (attractive or repulsive, along the line joining the charges).
+[phy18-s1.4.4] Worked example (sample data): charges +2.0 µC and +3.0 µC are 0.30 m apart in air. F = 8.99 × 10⁹ × (2.0 × 10⁻⁶)(3.0 × 10⁻⁶)/(0.30)² = 0.60 N, repulsive, so each charge is pushed away from the other.
+[phy18-s1.4.5] Worked example (sample data): a proton and an electron in a hydrogen atom, 53 pm apart (53 × 10⁻¹² m). F = 8.99 × 10⁹ × (1.60 × 10⁻¹⁹)²/(53 × 10⁻¹²)² = 8.2 × 10⁻⁸ N, attractive.
+[phy18-s1.4.6] Method for scaling: write F₂/F₁ as the ratio of the changed factors (charges up, distance down) and multiply, so no ε₀ is needed. In the first example, 0.60 m instead of 0.30 m gives one quarter, 0.15 N, and 0.10 m gives 9 times as much, 5.4 N.
+[phy18-s1.5.b] Sometimes the force is given and you must find an unknown charge or distance. You rearrange Coulomb's law first, then substitute.
+[phy18-s1.5.0] Method for an unknown: rearrange the law first, for example d = √(1/(4πε₀) × q₁q₂/F) or q₂ = F d² × 4πε₀/q₁, then substitute in coulombs and metres.
+[phy18-s1.5.1] Worked example (sample data): two equal charges repel each other with a force of 0.040 N when 0.050 m apart. q² = F d²/8.99 × 10⁹ = 0.040 × 0.0025/8.99 × 10⁹ = 1.11 × 10⁻¹⁴ C², so q = 1.05 × 10⁻⁷ C = 0.11 µC (2 s.f.).
+[phy18-s1.5.2] For equal charges, q₁q₂ becomes q², so take a square root at the end to find q.
+
+CANDIDATES phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy8-s1: 1. Universal gravitation and field strength
+[phy8-s1.0.b] Gravity is not only the force that pulls things to the ground. Newton showed that every body in the universe attracts every other body, and that one rule gives the size of that pull.
+[phy8-s1.0.0] The law: every body attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between them (between their centres, for spheres).
+[phy8-s1.0.1] In symbols, F = Gm₁m₂/r². F is the gravitational force in newtons (N), m₁ and m₂ are the two masses in kg, r is the distance between their centres in m, and G is the universal gravitational constant.
+[phy8-s1.0.2] G = 6.67 × 10⁻¹¹ N m² kg⁻². It is a constant of nature, with the same value everywhere and for all bodies. Use the value the exam or the Formulae and Tables booklet gives.
+[phy8-s1.0.3] The force is always attractive and acts along the straight line joining the two bodies. It never pushes the bodies apart.
+[phy8-s1.0.4] By Newton's third law, each body pulls on the other with an equal force in the opposite direction, whatever the masses. The Earth pulls on you with the same size of force as you pull on the Earth.
+[phy8-s1.0.5] Spheres such as planets and moons act as if all their mass were at their centre. This is why r is the distance between centres, not between surfaces.
+[phy8-s1.0.6] G is very small, so the force between everyday objects is tiny and unnoticeable. Gravity only matters when at least one body is enormous, such as a planet, a moon or the Sun.
+[phy8-s1.0.7] Diagram: two spheres of masses m₁ and m₂ with centres a distance r apart. Draw an equal and opposite force arrow F on each, along the line joining the centres, pointing towards the other sphere.
+[phy8-s1.1.b] The law tells you what happens to the force when the masses or the distance change. The distance matters most, because it is squared.
+[phy8-s1.1.0] The factors that affect the force are the two masses and the distance between them (and the constant G). Doubling one mass doubles F, so doubling both masses makes F four times larger.
+[phy8-s1.1.1] Inverse square means F ∝ 1/r². Doubling the distance makes the force one quarter, tripling it makes the force one ninth, and halving it makes the force four times larger.
+[phy8-s1.1.2] The force gets weaker with distance but never becomes zero, because 1/r² only gets smaller and smaller. The range of gravity is unlimited.
+[phy8-s1.1.3] A graph of F (N) against r (m) is a curve that falls steeply and then flattens out. It never reaches the r-axis.
+[phy8-s1.1.4] A graph of F against 1/r² is a straight line through the origin, because F = (Gm₁m₂) × (1/r²). Its gradient is Gm₁m₂.
+[phy8-s1.1.5] Diagram: graph of F (y-axis, N) against r (x-axis, m), a decreasing curve that never reaches the r-axis. Mark F at r and F/4 at 2r.
+[phy8-s1.2.b] Gravity is one of the fundamental forces of nature. Comparing it with the electric force explains why it dominates for planets but not for atoms.
+[phy8-s1.2.0] The law of gravitation is one of two inverse square laws among the fundamental forces. The other is the electric (electromagnetic) force between charges, given by Coulomb's law.
+[phy8-s1.2.1] Gravity is the weakest of the four fundamental forces, it is always attractive and it has unlimited range.
+[phy8-s1.2.2] Gravity is negligible between sub-atomic particles because their masses are so small, so F = Gm₁m₂/r² gives a tiny force.
+[phy8-s1.2.3] Gravity matters on the scale of planets, stars and galaxies, because the masses are enormous and the force always attracts, so the effects add up.
+[phy8-s1.3.b] A planet pulls on any mass near it, even without touching. Physicists describe this with a field, and measure it with the field strength g.
+[phy8-s1.3.0] A gravitational field is a region of space in which a mass experiences a force because of the mass of another body. It is a field of force.
+[phy8-s1.3.1] Gravitational field strength g at a point is the force per unit mass that acts on a small mass placed at that point: g = F/m.
+[phy8-s1.3.2] The unit of g is N kg⁻¹, which is the same as m s⁻², the acceleration of free fall (falling with gravity as the only force). g is a vector that points towards the centre of the body creating the field.
+[phy8-s1.3.3] Derivation of g = GM/r²: 1. The force on a small mass m at distance r from the centre of a body of mass M is F = GMm/r². 2. By definition g = F/m. 3. So g = GM/r².
+[phy8-s1.3.4] In g = GM/r², M is the mass of the body producing the field (the planet) and r is the distance from the point to the centre of that body. The small mass m cancels, so g does not depend on m.
+[phy8-s1.3.5] Because g is independent of m, all objects at the same place accelerate at the same rate when only gravity acts. A heavier object feels a larger force but has more inertia (resistance to a change in motion), so F = ma with F = mg gives a = g.
+[phy8-s1.3.6] Air resistance is why a feather falls more slowly than a coin in air. In a vacuum they fall together, at the same rate.
+[phy8-s1.4.b] Because g = GM/r² depends on distance and on the mass of the body, it changes with height and differs from planet to planet. Everyday problems can treat it as constant, because near the ground it hardly changes.
+[phy8-s1.4.0] At the surface of a planet of radius R, g = GM/R². For the Earth, g = 9.8 m s⁻², the value used in this course and by the SEC.
+[phy8-s1.4.1] At a height h above the surface the distance from the centre is r = R + h, so g = GM/(R + h)². g is proportional to 1/r², so it falls with height but never reaches zero.
+[phy8-s1.4.2] At a distance of 2R from the centre (a height R above the surface) g is one quarter of the surface value. At 3R it is one ninth. Always measure r from the centre of the planet, not from the surface.
+[phy8-s1.4.3] Near the Earth's surface the field is effectively uniform. Up to about 30 km g changes by only about 0.9%, and over 100 m by about 0.003%, so g can be taken as 9.8 m s⁻² in everyday problems. Further out the field is radial and decreases with distance.
+[phy8-s1.4.4] g on other bodies: g = GM/R² depends on that body's mass and radius. The Moon's surface g is about 1.6 m s⁻², about one sixth of the Earth's, because the Moon has far less mass.
+[phy8-s1.4.5] Ratio reasoning for planets: if M doubles with R the same, g doubles. If R doubles with M the same, g falls to a quarter.
+[phy8-s1.4.6] The model assumes a spherical body with its mass at the centre and no other bodies nearby. The real g at the Earth's surface differs very slightly from GM/R² because the Earth rotates and is not a perfect sphere.
+[phy8-s1.4.7] Diagram: the Earth with field lines as arrows pointing radially inwards, closer together near the surface and further apart far away. Add a small patch of surface with parallel, evenly spaced downward arrows (uniform field).
+[phy8-s1.5.b] Weight and g are linked by W = mg, which explains why an astronaut weighs less on the Moon. It also explains why astronauts in orbit float even though gravity is still acting.
+[phy8-s1.5.0] Weight is the force of gravity on an object, W = mg, in newtons. Mass is the amount of matter in the object, in kg, and is the same everywhere.
+[phy8-s1.5.1] The same object weighs less on the Moon than on Earth, about one sixth as much, but has the same mass. It weighs less because g is smaller there, not because its mass is smaller.
+[phy8-s1.5.2] Astronauts in a space station float not because g is zero but because they and the station are in free fall around the Earth together. There is no normal reaction (the contact force from a surface) on them.
+[phy8-s1.5.3] g is still about 90% of its surface value at the height of the International Space Station, which orbits at roughly 400 km above the Earth. Using the inverse square law, g there is about 8.7 m s⁻².
+[phy8-s1.6.b] Gravity calculations follow the same steps every time. The commonest mistakes are in unit conversion and in using the wrong distance.
+[phy8-s1.6.0] Method: 1. Write the formula. 2. Convert every quantity to kg and m (km to m: multiply by 10³). 3. Substitute. 4. Give the answer with its unit and 2 or 3 significant figures. For height problems, use r = R + h.
+[phy8-s1.6.1] Worked (sample data): two 1.0 kg masses 1.0 m apart. F = 6.67 × 10⁻¹¹ × 1.0 × 1.0 ÷ 1.0² = 6.67 × 10⁻¹¹ N, which shows how small the force between everyday objects is.
+[phy8-s1.6.2] Worked (sample data): masses 2.0 kg and 3.0 kg, centres 0.50 m apart. F = 6.67 × 10⁻¹¹ × 6.0 ÷ 0.25 = 1.6 × 10⁻⁹ N. At 1.0 m the distance is doubled, so the force is one quarter: 4.0 × 10⁻¹⁰ N.
+[phy8-s1.6.3] Worked, Earth and Moon: M = 5.97 × 10²⁴ kg, m = 7.35 × 10²² kg, distance 3.84 × 10⁸ m (centre to centre). F = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 7.35 × 10²² ÷ (3.84 × 10⁸)² ≈ 2.0 × 10²⁰ N.
+[phy8-s1.6.4] Worked, g at the Earth's surface: g = GM/R² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ (6.371 × 10⁶)² = 9.81 m s⁻². If R is taken as 6.4 × 10⁶ m the answer is 9.7 m s⁻², so the result depends slightly on the data given.
+[phy8-s1.7.b] These examples find g and weight away from the Earth's surface: on the Moon, at a height above the Earth and on a sample planet.
+[phy8-s1.7.0] Worked, g on the Moon: g = 6.67 × 10⁻¹¹ × 7.35 × 10²² ÷ (1.737 × 10⁶)² = 1.6 m s⁻².
+[phy8-s1.7.1] A 60 kg astronaut weighs 60 × 1.62 = 97 N on the Moon and 60 × 9.8 = 588 N on Earth. The mass is 60 kg in both places.
+[phy8-s1.7.2] Worked, 500 km above the Earth: r = 6.371 × 10⁶ + 5.0 × 10⁵ = 6.871 × 10⁶ m, so g = 3.98 × 10¹⁴ ÷ (6.871 × 10⁶)² = 8.43 m s⁻². Here 3.98 × 10¹⁴ m³ s⁻² is GM for the Earth.
+[phy8-s1.7.3] Worked, ratio method: at a height R above the surface r = 2R, so g = 9.8 ÷ 4 = 2.45 m s⁻².
+[phy8-s1.7.4] Worked (sample data): a planet of mass 4.0 × 10²⁴ kg and radius 5.0 × 10⁶ m has g = 6.67 × 10⁻¹¹ × 4.0 × 10²⁴ ÷ (5.0 × 10⁶)² = 10.7 m s⁻².
+[phy8-s1.8.b] A ball thrown upwards comes back down, but a fast enough projectile never returns. Escape velocity is the speed at which the planet's pull can no longer bring it back.
+[phy8-s1.8.0] Escape velocity is the minimum speed at which an object must be projected from the surface of a body so that it escapes the body's gravitational field completely, never to return, with no further propulsion. It just reaches infinite distance with zero speed.
+[phy8-s1.8.1] v_e = √(2GM/r), where M is the mass of the body in kg, r is the distance from its centre in m (R at the surface) and v_e is in m s⁻¹.
+[phy8-s1.8.2] Reasoning, using an energy argument: 1. The energy needed to take a mass m from distance r to infinity is GMm/r (given as a result). 2. Set the kinetic energy at launch equal to this: ½mv² = GMm/r. 3. m cancels, so v² = 2GM/r. 4. v_e = √(2GM/r).
+[phy8-s1.8.3] v_e does not depend on the mass of the escaping object, because m cancels. A heavy rocket and a small probe launched from the same place need the same escape speed, though the heavier one needs more energy. v_e increases with M and decreases with r.
+[phy8-s1.8.4] Scaling: if M doubles, v_e is multiplied by √2. If r doubles, v_e is divided by √2.
+[phy8-s1.9.b] Escape velocity can be found from g and R, and the worked examples show how it changes with the body and the height.
+[phy8-s1.9.0] At the surface GM = gR², so v_e = √(2gR). This gives the escape velocity from g and R without needing G or M.
+[phy8-s1.9.1] Worked, Earth's surface: v_e = √(2 × 3.98 × 10¹⁴ ÷ 6.371 × 10⁶) ≈ 1.12 × 10⁴ m s⁻¹ (about 11.2 km s⁻¹). Worked, Moon's surface: v_e ≈ 2.4 × 10³ m s⁻¹, much smaller because of the Moon's smaller mass.
+[phy8-s1.9.2] Worked, 500 km above the Earth: r = 6.871 × 10⁶ m, so v_e ≈ 1.08 × 10⁴ m s⁻¹, smaller than at the surface because r is larger.
+[phy8-s1.9.3] Worked (sample data): a planet with M = 4.0 × 10²⁴ kg and R = 5.0 × 10⁶ m has v_e ≈ 1.03 × 10⁴ m s⁻¹.
+
+CANDIDATES phy3-s1: 1. Scalars, vectors and resultants
+[phy3-s1.0.b] Some quantities are fully described by a number and a unit. Others also need a direction. Physics splits every measurable quantity into these two groups, scalar and vector, because they follow different rules when combined.
+[phy3-s1.0.0] A scalar quantity has magnitude (size) only. A vector quantity has both magnitude and direction. These are the two wordings to use whenever a question asks you to distinguish them.
+[phy3-s1.0.1] Scalar examples: distance, speed, mass, time, energy, work, power, temperature, density, volume, pressure and electric charge. None of these has a direction, so a number and a unit say everything about them.
+[phy3-s1.0.2] Vector examples: displacement, velocity, acceleration, force (including weight), momentum, electric field strength and magnetic flux density. Each only makes sense with a direction, such as 20 N to the left.
+[phy3-s1.0.3] Distance (scalar) pairs with displacement (vector). Distance is the length of the path travelled. Displacement is the straight-line change in position, with a direction.
+[phy3-s1.0.4] Speed (scalar) pairs with velocity (vector). Speed is the magnitude of the velocity, which means it is the velocity with the direction removed.
+[phy3-s1.0.5] A vector changes whenever its direction changes, even if its size stays the same. The Moon orbiting the Earth at constant speed has a changing velocity because its direction of motion keeps changing.
+[phy3-s1.0.6] A quantity that seems to have a direction in everyday speech is not automatically a vector. Electric current has a direction round a circuit but is a scalar, and pressure acts in all directions and is a scalar.
+[phy3-s1.1.b] A vector answer is incomplete without a direction. This also changes how quantities are added: scalars add as ordinary numbers, vectors do not.
+[phy3-s1.1.0] A vector is stated by giving its size, its unit and its direction, for example 20 N to the left, 5 m s⁻¹ due north, or 30 N at 40° above the horizontal. A number alone, such as "force is 20", is not a full statement of a vector.
+[phy3-s1.1.1] On a straight line, the direction is given by a sign. Choose one direction as positive, and then a vector in the opposite direction is negative.
+[phy3-s1.1.2] A scalar is added by ordinary arithmetic: 2 kg + 3 kg = 5 kg. Vectors must be added with their directions taken into account.
+[phy3-s1.1.3] The size of a resultant (the single vector that has the same effect as all those added) can be smaller than, equal to, or larger than the sizes of the vectors added.
+[phy3-s1.1.4] Forces of 3 N and 4 N can give 1 N, 5 N or 7 N, or any value between.
+[phy3-s1.1.5] Adding the magnitudes only works when the vectors point the same way. For 3 N and 4 N at right angles the answer is 5 N, not 7 N.
+[phy3-s1.2.b] A vector can be drawn as an arrow, which shows its size and its direction at a glance. Scale drawings and every force diagram rely on this.
+[phy3-s1.2.0] The length of the arrow is proportional to the magnitude, using a stated scale such as 1 cm = 2 N. The arrowhead shows the direction, and the tail is where the vector starts.
+[phy3-s1.2.1] In writing, a vector is shown in bold or with an arrow over the letter, F or F⃗. The plain letter F, or |F|, stands for its magnitude only.
+[phy3-s1.2.2] Label every arrow in a diagram with its name and, where known, its size and unit. An arrow without an arrowhead or a label is incomplete.
+[phy3-s1.2.3] Two vectors are equal if they have the same magnitude and the same direction, wherever they are drawn. So a vector can be moved across a diagram without turning it or changing its length.
+[phy3-s1.2.4] The negative of a vector, −A, has the same magnitude and the opposite direction. This is why a vector pointing left is −F when right is chosen as positive.
+[phy3-s1.2.5] Diagram: two arrows from separate starting points, A drawn 3 units long to the right and B drawn 4 units long pointing up. Show the scale, arrowheads on both, and the labels A and B.
+[phy3-s1.3.b] Once you can draw vectors, you can combine them. The result is the resultant, and for two special cases (along one line, or at right angles) it needs only simple arithmetic or Pythagoras.
+[phy3-s1.3.0] The resultant of two or more vectors is the single vector that has the same effect as all of them together: their vector sum. For forces, it is the net (resultant) force.
+[phy3-s1.3.1] Vectors added must be the same kind of quantity, forces with forces or velocities with velocities. The resultant has the same unit as the vectors added.
+[phy3-s1.3.2] Along the same line, choose a positive direction and add with signs. In the same direction the sizes add: 3 N + 4 N = 7 N.
+[phy3-s1.3.3] In opposite directions you subtract, and the resultant points the way the larger one does: 4 N right and 3 N left give 1 N right.
+[phy3-s1.3.4] Worked example (sample data): forces of 12 N to the right and 5 N to the left act on a block. Taking right as positive, 12 − 5 = +7, so the resultant is 7 N to the right.
+[phy3-s1.4.b] When two vectors are at right angles they are the two shorter sides of a right-angled triangle, and the resultant is the longest side.
+[phy3-s1.4.0] At right angles, draw the vectors head to tail (the second starts where the first ends). The resultant is the hypotenuse (longest side) of the right-angled triangle, so its magnitude is R = √(A² + B²), by Pythagoras.
+[phy3-s1.4.1] Its direction is θ = tan⁻¹(B/A), the angle measured from A. Say which vector the angle is measured from, since the angle means nothing without a reference line.
+[phy3-s1.4.2] Worked example (sample data): a hiker walks 3.0 km east then 4.0 km north. The distance walked is 3.0 + 4.0 = 7.0 km. The displacement is √(3.0² + 4.0²) = 5.0 km at tan⁻¹(4.0/3.0) = 53.1° north of east.
+[phy3-s1.4.3] This shows why distance (scalar) and displacement (vector) differ: the hiker walked 7.0 km but ended only 5.0 km from the start, and the displacement has a direction.
+[phy3-s1.5.b] Most real vectors are not along one line or at right angles. Two drawing methods give the resultant for any angle, and both give the same answer.
+[phy3-s1.5.0] Triangle (head-to-tail) method: draw the first vector, then draw the second starting at the head of the first. The resultant goes from the tail of the first to the head of the second.
+[phy3-s1.5.1] The order does not matter, A + B = B + A, so you get the same resultant whichever vector you draw first.
+[phy3-s1.5.2] Parallelogram method: draw both vectors from the same point, then complete the parallelogram. The resultant is the diagonal from that starting point, and it is the same resultant as the triangle gives.
+[phy3-s1.5.3] A scale drawing finds the resultant by measuring. Measure the diagonal with a ruler and the angle with a protractor, then convert the length back to a size using the scale.
+[phy3-s1.5.4] For more than two vectors, add them one at a time head to tail, or use components (the method in the later blocks). Components are more accurate than a drawing.
+[phy3-s1.5.5] Diagram: the parallelogram for two forces F₁ and F₂ at an angle, with the diagonal labelled R (resultant) and arrowheads on all vectors. Draw the triangle version beside it.
+[phy3-s1.6.b] Resolving is the reverse of finding a resultant. A slanted vector is replaced by two perpendicular vectors, called components, which together have the same effect. This turns a two-dimensional problem into two one-dimensional ones.
+[phy3-s1.6.0] Resolving a vector means replacing it with two perpendicular vectors (components) whose sum is the original vector. They are usually along two perpendicular axes, horizontal and vertical or parallel and perpendicular to a surface.
+[phy3-s1.6.1] For a vector F at an angle θ to the x-axis, the component along x is Fx = F cos θ and the component along y is Fy = F sin θ. Cos goes with the component next to the angle, and sin with the component opposite it.
+[phy3-s1.6.2] To get back from components: F = √(Fx² + Fy²) and θ = tan⁻¹(Fy/Fx).
+[phy3-s1.6.3] If the angle φ is measured from the vertical instead, cos and sin swap: the vertical component is F cos φ and the horizontal component is F sin φ.
+[phy3-s1.6.4] Perpendicular components act independently, so the horizontal component has no effect on the vertical balance of forces or the vertical motion, and vice versa.
+[phy3-s1.6.5] Signs follow your chosen positive directions, so a component pointing left or down is negative.
+[phy3-s1.6.6] Worked example (sample data): a force of 50 N acts at 30° above the horizontal. Horizontal component = 50 cos 30° = 43.3 N. Vertical component = 50 sin 30° = 25.0 N. Check: 43.3² + 25.0² = 2500, which is 50².
+[phy3-s1.6.7] Diagram: an arrow F at angle θ above a horizontal axis. Add dashed lines to the axes to make a right-angled triangle, and label Fx = F cos θ along the axis and Fy = F sin θ vertical, with arrowheads.
+[phy3-s1.7.b] The method for resolving is the same every time. Once you can resolve, you can add any number of vectors at any angles by adding their components.
+[phy3-s1.7.0] Method for resolving: 1. Draw the vector and choose two perpendicular axes.
+[phy3-s1.7.1] 2. Mark the angle θ between the vector and one axis.
+[phy3-s1.7.2] 3. Draw the right-angled triangle with the vector as the hypotenuse.
+[phy3-s1.7.3] 4. The component next to θ is F cos θ, and the component opposite θ is F sin θ.
+[phy3-s1.7.4] 5. Give each component its direction and unit. 6. Check that Fx² + Fy² = F².
+[phy3-s1.7.5] Worked example (sample data): a velocity of 40 m s⁻¹ at 25° to the horizontal has a horizontal component 40 cos 25° = 36.3 m s⁻¹ and a vertical component 40 sin 25° = 16.9 m s⁻¹.
+[phy3-s1.8.b] To add vectors at any angle without a scale drawing, resolve each one along the same two axes, add the components, and recombine. This is the exact method, and it includes combined velocities such as a boat in a river.
+[phy3-s1.8.0] Method: 1. Resolve each vector along the same two axes. 2. Add the x-components, with signs, to get Rx. 3. Add the y-components to get Ry.
+[phy3-s1.8.1] 4. R = √(Rx² + Ry²). 5. θ = tan⁻¹(Ry/Rx), and state which axis it is measured from. 6. Give the direction in words, for example "12.5° to the water flow".
+[phy3-s1.8.2] Use the signs of Rx and Ry to place the angle in the right quadrant (quarter of the plane). If Rx is negative and Ry is positive, the resultant points up and to the left.
+[phy3-s1.8.3] Worked example (sample data): 8.0 N along the x-axis and 6.0 N at 60° to it. Rx = 8.0 + 6.0 cos 60° = 11.0 N. Ry = 6.0 sin 60° = 5.20 N.
+[phy3-s1.8.4] In the same example, R = √(11.0² + 5.20²) = 12.2 N, at θ = tan⁻¹(5.20/11.0) = 25.3° from the 8.0 N force.
+[phy3-s1.8.5] Check by the cosine rule (an optional check, not the main method): R² = 8.0² + 6.0² + 2(8.0)(6.0) cos 60° = 148, so R = 12.2 N.
+[phy3-s1.9.b] A swimmer or boat in a flowing river has two velocities, and components give the velocity over the ground.
+[phy3-s1.9.0] Worked example (sample data): a swimmer heads straight across a river at 1.2 m s⁻¹ and the current is 0.9 m s⁻¹. The resultant velocity is √(1.2² + 0.9²) = 1.5 m s⁻¹, at tan⁻¹(0.9/1.2) = 36.9° from the line across, downstream.
+[phy3-s1.9.1] Worked example in the style of a boat question (sample data): a boat moves at 3.0 m s⁻¹ at 30° to a water flow of 1.0 m s⁻¹, both measured downstream. Parallel component = 3.0 cos 30° = 2.60 m s⁻¹.
+[phy3-s1.9.2] In the same boat example, the perpendicular component = 3.0 sin 30° = 1.50 m s⁻¹.
+[phy3-s1.9.3] Add the flow to the parallel component: 2.60 + 1.0 = 3.60 m s⁻¹. The resultant is √(3.60² + 1.50²) = 3.90 m s⁻¹, at tan⁻¹(1.50/3.60) = 22.6° to the water flow.
+[phy3-s1.10.b] A push or pull that is not along the surface has two effects. Resolving it shows which part moves the object along and which part changes how hard the surface pushes back.
+[phy3-s1.10.0] For an object on a horizontal surface pulled at angle θ above the horizontal, the horizontal component F cos θ pulls it along. The vertical component F sin θ partly lifts it.
+[phy3-s1.10.1] The normal reaction (the push of the surface on the object, at right angles to the surface) is therefore N = mg − F sin θ for a pull, less than mg. For a downward push at an angle it is N = mg + F sin θ.
+[phy3-s1.10.2] Worked example (sample data): a 20 kg case is pulled with 60 N at 35° above the horizontal. Horizontal component = 60 cos 35° = 49.1 N. Vertical component = 60 sin 35° = 34.4 N.
+[phy3-s1.10.3] Weight = 20 × 9.8 = 196 N, so N = 196 − 34.4 = 162 N. If the surface is smooth (no friction), a = 49.1/20 = 2.46 m s⁻², using F_net = ma.
+[phy3-s1.10.4] Equilibrium means the resultant is zero, so the components in each direction add to zero separately: ΣFx = 0 and ΣFy = 0. Three forces in equilibrium form a closed triangle when drawn head to tail.
+[phy3-s1.11.b] On a slope, horizontal and vertical axes are awkward. It is easier to resolve the weight along and at right angles to the slope, so that the motion is along one axis only.
+[phy3-s1.11.0] For a slope at angle θ to the horizontal, resolve the weight W = mg into a component parallel to the slope, mg sin θ (down the slope), and a component perpendicular to the slope, mg cos θ (into the slope). Choose axes parallel and perpendicular to the plane.
+[phy3-s1.11.1] The angle between the weight and the perpendicular to the slope equals the angle of the slope, θ. This is why the perpendicular component is mg cos θ and the parallel one is mg sin θ.
+[phy3-s1.11.2] There is no acceleration perpendicular to the slope, so the normal reaction is N = mg cos θ, when no other force has a perpendicular component. It is not mg.
+[phy3-s1.11.3] Along the slope, F_net = mg sin θ − friction if the object slides down, and a = F_net/m. On a smooth slope a = g sin θ, which does not depend on the mass.
+[phy3-s1.11.4] Worked example (sample data): a 5.0 kg block on a smooth 30° slope. W = 5.0 × 9.8 = 49 N. Down the slope: 49 sin 30° = 24.5 N. Perpendicular: 49 cos 30° = 42.4 N, so N = 42.4 N.
+[phy3-s1.11.5] In the same example, a = 24.5/5.0 = 4.9 m s⁻² down the slope, which equals g sin 30°.
+[phy3-s1.12.b] Friction and a driving force change the sums along the slope, and a labelled diagram shows all the forces.
+[phy3-s1.12.0] With friction (sample data): the same block with a friction force of 10 N up the slope has F_net = 24.5 − 10 = 14.5 N down the slope, so a = 14.5/5.0 = 2.9 m s⁻².
+[phy3-s1.12.1] A car moving at constant speed up a hill has zero resultant force. The driving force equals friction plus mg sin θ, and the normal reaction is mg cos θ.
+[phy3-s1.12.2] The car's four forces are the weight (vertical), the normal reaction (perpendicular to the slope), friction (down the slope) and the driving force (up the slope).
+[phy3-s1.12.3] Diagram: a block on a slope with the angle θ marked. Draw weight mg vertical, dashed components mg sin θ (down the slope) and mg cos θ (into the slope), and normal reaction N out of the slope. Mark θ again between mg and the perpendicular.
+[phy3-s1.13.b] This experiment tests the idea behind the whole chapter. If a third force balances two others, then the third must be equal in size and opposite in direction to the resultant of those two.
+[phy3-s1.13.0] Aim and law: the vector sum (resultant) of two forces is equal in size and opposite in direction to the third force that balances them. Equivalently, the three forces F₁, F₂ and F₃ in equilibrium add to zero as vectors.
+[phy3-s1.13.1] Apparatus: a ring (or knotted string) joined to three newton balances (spring balances that read force in newtons), with a drawing board and paper under the ring, the balances hooked to pins or fixed points, a protractor, a ruler and a pencil.
+[phy3-s1.13.2] Three systems of weights and pulleys can replace the balances.
+[phy3-s1.14.b] The method balances two forces with a third, then compares the third force with the drawn resultant of the other two.
+[phy3-s1.14.0] Method: 1. Pull the three balances to different positions so the ring rests at the centre of the paper with the strings at different angles. 2. When the ring is stationary, read each force F₁, F₂ and F₃, after checking the zero error of each balance.
+[phy3-s1.14.1] 3. Mark the direction of each string on the paper with pencil dots. 4. Remove the paper and draw the three forces from the ring along those directions. 5. Choose a scale, for example 1 cm = 1 N.
+[phy3-s1.14.2] 6. Draw F₁ and F₂ head to tail (or as a parallelogram), and measure the diagonal (the resultant) and its angle. 7. Compare it with F₃: it should have the same size and the opposite direction. 8. Repeat for different angles and forces.
+[phy3-s1.14.3] Result: the resultant of F₁ and F₂ equals F₃ in magnitude within the experimental uncertainty and points opposite to F₃, along the same line. The three forces form a closed triangle. Equivalently, the x-components of the three forces add to zero, and so do the y-components.
+[phy3-s1.14.4] Precautions: zero the balances and read them with the eye level with the pointer, to avoid parallax error. Hold the balances horizontal and in the plane of the paper, and take readings only when the ring is stationary. Measure angles carefully. A zero error is a systematic error.
+[phy3-s1.14.5] Diagram: a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, with the angles shown. Beside it draw the scale diagram, the parallelogram or triangle.
+[phy3-s1.15.b] The law also has to be checked along a straight line, and from readings someone else collected. The method is the same comparison.
+[phy3-s1.15.0] One dimension: two balances (or two forces) act along one straight line on a trolley or ring, with a third force balancing them. The resultant of two opposite forces is their difference, in the direction of the larger.
+[phy3-s1.15.1] Secondary data (readings taken by someone else): given a table of F₁, F₂ and F₃ and the angles between them, resolve the forces into components or draw to scale. Check that the components in each direction add to zero, or that the resultant equals F₃ in size.
+[phy3-s1.15.2] To decide whether the law is verified, calculate the percentage difference between the calculated resultant and F₃ and compare it with the uncertainty.
+[phy3-s1.15.3] Worked example (sample data): F₁ = 3.1 N along the x-axis, F₂ = 4.0 N along the y-axis, and the third balance reads F₃ = 5.1 N. The resultant of F₁ and F₂ is √(3.1² + 4.0²) = 5.06 N at tan⁻¹(4.0/3.1) = 52.2° above the x-axis.
+[phy3-s1.15.4] F₃ = 5.1 N should point opposite to this, at 52.2° below the negative x-axis. The resultant equals F₃ to within 1%, so the law is verified.
+[phy3-s1.15.5] No graph is needed because the check is a comparison of size and direction. For several trials, an optional graph of calculated resultant (y) against measured F₃ (x) should be a straight line through the origin with gradient 1.

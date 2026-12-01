@@ -52,6 +52,7 @@ SUPPORTED_SUBJECTS = (
     "maths",
     "music",
     "pe",
+    "physics",
     "politics-and-society",
 )
 REQUIRED_MANIFEST_KEYS = (

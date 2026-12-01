@@ -1,0 +1,234 @@
+TARGET phy1-s5: 5. Models in physics
+[phy1-s5.0.b] Real systems are far too complicated to describe completely. Physicists work with models: simplified representations that keep what matters for the question and leave out the rest.
+[phy1-s5.0.0] A model is a simplified representation of a complex system or phenomenon. It can be expressed in words, diagrams, numbers, graphs and equations.
+[phy1-s5.0.1] A model leaves out detail on purpose. It keeps what matters for the question and ignores the rest, which is what makes it useful.
+[phy1-s5.0.2] Every model has underlying assumptions (what is taken to be true or negligible). A model is valid only where its assumptions hold, so stating the assumptions and the range of validity is part of using it.
+[phy1-s5.0.3] One model can have several representations: a sentence ('the force is proportional to the extension'), an equation (F = ks), a table of values, a graph (a straight line through the origin) and a diagram. Each gives the same information in a different way.
+[phy1-s5.0.4] Physical models (a scale model, an analogy, a diagram of field lines) and mathematical models (an equation) both count as models.
+[phy1-s5.0.5] Models are not copies of reality, and they are not simply true or false. They are better or worse for a purpose, judged on how well they describe and predict within their range.
+[phy1-s5.1.b] Models are built, not found. The usual route is from observation to a proposed relationship, and then back to the data to test it.
+[phy1-s5.1.0] 1. Observe a system.
+[phy1-s5.1.1] 2. Identify the quantities that matter.
+[phy1-s5.1.2] 3. Make simplifying assumptions.
+[phy1-s5.1.3] 4. Propose a relationship (a rule, graph or equation) between the quantities.
+[phy1-s5.1.4] 5. Use it to make a prediction, then test the prediction against data.
+[phy1-s5.1.5] Data can suggest a model. Plot the data: a straight line through the origin suggests y is directly proportional to x, and if y against x² is a straight line the model is y ∝ x². The method is in the notes on error and analysing data.
+[phy1-s5.1.6] Choosing what to include is a judgement about what is negligible. A model of a falling object may ignore air resistance for a dense object over a short fall, but not for a feather or a parachute.
+[phy1-s5.2.b] The point of a model is what it lets you do: predict how a system behaves, explain why, and choose between options. Proportional reasoning is the quickest way to use one.
+[phy1-s5.2.0] A model can predict the behaviour of a system. Given the values of some quantities it gives the value of another, or the way one changes when another changes.
+[phy1-s5.2.1] If y ∝ x, doubling x doubles y. If y ∝ x², doubling x multiplies y by 4. If y ∝ 1/x, doubling x halves y.
+[phy1-s5.2.2] If y ∝ 1/x², doubling x divides y by 4 and tripling x divides y by 9. If y ∝ √x, doubling x multiplies y by √2 ≈ 1.4. If y ∝ x³, doubling x multiplies y by 8.
+[phy1-s5.2.3] Sample model: the power output of a wind turbine is proportional to v³ (a sample model, not a checked formula), so doubling v multiplies the power by 2³ = 8. Sample model: intensity from a point source ∝ 1/r², so tripling the distance divides the intensity by 9.
+[phy1-s5.2.4] A model can show that a quantity does not matter, as well as that it does. In the model for escape velocity, the mass of the escaping object does not appear, so a heavy and a light rocket have the same escape velocity.
+[phy1-s5.2.5] A justified prediction states the model, substitutes, gives the prediction with a unit, and says what assumption is being made. Where asked, say what it would take for the prediction to be wrong.
+[phy1-s5.2.6] Use a model to explain a phenomenon, not only to calculate, by linking the cause to the effect in the model's terms. You can also use a model to compare two options and justify the choice with a calculation.
+[phy1-s5.3.b] For each model, know what it represents, its key assumption, one thing it predicts and one limit.
+[phy1-s5.3.0] Newton's laws and the kinematic equations represent the motion of objects. They predict the acceleration from the net force.
+[phy1-s5.3.1] The assumptions are that the object is a point mass, with constant acceleration for the kinematic equations and resistive forces negligible unless included. The limit is that they fail near the speed of light and at the subatomic scale.
+[phy1-s5.3.2] The particle model of heat says matter is made of particles in constant motion, and a hotter object's particles have more energy on average. It predicts how heat flows and how a substance heats. The simple version ignores forces between particles.
+[phy1-s5.3.3] The wave model says energy is carried by a disturbance with wavelength, frequency and speed (v = fλ). It explains reflection, refraction, diffraction and interference. It does not explain the photoelectric effect.
+[phy1-s5.4.b] These models follow the same pattern of representation, assumption, prediction and limit, and one phenomenon can need more than one model.
+[phy1-s5.4.0] The field-line model uses lines to show the direction of the force on a test object, and the closeness of the lines to show the strength. The lines are a way to draw the field, not physical objects.
+[phy1-s5.4.1] The photon model says light and other electromagnetic radiation come in packets of energy, and a photon's energy is hf. It explains the photoelectric effect, but it needs the wave model to describe diffraction.
+[phy1-s5.4.2] Atomic models: Thomson (electrons in a positive sphere), Rutherford (a small dense nucleus), Bohr (electron energy levels) and the quantum-mechanical model (probability).
+[phy1-s5.4.3] The standard model says matter is made of fermions (quarks and leptons) and forces are communicated by bosons.
+[phy1-s5.4.4] The same phenomenon can need different models. Light is modelled as a wave to explain interference and diffraction, and as photons to explain the photoelectric effect. Neither model alone covers everything, and the photon model does not replace the wave model.
+[phy1-s5.5.b] To verify a model is to give evidence to support its truth by predicting, measuring and comparing.
+[phy1-s5.5.0] 'Verify' means to give evidence to support the truth of a statement. A model is verified (supported) when its predictions agree with measurements.
+[phy1-s5.5.1] 1. State the model's prediction, for example a straight line through the origin of y against x.
+[phy1-s5.5.2] 2. Collect data under controlled conditions.
+[phy1-s5.5.3] 3. Compare the data with the prediction, and decide whether the difference is within the uncertainty.
+[phy1-s5.6.b] Good evidence and an agreement within the uncertainty are what make a verification convincing.
+[phy1-s5.6.0] The model's equation says what to plot. The gradient, or the constant ratio from the data, gives the value of a quantity in the model, which can be compared with a value found another way.
+[phy1-s5.6.1] The evidence must be of good quality (reliable, accurate and precise), obtained with integrity (honest recording, all data included), from a safe and fair experiment (one variable changed at a time, the others controlled).
+[phy1-s5.6.2] Agreement means the measured and predicted values differ by less than the combined uncertainty, or the points lie on the predicted line within the error bars, or a predicted ratio or product is constant within the uncertainty.
+[phy1-s5.6.3] Worked example (sample data): s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s. The model s = ½at² predicts s ∝ t². Then s/t² = 0.49, 0.50, 0.50 m s⁻², constant to about 3%, so a ≈ 1.0 m s⁻².
+[phy1-s5.6.4] Worked example (sample data): the predicted value is 0.52 m s⁻² and the measured value is 0.50 m s⁻². The difference of 0.02 m s⁻² is 4% of 0.50. With an estimated uncertainty of 5%, the values agree.
+[phy1-s5.6.5] With secondary data, such as a table in the question, check the same prediction with the same decision rule and give the numbers from the table.
+[phy1-s5.7.b] A mismatch is information, but it does not automatically mean the model is wrong. The order in which you look for the cause matters.
+[phy1-s5.7.0] A mismatch means either the model does not apply (an assumption fails) or the data have an error.
+[phy1-s5.7.1] Check the method first, for example for a systematic error, and then check the model's assumptions.
+[phy1-s5.7.2] A repeated, well-controlled mismatch means the model needs changing.
+[phy1-s5.7.3] A verified model has been supported, not proved. A later test might fail, and the model holds only over the range tested.
+[phy1-s5.7.4] A straight line supports the model only if the quantities plotted are the ones the model says should be linear.
+[phy1-s5.8.b] Models are never finished. Each new measurement can confirm, refine or overturn them, and the best evidence for a model is often something it predicted before anyone saw it.
+[phy1-s5.8.0] Models are modified as more data become available. When a measurement contradicts a prediction, the model is revised (an assumption removed or a term added) or replaced.
+[phy1-s5.8.1] A newer model usually includes the older one as a limiting case. Newtonian mechanics still gives the right answer at everyday speeds even though relativity is the better model near the speed of light.
+[phy1-s5.8.2] Examples of change are the atomic model, from Thomson to Rutherford to Bohr to the quantum-mechanical model of de Broglie, Schrödinger and Heisenberg, and the standard model, which is 'forever being updated'.
+[phy1-s5.8.3] A model that predicts something not yet seen can be tested by looking for it. The Higgs boson was predicted in 1964 and observed at CERN in 2012, which supports the standard model.
+[phy1-s5.8.4] Rival models can coexist until data decide between them. The test is which fits all the data better and which makes testable predictions.
+[phy1-s5.8.5] To evaluate a model, say the range over which it works, how well it fits the data, which assumptions are unrealistic, and what it cannot explain.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.
+
+CANDIDATES phy1-s1: 1. How science works and science in society
+[phy1-s1.0.b] Science is a way of building knowledge about the physical world from evidence. Knowing what kind of knowledge it produces, and what it cannot do, helps you judge any claim that says 'science shows'.
+[phy1-s1.0.0] Scientific knowledge is built from evidence: observations and measurements that anyone can check. Theories and models then explain that evidence, and they can be tested against new evidence.
+[phy1-s1.0.1] An observation is what is measured or seen, such as 'the trolley took 2.3 s'. An explanation (a theory or model) says why. A theory is a well-tested explanation, not a guess.
+[phy1-s1.0.2] A law is a pattern stated, usually as an equation, for example F = ma. A theory or model explains why the pattern holds, so the two do different jobs.
+[phy1-s1.0.3] Scientific knowledge is reliable but not fixed. It is open to revision when new evidence appears. 'Tentative' does not mean 'weak': well-tested ideas such as the laws of motion have survived many tests.
+[phy1-s1.0.4] A scientific statement must be testable: some possible observation could show it is wrong. A claim that nothing could ever contradict is not a scientific claim.
+[phy1-s1.0.5] Science has limits. It can describe and predict the physical world, but it cannot by itself decide what society should do, because that is a value judgement. Measurements and models also have limits.
+[phy1-s1.1.b] Because scientific knowledge can be revised, ideas change as evidence builds up. The path is rarely a straight line, and rarely the work of one person.
+[phy1-s1.1.0] The process of science is often complex and iterative (it repeats and loops back), following many different paths. There is no single fixed 'scientific method' made of set steps.
+[phy1-s1.1.1] Ideas are modified or abandoned when new experimental evidence does not fit them. New evidence can come from better instruments as well as from new theories.
+[phy1-s1.1.2] Newtonian mechanics is valid in many circumstances, but it breaks down for objects moving close to the speed of light (3.0 × 10⁸ m s⁻¹ in a vacuum) and for objects at the subatomic scale. There, quantum mechanics is the better model.
+[phy1-s1.1.3] This does not make Newtonian mechanics wrong. It is a model valid in a range, and it remains the right tool for everyday speeds and sizes.
+[phy1-s1.1.4] Discoveries build on one another. Oersted observed in 1820 that an electric current deflects a compass needle, and Faraday discovered electromagnetic induction in 1831. Together they linked electricity and magnetism.
+[phy1-s1.1.5] Several scientists often contribute to one idea, and credit is shared over many years. A single 'eureka' moment is rare, so don't claim a particular scientist worked alone.
+[phy1-s1.2.b] The model of the atom is the clearest example of an idea changing as evidence arrived. Each step kept what the evidence supported and replaced what it did not. The detailed physics is in the notes on atomic models.
+[phy1-s1.2.0] Thomson: the atom contains electrons, which were discovered in 1897. His 'plum pudding' picture put the electrons inside a positive sphere.
+[phy1-s1.2.1] Rutherford (nuclear model, 1911): the atom has a small, dense, positively charged nucleus with electrons around it. His evidence was that when alpha particles were fired at thin gold foil, most passed straight through but a few were deflected through large angles.
+[phy1-s1.2.2] Bohr (1913): electrons are in fixed energy levels. This explained the line spectrum of hydrogen (the set of separate bright lines in the light it gives out).
+[phy1-s1.2.3] de Broglie (1924): matter has wave properties. Schrödinger (1926) and Heisenberg (1927) then developed the quantum-mechanical model, in which an electron's position is described by probability and cannot be known exactly.
+[phy1-s1.2.4] The standard model of particle physics is described by the specification as 'forever being updated', so it is a current model that is still being tested and extended. It is described in more detail in the notes on the standard model.
+[phy1-s1.2.5] The Higgs boson was predicted in 1964 and observed at CERN in 2012. This shows a model predicting something that was later confirmed by evidence.
+[phy1-s1.3.b] Science works because its results can be checked by anyone, anywhere. Five habits make that possible, and together they let scientists in different countries build on each other's work.
+[phy1-s1.3.0] Openness: scientists publish their methods and data so that others can examine, repeat and challenge them.
+[phy1-s1.3.1] Clear communication: agreed terms, units and formats mean that results have the same meaning everywhere.
+[phy1-s1.3.2] International conventions, such as the SI system of units (the name Système International dates from 1960), let scientists in any country compare measurements directly.
+[phy1-s1.3.3] Peer review: before a result is published in a scientific journal, independent experts in the field check the methods, evidence and conclusions. This catches mistakes and weak reasoning, but it is not a guarantee that a paper is correct.
+[phy1-s1.3.4] Reproducibility: other scientists, with different equipment and in different places, can obtain the same result by following the published method. A result that cannot be reproduced is not accepted as established.
+[phy1-s1.3.5] International collaboration: some projects are too large or expensive for one country, so many countries share equipment, data and cost. CERN, the international research organisation in Europe that runs the Large Hadron Collider (a particle accelerator), is an example.
+[phy1-s1.4.b] Research means finding out what the evidence says about a question, not collecting facts that agree with you. A clear sequence keeps it fair and lets a reader check your work.
+[phy1-s1.4.0] 1. Define the question you are trying to answer.
+[phy1-s1.4.1] 2. Find a range of sources, not just one.
+[phy1-s1.4.2] 3. Record each source as you go, so you can find it again.
+[phy1-s1.4.3] 4. Compare what the sources say and note where they disagree.
+[phy1-s1.4.4] 5. Write an evidence-based summary in your own words, with references.
+[phy1-s1.4.5] Reference every source so a reader can find it. Using someone else's words or data without credit is plagiarism, and it breaks scientific integrity.
+[phy1-s1.5.b] Not every source is equally trustworthy. Before relying on one, you need to know what kind it is and ask a few standard questions about it.
+[phy1-s1.5.0] A primary source reports the original work, for example a research paper or a data set from the measurement itself.
+[phy1-s1.5.1] A secondary source reports on other people's work, for example a textbook, an encyclopaedia or a news article. Secondary data means data collected by someone else.
+[phy1-s1.5.2] Ask who produced the source and what their expertise is, because expertise in the field makes the claims more trustworthy.
+[phy1-s1.5.3] Ask what evidence it gives (data, method, references) and whether it is up to date, since older evidence may have been replaced.
+[phy1-s1.5.4] Ask whether it has been peer reviewed or checked, who paid for it or gains from it, and whether other independent sources agree.
+[phy1-s1.5.5] A source may lack detail: a summary can leave out the method, sample size or uncertainty. Say whether a source lacks detail or shows bias, and how that limits what you can conclude.
+[phy1-s1.6.b] Once a source passes the first checks, you judge the evidence itself on three tests. The same tests apply to a table or graph of secondary data.
+[phy1-s1.6.0] Relevance: does the evidence answer your question and apply to your situation? Accurate evidence about the wrong thing is not useful.
+[phy1-s1.6.1] Accuracy: are the measurements and numbers correct, and are they given with their uncertainty?
+[phy1-s1.6.2] Bias: is the evidence presented fairly, or is it one-sided?
+[phy1-s1.6.3] For secondary data in a table or graph, ask where it came from and how it was measured.
+[phy1-s1.6.4] Ask about the sample, the units and the range, because these show whether the data fit your question.
+[phy1-s1.6.5] Ask whether the uncertainty is given and whether the data are consistent with other data. Data that agree with independent data are more trustworthy.
+[phy1-s1.7.b] Bias bends evidence towards a conclusion chosen in advance. It comes in several named forms, it shows up in how information is presented, and you can take steps to reduce your own.
+[phy1-s1.7.0] Funding or conflict-of-interest bias: the people who paid for the work, or who gain from the result, may shape what is reported.
+[phy1-s1.7.1] Selective use of evidence ('cherry-picking'): choosing only the results that support one view.
+[phy1-s1.7.2] Confirmation bias: favouring evidence that fits what you already believe.
+[phy1-s1.7.3] Sampling bias: using a sample that is not representative of the whole group.
+[phy1-s1.7.4] In presentation, look for loaded or emotive language, graphs with a truncated or stretched axis, percentages given without the numbers behind them, and a single story used as if it were typical.
+[phy1-s1.7.5] To reduce your own bias, use several independent sources, include sources that disagree, and record all the evidence, not only what supports your view.
+[phy1-s1.8.b] News stories and adverts often make claims about science. Taking the claim apart into claim and evidence shows whether the argument holds up.
+[phy1-s1.8.0] Separate the claim from the evidence. Then check whether the evidence really supports the claim, and check the original source if one is named.
+[phy1-s1.8.1] Look for correlation presented as cause, an unrepresentative sample, a missing comparison, and a number given without context.
+[phy1-s1.8.2] Correlation is not causation: two quantities rising together does not show that one causes the other. A controlled experiment or a mechanism is needed.
+[phy1-s1.8.3] Headlines and 'scientists say' can overstate the evidence. The original paper often states the limits.
+[phy1-s1.8.4] Pseudoscience (claims that look scientific but are not) tends to be untestable, relies on anecdotes or authority instead of evidence, and avoids peer review.
+[phy1-s1.8.5] Worked example (sample data): a site claims 'houses with solar panels use 40% less electricity, so panels cut use by 40%'.
+[phy1-s1.8.6] To test the solar claim, ask who ran the study and paid for it, and how many houses were studied and how they were chosen.
+[phy1-s1.8.7] Also ask whether the houses were otherwise similar, and whether the figure was measured or estimated.
+[phy1-s1.9.b] The specification asks you to research and present what a scientist contributed and what changed because of it. A good answer covers the work and the consequences, good and bad.
+[phy1-s1.9.0] A discovery is finding something that was already there. An invention is making something new. The specification asks about both, so say which applies.
+[phy1-s1.9.1] To research a scientist, find out what they found or invented, how the work was done, who else was involved, what changed in society as a result, and any harm as well as benefit.
+[phy1-s1.9.2] Faraday's discovery of electromagnetic induction is the basis of electrical generators and transformers.
+[phy1-s1.9.3] Marie Curie studied radioactivity and won the Nobel Prize in Physics (1903, shared) and in Chemistry (1911).
+[phy1-s1.9.4] Ernest Walton, an Irish physicist born in Dungarvan, carried out the first artificial splitting of the atom in 1932 with John Cockcroft. They shared the Nobel Prize in Physics in 1951.
+[phy1-s1.9.5] When you present findings to an audience, give a clear claim, evidence, balance and references. Balance means including a drawback or limit, not only the benefits.
+[phy1-s1.10.b] Science supplies options, but society decides which ones to use. Four kinds of consideration help you weigh a technology, and three themes run through the whole course.
+[phy1-s1.10.0] Economic: cost and who pays, for example the cost of generating electricity.
+[phy1-s1.10.1] Social: effects on people and communities, for example access to medical imaging.
+[phy1-s1.10.2] Sustainability: effects on the environment and on future generations, for example carbon emissions of power stations.
+[phy1-s1.10.3] Ethical: right and wrong in how a technology is used, for example who owns the data a technology collects, or whether it may be used for weapons.
+[phy1-s1.10.4] The cross-cutting themes each have physics examples. Technology: the generator, or the transistor as a switch. Health: X-rays and the safety of radioactive emissions. Sustainability: energy sources and heat losses from homes, and nuclear fission and fusion for electricity generation.
+[phy1-s1.10.5] To weigh a decision about a technology, give at least two benefits and two drawbacks, say who is affected, and say what evidence would change your mind.

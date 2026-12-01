@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Momentum and its conservation Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Momentum and its conservation. Some moving bodies are harder to stop than others. Momentum is the quantity that measures this…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/momentum-and-collisions/momentum-and-its-conservation/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/momentum-and-collisions/momentum-and-its-conservation/" />
+<meta property="og:title" content="Leaving Cert Physics: Momentum and its conservation Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Momentum and its conservation. Some moving bodies are harder to stop than others. Momentum is the quantity that measures this…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Momentum and Collisions",
+     "item": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Momentum and its conservation",
+     "item": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/momentum-and-its-conservation/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/momentum-and-its-conservation/#notes",
+   "name": "Momentum and its conservation: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Momentum and its conservation. Some moving bodies are harder to stop than others. Momentum is the quantity that measures this…",
+   "url": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/momentum-and-its-conservation/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Momentum and its conservation"
+   },
+   "teaches": [
+    "Momentum",
+    "Change of momentum and converting units",
+    "Impulse and F = Δp/Δt",
+    "Force–time graphs",
+    "Making the force smaller or larger",
+    "The principle of conservation of momentum",
+    "Conservation of momentum: special cases and friction",
+    "Investigation: aim and theory",
+    "Apparatus and set-up",
+    "Minimising external forces and measuring velocity",
+    "Method: collision (sticking together)",
+    "Method: explosion (spring release)",
+    "Results, graph and conclusion",
+    "Precautions, errors and improvements",
+    "Secondary data"
+   ],
+   "keywords": "Momentum, Vector, Change of momentum, Impulse, Newton's second law (momentum form), Average force, Force–time graph, Principle of conservation of momentum, Closed (isolated) system, External force, Internal force, Coalescing collision, Explosion (recoil), Ticker timer, Light gate, Air track, Compensating for friction, Systematic error, Random error, Percentage difference, Secondary data",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/momentum-and-collisions/">Momentum and Collisions</a></li><li aria-current="page">Momentum and its conservation</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Momentum and Collisions</span>Momentum and its conservation</h1>
+        <p class="np-meta">15 sections · 21 key terms · Syllabus 1.2 LA, 1.2.6</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#momentum">Momentum</a></li><li><a href="#change-of-momentum-and-converting-units">Change of momentum and converting units</a></li><li><a href="#impulse-and-f-p-t">Impulse and F = Δp/Δt</a></li><li><a href="#force-time-graphs">Force–time graphs</a></li><li><a href="#making-the-force-smaller-or-larger">Making the force smaller or larger</a></li><li><a href="#the-principle-of-conservation-of-momentum">The principle of conservation of momentum</a></li><li><a href="#conservation-of-momentum-special-cases-and">Conservation of momentum: special cases and friction</a></li><li><a href="#investigation-aim-and-theory">Investigation: aim and theory</a></li><li><a href="#apparatus-and-set-up">Apparatus and set-up</a></li><li><a href="#minimising-external-forces-and-measuring-velocity">Minimising external forces and measuring velocity</a></li><li><a href="#method-collision-sticking-together">Method: collision (sticking together)</a></li><li><a href="#method-explosion-spring-release">Method: explosion (spring release)</a></li><li><a href="#results-graph-and-conclusion">Results, graph and conclusion</a></li><li><a href="#precautions-errors-and-improvements">Precautions, errors and improvements</a></li><li><a href="#secondary-data">Secondary data</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="momentum">
+      <h2>Momentum</h2>
+      <p class="np-lead">Some moving bodies are harder to stop than others. Momentum is the quantity that measures this, and it depends on both how much matter is moving and how fast.</p>
+      <ul>
+        <li>The momentum of an object is the product of its mass and its velocity: p = mv, where m is the mass in kg and v is the velocity in m s⁻¹.</li>
+        <li>Momentum is a vector (a quantity with a size and a direction). It points in the direction of the velocity, so it must be given with a direction, for example 12 kg m s⁻¹ to the right. A body at rest has zero momentum.</li>
+        <li>The unit is kg m s⁻¹. It is the same as the newton second (N s), which is the unit of impulse.</li>
+        <li>Momentum measures how hard it is to stop a moving body. Both mass and velocity count, so a slow heavy body and a fast light body can have the same momentum.</li>
+        <li>Example (sample data): a 1200 kg body at 15 m s⁻¹ has momentum 1.8 × 10⁴ kg m s⁻¹, while a 0.045 kg body at 30 m s⁻¹ has only 1.35 kg m s⁻¹.</li>
+        <li>For motion in a straight line, choose one direction as positive. A velocity that way gives positive momentum, and the opposite way gives negative momentum.</li>
+        <li>The total momentum of several bodies is the vector sum, found by adding with signs, so opposite momenta partly or fully cancel. Never add the speeds.</li>
+        <li>Example (sample data): body A of 2.0 kg at +3.0 m s⁻¹ has +6.0 kg m s⁻¹ and body B of 1.0 kg at −4.0 m s⁻¹ has −4.0 kg m s⁻¹. The total is +2.0 kg m s⁻¹, in the positive direction.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="change-of-momentum-and-converting-units">
+      <h2>Change of momentum and converting units</h2>
+      <p class="np-lead">Forces change momentum, so the key quantity in most calculations is the change in momentum. Before you substitute into p = mv, put everything into SI units.</p>
+      <ul>
+        <li>Convert before using p = mv: grams to kg (divide by 1000), cm and mm to m, ms to s (divide by 1000) and km h⁻¹ to m s⁻¹ (divide by 3.6). A momentum worked out in g cm s⁻¹ is not in kg m s⁻¹.</li>
+        <li>For a body of constant mass, the change of momentum is Δp = mv − mu, where u is the initial velocity and v the final velocity. It is a vector, so signs matter.</li>
+        <li>When a body rebounds, its final velocity has the opposite sign to its initial velocity. The change is then bigger than either momentum alone: its size is m(|u| + |v|), not m(|u| − |v|).</li>
+        <li>Example (sample data): a ball of mass 0.15 kg moving at +6.0 m s⁻¹ rebounds at 4.0 m s⁻¹. With u = +6.0 and v = −4.0, Δp = 0.15 × (−4.0 − 6.0) = −1.5 kg m s⁻¹.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="impulse-and-f-p-t">
+      <h2>Impulse and F = Δp/Δt</h2>
+      <p class="np-lead">A force changes a body's momentum, and how much it changes it depends on how long the force acts. Impulse is the name for that combination.</p>
+      <ul>
+        <li>Newton's second law in momentum form: the rate of change of momentum is proportional to the resultant force and takes place in the direction of the force. With the newton defined so that the constant is 1, F = Δp/Δt = m(v − u)/t for a constant mass.</li>
+        <li>Impulse is the product of the force and the time for which it acts: impulse = FΔt. Rearranging F = Δp/Δt gives FΔt = mv − mu, so impulse equals the change of momentum.</li>
+        <li>The units agree: 1 N s = 1 kg m s⁻² × s = 1 kg m s⁻¹. Impulse is not a force: it is force × time.</li>
+        <li>Calculation method: 1. choose a positive direction. 2. Write u and v with signs. 3. Find Δp = m(v − u). 4. Divide by the contact time to get the average force. 5. State the direction of the force, which is the direction of Δp.</li>
+        <li>A negative answer means the force acts opposite to the direction you chose as positive.</li>
+        <li>The force found this way is the average (resultant) force over the contact time. In a real impact the force varies, rising to a peak and falling to zero.</li>
+        <li>Example (sample data): the 0.15 kg ball with Δp = −1.5 kg m s⁻¹ is in contact with a wall for 0.020 s. F = −1.5/0.020 = −75 N, so the wall pushes on the ball with an average force of 75 N opposite to its initial direction.</li>
+        <li>By Newton's third law, the ball pushes on the wall with an equal and opposite 75 N, in the ball's initial direction.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="force-time-graphs">
+      <h2>Force–time graphs</h2>
+      <p class="np-lead">In a real impact the force is not constant, so you cannot just multiply F by t. The force–time graph handles this: the impulse is the area under it.</p>
+      <ul>
+        <li>Put force in N on the y-axis and time in s on the x-axis. The area under the graph is the impulse, in N s, because area = force × time.</li>
+        <li>Average force = area ÷ time of contact.</li>
+        <li>A constant force gives a rectangle, so the area is F × Δt. Example (sample data): a constant 50 N for 0.20 s gives 50 × 0.20 = 10 N s.</li>
+        <li>A triangular pulse is found with the area of a triangle, ½ × base × height. A curved pulse is found by counting squares or by adding trapezia (strips with sloping tops) from a table of readings.</li>
+        <li>Example (sample data): a force rises from 0 to a peak of 200 N in 0.010 s and falls back to 0 over the next 0.010 s. Impulse = ½ × 0.020 s × 200 N = 2.0 N s.</li>
+        <li>The average force for that pulse is 2.0/0.020 = 100 N, which is half the peak force.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="making-the-force-smaller-or-larger">
+      <h2>Making the force smaller or larger</h2>
+      <p class="np-lead">F = Δp/Δt says that for a given change of momentum, the force depends only on the time. Stretching the time shrinks the force, and many safety devices use this.</p>
+      <ul>
+        <li>The same change of momentum over a longer time means a smaller average force, because F = Δp/Δt. Over a shorter time it means a larger force.</li>
+        <li>Example (sample data): a ball of mass 0.16 kg moving at 25 m s⁻¹ has momentum 4.0 kg m s⁻¹. Stopped by a hand in 0.010 s, F = 0.16 × 25/0.010 = 400 N.</li>
+        <li>Stopped in 0.10 s because the hands are drawn back, F = 0.16 × 25/0.10 = 40 N, ten times smaller for the same change of momentum.</li>
+        <li>Uses of a longer stopping time: a cricketer drawing the hands back when catching, a gymnast or high-jumper landing on thick mats, and bending the knees on landing.</li>
+        <li>Safety devices work the same way. A seat belt that stretches, an air bag and a car crumple zone lengthen the time of the stop, so the force on the person is smaller. A boxer riding a punch does the same.</li>
+        <li>The opposite use: a short contact time with a large Δp gives a large force, for example a hammer or a karate chop on a hard surface.</li>
+        <li>The Earth, a wall or a bat takes the opposite change of momentum when it exerts the force. Its mass is so large that its velocity change is too small to notice.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-principle-of-conservation-of-momentum">
+      <h2>The principle of conservation of momentum</h2>
+      <p class="np-lead">In any collision or explosion, momentum is passed between the bodies but the total stays the same, as long as nothing from outside interferes. This is one of the most useful rules in mechanics.</p>
+      <ul>
+        <li>Statement: in any interaction (a collision or an explosion) between bodies in a closed system, the total momentum before equals the total momentum after. In short, momentum before = momentum after, or Σp before = Σp after, using the sign convention.</li>
+        <li>A closed (isolated) system is one where the bodies exert forces only on each other and no resultant external force acts, such as friction or an outside push. Where an external force acts, the total momentum changes by external force × time.</li>
+        <li>Momentum is never created or destroyed, only transferred. In a two-body collision, what one body gains the other loses: Δp_A = −Δp_B, so Δp_A + Δp_B = 0.</li>
+        <li>The principle follows from Newton's laws and does not depend on the details of the force during the collision. The derivation is in Modelling collisions.</li>
+        <li>For two bodies, with u before and v after, written with signs: m_A u_A + m_B u_B = m_A v_A + m_B v_B.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="conservation-of-momentum-special-cases-and">
+      <h2>Conservation of momentum: special cases and friction</h2>
+      <p class="np-lead">The principle holds in every collision and explosion, and two special cases show how it is used.</p>
+      <ul>
+        <li>The principle applies to all collisions and explosions, whether or not kinetic energy is conserved.</li>
+        <li>Special case (a): bodies that stick together move off with a common velocity v, so m_A u_A + m_B u_B = (m_A + m_B)v.</li>
+        <li>Special case (b): a body at rest that explodes or is pushed apart has zero total momentum before. The two parts have equal and opposite momenta, m_A v_A = −m_B v_B, so the lighter part moves faster.</li>
+        <li>Friction acts on the bodies as an external force, but over the very short time of a collision its impulse is tiny compared with the impulses the colliding bodies exert on each other. This is why the principle still holds in practice.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-aim-and-theory">
+      <h2>Investigation: aim and theory</h2>
+      <p class="np-lead">To verify the principle you measure the total momentum of two bodies before and after an interaction and see whether the two totals agree within experimental error.</p>
+      <ul>
+        <li>Aim: to verify the principle of conservation of momentum by showing that the total momentum of two bodies (trolleys or air-track riders) before they collide, or before they are pushed apart, equals the total momentum after, within experimental error.</li>
+        <li>Theory: p = mv for each body.</li>
+        <li>Collision (method 1): body A of mass m_A moves with constant velocity u and strikes body B of mass m_B at rest. They stick together and move off with a common velocity v. Prediction: m_A u = (m_A + m_B)v.</li>
+        <li>Explosion (method 2): two bodies touch at rest with a light compressed spring between them. When released they move apart. Prediction: 0 = m_A v_A + m_B v_B with signs, so m_A v_A = −m_B v_B.</li>
+        <li>Velocity comes from a distance and a time: v = s/t for constant velocity.</li>
+        <li>Measured quantities: the masses m_A and m_B, and the velocities u and v (or v_A and v_B).</li>
+        <li>Controlled: a horizontal track with friction minimised, the bodies must join (or the spring release is the only interaction), and A must move at constant velocity before the collision.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 39 flashcards on Momentum and its conservation are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="apparatus-and-set-up">
+      <h2>Apparatus and set-up</h2>
+      <p class="np-lead">The apparatus has three jobs: let two bodies interact, let you measure their masses, and let you measure their velocities before and after.</p>
+      <ul>
+        <li>Two trolleys (or two riders on an air track) of known and variable mass, and a long runway or an air track with a blower (an air supply). Slotted or added masses change the mass.</li>
+        <li>A way to make them stick: a pin on one trolley and a piece of cork or plasticine on the other, or Velcro on the facing ends. For an explosion, use a trolley with a spring plunger or a light compressed spring between the two.</li>
+        <li>Masses are measured on an electronic balance (to 1 g or better). The trolleys, and any pin, Velcro or cork fitted, are measured separately. The combined mass after sticking is found by adding.</li>
+        <li>Timing: a ticker timer and tape (50 Hz), or two light gates with an electronic timer or data logger and a card of known width on the trolley, or a motion sensor and data logger.</li>
+        <li>Distances are measured with a metre stick or ruler, and a buffer at the end of the runway stops the trolleys.</li>
+        <li>Diagram (collision): the runway or air track, trolley A with the pin or Velcro moving towards trolley B at rest with cork or Velcro, the ticker timer and tape on A or the light gates with the card, the buffer, and an arrow for the direction of motion.</li>
+        <li>Diagram (explosion): two trolleys touching with a compressed spring between them (or a spring plunger held by a pin), at rest in the middle of the track, with a light gate or ticker timer at each side and arrows for opposite directions after release.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="minimising-external-forces-and-measuring-velocity">
+      <h2>Minimising external forces and measuring velocity</h2>
+      <p class="np-lead">The principle only applies when no external force acts, so the experiment must reduce the two main external forces, friction and gravity. Then the velocities have to be measured accurately.</p>
+      <ul>
+        <li>Gravity: use a horizontal track, so the weight has no component along the track. A track tilted just enough to balance friction also works.</li>
+        <li>Friction: use an air track, where a cushion of air leaves almost no contact friction. On a runway, compensate for friction by raising one end slightly until a trolley given a small push moves down at constant velocity.</li>
+        <li>In that case the component of the weight along the slope balances friction. Equal spacing of dots on the ticker tape shows it. You can also clean the wheels and runway and lubricate the axles.</li>
+        <li>Ticker timer: it makes a dot every 0.02 s at the mains frequency of 50 Hz. Count n spaces, so the time is n × 0.02 s (6 spaces = 0.12 s, 10 spaces = 0.20 s). Measure the distance s for those spaces: v = s/(n × 0.02).</li>
+        <li>Light gates: a card of width d cuts the beam and the timer gives the time t in the beam, so v = d/t. Use one gate before the collision for u and one after for v.</li>
+        <li>Motion sensor and data logger: it draws the displacement–time graph of each body. The gradient before the collision is u and after it is v, because the gradient of a displacement–time graph is velocity.</li>
+        <li>A must move at constant velocity before the collision, so that the velocity measured is the velocity at the collision and can be used in p = mv. It is checked by equal spacing of dots, or equal times through successive gates.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="method-collision-sticking-together">
+      <h2>Method: collision (sticking together)</h2>
+      <p class="np-lead">In the first method, a moving trolley hits a stationary one and they stick. You measure the masses and the two velocities, then compare the momentum before and after.</p>
+      <ul>
+        <li>1. Measure the masses m_A and m_B with the balance.</li>
+        <li>2. Set up the runway or air track, compensate for friction, and fix the timer.</li>
+        <li>3. Place B at rest in the middle of the runway. Give A a push so that it moves towards B at constant velocity. Release it far enough from B that it has reached constant velocity before it reaches the timer.</li>
+        <li>4. A strikes B, they stick together (pin into cork, or Velcro) and move off together.</li>
+        <li>5. Find u, the velocity of A before the collision, from the tape or light gate before the collision. Find v, the common velocity after, from the part of the tape after the collision or from the second light gate.</li>
+        <li>6. Calculate the momentum before, m_A u (B is at rest), and after, (m_A + m_B)v.</li>
+        <li>7. Repeat several times with different velocities and masses (add masses to either trolley) and record all the results in a table.</li>
+        <li>Table headings: m_A (kg); m_B (kg); distance before (m); time before (s); u (m s⁻¹); distance after (m); time after (s); v (m s⁻¹); m_A u (kg m s⁻¹); (m_A + m_B)v (kg m s⁻¹); percentage difference.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="method-explosion-spring-release">
+      <h2>Method: explosion (spring release)</h2>
+      <p class="np-lead">In the second method the bodies start at rest, so the total momentum before is zero. The principle predicts that the two momenta after must cancel.</p>
+      <ul>
+        <li>1. Measure the masses of the two trolleys. Place them touching at rest in the middle of the runway with a compressed light spring between them. A spring plunger is kept compressed by a pin or string until released. The total momentum before is zero.</li>
+        <li>2. Release the spring. The trolleys move apart with constant velocity in opposite directions.</li>
+        <li>3. Find each velocity: the distance travelled by A in a measured time t_A, and by B in t_B, or the card width ÷ gate time, or from tapes. Take one direction as positive and the other as negative.</li>
+        <li>4. Calculate p_A = m_A v_A and p_B = m_B v_B with signs, then the total p_A + p_B. It should be close to zero, with equal sizes in opposite directions.</li>
+        <li>5. Repeat with different masses. The lighter trolley moves faster.</li>
+        <li>Table headings: m_A (kg); m_B (kg); s_A (m); t_A (s); v_A (m s⁻¹); s_B (m); t_B (s); v_B (m s⁻¹); p_A (kg m s⁻¹); p_B (kg m s⁻¹); p_A + p_B.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="results-graph-and-conclusion">
+      <h2>Results, graph and conclusion</h2>
+      <p class="np-lead">Once you have the numbers, you check how closely the total momentum after matches the total before, and you state a conclusion that quotes the data.</p>
+      <ul>
+        <li>For each run, compare the total momentum before with the total after. The percentage difference = (difference ÷ momentum before) × 100.</li>
+        <li>Graph (optional, from several runs): plot total momentum after (y-axis, kg m s⁻¹) against total momentum before (x-axis, kg m s⁻¹). A straight line through the origin with gradient 1 verifies the principle.</li>
+        <li>Sample data points (p before, p after) from three runs: (0.375, 0.370), (0.300, 0.301) and (0.550, 0.546) kg m s⁻¹, all close to a line of gradient 1 through the origin.</li>
+        <li>In the explosion, p_A and p_B are equal in size. A graph of p_B against p_A, with signs, has gradient −1.</li>
+        <li>Alternative: a displacement–time graph of each trolley from a motion sensor. The gradient before the collision gives u and the gradient after gives v, and both are used in p = mv.</li>
+        <li>Conclusion: within the percentage difference found (a few per cent), the total momentum before equals the total after, so the principle is verified. Quote the numbers from the data.</li>
+        <li>Kinetic energy is not conserved when the bodies stick. Sample data: ½ × 0.300 × 1.25² = 0.234 J before and ½ × 0.500 × 0.74² = 0.137 J after, a loss of about 0.097 J as heat, sound and deformation. Momentum is conserved even so.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="precautions-errors-and-improvements">
+      <h2>Precautions, errors and improvements</h2>
+      <p class="np-lead">No experiment gives exact agreement. You need to know the safety points, which errors are systematic (they push every result the same way) and which are random, and how to improve the result.</p>
+      <ul>
+        <li>Safety: keep fingers and feet clear of the trolley path and the pin (a needle point). Catch the trolleys with a buffer so that they do not fall off the end.</li>
+        <li>Safety: keep the air-track blower lead clear and hair away. Do not release the spring plunger near the face, and mind falling masses.</li>
+        <li>Systematic errors are not reduced by repeating. Examples: friction not fully compensated, so velocity falls between timing positions; the track not horizontal; the trolleys not sticking properly or tilting; the card width or tape distance measured wrongly.</li>
+        <li>Other systematic errors: the balance zero not set, the mass of the pin or Velcro not included, and the timer set to the wrong frequency.</li>
+        <li>Random errors are reduced by repeating and averaging. Examples: reading the ruler (parallax, the error from viewing the scale at an angle), judging where the dots start and end, a push not exactly along the track, and small variations between runs.</li>
+        <li>Measure the velocity as close to the collision as possible. Friction may slowly reduce the velocity, so a velocity measured far from the collision is not the velocity at the collision.</li>
+        <li>Improvements: use an air track or compensate friction carefully; use light gates and a data logger instead of ticker tape and a ruler; use a longer measured distance and a card of precise width; repeat several runs and use a graph; use a more accurate balance.</li>
+        <li>A small percentage difference does not disprove the principle. Measuring errors cause small differences, and if the differences are random and small, the data are consistent with the principle.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="secondary-data">
+      <h2>Secondary data</h2>
+      <p class="np-lead">Secondary data are results collected by someone else. You analyse them with exactly the same steps as your own results.</p>
+      <ul>
+        <li>Calculate each momentum with p = mv, using masses in kg and velocities in m s⁻¹. Add with signs, compare the totals, find the percentage difference and state whether the data are consistent with the principle.</li>
+        <li>If the data give distances and times, such as the distance travelled in 0.20 s before and after the collision, find v = distance ÷ time first. Convert g to kg and cm or mm to m before using p = mv.</li>
+        <li>If the data give a displacement–time graph, use the straight section before the collision and the straight section after it, and find the gradient of each. The gradient is the velocity, and a negative gradient means the opposite direction.</li>
+        <li>Explosion data: the total momentum before is zero because both bodies are at rest. After the explosion, add the two momenta with signs and compare with zero. The percentage difference is the net momentum compared with the larger of the two momenta.</li>
+        <li>Worked example (sample data): m_A = 0.300 kg, m_B = 0.200 kg. A travels 0.250 m in 0.20 s, so u = 1.25 m s⁻¹, and the stuck pair travels 0.148 m in 0.20 s, so v = 0.74 m s⁻¹.</li>
+        <li>Momentum before = 0.300 × 1.25 = 0.375 kg m s⁻¹. Momentum after = 0.500 × 0.74 = 0.370 kg m s⁻¹. The difference is 0.005, which is 1.3 % of 0.375.</li>
+        <li>Conclusion with numbers: total momentum before 0.375 kg m s⁻¹, after 0.370 kg m s⁻¹, a difference of 1.3 %, so momentum is conserved within experimental error. Name the value, the comparison and the percentage.</li>
+        <li>If the totals differ greatly, look for an error in the data: grams used instead of kg, a missing sign, only the mass of one body used after sticking, or a wrong time.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Momentum</dt><dd>The product of an object's mass and its velocity, p = mv, measured in kg m s⁻¹; it is a vector in the direction of the velocity.</dd></div>
+        <div><dt>Vector</dt><dd>A quantity that has both a size and a direction, such as momentum, so it needs a sign convention in straight-line problems.</dd></div>
+        <div><dt>Change of momentum</dt><dd>Δp = mv − mu for a body of constant mass, where u is the initial velocity and v the final velocity; it is a vector.</dd></div>
+        <div><dt>Impulse</dt><dd>The product of the force and the time for which it acts, FΔt, equal to the change of momentum and measured in N s.</dd></div>
+        <div><dt>Newton's second law (momentum form)</dt><dd>The rate of change of momentum is proportional to the resultant force and takes place in the direction of the force, F = Δp/Δt.</dd></div>
+        <div><dt>Average force</dt><dd>The force found from F = Δp/Δt, or from the area under a force–time graph divided by the time; in a real impact the force varies.</dd></div>
+        <div><dt>Force–time graph</dt><dd>A graph of force (N) against time (s) whose area is the impulse.</dd></div>
+        <div><dt>Principle of conservation of momentum</dt><dd>In a closed system, the total momentum before an interaction equals the total momentum after it.</dd></div>
+        <div><dt>Closed (isolated) system</dt><dd>A set of bodies that exert forces only on each other, with no resultant external force acting on them.</dd></div>
+        <div><dt>External force</dt><dd>A force from outside the system, such as friction or an outside push, which changes the total momentum by force × time.</dd></div>
+        <div><dt>Internal force</dt><dd>A force that the bodies in the system exert on each other, such as the force during a collision; it does not change the total momentum.</dd></div>
+        <div><dt>Coalescing collision</dt><dd>A collision in which the bodies stick together and move off with a common velocity, so m_A u_A + m_B u_B = (m_A + m_B)v.</dd></div>
+        <div><dt>Explosion (recoil)</dt><dd>An interaction in which bodies at rest push apart, with total momentum zero before, so the parts have equal and opposite momenta.</dd></div>
+        <div><dt>Ticker timer</dt><dd>A device that makes a dot on a tape every 0.02 s at the mains frequency of 50 Hz, used to find velocity from the spacing of the dots.</dd></div>
+        <div><dt>Light gate</dt><dd>A sensor with a beam that gives the time a card of known width spends cutting the beam, so v = d/t.</dd></div>
+        <div><dt>Air track</dt><dd>A track with a blower so that the riders float on a cushion of air, which almost removes friction.</dd></div>
+        <div><dt>Compensating for friction</dt><dd>Raising one end of the runway slightly until a trolley given a small push moves at constant velocity, so the weight component along the slope balances friction.</dd></div>
+        <div><dt>Systematic error</dt><dd>An error that shifts every result the same way and is not reduced by repeating, such as uncompensated friction.</dd></div>
+        <div><dt>Random error</dt><dd>An error that varies from run to run, such as parallax in reading a ruler, and is reduced by repeating and averaging.</dd></div>
+        <div><dt>Percentage difference</dt><dd>The difference between total momentum before and after, divided by the momentum before, multiplied by 100.</dd></div>
+        <div><dt>Secondary data</dt><dd>Data collected by someone else, analysed in the same way as your own results.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A student verifies the principle of conservation of momentum with two trolleys. (a) Draw a labelled diagram of the apparatus. (b) Describe how the student measured the velocity of the first trolley before the collision and of both trolleys after it. (c) State two external forces that had to be minimised and describe how this was done. (d) Why must the first trolley move with constant velocity before the collision, and how was this checked?</p><span class="np-marks">12 marks</span></li>
+        <li><p>Trolley A of mass 250 g, moving at constant velocity, collides with trolley B of mass 150 g at rest and they stick together. A ticker tape shows that A moved 16.8 cm in the 0.12 s before the collision, and the two trolleys moved 10.3 cm in the 0.12 s after it. (a) Calculate the velocity of A before and of the trolleys after the collision. (b) Calculate the total momentum before and after. (c) State and explain whether the principle is verified. (Sample data)</p><span class="np-marks">10 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/momentum-and-collisions/"><span>Chapter</span>Momentum and Collisions</a>
+      <a class="next" href="/leaving-cert-physics/momentum-and-collisions/modelling-collisions/"><span>Next</span>Modelling collisions</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/momentum-and-collisions/">Momentum and Collisions</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Momentum and its conservation</span></li>
+          <li><a href="/leaving-cert-physics/momentum-and-collisions/modelling-collisions/">Modelling collisions</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>39 flashcards</strong> for this section and <strong>12 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Momentum and Collisions.</h2>
+        <p>Reading is step one. In the app, Momentum and Collisions becomes 75 flashcards and 12 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

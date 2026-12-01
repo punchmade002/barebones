@@ -1,0 +1,365 @@
+TARGET phy11-s2: 2. Heat pumps, efficiency, U-values and insulation
+[phy11-s2.0.b] Heat flows by itself from hot to cold, never the other way. A heat pump is a device that forces it the other way, which is how a fridge keeps its inside colder than your kitchen.
+[phy11-s2.0.0] Heat flows naturally from a hotter to a colder region. A heat pump is a device that transfers energy from a colder region to a warmer one, a means of transferring heat from a cold region to a warm region.
+[phy11-s2.0.1] To do this it needs an energy input (work), usually electrical energy driving a compressor (a pump that squeezes a gas).
+[phy11-s2.0.2] A heat pump is a closed system of pipes containing a circulating fluid called the refrigerant. It has four parts: an evaporator, a compressor, a condenser and an expansion valve (a narrow valve or restriction).
+[phy11-s2.0.3] Energy balance: the heat delivered to the warm region equals the heat taken from the cold region plus the work done by the compressor, by conservation of energy. A heat pump does not create energy, it moves it.
+[phy11-s2.1.b] The refrigerant goes round the loop in a fixed order, absorbing heat where it evaporates and releasing it where it condenses. Each part changes the refrigerant's pressure, temperature or state to make that possible.
+[phy11-s2.1.0] 1. Evaporator (in the cold region, such as inside a fridge or in outside air): the refrigerant, a low-pressure liquid at a low temperature, evaporates and absorbs latent heat (the energy needed to change state) from its surroundings, which cool.
+[phy11-s2.1.1] 2. Compressor: the gas is compressed. Work is done on it, so its pressure and temperature rise to a temperature above that of the warm region.
+[phy11-s2.1.2] 3. Condenser (in the warm region, such as the coils at the back of a fridge or a radiator in a room): the hot, high-pressure gas condenses to a liquid and releases its latent heat to the surroundings, which warm.
+[phy11-s2.1.3] 4. Expansion valve: the liquid is forced through a narrow valve, so its pressure and temperature fall. It returns to the evaporator and the cycle repeats.
+[phy11-s2.1.4] The refrigerant absorbs and releases a large amount of energy at nearly constant temperature as it changes state, so a small mass can move a large amount of energy.
+[phy11-s2.1.5] The energy absorbed in evaporating a mass m is Q = ml, where l is its specific latent heat of vaporisation. There is more on this in Latent heat and heat problems.
+[phy11-s2.1.6] Diagram: a closed loop with arrows in the order evaporator, compressor, condenser, expansion valve, back to evaporator.
+[phy11-s2.1.7] Label the cold region with 'heat absorbed' at the evaporator, the warm region with 'heat released' at the condenser, 'work in' at the compressor, the low-pressure and high-pressure sides, and the liquid and gas.
+[phy11-s2.2.b] Not every liquid would work in a heat pump. The refrigerant has to move a lot of energy and evaporate at low temperatures. Once those properties are clear, the everyday uses make sense.
+[phy11-s2.2.0] A good refrigerant has a high specific latent heat of vaporisation, so each kilogram moves a lot of energy. It also has a low boiling point, so it evaporates at the low temperatures inside a fridge or in cold outside air.
+[phy11-s2.2.1] It also helps if the refrigerant is volatile (evaporates easily) with weak forces between its molecules, which is another way of saying it boils at a low temperature.
+[phy11-s2.2.2] A refrigerator or freezer takes heat from the inside and releases it into the room, which is why the back of a fridge is warm. An air-conditioner is the same, with the room as the cold region.
+[phy11-s2.2.3] A home heat pump takes heat from the outside air or the ground, even when it is cold, and delivers it indoors. Some units can run in reverse to heat or cool a building.
+[phy11-s2.2.4] A fridge with its door left open does not cool a room. The heat released at the back is more than the heat taken from the inside, because it includes the compressor's work, so the room warms slightly.
+[phy11-s2.2.5] Extension, not on the specification: the coefficient of performance of a heat pump used for heating is the heat delivered divided by the electrical energy used.
+[phy11-s2.2.6] It can be greater than 1, because most of the delivered energy was taken from outside. This does not break energy conservation, and it is not a percentage efficiency.
+[phy11-s2.3.b] Heat pump questions combine two earlier formulas: Q = ml for the refrigerant evaporating, and Q = mcΔθ for the cooling of the air or water. All figures here are sample data.
+[phy11-s2.3.0] Sample data: the refrigerant has l = 2.0 × 10⁵ J kg⁻¹ (an invented value, not a real refrigerant) and absorbs 8000 J as it evaporates. Using m = Q/l, m = 8000 / 2.0 × 10⁵ = 0.040 kg.
+[phy11-s2.3.1] The air in a fridge of volume 0.50 m³ has mass = density × volume = 1.23 × 0.50 = 0.615 kg (density of air 1.23 kg m⁻³).
+[phy11-s2.3.2] Fall in air temperature = Q / (mc) = 8000 / (0.615 × 1005) = 8000 / 618 = 12.9 K, with c for air = 1005 J kg⁻¹ K⁻¹. The air cools by about 13 °C. Use the values a question gives.
+[phy11-s2.3.3] Sample data: a fridge cools 1.5 kg of water from 28 °C to 6 °C in 600 s. The energy removed is Q = mcΔθ = 1.5 × 4180 × 22 = 1.379 × 10⁵ J, using c for water = 4180 J kg⁻¹ K⁻¹.
+[phy11-s2.3.4] The rate of removal of heat is energy divided by time = 1.379 × 10⁵ / 600 = 230 W. This is the rate of heat removal, not the electrical power the fridge uses, unless the question says so.
+[phy11-s2.3.5] Extension, sample data: a heat pump uses 1.0 kW of electrical power and delivers 3.0 kW of heat. Coefficient of performance = 3.0 / 1.0 = 3, and the other 2.0 kW is taken from outside.
+[phy11-s2.4.b] No machine turns all the energy it receives into the job you want. Efficiency measures what fraction of the input ends up as useful output, and the rest is waste.
+[phy11-s2.4.0] Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ is the input power (as printed in the specification). Equivalently, efficiency (%) = (useful energy out ÷ total energy in) × 100, over the same time.
+[phy11-s2.4.1] Efficiency has no unit. It is a percentage, or a decimal between 0 and 1. For a machine or appliance it can never exceed 100%, because the energy out cannot exceed the energy in.
+[phy11-s2.4.2] Energy is conserved: energy in = useful energy out + wasted energy. The wasted energy is usually released as heat (and sometimes sound) to the surroundings, where it is no longer useful. It is not destroyed.
+[phy11-s2.4.3] So the input power = useful output power + wasted power.
+[phy11-s2.4.4] Main sources of waste: friction in moving parts (heat and sound), the heating effect of a current in a resistor (I²R), heat lost through poor insulation, and air resistance.
+[phy11-s2.4.5] For electrical devices, the input power of an appliance is P = VI. The heat lost in the coil of a motor or drill is I²R, which is waste, not useful output.
+[phy11-s2.5.b] Efficiency questions come in a few standard types. Convert to SI units first, then follow the formula step by step. All figures here are sample data.
+[phy11-s2.5.0] Units: power is in watts (W = J s⁻¹) and energy in joules (J).
+[phy11-s2.5.1] 1 kilowatt-hour (kWh) is the energy used by a 1 kW device in 1 hour: 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J. Convert kWh to joules, kW to W and minutes to seconds before calculating.
+[phy11-s2.5.2] From power: a motor takes 600 W and delivers 450 W of useful output. Efficiency = 450 × 100 / 600 = 75%, and the wasted power = 600 − 450 = 150 W.
+[phy11-s2.5.3] From energy (a kettle): a 2.0 kW kettle heats 1.0 kg of water from 20 °C to 100 °C in 200 s.
+[phy11-s2.5.4] Useful energy = mcΔθ = 1.0 × 4180 × 80 = 3.344 × 10⁵ J, and energy supplied = Pt = 2000 × 200 = 4.0 × 10⁵ J.
+[phy11-s2.5.5] Efficiency of the kettle = 3.344 × 10⁵ × 100 / 4.0 × 10⁵ = 83.6% ≈ 84%.
+[phy11-s2.6.b] Three more kinds of efficiency question: a solar panel, two machines in series, and everyday devices.
+[phy11-s2.6.0] Solar panel: irradiance 800 W m⁻² and panel area 1.6 m² give a power falling on the panel of 800 × 1.6 = 1280 W. With efficiency 20%, useful output = 0.20 × 1280 = 256 W. Use the irradiance the question gives.
+[phy11-s2.6.1] Two stages in series: a motor of efficiency 80% drives a pump of efficiency 90%. The overall efficiency is the product of the two as decimals: 0.80 × 0.90 = 0.72, so 72%.
+[phy11-s2.6.2] Real-life contexts include a crane or lift (useful output = work done in lifting ÷ time), an electric kettle, a drill or motor, a solar panel, and an LED against a filament lamp.
+[phy11-s2.7.b] Improving efficiency means cutting the waste, so the same useful output needs less input. Less energy used also means lower cost and, where fuel is burned, fewer carbon dioxide emissions.
+[phy11-s2.7.0] Lubricate moving parts, so there is less friction. Add insulation or a lid so less heat escapes, for example a lid, or a fire closer to the water, for a pit that heats water with hot stones.
+[phy11-s2.7.1] Replace a filament lamp, which gives out most of its energy as heat, with an LED, which uses less power for the same light. Use a heat pump rather than direct electric heating. Switch devices off rather than leaving them on standby. Insulate a house.
+[phy11-s2.7.2] For the same useful output, a higher efficiency needs less input: Pᵢ = P₀ × 100 / efficiency (%). The saving in power is Pᵢ(old) − Pᵢ(new), and the energy saved is that power × time, in joules or in kWh.
+[phy11-s2.7.3] Sample data: a heater must deliver 2100 W of useful heat. At 70% efficiency it needs 2100 × 100 / 70 = 3000 W. At 90% it needs 2100 × 100 / 90 = 2333 W. The saving = 667 W ≈ 0.67 kW.
+[phy11-s2.7.4] Sample data: replacing a 60 W filament lamp with a 9 W LED of the same light output saves 51 W.
+[phy11-s2.7.5] In 5.0 h (18 000 s) that is 51 × 18 000 = 9.18 × 10⁵ J. In kWh: 0.051 kW × 5.0 h = 0.255 kWh, and 0.255 × 3.6 × 10⁶ = 9.18 × 10⁵ J.
+[phy11-s2.7.6] Diagram: an energy flow diagram with an arrow for the input energy splitting into one arrow for the useful output and one for the wasted energy (as heat). Label each arrow, with arrow widths in proportion.
+[phy11-s2.8.b] The U-value tells you how easily heat passes through a wall, roof, window or door. A low U-value means a good insulator.
+[phy11-s2.8.0] The specification's wording is: the U-value is the rate of transfer of heat through a material. Learn this wording and write it out in full.
+[phy11-s2.8.1] Standard definition: the U-value (thermal transmittance) of a structure (a wall, roof, floor, window or door) is the rate of heat transfer through 1 m² of it for a temperature difference of 1 K between its two sides.
+[phy11-s2.8.2] The unit of U-value is W m⁻² K⁻¹ (watts per square metre per kelvin).
+[phy11-s2.8.3] A low U-value means a good insulator, with little heat lost per m² per kelvin. A high U-value means a poor insulator. Halving U halves the heat loss for the same area and temperature difference.
+[phy11-s2.8.4] A U-value is a rate (power per area per kelvin), not an amount of heat. Do not confuse it with specific heat capacity, which is an energy per kg per kelvin.
+[phy11-s2.8.5] U-values describe heat loss through a structure. They do not include air leakage and ventilation.
+[phy11-s2.9.b] The specification prints no U-value formula, but the unit gives you one. The units W m⁻² K⁻¹ tell you to multiply the U-value by the area and the temperature difference to get watts.
+[phy11-s2.9.0] Built from the unit: P = UAΔθ, where P is the rate of heat loss in W, U is the U-value in W m⁻² K⁻¹ and A is the area in m².
+[phy11-s2.9.1] Δθ is the temperature difference between the inside and the outside in K (a difference in °C is the same number).
+[phy11-s2.9.2] Check by units: (W m⁻² K⁻¹) × m² × K = W. The energy lost in a time t is E = UAΔθt, and the rate of heat loss per square metre is UΔθ.
+[phy11-s2.9.3] Δθ is the difference between inside and outside. It is not the average of the two. Use the total area if the question says 'both doors' or 'all the windows'.
+[phy11-s2.9.4] Heat loss grows with the area, with the temperature difference and with the U-value. Upgrading a structure saves power (U₁ − U₂)AΔθ and energy (U₁ − U₂)AΔθt.
+[phy11-s2.10.b] These worked examples apply P = UAΔθ to a wall, a window and a whole house. All figures are sample data.
+[phy11-s2.10.0] Sample data: a wall of area 25 m², inside 20 °C, outside 4 °C (Δθ = 16 K). Before: U = 1.5, so P = 1.5 × 25 × 16 = 600 W.
+[phy11-s2.10.1] After: U = 0.30, so P = 0.30 × 25 × 16 = 120 W. The saving is 480 W.
+[phy11-s2.10.2] Energy saved in one hour = 480 × 3600 = 1.728 × 10⁶ J ≈ 1.73 × 10⁶ J (= 0.48 kWh).
+[phy11-s2.10.3] Sample data: U = 0.25 W m⁻² K⁻¹ and a temperature difference of 14 K give a heat loss per m² of 0.25 × 14 = 3.5 W (3.5 W m⁻²).
+[phy11-s2.10.4] Sample data (not real window values): a window of area 2.0 m² with Δθ = 15 K. Single glazing, U = 4.8: P = 4.8 × 2.0 × 15 = 144 W.
+[phy11-s2.10.5] Double glazing, U = 2.0: P = 2.0 × 2.0 × 15 = 60 W. The saving is 84 W.
+[phy11-s2.10.6] Whole house: the total heat loss is the sum of UAΔθ over all the walls, roof, floor, windows and doors, plus the heat lost by air leakage and ventilation.
+[phy11-s2.10.7] To keep the inside at a steady temperature the heating must supply power equal to the heat loss, for example 600 W for the wall above.
+[phy11-s2.11.b] Insulating a home is a research question: how does it change energy consumption, and how sustainable is it? The investigation uses secondary sources (reports, data and websites by others), not measurements by the student. First you need to know where the heat goes and what each measure targets.
+[phy11-s2.11.0] A house loses heat by conduction through walls, roof, floor, windows and doors. It also loses heat by convection and air leakage (draughts through gaps, and warm air rising and escaping through the roof) and by radiation, especially through windows.
+[phy11-s2.11.1] Roof or attic insulation: a thick layer of mineral wool or similar fibre or foam in the attic floor. It traps air (a poor conductor) and stops warm air rising and escaping.
+[phy11-s2.11.2] Wall insulation: a cavity wall has its cavity filled with insulating beads, foam or mineral wool, so the air cannot circulate and conduction is reduced. A solid wall is insulated with boards (for example polystyrene or mineral wool boards) fixed to the inside or outside.
+[phy11-s2.11.3] Polystyrene insulates because it traps air in small pockets.
+[phy11-s2.11.4] Single glazing has one pane. Double glazing has two panes with a sealed gap filled with air or argon, and triple glazing has three panes and two gaps.
+[phy11-s2.11.5] More panes with narrow gaps lower the U-value because the gas in the gap is a poor conductor and a narrow gap limits convection.
+[phy11-s2.11.6] A special coating on a window can reduce radiation, and draught-proofing strips around doors and windows reduce air leakage.
+[phy11-s2.11.7] Other measures: floor insulation, reflective foil behind a radiator (reflects radiation back into the room), thick curtains and a lagged hot-water cylinder (one wrapped in insulation).
+[phy11-s2.12.b] A good evaluation weighs the energy saved against the costs, including the energy used to make the insulation. Ireland rates the energy performance of homes on a scale that insulation can improve.
+[phy11-s2.12.0] The Building Energy Rating (BER) is a rating for a home from A (most efficient) to G (least efficient) that describes its energy performance. In Ireland it is administered by the Sustainable Energy Authority of Ireland (SEAI). Better insulation improves the rating.
+[phy11-s2.12.1] SEAI runs grants for home energy upgrades. Ireland's Building Regulations include a part on the conservation of fuel and energy (Technical Guidance Document L) that sets standards for new buildings.
+[phy11-s2.12.2] Benefits: less energy used for the same temperature, and lower bills. There are lower carbon dioxide emissions where the heating uses fossil fuels, and a warmer, drier home helps health by reducing damp and mould.
+[phy11-s2.12.3] Insulation also reduces energy poverty (households unable to heat their home affordably), and heat pumps work best in well-insulated homes. These link to the three themes: sustainability (energy and emissions), health (warmth and damp) and technology (materials and heat pumps).
+[phy11-s2.12.4] Embodied energy is the energy used to extract, manufacture, transport and install a material. Polystyrene is made from oil and mineral wool is made in furnaces. Sheep's wool and recycled paper are other insulating materials, with different embodied energies.
+[phy11-s2.12.5] A good evaluation compares the energy saved over the life of the insulation with its embodied energy.
+[phy11-s2.12.6] Limitations: the upfront cost and the payback time (payback = cost ÷ saving per year), and disruption. There is also the embodied energy and disposal of the materials, and the need for ventilation in a well-sealed home (fresh air, damp and health).
+[phy11-s2.12.7] The rebound effect means some households use the saving to heat to a higher temperature, so less energy is saved than predicted. The saving measured in real homes is often less than predicted.
+[phy11-s2.13.b] Research on insulation relies on secondary sources, and sources vary in how far they can be trusted. The physics gives you a way to check what a source claims and to build a justified conclusion.
+[phy11-s2.13.0] Check who published the source and why: a government agency such as SEAI, a university, an independent group, or a manufacturer selling a product. Check the date, because regulations, prices and technologies change.
+[phy11-s2.13.1] Check whether it gives measured data or a model prediction, and the sample size and the conditions. Check whether it gives units and defines terms (U-value against thermal resistance, kWh against MJ), and whether two or more independent sources agree.
+[phy11-s2.13.2] Use the physics as evidence: estimate the saving from UAΔθ before and after, convert the power to energy per day or year, and compare with the cost in the source. A numerical estimate beats a general statement.
+[phy11-s2.13.3] To reach a justified conclusion, state the evidence for (savings, health, emissions) and against (cost, embodied energy, ventilation, rebound). Weigh them with numbers where available.
+[phy11-s2.13.4] Say which measure gives the biggest saving for the least cost or embodied energy, and state what you are unsure of.
+[phy11-s2.13.5] The physics here (heat loss, U-values, insulation and efficiency) underlies a home-energy investigation. The year's brief is covered in the Physics in Practice notes.
+
+CANDIDATES phy11-s1: 1. The particle model of heat transfer
+[phy11-s1.0.b] Everything around you is made of tiny particles that never stop moving. How close they are, and how freely they move, decides whether a substance is a solid, a liquid or a gas, and it also decides how heat travels through it.
+[phy11-s1.0.0] All matter is made of particles (atoms, molecules or ions) that are always moving. The particle model uses this idea to explain how matter behaves, including how it heats up and cools down.
+[phy11-s1.0.1] In a solid the particles are close together and held in fixed positions by strong forces. They cannot move around, but they vibrate (shake back and forth) about those positions.
+[phy11-s1.0.2] In a liquid the particles are still close together, but they can slide past each other, so they move around within the liquid. This is why a liquid flows and takes the shape of its container.
+[phy11-s1.0.3] In a gas the particles are far apart and move freely at high speed in straight lines between collisions. They collide with each other and with the walls of the container.
+[phy11-s1.0.4] Because gas particles are so far apart, they collide with each other less often than particles in a solid or liquid. This matters later, because it makes gases the poorest conductors of heat.
+[phy11-s1.1.b] Moving particles have kinetic energy (energy of motion, ½mv²). The link between that energy and temperature explains why heating things makes them warmer, and why heat moves from place to place.
+[phy11-s1.1.0] The temperature of a substance is a measure of the average kinetic energy of its particles. Heating a substance makes its particles vibrate more strongly or move faster, so its temperature rises.
+[phy11-s1.1.1] A hot substance does not contain 'hot particles'. Its particles are simply moving faster on average than the particles of a cooler substance.
+[phy11-s1.1.2] Heat is energy transferred because of a temperature difference. It always passes from the hotter object to the colder one, until both are at the same temperature (this state is called thermal equilibrium).
+[phy11-s1.1.3] Heat is energy, not a substance that flows through a fluid. This is why 'heat rises' is the wrong thing to say later in this subsection.
+[phy11-s1.1.4] There are three ways heat is transferred: conduction, convection and radiation. They often act together, so one real situation can involve all three.
+[phy11-s1.2.b] When a substance melts or boils you keep supplying energy, yet its temperature stays the same. The particle model explains this: the energy is being used for something other than speeding the particles up.
+[phy11-s1.2.0] Melting (solid to liquid) and boiling (liquid to gas) need energy. Freezing (liquid to solid) and condensing (gas to liquid) release it. Liquid to gas is called vaporisation, and it can happen by boiling or by evaporation.
+[phy11-s1.2.1] Melting: energy supplied to a solid at its melting point is used to overcome some of the forces holding the particles in fixed positions, so they can slide past each other. The particles' potential energy (stored energy due to their positions) increases.
+[phy11-s1.2.2] Boiling: energy supplied at the boiling point is used to separate the particles completely, against the forces between them. For the same mass, vaporising needs much more energy than melting, because the forces are overcome completely and the particles end up far apart.
+[phy11-s1.2.3] The temperature stays constant during a change of state because the energy goes into the potential energy of the particles, not into their average kinetic energy, and temperature measures average kinetic energy. There is more on this in Latent heat and heat problems.
+[phy11-s1.2.4] Condensing and freezing are the reverse. The attractions between the particles form again, and the same energy is released to the surroundings.
+[phy11-s1.3.b] Water can turn to vapour well below 100 °C, for example from a puddle on a cool day. That is evaporation, and it is a different process from boiling.
+[phy11-s1.3.0] Evaporation happens only at the surface of a liquid, and at any temperature below the boiling point. Boiling happens throughout the liquid, at the boiling point, with bubbles of vapour forming inside it.
+[phy11-s1.3.1] In evaporation the most energetic particles escape from the surface. The average kinetic energy of the particles left behind falls, so the liquid cools. This is why sweating cools the body.
+[phy11-s1.3.2] The bubbles in boiling water are bubbles of water vapour (steam). They are not air, and they are not hydrogen and oxygen.
+[phy11-s1.4.b] Hold one end of a spoon in hot soup and the handle soon warms up. The energy has travelled along the spoon, even though the spoon itself has not moved. This is conduction.
+[phy11-s1.4.0] Conduction is the transfer of heat through a substance, or between substances in contact, with no net movement of the substance itself. It is the main method of heat transfer in solids.
+[phy11-s1.4.1] In a non-metal solid, the particles at the hot end vibrate with larger amplitude (bigger swings). They interact with their neighbours and pass energy on to them, which pass it on in turn, so the extra vibration spreads from the hot end to the cold end.
+[phy11-s1.4.2] The particles stay in their positions during conduction. Only energy moves along the solid, not the particles.
+[phy11-s1.4.3] A metal also contains free (delocalised) electrons, which are not tied to any one atom. Electrons at the hot end gain kinetic energy, move fast through the metal and collide with ions and other electrons, passing energy on much faster than vibrations alone.
+[phy11-s1.4.4] This is why metals are good conductors of heat (and of electricity).
+[phy11-s1.4.5] Conduction cannot happen across a vacuum (empty space), because there are no particles there to pass the energy on.
+[phy11-s1.5.b] Materials differ hugely in how fast they let heat through. Engineers choose metals where heat needs to move quickly and insulators where it does not.
+[phy11-s1.5.0] Metals are good conductors of heat. Among metals, copper conducts heat better than aluminium, and aluminium conducts better than brass or iron (a qualitative order only).
+[phy11-s1.5.1] Poor conductors (insulators) include non-metals such as wood, plastic, glass, paper and polystyrene. Liquids and gases are also poor conductors, with gases the poorest, because their particles are far apart and collide less often.
+[phy11-s1.5.2] Water is a poor conductor. Evidence: a piece of ice held at the bottom of a boiling tube of water, kept down with wire gauze, stays unmelted while the water at the top is heated to boiling.
+[phy11-s1.5.3] Trapped air is a good insulator. Air is a poor conductor, and when it is held in small pockets it cannot circulate, so there is no convection either. This is why wool, feathers, fur, duvets, foam, polystyrene, mineral wool and double glazing insulate.
+[phy11-s1.5.4] The rate of conduction increases with a larger temperature difference between the two ends and with a larger cross-sectional area. It decreases with a longer path (thicker material). It also depends on the material.
+[phy11-s1.5.5] A metal feels colder than wood or carpet at the same temperature because it conducts heat away from your hand faster. Both are at the same temperature, and a thermometer gives the same reading for each.
+[phy11-s1.5.6] Everyday uses: a saucepan base and a kettle element are metal (good conductors), while their handles are plastic or wood (poor conductors), so they do not burn the hand. A metal spoon heats up in hot soup, and a tiled floor feels colder than a carpet.
+[phy11-s1.6.b] To compare metals fairly you need the same heat reaching every strip and a clear sign of how far the heat has travelled. Wax and pins give that sign, and the pin on the best conductor falls off first.
+[phy11-s1.6.0] Aim: to find which of several metals (copper, aluminium, brass, iron) is the best conductor of heat. The independent variable is the metal, and the dependent variable is the time each pin takes to fall.
+[phy11-s1.6.1] Apparatus: strips or rods of different metals of the same length, width and thickness, joined at one end or arranged to be heated equally at that end.
+[phy11-s1.6.2] Also needed: a heat source (a beaker of hot water, or a Bunsen burner under the joined end), wax, pins, a stopwatch, a heat-proof mat and eye protection.
+[phy11-s1.6.3] Method: 1. Attach a pin with a small, equal dab of wax to each strip, at the same distance from the heated end. 2. Heat all the strips at the same end equally. 3. Time how long each pin takes to fall off.
+[phy11-s1.6.4] Observation and conclusion: the pin on the best conductor falls first, because heat travels along that strip fastest and melts the wax first. The order in which the pins fall shows the order of conduction.
+[phy11-s1.6.5] Fair test: use the same length, width and thickness of strip, the same amount of wax, the pins at the same distance from the heat and the same heat supplied to each. Start the timing together. Only one variable, the metal, changes.
+[phy11-s1.6.6] Safety: hot water or a flame, and hot metal. Wear eye protection, let the metals cool before touching them and keep long hair back.
+[phy11-s1.6.7] Diagram: the strips radiating from a hot-water container (or a heat source under the joined end), with a pin stuck on a dab of wax at the same distance from the hot end of each strip. Label hot water or heat source, each metal, wax and pin.
+[phy11-s1.7.b] Liquids and gases are fluids, meaning they can flow. In a fluid, heat can be carried along by the movement of the fluid itself. This is convection, and it explains why a kettle heats all its water from a small element at the bottom.
+[phy11-s1.7.0] Convection is the transfer of heat by the movement of a fluid (a liquid or a gas) from place to place. The moving fluid carries the energy with it. It happens only in fluids, not in solids, and not in a vacuum.
+[phy11-s1.7.1] A fluid heated from below expands, so the same mass takes up more volume and its density falls (ρ = m/V). The less dense warm fluid rises, and cooler, denser fluid moves in to take its place.
+[phy11-s1.7.2] The new fluid is heated in turn and rises. A circulating flow, called a convection current, carries heat up from the source, and the fluid sinks again as it cools at the top.
+[phy11-s1.7.3] Particle explanation: the particles of the heated fluid move faster and move farther apart, so the fluid is less dense and is pushed up by the surrounding cooler fluid. The particles themselves travel with the energy.
+[phy11-s1.7.4] The correct statement is 'hot air rises' (or 'hot water rises'), because it is less dense. 'Heat rises' is wrong, because heat is energy, not a fluid.
+[phy11-s1.7.5] Forced convection is when a fan or pump moves the fluid, for example in a fan oven, a fan heater or central-heating water driven by a pump. It transfers heat faster than natural convection.
+[phy11-s1.7.6] Convection is reduced by trapping the fluid in small pockets (foam, mineral wool, the thin gap of double glazing) so it cannot circulate.
+[phy11-s1.8.b] Once you know that warm fluid rises, many everyday things make sense.
+[phy11-s1.8.0] A kettle element is placed at the bottom so the heated water rises and circulates, heating all the water.
+[phy11-s1.8.1] In a hot-water cylinder in the home, the hottest water collects at the top. Warm air rising above a radiator carries heat round a room.
+[phy11-s1.8.2] A hot-air balloon rises because the heated air inside is less dense than the cold air outside. Land and sea breezes are also convection currents in the air.
+[phy11-s1.9.b] A simple demonstration with a coloured crystal lets you watch a convection current in water, and a convection box does the same for air.
+[phy11-s1.9.0] Demonstration apparatus: a beaker of water, a crystal of potassium permanganate and tweezers, a Bunsen burner or hot plate, a heat-proof mat and eye protection.
+[phy11-s1.9.1] Method: place one crystal at the bottom of the water at one side and let the water settle. Heat the water gently directly under the crystal.
+[phy11-s1.9.2] Observation: a coloured stream rises from the crystal, spreads across the top and sinks down the other side. This shows the water circulating.
+[phy11-s1.9.3] Air version: in a convection box with two chimneys and a candle under one, smoke from a smoking taper held over the chimney without the candle goes down that chimney and up the other, over the candle.
+[phy11-s1.9.4] Safety: potassium permanganate stains and is an oxidising agent. Handle one small crystal with tweezers, wear eye protection and take care with hot glass and the flame.
+[phy11-s1.9.5] Diagram: the beaker with the crystal, the burner under the crystal side, and arrows showing water rising above the heat and falling at the opposite side. Label crystal, heat, rising warm water and falling cool water.
+[phy11-s1.10.b] The Sun's heat reaches us across millions of kilometres of empty space, so it cannot travel by conduction or convection. It travels by radiation.
+[phy11-s1.10.0] Radiation is the transfer of energy by electromagnetic waves, mainly infra-red radiation for everyday objects. It needs no medium: it travels through a vacuum, which is how heat from the Sun reaches the Earth through space. There is more on this in The electromagnetic spectrum.
+[phy11-s1.10.1] All objects emit radiation. The hotter an object, the more it emits, and the radiation also contains shorter wavelengths as the object gets hotter (qualitative only).
+[phy11-s1.10.2] When radiation falls on an object, some is absorbed (the object warms), some is reflected and some may pass through.
+[phy11-s1.10.3] Dull black surfaces are good absorbers and good emitters of radiation. Shiny or white surfaces are poor absorbers and poor emitters, and they are good reflectors.
+[phy11-s1.10.4] Radiation can be felt without contact, and sideways and below a hot object, where conduction and convection are negligible. This is why you feel the warmth of a fire or the Sun on your face.
+[phy11-s1.10.5] Everyday uses: the shiny surface of an emergency foil blanket reflects body heat back to the person. Light-coloured clothing and roofs help in hot weather, and a thermal-imaging camera makes an image from the infra-red radiation objects emit.
+[phy11-s1.11.b] The specification names no radiation experiment, but a simple comparison of a matt black can and a shiny can shows how surface colour affects the energy a surface gives out.
+[phy11-s1.11.0] Aim: to compare how well a dull black surface and a shiny surface emit radiation. The independent variable is the surface of the can, and the dependent variable is its temperature over time.
+[phy11-s1.11.1] Apparatus: two identical metal cans (one matt black, one shiny), hot water at the same temperature, lids with a thermometer in each, a stopwatch and a graduated cylinder to measure equal volumes.
+[phy11-s1.11.2] Method: 1. Put the same volume of hot water (not boiling, to avoid scalds) at the same starting temperature in each can. 2. Fit the lids and thermometers. 3. Read each temperature every minute for about ten minutes. 4. Plot temperature against time for both.
+[phy11-s1.11.3] Conclusion: the black can cools faster, so a dull black surface is a better emitter than a shiny one.
+[phy11-s1.11.4] Reverse version: place the same two cans of cold water the same distance from a lamp or heater. The black can warms faster, so black is the better absorber.
+[phy11-s1.11.5] Fair test: use the same volume of water, the same starting temperature, the same lids and thermometers, the same position in the room and cans of the same size and shape.
+[phy11-s1.11.6] Diagram: the two cans with water, lids and thermometers. Label black can, shiny can, hot water, thermometer and lid.
+[phy11-s1.12.b] The three methods differ in what moves, in the states of matter where they work, and in whether they can cross a vacuum. Past papers have asked you to set them side by side.
+[phy11-s1.12.0] Conduction: through solids, and between objects in contact. Particles pass energy to their neighbours with no net movement of the substance, so it needs a substance. It cannot cross a vacuum. Example: a metal spoon in tea.
+[phy11-s1.12.1] Convection: in liquids and gases. The fluid moves and carries energy with it, so it needs a fluid. It cannot cross a vacuum. Example: a kettle heating water.
+[phy11-s1.12.2] Radiation: electromagnetic waves (infra-red) carry the energy. It needs no medium and works through a vacuum. Example: the Sun warming the Earth.
+[phy11-s1.12.3] In short, the table is: what moves (energy only, the fluid itself, or waves); which states of matter (mainly solids, liquids and gases, or none needed); can it cross a vacuum (no, no, yes).
+[phy11-s1.12.4] In most real situations more than one method acts together. A radiator heats a room by convection and some radiation, and a fire warms you by radiation while the air above it carries heat by convection.
+[phy11-s1.13.b] A vacuum flask keeps hot drinks hot and cold drinks cold by attacking all three methods of heat transfer at once. Each feature of its design blocks one or more of them.
+[phy11-s1.13.0] The flask has two walls (made of glass or steel) with a vacuum between them. There are no particles in the gap, so almost no conduction or convection can cross it.
+[phy11-s1.13.1] The surfaces facing the vacuum are silvered (shiny). Shiny surfaces are poor emitters and reflect radiation back, so little heat is lost by radiation.
+[phy11-s1.13.2] The stopper is made of plastic or cork, which are poor conductors, and it traps air, so little heat is lost by conduction and convection through the top.
+[phy11-s1.13.3] Heat is still lost slowly through the stopper and the points where the two walls join, so the contents do eventually cool.
+[phy11-s1.13.4] Diagram: a cross-section of a vacuum flask showing the double wall, the vacuum between, the silvered surfaces, the stopper and the liquid inside. Label each feature and which method it reduces.
+
+CANDIDATES phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy10-s1: 1. Temperature and thermometers
+[phy10-s1.0.b] Temperature tells you how hot or cold something is. It is easy to mix up with heat, but the two are different quantities, and a thermometer works because of how energy moves between objects.
+[phy10-s1.0.0] Temperature is a measure of how hot or cold an object is (its degree of hotness). It is not energy, so a large cool object can hold more energy than a small hot one.
+[phy10-s1.0.1] When two objects touch, energy passes from the hotter one to the colder one until they reach the same temperature. This state is called thermal equilibrium (no more net energy flow).
+[phy10-s1.0.2] A thermometer works because it ends up at the same temperature as whatever it touches. The reading is the thermometer's own temperature, which equals the object's once equilibrium is reached.
+[phy10-s1.0.3] A thermometer must not change the temperature it measures, so it needs a small heat capacity (a small amount of energy raises its temperature) compared with the object. It then takes little energy from the object and reaches equilibrium quickly.
+[phy10-s1.1.b] Two temperature scales are in use. Celsius is the everyday one; the kelvin is the SI unit (the standard scientific unit) and is the one used in science calculations.
+[phy10-s1.1.0] The Celsius scale (°C, symbol θ) was originally defined by two fixed points of water: 0 °C for pure melting ice and 100 °C for pure water boiling at standard atmospheric pressure. The gap between them is divided into 100 equal steps.
+[phy10-s1.1.1] Water boils at 100 °C only at standard atmospheric pressure, because the boiling point changes with pressure. Say this when you use 100 °C as the steam point.
+[phy10-s1.1.2] The kelvin (K, symbol T) is the SI unit of temperature. Its scale starts at absolute zero, 0 K, the lowest possible temperature, so T is never negative.
+[phy10-s1.1.3] A change of 1 K equals a change of 1 °C, so a temperature difference is the same number in both. A rise of 15 °C is a rise of 15 K.
+[phy10-s1.1.4] To convert: θ/°C = T/K − 273.15, so T = θ + 273.15. Using 273 is accepted in calculations. Absolute zero, 0 K, is about −273 °C.
+[phy10-s1.1.5] Kelvin is used in science because it is always positive and the gas laws and energy relationships use it. Celsius is used every day because it was developed first and is based on the melting and freezing point of water.
+[phy10-s1.2.b] Conversions are a one-step job once you remember which direction adds 273 and which subtracts it. These worked values cover both directions.
+[phy10-s1.2.0] Celsius to kelvin: add 273. Body temperature 37 °C = 37 + 273 = 310 K, and 20 °C = 293 K.
+[phy10-s1.2.1] The fixed points of water: 0 °C = 273 K and 100 °C = 373 K.
+[phy10-s1.2.2] Kelvin to Celsius: subtract 273. A temperature of 300 K = 300 − 273 = 27 °C.
+[phy10-s1.2.3] For a change, no conversion is needed. If a temperature rises by 15 °C, it rises by 15 K.
+[phy10-s1.3.b] A thermometer needs something that changes in a measurable way as temperature changes. That something is the thermometric property, and the whole device is built around measuring it.
+[phy10-s1.3.0] A thermometric property is a measurable physical property of a material that changes (measurably) with temperature. It is the property, not the thermometer or the liquid: mercury is the material, and the length of its column is the property.
+[phy10-s1.3.1] Examples: the length or volume of a liquid column (mercury or alcohol); the emf (a voltage produced by a source) of a thermocouple; the resistance of a thermistor or a metal wire; the pressure of a gas at constant volume; the colour of a liquid-crystal strip.
+[phy10-s1.3.2] An infrared forehead thermometer uses the infrared radiation (heat radiation) that the body emits, which changes with temperature.
+[phy10-s1.3.3] A thermometer is a device that uses a thermometric property and a scale to give a number for temperature. It has three parts: the sensing material, a way of measuring the property (a ruler scale, a voltmeter or an ohmmeter), and a calibrated scale.
+[phy10-s1.3.4] Two thermometers that use different properties (or different materials) agree at the temperatures where both are calibrated but may disagree in between. Their properties do not change with temperature in the same way, so a standard thermometer is needed to calibrate the others.
+[phy10-s1.4.b] A blank thermometer has no scale. Calibrating it means matching its property to known temperatures, and then reading unknown temperatures from that match.
+[phy10-s1.4.0] To calibrate, measure the thermometric property at fixed points or against a standard thermometer, then label the scale. The two fixed points are the ice point (melting ice, 0 °C) and the steam point (boiling water, 100 °C).
+[phy10-s1.4.1] A linear scale from two fixed points assumes the property changes in equal steps for equal temperature steps.
+[phy10-s1.4.2] Then θ = (X − X₀)/(X₁₀₀ − X₀) × 100 °C, where X is the value of the property (such as column length), X₀ is its value at 0 °C and X₁₀₀ its value at 100 °C.
+[phy10-s1.4.3] Worked example (sample data): an unmarked mercury-in-glass thermometer has a column 4.0 cm long at 0 °C and 24.0 cm at 100 °C. Each °C moves the column 20.0/100 = 0.20 cm, which is 2.0 mm.
+[phy10-s1.4.4] At 35 °C the column length is l = 4.0 + 0.20 × 35 = 11.0 cm.
+[phy10-s1.4.5] In reverse, a column of 17.0 cm gives θ = (17.0 − 4.0)/(24.0 − 4.0) × 100 = 65 °C.
+[phy10-s1.4.6] If the property does not change linearly, measure it at many known temperatures using a standard thermometer and plot a graph, with temperature on the horizontal axis. Unknown temperatures are then read from the calibration curve (the graph used to turn a reading into a temperature).
+[phy10-s1.4.7] Diagram: a graph of column length against temperature, with the fixed points at 0 °C and 100 °C marked and a straight line joining them. Show a length on the vertical axis being read across to a temperature on the horizontal axis.
+[phy10-s1.5.b] There is no best thermometer, only the best one for a job, so compare thermometers using a fixed set of criteria.
+[phy10-s1.5.0] Range is the lowest to the highest temperature a thermometer can measure. Sensitivity is the change in the reading per degree. Resolution is the smallest change it can show. Do not use these three words interchangeably.
+[phy10-s1.5.1] Linearity means equal reading steps for equal temperature steps. Response time is how fast it reaches the temperature, which is quick when the heat capacity is small.
+[phy10-s1.5.2] Also consider accuracy, robustness and safety, cost, ease of reading, and whether it can feed a data logger (a device that records readings automatically).
+[phy10-s1.6.b] Mercury and alcohol thermometers both use the length of a liquid column, and each has its own strengths and limits.
+[phy10-s1.6.0] Mercury-in-glass: the property is the length (volume) of the mercury column. It has a wide useful range, reads well and expands fairly evenly.
+[phy10-s1.6.1] Mercury freezes at about −39 °C, so a mercury thermometer cannot measure very low temperatures, and mercury boils at about 357 °C. It is also toxic and the glass is fragile.
+[phy10-s1.6.2] Alcohol-in-glass: the property is the length (volume) of a dyed alcohol column. It can measure lower temperatures than mercury because ethanol freezes at about −114 °C.
+[phy10-s1.6.3] Alcohol boils at about 78 °C, so an alcohol thermometer cannot measure high temperatures. It expands more than mercury per degree, so it is more sensitive, and it is less toxic.
+[phy10-s1.7.b] Other thermometers use an electrical or gas property instead of the length of a liquid column, and each suits particular jobs.
+[phy10-s1.7.0] Thermocouple: two different metals joined at two junctions produce an emf when the junctions are at different temperatures, and the emf is the property.
+[phy10-s1.7.1] A thermocouple has a wider range than mercury, a small heat capacity so it responds quickly, is robust (not glass) and gives an electrical signal for a logger.
+[phy10-s1.7.2] A thermocouple needs a reference junction at a known temperature and a sensitive voltmeter, because the emf is small.
+[phy10-s1.7.3] Thermistor: a semiconductor resistor whose resistance changes strongly with temperature, so the property is resistance. It is small, quick and very sensitive, but its response is not linear and its range is limited. The usual school thermistor has resistance that falls as temperature rises.
+[phy10-s1.7.4] Resistance thermometer (metal wire): the resistance rises with temperature. It is accurate, stable and fairly linear over a wide range, but slower and bulkier than a thermocouple.
+[phy10-s1.7.5] Constant-volume gas thermometer: the pressure of a fixed mass of gas at constant volume rises with temperature. It is very accurate and fairly linear and is used as a laboratory standard, but it is bulky and slow, so it is not used for everyday measurement.
+[phy10-s1.8.b] Choosing a thermometer means matching its strengths to what the job needs. The same criteria also decide which liquid works in a liquid-in-glass thermometer.
+[phy10-s1.8.0] A clinical thermometer needs a small range and high resolution near 37 °C, so that small changes in body temperature show clearly.
+[phy10-s1.8.1] An oven or furnace needs a wide range. A freezer needs a thermometer that works at low temperatures. A data-logging experiment needs a fast electrical sensor.
+[phy10-s1.8.2] A liquid for a liquid-in-glass thermometer must be liquid over the range wanted (check its freezing and boiling points), expand noticeably and evenly, not stick to the glass and be easy to see.
+[phy10-s1.8.3] Water is a poor choice near 4 °C. It is densest at about 4 °C, so it contracts as it warms from 0 °C to 4 °C and the reading goes the wrong way.
+[phy10-s1.9.b] In this investigation you test alcohol as a thermometer liquid with your own measurements (primary data).
+[phy10-s1.9.0] Aim: to find out whether the length of an alcohol column changes evenly with temperature over the range tested, and how sensitive it is.
+[phy10-s1.9.1] Apparatus: a boiling tube or small flask of dyed alcohol sealed with a bung carrying a narrow glass capillary tube (the thermometer under test); a beaker of water as a water bath.
+[phy10-s1.9.2] Further apparatus: ice and hot water from a kettle; a standard thermometer; a stirrer; a ruler with a millimetre scale; a clamp; a stopwatch.
+[phy10-s1.9.3] Variables: the independent variable is temperature (changed in the bath); the dependent variable is column length; controlled variables are the same alcohol and capillary, the same bulb depth and the same time allowed at each step.
+[phy10-s1.9.4] 1. Record the column length at the ice point, with the bulb in melting ice and water. 2. Raise the bath temperature in steps of about 10 °C using hot water.
+[phy10-s1.9.5] 3. At each step, stir, wait for the column to stop moving, read the standard thermometer and then read the column length at eye level. 4. Repeat while cooling to check the readings agree, and record temperature θ and length l in a table.
+[phy10-s1.10.b] The graph shows whether the column length changes evenly with temperature and how sensitive it is.
+[phy10-s1.10.0] Graph: plot l (mm, vertical) against θ (°C, horizontal). A straight line means the alcohol is linear over this range. Its gradient (mm per °C) is the sensitivity. The range is the span tested, limited by the bath and by the boiling point of alcohol, about 78 °C.
+[phy10-s1.10.1] Worked example (sample data), l in mm at θ in °C: 10→25, 20→34, 30→43, 40→52, 50→62, 60→71, 70→80.
+[phy10-s1.10.2] For these data the gradient from the ends is (80 − 25)/(70 − 10) = 0.92 mm per °C. Each 10 °C step moves the column 9 or 10 mm, so the line is straight within the scatter.
+[phy10-s1.10.3] To read a temperature, a column of 57 mm lies midway between 52 mm (40 °C) and 62 mm (50 °C), so the temperature is 45 °C.
+[phy10-s1.11.b] A good answer draws the apparatus, makes the experiment safe and says what limits the accuracy. Each precaution has a reason.
+[phy10-s1.11.0] Diagram: a boiling tube of dyed alcohol with a bung and capillary tube, with the column and a mark at its top. Label the standard thermometer, the water bath, the stirrer, the ruler beside the capillary and the support.
+[phy10-s1.11.1] Safety: alcohol is flammable, so use hot water from a kettle rather than a naked flame and keep the alcohol away from the kettle's electrical connections. Wear eye protection and handle hot water and glassware carefully. Mercury is toxic, so avoid it.
+[phy10-s1.11.2] Stir so the bath is at one temperature, and wait for thermal equilibrium so the alcohol is at the same temperature as the standard thermometer.
+[phy10-s1.11.3] Read at eye level to avoid parallax (an apparent shift in the reading when you look from the side). Keep the bulb fully immersed and the capillary unheated, and use the same standard thermometer throughout.
+[phy10-s1.11.4] Random errors come from reading the scale and from reaction time. Systematic errors (those that push every reading the same way) include a standard thermometer with a zero error, a capillary that is not uniform in bore (the width of the hole), and a stem not at the bath temperature.
+[phy10-s1.11.5] To improve: use smaller steps, a fine-bore tube, a digital thermometer, or a camera against a scale.
+[phy10-s1.12.b] Here the readings were taken by someone else (secondary data), so you assess the data rather than describe how they were collected. The same graph skills apply.
+[phy10-s1.12.0] First check the data: the units, the precision, the number of points and the source. Do not describe how the readings were collected.
+[phy10-s1.12.1] Tabulate the readings and plot the property against temperature. Decide whether the graph is straight (linear), find the sensitivity as the gradient (or between pairs of points) and give the range of the data.
+[phy10-s1.12.2] To compare two thermometers, plot both against the standard temperature. The one whose graph is straight and steeper is more linear and more sensitive. Compare ranges and response times if they are given.
+[phy10-s1.12.3] Worked example (sample data), a thermistor with resistance R in Ω at θ in °C: 0→3200, 20→1500, 40→760, 60→410, 80→240. The change per °C over each 20 °C step is −85, −37, −17.5 and −8.5 Ω per °C.
+[phy10-s1.12.4] So the response is non-linear: the sensitivity is highest where the graph is steepest, at low temperature, and falls as temperature rises. A calibration curve is needed to read temperatures from it.
+[phy10-s1.12.5] Compared with the alcohol data above (linear over 10–70 °C with 0.92 mm per °C), the thermistor is steeper at low temperatures but not linear.
+[phy10-s1.12.6] Conclusion: name the best thermometer for a stated job and justify it with two numbers from the data. Say what the data cannot show, such as response time that was not tested.

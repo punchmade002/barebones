@@ -1,0 +1,330 @@
+{
+  "loId": "phy26-s1",
+  "chapterId": "phy26",
+  "subsection": "1. Mass–energy, binding energy and accelerators",
+  "syllabusRef": "4.5 LA, 4.4 LA, 4.5.1",
+  "notes": [
+    {
+      "h": "Mass–energy equivalence: E = mc²",
+      "b": "Einstein showed that mass and energy are two forms of the same thing. This is why nuclear reactions can release so much energy from so little material.",
+      "points": [
+        "E = mc² links energy and mass. E is the energy (in joules, J) equivalent to a mass m (in kilograms, kg), and c is the speed of light in a vacuum, 3.00 × 10⁸ m s⁻¹. In other words, mass is a store of energy.",
+        "In a reaction, m means the mass lost or gained, written Δm (Δ means 'change in'). So the change in energy is ΔE = Δm c². It is not the total mass of the reactants.",
+        "In a reaction that releases energy, the products have less total mass than the reactants. The missing mass Δm appears as energy, mostly as the kinetic energy of the products, plus radiation such as gamma rays.",
+        "In a reaction that needs energy put in, the products have more total mass than the reactants, because the energy supplied has become extra mass.",
+        "c² is huge, 9.00 × 10¹⁶ m² s⁻², so a tiny mass is equivalent to a huge energy. In chemical reactions the mass change is far too small to measure; in nuclear reactions it is large enough to measure.",
+        "Mass and energy are not conserved separately in nuclear reactions; the total mass–energy is. Charge, nucleon number (the number of protons and neutrons) and momentum are also conserved.",
+        "Worked example (sample data): if 1.0 g (1.0 × 10⁻³ kg) were completely converted to energy, E = 1.0 × 10⁻³ × 9.00 × 10¹⁶ = 9.0 × 10¹³ J."
+      ],
+      "tip": "In E = mc², m is the mass lost in the reaction, not the mass of the nuclei. Say that mass and energy are equivalent, not that matter simply disappears. Be ready to say what each letter stands for."
+    },
+    {
+      "h": "Units for nuclear energies: the u and the eV",
+      "b": "Nuclear masses and energies are tiny in kilograms and joules, so physicists use two smaller units. You must be able to convert between them and the SI units.",
+      "points": [
+        "The unified atomic mass unit (u) is a small unit of mass: 1 u = 1.66 × 10⁻²⁷ kg. The booklet's table of nuclides gives atomic masses in u.",
+        "The electronvolt (eV) is the energy gained by an electron moving through a potential difference of 1 V. 1 eV = 1.602 × 10⁻¹⁹ J, and 1 MeV = 10⁶ eV.",
+        "A charge q accelerated through a potential difference V gains kinetic energy qV. For an electron or a proton, q = 1.602 × 10⁻¹⁹ C, so the energy in eV equals the potential difference in volts.",
+        "Route 1 from mass lost to energy: Δm in u, multiplied by 1.66 × 10⁻²⁷ to get kg, multiplied by c² to get joules, then divided by 1.602 × 10⁻¹⁹ to get eV.",
+        "Route 2 (a shortcut): 1 u is equivalent to 931.5 MeV, so the energy in MeV = Δm (in u) × 931.5. The two routes agree to about three significant figures; any small difference is rounding in the constants.",
+        "Sense check: a result of about 10⁻¹² J is a few MeV, which is the usual size for a nuclear reaction."
+      ],
+      "tip": "Convert before you substitute: u to kg, and J to eV by dividing by 1.602 × 10⁻¹⁹. Use 931.5 MeV per u for the shortcut route."
+    },
+    {
+      "h": "Nuclear equations as the bookkeeping",
+      "b": "A nuclear equation is how you keep track of what happens to the particles in a reaction. Before you work out any energy, check that the equation balances.",
+      "points": [
+        "A nuclear equation balances nucleon number (the top numbers, A) and charge (the bottom numbers, Z) on both sides, because both are conserved.",
+        "Symbols used: proton ¹₁H (or p), neutron ¹₀n, alpha particle ⁴₂He, electron ⁰₋₁e, positron ⁰₊₁e and gamma photon γ.",
+        "Method for the energy of any reaction: first write the balanced equation, then add the masses on each side. Find Δm = mass of reactants − mass of products, then E = Δm c² (or Δm × 931.5 MeV).",
+        "Tabulated nuclide masses are atomic masses, which include the orbiting electrons. You can use them on both sides when the number of electrons is the same on each side, because the electron masses then cancel.",
+        "If a nuclear mass (the nucleus alone) is given, use nuclear masses throughout. Never mix the two types in one calculation."
+      ],
+      "tip": "Use the same type of mass throughout: nuclear masses with nuclear masses, or nuclide (atomic) masses with nuclide masses."
+    },
+    {
+      "h": "Mass defect and binding energy",
+      "b": "A nucleus weighs less than the protons and neutrons it is made of. The missing mass is the key to how strongly the nucleus is held together.",
+      "points": [
+        "The mass of a nucleus is less than the sum of the masses of its separate protons and neutrons. The difference is the mass defect: Δm = (Z mₚ + N mₙ) − m(nucleus).",
+        "In that formula Z is the number of protons, N = A − Z is the number of neutrons, mₚ is the proton mass and mₙ is the neutron mass.",
+        "The binding energy is the energy equivalent of the mass defect: binding energy = Δm c². It is the energy that must be supplied to separate a nucleus into its free protons and neutrons.",
+        "Equally, it is the energy released when the nucleus forms from free nucleons. The missing mass has not vanished: it left as energy when the nucleons came together, and it is the energy that holds the nucleus together.",
+        "The force that binds nucleons is the strong nuclear force. There is more on this in the notes on isotopes and nuclear stability.",
+        "The greater the binding energy per nucleon (binding energy ÷ nucleon number A), the more tightly bound and the more stable the nucleus.",
+        "Compare nuclei using binding energy per nucleon, not total binding energy, because a bigger nucleus has more nucleons and so a bigger total."
+      ],
+      "tip": "Compare stability using binding energy per nucleon, never total binding energy. Show the mass defect first, then convert it to energy and give the unit the question asks for."
+    },
+    {
+      "h": "Calculating binding energy, with a worked example",
+      "b": "Binding-energy questions follow the same five steps every time. The masses in the worked example are sample data: in the exam, use the values in the Formulae and Tables booklet.",
+      "points": [
+        "1. Find Z and N (N = A − Z).",
+        "2. Work out the mass of the separate nucleons: Z mₚ + N mₙ.",
+        "3. Subtract the nuclear mass to get the mass defect Δm.",
+        "4. Convert Δm to energy, in joules or in MeV using 931.5 MeV per u.",
+        "5. Divide by A for the binding energy per nucleon.",
+        "Worked example (sample data): helium-4 nucleus, Z = 2, N = 2. Separate nucleons: 2(1.007276) + 2(1.008665) = 4.031882 u. Nuclear mass = 4.001506 u. So Δm = 0.030376 u.",
+        "Binding energy = 0.030376 × 931.5 = 28.3 MeV. Binding energy per nucleon = 28.3 ÷ 4 = 7.07 MeV, about 7.1 MeV.",
+        "If the mass of a nuclide (atom) is given instead of a nucleus, use the hydrogen-atom mass in place of the proton mass, so that the electron masses cancel. The ¹H atom mass includes one electron; the proton mass does not."
+      ],
+      "tip": "Write the mass defect on its own line, convert to energy, and give the unit asked for (J or MeV). Take mass values and c from the Formulae and Tables booklet."
+    },
+    {
+      "h": "The binding energy per nucleon graph",
+      "b": "Plotting binding energy per nucleon against nucleon number shows which nuclei are most stable, and why both fusion and fission can release energy.",
+      "points": [
+        "Axes: nucleon number A on the x-axis and binding energy per nucleon (MeV) on the y-axis.",
+        "The curve rises steeply for the lightest nuclei: helium-4 (about 7.1 MeV) is far above hydrogen-2 (about 1.1 MeV). It then rises more slowly to a broad maximum near iron-56, at about 8.8 MeV per nucleon.",
+        "For the heaviest nuclei the curve falls slowly: uranium-235 has about 7.6 MeV per nucleon.",
+        "Nuclei near iron are the most stable, because they have the most binding energy per nucleon.",
+        "Fusion: a light nucleus that joins another to make a heavier one moves up the curve. The products are more tightly bound per nucleon, so energy is released.",
+        "Fission: a very heavy nucleus that splits into two medium nuclei also moves up the curve, so energy is released. In both cases the energy released equals the increase in total binding energy, which is Δm c².",
+        "Diagram: the curve with axes 'Nucleon number A' and 'Binding energy per nucleon (MeV)'. Mark ²H (about 1.1), ⁴He (about 7.1), ⁵⁶Fe (peak, about 8.8) and ²³⁵U (about 7.6). Label the left 'fusion releases energy' and the right 'fission releases energy'."
+      ],
+      "tip": "Use 'about' for the values read from the graph. Label both axes with quantity and unit, and mark the peak near iron."
+    },
+    {
+      "h": "Splitting the nucleus: why it releases energy",
+      "b": "Splitting the nucleus means changing a nucleus by breaking it into parts, either naturally or by bombarding it. The energy idea is the same each time: the products are more tightly bound than the original.",
+      "points": [
+        "When a heavy nucleus such as uranium-235 splits into two medium-sized nuclei, the products have more binding energy per nucleon than the original. So their total mass is less, and energy is released.",
+        "A typical figure is about 200 MeV for each uranium-235 nucleus that splits.",
+        "For scale, a chemical reaction such as burning carbon releases only about 4 eV per atom. A nuclear reaction releases about 10⁷ to 10⁸ times more energy per atom.",
+        "In the Cockcroft–Walton reaction a light lithium-7 nucleus is split by a proton. Again the products have less mass than the reactants, and the lost mass is the energy released."
+      ],
+      "tip": "Say 'splitting the nucleus', not 'splitting the atom'. Cockcroft and Walton split a lithium nucleus into two alpha particles; that is not a fission reaction."
+    },
+    {
+      "h": "Cockcroft and Walton's experiment: background and apparatus",
+      "b": "In 1932 two physicists split a nucleus using particles they had accelerated themselves. To see why that mattered, start with what had been done before.",
+      "points": [
+        "In 1932 John Cockcroft and Ernest Walton, working under Ernest Rutherford in the Cavendish Laboratory at the University of Cambridge, split lithium nuclei using protons they had accelerated artificially. Walton was Irish, from Dungarvan, Co. Waterford.",
+        "In 1919 Rutherford had changed nitrogen into oxygen using alpha particles from a natural radioactive source: ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H. Those particles came from radioactive decay, so they could not be controlled or given more energy.",
+        "Cockcroft and Walton wanted to use particles accelerated by a high voltage instead.",
+        "1. Hydrogen gas in a discharge tube is ionised to give protons (hydrogen nuclei).",
+        "2. The protons are accelerated through an evacuated tube by a high potential difference.",
+        "3. The fast protons strike a lithium target.",
+        "4. Alpha particles from the target hit a zinc sulfide screen, which gives a tiny flash of light (a scintillation) for each one, and the flashes are counted through a microscope.",
+        "Diagram: a hydrogen discharge tube feeding an evacuated accelerating tube with a high-voltage terminal; the proton beam hitting an angled lithium target; a zinc sulfide screen beside it with a microscope; two alpha particles leaving in opposite directions."
+      ],
+      "tip": "If asked how the protons were produced, accelerated and detected, answer in that order: ionised hydrogen, high voltage in a vacuum, flashes on a zinc sulfide screen."
+    },
+    {
+      "h": "Cockcroft and Walton's experiment: the reaction and the energy",
+      "b": "The reaction gives out far more energy than the protons carried in. Showing that this extra energy matches E = mc² was the point of the experiment.",
+      "points": [
+        "The reaction is ⁷₃Li + ¹₁H → 2 ⁴₂He. Check: nucleon numbers 7 + 1 = 8 = 2 × 4, and charge 3 + 1 = 4 = 2 × 2.",
+        "One lithium nucleus and one proton give two alpha particles, which leave in roughly opposite directions because momentum is conserved.",
+        "The proton had a kinetic energy of a fraction of an MeV, but the two alpha particles carried away about 17 MeV in total. The extra energy came from the mass lost.",
+        "They measured the energy of the alpha particles and found it agreed with the value predicted from the mass lost using E = mc².",
+        "Worked example (sample data; in the exam, use the booklet values): ⁷Li = 7.016005 u, ¹H = 1.007825 u, ⁴He = 4.002603 u. Reactants: 8.023830 u. Products: 2 × 4.002603 = 8.005206 u. So Δm = 0.018624 u.",
+        "Electrons cancel (3 + 1 = 4 = 2 × 2), so nuclide masses can be used as they are. Route 1: Δm = 0.018624 × 1.66 × 10⁻²⁷ = 3.09 × 10⁻²⁹ kg; E = 3.09 × 10⁻²⁹ × (3.00 × 10⁸)² = 2.78 × 10⁻¹² J.",
+        "Dividing by 1.602 × 10⁻¹⁹ gives 1.74 × 10⁷ eV = 17.4 MeV. Route 2: 0.018624 × 931.5 = 17.35 MeV. Both are about 17.4 MeV.",
+        "Proton energy (sample data, accelerating potential difference 100 kV): E = qV = 1.602 × 10⁻¹⁹ × 1.00 × 10⁵ = 1.60 × 10⁻¹⁴ J = 0.10 MeV. The energy released, 17.35 MeV, is about 170 times the energy put in."
+      ],
+      "tip": "Write the equation and check both top and bottom numbers balance before you do the mass sums. Give the energy in the unit asked for."
+    },
+    {
+      "h": "Cockcroft and Walton: speed of the alpha particles and significance",
+      "b": "The kinetic energy of the alpha particles can be used to find how fast they move.",
+      "points": [
+        "Speed of an alpha particle (sample data): total kinetic energy of the two alphas = 17.35 + 0.10 = 17.45 MeV = 17.45 × 1.602 × 10⁻¹³ = 2.80 × 10⁻¹² J.",
+        "Each alpha particle gets half, 1.40 × 10⁻¹² J. Then v = √(2E/m) = √(2 × 1.40 × 10⁻¹² ÷ 6.64 × 10⁻²⁷) = 2.05 × 10⁷ m s⁻¹, using an alpha-particle mass of 6.64 × 10⁻²⁷ kg.",
+        "Significance 1: it was the first nuclear transformation (splitting of a nucleus) caused by artificially accelerated particles.",
+        "Significance 2: it was the first experimental verification of E = mc².",
+        "Significance 3: it was an important step in the development of particle accelerators.",
+        "Cockcroft and Walton shared the 1951 Nobel Prize in Physics."
+      ],
+      "tip": "Give each reason for the significance as a separate point. Rutherford's 1919 transmutation came first but used natural alpha particles, so the key phrase is 'first by artificially accelerated particles'. Cockcroft and Walton did not discover radioactivity or the nucleus."
+    },
+    {
+      "h": "Particle accelerators: how they work",
+      "b": "A particle accelerator is a machine that gives charged particles very high kinetic energy. Electric fields speed the particles up and magnetic fields steer them.",
+      "points": [
+        "A charge q passing through a potential difference V gains kinetic energy qV, so electric fields increase the particles' energy. Magnetic fields steer the particles.",
+        "The path must be in a vacuum, so the particles don't collide with air molecules.",
+        "In a linear accelerator the particles travel in a straight line. Cockcroft and Walton's was linear, with one large potential difference. The limit is that more energy needs a higher voltage or a longer machine.",
+        "In a circular accelerator, magnetic fields bend the particles into a circle and an electric field speeds them up each time they pass through it, so they gain energy lap after lap. This reaches much higher energies in a compact space.",
+        "The Large Hadron Collider (LHC) at CERN, near Geneva, is a ring 27 km in circumference. It accelerates beams of protons in opposite directions and collides them head-on, using superconducting electromagnets cooled to about 1.9 K.",
+        "Diagram: a ring with bending magnets all round it, one accelerating electric-field section, two beams going in opposite directions, and a collision point with a detector."
+      ],
+      "tip": "For the electric field and magnetic field, state the jobs: the electric field accelerates the particles and the magnetic field keeps them in a circle."
+    },
+    {
+      "h": "Particle accelerators: why they are used and what they have shown",
+      "b": "Accelerators are expensive, so physicists need good reasons for building them. The reasons are about seeing smaller and making new particles.",
+      "points": [
+        "Fast particles probe smaller sizes. In a collision the kinetic energy can become mass (E = mc²), creating new, heavier particles that don't exist in ordinary matter. Detectors around the collision point record what comes out.",
+        "Accelerators have shown that protons and neutrons are not fundamental but are made of quarks, and the results continue to support the standard model of matter. The Higgs boson was found at the LHC in 2012.",
+        "Cockcroft and Walton's accelerator was linear, with a single acceleration and a beam hitting a fixed target. The LHC is circular, with repeated acceleration and two beams colliding, at far higher energy.",
+        "Technology and health links: proton beams are used to treat cancer, and accelerators make the radioactive isotopes used in medical scans. The World Wide Web was invented at CERN."
+      ],
+      "tip": "To compare the two accelerators, give differences in shape (linear or circular), in how many times the particles are accelerated, and in the target (fixed or a second beam)."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Mass–energy equivalence",
+      "definition": "The idea, expressed by E = mc², that mass and energy are equivalent, so a change in mass Δm corresponds to a change in energy Δm c²."
+    },
+    {
+      "term": "Speed of light in a vacuum (c)",
+      "definition": "The constant 3.00 × 10⁸ m s⁻¹ used in E = mc²."
+    },
+    {
+      "term": "Unified atomic mass unit (u)",
+      "definition": "A small unit of mass used for nuclei and atoms, where 1 u = 1.66 × 10⁻²⁷ kg, equivalent to 931.5 MeV."
+    },
+    {
+      "term": "Electronvolt (eV)",
+      "definition": "The energy gained by an electron moving through a potential difference of 1 V, equal to 1.602 × 10⁻¹⁹ J."
+    },
+    {
+      "term": "Nucleon",
+      "definition": "A particle in the nucleus: a proton or a neutron."
+    },
+    {
+      "term": "Nucleon number (A)",
+      "definition": "The total number of protons and neutrons in a nucleus."
+    },
+    {
+      "term": "Mass defect",
+      "definition": "The difference between the total mass of the separate protons and neutrons in a nucleus and the actual mass of the nucleus."
+    },
+    {
+      "term": "Binding energy",
+      "definition": "The energy equivalent of the mass defect, which must be supplied to separate a nucleus into its free protons and neutrons."
+    },
+    {
+      "term": "Binding energy per nucleon",
+      "definition": "The binding energy divided by the nucleon number; the greater it is, the more stable the nucleus."
+    },
+    {
+      "term": "Strong nuclear force",
+      "definition": "The force that binds nucleons together in the nucleus."
+    },
+    {
+      "term": "Nuclear equation",
+      "definition": "An equation for a nuclear reaction in which nucleon number and charge are both balanced on the two sides."
+    },
+    {
+      "term": "Nuclide",
+      "definition": "A particular type of atom, identified by its numbers of protons and neutrons."
+    },
+    {
+      "term": "Scintillation",
+      "definition": "A tiny flash of light produced when a particle strikes a screen, such as zinc sulfide, used to detect the alpha particles in Cockcroft and Walton's experiment."
+    },
+    {
+      "term": "Particle accelerator",
+      "definition": "A machine that uses electric fields to increase the kinetic energy of charged particles and magnetic fields to steer them."
+    },
+    {
+      "term": "Linear accelerator",
+      "definition": "An accelerator in which the particles travel in a straight line."
+    },
+    {
+      "term": "Circular accelerator",
+      "definition": "An accelerator in which magnetic fields bend the particles into a circle while an electric field speeds them up on each lap."
+    },
+    {
+      "term": "Large Hadron Collider (LHC)",
+      "definition": "A circular accelerator at CERN, near Geneva, 27 km in circumference, that collides beams of protons head-on."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "E = mc²: what each symbol means",
+      "definition": "E is energy in joules (J), m is the mass lost in the reaction in kilograms (kg), and c is the speed of light in a vacuum, 3.00 × 10⁸ m s⁻¹."
+    },
+    {
+      "term": "Mass of products compared with reactants when energy is released",
+      "definition": "The products have less total mass than the reactants; the missing mass Δm appears as energy, mostly the kinetic energy of the products plus radiation."
+    },
+    {
+      "term": "Two routes from mass lost to energy in MeV",
+      "definition": "Route 1: Δm in u × 1.66 × 10⁻²⁷ kg, × c², ÷ 1.602 × 10⁻¹⁹ J per eV. Route 2: Δm in u × 931.5 MeV."
+    },
+    {
+      "term": "Energy gained by a charge q through a potential difference V",
+      "definition": "Kinetic energy = qV; 1 eV = 1.602 × 10⁻¹⁹ J and 1 MeV = 10⁶ eV."
+    },
+    {
+      "term": "Method for the energy of any nuclear reaction",
+      "definition": "Write the balanced equation, add the masses on each side, find Δm = mass of reactants − mass of products, then E = Δm c² or Δm × 931.5 MeV."
+    },
+    {
+      "term": "Mass defect formula",
+      "definition": "Δm = (Z mₚ + N mₙ) − m(nucleus), where Z is the number of protons, N = A − Z is the number of neutrons, mₚ is the proton mass and mₙ is the neutron mass."
+    },
+    {
+      "term": "Method for a binding-energy question",
+      "definition": "Find Z and N; work out Z mₚ + N mₙ; subtract the nuclear mass to get Δm; convert Δm to energy; divide by A for the binding energy per nucleon."
+    },
+    {
+      "term": "Helium-4: binding energy (sample data)",
+      "definition": "Δm = 0.030376 u gives a binding energy of 28.3 MeV, which is 7.07 MeV per nucleon, about 7.1 MeV."
+    },
+    {
+      "term": "Shape of the binding energy per nucleon graph",
+      "definition": "It rises steeply for light nuclei, peaks near iron-56 at about 8.8 MeV per nucleon, then falls slowly to about 7.6 MeV for uranium."
+    },
+    {
+      "term": "Why fusion and fission both release energy",
+      "definition": "Both move nuclei up the binding energy per nucleon curve towards iron, so the products are more tightly bound and the lost mass is released as energy."
+    },
+    {
+      "term": "Energy released per uranium-235 fission compared with burning carbon",
+      "definition": "About 200 MeV per uranium-235 nucleus that splits, compared with about 4 eV per atom of carbon burnt, so 10⁷ to 10⁸ times more."
+    },
+    {
+      "term": "Cockcroft and Walton: the reaction",
+      "definition": "⁷₃Li + ¹₁H → 2 ⁴₂He, in 1932 at the Cavendish Laboratory, Cambridge; the two alpha particles carried about 17 MeV in total."
+    },
+    {
+      "term": "Cockcroft and Walton's apparatus, in order",
+      "definition": "Hydrogen is ionised in a discharge tube, the protons are accelerated by a high potential difference through an evacuated tube onto a lithium target, and flashes from alpha particles on a zinc sulfide screen are counted through a microscope."
+    },
+    {
+      "term": "Cockcroft and Walton: three points of significance",
+      "definition": "First nuclear transformation by artificially accelerated particles; first experimental verification of E = mc²; an important step towards particle accelerators."
+    },
+    {
+      "term": "Rutherford's 1919 transmutation",
+      "definition": "¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H, using alpha particles from a natural radioactive source."
+    },
+    {
+      "term": "Linear and circular accelerators: differences",
+      "definition": "Cockcroft and Walton's was linear, with one acceleration and a fixed target; the LHC is circular, with repeated acceleration and two colliding beams at far higher energy."
+    },
+    {
+      "term": "Why collide particles at high energy",
+      "definition": "Fast particles probe smaller sizes, and the kinetic energy can become mass (E = mc²), creating new, heavier particles."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "In a nuclear reaction the products have a total mass 2.0 × 10⁻³⁰ kg less than the reactants. Calculate the energy released, in joules and in MeV. Say what has happened to the lost mass.",
+      "model": "The energy equivalent of the lost mass is E = Δm c². E = 2.0 × 10⁻³⁰ × 9.00 × 10¹⁶ = 1.8 × 10⁻¹³ J. To convert to eV, divide by 1.602 × 10⁻¹⁹ J per eV: 1.8 × 10⁻¹³ ÷ 1.602 × 10⁻¹⁹ = 1.1 × 10⁶ eV = 1.1 MeV. The lost mass has not vanished. It has appeared as energy, mostly the kinetic energy of the products and radiation such as gamma rays, because the total mass–energy is conserved."
+    },
+    {
+      "marks": 8,
+      "prompt": "A helium-3 nucleus (two protons and one neutron) has a mass of 3.014932 u. Given m_p = 1.007276 u and m_n = 1.008665 u, calculate its mass defect, its binding energy in MeV and its binding energy per nucleon.",
+      "model": "The mass of the separate nucleons is 2(1.007276) + 1.008665 = 3.023217 u. The mass defect is Δm = 3.023217 − 3.014932 = 0.008285 u. The binding energy is the energy equivalent of the mass defect: 0.008285 × 931.5 = 7.72 MeV. The binding energy per nucleon is the binding energy divided by the nucleon number A = 3: 7.72 ÷ 3 = 2.57 MeV."
+    },
+    {
+      "marks": 8,
+      "prompt": "Describe Cockcroft and Walton's experiment: the apparatus, the reaction (as a nuclear equation) and how the products were detected. Give two reasons why it was significant.",
+      "model": "In 1932, in the Cavendish Laboratory at Cambridge, hydrogen gas in a discharge tube was ionised to give protons. The protons were accelerated by a high potential difference through an evacuated tube and struck a lithium target. The reaction was ⁷₃Li + ¹₁H → 2 ⁴₂He: nucleon numbers 7 + 1 = 8 = 2 × 4 and charge 3 + 1 = 4 = 2 × 2. The two alpha particles left the target in roughly opposite directions and hit a zinc sulfide screen, where each produced a tiny flash of light (a scintillation) that was counted through a microscope. Rutherford had changed nitrogen into oxygen in 1919 using natural alpha particles, but this was the first nuclear transformation by artificially accelerated particles. It was also the first experimental verification of E = mc², because the energy of the alpha particles agreed with the energy predicted from the mass lost."
+    },
+    {
+      "marks": 4,
+      "prompt": "State two differences between the accelerator used by Cockcroft and Walton and the Large Hadron Collider. Why does a high-energy collision let physicists make new particles?",
+      "model": "Cockcroft and Walton's accelerator was linear, with the protons travelling in a straight line, whereas the LHC is circular, with magnetic fields bending the beams round a ring 27 km in circumference. Cockcroft and Walton accelerated the protons in a single pass and aimed them at a fixed target, whereas in the LHC the particles are accelerated repeatedly and two beams travelling in opposite directions collide head-on, at far higher energy. In a high-energy collision the kinetic energy of the particles can become mass, because E = mc², so new, heavier particles that don't exist in ordinary matter are created."
+    }
+  ]
+}

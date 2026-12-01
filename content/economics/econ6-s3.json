@@ -1,0 +1,268 @@
+{
+  "loId": "econ6-s3",
+  "chapterId": "econ6",
+  "subsection": "3. Short run, long run and profit maximisation",
+  "syllabusRef": "2.3.3, 2.3.4",
+  "notes": [
+    {
+      "h": "Short run and long run",
+      "b": "Economists split time into the short run and the long run according to what a firm can change, not according to the calendar. This split decides which costs a firm can still avoid, and so whether it should produce, close, expand or leave.",
+      "points": [
+        "The short run is the period in which at least one factor of production is fixed, such as a firm's premises or machinery, while others, such as labour and materials, can be varied.",
+        "The long run is the period in which all factors, including the scale of the plant, can be varied.",
+        "They are defined by what can be varied, not by calendar time. The length differs between industries, for example a market stall against a car factory.",
+        "Fixed costs exist only in the short run. In the long run all costs are variable.",
+        "In the short run a firm can change output only by changing its variable inputs. In the long run it can change its scale, enter or leave the industry, and adopt new technology.",
+        "Each short-run average cost curve (SRAC) applies to one plant size, and a different plant size has a different SRAC."
+      ],
+      "tip": "The short run and long run are not fixed numbers of months or years."
+    },
+    {
+      "h": "The law of diminishing marginal returns",
+      "b": "Adding workers to a fixed amount of equipment does not raise output at the same rate forever. This law is the reason cost curves turn upwards.",
+      "points": [
+        "The law: as more and more of a variable factor, such as labour, is added to a fixed amount of other factors, a point is reached beyond which the addition to total output from each extra unit of the variable factor starts to fall.",
+        "It applies only in the short run, because it needs at least one fixed factor.",
+        "Why it happens: the fixed factor (a machine, a kitchen, a field) is shared by more and more workers, who get in each other's way and have less equipment each.",
+        "Marginal physical product (MPP) is the extra output from one more unit of the variable input. It rises at first, because workers can specialise, then falls.",
+        "Sample data, one machine and variable labour. Workers 1 to 5: total output 10, 24, 36, 44, 48, so MPP is 10, 14, 12, 8, 4 (for example 24 − 10 = 14).",
+        "MPP rises to the 2nd worker (specialisation) and falls from the 3rd, so diminishing marginal returns set in after the 2nd worker. Total output still rises.",
+        "Effect on costs: when MPP falls, each extra unit of output needs more workers, so marginal cost rises. An agricultural example is that adding more fertiliser or workers to a fixed field gives less and less extra crop."
+      ],
+      "tip": "Diminishing returns do not mean total output falls; each extra worker adds less. They are a short-run effect of one fixed factor, not the same as diseconomies of scale, which are long-run. Explain the law in one sentence, then give its effect on costs."
+    },
+    {
+      "h": "Why short-run cost curves are U-shaped",
+      "b": "The average cost curve falls and then rises. The two halves have different causes, and you need to explain each.",
+      "points": [
+        "The downward-sloping part of SRAC has two accepted reasons. Specialisation and division of labour mean workers concentrate on fewer tasks and become more efficient.",
+        "The second reason is the greater spread of fixed costs: the fixed cost per unit falls as output rises.",
+        "The upward-sloping part of SRAC is due to the law of diminishing marginal returns. More workers are needed per unit of output, so average and marginal costs rise.",
+        "MC falls and then rises for the same reasons, and it cuts AC at its lowest point.",
+        "AFC falls throughout and AVC is U-shaped. AC is the sum of the two, so its minimum is at a higher output than AVC's minimum.",
+        "Diagram: axes 'Costs (€)' and 'Output (Q)'. Draw SRAC and MC, with MC cutting SRAC from below at SRAC's lowest point. Label SRAC, MC and the minimum point, and say which reason explains each part."
+      ],
+      "tip": "For 'explain the shape of the SRAC', give one reason for the downward part (specialisation or spreading fixed costs) and one for the upward part (diminishing returns), each in a sentence."
+    },
+    {
+      "h": "The short-run decision: continue or close",
+      "b": "A firm losing money does not always close. In the short run the right question is which loses less: producing or shutting down.",
+      "points": [
+        "In the short run fixed costs must be paid whether the firm produces or not, so the firm loses TFC (total fixed cost) if it shuts down.",
+        "If it produces, it earns revenue and pays variable costs. If revenue covers variable costs, the surplus helps pay fixed costs, so the loss is smaller than TFC.",
+        "The short-run shutdown rule: continue to produce if price (AR) is at least average variable cost (AVC), equivalently TR ≥ TVC. Shut down if price falls below AVC.",
+        "So a firm can survive in the short run while making a loss (AC above price but price above AVC), because continuing loses less than closing.",
+        "The shutdown point is the output at the lowest point of AVC. The price there, minimum AVC, is the lowest price at which the firm would still produce.",
+        "To stay in production a firm must cover its average variable costs in the short run, not its average total cost.",
+        "Reasons a firm may stay open at a loss: it expects price to rise, hopes to cut costs, has contracts, may lose customers or staff if it closes, and is contributing to fixed costs."
+      ],
+      "tip": "The shutdown rule uses AVC, not AC; the long-run exit rule uses AC. If asked whether a firm must cover average total cost in the short run, disagree: it must cover AVC. Give the rule, the reason (fixed costs are paid anyway) and the consequence."
+    },
+    {
+      "h": "Shutdown worked example",
+      "b": "The sample cost table makes the rule concrete. It uses the costs from the notes on costs and revenue, with TFC = €60 and a lowest AVC of €29 at Q = 4.",
+      "points": [
+        "Price €25 is below the lowest AVC, so produce nothing. The loss equals TFC, €60. Producing any output loses more: the smallest loss from producing is €75.",
+        "Price €29: at 4 units the loss is TR 116 − TC 176 = −€60, the same as shutting down, so the firm is indifferent. This is the shutdown point.",
+        "Price €35: MC is €34 at Q = 5 (below MR) and €50 at Q = 6 (above), so Q = 5. TR is 175 and TC 210, a loss of €35, less than €60, so keep producing.",
+        "Check: AR €35 is above AVC €30 at Q = 5, so each unit contributes €5 to fixed cost. 5 × €5 = €25, and €60 − €25 = €35.",
+        "Price €42: at Q = 5, TR 210 = TC 210, so the firm breaks even and earns normal profit only. €42 is the minimum AC, at Q = 5."
+      ]
+    },
+    {
+      "h": "The long run: normal profit, exit and entry",
+      "b": "In the long run there are no fixed costs, so the firm must cover all its costs, including normal profit. If it cannot, it leaves.",
+      "points": [
+        "In the long run a firm must cover all its costs, including normal profit: price (AR) at least average cost (AC).",
+        "If AR is below AC in the long run, the firm is not earning normal profit and will leave the industry. The plant is not replaced or is sold.",
+        "Break-even is where AR = AC, so total revenue equals total cost and the firm earns normal profit only (zero supernormal profit).",
+        "If firms earn supernormal profit, new firms may enter when there are no barriers. If firms make losses, some leave.",
+        "Only the most efficient firms survive in a competitive industry in the long run. A firm that cannot produce at the lowest point of its AC curve cannot cover its costs once rivals do.",
+        "Decisions for a firm in the long run: change scale, change technology, merge, diversify or exit.",
+        "Profit matters in the long run because a firm that does not earn at least normal profit cannot keep owners' and investors' funds."
+      ],
+      "tip": "AR = AC means normal profit, not zero profit in the everyday sense, because normal profit is included in cost. A firm not at the minimum of AC does not earn normal profit and leaves."
+    },
+    {
+      "h": "The conditions for profit maximisation",
+      "b": "A firm that wants the most profit asks one question: does the next unit add more to revenue than to cost? The answer gives the rule MC = MR, plus a condition to make sure it picks a maximum.",
+      "points": [
+        "The first condition: a profit-maximising firm chooses the output at which MC = MR.",
+        "The second condition: MC must be rising and cut MR from below at that output.",
+        "Why MC = MR: if MR is greater than MC, one more unit adds more to revenue than to cost, so output should expand. If MC is greater than MR, the last unit lost money, so cut output. At MC = MR profit cannot be raised.",
+        "Why the second condition: MC can equal MR at more than one output. Where MC is falling and cuts MR from above, the next unit adds more revenue than cost, so profit is not at its maximum. Only where MC cuts MR from below is profit highest.",
+        "The total approach gives the same answer: profit is highest where TR − TC is greatest.",
+        "The rule applies to every market structure (perfect competition, monopoly, monopolistic competition, oligopoly). MR differs between them but the rule is the same.",
+        "Price taker: MR = AR = price (horizontal), and output is where MC cuts the price line from below. Price maker: MR is below AR, so find Q where MC = MR, then read the price from the demand (AR) curve above that quantity.",
+        "Profit from the diagram: total profit = (AR − AC) × Q*, the rectangle between the AR and AC curves at Q*. It is a loss if AC is above AR."
+      ],
+      "tip": "MC = MR is necessary but not enough: check that MC is rising and cuts MR from below. The profit-maximising output is not the output at the lowest AC; that is the efficient output. For a price-maker read the price from AR, not MR."
+    },
+    {
+      "h": "Diagram D6 and finding the output from a table",
+      "b": "Exams ask you to find the profit-maximising output from a diagram or a table. Use the same steps each time and confirm with profit.",
+      "points": [
+        "Diagram: axes 'Costs and revenue (€)' and 'Output (Q)'. Draw MR (horizontal for a price-taker, falling below AR for a price-maker) and a U-shaped MC cutting MR from below at E. Drop Q* from E to the axis and read the price. Add AC and shade the profit rectangle.",
+        "Table method: calculate MC and MR for each output, find where MC equals MR (or the last output at which MR is at least MC), check MC is rising, and confirm with profit = TR − TC.",
+        "SEC wording: the firm should produce the output where its marginal cost equals marginal revenue, because the extra cost of the last unit equals its extra revenue.",
+        "When the two columns never exactly meet, produce up to the last unit with MR ≥ MC.",
+        "Sample data, price-taker at €45, so MR = €45. Profit for Q = 0 to 6: −60, −55, −40, −15, 4, 15, 10. MC for Q = 1 to 6: 40, 30, 20, 26, 34, 50.",
+        "MC (€34) is below MR at Q = 5 and MC (€50) is above it at Q = 6, so MC cuts MR from below between Q = 5 and Q = 6. The firm produces 5 units: profit €225 − €210 = €15, the highest.",
+        "At Q = 6 the 6th unit adds €45 to revenue and €50 to cost, so profit falls to €10. AC at Q = 5 is €42, so profit per unit is 45 − 42 = €3 and total profit is 3 × 5 = €15."
+      ],
+      "tip": "Name point E, then say what happens either side of it: MR above MC means expand, MC above MR means cut back. Show the check with profit = TR − TC."
+    },
+    {
+      "h": "Second condition: a worked example",
+      "b": "MC can equal MR at two outputs. The sample table shows why the one where MC is falling is not the maximum.",
+      "points": [
+        "Sample data, price €30, so MR = €30. MC equals €30 at Q = 2, where MC is falling. MC then rises through €26 at Q = 4 to €34 at Q = 5, so it cuts MR from below between Q = 4 and Q = 5.",
+        "Profit at price €30 for Q = 1 to 6: −€70, −€70, −€60, −€56, −€60, −€80. The highest profit, the smallest loss, is −€56 at Q = 4.",
+        "At Q = 2, MC equals MR but MC is falling. The next unit costs €20 against €30 of revenue and still adds profit, so MC = MR with MC falling is not a maximum.",
+        "The firm still produces rather than closes, because its loss of €56 is less than TFC of €60 and the price is above the lowest AVC of €29."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Short run",
+      "definition": "The period in which at least one factor of production is fixed."
+    },
+    {
+      "term": "Long run",
+      "definition": "The period in which all factors, including the scale of the plant, can be varied."
+    },
+    {
+      "term": "Law of diminishing marginal returns",
+      "definition": "As more of a variable factor is added to a fixed amount of other factors, eventually the addition to total output from each extra unit falls."
+    },
+    {
+      "term": "Marginal physical product (MPP)",
+      "definition": "The extra output from one more unit of the variable input."
+    },
+    {
+      "term": "Specialisation",
+      "definition": "Workers concentrating on fewer tasks and becoming more efficient, which lowers average cost at low output."
+    },
+    {
+      "term": "Short-run shutdown rule",
+      "definition": "Continue to produce if price (AR) is at least AVC; shut down if price falls below AVC."
+    },
+    {
+      "term": "Shutdown point",
+      "definition": "The output at the lowest point of AVC; the price there is the lowest at which the firm would still produce."
+    },
+    {
+      "term": "Break-even",
+      "definition": "The point where AR = AC, so TR equals TC and the firm earns normal profit only."
+    },
+    {
+      "term": "Normal profit",
+      "definition": "The minimum profit needed to keep the firm in the industry; it is included in cost."
+    },
+    {
+      "term": "Supernormal profit",
+      "definition": "Profit above normal profit; it can attract new firms in the long run."
+    },
+    {
+      "term": "Profit maximisation condition",
+      "definition": "Produce where MC = MR, with MC rising and cutting MR from below."
+    },
+    {
+      "term": "Profit-maximising output (Q*)",
+      "definition": "The output where MC cuts MR from below."
+    },
+    {
+      "term": "Price-taker",
+      "definition": "A firm that sells at the market price, so MR = AR = price."
+    },
+    {
+      "term": "Price-maker",
+      "definition": "A firm with market power, whose MR is below AR."
+    },
+    {
+      "term": "Short-run average cost (SRAC)",
+      "definition": "The average cost curve for one plant size."
+    },
+    {
+      "term": "Efficient output",
+      "definition": "The output at the lowest point of AC; not necessarily the most profitable."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Short run against long run",
+      "definition": "Short run: at least one factor fixed. Long run: all factors, including plant scale, can be varied."
+    },
+    {
+      "term": "Law of diminishing marginal returns: wording",
+      "definition": "As more of a variable factor is added to a fixed amount of other factors, a point is reached beyond which each extra unit adds less to total output."
+    },
+    {
+      "term": "Reasons for the U-shaped SRAC",
+      "definition": "Falling part: specialisation and spreading of fixed costs. Rising part: diminishing marginal returns."
+    },
+    {
+      "term": "Shutdown rule: continue or close",
+      "definition": "Continue if AR is at least AVC (TR ≥ TVC); shut down if AR is below AVC. The loss from producing is then smaller than TFC."
+    },
+    {
+      "term": "Long-run exit rule",
+      "definition": "A firm must cover AC (including normal profit); if AR is below AC in the long run, the firm leaves."
+    },
+    {
+      "term": "Reasons a firm stays open at a loss",
+      "definition": "Expects price to rise, hopes to cut costs, has contracts, may lose customers or staff, and is contributing to fixed costs."
+    },
+    {
+      "term": "Conditions for profit maximisation",
+      "definition": "MC = MR, and MC is rising and cuts MR from below."
+    },
+    {
+      "term": "Why MC = MR",
+      "definition": "If MR is above MC, producing one more unit raises profit; if MC is above MR the last unit lost money; at MC = MR profit cannot be raised."
+    },
+    {
+      "term": "Why MC must cut MR from below",
+      "definition": "Where MC cuts MR from above, MC is falling and the next unit still adds profit, so it is not the maximum."
+    },
+    {
+      "term": "Price-taker or price-maker: reading the price",
+      "definition": "Price-taker: MR = AR = price. Price-maker: find Q at MC = MR, then read the price from the AR curve."
+    },
+    {
+      "term": "Profit from the diagram",
+      "definition": "Total profit = (AR − AC) × Q*; a loss if AC is above AR."
+    },
+    {
+      "term": "Sample MPP data",
+      "definition": "Output for 1 to 5 workers 10, 24, 36, 44, 48; MPP 10, 14, 12, 8, 4. Diminishing returns begin after the 2nd worker."
+    },
+    {
+      "term": "Sample shutdown prices",
+      "definition": "Minimum AVC €29 (Q = 4): at €29 indifferent; at €25 close and lose €60; at €35 produce and lose €35; at €42 break even."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "A firm's costs are fixed in the short run at €100 and it can earn €40 more revenue than its variable costs at its present output. Explain whether it should close.",
+      "model": "The firm should continue to produce. In the short run fixed costs of €100 must be paid whether or not it produces, so closing means a loss of €100. If it produces, its revenue covers its variable costs and leaves €40 towards fixed costs, so the loss is €100 − €40 = €60, which is smaller than €100. The short-run rule is to continue while price (AR) is at least average variable cost, because the firm then covers its variable costs and part of its fixed costs. It would close in the long run if it could not cover all its costs."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain the law of diminishing marginal returns and say how it affects a firm's costs.",
+      "model": "The law states that as more and more of a variable factor, such as labour, is added to a fixed amount of other factors, a point is reached beyond which the addition to total output from each extra unit of the variable factor starts to fall. It applies only in the short run, because it needs a fixed factor. It happens because the fixed factor, such as a machine, is shared by more and more workers who get in each other's way. In sample data, output for 1 to 5 workers is 10, 24, 36, 44, 48, so MPP is 10, 14, 12, 8, 4: it falls from the 3rd worker. When MPP falls, each extra unit of output needs more workers, so marginal cost and then average cost rise."
+    },
+    {
+      "marks": 10,
+      "prompt": "Explain, with a labelled diagram, the conditions for profit maximisation for a firm.",
+      "model": "Diagram: axes 'Costs and revenue (€)' and 'Output (Q)'. Draw a horizontal MR (or a falling MR below AR for a price-maker) and a U-shaped MC cutting MR from below at point E. Drop Q* from E to the output axis and read the price. The first condition is that the firm produces where MC = MR. If MR is above MC, one more unit adds more to revenue than to cost, so profit rises and output should expand. If MC is above MR, the last unit lost money, so output should be cut. At MC = MR profit cannot be raised. The second condition is that MC must be rising and cut MR from below. MC can equal MR at more than one output; where MC is falling and cuts MR from above, the next unit still adds more revenue than cost, so profit is not at its maximum. Only where MC cuts MR from below is profit highest."
+    },
+    {
+      "marks": 8,
+      "prompt": "In sample data, marginal cost is €10, €8, €9, €12 and €16 for units 1 to 5, and the price is €13. Find the profit-maximising output and explain.",
+      "model": "The firm is a price-taker, so MR = price = €13 for every unit. Compare MC with MR unit by unit. Units 1 to 3 cost €10, €8 and €9, below €13, so each adds profit (€3, €5 and €4). The 4th unit costs €12 for €13 of revenue, so it adds €1, and MC is rising. The 5th unit costs €16 for €13 of revenue, so it loses €3. The firm should therefore produce 4 units, the last unit for which MR is at least MC. MC falling from €10 to €8 is below MR, so there is no maximum before the 4th unit."
+    }
+  ]
+}

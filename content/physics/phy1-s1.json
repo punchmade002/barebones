@@ -1,0 +1,317 @@
+{
+  "loId": "phy1-s1",
+  "chapterId": "phy1",
+  "subsection": "1. How science works and science in society",
+  "syllabusRef": "U1.1, U1 LA, U1.2, U3 LA, U3.1–U3.2",
+  "notes": [
+    {
+      "h": "The nature of scientific knowledge",
+      "b": "Science is a way of building knowledge about the physical world from evidence. Knowing what kind of knowledge it produces, and what it cannot do, helps you judge any claim that says 'science shows'.",
+      "points": [
+        "Scientific knowledge is built from evidence: observations and measurements that anyone can check. Theories and models then explain that evidence, and they can be tested against new evidence.",
+        "An observation is what is measured or seen, such as 'the trolley took 2.3 s'. An explanation (a theory or model) says why. A theory is a well-tested explanation, not a guess.",
+        "A law is a pattern stated, usually as an equation, for example F = ma. A theory or model explains why the pattern holds, so the two do different jobs.",
+        "Scientific knowledge is reliable but not fixed. It is open to revision when new evidence appears. 'Tentative' does not mean 'weak': well-tested ideas such as the laws of motion have survived many tests.",
+        "A scientific statement must be testable: some possible observation could show it is wrong. A claim that nothing could ever contradict is not a scientific claim.",
+        "Science has limits. It can describe and predict the physical world, but it cannot by itself decide what society should do, because that is a value judgement. Measurements and models also have limits."
+      ],
+      "tip": "Don't say science 'proves' things or that a theory is 'only a theory'. Say the evidence supports the model."
+    },
+    {
+      "h": "How scientific ideas change over time",
+      "b": "Because scientific knowledge can be revised, ideas change as evidence builds up. The path is rarely a straight line, and rarely the work of one person.",
+      "points": [
+        "The process of science is often complex and iterative (it repeats and loops back), following many different paths. There is no single fixed 'scientific method' made of set steps.",
+        "Ideas are modified or abandoned when new experimental evidence does not fit them. New evidence can come from better instruments as well as from new theories.",
+        "Newtonian mechanics is valid in many circumstances, but it breaks down for objects moving close to the speed of light (3.0 × 10⁸ m s⁻¹ in a vacuum) and for objects at the subatomic scale. There, quantum mechanics is the better model.",
+        "This does not make Newtonian mechanics wrong. It is a model valid in a range, and it remains the right tool for everyday speeds and sizes.",
+        "Discoveries build on one another. Oersted observed in 1820 that an electric current deflects a compass needle, and Faraday discovered electromagnetic induction in 1831. Together they linked electricity and magnetism.",
+        "Several scientists often contribute to one idea, and credit is shared over many years. A single 'eureka' moment is rare, so don't claim a particular scientist worked alone."
+      ],
+      "tip": "Never call Newtonian mechanics 'wrong'. Say it is valid in a range and is still used, and name where it breaks down: near the speed of light and at the subatomic scale."
+    },
+    {
+      "h": "How the atomic model changed with the evidence",
+      "b": "The model of the atom is the clearest example of an idea changing as evidence arrived. Each step kept what the evidence supported and replaced what it did not. The detailed physics is in the notes on atomic models.",
+      "points": [
+        "Thomson: the atom contains electrons, which were discovered in 1897. His 'plum pudding' picture put the electrons inside a positive sphere.",
+        "Rutherford (nuclear model, 1911): the atom has a small, dense, positively charged nucleus with electrons around it. His evidence was that when alpha particles were fired at thin gold foil, most passed straight through but a few were deflected through large angles.",
+        "Bohr (1913): electrons are in fixed energy levels. This explained the line spectrum of hydrogen (the set of separate bright lines in the light it gives out).",
+        "de Broglie (1924): matter has wave properties. Schrödinger (1926) and Heisenberg (1927) then developed the quantum-mechanical model, in which an electron's position is described by probability and cannot be known exactly.",
+        "The standard model of particle physics is described by the specification as 'forever being updated', so it is a current model that is still being tested and extended. It is described in more detail in the notes on the standard model.",
+        "The Higgs boson was predicted in 1964 and observed at CERN in 2012. This shows a model predicting something that was later confirmed by evidence."
+      ],
+      "tip": "Don't write that Rutherford 'discovered the atom' or 'proved the plum pudding wrong' without the gold-foil evidence. Give the evidence, then say what it showed about the nucleus."
+    },
+    {
+      "h": "Science as a global enterprise",
+      "b": "Science works because its results can be checked by anyone, anywhere. Five habits make that possible, and together they let scientists in different countries build on each other's work.",
+      "points": [
+        "Openness: scientists publish their methods and data so that others can examine, repeat and challenge them.",
+        "Clear communication: agreed terms, units and formats mean that results have the same meaning everywhere.",
+        "International conventions, such as the SI system of units (the name Système International dates from 1960), let scientists in any country compare measurements directly.",
+        "Peer review: before a result is published in a scientific journal, independent experts in the field check the methods, evidence and conclusions. This catches mistakes and weak reasoning, but it is not a guarantee that a paper is correct.",
+        "Reproducibility: other scientists, with different equipment and in different places, can obtain the same result by following the published method. A result that cannot be reproduced is not accepted as established.",
+        "International collaboration: some projects are too large or expensive for one country, so many countries share equipment, data and cost. CERN, the international research organisation in Europe that runs the Large Hadron Collider (a particle accelerator), is an example."
+      ],
+      "tip": "Peer review does not mean a result is true. Reproducibility is the stronger test, so when asked why each matters, say peer review catches errors before publication and reproducibility confirms the result."
+    },
+    {
+      "h": "Researching a scientific issue",
+      "b": "Research means finding out what the evidence says about a question, not collecting facts that agree with you. A clear sequence keeps it fair and lets a reader check your work.",
+      "points": [
+        "1. Define the question you are trying to answer.",
+        "2. Find a range of sources, not just one.",
+        "3. Record each source as you go, so you can find it again.",
+        "4. Compare what the sources say and note where they disagree.",
+        "5. Write an evidence-based summary in your own words, with references.",
+        "Reference every source so a reader can find it. Using someone else's words or data without credit is plagiarism, and it breaks scientific integrity."
+      ]
+    },
+    {
+      "h": "Primary and secondary sources, and checking a source",
+      "b": "Not every source is equally trustworthy. Before relying on one, you need to know what kind it is and ask a few standard questions about it.",
+      "points": [
+        "A primary source reports the original work, for example a research paper or a data set from the measurement itself.",
+        "A secondary source reports on other people's work, for example a textbook, an encyclopaedia or a news article. Secondary data means data collected by someone else.",
+        "Ask who produced the source and what their expertise is, because expertise in the field makes the claims more trustworthy.",
+        "Ask what evidence it gives (data, method, references) and whether it is up to date, since older evidence may have been replaced.",
+        "Ask whether it has been peer reviewed or checked, who paid for it or gains from it, and whether other independent sources agree.",
+        "A source may lack detail: a summary can leave out the method, sample size or uncertainty. Say whether a source lacks detail or shows bias, and how that limits what you can conclude."
+      ],
+      "tip": "Bias is not the same as error. Bias is a one-sided presentation or selection of evidence. Error is a measurement problem (random or systematic). A source can contain either, or both."
+    },
+    {
+      "h": "Evaluating evidence and secondary data",
+      "b": "Once a source passes the first checks, you judge the evidence itself on three tests. The same tests apply to a table or graph of secondary data.",
+      "points": [
+        "Relevance: does the evidence answer your question and apply to your situation? Accurate evidence about the wrong thing is not useful.",
+        "Accuracy: are the measurements and numbers correct, and are they given with their uncertainty?",
+        "Bias: is the evidence presented fairly, or is it one-sided?",
+        "For secondary data in a table or graph, ask where it came from and how it was measured.",
+        "Ask about the sample, the units and the range, because these show whether the data fit your question.",
+        "Ask whether the uncertainty is given and whether the data are consistent with other data. Data that agree with independent data are more trustworthy."
+      ]
+    },
+    {
+      "h": "Recognising and reducing bias",
+      "b": "Bias bends evidence towards a conclusion chosen in advance. It comes in several named forms, it shows up in how information is presented, and you can take steps to reduce your own.",
+      "points": [
+        "Funding or conflict-of-interest bias: the people who paid for the work, or who gain from the result, may shape what is reported.",
+        "Selective use of evidence ('cherry-picking'): choosing only the results that support one view.",
+        "Confirmation bias: favouring evidence that fits what you already believe.",
+        "Sampling bias: using a sample that is not representative of the whole group.",
+        "In presentation, look for loaded or emotive language, graphs with a truncated or stretched axis, percentages given without the numbers behind them, and a single story used as if it were typical.",
+        "To reduce your own bias, use several independent sources, include sources that disagree, and record all the evidence, not only what supports your view."
+      ],
+      "tip": "When a question asks you to evaluate evidence, name the type of bias you suspect and say what in the source made you suspect it."
+    },
+    {
+      "h": "Evaluating media-based arguments",
+      "b": "News stories and adverts often make claims about science. Taking the claim apart into claim and evidence shows whether the argument holds up.",
+      "points": [
+        "Separate the claim from the evidence. Then check whether the evidence really supports the claim, and check the original source if one is named.",
+        "Look for correlation presented as cause, an unrepresentative sample, a missing comparison, and a number given without context.",
+        "Correlation is not causation: two quantities rising together does not show that one causes the other. A controlled experiment or a mechanism is needed.",
+        "Headlines and 'scientists say' can overstate the evidence. The original paper often states the limits.",
+        "Pseudoscience (claims that look scientific but are not) tends to be untestable, relies on anecdotes or authority instead of evidence, and avoids peer review.",
+        "Worked example (sample data): a site claims 'houses with solar panels use 40% less electricity, so panels cut use by 40%'.",
+        "To test the solar claim, ask who ran the study and paid for it, and how many houses were studied and how they were chosen.",
+        "Also ask whether the houses were otherwise similar, and whether the figure was measured or estimated."
+      ],
+      "tip": "In a 'evaluate the claim' question, quote numbers from the stimulus and test at least two data points. State the size of the difference. Don't accept or reject the claim without evidence."
+    },
+    {
+      "h": "Scientists' contributions and their impact on society",
+      "b": "The specification asks you to research and present what a scientist contributed and what changed because of it. A good answer covers the work and the consequences, good and bad.",
+      "points": [
+        "A discovery is finding something that was already there. An invention is making something new. The specification asks about both, so say which applies.",
+        "To research a scientist, find out what they found or invented, how the work was done, who else was involved, what changed in society as a result, and any harm as well as benefit.",
+        "Faraday's discovery of electromagnetic induction is the basis of electrical generators and transformers.",
+        "Marie Curie studied radioactivity and won the Nobel Prize in Physics (1903, shared) and in Chemistry (1911).",
+        "Ernest Walton, an Irish physicist born in Dungarvan, carried out the first artificial splitting of the atom in 1932 with John Cockcroft. They shared the Nobel Prize in Physics in 1951.",
+        "When you present findings to an audience, give a clear claim, evidence, balance and references. Balance means including a drawback or limit, not only the benefits."
+      ],
+      "tip": "A strong answer names a scientist, says what they did, says what changed, and gives one benefit and one drawback or ethical issue."
+    },
+    {
+      "h": "Economic, social, sustainability and ethical considerations",
+      "b": "Science supplies options, but society decides which ones to use. Four kinds of consideration help you weigh a technology, and three themes run through the whole course.",
+      "points": [
+        "Economic: cost and who pays, for example the cost of generating electricity.",
+        "Social: effects on people and communities, for example access to medical imaging.",
+        "Sustainability: effects on the environment and on future generations, for example carbon emissions of power stations.",
+        "Ethical: right and wrong in how a technology is used, for example who owns the data a technology collects, or whether it may be used for weapons.",
+        "The cross-cutting themes each have physics examples. Technology: the generator, or the transistor as a switch. Health: X-rays and the safety of radioactive emissions. Sustainability: energy sources and heat losses from homes, and nuclear fission and fusion for electricity generation.",
+        "To weigh a decision about a technology, give at least two benefits and two drawbacks, say who is affected, and say what evidence would change your mind."
+      ],
+      "tip": "Cross-cutting themes are assessed, so a one-line ethical or practical comment can be a mark. Link the technology to its social or environmental effect in one clear sentence."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Observation",
+      "definition": "What is measured or seen, such as the time a trolley takes to roll down a ramp."
+    },
+    {
+      "term": "Theory",
+      "definition": "A well-tested explanation of why something happens, not a guess."
+    },
+    {
+      "term": "Law",
+      "definition": "A pattern stated, usually as an equation such as F = ma, without explaining why it holds."
+    },
+    {
+      "term": "Testable",
+      "definition": "Able to be checked, because some possible observation could show the statement is wrong."
+    },
+    {
+      "term": "Iterative",
+      "definition": "Repeating and looping back, as science does when new evidence sends scientists back to change their ideas."
+    },
+    {
+      "term": "Peer review",
+      "definition": "Checking of a paper's methods, evidence and conclusions by independent experts before publication."
+    },
+    {
+      "term": "Reproducibility",
+      "definition": "Other scientists, using different equipment in different places, can obtain the same result by following the published method."
+    },
+    {
+      "term": "Primary source",
+      "definition": "A source that reports the original work, such as a research paper or a data set from the measurement."
+    },
+    {
+      "term": "Secondary source",
+      "definition": "A source that reports on other people's work, such as a textbook, an encyclopaedia or a news article."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data collected by someone else rather than by you."
+    },
+    {
+      "term": "Bias",
+      "definition": "A one-sided presentation or selection of evidence, which is different from a measurement error."
+    },
+    {
+      "term": "Confirmation bias",
+      "definition": "Favouring evidence that fits what you already believe."
+    },
+    {
+      "term": "Sampling bias",
+      "definition": "Bias that comes from using a sample that does not represent the whole group."
+    },
+    {
+      "term": "Cherry-picking",
+      "definition": "Selecting only the evidence that supports one view and leaving out the rest."
+    },
+    {
+      "term": "Correlation",
+      "definition": "Two quantities changing together, which does not by itself show that one causes the other."
+    },
+    {
+      "term": "Pseudoscience",
+      "definition": "A claim that looks scientific but is untestable, relies on anecdotes or authority, and avoids peer review."
+    },
+    {
+      "term": "Plagiarism",
+      "definition": "Using someone else's words or data without giving credit, which breaks scientific integrity."
+    },
+    {
+      "term": "Discovery",
+      "definition": "Finding something that was already there."
+    },
+    {
+      "term": "Invention",
+      "definition": "Making something new."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Why Newtonian mechanics is not 'wrong'",
+      "definition": "It is valid in many circumstances and is still the right tool for everyday speeds and sizes. It breaks down near the speed of light (3.0 × 10⁸ m s⁻¹) and at the subatomic scale, where quantum mechanics is the better model."
+    },
+    {
+      "term": "Thomson's atom",
+      "definition": "The atom contains electrons (discovered 1897), pictured in a positive sphere, the 'plum pudding' model."
+    },
+    {
+      "term": "Rutherford's evidence for the nucleus",
+      "definition": "When alpha particles were fired at thin gold foil, most passed straight through but a few were deflected through large angles. This showed a small, dense, positive nucleus (1911)."
+    },
+    {
+      "term": "Bohr's atom (1913)",
+      "definition": "Electrons are in fixed energy levels, which explained the line spectrum of hydrogen."
+    },
+    {
+      "term": "de Broglie, Schrödinger and Heisenberg",
+      "definition": "de Broglie (1924): matter has wave properties. Schrödinger (1926) and Heisenberg (1927): the quantum-mechanical model, where an electron's position is described by probability."
+    },
+    {
+      "term": "Oersted and Faraday",
+      "definition": "Oersted observed in 1820 that a current deflects a compass needle. Faraday discovered electromagnetic induction in 1831."
+    },
+    {
+      "term": "Five habits of global science",
+      "definition": "Openness, clear communication, international conventions, peer review and reproducibility. International collaboration (for example CERN) shares large projects."
+    },
+    {
+      "term": "Peer review: what it does and does not do",
+      "definition": "Independent experts check the methods, evidence and conclusions before publication. It catches mistakes and weak reasoning but does not guarantee a paper is correct."
+    },
+    {
+      "term": "Steps in researching an issue",
+      "definition": "Define the question, find a range of sources, record each source, compare them and note disagreements, then write a referenced summary in your own words."
+    },
+    {
+      "term": "Checks for any source",
+      "definition": "Who produced it, what evidence it gives, whether it is up to date, whether it is peer reviewed or checked, who paid for it or gains from it, and whether independent sources agree."
+    },
+    {
+      "term": "Three tests for evidence",
+      "definition": "Relevance (does it answer your question), accuracy (are the numbers correct, with uncertainty) and bias (is it presented fairly)."
+    },
+    {
+      "term": "Four types of bias",
+      "definition": "Funding or conflict-of-interest bias, selective use of evidence (cherry-picking), confirmation bias and sampling bias."
+    },
+    {
+      "term": "Signs of bias in presentation",
+      "definition": "Loaded or emotive language, a truncated or stretched graph axis, percentages without the numbers behind them, and a single story used as if it were typical."
+    },
+    {
+      "term": "What to look for in a media claim",
+      "definition": "Correlation presented as cause, an unrepresentative sample, a missing comparison, and a number without context."
+    },
+    {
+      "term": "Four kinds of consideration",
+      "definition": "Economic (cost, who pays), social (effects on people), sustainability (environment and future generations) and ethical (right and wrong in use)."
+    },
+    {
+      "term": "Faraday and Curie: contributions",
+      "definition": "Faraday's electromagnetic induction is the basis of generators and transformers. Curie studied radioactivity and won the Nobel Prize in Physics (1903, shared) and Chemistry (1911)."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "A news website states: 'New study shows that houses with solar panels use less electricity, so solar panels cut electricity use by 40%.' Give three questions you would ask before accepting the claim.",
+      "model": "Who carried out the study and who paid for it? A source that gains from the result may be biased, so I would check this first. How many houses were studied and how were they chosen? A small or unrepresentative sample gives weak evidence. Were the houses otherwise similar, for example in size and number of people? Without this, the lower use could have another cause, because correlation is not causation. Is the 40% figure measured or estimated, and is the original source named? I would not accept or reject the claim until I had seen the evidence."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain what is meant by peer review and reproducibility, and say why each is important to science.",
+      "model": "Peer review means that independent experts in the field check the methods, evidence and conclusions of a paper before it is published. It is important because it catches mistakes and weak reasoning, although it does not guarantee that a paper is correct. Reproducibility means that other scientists, using different equipment and in different places, can obtain the same result by following the published method. It is important because a result that cannot be reproduced is not accepted as established. This also shows why scientific knowledge can be revised: it rests on results anyone can check."
+    },
+    {
+      "marks": 8,
+      "prompt": "Describe how the model of the atom changed from Thomson to Bohr, and explain what this shows about scientific ideas.",
+      "model": "Thomson showed that the atom contains electrons, which he pictured inside a positive sphere. Rutherford fired alpha particles at thin gold foil. Most passed straight through but a few were deflected through large angles, so the atom must have a small, dense, positively charged nucleus with electrons around it. Bohr then proposed that electrons are in fixed energy levels, which explained the line spectrum of hydrogen. This shows that scientific ideas are modified when new experimental evidence does not fit them, and that the new model kept what the evidence supported. Knowledge is reliable but open to revision, and several scientists contributed over many years."
+    },
+    {
+      "marks": 8,
+      "prompt": "Research and present the contribution of one scientist to discovery or invention. Evaluate its impact on society, including one drawback or ethical issue.",
+      "model": "Faraday discovered electromagnetic induction in 1831. This was a discovery, because the effect was already there to be found, and it built on Oersted's observation in 1820 that a current deflects a compass needle. Induction is the basis of electrical generators and transformers, so it made large-scale electricity supply possible. Benefits: economic, because electricity powers industry, and social, because homes and hospitals have power. Drawback: sustainability, because generators in power stations that burn fuel produce carbon emissions that affect the environment and future generations. Any benefit has to be weighed against such costs, and the decision on how to use the technology is a value judgement for society."
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Momentum and Collisions – Modelling collisions | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Momentum and Collisions – Modelling collisions. The principle of conservation of momentum is not a separate law. It follows from…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/momentum-and-collisions/modelling-collisions/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/momentum-and-collisions/modelling-collisions/" />
+<meta property="og:title" content="Momentum and Collisions – Modelling collisions | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Momentum and Collisions – Modelling collisions. The principle of conservation of momentum is not a separate law. It follows from…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Momentum and Collisions",
+     "item": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Modelling collisions",
+     "item": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/modelling-collisions/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/modelling-collisions/#notes",
+   "name": "Momentum and Collisions – Modelling collisions: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Momentum and Collisions – Modelling collisions. The principle of conservation of momentum is not a separate law. It follows from…",
+   "url": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/modelling-collisions/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Momentum and Collisions – Modelling collisions"
+   },
+   "teaches": [
+    "Why momentum is conserved: derivation from Newton's laws",
+    "Deriving conservation of momentum: adding the two equations",
+    "What the derivation shows",
+    "Verifying Newton's laws with force–time data",
+    "Worked example: force–time data",
+    "Types of collision",
+    "Method for one-dimensional collisions",
+    "Bodies that stick together",
+    "Bodies moving towards each other and rebounds",
+    "Explosions and recoil",
+    "Elastic collisions",
+    "A collision followed by a swing or rise",
+    "Collisions in two dimensions: method (Higher Level only)",
+    "Collisions in two dimensions: worked examples (Higher Level only)"
+   ],
+   "keywords": "Collision, Direct collision, Newton's third law, Internal force, Elastic collision, Inelastic collision, Perfectly inelastic collision, Explosion, Recoil, Kinetic energy, Loss of kinetic energy, Common velocity, Speed of approach and separation, Impulse on each body, Trapezium rule for area, Parallel component, Perpendicular component, Resolving a vector, Collision in two dimensions (Higher Level only)",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/momentum-and-collisions/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/momentum-and-collisions/">Momentum and Collisions</a></li><li aria-current="page">Modelling collisions</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Momentum and Collisions</span>Modelling collisions</h1>
+        <p class="np-meta">14 sections · 19 key terms · Syllabus 1.2 LA, 1.2.7, 1.2.8</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#why-momentum-is-conserved-derivation-from-newtons">Why momentum is conserved: derivation from Newton's laws</a></li><li><a href="#deriving-conservation-of-momentum-adding-the-two">Deriving conservation of momentum: adding the two equations</a></li><li><a href="#what-the-derivation-shows">What the derivation shows</a></li><li><a href="#verifying-newtons-laws-with-force-time-data">Verifying Newton's laws with force–time data</a></li><li><a href="#worked-example-force-time-data">Worked example: force–time data</a></li><li><a href="#types-of-collision">Types of collision</a></li><li><a href="#method-for-one-dimensional-collisions">Method for one-dimensional collisions</a></li><li><a href="#bodies-that-stick-together">Bodies that stick together</a></li><li><a href="#bodies-moving-towards-each-other-and-rebounds">Bodies moving towards each other and rebounds</a></li><li><a href="#explosions-and-recoil">Explosions and recoil</a></li><li><a href="#elastic-collisions">Elastic collisions</a></li><li><a href="#a-collision-followed-by-a-swing-or-rise">A collision followed by a swing or rise</a></li><li><a href="#collisions-in-two-dimensions-method-higher-level">Collisions in two dimensions: method (Higher Level only)</a></li><li><a href="#collisions-in-two-dimensions-worked-examples">Collisions in two dimensions: worked examples (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="why-momentum-is-conserved-derivation-from-newtons">
+      <h2>Why momentum is conserved: derivation from Newton's laws</h2>
+      <p class="np-lead">The principle of conservation of momentum is not a separate law. It follows from Newton's second and third laws applied to the two bodies in a collision.</p>
+      <ul>
+        <li>Newton's third law: when body A exerts a force on body B, body B exerts an equal and opposite force on body A, at the same time. The two forces act on different bodies.</li>
+        <li>Newton's second law: F = Δp/Δt = m(v − u)/t, the rate of change of momentum, for a body of constant mass.</li>
+        <li>Set-up: body A (mass m_A, velocity u_A before and v_A after) collides with body B (m_B, u_B, v_B). They are in contact for a time t.</li>
+        <li>Let F be the force B exerts on A. By the third law, the force A exerts on B is −F at every instant, and it acts for the same time t.</li>
+        <li>1. Second law for A: F t = m_A v_A − m_A u_A.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="deriving-conservation-of-momentum-adding-the-two">
+      <h2>Deriving conservation of momentum: adding the two equations</h2>
+      <p class="np-lead">Applying Newton's second law to each body and adding the results gives the conservation principle.</p>
+      <ul>
+        <li>2. Second law for B: (−F) t = m_B v_B − m_B u_B.</li>
+        <li>3. Add the two equations: F t − F t = 0, so (m_A v_A − m_A u_A) + (m_B v_B − m_B u_B) = 0.</li>
+        <li>4. Rearrange: m_A u_A + m_B u_B = m_A v_A + m_B v_B.</li>
+        <li>5. So the total momentum before equals the total momentum after.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="what-the-derivation-shows">
+      <h2>What the derivation shows</h2>
+      <p class="np-lead">The derivation also explains what is going on inside a collision, and it shows when the principle can fail.</p>
+      <ul>
+        <li>The forces are equal and opposite and act for the same time, so the two impulses are equal and opposite. The changes of momentum are therefore equal and opposite: Δp_A = −Δp_B.</li>
+        <li>The collision force F is internal to the system of the two bodies, so it cannot change their total momentum.</li>
+        <li>The derivation assumes that only the forces between A and B act, with no resultant external force on the pair, or that its effect over the very short time is negligible. If an external force acts, the total momentum of the pair changes by the external force × time.</li>
+        <li>Equal forces do not give equal velocity changes. The lighter body has the greater change of velocity, since Δv = F t/m.</li>
+        <li>For example, a lorry and a car in a head-on collision exert equal forces on each other, but the car suffers the greater change of velocity.</li>
+        <li>The mass of a large body such as the Earth or a wall makes its change of velocity too small to notice. When a ball bounces, the Earth or wall takes the opposite momentum, so ask which bodies are in the system.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="verifying-newtons-laws-with-force-time-data">
+      <h2>Verifying Newton's laws with force–time data</h2>
+      <p class="np-lead">Force sensors can record the force on each body during a collision. Data like this let you check the third law, the second law and conservation of momentum together.</p>
+      <ul>
+        <li>Method: force sensors on two trolleys (one on each trolley's bumper) record the force on each trolley against time during the collision on a data logger. The force on A and the force on B are plotted on the same time axis.</li>
+        <li>The data show that at every instant the force on B is equal in size and opposite in sign to the force on A, a mirror image about the time axis. Both forces start and stop at the same time. This is the third law, with equal times.</li>
+        <li>Impulse: the area under each force–time graph is the impulse. Find it with trapezia (width × mean of the two forces) from a table, by counting squares, or with a triangle. The impulses are equal and opposite.</li>
+        <li>Second-law check: each impulse equals the change of momentum of that trolley, m(v − u), using the masses and velocities given with the data. Both should agree within experimental error.</li>
+        <li>Conservation check: the changes of momentum are equal and opposite, so the total momentum is unchanged. Compare m_A u_A + m_B u_B with m_A v_A + m_B v_B from the same data.</li>
+        <li>Conclusion: equal and opposite forces for equal times (the third law) and impulse = change of momentum (the second law) are verified, and therefore conservation of momentum, within experimental error.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> force (N) on the y-axis against time (s) on the x-axis, for A and B on the same axes. A's curve is below the time axis (force opposing its motion) and B's above it (force forwards). They have the same shape and width, so label the equal areas.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-force-time-data">
+      <h2>Worked example: force–time data</h2>
+      <p class="np-lead">Here is a full verification using sample data, so you can see each step of the method in numbers.</p>
+      <ul>
+        <li>Sample data: trolley A of mass 0.400 kg moves at +0.90 m s⁻¹ and hits trolley B of mass 0.300 kg at rest. Contact lasts 0.050 s. After the collision A moves at +0.30 m s⁻¹ and B at +0.80 m s⁻¹.</li>
+        <li>Force on A (N) at 0, 0.010, 0.020, 0.030, 0.040, 0.050 s: 0, −4.0, −8.0, −8.0, −4.0, 0. Force on B is +4.1, +7.9, +8.1, +3.9 at 0.010 to 0.040 s, and 0 at the ends.</li>
+        <li>Area under A's curve by trapezia = 0.010 × [(0 + 4.0)/2 + (4.0 + 8.0)/2 + (8.0 + 8.0)/2 + (8.0 + 4.0)/2 + (4.0 + 0)/2] = 0.010 × 24 = 0.24 N s, so the impulse on A is −0.24 N s.</li>
+        <li>B's area is also 0.24 N s, so the impulse on B is +0.24 N s, equal and opposite to the impulse on A.</li>
+        <li>Δp_A = 0.400 × (0.30 − 0.90) = −0.24 kg m s⁻¹ and Δp_B = 0.300 × (0.80 − 0) = +0.24 kg m s⁻¹. These match the impulses, as the second law predicts.</li>
+        <li>Momentum before = 0.400 × 0.90 = 0.36 kg m s⁻¹. After = 0.400 × 0.30 + 0.300 × 0.80 = 0.12 + 0.24 = 0.36 kg m s⁻¹. Momentum is conserved.</li>
+        <li>KE before = ½ × 0.400 × 0.90² = 0.162 J. KE after = ½ × 0.400 × 0.30² + ½ × 0.300 × 0.80² = 0.018 + 0.096 = 0.114 J. The loss is 0.048 J, so the collision is inelastic.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="types-of-collision">
+      <h2>Types of collision</h2>
+      <p class="np-lead">Momentum is conserved in every collision with no external force. What differs between types of collision is what happens to kinetic energy, the energy of motion.</p>
+      <ul>
+        <li>Elastic collision: the total kinetic energy is the same before and after, with none converted to heat, sound or deformation. The bodies separate after contact, and the relative speed of separation equals the relative speed of approach.</li>
+        <li>Hard smooth bodies such as steel balls, or gas molecules, are very nearly elastic, but a collision is exactly elastic only as an idealisation.</li>
+        <li>Inelastic collision: the total kinetic energy after is less than before. The lost energy goes to heat, sound and the work of deforming the bodies. Almost all everyday collisions are inelastic.</li>
+        <li>Perfectly inelastic collision (coalescing): the bodies stick together and move off with a common velocity. It loses more kinetic energy than any other collision with the same bodies and velocities.</li>
+        <li>Explosion (or recoil): the total momentum before is often zero, and the kinetic energy increases because energy stored in a spring, a chemical or muscles is released. Momentum is still conserved.</li>
+        <li>Loss (or gain) of kinetic energy = KE before − KE after, with KE = ½mv². It is a scalar, so add the kinetic energies of both bodies.</li>
+        <li>A lost energy is not lost from the universe: the total energy is conserved. Say where it went, as heat and sound (and the work of deformation).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="method-for-one-dimensional-collisions">
+      <h2>Method for one-dimensional collisions</h2>
+      <p class="np-lead">A head-on collision happens along one line, so a sign is enough to give direction. A fixed method keeps the signs and the units straight.</p>
+      <ul>
+        <li>1. Draw a before and an after sketch with the bodies and their velocities.</li>
+        <li>2. Choose a positive direction and give each velocity its sign. Bodies moving the other way are negative.</li>
+        <li>3. Write momentum before = momentum after, with each term as mass × velocity, and solve for the unknown velocity.</li>
+        <li>4. State the direction (the sign) in words.</li>
+        <li>5. If asked, find the kinetic energy before and after, and the loss.</li>
+        <li>6. If the contact time is given, the force on a body is F = m(v − u)/t. The forces on the two bodies are equal and opposite, by the third law.</li>
+        <li>Use kg and m s⁻¹ throughout. Check the answer: the total momentum after must equal the total before, and the kinetic energy after must be no greater than before. If it is greater, there is a sign or arithmetic error, or the process is an explosion.</li>
+        <li>When a body rebounds, its final velocity is negative, and you use this sign in the equation.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 36 flashcards on Modelling collisions are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="bodies-that-stick-together">
+      <h2>Bodies that stick together</h2>
+      <p class="np-lead">When two bodies stick, the final velocity is common to both, so one equation gives it directly. Kinetic energy, however, cannot be used to find it.</p>
+      <ul>
+        <li>Common velocity: (m_A + m_B)v = m_A u_A + m_B u_B, so v = (m_A u_A + m_B u_B)/(m_A + m_B). It is in the direction of the total momentum.</li>
+        <li>After sticking, the mass is the sum of both masses. Using only the mass of one body gives a wrong answer.</li>
+        <li>Worked example (sample data): a 1500 kg car at 12 m s⁻¹ collides with a stationary 900 kg car and the two lock together. v = (1500 × 12)/(1500 + 900) = 18000/2400 = 7.5 m s⁻¹, in the original direction.</li>
+        <li>KE before = ½ × 1500 × 12² = 1.08 × 10⁵ J. KE after = ½ × 2400 × 7.5² = 6.75 × 10⁴ J.</li>
+        <li>The loss of kinetic energy is 4.05 × 10⁴ J, which is 37.5 % of the initial kinetic energy. It is lost to heat, sound and deformation of the cars.</li>
+        <li>Second example (sample data): A (0.60 kg) at 5.0 m s⁻¹ strikes B (0.40 kg) travelling the same way at 2.0 m s⁻¹ and they stick. v = (0.60 × 5.0 + 0.40 × 2.0)/1.0 = 3.8 m s⁻¹.</li>
+        <li>KE before = 7.5 + 0.8 = 8.3 J. KE after = ½ × 1.0 × 3.8² = 7.22 J. The loss is 1.08 J.</li>
+        <li>Don't use KE before = KE after to find the final velocity of a sticking collision, because kinetic energy is not conserved when bodies stick.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="bodies-moving-towards-each-other-and-rebounds">
+      <h2>Bodies moving towards each other and rebounds</h2>
+      <p class="np-lead">When bodies move in opposite directions, one velocity is negative, and the total momentum can be positive, negative or zero. A rebound is handled the same way.</p>
+      <ul>
+        <li>Give one velocity a negative sign. The total momentum before may be positive, negative or zero, and a rebounding body has a negative final velocity.</li>
+        <li>Worked example (sample data): A (0.50 kg) at +4.0 m s⁻¹ collides head-on with B (0.20 kg) at −5.0 m s⁻¹ and A comes to rest.</li>
+        <li>Momentum before = 0.50 × 4.0 + 0.20 × (−5.0) = 2.0 − 1.0 = +1.0 kg m s⁻¹.</li>
+        <li>After: 0.50 × 0 + 0.20 v_B = 1.0, so v_B = +5.0 m s⁻¹. B reverses and moves in A's original direction at 5.0 m s⁻¹.</li>
+        <li>KE before = 4.0 + 2.5 = 6.5 J. KE after = ½ × 0.20 × 5.0² = 2.5 J. The loss is 4.0 J.</li>
+        <li>Force during the contact (sample data): A (0.060 kg) at 5.0 m s⁻¹ strikes B (0.100 kg) at rest and rebounds at 1.0 m s⁻¹, with A's initial direction positive and contact time 0.020 s.</li>
+        <li>0.060 × 5.0 = 0.060 × (−1.0) + 0.100 v_B, so v_B = (0.30 + 0.060)/0.100 = 3.6 m s⁻¹.</li>
+        <li>Force on A = 0.060 × (−1.0 − 5.0)/0.020 = −18 N. Force on B = 0.100 × (3.6 − 0)/0.020 = +18 N. They are equal and opposite. KE before = 0.75 J and after = 0.678 J, a loss of 0.072 J.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="explosions-and-recoil">
+      <h2>Explosions and recoil</h2>
+      <p class="np-lead">When bodies start together at rest and push apart, the total momentum is zero before, so it must be zero after. The two parts fly apart with equal and opposite momenta.</p>
+      <ul>
+        <li>With bodies initially at rest, 0 = m_A v_A + m_B v_B, so v_B = −(m_A/m_B) v_A. The lighter body has the greater speed.</li>
+        <li>Examples: a skater who throws a ball and slides back, and a spring-loaded pair of trolleys.</li>
+        <li>Worked example (sample data): a skater of mass 60 kg at rest on ice throws a ball of mass 2.0 kg horizontally at 12 m s⁻¹. Momentum before is zero, so 0 = 2.0 × 12 + 60 v.</li>
+        <li>Solving gives v = −0.40 m s⁻¹. The skater slides back at 0.40 m s⁻¹, opposite to the ball.</li>
+        <li>KE of the ball = ½ × 2.0 × 12² = 144 J. KE of the skater = ½ × 60 × 0.40² = 4.8 J. The total gain of 148.8 J comes from the skater's stored chemical energy. Friction on the ice is neglected.</li>
+        <li>Kinetic energy increases in an explosion, because stored energy is released. Momentum is still conserved.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="elastic-collisions">
+      <h2>Elastic collisions</h2>
+      <p class="np-lead">In an elastic collision you have two conserved quantities, momentum and kinetic energy, which gives two equations for two unknown velocities.</p>
+      <ul>
+        <li>Use both conservation of momentum and conservation of kinetic energy. This is two equations for two unknowns, so show the two-equation method when asked to calculate.</li>
+        <li>For body A striking a body B at rest, a derived shortcut gives v_A = (m_A − m_B)u/(m_A + m_B) and v_B = 2m_A u/(m_A + m_B).</li>
+        <li>Check (sample data): m_A = 2.0 kg at 3.0 m s⁻¹ strikes m_B = 1.0 kg at rest. v_A = 1.0 m s⁻¹ and v_B = 4.0 m s⁻¹. Momentum: 2.0 × 3.0 = 6.0 = 2.0 × 1.0 + 1.0 × 4.0.</li>
+        <li>KE before = ½ × 2.0 × 9.0 = 9.0 J. KE after = 1.0 + 8.0 = 9.0 J. The speed of approach, 3.0 m s⁻¹, equals the speed of separation, 4.0 − 1.0 = 3.0 m s⁻¹.</li>
+        <li>Equal masses (sample data): a 0.40 kg body at 2.0 m s⁻¹ strikes an identical body at rest. A stops and B moves off at 2.0 m s⁻¹.</li>
+        <li>A heavy body striking a light one at rest sends the light body off faster than the heavy one's speed, up to nearly twice. A light body striking a heavy one at rest rebounds, and the heavy one moves slowly.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="a-collision-followed-by-a-swing-or-rise">
+      <h2>A collision followed by a swing or rise</h2>
+      <p class="np-lead">Some problems have two stages: a collision, then a swing or rise. Use a different principle for each stage.</p>
+      <ul>
+        <li>1. In the collision, use conservation of momentum to find the speed just after it.</li>
+        <li>2. After the collision, use conservation of energy, ½mv² = mgh, to find the height.</li>
+        <li>Don't use conservation of kinetic energy across the collision, because it is not conserved when the bodies stick.</li>
+        <li>Worked example (sample data): a 0.050 kg body moving at 8.0 m s⁻¹ embeds in a 0.950 kg block hanging at rest from a string. v = (0.050 × 8.0)/1.0 = 0.40 m s⁻¹ just after the collision.</li>
+        <li>Then ½mv² = mgh gives h = v²/2g = 0.16/(2 × 9.8) = 8.2 × 10⁻³ m (8.2 mm), using g = 9.8 m s⁻².</li>
+        <li>KE just before the collision = ½ × 0.050 × 8.0² = 1.6 J. KE just after = ½ × 1.0 × 0.40² = 0.080 J, so 95 % of the kinetic energy is lost in the collision.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="collisions-in-two-dimensions-method-higher-level">
+      <h2>Collisions in two dimensions: method (Higher Level only)</h2>
+      <p class="np-lead">Momentum is a vector, so when a collision happens in a plane it is conserved in every direction. You apply the principle separately along two perpendicular axes.</p>
+      <ul>
+        <li>Components along perpendicular axes do not affect each other, so conservation is applied separately along each axis.</li>
+        <li>Choose the x-axis along the initial velocity of the moving body (the parallel component) and the y-axis perpendicular to it. The body at rest has no initial momentum, so before the collision all the momentum is along x and the total along y is zero.</li>
+        <li>Resolve each final velocity into components: v_x = v cos θ (parallel) and v_y = v sin θ (perpendicular), with θ measured from the x-axis. If the angle is given from the perpendicular, swap cos and sin.</li>
+        <li>Parallel to the original direction: m_A u_A = m_A v_A cos θ_A + m_B v_B cos θ_B.</li>
+        <li>Perpendicular: 0 = m_A v_A sin θ_A − m_B v_B sin θ_B, with B on the other side of the x-axis from A.</li>
+        <li>Solve the two equations. Combine components for the speed, v = √(v_x² + v_y²), and the direction, tan θ = v_y/v_x. Say the direction as an angle to the original direction, and on which side.</li>
+        <li>Kinetic energy is a scalar, so it cannot be split into components. Use the speeds, ½mv². An elastic collision adds kinetic energy before = after to the two momentum equations; an inelastic one has only the two momentum equations.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a before sketch with A moving along +x towards stationary B. An after sketch with A at angle θ_A above the x-axis at speed v_A and B at angle θ_B below the x-axis at speed v_B, with the x and y axes and the components marked.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="collisions-in-two-dimensions-worked-examples">
+      <h2>Collisions in two dimensions: worked examples (Higher Level only)</h2>
+      <p class="np-lead">Two worked examples show the method: one inelastic collision with a heavier target, and an elastic collision between equal masses.</p>
+      <ul>
+        <li>Example 1 (sample data): A (1.0 kg) moves along +x at 4.0 m s⁻¹ and strikes B (2.0 kg) at rest. After the collision A moves at 2.0 m s⁻¹ at 60° above the x-axis.</li>
+        <li>Parallel: 1.0 × 4.0 = 1.0 × 2.0 cos 60° + 2.0 v_Bx, so 4.0 = 1.0 + 2.0 v_Bx and v_Bx = 1.5 m s⁻¹.</li>
+        <li>Perpendicular: 0 = 1.0 × 2.0 sin 60° + 2.0 v_By, so v_By = −0.866 m s⁻¹, below the axis.</li>
+        <li>Speed of B = √(1.5² + 0.866²) = √3.0 = 1.73 m s⁻¹. tan θ = 0.866/1.5 gives θ = 30° below the x-axis, so A and B leave at 90° to each other.</li>
+        <li>KE before = 8.0 J. KE after = ½ × 1.0 × 4.0 + ½ × 2.0 × 3.0 = 2.0 + 3.0 = 5.0 J. The collision is inelastic, with a loss of 3.0 J.</li>
+        <li>Example 2 (sample data): a 0.50 kg body at 5.0 m s⁻¹ strikes an identical body at rest, elastic and not head-on. One leaves at 4.0 m s⁻¹ at 36.9° above the x-axis and the other at 3.0 m s⁻¹ at 53.1° below.</li>
+        <li>Parallel: 0.50 × 4.0 × cos 36.9° + 0.50 × 3.0 × cos 53.1° = 1.60 + 0.90 = 2.50 = 0.50 × 5.0. Perpendicular: 1.20 − 1.20 = 0. KE before = 6.25 J and after = 4.0 + 2.25 = 6.25 J.</li>
+        <li>Two equal masses, one at rest, elastic and not head-on: they leave at right angles. Momentum gives m u⃗ = m v⃗_A + m v⃗_B and energy gives u² = v_A² + v_B², which together make the dot product v⃗_A·v⃗_B = 0.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Collision</dt><dd>An interaction in which two bodies exert forces on each other for a short time and change each other's momentum.</dd></div>
+        <div><dt>Direct collision</dt><dd>A collision in which the bodies move along the same straight line, so one dimension and a sign for direction are enough.</dd></div>
+        <div><dt>Newton's third law</dt><dd>When body A exerts a force on body B, body B exerts an equal and opposite force on A at the same time; the forces act on different bodies.</dd></div>
+        <div><dt>Internal force</dt><dd>A force between bodies inside the system, equal and opposite on the two bodies, which cannot change the total momentum.</dd></div>
+        <div><dt>Elastic collision</dt><dd>A collision in which total kinetic energy is the same before and after, and the speed of separation equals the speed of approach.</dd></div>
+        <div><dt>Inelastic collision</dt><dd>A collision in which total kinetic energy after is less than before, the loss going to heat, sound and deformation.</dd></div>
+        <div><dt>Perfectly inelastic collision</dt><dd>A collision in which the bodies stick together and move off with a common velocity, losing the most kinetic energy.</dd></div>
+        <div><dt>Explosion</dt><dd>An interaction in which stored energy is released, so total momentum is conserved but kinetic energy increases.</dd></div>
+        <div><dt>Recoil</dt><dd>The backward movement of a body when it pushes another body away, such as a skater throwing a ball.</dd></div>
+        <div><dt>Kinetic energy</dt><dd>The energy of motion, KE = ½mv²; it is a scalar and is added for both bodies.</dd></div>
+        <div><dt>Loss of kinetic energy</dt><dd>KE before − KE after, converted to heat, sound and the work of deforming the bodies.</dd></div>
+        <div><dt>Common velocity</dt><dd>The single velocity of bodies that stick together, v = (m_A u_A + m_B u_B)/(m_A + m_B).</dd></div>
+        <div><dt>Speed of approach and separation</dt><dd>The relative speed at which two bodies close before the collision and move apart after it; they are equal in an elastic collision.</dd></div>
+        <div><dt>Impulse on each body</dt><dd>The area under that body's force–time graph; in a collision the two impulses are equal and opposite.</dd></div>
+        <div><dt>Trapezium rule for area</dt><dd>Finding the area under a graph by adding strips of width × mean of the two heights.</dd></div>
+        <div><dt>Parallel component</dt><dd>The part of a vector along the original direction of motion, v cos θ.</dd></div>
+        <div><dt>Perpendicular component</dt><dd>The part of a vector at right angles to the original direction of motion, v sin θ.</dd></div>
+        <div><dt>Resolving a vector</dt><dd>Splitting a vector into two perpendicular components so each can be handled separately.</dd></div>
+        <div><dt>Collision in two dimensions (Higher Level only)</dt><dd>A collision in a plane, solved by conserving momentum separately along two perpendicular axes.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A trolley of mass 0.60 kg moving at 5.0 m s⁻¹ collides with a trolley of mass 0.40 kg moving in the same direction at 2.0 m s⁻¹. They stick together. (a) Calculate their common velocity. (b) Calculate the loss of kinetic energy and say what happens to it. (Sample data)</p><span class="np-marks">7 marks</span></li>
+        <li><p>Use Newton's second and third laws to show that momentum is conserved in a collision between two bodies A and B.</p><span class="np-marks">9 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/momentum-and-collisions/momentum-and-its-conservation/"><span>Previous</span>Momentum and its conservation</a>
+      <a class="next" href="/leaving-cert-physics/hookes-law-work-and-energy/"><span>Next chapter</span>Hooke's Law, Work and Energy</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/momentum-and-collisions/">Momentum and Collisions</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/momentum-and-collisions/momentum-and-its-conservation/">Momentum and its conservation</a></li>
+          <li aria-current="page"><span>Modelling collisions</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>36 flashcards</strong> for this section and <strong>12 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Momentum and Collisions.</h2>
+        <p>Reading is step one. In the app, Momentum and Collisions becomes 75 flashcards and 12 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

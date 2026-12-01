@@ -1,0 +1,245 @@
+{
+  "loId": "phy19-s2",
+  "chapterId": "phy19",
+  "subsection": "2. Ohm's law, resistivity and temperature",
+  "syllabusRef": "3.3.4, 3.3 LA, 3.3.6",
+  "notes": [
+    {
+      "h": "Resistance",
+      "b": "Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.",
+      "points": [
+        "Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.",
+        "The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.",
+        "In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.",
+        "A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.",
+        "A variable resistor (rheostat) changes the current by changing the length of wire the current passes through, because a longer length gives a larger resistance.",
+        "The resistance of connecting wires is ignored in circuit diagrams.",
+        "R = V/I is the definition of resistance and applies to any component. It does not mean R is constant. Whether R is constant is what Ohm's law is about."
+      ],
+      "tip": "To define resistance, give R = V/I and say what each letter stands for. Include the unit, the ohm."
+    },
+    {
+      "h": "Ohm's law and ohmic conductors",
+      "b": "For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.",
+      "points": [
+        "Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.",
+        "Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.",
+        "An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.",
+        "A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.",
+        "Temperature must be constant because a conductor heats up as current passes, and a metal's resistance rises when it is hotter. A large current can make a metal look non-ohmic, so keep the current small and switch off between readings."
+      ],
+      "tip": "Don't say every conductor obeys Ohm's law. V = IR with R constant is Ohm's law, and R = V/I is the definition of resistance for any component. If asked whether Ohm's law is obeyed, look for a straight line through the origin and a constant V/I."
+    },
+    {
+      "h": "The I–V graph and calculations with V = IR",
+      "b": "A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.",
+      "points": [
+        "On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.",
+        "A graph of V against I has gradient R instead, so say which axes you are using.",
+        "Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.",
+        "Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.",
+        "Worked example (sample data): a lamp has 6.0 V across it and a current of 0.30 A. R = V/I = 6.0/0.30 = 20 Ω.",
+        "Diagram: a graph of I (A) against V (V) with a straight line through the origin labelled ohmic, gradient = 1/R, and a second, steeper line labelled smaller R."
+      ],
+      "tip": "The gradient of an I–V graph is 1/R, not R. Choose the graph to show Ohm's law as a straight line through the origin."
+    },
+    {
+      "h": "Investigation: verifying Ohm's law with primary data (aim and set-up)",
+      "b": "The aim is to test whether the current through a resistor is directly proportional to the p.d. across it at constant temperature. Set up the circuit first and decide what you will change and what you will keep the same.",
+      "points": [
+        "Question: is the current through a resistor directly proportional to the p.d. across it, at constant temperature?",
+        "Apparatus: a variable d.c. power supply (or a battery with a variable resistor in series), a fixed resistor of known approximate size, an ammeter, a voltmeter, a switch and connecting leads.",
+        "Circuit: the resistor, ammeter, switch and supply in series, with the voltmeter across the resistor only. The voltmeter goes across so that it reads the p.d. between the resistor's two ends.",
+        "Independent variable: the p.d. V across the resistor, changed with the supply or the variable resistor. Dependent variable: the current I.",
+        "Controlled variables: the resistor itself and its temperature.",
+        "Diagram: supply, switch, ammeter and resistor in series, with a voltmeter across the resistor and a variable resistor (rheostat) in series. Label every part and mark the + terminal."
+      ]
+    },
+    {
+      "h": "Investigation: verifying Ohm's law with primary data (method, graph and evaluation)",
+      "b": "The readings are taken in equal steps and plotted. The shape of the graph is the evidence for the conclusion.",
+      "points": [
+        "1. Switch on and set a small p.d. 2. Read V and I. 3. Increase V in equal steps, for example 1.0 V to 6.0 V, and record at least six pairs. 4. Switch off between readings so the resistor stays cool.",
+        "Repeat the readings with the p.d. decreasing and average them if time allows.",
+        "Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line. A straight line through the origin shows I ∝ V, which verifies Ohm's law for this resistor.",
+        "The gradient is 1/R, so R = 1/gradient. Compare this with the value on the resistor or with an ohmmeter reading.",
+        "Safety: use a low voltage, don't exceed the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm.",
+        "Errors: the resistor heats and its resistance changes; meter zero errors (check with the circuit off); parallax (reading the meter at an angle); poor connections; and the resistor's stated value is only approximate (a few per cent tolerance).",
+        "The voltmeter takes a very small current, so the ammeter reading is very slightly more than the current in the resistor."
+      ],
+      "tip": "Give a precaution that keeps the resistor cool, such as a low current and switching off between readings. Name the graph axes and say what a straight line through the origin shows."
+    },
+    {
+      "h": "Investigation: verifying Ohm's law with secondary data",
+      "b": "Secondary data are readings collected by someone else. You judge them by working out whether V/I stays constant.",
+      "points": [
+        "Check the units and the claimed temperature before using the data, because Ohm's law only holds at constant temperature.",
+        "For each row work out V/I. If it is constant, within the scatter, the conductor is ohmic. Alternatively plot I against V and see whether the points lie on a straight line through the origin, then find the gradient.",
+        "Worked example (sample data): V = 1.0, 2.0, 3.0, 4.0, 5.0, 6.0 V and I = 21, 43, 64, 85, 107, 128 mA give V/I = 47.6, 46.5, 46.9, 47.1, 46.7, 46.9 Ω. All are about 47 Ω, so the resistor is ohmic.",
+        "From the graph, the gradient is 128 mA/6.0 V = 0.0213 A V⁻¹, so R = 1/0.0213 = 47 Ω.",
+        "Conclusion: state R with its unit and say the data support I ∝ V at constant temperature. If V/I changes steadily with V, the conductor is not ohmic.",
+        "Evaluate the data: how many points there are, how much scatter, whether the temperature is stated, and the precision of the meters."
+      ]
+    },
+    {
+      "h": "Resistivity and R = ρl/A",
+      "b": "Two wires of the same metal can have very different resistances. Resistance depends on the size and shape of the piece, and resistivity is the property of the material itself.",
+      "points": [
+        "The resistance of a conductor depends on its material, its length and its cross-sectional area (and its temperature).",
+        "For a given material and temperature, R is directly proportional to the length l (R ∝ l) and inversely proportional to the cross-sectional area A (R ∝ 1/A).",
+        "Resistivity ρ is the constant of proportionality that depends only on the material at a given temperature: R = ρl/A, so ρ = RA/l. R is in ohms (Ω), l in metres (m), A in square metres (m²) and ρ in ohm metres (Ω m).",
+        "Resistance describes a particular piece of wire, and it changes with length and area. Resistivity describes the material and does not change with size or shape. A short thick copper wire and a long thin copper wire have the same resistivity but different resistances.",
+        "A good conductor has a low resistivity, and an insulator has a very high resistivity.",
+        "A rheostat works on R ∝ l: sliding the contact changes the length of wire in the circuit."
+      ],
+      "tip": "To distinguish resistance from resistivity, give R = V/I with notation and ρ = RA/l with notation. State that resistance depends on size and shape and resistivity does not."
+    },
+    {
+      "h": "Changing the dimensions and calculating resistance",
+      "b": "Because area depends on the radius squared, a small change in the diameter makes a big change in resistance. Take care with the area and its units.",
+      "points": [
+        "Area of a round wire: A = πr² = πd²/4, with the radius r or diameter d in metres. 1 mm² = 10⁻⁶ m² and 1 mm = 10⁻³ m.",
+        "A thin wire's diameter is measured with a micrometer screw gauge or digital callipers, and its length with a metre stick, with the wire taut and no kinks.",
+        "Doubling the length doubles R. Doubling the diameter makes the area four times as big, so R falls to one quarter. Tripling the diameter makes R one ninth. For combined changes, multiply the factors.",
+        "Method: find A in m², write R = ρl/A, substitute, calculate and give the unit. To find ρ, l or A, rearrange the formula.",
+        "Worked example (sample data): nichrome wire of length 3.0 m and diameter 0.50 mm, ρ = 1.1 × 10⁻⁶ Ω m. r = 0.25 × 10⁻³ m, so A = π(0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m².",
+        "Then R = ρl/A = 1.1 × 10⁻⁶ × 3.0/1.96 × 10⁻⁷ = 17 Ω (2 s.f.).",
+        "Worked example (sample data): copper wire of length 10 m and area 1.5 mm² (1.5 × 10⁻⁶ m²), ρ = 1.7 × 10⁻⁸ Ω m. R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 0.11 Ω."
+      ],
+      "tip": "Use the radius squared (or d²/4) for the area, in m². A common error is using the diameter as the radius or leaving the area in mm². Resistance is inversely proportional to the area, not the diameter, so doubling the diameter divides R by 4."
+    },
+    {
+      "h": "Resistivity of materials and why wires are long and thin",
+      "b": "Different materials have very different resistivities, and engineers choose a material and shape to suit the job.",
+      "points": [
+        "At about room temperature, copper has a resistivity of about 1.7 × 10⁻⁸ Ω m and nichrome about 1.1 × 10⁻⁶ Ω m.",
+        "Nichrome is used for heating elements because its resistivity is high, so a wire of reasonable length has a large resistance.",
+        "To make a large resistance from a metal, use a long, thin wire of high-resistivity material.",
+        "To carry current with little loss, use a short, thick wire of low-resistivity material."
+      ]
+    },
+    {
+      "h": "Resistance and temperature of metals",
+      "b": "A metal wire's resistance is not fixed: it changes as the wire warms. This is why Ohm's law needs a constant temperature.",
+      "points": [
+        "The resistance of a metallic conductor increases as its temperature increases.",
+        "Reason: at a higher temperature the positive ions vibrate with larger amplitude, so the free electrons collide with them more often. The flow of electrons is hindered more, and the resistance rises. The number of free electrons does not change much with temperature.",
+        "Graph of R (y-axis, Ω) against temperature θ (x-axis, °C): a straight line, over a modest range, with a positive gradient. It does not pass through the origin, and the intercept on the R axis is the resistance at 0 °C.",
+        "R increases linearly with θ but is not directly proportional to θ in °C.",
+        "The gradient is the rate of change of resistance with temperature, in Ω °C⁻¹ (equal to Ω K⁻¹, because a change of 1 °C equals a change of 1 K).",
+        "Using the graph: read R for a chosen temperature, or the temperature for a chosen R. Read R at 0 °C from the intercept. Extend the line only a little beyond the data and say it is an estimate.",
+        "For a thermistor (a semiconductor) the resistance falls as the temperature rises, the opposite of a metal.",
+        "Diagram: a graph of R (Ω) against θ (°C), a straight line sloping up from a positive intercept on the R axis, with a triangle on the line marking the gradient ΔR/Δθ."
+      ],
+      "tip": "Explain the rise in resistance with ions vibrating more and colliding with electrons more, not with the number of free electrons falling. Don't give the electrons moving faster as the reason. Don't write R ∝ θ."
+    },
+    {
+      "h": "Investigation: resistance and temperature with primary data (apparatus and variables)",
+      "b": "The aim is to find how the resistance of a metal conductor changes with temperature. A water bath lets you change the temperature slowly and measure it with a thermometer.",
+      "points": [
+        "Question: how does the resistance of a metallic conductor change as its temperature changes?",
+        "Apparatus: a coil of insulated metal wire (for example copper) that can be put in a liquid, a beaker of water (or oil above 100 °C), a thermometer, a heat source with a heatproof mat, a stirrer, an ohmmeter (or multimeter on resistance) and ice for a 0 °C reading.",
+        "Independent variable: the temperature θ, set by the bath. Dependent variable: the resistance R.",
+        "Controlled variables: the wire (its length, area and material) and the same ohmmeter and range.",
+        "An alternative way to measure R is an ammeter and voltmeter with R = V/I, using a small current to avoid heating the coil. The ohmmeter is simpler.",
+        "Diagram: a beaker of water on a heat source, with a wire coil and a thermometer both in the water, a stirrer, and the coil's two ends connected by leads to an ohmmeter outside. Label wire coil, ohmmeter, thermometer, water and heat source."
+      ]
+    },
+    {
+      "h": "Investigation: resistance and temperature with primary data (method and evaluation)",
+      "b": "The readings run from 0 °C upwards, and each one needs the coil and the water at the same temperature.",
+      "points": [
+        "1. Connect the coil to the ohmmeter and put the coil and thermometer in the water. 2. Read the resistance and the temperature starting at 0 °C, using ice and water.",
+        "3. Heat the bath slowly, stirring, and read R at intervals of about 10 °C up to 80 °C or so. Wait a minute at each reading so the coil and water are at the same temperature. 4. Record θ (°C) and R (Ω) in a table.",
+        "Plot R (y-axis, Ω) against θ (x-axis, °C) and draw a straight line of best fit. Conclusion: the resistance of a metallic conductor increases, linearly over this range, with temperature. The gradient is the rate of change of resistance with temperature.",
+        "Safety: hot water and a hot plate can burn, so use tongs or a clamp, wear goggles and keep leads clear of the heat source. Insulate the coil so no current passes through the water, use a low voltage, and stir gently.",
+        "Errors: coil and thermometer not at the same temperature (so stir and wait); heat from the current; poor contact in leads and clips; parallax on the thermometer; the resistance of the leads, a systematic error that adds a constant; and the ohmmeter's zero error."
+      ],
+      "tip": "Say how you got the 0 °C reading, with an ice bath. Draw the apparatus with the coil, thermometer, ohmmeter and heat source labelled, and give a safety precaution such as using tongs."
+    },
+    {
+      "h": "Investigation: resistance and temperature with secondary data",
+      "b": "With a table of readings you plot the graph, find the gradient and read values from the line.",
+      "points": [
+        "Given a table of θ and R, plot R against θ, draw the best-fit line and decide whether the relationship is a straight line.",
+        "Find the gradient from two points far apart on the line, not from table points that are off the line. Give it in Ω °C⁻¹.",
+        "Worked example (sample data): θ = 0, 20, 40, 60, 80 °C and R = 10.0, 10.8, 11.6, 12.4, 13.2 Ω. Gradient = (13.2 − 10.0)/(80 − 0) = 0.040 Ω °C⁻¹, and the intercept is 10.0 Ω.",
+        "From that line, R at 50 °C is 12.0 Ω, and R = 11.2 Ω at 30 °C.",
+        "Second example (sample data): θ = 10, 30, 50, 70, 90 °C and R = 4.40, 4.72, 5.04, 5.36, 5.68 Ω. Gradient = (5.68 − 4.40)/80 = 0.016 Ω °C⁻¹.",
+        "Then R at 0 °C = 4.40 − 10 × 0.016 = 4.24 Ω, by the intercept, and R at 40 °C = 4.88 Ω, by interpolation.",
+        "Evaluate: the range of temperatures, the number of readings, the scatter about the line and the units. If the data show a curve, say that the straight-line description holds only over a limited range."
+      ]
+    }
+  ],
+  "keyTerms": [
+    { "term": "Resistance", "definition": "A measure of how much a component opposes the flow of current, R = V/I, measured in ohms (Ω)." },
+    { "term": "Ohm", "definition": "The unit of resistance; one ohm is one volt per ampere (1 Ω = 1 V A⁻¹)." },
+    { "term": "Ohm's law", "definition": "The current through a conductor is directly proportional to the p.d. across it, provided its temperature stays constant; V = IR with R constant." },
+    { "term": "Ohmic conductor", "definition": "A conductor that obeys Ohm's law, so its resistance is constant and its I–V graph is a straight line through the origin." },
+    { "term": "Non-ohmic conductor", "definition": "A conductor that does not obey Ohm's law, so its I–V graph is a curve, such as a filament lamp or a diode." },
+    { "term": "Resistor", "definition": "A component with a chosen resistance, used to limit current or convert electrical energy to heat." },
+    { "term": "Variable resistor", "definition": "A resistor (rheostat) whose resistance is changed by changing the length of wire in the circuit." },
+    { "term": "Resistivity", "definition": "A property of a material, the constant ρ in R = ρl/A, measured in ohm metres (Ω m); it does not depend on the size or shape of the piece." },
+    { "term": "Cross-sectional area", "definition": "The area of the cut end of a wire; for a round wire A = πr² = πd²/4, in m²." },
+    { "term": "Primary data", "definition": "Readings you collect yourself in an investigation." },
+    { "term": "Secondary data", "definition": "Readings collected by someone else, which you analyse and evaluate." },
+    { "term": "Intercept", "definition": "The point where a graph line crosses an axis; on a graph of R against θ it is the resistance at 0 °C." },
+    { "term": "Gradient", "definition": "The slope of a graph line, change in the y quantity divided by change in the x quantity." },
+    { "term": "Micrometer screw gauge", "definition": "An instrument used to measure the diameter of a thin wire." },
+    { "term": "Thermistor", "definition": "A resistor, made from a semiconductor, whose resistance falls as the temperature rises, the opposite of a metal." }
+  ],
+  "factCards": [
+    { "term": "Resistance: definition, formula and unit", "definition": "Resistance is the p.d. per unit current, R = V/I, where R is in ohms (Ω), V in volts (V) and I in amperes (A)." },
+    { "term": "Ohm's law: statement and symbols", "definition": "The current through a conductor is directly proportional to the p.d. across it at constant temperature; V = IR with R constant." },
+    { "term": "Graph for an ohmic conductor", "definition": "I (A) against V (V) is a straight line through the origin; the gradient is 1/R." },
+    { "term": "Resistivity: formulae and units", "definition": "R = ρl/A, so ρ = RA/l, where R is in Ω, l in m, A in m² and ρ in Ω m." },
+    { "term": "Area of a round wire", "definition": "A = πr² = πd²/4, with r or d in metres; 1 mm² = 10⁻⁶ m²." },
+    { "term": "Effect of doubling and tripling the diameter on resistance", "definition": "Doubling the diameter makes the area four times as big, so R falls to a quarter; tripling it divides R by nine." },
+    { "term": "Resistance against resistivity", "definition": "Resistance depends on the size and shape of a piece of wire; resistivity depends only on the material (at a given temperature)." },
+    { "term": "Why the resistance of a metal rises with temperature", "definition": "The positive ions vibrate with larger amplitude, so the free electrons collide with them more often and are hindered more." },
+    { "term": "Graph of R against θ for a metal", "definition": "A straight line over a modest range, with a positive gradient and a positive intercept on the R axis, so R is not proportional to θ in °C." },
+    { "term": "Gradient of an R against θ graph: meaning and unit", "definition": "The rate of change of resistance with temperature, in Ω °C⁻¹ (equal to Ω K⁻¹)." },
+    { "term": "Two resistivities", "definition": "Copper is about 1.7 × 10⁻⁸ Ω m and nichrome is about 1.1 × 10⁻⁶ Ω m." },
+    { "term": "Worked example: 24 Ω resistor with 0.50 A", "definition": "V = IR = 0.50 × 24 = 12 V (sample data)." },
+    { "term": "Worked example: nichrome wire 3.0 m long, diameter 0.50 mm", "definition": "A = π(0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m², so R = 1.1 × 10⁻⁶ × 3.0/1.96 × 10⁻⁷ = 17 Ω (sample data)." },
+    { "term": "Steps to verify Ohm's law with a resistor", "definition": "Put the ammeter in series and the voltmeter across the resistor, increase V in equal steps (at least six pairs), plot I against V and look for a straight line through the origin." },
+    { "term": "Apparatus to measure resistance against temperature", "definition": "A wire coil and thermometer in a stirred water bath on a heat source, an ohmmeter connected to the coil, and ice for the 0 °C reading." }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "State Ohm's law. Sketch a graph of current against voltage for a resistor that obeys it. What does the gradient of the graph equal?",
+      "model": "Ohm's law states that the current through a conductor is directly proportional to the p.d. across it, provided its temperature stays constant (V = IR with R constant). The graph has current (A) on the y-axis and voltage (V) on the x-axis, and for an ohmic resistor it is a straight line through the origin. The gradient equals 1/R, so a steeper line means a smaller resistance."
+    },
+    {
+      "marks": 8,
+      "prompt": "A student connects a 47 Ω resistor in a circuit with a variable power supply, an ammeter and a voltmeter. Describe how she verifies Ohm's law: say how the meters are connected, what she measures, what graph she plots and what it shows. State one precaution.",
+      "model": "The ammeter is connected in series with the resistor and the voltmeter is connected across the resistor only. She sets a small p.d., reads V and I, then increases V in equal steps and records at least six pairs of readings. She plots I (y-axis) against V (x-axis) and draws the best-fit line. A straight line through the origin shows that I is directly proportional to V, which verifies Ohm's law, and the gradient is 1/R, so R = 1/gradient, which she can compare with 47 Ω. Precaution: use a low current and switch off between readings so that the resistor does not heat up and change its resistance."
+    },
+    {
+      "marks": 9,
+      "prompt": "A nichrome wire has a length of 2.4 m and a diameter of 0.30 mm (ρ = 1.1 × 10⁻⁶ Ω m). Calculate (a) its cross-sectional area, (b) its resistance, (c) the current when a 12 V supply is connected across it.",
+      "model": "(a) The radius is 0.15 mm = 0.15 × 10⁻³ m, so A = πr² = π(0.15 × 10⁻³)² = 7.1 × 10⁻⁸ m². (b) R = ρl/A = 1.1 × 10⁻⁶ × 2.4/7.07 × 10⁻⁸ = 37 Ω. (c) I = V/R = 12/37.35 = 0.32 A."
+    },
+    {
+      "marks": 6,
+      "prompt": "Distinguish between resistance and resistivity. What happens to the resistance of a wire if its length is doubled and its diameter is also doubled?",
+      "model": "Resistance, R = V/I, is the opposition of a particular piece of wire to current, and it depends on its length and cross-sectional area as well as its material. Resistivity, ρ = RA/l, is a property of the material only and does not change with the size or shape of the piece. Doubling the length doubles R. Doubling the diameter makes the area four times as big, so R falls to a quarter. Combined, R changes by 2 × ¼ = ½, so the resistance falls to half."
+    },
+    {
+      "marks": 12,
+      "prompt": "Describe an experiment to investigate how the resistance of a metallic conductor varies with temperature. Include a diagram, the measurements, the graph and the conclusion, and one safety precaution.",
+      "model": "Diagram: a beaker of water on a heat source, with a coil of insulated metal wire and a thermometer both in the water, a stirrer, and the ends of the coil connected by leads to an ohmmeter. Method: read the resistance and temperature at 0 °C using ice and water. Heat the water slowly, stirring, and read the resistance at intervals of about 10 °C up to about 80 °C, waiting a minute at each reading so that the coil and water are at the same temperature. Record θ (°C) and R (Ω) in a table. Graph: plot R (y-axis, Ω) against θ (x-axis, °C) and draw a straight line of best fit. Conclusion: R increases linearly with temperature, giving a straight line with a positive gradient that does not pass through the origin. Safety: use tongs or a clamp and goggles because the hot water and hot plate can burn."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain, in terms of the particles in the metal, why the resistance of a metal increases when its temperature rises.",
+      "model": "A metal contains positive ions and free electrons that carry the current. At a higher temperature the positive ions vibrate with a larger amplitude, so the free electrons collide with the ions more often. The flow of electrons is hindered more, so the resistance rises. The number of free electrons does not change much with temperature."
+    },
+    {
+      "marks": 8,
+      "prompt": "A table gives the resistance of a coil at θ = 10, 30, 50, 70 and 90 °C as 4.40, 4.72, 5.04, 5.36 and 5.68 Ω. Plot R against θ, find the gradient and use your graph to estimate the resistance at 40 °C.",
+      "model": "Plot R (y-axis, Ω) against θ (x-axis, °C) and draw a straight line of best fit through the points, which lie on a straight line. Gradient: use two points far apart, for example (10 °C, 4.40 Ω) and (90 °C, 5.68 Ω). Gradient = (5.68 − 4.40)/(90 − 10) = 0.016 Ω °C⁻¹. At 40 °C, read the value from the line, or use R = 4.40 + 30 × 0.016 = 4.88 Ω. The resistance at 40 °C is about 4.88 Ω."
+    }
+  ]
+}

@@ -35,6 +35,14 @@ SUBJECTS = {
     # (core 1-6, electives 7-12, HL options 13-24), 80 marks a question at HL.
     'geography': {'prefix': 'geo', 'default_marks': {'P1': 8, 'core': 80, 'elective': 80, 'option': 80},
                   'paper': lambda section: 'Part One' if section == 'P1' else 'Part Two'},
+    # Physics (previous syllabus, 2002-2026 papers; all legacy, as the 2025 spec is first examined
+    # 2027): Section A experiments (Q1-4 or Q1-5, 40 marks), Section B (56 marks), both levels.
+    'physics': {'prefix': 'phy', 'default_marks': {'A': 40, 'B': 56},
+                'paper': lambda section: ''},
+    # Economics (2019 specification, first examined 2021; 2015-2020 papers are the old course):
+    # Section A short questions (12.5-16.7 marks by year), Section B 75 marks each, both levels.
+    'economics': {'prefix': 'econ', 'default_marks': {'A': 15, 'B': 75},
+                  'paper': lambda section: ''},
     # History (2003 syllabus, Later Modern paper only): q1 the documents-based question, q2-7
     # Ireland topics 1-6, q8-13 Europe topics 1-6; 100 marks each.
     'history': {'prefix': 'hist', 'default_marks': {'DBQ': 100, 'IRL': 100, 'EUR': 100},

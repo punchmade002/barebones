@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Generation and the National Grid Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Generation and the National Grid. Electrical energy is made in power stations and used far away, in homes, shops and factories…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/" />
+<meta property="og:title" content="Leaving Cert Physics: Generation and the National Grid Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Generation and the National Grid. Electrical energy is made in power stations and used far away, in homes, shops and factories…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electromagnetic Induction, Generators and Transformers",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Generation and the National Grid",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/#notes",
+   "name": "Generation and the National Grid: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Generation and the National Grid. Electrical energy is made in power stations and used far away, in homes, shops and factories…",
+   "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Generation and the National Grid"
+   },
+   "teaches": [
+    "Electricity from power station to home: the National Grid",
+    "The path of electricity from generator to home",
+    "Why energy is lost in transmission",
+    "Why the grid uses high voltage",
+    "Calculating transmission losses",
+    "Other losses and why a.c. won",
+    "Research: transmission losses and how to reduce them",
+    "Research: issues in generation and distribution",
+    "Generation sources: fossil fuels and renewables",
+    "Intermittency, storage and interconnectors",
+    "Issues in distribution"
+   ],
+   "keywords": "National Grid, Transmission, Distribution, Sub-station, Power loss in a cable, Transmission voltage, Renewable source, Fossil fuel, Intermittency, Pumped storage, Interconnector, Security of supply, Secondary source, EirGrid, ESB Networks",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/">Electromagnetic Induction, Generators and Transformers</a></li><li aria-current="page">Generation and the National Grid</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electromagnetic Induction, Generators and Transformers</span>Generation and the National Grid</h1>
+        <p class="np-meta">11 sections · 15 key terms · Syllabus 3.6.5, 3.6.6</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#electricity-from-power-station-to-home-the">Electricity from power station to home: the National Grid</a></li><li><a href="#the-path-of-electricity-from-generator-to-home">The path of electricity from generator to home</a></li><li><a href="#why-energy-is-lost-in-transmission">Why energy is lost in transmission</a></li><li><a href="#why-the-grid-uses-high-voltage">Why the grid uses high voltage</a></li><li><a href="#calculating-transmission-losses">Calculating transmission losses</a></li><li><a href="#other-losses-and-why-a-c-won">Other losses and why a.c. won</a></li><li><a href="#research-transmission-losses-and-how-to-reduce">Research: transmission losses and how to reduce them</a></li><li><a href="#research-issues-in-generation-and-distribution">Research: issues in generation and distribution</a></li><li><a href="#generation-sources-fossil-fuels-and-renewables">Generation sources: fossil fuels and renewables</a></li><li><a href="#intermittency-storage-and-interconnectors">Intermittency, storage and interconnectors</a></li><li><a href="#issues-in-distribution">Issues in distribution</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="electricity-from-power-station-to-home-the">
+      <h2>Electricity from power station to home: the National Grid</h2>
+      <p class="np-lead">Electrical energy is made in power stations and used far away, in homes, shops and factories. The National Grid is the network that connects the two.</p>
+      <ul>
+        <li>A generator produces electrical energy from kinetic energy. In a power station, a turbine turns the generator.</li>
+        <li>The turbine is driven by steam (made by burning a fuel such as gas or coal, or from nuclear fission), by flowing water (hydroelectric), or by wind.</li>
+        <li>The National Grid is the network of power stations, overhead lines and underground cables, transformers and sub-stations that carries electrical energy from where it is generated to where it is used, across the whole country.</li>
+        <li>EirGrid operates the Irish transmission system. ESB Networks operates the distribution system, the lower-voltage network that reaches homes.</li>
+        <li>The grid is run so that the supply always equals the demand. The a.c. frequency (50 Hz in Ireland and the rest of Europe) is kept steady, and if the supply falls below demand, the frequency falls.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-path-of-electricity-from-generator-to-home">
+      <h2>The path of electricity from generator to home</h2>
+      <p class="np-lead">On its journey the voltage is changed several times by transformers. This is possible because the grid uses alternating current.</p>
+      <ul>
+        <li>1. The generator in the power station produces the electrical energy.</li>
+        <li>2. A step-up transformer raises the voltage, then high-voltage transmission lines (on pylons) carry the energy across the country.</li>
+        <li>3. Step-down transformers at sub-stations reduce the voltage, and lower-voltage distribution lines and cables carry it on.</li>
+        <li>4. A local transformer, on a pole or in a ground-mounted unit, reduces it to 230 V for homes.</li>
+        <li>The grid uses a.c. because the voltage of an a.c. supply can easily be changed by a transformer. A d.c. voltage cannot be changed with a transformer.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a block diagram from left to right. Label: power station generator, step-up transformer, high-voltage transmission lines, step-down transformers at sub-stations, distribution lines, local transformer, homes at 230 V.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-energy-is-lost-in-transmission">
+      <h2>Why energy is lost in transmission</h2>
+      <p class="np-lead">The cables of the grid are very long, and every metre of wire has some resistance. Current in a resistance produces heat, so some of the energy is lost on the way.</p>
+      <ul>
+        <li>When a current I flows in a wire of resistance R, the power lost as heat is P_loss = I²R. This energy is lost to the surroundings and is not delivered to the customers.</li>
+        <li>The cables are long and have resistance, even though copper and aluminium are good conductors. The longer the line, the greater the resistance R.</li>
+        <li>The power delivered is P = VI. So for a given power P, a larger transmission voltage V means a smaller current I = P/V.</li>
+        <li>Combining the two: P_loss = (P/V)² R. For the same power and the same line, doubling the voltage halves the current and cuts the loss to a quarter.</li>
+        <li>Raising the voltage ten times cuts the loss to one hundredth. The loss falls as the square of the voltage.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-the-grid-uses-high-voltage">
+      <h2>Why the grid uses high voltage</h2>
+      <p class="np-lead">Power stations send the energy at very high voltage because that makes the current small. A transformer then brings it down to 230 V near the customer.</p>
+      <ul>
+        <li>Electrical energy is transmitted at high voltage, of the order of hundreds of kilovolts. High voltage means low current for the same power, and therefore less heat is lost in the cables.</li>
+        <li>Low-voltage transmission would need a large current for the same power, so much more energy would be lost as heat.</li>
+        <li>High voltage does not reduce the resistance of the cables, and it does not reduce the power that the customer receives. It reduces the current.</li>
+        <li>Why not use thicker cables to reduce R? Thicker cables are heavier and more expensive and need stronger pylons. It is better to raise the voltage with transformers, because a transformer costs little compared with the savings.</li>
+        <li>Why not always use a very high voltage? Higher voltages need larger insulators, taller pylons and more clearance from the ground, are more dangerous, and cost more. The grid uses a range of voltages, balancing the cost of the losses against the cost of the equipment.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="calculating-transmission-losses">
+      <h2>Calculating transmission losses</h2>
+      <p class="np-lead">A transmission calculation follows the chain current, power lost, percentage lost. Comparing two voltages shows how much raising the voltage saves.</p>
+      <ul>
+        <li>1. Find the current from I = P/V.</li>
+        <li>2. Find the power loss from P_loss = I²R.</li>
+        <li>3. Find the percentage lost = P_loss ÷ P × 100.</li>
+        <li>4. Compare for the second voltage and say how much is saved.</li>
+        <li>Worked example (sample data, not a real line): 100 MW (1.00 × 10⁸ W) is sent along a line of total resistance 10 Ω. At 100 kV, I = 1.00 × 10⁸ ÷ 1.00 × 10⁵ = 1000 A.</li>
+        <li>At 100 kV, P_loss = 1000² × 10 = 1.0 × 10⁷ W = 10 MW, which is 10% of the power.</li>
+        <li>At 400 kV, I = 1.00 × 10⁸ ÷ 4.00 × 10⁵ = 250 A, and P_loss = 250² × 10 = 6.25 × 10⁵ W = 0.63 MW, which is 0.63% of the power.</li>
+        <li>The voltage is four times larger, so the loss is 16 times smaller.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="other-losses-and-why-a-c-won">
+      <h2>Other losses and why a.c. won</h2>
+      <p class="np-lead">Heating of the cables is not the only place where energy is lost between the fuel and the customer. The history of a.c. also shows why the grid is built the way it is.</p>
+      <ul>
+        <li>Energy is also lost as heat in the transformers. There is more on this in Transformers.</li>
+        <li>A power station that burns fuel wastes a large part of the fuel's energy as heat, because its efficiency is well below 100%.</li>
+        <li>Edison v Tesla: the current war was about whether a.c. or d.c. should be used. Edison claimed d.c. was safer because it was transmitted at a lower voltage.</li>
+        <li>A.c. won because its voltage can be changed with transformers. It could be transmitted at high voltage with lower losses and then reduced for use at home.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 31 flashcards on Generation and the National Grid are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="research-transmission-losses-and-how-to-reduce">
+      <h2>Research: transmission losses and how to reduce them</h2>
+      <p class="np-lead">This part of the course asks you to investigate transmission losses using secondary sources, which are information that others have published. Your conclusion must be justified with evidence.</p>
+      <ul>
+        <li>Research question: why are there losses in the National Grid, and how are they reduced?</li>
+        <li>Kinds of source: EirGrid and ESB Networks publications (the operators), the Commission for Regulation of Utilities (CRU), SEAI (the Sustainable Energy Authority of Ireland) energy statistics, and a university or engineering body's educational material.</li>
+        <li>Judge sources carefully. An operator's page tells how the system works but may promote itself. A regulator or SEAI gives data. Compare two sources and check the date, because figures change.</li>
+        <li>The key physics is P_loss = I²R and I = P/V, so a higher voltage gives a lower current and a lower loss.</li>
+        <li>For high voltage: much lower losses for the same power. Against: larger insulators and pylons, step-up and step-down transformers, land use and visual impact, and public concern, so some lines are placed underground at greater cost.</li>
+        <li>Ways of reducing losses: raise the voltage; use cables of lower resistance, such as thicker cables or a material of lower resistivity; generate closer to where electricity is used, for example local solar or wind; use highly efficient transformers.</li>
+        <li>A justified conclusion: the main reason for a high-voltage grid is that it greatly reduces I²R losses. The remaining losses can be reduced only by cost-effective measures and are accepted as part of the cost of delivering electricity.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="research-issues-in-generation-and-distribution">
+      <h2>Research: issues in generation and distribution</h2>
+      <p class="np-lead">Every way of generating electricity has advantages and disadvantages. A good investigation weighs them with evidence from dated, reliable sources.</p>
+      <ul>
+        <li>Research question: what are the advantages and disadvantages of different ways of generating electricity, and what issues arise in distributing it?</li>
+        <li>Use the same kinds of source as above. For Irish bodies, name EirGrid, SEAI, the CSO and the CRU. For the mix of generation sources, use an official, dated report.</li>
+        <li>Don't quote shares, capacities, costs or carbon figures without a source and period. Say &quot;check the latest report from EirGrid or SEAI&quot; instead.</li>
+        <li>A justified conclusion states a view, for example that a mix of sources with storage and interconnection is needed. Give two pieces of evidence for it, one counter-point, and say what further data would settle it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="generation-sources-fossil-fuels-and-renewables">
+      <h2>Generation sources: fossil fuels and renewables</h2>
+      <p class="np-lead">Fossil-fuel and renewable power stations make electricity in different ways, with different strengths and weaknesses.</p>
+      <ul>
+        <li>Fossil-fuel power stations (gas, coal, oil, peat) burn the fuel to make steam that turns a turbine. Their output is controllable, so it can be turned up when needed.</li>
+        <li>But burning fuel releases carbon dioxide, a greenhouse gas that contributes to climate change. The fuel is a finite resource, and imported fuel means a dependence on other countries.</li>
+        <li>Renewable sources (wind, solar, hydroelectric, and tidal and wave) release no carbon dioxide while generating, and the energy source is not used up.</li>
+        <li>But their output depends on the weather or the time of day, which is called intermittency. Their energy density is lower, so they use large areas of land or sea, and building them has a cost and an environmental impact.</li>
+        <li>Wind is a major renewable source of electricity in Ireland. Its output varies with the wind speed, from nothing to a maximum. It can be too high when demand is low, or fall to near zero when demand is high. Wind farms are built on land and at sea.</li>
+        <li>Hydroelectric power uses water falling through a turbine, as at Ardnacrusha on the River Shannon. It is reliable and fast to start, but needs a suitable river and reservoir and has a local environmental effect.</li>
+        <li>Solar photovoltaic panels convert light directly to electricity. Output is zero at night and low in winter, so solar is less productive in Ireland than in sunnier countries.</li>
+        <li>Nuclear fission is another way to boil water for a turbine, with no carbon dioxide emitted in generating. Ireland has no nuclear power station.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="intermittency-storage-and-interconnectors">
+      <h2>Intermittency, storage and interconnectors</h2>
+      <p class="np-lead">Renewable output cannot be controlled to match demand. The grid needs ways of keeping supply equal to demand when the wind drops or the sun sets.</p>
+      <ul>
+        <li>Intermittency means that output varies with the weather or the time of day. It is not about machinery failing.</li>
+        <li>To keep supply equal to demand, the grid needs backup generation, storage, flexible demand (using electricity when it is plentiful) and connections to other grids.</li>
+        <li>Pumped storage pumps water uphill to a reservoir when electricity is in surplus, then releases it through turbines when it is needed. An Irish example is Turlough Hill in County Wicklow. Batteries also store energy.</li>
+        <li>Storage turns surplus into stored energy and returns it later, but not all of it is returned. The efficiency of storage is below 100%.</li>
+        <li>Interconnectors are cables that link the Irish grid to other grids, so that electricity can be imported when supply is short and exported when there is a surplus.</li>
+        <li>Irish examples are the East West Interconnector (Ireland and Wales) and the Moyle Interconnector (Northern Ireland and Scotland).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="issues-in-distribution">
+      <h2>Issues in distribution</h2>
+      <p class="np-lead">Generating electricity is only half the problem. It also has to be carried to the people who use it, and this raises its own issues.</p>
+      <ul>
+        <li>Power is often generated far from where it is used, such as on windy coasts, while demand is in cities and industry. Carrying it needs new lines.</li>
+        <li>Overhead lines or underground cables involve a choice between cost, visual impact and public acceptance.</li>
+        <li>Grid capacity must grow to cope with new demand, for example from electric vehicles, heat pumps and data centres.</li>
+        <li>Security of supply means that the system must keep supplying electricity when a power station or a line fails.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>National Grid</dt><dd>The network of power stations, cables, transformers and sub-stations that carries electrical energy across the country.</dd></div>
+        <div><dt>Transmission</dt><dd>The carrying of electrical energy at high voltage over long distances from power stations to sub-stations.</dd></div>
+        <div><dt>Distribution</dt><dd>The lower-voltage network that carries electricity from sub-stations to homes and businesses.</dd></div>
+        <div><dt>Sub-station</dt><dd>A site where step-down transformers reduce the voltage of the grid.</dd></div>
+        <div><dt>Power loss in a cable</dt><dd>The power lost as heat in a wire, P_loss = I²R.</dd></div>
+        <div><dt>Transmission voltage</dt><dd>The high voltage, of the order of hundreds of kilovolts, at which electricity is sent along the grid to keep the current small.</dd></div>
+        <div><dt>Renewable source</dt><dd>An energy source that is not used up, such as wind, solar or hydroelectric power.</dd></div>
+        <div><dt>Fossil fuel</dt><dd>A finite fuel, such as gas, coal, oil or peat, that releases carbon dioxide when burned.</dd></div>
+        <div><dt>Intermittency</dt><dd>The variation of a renewable source's output with the weather or the time of day.</dd></div>
+        <div><dt>Pumped storage</dt><dd>Storing energy by pumping water uphill to a reservoir and releasing it through turbines when it is needed.</dd></div>
+        <div><dt>Interconnector</dt><dd>A cable linking one country's grid to another's so that electricity can be imported or exported.</dd></div>
+        <div><dt>Security of supply</dt><dd>The ability of the system to keep supplying electricity when a power station or line fails.</dd></div>
+        <div><dt>Secondary source</dt><dd>Information gathered and published by others, such as a report, a website or a textbook.</dd></div>
+        <div><dt>EirGrid</dt><dd>The operator of the Irish transmission system.</dd></div>
+        <div><dt>ESB Networks</dt><dd>The operator of the Irish distribution system.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Explain why electrical energy is transmitted at high voltage in the National Grid and reduced to 230 V before it enters a house. Name the device used.</p><span class="np-marks">7 marks</span></li>
+        <li><p>A power station delivers 50 MW through cables of total resistance 8.0 Ω. Calculate the power lost as heat if the power is transmitted at (a) 50 kV, (b) 200 kV. Comment on the difference.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/"><span>Previous</span>Transformers</a>
+      <a class="next" href="/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/"><span>Next chapter</span>The Electron, the Photoelectric Effect and X-Rays</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/">Electromagnetic Induction, Generators and Transformers</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/">Flux and the laws of induction</a></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/">Generators, alternating current and uses of induction</a></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/">Transformers</a></li>
+          <li aria-current="page"><span>Generation and the National Grid</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>31 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electromagnetic Induction, Generators and Transformers.</h2>
+        <p>Reading is step one. In the app, Electromagnetic Induction, Generators and Transformers becomes 111 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

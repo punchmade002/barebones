@@ -1,0 +1,306 @@
+TARGET phy10-s3: 3. Latent heat and heat problems
+[phy10-s3.0.b] When a substance melts or boils, energy goes in but the temperature does not rise. That hidden energy is called latent heat, and it explains many everyday effects.
+[phy10-s3.0.0] The changes of state are melting (fusion) and freezing, and vaporisation (boiling or evaporation) and condensation. Energy is absorbed in melting and vaporising and released in freezing and condensing.
+[phy10-s3.0.1] While a pure substance changes state at its melting or boiling point, its temperature stays constant even though energy is being added or removed. The energy goes into changing the arrangement of the particles, not into raising the temperature.
+[phy10-s3.0.2] Latent heat L = Q is the energy absorbed or released when a substance changes state at constant temperature. Its unit is the joule, J.
+[phy10-s3.0.3] The same energy absorbed on melting is released on freezing, and the same energy absorbed on vaporising is released on condensing.
+[phy10-s3.0.4] Vaporisation needs far more energy than fusion for the same mass, because the particles must be separated completely rather than just loosened.
+[phy10-s3.1.b] Latent heat depends on how much substance changes state. Specific latent heat removes the mass, so substances can be compared.
+[phy10-s3.1.0] Specific latent heat l = Q/m is the energy needed to change the state of 1 kg of a substance at constant temperature (with no change in temperature). Its unit is J kg⁻¹, and rearranged Q = ml.
+[phy10-s3.1.1] The mass in l = Q/m is the mass that changed state, not the mass of the whole sample. The unit is J kg⁻¹, not J kg⁻¹ K⁻¹.
+[phy10-s3.1.2] The specific latent heat of fusion l_f is for solid to liquid, and of vaporisation l_v is for liquid to gas.
+[phy10-s3.1.3] Values: l_f (ice) = 3.3 × 10⁵ J kg⁻¹ and l_v (water) = 2.3 × 10⁶ J kg⁻¹. Papers give 2.23, 2.26 or 2.3 × 10⁶ for vaporisation, so use the value the question gives.
+[phy10-s3.1.4] Worked example (sample data): 0.25 kg of ice at 0 °C melts, so Q = 0.25 × 3.3 × 10⁵ = 8.25 × 10⁴ J.
+[phy10-s3.1.5] Worked example (sample data): 0.050 kg of steam at 100 °C condenses, so Q = 0.050 × 2.3 × 10⁶ = 1.15 × 10⁵ J.
+[phy10-s3.1.6] If the water then cools to 20 °C, a further 0.050 × 4180 × 80 = 1.67 × 10⁴ J is released, a total of 1.32 × 10⁵ J.
+[phy10-s3.2.b] A heating curve shows what happens to the temperature as energy is added steadily. It has sloping parts where the temperature rises and flat parts where the state changes.
+[phy10-s3.2.0] The graph plots temperature against energy added (or against time at constant power). A sloping section for each state (ice, water, steam) shows a temperature rise without a change of state. The slope depends on the specific heat capacity.
+[phy10-s3.2.1] A horizontal section shows a change of state at constant temperature: melting at 0 °C and boiling at 100 °C.
+[phy10-s3.2.2] The horizontal section for boiling is much longer than for melting, because vaporisation needs far more energy than fusion for the same mass.
+[phy10-s3.2.3] Diagram: a graph with temperature (°C) on the vertical axis and energy added (or time) on the horizontal axis.
+[phy10-s3.2.4] Draw a rising line for ice, a flat line at 0 °C, a rising line for water, a long flat line at 100 °C and a rising line for steam. Label each section.
+[phy10-s3.3.b] Latent heat shows up in cooling, burns and refrigeration. In each case the key idea is a large energy exchange with no change in temperature.
+[phy10-s3.3.0] Ice cools drinks and keeps a cool box cold because it absorbs a lot of energy when it melts at 0 °C. A high latent heat of fusion makes ice a good coolant.
+[phy10-s3.3.1] A steam burn is worse than a burn from boiling water at the same temperature, because steam releases its latent heat as it condenses on the skin.
+[phy10-s3.3.2] Sweat cools the body when it evaporates, because evaporation absorbs energy.
+[phy10-s3.3.3] In a heat pump or refrigerator, the working fluid absorbs latent heat as it evaporates and releases it as it condenses.
+[phy10-s3.4.b] In this investigation, ice melts in warm water and the energy the warm water loses tells you how much energy the ice absorbed. You measure everything yourself (primary data).
+[phy10-s3.4.0] Aim: to find how much energy the ice takes in to melt to water at 0 °C (the latent heat, in J).
+[phy10-s3.4.1] Apparatus: a copper calorimeter with a lid, in lagging; warm water; crushed ice at 0 °C (melting ice taken from a mixture of ice and water); a balance; a thermometer reading to 0.1 °C or finer; a stirrer; a towel or filter paper; tongs.
+[phy10-s3.4.2] 1. Weigh the calorimeter (m_cal), then with warm water, to get m_w by subtraction. 2. Record the initial temperature θ₁ of the water and calorimeter, stirring.
+[phy10-s3.4.3] 3. Dry the crushed melting ice with a towel or filter paper and add it without splashing. 4. Stir until all the ice has melted and record the lowest steady temperature θf. 5. Weigh again to get the mass of ice m_i (final mass minus mass before adding ice).
+[phy10-s3.4.4] Heat lost by the warm water and calorimeter = heat gained by the ice to melt and then warm as water to θf.
+[phy10-s3.4.5] So (m_w c_w + m_cal c_cal)(θ₁ − θf) = Q + m_i c_w (θf − 0), where Q is the energy to melt the ice (the latent heat L).
+[phy10-s3.4.6] Rearranged, Q = (m_w c_w + m_cal c_cal)(θ₁ − θf) − m_i c_w θf. Do not leave out the term m_i c_w θf, because the melted ice then warms as water from 0 °C to θf, and omitting it is the commonest error.
+[phy10-s3.4.7] Diagram: a copper calorimeter inside lagging with warm water, thermometer, stirrer and lid, ice being added, and a balance. Label each part.
+[phy10-s3.5.b] Every step in the ice experiment has a reason. Examiners ask why the ice is crushed and dried and why warm water is used.
+[phy10-s3.5.0] Crush the ice so it is all at 0 °C, melts faster and has a larger surface area.
+[phy10-s3.5.1] Dry the ice so that only ice is added, not extra water that has not taken in latent heat. The mass added is then the mass of ice.
+[phy10-s3.5.2] Use melting ice to be sure it is at 0 °C.
+[phy10-s3.5.3] Use warm water so the ice melts quickly and the temperature fall is large enough to measure, and so the final temperature is below room temperature by about as much as the initial one is above. Then the losses cancel the gains.
+[phy10-s3.5.4] Use a lid and lagging, and stir. Stir and read the lowest steady temperature, and use a thermometer of small heat capacity and fine resolution.
+[phy10-s3.5.5] Errors: reading the thermometer is a random error. Water on the ice makes the measured result too low, and heat gained from the room makes it too low. An unstirred bath is a systematic error. Ice not at 0 °C makes it too high.
+[phy10-s3.5.6] A very large mass of warm water gives a small temperature change and so a larger percentage error in Δθ.
+[phy10-s3.5.7] Safety: use warm water only (no scald), take care with glassware, wipe up spills and wear eye protection.
+[phy10-s3.6.b] The experiment gives the energy Q that melted the ice. Dividing by the mass of ice that melted gives the specific latent heat of fusion.
+[phy10-s3.6.0] Divide Q by the mass of ice: l_f = Q/m_i, so l_f = [(m_w c_w + m_cal c_cal)(θ₁ − θf) − m_i c_w θf] / m_i.
+[phy10-s3.6.1] Worked example (sample data): calorimeter 60.0 g; calorimeter + water 210.0 g, so the water is 150.0 g. Initial temperature 30.0 °C, final temperature 15.0 °C. Mass after adding ice 235.0 g, so the ice is 25.0 g.
+[phy10-s3.6.2] Heat lost by the water = 0.150 × 4180 × 15.0 = 9405 J; by the calorimeter = 0.0600 × 390 × 15.0 = 351 J; total 9756 J.
+[phy10-s3.6.3] Heat to warm the melted ice = 0.0250 × 4180 × 15.0 = 1568 J.
+[phy10-s3.6.4] So m_i l_f = 9756 − 1568 = 8189 J, which is Q, the latent heat.
+[phy10-s3.6.5] l_f = 8189/0.0250 = 3.28 × 10⁵ J kg⁻¹.
+[phy10-s3.7.b] Here steam condenses in cool water. The energy the steam releases is gained by the water, and it tells you the latent heat of vaporisation.
+[phy10-s3.7.0] Aim: to find how much energy the steam gives out when it condenses to water at 100 °C (the latent heat, in J).
+[phy10-s3.7.1] Apparatus: a steam generator (a flask or kettle with a tube), a steam trap and an insulated or upward-sloping delivery tube, a lagged calorimeter or polystyrene cup with cool water, a thermometer, a balance, a stirrer and a lid.
+[phy10-s3.7.2] 1. Weigh the dry calorimeter, then with cool water, to get m_w by subtraction. 2. Record the initial temperature θ₁ (below room temperature).
+[phy10-s3.7.3] 3. Pass in dry steam at 100 °C for a short time, stirring, until the water has risen to a final temperature a few degrees above room temperature. 4. Stop the steam, stir and record θf. 5. Weigh again; the increase in mass is the mass of steam condensed, m_s.
+[phy10-s3.7.4] Heat lost by the steam (condensing, then cooling from 100 °C to θf) = heat gained by the cool water and calorimeter. So Q + m_s c_w (100 − θf) = (m_w c_w + m_cal c_cal)(θf − θ₁), where Q is the energy released on condensing.
+[phy10-s3.7.5] Rearranged, Q = (m_w c_w + m_cal c_cal)(θf − θ₁) − m_s c_w (100 − θf). With a polystyrene cup, assume it is a good insulator and its heat capacity is negligible.
+[phy10-s3.7.6] Diagram: a steam generator, delivery tube with steam trap, a lagged calorimeter with cool water, thermometer, stirrer and lid, and a balance. Label each part.
+[phy10-s3.8.b] The steam experiment is full of reasons: dry steam, cool water, short exposures. They all aim to make the energy balance fair.
+[phy10-s3.8.0] Dry the steam with a steam trap, so only steam, not liquid water that has already lost its latent heat, is added. The mass added is then the mass of steam condensed.
+[phy10-s3.8.1] Start with cool water below room temperature, so heat gained from the surroundings cancels heat lost. The cool water also condenses the steam quickly.
+[phy10-s3.8.2] Use a lid and lagging, and stir. Keep the steam generator and trap away from the balance. Use short exposures, make sure the delivery tube is not blocked, and do not heat the thermometer with steam.
+[phy10-s3.8.3] Random error: reading the thermometer. The mass of steam, a few grams out of 100, has a large percentage error.
+[phy10-s3.8.4] Systematic errors: water droplets in the steam make the result too low and m_s too big, and heat lost from the calorimeter and delivery tube makes it too low.
+[phy10-s3.8.5] Safety: steam at 100 °C scalds severely, so keep hands and face away from the delivery tube. Use a heat-proof stand and clamp, never block the delivery tube (the flask must not be a closed vessel), wear eye protection and let the apparatus cool before handling.
+[phy10-s3.9.b] As with ice, dividing the energy Q by the mass that changed state gives the specific latent heat, this time of vaporisation.
+[phy10-s3.9.0] Divide Q by the mass of steam: l_v = Q/m_s, so l_v = [(m_w c_w + m_cal c_cal)(θf − θ₁) − m_s c_w (100 − θf)] / m_s.
+[phy10-s3.9.1] Worked example (sample data): a polystyrene cup (negligible heat capacity) holds water 100.0 g at 8.0 °C. The final temperature is 33.0 °C and the mass of steam condensed is 4.0 g.
+[phy10-s3.9.2] Heat gained by the water = 0.100 × 4180 × 25.0 = 10 450 J. Heat lost by the condensed steam cooling from 100 °C to 33.0 °C = 0.0040 × 4180 × 67.0 = 1120 J.
+[phy10-s3.9.3] So m_s l_v = 10 450 − 1120 = 9330 J, which is Q, the latent heat.
+[phy10-s3.9.4] l_v = 9330/0.0040 = 2.33 × 10⁶ J kg⁻¹.
+[phy10-s3.10.b] With secondary data, someone else made the measurements, and you work out values and judge them. A heating-curve table at constant power is a common form.
+[phy10-s3.10.0] Secondary data are measurements made by someone else, such as a table of masses and temperatures or a heating-curve table of temperature against time at constant power. Assess units, precision and source; do not describe how the student took them.
+[phy10-s3.10.1] At constant power P, the energy for each segment is Pt. A sloping segment gives c = P/(m × gradient).
+[phy10-s3.10.2] Worked example (sample data): 0.050 kg of ice from −10 °C at a constant 200 W reaches 0 °C at 6 s. The energy is 200 × 6 = 1200 J, so c = 1200/(0.050 × 10) = 2400 J kg⁻¹ K⁻¹.
+[phy10-s3.10.3] This is 14% above the accepted 2100, and a short stage gives a large uncertainty.
+[phy10-s3.10.4] The water stage runs from 92 s to 202 s: energy 200 × 110 = 22 000 J, so c = 22 000/(0.050 × 100) = 4400 J kg⁻¹ K⁻¹, which is 5% above the accepted 4180.
+[phy10-s3.10.5] Conclusion: quote the value with its unit, compare it with the accepted value as a percentage difference, and give a reason for the difference. Percentage difference = |measured − accepted|/accepted × 100.
+[phy10-s3.11.b] The flat part of a heating curve gives the specific latent heat directly, because all the energy supplied goes into the change of state.
+[phy10-s3.11.0] A horizontal segment of duration Δt at constant power P gives l = PΔt/m.
+[phy10-s3.11.1] For fusion and vaporisation data from an experiment table, use the same calculations as in the experiments, and say which assumptions the data suggest were made, such as a negligible heat capacity and no losses.
+[phy10-s3.11.2] Worked example (sample data, the same table): ice melts from 6 s to 92 s. The energy is 200 × 86 = 17 200 J, so l_f = 17 200/0.050 = 3.44 × 10⁵ J kg⁻¹, which is 4% above the accepted 3.3 × 10⁵.
+[phy10-s3.11.3] Boiling runs from 202 s to 790 s: 200 × 588 = 1.176 × 10⁵ J, so l_v = 1.176 × 10⁵/0.050 = 2.35 × 10⁶ J kg⁻¹, which is 2% above the accepted 2.3 × 10⁶.
+[phy10-s3.11.4] All four values come out high, which is consistent with some of the supplied energy being lost to the surroundings and the container, which the model ignores.
+[phy10-s3.11.5] The ratio of the plateaus is 588/86 ≈ 6.8, close to the accepted values' ratio of 2.3 × 10⁶/3.3 × 10⁵ ≈ 7.0.
+[phy10-s3.12.b] A model is verified when data show that it predicts what was measured, within the uncertainty. Several checks do this.
+[phy10-s3.12.0] The models are Q = mcΔθ (temperature change at a fixed state) and conservation of energy (heat lost = heat gained). 'Verify' means use data to show that the model predicts the measurement, within the uncertainty.
+[phy10-s3.12.1] For a heating-curve data set: (a) check each horizontal section has constant temperature and the sloping sections are straight; (b) calculate c from the sloping sections.
+[phy10-s3.12.2] Then, for the same data set: (c) calculate the percentage difference from the accepted value; (d) check consistency, such as the boiling stage being much longer than the melting stage; (e) conclude.
+[phy10-s3.12.3] For a mixing data set, predict the final temperature (or the energy) from the model and compare it with the measured value. Give the percentage difference.
+[phy10-s3.12.4] A verified model needs the numbers from the data, the calculation, the size of the difference and a reason why it is not exactly zero, such as heat lost to the surroundings, the container or reading uncertainty.
+[phy10-s3.12.5] If the apparatus loses heat, more energy than predicted is needed, so c comes out too high. If heat enters from the surroundings, less is needed, so c comes out too low.
+[phy10-s3.13.b] Q = ml is also a model, and the same verifying steps apply to it.
+[phy10-s3.13.0] The model for a change of state at constant temperature is Q = ml.
+[phy10-s3.13.1] From a heating-curve data set, calculate l from each horizontal section, as PΔt/m, and the percentage difference from the accepted value.
+[phy10-s3.13.2] Check consistency: the vaporisation segment should be much longer than the fusion segment, in the ratio of the two l values.
+[phy10-s3.13.3] If the apparatus loses heat, more energy than predicted is needed, so l comes out too high. If heat enters from the surroundings, less is needed, so l comes out too low.
+[phy10-s3.14.b] Real heat problems have several stages. The trick is to take them one at a time and then add up.
+[phy10-s3.14.0] Write each stage on the temperature line: warm the solid, melt, warm the liquid, vaporise, warm the gas. Use Q = mcΔθ for a temperature change. Add the stages for the total energy. For a mixture, set heat lost = heat gained.
+[phy10-s3.14.1] Power and time: Q = Pt, so t = Q/P, assuming no loss.
+[phy10-s3.14.2] Worked example (sample data): 1.2 kg of water from 20 °C to 100 °C needs Q = 1.2 × 4180 × 80 = 4.01 × 10⁵ J. A 2.0 kW kettle with no loss takes t = 4.01 × 10⁵/2000 ≈ 201 s.
+[phy10-s3.14.3] Do not use Q = mcΔθ during a change of state. A problem often needs both a temperature-change stage and a change-of-state stage.
+[phy10-s3.15.b] When a problem includes melting or boiling, you add a Q = ml stage, and before mixing with ice you check whether all the ice melts.
+[phy10-s3.15.0] Total energy to take 0.50 kg of ice from −10 °C to steam at 100 °C (sample data): warm ice 0.50 × 2100 × 10 = 1.05 × 10⁴ J; melt 0.50 × 3.3 × 10⁵ = 1.65 × 10⁵ J.
+[phy10-s3.15.1] Continuing the same problem: warm water 0.50 × 4180 × 100 = 2.09 × 10⁵ J; vaporise 0.50 × 2.3 × 10⁶ = 1.15 × 10⁶ J.
+[phy10-s3.15.2] The total is 1.5345 × 10⁶ J ≈ 1.53 × 10⁶ J. Vaporising takes about three quarters of the total.
+[phy10-s3.15.3] Before solving a mixture with ice, check whether all the ice melts: compare the energy the warm body could give out as it cools to 0 °C with the energy needed to warm and melt the ice.
+[phy10-s3.16.b] These worked examples apply Q = ml and Q = mcΔθ to ice in warm water, a steam burn and a kettle.
+[phy10-s3.16.0] Ice in warm water (sample data): 40 g of ice at 0 °C is added to 300 g of water at 40 °C in a container of negligible heat capacity.
+[phy10-s3.16.1] In this example, heat lost by water = 0.300 × 4180 × (40 − θ) = 1254(40 − θ); heat gained = 0.040 × 3.3 × 10⁵ + 0.040 × 4180 × θ = 13 200 + 167.2θ.
+[phy10-s3.16.2] So 50 160 − 1254θ = 13 200 + 167.2θ; 36 960 = 1421.2θ; θ = 26.0 °C.
+[phy10-s3.16.3] Steam burn (sample data): 10 g of water at 100 °C cooling to 40 °C on skin releases 0.010 × 4180 × 60 = 2508 J ≈ 2.5 × 10³ J.
+[phy10-s3.16.4] In the same steam burn, 10 g of steam condensing releases 0.010 × 2.3 × 10⁶ = 2.3 × 10⁴ J, plus 2508 J on cooling, a total of 2.55 × 10⁴ J, about ten times as much.
+[phy10-s3.16.5] Kettle (sample data): boiling off 0.10 kg needs 0.10 × 2.3 × 10⁶ = 2.3 × 10⁵ J, which at 2.0 kW takes 115 s.
+[phy10-s3.17.b] This problem combines the check for whether the ice melts with a final temperature. It is a typical longer question.
+[phy10-s3.17.0] Setup (sample data): 0.30 kg of ice at −15 °C is put in a box with food of heat capacity 15 kJ K⁻¹ at 12 °C.
+[phy10-s3.17.1] Check: the food cooling to 0 °C gives 15 000 × 12 = 1.8 × 10⁵ J.
+[phy10-s3.17.2] Warming the ice to 0 °C takes 0.30 × 2100 × 15 = 9450 J and melting it takes 0.30 × 3.3 × 10⁵ = 9.9 × 10⁴ J, a total of 1.0845 × 10⁵ J.
+[phy10-s3.17.3] This is less than 1.8 × 10⁵ J, so all the ice melts.
+[phy10-s3.17.4] Then 1.0845 × 10⁵ + 0.30 × 4180 × θ = 15 000 × (12 − θ), so 1254θ + 15 000θ = 1.8 × 10⁵ − 1.0845 × 10⁵ = 71 550, and θ = 4.4 °C.
+
+CANDIDATES phy10-s2: 2. Specific heat capacity
+[phy10-s2.0.b] Heat and temperature are different things, and you need to keep them apart before you can talk about heat capacity. One is an amount of energy; the other is a measure of hotness.
+[phy10-s2.0.0] Heat (heat energy, Q or ΔE) is energy transferred between objects because of a temperature difference. It is measured in joules (J).
+[phy10-s2.0.1] Temperature is a measure of hotness, in °C or K. It does not depend on how much material there is, but heat does.
+[phy10-s2.0.2] A bath and a cup of water at the same temperature are at the same temperature, but the bath holds far more energy because it has far more mass. A large cool object can hold or give out more heat than a small hot one.
+[phy10-s2.0.3] For one material, the energy needed to raise the temperature is proportional to the temperature change Δθ and to the mass m. Different materials need different energies for the same m and Δθ.
+[phy10-s2.0.4] Δθ = final temperature − initial temperature. A change in °C equals the same change in K, so use either.
+[phy10-s2.1.b] To compare how much energy different objects and materials need, we define two quantities. One belongs to a whole object; the other belongs to the material.
+[phy10-s2.1.0] Heat capacity C of an object is the energy needed to raise its temperature by 1 K (1 °C). C = Q/Δθ, with unit J K⁻¹ (or J °C⁻¹). It depends on the object, because a bigger object or a different material needs a different energy.
+[phy10-s2.1.1] Specific heat capacity c of a material is the energy needed to raise the temperature of 1 kg of the material by 1 K. c = Q/(mΔθ), with unit J kg⁻¹ K⁻¹. It depends only on the material.
+[phy10-s2.1.2] The two are linked by C = mc, so Q = CΔθ = mcΔθ. Q is in J, C in J K⁻¹, c in J kg⁻¹ K⁻¹ and Δθ in °C or K.
+[phy10-s2.1.3] The same equation works for heating (Δθ positive, energy gained) and cooling (Δθ negative, energy lost).
+[phy10-s2.1.4] A material with a high specific heat capacity needs a lot of energy per kg per degree, so it heats up and cools down slowly. Water has a high specific heat capacity.
+[phy10-s2.2.b] A high specific heat capacity is useful when you want to store energy or carry it away without a large temperature change. Water and storage-heater bricks are the standard examples.
+[phy10-s2.2.0] Values: water 4180 J kg⁻¹ K⁻¹, copper 390 J kg⁻¹ K⁻¹, ice 2100 J kg⁻¹ K⁻¹. Past papers give slightly different values (4200 for water, 385 for copper, 2200 for ice), so always use the value the question gives and do not change it halfway through a calculation.
+[phy10-s2.2.1] Water is used as a coolant and a heat store because a given mass can absorb or store a large amount of energy for a small rise in temperature. Examples are radiator and engine cooling, hot water bottles, central heating and cooking.
+[phy10-s2.2.2] A storage heater has bricks (or other material) with a high specific heat capacity. They store energy when heated overnight and release it slowly during the day.
+[phy10-s2.2.3] A fulacht fiadh is a hot stone heating a trough of water: hot stones were put into water, and the energy they lost raised the water's temperature. The heat lost by the stones equals the heat gained by the water.
+[phy10-s2.3.b] Most problems use Q = mcΔθ in one of three ways: find the energy, find the heat capacity or find c. Write the formula, the numbers with units, the substitution and the answer.
+[phy10-s2.3.0] Energy to heat a mass (sample data): 2.0 kg of water from 15 °C to 65 °C. Δθ = 50 K, so Q = 2.0 × 4180 × 50 = 4.18 × 10⁵ J.
+[phy10-s2.3.1] Heat capacity (sample data): a block needs 3600 J to rise by 6.0 °C, so C = Q/Δθ = 3600/6.0 = 600 J K⁻¹.
+[phy10-s2.3.2] If that block has mass 0.50 kg, c = C/m = 600/0.50 = 1200 J kg⁻¹ K⁻¹.
+[phy10-s2.3.3] Electrical energy: E = VIt, so with 12.0 V and 2.5 A the power is 30 W. Electrical power is covered in the electricity notes.
+[phy10-s2.4.b] When a hot body is dropped into cooler water, energy passes from one to the other. If nothing escapes, the energy the hot body loses is exactly what the cold body gains, and that lets you find an unknown c.
+[phy10-s2.4.0] In a mixture of a hot and a cold body in an insulated container, heat lost by the hot body = heat gained by the cold body and its container. This is conservation of energy, and holds provided no heat escapes to the surroundings.
+[phy10-s2.4.1] With a calorimeter (a small metal container for the liquid): m₁c₁(θ₁ − θf) = m₂c₂(θf − θ₂) + m_cal c_cal (θf − θ₂), where the calorimeter and the liquid start at θ₂ and finish at θf.
+[phy10-s2.4.2] Assumptions: no energy is lost to or gained from the surroundings; the calorimeter's heat capacity is included (or is negligible, which a polystyrene cup is near enough); the thermometer's heat capacity is negligible; and the water and the metal are each at one temperature at the start and end.
+[phy10-s2.4.3] The final temperature lies between the two starting temperatures, and nearer to that of the body with the larger heat capacity. A final temperature outside the starting range is a mistake.
+[phy10-s2.5.b] These two worked examples run the mixture equation both ways: first finding c, then finding the final temperature.
+[phy10-s2.5.0] Finding c (sample data): metal m_m = 0.200 kg heated to 100 °C; water m_w = 0.250 kg and copper calorimeter m_cal = 0.080 kg both at 18.0 °C; final temperature 23.5 °C. Δθ for the water side is 5.5 K.
+[phy10-s2.5.1] Heat gained by the water = 0.250 × 4180 × 5.5 = 5748 J; by the calorimeter = 0.080 × 390 × 5.5 = 172 J; total 5919 J.
+[phy10-s2.5.2] Heat lost by the metal = 0.200 × c × 76.5 = 15.3 c, so c = 5919/15.3 = 387 J kg⁻¹ K⁻¹.
+[phy10-s2.5.3] Finding θ (sample data): a 0.25 kg copper piece at 100 °C is dropped into 0.30 kg of water at 15.0 °C in a copper calorimeter of mass 0.10 kg at 15.0 °C. Heat lost = 0.25 × 390 × (100 − θ) = 97.5(100 − θ).
+[phy10-s2.5.4] Heat gained = (0.30 × 4180 + 0.10 × 390)(θ − 15) = 1293(θ − 15).
+[phy10-s2.5.5] Set them equal: 9750 − 97.5θ = 1293θ − 19 395, so 29 145 = 1390.5θ and θ = 21.0 °C. This lies between 15.0 °C and 100 °C and is close to the water's starting temperature, which is sensible because the water and calorimeter have the larger heat capacity.
+[phy10-s2.6.b] In this investigation you heat a known mass of metal, drop it into cooler water and use the energy exchange to find the metal's specific heat capacity. It uses your own measurements (primary data).
+[phy10-s2.6.0] Aim: to find the specific heat capacity of a metal by heating a known mass to a known temperature and transferring it to cooler water.
+[phy10-s2.6.1] Apparatus: a metal block or lumps of metal on a thread; a beaker and heat source for boiling water (or a kettle); a copper calorimeter with a lid (or a polystyrene cup), lagged in a larger beaker; a balance; a thermometer reading to 0.1 °C or finer; a stirrer; tongs.
+[phy10-s2.6.2] 1. Weigh the dry calorimeter (m_cal). 2. Half-fill it with cool water and weigh again; the difference is the mass of water m_w. 3. Weigh the metal, m_m.
+[phy10-s2.6.3] 4. Heat the metal in boiling water for several minutes so it is at the temperature of the boiling water, θ₁ (read from the thermometer). 5. Read the temperature θ₂ of the water and stir.
+[phy10-s2.6.4] 6. Move the metal quickly into the calorimeter and stir. 7. Record the highest steady temperature θf.
+[phy10-s2.6.5] Calculation: m_m c_m (θ₁ − θf) = (m_w c_w + m_cal c_cal)(θf − θ₂), so c_m = (m_w c_w + m_cal c_cal)(θf − θ₂) / [m_m (θ₁ − θf)].
+[phy10-s2.6.6] Diagram: the metal hanging on a thread in a boiling-water beaker over a heat source, and the lagged calorimeter with water, thermometer, stirrer and lid. Label the balance, thermometer, calorimeter, stirrer, lagging, lid, thread and heat source.
+[phy10-s2.7.b] The mixtures method loses energy at several points. Good precautions reduce the losses, and knowing which way each error pushes the result lets you explain a value that is not exact.
+[phy10-s2.7.0] Leave the metal in boiling water long enough to be at 100 °C. Transfer it quickly and without splashing hot water in, and put the lid and lagging on.
+[phy10-s2.7.1] Stir before every reading. Cool the water a few degrees below room temperature so that the final temperature is a similar amount above it, which means gains and losses to the surroundings roughly cancel.
+[phy10-s2.7.2] Use a fine thermometer with a small heat capacity.
+[phy10-s2.7.3] Safety: boiling water and steam burn, so use tongs or a thread, wear eye protection and never lift a beaker of boiling water by hand. Keep the kettle lead dry.
+[phy10-s2.7.4] Random errors come from reading the thermometer and timing the transfer. Energy lost to the air during the transfer (the metal is below 100 °C when it enters), or lost from the calorimeter, makes the measured c too low.
+[phy10-s2.7.5] Water carried over with the metal is hot water that adds energy to the calorimeter which the metal did not lose, so it makes c too high. A thermometer that reads wrongly can push the result either way.
+[phy10-s2.7.6] The effect of these errors is smaller if the temperature rise is large and the transfer is quick.
+[phy10-s2.8.b] An electric heater lets you measure the energy supplied directly, so no hot transfer is needed. You find c by dividing the energy by the mass and the temperature rise.
+[phy10-s2.8.0] Apparatus: a block of the metal with two drilled holes, an immersion heater in one and a thermometer in the other (a few drops of oil in the thermometer hole make thermal contact).
+[phy10-s2.8.1] Further apparatus: a joulemeter (or a power supply with ammeter, voltmeter and stopwatch); a balance; and lagging (insulation) around the block.
+[phy10-s2.8.2] 1. Weigh the block (m) and note its starting temperature. 2. Switch on and run the heater for a measured time.
+[phy10-s2.8.3] 3. Record the joulemeter reading ΔE (or use E = VIt) and the highest temperature reached after switching off, because it keeps rising a little after the heater is off. 4. Calculate Δθ and repeat for several times.
+[phy10-s2.8.4] Calculation: c = ΔE/(mΔθ). Graph option: plot E (vertical) against Δθ; a straight line through the origin has gradient mc, so c = gradient ÷ m.
+[phy10-s2.8.5] Precautions: lag the block, make sure the heater fits tightly and is fully in the block, and allow the temperature to peak.
+[phy10-s2.8.6] Energy lost to the surroundings makes the measured c too high, because more energy was needed than the block gained.
+[phy10-s2.8.7] Diagram: the lagged block with the immersion heater and thermometer in drilled holes, connected to a joulemeter or to a supply with ammeter and voltmeter. Label the block, heater, thermometer, lagging and meters.
+[phy10-s2.9.b] To find c of a liquid, supply a known amount of energy to a known mass of it and measure the temperature rise. The calorimeter takes up some of the energy, so you may have to allow for it.
+[phy10-s2.9.0] Aim: to find the specific heat capacity of water (or another liquid such as oil) by supplying a known amount of energy to a known mass.
+[phy10-s2.9.1] Apparatus: a copper calorimeter with a lid, lagging and a stirrer; an immersion heater (fully submerged) with a joulemeter or ammeter, voltmeter and stopwatch; a thermometer; a balance.
+[phy10-s2.9.2] 1. Weigh the empty calorimeter, then weigh it with liquid, so m_cal and m_liquid come from the difference. 2. Record the starting temperature θ₁.
+[phy10-s2.9.3] 3. Switch on the heater for a measured time while stirring. 4. Record the energy ΔE (from the joulemeter, or E = VIt) and the highest final temperature θ₂. 5. Repeat with different energies, with the starting temperature the same each time.
+[phy10-s2.9.4] Calculation: ΔE = m c Δθ + m_cal c_cal Δθ, so c = [ΔE/Δθ − m_cal c_cal] / m_liquid. If the calorimeter's heat capacity is negligible, c = ΔE/(mΔθ).
+[phy10-s2.9.5] Graph option: plot E against Δθ. A straight line through the origin shows Q ∝ Δθ (the heat model). Its gradient = mc (+ m_cal c_cal), so c = (gradient − m_cal c_cal)/m.
+[phy10-s2.9.6] Another variant uses Joule heating of a coil of known resistance, E = I²Rt. Plot Δθ against I² (same t, same mass); the gradient = Rt/(mc), so c = Rt/(m × gradient).
+[phy10-s2.9.7] Diagram: the calorimeter inside lagging with the heater, thermometer, stirrer and lid, and the balance. Label the power supply and meters.
+[phy10-s2.10.b] Electrical heating of a liquid has its own hazards and its own sources of error. Each precaution is there to make the energy go into the liquid and the temperature reading be true.
+[phy10-s2.10.0] The heater must be fully submerged. Otherwise it overheats and the heating is not transferred to the liquid.
+[phy10-s2.10.1] Stir all the time and read the highest steady temperature. Use the lid, lagging and a polished calorimeter to reduce losses. The thermometer must not touch the heater or the walls.
+[phy10-s2.10.2] Start a few degrees below room temperature so that gains and losses roughly cancel.
+[phy10-s2.10.3] Safety: keep the heater in the liquid when it is on. Mains and water are a hazard, so keep electrical leads and connections away from spills. Hot water, steam and oil burn, and hot oil is flammable.
+[phy10-s2.10.4] Random errors come from reading the thermometer and the joulemeter. Systematic errors: heat lost through the lid or sides makes the measured c too high; heat lost to the thermometer; stirring adds a little energy; and not allowing for the calorimeter's heat capacity.
+[phy10-s2.10.5] To improve: more lagging, a lid, repeating and averaging, and a larger temperature rise, which gives a smaller percentage uncertainty in Δθ.
+[phy10-s2.11.b] With secondary data, someone else has already taken the measurements. Your job is to judge the data, find c from it and compare it with the accepted value.
+[phy10-s2.11.0] Secondary data are results measured by someone else, such as a table or graph of energy, mass, temperature or time. Judge the quality (units, precision, number of points, source) and do not describe how they were collected.
+[phy10-s2.11.1] For a solid, you may get temperature against time for a heated block of known mass and a known power P. Then E = Pt and c = P/(m × gradient of the θ–t graph).
+[phy10-s2.11.2] Worked example (sample data): a block of mass 0.80 kg heated at 50 W; temperature 20.0, 26.9, 33.9, 40.8, 47.8 °C at times 0, 100, 200, 300, 400 s. The gradient ≈ 0.0695 K s⁻¹, so c = 50/(0.80 × 0.0695) ≈ 900 J kg⁻¹ K⁻¹.
+[phy10-s2.11.3] For a liquid, you may get energy against temperature rise for a known mass. Plot E against Δθ; the gradient = mc, so c = gradient/m.
+[phy10-s2.11.4] Worked example (sample data): water in a calorimeter of negligible heat capacity, m = 0.250 kg. Δθ (K) = 5, 10, 15, 20, 25 and E (J) = 5300, 10 400, 15 800, 20 800, 26 200. The gradient of the line through the origin ≈ 1046 J K⁻¹.
+[phy10-s2.11.5] So c = 1046/0.250 ≈ 4184 J kg⁻¹ K⁻¹, i.e. 4.18 × 10³ J kg⁻¹ K⁻¹ to 3 s.f.
+[phy10-s2.11.6] Conclusion: state c with a unit and compare it with the accepted value. Percentage difference = difference ÷ accepted value × 100. Give one reason for any difference, such as heat lost to the surroundings or the calorimeter being ignored.
+[phy10-s2.11.7] For large data sets from digital sources, use a spreadsheet or graphing software to plot and fit the line. The same checks apply: is it straight, does it go through the origin, what is the gradient and how large is the scatter?
+[phy10-s2.12.b] The fulacht fiadh problem is a mixture problem on a large scale. The stones lose the energy that the water gains.
+[phy10-s2.12.0] Setup (sample data): 600 kg of water at 5 °C, with 40 stones at 250 °C, each of heat capacity 9.0 kJ K⁻¹, so the total is 360 kJ K⁻¹. A litre of water has a mass of 1 kg.
+[phy10-s2.12.1] Heat lost by the stones = 3.6 × 10⁵ × (250 − θ). Heat gained by the water = 600 × 4180 × (θ − 5) = 2.508 × 10⁶ (θ − 5).
+[phy10-s2.12.2] Set them equal: 9.0 × 10⁷ − 3.6 × 10⁵θ = 2.508 × 10⁶θ − 1.254 × 10⁷, so 1.0254 × 10⁸ = 2.868 × 10⁶θ and θ ≈ 35.8 °C.
+[phy10-s2.12.3] The water warms only a little because it has a far larger heat capacity than the stones, so the final temperature is much nearer to the water's starting temperature.
+
+CANDIDATES phy11-s1: 1. The particle model of heat transfer
+[phy11-s1.0.b] Everything around you is made of tiny particles that never stop moving. How close they are, and how freely they move, decides whether a substance is a solid, a liquid or a gas, and it also decides how heat travels through it.
+[phy11-s1.0.0] All matter is made of particles (atoms, molecules or ions) that are always moving. The particle model uses this idea to explain how matter behaves, including how it heats up and cools down.
+[phy11-s1.0.1] In a solid the particles are close together and held in fixed positions by strong forces. They cannot move around, but they vibrate (shake back and forth) about those positions.
+[phy11-s1.0.2] In a liquid the particles are still close together, but they can slide past each other, so they move around within the liquid. This is why a liquid flows and takes the shape of its container.
+[phy11-s1.0.3] In a gas the particles are far apart and move freely at high speed in straight lines between collisions. They collide with each other and with the walls of the container.
+[phy11-s1.0.4] Because gas particles are so far apart, they collide with each other less often than particles in a solid or liquid. This matters later, because it makes gases the poorest conductors of heat.
+[phy11-s1.1.b] Moving particles have kinetic energy (energy of motion, ½mv²). The link between that energy and temperature explains why heating things makes them warmer, and why heat moves from place to place.
+[phy11-s1.1.0] The temperature of a substance is a measure of the average kinetic energy of its particles. Heating a substance makes its particles vibrate more strongly or move faster, so its temperature rises.
+[phy11-s1.1.1] A hot substance does not contain 'hot particles'. Its particles are simply moving faster on average than the particles of a cooler substance.
+[phy11-s1.1.2] Heat is energy transferred because of a temperature difference. It always passes from the hotter object to the colder one, until both are at the same temperature (this state is called thermal equilibrium).
+[phy11-s1.1.3] Heat is energy, not a substance that flows through a fluid. This is why 'heat rises' is the wrong thing to say later in this subsection.
+[phy11-s1.1.4] There are three ways heat is transferred: conduction, convection and radiation. They often act together, so one real situation can involve all three.
+[phy11-s1.2.b] When a substance melts or boils you keep supplying energy, yet its temperature stays the same. The particle model explains this: the energy is being used for something other than speeding the particles up.
+[phy11-s1.2.0] Melting (solid to liquid) and boiling (liquid to gas) need energy. Freezing (liquid to solid) and condensing (gas to liquid) release it. Liquid to gas is called vaporisation, and it can happen by boiling or by evaporation.
+[phy11-s1.2.1] Melting: energy supplied to a solid at its melting point is used to overcome some of the forces holding the particles in fixed positions, so they can slide past each other. The particles' potential energy (stored energy due to their positions) increases.
+[phy11-s1.2.2] Boiling: energy supplied at the boiling point is used to separate the particles completely, against the forces between them. For the same mass, vaporising needs much more energy than melting, because the forces are overcome completely and the particles end up far apart.
+[phy11-s1.2.3] The temperature stays constant during a change of state because the energy goes into the potential energy of the particles, not into their average kinetic energy, and temperature measures average kinetic energy. There is more on this in Latent heat and heat problems.
+[phy11-s1.2.4] Condensing and freezing are the reverse. The attractions between the particles form again, and the same energy is released to the surroundings.
+[phy11-s1.3.b] Water can turn to vapour well below 100 °C, for example from a puddle on a cool day. That is evaporation, and it is a different process from boiling.
+[phy11-s1.3.0] Evaporation happens only at the surface of a liquid, and at any temperature below the boiling point. Boiling happens throughout the liquid, at the boiling point, with bubbles of vapour forming inside it.
+[phy11-s1.3.1] In evaporation the most energetic particles escape from the surface. The average kinetic energy of the particles left behind falls, so the liquid cools. This is why sweating cools the body.
+[phy11-s1.3.2] The bubbles in boiling water are bubbles of water vapour (steam). They are not air, and they are not hydrogen and oxygen.
+[phy11-s1.4.b] Hold one end of a spoon in hot soup and the handle soon warms up. The energy has travelled along the spoon, even though the spoon itself has not moved. This is conduction.
+[phy11-s1.4.0] Conduction is the transfer of heat through a substance, or between substances in contact, with no net movement of the substance itself. It is the main method of heat transfer in solids.
+[phy11-s1.4.1] In a non-metal solid, the particles at the hot end vibrate with larger amplitude (bigger swings). They interact with their neighbours and pass energy on to them, which pass it on in turn, so the extra vibration spreads from the hot end to the cold end.
+[phy11-s1.4.2] The particles stay in their positions during conduction. Only energy moves along the solid, not the particles.
+[phy11-s1.4.3] A metal also contains free (delocalised) electrons, which are not tied to any one atom. Electrons at the hot end gain kinetic energy, move fast through the metal and collide with ions and other electrons, passing energy on much faster than vibrations alone.
+[phy11-s1.4.4] This is why metals are good conductors of heat (and of electricity).
+[phy11-s1.4.5] Conduction cannot happen across a vacuum (empty space), because there are no particles there to pass the energy on.
+[phy11-s1.5.b] Materials differ hugely in how fast they let heat through. Engineers choose metals where heat needs to move quickly and insulators where it does not.
+[phy11-s1.5.0] Metals are good conductors of heat. Among metals, copper conducts heat better than aluminium, and aluminium conducts better than brass or iron (a qualitative order only).
+[phy11-s1.5.1] Poor conductors (insulators) include non-metals such as wood, plastic, glass, paper and polystyrene. Liquids and gases are also poor conductors, with gases the poorest, because their particles are far apart and collide less often.
+[phy11-s1.5.2] Water is a poor conductor. Evidence: a piece of ice held at the bottom of a boiling tube of water, kept down with wire gauze, stays unmelted while the water at the top is heated to boiling.
+[phy11-s1.5.3] Trapped air is a good insulator. Air is a poor conductor, and when it is held in small pockets it cannot circulate, so there is no convection either. This is why wool, feathers, fur, duvets, foam, polystyrene, mineral wool and double glazing insulate.
+[phy11-s1.5.4] The rate of conduction increases with a larger temperature difference between the two ends and with a larger cross-sectional area. It decreases with a longer path (thicker material). It also depends on the material.
+[phy11-s1.5.5] A metal feels colder than wood or carpet at the same temperature because it conducts heat away from your hand faster. Both are at the same temperature, and a thermometer gives the same reading for each.
+[phy11-s1.5.6] Everyday uses: a saucepan base and a kettle element are metal (good conductors), while their handles are plastic or wood (poor conductors), so they do not burn the hand. A metal spoon heats up in hot soup, and a tiled floor feels colder than a carpet.
+[phy11-s1.6.b] To compare metals fairly you need the same heat reaching every strip and a clear sign of how far the heat has travelled. Wax and pins give that sign, and the pin on the best conductor falls off first.
+[phy11-s1.6.0] Aim: to find which of several metals (copper, aluminium, brass, iron) is the best conductor of heat. The independent variable is the metal, and the dependent variable is the time each pin takes to fall.
+[phy11-s1.6.1] Apparatus: strips or rods of different metals of the same length, width and thickness, joined at one end or arranged to be heated equally at that end.
+[phy11-s1.6.2] Also needed: a heat source (a beaker of hot water, or a Bunsen burner under the joined end), wax, pins, a stopwatch, a heat-proof mat and eye protection.
+[phy11-s1.6.3] Method: 1. Attach a pin with a small, equal dab of wax to each strip, at the same distance from the heated end. 2. Heat all the strips at the same end equally. 3. Time how long each pin takes to fall off.
+[phy11-s1.6.4] Observation and conclusion: the pin on the best conductor falls first, because heat travels along that strip fastest and melts the wax first. The order in which the pins fall shows the order of conduction.
+[phy11-s1.6.5] Fair test: use the same length, width and thickness of strip, the same amount of wax, the pins at the same distance from the heat and the same heat supplied to each. Start the timing together. Only one variable, the metal, changes.
+[phy11-s1.6.6] Safety: hot water or a flame, and hot metal. Wear eye protection, let the metals cool before touching them and keep long hair back.
+[phy11-s1.6.7] Diagram: the strips radiating from a hot-water container (or a heat source under the joined end), with a pin stuck on a dab of wax at the same distance from the hot end of each strip. Label hot water or heat source, each metal, wax and pin.
+[phy11-s1.7.b] Liquids and gases are fluids, meaning they can flow. In a fluid, heat can be carried along by the movement of the fluid itself. This is convection, and it explains why a kettle heats all its water from a small element at the bottom.
+[phy11-s1.7.0] Convection is the transfer of heat by the movement of a fluid (a liquid or a gas) from place to place. The moving fluid carries the energy with it. It happens only in fluids, not in solids, and not in a vacuum.
+[phy11-s1.7.1] A fluid heated from below expands, so the same mass takes up more volume and its density falls (ρ = m/V). The less dense warm fluid rises, and cooler, denser fluid moves in to take its place.
+[phy11-s1.7.2] The new fluid is heated in turn and rises. A circulating flow, called a convection current, carries heat up from the source, and the fluid sinks again as it cools at the top.
+[phy11-s1.7.3] Particle explanation: the particles of the heated fluid move faster and move farther apart, so the fluid is less dense and is pushed up by the surrounding cooler fluid. The particles themselves travel with the energy.
+[phy11-s1.7.4] The correct statement is 'hot air rises' (or 'hot water rises'), because it is less dense. 'Heat rises' is wrong, because heat is energy, not a fluid.
+[phy11-s1.7.5] Forced convection is when a fan or pump moves the fluid, for example in a fan oven, a fan heater or central-heating water driven by a pump. It transfers heat faster than natural convection.
+[phy11-s1.7.6] Convection is reduced by trapping the fluid in small pockets (foam, mineral wool, the thin gap of double glazing) so it cannot circulate.
+[phy11-s1.8.b] Once you know that warm fluid rises, many everyday things make sense.
+[phy11-s1.8.0] A kettle element is placed at the bottom so the heated water rises and circulates, heating all the water.
+[phy11-s1.8.1] In a hot-water cylinder in the home, the hottest water collects at the top. Warm air rising above a radiator carries heat round a room.
+[phy11-s1.8.2] A hot-air balloon rises because the heated air inside is less dense than the cold air outside. Land and sea breezes are also convection currents in the air.
+[phy11-s1.9.b] A simple demonstration with a coloured crystal lets you watch a convection current in water, and a convection box does the same for air.
+[phy11-s1.9.0] Demonstration apparatus: a beaker of water, a crystal of potassium permanganate and tweezers, a Bunsen burner or hot plate, a heat-proof mat and eye protection.
+[phy11-s1.9.1] Method: place one crystal at the bottom of the water at one side and let the water settle. Heat the water gently directly under the crystal.
+[phy11-s1.9.2] Observation: a coloured stream rises from the crystal, spreads across the top and sinks down the other side. This shows the water circulating.
+[phy11-s1.9.3] Air version: in a convection box with two chimneys and a candle under one, smoke from a smoking taper held over the chimney without the candle goes down that chimney and up the other, over the candle.
+[phy11-s1.9.4] Safety: potassium permanganate stains and is an oxidising agent. Handle one small crystal with tweezers, wear eye protection and take care with hot glass and the flame.
+[phy11-s1.9.5] Diagram: the beaker with the crystal, the burner under the crystal side, and arrows showing water rising above the heat and falling at the opposite side. Label crystal, heat, rising warm water and falling cool water.
+[phy11-s1.10.b] The Sun's heat reaches us across millions of kilometres of empty space, so it cannot travel by conduction or convection. It travels by radiation.
+[phy11-s1.10.0] Radiation is the transfer of energy by electromagnetic waves, mainly infra-red radiation for everyday objects. It needs no medium: it travels through a vacuum, which is how heat from the Sun reaches the Earth through space. There is more on this in The electromagnetic spectrum.
+[phy11-s1.10.1] All objects emit radiation. The hotter an object, the more it emits, and the radiation also contains shorter wavelengths as the object gets hotter (qualitative only).
+[phy11-s1.10.2] When radiation falls on an object, some is absorbed (the object warms), some is reflected and some may pass through.
+[phy11-s1.10.3] Dull black surfaces are good absorbers and good emitters of radiation. Shiny or white surfaces are poor absorbers and poor emitters, and they are good reflectors.
+[phy11-s1.10.4] Radiation can be felt without contact, and sideways and below a hot object, where conduction and convection are negligible. This is why you feel the warmth of a fire or the Sun on your face.
+[phy11-s1.10.5] Everyday uses: the shiny surface of an emergency foil blanket reflects body heat back to the person. Light-coloured clothing and roofs help in hot weather, and a thermal-imaging camera makes an image from the infra-red radiation objects emit.
+[phy11-s1.11.b] The specification names no radiation experiment, but a simple comparison of a matt black can and a shiny can shows how surface colour affects the energy a surface gives out.
+[phy11-s1.11.0] Aim: to compare how well a dull black surface and a shiny surface emit radiation. The independent variable is the surface of the can, and the dependent variable is its temperature over time.
+[phy11-s1.11.1] Apparatus: two identical metal cans (one matt black, one shiny), hot water at the same temperature, lids with a thermometer in each, a stopwatch and a graduated cylinder to measure equal volumes.
+[phy11-s1.11.2] Method: 1. Put the same volume of hot water (not boiling, to avoid scalds) at the same starting temperature in each can. 2. Fit the lids and thermometers. 3. Read each temperature every minute for about ten minutes. 4. Plot temperature against time for both.
+[phy11-s1.11.3] Conclusion: the black can cools faster, so a dull black surface is a better emitter than a shiny one.
+[phy11-s1.11.4] Reverse version: place the same two cans of cold water the same distance from a lamp or heater. The black can warms faster, so black is the better absorber.
+[phy11-s1.11.5] Fair test: use the same volume of water, the same starting temperature, the same lids and thermometers, the same position in the room and cans of the same size and shape.
+[phy11-s1.11.6] Diagram: the two cans with water, lids and thermometers. Label black can, shiny can, hot water, thermometer and lid.
+[phy11-s1.12.b] The three methods differ in what moves, in the states of matter where they work, and in whether they can cross a vacuum. Past papers have asked you to set them side by side.
+[phy11-s1.12.0] Conduction: through solids, and between objects in contact. Particles pass energy to their neighbours with no net movement of the substance, so it needs a substance. It cannot cross a vacuum. Example: a metal spoon in tea.
+[phy11-s1.12.1] Convection: in liquids and gases. The fluid moves and carries energy with it, so it needs a fluid. It cannot cross a vacuum. Example: a kettle heating water.
+[phy11-s1.12.2] Radiation: electromagnetic waves (infra-red) carry the energy. It needs no medium and works through a vacuum. Example: the Sun warming the Earth.
+[phy11-s1.12.3] In short, the table is: what moves (energy only, the fluid itself, or waves); which states of matter (mainly solids, liquids and gases, or none needed); can it cross a vacuum (no, no, yes).
+[phy11-s1.12.4] In most real situations more than one method acts together. A radiator heats a room by convection and some radiation, and a fire warms you by radiation while the air above it carries heat by convection.
+[phy11-s1.13.b] A vacuum flask keeps hot drinks hot and cold drinks cold by attacking all three methods of heat transfer at once. Each feature of its design blocks one or more of them.
+[phy11-s1.13.0] The flask has two walls (made of glass or steel) with a vacuum between them. There are no particles in the gap, so almost no conduction or convection can cross it.
+[phy11-s1.13.1] The surfaces facing the vacuum are silvered (shiny). Shiny surfaces are poor emitters and reflect radiation back, so little heat is lost by radiation.
+[phy11-s1.13.2] The stopper is made of plastic or cork, which are poor conductors, and it traps air, so little heat is lost by conduction and convection through the top.
+[phy11-s1.13.3] Heat is still lost slowly through the stopper and the points where the two walls join, so the contents do eventually cool.
+[phy11-s1.13.4] Diagram: a cross-section of a vacuum flask showing the double wall, the vacuum between, the silvered surfaces, the stopper and the liquid inside. Label each feature and which method it reduces.

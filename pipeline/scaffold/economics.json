@@ -1,0 +1,79 @@
+{
+  "subject": "economics",
+  "field": "Leaving Certificate Economics — Higher Level",
+  "note": "Chapters mirror the app's econ1..econ18 (data.js, course-outlines/economics.md). Papers from 2021 are on the 2019 specification; earlier papers are the previous syllabus. Tag each exam question to the single chapter it best fits.",
+  "chapters": [
+    {
+      "id": "econ1",
+      "title": "Economics as a Way of Thinking"
+    },
+    {
+      "id": "econ2",
+      "title": "The Economic Concepts of Scarcity and Choice"
+    },
+    {
+      "id": "econ3",
+      "title": "Economic, Social and Environmental Sustainability"
+    },
+    {
+      "id": "econ4",
+      "title": "The Market Economy"
+    },
+    {
+      "id": "econ5",
+      "title": "The Consumer (Demand)"
+    },
+    {
+      "id": "econ6",
+      "title": "The Firm (Supply)"
+    },
+    {
+      "id": "econ7",
+      "title": "Government Intervention in the Market"
+    },
+    {
+      "id": "econ8",
+      "title": "Market Structures"
+    },
+    {
+      "id": "econ9",
+      "title": "The Labour Market"
+    },
+    {
+      "id": "econ10",
+      "title": "Market Failure"
+    },
+    {
+      "id": "econ11",
+      "title": "National Income"
+    },
+    {
+      "id": "econ12",
+      "title": "Fiscal Policy and the Budget Framework"
+    },
+    {
+      "id": "econ13",
+      "title": "Employment and Unemployment"
+    },
+    {
+      "id": "econ14",
+      "title": "Monetary Policy and the Price Level"
+    },
+    {
+      "id": "econ15",
+      "title": "The Financial Sector"
+    },
+    {
+      "id": "econ16",
+      "title": "Economic Growth and Development"
+    },
+    {
+      "id": "econ17",
+      "title": "Globalisation"
+    },
+    {
+      "id": "econ18",
+      "title": "International Trade and Competitiveness"
+    }
+  ]
+}

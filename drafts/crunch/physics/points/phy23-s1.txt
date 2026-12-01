@@ -1,0 +1,374 @@
+TARGET phy23-s1: 1. Flux and the laws of induction
+[phy23-s1.0.b] A current in a wire produces a magnetic field. Michael Faraday discovered the reverse: a changing magnetic field can produce a current. This effect, called electromagnetic induction, is the basis of generators and transformers.
+[phy23-s1.0.0] Electromagnetic induction is the production of an emf (a potential difference) in a conductor when the magnetic flux linked with it, meaning the magnetic field through it, changes.
+[phy23-s1.0.1] If the conductor is part of a closed circuit, the induced emf drives a current round the circuit. This is called the induced current.
+[phy23-s1.0.2] An emf can be induced in four ways: by moving a magnet relative to a coil, by moving a coil in a magnetic field, by changing the current in a nearby coil, or by turning a coil in a field.
+[phy23-s1.0.3] What matters is the change in flux, not the flux itself. A magnet held still inside a coil induces no emf and no current, however strong the magnet is, because nothing is changing.
+[phy23-s1.0.4] The emf lasts only while the flux is changing. When the movement stops, the emf and the current fall back to zero.
+[phy23-s1.0.5] This is called the generator effect: the kinetic (movement) energy used to change the flux is converted into electrical energy. The last of the four ways above is the basis of the generator, and changing the current in a nearby coil is the basis of the transformer.
+[phy23-s1.1.b] In this investigation you collect your own measurements (primary data) to find out how a change in magnetic flux through a coil affects the induced emf and the current in the coil.
+[phy23-s1.1.0] Question being tested: how does a change in the magnetic flux through a coil affect the induced emf and the current in the coil?
+[phy23-s1.1.1] Apparatus: a coil (solenoid) of many turns of insulated copper wire; a centre-zero galvanometer connected to the coil by leads (a very sensitive meter whose zero is in the middle of the scale); a bar magnet.
+[phy23-s1.1.2] A galvanometer is used rather than an ammeter because the induced current is very small and the galvanometer is much more sensitive. Its centre-zero scale also shows the direction of the current.
+[phy23-s1.1.3] A sensitive voltmeter or a data-logger (an instrument that records readings against time) can be used instead of the galvanometer.
+[phy23-s1.1.4] Safety: nothing special is needed, but keep the magnet away from phones, bank cards and electronic equipment.
+[phy23-s1.1.5] Diagram: a bar magnet with N and S poles marked, being moved towards a coil. Label the coil, the galvanometer, the connecting leads and the direction of movement of the magnet.
+[phy23-s1.2.b] The method changes one thing at a time and watches the galvanometer. The pattern of deflections shows that an emf appears only while the flux is changing.
+[phy23-s1.2.0] 1. Push the N pole of the magnet into the coil. The galvanometer needle deflects one way.
+[phy23-s1.2.1] 2. Hold the magnet still inside the coil. The needle returns to zero, because the flux is no longer changing.
+[phy23-s1.2.2] 3. Pull the magnet out of the coil. The needle deflects the opposite way, so the induced current has reversed.
+[phy23-s1.2.3] 4. Repeat steps 1 to 3 with the S pole going in first. All the deflections are reversed compared with the N pole.
+[phy23-s1.2.4] 5. Move the magnet faster. The deflection is larger, because the flux changes more quickly.
+[phy23-s1.2.5] 6. Use a stronger magnet, or a coil with more turns. The deflection is larger again.
+[phy23-s1.2.6] 7. Move a copper rod of similar size in and out of the coil. There is no deflection, because copper is not a magnet and nothing changes the flux through the coil.
+[phy23-s1.3.b] The observations lead to a conclusion, but a good investigation also controls its variables and checks for sources of error.
+[phy23-s1.3.0] Conclusion: an emf and a current are induced only while the flux is changing. Reversing the direction of motion, or the pole, reverses the direction of the current.
+[phy23-s1.3.1] The size of the emf increases with the rate of change of flux, so it grows with the speed of the magnet, the strength of the magnet and the number of turns on the coil.
+[phy23-s1.3.2] Variables: change one factor at a time, such as the speed of the magnet, the number of turns or the strength of the magnet. The dependent variable is the galvanometer reading, or the peak emf from a data-logger.
+[phy23-s1.3.3] Control the other factors: use the same coil, the same magnet and the same distance moved each time, so that only the factor you are testing differs.
+[phy23-s1.3.4] To make it quantitative with a data-logger, record the peak emf for coils with different numbers of turns N, using the same magnet at the same speed. A straight line through the origin on a graph of peak emf against N shows emf is proportional to turns.
+[phy23-s1.3.5] Error: moving the magnet by hand gives an uneven speed. Dropping the magnet through the coil from a fixed height, or using a trolley, gives a steadier speed.
+[phy23-s1.3.6] Further errors: the needle moves quickly and is read by eye; stray fields from nearby magnets and equipment; the turns not counted exactly; a zero error on the galvanometer.
+[phy23-s1.4.b] To put numbers on induction we need a measure of how much magnetic field passes through a coil. This measure is called magnetic flux.
+[phy23-s1.4.0] Magnetic flux Φ through a surface is the magnetic flux density B multiplied by the area A of the surface, when the field is perpendicular (at right angles) to the surface: Φ = BA.
+[phy23-s1.4.1] B is in tesla (T), A is in m² and Φ is in weber (Wb). So 1 Wb = 1 T m², and 1 T = 1 Wb m⁻². This is why B is also called the flux density, meaning flux per unit area. Flux is a scalar.
+[phy23-s1.4.2] Picture the flux as the number of magnetic field lines passing through the surface. A stronger field (lines closer together) or a larger area gives more flux.
+[phy23-s1.4.3] The flux through a coil changes if B changes, if the area A changes, or if the angle between the field and the coil changes. A coil turned from perpendicular to the field to parallel to it has its flux fall to zero.
+[phy23-s1.4.4] For a coil of N turns, the flux linked with the whole coil is NΦ, which is the flux through each turn multiplied by the number of turns.
+[phy23-s1.4.5] Worked example (sample data): B = 0.20 T is perpendicular to a coil of area 0.030 m². Φ = BA = 0.20 × 0.030 = 6.0 × 10⁻³ Wb.
+[phy23-s1.5.b] The investigation showed that a faster change gives a larger emf. Faraday's law states this exactly: the emf depends on how quickly the flux changes.
+[phy23-s1.5.0] Faraday's law: the magnitude of the emf induced in a circuit is proportional to the rate of change of magnetic flux linked with the circuit.
+[phy23-s1.5.1] The rate of change of flux is the flux change divided by the time taken, in Wb s⁻¹. As a unit check, 1 Wb s⁻¹ = 1 V.
+[phy23-s1.5.2] The emf in a coil increases with a stronger magnet or field, more turns, a larger area, and faster relative motion or a faster change. Each of these makes the flux change more quickly, or makes more turns share the change.
+[phy23-s1.5.3] Only relative motion matters. A coil moving into a field and a magnet moving into a coil give the same induced emf.
+[phy23-s1.5.4] A single loop pulled wholly into a uniform field has an emf only while the flux is changing. Once the loop is completely inside the field, the flux is constant, so the emf is zero.
+[phy23-s1.6.b] The law is written as an equation so that we can calculate the emf. For a coil, the average emf also depends on the number of turns.
+[phy23-s1.6.0] In symbols, E = −dΦ/dt, where dΦ/dt is the rate of change of flux. For a change over a measured time, the average emf is E = −ΔΦ/Δt.
+[phy23-s1.6.1] For a coil of N turns, each turn has the same flux change, so the emfs add up: E = −N ΔΦ/Δt. For a single loop, N = 1.
+[phy23-s1.6.2] The minus sign shows that the induced emf acts to oppose the change in flux, which is Lenz's law. It does not make the emf negative or smaller.
+[phy23-s1.6.3] When a question asks for the size (magnitude) of the emf, drop the minus sign and give a positive value.
+[phy23-s1.6.4] Don't multiply by N twice. Either find the flux through one turn and multiply by N once in the emf, or work with the whole-coil flux NΦ throughout.
+[phy23-s1.7.b] Every induced-emf calculation follows the same five steps. Working through them one at a time keeps the units and the number of turns right.
+[phy23-s1.7.0] 1. Find the initial and final flux using Φ = BA, with the area in m². Convert cm² or cm to m² or m first.
+[phy23-s1.7.1] 2. Find the change in flux, ΔΦ = final flux − initial flux.
+[phy23-s1.7.2] 3. Find the time Δt. For a loop moving into a field, Δt = distance ÷ speed.
+[phy23-s1.7.3] 4. Use E = N ΔΦ/Δt for the size of the emf.
+[phy23-s1.7.4] 5. If the resistance R of the coil is given, find the current from I = E/R.
+[phy23-s1.7.5] Worked example (sample data): a coil has 200 turns and the flux through each turn rises by 4.0 × 10⁻³ Wb in 0.050 s. E = N ΔΦ/Δt = 200 × 4.0 × 10⁻³ ÷ 0.050 = 16 V.
+[phy23-s1.8.b] Two common situations are a loop moving into a magnetic field and a coil turning from perpendicular to parallel. Both use the same five steps.
+[phy23-s1.8.0] Loop entering a field (sample data): a square loop of side 0.10 m moves into a field B = 0.50 T at 2.0 m s⁻¹, with the field perpendicular to the loop. Its area is A = 0.10 × 0.10 = 0.010 m².
+[phy23-s1.8.1] The flux at the end is Φ = BA = 0.50 × 0.010 = 5.0 × 10⁻³ Wb. The time taken is Δt = 0.10 ÷ 2.0 = 0.050 s.
+[phy23-s1.8.2] So E = ΔΦ/Δt = 5.0 × 10⁻³ ÷ 0.050 = 0.10 V. If the loop has resistance 0.50 Ω, then I = E/R = 0.10 ÷ 0.50 = 0.20 A.
+[phy23-s1.8.3] Shortcut: for a square or rectangular loop of side length ℓ moving at speed v into a field B, the flux changes at the rate Bℓv, so E = Bℓv. Check: 0.50 × 0.10 × 2.0 = 0.10 V. This is a shortcut only, not a formula from the specification.
+[phy23-s1.8.4] Turning coil (sample data): a coil of 100 turns and area 0.020 m² turns from perpendicular to the field B = 0.30 T to parallel to it in 0.10 s.
+[phy23-s1.8.5] The initial flux is 0.30 × 0.020 = 6.0 × 10⁻³ Wb and the final flux is 0, so ΔΦ = 6.0 × 10⁻³ Wb in magnitude.
+[phy23-s1.8.6] E = N ΔΦ/Δt = 100 × 6.0 × 10⁻³ ÷ 0.10 = 6.0 V.
+[phy23-s1.9.b] Faraday's law gives the size of the induced emf. Lenz's law tells us its direction, and it is the reason for the minus sign in the equation.
+[phy23-s1.9.0] Lenz's law: the direction of an induced current (or emf) is such as to oppose the change that causes it.
+[phy23-s1.9.1] Push the N pole of a magnet into a coil. The induced current makes that end of the coil a N pole, which repels the approaching magnet.
+[phy23-s1.9.2] Pull the N pole away. The induced current now makes that end of the coil a S pole, which attracts the retreating magnet. In both cases the induced current resists the motion.
+[phy23-s1.9.3] Lenz's law is conservation of energy applied to induction. Whoever moves the magnet must do work against the opposing force, and that work becomes the electrical energy of the induced current.
+[phy23-s1.9.4] If the induced current helped the motion instead, the magnet would speed up by itself and energy would be created from nothing, which cannot happen.
+[phy23-s1.9.5] Lenz's law says the induced current opposes the change, not the original field. Pulling a magnet away induces a field that attracts it, which points the same way as the original field.
+[phy23-s1.10.b] Lenz's law gives a short method for finding which way the induced current flows, using the poles it creates.
+[phy23-s1.10.0] 1. Say what is changing: for example, the N pole of a magnet is moving towards the coil.
+[phy23-s1.10.1] 2. Say what the induced field must do: it must oppose that change, so the end of the coil nearest the magnet becomes a N pole and repels it.
+[phy23-s1.10.2] 3. The direction of the current follows from the pole produced at that end of the coil.
+[phy23-s1.10.3] For an approaching N pole, the near end becomes N. For a receding N pole, the near end becomes S.
+[phy23-s1.10.4] Diagram: a bar magnet's N pole moving towards a coil connected to a galvanometer. Label the direction of motion, the induced N pole at the end of the coil nearest the magnet, and the direction of the induced current.
+
+CANDIDATES phy22-s1: 1. Magnetic fields and magnets
+[phy22-s1.0.b] A magnet is an object that pulls on certain metals and on other magnets. Its pull is concentrated at two places called poles, and the poles decide how two magnets behave towards each other.
+[phy22-s1.0.0] Every magnet has two poles, a north pole (N) and a south pole (S), where its pull is strongest. A freely suspended magnet or a compass needle turns until its N pole points roughly to geographic north, so the N pole is called the north-seeking pole.
+[phy22-s1.0.1] Like poles repel and unlike poles attract. This force acts without contact, so it is a non-contact force.
+[phy22-s1.0.2] Cutting a magnet in two does not separate the poles: you get two smaller magnets, each with its own N and S pole. A single isolated pole (a monopole) is never found.
+[phy22-s1.0.3] Magnetic materials (also called ferrous or ferromagnetic) are iron, nickel, cobalt and alloys such as steel. They are attracted to a magnet and can be magnetised. Steel is an alloy of iron, so a steel nail is attracted.
+[phy22-s1.0.4] Copper, aluminium, plastic, wood and glass are not attracted by an ordinary magnet, so a magnet is not attracted to every metal.
+[phy22-s1.1.b] A magnetic material is made of tiny regions that each act as a small magnet. This explains why a piece of iron can be magnetised, why a magnet can lose its strength and why a magnet always attracts unmagnetised iron.
+[phy22-s1.1.0] A magnetic material contains tiny regions called domains that act as small magnets. In an unmagnetised piece the domains point in random directions, so their effects cancel.
+[phy22-s1.1.1] In a magnetised piece most domains are lined up, so the piece has an N pole and an S pole. Heating or hammering a magnet can disorder the domains and weaken it.
+[phy22-s1.1.2] A magnet attracts an unmagnetised piece of iron because it magnetises the iron (induced magnetism). The end of the iron nearest the magnet becomes the opposite pole, so the pull is always an attraction.
+[phy22-s1.1.3] Attraction therefore does not prove an object is a magnet, because unmagnetised iron is attracted too. Only repulsion proves it, since only a magnet can have a pole that repels another pole.
+[phy22-s1.1.4] To find a magnet's poles, bring the N end of a compass needle near each end: it is attracted to an S pole and repelled by an N pole.
+[phy22-s1.2.b] A magnet acts on objects that are not touching it, so physicists describe the space around it as a field. Field lines are the drawing tool that shows the strength and direction of that field.
+[phy22-s1.2.0] A magnetic field is the region around a magnet (or a current-carrying conductor) in which a magnetic force is experienced. At each point it has a strength and a direction, so it is a vector field.
+[phy22-s1.2.1] The direction of the field at a point is the direction in which the N pole of a small compass would point there. In other words, it is the direction of the force on a free N pole, so a compass needle's N end points along the field.
+[phy22-s1.2.2] Field lines are a model for drawing the field. The direction of a line is the direction of the field, shown by an arrow. Outside a magnet the lines run from the N pole to the S pole.
+[phy22-s1.2.3] Inside the magnet the lines continue from S to N, so each line is a closed loop. Lines never cross, because the field at one point can have only one direction.
+[phy22-s1.2.4] Lines are closer together where the field is stronger and further apart where it is weaker. The field is strongest at the poles of a bar magnet, where the lines are closest, and weakens with distance from the magnet.
+[phy22-s1.3.b] Exams often ask for a labelled sketch of a magnetic field. Two patterns are worth knowing exactly: the bar magnet and the U-shaped (horseshoe) magnet.
+[phy22-s1.3.0] Bar magnet: the lines are smooth curves leaving the N pole and curving round to enter the S pole. They are most crowded at the poles, never cross, and are symmetric about the magnet's axis.
+[phy22-s1.3.1] Diagram: a bar magnet with at least six field lines. Label N and S. Put arrowheads pointing away from N on every line, and draw the lines closest together at the poles.
+[phy22-s1.3.2] Horseshoe magnet: between the two poles the lines are straight, parallel, equally spaced and run from N to S. This is a uniform field, meaning the same strength and direction everywhere in that region.
+[phy22-s1.3.3] A uniform field is the one used to show the force on a current-carrying wire. There is more on this in The motor effect and the DC motor.
+[phy22-s1.3.4] Diagram: a U-shaped magnet with N and S labelled and parallel straight lines with arrows from N to S across the gap.
+[phy22-s1.4.b] A small plotting compass points along the field, so it can be used to trace a field line one step at a time. The method gives the shape and the direction of the field.
+[phy22-s1.4.0] Aim: to plot the magnetic field of a bar magnet and find its direction. Apparatus: a bar magnet, a small plotting compass, a sheet of paper and a pencil.
+[phy22-s1.4.1] 1. Place the magnet at the centre of the paper and mark its outline and its N and S poles.
+[phy22-s1.4.2] 2. Put the compass near the N pole and mark a dot at each end of the needle.
+[phy22-s1.4.3] 3. Move the compass so the end of the needle that was the starting end now sits on the last dot, and mark a new dot beside the other end.
+[phy22-s1.4.4] 4. Repeat step 3 until you reach the S pole, then join the dots with a smooth line. Repeat from other starting points.
+[phy22-s1.4.5] Observation: smooth curved lines from N to S. The direction of each line is the direction of the needle's N end.
+[phy22-s1.4.6] What it shows: the shape of the field, its direction and that it is strongest at the poles, where the lines are closest. Keep iron objects and other magnets away, because they disturb the compass.
+[phy22-s1.4.7] Diagram: the bar magnet on paper with the compass at one position, the dots marked beside it and the joined line with an arrow.
+[phy22-s1.5.b] Iron filings are tiny pieces of iron that become small magnets in a field, so they line up along it. They show the whole pattern at once but not its direction.
+[phy22-s1.5.0] Aim: to show the shape of the field of a bar magnet quickly. Apparatus: a bar magnet, a sheet of paper or card, and iron filings.
+[phy22-s1.5.1] 1. Place the sheet over the magnet and sprinkle iron filings evenly over it.
+[phy22-s1.5.2] 2. Tap the sheet gently so the filings can settle into the pattern.
+[phy22-s1.5.3] Observation: the filings line up along the field lines and are densest near the poles, where the field is strongest.
+[phy22-s1.5.4] The pattern shows the shape but not the direction, because a filing has no N or S end you can tell apart. A plotting compass is needed for the direction.
+[phy22-s1.5.5] Safety: do not touch the filings with bare hands and do not breathe them in, because they are sharp and irritating.
+[phy22-s1.6.b] When two magnets are near each other their fields overlap. The pattern between them tells you whether they attract or repel.
+[phy22-s1.6.0] The two fields combine: at each point the resultant field is the vector sum of the field of each magnet.
+[phy22-s1.6.1] Unlike poles facing each other (N and S): the lines run directly from the N pole into the S pole, closely packed in the gap. The magnets attract, and the lines behave like stretched elastic bands pulling the poles together.
+[phy22-s1.6.2] Like poles facing each other (N and N, or S and S): the lines from the two poles bend away from each other and do not meet. The magnets repel.
+[phy22-s1.6.3] Midway between two identical like poles the two fields cancel. This point, where the resultant field is zero, is called a neutral point.
+[phy22-s1.6.4] Diagram (a): N facing S with the lines running across the gap, with arrows from N to S and both poles labelled.
+[phy22-s1.6.5] Diagram (b): N facing N with the lines pushed apart. Mark the neutral point midway between the poles and label the poles.
+[phy22-s1.7.b] A magnetic field is not only made by magnets: any electric current makes one. Around a long straight wire the field forms circles, and a simple hand rule gives their direction.
+[phy22-s1.7.0] An electric current (moving charge) produces a magnetic field around it. Hans Christian Ørsted (Oersted) first showed this in 1820, when a compass needle placed near a wire turned as the current was switched on.
+[phy22-s1.7.1] The field around a long straight wire is a set of concentric circles in planes perpendicular to the wire, centred on the wire. It is not lines running out from the wire or parallel to it.
+[phy22-s1.7.2] The field is strongest close to the wire, so the circles are drawn closer together near the wire and further apart further out. A larger current gives a stronger field.
+[phy22-s1.7.3] Direction, right-hand grip rule: grip the wire with the right hand with the thumb pointing in the direction of the conventional current. The fingers then curl in the direction of the field lines.
+[phy22-s1.7.4] Reversing the current reverses the direction of the field circles.
+[phy22-s1.7.5] In a cross-section diagram a dot means current coming out of the page and its circles go anticlockwise. A cross means current going into the page and its circles go clockwise.
+[phy22-s1.7.6] Diagram: a dot or cross at the centre with at least two concentric circles, wider apart further out, with arrowheads and the current direction labelled.
+[phy22-s1.8.b] Because the field of a current can't be seen, the experiment shows it with iron filings and plotting compasses. It also shows that the field depends on the current.
+[phy22-s1.8.0] Apparatus: a long straight vertical wire through a hole in a horizontal sheet of card, a low-voltage d.c. supply with a switch and a variable resistor, iron filings and plotting compasses.
+[phy22-s1.8.1] 1. Sprinkle filings on the card, switch on a large current for a short time and tap the card.
+[phy22-s1.8.2] 2. Place plotting compasses around the wire and note which way each needle points.
+[phy22-s1.8.3] 3. Reverse the current and repeat.
+[phy22-s1.8.4] Observation: the filings form concentric circles. The compass needles point round the wire, and they reverse when the current is reversed.
+[phy22-s1.8.5] Safety: a large current heats the wire and the supply quickly, so keep the switch on only briefly.
+[phy22-s1.8.6] There is no field when the current is off. The field exists only while charge flows, so the compass returns to pointing north when the switch is opened.
+[phy22-s1.8.7] Diagram: the vertical wire through the card, the supply with switch and variable resistor in series, and compasses placed around the wire.
+[phy22-s1.9.b] Winding a wire into a long coil adds up the fields of all the turns. The result is a field like that of a bar magnet, but one that can be switched on and off.
+[phy22-s1.9.0] A solenoid is a long coil of insulated wire whose length is much greater than its diameter. A current in it produces a magnetic field.
+[phy22-s1.9.1] Outside the solenoid the field is like that of a bar magnet. Inside, the field lines are parallel, straight and close together, so the field is strong and nearly uniform. Each line is a closed loop, leaving one end, going round the outside and returning in the other end.
+[phy22-s1.9.2] The ends of the solenoid are poles. Right-hand grip rule for a solenoid: grip it with the right hand with the fingers curling round the coil in the direction of the current. The thumb then points to the N pole, the end where the field lines leave.
+[phy22-s1.9.3] Another way to find the poles: looking at one end, if the current goes anticlockwise round that end it is an N pole, and if clockwise it is an S pole.
+[phy22-s1.9.4] Reversing the current reverses the field and swaps the poles.
+[phy22-s1.9.5] Diagram: a solenoid with a battery or power supply and the current direction marked. Draw the field lines in and around it with arrowheads, parallel straight lines inside, a bar-magnet pattern outside, and the N and S ends labelled.
+[phy22-s1.10.b] The strength of a solenoid's field can be changed, and there are exactly three factors to quote. The pattern can be plotted with the same tools as before.
+[phy22-s1.10.0] Three things make the field of a solenoid stronger: a larger current, more turns of wire for the same length, and a ferrous core (a core of iron).
+[phy22-s1.10.1] A larger current gives a stronger field because a bigger flow of charge makes a bigger magnetic effect. More turns add up the fields of more loops.
+[phy22-s1.10.2] Experiment: plot the field of a solenoid with plotting compasses or iron filings, as for the straight wire, at a safe current. The result shows the bar-magnet shape.
+[phy22-s1.10.3] No formula for the field of a solenoid is needed.
+[phy22-s1.11.b] Putting iron inside a solenoid greatly strengthens its field. This is what turns a coil into a useful electromagnet.
+[phy22-s1.11.0] Placing a core of iron (a ferrous core) inside the solenoid makes the field many times stronger than with air alone, for the same current.
+[phy22-s1.11.1] The reason is that the core becomes magnetised by the field of the coil, as its domains line up. The field of the magnetised core then adds to the field of the current.
+[phy22-s1.11.2] A soft iron core is used for an electromagnet because soft iron is easily magnetised and loses almost all its magnetism when the current is switched off. The magnet is temporary. Steel keeps its magnetism, so a steel core would stay magnetised.
+[phy22-s1.11.3] An electromagnet is a solenoid with a soft iron core. A non-magnetic core such as plastic, wood or copper makes no useful difference compared with air.
+[phy22-s1.11.4] Advantages over a permanent magnet: an electromagnet can be switched on and off, its strength can be varied by changing the current, and it can be made much stronger. Disadvantages: it needs a power supply and the coil heats up.
+[phy22-s1.11.5] Diagram: the solenoid with an iron core and the lines running through it, with the N and S ends labelled. A denser pattern of lines than the coil in air shows the stronger field.
+[phy22-s1.12.b] Magnets differ in how long they keep their magnetism. This depends on the material, and it decides what each type is used for.
+[phy22-s1.12.0] A permanent magnet keeps its magnetism for a long time without a current. It is made from a magnetically hard material such as steel, alnico, ferrite (ceramic) or neodymium alloy, which is hard to magnetise and hard to demagnetise.
+[phy22-s1.12.1] A temporary magnet is a magnet only while it is in a magnetic field or carrying the current of an electromagnet. It is made from a magnetically soft material such as soft iron, which is easy to magnetise and loses its magnetism easily.
+[phy22-s1.12.2] Material: permanent magnets use steel, alnico, ferrite or neodymium; temporary magnets use soft iron.
+[phy22-s1.12.3] Keeps its magnetism: a permanent magnet does, so it needs no power supply; a temporary magnet does not.
+[phy22-s1.12.4] Can be switched off: a permanent magnet can't be; a temporary electromagnet can, by cutting the current.
+[phy22-s1.12.5] Typical use: permanent magnets in a fridge seal, a compass and a loudspeaker; temporary magnets in a crane and a door lock.
+[phy22-s1.12.6] A permanent magnet can lose its strength if it is heated, hammered or dropped, or placed near a strong opposing field, because these upset the lined-up domains.
+[phy22-s1.13.b] The syllabus asks you to investigate uses of permanent and temporary magnets using secondary sources, which means information others have already published. The skill is to ask a clear question and judge your sources.
+[phy22-s1.13.0] The research question: how are permanent and temporary magnets used in real-life situations, and how do their properties (strong or weak field, on or off, hard or soft material) explain the choice of magnet?
+[phy22-s1.13.1] Possible sources: manufacturer data sheets and technical pages, textbooks, university or science-museum pages, hospital and health-service information, standards or engineering bodies, and news reports. News reports are the least reliable for numbers.
+[phy22-s1.13.2] Judge each source by who wrote it, the date, and whether the data come from the manufacturer or an independent source.
+[phy22-s1.13.3] Check whether two sources agree, because the same facts should be found in at least two.
+[phy22-s1.13.4] The three themes to look for in every use are technology, health and sustainability.
+[phy22-s1.14.b] Electromagnets are chosen where the field must be switched on and off or varied. Three uses show why.
+[phy22-s1.14.0] Scrapyard crane: a large electromagnet hangs from the crane. With the current on it lifts iron and steel scrap, and switching the current off drops the load where wanted. It does not lift aluminium or copper because these are not magnetic materials.
+[phy22-s1.14.1] Sustainability link: magnetic separators in recycling plants pull steel out of mixed waste.
+[phy22-s1.14.2] Magnetic door lock: a steel plate on the door is held by an electromagnet in the frame while the current flows. Cutting the current releases the door.
+[phy22-s1.14.3] Safety link: the lock releases if the power fails, which is why these locks are used on fire exits.
+[phy22-s1.14.4] MRI scanner: a large superconducting electromagnet produces a very strong field, commonly 1.5 T or 3 T in clinical scanners, which is used with radio waves to make images of soft tissue. No ionising radiation is used.
+[phy22-s1.14.5] Health link: patients with some implants or loose iron objects must not enter the MRI room, because the strong field can pull on them.
+[phy22-s1.15.b] Permanent magnets are chosen where a steady field is needed and no power supply is available or wanted.
+[phy22-s1.15.0] Fridge door seal: a flexible strip containing a permanent magnet holds the door closed against the steel door frame without a mechanical catch.
+[phy22-s1.15.1] Loudspeaker: a fixed permanent magnet and a coil attached to the cone. The alternating signal current in the coil makes the coil move in the magnet's field (the motor effect), moving the cone to make sound.
+[phy22-s1.15.2] Maglev trains: magnets on the train and track lift and guide it with no contact, so there is no wheel friction or wear. Lifting uses the attraction or repulsion between magnets.
+[phy22-s1.15.3] Electromagnets under the track pull the train up (electromagnetic suspension), while superconducting designs use repulsion. The Shanghai airport maglev line is a working commercial electromagnetic-suspension line.
+[phy22-s1.15.4] Motors and generators use permanent magnets or electromagnets to provide the field. Compasses, transformers and electromagnets are other accepted uses.
+[phy22-s1.16.b] A good research report ends with a justified conclusion, supported by evidence on each side.
+[phy22-s1.16.0] Technology, health and sustainability are the three themes: all the uses above are technology; MRI is a health use, and strong magnets near pacemakers and implants or swallowed small magnets are health risks; magnetic separation in recycling and the low friction of maglev link to sustainability.
+[phy22-s1.16.1] Conclusion: electromagnets are chosen where the field must be switched or varied (cranes, locks, MRI). Permanent magnets are chosen where a constant field is needed without a power supply (fridge seals, loudspeakers, compasses, many motors).
+[phy22-s1.16.2] Evidence for a permanent magnet: it needs no power and is cheap and compact. Evidence against: it cannot be switched off and cannot be made as strong.
+[phy22-s1.16.3] Evidence for an electromagnet: it can be switched and made stronger. Evidence against: it uses power and heats.
+
+CANDIDATES phy19-s1: 1. Current, potential difference and emf
+[phy19-s1.0.b] Every electrical idea starts with charge moving. Current tells you how fast charge is flowing past a point, and it is a rate, like speed, not an amount.
+[phy19-s1.0.0] Charge is measured in coulombs (C). A metal contains free electrons (electrons not tied to one atom, so they can move through the metal), and each carries charge −e, where e = 1.60 × 10⁻¹⁹ C.
+[phy19-s1.0.1] Electric current is the rate of flow of charge: I = q/t. I is the current in amperes (A), q the charge in coulombs (C) and t the time in seconds (s).
+[phy19-s1.0.2] One ampere is one coulomb per second (1 A = 1 C s⁻¹). Rearranged, the formula gives q = It and t = q/I.
+[phy19-s1.0.3] Convert before substituting, because the formula needs seconds and amperes: 1 mA = 10⁻³ A, 1 µA = 10⁻⁶ A, and minutes are multiplied by 60.
+[phy19-s1.0.4] Charge comes in whole numbers of electrons: q = ne. So the number of electrons passing a point is n = q/e.
+[phy19-s1.0.5] In a metal wire the charge carriers (the particles that move and carry the current) are the free electrons.
+[phy19-s1.0.6] Current is not used up. The same charge that leaves the source returns to it, so an ammeter reads the same on either side of a lamp. What the components use up is the energy the charge carries.
+[phy19-s1.1.b] A graph shows how charge and current are linked, and a water analogy gives a picture of a circuit. The analogy helps you think, but it has limits.
+[phy19-s1.1.0] On a graph of charge q (C, y-axis) against time t (s, x-axis), a steady current gives a straight line through the origin. The gradient is the current, because gradient = Δq/Δt = I.
+[phy19-s1.1.1] On a graph of current I (A, y-axis) against time t (s, x-axis), the area under the line is the charge that has passed, because current × time = charge.
+[phy19-s1.1.2] Analogy: a circuit is like a closed loop of pipe full of water driven round by a pump. The water flowing past a point is like the current, the pump is like the source and the pressure difference between two points is like the potential difference.
+[phy19-s1.1.3] The analogy has a limit: water is not electrical, and the pressure picture says nothing about how the energy is carried by the charge.
+[phy19-s1.1.4] Diagram: two graphs side by side. Left: q (C) against t (s), a straight line through the origin labelled gradient = I. Right: I (A) against t (s), a horizontal line with the area under it shaded and labelled charge q.
+[phy19-s1.2.b] Current has a direction, and the convention is to draw it from positive to negative. In a metal the electrons actually move the other way.
+[phy19-s1.2.0] Conventional current is the direction in which positive charge would flow: out of the positive terminal of the source, round the external circuit and back to the negative terminal.
+[phy19-s1.2.1] In a metal the moving charges are electrons, which are negative, so they move the opposite way: from the negative terminal round to the positive terminal.
+[phy19-s1.2.2] Current arrows on circuit diagrams use conventional current, and so do the rules for the direction of forces in magnetic fields later in the course.
+[phy19-s1.2.3] Both descriptions give the same sizes for I = q/t and V = IR, so the choice of direction does not change any calculation.
+[phy19-s1.2.4] Diagram: a loop of a cell, a lamp and a switch. Label the cell's + and − terminals, draw an arrow for conventional current leaving + and a second arrow for electron flow in the opposite direction, and label both arrows.
+[phy19-s1.3.b] Charge only moves round a circuit because it is given energy, and it hands that energy over as it passes through each component. Potential difference measures how much energy each coulomb hands over.
+[phy19-s1.3.0] Potential difference (p.d.) between two points in a circuit is the work done (energy transferred) per unit charge moving from one point to the other: V = W/q.
+[phy19-s1.3.1] V is the p.d. in volts (V), W the work done or energy transferred in joules (J) and q the charge in coulombs (C). One volt is one joule per coulomb (1 V = 1 J C⁻¹).
+[phy19-s1.3.2] Rearranged: W = qV and q = W/V.
+[phy19-s1.3.3] The p.d. across a component is the electrical energy that each coulomb passing through it converts into other forms. For a lamp, that means light and heat, and a larger p.d. means more energy per coulomb.
+[phy19-s1.3.4] Voltage is the everyday word for potential difference, and both are measured in volts.
+[phy19-s1.3.5] A p.d. exists between two points, so a voltmeter is always connected across a component, never through it. In circuits, only differences between points are used.
+[phy19-s1.4.b] Something has to give the charge its energy in the first place. The emf of a source measures how much energy it gives to each coulomb.
+[phy19-s1.4.0] The emf of a source is the electrical energy it supplies per unit charge it moves round the whole circuit. In other words, it is the energy converted from another form (chemical, light, heat, kinetic) into electrical energy per coulomb. Its unit is the volt.
+[phy19-s1.4.1] Sources of emf include a cell or battery (from chemical energy), a solar cell (from light), a thermocouple (from heat), a generator or dynamo (from kinetic energy) and the mains supply. A battery is two or more cells connected together.
+[phy19-s1.4.2] Emf and p.d. are both energy per unit charge and both in volts, but they are opposite ends of the energy transfer. Emf is energy given to each coulomb by the source; p.d. is energy taken from each coulomb by a component.
+[phy19-s1.4.3] Energy is conserved. In a complete circuit whose source has no resistance of its own, the p.d.s across the components add up to the emf, and the p.d. across the terminals of the source equals its emf.
+[phy19-s1.4.4] Emf is not a force. It is measured in volts, not newtons, so write it as emf in words.
+[phy19-s1.5.b] Current questions and energy questions are often linked through the charge. Find q first, then use it in whichever formula you need.
+[phy19-s1.5.0] Method: write the formula, convert prefixes and minutes, substitute, and give the answer with its unit and a sensible number of significant figures.
+[phy19-s1.5.1] Worked example (sample data): 450 C passes a point in 3.0 min. t = 3.0 × 60 = 180 s. I = q/t = 450/180 = 2.5 A.
+[phy19-s1.5.2] Number of electrons (sample data): a current of 3.2 A flows for 25 s. q = It = 3.2 × 25 = 80 C. n = q/e = 80/(1.60 × 10⁻¹⁹) = 5.0 × 10²⁰ electrons.
+[phy19-s1.5.3] Work from charge and p.d. (sample data): 8.0 C passes through a lamp with 12 V across it. W = qV = 8.0 × 12 = 96 J, so 96 J of electrical energy is converted.
+[phy19-s1.5.4] In reverse: 480 J converted by 40 C gives V = W/q = 480/40 = 12 V.
+[phy19-s1.5.5] Combined (sample data): a 6.0 V battery drives 0.50 A for 2.0 min. q = 0.50 × 120 = 60 C. Energy supplied W = qV = 60 × 6.0 = 360 J.
+[phy19-s1.6.b] A circuit diagram is a map drawn in symbols, and you are expected to draw and recognise them. These are the ones to learn, with what each looks like.
+[phy19-s1.6.0] Cell: a long thin line and a short thick line. The long line is the positive terminal. A battery is two or more cells drawn in a row.
+[phy19-s1.6.1] Switch: a gap in the wire with a hinged contact. Filament lamp: a circle with a curved filament inside. A circle with a cross inside is a signal lamp.
+[phy19-s1.6.2] Fixed resistor: a rectangle. Variable resistor: a rectangle with an arrow through it.
+[phy19-s1.6.3] Ammeter: a circle with A. Voltmeter: a circle with V. Ohmmeter: a circle with Ω.
+[phy19-s1.6.4] Diode: a triangle pointing at a bar, drawn inside a circle. LED: a diode with two small arrows pointing away from it. LDR: a resistor rectangle inside a circle, with two arrows pointing in towards it.
+[phy19-s1.6.5] Thermistor: a resistor rectangle crossed by a slanted line with a short flat foot at its lower end. npn transistor: a circle with a bar for the base, two angled lines for collector and emitter, and an arrow on the emitter pointing out.
+[phy19-s1.6.6] Circuit diagrams use straight lines for connecting wires, which are taken to have no resistance.
+[phy19-s1.6.7] Diagram: a series circuit of a cell, a switch, a variable resistor and a lamp, with an ammeter in series and a voltmeter across the lamp. Label every part.
+[phy19-s1.7.b] Each symbol stands for a part with a job. Knowing the job lets you explain why the part is in a circuit.
+[phy19-s1.7.0] Voltage source (cell, battery, power supply): provides the emf that pushes charge round the circuit.
+[phy19-s1.7.1] Switch: opens or closes the circuit. An open switch breaks the circuit, so no current flows.
+[phy19-s1.7.2] Light bulb (lamp): converts electrical energy to light and heat.
+[phy19-s1.7.3] Resistor: a component with a known resistance, used to limit the current or to convert electrical energy to heat.
+[phy19-s1.7.4] Variable resistor (rheostat): its resistance can be changed, so it changes the current in a circuit. Use it in series with the component to adjust the current.
+[phy19-s1.7.5] Diode: lets current pass in one direction only. LED (light-emitting diode): a diode that gives out light when current passes through it in the forward direction.
+[phy19-s1.7.6] LDR (light-dependent resistor): its resistance changes with the light falling on it, and it falls when the light gets brighter. Thermistor: its resistance changes with temperature, and for the type on this course it falls when the temperature rises.
+[phy19-s1.7.7] Transistor: used as an electronic switch, controlled by a small current or voltage at one connection.
+[phy19-s1.8.b] A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.
+[phy19-s1.8.0] An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.
+[phy19-s1.8.1] A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.
+[phy19-s1.8.2] An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.
+[phy19-s1.8.3] A multimeter can be set to read current, voltage or resistance.
+[phy19-s1.8.4] Diagram: a lamp with a cell and switch in series, an ammeter drawn in the same loop and a voltmeter drawn on a branch across the lamp's two terminals.
+
+CANDIDATES phy22-s2: 2. The motor effect and the DC motor
+[phy22-s2.0.b] A wire carrying a current is surrounded by its own magnetic field. Place it in another magnetic field and the two fields interact, which pushes the wire. This push is the motor effect, and it is how electric motors work.
+[phy22-s2.0.0] A current-carrying conductor placed in a magnetic field, with the current not parallel to the field, experiences a force. This is the motor effect, also called the electromagnetic force on a conductor.
+[phy22-s2.0.1] It happens because the current (moving charges) has its own magnetic field, which interacts with the external field. The force is sideways to both the current and the field.
+[phy22-s2.0.2] Model: the circular field of the wire and the uniform field of the magnet add together on one side of the wire, making the field stronger there, and partly cancel on the other side. The wire is pushed from the stronger side towards the weaker side.
+[phy22-s2.0.3] The force reverses if the current is reversed, and it reverses if the field is reversed. If both are reversed, the force is unchanged.
+[phy22-s2.0.4] The force is greatest when the conductor is at right angles to the field, and zero when it is parallel to the field.
+[phy22-s2.0.5] Energy: electrical energy is converted to kinetic energy, the principal conversion in a motor. Some energy also goes to heat in the wire.
+[phy22-s2.0.6] The motor effect is used in the DC motor, and in the moving-coil loudspeaker, which here is only an example of a use.
+[phy22-s2.1.b] The force on a conductor is not fixed. Four things control its size, and they explain how to make the force bigger or smaller in an experiment or a device.
+[phy22-s2.1.0] Magnetic flux density: the strength of the field. A stronger field gives a bigger force.
+[phy22-s2.1.1] Current: a larger current in the conductor gives a bigger force, because more moving charge means a stronger field around the wire.
+[phy22-s2.1.2] Length of conductor in the field: only the part of the wire inside the field feels the force, so a longer length in the field gives a bigger force.
+[phy22-s2.1.3] Angle between the conductor and the field: the force is greatest at right angles and zero when the conductor is parallel to the field.
+[phy22-s2.1.4] Any two or three of these can be asked for. A coil of many turns in the field multiplies the force, because each turn adds its own length of wire in the field.
+[phy22-s2.2.b] A simple demonstration shows that a current in a field gives a force, and that the force depends on the directions of the current and the field.
+[phy22-s2.2.0] Apparatus: a strip of aluminium foil (or a light wire or a rod on rails) held loosely between the poles of a horseshoe magnet, connected to a low-voltage d.c. supply with a switch.
+[phy22-s2.2.1] Method: close the switch to pass a current through the foil.
+[phy22-s2.2.2] Observation: the foil moves, jumping or being pushed sideways.
+[phy22-s2.2.3] Reverse the current, or turn the magnet over: the movement reverses. Switch the current off: there is no movement.
+[phy22-s2.2.4] Place the foil parallel to the field: there is no movement, because the force is zero when the conductor is parallel to the field.
+[phy22-s2.2.5] Diagram: the foil between the N and S poles of a horseshoe magnet, with the supply and switch in series, the field direction and current direction marked and an arrow for the movement.
+[phy22-s2.3.b] To test how the force depends on the current, the force must be measured. A balance can do this, because the force on the wire has an equal and opposite force on the magnet.
+[phy22-s2.3.0] The question: how does the force on a current-carrying conductor depend on the current? With the field and the length in the field fixed, the force should be directly proportional to the current, so a graph of force against current should be a straight line through the origin.
+[phy22-s2.3.1] Apparatus: a pair of identical permanent magnets on a steel yoke, or a U-shaped magnet, placed on an electronic balance. A rigid straight horizontal copper wire is clamped to a stand in the gap between the poles, at right angles to the field and not touching the magnet.
+[phy22-s2.3.2] The wire is connected to a d.c. supply with a variable resistor (or a variable supply), a switch and an ammeter in series. The balance carries only the magnet, not the wire.
+[phy22-s2.3.3] Variables: the independent variable is the current I, read on the ammeter. The dependent variable is the force F. Controlled: the magnets and their field, the length of wire in the field, the right angle, and the position of the wire.
+[phy22-s2.3.4] To test the length instead, use the same current with 1, 2 and 3 identical magnet pairs side by side, which increases the length of conductor in the field, and plot the force against that length.
+[phy22-s2.3.5] Safety: high currents make the wire hot, so switch off between readings and use thick wire and a low-voltage supply. Strong magnets can pinch fingers and damage watches, cards and phones, and must be kept away from pacemakers and electronics. Keep other iron objects away so they are not pulled.
+[phy22-s2.3.6] Diagram: the magnets on the balance, the wire clamped between the poles at right angles to the field, and the circuit with supply, variable resistor, switch and ammeter in series.
+[phy22-s2.4.b] The method turns a change in the balance reading into a force, and the graph shows the relationship. Knowing the sources of error is part of the answer.
+[phy22-s2.4.0] 1. Switch the balance on and zero it with the magnet in place and no current.
+[phy22-s2.4.1] 2. Switch the current on and read the new mass. The equal and opposite force on the magnet changes the reading by Δm. The force is F = Δm g, with Δm in kg (convert grams) and g = 9.8 m s⁻².
+[phy22-s2.4.2] 3. Increase the current in equal steps, for example 1.0 A to 5.0 A, switching off between readings to avoid heating. Take at least five values and repeat each reading and average.
+[phy22-s2.4.3] 4. Plot F (y-axis, N) against I (x-axis, A). The graph is a straight line through the origin, so F is directly proportional to I.
+[phy22-s2.4.4] Conclusion: F is directly proportional to I, and to the length of wire in the field. A graph that does not pass through the origin shows a systematic error, such as a zero error on the balance.
+[phy22-s2.4.5] Errors: the balance resolution is small compared with the force (0.01 g is about 1 × 10⁻⁴ N). The field is not uniform near the edges of the poles, so the length in the field is uncertain (systematic). The wire may not be exactly at right angles (systematic).
+[phy22-s2.4.6] More errors: heating changes the wire's resistance and so the current (random and systematic), the balance reading drifts (random), and iron or other magnets nearby disturb the field. To improve, use more turns of wire (a coil multiplies the force), a stronger field and repeats.
+[phy22-s2.5.b] The gradient of the force-current graph gives the flux density, which links the experiment to the formula F = BIL.
+[phy22-s2.5.0] The model being tested is F = BIL, so the gradient of the graph of F against I is BL. Hence B = gradient ÷ L, where L is the length of wire in the field (the width of the pole faces).
+[phy22-s2.5.1] Sample data: the wire in the field has L = 0.050 m. The balance changes Δm (g) for I = 1.0, 2.0, 3.0, 4.0, 5.0 A are 0.31, 0.61, 0.92, 1.22, 1.53 g.
+[phy22-s2.5.2] Force F = Δm g gives 0.0030, 0.0060, 0.0090, 0.0120, 0.0150 N for the same currents.
+[phy22-s2.5.3] The gradient of the line is 0.0030 N A⁻¹.
+[phy22-s2.5.4] B = gradient ÷ L = 0.0030 ÷ 0.050 = 0.060 T.
+[phy22-s2.5.5] The straight line through the origin supports F = BIL, so the graph checks the formula.
+[phy22-s2.6.b] The force on a current in a field has a definite direction, found with a hand rule. For the motor effect the rule uses the left hand.
+[phy22-s2.6.0] Hold the left hand with thumb and first two fingers at right angles. First finger points along the magnetic Field (N to S), the seCond finger along the Current (conventional, positive to negative), and the Thumb gives the Thrust (the force) and motion.
+[phy22-s2.6.1] Right-hand version: with the right hand flat, fingers pointing along the field and thumb along the conventional current, the force on the conductor comes out of the palm. It is the equivalent convention.
+[phy22-s2.6.2] The force is perpendicular to both the field and the current. It is never along the wire and never along the field.
+[phy22-s2.6.3] Worked direction example (sample data): the field runs from left to right across the page and the current comes out of the page (a dot). The force on the wire is up the page. Reverse the current (a cross) and the force is down the page.
+[phy22-s2.6.4] Fleming's right-hand rule is a different rule, used for the generator effect, which makes a current by moving a conductor in a field. There is more on this in Electromagnetic Induction, Generators and Transformers.
+[phy22-s2.6.5] Diagram: a side-view of a conductor between N and S poles, with the field lines, the current direction as a dot or cross and the force arrow, all labelled.
+[phy22-s2.7.b] A moving charge is a tiny current, so a charged particle moving in a magnetic field feels a force just as a wire does. This force has a special feature: it never speeds the particle up.
+[phy22-s2.7.0] A charged particle moving in a magnetic field experiences a force, because a moving charge is a current. A charge at rest, or moving parallel to the field, experiences no magnetic force.
+[phy22-s2.7.1] The direction of the force is perpendicular to both the field and the velocity, found with Fleming's left-hand rule, with the second finger along the motion of a positive charge.
+[phy22-s2.7.2] For a negative charge such as an electron, the conventional current is opposite to its velocity. Point the second finger opposite to the electron's motion; the force is then opposite to that on a positive charge moving the same way.
+[phy22-s2.7.3] Because the force is always perpendicular to the velocity, it does no work. It changes the direction of the velocity but not the speed or the kinetic energy.
+[phy22-s2.7.4] In a uniform field, a charge entering at right angles to the field moves in a circular arc, because the force supplies the centripetal force.
+[phy22-s2.7.5] An electric field is different: it exerts a force along or against the field, so it can speed the charge up. There is more on electron beams in The Electron, the Photoelectric Effect and X-Rays.
+[phy22-s2.8.b] The size of the force on a conductor at right angles to a field is given by a formula that also defines the unit of magnetic flux density, the tesla.
+[phy22-s2.8.0] F = BIL, for a conductor of length L in a uniform field B, carrying current I at right angles to the field. F is in newtons, B in tesla, I in amperes and L in metres.
+[phy22-s2.8.1] The magnetic flux density B is the force per unit length per unit current on a conductor at right angles to the field: B = F/(IL). Its SI unit is the tesla (T), where 1 T = 1 N A⁻¹ m⁻¹.
+[phy22-s2.8.2] A field of 1 T exerts a force of 1 N on a 1 m length carrying 1 A at right angles. Smaller units: 1 mT = 10⁻³ T and 1 μT = 10⁻⁶ T.
+[phy22-s2.8.3] The force is greatest when the conductor is at right angles to the field. At another angle θ it is F = BIL sin θ. When a question says "at right angles" or "maximum force", use F = BIL.
+[phy22-s2.8.4] Rearrangements: B = F/(IL), I = F/(BL) and L = F/(BI). Convert units first: cm to m, mA to A, mN or μN to N, mT to T.
+[phy22-s2.8.5] A coil of N turns, each with a length L in the field, has N times the force: F = N BIL, which is used in the motor.
+[phy22-s2.8.6] Diagram: a conductor of length L in a uniform field with B, I and F labelled and the right angles marked.
+[phy22-s2.9.b] Each example uses sample data and follows the same pattern: choose the form of the formula, convert units, substitute, and state the answer with its unit.
+[phy22-s2.9.0] (a) Find F, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL = 0.50 × 4.0 × 0.10 = 0.20 N.
+[phy22-s2.9.1] (b) Find B, with F = 0.036 N, I = 2.5 A and L = 12 cm = 0.12 m: B = F/(IL) = 0.036 ÷ (2.5 × 0.12) = 0.12 T.
+[phy22-s2.9.2] (c) A wire of length 15 cm carries 40 mA and the maximum force on it is 90 μN. Convert first: L = 0.15 m, I = 0.040 A, F = 90 × 10⁻⁶ N. Then B = 90 × 10⁻⁶ ÷ (0.040 × 0.15) = 0.015 T.
+[phy22-s2.9.3] (d) At 30° to the field, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL sin θ = 0.50 × 4.0 × 0.10 × sin 30° = 0.10 N, half the right-angle value.
+[phy22-s2.10.b] For a single charge the force is given by a formula like F = BIL, with the charge and speed in place of the current and length.
+[phy22-s2.10.0] F = Bqv, for a charge q moving at speed v at right angles to a field B. F is in newtons, B in tesla, q in coulombs and v in m s⁻¹.
+[phy22-s2.10.1] A charge moving at an angle θ to the field has F = Bqv sin θ. Use F = Bqv when told "perpendicular" or "maximum".
+[phy22-s2.10.2] Worked example (sample data): an electron at 2.0 × 10⁶ m s⁻¹ at right angles to B = 0.040 T, with e = 1.60 × 10⁻¹⁹ C. F = 0.040 × 1.60 × 10⁻¹⁹ × 2.0 × 10⁶ = 1.28 × 10⁻¹⁴ N.
+[phy22-s2.10.3] Finding v (sample data): a proton (q = 1.60 × 10⁻¹⁹ C) feels a force of 3.2 × 10⁻¹⁶ N at right angles to B = 0.020 T. v = F/(Bq) = 3.2 × 10⁻¹⁶ ÷ (0.020 × 1.60 × 10⁻¹⁹) = 1.0 × 10⁵ m s⁻¹.
+[phy22-s2.11.b] F = Bqv follows from F = BIL by writing the current as moving charge. Each step is short, so learn the order.
+[phy22-s2.11.0] 1. For a conductor of length L at right angles to the field, F = BIL.
+[phy22-s2.11.1] 2. The current is charge per unit time: I = q/t.
+[phy22-s2.11.2] 3. The charge moves the length L in time t, so L = vt.
+[phy22-s2.11.3] 4. Substituting both into the formula: F = B(q/t)(vt).
+[phy22-s2.11.4] 5. The t's cancel: F = Bqv.
+[phy22-s2.12.b] A charge entering a uniform field at right angles moves in a circle, because the magnetic force acts as the centripetal force. This gives the radius of the circle.
+[phy22-s2.12.0] Set the magnetic force equal to the centripetal force: Bqv = mv²/r, so r = mv/(Bq).
+[phy22-s2.12.1] A faster particle or a heavier particle gives a larger circle, because it takes more force to turn it. A stronger field gives a smaller circle.
+[phy22-s2.12.2] Radius of the electron's path (sample data), with m = 9.11 × 10⁻³¹ kg: r = (9.11 × 10⁻³¹ × 2.0 × 10⁶) ÷ (0.040 × 1.60 × 10⁻¹⁹) = 2.85 × 10⁻⁴ m, or 0.29 mm.
+[phy22-s2.12.3] The force does no work, so the kinetic energy and the speed stay constant around the circle.
+[phy22-s2.13.b] A DC motor turns electrical energy into rotation. Four parts do the job, and each one has a role you may be asked about.
+[phy22-s2.13.0] Coil (armature): a rectangular coil of insulated wire mounted on an axle so that it can turn.
+[phy22-s2.13.1] Magnets: two permanent magnets (or electromagnets) with opposite poles facing each other, giving a uniform field across the coil.
+[phy22-s2.13.2] Split-ring commutator: a ring cut into two halves, insulated from each other, fixed to the axle and turning with the coil.
+[phy22-s2.13.3] Brushes: two carbon blocks that press on the commutator and connect it to the d.c. supply. They stay still and make a sliding electrical contact with the rotating commutator. Carbon conducts well and is soft and slippery, so it wears the commutator little.
+[phy22-s2.13.4] Diagram: a labelled DC motor with N and S magnets, rectangular coil ABCD with the current direction marked, axle, the two halves of the split ring, two carbon brushes, the d.c. supply, and arrows for the forces on the two sides.
+[phy22-s2.14.b] The coil turns because the two long sides of the coil are pushed in opposite directions at the same moment.
+[phy22-s2.14.0] The two long sides of the coil carry current in opposite directions, so in the field they feel forces in opposite directions (Fleming's left-hand rule).
+[phy22-s2.14.1] These forces form a turning effect on the coil, and it rotates about the axle. The coil turns because both sides are pushed, not because one side is pushed alone.
+[phy22-s2.14.2] When the coil reaches the vertical position, its plane is at right angles to the field and the forces on the sides act through the axis. They give no turning effect there, and the coil's momentum carries it past this position.
+[phy22-s2.14.3] Energy: electrical energy from the supply is converted to kinetic energy of rotation, plus some heat and sound.
+[phy22-s2.14.4] Torque, moments and couples are not needed. Describe it as a turning effect in words.
+[phy22-s2.15.b] Without something extra, the coil would stop. The commutator keeps it turning the same way by reversing the current every half-turn.
+[phy22-s2.15.0] At the vertical position each brush crosses the gap and now touches the other half of the ring, so the current in the coil reverses.
+[phy22-s2.15.1] The force on each side reverses too, so it pushes in the direction that keeps the coil turning the same way.
+[phy22-s2.15.2] Without the commutator, the coil would swing back and settle in the vertical position. The commutator changes the direction of the current in the coil every half-turn so that the turning effect keeps the same sense.
+[phy22-s2.15.3] The commutator reverses the current in the coil, not the supply, and it does not make the motor alternating. The brushes stay fixed; the commutator turns.
+[phy22-s2.16.b] The speed and the turning effect of a motor, and its direction, can be changed. Real motors improve on the simple design.
+[phy22-s2.16.0] To make the motor turn faster or give a bigger turning effect: increase the current, use stronger magnets, or use more turns on the coil. A larger coil also increases it.
+[phy22-s2.16.1] A larger current also heats the wire, so it can't be raised without limit.
+[phy22-s2.16.2] To reverse the direction of rotation: reverse the current, or reverse the magnetic poles, but not both.
+[phy22-s2.16.3] Real motors use several coils at different angles and a commutator with several segments, to give a smoother turning effect, and a soft iron core to strengthen the field.
+[phy22-s2.16.4] The DC generator has the same parts but is turned by a mechanical energy source to produce a current. There is more on this in Electromagnetic Induction, Generators and Transformers.
+[phy22-s2.16.5] Motors are used in appliances, vehicles and industrial machines. The main faults of a motor with a commutator are brush wear and sparking at the brushes.

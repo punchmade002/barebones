@@ -11,6 +11,8 @@
     geography: "./geography-exam-questions.js?v=4",
     pe: "./pe-exam-questions.js?v=5",
     maths: "./maths-exam-questions.js?v=2",
+    physics: "./physics-exam-questions.js?v=3",
+    economics: "./economics-exam-questions.js?v=3",
   };
   // The rebuilt maths bank (pipeline/MATHS_REBUILD.md) replaces the old text-only maths questions everywhere.
   window.MATHS_BANK_PILOT = true;

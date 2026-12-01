@@ -1,0 +1,375 @@
+TARGET phy4-s2: 2. Newton's second law: verifying and applying
+[phy4-s2.0.b] Newton's second law says F_net = ma, but a law has to be tested. This investigation checks it in two parts: how acceleration depends on force, and how it depends on mass.
+[phy4-s2.0.0] Aim: to verify Newton's second law, F_net = ma, by showing (a) that for a fixed mass the acceleration is proportional to the resultant force, and (b) that for a fixed force the acceleration is inversely proportional to the mass.
+[phy4-s2.0.1] Theory: F_net = ma gives a = F/m. For a fixed mass, a graph of acceleration (y-axis) against force (x-axis) should be a straight line through the origin with gradient 1/m.
+[phy4-s2.0.2] For a fixed force, a graph of acceleration (y-axis) against 1/m (x-axis) should be a straight line through the origin with gradient F. A graph of a against m is a curve, so a straight-line graph is needed to verify the relationship.
+[phy4-s2.0.3] The acceleration is found from measured speeds and times using the definition a = Δv/Δt and the equations of motion v = u + at, s = ut + ½at² and v² = u² + 2as.
+[phy4-s2.0.4] Part (a): the independent variable (the one you change) is the resultant force F, and the total mass is controlled. Part (b): the independent variable is the mass m, and the resultant force is controlled.
+[phy4-s2.0.5] The dependent variable (the one you measure) is the acceleration a. Other controlled variables are the friction compensation, the track and the timing set-up.
+[phy4-s2.1.b] The trolley is pulled along a runway by a falling hanger, and light gates time how fast it goes at two points. Friction would spoil the result, so it is dealt with before any readings are taken.
+[phy4-s2.1.0] Apparatus: a trolley (or an air-track rider) on a long runway or air track; a string over a pulley at the end of the runway; a hanger carrying slotted masses; two light gates connected to an electronic timer (or data logger); and a card of known width on the trolley.
+[phy4-s2.1.1] A double-interrupt card with two gaps may be used with one gate. Also needed are a metre stick to measure the gate separation and the card width, a balance for the masses, and a buffer or sandbag to stop the trolley and catch the masses.
+[phy4-s2.1.2] Alternative ways of finding the acceleration: a motion sensor and data logger; a ticker timer on the trolley with a tape (dots at intervals of 0.02 s at 50 Hz, so speed = distance between dots ÷ 0.02 s); or video analysis. The method below uses light gates.
+[phy4-s2.1.3] Friction compensation: friction would reduce the resultant force, so raise the end of the runway slightly (or use an air track). Check by giving the trolley a small push: it should move at constant velocity, with equal light-gate speeds. This means the component of weight down the slope balances friction.
+[phy4-s2.1.4] Diagram: the runway with the trolley, string, pulley and hanger with slotted masses. Mark the card, the two light gates, the timer, the metre stick and the buffer. Mark the force F as the weight of the hanger (and its masses) acting down, and the acceleration to the right.
+[phy4-s2.1.5] Diagram: a close-up of a card cutting a light-gate beam, with the card width d marked.
+[phy4-s2.2.b] To see how acceleration depends on force, the force must change while the total mass being accelerated stays the same. This is done by moving slotted masses from the trolley to the hanger.
+[phy4-s2.2.0] 1. Measure the mass of the trolley, the hanger and each slotted mass with a balance. Record the total mass that will be accelerated: trolley + hanger + all slotted masses, whether on the trolley or on the hanger.
+[phy4-s2.2.1] 2. Compensate for friction by raising the end of the runway until the trolley moves at constant velocity when pushed.
+[phy4-s2.2.2] 3. Start with all the slotted masses on the trolley and only the hanger on the string. Release the trolley from rest.
+[phy4-s2.2.3] The string joins the trolley and the hanger, so the whole system accelerates, and the resultant force on it is the weight of whatever hangs: F = m_hanging × g.
+[phy4-s2.2.4] 4. Record the speed at the first gate u = d/t₁, the speed at the second gate v = d/t₂, and the time t between the gates (or the gate separation s).
+[phy4-s2.2.5] In step 4, d is the width of the card and t₁, t₂ are the times in the beams. Calculate a = (v − u)/t, or a = (v² − u²)/2s.
+[phy4-s2.3.b] Moving masses one at a time from the trolley to the hanger changes the force, and the results go in a table.
+[phy4-s2.3.0] 5. Move one slotted mass from the trolley to the hanger, so the total mass stays constant but F increases by the weight of that mass. Repeat steps 3 and 4. Do at least five values of F.
+[phy4-s2.3.1] 6. Repeat each run (for example three times) and average the acceleration for each force.
+[phy4-s2.3.2] Table headings: hanging mass (kg); F = m_h g (N); t₁ (s); t₂ (s); u (m s⁻¹); v (m s⁻¹); t (s); a (m s⁻²).
+[phy4-s2.3.3] Moving masses from the trolley to the hanger, rather than adding masses to the hanger, keeps the total mass constant, which is the control in part (a).
+[phy4-s2.4.b] Now the force is held constant and the mass is changed. If the second law is right, a heavier system should accelerate less.
+[phy4-s2.4.0] Keep the hanging mass constant, so F is constant, for example the hanger plus one slotted mass.
+[phy4-s2.4.1] Add masses to the trolley, in steps, to increase the total mass m (trolley + loads + hanging mass). Measure a each time as in part (a). Do at least five values of m.
+[phy4-s2.4.2] When masses are added to the trolley the force stays constant but the mass accelerated increases, so the acceleration falls.
+[phy4-s2.4.3] Plot a against 1/m, or show that the product m × a is constant and equals F.
+[phy4-s2.5.b] The graphs turn the readings into a test of the law. If F_net = ma is correct, both graphs must be straight lines through the origin with gradients that match the measured quantities.
+[phy4-s2.5.0] Plot a (m s⁻², y-axis) against F (N, x-axis) and draw the line of best fit. A straight line through the origin shows a ∝ F.
+[phy4-s2.5.1] The gradient of the a–F line is 1/m, so the mass accelerated is m = 1/gradient. This should match the total mass found with the balance, which checks that F = ma holds with the constant equal to 1.
+[phy4-s2.5.2] Plot a against 1/m. A straight line through the origin shows a ∝ 1/m, and the gradient equals the constant force F.
+[phy4-s2.5.3] Conclusion: the results verify F_net = ma. The acceleration is directly proportional to the resultant force when the mass is constant, and inversely proportional to the mass when the force is constant. The gradient gives the mass (or the force) within experimental error.
+[phy4-s2.6.b] If friction is not compensated, the graph gives it away. The line still has the right slope but is shifted so it no longer passes through the origin.
+[phy4-s2.6.0] If a constant frictional force f acts, F_net = F − f, so a = (F − f)/m.
+[phy4-s2.6.1] The a–F graph is still a straight line with gradient 1/m, but it does not pass through the origin. It cuts the F-axis at F = f, because the trolley does not move until F exceeds f.
+[phy4-s2.6.2] Sketch it parallel to the correct line and shifted to the right.
+[phy4-s2.6.3] Diagram: an a–F graph with a (m s⁻²) on the y-axis and F (N) on the x-axis. Draw the correct line through the origin, and a parallel line with uncompensated friction cutting the F-axis at f.
+[phy4-s2.7.b] A good answer says what could go wrong and how to fix it. The key is to separate errors that repeating the experiment cures from those it does not.
+[phy4-s2.7.0] Safety: catch the falling hanger on a cushion, sandbag or the floor, and stop the trolley with a buffer. Keep feet clear and secure the runway. On an air track keep the compressor away from hair or wires, and keep the string off the floor and other obstacles.
+[phy4-s2.7.1] Systematic errors, which do not cancel on repeating: uncompensated or imperfectly compensated friction (an intercept on the F-axis); friction in the pulley; a runway not level or not straight.
+[phy4-s2.7.2] More systematic errors: the card width measured inaccurately; the mass of the string and pulley not included; or the string not parallel to the runway.
+[phy4-s2.7.3] Random errors: timing (reading the timer, a release not exactly from rest), reading scales, and variations between runs. They are reduced by repeating and averaging, and by more data values and a line of best fit.
+[phy4-s2.7.4] Improvements: use an air track (or a motion sensor) to reduce friction. Use a narrow card and a short light-gate time so the measured speed is closer to the speed at the gate.
+[phy4-s2.7.5] More improvements: use light gates and a data logger instead of a stopwatch, and use a wider range of forces.
+[phy4-s2.7.6] The hanging mass uses g: F = m_h g assumes g = 9.8 m s⁻². The actual tension in the string is a little less than m_h g, because the hanger also accelerates.
+[phy4-s2.7.7] The resultant force on the whole system is m_h g and the mass accelerated is the total mass, so F_net = (total mass) × a still holds exactly.
+[phy4-s2.8.b] Sometimes the readings are given to you. You then analyse someone else's data in the same way, using numbers from the table to back up each statement.
+[phy4-s2.8.0] Calculate F or 1/m for each row, plot the graph, find the gradient, and compare the result with the known mass or force (a percentage difference). Then decide whether the data are consistent with F_net = ma.
+[phy4-s2.8.1] Sample data, part (a): total mass 0.500 kg. Hanging masses 0.020, 0.040, 0.060, 0.080, 0.100 kg give F = 0.196, 0.392, 0.588, 0.784, 0.980 N. Measured a = 0.39, 0.79, 1.17, 1.57, 1.95 m s⁻². The ratio a/F is about 2.0 m s⁻² N⁻¹ throughout.
+[phy4-s2.8.2] The gradient is (1.95 − 0.39)/(0.980 − 0.196) = 1.56/0.784 = 1.99 m s⁻² N⁻¹, so m = 1/1.99 = 0.50 kg, matching the balance reading of 0.500 kg. The line is straight through the origin, so a ∝ F and F = ma is verified.
+[phy4-s2.8.3] Sample data, part (b): constant F = 0.980 N. Total masses 0.50, 0.75, 1.00, 1.25, 1.50 kg give 1/m = 2.00, 1.33, 1.00, 0.80, 0.67 kg⁻¹ and measured a = 1.95, 1.31, 0.98, 0.78, 0.65 m s⁻².
+[phy4-s2.8.4] The product m × a = 0.98 N in every row, equal to F. The gradient of a against 1/m is (1.95 − 0.65)/(2.00 − 0.67) = 0.98 N, the constant force.
+[phy4-s2.8.5] Check for friction: if the best-fit line cuts the F-axis at a positive value, a frictional force of that size acted. If it cuts the a-axis, the intercept points to a systematic error, such as a run in which the track was tilted.
+[phy4-s2.8.6] Say the readings are consistent with the law if the points scatter randomly about the line and the percentage difference between the experimental and the known value is small.
+[phy4-s2.9.b] F_net = ma links forces to motion. Once you have the acceleration from the forces, the equations of motion give speeds, times and distances.
+[phy4-s2.9.0] The equations of motion v = u + at, s = ut + ½at² and v² = u² + 2as apply only when the resultant force, and so a, is constant.
+[phy4-s2.9.1] Method: (1) draw the free-body diagram; (2) choose a positive direction; (3) find the resultant force F_net with its sign; (4) use a = F_net/m; (5) use the equations of motion to find speed, time or distance; (6) give each vector answer a direction.
+[phy4-s2.9.2] A negative acceleration is a deceleration only if the object is moving in the positive direction. The negative sign means the acceleration is opposite to the positive direction chosen.
+[phy4-s2.9.3] If a = 0 then F_net = 0, so at constant velocity the driving force equals the opposing forces (friction and air resistance).
+[phy4-s2.9.4] Pulls at an angle and inclined planes need the force resolved into components first; that method is in Scalars, vectors and resultants.
+[phy4-s2.10.b] A braking force acts against the motion, so the acceleration is negative. The stopping distance then follows from the equations of motion.
+[phy4-s2.10.0] A braking force F_b acts opposite to the motion, so a = −F_b/m. With u known and v = 0 at rest, the stopping distance is s = −u²/(2a) and the time is t = −u/a.
+[phy4-s2.10.1] Sample data: a car of mass 1200 kg at 20 m s⁻¹ is stopped by a constant braking force of 6000 N. a = −6000/1200 = −5.0 m s⁻² (opposite to the motion).
+[phy4-s2.10.2] In the same example, s = (0² − 20²)/(2 × (−5.0)) = 40 m. t = (0 − 20)/(−5.0) = 4.0 s.
+[phy4-s2.10.3] Sample data: a car of mass 900 kg at 15 m s⁻¹ stops in 30 m. a = (0² − 15²)/(2 × 30) = −3.75 m s⁻². F = 900 × 3.75 = 3375 N ≈ 3.4 × 10³ N, opposite to the motion.
+[phy4-s2.10.4] The stopping distance is proportional to u², because v² = u² + 2as. Doubling the speed multiplies it by four for the same braking force. At 40 m s⁻¹ the first car stops in s = 40²/(2 × 5.0) = 160 m, four times as far.
+[phy4-s2.10.5] A heavier vehicle needs a larger braking force for the same stopping distance (F = ma). The same braking force gives a heavier vehicle a smaller deceleration.
+[phy4-s2.11.b] In a lift you feel heavier or lighter when it accelerates. A scale under your feet reads the normal reaction, which is not always your weight.
+[phy4-s2.11.0] The forces on a person in a lift are the weight mg downwards and the normal reaction R (the scale reading) upwards. Taking up as positive, R − mg = ma, so R = m(g + a).
+[phy4-s2.11.1] If the lift accelerates upwards (or decelerates while moving down), a is positive and R > mg, so the person feels heavier. If it accelerates downwards (or decelerates while moving up), a is negative, R < mg, and they feel lighter.
+[phy4-s2.11.2] At constant velocity or at rest, R = mg. In free fall (a = −g), R = 0 and the person feels weightless, though the weight is still mg.
+[phy4-s2.11.3] Sample data: a person of mass 60 kg, g = 9.8 m s⁻², weighs 588 N. Lift accelerating up at 1.5 m s⁻²: R = 60 × (9.8 + 1.5) = 678 N.
+[phy4-s2.11.4] In the same example, a lift accelerating down at 1.5 m s⁻² gives R = 60 × (9.8 − 1.5) = 498 N. At constant speed, R = 588 N.
+[phy4-s2.11.5] For the lift cable, with total mass M (lift plus contents), T − Mg = Ma, so T = M(g + a) for upward acceleration a.
+[phy4-s2.11.6] Sample data: a lift and passengers of total mass 500 kg accelerating upwards at 2.0 m s⁻²: T = 500 × (9.8 + 2.0) = 5900 N upwards. At constant speed T = 500 × 9.8 = 4900 N.
+[phy4-s2.12.b] A falling object does not have a constant acceleration, because air resistance grows as it speeds up. So the equations of motion cannot be used for the whole fall.
+[phy4-s2.12.0] The forces are weight mg downwards and air resistance R upwards, which increases with speed. Taking down as positive, a = (mg − R)/m.
+[phy4-s2.12.1] The object starts from rest with R = 0 and a = g. As its speed increases, R increases and a decreases. When R = mg, a = 0 and the object moves at terminal velocity.
+[phy4-s2.12.2] Because a changes, v = u + at and the other equations can't be used. At any single instant, find a from a = F_net/m.
+[phy4-s2.12.3] Sample data: a body of mass 2.0 kg has weight 2.0 × 9.8 = 19.6 N. At one instant the air resistance is 5.0 N, so a = (19.6 − 5.0)/2.0 = 7.3 m s⁻² downwards. At terminal velocity the air resistance is 19.6 N and a = 0.
+[phy4-s2.12.4] Diagram: a speed (m s⁻¹, y-axis) against time (s, x-axis) graph. It starts at the origin with gradient g, the gradient decreases, and the curve levels off horizontally at the terminal velocity.
+[phy4-s2.13.b] Only the forces along the direction of motion give the acceleration. The vertical forces balance and drop out.
+[phy4-s2.13.0] A horizontal pull P on a body of mass m on a rough horizontal surface with friction f gives F_net = P − f, so a = (P − f)/m. The normal reaction R = mg, because the vertical forces balance.
+[phy4-s2.13.1] If P = f there is no net force: a moving body keeps moving at constant velocity, and a body at rest stays at rest.
+[phy4-s2.13.2] When the pull is removed the only horizontal force is friction, so the body decelerates: a = −f/m. It stops after a time and distance found from the equations of motion.
+[phy4-s2.13.3] Sample data: a crate of mass 10 kg is pulled by a constant horizontal force of 50 N against friction of 20 N. F_net = 30 N, so a = 3.0 m s⁻².
+[phy4-s2.13.4] In the same example, from rest after 4.0 s: v = 3.0 × 4.0 = 12 m s⁻¹ and s = ½ × 3.0 × 4.0² = 24 m.
+[phy4-s2.13.5] With the pull removed: a = −20/10 = −2.0 m s⁻². It stops after t = 12/2.0 = 6.0 s, in a distance s = 12²/(2 × 2.0) = 36 m.
+[phy4-s2.14.b] A mass on a table joined by a string over a pulley to a hanging mass shows how to treat connected bodies.
+[phy4-s2.14.0] Connected bodies: a mass M on a smooth horizontal table is joined by a string over a pulley to a hanging mass m. Treat the pair as one system: m g = (M + m)a, so a = m g/(M + m).
+[phy4-s2.14.1] The tension is T = Ma (from the body on the table) = m(g − a) (from the hanging mass). T is less than mg.
+[phy4-s2.14.2] Sample data: M = 3.0 kg, m = 1.0 kg, g = 9.8 m s⁻². a = 1.0 × 9.8/(3.0 + 1.0) = 2.45 m s⁻². T = 3.0 × 2.45 = 7.35 N, and the check m(g − a) = 1.0 × (9.8 − 2.45) = 7.35 N agrees.
+[phy4-s2.14.3] In the same example, the weight of the hanging mass is 9.8 N, larger than T.
+[phy4-s2.15.b] When an object is stopped or bounced back quickly, you can find the average force on it from how much its velocity changes and how long the change takes.
+[phy4-s2.15.0] When a moving object is brought to rest, or changes velocity, in a short time t, the acceleration is a = (v − u)/t and the (average, constant) force is F = ma = m(v − u)/t.
+[phy4-s2.15.1] Take the direction of the initial velocity as positive, so a rebound has v negative.
+[phy4-s2.15.2] Sample data: a ball of mass 0.20 kg moving at 5.0 m s⁻¹ hits a wall and rebounds at 5.0 m s⁻¹, in contact for 0.10 s.
+[phy4-s2.15.3] With the initial direction positive, u = +5.0 and v = −5.0 m s⁻¹, so a = (−5.0 − 5.0)/0.10 = −100 m s⁻².
+[phy4-s2.15.4] Then F = 0.20 × (−100) = −20 N. The wall exerts 20 N on the ball, opposite to its initial direction. By the third law the ball exerts 20 N on the wall in its initial direction.
+[phy4-s2.15.5] The same change of velocity over a longer time gives a smaller force, as in a cricket catch, an air bag or landing with bent knees.
+
+CANDIDATES phy4-s1: 1. Newton's laws and types of force
+[phy4-s1.0.b] To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.
+[phy4-s1.0.0] A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.
+[phy4-s1.0.1] Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.
+[phy4-s1.0.2] The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².
+[phy4-s1.0.3] Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons.
+[phy4-s1.0.4] Diagram: a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow for the weight.
+[phy4-s1.1.b] Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.
+[phy4-s1.1.0] Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).
+[phy4-s1.1.1] Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.
+[phy4-s1.1.2] Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.
+[phy4-s1.1.3] Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.
+[phy4-s1.1.4] Worked example: a 5 kg book has weight W = mg = 5 × 9.8 = 49 N, downwards. If it rests on a horizontal table with nothing else pressing on it, the table pushes up on it with a normal reaction R = 49 N.
+[phy4-s1.2.b] A real object is spread out in space, which makes its motion hard to describe. The centre of mass lets you treat the whole object as if it were a single point.
+[phy4-s1.2.0] The centre of mass of an object is the point at which the whole mass of the object can be taken to act (be concentrated) when its motion, or the effect of its weight, is being considered.
+[phy4-s1.2.1] For a regular object of uniform density the centre of mass is at its geometric centre. A uniform metre stick has its centre of mass at the 50 cm mark.
+[phy4-s1.2.2] The centre of mass need not lie inside the object. A ring has its centre of mass at its centre, which is empty space.
+[phy4-s1.2.3] For an irregular object, suspend it from one point and hang a plumb line (a string with a weight on the end) from the same point. Mark where the line falls, repeat from a second point, and the two lines cross at the centre of mass.
+[phy4-s1.2.4] The idea is useful because an object can be treated as a particle at its centre of mass. Its motion under forces is then modelled as the motion of a single point, and its weight is drawn as one arrow from that point.
+[phy4-s1.3.b] The first law answers a basic question: what does it take to keep something moving? The surprising answer is that it takes nothing at all, only a force is needed to change the motion.
+[phy4-s1.3.0] Statement: an object remains at rest, or moves with constant velocity (constant speed in a straight line), unless acted on by a resultant (net) force.
+[phy4-s1.3.1] A resultant force is needed to change velocity (speed or direction), not to keep an object moving. If the resultant force is zero the velocity does not change, so the acceleration is zero.
+[phy4-s1.3.2] Passengers lurch forwards when a car brakes suddenly because inertia keeps them moving at the old velocity, until the seat belts act on them. A coin on a card stays put when the card is flicked away for the same reason.
+[phy4-s1.3.3] A book slid along a table stops only because friction acts on it. Without that force it would carry on at constant velocity.
+[phy4-s1.3.4] A spacecraft far from any planet or star, with its engines off, keeps moving at constant velocity because (almost) no force acts on it.
+[phy4-s1.3.5] When the resultant force on an object is zero it is in equilibrium. It is then either at rest or moving with constant velocity, and in both cases a = 0.
+[phy4-s1.3.6] Common wrong idea: 'a moving object must have a force in the direction of motion.' Constant velocity needs zero resultant force. If a driving force acts, a friction or resistance force of equal size acts the opposite way.
+[phy4-s1.4.b] The second law says what happens when there is a resultant force: the motion changes. Newton stated it in terms of momentum, the quantity that combines mass and velocity.
+[phy4-s1.4.0] Momentum p = mv is the product of mass and velocity. It is a vector in kg m s⁻¹, pointing in the direction of the velocity.
+[phy4-s1.4.1] Statement: the rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force. In symbols, F ∝ (mv − mu)/t, where u is the initial velocity, v the final velocity and t the time.
+[phy4-s1.4.2] In the specification's notation, for constant mass the law is F_net = ma, where F_net is the resultant (net) force on the object, m its mass and a its acceleration.
+[phy4-s1.4.3] At constant mass, acceleration is proportional to the resultant force (a ∝ F). Double the force and you double the acceleration.
+[phy4-s1.4.4] For a constant resultant force, acceleration is inversely proportional to mass (a ∝ 1/m). The same push gives a lighter object a larger acceleration because it has less inertia.
+[phy4-s1.4.5] The acceleration is in the same direction as the resultant force. Since a = F_net/m, a zero resultant force gives zero acceleration, so the first law is a special case of the second.
+[phy4-s1.4.6] F = ma uses the resultant force, not any one force. It is the vector sum of all the forces on the object.
+[phy4-s1.5.b] F = ma is not a separate law. It follows from Newton's momentum statement once the mass is constant, and exams ask you to show the steps.
+[phy4-s1.5.0] 1. Start from the statement: F ∝ (mv − mu)/t.
+[phy4-s1.5.1] 2. Replace the proportionality sign with a constant k: F = k m(v − u)/t, where k is a constant.
+[phy4-s1.5.2] 3. The change of velocity per unit time is the acceleration, (v − u)/t = a, so F = k m a.
+[phy4-s1.5.3] 4. The newton is defined as the force that gives 1 kg an acceleration of 1 m s⁻². Putting F = 1 N, m = 1 kg and a = 1 m s⁻² into F = kma gives k = 1.
+[phy4-s1.5.4] 5. Therefore F = ma. This is why F = ma is called a special case of Newton's second law: it is the form that holds when the mass is constant.
+[phy4-s1.6.b] The same change of velocity can be produced by a large force acting briefly or a small force acting for longer. This is why so many safety devices work by stretching out the time.
+[phy4-s1.6.0] For a given change of velocity, a force acting for a longer time is smaller. A longer time means a smaller acceleration, a = (v − u)/t, and so a smaller force by F = ma.
+[phy4-s1.6.1] A cricketer draws her hands back while catching a fast ball. This lengthens the stopping time, so the acceleration of the ball, and the force on her hands, is smaller.
+[phy4-s1.6.2] The same idea explains crumple zones in cars, air bags, and landing with bent knees.
+[phy4-s1.7.b] Forces never act alone. Whenever one object pushes or pulls another, the second object pushes or pulls back, and this pairing explains how rockets, walkers and swimmers move.
+[phy4-s1.7.0] Statement: when object A exerts a force on object B, object B exerts an equal and opposite force on object A. Often given as 'to every action there is an equal and opposite reaction'.
+[phy4-s1.7.1] The two forces in a pair are equal in magnitude, opposite in direction, of the same type (both gravitational, or both contact), and act at the same time. They act on different objects, so they never cancel each other.
+[phy4-s1.7.2] A rocket pushes hot exhaust gas downwards (backwards), so the gas pushes the rocket upwards (forwards) with an equal and opposite force. The rocket accelerates when this force exceeds its weight, and it does not need air to push against.
+[phy4-s1.7.3] Walking: a foot pushes backwards on the ground (by friction), and the ground pushes forwards on the foot. Swimming: the swimmer pushes the water backwards and the water pushes the swimmer forwards.
+[phy4-s1.7.4] A book rests on a table. The pair for 'Earth pulls the book down (weight)' is 'the book pulls the Earth up'. The pair for 'the table pushes up on the book (normal reaction)' is 'the book pushes down on the table'.
+[phy4-s1.7.5] The weight and the normal reaction on the book are not a third-law pair. They act on the same object and are different types of force. They are equal and opposite because the resultant on the book is zero.
+[phy4-s1.7.6] Equal forces do not mean equal accelerations. The two objects have different masses, so by F = ma the lighter one accelerates more. A person stepping off a boat pushes the boat back as the boat pushes the person forwards, and the lighter object moves more.
+[phy4-s1.7.7] The third law is also the starting point for conservation of momentum, because the equal and opposite forces in a collision act for the same time.
+[phy4-s1.8.b] Newton's laws are not just facts about falling apples. They are a mathematical model: a set of rules that predict motion from forces, valid when certain assumptions hold.
+[phy4-s1.8.0] The model predicts the motion of an object from the forces on it. It assumes the object can be treated as a particle at its centre of mass, with constant mass, moving at speeds far below the speed of light.
+[phy4-s1.8.1] The laws have been confirmed by experiment and observation. They model systems as different as the planets of the solar system and helium atoms moving in a container.
+[phy4-s1.8.2] The model breaks down for objects moving close to the speed of light, and for objects at the subatomic scale, where quantum mechanics is the more appropriate model.
+[phy4-s1.9.b] Two forces act on almost every everyday object: gravity pulling it down and the surface it rests on pushing back.
+[phy4-s1.9.0] The gravitational force is the attraction between objects because of their masses. Near the Earth's surface it acts on an object as its weight, W = mg, directed downwards and acting at the centre of mass.
+[phy4-s1.9.1] The normal reaction (normal contact force), R, is the force a surface exerts on an object pressing on it. It acts perpendicular ('normal') to the surface, away from the surface.
+[phy4-s1.9.2] The normal reaction is a push, never a pull. Its size adjusts to what the situation needs.
+[phy4-s1.9.3] For an object at rest on a horizontal surface with no other vertical forces, R = mg. It is not always equal to the weight, for example if someone pulls upwards on the object, so work it out from the forces and F_net = ma.
+[phy4-s1.10.b] Friction is the force that stops things sliding. It is useful when you want grip and a nuisance when you want smooth motion.
+[phy4-s1.10.0] Friction, F_f, is the force between two surfaces in contact that opposes their relative motion, or the tendency to move. It acts along (parallel to) the surfaces.
+[phy4-s1.10.1] It arises from the roughness of the surfaces, so it is larger for rougher surfaces. It produces heat and wear.
+[phy4-s1.10.2] Friction is useful for walking, braking, gripping a rope and tyre grip on a road. It is a nuisance because of wear, wasted energy and the heating of moving parts.
+[phy4-s1.10.3] It can be reduced by lubrication (oil), air cushions (as on an air track), smooth surfaces, and wheels or ball bearings.
+[phy4-s1.10.4] Friction on an object at rest does not exceed what is needed to stop it sliding. If you push gently on a heavy box that does not move, the friction equals your push. Only when the push exceeds the maximum friction does the box start to move.
+[phy4-s1.10.5] Friction acts opposite to the relative motion (or tendency to move), not always opposite to the direction the object travels. The friction on a foot in walking points forwards.
+[phy4-s1.11.b] Objects moving through air or water are slowed by the fluid. Unlike friction between solids, this force grows with speed, which leads to a steady maximum speed for a falling object.
+[phy4-s1.11.0] A resistant force (fluid resistance: air resistance or drag) is the force opposing the motion of an object through a fluid (air or a liquid). It acts opposite to the velocity, and it increases as the speed increases.
+[phy4-s1.11.1] For a falling object, weight acts downwards and stays constant. Air resistance acts upwards and grows with speed.
+[phy4-s1.11.2] The resultant force, and so the acceleration, decreases as the object speeds up, because the air resistance gets closer to the weight.
+[phy4-s1.11.3] When the air resistance equals the weight, the resultant force is zero, the acceleration is zero, and the object falls at constant velocity. This is the terminal velocity.
+[phy4-s1.11.4] A parachute increases the air resistance, so the terminal velocity is smaller.
+[phy4-s1.12.b] A rope, string or cable can pull but not push. The pull it transmits is called tension.
+[phy4-s1.12.0] Tension, T, is the pulling force transmitted along a string, rope, cable or rod when it is stretched. It acts along the string, pulling on whatever is attached to its ends.
+[phy4-s1.12.1] For a light string passing over a smooth pulley the tension is the same throughout.
+[phy4-s1.12.2] An example is the tension in a lift cable, which pulls the lift upwards.
+[phy4-s1.13.b] A fluid pushes up on objects placed in it. This upward force explains why boats float and why things feel lighter in water.
+[phy4-s1.13.0] Buoyancy (upthrust), U, is the upward force a fluid exerts on an object that is partly or wholly in it.
+[phy4-s1.13.1] It arises because the pressure in a fluid increases with depth. The push up on the bottom of the object is therefore greater than the push down on its top.
+[phy4-s1.13.2] Archimedes' principle: the upthrust equals the weight of the fluid displaced by the object. So U = ρ_fluid × V × g, where V is the volume of fluid displaced (the submerged volume).
+[phy4-s1.13.3] An object floats at rest when U equals its weight. It sinks if its weight is greater than the greatest upthrust it can have, which is when it is fully submerged.
+[phy4-s1.13.4] An object floats when its average density is less than the fluid's.
+[phy4-s1.13.5] Worked example (sample data): a block of volume 2.0 × 10⁻³ m³ fully under water of density 1000 kg m⁻³ has U = 1000 × 2.0 × 10⁻³ × 9.8 = 19.6 N upwards.
+[phy4-s1.14.b] Every situation in this topic uses some of the same few forces. This summary gives each one's symbol, direction, source and a typical example.
+[phy4-s1.14.0] Weight, W: acts down, exerted by the Earth. Example: a book.
+[phy4-s1.14.1] Normal reaction, R: acts perpendicular to the surface, exerted by the surface. Example: a table.
+[phy4-s1.14.2] Friction, F_f: acts along the surface, opposite to the motion. Example: a sliding box.
+[phy4-s1.14.3] Air resistance: acts opposite to the velocity, exerted by the air. Example: a falling parachutist.
+[phy4-s1.14.4] Tension, T: acts along the string, exerted by the string. Example: a lift cable.
+[phy4-s1.14.5] Upthrust, U: acts up, exerted by a fluid. Example: a floating boat.
+[phy4-s1.14.6] All these everyday forces result from a small number of fundamental interactions, gravitational and electromagnetic. Contact forces such as the normal reaction, friction and tension arise from electromagnetic forces between particles in the surfaces.
+[phy4-s1.15.b] Real objects usually have several forces acting at once. What matters for motion is their combined effect, called the resultant.
+[phy4-s1.15.0] The resultant (net) force is the single force that has the same effect as all the forces on the object together. It is the vector sum of all the forces.
+[phy4-s1.15.1] For forces on the same line, choose one direction as positive. Add forces in that direction and subtract forces in the opposite direction. The sign of the answer gives the direction.
+[phy4-s1.15.2] If the sum is zero the forces are balanced and the object is in equilibrium (first law). If not, the object accelerates in the direction of the resultant (second law).
+[phy4-s1.15.3] Worked example (sample data): a crate is pushed right with 40 N and friction on it is 15 N to the left. Taking right as positive, F_net = 40 − 15 = +25 N, so 25 N to the right.
+[phy4-s1.15.4] For a 10 kg crate in the same example, a = 25 ÷ 10 = 2.5 m s⁻² to the right.
+[phy4-s1.16.b] A second worked example and the case of forces at right angles show the same idea with different directions.
+[phy4-s1.16.0] Worked example (sample data): a body of mass 9 kg has forces of 6 N and 3 N acting to the left and 5 N to the right. With left positive, F_net = 6 + 3 − 5 = 4 N to the left.
+[phy4-s1.16.1] In the same example, a = 4 ÷ 9 = 0.44 m s⁻² to the left.
+[phy4-s1.16.2] For two forces at right angles, the resultant has magnitude √(F₁² + F₂²) (Pythagoras), at an angle θ to F₁ where tan θ = F₂/F₁.
+[phy4-s1.16.3] Worked example (sample data): forces of 3 N and 4 N at right angles give F_net = √(3² + 4²) = 5 N, at an angle θ to the 4 N force with tan θ = 3/4, so θ = 36.9°.
+[phy4-s1.17.b] A free-body diagram is the standard way to show every force on one object, so you don't miss one when you work out the resultant.
+[phy4-s1.17.0] A free-body diagram shows one object only, drawn as a box or dot, with an arrow for every force acting on it. Don't include forces it exerts on others.
+[phy4-s1.17.1] Each arrow starts on the object and points the way the force acts, with its length roughly proportional to the size of the force. Label each with its name and its value if known. Don't draw the velocity or the acceleration as a force.
+[phy4-s1.17.2] Steps to model a situation: (1) pick the object; (2) list every force on it and its direction; (3) draw the free-body diagram; (4) choose a positive direction; (5) find the resultant; (6) use F_net = ma.
+[phy4-s1.17.3] A free-body diagram never includes both members of a third-law pair, because those forces act on different objects. Forces on a stationary object are balanced and in equilibrium, but the forces in each interaction are on different objects.
+[phy4-s1.17.4] Diagram: five free-body diagrams. (a) Book at rest on a table: weight down, normal reaction up, equal. (b) Box pulled along a rough floor: weight, normal reaction, pull, friction.
+[phy4-s1.17.5] Diagram, continued: (c) Lift being lifted: tension up, weight down. (d) Parachutist: weight down, air resistance up. (e) Floating boat: weight down, upthrust up.
+
+CANDIDATES phy2-s2: 2. The equations of motion
+[phy2-s2.0.b] The three equations of motion are a shortcut for one particular kind of motion: a straight line with an acceleration that never changes. Knowing when they apply, and what each symbol means, comes before using them.
+[phy2-s2.0.0] The three kinematic equations are a model of straight-line motion under constant (uniform) acceleration. The acceleration does not change in size or direction during the motion.
+[phy2-s2.0.1] The symbols are u = initial velocity, v = final velocity, a = acceleration, s = displacement and t = time. All are measured in the same chosen positive direction, so u, v, a and s can each be negative.
+[phy2-s2.0.2] Units are u and v in m s⁻¹, a in m s⁻², s in m and t in s. Convert km h⁻¹, cm and minutes to SI units first.
+[phy2-s2.0.3] The equations do not apply when the acceleration varies, for example a car with a changing engine force, or a falling object once air resistance becomes large. In that case use a graph, with its gradient and area.
+[phy2-s2.0.4] On a velocity–time graph the gradient is the acceleration and the area under the line is the displacement, so for constant acceleration the equations can be read straight from the graph.
+[phy2-s2.0.5] Constant velocity is the special case a = 0. Then v = u and s = ut, which is the same as s = vt.
+[phy2-s2.1.b] There are three equations, and each one leaves out one of the five quantities. The skill is picking the one that matches the data you have.
+[phy2-s2.1.0] v = u + at gives the final velocity from the initial velocity, acceleration and time. It has no s.
+[phy2-s2.1.1] s = ut + ½at² gives the displacement from the initial velocity, acceleration and time. It has no v.
+[phy2-s2.1.2] v² = u² + 2as gives the final velocity from the initial velocity, acceleration and displacement. It has no t.
+[phy2-s2.2.b] To pick the right equation, ask which quantity is neither given nor wanted, then check that the units balance.
+[phy2-s2.2.0] Choose the equation by asking which quantity is neither given nor wanted. If it is s, use v = u + at. If it is v, use s = ut + ½at². If it is t, use v² = u² + 2as.
+[phy2-s2.2.1] Starting from rest means u = 0, so the equations become v = at, s = ½at² and v² = 2as. Coming to rest means v = 0.
+[phy2-s2.2.2] A fourth form for constant acceleration is s = ½(u + v)t. It says displacement = average velocity × time, where the average velocity is (u + v)/2 only when the acceleration is constant. It is used in the derivations.
+[phy2-s2.2.3] A units check catches mistakes, because every term in an equation has the same unit. In v = u + at: m s⁻¹ = m s⁻¹ + (m s⁻²)(s).
+[phy2-s2.2.4] Units check for the other two equations. In s = ut + ½at²: m = (m s⁻¹)(s) + (m s⁻²)(s²). In v² = u² + 2as: m² s⁻² = m² s⁻² + (m s⁻²)(m).
+[phy2-s2.2.5] The number ½ and the 2 have no units. A formula whose terms have different units is wrong.
+[phy2-s2.3.b] Most equation questions can be solved with the same six steps. Following them in order stops the sign and unit mistakes that cost the most marks.
+[phy2-s2.3.0] 1. Draw a sketch and choose the positive direction.
+[phy2-s2.3.1] 2. List u, v, a, s and t. Mark the one you want, and write 0 for "from rest" (u = 0) or "to rest" (v = 0).
+[phy2-s2.3.2] 3. Choose the equation that contains the three known quantities and the wanted one.
+[phy2-s2.3.3] 4. Rearrange, substitute with units and calculate.
+[phy2-s2.3.4] 5. State the answer with its unit, sign and direction.
+[phy2-s2.3.5] 6. Check that it is sensible.
+[phy2-s2.3.6] Wording gives known values: "from rest" means u = 0, "comes to rest" means v = 0, and "uniformly" or "constant" means the acceleration is constant.
+[phy2-s2.4.b] These worked examples show the two most common jobs for the equations: finding an acceleration from a change in velocity, and finding how far something goes while it accelerates.
+[phy2-s2.4.0] To find acceleration from a change in velocity and a time, use v = u + at.
+[phy2-s2.4.1] Worked example (sample data): a plane accelerates uniformly from rest and reaches 250 km h⁻¹ in 30 s. v = 250/3.6 = 69.4 m s⁻¹, so a = (69.4 − 0)/30 = 2.31 m s⁻². As a multiple of g this is 2.31/9.8 = 0.236 g.
+[phy2-s2.4.2] To find displacement while accelerating, use s = ut + ½at² when t is known, and v² = u² + 2as when t is not.
+[phy2-s2.4.3] Worked example (sample data): a trolley with u = 0.50 m s⁻¹ accelerates at 0.80 m s⁻² for 3.0 s. s = 0.50 × 3.0 + ½ × 0.80 × 3.0² = 1.5 + 3.6 = 5.1 m, and v = 0.50 + 0.80 × 3.0 = 2.9 m s⁻¹.
+[phy2-s2.4.4] Check with s = ½(u + v)t = ½ × 3.4 × 3.0 = 5.1 m, which agrees.
+[phy2-s2.4.5] Using v = Δs/Δt here would be wrong when velocity is changing, because Δs/Δt gives only the average velocity.
+[phy2-s2.5.b] Some problems need a little more care: braking has a negative acceleration, motion in two stages passes a velocity from one stage to the next, and a quadratic equation gives two answers of which only one is real.
+[phy2-s2.5.0] For stopping distance or braking acceleration, v = 0, so use v² = u² + 2as. The acceleration comes out negative because it is opposite to the motion.
+[phy2-s2.5.1] Worked example (sample data): a car at 25 m s⁻¹ stops in 50 m with constant braking. 0 = 625 + 2a(50), so a = −6.25 m s⁻², which is 6.25 m s⁻² opposite to the motion. Time: t = (0 − 25)/(−6.25) = 4.0 s.
+[phy2-s2.5.2] In two-stage problems the final velocity of stage 1 is the initial velocity of stage 2. Add the displacements and the times, and draw a velocity–time graph to check.
+[phy2-s2.5.3] Worked example (sample data): a car goes from rest at 2.0 m s⁻² for 5.0 s, then at constant velocity for 8.0 s. Stage 1: v = 2.0 × 5.0 = 10 m s⁻¹ and s₁ = ½ × 2.0 × 25 = 25 m.
+[phy2-s2.5.4] In the same example, stage 2 is at constant velocity: s₂ = 10 × 8.0 = 80 m.
+[phy2-s2.5.5] The total is 105 m in 13 s, so the average speed is 105/13 = 8.1 m s⁻¹.
+[phy2-s2.5.6] When a quadratic in t arises (s = ut + ½at² with s, u and a known), take the positive root that makes physical sense. The other root is a time before the motion began or after the object has returned.
+[phy2-s2.5.7] Worked example (sample data): from rest at 4.0 m s⁻², how long to cover 50 m? 50 = ½ × 4.0 × t², so t² = 25 and t = 5.0 s.
+[phy2-s2.6.b] An object moving freely under gravity has a constant acceleration, so the same three equations solve falling and thrown-up problems. Here g is simply a known acceleration.
+[phy2-s2.6.0] Free-fall problems use a = g = 9.8 m s⁻². Use the value the question gives, because one sample paper also uses 9.81.
+[phy2-s2.6.1] Take down as positive for a falling object, so a = +9.8 m s⁻². Or take up as positive, so a = −9.8 m s⁻². The answer must be consistent with your choice.
+[phy2-s2.6.2] For an object thrown up, v = 0 at the highest point. At that point the acceleration is still 9.8 m s⁻² downwards, so it is not zero.
+[phy2-s2.6.3] Worked example (sample data): a ball is thrown up at 14 m s⁻¹, with up as positive and a = −9.8 m s⁻². At the top v = 0, so 0 = 14² + 2(−9.8)s and s = 196/19.6 = 10 m.
+[phy2-s2.6.4] Time up: 0 = 14 − 9.8t, so t = 1.43 s. The time to return to the thrower's hand is 2 × 1.43 = 2.86 s, and it returns with a speed of 14 m s⁻¹ downward.
+[phy2-s2.6.5] Worked example (sample data): an object is dropped from rest from a height of 20 m, with down as positive. v² = 0 + 2(9.8)(20) = 392, so v = 19.8 m s⁻¹ (3 s.f.), and t = 19.8/9.8 = 2.02 s.
+[phy2-s2.6.6] In free fall with air resistance ignored, all objects have the same acceleration, so the equations do not depend on mass. Air resistance makes this model less accurate for light objects or high speeds, where the model breaks down.
+[phy2-s2.7.b] At Higher Level you must be able to derive the equations, starting from the definition of acceleration or from a velocity–time graph. Every derivation assumes motion in a straight line with constant acceleration.
+[phy2-s2.7.0] To derive v = u + at, start from the definition of acceleration as the rate of change of velocity: a = Δv/Δt = (v − u)/t.
+[phy2-s2.7.1] 1. Multiply both sides by t: at = v − u. 2. Add u to both sides: v = u + at.
+[phy2-s2.7.2] To derive s = ut + ½at² from a velocity–time graph, note that for uniform acceleration the graph is a straight line from u at t = 0 to v at time t. The displacement is the area under the line.
+[phy2-s2.7.3] That area is a rectangle (height u, width t) plus a triangle (base t, height v − u), so s = ut + ½t(v − u). Substituting v − u = at gives s = ut + ½at².
+[phy2-s2.7.4] The same result comes from the average velocity. For uniform acceleration it is (u + v)/2, so s = ½(u + v)t. Substituting v = u + at gives s = ½(2u + at)t = ut + ½at².
+[phy2-s2.8.b] Two routes give the third equation: one squares v = u + at, and the other removes the time.
+[phy2-s2.8.0] Route 1 for v² = u² + 2as: 1. Start with v = u + at. 2. Square both sides: v² = u² + 2uat + a²t².
+[phy2-s2.8.1] Route 1, continued: 3. Take 2a out of the last two terms: v² = u² + 2a(ut + ½at²). 4. The bracket is s, so v² = u² + 2as.
+[phy2-s2.8.2] Route 2 for v² = u² + 2as: from v = u + at write t = (v − u)/a. Substitute in s = ½(u + v)t to get s = (v + u)(v − u)/2a = (v² − u²)/2a, so v² = u² + 2as.
+[phy2-s2.8.3] State the starting definitions (a = (v − u)/t, or the graph), show every algebraic step and end with the required formula. State the assumption of straight-line motion with constant acceleration.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.

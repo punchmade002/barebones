@@ -1,0 +1,316 @@
+{
+  "loId": "econ9-s4",
+  "chapterId": "econ9",
+  "subsection": "4. Labour market equilibrium, intervention and wage differentials",
+  "syllabusRef": "3.2.8, 3.2.9",
+  "notes": [
+    {
+      "h": "Labour market equilibrium",
+      "b": "Put the demand for labour and the supply of labour on one diagram and the wage settles where they meet. Surpluses and shortages push the wage back towards that point.",
+      "points": [
+        "Equilibrium in the labour market is where the demand for labour equals the supply of labour. This gives the equilibrium wage W_E and the equilibrium quantity of labour (employment) Q_E.",
+        "Above W_E the quantity of labour supplied exceeds the quantity demanded. This is a surplus of labour, or unemployment, and it tends to push wages down.",
+        "Below W_E the quantity demanded exceeds the quantity supplied. This is a shortage of labour, and it tends to push wages up.",
+        "A rise in demand for labour, for example higher demand for the product, shifts D_L right and raises both W_E and Q_E. A fall in demand cuts both.",
+        "A rise in supply, for example immigration, shifts S_L right, lowers W_E and raises Q_E.",
+        "Real labour markets are many markets, by occupation and region. The diagram is a model for one of them, and wages are also influenced by pay agreements, unions and government rules.",
+        "Diagram: wage rate (€ per hour) on the vertical axis, quantity of workers on the horizontal axis. Draw a downward-sloping D_L and an upward-sloping S_L meeting at E. Mark W_E on the vertical axis and Q_E on the horizontal axis."
+      ]
+    },
+    {
+      "h": "Worked example: finding equilibrium (sample data)",
+      "b": "Equations let you find equilibrium exactly. Set demand equal to supply and solve, then test a wage above and below to see the surplus and shortage. All figures are sample data.",
+      "points": [
+        "Sample data: D_L is W = 40 − 0.2Q and S_L is W = 0.2Q, with W in € per hour and Q the number of workers.",
+        "Set demand equal to supply: 40 − 0.2Q = 0.2Q, so 40 = 0.4Q, giving Q_E = 100.",
+        "Substitute back: W_E = 0.2 × 100 = €20.",
+        "At €30 supply is 150 workers but demand is only 50. There is a surplus of 100, which is unemployment.",
+        "At €10 demand is 150 workers but supply is only 50. There is a shortage of 100."
+      ]
+    },
+    {
+      "h": "The national minimum wage and its effect on the diagram",
+      "b": "A minimum wage is a price floor in the labour market. It only matters if it is set above the equilibrium wage.",
+      "points": [
+        "The national minimum wage is the lowest hourly rate an employer may legally pay a worker. It is a legal minimum price, a price floor, in the labour market.",
+        "In Ireland the minimum wage is set in law, in the National Minimum Wage Act 2000, and the Low Pay Commission advises on it. The government decides the rate, normally in the annual budget cycle.",
+        "A minimum wage set below W_E has no effect, because it is not binding. To have an effect it must be set above W_E.",
+        "Employers hire fewer workers (Q_D is below Q_E) because labour costs more. More people want to work at the higher wage (Q_S is above Q_E).",
+        "The surplus of labour between Q_D and Q_S is unemployment. Workers who keep their jobs earn more, and some may have hours cut.",
+        "Diagram: the labour market diagram with D_L, S_L, W_E and Q_E. Add a horizontal line 'minimum wage' above W_E. Mark Q_D (below Q_E) and Q_S (above Q_E). Label the gap between them 'excess supply of labour / unemployment'."
+      ],
+      "tip": "Unemployment is the gap between Q_S and Q_D, not between Q_E and Q_D. A minimum wage below equilibrium changes nothing. Do not state a rate."
+    },
+    {
+      "h": "Worked example: a minimum wage above equilibrium (sample data)",
+      "b": "Using the equations from the equilibrium example, a minimum wage of €26 is above the €20 equilibrium, so it is binding. All figures are sample data.",
+      "points": [
+        "Quantity demanded at €26: 26 = 40 − 0.2Q gives Q_D = 70.",
+        "Quantity supplied at €26: 26 = 0.2Q gives Q_S = 130.",
+        "Unemployment = Q_S − Q_D = 130 − 70 = 60 workers.",
+        "Employment falls from 100 to 70, but the wage for those employed rises from €20 to €26.",
+        "Wage bill: €26 × 70 = €1,820, against €20 × 100 = €2,000 before. So the total paid to workers falls here, which happens when the demand for labour is elastic.",
+        "A minimum wage of €15, below W_E, changes nothing."
+      ],
+      "tip": "Show each equation step. In calculation questions, state quantity demanded, quantity supplied and the gap between them."
+    },
+    {
+      "h": "Arguments for and against a minimum wage",
+      "b": "A minimum wage helps some workers and costs others, so evaluation needs paired, developed points and a judgement.",
+      "points": [
+        "For: a fairer distribution of income and less poverty, and protection of vulnerable workers from exploitation.",
+        "For: higher living standards and disposable income, which also means more spending in the economy, more PAYE (income tax deducted from pay) and VAT, and less social welfare.",
+        "For: it increases the incentive to work, because the reward from work rises relative to welfare. It may also raise productivity, reduce staff turnover and help fill labour shortages.",
+        "Against: it raises costs, especially for small firms, and may cut profits.",
+        "Against: it may reduce employment or hours, or encourage automation (using machines instead of workers). It helps those in work at the expense of those who lose their jobs.",
+        "Against: it may push up prices (cost-push inflation), reduce competitiveness and deter foreign direct investment.",
+        "Evaluation: the effect depends on how far the minimum wage is above W_E and on how elastic the demand for labour is. A more elastic demand means a larger fall in employment, and a small increase may have little effect. The government may offset costs with supports for small firms."
+      ],
+      "tip": "Give a developed advantage and a developed disadvantage, then a judgement. For an employee, say why a higher wage matters to them and give one economic argument against."
+    },
+    {
+      "h": "The living wage",
+      "b": "The living wage is often confused with the minimum wage, but they are set in different ways and have different legal status.",
+      "points": [
+        "The living wage is an hourly rate estimated as the pay needed for an acceptable standard of living. It is calculated independently of government; in Ireland it is estimated by the Living Wage Technical Group.",
+        "It is higher than the national minimum wage.",
+        "It is a voluntary benchmark unless the government adopts it as the minimum.",
+        "One argument for adopting it as the minimum is that workers could afford a decent standard of living. One argument against is higher costs for firms and possible job losses."
+      ],
+      "tip": "Do not call the living wage the minimum wage, and do not state a figure for either."
+    },
+    {
+      "h": "A tax on labour",
+      "b": "Taxes on labour drive a wedge between what an employer pays and what a worker receives. Employment falls, and the government collects revenue.",
+      "points": [
+        "Taxes on labour include employer PRSI (a cost on top of the wage paid by the employer) and income tax and PRSI paid by employees out of their wages.",
+        "Either widens the gap between what the employer pays and what the worker receives, the tax wedge.",
+        "A per-hour tax shifts the supply curve up, or the demand curve down, by the amount of the tax. This creates a gap between the wage the employer pays and the wage the worker keeps.",
+        "Effects: employment falls from Q_E to Q_T, the wage the employer pays rises, the wage the worker takes home falls, and the government earns tax revenue (tax per worker × workers employed).",
+        "Who bears the tax: the less responsive supply is to the wage (a steeper S_L), the more falls on workers. The less responsive demand is (a steeper D_L), the more falls on employers.",
+        "The opposite also works. A cut in employer PRSI, or a payment that lowers the cost of employing workers, shifts demand for labour right and raises employment.",
+        "High taxes on labour may reduce hours worked and the incentive to work, and may encourage hidden-economy work. They also pay for public services.",
+        "Diagram: wage rate (€ per hour) on the vertical axis, quantity of workers on the horizontal axis. Draw D_L and S_L. Shift S_L up by the tax, mark the wedge between the employer's wage and the worker's wage, and mark Q_T below Q_E."
+      ],
+      "tip": "A tax on labour reduces employment. Do not say it raises both the employer's cost and the worker's pay."
+    },
+    {
+      "h": "Worked example: a tax on labour (sample data)",
+      "b": "Using the same equations, add a tax of €4 per hour per worker, paid by workers. All figures are sample data.",
+      "points": [
+        "The supply curve moves up by €4: W = 0.2Q + 4.",
+        "Set demand equal to the new supply: 40 − 0.2Q = 0.2Q + 4, so 36 = 0.4Q, giving Q = 90.",
+        "The employer pays W = 40 − 0.2 × 90 = €22. The worker keeps 22 − 4 = €18.",
+        "Employment falls from 100 to 90. The employer pays €2 more and the worker receives €2 less than the original €20.",
+        "Tax revenue is €4 × 90 = €360."
+      ]
+    },
+    {
+      "h": "Wage differentials: market reasons",
+      "b": "A wage differential is a difference in pay between workers, occupations, regions or sectors. Most have an economic explanation, so give that first.",
+      "points": [
+        "Productivity and MRP: workers who add more to output and revenue have a higher marginal revenue product and can negotiate higher pay.",
+        "Skills, specialisation and training: jobs needing scarce skills or long training are better paid. For example, a surgeon is paid more than a nurse, and qualifications raise pay.",
+        "Supply and demand for the job: where demand for the product or occupation is high and few suitably skilled workers exist, wages are high. Where many workers can do the job, wages are low. Each occupation has its own labour market, with its own W_E.",
+        "Nature, conditions and risk of the job: unsociable hours (night shifts), temporary or insecure work, danger and unpleasantness attract higher pay as compensation. Jobs with attractive non-monetary rewards can pay less.",
+        "Innate talent and a limited supply of unique skills mean sports stars and entertainers can earn very high incomes.",
+        "Mobility and information: where workers cannot easily move between jobs or areas, or do not know about better-paid jobs, differentials persist. The cost of living in an area, such as rents, also affects pay levels."
+      ],
+      "tip": "Wage differentials are not all unfair. Compensating differentials and skill premiums are explained by market forces, while discrimination is not."
+    },
+    {
+      "h": "Wage differentials: non-market reasons and evaluation",
+      "b": "Not every pay gap is explained by productivity. Power, rules and bias also matter, and a good answer weighs them.",
+      "points": [
+        "Trade union strength: strong unions can negotiate higher wages for their members.",
+        "Regulation, barriers to entry and tradition: professions that restrict entry by qualifications or licences, such as the legal profession, can keep pay high. So can the tradition attached to some occupations, such as hospital consultants.",
+        "Discrimination and bias: unequal treatment by gender or other characteristics can cause pay gaps for similar work.",
+        "Public and private sector pay: public-sector pay is influenced by pay agreements rather than by market forces alone.",
+        "Evaluation: no single factor explains pay. MRP is the main economic explanation but only works where output can be measured, and non-market factors such as unions, discrimination and regulation matter. Some differentials are fair compensation, but others, such as discrimination, are not."
+      ],
+      "tip": "Develop each reason with a short example. Productivity (MRP), skills, length of training, qualifications, risk and conditions, union strength, regulation and tradition, talent and gender bias are all accepted."
+    },
+    {
+      "h": "The gender pay gap",
+      "b": "The gender pay gap compares men's and women's average pay. Be ready both to calculate it and to explain why it persists.",
+      "points": [
+        "The gender pay gap is the difference between the average hourly earnings of men and women, usually expressed as a percentage of men's average hourly earnings.",
+        "Sample data: the gap in five countries is 20%, 18%, 15%, 10% and 2%. Average gap = (20 + 18 + 15 + 10 + 2) ÷ 5 = 65 ÷ 5 = 13%. Show each step.",
+        "Reasons for the gap: discrimination in the workplace, and weak enforcement of equal pay laws.",
+        "Reasons for the gap: balancing work and family, because women are more likely to work part-time or take career breaks, including maternity leave.",
+        "Reasons for the gap: a glass ceiling (fewer women in senior and leadership roles), and men and women working in different jobs and sectors, with women's work often paid less. Women's skills may be undervalued, and traditional gender roles play a part.",
+        "In Ireland, equal-pay and anti-discrimination law is in the Employment Equality Acts. The Gender Pay Gap Information Act 2021 requires employers above a certain size to publish their gender pay gap.",
+        "Measures to narrow the gap include pay transparency and reporting, affordable childcare, flexible working, promotion of women into senior roles and enforcement of equal pay law."
+      ],
+      "tip": "Show each step of the average calculation, then explain one reason the gap persists. Do not state any Irish gender pay gap figure."
+    },
+    {
+      "h": "Labour shortages and surpluses in practice",
+      "b": "The diagram helps explain real problems. A shortage is a wage below W_E and a surplus is a wage above W_E.",
+      "points": [
+        "A shortage (excess demand for labour) is shown on the diagram by a wage below W_E. Firms may raise wages, recruit abroad or use technology.",
+        "A surplus (excess supply of labour) is a wage above W_E, giving unemployment.",
+        "Excess supply of labour includes youth unemployment and long-term unemployment. Policy responses include retraining, help with job search and matching, and subsidised employment.",
+        "Excess demand arises in sectors with skills shortages. Responses include a more efficient work-visa system, encouraging emigrants to return, and better pay and conditions.",
+        "Rising property prices reduce geographic mobility, raise wage demands and may worsen skills shortages through emigration.",
+        "Gig-economy work (short-term contracts or freelance work): arguments for more regulation are a lack of job security, employment rights, social protection and fair pay. Arguments against are added costs and reduced flexibility."
+      ],
+      "tip": "Questions pair a challenge with a policy response. Name the challenge as excess supply or excess demand, then give a matching response."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Labour market equilibrium",
+      "definition": "The point where the demand for labour equals the supply of labour, giving the equilibrium wage and employment."
+    },
+    {
+      "term": "Surplus of labour",
+      "definition": "A situation where the quantity of labour supplied exceeds the quantity demanded at the going wage, meaning unemployment."
+    },
+    {
+      "term": "Shortage of labour",
+      "definition": "A situation where the quantity of labour demanded exceeds the quantity supplied at the going wage."
+    },
+    {
+      "term": "National minimum wage",
+      "definition": "The lowest hourly rate an employer may legally pay a worker."
+    },
+    {
+      "term": "Price floor",
+      "definition": "A legal minimum price; in the labour market, a minimum wage set above equilibrium."
+    },
+    {
+      "term": "Low Pay Commission",
+      "definition": "The Irish body that advises the government on the national minimum wage."
+    },
+    {
+      "term": "Living wage",
+      "definition": "An hourly rate estimated independently of government as the pay needed for an acceptable standard of living."
+    },
+    {
+      "term": "Tax wedge",
+      "definition": "The gap between what an employer pays for labour and what the worker receives after tax."
+    },
+    {
+      "term": "Tax incidence on labour",
+      "definition": "How the burden of a labour tax is shared between employers and workers, depending on the steepness of demand and supply."
+    },
+    {
+      "term": "Wage differential",
+      "definition": "A difference in pay between workers, occupations, regions or sectors."
+    },
+    {
+      "term": "Compensating differential",
+      "definition": "Higher pay for jobs that are unpleasant, risky, unsociable or insecure."
+    },
+    {
+      "term": "Gender pay gap",
+      "definition": "The difference between the average hourly earnings of men and women, as a percentage of men's average hourly earnings."
+    },
+    {
+      "term": "Glass ceiling",
+      "definition": "An invisible barrier that stops women reaching senior and leadership roles."
+    },
+    {
+      "term": "Gig economy",
+      "definition": "Work based on short-term contracts or freelance tasks rather than permanent employment."
+    },
+    {
+      "term": "Employment Equality Acts",
+      "definition": "Irish laws on equal pay and anti-discrimination in employment."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Labour market equilibrium: surplus and shortage",
+      "definition": "Above W_E there is a surplus of labour (unemployment) and wages tend to fall. Below W_E there is a shortage and wages tend to rise."
+    },
+    {
+      "term": "Sample data equilibrium",
+      "definition": "D_L: W = 40 − 0.2Q and S_L: W = 0.2Q give Q_E = 100 and W_E = €20."
+    },
+    {
+      "term": "Minimum wage: when does it matter?",
+      "definition": "Only when set above the equilibrium wage. Below equilibrium it is not binding and changes nothing."
+    },
+    {
+      "term": "Minimum wage diagram: what is unemployment?",
+      "definition": "The gap between Q_S and Q_D at the minimum wage, not the gap between Q_E and Q_D."
+    },
+    {
+      "term": "Sample data: minimum wage of €26",
+      "definition": "Q_D = 70, Q_S = 130, unemployment 60, employment falls from 100 to 70 and the wage bill falls from €2,000 to €1,820."
+    },
+    {
+      "term": "Minimum wage: three arguments for",
+      "definition": "Fairer income distribution and less poverty, protects vulnerable workers, and raises the incentive to work and spending."
+    },
+    {
+      "term": "Minimum wage: three arguments against",
+      "definition": "Higher costs for small firms, fewer jobs or hours or more automation, and cost-push inflation and lost competitiveness."
+    },
+    {
+      "term": "Living wage versus minimum wage",
+      "definition": "The living wage is estimated independently of government, is higher, and is a voluntary benchmark unless adopted as the minimum."
+    },
+    {
+      "term": "Tax on labour: effects",
+      "definition": "Employment falls, the employer pays more, the worker keeps less and the government earns revenue."
+    },
+    {
+      "term": "Sample data: tax of €4 per hour",
+      "definition": "Supply W = 0.2Q + 4 gives Q = 90; the employer pays €22, the worker keeps €18 and revenue is €360."
+    },
+    {
+      "term": "Who bears a labour tax?",
+      "definition": "Workers bear more when supply is steep (unresponsive). Employers bear more when demand is steep."
+    },
+    {
+      "term": "Wage differentials: five reasons",
+      "definition": "Productivity (MRP), skills and training, supply and demand for the job, job conditions and risk, and union strength."
+    },
+    {
+      "term": "More wage differential reasons",
+      "definition": "Regulation and entry barriers, tradition, innate talent, mobility and information, and discrimination."
+    },
+    {
+      "term": "Gender pay gap: five reasons",
+      "definition": "Discrimination, weak enforcement of equal pay laws, balancing work and family, the glass ceiling, and men and women working in different sectors."
+    },
+    {
+      "term": "Sample data: gender pay gap average",
+      "definition": "(20 + 18 + 15 + 10 + 2) ÷ 5 = 65 ÷ 5 = 13%."
+    },
+    {
+      "term": "Labour market challenges and responses",
+      "definition": "Excess supply (youth and long-term unemployment): retraining, job matching. Excess demand (skills shortages): work visas, bringing emigrants home, better pay."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 10,
+      "prompt": "Using a labelled diagram, show and explain the effect of a national minimum wage set above the equilibrium wage.",
+      "model": "Diagram: wage rate (€ per hour) on the vertical axis and quantity of workers on the horizontal axis, with D_L and S_L meeting at E, giving W_E and Q_E. Draw a horizontal line labelled 'minimum wage' above W_E. At this wage the quantity demanded is Q_D, below Q_E, and the quantity supplied is Q_S, above Q_E. The gap between Q_D and Q_S is marked excess supply of labour, which is unemployment. The national minimum wage is the lowest hourly rate an employer may legally pay, a price floor. Because it is above W_E, it is binding: employers hire fewer workers because labour costs more, and more people want to work at the higher wage. Workers who keep their jobs earn more, but those who lose them or cannot get work are worse off. A minimum wage below W_E would have no effect."
+    },
+    {
+      "marks": 12,
+      "prompt": "The demand for labour is W = 60 − 0.4Q and the supply is W = 0.4Q (sample data). Find the equilibrium wage and employment. A minimum wage of €36 is introduced: find the quantity demanded, quantity supplied and unemployment, and say what happens to the wage bill.",
+      "model": "Equilibrium: 60 − 0.4Q = 0.4Q, so 60 = 0.8Q, giving Q_E = 75. W_E = 0.4 × 75 = €30. At the minimum wage of €36: quantity demanded 36 = 60 − 0.4Q, so 0.4Q = 24, Q_D = 60. Quantity supplied 36 = 0.4Q, so Q_S = 90. Unemployment = 90 − 60 = 30 workers. Wage bill before: €30 × 75 = €2,250. Wage bill after: €36 × 60 = €2,160. The wage bill falls by €90, because employment falls and the higher wage does not make up for it; workers still in jobs earn more but 15 fewer jobs exist than before."
+    },
+    {
+      "marks": 10,
+      "prompt": "Discuss two arguments for and two arguments against increasing the national minimum wage.",
+      "model": "For: it makes the distribution of income fairer and reduces poverty, because low-paid workers earn more. It also raises disposable income and spending in the economy, which raises PAYE and VAT and reduces the need for social welfare. Against: it raises costs, especially for small firms, which may cut profits, hire fewer workers or reduce hours, or turn to automation. It may also push up prices (cost-push inflation) and reduce competitiveness. Evaluation: the effect depends on how far the new minimum is above the equilibrium wage and on how elastic the demand for labour is. A small increase may have little effect, and the government may support small firms. It helps those in work at the expense of those who lose their jobs."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain why a surgeon is paid more than a hospital cleaner.",
+      "model": "First, productivity: a surgeon adds far more to output and revenue, so has a higher marginal revenue product and can command higher pay. Second, skills and training: surgery needs scarce skills gained through long training and qualifications, whereas many people can do cleaning with little training. Third, supply and demand: few people can do surgery, so supply is small and the wage is high, while many workers can clean, so the wage is low. Fourth, regulation and entry barriers: professions that restrict entry by qualifications can keep pay high."
+    },
+    {
+      "marks": 6,
+      "prompt": "A tax of €5 per hour is placed on workers' wages; the equilibrium wage was €25 and employment 200 (sample data). Show and explain the effect on employment and on the wage the employer pays and the worker receives.",
+      "model": "The tax shifts the supply curve up by €5, creating a gap (a tax wedge) between the wage the employer pays and the wage the worker keeps. Employment falls below 200. The wage the employer pays rises above €25, and the wage the worker keeps falls below €25. The two differ by the €5 tax. The government earns revenue of €5 × the new number employed. Exact figures cannot be found without the demand and supply curves. The less responsive supply is to the wage, the more of the tax falls on workers."
+    }
+  ]
+}

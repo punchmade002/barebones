@@ -1,0 +1,379 @@
+{
+  "loId": "phy21-s1",
+  "chapterId": "phy21",
+  "subsection": "1. Electrical energy, power and the heating effect",
+  "syllabusRef": "3.3.1, 3.3 LA",
+  "notes": [
+    {
+      "h": "Electrical energy and power",
+      "b": "A circuit takes energy from its supply and converts it into other forms in its components. Power measures how fast that conversion happens, and P = VI is the starting point for everything else in this subsection.",
+      "points": [
+        "Current is the rate of flow of charge, I = Q/t, in amperes (A = C s⁻¹), where the coulomb (C) is the unit of charge. Potential difference is the energy converted per coulomb moving between two points, V = W/q, in volts (V = J C⁻¹).",
+        "Conventional current is drawn flowing from the positive terminal of the supply to the negative terminal, the way positive charge would move. Electrons in a metal move the opposite way. The power formulae use only the size of I, so direction does not matter.",
+        "When charge q moves through a potential difference V, the energy converted is W = qV. Since q = It, this becomes W = VIt. The energy comes from the supply (a battery or generator) and is converted into other forms in the components.",
+        "Power is the rate of conversion of energy, P = W/t, measured in watts (1 W = 1 J s⁻¹). Putting W = VIt into this gives P = VI, so the rate at which a component converts electrical energy is its potential difference times its current.",
+        "Check the unit: volt × ampere = (J C⁻¹)(C s⁻¹) = J s⁻¹ = watt. Larger units are 1 kW = 1000 W and 1 MW = 10⁶ W.",
+        "P = VI applies to every component, whether it is a resistor, a lamp, a motor, a heater or a diode. V must be the potential difference across that component and I the current through it.",
+        "Energy is conserved, so the power supplied by the source equals the sum of the powers converted in all the components. In other words, the supply's V × total current equals the sum of the VI values of the components.",
+        "Diagram: a circuit with a supply, a resistor (or heater), an ammeter in series with it and a voltmeter in parallel with it. Label V across the component and I through it, and write P = VI beside it."
+      ],
+      "tip": "Power is not energy: power is in watts and energy is in joules. Keep the two units apart when you answer."
+    },
+    {
+      "h": "The heating effect of an electric current",
+      "b": "When a current passes through a conductor, the conductor gets hotter. This is called the heating effect, and it is sometimes the whole point of an appliance and sometimes an unwanted loss.",
+      "points": [
+        "Electrical energy is converted into thermal energy (heat) in the conductor whenever a current flows through it.",
+        "The model: a potential difference makes the free electrons (electrons not tied to one atom) in a metal drift along it. They collide repeatedly with the vibrating positive ions of the lattice (the regular arrangement of ions) and give them energy. The ions vibrate more, which means a higher temperature.",
+        "Electric heaters, kettles, toasters, immersion heaters, hair dryers and electric cookers are designed so that this conversion is the useful effect. Their heating element is made of an alloy such as nichrome, which has a high resistance and a high melting point.",
+        "The same effect heats the cables, the wires inside appliances and the coils of motors. There the heat is waste, because the energy is released as heat and not as the useful effect. It is also the reason a fuse works.",
+        "A filament lamp is a heating effect meant to glow: the current heats its filament until it gives out light. Most of the energy becomes heat and only a little becomes light. An LED has no filament to heat, so it gives more light for the same power."
+      ],
+      "tip": "Heat produced is not lost or destroyed. It is energy converted to a less useful form, so energy is still conserved."
+    },
+    {
+      "h": "Deriving W = I²Rt, P = I²R and P = V²/R",
+      "b": "Joule's heating formulae come from the energy formula W = VIt and Ohm's law. Following the algebra once shows why three different-looking power formulae all describe the same thing for a resistor.",
+      "points": [
+        "1. Start from the electrical energy converted, W = VIt, which comes from W = qV with q = It.",
+        "2. For a resistor of resistance R, Ohm's law gives V = IR. Replace V with IR.",
+        "3. So W = (IR) × I × t = I²Rt. This is the electrical energy converted into heat in a resistor of resistance R carrying a current I for a time t, in joules (J).",
+        "4. Power is energy per second, so P = W/t = I²Rt/t = I²R, in watts (W). The specification prints both W = I²Rt and P = I²R.",
+        "5. Since I = V/R, P = VI becomes P = V²/R. This form is not printed in the specification, but it follows from P = VI and V = IR, and it saves time when V and R are known.",
+        "For a resistor the three forms P = VI, P = I²R and P = V²/R are equal, so you can choose whichever uses the quantities you are given.",
+        "The State Examinations Commission (SEC) used the name Joule's law for the result that, for a constant resistance, the heat produced per second is proportional to the square of the current, P ∝ I². For a given current it is also proportional to the resistance."
+      ],
+      "tip": "Past questions asked you to state the relation between power, current squared and resistance, and to find the heat energy from W = I²Rt for a given current, resistance and time. Learn W = I²Rt and P = I²R exactly as written."
+    },
+    {
+      "h": "Choosing the right power formula",
+      "b": "Each of the three power formulae is easiest when you already know a particular pair of quantities. Picking the right one saves a step, and knowing where each one is valid avoids a common mistake.",
+      "points": [
+        "Use P = VI when V and I are both known, and for any component. It is the only form that works for a component that is not just a resistor.",
+        "Use P = I²R when the current and resistance are known. This is the natural choice for resistors in series, because the same current flows through each.",
+        "Use P = V²/R when the potential difference across a resistor and its resistance are known. This is the natural choice for resistors in parallel, because the same potential difference is across each.",
+        "P = I²R and P = V²/R apply to a resistor, where all the energy becomes heat. A motor is different: P = VI is its input power, and I²R (with R the resistance of its coil) is only the part wasted as heat in the coil.",
+        "Doubling the voltage across a fixed resistance quadruples the power, because P = V²/R. So \"double the voltage, double the power\" is wrong for a fixed resistor."
+      ],
+      "tip": "Use P = I²R and P = V²/R only for a resistor. For a motor or any component that is not just a resistor, the input power is VI."
+    },
+    {
+      "h": "Worked example: power from VI and from V²/R",
+      "b": "These two short calculations show P = VI when the current is known and P = V²/R when the resistance is known. Both use sample data.",
+      "points": [
+        "Sample data: an electric heater draws 6.5 A from a 230 V supply. Use P = VI.",
+        "P = VI = 230 × 6.5 = 1495 W, which is about 1.5 kW.",
+        "Sample data: a 24 Ω resistor is connected to a 12 V supply. Use P = V²/R because V and R are known.",
+        "P = V²/R = 12² / 24 = 144 / 24 = 6.0 W.",
+        "Check with the other forms: I = V/R = 12 / 24 = 0.50 A, so P = I²R = 0.50² × 24 = 6.0 W and P = VI = 12 × 0.50 = 6.0 W. All three agree, as they must for a resistor."
+      ]
+    },
+    {
+      "h": "Worked example: a kettle's current and resistance",
+      "b": "A power rating on an appliance gives you the current it draws and, for a resistive appliance, its resistance. This sample-data example uses all three power formulae as a check.",
+      "points": [
+        "Sample data: a kettle is rated 1840 W at 230 V. The rating means it converts 1840 W when connected to 230 V.",
+        "Current: I = P/V = 1840 / 230 = 8.0 A.",
+        "Resistance: R = V/I = 230 / 8.0 = 28.75 Ω, which is about 29 Ω.",
+        "Check with P = I²R: 8.0² × 28.75 = 1840 W.",
+        "Check with P = V²/R: 230² / 28.75 = 1840 W. Both forms give the rating, so the answers are consistent."
+      ]
+    },
+    {
+      "h": "Worked example: heat from a coil, and doubling the current",
+      "b": "This sample-data calculation uses W = I²Rt and then shows how strongly the power depends on the current. Notice that the time must be in seconds.",
+      "points": [
+        "Sample data: a heating coil of resistance 20 Ω carries 3.0 A for 2.0 minutes. First convert the time: t = 2.0 × 60 = 120 s.",
+        "Energy converted to heat: W = I²Rt = 3.0² × 20 × 120 = 2.16 × 10⁴ J.",
+        "Power: P = I²R = 3.0² × 20 = 180 W.",
+        "Double the current to 6.0 A: P = 6.0² × 20 = 720 W.",
+        "720 W is 4 × 180 W. Doubling the current makes the power four times as great, because P is proportional to I²."
+      ]
+    },
+    {
+      "h": "How power changes with current, and in series and parallel",
+      "b": "Because P depends on I², a small rise in current gives a much larger rise in heating. Which of two resistors gets hotter then depends on whether the current or the voltage is the same through both.",
+      "points": [
+        "For a fixed resistance, doubling the current makes the power four times as great (P ∝ I²), and trebling it makes the power nine times as great.",
+        "The graph of power (y-axis, W) against current (x-axis, A) for a fixed resistor is a parabola through the origin. The graph of power against I² (x-axis, A²) is a straight line through the origin, with gradient R.",
+        "Resistors in series carry the same current, so P = I²R means the resistor with the larger resistance gets hotter (P ∝ R).",
+        "Resistors in parallel have the same potential difference across each, so P = V²/R means the resistor with the smaller resistance converts more power (P ∝ 1/R).",
+        "Diagram: two graphs. (a) Power (W) against current (A): a parabola from the origin. (b) Power (W) against I² (A²): a straight line through the origin, labelled \"gradient = R\"."
+      ],
+      "tip": "A larger resistance does not always mean more heat. In series (same current) the larger R gets hotter, but in parallel (same voltage) the smaller R converts more power. Decide which quantity is the same first."
+    },
+    {
+      "h": "Worked example: which resistor converts more power",
+      "b": "The same two resistors behave in opposite ways depending on how they are connected. This sample-data example works out both cases.",
+      "points": [
+        "Sample data: a 4.0 Ω and a 12 Ω resistor.",
+        "In series with 2.0 A, the same current flows through both. P₄ = 2.0² × 4.0 = 16 W and P₁₂ = 2.0² × 12 = 48 W.",
+        "The 12 Ω resistor converts three times as much power, because its resistance is three times as big. The total is 64 W.",
+        "In parallel across 12 V, the same potential difference is across both. P₄ = 12² / 4.0 = 36 W and P₁₂ = 12² / 12 = 12 W.",
+        "Now the 4.0 Ω resistor converts three times as much power, because P ∝ 1/R. The total is 48 W."
+      ]
+    },
+    {
+      "h": "Rate of conversion of energy in components",
+      "b": "Every component converts electrical energy into other forms, and P = VI gives the rate at which it does so. What differs from one component to the next is the form of the output.",
+      "points": [
+        "A resistor or heater converts electrical energy into heat. A filament lamp converts it into heat and light, mostly heat. An LED converts it into light and a little heat.",
+        "A motor converts electrical energy into kinetic energy of its rotor and heat. A loudspeaker converts it into sound and heat. A battery being charged converts it into chemical energy and heat. An electric fan converts it into kinetic energy of the moving air and heat.",
+        "The useful part of the energy is the part in the form wanted, and the rest is wasted, usually as heat. Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ = VI is the electrical input power.",
+        "The power rating on an appliance (for example 1840 W, 230 V) states the power it converts when connected to that voltage. From P = VI, the current it draws is I = P/V, and for a resistive appliance its resistance is R = V²/P.",
+        "A filament lamp or a diode is non-ohmic, so its resistance is not constant. Use P = VI with the V and I at that moment. A formula that uses R applies only for the value of R at that moment."
+      ],
+      "tip": "Convert units before you substitute: kW to W, minutes to seconds, and grams to kilograms before using mcΔθ."
+    },
+    {
+      "h": "Worked example: a motor's input power and coil heat",
+      "b": "A motor is the case where P = V²/R must not be used. This sample-data example separates the input power from the heat wasted in the coil.",
+      "points": [
+        "Sample data: a motor on 230 V draws 4.0 A, and its coil has a resistance of 15 Ω.",
+        "Input power: P = VI = 230 × 4.0 = 920 W.",
+        "Heat wasted in the coil: P = I²R = 4.0² × 15 = 240 W.",
+        "At most 920 − 240 = 680 W is available as useful output, so the efficiency is at most 680 × 100 / 920 = 73.9%, which is about 74%. Other losses, such as friction, lower it further.",
+        "Do not use P = V²/R = 230² / 15 here, because that would treat the whole motor as a resistor and most of its input is not converted to heat."
+      ],
+      "tip": "For a motor, the input power is VI. I²R gives only the heat in the coil."
+    },
+    {
+      "h": "Modelling the heating effect from data",
+      "b": "A heating coil in water lets you use data to check that the heat produced per second is proportional to I². Past papers set this as an experiment, but the specification does not require it, so treat it as a model of the relationship.",
+      "points": [
+        "A heating coil of resistance R carries a current I for a time t in a mass m of water. If all the heat goes into the water, I²Rt = mcΔθ, where c is the specific heat capacity and Δθ the temperature rise. So Δθ = (Rt/mc) I².",
+        "Prediction: a graph of Δθ against I² (not against I) is a straight line through the origin, with gradient Rt/(mc). A graph of Δθ against I would be a curve (a parabola). The straight line is how P ∝ I² is checked.",
+        "To find R from the gradient, rearrange: R = gradient × mc / t.",
+        "Keep constant the mass of water, the time for which the current flows, the initial temperature and the same coil (so that R is constant). Use a lid and lagging (insulation), and stir, to reduce heat loss.",
+        "Heat lost to the surroundings and absorbed by the container and thermometer makes the measured Δθ smaller than predicted. The gradient is then smaller, so R calculated from it is less than the true R.",
+        "The coil's resistance rises slightly as it heats, so the line may curve slightly upward at high current.",
+        "Diagram: a power supply with a variable resistor, an ammeter in series with the heating coil, the coil in a lagged beaker of water with a lid, a thermometer, a stirrer and a stopwatch.",
+        "Diagram: a graph of temperature rise Δθ (y-axis, K or °C) against I² (x-axis, A²): a straight line through the origin, labelled \"gradient = Rt/mc\"."
+      ],
+      "tip": "Plot the temperature rise against the square of the current, not against the current. The straight line through the origin shows the relationship, and the gradient gives the coil's resistance."
+    },
+    {
+      "h": "Worked example: temperature rise of water",
+      "b": "This sample-data calculation combines W = I²Rt with Q = mcΔθ, taking the heat from the coil as all going into the water.",
+      "points": [
+        "Sample data: a 5.0 Ω coil carries 2.0 A for 150 s in 0.200 kg of water, with no heat lost. Use c = 4180 J kg⁻¹ K⁻¹ (or the value a question gives).",
+        "Energy from the coil: W = I²Rt = 2.0² × 5.0 × 150 = 3000 J.",
+        "This heat goes into the water, so W = mcΔθ and Δθ = W / mc.",
+        "Δθ = 3000 / (0.200 × 4180) = 3000 / 836 = 3.6 K."
+      ]
+    },
+    {
+      "h": "Worked example: finding R from the gradient",
+      "b": "This sample-data example shows how a table of current and temperature rise gives the coil's resistance. The key step is squaring the current before plotting.",
+      "points": [
+        "Sample data: coil of resistance 2.5 Ω, t = 120 s, m = 0.100 kg of water. Currents I = 1.0, 1.5, 2.0, 2.5, 3.0, 3.5 A gave Δθ = 0.7, 1.6, 2.9, 4.5, 6.5, 8.8 K.",
+        "Square each current: I² = 1.00, 2.25, 4.00, 6.25, 9.00, 12.25 A². Plot Δθ against I²; the points lie on a straight line through the origin.",
+        "Gradient = (8.8 − 0.7) / (12.25 − 1.00) = 8.1 / 11.25 = 0.72 K A⁻².",
+        "R = gradient × mc / t = 0.72 × (0.100 × 4180) / 120 = 0.72 × 418 / 120 = 2.5 Ω.",
+        "The result matches the coil's resistance, which shows the model works."
+      ]
+    },
+    {
+      "h": "Cables and the heating effect",
+      "b": "Every cable has some resistance, so every cable heats when it carries current. If a cable gets too hot, its insulation can fail, so supply cables are chosen to suit the current they carry.",
+      "points": [
+        "A cable heats at the rate P = I²R_cable. Some of this heat is lost to the surroundings, but if the current is large enough that the cable gets too hot, the plastic insulation can melt or burn and cause a short circuit or fire.",
+        "Every cable therefore has a current rating, the largest current it can carry safely. A large current needs a cable with a low resistance.",
+        "A thicker cable (a larger cross-sectional area A) has a smaller resistance, because R = ρl/A, so less heat is produced at the same current. This is why a cooker or an electric shower, which draws a large current, needs a thicker cable than a lamp.",
+        "Plugging several high-power appliances into one socket through adaptors draws a large total current. A long cable coiled up on a reel cannot lose its heat easily. Both can make a cable overheat. There is more on this in Fuses, circuit breakers and mains safety.",
+        "Power wasted as heat in the supply cables is not available to the appliance, which is why cables should have a low resistance.",
+        "Sample data: a cable section of resistance 0.10 Ω gives P = 10² × 0.10 = 10 W at 10 A and P = 20² × 0.10 = 40 W at 20 A. Double the current gives four times the heating."
+      ]
+    },
+    {
+      "h": "Why electrical energy is transmitted at high voltage",
+      "b": "Power stations are far from homes, so electrical energy travels along long lines of wire. The heating effect in those lines wastes energy, and a high transmission voltage cuts that waste.",
+      "points": [
+        "The lines have a resistance R_line, so the power wasted as heat in them is P_loss = I²R_line, where I is the current in the line.",
+        "The power delivered is P = VI. For the same power P, a higher transmission voltage V means a smaller current, I = P/V.",
+        "The loss depends on I², so reducing the current by a factor of 10 reduces the power loss by a factor of 100. Raising the voltage by a factor of 10 for the same power therefore cuts the loss by a factor of 100.",
+        "So electrical energy is transmitted at a high voltage and a small current to reduce the heating loss in the lines. A transformer (a device that changes the voltage) at the power station steps the voltage up, and transformers near homes step it down to the safe mains voltage.",
+        "It is the smaller current that reduces the loss, not the high voltage itself."
+      ],
+      "tip": "Say that a high voltage means a small current, and a small current means less heat in the lines. Don't say the high voltage reduces the resistance. V in P = VI is the transmission voltage, not the voltage across the line, so don't use V²/R with the line's resistance."
+    },
+    {
+      "h": "Worked comparison: one line at three voltages",
+      "b": "Comparing the same power sent at three different voltages shows how fast the loss falls. All the numbers here are invented sample data, not figures for the real grid.",
+      "points": [
+        "Sample data: 2.0 MW (2.0 × 10⁶ W) is sent through a line of resistance 5.0 Ω.",
+        "At 230 V: I = P/V = 2.0 × 10⁶ / 230 = 8.7 × 10³ A. P_loss = I²R = (8.7 × 10³)² × 5.0 = 3.8 × 10⁸ W. This is far more than the 2.0 × 10⁶ W sent, so it is impossible.",
+        "At 20 kV (2.0 × 10⁴ V): I = 100 A. P_loss = 100² × 5.0 = 5.0 × 10⁴ W (50 kW), which is 2.5% of 2.0 MW.",
+        "At 200 kV (2.0 × 10⁵ V): I = 10 A. P_loss = 10² × 5.0 = 500 W, which is 0.025% of 2.0 MW.",
+        "A tenfold rise in voltage gave a hundredfold fall in loss."
+      ],
+      "tip": "Show I = P/V first and then P_loss = I²R, and state that the current falls as the voltage rises."
+    },
+    {
+      "h": "The cost of electrical energy",
+      "b": "Joules are far too small for household bills, so electrical energy is sold in kilowatt-hours. The calculation is a multiplication, but the units must be right.",
+      "points": [
+        "The energy used is E = Pt, in joules when P is in W and t is in s.",
+        "For household use the unit is the kilowatt-hour (kWh), the energy used by a 1 kW device running for 1 hour: 1 kWh = 3.6 × 10⁶ J.",
+        "Energy in kWh = power in kW × time in hours. Convert W to kW by dividing by 1000, and minutes to hours by dividing by 60. One \"unit\" on an electricity bill is one kWh.",
+        "The electricity meter in a home measures the energy used in kWh. It is an energy meter, not a power meter.",
+        "Cost = (number of kWh) × (price per kWh). A question gives the price, or you use a price labelled sample data.",
+        "A kilowatt-hour is a unit of energy, not of power, so \"kW per hour\" is wrong."
+      ],
+      "tip": "To find a cost, convert to kW and hours, multiply to get kWh, then multiply by the price per unit. Writing \"kW per hour\" for kWh is a common mistake."
+    },
+    {
+      "h": "Worked example: energy and cost of using an appliance",
+      "b": "These two sample-data calculations turn a power and a time into kWh, a cost and joules.",
+      "points": [
+        "Sample data: a 2.0 kW heater runs for 2.5 h at 25 cent per unit (an invented price, not a real tariff).",
+        "Energy = 2.0 × 2.5 = 5.0 kWh. Cost = 5.0 × 25 = 125 cent = €1.25.",
+        "Sample data: the 1840 W kettle runs for 6.0 minutes. First t = 6.0 / 60 = 0.10 h, and P = 1.84 kW.",
+        "Energy = 1.84 kW × 0.10 h = 0.184 kWh.",
+        "In joules: 0.184 × 3.6 × 10⁶ = 6.6 × 10⁵ J. Check: 1840 W × 360 s = 6.62 × 10⁵ J."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Conventional current",
+      "definition": "The direction of current drawn from the positive terminal of the supply to the negative terminal, the way positive charge would move."
+    },
+    {
+      "term": "Potential difference",
+      "definition": "The energy converted per coulomb of charge that moves between two points, V = W/q, measured in volts (V = J C⁻¹)."
+    },
+    {
+      "term": "Electrical power",
+      "definition": "The rate of conversion of electrical energy in a component, P = VI, measured in watts."
+    },
+    {
+      "term": "Watt",
+      "definition": "The unit of power: 1 W = 1 J s⁻¹, which is also 1 volt × 1 ampere."
+    },
+    {
+      "term": "Heating effect",
+      "definition": "The conversion of electrical energy into thermal energy in a conductor when a current passes through it."
+    },
+    {
+      "term": "Lattice",
+      "definition": "The regular arrangement of positive ions in a metal, which the drifting electrons collide with."
+    },
+    {
+      "term": "Heating element",
+      "definition": "The part of a heater made of a material with a high resistance and a high melting point, such as the alloy nichrome."
+    },
+    {
+      "term": "Joule's law",
+      "definition": "The name the SEC used for the result that, at constant resistance, the heat produced per second is proportional to the square of the current, P ∝ I²."
+    },
+    {
+      "term": "Power rating",
+      "definition": "The marking on an appliance, such as 1840 W at 230 V, that states the power it converts when connected to that voltage."
+    },
+    {
+      "term": "Non-ohmic component",
+      "definition": "A component, such as a filament lamp or a diode, whose resistance is not constant."
+    },
+    {
+      "term": "Current rating of a cable",
+      "definition": "The largest current a cable can carry safely without overheating."
+    },
+    {
+      "term": "Transmission loss",
+      "definition": "The power wasted as heat in the lines that carry electrical energy, P_loss = I²R_line."
+    },
+    {
+      "term": "Kilowatt-hour",
+      "definition": "A unit of energy: the energy used by a 1 kW device running for 1 hour, equal to 3.6 × 10⁶ J."
+    },
+    {
+      "term": "Unit on an electricity bill",
+      "definition": "One kilowatt-hour of energy."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Electrical power: P = VI",
+      "definition": "P = VI, where P is the power in watts (W), V is the potential difference across the component in volts (V) and I is the current through it in amperes (A). It applies to any component."
+    },
+    {
+      "term": "Electrical energy: W = VIt",
+      "definition": "W = VIt, where W is the energy converted in joules (J), V is in volts, I in amperes and t in seconds. It comes from W = qV with q = It."
+    },
+    {
+      "term": "Heat in a resistor: W = I²Rt",
+      "definition": "W = I²Rt, where W is the energy converted to heat in joules, I is the current in amperes, R is the resistance in ohms (Ω) and t is the time in seconds."
+    },
+    {
+      "term": "Power in a resistor: three forms",
+      "definition": "P = VI = I²R = V²/R, with P in watts, V in volts, I in amperes and R in ohms. Use I²R when I and R are known and V²/R when V and R are known."
+    },
+    {
+      "term": "Derivation of W = I²Rt",
+      "definition": "Start with W = VIt, replace V with IR (Ohm's law for a resistor), and get W = (IR) × I × t = I²Rt. Dividing by t gives P = I²R."
+    },
+    {
+      "term": "Resistors in series or parallel: which gets hotter?",
+      "definition": "In series the current is the same, so P = I²R makes the larger resistance hotter. In parallel the voltage is the same, so P = V²/R makes the smaller resistance convert more power."
+    },
+    {
+      "term": "Doubling the current",
+      "definition": "For a fixed resistance, doubling the current makes the power four times as great and trebling it makes it nine times as great, because P ∝ I²."
+    },
+    {
+      "term": "Graph of power against current",
+      "definition": "Power (W) against current (A) for a fixed resistor is a parabola from the origin. Power against I² is a straight line through the origin with gradient R."
+    },
+    {
+      "term": "Heating coil in water: the straight-line graph",
+      "definition": "Δθ against I² is a straight line through the origin with gradient Rt/(mc), from I²Rt = mcΔθ. Then R = gradient × mc / t."
+    },
+    {
+      "term": "Heating coil in water: constants and errors",
+      "definition": "Keep m, t, the initial temperature and the coil constant, and use a lid, lagging and a stirrer. Heat loss makes Δθ and the gradient too small, so the calculated R is too small."
+    },
+    {
+      "term": "Appliance rating: current and resistance",
+      "definition": "From a rating in watts at a voltage, I = P/V and, for a resistive appliance, R = V²/P."
+    },
+    {
+      "term": "Why transmit at high voltage?",
+      "definition": "For the same power, a higher voltage means a smaller current, I = P/V. The loss is I²R_line, so ten times the voltage gives one hundredth of the loss."
+    },
+    {
+      "term": "Cost of electrical energy",
+      "definition": "Energy in kWh = power in kW × time in h. Cost = kWh × price per kWh. 1 kWh = 3.6 × 10⁶ J."
+    },
+    {
+      "term": "Motor: input power and coil heat",
+      "definition": "The input power is VI. I²R, with R the coil's resistance, is only the heat wasted in the coil, so it is not the input power."
+    },
+    {
+      "term": "Why a thicker cable heats less",
+      "definition": "A larger cross-sectional area A gives a smaller resistance, R = ρl/A, so at the same current P = I²R is smaller."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "A heating coil of resistance 8.0 Ω carries a current of 2.5 A for 90 s. (i) Calculate the energy converted to heat. (ii) Calculate the power. (iii) State what happens to the power if the current is doubled.",
+      "model": "(i) W = I²Rt = 2.5² × 8.0 × 90 = 6.25 × 8.0 × 90 = 4.5 × 10³ J. (ii) P = I²R = 2.5² × 8.0 = 50 W. (iii) The power is proportional to I², so doubling the current to 5.0 A makes the power four times as great: P = 5.0² × 8.0 = 200 W."
+    },
+    {
+      "marks": 6,
+      "prompt": "A hairdryer is marked 1610 W, 230 V. (i) Calculate the current it draws. (ii) Calculate its resistance, assuming all its power is converted in a resistor. (iii) Calculate the cost of using it for 15 minutes at 30 cent per unit.",
+      "model": "(i) From P = VI, I = P/V = 1610 / 230 = 7.0 A. (ii) R = V/I = 230 / 7.0 = 33 Ω. (iii) Power = 1.61 kW and time = 15 / 60 = 0.25 h, so energy = 1.61 × 0.25 = 0.4025 kWh. Cost = 0.4025 × 30 = 12 cent."
+    },
+    {
+      "marks": 8,
+      "prompt": "Two resistors of 6.0 Ω and 18 Ω are connected (i) in series with a current of 1.5 A, (ii) in parallel across 9.0 V. In each case, state which resistor converts more power and show it by calculation.",
+      "model": "(i) In series the same current flows through both, so use P = I²R. P = 1.5² × 6.0 = 13.5 W for the 6.0 Ω resistor and P = 1.5² × 18 = 40.5 W for the 18 Ω resistor. The 18 Ω resistor converts more power. (ii) In parallel the same potential difference is across both, so use P = V²/R. P = 9.0² / 6.0 = 13.5 W for the 6.0 Ω resistor and P = 9.0² / 18 = 4.5 W for the 18 Ω resistor. The 6.0 Ω resistor converts more power."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain, with a calculation, why electrical energy is transmitted at high voltage. Use a power of 1.0 MW through a line of resistance 4.0 Ω, at 10 kV and at 100 kV.",
+      "model": "The power delivered is P = VI, so for the same power a higher voltage means a smaller current, I = P/V. The power wasted as heat in the line is I²R, which depends on the square of the current. At 10 kV: I = 1.0 × 10⁶ / 1.0 × 10⁴ = 100 A, and the loss = 100² × 4.0 = 4.0 × 10⁴ W (4.0% of the power). At 100 kV: I = 10 A, and the loss = 10² × 4.0 = 400 W (0.040%). Ten times the voltage gives one tenth of the current and one hundredth of the heating loss. It is the smaller current, not the voltage itself, that cuts the loss. Transformers change the voltage up for transmission and down for use."
+    }
+  ]
+}

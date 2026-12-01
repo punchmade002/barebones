@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Electric Fields – Coulomb's law Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Electric Fields – Coulomb's law. Charged objects push or pull on each other without touching. To describe that force with a…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electric-fields/coulombs-law/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electric-fields/coulombs-law/" />
+<meta property="og:title" content="Leaving Cert Physics: Electric Fields – Coulomb's law Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Electric Fields – Coulomb's law. Charged objects push or pull on each other without touching. To describe that force with a…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electric Fields",
+     "item": "https://barebones.ie/leaving-cert-physics/electric-fields/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Coulomb's law",
+     "item": "https://barebones.ie/leaving-cert-physics/electric-fields/coulombs-law/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electric-fields/coulombs-law/#notes",
+   "name": "Electric Fields – Coulomb's law: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Electric Fields – Coulomb's law. Charged objects push or pull on each other without touching. To describe that force with a…",
+   "url": "https://barebones.ie/leaving-cert-physics/electric-fields/coulombs-law/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Electric Fields – Coulomb's law"
+   },
+   "teaches": [
+    "Modelling the force between charges",
+    "Coulomb's law",
+    "The inverse square law",
+    "Electrostatic force compared with gravity",
+    "Coulomb's law as a formula (Higher Level only)",
+    "Finding a charge or distance (Higher Level only)"
+   ],
+   "keywords": "Coulomb's law, Point charge, Coulomb (C), Elementary charge (e), Non-contact force, Electrostatic force, Inverse square law, Repulsion, Attraction, Permittivity of free space (ε₀), Newton's law of universal gravitation",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electric-fields/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electric-fields/">Electric Fields</a></li><li aria-current="page">Coulomb's law</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electric Fields</span>Coulomb's law</h1>
+        <p class="np-meta">6 sections · 11 key terms · Syllabus 3.2.1, 3.2 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#modelling-the-force-between-charges">Modelling the force between charges</a></li><li><a href="#coulombs-law">Coulomb's law</a></li><li><a href="#the-inverse-square-law">The inverse square law</a></li><li><a href="#electrostatic-force-compared-with-gravity">Electrostatic force compared with gravity</a></li><li><a href="#coulombs-law-as-a-formula-higher-level-only">Coulomb's law as a formula (Higher Level only)</a></li><li><a href="#finding-a-charge-or-distance-higher-level-only">Finding a charge or distance (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="modelling-the-force-between-charges">
+      <h2>Modelling the force between charges</h2>
+      <p class="np-lead">Charged objects push or pull on each other without touching. To describe that force with a simple rule, physics replaces each object with a point charge and measures charge in coulombs.</p>
+      <ul>
+        <li>Like charges repel and unlike charges attract. This is a non-contact force, which means the two charged objects exert it across the gap between them without touching.</li>
+        <li>Charge is written q or Q and measured in coulombs (C). The charge of an electron is −e and of a proton is +e, where e = 1.60 × 10⁻¹⁹ C.</li>
+        <li>A point charge is a charged object so small, compared with its distance from other charges, that all its charge can be treated as sitting at one point. This is the model the specification asks you to use.</li>
+        <li>A charged sphere acts like a point charge at its centre for points outside it, so distances are measured from the centre of the sphere.</li>
+        <li>The coulomb is a very large amount of charge for static electricity, so the charges you meet are tiny fractions of it: micro (µC, 10⁻⁶ C), nano (nC, 10⁻⁹ C) and pico (pC, 10⁻¹² C).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="coulombs-law">
+      <h2>Coulomb's law</h2>
+      <p class="np-lead">Coulomb's law tells you how the size of the force between two point charges depends on the charges and on the distance between them. It is the rule behind every electrostatic force in this course.</p>
+      <ul>
+        <li>Coulomb's law: the force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them. In symbols, F ∝ q₁q₂/d².</li>
+        <li>The force acts along the straight line joining the two charges, so its direction is always along that line.</li>
+        <li>The two charges exert forces on each other that are equal in size and opposite in direction (a Newton's third law pair), even if the charges are different sizes. The larger charge does not feel the larger force.</li>
+        <li>For like charges the force is repulsion: each charge is pushed along the line, away from the other charge. For unlike charges it is attraction: each charge is pulled along the line, towards the other charge.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two small circles labelled q₁ and q₂ a distance d apart on a line, with arrows showing equal and opposite forces: pointing apart for like charges, pointing together for unlike charges.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-inverse-square-law">
+      <h2>The inverse square law</h2>
+      <p class="np-lead">Coulomb's law is an example of an inverse square law, one of the most common patterns in physics. Knowing how the force scales lets you answer many questions without a calculator.</p>
+      <ul>
+        <li>An inverse square law is one in which a quantity is proportional to 1/d². When the distance doubles, the force falls to one quarter (÷4); when it triples, the force falls to one ninth (÷9); when it halves, the force becomes four times larger (×4).</li>
+        <li>The force is directly proportional to each charge, so doubling one charge doubles the force, and doubling both charges makes the force four times larger (×4).</li>
+        <li>Combined changes are found by multiplying the factors. For example, one charge doubled and the distance tripled gives a force of 2 × (1/9) = 2/9 of the original.</li>
+        <li>The force never becomes exactly zero at any finite distance, but it becomes very small at large distances because 1/d² keeps shrinking.</li>
+        <li>A graph of F against d is a curve that falls steeply and then flattens out, never touching the d axis. A graph of F against 1/d² is a straight line through the origin, so the law can be checked from data.</li>
+        <li>Newton's law of universal gravitation, F = Gm₁m₂/r², is the other inverse square law you need. Coulomb's law is the electrostatic example.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a graph of force F (N) on the vertical axis against distance d (m) on the horizontal axis, a curve falling steeply then levelling off, with F, F/4 and F/9 marked at d, 2d and 3d.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 24 flashcards on Coulomb's law are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="electrostatic-force-compared-with-gravity">
+      <h2>Electrostatic force compared with gravity</h2>
+      <p class="np-lead">Coulomb's law and Newton's law of gravitation have the same mathematical form, but the forces behave very differently. Comparing them is a common way to test whether you understand both.</p>
+      <ul>
+        <li>Similarities: both forces act across empty space without contact, both are inverse square laws, both depend on a product (of masses or of charges), and both act along the line joining the two bodies.</li>
+        <li>Gravity is always attractive, but the electrostatic force can attract or repel, because there are two kinds of charge but only one kind of mass.</li>
+        <li>Gravity depends on mass, but the electrostatic force depends on charge.</li>
+        <li>For charged particles the electrostatic force is vastly stronger than the gravitational force: for an electron and a proton it is about 10³⁹ times larger.</li>
+        <li>Large objects are usually neutral overall, so their positive and negative charges cancel and gravity dominates at large scales.</li>
+        <li>The constants show the difference in strength. G = 6.67 × 10⁻¹¹ N m² kg⁻² is tiny, and the constant in Coulomb's law is far larger (given in the Higher Level block below).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="coulombs-law-as-a-formula-higher-level-only">
+      <h2>Coulomb's law as a formula (Higher Level only)</h2>
+      <p class="np-lead">At Higher Level the proportionality becomes an equation with a constant, so you can calculate the actual force in newtons. The method is always: convert units, substitute, then decide the direction from the signs.</p>
+      <ul>
+        <li>Formula: F = (1/4πε₀)(q₁q₂/d²). F is the force in newtons (N), q₁ and q₂ are the charges in coulombs (C), d is the distance between the charges in metres (m), and ε₀ is the permittivity of free space.</li>
+        <li>ε₀ = 8.85 × 10⁻¹² F m⁻¹, so the constant 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻² (about 9.0 × 10⁹). The law as written is for charges in a vacuum; air gives almost the same result.</li>
+        <li>Use the sizes of the charges, without their signs, to find the size of the force, then decide attraction or repulsion from the signs. A negative answer is confusing, so keep signs out of the formula.</li>
+        <li>Method for a force: 1. write the law; 2. convert to coulombs and metres; 3. substitute; 4. calculate; 5. give the answer in newtons with its direction (attractive or repulsive, along the line joining the charges).</li>
+        <li>Worked example (sample data): charges +2.0 µC and +3.0 µC are 0.30 m apart in air. F = 8.99 × 10⁹ × (2.0 × 10⁻⁶)(3.0 × 10⁻⁶)/(0.30)² = 0.60 N, repulsive, so each charge is pushed away from the other.</li>
+        <li>Worked example (sample data): a proton and an electron in a hydrogen atom, 53 pm apart (53 × 10⁻¹² m). F = 8.99 × 10⁹ × (1.60 × 10⁻¹⁹)²/(53 × 10⁻¹²)² = 8.2 × 10⁻⁸ N, attractive.</li>
+        <li>Method for scaling: write F₂/F₁ as the ratio of the changed factors (charges up, distance down) and multiply, so no ε₀ is needed. In the first example, 0.60 m instead of 0.30 m gives one quarter, 0.15 N, and 0.10 m gives 9 times as much, 5.4 N.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="finding-a-charge-or-distance-higher-level-only">
+      <h2>Finding a charge or distance (Higher Level only)</h2>
+      <p class="np-lead">Sometimes the force is given and you must find an unknown charge or distance. You rearrange Coulomb's law first, then substitute.</p>
+      <ul>
+        <li>Method for an unknown: rearrange the law first, for example d = √(1/(4πε₀) × q₁q₂/F) or q₂ = F d² × 4πε₀/q₁, then substitute in coulombs and metres.</li>
+        <li>Worked example (sample data): two equal charges repel each other with a force of 0.040 N when 0.050 m apart. q² = F d²/8.99 × 10⁹ = 0.040 × 0.0025/8.99 × 10⁹ = 1.11 × 10⁻¹⁴ C², so q = 1.05 × 10⁻⁷ C = 0.11 µC (2 s.f.).</li>
+        <li>For equal charges, q₁q₂ becomes q², so take a square root at the end to find q.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Coulomb's law</dt><dd>The force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them.</dd></div>
+        <div><dt>Point charge</dt><dd>A charged object so small, compared with the distance to other charges, that all its charge can be treated as being at one point.</dd></div>
+        <div><dt>Coulomb (C)</dt><dd>The SI unit of electric charge.</dd></div>
+        <div><dt>Elementary charge (e)</dt><dd>The size of the charge of a proton or electron, e = 1.60 × 10⁻¹⁹ C.</dd></div>
+        <div><dt>Non-contact force</dt><dd>A force that acts between objects across the space between them without touching.</dd></div>
+        <div><dt>Electrostatic force</dt><dd>The force between charged objects: attraction for unlike charges and repulsion for like charges.</dd></div>
+        <div><dt>Inverse square law</dt><dd>A law in which a quantity is proportional to 1/d², so doubling the distance divides it by 4.</dd></div>
+        <div><dt>Repulsion</dt><dd>The force that pushes like charges apart along the line joining them.</dd></div>
+        <div><dt>Attraction</dt><dd>The force that pulls unlike charges together along the line joining them.</dd></div>
+        <div><dt>Permittivity of free space (ε₀)</dt><dd>The constant in Coulomb's law for charges in a vacuum, ε₀ = 8.85 × 10⁻¹² F m⁻¹ (Higher Level).</dd></div>
+        <div><dt>Newton's law of universal gravitation</dt><dd>The other inverse square law you need: F = Gm₁m₂/r², the force between two masses.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>State Coulomb's law. Two small spheres carry equal positive charges. The distance between them is doubled. What happens to the force between them?</p><span class="np-marks">6 marks</span></li>
+        <li><p>Calculate the force between a charge of +4.0 µC and a charge of −2.5 µC placed 0.20 m apart in a vacuum. Say whether the force is attractive or repulsive. (Higher Level)</p><span class="np-marks">6 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electric-fields/"><span>Chapter</span>Electric Fields</a>
+      <a class="next" href="/leaving-cert-physics/electric-fields/electric-fields-and-potential/"><span>Next</span>Electric fields and potential</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electric-fields/">Electric Fields</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Coulomb's law</span></li>
+          <li><a href="/leaving-cert-physics/electric-fields/electric-fields-and-potential/">Electric fields and potential</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>24 flashcards</strong> for this section and <strong>7 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electric Fields.</h2>
+        <p>Reading is step one. In the app, Electric Fields becomes 52 flashcards and 7 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

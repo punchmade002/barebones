@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Radioactive decay and half-life Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Radioactive decay and half-life. A single unstable nucleus gives no warning of when it will decay, yet a large sample decays in…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/atomic-models-and-radioactivity/radioactive-decay-and-half-life/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/atomic-models-and-radioactivity/radioactive-decay-and-half-life/" />
+<meta property="og:title" content="Leaving Cert Physics: Radioactive decay and half-life Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Radioactive decay and half-life. A single unstable nucleus gives no warning of when it will decay, yet a large sample decays in…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Atomic Models and Radioactivity",
+     "item": "https://barebones.ie/leaving-cert-physics/atomic-models-and-radioactivity/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Radioactive decay and half-life",
+     "item": "https://barebones.ie/leaving-cert-physics/atomic-models-and-radioactivity/radioactive-decay-and-half-life/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/atomic-models-and-radioactivity/radioactive-decay-and-half-life/#notes",
+   "name": "Radioactive decay and half-life: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Radioactive decay and half-life. A single unstable nucleus gives no warning of when it will decay, yet a large sample decays in…",
+   "url": "https://barebones.ie/leaving-cert-physics/atomic-models-and-radioactivity/radioactive-decay-and-half-life/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Radioactive decay and half-life"
+   },
+   "teaches": [
+    "Spontaneous and random decay",
+    "The decay curve",
+    "Investigation: modelling decay with dice or coins",
+    "Dice model: results and conclusion",
+    "Dice model: limits and errors",
+    "Half-life of the dice model (Higher Level only)",
+    "Activity and the becquerel (Higher Level only)",
+    "The decay constant and A = λN (Higher Level only)",
+    "Half-life (Higher Level only)",
+    "Half-life: a fixed property, and reading it from a graph (Higher Level only)",
+    "The relation T½ = ln2/λ (Higher Level only)",
+    "Why T½ = ln2/λ: an extension (Higher Level only)",
+    "Worked problems: decay constant, activity and number remaining (Higher Level only)",
+    "Worked problems: nuclei from activity, and from a mass (Higher Level only)",
+    "Worked problem: half-life from a table of data (Higher Level only)",
+    "Radiocarbon dating: the idea (Higher Level only)",
+    "Radiocarbon dating: finding an age, and its limits (Higher Level only)",
+    "Choosing a nuclide by its half-life (Higher Level only)"
+   ],
+   "keywords": "Spontaneous decay, Random decay, Decay curve, (Higher Level) Activity, (Higher Level) Becquerel, (Higher Level) Decay constant, (Higher Level) A = λN, (Higher Level) Half-life, (Higher Level) T½ = ln2/λ, (Higher Level) Radiocarbon dating",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/atomic-models-and-radioactivity/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/atomic-models-and-radioactivity/">Atomic Models and Radioactivity</a></li><li aria-current="page">Radioactive decay and half-life</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Atomic Models and Radioactivity</span>Radioactive decay and half-life</h1>
+        <p class="np-meta">18 sections · 10 key terms · Syllabus 4.4.3, 4.4.4, 4.4 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#spontaneous-and-random-decay">Spontaneous and random decay</a></li><li><a href="#the-decay-curve">The decay curve</a></li><li><a href="#investigation-modelling-decay-with-dice-or-coins">Investigation: modelling decay with dice or coins</a></li><li><a href="#dice-model-results-and-conclusion">Dice model: results and conclusion</a></li><li><a href="#dice-model-limits-and-errors">Dice model: limits and errors</a></li><li><a href="#half-life-of-the-dice-model-higher-level-only">Half-life of the dice model (Higher Level only)</a></li><li><a href="#activity-and-the-becquerel-higher-level-only">Activity and the becquerel (Higher Level only)</a></li><li><a href="#the-decay-constant-and-a-n-higher-level-only">The decay constant and A = λN (Higher Level only)</a></li><li><a href="#half-life-higher-level-only">Half-life (Higher Level only)</a></li><li><a href="#half-life-a-fixed-property-and-reading-it-from-a">Half-life: a fixed property, and reading it from a graph (Higher Level only)</a></li><li><a href="#the-relation-t1-2-ln2-higher-level-only">The relation T½ = ln2/λ (Higher Level only)</a></li><li><a href="#why-t1-2-ln2-an-extension-higher-level-only">Why T½ = ln2/λ: an extension (Higher Level only)</a></li><li><a href="#worked-problems-decay-constant-activity-and">Worked problems: decay constant, activity and number remaining (Higher Level only)</a></li><li><a href="#worked-problems-nuclei-from-activity-and-from-a">Worked problems: nuclei from activity, and from a mass (Higher Level only)</a></li><li><a href="#worked-problem-half-life-from-a-table-of-data">Worked problem: half-life from a table of data (Higher Level only)</a></li><li><a href="#radiocarbon-dating-the-idea-higher-level-only">Radiocarbon dating: the idea (Higher Level only)</a></li><li><a href="#radiocarbon-dating-finding-an-age-and-its-limits">Radiocarbon dating: finding an age, and its limits (Higher Level only)</a></li><li><a href="#choosing-a-nuclide-by-its-half-life-higher-level">Choosing a nuclide by its half-life (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="spontaneous-and-random-decay">
+      <h2>Spontaneous and random decay</h2>
+      <p class="np-lead">A single unstable nucleus gives no warning of when it will decay, yet a large sample decays in a very regular way. Both facts follow from decay being spontaneous and random.</p>
+      <ul>
+        <li>Decay is spontaneous: nothing outside the nucleus starts it, and it cannot be sped up or slowed down by heating, cooling, pressure or chemical change.</li>
+        <li>Decay is random: it cannot be predicted when any one nucleus will decay. Each nucleus has the same fixed chance of decaying in any given time interval, however long it has already existed, so it does not 'age'.</li>
+        <li>Although each decay is unpredictable, a large sample behaves predictably: in equal time intervals the same fraction of the nuclei still present decays.</li>
+        <li>The number of decays per second, the rate of decay, is proportional to the number of undecayed nuclei: the more nuclei present, the more decays per second.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-decay-curve">
+      <h2>The decay curve</h2>
+      <p class="np-lead">Because the rate of decay depends on how many undecayed nuclei are left, the number of nuclei falls fast at first and then more and more slowly.</p>
+      <ul>
+        <li>The number of undecayed nuclei, and the rate of decay, fall quickly at first and then more slowly. They approach zero but never exactly reach it.</li>
+        <li>The measured count rate from a small sample fluctuates randomly from one reading to the next. The larger the number of counts, the smaller the fluctuation compared with the count, so repeat the readings and average them.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> draw the number of undecayed nuclei N (or the activity) on the y-axis against time on the x-axis. The curve starts at its highest value, falls steeply, then falls more and more gently, approaching the time axis without touching it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-modelling-decay-with-dice-or-coins">
+      <h2>Investigation: modelling decay with dice or coins</h2>
+      <p class="np-lead">A large number of dice can model a large number of identical nuclei. Each throw gives every die the same fixed chance of 'decaying', just as every nucleus has a fixed chance in each interval of time.</p>
+      <ul>
+        <li>Aim: to model the spontaneous random decay of a large number of identical nuclei, and to show that the number remaining follows the decay curve.</li>
+        <li>Apparatus: about 100 dice (or 100 coins) and a tray with a raised edge, so that dice do not roll away. Each die represents a nucleus, and one throw of all the dice represents one equal interval of time.</li>
+        <li>Rule for dice: a die showing a six has 'decayed' and is removed, a chance of 1 in 6 per throw. Rule for coins: a coin showing heads has decayed, a chance of 1 in 2 per throw.</li>
+        <li>1. Count the dice and record N = 100 at throw 0. 2. Throw all the dice. 3. Remove and count those that decayed, and record the number remaining.</li>
+        <li>4. Throw the remaining dice again, and repeat until almost none remain.</li>
+        <li>Plot the number remaining (y-axis) against the number of throws (x-axis) and draw a smooth curve. Repeat the whole experiment and add the results, to reduce the random scatter.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a tray with dice, some set aside as 'decayed', and a graph of number remaining against number of throws, with the points and the smooth curve.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="dice-model-results-and-conclusion">
+      <h2>Dice model: results and conclusion</h2>
+      <p class="np-lead">Any one run scatters about a smooth curve, but the pattern of the curve matches a real radioactive sample.</p>
+      <ul>
+        <li>Expected results for dice: each throw leaves on average 5/6 of the dice, so 100 dice give about 83, 69, 58, 48, 40 and 33 after throws 1 to 6.</li>
+        <li>Expected results for coins: each throw leaves on average half the coins, so 64 coins give about 32, 16, 8, 4, 2 and 1.</li>
+        <li>Sample data for 100 dice, throws 0 to 6: 100, 84, 71, 58, 49, 41, 35. The expected values are 100, 83, 69, 58, 48, 40, 33, and the small differences are the random scatter.</li>
+        <li>Observations: any one run scatters about the smooth curve because the results are random. The more dice are used, or the more runs are averaged, the closer the points lie to the curve.</li>
+        <li>Conclusion: a constant chance of decay per interval gives a decay curve whose shape matches that of a radioactive sample. Individual decays cannot be predicted.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="dice-model-limits-and-errors">
+      <h2>Dice model: limits and errors</h2>
+      <p class="np-lead">A model is only as good as its match to the real thing, so say where the dice model falls short and where its results could be wrong.</p>
+      <ul>
+        <li>Time passes in steps of one throw, whereas real decay is continuous.</li>
+        <li>Real samples contain a vastly larger number of nuclei, so the real curve is much smoother.</li>
+        <li>The chance of decay per second is fixed for a given nuclide and cannot be chosen.</li>
+        <li>Errors: too few dice gives a lot of random scatter, so use more dice and repeat the experiment. Others are a die that does not land flat or is not counted correctly, and a biased die.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="half-life-of-the-dice-model-higher-level-only">
+      <h2>Half-life of the dice model (Higher Level only)</h2>
+      <p class="np-lead">The dice and coin results can also be used to find a half-life, the time for half of the nuclei to decay. This uses the idea of half-life that Higher Level students meet in this chapter.</p>
+      <ul>
+        <li>For dice, about half remain after 4 throws, so the 'half-life' of this model is about 4 throws. The exact figure is about 3.8 throws.</li>
+        <li>For coins, each throw leaves half, so the half-life is exactly one throw.</li>
+        <li>The conclusion at Higher Level: half of the nuclei decay in each half-life, and individual decays cannot be predicted.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="activity-and-the-becquerel-higher-level-only">
+      <h2>Activity and the becquerel (Higher Level only)</h2>
+      <p class="np-lead">Higher Level measures how fast a sample is decaying with a quantity called activity. It counts decays in the sample itself, not what a detector happens to register.</p>
+      <ul>
+        <li>The activity A of a radioactive sample is the number of nuclei that decay per second: A = −dN/dt. Here N is the number of undecayed nuclei and dN/dt is the rate at which N changes with time t.</li>
+        <li>The minus sign is there because N decreases, so −dN/dt is positive. Activity is never negative.</li>
+        <li>The unit is the becquerel (Bq), one disintegration per second, so 1 Bq = 1 s⁻¹. Prefixes are kBq, MBq and GBq.</li>
+        <li>Activity is not the same as the count rate of a detector. The detector registers only some of the decays.</li>
+        <li>On a graph of N against time, the gradient at any point equals −A at that time. On a graph of activity against time, the area under the curve between two times is the number of decays in that time.</li>
+        <li>The activity falls as the sample decays, and halves in each half-life, in step with the number of undecayed nuclei.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-decay-constant-and-a-n-higher-level-only">
+      <h2>The decay constant and A = λN (Higher Level only)</h2>
+      <p class="np-lead">Each nuclide has its own chance of decaying per second. The decay constant measures that chance, and it links the activity to the number of nuclei.</p>
+      <ul>
+        <li>The decay constant λ is the chance per unit time that a nucleus decays, which is the fraction of the undecayed nuclei that decays per second. Its unit is s⁻¹. A large λ means rapid decay and a small λ slow decay.</li>
+        <li>A = λN: the activity equals the decay constant times the number of undecayed nuclei. A is in Bq, λ in s⁻¹ and N is a pure number.</li>
+        <li>Together with A = −dN/dt, this says that the rate of decay is proportional to the number of undecayed nuclei.</li>
+        <li>To find N from a mass, number of nuclei = (mass ÷ molar mass) × 6.0 × 10²³. A sample whose mass in grams equals the mass number contains 6.0 × 10²³ nuclei.</li>
+        <li>Use the value the question gives, and convert mass to grams first (1 mg = 10⁻³ g, 1 µg = 10⁻⁶ g).</li>
+        <li>To find N from a measured activity, N = A ÷ λ, with λ found from the half-life.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="half-life-higher-level-only">
+      <h2>Half-life (Higher Level only)</h2>
+      <p class="np-lead">Half-life is the standard way to describe how fast a nuclide decays. It stays the same however large or small the sample is.</p>
+      <ul>
+        <li>Half-life T½ is the time taken for half the nuclei of a radioactive sample to decay. Equivalently, it is the time for the activity to fall to half its value.</li>
+        <li>Every half-life halves the number of undecayed nuclei, and the activity. After n half-lives the fraction remaining is (½)ⁿ, so N = N₀ × (½)ⁿ and A = A₀ × (½)ⁿ, where N₀ and A₀ are the starting values.</li>
+        <li>Fractions remaining: after 1 half-life ½; after 2, ¼; after 3, ⅛; after 4, 1/16; after 5, 1/32 (3.125%).</li>
+        <li>n = t ÷ T½, with t and T½ in the same unit. When n is not a whole number use a calculator: N = N₀ × (½)^(t/T½).</li>
+        <li>The fraction that has decayed after n half-lives is 1 − (½)ⁿ. After 3 half-lives ⅞ has decayed and ⅛ remains.</li>
+        <li>'Falls by a factor of 8' means 3 half-lives, and 'one quarter remains' means 2 half-lives. To find n from a fraction f remaining, count how many times f must be doubled to reach 1.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 27 flashcards on Radioactive decay and half-life are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="half-life-a-fixed-property-and-reading-it-from-a">
+      <h2>Half-life: a fixed property, and reading it from a graph (Higher Level only)</h2>
+      <p class="np-lead">Half-life depends only on the nuclide, so it can be read from a decay curve and then used for calculations.</p>
+      <ul>
+        <li>Half-life is a fixed property of the nuclide. It does not depend on the amount of the sample or on temperature or pressure. Half-lives range from a fraction of a second to billions of years.</li>
+        <li>Mass: it is the amount of the radioactive nuclide that halves, not the total mass of the sample, because the daughter nuclei remain in the sample.</li>
+        <li>Reading it from a decay curve: choose a value on the vertical axis, find half of it, and read off the time interval between them with construction lines.</li>
+        <li>Repeat from two or three different starting values. The answers should agree, which checks that the curve is a decay curve.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a decay curve with the starting value N₀, then N₀/2, N₀/4 and N₀/8 marked on the vertical axis and T½, 2T½ and 3T½ on the time axis, with dashed construction lines.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-relation-t1-2-ln2-higher-level-only">
+      <h2>The relation T½ = ln2/λ (Higher Level only)</h2>
+      <p class="np-lead">Half-life and the decay constant describe the same thing in two ways. A fast-decaying nuclide has a large λ and a short half-life.</p>
+      <ul>
+        <li>T½ = ln2/λ = 0.693/λ, using ln 2 = 0.693.</li>
+        <li>To find λ from T½, or the reverse, convert the half-life to seconds first so that λ is in s⁻¹: 1 hour = 3600 s; 1 day = 86 400 s; 1 year (365 days) = 3.15 × 10⁷ s.</li>
+        <li>Use whole numbers of half-lives for problems. N = N₀e^(−λt) is not printed in the specification and gives the same answers as N = N₀(½)^(t/T½), so use the half-life form.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-t1-2-ln2-an-extension-higher-level-only">
+      <h2>Why T½ = ln2/λ: an extension (Higher Level only)</h2>
+      <p class="np-lead">This derivation is not required by the specification. It shows where the relation comes from, using calculus.</p>
+      <ul>
+        <li>1. A = −dN/dt and A = λN give dN/dt = −λN.</li>
+        <li>2. Separate the variables: dN/N = −λ dt.</li>
+        <li>3. Integrate: ln N = −λt + constant. With N = N₀ at t = 0, ln(N/N₀) = −λt, so N = N₀e^(−λt).</li>
+        <li>4. At t = T½, N = N₀/2, so ½ = e^(−λT½).</li>
+        <li>5. Take natural logarithms: −ln 2 = −λT½, so T½ = ln2/λ.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-problems-decay-constant-activity-and">
+      <h2>Worked problems: decay constant, activity and number remaining (Higher Level only)</h2>
+      <p class="np-lead">Every problem follows the same method: write the formula, convert the half-life to seconds when the answer is in Bq or s⁻¹, substitute with units, and give the answer with a unit.</p>
+      <ul>
+        <li>Decay constant (sample data): a nuclide has T½ = 6.0 h = 6.0 × 3600 = 2.16 × 10⁴ s. λ = ln2 ÷ T½ = 0.693 ÷ (2.16 × 10⁴) = 3.2 × 10⁻⁵ s⁻¹.</li>
+        <li>Activity of the same nuclide: a sample contains 4.0 × 10¹⁵ nuclei. A = λN = 3.2 × 10⁻⁵ × 4.0 × 10¹⁵ = 1.3 × 10¹¹ Bq.</li>
+        <li>After 18 h: n = 18 ÷ 6.0 = 3 half-lives. N = 4.0 × 10¹⁵ ÷ 8 = 5.0 × 10¹⁴ nuclei, and the activity is 1.3 × 10¹¹ ÷ 8 = 1.6 × 10¹⁰ Bq.</li>
+        <li>Time for a stated number to decay (sample data): a sample of 2.0 × 10¹² nuclei of a nuclide of half-life 8.0 days. How long until 1.5 × 10¹² have decayed? Remaining = 0.5 × 10¹² = ¼ of the start = 2 half-lives = 16 days.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-problems-nuclei-from-activity-and-from-a">
+      <h2>Worked problems: nuclei from activity, and from a mass (Higher Level only)</h2>
+      <p class="np-lead">Two more problem types: finding the number of nuclei from an activity, and finding the activity of a sample given as a mass.</p>
+      <ul>
+        <li>Number of nuclei from the activity (sample data): radium-224 has T½ = 3.6 days = 3.6 × 86 400 = 3.11 × 10⁵ s, so λ = 0.693 ÷ (3.11 × 10⁵) = 2.23 × 10⁻⁶ s⁻¹.</li>
+        <li>A sample of activity 2.0 × 10⁶ Bq contains N = A ÷ λ = 2.0 × 10⁶ ÷ 2.23 × 10⁻⁶ = 9.0 × 10¹¹ nuclei.</li>
+        <li>Activity from a mass (sample data): 2.0 µg of polonium-210, T½ = 138 days. Number of nuclei = (2.0 × 10⁻⁶ ÷ 210) × 6.0 × 10²³ = 5.7 × 10¹⁵.</li>
+        <li>λ = 0.693 ÷ (138 × 86 400) = 5.8 × 10⁻⁸ s⁻¹. Then A = λN = 5.8 × 10⁻⁸ × 5.7 × 10¹⁵ = 3.3 × 10⁸ Bq.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-problem-half-life-from-a-table-of-data">
+      <h2>Worked problem: half-life from a table of data (Higher Level only)</h2>
+      <p class="np-lead">A question may give count rates at regular times and ask you to plot the graph and find the half-life. The answer comes from the graph, so the plot has to be careful.</p>
+      <ul>
+        <li>Sample data: the count rate, after subtracting background, in counts per minute at 0, 1, 2, 3, 4, 5 and 6 days is 800, 566, 400, 283, 200, 141 and 100.</li>
+        <li>Plot the points and draw a smooth curve, with time on the x-axis and count rate on the y-axis.</li>
+        <li>From 800 to 400 takes 2.0 days, from 400 to 200 takes 2.0 days, and from 200 to 100 takes 2.0 days, so T½ = 2.0 days.</li>
+        <li>Then λ = 0.693 ÷ (2.0 × 86 400) = 4.0 × 10⁻⁶ s⁻¹.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="radiocarbon-dating-the-idea-higher-level-only">
+      <h2>Radiocarbon dating: the idea (Higher Level only)</h2>
+      <p class="np-lead">Carbon-14 is a radioactive form of carbon that living things take in. Once an organism dies the supply stops, and the carbon-14 left acts as a clock.</p>
+      <ul>
+        <li>Carbon-14 is radioactive, a beta-minus emitter with a half-life of 5730 years: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄.</li>
+        <li>It forms continually in the upper atmosphere when neutrons from cosmic rays strike nitrogen-14: ¹⁴₇N + ¹₀n → ¹⁴₆C + ¹₁H.</li>
+        <li>Living plants take in carbon dioxide containing carbon-14, and animals eat plants. So the ratio of carbon-14 to carbon-12 in a living organism is about the same as in the atmosphere.</li>
+        <li>When the organism dies, no more carbon-14 is taken in and the carbon-14 decays. Its ratio to the stable carbon-12 therefore halves every 5730 years.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="radiocarbon-dating-finding-an-age-and-its-limits">
+      <h2>Radiocarbon dating: finding an age, and its limits (Higher Level only)</h2>
+      <p class="np-lead">To date a sample, compare its carbon-14 ratio with that of living material and count how many half-lives have passed.</p>
+      <ul>
+        <li>Compare the carbon-14 to carbon-12 ratio of the sample with that of living material. The fraction f = (½)ⁿ gives n half-lives, and age = n × 5730 years.</li>
+        <li>Sample data: a ratio one eighth of the living value means 3 half-lives, an age of 3 × 5730 = 17 190 years. A ratio of 3.125% means 5 half-lives.</li>
+        <li>Limit 1: it only dates material that was once alive, such as wood, charcoal, bone and cloth.</li>
+        <li>Limit 2: beyond about 50 000 years (roughly nine half-lives of 5730 years) too little carbon-14 is left to measure.</li>
+        <li>Limit 3: it assumes that the atmospheric ratio was the same in the past.</li>
+        <li>Limit 4: contamination with newer or older carbon gives errors.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="choosing-a-nuclide-by-its-half-life-higher-level">
+      <h2>Choosing a nuclide by its half-life (Higher Level only)</h2>
+      <p class="np-lead">The half-life of a nuclide decides what it is useful for, so the nuclide used for a job is chosen to match.</p>
+      <ul>
+        <li>A short half-life suits a medical tracer, because it is gone from the body soon.</li>
+        <li>A long half-life suits a source that has to last, such as the americium-241 in a smoke detector, with a half-life of 432 years.</li>
+        <li>Long-lived nuclei in radioactive waste mean the waste needs long-term storage.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Spontaneous decay</dt><dd>Decay that needs no outside cause and cannot be sped up or slowed down by heating, pressure or chemical change.</dd></div>
+        <div><dt>Random decay</dt><dd>Decay in which it cannot be predicted when any one nucleus will decay, because every nucleus has the same fixed chance of decaying in each interval of time.</dd></div>
+        <div><dt>Decay curve</dt><dd>A graph of the number of undecayed nuclei, or the activity, against time that falls steeply at first and then more gently, approaching zero without reaching it.</dd></div>
+        <div><dt>(Higher Level) Activity</dt><dd>The number of nuclei in a sample that decay per second, A = −dN/dt.</dd></div>
+        <div><dt>(Higher Level) Becquerel</dt><dd>The unit of activity: one disintegration per second, 1 Bq = 1 s⁻¹.</dd></div>
+        <div><dt>(Higher Level) Decay constant</dt><dd>The chance per unit time that a nucleus decays, symbol λ, with unit s⁻¹.</dd></div>
+        <div><dt>(Higher Level) A = λN</dt><dd>The activity equals the decay constant times the number of undecayed nuclei.</dd></div>
+        <div><dt>(Higher Level) Half-life</dt><dd>The time taken for half the nuclei of a radioactive sample to decay, which is also the time for the activity to halve.</dd></div>
+        <div><dt>(Higher Level) T½ = ln2/λ</dt><dd>The relation between half-life and the decay constant, with ln 2 = 0.693 and T½ converted to seconds when λ is in s⁻¹.</dd></div>
+        <div><dt>(Higher Level) Radiocarbon dating</dt><dd>Finding the age of once-living material from the fraction of its carbon-14 that is left, using the half-life of 5730 years.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Describe how a set of dice can be used to model radioactive decay. Sketch the graph you would expect and say what it shows about decay.</p><span class="np-marks">6 marks</span></li>
+        <li><p>(Higher Level) A radioactive nuclide has a half-life of 4.0 hours. (a) Define half-life. (b) Calculate the decay constant. (c) A sample contains 6.0 × 10¹² nuclei; calculate its activity.</p><span class="np-marks">6 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 6 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/atomic-models-and-radioactivity/radioactivity-detection-and-the-three-emissions/"><span>Previous</span>Radioactivity: detection and the three emissions</a>
+      <a class="next" href="/leaving-cert-physics/nuclear-energy-and-particle-physics/"><span>Next chapter</span>Nuclear Energy and Particle Physics</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/atomic-models-and-radioactivity/">Atomic Models and Radioactivity</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/atomic-models-and-radioactivity/atomic-models-and-emission-spectra/">Atomic models and emission spectra</a></li>
+          <li><a href="/leaving-cert-physics/atomic-models-and-radioactivity/radioactivity-detection-and-the-three-emissions/">Radioactivity: detection and the three emissions</a></li>
+          <li aria-current="page"><span>Radioactive decay and half-life</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>27 flashcards</strong> for this section and <strong>19 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Atomic Models and Radioactivity.</h2>
+        <p>Reading is step one. In the app, Atomic Models and Radioactivity becomes 97 flashcards and 19 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,639 @@
+TARGET phy6-s2: 2. Modelling collisions
+[phy6-s2.0.b] The principle of conservation of momentum is not a separate law. It follows from Newton's second and third laws applied to the two bodies in a collision.
+[phy6-s2.0.0] Newton's third law: when body A exerts a force on body B, body B exerts an equal and opposite force on body A, at the same time. The two forces act on different bodies.
+[phy6-s2.0.1] Newton's second law: F = Δp/Δt = m(v − u)/t, the rate of change of momentum, for a body of constant mass.
+[phy6-s2.0.2] Set-up: body A (mass m_A, velocity u_A before and v_A after) collides with body B (m_B, u_B, v_B). They are in contact for a time t.
+[phy6-s2.0.3] Let F be the force B exerts on A. By the third law, the force A exerts on B is −F at every instant, and it acts for the same time t.
+[phy6-s2.0.4] 1. Second law for A: F t = m_A v_A − m_A u_A.
+[phy6-s2.1.b] Applying Newton's second law to each body and adding the results gives the conservation principle.
+[phy6-s2.1.0] 2. Second law for B: (−F) t = m_B v_B − m_B u_B.
+[phy6-s2.1.1] 3. Add the two equations: F t − F t = 0, so (m_A v_A − m_A u_A) + (m_B v_B − m_B u_B) = 0.
+[phy6-s2.1.2] 4. Rearrange: m_A u_A + m_B u_B = m_A v_A + m_B v_B.
+[phy6-s2.1.3] 5. So the total momentum before equals the total momentum after.
+[phy6-s2.2.b] The derivation also explains what is going on inside a collision, and it shows when the principle can fail.
+[phy6-s2.2.0] The forces are equal and opposite and act for the same time, so the two impulses are equal and opposite. The changes of momentum are therefore equal and opposite: Δp_A = −Δp_B.
+[phy6-s2.2.1] The collision force F is internal to the system of the two bodies, so it cannot change their total momentum.
+[phy6-s2.2.2] The derivation assumes that only the forces between A and B act, with no resultant external force on the pair, or that its effect over the very short time is negligible. If an external force acts, the total momentum of the pair changes by the external force × time.
+[phy6-s2.2.3] Equal forces do not give equal velocity changes. The lighter body has the greater change of velocity, since Δv = F t/m.
+[phy6-s2.2.4] For example, a lorry and a car in a head-on collision exert equal forces on each other, but the car suffers the greater change of velocity.
+[phy6-s2.2.5] The mass of a large body such as the Earth or a wall makes its change of velocity too small to notice. When a ball bounces, the Earth or wall takes the opposite momentum, so ask which bodies are in the system.
+[phy6-s2.3.b] Force sensors can record the force on each body during a collision. Data like this let you check the third law, the second law and conservation of momentum together.
+[phy6-s2.3.0] Method: force sensors on two trolleys (one on each trolley's bumper) record the force on each trolley against time during the collision on a data logger. The force on A and the force on B are plotted on the same time axis.
+[phy6-s2.3.1] The data show that at every instant the force on B is equal in size and opposite in sign to the force on A, a mirror image about the time axis. Both forces start and stop at the same time. This is the third law, with equal times.
+[phy6-s2.3.2] Impulse: the area under each force–time graph is the impulse. Find it with trapezia (width × mean of the two forces) from a table, by counting squares, or with a triangle. The impulses are equal and opposite.
+[phy6-s2.3.3] Second-law check: each impulse equals the change of momentum of that trolley, m(v − u), using the masses and velocities given with the data. Both should agree within experimental error.
+[phy6-s2.3.4] Conservation check: the changes of momentum are equal and opposite, so the total momentum is unchanged. Compare m_A u_A + m_B u_B with m_A v_A + m_B v_B from the same data.
+[phy6-s2.3.5] Conclusion: equal and opposite forces for equal times (the third law) and impulse = change of momentum (the second law) are verified, and therefore conservation of momentum, within experimental error.
+[phy6-s2.3.6] Diagram: force (N) on the y-axis against time (s) on the x-axis, for A and B on the same axes. A's curve is below the time axis (force opposing its motion) and B's above it (force forwards). They have the same shape and width, so label the equal areas.
+[phy6-s2.4.b] Here is a full verification using sample data, so you can see each step of the method in numbers.
+[phy6-s2.4.0] Sample data: trolley A of mass 0.400 kg moves at +0.90 m s⁻¹ and hits trolley B of mass 0.300 kg at rest. Contact lasts 0.050 s. After the collision A moves at +0.30 m s⁻¹ and B at +0.80 m s⁻¹.
+[phy6-s2.4.1] Force on A (N) at 0, 0.010, 0.020, 0.030, 0.040, 0.050 s: 0, −4.0, −8.0, −8.0, −4.0, 0. Force on B is +4.1, +7.9, +8.1, +3.9 at 0.010 to 0.040 s, and 0 at the ends.
+[phy6-s2.4.2] Area under A's curve by trapezia = 0.010 × [(0 + 4.0)/2 + (4.0 + 8.0)/2 + (8.0 + 8.0)/2 + (8.0 + 4.0)/2 + (4.0 + 0)/2] = 0.010 × 24 = 0.24 N s, so the impulse on A is −0.24 N s.
+[phy6-s2.4.3] B's area is also 0.24 N s, so the impulse on B is +0.24 N s, equal and opposite to the impulse on A.
+[phy6-s2.4.4] Δp_A = 0.400 × (0.30 − 0.90) = −0.24 kg m s⁻¹ and Δp_B = 0.300 × (0.80 − 0) = +0.24 kg m s⁻¹. These match the impulses, as the second law predicts.
+[phy6-s2.4.5] Momentum before = 0.400 × 0.90 = 0.36 kg m s⁻¹. After = 0.400 × 0.30 + 0.300 × 0.80 = 0.12 + 0.24 = 0.36 kg m s⁻¹. Momentum is conserved.
+[phy6-s2.4.6] KE before = ½ × 0.400 × 0.90² = 0.162 J. KE after = ½ × 0.400 × 0.30² + ½ × 0.300 × 0.80² = 0.018 + 0.096 = 0.114 J. The loss is 0.048 J, so the collision is inelastic.
+[phy6-s2.5.b] Momentum is conserved in every collision with no external force. What differs between types of collision is what happens to kinetic energy, the energy of motion.
+[phy6-s2.5.0] Elastic collision: the total kinetic energy is the same before and after, with none converted to heat, sound or deformation. The bodies separate after contact, and the relative speed of separation equals the relative speed of approach.
+[phy6-s2.5.1] Hard smooth bodies such as steel balls, or gas molecules, are very nearly elastic, but a collision is exactly elastic only as an idealisation.
+[phy6-s2.5.2] Inelastic collision: the total kinetic energy after is less than before. The lost energy goes to heat, sound and the work of deforming the bodies. Almost all everyday collisions are inelastic.
+[phy6-s2.5.3] Perfectly inelastic collision (coalescing): the bodies stick together and move off with a common velocity. It loses more kinetic energy than any other collision with the same bodies and velocities.
+[phy6-s2.5.4] Explosion (or recoil): the total momentum before is often zero, and the kinetic energy increases because energy stored in a spring, a chemical or muscles is released. Momentum is still conserved.
+[phy6-s2.5.5] Loss (or gain) of kinetic energy = KE before − KE after, with KE = ½mv². It is a scalar, so add the kinetic energies of both bodies.
+[phy6-s2.5.6] A lost energy is not lost from the universe: the total energy is conserved. Say where it went, as heat and sound (and the work of deformation).
+[phy6-s2.6.b] A head-on collision happens along one line, so a sign is enough to give direction. A fixed method keeps the signs and the units straight.
+[phy6-s2.6.0] 1. Draw a before and an after sketch with the bodies and their velocities.
+[phy6-s2.6.1] 2. Choose a positive direction and give each velocity its sign. Bodies moving the other way are negative.
+[phy6-s2.6.2] 3. Write momentum before = momentum after, with each term as mass × velocity, and solve for the unknown velocity.
+[phy6-s2.6.3] 4. State the direction (the sign) in words.
+[phy6-s2.6.4] 5. If asked, find the kinetic energy before and after, and the loss.
+[phy6-s2.6.5] 6. If the contact time is given, the force on a body is F = m(v − u)/t. The forces on the two bodies are equal and opposite, by the third law.
+[phy6-s2.6.6] Use kg and m s⁻¹ throughout. Check the answer: the total momentum after must equal the total before, and the kinetic energy after must be no greater than before. If it is greater, there is a sign or arithmetic error, or the process is an explosion.
+[phy6-s2.6.7] When a body rebounds, its final velocity is negative, and you use this sign in the equation.
+[phy6-s2.7.b] When two bodies stick, the final velocity is common to both, so one equation gives it directly. Kinetic energy, however, cannot be used to find it.
+[phy6-s2.7.0] Common velocity: (m_A + m_B)v = m_A u_A + m_B u_B, so v = (m_A u_A + m_B u_B)/(m_A + m_B). It is in the direction of the total momentum.
+[phy6-s2.7.1] After sticking, the mass is the sum of both masses. Using only the mass of one body gives a wrong answer.
+[phy6-s2.7.2] Worked example (sample data): a 1500 kg car at 12 m s⁻¹ collides with a stationary 900 kg car and the two lock together. v = (1500 × 12)/(1500 + 900) = 18000/2400 = 7.5 m s⁻¹, in the original direction.
+[phy6-s2.7.3] KE before = ½ × 1500 × 12² = 1.08 × 10⁵ J. KE after = ½ × 2400 × 7.5² = 6.75 × 10⁴ J.
+[phy6-s2.7.4] The loss of kinetic energy is 4.05 × 10⁴ J, which is 37.5 % of the initial kinetic energy. It is lost to heat, sound and deformation of the cars.
+[phy6-s2.7.5] Second example (sample data): A (0.60 kg) at 5.0 m s⁻¹ strikes B (0.40 kg) travelling the same way at 2.0 m s⁻¹ and they stick. v = (0.60 × 5.0 + 0.40 × 2.0)/1.0 = 3.8 m s⁻¹.
+[phy6-s2.7.6] KE before = 7.5 + 0.8 = 8.3 J. KE after = ½ × 1.0 × 3.8² = 7.22 J. The loss is 1.08 J.
+[phy6-s2.7.7] Don't use KE before = KE after to find the final velocity of a sticking collision, because kinetic energy is not conserved when bodies stick.
+[phy6-s2.8.b] When bodies move in opposite directions, one velocity is negative, and the total momentum can be positive, negative or zero. A rebound is handled the same way.
+[phy6-s2.8.0] Give one velocity a negative sign. The total momentum before may be positive, negative or zero, and a rebounding body has a negative final velocity.
+[phy6-s2.8.1] Worked example (sample data): A (0.50 kg) at +4.0 m s⁻¹ collides head-on with B (0.20 kg) at −5.0 m s⁻¹ and A comes to rest.
+[phy6-s2.8.2] Momentum before = 0.50 × 4.0 + 0.20 × (−5.0) = 2.0 − 1.0 = +1.0 kg m s⁻¹.
+[phy6-s2.8.3] After: 0.50 × 0 + 0.20 v_B = 1.0, so v_B = +5.0 m s⁻¹. B reverses and moves in A's original direction at 5.0 m s⁻¹.
+[phy6-s2.8.4] KE before = 4.0 + 2.5 = 6.5 J. KE after = ½ × 0.20 × 5.0² = 2.5 J. The loss is 4.0 J.
+[phy6-s2.8.5] Force during the contact (sample data): A (0.060 kg) at 5.0 m s⁻¹ strikes B (0.100 kg) at rest and rebounds at 1.0 m s⁻¹, with A's initial direction positive and contact time 0.020 s.
+[phy6-s2.8.6] 0.060 × 5.0 = 0.060 × (−1.0) + 0.100 v_B, so v_B = (0.30 + 0.060)/0.100 = 3.6 m s⁻¹.
+[phy6-s2.8.7] Force on A = 0.060 × (−1.0 − 5.0)/0.020 = −18 N. Force on B = 0.100 × (3.6 − 0)/0.020 = +18 N. They are equal and opposite. KE before = 0.75 J and after = 0.678 J, a loss of 0.072 J.
+[phy6-s2.9.b] When bodies start together at rest and push apart, the total momentum is zero before, so it must be zero after. The two parts fly apart with equal and opposite momenta.
+[phy6-s2.9.0] With bodies initially at rest, 0 = m_A v_A + m_B v_B, so v_B = −(m_A/m_B) v_A. The lighter body has the greater speed.
+[phy6-s2.9.1] Examples: a skater who throws a ball and slides back, and a spring-loaded pair of trolleys.
+[phy6-s2.9.2] Worked example (sample data): a skater of mass 60 kg at rest on ice throws a ball of mass 2.0 kg horizontally at 12 m s⁻¹. Momentum before is zero, so 0 = 2.0 × 12 + 60 v.
+[phy6-s2.9.3] Solving gives v = −0.40 m s⁻¹. The skater slides back at 0.40 m s⁻¹, opposite to the ball.
+[phy6-s2.9.4] KE of the ball = ½ × 2.0 × 12² = 144 J. KE of the skater = ½ × 60 × 0.40² = 4.8 J. The total gain of 148.8 J comes from the skater's stored chemical energy. Friction on the ice is neglected.
+[phy6-s2.9.5] Kinetic energy increases in an explosion, because stored energy is released. Momentum is still conserved.
+[phy6-s2.10.b] In an elastic collision you have two conserved quantities, momentum and kinetic energy, which gives two equations for two unknown velocities.
+[phy6-s2.10.0] Use both conservation of momentum and conservation of kinetic energy. This is two equations for two unknowns, so show the two-equation method when asked to calculate.
+[phy6-s2.10.1] For body A striking a body B at rest, a derived shortcut gives v_A = (m_A − m_B)u/(m_A + m_B) and v_B = 2m_A u/(m_A + m_B).
+[phy6-s2.10.2] Check (sample data): m_A = 2.0 kg at 3.0 m s⁻¹ strikes m_B = 1.0 kg at rest. v_A = 1.0 m s⁻¹ and v_B = 4.0 m s⁻¹. Momentum: 2.0 × 3.0 = 6.0 = 2.0 × 1.0 + 1.0 × 4.0.
+[phy6-s2.10.3] KE before = ½ × 2.0 × 9.0 = 9.0 J. KE after = 1.0 + 8.0 = 9.0 J. The speed of approach, 3.0 m s⁻¹, equals the speed of separation, 4.0 − 1.0 = 3.0 m s⁻¹.
+[phy6-s2.10.4] Equal masses (sample data): a 0.40 kg body at 2.0 m s⁻¹ strikes an identical body at rest. A stops and B moves off at 2.0 m s⁻¹.
+[phy6-s2.10.5] A heavy body striking a light one at rest sends the light body off faster than the heavy one's speed, up to nearly twice. A light body striking a heavy one at rest rebounds, and the heavy one moves slowly.
+[phy6-s2.11.b] Some problems have two stages: a collision, then a swing or rise. Use a different principle for each stage.
+[phy6-s2.11.0] 1. In the collision, use conservation of momentum to find the speed just after it.
+[phy6-s2.11.1] 2. After the collision, use conservation of energy, ½mv² = mgh, to find the height.
+[phy6-s2.11.2] Don't use conservation of kinetic energy across the collision, because it is not conserved when the bodies stick.
+[phy6-s2.11.3] Worked example (sample data): a 0.050 kg body moving at 8.0 m s⁻¹ embeds in a 0.950 kg block hanging at rest from a string. v = (0.050 × 8.0)/1.0 = 0.40 m s⁻¹ just after the collision.
+[phy6-s2.11.4] Then ½mv² = mgh gives h = v²/2g = 0.16/(2 × 9.8) = 8.2 × 10⁻³ m (8.2 mm), using g = 9.8 m s⁻².
+[phy6-s2.11.5] KE just before the collision = ½ × 0.050 × 8.0² = 1.6 J. KE just after = ½ × 1.0 × 0.40² = 0.080 J, so 95 % of the kinetic energy is lost in the collision.
+[phy6-s2.12.b] Momentum is a vector, so when a collision happens in a plane it is conserved in every direction. You apply the principle separately along two perpendicular axes.
+[phy6-s2.12.0] Components along perpendicular axes do not affect each other, so conservation is applied separately along each axis.
+[phy6-s2.12.1] Choose the x-axis along the initial velocity of the moving body (the parallel component) and the y-axis perpendicular to it. The body at rest has no initial momentum, so before the collision all the momentum is along x and the total along y is zero.
+[phy6-s2.12.2] Resolve each final velocity into components: v_x = v cos θ (parallel) and v_y = v sin θ (perpendicular), with θ measured from the x-axis. If the angle is given from the perpendicular, swap cos and sin.
+[phy6-s2.12.3] Parallel to the original direction: m_A u_A = m_A v_A cos θ_A + m_B v_B cos θ_B.
+[phy6-s2.12.4] Perpendicular: 0 = m_A v_A sin θ_A − m_B v_B sin θ_B, with B on the other side of the x-axis from A.
+[phy6-s2.12.5] Solve the two equations. Combine components for the speed, v = √(v_x² + v_y²), and the direction, tan θ = v_y/v_x. Say the direction as an angle to the original direction, and on which side.
+[phy6-s2.12.6] Kinetic energy is a scalar, so it cannot be split into components. Use the speeds, ½mv². An elastic collision adds kinetic energy before = after to the two momentum equations; an inelastic one has only the two momentum equations.
+[phy6-s2.12.7] Diagram: a before sketch with A moving along +x towards stationary B. An after sketch with A at angle θ_A above the x-axis at speed v_A and B at angle θ_B below the x-axis at speed v_B, with the x and y axes and the components marked.
+[phy6-s2.13.b] Two worked examples show the method: one inelastic collision with a heavier target, and an elastic collision between equal masses.
+[phy6-s2.13.0] Example 1 (sample data): A (1.0 kg) moves along +x at 4.0 m s⁻¹ and strikes B (2.0 kg) at rest. After the collision A moves at 2.0 m s⁻¹ at 60° above the x-axis.
+[phy6-s2.13.1] Parallel: 1.0 × 4.0 = 1.0 × 2.0 cos 60° + 2.0 v_Bx, so 4.0 = 1.0 + 2.0 v_Bx and v_Bx = 1.5 m s⁻¹.
+[phy6-s2.13.2] Perpendicular: 0 = 1.0 × 2.0 sin 60° + 2.0 v_By, so v_By = −0.866 m s⁻¹, below the axis.
+[phy6-s2.13.3] Speed of B = √(1.5² + 0.866²) = √3.0 = 1.73 m s⁻¹. tan θ = 0.866/1.5 gives θ = 30° below the x-axis, so A and B leave at 90° to each other.
+[phy6-s2.13.4] KE before = 8.0 J. KE after = ½ × 1.0 × 4.0 + ½ × 2.0 × 3.0 = 2.0 + 3.0 = 5.0 J. The collision is inelastic, with a loss of 3.0 J.
+[phy6-s2.13.5] Example 2 (sample data): a 0.50 kg body at 5.0 m s⁻¹ strikes an identical body at rest, elastic and not head-on. One leaves at 4.0 m s⁻¹ at 36.9° above the x-axis and the other at 3.0 m s⁻¹ at 53.1° below.
+[phy6-s2.13.6] Parallel: 0.50 × 4.0 × cos 36.9° + 0.50 × 3.0 × cos 53.1° = 1.60 + 0.90 = 2.50 = 0.50 × 5.0. Perpendicular: 1.20 − 1.20 = 0. KE before = 6.25 J and after = 4.0 + 2.25 = 6.25 J.
+[phy6-s2.13.7] Two equal masses, one at rest, elastic and not head-on: they leave at right angles. Momentum gives m u⃗ = m v⃗_A + m v⃗_B and energy gives u² = v_A² + v_B², which together make the dot product v⃗_A·v⃗_B = 0.
+
+CANDIDATES phy6-s1: 1. Momentum and its conservation
+[phy6-s1.0.b] Some moving bodies are harder to stop than others. Momentum is the quantity that measures this, and it depends on both how much matter is moving and how fast.
+[phy6-s1.0.0] The momentum of an object is the product of its mass and its velocity: p = mv, where m is the mass in kg and v is the velocity in m s⁻¹.
+[phy6-s1.0.1] Momentum is a vector (a quantity with a size and a direction). It points in the direction of the velocity, so it must be given with a direction, for example 12 kg m s⁻¹ to the right. A body at rest has zero momentum.
+[phy6-s1.0.2] The unit is kg m s⁻¹. It is the same as the newton second (N s), which is the unit of impulse.
+[phy6-s1.0.3] Momentum measures how hard it is to stop a moving body. Both mass and velocity count, so a slow heavy body and a fast light body can have the same momentum.
+[phy6-s1.0.4] Example (sample data): a 1200 kg body at 15 m s⁻¹ has momentum 1.8 × 10⁴ kg m s⁻¹, while a 0.045 kg body at 30 m s⁻¹ has only 1.35 kg m s⁻¹.
+[phy6-s1.0.5] For motion in a straight line, choose one direction as positive. A velocity that way gives positive momentum, and the opposite way gives negative momentum.
+[phy6-s1.0.6] The total momentum of several bodies is the vector sum, found by adding with signs, so opposite momenta partly or fully cancel. Never add the speeds.
+[phy6-s1.0.7] Example (sample data): body A of 2.0 kg at +3.0 m s⁻¹ has +6.0 kg m s⁻¹ and body B of 1.0 kg at −4.0 m s⁻¹ has −4.0 kg m s⁻¹. The total is +2.0 kg m s⁻¹, in the positive direction.
+[phy6-s1.1.b] Forces change momentum, so the key quantity in most calculations is the change in momentum. Before you substitute into p = mv, put everything into SI units.
+[phy6-s1.1.0] Convert before using p = mv: grams to kg (divide by 1000), cm and mm to m, ms to s (divide by 1000) and km h⁻¹ to m s⁻¹ (divide by 3.6). A momentum worked out in g cm s⁻¹ is not in kg m s⁻¹.
+[phy6-s1.1.1] For a body of constant mass, the change of momentum is Δp = mv − mu, where u is the initial velocity and v the final velocity. It is a vector, so signs matter.
+[phy6-s1.1.2] When a body rebounds, its final velocity has the opposite sign to its initial velocity. The change is then bigger than either momentum alone: its size is m(|u| + |v|), not m(|u| − |v|).
+[phy6-s1.1.3] Example (sample data): a ball of mass 0.15 kg moving at +6.0 m s⁻¹ rebounds at 4.0 m s⁻¹. With u = +6.0 and v = −4.0, Δp = 0.15 × (−4.0 − 6.0) = −1.5 kg m s⁻¹.
+[phy6-s1.2.b] A force changes a body's momentum, and how much it changes it depends on how long the force acts. Impulse is the name for that combination.
+[phy6-s1.2.0] Newton's second law in momentum form: the rate of change of momentum is proportional to the resultant force and takes place in the direction of the force. With the newton defined so that the constant is 1, F = Δp/Δt = m(v − u)/t for a constant mass.
+[phy6-s1.2.1] Impulse is the product of the force and the time for which it acts: impulse = FΔt. Rearranging F = Δp/Δt gives FΔt = mv − mu, so impulse equals the change of momentum.
+[phy6-s1.2.2] The units agree: 1 N s = 1 kg m s⁻² × s = 1 kg m s⁻¹. Impulse is not a force: it is force × time.
+[phy6-s1.2.3] Calculation method: 1. choose a positive direction. 2. Write u and v with signs. 3. Find Δp = m(v − u). 4. Divide by the contact time to get the average force. 5. State the direction of the force, which is the direction of Δp.
+[phy6-s1.2.4] A negative answer means the force acts opposite to the direction you chose as positive.
+[phy6-s1.2.5] The force found this way is the average (resultant) force over the contact time. In a real impact the force varies, rising to a peak and falling to zero.
+[phy6-s1.2.6] Example (sample data): the 0.15 kg ball with Δp = −1.5 kg m s⁻¹ is in contact with a wall for 0.020 s. F = −1.5/0.020 = −75 N, so the wall pushes on the ball with an average force of 75 N opposite to its initial direction.
+[phy6-s1.2.7] By Newton's third law, the ball pushes on the wall with an equal and opposite 75 N, in the ball's initial direction.
+[phy6-s1.3.b] In a real impact the force is not constant, so you cannot just multiply F by t. The force–time graph handles this: the impulse is the area under it.
+[phy6-s1.3.0] Put force in N on the y-axis and time in s on the x-axis. The area under the graph is the impulse, in N s, because area = force × time.
+[phy6-s1.3.1] Average force = area ÷ time of contact.
+[phy6-s1.3.2] A constant force gives a rectangle, so the area is F × Δt. Example (sample data): a constant 50 N for 0.20 s gives 50 × 0.20 = 10 N s.
+[phy6-s1.3.3] A triangular pulse is found with the area of a triangle, ½ × base × height. A curved pulse is found by counting squares or by adding trapezia (strips with sloping tops) from a table of readings.
+[phy6-s1.3.4] Example (sample data): a force rises from 0 to a peak of 200 N in 0.010 s and falls back to 0 over the next 0.010 s. Impulse = ½ × 0.020 s × 200 N = 2.0 N s.
+[phy6-s1.3.5] The average force for that pulse is 2.0/0.020 = 100 N, which is half the peak force.
+[phy6-s1.4.b] F = Δp/Δt says that for a given change of momentum, the force depends only on the time. Stretching the time shrinks the force, and many safety devices use this.
+[phy6-s1.4.0] The same change of momentum over a longer time means a smaller average force, because F = Δp/Δt. Over a shorter time it means a larger force.
+[phy6-s1.4.1] Example (sample data): a ball of mass 0.16 kg moving at 25 m s⁻¹ has momentum 4.0 kg m s⁻¹. Stopped by a hand in 0.010 s, F = 0.16 × 25/0.010 = 400 N.
+[phy6-s1.4.2] Stopped in 0.10 s because the hands are drawn back, F = 0.16 × 25/0.10 = 40 N, ten times smaller for the same change of momentum.
+[phy6-s1.4.3] Uses of a longer stopping time: a cricketer drawing the hands back when catching, a gymnast or high-jumper landing on thick mats, and bending the knees on landing.
+[phy6-s1.4.4] Safety devices work the same way. A seat belt that stretches, an air bag and a car crumple zone lengthen the time of the stop, so the force on the person is smaller. A boxer riding a punch does the same.
+[phy6-s1.4.5] The opposite use: a short contact time with a large Δp gives a large force, for example a hammer or a karate chop on a hard surface.
+[phy6-s1.4.6] The Earth, a wall or a bat takes the opposite change of momentum when it exerts the force. Its mass is so large that its velocity change is too small to notice.
+[phy6-s1.5.b] In any collision or explosion, momentum is passed between the bodies but the total stays the same, as long as nothing from outside interferes. This is one of the most useful rules in mechanics.
+[phy6-s1.5.0] Statement: in any interaction (a collision or an explosion) between bodies in a closed system, the total momentum before equals the total momentum after. In short, momentum before = momentum after, or Σp before = Σp after, using the sign convention.
+[phy6-s1.5.1] A closed (isolated) system is one where the bodies exert forces only on each other and no resultant external force acts, such as friction or an outside push. Where an external force acts, the total momentum changes by external force × time.
+[phy6-s1.5.2] Momentum is never created or destroyed, only transferred. In a two-body collision, what one body gains the other loses: Δp_A = −Δp_B, so Δp_A + Δp_B = 0.
+[phy6-s1.5.3] The principle follows from Newton's laws and does not depend on the details of the force during the collision. The derivation is in Modelling collisions.
+[phy6-s1.5.4] For two bodies, with u before and v after, written with signs: m_A u_A + m_B u_B = m_A v_A + m_B v_B.
+[phy6-s1.6.b] The principle holds in every collision and explosion, and two special cases show how it is used.
+[phy6-s1.6.0] The principle applies to all collisions and explosions, whether or not kinetic energy is conserved.
+[phy6-s1.6.1] Special case (a): bodies that stick together move off with a common velocity v, so m_A u_A + m_B u_B = (m_A + m_B)v.
+[phy6-s1.6.2] Special case (b): a body at rest that explodes or is pushed apart has zero total momentum before. The two parts have equal and opposite momenta, m_A v_A = −m_B v_B, so the lighter part moves faster.
+[phy6-s1.6.3] Friction acts on the bodies as an external force, but over the very short time of a collision its impulse is tiny compared with the impulses the colliding bodies exert on each other. This is why the principle still holds in practice.
+[phy6-s1.7.b] To verify the principle you measure the total momentum of two bodies before and after an interaction and see whether the two totals agree within experimental error.
+[phy6-s1.7.0] Aim: to verify the principle of conservation of momentum by showing that the total momentum of two bodies (trolleys or air-track riders) before they collide, or before they are pushed apart, equals the total momentum after, within experimental error.
+[phy6-s1.7.1] Theory: p = mv for each body.
+[phy6-s1.7.2] Collision (method 1): body A of mass m_A moves with constant velocity u and strikes body B of mass m_B at rest. They stick together and move off with a common velocity v. Prediction: m_A u = (m_A + m_B)v.
+[phy6-s1.7.3] Explosion (method 2): two bodies touch at rest with a light compressed spring between them. When released they move apart. Prediction: 0 = m_A v_A + m_B v_B with signs, so m_A v_A = −m_B v_B.
+[phy6-s1.7.4] Velocity comes from a distance and a time: v = s/t for constant velocity.
+[phy6-s1.7.5] Measured quantities: the masses m_A and m_B, and the velocities u and v (or v_A and v_B).
+[phy6-s1.7.6] Controlled: a horizontal track with friction minimised, the bodies must join (or the spring release is the only interaction), and A must move at constant velocity before the collision.
+[phy6-s1.8.b] The apparatus has three jobs: let two bodies interact, let you measure their masses, and let you measure their velocities before and after.
+[phy6-s1.8.0] Two trolleys (or two riders on an air track) of known and variable mass, and a long runway or an air track with a blower (an air supply). Slotted or added masses change the mass.
+[phy6-s1.8.1] A way to make them stick: a pin on one trolley and a piece of cork or plasticine on the other, or Velcro on the facing ends. For an explosion, use a trolley with a spring plunger or a light compressed spring between the two.
+[phy6-s1.8.2] Masses are measured on an electronic balance (to 1 g or better). The trolleys, and any pin, Velcro or cork fitted, are measured separately. The combined mass after sticking is found by adding.
+[phy6-s1.8.3] Timing: a ticker timer and tape (50 Hz), or two light gates with an electronic timer or data logger and a card of known width on the trolley, or a motion sensor and data logger.
+[phy6-s1.8.4] Distances are measured with a metre stick or ruler, and a buffer at the end of the runway stops the trolleys.
+[phy6-s1.8.5] Diagram (collision): the runway or air track, trolley A with the pin or Velcro moving towards trolley B at rest with cork or Velcro, the ticker timer and tape on A or the light gates with the card, the buffer, and an arrow for the direction of motion.
+[phy6-s1.8.6] Diagram (explosion): two trolleys touching with a compressed spring between them (or a spring plunger held by a pin), at rest in the middle of the track, with a light gate or ticker timer at each side and arrows for opposite directions after release.
+[phy6-s1.9.b] The principle only applies when no external force acts, so the experiment must reduce the two main external forces, friction and gravity. Then the velocities have to be measured accurately.
+[phy6-s1.9.0] Gravity: use a horizontal track, so the weight has no component along the track. A track tilted just enough to balance friction also works.
+[phy6-s1.9.1] Friction: use an air track, where a cushion of air leaves almost no contact friction. On a runway, compensate for friction by raising one end slightly until a trolley given a small push moves down at constant velocity.
+[phy6-s1.9.2] In that case the component of the weight along the slope balances friction. Equal spacing of dots on the ticker tape shows it. You can also clean the wheels and runway and lubricate the axles.
+[phy6-s1.9.3] Ticker timer: it makes a dot every 0.02 s at the mains frequency of 50 Hz. Count n spaces, so the time is n × 0.02 s (6 spaces = 0.12 s, 10 spaces = 0.20 s). Measure the distance s for those spaces: v = s/(n × 0.02).
+[phy6-s1.9.4] Light gates: a card of width d cuts the beam and the timer gives the time t in the beam, so v = d/t. Use one gate before the collision for u and one after for v.
+[phy6-s1.9.5] Motion sensor and data logger: it draws the displacement–time graph of each body. The gradient before the collision is u and after it is v, because the gradient of a displacement–time graph is velocity.
+[phy6-s1.9.6] A must move at constant velocity before the collision, so that the velocity measured is the velocity at the collision and can be used in p = mv. It is checked by equal spacing of dots, or equal times through successive gates.
+[phy6-s1.10.b] In the first method, a moving trolley hits a stationary one and they stick. You measure the masses and the two velocities, then compare the momentum before and after.
+[phy6-s1.10.0] 1. Measure the masses m_A and m_B with the balance.
+[phy6-s1.10.1] 2. Set up the runway or air track, compensate for friction, and fix the timer.
+[phy6-s1.10.2] 3. Place B at rest in the middle of the runway. Give A a push so that it moves towards B at constant velocity. Release it far enough from B that it has reached constant velocity before it reaches the timer.
+[phy6-s1.10.3] 4. A strikes B, they stick together (pin into cork, or Velcro) and move off together.
+[phy6-s1.10.4] 5. Find u, the velocity of A before the collision, from the tape or light gate before the collision. Find v, the common velocity after, from the part of the tape after the collision or from the second light gate.
+[phy6-s1.10.5] 6. Calculate the momentum before, m_A u (B is at rest), and after, (m_A + m_B)v.
+[phy6-s1.10.6] 7. Repeat several times with different velocities and masses (add masses to either trolley) and record all the results in a table.
+[phy6-s1.10.7] Table headings: m_A (kg); m_B (kg); distance before (m); time before (s); u (m s⁻¹); distance after (m); time after (s); v (m s⁻¹); m_A u (kg m s⁻¹); (m_A + m_B)v (kg m s⁻¹); percentage difference.
+[phy6-s1.11.b] In the second method the bodies start at rest, so the total momentum before is zero. The principle predicts that the two momenta after must cancel.
+[phy6-s1.11.0] 1. Measure the masses of the two trolleys. Place them touching at rest in the middle of the runway with a compressed light spring between them. A spring plunger is kept compressed by a pin or string until released. The total momentum before is zero.
+[phy6-s1.11.1] 2. Release the spring. The trolleys move apart with constant velocity in opposite directions.
+[phy6-s1.11.2] 3. Find each velocity: the distance travelled by A in a measured time t_A, and by B in t_B, or the card width ÷ gate time, or from tapes. Take one direction as positive and the other as negative.
+[phy6-s1.11.3] 4. Calculate p_A = m_A v_A and p_B = m_B v_B with signs, then the total p_A + p_B. It should be close to zero, with equal sizes in opposite directions.
+[phy6-s1.11.4] 5. Repeat with different masses. The lighter trolley moves faster.
+[phy6-s1.11.5] Table headings: m_A (kg); m_B (kg); s_A (m); t_A (s); v_A (m s⁻¹); s_B (m); t_B (s); v_B (m s⁻¹); p_A (kg m s⁻¹); p_B (kg m s⁻¹); p_A + p_B.
+[phy6-s1.12.b] Once you have the numbers, you check how closely the total momentum after matches the total before, and you state a conclusion that quotes the data.
+[phy6-s1.12.0] For each run, compare the total momentum before with the total after. The percentage difference = (difference ÷ momentum before) × 100.
+[phy6-s1.12.1] Graph (optional, from several runs): plot total momentum after (y-axis, kg m s⁻¹) against total momentum before (x-axis, kg m s⁻¹). A straight line through the origin with gradient 1 verifies the principle.
+[phy6-s1.12.2] Sample data points (p before, p after) from three runs: (0.375, 0.370), (0.300, 0.301) and (0.550, 0.546) kg m s⁻¹, all close to a line of gradient 1 through the origin.
+[phy6-s1.12.3] In the explosion, p_A and p_B are equal in size. A graph of p_B against p_A, with signs, has gradient −1.
+[phy6-s1.12.4] Alternative: a displacement–time graph of each trolley from a motion sensor. The gradient before the collision gives u and the gradient after gives v, and both are used in p = mv.
+[phy6-s1.12.5] Conclusion: within the percentage difference found (a few per cent), the total momentum before equals the total after, so the principle is verified. Quote the numbers from the data.
+[phy6-s1.12.6] Kinetic energy is not conserved when the bodies stick. Sample data: ½ × 0.300 × 1.25² = 0.234 J before and ½ × 0.500 × 0.74² = 0.137 J after, a loss of about 0.097 J as heat, sound and deformation. Momentum is conserved even so.
+[phy6-s1.13.b] No experiment gives exact agreement. You need to know the safety points, which errors are systematic (they push every result the same way) and which are random, and how to improve the result.
+[phy6-s1.13.0] Safety: keep fingers and feet clear of the trolley path and the pin (a needle point). Catch the trolleys with a buffer so that they do not fall off the end.
+[phy6-s1.13.1] Safety: keep the air-track blower lead clear and hair away. Do not release the spring plunger near the face, and mind falling masses.
+[phy6-s1.13.2] Systematic errors are not reduced by repeating. Examples: friction not fully compensated, so velocity falls between timing positions; the track not horizontal; the trolleys not sticking properly or tilting; the card width or tape distance measured wrongly.
+[phy6-s1.13.3] Other systematic errors: the balance zero not set, the mass of the pin or Velcro not included, and the timer set to the wrong frequency.
+[phy6-s1.13.4] Random errors are reduced by repeating and averaging. Examples: reading the ruler (parallax, the error from viewing the scale at an angle), judging where the dots start and end, a push not exactly along the track, and small variations between runs.
+[phy6-s1.13.5] Measure the velocity as close to the collision as possible. Friction may slowly reduce the velocity, so a velocity measured far from the collision is not the velocity at the collision.
+[phy6-s1.13.6] Improvements: use an air track or compensate friction carefully; use light gates and a data logger instead of ticker tape and a ruler; use a longer measured distance and a card of precise width; repeat several runs and use a graph; use a more accurate balance.
+[phy6-s1.13.7] A small percentage difference does not disprove the principle. Measuring errors cause small differences, and if the differences are random and small, the data are consistent with the principle.
+[phy6-s1.14.b] Secondary data are results collected by someone else. You analyse them with exactly the same steps as your own results.
+[phy6-s1.14.0] Calculate each momentum with p = mv, using masses in kg and velocities in m s⁻¹. Add with signs, compare the totals, find the percentage difference and state whether the data are consistent with the principle.
+[phy6-s1.14.1] If the data give distances and times, such as the distance travelled in 0.20 s before and after the collision, find v = distance ÷ time first. Convert g to kg and cm or mm to m before using p = mv.
+[phy6-s1.14.2] If the data give a displacement–time graph, use the straight section before the collision and the straight section after it, and find the gradient of each. The gradient is the velocity, and a negative gradient means the opposite direction.
+[phy6-s1.14.3] Explosion data: the total momentum before is zero because both bodies are at rest. After the explosion, add the two momenta with signs and compare with zero. The percentage difference is the net momentum compared with the larger of the two momenta.
+[phy6-s1.14.4] Worked example (sample data): m_A = 0.300 kg, m_B = 0.200 kg. A travels 0.250 m in 0.20 s, so u = 1.25 m s⁻¹, and the stuck pair travels 0.148 m in 0.20 s, so v = 0.74 m s⁻¹.
+[phy6-s1.14.5] Momentum before = 0.300 × 1.25 = 0.375 kg m s⁻¹. Momentum after = 0.500 × 0.74 = 0.370 kg m s⁻¹. The difference is 0.005, which is 1.3 % of 0.375.
+[phy6-s1.14.6] Conclusion with numbers: total momentum before 0.375 kg m s⁻¹, after 0.370 kg m s⁻¹, a difference of 1.3 %, so momentum is conserved within experimental error. Name the value, the comparison and the percentage.
+[phy6-s1.14.7] If the totals differ greatly, look for an error in the data: grams used instead of kg, a missing sign, only the mass of one body used after sticking, or a wrong time.
+
+CANDIDATES phy4-s1: 1. Newton's laws and types of force
+[phy4-s1.0.b] To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.
+[phy4-s1.0.0] A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.
+[phy4-s1.0.1] Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.
+[phy4-s1.0.2] The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².
+[phy4-s1.0.3] Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons.
+[phy4-s1.0.4] Diagram: a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow for the weight.
+[phy4-s1.1.b] Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.
+[phy4-s1.1.0] Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).
+[phy4-s1.1.1] Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.
+[phy4-s1.1.2] Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.
+[phy4-s1.1.3] Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.
+[phy4-s1.1.4] Worked example: a 5 kg book has weight W = mg = 5 × 9.8 = 49 N, downwards. If it rests on a horizontal table with nothing else pressing on it, the table pushes up on it with a normal reaction R = 49 N.
+[phy4-s1.2.b] A real object is spread out in space, which makes its motion hard to describe. The centre of mass lets you treat the whole object as if it were a single point.
+[phy4-s1.2.0] The centre of mass of an object is the point at which the whole mass of the object can be taken to act (be concentrated) when its motion, or the effect of its weight, is being considered.
+[phy4-s1.2.1] For a regular object of uniform density the centre of mass is at its geometric centre. A uniform metre stick has its centre of mass at the 50 cm mark.
+[phy4-s1.2.2] The centre of mass need not lie inside the object. A ring has its centre of mass at its centre, which is empty space.
+[phy4-s1.2.3] For an irregular object, suspend it from one point and hang a plumb line (a string with a weight on the end) from the same point. Mark where the line falls, repeat from a second point, and the two lines cross at the centre of mass.
+[phy4-s1.2.4] The idea is useful because an object can be treated as a particle at its centre of mass. Its motion under forces is then modelled as the motion of a single point, and its weight is drawn as one arrow from that point.
+[phy4-s1.3.b] The first law answers a basic question: what does it take to keep something moving? The surprising answer is that it takes nothing at all, only a force is needed to change the motion.
+[phy4-s1.3.0] Statement: an object remains at rest, or moves with constant velocity (constant speed in a straight line), unless acted on by a resultant (net) force.
+[phy4-s1.3.1] A resultant force is needed to change velocity (speed or direction), not to keep an object moving. If the resultant force is zero the velocity does not change, so the acceleration is zero.
+[phy4-s1.3.2] Passengers lurch forwards when a car brakes suddenly because inertia keeps them moving at the old velocity, until the seat belts act on them. A coin on a card stays put when the card is flicked away for the same reason.
+[phy4-s1.3.3] A book slid along a table stops only because friction acts on it. Without that force it would carry on at constant velocity.
+[phy4-s1.3.4] A spacecraft far from any planet or star, with its engines off, keeps moving at constant velocity because (almost) no force acts on it.
+[phy4-s1.3.5] When the resultant force on an object is zero it is in equilibrium. It is then either at rest or moving with constant velocity, and in both cases a = 0.
+[phy4-s1.3.6] Common wrong idea: 'a moving object must have a force in the direction of motion.' Constant velocity needs zero resultant force. If a driving force acts, a friction or resistance force of equal size acts the opposite way.
+[phy4-s1.4.b] The second law says what happens when there is a resultant force: the motion changes. Newton stated it in terms of momentum, the quantity that combines mass and velocity.
+[phy4-s1.4.0] Momentum p = mv is the product of mass and velocity. It is a vector in kg m s⁻¹, pointing in the direction of the velocity.
+[phy4-s1.4.1] Statement: the rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force. In symbols, F ∝ (mv − mu)/t, where u is the initial velocity, v the final velocity and t the time.
+[phy4-s1.4.2] In the specification's notation, for constant mass the law is F_net = ma, where F_net is the resultant (net) force on the object, m its mass and a its acceleration.
+[phy4-s1.4.3] At constant mass, acceleration is proportional to the resultant force (a ∝ F). Double the force and you double the acceleration.
+[phy4-s1.4.4] For a constant resultant force, acceleration is inversely proportional to mass (a ∝ 1/m). The same push gives a lighter object a larger acceleration because it has less inertia.
+[phy4-s1.4.5] The acceleration is in the same direction as the resultant force. Since a = F_net/m, a zero resultant force gives zero acceleration, so the first law is a special case of the second.
+[phy4-s1.4.6] F = ma uses the resultant force, not any one force. It is the vector sum of all the forces on the object.
+[phy4-s1.5.b] F = ma is not a separate law. It follows from Newton's momentum statement once the mass is constant, and exams ask you to show the steps.
+[phy4-s1.5.0] 1. Start from the statement: F ∝ (mv − mu)/t.
+[phy4-s1.5.1] 2. Replace the proportionality sign with a constant k: F = k m(v − u)/t, where k is a constant.
+[phy4-s1.5.2] 3. The change of velocity per unit time is the acceleration, (v − u)/t = a, so F = k m a.
+[phy4-s1.5.3] 4. The newton is defined as the force that gives 1 kg an acceleration of 1 m s⁻². Putting F = 1 N, m = 1 kg and a = 1 m s⁻² into F = kma gives k = 1.
+[phy4-s1.5.4] 5. Therefore F = ma. This is why F = ma is called a special case of Newton's second law: it is the form that holds when the mass is constant.
+[phy4-s1.6.b] The same change of velocity can be produced by a large force acting briefly or a small force acting for longer. This is why so many safety devices work by stretching out the time.
+[phy4-s1.6.0] For a given change of velocity, a force acting for a longer time is smaller. A longer time means a smaller acceleration, a = (v − u)/t, and so a smaller force by F = ma.
+[phy4-s1.6.1] A cricketer draws her hands back while catching a fast ball. This lengthens the stopping time, so the acceleration of the ball, and the force on her hands, is smaller.
+[phy4-s1.6.2] The same idea explains crumple zones in cars, air bags, and landing with bent knees.
+[phy4-s1.7.b] Forces never act alone. Whenever one object pushes or pulls another, the second object pushes or pulls back, and this pairing explains how rockets, walkers and swimmers move.
+[phy4-s1.7.0] Statement: when object A exerts a force on object B, object B exerts an equal and opposite force on object A. Often given as 'to every action there is an equal and opposite reaction'.
+[phy4-s1.7.1] The two forces in a pair are equal in magnitude, opposite in direction, of the same type (both gravitational, or both contact), and act at the same time. They act on different objects, so they never cancel each other.
+[phy4-s1.7.2] A rocket pushes hot exhaust gas downwards (backwards), so the gas pushes the rocket upwards (forwards) with an equal and opposite force. The rocket accelerates when this force exceeds its weight, and it does not need air to push against.
+[phy4-s1.7.3] Walking: a foot pushes backwards on the ground (by friction), and the ground pushes forwards on the foot. Swimming: the swimmer pushes the water backwards and the water pushes the swimmer forwards.
+[phy4-s1.7.4] A book rests on a table. The pair for 'Earth pulls the book down (weight)' is 'the book pulls the Earth up'. The pair for 'the table pushes up on the book (normal reaction)' is 'the book pushes down on the table'.
+[phy4-s1.7.5] The weight and the normal reaction on the book are not a third-law pair. They act on the same object and are different types of force. They are equal and opposite because the resultant on the book is zero.
+[phy4-s1.7.6] Equal forces do not mean equal accelerations. The two objects have different masses, so by F = ma the lighter one accelerates more. A person stepping off a boat pushes the boat back as the boat pushes the person forwards, and the lighter object moves more.
+[phy4-s1.7.7] The third law is also the starting point for conservation of momentum, because the equal and opposite forces in a collision act for the same time.
+[phy4-s1.8.b] Newton's laws are not just facts about falling apples. They are a mathematical model: a set of rules that predict motion from forces, valid when certain assumptions hold.
+[phy4-s1.8.0] The model predicts the motion of an object from the forces on it. It assumes the object can be treated as a particle at its centre of mass, with constant mass, moving at speeds far below the speed of light.
+[phy4-s1.8.1] The laws have been confirmed by experiment and observation. They model systems as different as the planets of the solar system and helium atoms moving in a container.
+[phy4-s1.8.2] The model breaks down for objects moving close to the speed of light, and for objects at the subatomic scale, where quantum mechanics is the more appropriate model.
+[phy4-s1.9.b] Two forces act on almost every everyday object: gravity pulling it down and the surface it rests on pushing back.
+[phy4-s1.9.0] The gravitational force is the attraction between objects because of their masses. Near the Earth's surface it acts on an object as its weight, W = mg, directed downwards and acting at the centre of mass.
+[phy4-s1.9.1] The normal reaction (normal contact force), R, is the force a surface exerts on an object pressing on it. It acts perpendicular ('normal') to the surface, away from the surface.
+[phy4-s1.9.2] The normal reaction is a push, never a pull. Its size adjusts to what the situation needs.
+[phy4-s1.9.3] For an object at rest on a horizontal surface with no other vertical forces, R = mg. It is not always equal to the weight, for example if someone pulls upwards on the object, so work it out from the forces and F_net = ma.
+[phy4-s1.10.b] Friction is the force that stops things sliding. It is useful when you want grip and a nuisance when you want smooth motion.
+[phy4-s1.10.0] Friction, F_f, is the force between two surfaces in contact that opposes their relative motion, or the tendency to move. It acts along (parallel to) the surfaces.
+[phy4-s1.10.1] It arises from the roughness of the surfaces, so it is larger for rougher surfaces. It produces heat and wear.
+[phy4-s1.10.2] Friction is useful for walking, braking, gripping a rope and tyre grip on a road. It is a nuisance because of wear, wasted energy and the heating of moving parts.
+[phy4-s1.10.3] It can be reduced by lubrication (oil), air cushions (as on an air track), smooth surfaces, and wheels or ball bearings.
+[phy4-s1.10.4] Friction on an object at rest does not exceed what is needed to stop it sliding. If you push gently on a heavy box that does not move, the friction equals your push. Only when the push exceeds the maximum friction does the box start to move.
+[phy4-s1.10.5] Friction acts opposite to the relative motion (or tendency to move), not always opposite to the direction the object travels. The friction on a foot in walking points forwards.
+[phy4-s1.11.b] Objects moving through air or water are slowed by the fluid. Unlike friction between solids, this force grows with speed, which leads to a steady maximum speed for a falling object.
+[phy4-s1.11.0] A resistant force (fluid resistance: air resistance or drag) is the force opposing the motion of an object through a fluid (air or a liquid). It acts opposite to the velocity, and it increases as the speed increases.
+[phy4-s1.11.1] For a falling object, weight acts downwards and stays constant. Air resistance acts upwards and grows with speed.
+[phy4-s1.11.2] The resultant force, and so the acceleration, decreases as the object speeds up, because the air resistance gets closer to the weight.
+[phy4-s1.11.3] When the air resistance equals the weight, the resultant force is zero, the acceleration is zero, and the object falls at constant velocity. This is the terminal velocity.
+[phy4-s1.11.4] A parachute increases the air resistance, so the terminal velocity is smaller.
+[phy4-s1.12.b] A rope, string or cable can pull but not push. The pull it transmits is called tension.
+[phy4-s1.12.0] Tension, T, is the pulling force transmitted along a string, rope, cable or rod when it is stretched. It acts along the string, pulling on whatever is attached to its ends.
+[phy4-s1.12.1] For a light string passing over a smooth pulley the tension is the same throughout.
+[phy4-s1.12.2] An example is the tension in a lift cable, which pulls the lift upwards.
+[phy4-s1.13.b] A fluid pushes up on objects placed in it. This upward force explains why boats float and why things feel lighter in water.
+[phy4-s1.13.0] Buoyancy (upthrust), U, is the upward force a fluid exerts on an object that is partly or wholly in it.
+[phy4-s1.13.1] It arises because the pressure in a fluid increases with depth. The push up on the bottom of the object is therefore greater than the push down on its top.
+[phy4-s1.13.2] Archimedes' principle: the upthrust equals the weight of the fluid displaced by the object. So U = ρ_fluid × V × g, where V is the volume of fluid displaced (the submerged volume).
+[phy4-s1.13.3] An object floats at rest when U equals its weight. It sinks if its weight is greater than the greatest upthrust it can have, which is when it is fully submerged.
+[phy4-s1.13.4] An object floats when its average density is less than the fluid's.
+[phy4-s1.13.5] Worked example (sample data): a block of volume 2.0 × 10⁻³ m³ fully under water of density 1000 kg m⁻³ has U = 1000 × 2.0 × 10⁻³ × 9.8 = 19.6 N upwards.
+[phy4-s1.14.b] Every situation in this topic uses some of the same few forces. This summary gives each one's symbol, direction, source and a typical example.
+[phy4-s1.14.0] Weight, W: acts down, exerted by the Earth. Example: a book.
+[phy4-s1.14.1] Normal reaction, R: acts perpendicular to the surface, exerted by the surface. Example: a table.
+[phy4-s1.14.2] Friction, F_f: acts along the surface, opposite to the motion. Example: a sliding box.
+[phy4-s1.14.3] Air resistance: acts opposite to the velocity, exerted by the air. Example: a falling parachutist.
+[phy4-s1.14.4] Tension, T: acts along the string, exerted by the string. Example: a lift cable.
+[phy4-s1.14.5] Upthrust, U: acts up, exerted by a fluid. Example: a floating boat.
+[phy4-s1.14.6] All these everyday forces result from a small number of fundamental interactions, gravitational and electromagnetic. Contact forces such as the normal reaction, friction and tension arise from electromagnetic forces between particles in the surfaces.
+[phy4-s1.15.b] Real objects usually have several forces acting at once. What matters for motion is their combined effect, called the resultant.
+[phy4-s1.15.0] The resultant (net) force is the single force that has the same effect as all the forces on the object together. It is the vector sum of all the forces.
+[phy4-s1.15.1] For forces on the same line, choose one direction as positive. Add forces in that direction and subtract forces in the opposite direction. The sign of the answer gives the direction.
+[phy4-s1.15.2] If the sum is zero the forces are balanced and the object is in equilibrium (first law). If not, the object accelerates in the direction of the resultant (second law).
+[phy4-s1.15.3] Worked example (sample data): a crate is pushed right with 40 N and friction on it is 15 N to the left. Taking right as positive, F_net = 40 − 15 = +25 N, so 25 N to the right.
+[phy4-s1.15.4] For a 10 kg crate in the same example, a = 25 ÷ 10 = 2.5 m s⁻² to the right.
+[phy4-s1.16.b] A second worked example and the case of forces at right angles show the same idea with different directions.
+[phy4-s1.16.0] Worked example (sample data): a body of mass 9 kg has forces of 6 N and 3 N acting to the left and 5 N to the right. With left positive, F_net = 6 + 3 − 5 = 4 N to the left.
+[phy4-s1.16.1] In the same example, a = 4 ÷ 9 = 0.44 m s⁻² to the left.
+[phy4-s1.16.2] For two forces at right angles, the resultant has magnitude √(F₁² + F₂²) (Pythagoras), at an angle θ to F₁ where tan θ = F₂/F₁.
+[phy4-s1.16.3] Worked example (sample data): forces of 3 N and 4 N at right angles give F_net = √(3² + 4²) = 5 N, at an angle θ to the 4 N force with tan θ = 3/4, so θ = 36.9°.
+[phy4-s1.17.b] A free-body diagram is the standard way to show every force on one object, so you don't miss one when you work out the resultant.
+[phy4-s1.17.0] A free-body diagram shows one object only, drawn as a box or dot, with an arrow for every force acting on it. Don't include forces it exerts on others.
+[phy4-s1.17.1] Each arrow starts on the object and points the way the force acts, with its length roughly proportional to the size of the force. Label each with its name and its value if known. Don't draw the velocity or the acceleration as a force.
+[phy4-s1.17.2] Steps to model a situation: (1) pick the object; (2) list every force on it and its direction; (3) draw the free-body diagram; (4) choose a positive direction; (5) find the resultant; (6) use F_net = ma.
+[phy4-s1.17.3] A free-body diagram never includes both members of a third-law pair, because those forces act on different objects. Forces on a stationary object are balanced and in equilibrium, but the forces in each interaction are on different objects.
+[phy4-s1.17.4] Diagram: five free-body diagrams. (a) Book at rest on a table: weight down, normal reaction up, equal. (b) Box pulled along a rough floor: weight, normal reaction, pull, friction.
+[phy4-s1.17.5] Diagram, continued: (c) Lift being lifted: tension up, weight down. (d) Parachutist: weight down, air resistance up. (e) Floating boat: weight down, upthrust up.
+
+CANDIDATES phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy7-s3: 3. Conservation of energy
+[phy7-s3.0.b] Energy changes form constantly, but the total never changes. This one principle lets you predict speeds and heights without working out forces.
+[phy7-s3.0.0] The principle of conservation of energy: energy cannot be created or destroyed. It can only be changed from one form to another, or transferred from one object to another.
+[phy7-s3.0.1] The total amount of energy of an isolated system (one that exchanges nothing with its surroundings) stays constant.
+[phy7-s3.0.2] Energy forms are transformed in everyday devices. The forms are kinetic, gravitational potential, elastic potential, heat, sound, light, electrical, chemical and nuclear. Examples are a falling object, a battery and a bulb, and a wind turbine.
+[phy7-s3.0.3] Work done is the energy transferred. So the work done by the resultant force equals the change in kinetic energy, and the work done in lifting equals the increase in gravitational potential energy.
+[phy7-s3.1.b] When only gravity and elastic forces do work, kinetic and potential energy trade places and their sum stays fixed. This is the case most calculations use.
+[phy7-s3.1.0] Mechanical energy = E_k + E_P (gravitational and elastic). When only gravity and elastic forces do work, with no friction or air resistance, the mechanical energy stays constant.
+[phy7-s3.1.1] So the loss in E_P equals the gain in E_k. In symbols, ½mu² + mgh₁ = ½mv² + mgh₂, where u is the starting speed, v is the final speed, and h₁ and h₂ are the starting and final heights.
+[phy7-s3.1.2] The mass cancels in the frictionless case: mgh = ½mv² gives v = √(2gh).
+[phy7-s3.1.3] This is the same as for free fall from rest through a height h (v² = u² + 2as). The speed depends only on the vertical drop h, not on the mass or the shape of the path.
+[phy7-s3.1.4] A heavier ball therefore does not reach the bottom faster, ignoring air resistance. The speed at a given height is the same whatever the path, though the direction of motion and the time taken do depend on the path.
+[phy7-s3.2.b] In real situations, some mechanical energy always escapes. The energy is not destroyed, though: it changes into a less useful form.
+[phy7-s3.2.0] When friction or air resistance acts, mechanical energy is not conserved. Some of it is transferred to the surroundings as heat (and sound), so the final kinetic energy is less than the potential energy lost.
+[phy7-s3.2.1] The total energy, including the heat, is still conserved. Energy is never lost; it becomes less useful.
+[phy7-s3.2.2] The loss in mechanical energy equals the work done against the friction force: friction force × distance along the surface.
+[phy7-s3.2.3] Don't apply conservation of mechanical energy when friction or air resistance matters unless you include the energy converted to heat.
+[phy7-s3.3.b] Two simple cases show the exchange between kinetic and potential energy clearly. In both, the energy at the top is all potential and at the bottom all kinetic.
+[phy7-s3.3.0] A falling or thrown object: on the way up E_k becomes E_P, and on the way down E_P becomes E_k.
+[phy7-s3.3.1] At the highest point v = 0, so all the energy is E_P. Just before landing all the energy is E_k, if the zero of E_P is the ground.
+[phy7-s3.3.2] A pendulum: at the top of the swing all the energy is E_P, because the speed is zero. At the bottom all of it is E_k and the speed is a maximum.
+[phy7-s3.3.3] The bob rises to the same height on the other side if nothing is lost. It eventually stops because of air resistance and friction at the pivot, which turn the energy into heat.
+[phy7-s3.3.4] Diagram: energy bars for a pendulum at the top, middle and bottom. Show E_P, E_k and their sum, which is a horizontal line (conserved). Draw a second version with friction, where the sum falls and an extra bar is labelled heat.
+[phy7-s3.4.b] Because only heights matter, the shape of a track or the path of an athlete does not change the energy accounting.
+[phy7-s3.4.0] A roller coaster or a slide: the car or person speeds up as it drops and slows as it rises. With no friction, its speed at any point depends on the vertical height lost or gained, not on the track's shape.
+[phy7-s3.4.1] The first hill must be the highest, because energy is lost to friction and air resistance as the car goes round.
+[phy7-s3.4.2] Pole vault and high jump: the kinetic energy of the run-up is changed to elastic potential energy in the pole, then to gravitational potential energy as the athlete rises.
+[phy7-s3.4.3] Some kinetic energy remains at the top, because the athlete is still moving horizontally.
+[phy7-s3.4.4] A mass on a spring or an elastic cord, in words only: gravitational potential energy changes to kinetic energy and then to elastic potential energy when a bungee cord stretches.
+[phy7-s3.4.5] At the lowest point the speed is zero and the elastic energy is a maximum. The total of the three forms stays constant when no energy is lost.
+[phy7-s3.5.b] The same principle explains how machines produce useful energy and why some of the input is always wasted.
+[phy7-s3.5.0] A hydroelectric station: the gravitational potential energy of the water in the reservoir changes to kinetic energy as it falls. It then drives a turbine and generator, which give electrical energy. Some energy is lost as heat and sound.
+[phy7-s3.5.1] Worked example (sample data): 1.0 × 10⁶ kg of water falls through 50 m. The gravitational energy released is 1.0 × 10⁶ × 9.8 × 50 = 4.9 × 10⁸ J.
+[phy7-s3.5.2] A wind turbine: the kinetic energy of the wind is partly transferred to the turbine, so the air leaving has less kinetic energy (the wind is slower after it). The rest becomes electrical energy and heat.
+[phy7-s3.5.3] Braking: the kinetic energy of a moving vehicle is changed to heat in the brakes and tyres.
+[phy7-s3.6.b] The investigation tests whether the gravitational potential energy a trolley loses rolling down a ramp equals the kinetic energy it gains.
+[phy7-s3.6.0] Aim: to investigate whether the gravitational potential energy lost by a trolley rolling down a ramp equals the kinetic energy it gains, which tests conservation of energy.
+[phy7-s3.6.1] The independent variable (the one you change) is the vertical height h from which the trolley is released from rest, changed by moving the top of the ramp.
+[phy7-s3.6.2] The dependent variable (the one you measure) is the speed v at the bottom, found from a light gate.
+[phy7-s3.6.3] Control variables: the mass of the trolley, the ramp surface, the width of the card, the position of the light gate at the bottom of the ramp, and the release from rest with no push.
+[phy7-s3.7.b] A light gate and timer measure the speed of the trolley at the bottom, using a card of known width.
+[phy7-s3.7.0] Apparatus: a runway or ramp with an adjustable slope (books or a stand hold the top end); a low-friction trolley; a card of known width d fixed on top of the trolley so it passes through the light gate.
+[phy7-s3.7.1] Apparatus, continued: a light gate connected to a timer (or data logger) at the bottom; a metre stick; a balance to find the mass m of the trolley and card; and a buffer or sandbox at the end.
+[phy7-s3.7.2] Safety: keep fingers and feet out of the trolley's path, because it can hit them. Use a buffer or a box to stop the trolley and keep the runway secure.
+[phy7-s3.7.3] Keep the floor free of masses and cables, so no one trips.
+[phy7-s3.7.4] Diagram: the inclined ramp with the trolley at the top. Mark the vertical height h of the release point above the bottom with a vertical dashed line, not the distance along the slope.
+[phy7-s3.7.5] Diagram, continued: show the light gate at the bottom with the card passing through, the timer, and the stop buffer. Label m, h, d and the light gate.
+[phy7-s3.8.b] The method releases the trolley from several heights and compares the energy lost with the energy gained at each one.
+[phy7-s3.8.0] 1. Measure the mass m of the trolley with a balance and the width d of the card with a ruler.
+[phy7-s3.8.1] 2. Set up the ramp with a gentle slope and put the light gate at the bottom.
+[phy7-s3.8.2] 3. Measure the vertical height h of the release point above the level of the card at the light gate.
+[phy7-s3.8.3] 4. Release the trolley from rest at the marked point, without a push. Read the time t for which the card blocks the light gate.
+[phy7-s3.8.4] 5. Calculate the speed at the bottom, v = d/t. This is the average speed over the card width, close to the speed at the gate.
+[phy7-s3.8.5] 6. Repeat for the same h at least three times and take the mean t.
+[phy7-s3.8.6] 7. Raise the ramp to a new h, keeping the same distance of the gate from the bottom, and repeat for about five heights.
+[phy7-s3.8.7] 8. For each h calculate the loss in potential energy mgh and the gain in kinetic energy ½mv².
+[phy7-s3.9.b] The results table and a graph of v² against h show how closely the trolley's energy is conserved and how much is lost to friction.
+[phy7-s3.9.0] Table columns: height h (m); time t (s); speed v = d/t (m s⁻¹); v² (m² s⁻²); loss in E_P = mgh (J); gain in E_k = ½mv² (J); (E_k gain ÷ E_P loss) × 100 (%).
+[phy7-s3.9.1] Sample data: m = 0.50 kg and d = 0.050 m. At h = 0.05, 0.10, 0.15, 0.20 and 0.25 m the loss in E_P = mgh is 0.245, 0.490, 0.735, 0.980 and 1.225 J.
+[phy7-s3.9.2] Measured speeds (sample data) are 0.96, 1.36, 1.67, 1.93 and 2.15 m s⁻¹, so v² = 0.92, 1.85, 2.79, 3.72 and 4.62 m² s⁻². The gain in E_k = ½mv² is 0.230, 0.462, 0.697, 0.931 and 1.156 J, which is 94%, 94%, 95%, 95% and 94% of the E_P lost.
+[phy7-s3.9.3] Compare the two energy columns for each h. They would be equal if energy were conserved, and E_k is slightly smaller because of friction and air resistance.
+[phy7-s3.9.4] Plot v² against h. The points lie on a straight line through the origin, since v² = 2gh. If energy is exactly conserved the gradient is 2g = 19.6 m s⁻².
+[phy7-s3.9.5] The sample gradient is (4.62 − 0.92)/(0.25 − 0.05) = 3.70/0.20 = 18.5 m s⁻², which is 94% of 19.6. A gradient slightly smaller than 19.6 shows some mechanical energy goes to heat.
+[phy7-s3.9.6] At h = 0.25 m the energy converted to heat and sound is 1.225 − 1.156 = 0.069 J, about 5.7% of the potential energy lost.
+[phy7-s3.9.7] Diagram: a graph of v² (m² s⁻²) vertical against h (m) horizontal. Show the points, the best-fit line through the origin, and a dashed line of gradient 2g for comparison.
+[phy7-s3.10.b] Every source of error in the ramp experiment either removes energy from the trolley or makes the speed or height reading inaccurate. Each has a matching improvement.
+[phy7-s3.10.0] Friction takes some energy, so use a low-friction trolley or an air track. The trolley's wheels also turn, which takes a small amount of the energy, so a small part of the energy is in the rotation of the wheels.
+[phy7-s3.10.1] Air resistance also takes energy, so the kinetic energy gained is always slightly less than the potential energy lost.
+[phy7-s3.10.2] The average speed over the card is not the exact speed at the gate. Use a narrower card to get closer to it.
+[phy7-s3.10.3] Measuring h to the wrong point gives errors. Measure vertically from the same reference point to the centre of the card at the gate. Read the metre stick straight on to avoid parallax.
+[phy7-s3.10.4] Timer resolution and reading the mass on the balance also limit accuracy. Improve with more heights, repeated timings and a good best-fit line.
+[phy7-s3.10.5] Other set-ups give the same result. A pendulum bob swinging through a light gate at the bottom (h is the vertical rise of the bob from the lowest point), and a freely falling object timed through a light gate (v² = 2gh, the same relation).
+[phy7-s3.11.b] Secondary data are data collected by someone else. You test the same claim, that no energy is lost, using their numbers.
+[phy7-s3.11.0] Check the units and convert them to SI. For each row, calculate mgh and ½mv², or plot v² against h, and compare the numbers. Show the working in a table.
+[phy7-s3.11.1] Calculate the percentage of the energy accounted for. Find the gradient and compare it with 2g = 19.6 m s⁻². Comment on what the difference tells you about friction.
+[phy7-s3.11.2] Judge the quality of the data by the number of readings, the instrument resolution, repeats and the source.
+[phy7-s3.11.3] The claim to test is ΔE_k = −ΔE_P, which says no energy is lost. The data support it if the two columns agree within the uncertainty.
+[phy7-s3.11.4] The data show energy loss if E_k is systematically less than the E_P lost. A shortfall of a similar percentage at each h is a sign of friction or air resistance.
+[phy7-s3.12.b] A fixed method turns any energy question into one equation. Choose the start and end positions, then equate the energies.
+[phy7-s3.12.0] 1. Pick two positions, the start and the end. 2. List the energy forms at each. 3. Write the energy equation: E at the start = E at the end, plus the heat if there is friction.
+[phy7-s3.12.1] 4. Cancel the mass where possible. 5. Solve and give the answer with the unit.
+[phy7-s3.12.2] Speed at the bottom of a drop or slope with no friction: ½mv² = mgh, so v = √(2gh). Sample data: a drop of 2.0 m gives v = √(2 × 9.8 × 2.0) = √39.2 = 6.3 m s⁻¹.
+[phy7-s3.12.3] Greatest height of an object thrown upwards at u: ½mu² = mgh, so h = u²/2g. Sample data: u = 12 m s⁻¹ gives h = 12²/(2 × 9.8) = 144/19.6 = 7.3 m. This matches v² = u² + 2as with v = 0 and a = −g.
+[phy7-s3.12.4] Speed of a pendulum bob at the bottom: ½mv² = mgh. Sample data: raised 0.20 m, v = √(2 × 9.8 × 0.20) = √3.92 = 2.0 m s⁻¹.
+[phy7-s3.12.5] With a starting speed: ½mu² + mgh₁ = ½mv² + mgh₂. Sample data: a 0.50 kg stone is thrown horizontally at 6.0 m s⁻¹ from a height of 10 m.
+[phy7-s3.12.6] In the same example, v² = 6.0² + 2 × 9.8 × 10 = 36 + 196 = 232, so v = 15 m s⁻¹ on landing. The speed is the same whatever the angle of throw.
+[phy7-s3.12.7] A past-paper style question found the speed of a slider at the bottom from the height of the platform, using mgh = ½mv².
+[phy7-s3.13.b] When friction acts, the energy equation needs an extra term for the energy converted to heat, which is the work done against friction.
+[phy7-s3.13.0] Initial energy = final energy + work against friction. For example, mgh = ½mv² + F_f × (distance travelled along the slope). So the friction force F_f = (mgh − ½mv²)/distance.
+[phy7-s3.13.1] Worked example (sample data): a block of mass 2.0 kg slides from rest down a rough slope 3.0 m long, with a vertical drop of 1.5 m, and reaches the bottom at 4.0 m s⁻¹.
+[phy7-s3.13.2] E_P lost = 2.0 × 9.8 × 1.5 = 29.4 J. E_k gained = ½ × 2.0 × 4.0² = 16 J.
+[phy7-s3.13.3] Energy converted to heat = 29.4 − 16 = 13.4 J, which is the work done against friction.
+[phy7-s3.13.4] The friction force = 13.4/3.0 = 4.5 N (to 2 s.f.). Here the distance is the length along the slope, 3.0 m, not the height.
+[phy7-s3.14.b] When a spring is part of the problem, its stored energy ½ks² joins the equation. This is Higher Level only.
+[phy7-s3.14.0] A spring-loaded launcher: the elastic potential energy ½ks² of a compressed spring becomes the kinetic energy ½mv² of the object on a smooth horizontal surface, so v = s√(k/m).
+[phy7-s3.14.1] Worked example (sample data): a spring with k = 200 N m⁻¹ compressed 0.10 m launches a 0.050 kg ball. ½ks² = ½ × 200 × 0.10² = 1.0 J = ½mv², so v² = 2 × 1.0/0.050 = 40 and v = 6.3 m s⁻¹ (to 2 s.f.).
+[phy7-s3.14.2] A mass dropped onto a spring, or a bungee jump: all the energy at the lowest point is elastic and gravitational, so mgh + ½mu² = ½ks². Solve for the compression or the speed.
+[phy7-s3.14.3] Worked example (sample data): a 0.50 kg ball is dropped from rest 0.80 m above a vertical spring (k = 98 N m⁻¹) and compresses it by s before it stops. Taking the lowest point as the zero, mg(0.80 + s) = ½ks².
+[phy7-s3.14.4] This gives 4.9(0.80 + s) = 49s², so 10s² − s − 0.80 = 0. Then s = (1 + √(1 + 32))/20 = (1 + 5.745)/20 = 0.337 m (3 s.f.).
+[phy7-s3.15.b] Examiners also ask why things happen. The answer is usually that energy changes form, and that some becomes heat and sound.
+[phy7-s3.15.0] The second hill on a roller coaster is lower because some mechanical energy has been turned into heat by friction and air resistance, so the car cannot rise as high as the start.
+[phy7-s3.15.1] A bouncing ball rises to less than its starting height each time, because some energy goes to heat and sound in each impact.
+[phy7-s3.15.2] A car's stopping distance quadruples if its speed doubles, because the kinetic energy to be removed, ½mv², quadruples.
+[phy7-s3.15.3] A perpetual-motion machine cannot work, because it would have to create energy. Some energy is always converted to heat.
+[phy7-s3.15.4] The energy method is simpler than Newton's laws. It uses scalars and only the start and end heights, so the shape of the track and the direction of motion need not be worked out.
+[phy7-s3.15.5] Devices waste energy as heat, so the useful output is less than the input, but the total is conserved. This is the link to sustainability: wasted heat energy is spread into the surroundings.
+
+CANDIDATES phy3-s1: 1. Scalars, vectors and resultants
+[phy3-s1.0.b] Some quantities are fully described by a number and a unit. Others also need a direction. Physics splits every measurable quantity into these two groups, scalar and vector, because they follow different rules when combined.
+[phy3-s1.0.0] A scalar quantity has magnitude (size) only. A vector quantity has both magnitude and direction. These are the two wordings to use whenever a question asks you to distinguish them.
+[phy3-s1.0.1] Scalar examples: distance, speed, mass, time, energy, work, power, temperature, density, volume, pressure and electric charge. None of these has a direction, so a number and a unit say everything about them.
+[phy3-s1.0.2] Vector examples: displacement, velocity, acceleration, force (including weight), momentum, electric field strength and magnetic flux density. Each only makes sense with a direction, such as 20 N to the left.
+[phy3-s1.0.3] Distance (scalar) pairs with displacement (vector). Distance is the length of the path travelled. Displacement is the straight-line change in position, with a direction.
+[phy3-s1.0.4] Speed (scalar) pairs with velocity (vector). Speed is the magnitude of the velocity, which means it is the velocity with the direction removed.
+[phy3-s1.0.5] A vector changes whenever its direction changes, even if its size stays the same. The Moon orbiting the Earth at constant speed has a changing velocity because its direction of motion keeps changing.
+[phy3-s1.0.6] A quantity that seems to have a direction in everyday speech is not automatically a vector. Electric current has a direction round a circuit but is a scalar, and pressure acts in all directions and is a scalar.
+[phy3-s1.1.b] A vector answer is incomplete without a direction. This also changes how quantities are added: scalars add as ordinary numbers, vectors do not.
+[phy3-s1.1.0] A vector is stated by giving its size, its unit and its direction, for example 20 N to the left, 5 m s⁻¹ due north, or 30 N at 40° above the horizontal. A number alone, such as "force is 20", is not a full statement of a vector.
+[phy3-s1.1.1] On a straight line, the direction is given by a sign. Choose one direction as positive, and then a vector in the opposite direction is negative.
+[phy3-s1.1.2] A scalar is added by ordinary arithmetic: 2 kg + 3 kg = 5 kg. Vectors must be added with their directions taken into account.
+[phy3-s1.1.3] The size of a resultant (the single vector that has the same effect as all those added) can be smaller than, equal to, or larger than the sizes of the vectors added.
+[phy3-s1.1.4] Forces of 3 N and 4 N can give 1 N, 5 N or 7 N, or any value between.
+[phy3-s1.1.5] Adding the magnitudes only works when the vectors point the same way. For 3 N and 4 N at right angles the answer is 5 N, not 7 N.
+[phy3-s1.2.b] A vector can be drawn as an arrow, which shows its size and its direction at a glance. Scale drawings and every force diagram rely on this.
+[phy3-s1.2.0] The length of the arrow is proportional to the magnitude, using a stated scale such as 1 cm = 2 N. The arrowhead shows the direction, and the tail is where the vector starts.
+[phy3-s1.2.1] In writing, a vector is shown in bold or with an arrow over the letter, F or F⃗. The plain letter F, or |F|, stands for its magnitude only.
+[phy3-s1.2.2] Label every arrow in a diagram with its name and, where known, its size and unit. An arrow without an arrowhead or a label is incomplete.
+[phy3-s1.2.3] Two vectors are equal if they have the same magnitude and the same direction, wherever they are drawn. So a vector can be moved across a diagram without turning it or changing its length.
+[phy3-s1.2.4] The negative of a vector, −A, has the same magnitude and the opposite direction. This is why a vector pointing left is −F when right is chosen as positive.
+[phy3-s1.2.5] Diagram: two arrows from separate starting points, A drawn 3 units long to the right and B drawn 4 units long pointing up. Show the scale, arrowheads on both, and the labels A and B.
+[phy3-s1.3.b] Once you can draw vectors, you can combine them. The result is the resultant, and for two special cases (along one line, or at right angles) it needs only simple arithmetic or Pythagoras.
+[phy3-s1.3.0] The resultant of two or more vectors is the single vector that has the same effect as all of them together: their vector sum. For forces, it is the net (resultant) force.
+[phy3-s1.3.1] Vectors added must be the same kind of quantity, forces with forces or velocities with velocities. The resultant has the same unit as the vectors added.
+[phy3-s1.3.2] Along the same line, choose a positive direction and add with signs. In the same direction the sizes add: 3 N + 4 N = 7 N.
+[phy3-s1.3.3] In opposite directions you subtract, and the resultant points the way the larger one does: 4 N right and 3 N left give 1 N right.
+[phy3-s1.3.4] Worked example (sample data): forces of 12 N to the right and 5 N to the left act on a block. Taking right as positive, 12 − 5 = +7, so the resultant is 7 N to the right.
+[phy3-s1.4.b] When two vectors are at right angles they are the two shorter sides of a right-angled triangle, and the resultant is the longest side.
+[phy3-s1.4.0] At right angles, draw the vectors head to tail (the second starts where the first ends). The resultant is the hypotenuse (longest side) of the right-angled triangle, so its magnitude is R = √(A² + B²), by Pythagoras.
+[phy3-s1.4.1] Its direction is θ = tan⁻¹(B/A), the angle measured from A. Say which vector the angle is measured from, since the angle means nothing without a reference line.
+[phy3-s1.4.2] Worked example (sample data): a hiker walks 3.0 km east then 4.0 km north. The distance walked is 3.0 + 4.0 = 7.0 km. The displacement is √(3.0² + 4.0²) = 5.0 km at tan⁻¹(4.0/3.0) = 53.1° north of east.
+[phy3-s1.4.3] This shows why distance (scalar) and displacement (vector) differ: the hiker walked 7.0 km but ended only 5.0 km from the start, and the displacement has a direction.
+[phy3-s1.5.b] Most real vectors are not along one line or at right angles. Two drawing methods give the resultant for any angle, and both give the same answer.
+[phy3-s1.5.0] Triangle (head-to-tail) method: draw the first vector, then draw the second starting at the head of the first. The resultant goes from the tail of the first to the head of the second.
+[phy3-s1.5.1] The order does not matter, A + B = B + A, so you get the same resultant whichever vector you draw first.
+[phy3-s1.5.2] Parallelogram method: draw both vectors from the same point, then complete the parallelogram. The resultant is the diagonal from that starting point, and it is the same resultant as the triangle gives.
+[phy3-s1.5.3] A scale drawing finds the resultant by measuring. Measure the diagonal with a ruler and the angle with a protractor, then convert the length back to a size using the scale.
+[phy3-s1.5.4] For more than two vectors, add them one at a time head to tail, or use components (the method in the later blocks). Components are more accurate than a drawing.
+[phy3-s1.5.5] Diagram: the parallelogram for two forces F₁ and F₂ at an angle, with the diagonal labelled R (resultant) and arrowheads on all vectors. Draw the triangle version beside it.
+[phy3-s1.6.b] Resolving is the reverse of finding a resultant. A slanted vector is replaced by two perpendicular vectors, called components, which together have the same effect. This turns a two-dimensional problem into two one-dimensional ones.
+[phy3-s1.6.0] Resolving a vector means replacing it with two perpendicular vectors (components) whose sum is the original vector. They are usually along two perpendicular axes, horizontal and vertical or parallel and perpendicular to a surface.
+[phy3-s1.6.1] For a vector F at an angle θ to the x-axis, the component along x is Fx = F cos θ and the component along y is Fy = F sin θ. Cos goes with the component next to the angle, and sin with the component opposite it.
+[phy3-s1.6.2] To get back from components: F = √(Fx² + Fy²) and θ = tan⁻¹(Fy/Fx).
+[phy3-s1.6.3] If the angle φ is measured from the vertical instead, cos and sin swap: the vertical component is F cos φ and the horizontal component is F sin φ.
+[phy3-s1.6.4] Perpendicular components act independently, so the horizontal component has no effect on the vertical balance of forces or the vertical motion, and vice versa.
+[phy3-s1.6.5] Signs follow your chosen positive directions, so a component pointing left or down is negative.
+[phy3-s1.6.6] Worked example (sample data): a force of 50 N acts at 30° above the horizontal. Horizontal component = 50 cos 30° = 43.3 N. Vertical component = 50 sin 30° = 25.0 N. Check: 43.3² + 25.0² = 2500, which is 50².
+[phy3-s1.6.7] Diagram: an arrow F at angle θ above a horizontal axis. Add dashed lines to the axes to make a right-angled triangle, and label Fx = F cos θ along the axis and Fy = F sin θ vertical, with arrowheads.
+[phy3-s1.7.b] The method for resolving is the same every time. Once you can resolve, you can add any number of vectors at any angles by adding their components.
+[phy3-s1.7.0] Method for resolving: 1. Draw the vector and choose two perpendicular axes.
+[phy3-s1.7.1] 2. Mark the angle θ between the vector and one axis.
+[phy3-s1.7.2] 3. Draw the right-angled triangle with the vector as the hypotenuse.
+[phy3-s1.7.3] 4. The component next to θ is F cos θ, and the component opposite θ is F sin θ.
+[phy3-s1.7.4] 5. Give each component its direction and unit. 6. Check that Fx² + Fy² = F².
+[phy3-s1.7.5] Worked example (sample data): a velocity of 40 m s⁻¹ at 25° to the horizontal has a horizontal component 40 cos 25° = 36.3 m s⁻¹ and a vertical component 40 sin 25° = 16.9 m s⁻¹.
+[phy3-s1.8.b] To add vectors at any angle without a scale drawing, resolve each one along the same two axes, add the components, and recombine. This is the exact method, and it includes combined velocities such as a boat in a river.
+[phy3-s1.8.0] Method: 1. Resolve each vector along the same two axes. 2. Add the x-components, with signs, to get Rx. 3. Add the y-components to get Ry.
+[phy3-s1.8.1] 4. R = √(Rx² + Ry²). 5. θ = tan⁻¹(Ry/Rx), and state which axis it is measured from. 6. Give the direction in words, for example "12.5° to the water flow".
+[phy3-s1.8.2] Use the signs of Rx and Ry to place the angle in the right quadrant (quarter of the plane). If Rx is negative and Ry is positive, the resultant points up and to the left.
+[phy3-s1.8.3] Worked example (sample data): 8.0 N along the x-axis and 6.0 N at 60° to it. Rx = 8.0 + 6.0 cos 60° = 11.0 N. Ry = 6.0 sin 60° = 5.20 N.
+[phy3-s1.8.4] In the same example, R = √(11.0² + 5.20²) = 12.2 N, at θ = tan⁻¹(5.20/11.0) = 25.3° from the 8.0 N force.
+[phy3-s1.8.5] Check by the cosine rule (an optional check, not the main method): R² = 8.0² + 6.0² + 2(8.0)(6.0) cos 60° = 148, so R = 12.2 N.
+[phy3-s1.9.b] A swimmer or boat in a flowing river has two velocities, and components give the velocity over the ground.
+[phy3-s1.9.0] Worked example (sample data): a swimmer heads straight across a river at 1.2 m s⁻¹ and the current is 0.9 m s⁻¹. The resultant velocity is √(1.2² + 0.9²) = 1.5 m s⁻¹, at tan⁻¹(0.9/1.2) = 36.9° from the line across, downstream.
+[phy3-s1.9.1] Worked example in the style of a boat question (sample data): a boat moves at 3.0 m s⁻¹ at 30° to a water flow of 1.0 m s⁻¹, both measured downstream. Parallel component = 3.0 cos 30° = 2.60 m s⁻¹.
+[phy3-s1.9.2] In the same boat example, the perpendicular component = 3.0 sin 30° = 1.50 m s⁻¹.
+[phy3-s1.9.3] Add the flow to the parallel component: 2.60 + 1.0 = 3.60 m s⁻¹. The resultant is √(3.60² + 1.50²) = 3.90 m s⁻¹, at tan⁻¹(1.50/3.60) = 22.6° to the water flow.
+[phy3-s1.10.b] A push or pull that is not along the surface has two effects. Resolving it shows which part moves the object along and which part changes how hard the surface pushes back.
+[phy3-s1.10.0] For an object on a horizontal surface pulled at angle θ above the horizontal, the horizontal component F cos θ pulls it along. The vertical component F sin θ partly lifts it.
+[phy3-s1.10.1] The normal reaction (the push of the surface on the object, at right angles to the surface) is therefore N = mg − F sin θ for a pull, less than mg. For a downward push at an angle it is N = mg + F sin θ.
+[phy3-s1.10.2] Worked example (sample data): a 20 kg case is pulled with 60 N at 35° above the horizontal. Horizontal component = 60 cos 35° = 49.1 N. Vertical component = 60 sin 35° = 34.4 N.
+[phy3-s1.10.3] Weight = 20 × 9.8 = 196 N, so N = 196 − 34.4 = 162 N. If the surface is smooth (no friction), a = 49.1/20 = 2.46 m s⁻², using F_net = ma.
+[phy3-s1.10.4] Equilibrium means the resultant is zero, so the components in each direction add to zero separately: ΣFx = 0 and ΣFy = 0. Three forces in equilibrium form a closed triangle when drawn head to tail.
+[phy3-s1.11.b] On a slope, horizontal and vertical axes are awkward. It is easier to resolve the weight along and at right angles to the slope, so that the motion is along one axis only.
+[phy3-s1.11.0] For a slope at angle θ to the horizontal, resolve the weight W = mg into a component parallel to the slope, mg sin θ (down the slope), and a component perpendicular to the slope, mg cos θ (into the slope). Choose axes parallel and perpendicular to the plane.
+[phy3-s1.11.1] The angle between the weight and the perpendicular to the slope equals the angle of the slope, θ. This is why the perpendicular component is mg cos θ and the parallel one is mg sin θ.
+[phy3-s1.11.2] There is no acceleration perpendicular to the slope, so the normal reaction is N = mg cos θ, when no other force has a perpendicular component. It is not mg.
+[phy3-s1.11.3] Along the slope, F_net = mg sin θ − friction if the object slides down, and a = F_net/m. On a smooth slope a = g sin θ, which does not depend on the mass.
+[phy3-s1.11.4] Worked example (sample data): a 5.0 kg block on a smooth 30° slope. W = 5.0 × 9.8 = 49 N. Down the slope: 49 sin 30° = 24.5 N. Perpendicular: 49 cos 30° = 42.4 N, so N = 42.4 N.
+[phy3-s1.11.5] In the same example, a = 24.5/5.0 = 4.9 m s⁻² down the slope, which equals g sin 30°.
+[phy3-s1.12.b] Friction and a driving force change the sums along the slope, and a labelled diagram shows all the forces.
+[phy3-s1.12.0] With friction (sample data): the same block with a friction force of 10 N up the slope has F_net = 24.5 − 10 = 14.5 N down the slope, so a = 14.5/5.0 = 2.9 m s⁻².
+[phy3-s1.12.1] A car moving at constant speed up a hill has zero resultant force. The driving force equals friction plus mg sin θ, and the normal reaction is mg cos θ.
+[phy3-s1.12.2] The car's four forces are the weight (vertical), the normal reaction (perpendicular to the slope), friction (down the slope) and the driving force (up the slope).
+[phy3-s1.12.3] Diagram: a block on a slope with the angle θ marked. Draw weight mg vertical, dashed components mg sin θ (down the slope) and mg cos θ (into the slope), and normal reaction N out of the slope. Mark θ again between mg and the perpendicular.
+[phy3-s1.13.b] This experiment tests the idea behind the whole chapter. If a third force balances two others, then the third must be equal in size and opposite in direction to the resultant of those two.
+[phy3-s1.13.0] Aim and law: the vector sum (resultant) of two forces is equal in size and opposite in direction to the third force that balances them. Equivalently, the three forces F₁, F₂ and F₃ in equilibrium add to zero as vectors.
+[phy3-s1.13.1] Apparatus: a ring (or knotted string) joined to three newton balances (spring balances that read force in newtons), with a drawing board and paper under the ring, the balances hooked to pins or fixed points, a protractor, a ruler and a pencil.
+[phy3-s1.13.2] Three systems of weights and pulleys can replace the balances.
+[phy3-s1.14.b] The method balances two forces with a third, then compares the third force with the drawn resultant of the other two.
+[phy3-s1.14.0] Method: 1. Pull the three balances to different positions so the ring rests at the centre of the paper with the strings at different angles. 2. When the ring is stationary, read each force F₁, F₂ and F₃, after checking the zero error of each balance.
+[phy3-s1.14.1] 3. Mark the direction of each string on the paper with pencil dots. 4. Remove the paper and draw the three forces from the ring along those directions. 5. Choose a scale, for example 1 cm = 1 N.
+[phy3-s1.14.2] 6. Draw F₁ and F₂ head to tail (or as a parallelogram), and measure the diagonal (the resultant) and its angle. 7. Compare it with F₃: it should have the same size and the opposite direction. 8. Repeat for different angles and forces.
+[phy3-s1.14.3] Result: the resultant of F₁ and F₂ equals F₃ in magnitude within the experimental uncertainty and points opposite to F₃, along the same line. The three forces form a closed triangle. Equivalently, the x-components of the three forces add to zero, and so do the y-components.
+[phy3-s1.14.4] Precautions: zero the balances and read them with the eye level with the pointer, to avoid parallax error. Hold the balances horizontal and in the plane of the paper, and take readings only when the ring is stationary. Measure angles carefully. A zero error is a systematic error.
+[phy3-s1.14.5] Diagram: a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, with the angles shown. Beside it draw the scale diagram, the parallelogram or triangle.
+[phy3-s1.15.b] The law also has to be checked along a straight line, and from readings someone else collected. The method is the same comparison.
+[phy3-s1.15.0] One dimension: two balances (or two forces) act along one straight line on a trolley or ring, with a third force balancing them. The resultant of two opposite forces is their difference, in the direction of the larger.
+[phy3-s1.15.1] Secondary data (readings taken by someone else): given a table of F₁, F₂ and F₃ and the angles between them, resolve the forces into components or draw to scale. Check that the components in each direction add to zero, or that the resultant equals F₃ in size.
+[phy3-s1.15.2] To decide whether the law is verified, calculate the percentage difference between the calculated resultant and F₃ and compare it with the uncertainty.
+[phy3-s1.15.3] Worked example (sample data): F₁ = 3.1 N along the x-axis, F₂ = 4.0 N along the y-axis, and the third balance reads F₃ = 5.1 N. The resultant of F₁ and F₂ is √(3.1² + 4.0²) = 5.06 N at tan⁻¹(4.0/3.1) = 52.2° above the x-axis.
+[phy3-s1.15.4] F₃ = 5.1 N should point opposite to this, at 52.2° below the negative x-axis. The resultant equals F₃ to within 1%, so the law is verified.
+[phy3-s1.15.5] No graph is needed because the check is a comparison of size and direction. For several trials, an optional graph of calculated resultant (y) against measured F₃ (x) should be a straight line through the origin with gradient 1.

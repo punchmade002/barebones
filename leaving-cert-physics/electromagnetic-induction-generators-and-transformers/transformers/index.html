@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Electromagnetic Induction, Generators and Transformers – Transformers | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Electromagnetic Induction, Generators and Transformers – Transformers. A transformer changes the size of an alternating voltage…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/" />
+<meta property="og:title" content="Electromagnetic Induction, Generators and Transformers – Transformers | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Electromagnetic Induction, Generators and Transformers – Transformers. A transformer changes the size of an alternating voltage…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electromagnetic Induction, Generators and Transformers",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Transformers",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/#notes",
+   "name": "Electromagnetic Induction, Generators and Transformers – Transformers: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Electromagnetic Induction, Generators and Transformers – Transformers. A transformer changes the size of an alternating voltage…",
+   "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Electromagnetic Induction, Generators and Transformers – Transformers"
+   },
+   "teaches": [
+    "What a transformer is and how it is built",
+    "How a transformer works: mutual inductance",
+    "The turns-ratio equation",
+    "Step-up and step-down transformers: worked examples",
+    "Power and current in a transformer",
+    "Efficiency of a transformer and why energy is lost",
+    "Calculating the efficiency of a transformer",
+    "Applications of transformers"
+   ],
+   "keywords": "Transformer, Primary coil, Secondary coil, Laminated soft iron core, Mutual inductance, Step-up transformer, Step-down transformer, Turns ratio, Ideal transformer, Efficiency, Eddy currents, Flux leakage, Power lost",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/">Electromagnetic Induction, Generators and Transformers</a></li><li aria-current="page">Transformers</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electromagnetic Induction, Generators and Transformers</span>Transformers</h1>
+        <p class="np-meta">8 sections · 13 key terms · Syllabus 3.6.2, 3.6.4, 3.6 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-a-transformer-is-and-how-it-is-built">What a transformer is and how it is built</a></li><li><a href="#how-a-transformer-works-mutual-inductance">How a transformer works: mutual inductance</a></li><li><a href="#the-turns-ratio-equation">The turns-ratio equation</a></li><li><a href="#step-up-and-step-down-transformers-worked-examples">Step-up and step-down transformers: worked examples</a></li><li><a href="#power-and-current-in-a-transformer">Power and current in a transformer</a></li><li><a href="#efficiency-of-a-transformer-and-why-energy-is-lost">Efficiency of a transformer and why energy is lost</a></li><li><a href="#calculating-the-efficiency-of-a-transformer">Calculating the efficiency of a transformer</a></li><li><a href="#applications-of-transformers">Applications of transformers</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="what-a-transformer-is-and-how-it-is-built">
+      <h2>What a transformer is and how it is built</h2>
+      <p class="np-lead">A transformer changes the size of an alternating voltage. It does this with electromagnetic induction and has no moving parts, so it is cheap, quiet and long-lasting.</p>
+      <ul>
+        <li>A transformer is a device that changes the size of an alternating voltage (and current) using electromagnetic induction.</li>
+        <li>It has two coils of insulated wire. The primary coil is connected to the a.c. input. The secondary coil is connected to the load, which is the output.</li>
+        <li>Both coils are wound on a common core of laminated soft iron. The core links the two coils magnetically, so that almost all the magnetic flux made by the primary passes through the secondary.</li>
+        <li>Soft iron is used because it is easily magnetised and demagnetised. The core is made of thin laminated sheets, insulated from each other, to reduce energy loss.</li>
+        <li>The two coils are not connected electrically. Energy passes between them only through the changing magnetic field, and the core carries magnetic flux only.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two coils of insulated wire on a laminated soft-iron core. Label the primary coil, the secondary coil, the iron core, the input voltage V_p, the output voltage V_s, and the numbers of turns N_p and N_s.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="how-a-transformer-works-mutual-inductance">
+      <h2>How a transformer works: mutual inductance</h2>
+      <p class="np-lead">A transformer works because a changing current in one coil induces an emf in a neighbouring coil. This effect is called mutual inductance.</p>
+      <ul>
+        <li>An alternating current in the primary coil makes a magnetic field that is continually changing in size and direction. The soft iron core carries this changing magnetic flux through the secondary coil.</li>
+        <li>By Faraday's law, the changing flux induces an alternating emf in the secondary coil. This effect is called mutual inductance: a changing current in one coil induces an emf in a neighbouring coil.</li>
+        <li>The induced emf is greater when the secondary has more turns, because each turn has the same flux change and the emf is proportional to the number of turns.</li>
+        <li>A transformer does not work with direct current. A steady d.c. in the primary gives a constant magnetic field, so there is no changing flux through the secondary and no emf. There is only a brief emf when the d.c. is switched on or off.</li>
+        <li>A transformer changes voltages without changing the frequency. The output has the same frequency as the input.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-turns-ratio-equation">
+      <h2>The turns-ratio equation</h2>
+      <p class="np-lead">The voltages across the two coils are in the same ratio as their numbers of turns. This equation lets us design a transformer for any output voltage.</p>
+      <ul>
+        <li>V_s/V_p = N_s/N_p, where V_p and V_s are the primary and secondary voltages and N_p and N_s are the numbers of turns on the primary and secondary coils. The voltage ratio equals the turns ratio.</li>
+        <li>The voltage and turns go together: V with N, never N with I. Writing V_s/V_p = N_p/N_s is the usual slip.</li>
+        <li>Rearranged: V_s = V_p × N_s/N_p and N_s = N_p × V_s/V_p. Use two r.m.s. values or two peak values, never one of each.</li>
+        <li>State the turns ratio as N_p : N_s. For example, a transformer that cuts the voltage to one twentieth has a turns ratio of 20 : 1.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="step-up-and-step-down-transformers-worked-examples">
+      <h2>Step-up and step-down transformers: worked examples</h2>
+      <p class="np-lead">A transformer is step-up or step-down depending on which coil has more turns. The turns-ratio equation gives the new voltage directly.</p>
+      <ul>
+        <li>A step-up transformer has N_s &gt; N_p, so V_s &gt; V_p and the voltage is increased. A step-down transformer has N_s &lt; N_p, so V_s &lt; V_p and the voltage is decreased.</li>
+        <li>Step-down example (sample data): the primary has 500 turns, the secondary has 100 turns and V_p = 230 V. V_s = 230 × 100 ÷ 500 = 46 V.</li>
+        <li>Step-up example (sample data): the primary has 100 turns, the secondary has 2000 turns and V_p = 12 V. V_s = 12 × 2000 ÷ 100 = 240 V.</li>
+        <li>Finding a turns ratio (sample data): to change 230 V to 11.5 V, N_p : N_s = 230 ÷ 11.5 = 20 : 1.</li>
+        <li>A step-down transformer from 345 kV to 230 V has N_p : N_s = 345 000 ÷ 230 = 1500 : 1.</li>
+        <li>Uses: a step-down transformer in a phone charger or doorbell, and at a sub-station that brings the voltage down to 230 V for homes. A step-up transformer at a power station raises the voltage for transmission.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 25 flashcards on Transformers are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="power-and-current-in-a-transformer">
+      <h2>Power and current in a transformer</h2>
+      <p class="np-lead">A transformer can change the voltage, but it cannot create energy. So when the voltage goes up, the current must come down.</p>
+      <ul>
+        <li>For an ideal transformer, which has no energy losses, the power in the secondary equals the power in the primary: I_pV_p = I_sV_s, since power = voltage × current.</li>
+        <li>So a transformer that steps the voltage up steps the current down by the same factor. One that steps the voltage down steps the current up: I_s/I_p = V_p/V_s = N_p/N_s.</li>
+        <li>A step-up transformer gives a larger voltage but a smaller current, not more power. A transformer does not create energy.</li>
+        <li>Worked example (sample data): an ideal step-down transformer has V_p = 230 V and I_p = 0.50 A, and its output voltage is 23 V. Then I_s = 230 × 0.50 ÷ 23 = 5.0 A.</li>
+        <li>The coil that carries the larger current is wound from thicker wire, which has a lower resistance and so limits heating.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="efficiency-of-a-transformer-and-why-energy-is-lost">
+      <h2>Efficiency of a transformer and why energy is lost</h2>
+      <p class="np-lead">A real transformer wastes a little energy as heat. Efficiency tells us what fraction of the input power comes out as useful output.</p>
+      <ul>
+        <li>Efficiency = (useful power output ÷ power input) × 100%. For a transformer, efficiency = (I_sV_s)/(I_pV_p) × 100%.</li>
+        <li>An ideal transformer has an efficiency of 100%. A real transformer has an efficiency below 100%. The power lost is the power input minus the power output, and the energy goes to heat.</li>
+        <li>Resistance of the copper coils produces heat (an I²R loss). Using thick wire reduces it.</li>
+        <li>Currents are induced in the iron core itself, called eddy currents, and they produce heat. A laminated core reduces them.</li>
+        <li>Energy is used to magnetise and demagnetise the core every cycle. Soft iron, which is easily magnetised and demagnetised, reduces this loss.</li>
+        <li>Not all of the flux from the primary passes through the secondary, which is called flux leakage. Winding both coils on the same core reduces it.</li>
+        <li>Transformers are very efficient: most of the input power appears at the output, and the large transformers in the grid are the most efficient.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="calculating-the-efficiency-of-a-transformer">
+      <h2>Calculating the efficiency of a transformer</h2>
+      <p class="np-lead">Efficiency problems give voltages and currents for both coils. Work through them in four steps, using the primary values for the input and the secondary values for the output.</p>
+      <ul>
+        <li>1. Find the input power: P_in = I_pV_p. If a power and a voltage are given instead of a current, use I = P/V.</li>
+        <li>2. Find the output power: P_out = I_sV_s.</li>
+        <li>3. Efficiency = P_out ÷ P_in × 100.</li>
+        <li>4. Power lost = P_in − P_out.</li>
+        <li>Worked example (sample data): a charger takes 0.20 A at 230 V and delivers 8.0 A at 5.0 V. P_in = 230 × 0.20 = 46 W and P_out = 5.0 × 8.0 = 40 W.</li>
+        <li>So the efficiency = 40 ÷ 46 × 100 = 87%, and the power lost = 46 − 40 = 6 W.</li>
+        <li>Reversed problem (sample data): a transformer takes 10 A at 230 V and is 95% efficient. The output power is 0.95 × 2300 = 2185 W, about 2.2 × 10³ W. With V_s = 23 V, I_s = 2185 ÷ 23 = 95 A.</li>
+        <li>In problems that also use V_s/V_p = N_s/N_p, the voltage ratio still holds when the efficiency is below 100%. The ratio depends only on the turns, and only the currents and powers are changed by losses.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="applications-of-transformers">
+      <h2>Applications of transformers</h2>
+      <p class="np-lead">Transformers are used wherever a voltage must be changed, in the home and in the electricity network.</p>
+      <ul>
+        <li>Mobile phone and laptop chargers: a transformer steps the 230 V mains down to a much lower a.c. voltage, and the electronics then convert it to d.c.</li>
+        <li>Sub-stations and pole transformers reduce the high voltage of the grid to 230 V for houses.</li>
+        <li>Step-up transformers at power stations raise the voltage so that the current in the transmission lines is small, and less energy is lost as heat in the cables. There is more on this in Generation and the National Grid.</li>
+        <li>A transformer works only on a.c., so a device that needs d.c., such as a phone, has the transformer followed by other electronics.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Transformer</dt><dd>A device that changes the size of an alternating voltage using electromagnetic induction, with no moving parts.</dd></div>
+        <div><dt>Primary coil</dt><dd>The coil of a transformer connected to the a.c. input.</dd></div>
+        <div><dt>Secondary coil</dt><dd>The coil of a transformer connected to the load, where the output voltage is produced.</dd></div>
+        <div><dt>Laminated soft iron core</dt><dd>The core of thin insulated sheets of soft iron that carries the magnetic flux from the primary to the secondary.</dd></div>
+        <div><dt>Mutual inductance</dt><dd>The induction of an emf in one coil by a changing current in a neighbouring coil.</dd></div>
+        <div><dt>Step-up transformer</dt><dd>A transformer with more turns on the secondary than the primary, which increases the voltage.</dd></div>
+        <div><dt>Step-down transformer</dt><dd>A transformer with fewer turns on the secondary than the primary, which decreases the voltage.</dd></div>
+        <div><dt>Turns ratio</dt><dd>The ratio N_p : N_s of the number of turns on the primary to the number on the secondary.</dd></div>
+        <div><dt>Ideal transformer</dt><dd>A transformer with no energy losses, so its output power equals its input power.</dd></div>
+        <div><dt>Efficiency</dt><dd>The useful power output divided by the power input, multiplied by 100%.</dd></div>
+        <div><dt>Eddy currents</dt><dd>Currents induced in the iron core of a transformer that produce heat and waste energy; a laminated core reduces them.</dd></div>
+        <div><dt>Flux leakage</dt><dd>The loss of some of the primary's magnetic flux so that it does not pass through the secondary.</dd></div>
+        <div><dt>Power lost</dt><dd>The power input minus the power output, which is wasted as heat.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A transformer has 400 turns on its primary coil and 40 turns on its secondary coil. The primary is connected to a 230 V a.c. supply. (a) Is this a step-up or step-down transformer? (b) Calculate the output voltage.</p><span class="np-marks">6 marks</span></li>
+        <li><p>Describe, with the aid of a labelled diagram, how a transformer works. Explain why it will not work with d.c.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/"><span>Previous</span>Generators, alternating current and uses of induction</a>
+      <a class="next" href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/"><span>Next</span>Generation and the National Grid</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/">Electromagnetic Induction, Generators and Transformers</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/">Flux and the laws of induction</a></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/">Generators, alternating current and uses of induction</a></li>
+          <li aria-current="page"><span>Transformers</span></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/">Generation and the National Grid</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>25 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electromagnetic Induction, Generators and Transformers.</h2>
+        <p>Reading is step one. In the app, Electromagnetic Induction, Generators and Transformers becomes 111 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

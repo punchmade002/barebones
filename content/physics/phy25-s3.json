@@ -1,0 +1,360 @@
+{
+  "loId": "phy25-s3",
+  "chapterId": "phy25",
+  "subsection": "3. Radioactive decay and half-life",
+  "syllabusRef": "4.4.3, 4.4.4, 4.4 LA",
+  "notes": [
+    {
+      "h": "Spontaneous and random decay",
+      "b": "A single unstable nucleus gives no warning of when it will decay, yet a large sample decays in a very regular way. Both facts follow from decay being spontaneous and random.",
+      "points": [
+        "Decay is spontaneous: nothing outside the nucleus starts it, and it cannot be sped up or slowed down by heating, cooling, pressure or chemical change.",
+        "Decay is random: it cannot be predicted when any one nucleus will decay. Each nucleus has the same fixed chance of decaying in any given time interval, however long it has already existed, so it does not 'age'.",
+        "Although each decay is unpredictable, a large sample behaves predictably: in equal time intervals the same fraction of the nuclei still present decays.",
+        "The number of decays per second, the rate of decay, is proportional to the number of undecayed nuclei: the more nuclei present, the more decays per second."
+      ],
+      "tip": "Random means each decay is unpredictable, not that the behaviour of the whole sample is unpredictable."
+    },
+    {
+      "h": "The decay curve",
+      "b": "Because the rate of decay depends on how many undecayed nuclei are left, the number of nuclei falls fast at first and then more and more slowly.",
+      "points": [
+        "The number of undecayed nuclei, and the rate of decay, fall quickly at first and then more slowly. They approach zero but never exactly reach it.",
+        "The measured count rate from a small sample fluctuates randomly from one reading to the next. The larger the number of counts, the smaller the fluctuation compared with the count, so repeat the readings and average them.",
+        "Diagram: draw the number of undecayed nuclei N (or the activity) on the y-axis against time on the x-axis. The curve starts at its highest value, falls steeply, then falls more and more gently, approaching the time axis without touching it."
+      ],
+      "tip": "The decay curve is not a straight line, and it does not reach zero. Don't draw the dice results as a straight line."
+    },
+    {
+      "h": "Investigation: modelling decay with dice or coins",
+      "b": "A large number of dice can model a large number of identical nuclei. Each throw gives every die the same fixed chance of 'decaying', just as every nucleus has a fixed chance in each interval of time.",
+      "points": [
+        "Aim: to model the spontaneous random decay of a large number of identical nuclei, and to show that the number remaining follows the decay curve.",
+        "Apparatus: about 100 dice (or 100 coins) and a tray with a raised edge, so that dice do not roll away. Each die represents a nucleus, and one throw of all the dice represents one equal interval of time.",
+        "Rule for dice: a die showing a six has 'decayed' and is removed, a chance of 1 in 6 per throw. Rule for coins: a coin showing heads has decayed, a chance of 1 in 2 per throw.",
+        "1. Count the dice and record N = 100 at throw 0. 2. Throw all the dice. 3. Remove and count those that decayed, and record the number remaining.",
+        "4. Throw the remaining dice again, and repeat until almost none remain.",
+        "Plot the number remaining (y-axis) against the number of throws (x-axis) and draw a smooth curve. Repeat the whole experiment and add the results, to reduce the random scatter.",
+        "Diagram: a tray with dice, some set aside as 'decayed', and a graph of number remaining against number of throws, with the points and the smooth curve."
+      ],
+      "tip": "Plot the number remaining against throws and draw a smooth curve through the points, not straight lines joining them."
+    },
+    {
+      "h": "Dice model: results and conclusion",
+      "b": "Any one run scatters about a smooth curve, but the pattern of the curve matches a real radioactive sample.",
+      "points": [
+        "Expected results for dice: each throw leaves on average 5/6 of the dice, so 100 dice give about 83, 69, 58, 48, 40 and 33 after throws 1 to 6.",
+        "Expected results for coins: each throw leaves on average half the coins, so 64 coins give about 32, 16, 8, 4, 2 and 1.",
+        "Sample data for 100 dice, throws 0 to 6: 100, 84, 71, 58, 49, 41, 35. The expected values are 100, 83, 69, 58, 48, 40, 33, and the small differences are the random scatter.",
+        "Observations: any one run scatters about the smooth curve because the results are random. The more dice are used, or the more runs are averaged, the closer the points lie to the curve.",
+        "Conclusion: a constant chance of decay per interval gives a decay curve whose shape matches that of a radioactive sample. Individual decays cannot be predicted."
+      ],
+      "tip": "Say the results scatter because decay is random, and that using more dice or repeating the experiment reduces the scatter."
+    },
+    {
+      "h": "Dice model: limits and errors",
+      "b": "A model is only as good as its match to the real thing, so say where the dice model falls short and where its results could be wrong.",
+      "points": [
+        "Time passes in steps of one throw, whereas real decay is continuous.",
+        "Real samples contain a vastly larger number of nuclei, so the real curve is much smoother.",
+        "The chance of decay per second is fixed for a given nuclide and cannot be chosen.",
+        "Errors: too few dice gives a lot of random scatter, so use more dice and repeat the experiment. Others are a die that does not land flat or is not counted correctly, and a biased die."
+      ],
+      "tip": "For improvements, give a cause and its remedy: too few dice, so use more dice and repeat and average."
+    },
+    {
+      "h": "Half-life of the dice model (Higher Level only)",
+      "b": "The dice and coin results can also be used to find a half-life, the time for half of the nuclei to decay. This uses the idea of half-life that Higher Level students meet in this chapter.",
+      "points": [
+        "For dice, about half remain after 4 throws, so the 'half-life' of this model is about 4 throws. The exact figure is about 3.8 throws.",
+        "For coins, each throw leaves half, so the half-life is exactly one throw.",
+        "The conclusion at Higher Level: half of the nuclei decay in each half-life, and individual decays cannot be predicted."
+      ],
+      "tip": "Half-life is not half the time for everything to decay. After two half-lives a quarter remains, not none."
+    },
+    {
+      "h": "Activity and the becquerel (Higher Level only)",
+      "b": "Higher Level measures how fast a sample is decaying with a quantity called activity. It counts decays in the sample itself, not what a detector happens to register.",
+      "points": [
+        "The activity A of a radioactive sample is the number of nuclei that decay per second: A = −dN/dt. Here N is the number of undecayed nuclei and dN/dt is the rate at which N changes with time t.",
+        "The minus sign is there because N decreases, so −dN/dt is positive. Activity is never negative.",
+        "The unit is the becquerel (Bq), one disintegration per second, so 1 Bq = 1 s⁻¹. Prefixes are kBq, MBq and GBq.",
+        "Activity is not the same as the count rate of a detector. The detector registers only some of the decays.",
+        "On a graph of N against time, the gradient at any point equals −A at that time. On a graph of activity against time, the area under the curve between two times is the number of decays in that time.",
+        "The activity falls as the sample decays, and halves in each half-life, in step with the number of undecayed nuclei."
+      ],
+      "tip": "The becquerel is decays per second of the sample, not counts per second of the detector."
+    },
+    {
+      "h": "The decay constant and A = λN (Higher Level only)",
+      "b": "Each nuclide has its own chance of decaying per second. The decay constant measures that chance, and it links the activity to the number of nuclei.",
+      "points": [
+        "The decay constant λ is the chance per unit time that a nucleus decays, which is the fraction of the undecayed nuclei that decays per second. Its unit is s⁻¹. A large λ means rapid decay and a small λ slow decay.",
+        "A = λN: the activity equals the decay constant times the number of undecayed nuclei. A is in Bq, λ in s⁻¹ and N is a pure number.",
+        "Together with A = −dN/dt, this says that the rate of decay is proportional to the number of undecayed nuclei.",
+        "To find N from a mass, number of nuclei = (mass ÷ molar mass) × 6.0 × 10²³. A sample whose mass in grams equals the mass number contains 6.0 × 10²³ nuclei.",
+        "Use the value the question gives, and convert mass to grams first (1 mg = 10⁻³ g, 1 µg = 10⁻⁶ g).",
+        "To find N from a measured activity, N = A ÷ λ, with λ found from the half-life."
+      ],
+      "tip": "N in A = λN is a number of nuclei, not a mass or a number of moles, so convert a mass to nuclei first. Here λ is the decay constant, not a wavelength."
+    },
+    {
+      "h": "Half-life (Higher Level only)",
+      "b": "Half-life is the standard way to describe how fast a nuclide decays. It stays the same however large or small the sample is.",
+      "points": [
+        "Half-life T½ is the time taken for half the nuclei of a radioactive sample to decay. Equivalently, it is the time for the activity to fall to half its value.",
+        "Every half-life halves the number of undecayed nuclei, and the activity. After n half-lives the fraction remaining is (½)ⁿ, so N = N₀ × (½)ⁿ and A = A₀ × (½)ⁿ, where N₀ and A₀ are the starting values.",
+        "Fractions remaining: after 1 half-life ½; after 2, ¼; after 3, ⅛; after 4, 1/16; after 5, 1/32 (3.125%).",
+        "n = t ÷ T½, with t and T½ in the same unit. When n is not a whole number use a calculator: N = N₀ × (½)^(t/T½).",
+        "The fraction that has decayed after n half-lives is 1 − (½)ⁿ. After 3 half-lives ⅞ has decayed and ⅛ remains.",
+        "'Falls by a factor of 8' means 3 half-lives, and 'one quarter remains' means 2 half-lives. To find n from a fraction f remaining, count how many times f must be doubled to reach 1."
+      ],
+      "tip": "Say 'nuclei', not 'atoms', when you define half-life. Questions on this topic ask for the fraction or amount remaining after a whole number of half-lives, so count the half-lives first."
+    },
+    {
+      "h": "Half-life: a fixed property, and reading it from a graph (Higher Level only)",
+      "b": "Half-life depends only on the nuclide, so it can be read from a decay curve and then used for calculations.",
+      "points": [
+        "Half-life is a fixed property of the nuclide. It does not depend on the amount of the sample or on temperature or pressure. Half-lives range from a fraction of a second to billions of years.",
+        "Mass: it is the amount of the radioactive nuclide that halves, not the total mass of the sample, because the daughter nuclei remain in the sample.",
+        "Reading it from a decay curve: choose a value on the vertical axis, find half of it, and read off the time interval between them with construction lines.",
+        "Repeat from two or three different starting values. The answers should agree, which checks that the curve is a decay curve.",
+        "Diagram: a decay curve with the starting value N₀, then N₀/2, N₀/4 and N₀/8 marked on the vertical axis and T½, 2T½ and 3T½ on the time axis, with dashed construction lines."
+      ],
+      "tip": "Show your construction lines on the graph, and read the half-life from more than one starting value."
+    },
+    {
+      "h": "The relation T½ = ln2/λ (Higher Level only)",
+      "b": "Half-life and the decay constant describe the same thing in two ways. A fast-decaying nuclide has a large λ and a short half-life.",
+      "points": [
+        "T½ = ln2/λ = 0.693/λ, using ln 2 = 0.693.",
+        "To find λ from T½, or the reverse, convert the half-life to seconds first so that λ is in s⁻¹: 1 hour = 3600 s; 1 day = 86 400 s; 1 year (365 days) = 3.15 × 10⁷ s.",
+        "Use whole numbers of half-lives for problems. N = N₀e^(−λt) is not printed in the specification and gives the same answers as N = N₀(½)^(t/T½), so use the half-life form."
+      ],
+      "tip": "Convert the half-life to seconds before using λ = 0.693 ÷ T½ if the answer is wanted in s⁻¹ or Bq. Don't use days or years in A = λN."
+    },
+    {
+      "h": "Why T½ = ln2/λ: an extension (Higher Level only)",
+      "b": "This derivation is not required by the specification. It shows where the relation comes from, using calculus.",
+      "points": [
+        "1. A = −dN/dt and A = λN give dN/dt = −λN.",
+        "2. Separate the variables: dN/N = −λ dt.",
+        "3. Integrate: ln N = −λt + constant. With N = N₀ at t = 0, ln(N/N₀) = −λt, so N = N₀e^(−λt).",
+        "4. At t = T½, N = N₀/2, so ½ = e^(−λT½).",
+        "5. Take natural logarithms: −ln 2 = −λT½, so T½ = ln2/λ."
+      ],
+      "tip": "Write the two starting equations, A = −dN/dt and A = λN, if a question asks you to show the relation."
+    },
+    {
+      "h": "Worked problems: decay constant, activity and number remaining (Higher Level only)",
+      "b": "Every problem follows the same method: write the formula, convert the half-life to seconds when the answer is in Bq or s⁻¹, substitute with units, and give the answer with a unit.",
+      "points": [
+        "Decay constant (sample data): a nuclide has T½ = 6.0 h = 6.0 × 3600 = 2.16 × 10⁴ s. λ = ln2 ÷ T½ = 0.693 ÷ (2.16 × 10⁴) = 3.2 × 10⁻⁵ s⁻¹.",
+        "Activity of the same nuclide: a sample contains 4.0 × 10¹⁵ nuclei. A = λN = 3.2 × 10⁻⁵ × 4.0 × 10¹⁵ = 1.3 × 10¹¹ Bq.",
+        "After 18 h: n = 18 ÷ 6.0 = 3 half-lives. N = 4.0 × 10¹⁵ ÷ 8 = 5.0 × 10¹⁴ nuclei, and the activity is 1.3 × 10¹¹ ÷ 8 = 1.6 × 10¹⁰ Bq.",
+        "Time for a stated number to decay (sample data): a sample of 2.0 × 10¹² nuclei of a nuclide of half-life 8.0 days. How long until 1.5 × 10¹² have decayed? Remaining = 0.5 × 10¹² = ¼ of the start = 2 half-lives = 16 days."
+      ],
+      "tip": "Write the formula, substitute with units, and give the answer with its unit. Write A = λN and T½ = ln2/λ before you substitute."
+    },
+    {
+      "h": "Worked problems: nuclei from activity, and from a mass (Higher Level only)",
+      "b": "Two more problem types: finding the number of nuclei from an activity, and finding the activity of a sample given as a mass.",
+      "points": [
+        "Number of nuclei from the activity (sample data): radium-224 has T½ = 3.6 days = 3.6 × 86 400 = 3.11 × 10⁵ s, so λ = 0.693 ÷ (3.11 × 10⁵) = 2.23 × 10⁻⁶ s⁻¹.",
+        "A sample of activity 2.0 × 10⁶ Bq contains N = A ÷ λ = 2.0 × 10⁶ ÷ 2.23 × 10⁻⁶ = 9.0 × 10¹¹ nuclei.",
+        "Activity from a mass (sample data): 2.0 µg of polonium-210, T½ = 138 days. Number of nuclei = (2.0 × 10⁻⁶ ÷ 210) × 6.0 × 10²³ = 5.7 × 10¹⁵.",
+        "λ = 0.693 ÷ (138 × 86 400) = 5.8 × 10⁻⁸ s⁻¹. Then A = λN = 5.8 × 10⁻⁸ × 5.7 × 10¹⁵ = 3.3 × 10⁸ Bq."
+      ],
+      "tip": "Convert the mass to grams and then to a number of nuclei before using A = λN."
+    },
+    {
+      "h": "Worked problem: half-life from a table of data (Higher Level only)",
+      "b": "A question may give count rates at regular times and ask you to plot the graph and find the half-life. The answer comes from the graph, so the plot has to be careful.",
+      "points": [
+        "Sample data: the count rate, after subtracting background, in counts per minute at 0, 1, 2, 3, 4, 5 and 6 days is 800, 566, 400, 283, 200, 141 and 100.",
+        "Plot the points and draw a smooth curve, with time on the x-axis and count rate on the y-axis.",
+        "From 800 to 400 takes 2.0 days, from 400 to 200 takes 2.0 days, and from 200 to 100 takes 2.0 days, so T½ = 2.0 days.",
+        "Then λ = 0.693 ÷ (2.0 × 86 400) = 4.0 × 10⁻⁶ s⁻¹."
+      ],
+      "tip": "Plot every point, draw a smooth curve, and show the construction lines for each halving."
+    },
+    {
+      "h": "Radiocarbon dating: the idea (Higher Level only)",
+      "b": "Carbon-14 is a radioactive form of carbon that living things take in. Once an organism dies the supply stops, and the carbon-14 left acts as a clock.",
+      "points": [
+        "Carbon-14 is radioactive, a beta-minus emitter with a half-life of 5730 years: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄.",
+        "It forms continually in the upper atmosphere when neutrons from cosmic rays strike nitrogen-14: ¹⁴₇N + ¹₀n → ¹⁴₆C + ¹₁H.",
+        "Living plants take in carbon dioxide containing carbon-14, and animals eat plants. So the ratio of carbon-14 to carbon-12 in a living organism is about the same as in the atmosphere.",
+        "When the organism dies, no more carbon-14 is taken in and the carbon-14 decays. Its ratio to the stable carbon-12 therefore halves every 5730 years."
+      ],
+      "tip": "To explain why the ratio falls, say the organism stops taking in carbon-14 when it dies while the carbon-14 already in it keeps decaying."
+    },
+    {
+      "h": "Radiocarbon dating: finding an age, and its limits (Higher Level only)",
+      "b": "To date a sample, compare its carbon-14 ratio with that of living material and count how many half-lives have passed.",
+      "points": [
+        "Compare the carbon-14 to carbon-12 ratio of the sample with that of living material. The fraction f = (½)ⁿ gives n half-lives, and age = n × 5730 years.",
+        "Sample data: a ratio one eighth of the living value means 3 half-lives, an age of 3 × 5730 = 17 190 years. A ratio of 3.125% means 5 half-lives.",
+        "Limit 1: it only dates material that was once alive, such as wood, charcoal, bone and cloth.",
+        "Limit 2: beyond about 50 000 years (roughly nine half-lives of 5730 years) too little carbon-14 is left to measure.",
+        "Limit 3: it assumes that the atmospheric ratio was the same in the past.",
+        "Limit 4: contamination with newer or older carbon gives errors."
+      ],
+      "tip": "Carbon dating is not for rocks or for fossils millions of years old. Give the method in order: find the ratio, find n, then multiply by 5730 years."
+    },
+    {
+      "h": "Choosing a nuclide by its half-life (Higher Level only)",
+      "b": "The half-life of a nuclide decides what it is useful for, so the nuclide used for a job is chosen to match.",
+      "points": [
+        "A short half-life suits a medical tracer, because it is gone from the body soon.",
+        "A long half-life suits a source that has to last, such as the americium-241 in a smoke detector, with a half-life of 432 years.",
+        "Long-lived nuclei in radioactive waste mean the waste needs long-term storage."
+      ],
+      "tip": "When asked why a nuclide is suitable for a use, link the length of its half-life to the job."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Spontaneous decay",
+      "definition": "Decay that needs no outside cause and cannot be sped up or slowed down by heating, pressure or chemical change."
+    },
+    {
+      "term": "Random decay",
+      "definition": "Decay in which it cannot be predicted when any one nucleus will decay, because every nucleus has the same fixed chance of decaying in each interval of time."
+    },
+    {
+      "term": "Decay curve",
+      "definition": "A graph of the number of undecayed nuclei, or the activity, against time that falls steeply at first and then more gently, approaching zero without reaching it."
+    },
+    {
+      "term": "(Higher Level) Activity",
+      "definition": "The number of nuclei in a sample that decay per second, A = −dN/dt."
+    },
+    {
+      "term": "(Higher Level) Becquerel",
+      "definition": "The unit of activity: one disintegration per second, 1 Bq = 1 s⁻¹."
+    },
+    {
+      "term": "(Higher Level) Decay constant",
+      "definition": "The chance per unit time that a nucleus decays, symbol λ, with unit s⁻¹."
+    },
+    {
+      "term": "(Higher Level) A = λN",
+      "definition": "The activity equals the decay constant times the number of undecayed nuclei."
+    },
+    {
+      "term": "(Higher Level) Half-life",
+      "definition": "The time taken for half the nuclei of a radioactive sample to decay, which is also the time for the activity to halve."
+    },
+    {
+      "term": "(Higher Level) T½ = ln2/λ",
+      "definition": "The relation between half-life and the decay constant, with ln 2 = 0.693 and T½ converted to seconds when λ is in s⁻¹."
+    },
+    {
+      "term": "(Higher Level) Radiocarbon dating",
+      "definition": "Finding the age of once-living material from the fraction of its carbon-14 that is left, using the half-life of 5730 years."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Decay: spontaneous and random",
+      "definition": "Spontaneous: it needs no outside cause and cannot be changed by heat, pressure or chemistry. Random: it cannot be predicted when any one nucleus will decay, but a large sample decays in a predictable pattern."
+    },
+    {
+      "term": "Decay curve: shape",
+      "definition": "Number of nuclei or activity on the y-axis against time on the x-axis. It starts at its highest value, falls steeply then gently, and approaches the axis without touching it."
+    },
+    {
+      "term": "Dice model of decay: method",
+      "definition": "About 100 dice, each a nucleus; one throw is one interval. Remove the sixes, count those left, throw again and repeat. Plot number remaining against throws and draw a smooth curve."
+    },
+    {
+      "term": "Dice model of decay: expected results and limits",
+      "definition": "Each throw leaves on average 5/6 of the dice: about 83, 69, 58, 48, 40, 33. Limits: time passes in steps, and real samples have far more nuclei."
+    },
+    {
+      "term": "(Higher Level) Half-life of the dice model",
+      "definition": "About 4 throws for dice (about 3.8 exactly), and exactly one throw for coins."
+    },
+    {
+      "term": "(Higher Level) Activity and the becquerel",
+      "definition": "Activity A = −dN/dt is the number of decays per second in the sample. The unit is the becquerel, 1 Bq = 1 s⁻¹."
+    },
+    {
+      "term": "(Higher Level) Activity compared with count rate",
+      "definition": "Activity is the decays per second in the sample. The count rate is only the decays that the detector registers."
+    },
+    {
+      "term": "(Higher Level) A = λN: symbols and units",
+      "definition": "A is the activity in Bq, λ the decay constant in s⁻¹ and N the number of undecayed nuclei, a pure number."
+    },
+    {
+      "term": "(Higher Level) Meaning of the gradient and area on decay graphs",
+      "definition": "On a graph of N against time, the gradient is −A. On a graph of activity against time, the area under the curve is the number of decays."
+    },
+    {
+      "term": "(Higher Level) Fraction remaining after n half-lives",
+      "definition": "The fraction is (½)ⁿ, so N = N₀ × (½)ⁿ and A = A₀ × (½)ⁿ. After 1 to 5 half-lives it is ½, ¼, ⅛, 1/16 and 1/32."
+    },
+    {
+      "term": "(Higher Level) Finding the number of half-lives",
+      "definition": "n = t ÷ T½, with both in the same unit. 'Falls by a factor of 8' means 3 half-lives and 'one quarter remains' means 2."
+    },
+    {
+      "term": "(Higher Level) T½ = ln2/λ: units and conversions",
+      "definition": "T½ = 0.693 ÷ λ, with the half-life in seconds. 1 hour = 3600 s; 1 day = 86 400 s; 1 year = 3.15 × 10⁷ s."
+    },
+    {
+      "term": "(Higher Level) Method for decay problems",
+      "definition": "Write the formula, convert the half-life to seconds if the answer is in Bq or s⁻¹, substitute with units, and give the answer with its unit."
+    },
+    {
+      "term": "(Higher Level) Reading a half-life from a decay curve",
+      "definition": "Pick a value, find half of it, and read the time between them with construction lines. Repeat from other starting values; the answers should agree."
+    },
+    {
+      "term": "(Higher Level) Radiocarbon dating: how it works",
+      "definition": "Carbon-14 (half-life 5730 years) is taken in by living things. After death it decays, so the carbon-14 to carbon-12 ratio halves every 5730 years. Age = n × 5730 years."
+    },
+    {
+      "term": "(Higher Level) Radiocarbon dating: four limits",
+      "definition": "It dates only once-living material, it fails beyond about 50 000 years, it assumes a constant atmospheric ratio in the past, and contamination causes errors."
+    },
+    {
+      "term": "(Higher Level) Half-lives of some nuclides",
+      "definition": "Carbon-14 5730 years; radon-222 3.8 days; radium-224 3.6 days; iodine-131 8 days; polonium-210 138 days; americium-241 432 years; uranium-238 4.5 × 10⁹ years."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Describe how a set of dice can be used to model radioactive decay. Sketch the graph you would expect and say what it shows about decay.",
+      "model": "Use about 100 dice, each representing a nucleus, in a tray with a raised edge. One throw of all the dice represents one equal interval of time. A die showing a six has decayed and is removed, so each die has a 1 in 6 chance of decaying per throw. Record N = 100 at throw 0, throw all the dice, remove and count those that decayed, and record the number remaining. Throw the remaining dice again and repeat until almost none remain. Plot the number remaining on the y-axis against the number of throws on the x-axis and draw a smooth curve. The curve starts at its highest value, falls steeply and then more gently, and approaches the time axis without touching it. Each throw leaves on average 5/6 of the dice, so about 83, 69, 58, 48, 40 and 33 remain after throws 1 to 6. It shows that a constant chance of decay per interval gives a decay curve like that of a radioactive sample, although individual decays cannot be predicted. Repeating the experiment and adding the results reduces the random scatter."
+    },
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) A radioactive nuclide has a half-life of 4.0 hours. (a) Define half-life. (b) Calculate the decay constant. (c) A sample contains 6.0 × 10¹² nuclei; calculate its activity.",
+      "model": "(a) Half-life is the time taken for half the nuclei of a radioactive sample to decay. (b) T½ = 4.0 h = 4.0 × 3600 = 14 400 s. T½ = ln2/λ, so λ = 0.693 ÷ 14 400 = 4.8 × 10⁻⁵ s⁻¹. (c) A = λN = 4.8 × 10⁻⁵ × 6.0 × 10¹² = 2.9 × 10⁸ Bq."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) The activity of a sample is 3.2 × 10⁶ Bq. The half-life of the nuclide is 12 days. (a) Find the activity after 48 days. (b) How long until the activity is 1.0 × 10⁵ Bq? (c) Calculate the number of undecayed nuclei at the start.",
+      "model": "(a) n = 48 ÷ 12 = 4 half-lives, so the activity is 3.2 × 10⁶ × (½)⁴ = 3.2 × 10⁶ ÷ 16 = 2.0 × 10⁵ Bq. (b) 3.2 × 10⁶ ÷ 1.0 × 10⁵ = 32 = 2⁵, so the activity has halved 5 times. The time is 5 × 12 = 60 days. (c) T½ = 12 × 86 400 = 1.04 × 10⁶ s, so λ = 0.693 ÷ (1.04 × 10⁶) = 6.7 × 10⁻⁷ s⁻¹. From A = λN, N = A ÷ λ = 3.2 × 10⁶ ÷ (6.7 × 10⁻⁷) = 4.8 × 10¹² nuclei."
+    },
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) The table gives the count rate of a sample, corrected for background, at daily intervals. Day 0: 640 counts per minute. Day 1: 508. Day 2: 403. Day 3: 320. Day 4: 254. Day 5: 202. Day 6: 160. Plot the graph and use it to find the half-life.",
+      "model": "Plot time in days on the x-axis and count rate in counts per minute on the y-axis, mark the seven points and draw a smooth decay curve through them. Use construction lines to read off the time for the count rate to halve. From 640 to 320 takes 3.0 days (day 0 to day 3). From 320 to 160 also takes 3.0 days (day 3 to day 6). The answers agree, so the half-life is 3.0 days. Repeating the reading from a different starting value, such as 508 to 254, also gives 3.0 days."
+    },
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) A piece of wood from an old boat contains one quarter of the carbon-14 ratio of living wood. The half-life of carbon-14 is 5730 years. (a) Explain why the ratio falls after the tree is cut. (b) Calculate the age of the wood. (c) State two limits of the method.",
+      "model": "(a) A living tree takes in carbon dioxide containing carbon-14, so its ratio of carbon-14 to carbon-12 matches the atmosphere. When the tree is cut it takes in no more carbon-14, but the carbon-14 already in the wood decays, so the ratio to the stable carbon-12 falls, halving every 5730 years. (b) One quarter is (½)², so 2 half-lives have passed. Age = 2 × 5730 = 11 460 years. (c) Two limits: it only dates material that was once alive, and beyond about 50 000 years too little carbon-14 is left to measure. It also assumes the atmospheric ratio was the same in the past, and contamination gives errors."
+    },
+    {
+      "marks": 3,
+      "prompt": "(Higher Level) Distinguish between the activity of a source and the count rate recorded by a Geiger–Müller tube.",
+      "model": "The activity of a source is the number of nuclei in the sample that decay per second, A = −dN/dt, measured in becquerels. The count rate is the number of counts the tube registers per second or per minute. It is smaller than the activity because the source emits in all directions, some radiation is absorbed before it reaches the tube, and gamma rays often pass through the gas without ionising it."
+    }
+  ]
+}

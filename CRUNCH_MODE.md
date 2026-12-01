@@ -372,3 +372,20 @@ Published as Biology map v8. The Q2(b) "Prokaryotic" flag was a false alarm: the
   - maths-skill.html loads both files and applies the same rule as app.js crunchFilter: most marks first for H1/H2,
     and "Completely hide". It hides crunched skills, shows "N of M skills" per chapter, and has a Crunch line with
     Show crunched skills (faded) and Change (→ app/maths/#crunch).
+
+## Economics (2026-12-01)
+- **Graphs.** Subsections: 1 Sonnet agent, 113 links (`drafts/crunch/economics/prereq-prompt.md`, catalogue.txt; prereqs-2.json
+  adds econ9-s4 → econ9-s1 and econ13-s3 → econ13-s1, which two point agents needed and the first graph lacked). Points:
+  59 packages in 20 Sonnet jobs of 1–4 (`point-prompt.md`, jobs.json), plus one redo of the two packages above (first
+  tries in `tmp/first-try/`). 3,724 items, 3,089 links (47% essential), 759 cost-2 items (20%), 1 two-way loop.
+  Globalisation (econ17) is sparse, 0.1–0.2 links per item: it is mostly stand-alone evaluation lists.
+- **Paper** (`crunch_map.py` "economics"): Section A best 8 of 10 (100/400), Section B best 4 of 6 (300/400), set as shares
+  (0.8, 4/6), so 2015–2020 papers (A 9 questions, B 8) are re-marked with the same share of choice. Old-course papers
+  weigh 0.5 and their 40 off-spec parts are skipped (`skipOffSpec`). Their Section B is keyed q101+, so only 2021+ q101+
+  is a second sitting (the 2022 deferred paper, 2022.5). No point tags: parts spread over their subsections' points.
+- **Tuning:** best exact 1 / half-life 16, +1.4 ± 0.8 per year over 8 test years (2020–2026): within noise, defaults kept.
+- **Cuts** at a written target of 88/80/72/64/55/38%: 24/36/45/59/68/86% of study effort (48 h of notes). Past-year
+  marks for each plan: 84–96, 75–90, 72–86, 59–78, 53–68, 30–44%; the target is reached in 6–7 of 8 years.
+- **App:** `economics-crunch.js` (88 KB, 986 flashcards matched), in `CRUNCH_FILES`. AAC = Research Study Report 20%.
+  H3 with an 80% research study cuts 42%. At H3, econ1-s1/s2 and both sustainability subsections go entirely: they come
+  up often but as short Section A questions (econ3-s1: 54 marks in 13 papers over 78 points), which best 8 of 10 can skip.

@@ -1,0 +1,248 @@
+{
+"phy1-s1": [],
+"phy1-s2": [],
+"phy1-s3": [{"needs":"phy1-s2","strength":"helpful","why":"reliability, accuracy, precision and variables in a plan","confidence":"high"}],
+"phy1-s4": [],
+"phy1-s5": [
+{"needs":"phy1-s3","strength":"helpful","why":"graphs and data used to verify a model","confidence":"high"},
+{"needs":"phy1-s1","strength":"helpful","why":"how scientific ideas and the atomic model change","confidence":"low"}],
+"phy1-s6": [
+{"needs":"phy1-s2","strength":"essential","why":"designing investigations, variables and controls","confidence":"high"},
+{"needs":"phy1-s3","strength":"essential","why":"error, graphs and analysing data","confidence":"high"},
+{"needs":"phy1-s1","strength":"helpful","why":"judging sources, bias and science in society","confidence":"high"}],
+"phy2-s1": [
+{"needs":"phy1-s4","strength":"helpful","why":"units, prefixes and unit conversion","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"gradient and area of graphs","confidence":"high"}],
+"phy2-s2": [{"needs":"phy2-s1","strength":"essential","why":"uses velocity, acceleration, displacement and time","confidence":"high"}],
+"phy2-s3": [
+{"needs":"phy2-s1","strength":"essential","why":"constant velocity, acceleration and motion graphs","confidence":"high"},
+{"needs":"phy2-s2","strength":"helpful","why":"equations of motion tested by the data","confidence":"high"},
+{"needs":"phy1-s3","strength":"essential","why":"graphs, error analysis and conclusions","confidence":"high"},
+{"needs":"phy1-s2","strength":"helpful","why":"variables, controls and planning an investigation","confidence":"low"}],
+"phy3-s1": [
+{"needs":"phy2-s1","strength":"helpful","why":"displacement and velocity as vector quantities","confidence":"high"},
+{"needs":"phy4-s1","strength":"helpful","why":"forces, weight and friction in inclined plane work","confidence":"high"}],
+"phy4-s1": [
+{"needs":"phy2-s1","strength":"essential","why":"acceleration and change of velocity","confidence":"high"},
+{"needs":"phy3-s1","strength":"helpful","why":"resultant force by adding vectors","confidence":"high"},
+{"needs":"phy6-s1","strength":"helpful","why":"momentum form of the second law","confidence":"high"},
+{"needs":"phy5-s1","strength":"helpful","why":"density and pressure behind buoyancy","confidence":"low"}],
+"phy4-s2": [
+{"needs":"phy4-s1","strength":"essential","why":"Newton's second law and the forces involved","confidence":"high"},
+{"needs":"phy2-s2","strength":"essential","why":"equations of motion for the experiment and problems","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"graphs, error and secondary data","confidence":"high"}],
+"phy5-s1": [
+{"needs":"phy4-s1","strength":"essential","why":"pressure as force per area, weight","confidence":"high"},
+{"needs":"phy1-s4","strength":"helpful","why":"units and rearranging formulas","confidence":"low"}],
+"phy6-s1": [
+{"needs":"phy4-s1","strength":"essential","why":"force, Newton's laws, F = Δp/Δt","confidence":"high"},
+{"needs":"phy2-s1","strength":"helpful","why":"velocity and change of velocity","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"graph and error analysis in the investigation","confidence":"low"},
+{"needs":"phy3-s1","strength":"helpful","why":"momentum as a vector with direction","confidence":"low"}],
+"phy6-s2": [
+{"needs":"phy6-s1","strength":"essential","why":"momentum, impulse and conservation of momentum","confidence":"high"},
+{"needs":"phy4-s1","strength":"essential","why":"Newton's second and third laws for the derivation","confidence":"high"},
+{"needs":"phy7-s2","strength":"essential","why":"kinetic energy for elastic collisions","confidence":"high"},
+{"needs":"phy7-s3","strength":"helpful","why":"energy conservation for collision then swing or rise","confidence":"high"},
+{"needs":"phy3-s1","strength":"helpful","why":"components for collisions in two dimensions","confidence":"high"}],
+"phy7-s1": [
+{"needs":"phy4-s1","strength":"essential","why":"force, weight and tension on the spring","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"graph gradient, error and secondary data","confidence":"high"}],
+"phy7-s2": [
+{"needs":"phy4-s1","strength":"essential","why":"force, weight and friction for work done","confidence":"high"},
+{"needs":"phy2-s2","strength":"essential","why":"v² = u² + 2as used to derive kinetic energy","confidence":"high"},
+{"needs":"phy7-s1","strength":"helpful","why":"Hooke's law for elastic potential energy","confidence":"high"},
+{"needs":"phy3-s1","strength":"helpful","why":"force component along displacement","confidence":"low"}],
+"phy7-s3": [
+{"needs":"phy7-s2","strength":"essential","why":"kinetic, potential energy, work and power","confidence":"high"},
+{"needs":"phy7-s1","strength":"helpful","why":"springs and elastic energy","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"graph, error and secondary data analysis","confidence":"low"}],
+"phy8-s1": [
+{"needs":"phy4-s1","strength":"essential","why":"force, weight, mass and Newton's laws","confidence":"high"},
+{"needs":"phy7-s2","strength":"helpful","why":"kinetic and potential energy for escape velocity","confidence":"high"}],
+"phy8-s2": [
+{"needs":"phy8-s1","strength":"essential","why":"g = GM/r² and the gravitational model","confidence":"high"},
+{"needs":"phy2-s2","strength":"essential","why":"free fall with s = ½gt²","confidence":"high"},
+{"needs":"phy5-s1","strength":"essential","why":"pressure in a fluid P = hρg","confidence":"high"},
+{"needs":"phy1-s3","strength":"essential","why":"graphs, error and checking a model against data","confidence":"high"},
+{"needs":"phy1-s5","strength":"helpful","why":"verifying and evaluating models","confidence":"high"},
+{"needs":"phy12-s1","strength":"helpful","why":"period and frequency for the pendulum","confidence":"low"}],
+"phy9-s1": [
+{"needs":"phy2-s1","strength":"essential","why":"velocity, acceleration and speed","confidence":"high"},
+{"needs":"phy3-s1","strength":"essential","why":"velocity as vector, change in direction","confidence":"high"},
+{"needs":"phy4-s1","strength":"essential","why":"Newton's second law and tension, friction, normal reaction","confidence":"high"}],
+"phy9-s2": [
+{"needs":"phy9-s1","strength":"essential","why":"centripetal force, v = rω and period","confidence":"high"},
+{"needs":"phy8-s1","strength":"essential","why":"gravitational force supplying the centripetal force","confidence":"high"}],
+"phy10-s1": [{"needs":"phy1-s3","strength":"helpful","why":"graphs, interpolation and calibration","confidence":"low"}],
+"phy10-s2": [
+{"needs":"phy10-s1","strength":"essential","why":"temperature and temperature change","confidence":"high"},
+{"needs":"phy7-s2","strength":"helpful","why":"heat as energy in joules, power","confidence":"high"},
+{"needs":"phy21-s1","strength":"helpful","why":"electrical heating uses P = VI and energy","confidence":"low"},
+{"needs":"phy1-s3","strength":"helpful","why":"graphs, errors and secondary data","confidence":"low"}],
+"phy10-s3": [
+{"needs":"phy10-s2","strength":"essential","why":"Q = mcΔθ, heat capacity and mixtures","confidence":"high"},
+{"needs":"phy11-s1","strength":"helpful","why":"particle model of changes of state","confidence":"low"}],
+"phy11-s1": [
+{"needs":"phy10-s1","strength":"essential","why":"temperature and thermometers","confidence":"high"},
+{"needs":"phy10-s2","strength":"helpful","why":"heat as energy transferred","confidence":"high"}],
+"phy11-s2": [
+{"needs":"phy11-s1","strength":"essential","why":"conduction, convection and radiation","confidence":"high"},
+{"needs":"phy7-s2","strength":"essential","why":"energy, power and efficiency","confidence":"high"},
+{"needs":"phy10-s1","strength":"helpful","why":"temperature difference Δθ in kelvin or Celsius","confidence":"low"}],
+"phy12-s1": [{"needs":"phy2-s1","strength":"helpful","why":"speed = distance/time and graphs","confidence":"high"}],
+"phy12-s2": [{"needs":"phy12-s1","strength":"essential","why":"frequency, amplitude and wave characteristics","confidence":"high"}],
+"phy12-s3": [{"needs":"phy12-s1","strength":"essential","why":"wave characteristics, wavefronts and the wave model","confidence":"high"}],
+"phy13-s1": [
+{"needs":"phy12-s3","strength":"essential","why":"rays, wavefronts, reflection and refraction intro","confidence":"high"},
+{"needs":"phy12-s1","strength":"essential","why":"speed, frequency and wavelength of a wave","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"graphs and error in verification","confidence":"low"}],
+"phy13-s2": [
+{"needs":"phy13-s1","strength":"essential","why":"refraction of light explains lenses","confidence":"high"},
+{"needs":"phy12-s3","strength":"helpful","why":"rays and ray diagrams","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"graphs and error in the lens experiment","confidence":"low"}],
+"phy13-s3": [
+{"needs":"phy13-s1","strength":"essential","why":"refraction and total internal reflection in fibres","confidence":"high"},
+{"needs":"phy13-s2","strength":"essential","why":"lenses for the eye, cameras and microscopes","confidence":"high"},
+{"needs":"phy1-s1","strength":"helpful","why":"judging sources and evidence versus opinion","confidence":"high"}],
+"phy14-s1": [
+{"needs":"phy12-s1","strength":"essential","why":"wave equation c = fλ and wave properties","confidence":"high"},
+{"needs":"phy13-s1","strength":"essential","why":"refraction and refractive index for dispersion","confidence":"high"},
+{"needs":"phy24-s2","strength":"helpful","why":"photon energy E = hf in worked example","confidence":"low"}],
+"phy14-s2": [
+{"needs":"phy7-s2","strength":"essential","why":"power and energy relationship","confidence":"high"},
+{"needs":"phy14-s1","strength":"helpful","why":"spectrum, ultraviolet and infrared in sunlight","confidence":"high"},
+{"needs":"phy11-s2","strength":"helpful","why":"efficiency of solar panels","confidence":"high"}],
+"phy15-s1": [
+{"needs":"phy12-s1","strength":"essential","why":"longitudinal waves, frequency, amplitude, wave equation","confidence":"high"},
+{"needs":"phy12-s3","strength":"essential","why":"reflection, diffraction, interference and refraction","confidence":"high"},
+{"needs":"phy16-s1","strength":"helpful","why":"superposition for sound interference","confidence":"low"}],
+"phy15-s2": [
+{"needs":"phy15-s1","strength":"essential","why":"sound waves, frequency and speed of sound","confidence":"high"},
+{"needs":"phy12-s3","strength":"helpful","why":"reflection behind pulse-echo","confidence":"high"},
+{"needs":"phy2-s1","strength":"helpful","why":"distance = speed × time for echo ranging","confidence":"high"}],
+"phy15-s3": [
+{"needs":"phy15-s1","strength":"essential","why":"sound waves, pitch and frequency","confidence":"high"},
+{"needs":"phy12-s1","strength":"essential","why":"wavelength, frequency, wave speed and wavefronts","confidence":"high"},
+{"needs":"phy14-s1","strength":"helpful","why":"light as waves for red and blue shift","confidence":"high"}],
+"phy16-s1": [
+{"needs":"phy12-s3","strength":"essential","why":"interference of waves","confidence":"high"},
+{"needs":"phy12-s1","strength":"essential","why":"wave equation, frequency and wavelength","confidence":"high"},
+{"needs":"phy12-s2","strength":"helpful","why":"resonance detected in the string experiment","confidence":"high"},
+{"needs":"phy4-s1","strength":"helpful","why":"tension as a force in the string formula","confidence":"low"},
+{"needs":"phy1-s3","strength":"helpful","why":"graphs and error in verification","confidence":"low"}],
+"phy16-s2": [
+{"needs":"phy12-s3","strength":"essential","why":"interference and diffraction of waves","confidence":"high"},
+{"needs":"phy16-s1","strength":"helpful","why":"superposition and path difference ideas","confidence":"low"},
+{"needs":"phy14-s1","strength":"helpful","why":"visible light, colours and wavelengths","confidence":"low"}],
+"phy17-s1": [],
+"phy17-s2": [{"needs":"phy17-s1","strength":"essential","why":"charge, electrons, and charging methods","confidence":"high"}],
+"phy18-s1": [
+{"needs":"phy17-s1","strength":"essential","why":"charge, coulomb and forces between charges","confidence":"high"},
+{"needs":"phy8-s1","strength":"helpful","why":"inverse square law compared with gravity","confidence":"high"},
+{"needs":"phy4-s1","strength":"helpful","why":"force as a quantity","confidence":"low"}],
+"phy18-s2": [
+{"needs":"phy18-s1","strength":"essential","why":"Coulomb's law gives the force on a charge","confidence":"high"},
+{"needs":"phy7-s2","strength":"essential","why":"work done to define potential and p.d.","confidence":"high"},
+{"needs":"phy8-s1","strength":"helpful","why":"gravitational field strength as analogy","confidence":"high"},
+{"needs":"phy3-s1","strength":"helpful","why":"adding field vectors of two charges","confidence":"high"}],
+"phy19-s1": [
+{"needs":"phy17-s1","strength":"essential","why":"charge and the coulomb","confidence":"high"},
+{"needs":"phy7-s2","strength":"essential","why":"work and energy in V = W/q","confidence":"high"},
+{"needs":"phy18-s2","strength":"helpful","why":"electric potential and p.d. between points","confidence":"low"}],
+"phy19-s2": [
+{"needs":"phy19-s1","strength":"essential","why":"current, p.d., circuit symbols and meters","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"graphs, gradient and error in the investigations","confidence":"high"}],
+"phy19-s3": [
+{"needs":"phy19-s2","strength":"essential","why":"resistance and Ohm's law","confidence":"high"},
+{"needs":"phy19-s1","strength":"essential","why":"current, p.d. and conservation of charge and energy","confidence":"high"}],
+"phy20-s1": [
+{"needs":"phy19-s2","strength":"essential","why":"resistance, ohmic behaviour, I–V graphs","confidence":"high"},
+{"needs":"phy19-s3","strength":"helpful","why":"series protective resistor and p.d. sharing","confidence":"high"},
+{"needs":"phy17-s2","strength":"helpful","why":"conductors and insulators","confidence":"high"},
+{"needs":"phy19-s1","strength":"helpful","why":"current and p.d. measurement","confidence":"low"}],
+"phy20-s2": [
+{"needs":"phy20-s1","strength":"essential","why":"diodes, semiconductors, non-ohmic behaviour","confidence":"high"},
+{"needs":"phy19-s3","strength":"essential","why":"voltage sharing between series resistors","confidence":"high"},
+{"needs":"phy19-s2","strength":"helpful","why":"resistance and V = IR in calculations","confidence":"high"}],
+"phy21-s1": [
+{"needs":"phy19-s2","strength":"essential","why":"V = IR and resistance","confidence":"high"},
+{"needs":"phy19-s1","strength":"essential","why":"current, p.d. and energy per charge","confidence":"high"},
+{"needs":"phy7-s2","strength":"essential","why":"energy, work and power","confidence":"high"},
+{"needs":"phy19-s3","strength":"helpful","why":"series and parallel power comparisons","confidence":"high"},
+{"needs":"phy10-s2","strength":"helpful","why":"Q = mcΔθ for heating water","confidence":"high"}],
+"phy21-s2": [
+{"needs":"phy21-s1","strength":"essential","why":"power P = VI, heating effect and current","confidence":"high"},
+{"needs":"phy19-s3","strength":"helpful","why":"parallel circuits for appliances on mains","confidence":"low"},
+{"needs":"phy19-s2","strength":"helpful","why":"resistance and Ohm's law for fault currents","confidence":"low"}],
+"phy22-s1": [
+{"needs":"phy19-s1","strength":"essential","why":"electric current in wire and solenoid","confidence":"high"},
+{"needs":"phy18-s2","strength":"helpful","why":"field and field line ideas","confidence":"low"}],
+"phy22-s2": [
+{"needs":"phy22-s1","strength":"essential","why":"magnetic fields and field lines","confidence":"high"},
+{"needs":"phy19-s1","strength":"essential","why":"current and charge in F = BIL, F = Bqv","confidence":"high"},
+{"needs":"phy4-s1","strength":"helpful","why":"force and resultant force on the coil","confidence":"low"},
+{"needs":"phy9-s1","strength":"helpful","why":"centripetal force for circular path of charge","confidence":"high"}],
+"phy23-s1": [
+{"needs":"phy22-s1","strength":"essential","why":"magnetic fields, field lines and flux","confidence":"high"},
+{"needs":"phy19-s1","strength":"essential","why":"emf and induced current","confidence":"high"},
+{"needs":"phy22-s2","strength":"helpful","why":"force on moving charges, direction rules","confidence":"low"}],
+"phy23-s2": [
+{"needs":"phy23-s1","strength":"essential","why":"Faraday's law and induced emf in a rotating coil","confidence":"high"},
+{"needs":"phy21-s1","strength":"helpful","why":"power and heating for r.m.s. values","confidence":"high"}],
+"phy23-s3": [
+{"needs":"phy23-s1","strength":"essential","why":"induction and Faraday's law in the coils","confidence":"high"},
+{"needs":"phy23-s2","strength":"essential","why":"alternating current and r.m.s. values","confidence":"high"},
+{"needs":"phy21-s1","strength":"essential","why":"power P = VI and losses","confidence":"high"},
+{"needs":"phy11-s2","strength":"helpful","why":"efficiency calculation","confidence":"high"}],
+"phy23-s4": [
+{"needs":"phy23-s3","strength":"essential","why":"transformers step voltage up and down","confidence":"high"},
+{"needs":"phy21-s1","strength":"essential","why":"I²R transmission loss and power","confidence":"high"},
+{"needs":"phy23-s2","strength":"helpful","why":"generators and a.c. supply","confidence":"high"}],
+"phy24-s1": [
+{"needs":"phy17-s1","strength":"essential","why":"electric charge and the electron's charge","confidence":"high"},
+{"needs":"phy18-s2","strength":"essential","why":"electric field and p.d. accelerating the electron","confidence":"high"},
+{"needs":"phy7-s2","strength":"essential","why":"kinetic energy of the accelerated electron","confidence":"high"},
+{"needs":"phy22-s2","strength":"helpful","why":"magnetic force on a moving charge","confidence":"high"},
+{"needs":"phy9-s1","strength":"helpful","why":"circular motion in a magnetic field","confidence":"low"}],
+"phy24-s2": [
+{"needs":"phy24-s1","strength":"essential","why":"electrons, electronvolt and energy of electrons","confidence":"high"},
+{"needs":"phy14-s1","strength":"essential","why":"frequency and wavelength across the spectrum, c = fλ","confidence":"high"},
+{"needs":"phy12-s3","strength":"helpful","why":"wave theory of light and its predictions","confidence":"high"},
+{"needs":"phy7-s2","strength":"helpful","why":"energy conservation in the photoelectric equation","confidence":"low"}],
+"phy24-s3": [
+{"needs":"phy24-s2","strength":"essential","why":"photoelectric effect, photons, threshold frequency","confidence":"high"},
+{"needs":"phy24-s1","strength":"essential","why":"accelerated electrons and thermionic emission","confidence":"high"},
+{"needs":"phy14-s1","strength":"helpful","why":"X-rays in the electromagnetic spectrum","confidence":"high"},
+{"needs":"phy19-s1","strength":"helpful","why":"current and charge in a photocell","confidence":"low"}],
+"phy25-s1": [
+{"needs":"phy24-s2","strength":"essential","why":"photon energy E = hf for energy-level transitions","confidence":"high"},
+{"needs":"phy24-s1","strength":"helpful","why":"the electron and the electronvolt","confidence":"high"},
+{"needs":"phy14-s1","strength":"helpful","why":"spectra, dispersion and wavelength of light","confidence":"high"},
+{"needs":"phy15-s3","strength":"helpful","why":"red shift and the Doppler effect in light","confidence":"high"},
+{"needs":"phy1-s5","strength":"helpful","why":"how models change with evidence","confidence":"low"}],
+"phy25-s2": [
+{"needs":"phy25-s1","strength":"essential","why":"nuclear model of the atom and its structure","confidence":"high"},
+{"needs":"phy14-s1","strength":"helpful","why":"gamma rays, ionising radiation and the spectrum","confidence":"high"},
+{"needs":"phy22-s2","strength":"helpful","why":"deflection of radiation in magnetic fields","confidence":"high"},
+{"needs":"phy18-s2","strength":"helpful","why":"deflection of radiation in electric fields","confidence":"low"}],
+"phy25-s3": [
+{"needs":"phy25-s2","strength":"essential","why":"radioactive decay, nuclides and activity","confidence":"high"},
+{"needs":"phy1-s3","strength":"helpful","why":"decay curves, graphs and modelling","confidence":"low"}],
+"phy26-s1": [
+{"needs":"phy25-s2","strength":"essential","why":"nuclear equations, isotopes and nuclear stability","confidence":"high"},
+{"needs":"phy7-s2","strength":"essential","why":"energy and conservation in mass–energy conversion","confidence":"high"},
+{"needs":"phy24-s1","strength":"essential","why":"the electronvolt and energy of accelerated particles","confidence":"high"},
+{"needs":"phy22-s2","strength":"helpful","why":"magnetic fields bending particles in accelerators","confidence":"high"},
+{"needs":"phy18-s2","strength":"helpful","why":"electric fields accelerating particles","confidence":"high"}],
+"phy26-s2": [
+{"needs":"phy25-s2","strength":"essential","why":"nucleus, beta decay and the strong and weak forces","confidence":"high"},
+{"needs":"phy26-s1","strength":"helpful","why":"mass–energy and particle accelerators","confidence":"high"},
+{"needs":"phy18-s1","strength":"helpful","why":"electromagnetic force and charge","confidence":"low"},
+{"needs":"phy8-s1","strength":"helpful","why":"gravity among the fundamental forces","confidence":"low"}],
+"phy26-s3": [
+{"needs":"phy26-s1","strength":"essential","why":"binding energy, mass–energy and nuclear equations","confidence":"high"},
+{"needs":"phy25-s2","strength":"essential","why":"nuclei, isotopes and radioactive emissions","confidence":"high"},
+{"needs":"phy26-s2","strength":"helpful","why":"antimatter for annihilation and pair production","confidence":"high"},
+{"needs":"phy23-s4","strength":"helpful","why":"power stations and electricity generation context","confidence":"low"}]
+}

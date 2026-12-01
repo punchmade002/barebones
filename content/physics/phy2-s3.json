@@ -1,0 +1,311 @@
+{
+  "loId": "phy2-s3",
+  "chapterId": "phy2",
+  "subsection": "3. Investigation: constant and varying motion",
+  "syllabusRef": "1.1.2",
+  "notes": [
+    {
+      "h": "The question and the models being tested",
+      "b": "This investigation asks how the displacement of a trolley changes with time when it moves in different ways. Each way of moving has a model, an equation that predicts what a graph should look like, and the data are used to test it.",
+      "points": [
+        "The question: how does the displacement of a trolley change with time when it moves (a) at constant velocity and (b) with constant acceleration? What does its motion look like when the velocity or acceleration varies (varying motion)?",
+        "Model 1 is constant velocity: s = vt. A graph of s against t is a straight line through the origin, and its gradient is v. The v–t graph is horizontal.",
+        "Model 2 is constant acceleration from rest: v = at and s = ½at². A graph of v against t is a straight line through the origin with gradient a, and a graph of s against t² is a straight line through the origin with gradient ½a.",
+        "To verify a model means to give evidence that it holds: the points lie close to the predicted straight line within the uncertainty, and the gradient gives the quantity (v or a) that can be checked against a second method.",
+        "Varying motion happens when the acceleration changes, for example a trolley pushed by a hand whose force changes, or a student walking in front of a motion sensor, speeding up and slowing down. The s–t and v–t graphs are then curves.",
+        "A trolley slowing under steady friction has a constant deceleration, so it is not varying motion.",
+        "No single equation applies to varying motion, so velocity and acceleration are found graphically from tangent gradients, and displacement from areas.",
+        "Primary data are measured by the student. Secondary data are measured by someone else, such as a table or graph you are given."
+      ],
+      "tip": "Don't claim a model is proved. Say the data support it within the uncertainty. In a \"verify\" part, show that a ratio or product stays constant and quote numbers from the table or graph."
+    },
+    {
+      "h": "Measuring motion: apparatus and the ticker-tape timer",
+      "b": "Every method needs a straight runway and a trolley, and then a way of recording position and time. The methods differ in how the time is measured, which decides how accurate the results can be.",
+      "points": [
+        "Apparatus common to all methods: a long straight runway (a board or an air track), a trolley (or an air-track rider, which has almost no friction), a metre stick or measuring tape, a way of giving a steady push or pull, and a stop block or sandbag at the end.",
+        "A steady push or pull can come from a push by hand, a falling mass on a string over a pulley, or a runway tilted slightly.",
+        "Ticker-tape timer: a paper tape attached to the trolley passes through a vibrating timer on the mains supply. The mains frequency is 50 Hz, so the timer marks a dot every 0.02 s (1/50 s), and the distance between dots is the displacement in 0.02 s."
+      ]
+    },
+    {
+      "h": "Measuring motion: light gates, sensors, video and stopwatch",
+      "b": "The remaining methods differ in how the time is measured, which decides how accurate the results can be.",
+      "points": [
+        "Light gate and data logger: a card of known length d fixed to the trolley breaks the beam as it passes, and the logger records the time Δt the beam is blocked.",
+        "The velocity at the gate is v = d/Δt, the average velocity over the card, close to the instantaneous value.",
+        "Two light gates (or one gate with a double card) give the velocity at each gate, u and v, and the time t between them. Then a = (v − u)/t, and the data logger can compute this directly.",
+        "Motion sensor (ultrasonic) and data logger: the sensor sends a pulse and times the echo from the trolley, so distance = (speed of sound × echo time) ÷ 2. The software draws displacement–time, velocity–time and acceleration–time graphs live.",
+        "Video analysis: record the motion against a measured scale with a camera at a known frame rate. The time between frames is 1 ÷ frame rate, and reading the trolley's position frame by frame builds a table of s and t.",
+        "Stopwatch and metre stick: time the trolley over measured distances. This is cheap but limited by human reaction time (a few tenths of a second), so use long distances and repeat."
+      ],
+      "tip": "Examiners ask you to draw and label the apparatus, with the trolley, runway, a force such as a hanging weight and pulley, and a ticker timer or light gates as the measuring device. A shorter card on a light gate gives a better approximation to the instantaneous velocity."
+    },
+    {
+      "h": "Reading a ticker tape, and the apparatus diagram",
+      "b": "A ticker tape is a record of the motion that you can read by eye. Evenly spaced dots, spreading dots and bunching dots each tell their own story.",
+      "points": [
+        "Evenly spaced dots mean constant velocity. Dots getting further apart mean acceleration, and dots getting closer together mean deceleration.",
+        "Count the spaces between dots, not the dots. Ten spaces is 0.20 s (11 dots), and five spaces is 0.10 s.",
+        "Cut the tape into strips of 10 spaces (0.20 s) or 5 spaces (0.10 s) and stand them side by side on a sheet. This makes a bar chart of velocity against time, because each strip's length ÷ its time is the average velocity for that interval.",
+        "Diagram: the trolley on a runway with the ticker timer at the high end and the tape attached to the trolley. Add two light gates a measured distance apart with a card on the trolley and a data logger connected, plus a pulley and hanging mass if used.",
+        "Diagram labels: runway, trolley, tape, ticker timer, light gate 1 and 2, card, data logger and stop block."
+      ],
+      "tip": "A ticker tape counts spaces between dots, not dots. Ten spaces is 0.20 s."
+    },
+    {
+      "h": "Investigation 1: constant velocity, set-up and methods",
+      "b": "To test the constant velocity model you need a trolley that really does move at a steady speed. Friction slows an ordinary trolley, so that has to be dealt with first.",
+      "points": [
+        "Aim: to show that s is proportional to t for a trolley moving at constant velocity, and to find the velocity.",
+        "Compensate for friction: tilt the runway very slightly until a gentle push sends the trolley down it at constant velocity, so that the ticker-tape dots are evenly spaced. Without this, friction slows the trolley and the motion is not constant.",
+        "Ticker-tape method: 1. Attach the tape and switch on the timer. 2. Give the trolley a gentle push and stop it with the block.",
+        "Ticker-tape method, continued: 3. Choose a clear start dot. 4. Count and measure the distance for successive equal numbers of spaces. The time for n spaces is n × 0.02 s.",
+        "Light-gate method: place the gates a measured distance apart and release or push the trolley through both. Record the time between them, or the time to pass each, and repeat for several gate separations."
+      ]
+    },
+    {
+      "h": "Investigation 1: constant velocity, results and conclusion",
+      "b": "With the readings taken, the graph and the checks show whether the velocity really is constant.",
+      "points": [
+        "Measure displacement s and time t (or velocities from the card). Repeat each at least three times and take the mean time.",
+        "Graph: s (m) on the vertical axis against t (s) on the horizontal axis gives a straight line through the origin, and the gradient is the velocity. A v–t graph is a horizontal line, with the area under it equal to s.",
+        "Conclusion: the points lie on a straight line through the origin, so s/t is constant and the velocity is constant. State the value from the gradient with its unit.",
+        "Check the model: s/t is the same for each pair of readings within the uncertainty, and the gradient from the graph agrees with the velocity from a single-gate reading d/Δt."
+      ],
+      "tip": "Constant velocity needs friction compensation, because a trolley pushed on a flat runway slows down. A best-fit line should pass near the origin, and if it doesn't, there is a systematic error such as a starting offset."
+    },
+    {
+      "h": "Investigation 2: constant acceleration, set-up and methods",
+      "b": "For constant acceleration the trolley needs a steady net force, and it starts from rest at a marked point. Three different methods can then give the acceleration, and each can check the others.",
+      "points": [
+        "Aim: to show that the acceleration is constant and to measure it.",
+        "Give the trolley a constant net force by raising one end of the runway to a small angle (after friction is dealt with, or use an air track tilted slightly), or by pulling it with a small constant weight over a pulley.",
+        "The trolley starts from rest at a marked point.",
+        "Ticker-tape method: the dots get steadily further apart. Make a velocity–time bar chart from equal strips, whose tops lie along a straight line. The gradient of that line is the acceleration.",
+        "Two-gate method: measure u at the first gate, v at the second gate and the time t between gates. Calculate a = (v − u)/t, and repeat with the gates moved apart and the same start point.",
+        "Distance-and-time method: release the trolley from rest at distance s from the finish and time the run with a stopwatch or gate. Repeat for five values of s with the same angle or force, and calculate t² for each."
+      ]
+    },
+    {
+      "h": "Investigation 2: constant acceleration, graph and conclusion",
+      "b": "The measurements are checked with a graph and compared with the equations of motion.",
+      "points": [
+        "Graph: s against t² is a straight line through the origin with gradient ½a, so a = 2 × gradient. The alternative is v against t, whose gradient is a.",
+        "Conclusion: a straight line through the origin shows s ∝ t², so the acceleration is constant. Give a with its unit, and check it with the two-gate value of a.",
+        "Compare with the equations: using v = u + at and s = ut + ½at², show that the measured distance between the gates agrees with ½(u + v)t."
+      ],
+      "tip": "On a graph of s against t² the gradient is ½a, not a. Forgetting the factor 2 is the commonest numerical error. This investigation keeps the force constant: it does not test F = ma and is not a free-fall experiment to measure g."
+    },
+    {
+      "h": "Investigation 3: varying motion",
+      "b": "Real motion is rarely perfectly steady. Here the motion is allowed to vary, and the graph methods from the earlier notes do the work that the equations cannot.",
+      "points": [
+        "Let the trolley move in a way that makes the motion vary, for example pulled by a force that changes, or use a motion sensor following a student who walks, speeding up and slowing down.",
+        "Record with a motion sensor, ticker tape or video. The s–t graph is curved and the v–t graph is not a single straight line.",
+        "Instantaneous velocity at a time: draw a tangent to the s–t curve at that time and find its gradient with a large triangle. Instantaneous acceleration is the gradient of a tangent to the v–t curve.",
+        "Displacement between two times is the area under the v–t graph, by counting squares or splitting into trapezia. Check it against the difference in s from the s–t graph.",
+        "Say where the motion is constant velocity (horizontal v–t, straight s–t), where it has constant acceleration (straight sloping v–t) and where it varies (curved v–t).",
+        "Conclusion: motion in the real world is often varying. The equations of motion apply only to the parts where the acceleration is constant, but the graph methods work in every case."
+      ],
+      "tip": "For varying motion, use gradients of tangents for velocity and acceleration and areas for displacement. The equations v = u + at and s = ut + ½at² are only for the parts with constant acceleration."
+    },
+    {
+      "h": "Secondary data",
+      "b": "Sometimes the measurements are given to you rather than made by you. The analysis uses the same graphs and calculations, but you must judge the data instead of describing how they were collected.",
+      "points": [
+        "Secondary data are measurements made by someone else, such as a table, a graph or a published data set of distance, speed and time.",
+        "You can't check how the data were collected, so you must judge their quality: the source, the instrument, the precision and the units.",
+        "Method: tabulate the data, convert to SI units, plot s–t or v–t, find gradients and areas, and compare with the model. Give a conclusion and a reason for doubt about reliability.",
+        "For large data sets from digital sources, use a spreadsheet or graphing software to plot and fit a line. The same checks apply: is it a straight line, what is the gradient, and how large is the scatter?"
+      ],
+      "tip": "A secondary-data answer must not describe how you collected the data, because you didn't. Assess only the data."
+    },
+    {
+      "h": "Safety, precautions and errors",
+      "b": "A good investigation is safe, and it controls what it can and estimates what it can't. Errors come in two kinds, and the kind decides how you reduce them.",
+      "points": [
+        "Safety: place a stop block or sandbag at the end of the runway so the trolley can't fall off the bench. Keep feet and fingers away from the falling mass and the pulley, and keep the mains lead of the ticker timer and the loggers out of the trolley's path.",
+        "Precautions: compensate for friction (Investigation 1), keep the tape and string straight and in line with the trolley, start from rest at a marked point, keep the card square to the light beam, keep the track level across, and repeat and average.",
+        "Random error comes from reading a metre stick, timing by hand (reaction time) and small variations between repeats. It is reduced by repeating and averaging, using longer distances and using electronic timing.",
+        "Systematic error comes from friction not compensated, a card length measured wrongly, a runway that is not straight, a timer with a zero offset, or a card so long that its average velocity differs from the velocity at the gate.",
+        "Systematic errors do not average out. They shift the graph, for example a line that doesn't pass through the origin.",
+        "Percentage uncertainty = uncertainty in a reading ÷ the reading × 100%. For example, ±0.002 s on a 0.100 s gate time is 2%. Doubling the length or time used makes the percentage uncertainty smaller.",
+        "Improvements: use light gates instead of a stopwatch, a longer track, more repeats, an air track to reduce friction and a shorter card. A data logger or video gives many points."
+      ],
+      "tip": "A common question asks for a precaution for an accurate result, such as a friction-compensated runway or avoiding parallax when reading the scale. If asked for two sources of error, give the error and how to reduce it."
+    },
+    {
+      "h": "Worked data analysis: constant velocity and constant acceleration",
+      "b": "These sample data sets show how to test measurements against a model. In each, quote the numbers and say how close the measured result is to the model.",
+      "points": [
+        "Constant velocity (sample data): s = 0.20, 0.40, 0.60, 0.80, 1.00 m at t = 0.41, 0.80, 1.22, 1.59, 2.01 s. Then s/t = 0.49, 0.50, 0.49, 0.50, 0.50 m s⁻¹, so the ratio is constant. The gradient is about 1.00/2.01 = 0.50 m s⁻¹.",
+        "Constant acceleration from rest (sample data): s = 0.20, 0.40, 0.60, 0.80, 1.00 m at t = 0.82, 1.16, 1.41, 1.63, 1.83 s. The t² values are 0.672, 1.346, 1.988, 2.657 and 3.349 s².",
+        "In the same sample data, s/t² = 0.297, 0.297, 0.302, 0.301, 0.299 m s⁻². The gradient is about 1.00/3.349 = 0.299 m s⁻², so a = 2 × 0.299 ≈ 0.60 m s⁻²."
+      ]
+    },
+    {
+      "h": "Worked data analysis: light gates, ticker tape and varying motion",
+      "b": "More sample data sets show the same approach for two-gate readings, a ticker tape and motion with changing acceleration.",
+      "points": [
+        "Two light gates (sample data): the card is 0.050 m long. Gate 1 time 0.100 s, so u = 0.50 m s⁻¹. Gate 2 time 0.040 s, so v = 1.25 m s⁻¹. The time between gates is 1.25 s, so a = (1.25 − 0.50)/1.25 = 0.60 m s⁻².",
+        "The predicted distance between the gates is ½(0.50 + 1.25)(1.25) = 1.09 m.",
+        "Ticker tape (sample data): successive strips of 10 spaces (0.20 s) measure 12.0, 17.0, 22.0, 27.0, 32.0 mm. The average velocities are 0.060, 0.085, 0.110, 0.135, 0.160 m s⁻¹, each 0.025 m s⁻¹ more than the one before, so a = 0.025/0.20 = 0.125 m s⁻².",
+        "Varying motion (sample data): v = 0, 2.0, 3.5, 4.5, 5.0 m s⁻¹ at t = 0, 1, 2, 3, 4 s. The gradients between rows are 2.0, 1.5, 1.0, 0.5 m s⁻², which are decreasing.",
+        "In the same sample data, the area by trapezia is 1.0 + 2.75 + 4.0 + 4.75 = 12.5 m.",
+        "A \"verify\" answer states the model, shows the data support it, quotes the numbers and says how big the difference is between measured and predicted values."
+      ],
+      "tip": "The sample-paper summary advises quoting numbers from the table or graph, and testing at least two data points against the model, stating the size of the difference."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Constant velocity",
+      "definition": "Motion in which the displacement increases by equal amounts in equal times; its s–t graph is a straight line and its v–t graph is horizontal."
+    },
+    {
+      "term": "Constant acceleration",
+      "definition": "Motion in which the velocity changes by equal amounts in equal times; its v–t graph is a straight sloping line."
+    },
+    {
+      "term": "Varying motion",
+      "definition": "Motion in which the acceleration changes, so the s–t and v–t graphs are curves."
+    },
+    {
+      "term": "Primary data",
+      "definition": "Data measured by the student carrying out the investigation."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data measured by someone else, such as a given table, graph or published data set."
+    },
+    {
+      "term": "Verify",
+      "definition": "To give evidence that a model holds: the points lie close to the predicted line within the uncertainty."
+    },
+    {
+      "term": "Ticker-tape timer",
+      "definition": "A vibrating timer on the 50 Hz mains that marks a dot on a tape every 0.02 s."
+    },
+    {
+      "term": "Light gate",
+      "definition": "A sensor whose beam is broken by a card on the trolley, so that the logger records the time the beam is blocked."
+    },
+    {
+      "term": "Data logger",
+      "definition": "An electronic device that records and processes timing and sensor data automatically."
+    },
+    {
+      "term": "Motion sensor",
+      "definition": "An ultrasonic device that times the echo from the trolley to find its distance, and draws motion graphs live."
+    },
+    {
+      "term": "Compensating for friction",
+      "definition": "Tilting the runway slightly so that a gentle push gives constant velocity, with evenly spaced dots."
+    },
+    {
+      "term": "Random error",
+      "definition": "Unpredictable variation in readings, such as reaction time, reduced by repeating and averaging."
+    },
+    {
+      "term": "Systematic error",
+      "definition": "An error that shifts all readings the same way, such as uncompensated friction, so it doesn't average out."
+    },
+    {
+      "term": "Percentage uncertainty",
+      "definition": "The uncertainty in a reading divided by the reading, multiplied by 100%."
+    },
+    {
+      "term": "Line of best fit",
+      "definition": "A smooth line drawn through the plotted points, close to all of them, whose gradient gives the quantity being measured."
+    },
+    {
+      "term": "Tangent",
+      "definition": "A straight line touching a curve at one point, whose gradient gives the instantaneous value there."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Ticker timer on 50 Hz mains: time between dots",
+      "definition": "One dot every 0.02 s (1/50 s), so 10 spaces = 0.20 s and 5 spaces = 0.10 s."
+    },
+    {
+      "term": "Reading a ticker tape",
+      "definition": "Evenly spaced dots mean constant velocity; dots getting further apart mean acceleration; dots getting closer mean deceleration."
+    },
+    {
+      "term": "Velocity from a light gate and card",
+      "definition": "v = d/Δt, where d is the card length and Δt is the time the beam is blocked; it is the average velocity over the card."
+    },
+    {
+      "term": "Acceleration from two light gates",
+      "definition": "a = (v − u)/t, where u and v are the velocities at the two gates and t is the time between them."
+    },
+    {
+      "term": "Graph for constant velocity",
+      "definition": "s against t is a straight line through the origin, with gradient v."
+    },
+    {
+      "term": "Graph for constant acceleration from rest",
+      "definition": "s against t² is a straight line through the origin with gradient ½a, so a = 2 × gradient; alternatively v against t has gradient a."
+    },
+    {
+      "term": "How to compensate for friction",
+      "definition": "Tilt the runway very slightly until a gentle push gives constant velocity, shown by evenly spaced dots."
+    },
+    {
+      "term": "How an ultrasonic motion sensor finds distance",
+      "definition": "Distance = (speed of sound × echo time) ÷ 2."
+    },
+    {
+      "term": "Two safety precautions for the runway",
+      "definition": "Put a stop block or sandbag at the end so the trolley can't fall off; keep feet and fingers away from the falling mass and pulley."
+    },
+    {
+      "term": "Two random errors and how to reduce them",
+      "definition": "Reaction time in hand timing and reading a metre stick; reduce by repeating and averaging, using longer distances and using electronic timing."
+    },
+    {
+      "term": "Two systematic errors",
+      "definition": "Friction not compensated and a wrongly measured card length; they shift the graph, for example a line not through the origin."
+    },
+    {
+      "term": "Percentage uncertainty example",
+      "definition": "±0.002 s on 0.100 s is 2%; doubling the length or time used makes it smaller."
+    },
+    {
+      "term": "Two-gate sample data: u, v and a",
+      "definition": "Card 0.050 m; 0.100 s gives u = 0.50 m s⁻¹; 0.040 s gives v = 1.25 m s⁻¹; time between gates 1.25 s, so a = 0.60 m s⁻² (sample data)."
+    },
+    {
+      "term": "How to find instantaneous values in varying motion",
+      "definition": "Velocity from the gradient of a tangent to the s–t curve; acceleration from the gradient of a tangent to the v–t curve; displacement from the area under the v–t graph."
+    },
+    {
+      "term": "How to handle secondary data",
+      "definition": "Tabulate, convert to SI units, plot, find gradients and areas, compare with the model, and judge the source, instrument, precision and units."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "A student investigates the motion of a trolley rolling down a runway. Describe, with a labelled diagram, how she could use a ticker timer to find the acceleration of the trolley.",
+      "model": "Diagram: a runway tilted slightly, with the trolley at the top, a ticker timer fixed at the high end, a paper tape attached to the trolley and passing through the timer, and a stop block at the bottom. Method: the timer runs on the 50 Hz mains, so it marks a dot every 0.02 s. Switch on the timer and release the trolley from rest at a marked point, so the tape is pulled through. The dots get steadily further apart. Choose a clear start dot, count spaces (not dots), and cut the tape into strips of 10 spaces, each 0.20 s. Stand the strips side by side to make a bar chart of velocity against time. Each strip's length divided by 0.20 s gives the average velocity for that interval. The tops of the strips lie along a straight line, and its gradient is the acceleration. Alternatively use a = Δv/Δt between two strips. Precaution: compensate for friction and keep the tape straight and in line with the trolley."
+    },
+    {
+      "marks": 10,
+      "prompt": "Sample data: a trolley, released from rest, covers distances s of 0.30, 0.60, 0.90, 1.20, 1.50 m in times t of 1.00, 1.42, 1.73, 2.00, 2.24 s. (i) Calculate t² for each. (ii) Draw a graph of s against t². (iii) Explain how the graph shows that the acceleration is constant. (iv) Use the gradient to find the acceleration.",
+      "model": "(i) t² = 1.00, 2.02, 2.99, 4.00, 5.02 s². (ii) Plot s (m) on the vertical axis against t² (s²) on the horizontal axis, and draw a line of best fit. The points lie on a straight line through the origin. (iii) For constant acceleration from rest, s = ½at², so s is proportional to t². A straight line through the origin shows this relationship holds within the uncertainty, which means the acceleration is constant. (iv) The gradient is ½a. Gradient = 1.50/5.02 ≈ 0.30 m s⁻², so a = 2 × 0.30 = 0.60 m s⁻²."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain how two light gates and a card of length 5.0 cm can be used to find the acceleration of a trolley. The card takes 0.125 s to pass gate 1 and 0.050 s to pass gate 2; the time between the gates is 2.0 s. Calculate the acceleration.",
+      "model": "The card is fixed to the trolley and breaks the light beam at each gate. The data logger records the time Δt the beam is blocked. The velocity at a gate is v = d/Δt, the average velocity over the card, where d is the card length. The velocities at the two gates, u and v, and the time t between the gates give a = (v − u)/t. Convert the length: d = 5.0 cm = 0.050 m. At gate 1, u = 0.050/0.125 = 0.40 m s⁻¹. At gate 2, v = 0.050/0.050 = 1.0 m s⁻¹. Then a = (1.0 − 0.40)/2.0 = 0.60/2.0 = 0.30 m s⁻²."
+    },
+    {
+      "marks": 6,
+      "prompt": "Give two sources of error in an investigation of a trolley's motion using a stopwatch, and say how each could be reduced.",
+      "model": "First, reaction time when starting and stopping the stopwatch is a random error of a few tenths of a second. It is reduced by using electronic timing, such as light gates, or by using a longer distance so the error is a smaller percentage of the time, and by repeating and averaging. Second, friction that has not been compensated slows the trolley, which is a systematic error and does not average out. It is reduced by tilting the runway slightly until a push gives constant velocity, or by using an air track."
+    }
+  ]
+}

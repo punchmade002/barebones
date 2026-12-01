@@ -1,0 +1,351 @@
+{
+  "loId": "phy4-s2",
+  "chapterId": "phy4",
+  "subsection": "2. Newton's second law: verifying and applying",
+  "syllabusRef": "1.2.2, 1.2.3",
+  "notes": [
+    {
+      "h": "Investigation: aim and theory",
+      "b": "Newton's second law says F_net = ma, but a law has to be tested. This investigation checks it in two parts: how acceleration depends on force, and how it depends on mass.",
+      "points": [
+        "Aim: to verify Newton's second law, F_net = ma, by showing (a) that for a fixed mass the acceleration is proportional to the resultant force, and (b) that for a fixed force the acceleration is inversely proportional to the mass.",
+        "Theory: F_net = ma gives a = F/m. For a fixed mass, a graph of acceleration (y-axis) against force (x-axis) should be a straight line through the origin with gradient 1/m.",
+        "For a fixed force, a graph of acceleration (y-axis) against 1/m (x-axis) should be a straight line through the origin with gradient F. A graph of a against m is a curve, so a straight-line graph is needed to verify the relationship.",
+        "The acceleration is found from measured speeds and times using the definition a = Δv/Δt and the equations of motion v = u + at, s = ut + ½at² and v² = u² + 2as.",
+        "Part (a): the independent variable (the one you change) is the resultant force F, and the total mass is controlled. Part (b): the independent variable is the mass m, and the resultant force is controlled.",
+        "The dependent variable (the one you measure) is the acceleration a. Other controlled variables are the friction compensation, the track and the timing set-up."
+      ],
+      "tip": "Read the axes first. The gradient of an a–F graph is 1/m, but if the axes are F against a, the gradient is the mass."
+    },
+    {
+      "h": "Investigation: apparatus and set-up",
+      "b": "The trolley is pulled along a runway by a falling hanger, and light gates time how fast it goes at two points. Friction would spoil the result, so it is dealt with before any readings are taken.",
+      "points": [
+        "Apparatus: a trolley (or an air-track rider) on a long runway or air track; a string over a pulley at the end of the runway; a hanger carrying slotted masses; two light gates connected to an electronic timer (or data logger); and a card of known width on the trolley.",
+        "A double-interrupt card with two gaps may be used with one gate. Also needed are a metre stick to measure the gate separation and the card width, a balance for the masses, and a buffer or sandbag to stop the trolley and catch the masses.",
+        "Alternative ways of finding the acceleration: a motion sensor and data logger; a ticker timer on the trolley with a tape (dots at intervals of 0.02 s at 50 Hz, so speed = distance between dots ÷ 0.02 s); or video analysis. The method below uses light gates.",
+        "Friction compensation: friction would reduce the resultant force, so raise the end of the runway slightly (or use an air track). Check by giving the trolley a small push: it should move at constant velocity, with equal light-gate speeds. This means the component of weight down the slope balances friction.",
+        "Diagram: the runway with the trolley, string, pulley and hanger with slotted masses. Mark the card, the two light gates, the timer, the metre stick and the buffer. Mark the force F as the weight of the hanger (and its masses) acting down, and the acceleration to the right.",
+        "Diagram: a close-up of a card cutting a light-gate beam, with the card width d marked."
+      ],
+      "tip": "Any apparatus that finds the acceleration correctly is acceptable. State which one you use and how a is calculated, and don't describe a different apparatus from the one the question gives."
+    },
+    {
+      "h": "Investigation, part (a): acceleration against force, steps 1 to 4",
+      "b": "To see how acceleration depends on force, the force must change while the total mass being accelerated stays the same. This is done by moving slotted masses from the trolley to the hanger.",
+      "points": [
+        "1. Measure the mass of the trolley, the hanger and each slotted mass with a balance. Record the total mass that will be accelerated: trolley + hanger + all slotted masses, whether on the trolley or on the hanger.",
+        "2. Compensate for friction by raising the end of the runway until the trolley moves at constant velocity when pushed.",
+        "3. Start with all the slotted masses on the trolley and only the hanger on the string. Release the trolley from rest.",
+        "The string joins the trolley and the hanger, so the whole system accelerates, and the resultant force on it is the weight of whatever hangs: F = m_hanging × g.",
+        "4. Record the speed at the first gate u = d/t₁, the speed at the second gate v = d/t₂, and the time t between the gates (or the gate separation s).",
+        "In step 4, d is the width of the card and t₁, t₂ are the times in the beams. Calculate a = (v − u)/t, or a = (v² − u²)/2s."
+      ]
+    },
+    {
+      "h": "Investigation, part (a): changing the force, repeating and the table",
+      "b": "Moving masses one at a time from the trolley to the hanger changes the force, and the results go in a table.",
+      "points": [
+        "5. Move one slotted mass from the trolley to the hanger, so the total mass stays constant but F increases by the weight of that mass. Repeat steps 3 and 4. Do at least five values of F.",
+        "6. Repeat each run (for example three times) and average the acceleration for each force.",
+        "Table headings: hanging mass (kg); F = m_h g (N); t₁ (s); t₂ (s); u (m s⁻¹); v (m s⁻¹); t (s); a (m s⁻²).",
+        "Moving masses from the trolley to the hanger, rather than adding masses to the hanger, keeps the total mass constant, which is the control in part (a)."
+      ],
+      "tip": "Adding extra masses to the hanger changes both F and the accelerated mass, so the control is lost. Move masses, and use the TOTAL mass for the accelerated mass, not just the trolley. Convert grams to kilograms before multiplying by g."
+    },
+    {
+      "h": "Investigation, part (b): acceleration against mass",
+      "b": "Now the force is held constant and the mass is changed. If the second law is right, a heavier system should accelerate less.",
+      "points": [
+        "Keep the hanging mass constant, so F is constant, for example the hanger plus one slotted mass.",
+        "Add masses to the trolley, in steps, to increase the total mass m (trolley + loads + hanging mass). Measure a each time as in part (a). Do at least five values of m.",
+        "When masses are added to the trolley the force stays constant but the mass accelerated increases, so the acceleration falls.",
+        "Plot a against 1/m, or show that the product m × a is constant and equals F."
+      ]
+    },
+    {
+      "h": "Results and graphs",
+      "b": "The graphs turn the readings into a test of the law. If F_net = ma is correct, both graphs must be straight lines through the origin with gradients that match the measured quantities.",
+      "points": [
+        "Plot a (m s⁻², y-axis) against F (N, x-axis) and draw the line of best fit. A straight line through the origin shows a ∝ F.",
+        "The gradient of the a–F line is 1/m, so the mass accelerated is m = 1/gradient. This should match the total mass found with the balance, which checks that F = ma holds with the constant equal to 1.",
+        "Plot a against 1/m. A straight line through the origin shows a ∝ 1/m, and the gradient equals the constant force F.",
+        "Conclusion: the results verify F_net = ma. The acceleration is directly proportional to the resultant force when the mass is constant, and inversely proportional to the mass when the force is constant. The gradient gives the mass (or the force) within experimental error."
+      ],
+      "tip": "Marks go on labelled axes with units, plotted points, the line of best fit, the slope formula and the value. To explain the verification, say a straight line through the origin means acceleration is proportional to force."
+    },
+    {
+      "h": "Friction and the a–F graph",
+      "b": "If friction is not compensated, the graph gives it away. The line still has the right slope but is shifted so it no longer passes through the origin.",
+      "points": [
+        "If a constant frictional force f acts, F_net = F − f, so a = (F − f)/m.",
+        "The a–F graph is still a straight line with gradient 1/m, but it does not pass through the origin. It cuts the F-axis at F = f, because the trolley does not move until F exceeds f.",
+        "Sketch it parallel to the correct line and shifted to the right.",
+        "Diagram: an a–F graph with a (m s⁻²) on the y-axis and F (N) on the x-axis. Draw the correct line through the origin, and a parallel line with uncompensated friction cutting the F-axis at f."
+      ],
+      "tip": "If the line does not go through the origin, say friction acted, with the intercept on the F-axis equal to f. Don't say 'the data are wrong'."
+    },
+    {
+      "h": "Precautions, errors and improvements",
+      "b": "A good answer says what could go wrong and how to fix it. The key is to separate errors that repeating the experiment cures from those it does not.",
+      "points": [
+        "Safety: catch the falling hanger on a cushion, sandbag or the floor, and stop the trolley with a buffer. Keep feet clear and secure the runway. On an air track keep the compressor away from hair or wires, and keep the string off the floor and other obstacles.",
+        "Systematic errors, which do not cancel on repeating: uncompensated or imperfectly compensated friction (an intercept on the F-axis); friction in the pulley; a runway not level or not straight.",
+        "More systematic errors: the card width measured inaccurately; the mass of the string and pulley not included; or the string not parallel to the runway.",
+        "Random errors: timing (reading the timer, a release not exactly from rest), reading scales, and variations between runs. They are reduced by repeating and averaging, and by more data values and a line of best fit.",
+        "Improvements: use an air track (or a motion sensor) to reduce friction. Use a narrow card and a short light-gate time so the measured speed is closer to the speed at the gate.",
+        "More improvements: use light gates and a data logger instead of a stopwatch, and use a wider range of forces.",
+        "The hanging mass uses g: F = m_h g assumes g = 9.8 m s⁻². The actual tension in the string is a little less than m_h g, because the hanger also accelerates.",
+        "The resultant force on the whole system is m_h g and the mass accelerated is the total mass, so F_net = (total mass) × a still holds exactly."
+      ],
+      "tip": "Hanging mass weight is m g in newtons, so convert grams to kilograms first (20 g = 0.020 kg). Don't use g for a force, and don't confuse g (9.8 m s⁻²) with grams."
+    },
+    {
+      "h": "Secondary data: verifying from a table",
+      "b": "Sometimes the readings are given to you. You then analyse someone else's data in the same way, using numbers from the table to back up each statement.",
+      "points": [
+        "Calculate F or 1/m for each row, plot the graph, find the gradient, and compare the result with the known mass or force (a percentage difference). Then decide whether the data are consistent with F_net = ma.",
+        "Sample data, part (a): total mass 0.500 kg. Hanging masses 0.020, 0.040, 0.060, 0.080, 0.100 kg give F = 0.196, 0.392, 0.588, 0.784, 0.980 N. Measured a = 0.39, 0.79, 1.17, 1.57, 1.95 m s⁻². The ratio a/F is about 2.0 m s⁻² N⁻¹ throughout.",
+        "The gradient is (1.95 − 0.39)/(0.980 − 0.196) = 1.56/0.784 = 1.99 m s⁻² N⁻¹, so m = 1/1.99 = 0.50 kg, matching the balance reading of 0.500 kg. The line is straight through the origin, so a ∝ F and F = ma is verified.",
+        "Sample data, part (b): constant F = 0.980 N. Total masses 0.50, 0.75, 1.00, 1.25, 1.50 kg give 1/m = 2.00, 1.33, 1.00, 0.80, 0.67 kg⁻¹ and measured a = 1.95, 1.31, 0.98, 0.78, 0.65 m s⁻².",
+        "The product m × a = 0.98 N in every row, equal to F. The gradient of a against 1/m is (1.95 − 0.65)/(2.00 − 0.67) = 0.98 N, the constant force.",
+        "Check for friction: if the best-fit line cuts the F-axis at a positive value, a frictional force of that size acted. If it cuts the a-axis, the intercept points to a systematic error, such as a run in which the track was tilted.",
+        "Say the readings are consistent with the law if the points scatter randomly about the line and the percentage difference between the experimental and the known value is small."
+      ],
+      "tip": "Exams ask you to 'verify' or 'deduce' using numbers from the table. Quote values, show that a/F or m × a is constant, or that the gradient equals 1/m, and say whether it matches the stated mass within the error."
+    },
+    {
+      "h": "Applying F_net = ma: a method",
+      "b": "F_net = ma links forces to motion. Once you have the acceleration from the forces, the equations of motion give speeds, times and distances.",
+      "points": [
+        "The equations of motion v = u + at, s = ut + ½at² and v² = u² + 2as apply only when the resultant force, and so a, is constant.",
+        "Method: (1) draw the free-body diagram; (2) choose a positive direction; (3) find the resultant force F_net with its sign; (4) use a = F_net/m; (5) use the equations of motion to find speed, time or distance; (6) give each vector answer a direction.",
+        "A negative acceleration is a deceleration only if the object is moving in the positive direction. The negative sign means the acceleration is opposite to the positive direction chosen.",
+        "If a = 0 then F_net = 0, so at constant velocity the driving force equals the opposing forces (friction and air resistance).",
+        "Pulls at an angle and inclined planes need the force resolved into components first; that method is in Scalars, vectors and resultants."
+      ],
+      "tip": "Convert to kg, s and m s⁻¹ before using F = ma (mass in grams, time in ms and speed in km h⁻¹ are traps). A resultant of zero doesn't mean no forces act, only that they sum to zero. ma is not a force on a free-body diagram."
+    },
+    {
+      "h": "Worked example: a braking vehicle",
+      "b": "A braking force acts against the motion, so the acceleration is negative. The stopping distance then follows from the equations of motion.",
+      "points": [
+        "A braking force F_b acts opposite to the motion, so a = −F_b/m. With u known and v = 0 at rest, the stopping distance is s = −u²/(2a) and the time is t = −u/a.",
+        "Sample data: a car of mass 1200 kg at 20 m s⁻¹ is stopped by a constant braking force of 6000 N. a = −6000/1200 = −5.0 m s⁻² (opposite to the motion).",
+        "In the same example, s = (0² − 20²)/(2 × (−5.0)) = 40 m. t = (0 − 20)/(−5.0) = 4.0 s.",
+        "Sample data: a car of mass 900 kg at 15 m s⁻¹ stops in 30 m. a = (0² − 15²)/(2 × 30) = −3.75 m s⁻². F = 900 × 3.75 = 3375 N ≈ 3.4 × 10³ N, opposite to the motion.",
+        "The stopping distance is proportional to u², because v² = u² + 2as. Doubling the speed multiplies it by four for the same braking force. At 40 m s⁻¹ the first car stops in s = 40²/(2 × 5.0) = 160 m, four times as far.",
+        "A heavier vehicle needs a larger braking force for the same stopping distance (F = ma). The same braking force gives a heavier vehicle a smaller deceleration."
+      ],
+      "tip": "In a braking problem write a = −5.0 m s⁻² and give the force's direction (opposite to the motion)."
+    },
+    {
+      "h": "Worked example: a lift",
+      "b": "In a lift you feel heavier or lighter when it accelerates. A scale under your feet reads the normal reaction, which is not always your weight.",
+      "points": [
+        "The forces on a person in a lift are the weight mg downwards and the normal reaction R (the scale reading) upwards. Taking up as positive, R − mg = ma, so R = m(g + a).",
+        "If the lift accelerates upwards (or decelerates while moving down), a is positive and R > mg, so the person feels heavier. If it accelerates downwards (or decelerates while moving up), a is negative, R < mg, and they feel lighter.",
+        "At constant velocity or at rest, R = mg. In free fall (a = −g), R = 0 and the person feels weightless, though the weight is still mg.",
+        "Sample data: a person of mass 60 kg, g = 9.8 m s⁻², weighs 588 N. Lift accelerating up at 1.5 m s⁻²: R = 60 × (9.8 + 1.5) = 678 N.",
+        "In the same example, a lift accelerating down at 1.5 m s⁻² gives R = 60 × (9.8 − 1.5) = 498 N. At constant speed, R = 588 N.",
+        "For the lift cable, with total mass M (lift plus contents), T − Mg = Ma, so T = M(g + a) for upward acceleration a.",
+        "Sample data: a lift and passengers of total mass 500 kg accelerating upwards at 2.0 m s⁻²: T = 500 × (9.8 + 2.0) = 5900 N upwards. At constant speed T = 500 × 9.8 = 4900 N."
+      ],
+      "tip": "The scale reading is the normal reaction R, not the weight. Check the sign of a. Exams have asked for the tension in a lift cable when a lift of given total mass accelerates upwards: use T = M(g + a)."
+    },
+    {
+      "h": "Worked example: a falling object with air resistance",
+      "b": "A falling object does not have a constant acceleration, because air resistance grows as it speeds up. So the equations of motion cannot be used for the whole fall.",
+      "points": [
+        "The forces are weight mg downwards and air resistance R upwards, which increases with speed. Taking down as positive, a = (mg − R)/m.",
+        "The object starts from rest with R = 0 and a = g. As its speed increases, R increases and a decreases. When R = mg, a = 0 and the object moves at terminal velocity.",
+        "Because a changes, v = u + at and the other equations can't be used. At any single instant, find a from a = F_net/m.",
+        "Sample data: a body of mass 2.0 kg has weight 2.0 × 9.8 = 19.6 N. At one instant the air resistance is 5.0 N, so a = (19.6 − 5.0)/2.0 = 7.3 m s⁻² downwards. At terminal velocity the air resistance is 19.6 N and a = 0.",
+        "Diagram: a speed (m s⁻¹, y-axis) against time (s, x-axis) graph. It starts at the origin with gradient g, the gradient decreases, and the curve levels off horizontally at the terminal velocity."
+      ],
+      "tip": "The equations of motion need constant acceleration, and a falling object with air resistance has changing acceleration while it speeds up. If a parachute opens, the air resistance increases, giving a deceleration and a smaller terminal velocity."
+    },
+    {
+      "h": "Worked example: a body pulled along a rough surface",
+      "b": "Only the forces along the direction of motion give the acceleration. The vertical forces balance and drop out.",
+      "points": [
+        "A horizontal pull P on a body of mass m on a rough horizontal surface with friction f gives F_net = P − f, so a = (P − f)/m. The normal reaction R = mg, because the vertical forces balance.",
+        "If P = f there is no net force: a moving body keeps moving at constant velocity, and a body at rest stays at rest.",
+        "When the pull is removed the only horizontal force is friction, so the body decelerates: a = −f/m. It stops after a time and distance found from the equations of motion.",
+        "Sample data: a crate of mass 10 kg is pulled by a constant horizontal force of 50 N against friction of 20 N. F_net = 30 N, so a = 3.0 m s⁻².",
+        "In the same example, from rest after 4.0 s: v = 3.0 × 4.0 = 12 m s⁻¹ and s = ½ × 3.0 × 4.0² = 24 m.",
+        "With the pull removed: a = −20/10 = −2.0 m s⁻². It stops after t = 12/2.0 = 6.0 s, in a distance s = 12²/(2 × 2.0) = 36 m."
+      ]
+    },
+    {
+      "h": "Worked example: connected bodies",
+      "b": "A mass on a table joined by a string over a pulley to a hanging mass shows how to treat connected bodies.",
+      "points": [
+        "Connected bodies: a mass M on a smooth horizontal table is joined by a string over a pulley to a hanging mass m. Treat the pair as one system: m g = (M + m)a, so a = m g/(M + m).",
+        "The tension is T = Ma (from the body on the table) = m(g − a) (from the hanging mass). T is less than mg.",
+        "Sample data: M = 3.0 kg, m = 1.0 kg, g = 9.8 m s⁻². a = 1.0 × 9.8/(3.0 + 1.0) = 2.45 m s⁻². T = 3.0 × 2.45 = 7.35 N, and the check m(g − a) = 1.0 × (9.8 − 2.45) = 7.35 N agrees.",
+        "In the same example, the weight of the hanging mass is 9.8 N, larger than T."
+      ]
+    },
+    {
+      "h": "Force from a change of velocity in a given time",
+      "b": "When an object is stopped or bounced back quickly, you can find the average force on it from how much its velocity changes and how long the change takes.",
+      "points": [
+        "When a moving object is brought to rest, or changes velocity, in a short time t, the acceleration is a = (v − u)/t and the (average, constant) force is F = ma = m(v − u)/t.",
+        "Take the direction of the initial velocity as positive, so a rebound has v negative.",
+        "Sample data: a ball of mass 0.20 kg moving at 5.0 m s⁻¹ hits a wall and rebounds at 5.0 m s⁻¹, in contact for 0.10 s.",
+        "With the initial direction positive, u = +5.0 and v = −5.0 m s⁻¹, so a = (−5.0 − 5.0)/0.10 = −100 m s⁻².",
+        "Then F = 0.20 × (−100) = −20 N. The wall exerts 20 N on the ball, opposite to its initial direction. By the third law the ball exerts 20 N on the wall in its initial direction.",
+        "The same change of velocity over a longer time gives a smaller force, as in a cricket catch, an air bag or landing with bent knees."
+      ],
+      "tip": "Use F = m × change of velocity ÷ time, and use the third law to say the force on the other body (a wall or a snowdrift) is equal and opposite. Use F = ma with a = Δv/t here rather than impulse."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Resultant force",
+      "definition": "The single force that has the same effect as all the forces acting on an object; the vector sum of the forces."
+    },
+    {
+      "term": "Acceleration",
+      "definition": "The rate of change of velocity, a = Δv/Δt, measured in m s⁻²."
+    },
+    {
+      "term": "Independent variable",
+      "definition": "The quantity the experimenter deliberately changes; here the resultant force in part (a) and the mass in part (b)."
+    },
+    {
+      "term": "Dependent variable",
+      "definition": "The quantity that is measured as a result of the change; here the acceleration."
+    },
+    {
+      "term": "Controlled variable",
+      "definition": "A quantity kept constant so the test is fair; here the total mass in part (a) and the resultant force in part (b)."
+    },
+    {
+      "term": "Light gate",
+      "definition": "A sensor connected to a timer that records how long a card on the trolley blocks a light beam, so speed = card width ÷ time."
+    },
+    {
+      "term": "Friction compensation",
+      "definition": "Raising the end of the runway slightly so the component of weight down the slope balances friction, and the trolley moves at constant velocity when pushed."
+    },
+    {
+      "term": "Line of best fit",
+      "definition": "The straight line drawn through plotted points so they scatter about it as evenly as possible."
+    },
+    {
+      "term": "Gradient of the a–F graph",
+      "definition": "The slope of a graph of acceleration against force, which equals 1/m, so m = 1/gradient."
+    },
+    {
+      "term": "Systematic error",
+      "definition": "An error that shifts all readings the same way, such as uncompensated friction, and which repeating does not remove."
+    },
+    {
+      "term": "Random error",
+      "definition": "An error that varies from reading to reading, such as in timing, and which is reduced by repeating and averaging."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data collected by someone else, which you analyse by calculating, plotting and comparing with the known value."
+    },
+    {
+      "term": "Terminal velocity",
+      "definition": "The constant velocity reached when air resistance equals weight, so the resultant force is zero."
+    },
+    {
+      "term": "Normal reaction",
+      "definition": "The force a surface exerts on an object pressing on it; the reading on a scale in a lift."
+    },
+    {
+      "term": "Tension",
+      "definition": "The pulling force transmitted along a stretched string, rope or cable."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "F = ma experiment: aim",
+      "definition": "To verify F_net = ma by showing a ∝ F at fixed mass and a ∝ 1/m at fixed force."
+    },
+    {
+      "term": "F = ma experiment: expected graphs",
+      "definition": "a against F is a straight line through the origin with gradient 1/m; a against 1/m is a straight line through the origin with gradient F."
+    },
+    {
+      "term": "Why masses are moved from trolley to hanger",
+      "definition": "It changes F while keeping the total mass accelerated constant, which is the control in part (a)."
+    },
+    {
+      "term": "Speed at a light gate: formula",
+      "definition": "u = d/t₁ and v = d/t₂, where d is the card width in m and t is the time in the beam in s; then a = (v − u)/t or a = (v² − u²)/2s."
+    },
+    {
+      "term": "How to compensate for friction",
+      "definition": "Raise the end of the runway slightly until the trolley moves at constant velocity after a small push, so the weight component down the slope balances friction."
+    },
+    {
+      "term": "Uncompensated friction on the a–F graph",
+      "definition": "The line has the same gradient 1/m but cuts the F-axis at F = f, because a = (F − f)/m."
+    },
+    {
+      "term": "Finding the mass from the a–F graph",
+      "definition": "m = 1/gradient, which should match the total mass (trolley + hanger + all slotted masses) found with the balance."
+    },
+    {
+      "term": "Systematic errors in the F = ma experiment",
+      "definition": "Uncompensated friction, friction in the pulley, a runway not level or straight, an inaccurate card width, and the mass of string and pulley left out."
+    },
+    {
+      "term": "Lift: scale reading",
+      "definition": "R = m(g + a) with up positive: R > mg when accelerating up, R < mg when accelerating down, R = 0 in free fall."
+    },
+    {
+      "term": "Lift cable tension",
+      "definition": "T = M(g + a) for total mass M accelerating upwards at a; at constant speed T = Mg."
+    },
+    {
+      "term": "Braking: stopping distance",
+      "definition": "s = −u²/(2a), so doubling the speed gives four times the stopping distance for the same braking force."
+    },
+    {
+      "term": "Connected bodies: acceleration and tension",
+      "definition": "For M on a smooth table and hanging m: a = m g/(M + m), and T = Ma = m(g − a), which is less than mg."
+    },
+    {
+      "term": "Method for a constant-force problem",
+      "definition": "Free-body diagram; choose positive direction; find F_net; a = F_net/m; equations of motion; give a direction."
+    },
+    {
+      "term": "Force when velocity changes in time t",
+      "definition": "F = m(v − u)/t, taking the initial direction as positive; a longer time gives a smaller force."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "A student investigates how the acceleration of a trolley depends on the force on it. (a) Draw a labelled diagram of the apparatus. (b) Describe how the student made the force vary while keeping the mass accelerated constant, and how the acceleration was measured. (c) State how friction was dealt with.",
+      "model": "(a) The diagram shows a runway with a trolley carrying a card and slotted masses, a string over a pulley at the end of the runway, and a hanger with slotted masses. Two light gates connected to a timer are placed along the runway, with a metre stick to measure the gate separation and a buffer at the end. The force F is the weight of the hanger and its masses, acting downwards, and the acceleration is along the runway. (b) The masses of the trolley, hanger and slotted masses were measured with a balance, and the total mass was found. The force was varied by moving one slotted mass at a time from the trolley to the hanger, so the total mass stayed constant while F = m_hanging × g increased. The trolley was released from rest. The speed at the first gate u = d/t₁ and at the second gate v = d/t₂ were found from the card width d and the times in the beams, together with the time t between the gates. The acceleration was a = (v − u)/t. Each run was repeated and the results averaged, for at least five forces. (c) Friction was compensated by raising the end of the runway slightly until the trolley, given a small push, moved at constant velocity, so the equal speeds at the two gates showed the component of weight down the slope balanced friction."
+    },
+    {
+      "marks": 10,
+      "prompt": "The table gives (sample data) the force on a trolley and its acceleration: F (N) 0.30, 0.60, 0.90, 1.20, 1.50; a (m s⁻²) 0.60, 1.21, 1.79, 2.42, 2.99. (a) Draw a graph of a against F. (b) Explain how the graph verifies that a ∝ F. (c) Use the graph to calculate the mass accelerated. (d) Sketch the graph if friction of 0.1 N had not been compensated.",
+      "model": "(a) Plot a (m s⁻²) on the y-axis against F (N) on the x-axis, with labelled axes and units, plot each point and draw the line of best fit. (b) The points lie on a straight line through the origin, so the acceleration is directly proportional to the force, as F_net = ma predicts. (c) The gradient is (2.99 − 0.60)/(1.50 − 0.30) = 1.99 m s⁻² N⁻¹. The gradient is 1/m, so m = 1/1.99 = 0.50 kg. (d) With friction f = 0.1 N, a = (F − f)/m, so the line has the same gradient but is shifted to the right. It cuts the F-axis at F = 0.1 N instead of passing through the origin, because the trolley does not move until F exceeds the friction."
+    },
+    {
+      "marks": 7,
+      "prompt": "A car of mass 1500 kg travelling at 25 m s⁻¹ is brought to rest by a constant braking force over 50 m. Calculate (a) the deceleration, (b) the braking force, (c) the time taken. State the direction of the force.",
+      "model": "Take the direction of motion as positive. (a) v² = u² + 2as gives 0 = 25² + 2a × 50, so a = −6.25 m s⁻², that is a deceleration of 6.25 m s⁻². (b) F = ma = 1500 × (−6.25) = −9375 N, so the braking force is 9375 N, in the direction opposite to the motion. (c) v = u + at gives 0 = 25 + (−6.25)t, so t = 25/6.25 = 4.0 s."
+    },
+    {
+      "marks": 8,
+      "prompt": "A person of mass 70 kg stands on a scale in a lift. Draw the free-body diagram and find the scale reading when the lift (a) accelerates upwards at 1.2 m s⁻², (b) moves downwards at a steady speed, (c) accelerates downwards at 1.2 m s⁻². (g = 9.8 m s⁻².) What does the scale read if the lift cable breaks and the lift falls freely?",
+      "model": "The free-body diagram shows the person as a dot with the weight mg downwards and the normal reaction R from the scale upwards. The scale reads R. Taking up as positive, R − mg = ma, so R = m(g + a). (a) R = 70 × (9.8 + 1.2) = 70 × 11.0 = 770 N. (b) At steady speed a = 0, so R = mg = 70 × 9.8 = 686 N. (c) a = −1.2 m s⁻², so R = 70 × (9.8 − 1.2) = 70 × 8.6 = 602 N. In free fall a = −g, so R = 0 N and the scale reads zero, because the person and the scale fall together, although the weight is still mg."
+    },
+    {
+      "marks": 6,
+      "prompt": "A parachutist of mass 80 kg falls. Describe the motion from the moment of leaving the aircraft until a steady speed is reached, in terms of the forces, and say what happens when the parachute opens.",
+      "model": "At the start the parachutist has speed zero, so there is no air resistance and the only force is the weight mg downwards, giving an acceleration of g. As the speed increases the air resistance upwards increases, while the weight stays constant. The resultant force mg − R decreases, so the acceleration decreases, although the parachutist is still speeding up. When the air resistance equals the weight, the resultant force is zero, the acceleration is zero, and the parachutist falls at a constant terminal velocity. When the parachute opens, the air resistance increases suddenly, so it is greater than the weight, which gives a resultant force upwards and a deceleration. The speed falls until air resistance again equals the weight, at a smaller terminal velocity."
+    }
+  ]
+}

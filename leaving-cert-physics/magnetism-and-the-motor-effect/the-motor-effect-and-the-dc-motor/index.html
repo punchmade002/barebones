@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: The motor effect and the DC motor Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: The motor effect and the DC motor. A wire carrying a current is surrounded by its own magnetic field. Place it in another…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/magnetism-and-the-motor-effect/the-motor-effect-and-the-dc-motor/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/magnetism-and-the-motor-effect/the-motor-effect-and-the-dc-motor/" />
+<meta property="og:title" content="Leaving Cert Physics: The motor effect and the DC motor Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: The motor effect and the DC motor. A wire carrying a current is surrounded by its own magnetic field. Place it in another…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Magnetism and the Motor Effect",
+     "item": "https://barebones.ie/leaving-cert-physics/magnetism-and-the-motor-effect/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "The motor effect and the DC motor",
+     "item": "https://barebones.ie/leaving-cert-physics/magnetism-and-the-motor-effect/the-motor-effect-and-the-dc-motor/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/magnetism-and-the-motor-effect/the-motor-effect-and-the-dc-motor/#notes",
+   "name": "The motor effect and the DC motor: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: The motor effect and the DC motor. A wire carrying a current is surrounded by its own magnetic field. Place it in another…",
+   "url": "https://barebones.ie/leaving-cert-physics/magnetism-and-the-motor-effect/the-motor-effect-and-the-dc-motor/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "The motor effect and the DC motor"
+   },
+   "teaches": [
+    "The motor effect",
+    "What the size of the force depends on",
+    "Investigation: showing the motor effect",
+    "Investigation: how the force depends on the current",
+    "Investigation: method, graph and errors",
+    "Finding the flux density from the graph (Higher Level only)",
+    "Fleming's left-hand rule: the direction of the force",
+    "The force on a moving charge",
+    "The tesla and F = BIL (Higher Level only)",
+    "Worked examples with F = BIL (Higher Level only)",
+    "Moving charge: the formula F = Bqv (Higher Level only)",
+    "Deriving F = Bqv (Higher Level only)",
+    "Circular path of a charge in a field (Higher Level only)",
+    "The DC motor: parts",
+    "The DC motor: why the coil turns",
+    "The split-ring commutator",
+    "Changing a motor, and real motors"
+   ],
+   "keywords": "Motor effect, (Higher Level) Magnetic flux density, Fleming's left-hand rule, Conventional current, Uniform field, Armature, Split-ring commutator, Carbon brush, Turning effect, Current balance, (Higher Level) Tesla (T), (Higher Level) F = BIL, (Higher Level) F = Bqv",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/magnetism-and-the-motor-effect/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/magnetism-and-the-motor-effect/">Magnetism and the Motor Effect</a></li><li aria-current="page">The motor effect and the DC motor</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Magnetism and the Motor Effect</span>The motor effect and the DC motor</h1>
+        <p class="np-meta">17 sections · 13 key terms · Syllabus 3.4 LA, 3.5.1, 3.5.2, 3.5 LA, 3.5.3</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-motor-effect">The motor effect</a></li><li><a href="#what-the-size-of-the-force-depends-on">What the size of the force depends on</a></li><li><a href="#investigation-showing-the-motor-effect">Investigation: showing the motor effect</a></li><li><a href="#investigation-how-the-force-depends-on-the-current">Investigation: how the force depends on the current</a></li><li><a href="#investigation-method-graph-and-errors">Investigation: method, graph and errors</a></li><li><a href="#finding-the-flux-density-from-the-graph-higher">Finding the flux density from the graph (Higher Level only)</a></li><li><a href="#flemings-left-hand-rule-the-direction-of-the-force">Fleming's left-hand rule: the direction of the force</a></li><li><a href="#the-force-on-a-moving-charge">The force on a moving charge</a></li><li><a href="#the-tesla-and-f-bil-higher-level-only">The tesla and F = BIL (Higher Level only)</a></li><li><a href="#worked-examples-with-f-bil-higher-level-only">Worked examples with F = BIL (Higher Level only)</a></li><li><a href="#moving-charge-the-formula-f-bqv-higher-level-only">Moving charge: the formula F = Bqv (Higher Level only)</a></li><li><a href="#deriving-f-bqv-higher-level-only">Deriving F = Bqv (Higher Level only)</a></li><li><a href="#circular-path-of-a-charge-in-a-field-higher-level">Circular path of a charge in a field (Higher Level only)</a></li><li><a href="#the-dc-motor-parts">The DC motor: parts</a></li><li><a href="#the-dc-motor-why-the-coil-turns">The DC motor: why the coil turns</a></li><li><a href="#the-split-ring-commutator">The split-ring commutator</a></li><li><a href="#changing-a-motor-and-real-motors">Changing a motor, and real motors</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="the-motor-effect">
+      <h2>The motor effect</h2>
+      <p class="np-lead">A wire carrying a current is surrounded by its own magnetic field. Place it in another magnetic field and the two fields interact, which pushes the wire. This push is the motor effect, and it is how electric motors work.</p>
+      <ul>
+        <li>A current-carrying conductor placed in a magnetic field, with the current not parallel to the field, experiences a force. This is the motor effect, also called the electromagnetic force on a conductor.</li>
+        <li>It happens because the current (moving charges) has its own magnetic field, which interacts with the external field. The force is sideways to both the current and the field.</li>
+        <li>Model: the circular field of the wire and the uniform field of the magnet add together on one side of the wire, making the field stronger there, and partly cancel on the other side. The wire is pushed from the stronger side towards the weaker side.</li>
+        <li>The force reverses if the current is reversed, and it reverses if the field is reversed. If both are reversed, the force is unchanged.</li>
+        <li>The force is greatest when the conductor is at right angles to the field, and zero when it is parallel to the field.</li>
+        <li>Energy: electrical energy is converted to kinetic energy, the principal conversion in a motor. Some energy also goes to heat in the wire.</li>
+        <li>The motor effect is used in the DC motor, and in the moving-coil loudspeaker, which here is only an example of a use.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="what-the-size-of-the-force-depends-on">
+      <h2>What the size of the force depends on</h2>
+      <p class="np-lead">The force on a conductor is not fixed. Four things control its size, and they explain how to make the force bigger or smaller in an experiment or a device.</p>
+      <ul>
+        <li>Magnetic flux density: the strength of the field. A stronger field gives a bigger force.</li>
+        <li>Current: a larger current in the conductor gives a bigger force, because more moving charge means a stronger field around the wire.</li>
+        <li>Length of conductor in the field: only the part of the wire inside the field feels the force, so a longer length in the field gives a bigger force.</li>
+        <li>Angle between the conductor and the field: the force is greatest at right angles and zero when the conductor is parallel to the field.</li>
+        <li>Any two or three of these can be asked for. A coil of many turns in the field multiplies the force, because each turn adds its own length of wire in the field.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-showing-the-motor-effect">
+      <h2>Investigation: showing the motor effect</h2>
+      <p class="np-lead">A simple demonstration shows that a current in a field gives a force, and that the force depends on the directions of the current and the field.</p>
+      <ul>
+        <li>Apparatus: a strip of aluminium foil (or a light wire or a rod on rails) held loosely between the poles of a horseshoe magnet, connected to a low-voltage d.c. supply with a switch.</li>
+        <li>Method: close the switch to pass a current through the foil.</li>
+        <li>Observation: the foil moves, jumping or being pushed sideways.</li>
+        <li>Reverse the current, or turn the magnet over: the movement reverses. Switch the current off: there is no movement.</li>
+        <li>Place the foil parallel to the field: there is no movement, because the force is zero when the conductor is parallel to the field.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the foil between the N and S poles of a horseshoe magnet, with the supply and switch in series, the field direction and current direction marked and an arrow for the movement.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-how-the-force-depends-on-the-current">
+      <h2>Investigation: how the force depends on the current</h2>
+      <p class="np-lead">To test how the force depends on the current, the force must be measured. A balance can do this, because the force on the wire has an equal and opposite force on the magnet.</p>
+      <ul>
+        <li>The question: how does the force on a current-carrying conductor depend on the current? With the field and the length in the field fixed, the force should be directly proportional to the current, so a graph of force against current should be a straight line through the origin.</li>
+        <li>Apparatus: a pair of identical permanent magnets on a steel yoke, or a U-shaped magnet, placed on an electronic balance. A rigid straight horizontal copper wire is clamped to a stand in the gap between the poles, at right angles to the field and not touching the magnet.</li>
+        <li>The wire is connected to a d.c. supply with a variable resistor (or a variable supply), a switch and an ammeter in series. The balance carries only the magnet, not the wire.</li>
+        <li>Variables: the independent variable is the current I, read on the ammeter. The dependent variable is the force F. Controlled: the magnets and their field, the length of wire in the field, the right angle, and the position of the wire.</li>
+        <li>To test the length instead, use the same current with 1, 2 and 3 identical magnet pairs side by side, which increases the length of conductor in the field, and plot the force against that length.</li>
+        <li>Safety: high currents make the wire hot, so switch off between readings and use thick wire and a low-voltage supply. Strong magnets can pinch fingers and damage watches, cards and phones, and must be kept away from pacemakers and electronics. Keep other iron objects away so they are not pulled.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the magnets on the balance, the wire clamped between the poles at right angles to the field, and the circuit with supply, variable resistor, switch and ammeter in series.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-method-graph-and-errors">
+      <h2>Investigation: method, graph and errors</h2>
+      <p class="np-lead">The method turns a change in the balance reading into a force, and the graph shows the relationship. Knowing the sources of error is part of the answer.</p>
+      <ul>
+        <li>1. Switch the balance on and zero it with the magnet in place and no current.</li>
+        <li>2. Switch the current on and read the new mass. The equal and opposite force on the magnet changes the reading by Δm. The force is F = Δm g, with Δm in kg (convert grams) and g = 9.8 m s⁻².</li>
+        <li>3. Increase the current in equal steps, for example 1.0 A to 5.0 A, switching off between readings to avoid heating. Take at least five values and repeat each reading and average.</li>
+        <li>4. Plot F (y-axis, N) against I (x-axis, A). The graph is a straight line through the origin, so F is directly proportional to I.</li>
+        <li>Conclusion: F is directly proportional to I, and to the length of wire in the field. A graph that does not pass through the origin shows a systematic error, such as a zero error on the balance.</li>
+        <li>Errors: the balance resolution is small compared with the force (0.01 g is about 1 × 10⁻⁴ N). The field is not uniform near the edges of the poles, so the length in the field is uncertain (systematic). The wire may not be exactly at right angles (systematic).</li>
+        <li>More errors: heating changes the wire's resistance and so the current (random and systematic), the balance reading drifts (random), and iron or other magnets nearby disturb the field. To improve, use more turns of wire (a coil multiplies the force), a stronger field and repeats.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="finding-the-flux-density-from-the-graph-higher">
+      <h2>Finding the flux density from the graph (Higher Level only)</h2>
+      <p class="np-lead">The gradient of the force-current graph gives the flux density, which links the experiment to the formula F = BIL.</p>
+      <ul>
+        <li>The model being tested is F = BIL, so the gradient of the graph of F against I is BL. Hence B = gradient ÷ L, where L is the length of wire in the field (the width of the pole faces).</li>
+        <li>Sample data: the wire in the field has L = 0.050 m. The balance changes Δm (g) for I = 1.0, 2.0, 3.0, 4.0, 5.0 A are 0.31, 0.61, 0.92, 1.22, 1.53 g.</li>
+        <li>Force F = Δm g gives 0.0030, 0.0060, 0.0090, 0.0120, 0.0150 N for the same currents.</li>
+        <li>The gradient of the line is 0.0030 N A⁻¹.</li>
+        <li>B = gradient ÷ L = 0.0030 ÷ 0.050 = 0.060 T.</li>
+        <li>The straight line through the origin supports F = BIL, so the graph checks the formula.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="flemings-left-hand-rule-the-direction-of-the-force">
+      <h2>Fleming's left-hand rule: the direction of the force</h2>
+      <p class="np-lead">The force on a current in a field has a definite direction, found with a hand rule. For the motor effect the rule uses the left hand.</p>
+      <ul>
+        <li>Hold the left hand with thumb and first two fingers at right angles. First finger points along the magnetic Field (N to S), the seCond finger along the Current (conventional, positive to negative), and the Thumb gives the Thrust (the force) and motion.</li>
+        <li>Right-hand version: with the right hand flat, fingers pointing along the field and thumb along the conventional current, the force on the conductor comes out of the palm. It is the equivalent convention.</li>
+        <li>The force is perpendicular to both the field and the current. It is never along the wire and never along the field.</li>
+        <li>Worked direction example (sample data): the field runs from left to right across the page and the current comes out of the page (a dot). The force on the wire is up the page. Reverse the current (a cross) and the force is down the page.</li>
+        <li>Fleming's right-hand rule is a different rule, used for the generator effect, which makes a current by moving a conductor in a field. There is more on this in Electromagnetic Induction, Generators and Transformers.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a side-view of a conductor between N and S poles, with the field lines, the current direction as a dot or cross and the force arrow, all labelled.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-force-on-a-moving-charge">
+      <h2>The force on a moving charge</h2>
+      <p class="np-lead">A moving charge is a tiny current, so a charged particle moving in a magnetic field feels a force just as a wire does. This force has a special feature: it never speeds the particle up.</p>
+      <ul>
+        <li>A charged particle moving in a magnetic field experiences a force, because a moving charge is a current. A charge at rest, or moving parallel to the field, experiences no magnetic force.</li>
+        <li>The direction of the force is perpendicular to both the field and the velocity, found with Fleming's left-hand rule, with the second finger along the motion of a positive charge.</li>
+        <li>For a negative charge such as an electron, the conventional current is opposite to its velocity. Point the second finger opposite to the electron's motion; the force is then opposite to that on a positive charge moving the same way.</li>
+        <li>Because the force is always perpendicular to the velocity, it does no work. It changes the direction of the velocity but not the speed or the kinetic energy.</li>
+        <li>In a uniform field, a charge entering at right angles to the field moves in a circular arc, because the force supplies the centripetal force.</li>
+        <li>An electric field is different: it exerts a force along or against the field, so it can speed the charge up. There is more on electron beams in The Electron, the Photoelectric Effect and X-Rays.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-tesla-and-f-bil-higher-level-only">
+      <h2>The tesla and F = BIL (Higher Level only)</h2>
+      <p class="np-lead">The size of the force on a conductor at right angles to a field is given by a formula that also defines the unit of magnetic flux density, the tesla.</p>
+      <ul>
+        <li>F = BIL, for a conductor of length L in a uniform field B, carrying current I at right angles to the field. F is in newtons, B in tesla, I in amperes and L in metres.</li>
+        <li>The magnetic flux density B is the force per unit length per unit current on a conductor at right angles to the field: B = F/(IL). Its SI unit is the tesla (T), where 1 T = 1 N A⁻¹ m⁻¹.</li>
+        <li>A field of 1 T exerts a force of 1 N on a 1 m length carrying 1 A at right angles. Smaller units: 1 mT = 10⁻³ T and 1 μT = 10⁻⁶ T.</li>
+        <li>The force is greatest when the conductor is at right angles to the field. At another angle θ it is F = BIL sin θ. When a question says &quot;at right angles&quot; or &quot;maximum force&quot;, use F = BIL.</li>
+        <li>Rearrangements: B = F/(IL), I = F/(BL) and L = F/(BI). Convert units first: cm to m, mA to A, mN or μN to N, mT to T.</li>
+        <li>A coil of N turns, each with a length L in the field, has N times the force: F = N BIL, which is used in the motor.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a conductor of length L in a uniform field with B, I and F labelled and the right angles marked.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 32 flashcards on The motor effect and the DC motor are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="worked-examples-with-f-bil-higher-level-only">
+      <h2>Worked examples with F = BIL (Higher Level only)</h2>
+      <p class="np-lead">Each example uses sample data and follows the same pattern: choose the form of the formula, convert units, substitute, and state the answer with its unit.</p>
+      <ul>
+        <li>(a) Find F, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL = 0.50 × 4.0 × 0.10 = 0.20 N.</li>
+        <li>(b) Find B, with F = 0.036 N, I = 2.5 A and L = 12 cm = 0.12 m: B = F/(IL) = 0.036 ÷ (2.5 × 0.12) = 0.12 T.</li>
+        <li>(c) A wire of length 15 cm carries 40 mA and the maximum force on it is 90 μN. Convert first: L = 0.15 m, I = 0.040 A, F = 90 × 10⁻⁶ N. Then B = 90 × 10⁻⁶ ÷ (0.040 × 0.15) = 0.015 T.</li>
+        <li>(d) At 30° to the field, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL sin θ = 0.50 × 4.0 × 0.10 × sin 30° = 0.10 N, half the right-angle value.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="moving-charge-the-formula-f-bqv-higher-level-only">
+      <h2>Moving charge: the formula F = Bqv (Higher Level only)</h2>
+      <p class="np-lead">For a single charge the force is given by a formula like F = BIL, with the charge and speed in place of the current and length.</p>
+      <ul>
+        <li>F = Bqv, for a charge q moving at speed v at right angles to a field B. F is in newtons, B in tesla, q in coulombs and v in m s⁻¹.</li>
+        <li>A charge moving at an angle θ to the field has F = Bqv sin θ. Use F = Bqv when told &quot;perpendicular&quot; or &quot;maximum&quot;.</li>
+        <li>Worked example (sample data): an electron at 2.0 × 10⁶ m s⁻¹ at right angles to B = 0.040 T, with e = 1.60 × 10⁻¹⁹ C. F = 0.040 × 1.60 × 10⁻¹⁹ × 2.0 × 10⁶ = 1.28 × 10⁻¹⁴ N.</li>
+        <li>Finding v (sample data): a proton (q = 1.60 × 10⁻¹⁹ C) feels a force of 3.2 × 10⁻¹⁶ N at right angles to B = 0.020 T. v = F/(Bq) = 3.2 × 10⁻¹⁶ ÷ (0.020 × 1.60 × 10⁻¹⁹) = 1.0 × 10⁵ m s⁻¹.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="deriving-f-bqv-higher-level-only">
+      <h2>Deriving F = Bqv (Higher Level only)</h2>
+      <p class="np-lead">F = Bqv follows from F = BIL by writing the current as moving charge. Each step is short, so learn the order.</p>
+      <ul>
+        <li>1. For a conductor of length L at right angles to the field, F = BIL.</li>
+        <li>2. The current is charge per unit time: I = q/t.</li>
+        <li>3. The charge moves the length L in time t, so L = vt.</li>
+        <li>4. Substituting both into the formula: F = B(q/t)(vt).</li>
+        <li>5. The t's cancel: F = Bqv.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="circular-path-of-a-charge-in-a-field-higher-level">
+      <h2>Circular path of a charge in a field (Higher Level only)</h2>
+      <p class="np-lead">A charge entering a uniform field at right angles moves in a circle, because the magnetic force acts as the centripetal force. This gives the radius of the circle.</p>
+      <ul>
+        <li>Set the magnetic force equal to the centripetal force: Bqv = mv²/r, so r = mv/(Bq).</li>
+        <li>A faster particle or a heavier particle gives a larger circle, because it takes more force to turn it. A stronger field gives a smaller circle.</li>
+        <li>Radius of the electron's path (sample data), with m = 9.11 × 10⁻³¹ kg: r = (9.11 × 10⁻³¹ × 2.0 × 10⁶) ÷ (0.040 × 1.60 × 10⁻¹⁹) = 2.85 × 10⁻⁴ m, or 0.29 mm.</li>
+        <li>The force does no work, so the kinetic energy and the speed stay constant around the circle.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-dc-motor-parts">
+      <h2>The DC motor: parts</h2>
+      <p class="np-lead">A DC motor turns electrical energy into rotation. Four parts do the job, and each one has a role you may be asked about.</p>
+      <ul>
+        <li>Coil (armature): a rectangular coil of insulated wire mounted on an axle so that it can turn.</li>
+        <li>Magnets: two permanent magnets (or electromagnets) with opposite poles facing each other, giving a uniform field across the coil.</li>
+        <li>Split-ring commutator: a ring cut into two halves, insulated from each other, fixed to the axle and turning with the coil.</li>
+        <li>Brushes: two carbon blocks that press on the commutator and connect it to the d.c. supply. They stay still and make a sliding electrical contact with the rotating commutator. Carbon conducts well and is soft and slippery, so it wears the commutator little.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a labelled DC motor with N and S magnets, rectangular coil ABCD with the current direction marked, axle, the two halves of the split ring, two carbon brushes, the d.c. supply, and arrows for the forces on the two sides.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-dc-motor-why-the-coil-turns">
+      <h2>The DC motor: why the coil turns</h2>
+      <p class="np-lead">The coil turns because the two long sides of the coil are pushed in opposite directions at the same moment.</p>
+      <ul>
+        <li>The two long sides of the coil carry current in opposite directions, so in the field they feel forces in opposite directions (Fleming's left-hand rule).</li>
+        <li>These forces form a turning effect on the coil, and it rotates about the axle. The coil turns because both sides are pushed, not because one side is pushed alone.</li>
+        <li>When the coil reaches the vertical position, its plane is at right angles to the field and the forces on the sides act through the axis. They give no turning effect there, and the coil's momentum carries it past this position.</li>
+        <li>Energy: electrical energy from the supply is converted to kinetic energy of rotation, plus some heat and sound.</li>
+        <li>Torque, moments and couples are not needed. Describe it as a turning effect in words.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-split-ring-commutator">
+      <h2>The split-ring commutator</h2>
+      <p class="np-lead">Without something extra, the coil would stop. The commutator keeps it turning the same way by reversing the current every half-turn.</p>
+      <ul>
+        <li>At the vertical position each brush crosses the gap and now touches the other half of the ring, so the current in the coil reverses.</li>
+        <li>The force on each side reverses too, so it pushes in the direction that keeps the coil turning the same way.</li>
+        <li>Without the commutator, the coil would swing back and settle in the vertical position. The commutator changes the direction of the current in the coil every half-turn so that the turning effect keeps the same sense.</li>
+        <li>The commutator reverses the current in the coil, not the supply, and it does not make the motor alternating. The brushes stay fixed; the commutator turns.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="changing-a-motor-and-real-motors">
+      <h2>Changing a motor, and real motors</h2>
+      <p class="np-lead">The speed and the turning effect of a motor, and its direction, can be changed. Real motors improve on the simple design.</p>
+      <ul>
+        <li>To make the motor turn faster or give a bigger turning effect: increase the current, use stronger magnets, or use more turns on the coil. A larger coil also increases it.</li>
+        <li>A larger current also heats the wire, so it can't be raised without limit.</li>
+        <li>To reverse the direction of rotation: reverse the current, or reverse the magnetic poles, but not both.</li>
+        <li>Real motors use several coils at different angles and a commutator with several segments, to give a smoother turning effect, and a soft iron core to strengthen the field.</li>
+        <li>The DC generator has the same parts but is turned by a mechanical energy source to produce a current. There is more on this in Electromagnetic Induction, Generators and Transformers.</li>
+        <li>Motors are used in appliances, vehicles and industrial machines. The main faults of a motor with a commutator are brush wear and sparking at the brushes.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Motor effect</dt><dd>The force on a current-carrying conductor in a magnetic field, when the current is not parallel to the field.</dd></div>
+        <div><dt>(Higher Level) Magnetic flux density</dt><dd>The strength of a magnetic field; the force per unit length per unit current on a conductor at right angles to the field, measured in tesla.</dd></div>
+        <div><dt>Fleming's left-hand rule</dt><dd>A rule for the direction of the force on a current in a field: first finger along the field, second finger along the conventional current, thumb along the force.</dd></div>
+        <div><dt>Conventional current</dt><dd>Current taken to flow from positive to negative, opposite to the motion of electrons.</dd></div>
+        <div><dt>Uniform field</dt><dd>A field with the same strength and direction everywhere in the region.</dd></div>
+        <div><dt>Armature</dt><dd>The rotating coil of a motor, mounted on an axle.</dd></div>
+        <div><dt>Split-ring commutator</dt><dd>A ring cut into two insulated halves, fixed to the axle, that reverses the current in the coil every half-turn.</dd></div>
+        <div><dt>Carbon brush</dt><dd>A fixed carbon block that presses on the commutator and makes the sliding electrical contact with the supply.</dd></div>
+        <div><dt>Turning effect</dt><dd>The tendency of a force or pair of forces to turn something, here the coil about its axle.</dd></div>
+        <div><dt>Current balance</dt><dd>An arrangement in which a balance reads the force between a current-carrying wire and a magnet, to measure the motor effect.</dd></div>
+        <div><dt>(Higher Level) Tesla (T)</dt><dd>The SI unit of magnetic flux density, where 1 T = 1 N A⁻¹ m⁻¹.</dd></div>
+        <div><dt>(Higher Level) F = BIL</dt><dd>The force F on a conductor of length L carrying current I at right angles to a field B.</dd></div>
+        <div><dt>(Higher Level) F = Bqv</dt><dd>The force F on a charge q moving at speed v at right angles to a field B.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>(Higher Level) A straight wire of length 0.15 m carries a current of 3.0 A at right angles to a uniform magnetic field of flux density 0.20 T. Calculate the force on the wire, and state how the force changes if the current is reversed.</p><span class="np-marks">4 marks</span></li>
+        <li><p>Describe a laboratory experiment to show that a current-carrying conductor in a magnetic field experiences a force. State what you observe when the current is reversed.</p><span class="np-marks">9 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 7 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/magnetism-and-the-motor-effect/magnetic-fields-and-magnets/"><span>Previous</span>Magnetic fields and magnets</a>
+      <a class="next" href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/"><span>Next chapter</span>Electromagnetic Induction, Generators and Transformers</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/magnetism-and-the-motor-effect/">Magnetism and the Motor Effect</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/magnetism-and-the-motor-effect/magnetic-fields-and-magnets/">Magnetic fields and magnets</a></li>
+          <li aria-current="page"><span>The motor effect and the DC motor</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>32 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Magnetism and the Motor Effect.</h2>
+        <p>Reading is step one. In the app, Magnetism and the Motor Effect becomes 65 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

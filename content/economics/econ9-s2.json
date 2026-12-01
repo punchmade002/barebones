@@ -1,0 +1,246 @@
+{
+  "loId": "econ9-s2",
+  "chapterId": "econ9",
+  "subsection": "2. Marginal productivity: MPP and MRP",
+  "syllabusRef": "3.2.5",
+  "notes": [
+    {
+      "h": "Marginal physical product (MPP) and marginal revenue product (MRP)",
+      "b": "A firm decides how many workers to hire by asking what each extra worker adds. There are two answers: what each adds to output, and what each adds to revenue.",
+      "points": [
+        "Marginal physical product (MPP) of labour is the additional output produced by employing one more worker, with other inputs unchanged.",
+        "Marginal revenue product (MRP) of labour is the additional revenue a firm earns from employing one more worker.",
+        "Total product is the total output produced by a given number of workers. MPP is the change in total product when one worker is added.",
+        "Marginal revenue (MR) is the extra revenue from selling one more unit of output. In perfect competition the firm sells at the market price, so MR equals the price.",
+        "MPP is measured in units of output, and MRP is measured in money. This is the difference to remember."
+      ],
+      "tip": "MPP is output and MRP is revenue (money). Do not confuse marginal product with average product."
+    },
+    {
+      "h": "Diminishing returns and the shape of MPP",
+      "b": "MPP does not fall straight away. It usually rises with the first few workers and then falls, so be ready to find the point where it turns.",
+      "points": [
+        "Law of diminishing marginal returns: as extra workers are added to a fixed amount of capital and land, beyond a certain point each extra worker adds less to output than the one before, so MPP falls.",
+        "Diminishing returns sets in after the worker whose MPP is the highest. Find it by spotting the first worker whose MPP is lower than the previous worker's.",
+        "MPP may rise at first because, with very few workers, extra workers allow specialisation and better use of equipment. Then diminishing returns takes over."
+      ],
+      "tip": "When asked where diminishing returns begins, name the last worker before the fall and say the next worker adds less than the one before."
+    },
+    {
+      "h": "Calculating MPP and MRP",
+      "b": "The calculation always follows two steps: subtract to get MPP, then multiply to get MRP. Show every working line.",
+      "points": [
+        "MPP = change in total output ÷ change in labour. With one worker added at a time, MPP of the nth worker = total product with n workers − total product with n − 1 workers.",
+        "The first worker's MPP equals total product with one worker.",
+        "MRP = MPP × MR. In perfect competition, where MR = price, MRP = MPP × price of the product.",
+        "Show your workings: write each subtraction for MPP (for example, 25 − 10 = 15) and each multiplication for MRP (for example, 15 × 20 = 300), in a labelled table.",
+        "The MRP figure is the most the worker adds to the firm's revenue, so it is the most the firm would pay for that worker."
+      ],
+      "tip": "Do not call the first worker's output the MPP of zero workers. Write each subtraction and multiplication, because the workings are what you are asked to show."
+    },
+    {
+      "h": "Worked example: perfect competition (sample data)",
+      "b": "Here is a full table so you can see the method. All figures are sample data, with the product price at €10.",
+      "points": [
+        "Sample data: workers 1 to 7 give total product 12, 28, 46, 60, 70, 76 and 80 units.",
+        "MPP, by subtracting each total from the next: 12, 16, 18, 14, 10, 6 and 4. For example, MPP₂ = 28 − 12 = 16.",
+        "MRP = MPP × €10: €120, €160, €180, €140, €100, €60 and €40. For example, MRP₃ = 18 × 10 = 180.",
+        "Diminishing returns sets in after the third worker, because the fourth adds 14, which is less than the third's 18. MPP and MRP fall from then on."
+      ]
+    },
+    {
+      "h": "Worked example: imperfect competition (sample data)",
+      "b": "When a firm has market power, it must cut its price to sell more. So marginal revenue falls, and MRP uses MR instead of the price.",
+      "points": [
+        "Sample data: workers 1 to 5 have MPP 10, 12, 10, 8 and 6.",
+        "Marginal revenue (€ per unit) falls as the firm cuts its price to sell more: 9, 8, 7, 6 and 5.",
+        "MRP = MPP × MR: €90, €96, €70, €48 and €30. For example, 12 × 8 = 96.",
+        "MRP falls faster than MPP × price would, because MR itself falls as the firm sells more at a lower price."
+      ]
+    },
+    {
+      "h": "The hiring rule",
+      "b": "A firm hires as long as an extra worker brings in at least as much as that worker costs. The wage is the marginal cost of employing a worker, so the rule compares MRP with the wage.",
+      "points": [
+        "A profit-maximising firm hires workers up to the point where the MRP of the last worker equals the wage (the marginal cost of employing that worker).",
+        "If MRP is greater than the wage, the extra worker adds more to revenue than to cost, so profit rises and the firm hires more.",
+        "If MRP is less than the wage, that worker adds more to cost than to revenue, so the firm cuts back.",
+        "Sample data from the perfect competition table: at a wage of €100 an hour the fifth worker's MRP is €100, equal to the wage, so the firm hires five. A sixth would add only €60 of revenue for a €100 cost.",
+        "At a wage of €120 the firm hires four, because the fourth worker's MRP is €140 and the fifth's is only €100. In the imperfect competition example, at a wage of €70 the firm hires three.",
+        "This is the same marginal reasoning as MC = MR for output: keep going while the extra benefit is at least the extra cost."
+      ],
+      "tip": "The hiring rule is MRP = wage, not MRP = MPP. Give the rule, then say what happens above and below it."
+    },
+    {
+      "h": "MRP as the firm's demand curve for labour",
+      "b": "Because the firm hires until MRP equals the wage, the MRP curve tells us how many workers it hires at each wage. That makes it the firm's demand curve for labour.",
+      "points": [
+        "For a competitive, profit-maximising firm, the MRP curve is the firm's demand curve for labour. It shows the number of workers hired at each wage, because at each wage the firm hires until MRP equals that wage.",
+        "It slopes downward for two reasons. First, diminishing returns: MPP falls as more workers are hired, so each extra worker adds less revenue than the last.",
+        "Second, the law of demand: the firm has to cut its price to sell more output, which lowers marginal revenue. In perfect competition, where the price is constant, only the first reason applies.",
+        "A change in the wage moves the firm along its MRP curve: a fall in the wage means more workers hired, and a rise means fewer.",
+        "Productivity, the price of the product, technology and capital per worker shift the curve. A higher product price raises MRP in perfect competition. Diminishing returns is a movement down the curve, not a shift.",
+        "Diagram: MRP / wage rate (€) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Draw a downward-sloping curve MRP_L = D_L. Mark wage W on the vertical axis, a horizontal line to the curve, then down to Q_L. Label the intersection 'wage = MRP'."
+      ],
+      "tip": "MRP slopes down because of diminishing returns and a falling price, not because wages fall. A rise in wage is a movement along the curve and a rise in product price or productivity shifts it right."
+    },
+    {
+      "h": "Usefulness of MPP and MRP to an employer",
+      "b": "For an employer, MRP is a decision tool. It answers how many workers to hire, how much to pay and where training pays off.",
+      "points": [
+        "Hiring decisions: comparing MRP with the wage tells the employer how many workers to take on and when to stop.",
+        "Pay: it shows the most the firm can afford to pay a worker without making a loss on that worker, which guides the wage offered and pay negotiations.",
+        "Training and productivity: a rise in MPP raises MRP, so it shows the payoff from training or better equipment, and which jobs or skills add most revenue.",
+        "Comparing labour with capital: the employer can compare a worker's MRP with the extra revenue from another machine.",
+        "Forecasting: it helps predict the effect on hiring of a change in the product price or in productivity."
+      ]
+    },
+    {
+      "h": "Usefulness of MPP and MRP to an employee",
+      "b": "Employees can use the same idea to understand and argue for their pay. It also warns them when their pay is out of line with what they add.",
+      "points": [
+        "Pay bargaining: an employee who knows the MRP of their job can argue that higher productivity, or a higher product price, justifies a higher wage.",
+        "Job security: a worker whose wage rises above their MRP is at risk of losing the job, because the firm loses money employing them.",
+        "Training: raising skills raises MRP, and so the pay the worker can bargain for and the chance of being hired.",
+        "Wage differences: wages are influenced by MRP, so firms in less developed countries with little capital and low-value output have a lower MRP of labour and can pay less."
+      ],
+      "tip": "Lower MRP of labour in less developed countries is a reason for lower wages there. Expect the usefulness to an employee from the 'critically analyse' wording."
+    },
+    {
+      "h": "Limits of MRP and a critical verdict",
+      "b": "A critical answer weighs the uses against the limits and then reaches a judgement. MRP is a good guide in some jobs and a poor one in others.",
+      "points": [
+        "Physical output is not always produced. In services such as teaching, nursing and public administration there is no tangible end product, so MPP is hard to measure and so is MRP.",
+        "Many public-sector goods and services are not sold at market prices, so marginal revenue is hard to estimate. This makes MRP unsuitable for setting public-sector pay.",
+        "Joint production: when labour and capital are used together, or workers work in teams, one worker's contribution is hard to separate from the others'.",
+        "Pay is not set by MRP alone. Bargaining power, trade unions, the minimum wage, discrimination and imperfect competition all influence wages, and the theory assumes the firm can hire at the going wage and sell at a known price.",
+        "Short run and long run: MRP assumes other inputs are fixed, but in the long run firms change capital too.",
+        "Fairness: workers whose output is socially valuable but hard to sell at a market price, such as carers and teachers, may be low paid if MRP alone decides pay.",
+        "Verdict: MRP is a useful guide for private firms whose output and prices can be measured, and a good starting point in pay bargaining. It is unreliable for services and the public sector, and is only one of several influences on pay."
+      ],
+      "tip": "For a 'discuss why MRP may be unsuitable for public-sector wages' question, lead with the difficulty of measuring output and prices, then add joint production and fairness."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Marginal physical product (MPP)",
+      "definition": "The additional output from employing one more worker, with other inputs unchanged."
+    },
+    {
+      "term": "Marginal revenue product (MRP)",
+      "definition": "The additional revenue a firm earns from employing one more worker."
+    },
+    {
+      "term": "Total product",
+      "definition": "The total output produced by a given number of workers."
+    },
+    {
+      "term": "Marginal revenue (MR)",
+      "definition": "The extra revenue from selling one more unit of output; in perfect competition it equals the price."
+    },
+    {
+      "term": "Law of diminishing marginal returns",
+      "definition": "As extra workers are added to fixed capital and land, beyond a point each adds less to output than the one before."
+    },
+    {
+      "term": "MRP formula",
+      "definition": "MRP = MPP × MR, which is MPP × price of the product in perfect competition."
+    },
+    {
+      "term": "MPP formula",
+      "definition": "MPP = change in total output ÷ change in labour; for the nth worker, total product with n workers minus total product with n − 1 workers."
+    },
+    {
+      "term": "Hiring rule",
+      "definition": "A profit-maximising firm hires workers until the MRP of the last worker equals the wage."
+    },
+    {
+      "term": "MRP curve",
+      "definition": "The firm's demand curve for labour, showing the workers hired at each wage because the firm hires until MRP equals the wage."
+    },
+    {
+      "term": "Marginal cost of labour",
+      "definition": "The extra cost of employing one more worker, which equals the wage when the wage is constant."
+    },
+    {
+      "term": "Perfect competition",
+      "definition": "A market where the firm sells at the market price, so its marginal revenue equals the price."
+    },
+    {
+      "term": "Joint production",
+      "definition": "Production where labour and capital or team members work together, so one worker's contribution is hard to separate."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "MPP formula and the first worker",
+      "definition": "MPP of the nth worker = total product with n workers − total product with n − 1 workers. The first worker's MPP equals total product with one worker."
+    },
+    {
+      "term": "MRP: how to calculate",
+      "definition": "MRP = MPP × MR. In perfect competition MR is the price, so MRP = MPP × price."
+    },
+    {
+      "term": "Hiring rule: what happens above and below it",
+      "definition": "If MRP is above the wage, hire more because profit rises. If MRP is below the wage, cut back. Hire until MRP = wage."
+    },
+    {
+      "term": "Where diminishing returns begins",
+      "definition": "After the worker with the highest MPP: the first worker whose MPP is lower than the previous worker's."
+    },
+    {
+      "term": "Sample data: perfect competition MPP and MRP",
+      "definition": "Price €10; total product 12, 28, 46, 60, 70, 76, 80 gives MPP 12, 16, 18, 14, 10, 6, 4 and MRP €120, €160, €180, €140, €100, €60, €40."
+    },
+    {
+      "term": "Sample data: hiring at a wage of €100",
+      "definition": "The fifth worker's MRP is €100, equal to the wage, so hire five. A sixth adds only €60 of revenue."
+    },
+    {
+      "term": "Why the MRP curve slopes down",
+      "definition": "Diminishing returns, and the law of demand (the firm cuts its price to sell more, so MR falls). In perfect competition only diminishing returns applies."
+    },
+    {
+      "term": "Diagram: MRP as demand for labour",
+      "definition": "MRP / wage rate (€) on the vertical axis, quantity of labour on the horizontal axis, curve MRP_L = D_L, wage W marked, and Q_L found where wage = MRP."
+    },
+    {
+      "term": "Usefulness of MRP to an employer: three",
+      "definition": "Hiring decisions, setting pay (the most the firm can pay), and judging the payoff from training or capital."
+    },
+    {
+      "term": "Usefulness of MRP to an employee: three",
+      "definition": "Pay bargaining, job security (pay above MRP risks the job) and seeing that training raises pay."
+    },
+    {
+      "term": "Limits of MRP: four",
+      "definition": "Output hard to measure in services, no market prices in the public sector, joint production, and pay also set by unions, the minimum wage and discrimination."
+    },
+    {
+      "term": "Factors that shift the MRP curve",
+      "definition": "Productivity, the price of the product, technology and capital per worker."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "A firm sells its product at €8. Total output with 1 to 6 workers is 10, 24, 40, 52, 60, 64 units (sample data). Calculate the MPP and MRP of each worker, state where diminishing returns begins, and say how many workers it should employ if the wage is €80 an hour.",
+      "model": "MPP = total product with n workers − total product with n − 1 workers. MPP: 10 − 0 = 10; 24 − 10 = 14; 40 − 24 = 16; 52 − 40 = 12; 60 − 52 = 8; 64 − 60 = 4. MRP = MPP × price of €8: 10 × 8 = €80; 14 × 8 = €112; 16 × 8 = €128; 12 × 8 = €96; 8 × 8 = €64; 4 × 8 = €32. Diminishing returns begins after the third worker, because the fourth adds 12, which is less than the third's 16. The firm hires until MRP equals the wage. The fourth worker's MRP of €96 is above €80, so profit rises. The fifth worker's MRP of €64 is below €80, so hiring would reduce profit. The firm employs four workers."
+    },
+    {
+      "marks": 10,
+      "prompt": "Explain marginal revenue product of labour with the aid of a diagram, and explain why it is the firm's demand curve for labour.",
+      "model": "MRP of labour is the additional revenue a firm earns from employing one more worker, found as MPP × MR (MPP × price in perfect competition). Diagram: MRP / wage rate (€) on the vertical axis and quantity of labour on the horizontal axis. A downward-sloping curve MRP_L = D_L; a wage W marked on the vertical axis with a horizontal line to the curve and down to Q_L, the number employed, where wage = MRP. It is the demand curve because a profit-maximising firm hires until the MRP of the last worker equals the wage, so at each wage the curve shows how many workers it hires. It slopes down because of diminishing returns (MPP falls as more workers are hired) and the law of demand (the firm cuts its price to sell more, so MR falls)."
+    },
+    {
+      "marks": 10,
+      "prompt": "Critically analyse the usefulness of a knowledge of MPP and MRP to an employer and to an employee.",
+      "model": "For the employer, MRP compared with the wage shows how many workers to hire and when to stop, and it shows the most the firm can pay a worker without a loss on that worker. It also shows the payoff from training, because a rise in MPP raises MRP. For the employee, knowing MRP supports pay bargaining, because higher productivity or a higher product price justifies higher pay. It also warns that a wage above MRP puts the job at risk. However, there are limits. In services such as teaching and nursing there is no tangible output, so MPP is hard to measure, and public-sector goods are not sold at market prices, so MR is hard to estimate. Team and joint production makes one worker's contribution hard to separate. Pay is also set by unions, the minimum wage and discrimination. Verdict: MRP is a useful guide for private firms whose output and prices can be measured, but unreliable for services and the public sector, and only one of several influences on pay."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain why the MRP of labour might not be a suitable basis for setting the pay of nurses.",
+      "model": "MRP depends on measuring the extra output a worker produces and selling it at a price. Nursing is a service with no tangible end product, so the MPP of a nurse is hard to measure, and so is MRP. Many health services are public-sector services not sold at market prices, so marginal revenue is hard to estimate. Nurses also work in teams with doctors and equipment, so one nurse's contribution is hard to separate from the others'. Workers whose output is socially valuable but hard to sell, such as nurses, could be low paid if MRP alone decided pay, which is unfair."
+    }
+  ]
+}

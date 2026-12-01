@@ -1,0 +1,302 @@
+{
+  "loId": "econ10-s2",
+  "chapterId": "econ10",
+  "subsection": "2. Correcting market failure, and government failure",
+  "syllabusRef": "3.3.2",
+  "notes": [
+    {
+      "h": "Choosing a tool",
+      "b": "Governments have several tools, and the skill is matching the tool to the cause of the failure.",
+      "points": [
+        "The aim of intervention is to bring output and prices closer to what is best for society. It does this by making the market take account of social costs and benefits, providing goods the market will not, correcting information gaps, limiting market power and protecting fairness.",
+        "The specification names three groups of tool: taxation (and subsidies, the price-based tools), regulation (legal rules) and direct government intervention (provision). Tradable permits and information and education campaigns are other tools.",
+        "Negative externalities: corrective taxes, regulation and tradable permits. Positive externalities and merit goods: subsidies, direct provision and information.",
+        "Demerit goods: taxes, bans or age limits, advertising and packaging rules, and information. Public goods: direct provision.",
+        "Imperfect information: information campaigns, labelling and disclosure rules, and regulation. Monopoly power: competition policy and regulation.",
+        "Immobility of factors: retraining, housing and transport policy. Inequity: tax and welfare, and direct provision."
+      ],
+      "tip": "Name the failure first, then the tool that fits it. 'Debate' means arguing both sides and reaching a judgement."
+    },
+    {
+      "h": "Corrective taxes on negative externalities",
+      "b": "A tax on a good with an external cost makes the buyer or seller pay for the harm. This pushes output back down to the efficient level.",
+      "points": [
+        "A corrective tax is set on a good that causes a negative externality, ideally equal to the external cost per unit. It makes the producer or consumer pay the full social cost, which is the polluter pays principle.",
+        "The tax shifts the supply (MPC) curve up by the amount of the tax so that it coincides with MSC. The new equilibrium is at Q*, with a higher price and a lower quantity.",
+        "Sample data, from the market failure example: D: P = 50 − Q, MPC: P = 10 + Q, external cost €10 per unit. Before the tax Q_m = 20 at a price of €30.",
+        "A tax of €10 raises the supply curve to P = 20 + Q (= MSC). The new equilibrium is 50 − Q = 20 + Q, so Q* = 15.",
+        "Buyers pay €35 and the producer keeps 35 − 10 = €25. Tax revenue = €10 × 15 = €150, and output falls by 5 units to the efficient level.",
+        "Irish examples: the carbon tax on fossil fuels such as petrol, diesel and home heating fuel, the plastic bag levy, the sugar tax on sweetened drinks, and excise duty on tobacco and alcohol. These are indirect taxes (taxes on spending).",
+        "Taxes on demerit goods such as cigarettes and alcohol work the same way: a higher price, lower consumption, and revenue to fund healthcare costs.",
+        "Diagram: price / cost (€) against quantity. Draw D, MPC and a higher MSC. Shift MPC up by the tax until it meets MSC. Mark the new equilibrium at Q*, left of Q_m, with the higher price."
+      ],
+      "tip": "A tax on a negative externality shifts the supply curve up, not down. The tax equals the external cost per unit (the gap between MSC and MPC), not the whole price."
+    },
+    {
+      "h": "Evaluating a corrective tax",
+      "b": "A tax is neat in theory but depends on how consumers react and who pays. A debate answer weighs the strengths against the problems.",
+      "points": [
+        "Advantages: it uses the price mechanism and leaves choice with the consumer.",
+        "It raises revenue that can fund public services or be returned to households. It also encourages firms to find cleaner methods, an investment incentive, and fits the polluter pays principle.",
+        "Disadvantages: it is hard to measure the external cost and set the right rate.",
+        "It is regressive, because poorer households spend a larger share of their income on fuel and heating. It also hits rural households with few alternatives, such as poor public transport.",
+        "It raises business costs and may reduce export competitiveness. It may also encourage a hidden economy or cross-border shopping.",
+        "If demand is inelastic (PED below 1), especially in the short run, the tax cuts consumption only a little.",
+        "Evaluation: the effect depends on PED (more elastic demand means a bigger cut in quantity), the availability of substitutes such as public transport or renewable energy, the size of the tax, and how the revenue is used. Recycling it to low-income households reduces the regressive effect."
+      ],
+      "tip": "Regressive means the tax takes a bigger share of low incomes. Do not call a tax regressive just because it is high. For a carbon tax, use the inelastic-demand, polluter-pays, revenue and fairness points."
+    },
+    {
+      "h": "Subsidies for positive externalities and merit goods",
+      "b": "A subsidy lowers the cost of a good with external benefits so that more is produced and consumed. It pushes output up to the efficient level.",
+      "points": [
+        "A subsidy is a payment from the government to producers or consumers that lowers the cost of a good with positive externalities, so more is produced and consumed.",
+        "A subsidy equal to the external benefit shifts the demand (or supply) curve so that equilibrium moves to Q*, where MSB equals supply. Quantity rises and the price consumers pay falls.",
+        "Sample data: D (MPB): P = 40 − Q, supply: P = 10 + Q, external benefit €6 per unit so MSB: P = 46 − Q. Before the subsidy Q_m = 15.",
+        "A subsidy of €6 per unit shifts effective demand to 46 − Q. New equilibrium Q* = 18, and producers receive €28. Consumers pay €28 at the till, and their net cost after the €6 subsidy is €22 (down from €25).",
+        "The cost to the government is €6 × 18 = €108. Irish examples include SEAI (Sustainable Energy Authority of Ireland) grants for home energy upgrades and electric vehicles, and subsidised public transport.",
+        "Advantages: it raises output of goods with external benefits, lowers the cost to low-income households and encourages greener choices.",
+        "Disadvantages: it costs the taxpayer (an opportunity cost), and the money may go to people who would have bought anyway. It is hard to set at the right level, may encourage inefficiency by producers, and may attract too much demand for the supply that exists.",
+        "Diagram: price / cost (€) against quantity. Draw D (= MPB), a higher MSB and supply. Shift demand or supply by the subsidy until equilibrium reaches Q*, where MSB meets supply, right of Q_m. Mark the lower price paid."
+      ]
+    },
+    {
+      "h": "Regulation and legislation",
+      "b": "Regulation uses the law to require or ban behaviour. It is direct and certain, but it costs money to enforce and is less flexible than a tax.",
+      "points": [
+        "Regulation means laws and rules that require or ban behaviour. Examples are bans, age limits, standards (health and safety, emission limits), licensing, advertising and packaging rules (health warnings, plain packaging), planning rules, and fines and penalties for breaking them.",
+        "Information and consumer law forces firms to give accurate information and prohibits misleading claims. In Ireland this includes the Consumer Protection Act 2007.",
+        "The CCPC (Competition and Consumer Protection Commission) enforces consumer law, and the Central Bank of Ireland protects consumers of financial services.",
+        "Advantages: it is direct and certain, because a ban removes the harm. It protects consumers from unsafe products and exploitation, prevents anti-competitive behaviour, protects the environment and sets minimum standards for everyone.",
+        "It also works where price changes would not, such as when demand is inelastic.",
+        "Disadvantages: the costs of enforcement and compliance, especially for small firms, and less flexibility than a tax because firms have no incentive to go beyond the limit.",
+        "It can reduce choice and competition, and bans may create a black market. Penalties must be large enough, and the chance of being caught high enough, to deter breaches.",
+        "Evaluation: regulation suits harms that are serious and clear, such as safety and age limits. Taxes suit harms that vary in size and where flexibility is needed. Many policies combine them, for example a tax, age limits and advertising restrictions on vapes."
+      ],
+      "tip": "Give one advantage of regulation with an example, for instance protecting consumers or preventing anti-competitive behaviour."
+    },
+    {
+      "h": "Tradable permits",
+      "b": "Tradable permits, also called cap and trade, set the total amount of pollution and let the market decide who cuts it. This is different from a tax, where the price is set and the market decides the quantity.",
+      "points": [
+        "The government sets a limit (cap) on total pollution and issues or sells permits up to that limit. Firms that want to emit more must buy permits from firms that cut emissions and sell theirs.",
+        "It works because it fixes the total amount of pollution, and the permit price rewards firms that can cut pollution cheaply, so the reduction is achieved at the lowest cost.",
+        "The EU Emissions Trading System (EU ETS) is the EU-wide cap-and-trade system for greenhouse gas emissions.",
+        "Disadvantages: it is difficult to set and monitor the cap, and the permit price can fluctuate. Free allocation can reward existing polluters, and it is complicated to administer."
+      ],
+      "tip": "Tradable permits are not a tax: the government sets the quantity of pollution and the market sets the price."
+    },
+    {
+      "h": "Direct government provision",
+      "b": "When the market will not provide a good, or provides too little, the government can supply it directly and pay for it from taxation.",
+      "points": [
+        "The government can supply goods and services directly, paid for by taxation. Examples are public goods (national defence, street lighting), merit goods (education, healthcare, vaccination programmes), social and public housing, and public transport.",
+        "It overcomes the free-rider problem by compelling everyone to pay through taxes.",
+        "It provides merit goods at a level above the market's and makes them available regardless of income, which improves equity. It can also supply where private firms would find it unprofitable.",
+        "Disadvantages: the cost to taxpayers and an opportunity cost (the money could be used elsewhere). There may be inefficiency and long waiting times without competition or a profit incentive.",
+        "There may also be less choice, the government may not know what people want, and there is a risk of waste.",
+        "The government can also fund and support rather than provide, through grants and vouchers. It can invest to improve mobility (retraining, housing, transport) and information.",
+        "Other direct measures: minimum prices or price controls (see Taxes, subsidies, price controls and legislation in markets), and nationalisation or state-owned companies (see The government in a mixed economy)."
+      ],
+      "tip": "Do not call every government service a public good. A hospital is provided by the State but is not necessarily a public good."
+    },
+    {
+      "h": "Information and education",
+      "b": "Where the problem is that people do not know enough, the cheapest fix is to tell them. This keeps choice with the consumer.",
+      "points": [
+        "The government can overcome information failure by giving people better information. Examples are public awareness campaigns, information websites for consumers, labelling and mandatory disclosure of prices and product details, publishing price histories, health warnings, education in schools, and penalties for misleading claims.",
+        "Advantages: low cost, it preserves choice, it helps rational decisions and it builds trust in markets.",
+        "Disadvantages: it is slow to change behaviour, and consumers may ignore or misunderstand it. It does not solve externalities or public goods, and firms' advertising may drown it out."
+      ],
+      "tip": "For a question on misleading retail discounts, public awareness, legislation and enforcement, higher penalties and mandatory price information have all been accepted."
+    },
+    {
+      "h": "Government failure",
+      "b": "Intervention is not always an improvement. Government failure is when the cure is worse than the disease, or does not justify its cost.",
+      "points": [
+        "Government failure is government intervention that leaves society worse off than it would be without it, or fails to improve the situation as much as it costs, so the outcome is inefficient or inequitable.",
+        "Lack of information: the government may not know the true external cost or the correct tax or subsidy level.",
+        "Unintended consequences: a tax may drive trade into the hidden economy, a ban may create a black market, or consumers may switch to other harmful goods.",
+        "High administration and enforcement costs, bureaucracy and delay, and political pressure and short-term thinking (lobbying, voting cycles) can also cause failure.",
+        "Poor design or targeting means some groups lose out or demand cannot be met. An example is a scheme introduced quickly whose demand outstripped the transport available.",
+        "Moral hazard: if people expect the State to rescue them, they take less care. Over-regulation can also reduce competitiveness.",
+        "Generic examples: a high tax that sends consumers to cheaper cross-border or illegal sources, a subsidy that goes mostly to households who would have acted anyway, and a regulation that costs more to enforce than it saves.",
+        "Government failure does not mean doing nothing is better. Compare the costs of intervention with the costs of the market failure, and design policies that are targeted, measured against their aims and reviewed."
+      ],
+      "tip": "Judge whether a scheme is a government failure by asking whether it was efficient and whether some consumers were left unable to access it. Government failure is not the same as market failure."
+    },
+    {
+      "h": "The debate: evaluating intervention",
+      "b": "'Debate' means setting out both sides and reaching a reasoned judgement about which tool suits the failure best.",
+      "points": [
+        "Criteria to judge a policy: effectiveness (does it reach the efficient output?), cost to government and firms, fairness (who gains and who loses, and is it regressive?), ease of enforcement, side effects, and how people respond (PED).",
+        "Answer shape: name the failure, name the tool, explain the mechanism (with the diagram if asked), give one or two advantages and one or two disadvantages, and give a judgement saying which tool is best here and why.",
+        "Example judgement: in the short run a carbon tax may have little effect on quantity because demand is inelastic. Over time, with alternatives available, it becomes more effective, and recycling revenue reduces its unfairness.",
+        "Typical pairings: a carbon tax versus subsidies for renewable energy, a tax versus a ban on harmful goods, information versus regulation, and provision versus subsidy."
+      ],
+      "tip": "Always finish a debate with a judgement. Give a named tool, how it changes price or quantity, a developed advantage and disadvantage, and a judgement."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Corrective tax",
+      "definition": "A tax on a good with a negative externality, ideally equal to the external cost per unit."
+    },
+    {
+      "term": "Polluter pays principle",
+      "definition": "The idea that those who cause pollution should pay the cost of the harm."
+    },
+    {
+      "term": "Subsidy",
+      "definition": "A payment from the government to producers or consumers that lowers the cost of a good."
+    },
+    {
+      "term": "Regulation",
+      "definition": "Laws and rules that require or ban behaviour, backed by penalties."
+    },
+    {
+      "term": "Tradable permits",
+      "definition": "A cap-and-trade system where the government limits total pollution and firms buy and sell permits to emit."
+    },
+    {
+      "term": "Cap and trade",
+      "definition": "Another name for tradable permits: a cap on total emissions with permits traded between firms."
+    },
+    {
+      "term": "EU Emissions Trading System",
+      "definition": "The EU-wide cap-and-trade system for greenhouse gas emissions."
+    },
+    {
+      "term": "Direct provision",
+      "definition": "The government supplying goods and services itself, paid for from taxation."
+    },
+    {
+      "term": "Indirect tax",
+      "definition": "A tax on spending, such as the carbon tax, the sugar tax or excise duty."
+    },
+    {
+      "term": "Regressive tax",
+      "definition": "A tax that takes a larger share of income from poorer households."
+    },
+    {
+      "term": "Carbon tax",
+      "definition": "A tax on fossil fuels such as petrol, diesel and home heating fuel."
+    },
+    {
+      "term": "SEAI",
+      "definition": "The Sustainable Energy Authority of Ireland, which runs home energy upgrade grants."
+    },
+    {
+      "term": "CCPC",
+      "definition": "The Competition and Consumer Protection Commission, which enforces consumer law."
+    },
+    {
+      "term": "Government failure",
+      "definition": "Government intervention that leaves society worse off, or fails to improve things as much as it costs."
+    },
+    {
+      "term": "Unintended consequence",
+      "definition": "An unplanned side effect of a policy, such as a black market created by a ban."
+    },
+    {
+      "term": "Opportunity cost of intervention",
+      "definition": "The other use of the money that could have been spent instead."
+    },
+    {
+      "term": "Information campaign",
+      "definition": "Public awareness, labelling and disclosure used to correct information failure."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Which tool for which failure",
+      "definition": "Negative externality: tax, regulation, permits. Positive externality or merit good: subsidy, provision, information. Public good: provision. Information failure: labelling and campaigns."
+    },
+    {
+      "term": "Corrective tax: effect on the diagram",
+      "definition": "The tax shifts supply (MPC) up by the external cost to meet MSC; new equilibrium at Q* with a higher price and lower quantity."
+    },
+    {
+      "term": "Sample data: corrective tax of €10",
+      "definition": "Q_m = 20 at €30 becomes Q* = 15; buyers pay €35, producer keeps €25, revenue €150."
+    },
+    {
+      "term": "Irish examples of corrective taxes",
+      "definition": "The carbon tax, the plastic bag levy, the sugar tax on sweetened drinks, and excise duty on tobacco and alcohol."
+    },
+    {
+      "term": "Corrective tax: advantages",
+      "definition": "Uses the price mechanism and keeps choice, raises revenue, encourages cleaner methods and fits the polluter pays principle."
+    },
+    {
+      "term": "Corrective tax: disadvantages",
+      "definition": "Hard to measure the external cost, regressive, hits rural households, raises business costs, weak if demand is inelastic, and may drive a hidden economy."
+    },
+    {
+      "term": "Sample data: subsidy of €6",
+      "definition": "Q_m = 15 becomes Q* = 18; producers receive €28, consumers pay €22 net, cost to the government is €108."
+    },
+    {
+      "term": "Subsidy: advantages and disadvantages",
+      "definition": "More of a good with external benefits and lower cost to low-income households; but costs the taxpayer, may go to those who would buy anyway and is hard to set."
+    },
+    {
+      "term": "Regulation: advantages",
+      "definition": "Direct and certain, protects consumers, prevents anti-competitive behaviour, protects the environment and sets minimum standards."
+    },
+    {
+      "term": "Regulation: disadvantages",
+      "definition": "Enforcement and compliance costs, less flexible than a tax, less choice, black market risk."
+    },
+    {
+      "term": "Tradable permits: how they work",
+      "definition": "The government caps total pollution and issues permits; firms buy and sell them, so the reduction happens at the lowest cost."
+    },
+    {
+      "term": "Direct provision: advantages",
+      "definition": "Solves the free-rider problem, provides merit goods regardless of income, and supplies where private firms would find it unprofitable."
+    },
+    {
+      "term": "Information tools",
+      "definition": "Awareness campaigns, labelling and disclosure, price histories, health warnings, school education and penalties for misleading claims."
+    },
+    {
+      "term": "Government failure: causes",
+      "definition": "Lack of information, unintended consequences, high costs, bureaucracy and delay, political pressure, poor design or targeting, moral hazard and over-regulation."
+    },
+    {
+      "term": "Government failure: generic examples",
+      "definition": "A high tax that pushes consumers to cross-border or illegal sources; a subsidy that goes to those who would have acted anyway; a regulation that costs more than it saves."
+    },
+    {
+      "term": "Criteria for judging a policy",
+      "definition": "Effectiveness, cost, fairness (regressive?), ease of enforcement, side effects and how people respond (PED)."
+    },
+    {
+      "term": "Typical exam pairings",
+      "definition": "Carbon tax versus subsidies for renewables, tax versus ban, information versus regulation, provision versus subsidy."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "With the aid of a labelled diagram, explain how a corrective tax can reduce the over-production of a good with a negative externality.",
+      "model": "A negative externality is an external cost imposed on third parties, so private cost is below social cost and the market over-produces. A corrective tax is set equal to the external cost per unit, so that the producer or consumer pays the full social cost (the polluter pays principle). Diagram: price / cost (€) on the vertical axis and quantity on the horizontal axis, with D, MPC and a higher MSC. The market is at Q_m, where D meets MPC. The tax shifts the supply (MPC) curve up by the amount of the tax so that it coincides with MSC. The new equilibrium is at Q*, with a higher price and a lower quantity. Sample data: D: P = 50 − Q, MPC: P = 10 + Q, external cost €10. Before the tax Q_m = 20 at €30. With a tax of €10 the supply curve is P = 20 + Q, so Q* = 15, buyers pay €35 and revenue is €10 × 15 = €150. Advantages include using the price mechanism, raising revenue and encouraging cleaner methods."
+    },
+    {
+      "marks": 10,
+      "prompt": "Discuss the advantages and disadvantages of using regulation rather than a tax to reduce pollution from factories.",
+      "model": "Regulation means laws such as emission limits and fines. Its advantages are that it is direct and certain, because a limit or ban removes the harm. It sets minimum standards for everyone and works where price changes would not, for example if demand is inelastic. Its disadvantages are enforcement and compliance costs, especially for small firms, and less flexibility: firms have no incentive to cut pollution below the limit. A tax uses the price mechanism and leaves choice with firms, raises revenue and encourages cleaner methods, but it is hard to set at the right rate and may raise business costs and reduce export competitiveness. Judgement: regulation suits serious, clear harms with a fixed safe limit, while a tax suits harms that vary in size and where flexibility is needed. Many governments combine them."
+    },
+    {
+      "marks": 8,
+      "prompt": "Outline two ways a government could correct the under-provision of a merit good, and evaluate one.",
+      "model": "First, a subsidy: a payment that lowers the cost of the good, so more is produced and consumed, moving output towards the efficient level where marginal social benefit equals supply. Second, direct provision: the government supplies the good itself, paid for by taxation, such as education or vaccination programmes, which makes it available regardless of income. Evaluation of direct provision: it solves the free-rider problem by compelling everyone to pay through taxes and improves equity. However, it costs taxpayers, with an opportunity cost, and without competition or a profit incentive there may be inefficiency and long waiting times."
+    },
+    {
+      "marks": 8,
+      "prompt": "What is meant by government failure? Explain two causes, with an example of each.",
+      "model": "Government failure is government intervention that leaves society worse off than without it, or fails to improve the situation as much as it costs, so the outcome is inefficient or inequitable. One cause is lack of information: the government may not know the true external cost, so a tax may be set at the wrong level. A second cause is unintended consequences: a high tax on a good may send consumers to cheaper cross-border or illegal sources, and a ban may create a black market."
+    }
+  ]
+}

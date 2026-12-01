@@ -1,0 +1,390 @@
+{
+  "loId": "phy4-s1",
+  "chapterId": "phy4",
+  "subsection": "1. Newton's laws and types of force",
+  "syllabusRef": "1.2.1; 1.2 LA",
+  "notes": [
+    {
+      "h": "Force",
+      "b": "To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.",
+      "points": [
+        "A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.",
+        "Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.",
+        "The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².",
+        "Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons.",
+        "Diagram: a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow for the weight."
+      ],
+      "tip": "Write the unit as N and give a direction with every force. 'Weight in kg' is an error, because the kilogram is the unit of mass and the newton is the unit of force."
+    },
+    {
+      "h": "Mass, inertia and weight",
+      "b": "Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.",
+      "points": [
+        "Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).",
+        "Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.",
+        "Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.",
+        "Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.",
+        "Worked example: a 5 kg book has weight W = mg = 5 × 9.8 = 49 N, downwards. If it rests on a horizontal table with nothing else pressing on it, the table pushes up on it with a normal reaction R = 49 N."
+      ],
+      "tip": "A 5 kg mass has a weight of 49 N. 'The weight of 5 kg' mixes up the two quantities, so state mass in kg and weight in N."
+    },
+    {
+      "h": "Centre of mass",
+      "b": "A real object is spread out in space, which makes its motion hard to describe. The centre of mass lets you treat the whole object as if it were a single point.",
+      "points": [
+        "The centre of mass of an object is the point at which the whole mass of the object can be taken to act (be concentrated) when its motion, or the effect of its weight, is being considered.",
+        "For a regular object of uniform density the centre of mass is at its geometric centre. A uniform metre stick has its centre of mass at the 50 cm mark.",
+        "The centre of mass need not lie inside the object. A ring has its centre of mass at its centre, which is empty space.",
+        "For an irregular object, suspend it from one point and hang a plumb line (a string with a weight on the end) from the same point. Mark where the line falls, repeat from a second point, and the two lines cross at the centre of mass.",
+        "The idea is useful because an object can be treated as a particle at its centre of mass. Its motion under forces is then modelled as the motion of a single point, and its weight is drawn as one arrow from that point."
+      ]
+    },
+    {
+      "h": "Newton's first law",
+      "b": "The first law answers a basic question: what does it take to keep something moving? The surprising answer is that it takes nothing at all, only a force is needed to change the motion.",
+      "points": [
+        "Statement: an object remains at rest, or moves with constant velocity (constant speed in a straight line), unless acted on by a resultant (net) force.",
+        "A resultant force is needed to change velocity (speed or direction), not to keep an object moving. If the resultant force is zero the velocity does not change, so the acceleration is zero.",
+        "Passengers lurch forwards when a car brakes suddenly because inertia keeps them moving at the old velocity, until the seat belts act on them. A coin on a card stays put when the card is flicked away for the same reason.",
+        "A book slid along a table stops only because friction acts on it. Without that force it would carry on at constant velocity.",
+        "A spacecraft far from any planet or star, with its engines off, keeps moving at constant velocity because (almost) no force acts on it.",
+        "When the resultant force on an object is zero it is in equilibrium. It is then either at rest or moving with constant velocity, and in both cases a = 0.",
+        "Common wrong idea: 'a moving object must have a force in the direction of motion.' Constant velocity needs zero resultant force. If a driving force acts, a friction or resistance force of equal size acts the opposite way."
+      ],
+      "tip": "Use the key phrase: no resultant force means constant velocity or rest. For a spacecraft with its engines off, say it keeps constant velocity because no force acts on it."
+    },
+    {
+      "h": "Newton's second law: statement and meaning",
+      "b": "The second law says what happens when there is a resultant force: the motion changes. Newton stated it in terms of momentum, the quantity that combines mass and velocity.",
+      "points": [
+        "Momentum p = mv is the product of mass and velocity. It is a vector in kg m s⁻¹, pointing in the direction of the velocity.",
+        "Statement: the rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force. In symbols, F ∝ (mv − mu)/t, where u is the initial velocity, v the final velocity and t the time.",
+        "In the specification's notation, for constant mass the law is F_net = ma, where F_net is the resultant (net) force on the object, m its mass and a its acceleration.",
+        "At constant mass, acceleration is proportional to the resultant force (a ∝ F). Double the force and you double the acceleration.",
+        "For a constant resultant force, acceleration is inversely proportional to mass (a ∝ 1/m). The same push gives a lighter object a larger acceleration because it has less inertia.",
+        "The acceleration is in the same direction as the resultant force. Since a = F_net/m, a zero resultant force gives zero acceleration, so the first law is a special case of the second.",
+        "F = ma uses the resultant force, not any one force. It is the vector sum of all the forces on the object."
+      ],
+      "tip": "When asked to state the second law, the key point is that force is proportional to the rate of change of momentum. F = ma alone earns only part of the marks."
+    },
+    {
+      "h": "Deriving F = ma from the momentum form",
+      "b": "F = ma is not a separate law. It follows from Newton's momentum statement once the mass is constant, and exams ask you to show the steps.",
+      "points": [
+        "1. Start from the statement: F ∝ (mv − mu)/t.",
+        "2. Replace the proportionality sign with a constant k: F = k m(v − u)/t, where k is a constant.",
+        "3. The change of velocity per unit time is the acceleration, (v − u)/t = a, so F = k m a.",
+        "4. The newton is defined as the force that gives 1 kg an acceleration of 1 m s⁻². Putting F = 1 N, m = 1 kg and a = 1 m s⁻² into F = kma gives k = 1.",
+        "5. Therefore F = ma. This is why F = ma is called a special case of Newton's second law: it is the form that holds when the mass is constant."
+      ],
+      "tip": "A 'show that' scheme rewards each step: F proportional to the change in momentum over time, the constant k written in, F = kma, then k = 1 from the definition of the newton."
+    },
+    {
+      "h": "Force, change of velocity and time",
+      "b": "The same change of velocity can be produced by a large force acting briefly or a small force acting for longer. This is why so many safety devices work by stretching out the time.",
+      "points": [
+        "For a given change of velocity, a force acting for a longer time is smaller. A longer time means a smaller acceleration, a = (v − u)/t, and so a smaller force by F = ma.",
+        "A cricketer draws her hands back while catching a fast ball. This lengthens the stopping time, so the acceleration of the ball, and the force on her hands, is smaller.",
+        "The same idea explains crumple zones in cars, air bags, and landing with bent knees."
+      ],
+      "tip": "If asked why a fielder moves her hands back, say the time to stop is longer, so the force is smaller. Calculations of this kind are in the next subsection."
+    },
+    {
+      "h": "Newton's third law",
+      "b": "Forces never act alone. Whenever one object pushes or pulls another, the second object pushes or pulls back, and this pairing explains how rockets, walkers and swimmers move.",
+      "points": [
+        "Statement: when object A exerts a force on object B, object B exerts an equal and opposite force on object A. Often given as 'to every action there is an equal and opposite reaction'.",
+        "The two forces in a pair are equal in magnitude, opposite in direction, of the same type (both gravitational, or both contact), and act at the same time. They act on different objects, so they never cancel each other.",
+        "A rocket pushes hot exhaust gas downwards (backwards), so the gas pushes the rocket upwards (forwards) with an equal and opposite force. The rocket accelerates when this force exceeds its weight, and it does not need air to push against.",
+        "Walking: a foot pushes backwards on the ground (by friction), and the ground pushes forwards on the foot. Swimming: the swimmer pushes the water backwards and the water pushes the swimmer forwards.",
+        "A book rests on a table. The pair for 'Earth pulls the book down (weight)' is 'the book pulls the Earth up'. The pair for 'the table pushes up on the book (normal reaction)' is 'the book pushes down on the table'.",
+        "The weight and the normal reaction on the book are not a third-law pair. They act on the same object and are different types of force. They are equal and opposite because the resultant on the book is zero.",
+        "Equal forces do not mean equal accelerations. The two objects have different masses, so by F = ma the lighter one accelerates more. A person stepping off a boat pushes the boat back as the boat pushes the person forwards, and the lighter object moves more.",
+        "The third law is also the starting point for conservation of momentum, because the equal and opposite forces in a collision act for the same time."
+      ],
+      "tip": "Give the key phrase 'equal and opposite force on the other object'. Pairs act on different objects, so they do not cancel. If a student claims weight and normal reaction are an action-reaction pair, explain why that is wrong."
+    },
+    {
+      "h": "Newton's laws as models",
+      "b": "Newton's laws are not just facts about falling apples. They are a mathematical model: a set of rules that predict motion from forces, valid when certain assumptions hold.",
+      "points": [
+        "The model predicts the motion of an object from the forces on it. It assumes the object can be treated as a particle at its centre of mass, with constant mass, moving at speeds far below the speed of light.",
+        "The laws have been confirmed by experiment and observation. They model systems as different as the planets of the solar system and helium atoms moving in a container.",
+        "The model breaks down for objects moving close to the speed of light, and for objects at the subatomic scale, where quantum mechanics is the more appropriate model."
+      ]
+    },
+    {
+      "h": "Gravitational force and normal reaction",
+      "b": "Two forces act on almost every everyday object: gravity pulling it down and the surface it rests on pushing back.",
+      "points": [
+        "The gravitational force is the attraction between objects because of their masses. Near the Earth's surface it acts on an object as its weight, W = mg, directed downwards and acting at the centre of mass.",
+        "The normal reaction (normal contact force), R, is the force a surface exerts on an object pressing on it. It acts perpendicular ('normal') to the surface, away from the surface.",
+        "The normal reaction is a push, never a pull. Its size adjusts to what the situation needs.",
+        "For an object at rest on a horizontal surface with no other vertical forces, R = mg. It is not always equal to the weight, for example if someone pulls upwards on the object, so work it out from the forces and F_net = ma."
+      ],
+      "tip": "Don't assume R = mg in every question. It is only true here because the resultant vertical force is zero."
+    },
+    {
+      "h": "Frictional force",
+      "b": "Friction is the force that stops things sliding. It is useful when you want grip and a nuisance when you want smooth motion.",
+      "points": [
+        "Friction, F_f, is the force between two surfaces in contact that opposes their relative motion, or the tendency to move. It acts along (parallel to) the surfaces.",
+        "It arises from the roughness of the surfaces, so it is larger for rougher surfaces. It produces heat and wear.",
+        "Friction is useful for walking, braking, gripping a rope and tyre grip on a road. It is a nuisance because of wear, wasted energy and the heating of moving parts.",
+        "It can be reduced by lubrication (oil), air cushions (as on an air track), smooth surfaces, and wheels or ball bearings.",
+        "Friction on an object at rest does not exceed what is needed to stop it sliding. If you push gently on a heavy box that does not move, the friction equals your push. Only when the push exceeds the maximum friction does the box start to move.",
+        "Friction acts opposite to the relative motion (or tendency to move), not always opposite to the direction the object travels. The friction on a foot in walking points forwards."
+      ],
+      "tip": "Define friction as a force that opposes motion between surfaces, and give oil or smoothing the surfaces as a way to reduce it. Don't use F = μR, which isn't needed here."
+    },
+    {
+      "h": "Resistant force and terminal velocity",
+      "b": "Objects moving through air or water are slowed by the fluid. Unlike friction between solids, this force grows with speed, which leads to a steady maximum speed for a falling object.",
+      "points": [
+        "A resistant force (fluid resistance: air resistance or drag) is the force opposing the motion of an object through a fluid (air or a liquid). It acts opposite to the velocity, and it increases as the speed increases.",
+        "For a falling object, weight acts downwards and stays constant. Air resistance acts upwards and grows with speed.",
+        "The resultant force, and so the acceleration, decreases as the object speeds up, because the air resistance gets closer to the weight.",
+        "When the air resistance equals the weight, the resultant force is zero, the acceleration is zero, and the object falls at constant velocity. This is the terminal velocity.",
+        "A parachute increases the air resistance, so the terminal velocity is smaller."
+      ],
+      "tip": "If a parachutist falls at constant speed, the air resistance equals the weight because the resultant is zero. Air resistance is not constant: it rises with speed."
+    },
+    {
+      "h": "Tension",
+      "b": "A rope, string or cable can pull but not push. The pull it transmits is called tension.",
+      "points": [
+        "Tension, T, is the pulling force transmitted along a string, rope, cable or rod when it is stretched. It acts along the string, pulling on whatever is attached to its ends.",
+        "For a light string passing over a smooth pulley the tension is the same throughout.",
+        "An example is the tension in a lift cable, which pulls the lift upwards."
+      ]
+    },
+    {
+      "h": "Buoyancy and Archimedes' principle",
+      "b": "A fluid pushes up on objects placed in it. This upward force explains why boats float and why things feel lighter in water.",
+      "points": [
+        "Buoyancy (upthrust), U, is the upward force a fluid exerts on an object that is partly or wholly in it.",
+        "It arises because the pressure in a fluid increases with depth. The push up on the bottom of the object is therefore greater than the push down on its top.",
+        "Archimedes' principle: the upthrust equals the weight of the fluid displaced by the object. So U = ρ_fluid × V × g, where V is the volume of fluid displaced (the submerged volume).",
+        "An object floats at rest when U equals its weight. It sinks if its weight is greater than the greatest upthrust it can have, which is when it is fully submerged.",
+        "An object floats when its average density is less than the fluid's.",
+        "Worked example (sample data): a block of volume 2.0 × 10⁻³ m³ fully under water of density 1000 kg m⁻³ has U = 1000 × 2.0 × 10⁻³ × 9.8 = 19.6 N upwards."
+      ]
+    },
+    {
+      "h": "The six forces at a glance",
+      "b": "Every situation in this topic uses some of the same few forces. This summary gives each one's symbol, direction, source and a typical example.",
+      "points": [
+        "Weight, W: acts down, exerted by the Earth. Example: a book.",
+        "Normal reaction, R: acts perpendicular to the surface, exerted by the surface. Example: a table.",
+        "Friction, F_f: acts along the surface, opposite to the motion. Example: a sliding box.",
+        "Air resistance: acts opposite to the velocity, exerted by the air. Example: a falling parachutist.",
+        "Tension, T: acts along the string, exerted by the string. Example: a lift cable.",
+        "Upthrust, U: acts up, exerted by a fluid. Example: a floating boat.",
+        "All these everyday forces result from a small number of fundamental interactions, gravitational and electromagnetic. Contact forces such as the normal reaction, friction and tension arise from electromagnetic forces between particles in the surfaces."
+      ],
+      "tip": "Labels on force arrows are marked, so name every force: weight, normal reaction, tension, friction, air resistance."
+    },
+    {
+      "h": "The resultant force on one line",
+      "b": "Real objects usually have several forces acting at once. What matters for motion is their combined effect, called the resultant.",
+      "points": [
+        "The resultant (net) force is the single force that has the same effect as all the forces on the object together. It is the vector sum of all the forces.",
+        "For forces on the same line, choose one direction as positive. Add forces in that direction and subtract forces in the opposite direction. The sign of the answer gives the direction.",
+        "If the sum is zero the forces are balanced and the object is in equilibrium (first law). If not, the object accelerates in the direction of the resultant (second law).",
+        "Worked example (sample data): a crate is pushed right with 40 N and friction on it is 15 N to the left. Taking right as positive, F_net = 40 − 15 = +25 N, so 25 N to the right.",
+        "For a 10 kg crate in the same example, a = 25 ÷ 10 = 2.5 m s⁻² to the right."
+      ]
+    },
+    {
+      "h": "The resultant force: a second example and forces at right angles",
+      "b": "A second worked example and the case of forces at right angles show the same idea with different directions.",
+      "points": [
+        "Worked example (sample data): a body of mass 9 kg has forces of 6 N and 3 N acting to the left and 5 N to the right. With left positive, F_net = 6 + 3 − 5 = 4 N to the left.",
+        "In the same example, a = 4 ÷ 9 = 0.44 m s⁻² to the left.",
+        "For two forces at right angles, the resultant has magnitude √(F₁² + F₂²) (Pythagoras), at an angle θ to F₁ where tan θ = F₂/F₁.",
+        "Worked example (sample data): forces of 3 N and 4 N at right angles give F_net = √(3² + 4²) = 5 N, at an angle θ to the 4 N force with tan θ = 3/4, so θ = 36.9°."
+      ],
+      "tip": "For the net force and acceleration, add or subtract the forces in the right directions, then divide by the mass. If asked for friction, it is the driving force minus the net force."
+    },
+    {
+      "h": "Free-body diagrams",
+      "b": "A free-body diagram is the standard way to show every force on one object, so you don't miss one when you work out the resultant.",
+      "points": [
+        "A free-body diagram shows one object only, drawn as a box or dot, with an arrow for every force acting on it. Don't include forces it exerts on others.",
+        "Each arrow starts on the object and points the way the force acts, with its length roughly proportional to the size of the force. Label each with its name and its value if known. Don't draw the velocity or the acceleration as a force.",
+        "Steps to model a situation: (1) pick the object; (2) list every force on it and its direction; (3) draw the free-body diagram; (4) choose a positive direction; (5) find the resultant; (6) use F_net = ma.",
+        "A free-body diagram never includes both members of a third-law pair, because those forces act on different objects. Forces on a stationary object are balanced and in equilibrium, but the forces in each interaction are on different objects.",
+        "Diagram: five free-body diagrams. (a) Book at rest on a table: weight down, normal reaction up, equal. (b) Box pulled along a rough floor: weight, normal reaction, pull, friction.",
+        "Diagram, continued: (c) Lift being lifted: tension up, weight down. (d) Parachutist: weight down, air resistance up. (e) Floating boat: weight down, upthrust up."
+      ],
+      "tip": "Examiners ask for labelled force arrows on a free-body diagram. Name every force and don't add 'ma' as an extra force."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Force",
+      "definition": "A push or a pull that can change the shape, speed or direction of motion of an object; a vector measured in newtons."
+    },
+    {
+      "term": "Newton (N)",
+      "definition": "The force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force; 1 N = 1 kg m s⁻²."
+    },
+    {
+      "term": "Vector",
+      "definition": "A quantity with both magnitude and direction, such as force, drawn as an arrow."
+    },
+    {
+      "term": "Mass",
+      "definition": "The amount of matter in an object and a measure of its inertia; a scalar measured in kilograms."
+    },
+    {
+      "term": "Inertia",
+      "definition": "The tendency of an object to keep its state of rest or of constant velocity; the larger the mass, the larger the inertia."
+    },
+    {
+      "term": "Weight",
+      "definition": "The gravitational force the Earth exerts on an object, W = mg, a vector measured in newtons and directed downwards."
+    },
+    {
+      "term": "Centre of mass",
+      "definition": "The point at which the whole mass of an object can be taken to act when its motion, or the effect of its weight, is considered."
+    },
+    {
+      "term": "Newton's first law",
+      "definition": "An object remains at rest, or moves with constant velocity, unless acted on by a resultant force."
+    },
+    {
+      "term": "Newton's second law",
+      "definition": "The rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force."
+    },
+    {
+      "term": "Newton's third law",
+      "definition": "When object A exerts a force on object B, object B exerts an equal and opposite force on object A."
+    },
+    {
+      "term": "Resultant force",
+      "definition": "The single force that has the same effect as all the forces on an object together; the vector sum of the forces."
+    },
+    {
+      "term": "Equilibrium",
+      "definition": "The state of an object when the resultant force on it is zero, so it is at rest or moving with constant velocity and a = 0."
+    },
+    {
+      "term": "Normal reaction",
+      "definition": "The force a surface exerts on an object pressing on it, acting perpendicular to the surface and away from it."
+    },
+    {
+      "term": "Friction",
+      "definition": "The force between two surfaces in contact that opposes their relative motion, or the tendency to move, acting along the surfaces."
+    },
+    {
+      "term": "Air resistance",
+      "definition": "A resistant force opposing the motion of an object through a fluid, acting opposite to the velocity and increasing with speed."
+    },
+    {
+      "term": "Terminal velocity",
+      "definition": "The constant velocity of a falling object when the air resistance equals its weight, so the resultant force and acceleration are zero."
+    },
+    {
+      "term": "Tension",
+      "definition": "The pulling force transmitted along a stretched string, rope, cable or rod."
+    },
+    {
+      "term": "Buoyancy (upthrust)",
+      "definition": "The upward force a fluid exerts on an object that is partly or wholly in it."
+    },
+    {
+      "term": "Archimedes' principle",
+      "definition": "The upthrust on an object equals the weight of the fluid it displaces, U = ρ_fluid V g."
+    },
+    {
+      "term": "Free-body diagram",
+      "definition": "A diagram of one object showing an arrow for every force acting on it."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Newton's first law: statement",
+      "definition": "An object remains at rest, or moves with constant velocity, unless acted on by a resultant (net) force."
+    },
+    {
+      "term": "Newton's second law: statement",
+      "definition": "The rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force: F ∝ (mv − mu)/t."
+    },
+    {
+      "term": "Newton's third law: statement",
+      "definition": "When object A exerts a force on object B, object B exerts an equal and opposite force on object A."
+    },
+    {
+      "term": "Derive F = ma: five steps",
+      "definition": "F ∝ (mv − mu)/t; F = k m(v − u)/t; (v − u)/t = a so F = kma; the definition of the newton gives k = 1; so F = ma."
+    },
+    {
+      "term": "Weight formula: symbols and units",
+      "definition": "W = mg, where W is weight in N, m is mass in kg and g = 9.8 m s⁻² near the Earth's surface."
+    },
+    {
+      "term": "Mass versus weight",
+      "definition": "Mass is a scalar in kg and is the same everywhere; weight is a vector in N and depends on g. A 1 kg mass weighs about 9.8 N."
+    },
+    {
+      "term": "Four features of a third-law pair",
+      "definition": "Equal in size, opposite in direction, the same type of force, and acting on different objects, so they never cancel."
+    },
+    {
+      "term": "Why weight and normal reaction are not a third-law pair",
+      "definition": "They act on the same object and are different types of force; they are equal and opposite because the resultant is zero."
+    },
+    {
+      "term": "Two ways to reduce friction",
+      "definition": "Lubricate with oil, use an air cushion as on an air track, smooth the surfaces, or use wheels or ball bearings."
+    },
+    {
+      "term": "Terminal velocity: condition",
+      "definition": "Air resistance equals weight, so the resultant force is zero and the object falls at constant velocity."
+    },
+    {
+      "term": "Upthrust formula: symbols",
+      "definition": "U = ρ_fluid V g, where ρ_fluid is the fluid density in kg m⁻³, V the volume of fluid displaced in m³ and g = 9.8 m s⁻²."
+    },
+    {
+      "term": "Resultant of two forces at right angles",
+      "definition": "Magnitude √(F₁² + F₂²), at an angle θ to F₁ where tan θ = F₂/F₁; for 3 N and 4 N it is 5 N at 36.9° to the 4 N force."
+    },
+    {
+      "term": "Six steps to model several forces",
+      "definition": "Pick the object; list every force; draw the free-body diagram; choose a positive direction; find the resultant; use F_net = ma."
+    },
+    {
+      "term": "Limits of Newton's laws",
+      "definition": "They break down near the speed of light and at the subatomic scale, where quantum mechanics is the more appropriate model."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "State Newton's second law of motion. Show that F = ma is a special case of it.",
+      "model": "The rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force. In symbols, F ∝ (mv − mu)/t, where u is the initial velocity, v the final velocity and t the time. So F = k m(v − u)/t, where k is a constant. Since (v − u)/t = a, the acceleration, F = kma. The newton is defined as the force that gives a mass of 1 kg an acceleration of 1 m s⁻², so for F = 1 N, m = 1 kg and a = 1 m s⁻² we get k = 1. Therefore F = ma. It is a special case because it holds only when the mass is constant."
+    },
+    {
+      "marks": 5,
+      "prompt": "A 12 kg box is at rest on a horizontal floor. A horizontal force of 30 N pushes it and it does not move. (a) Draw a free-body diagram of the box. (b) State the size and direction of the friction force on it and the normal reaction. Use g = 9.8 m s⁻².",
+      "model": "(a) Draw the box as a dot or rectangle with four arrows from it: weight mg downwards, normal reaction R upwards (the same length as the weight), the 30 N push horizontally, and friction horizontally in the opposite direction to the push, the same length as the push. Label each arrow. (b) The box does not move, so the resultant force is zero (it is in equilibrium) and the friction equals the push: 30 N, opposite to the push. The vertical forces balance, so R = mg = 12 × 9.8 = 117.6 N, upwards."
+    },
+    {
+      "marks": 5,
+      "prompt": "A rocket on a launch pad fires its engines and lifts off. Use Newton's laws to explain (a) how it lifts off and (b) why, once the engines are switched off in space far from any planet, it keeps moving at a constant velocity.",
+      "model": "(a) By the third law, the rocket pushes hot exhaust gas downwards, so the gas pushes the rocket upwards with an equal and opposite force. These forces act on different objects. When the upward force on the rocket is greater than its weight there is a resultant upward force, so it accelerates upwards (second law). It does not need air to push against. (b) By the first law, an object remains at rest or moves with constant velocity unless a resultant force acts on it. Far from any planet, with the engines off, almost no force acts on the rocket, so its velocity stays constant."
+    },
+    {
+      "marks": 4,
+      "prompt": "A book rests on a table. A student says the weight of the book and the normal reaction on the book are an action-reaction pair. Explain why the student is wrong, and state the reaction to the weight.",
+      "model": "The two forces in a third-law pair act on different objects and are the same type of force. The weight and the normal reaction both act on the book, and one is gravitational while the other is a contact force. They are equal and opposite because the resultant force on the book is zero, which is the first law (equilibrium, a = 0). The reaction to the weight (the Earth's pull on the book) is the book pulling the Earth upwards with an equal and opposite force."
+    },
+    {
+      "marks": 4,
+      "prompt": "(Higher Level) A parachutist falls at a constant speed. Is the air resistance on them smaller than, equal to, or greater than their weight? Justify your answer.",
+      "model": "Equal to. Constant speed in a straight line means constant velocity, so the acceleration is zero. By the second law the resultant force is then zero, so the upward air resistance must equal the downward weight. The parachutist is at terminal velocity."
+    }
+  ]
+}

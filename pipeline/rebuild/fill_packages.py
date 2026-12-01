@@ -58,6 +58,11 @@ def is_long(subject, p):
         # and OL DBQ Q4 (4 Core Statements) are one paragraph each and stay short.
         marks = p.get('marks') or 0
         return 'long-answer' in (p.get('type') or []) and (marks >= 100 or (p['label'] == '4' and marks >= 40))
+    if subject == 'economics':
+        # Section B "discuss/explain three ..." parts are marked per developed point (often 2+3 or
+        # 5 marks each): 15+ marks, or 10+ tagged long-answer, runs past one paragraph.
+        marks = p.get('marks') or 0
+        return marks >= 15 or (marks >= 10 and 'long-answer' in (p.get('type') or []))
     return 'long-answer' in (p.get('type') or [])
 
 

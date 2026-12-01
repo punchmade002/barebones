@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Doping, the diode and non-ohmic conductors | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Doping, the diode and non-ohmic conductors. Materials differ in how easily current flows through them, and that depends on how…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/doping-the-diode-and-non-ohmic-conductors/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/doping-the-diode-and-non-ohmic-conductors/" />
+<meta property="og:title" content="Doping, the diode and non-ohmic conductors | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Doping, the diode and non-ohmic conductors. Materials differ in how easily current flows through them, and that depends on how…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Semiconductors and Non-Ohmic Conductors",
+     "item": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Doping, the diode and non-ohmic conductors",
+     "item": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/doping-the-diode-and-non-ohmic-conductors/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/doping-the-diode-and-non-ohmic-conductors/#notes",
+   "name": "Doping, the diode and non-ohmic conductors: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Doping, the diode and non-ohmic conductors. Materials differ in how easily current flows through them, and that depends on how…",
+   "url": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/doping-the-diode-and-non-ohmic-conductors/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Doping, the diode and non-ohmic conductors"
+   },
+   "teaches": [
+    "Conductors, insulators and semiconductors",
+    "Electrons and holes: how a semiconductor conducts",
+    "Doping and the two types of semiconductor",
+    "The p-n junction and the depletion layer",
+    "The diode in forward and reverse bias",
+    "The diode I–V graph and why a diode is not ohmic",
+    "Worked calculations: diode resistance and the protective resistor",
+    "Investigation: current and voltage for a diode (circuit and method)",
+    "Investigation: diode graph, conclusion and precautions",
+    "Non-ohmic conductors and the filament bulb",
+    "Why a filament's resistance rises with voltage",
+    "Investigation: current and voltage for a filament bulb",
+    "Investigation: bulb analysis, conclusion and errors",
+    "Worked calculation: resistance of a filament bulb",
+    "Secondary data: analysing data on diodes and bulbs"
+   ],
+   "keywords": "Semiconductor, Hole, Electron–hole pair, Doping, n-type semiconductor, p-type semiconductor, Majority carriers, p-n junction, Depletion layer, Junction voltage, Diode, Forward bias, Reverse bias, Anode and cathode, Ohmic conductor, Non-ohmic conductor, Filament bulb",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/">Semiconductors and Non-Ohmic Conductors</a></li><li aria-current="page">Doping, the diode and non-ohmic conductors</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Semiconductors and Non-Ohmic Conductors</span>Doping, the diode and non-ohmic conductors</h1>
+        <p class="np-meta">15 sections · 17 key terms · Syllabus 3.3 LA, 3.3.3, 3.3.5</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#conductors-insulators-and-semiconductors">Conductors, insulators and semiconductors</a></li><li><a href="#electrons-and-holes-how-a-semiconductor-conducts">Electrons and holes: how a semiconductor conducts</a></li><li><a href="#doping-and-the-two-types-of-semiconductor">Doping and the two types of semiconductor</a></li><li><a href="#the-p-n-junction-and-the-depletion-layer">The p-n junction and the depletion layer</a></li><li><a href="#the-diode-in-forward-and-reverse-bias">The diode in forward and reverse bias</a></li><li><a href="#the-diode-i-v-graph-and-why-a-diode-is-not-ohmic">The diode I–V graph and why a diode is not ohmic</a></li><li><a href="#worked-calculations-diode-resistance-and-the">Worked calculations: diode resistance and the protective resistor</a></li><li><a href="#investigation-current-and-voltage-for-a-diode">Investigation: current and voltage for a diode (circuit and method)</a></li><li><a href="#investigation-diode-graph-conclusion-and">Investigation: diode graph, conclusion and precautions</a></li><li><a href="#non-ohmic-conductors-and-the-filament-bulb">Non-ohmic conductors and the filament bulb</a></li><li><a href="#why-a-filaments-resistance-rises-with-voltage">Why a filament's resistance rises with voltage</a></li><li><a href="#investigation-current-and-voltage-for-a-filament">Investigation: current and voltage for a filament bulb</a></li><li><a href="#investigation-bulb-analysis-conclusion-and-errors">Investigation: bulb analysis, conclusion and errors</a></li><li><a href="#worked-calculation-resistance-of-a-filament-bulb">Worked calculation: resistance of a filament bulb</a></li><li><a href="#secondary-data-analysing-data-on-diodes-and-bulbs">Secondary data: analysing data on diodes and bulbs</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="conductors-insulators-and-semiconductors">
+      <h2>Conductors, insulators and semiconductors</h2>
+      <p class="np-lead">Materials differ in how easily current flows through them, and that depends on how many charges are free to move. Semiconductors sit between the two extremes, which is what makes them so useful in electronics.</p>
+      <ul>
+        <li>A conductor, such as a metal, has many free charge carriers (charges that can move and carry current) and a low resistivity, so current flows easily. An insulator has almost no free carriers and a very high resistivity, so almost no current flows.</li>
+        <li>A semiconductor is a material whose resistivity lies between those of a good conductor and a good insulator.</li>
+        <li>Silicon and germanium are semiconductors, and silicon is the most widely used. Each atom has four electrons in its outer shell and shares one with each of four neighbours, forming a regular crystal.</li>
+        <li>In a pure semiconductor at low temperature, nearly all the outer electrons are held in these shared bonds. There are very few free carriers, so it conducts poorly.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="electrons-and-holes-how-a-semiconductor-conducts">
+      <h2>Electrons and holes: how a semiconductor conducts</h2>
+      <p class="np-lead">A pure semiconductor can conduct a little when something gives its bound electrons enough energy to escape. Each escape leaves a gap behind, and the gap matters as much as the electron.</p>
+      <ul>
+        <li>Heat or light can give a bound electron enough energy to break free from its bond. It leaves behind a gap called a hole. Each freed electron makes one electron–hole pair.</li>
+        <li>A hole behaves as a positive charge carrier: a neighbouring bound electron can move into the gap, so the gap moves the opposite way. A hole is not a particle; it is the place where an electron is missing.</li>
+        <li>So the charge carriers in a semiconductor are electrons (negative) and holes (positive). In a metal they are electrons only.</li>
+        <li>The resistivity of a semiconductor decreases as its temperature rises, because more electron–hole pairs form and more carriers are available. This is the opposite of a metal, whose resistance rises with temperature.</li>
+        <li>A pure semiconductor conducts only through the pairs made by heat or light. Adding impurities, called doping, raises its conductivity far more. Older papers call these two cases pure (intrinsic) and doped (extrinsic), so you may meet those words.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="doping-and-the-two-types-of-semiconductor">
+      <h2>Doping and the two types of semiconductor</h2>
+      <p class="np-lead">Pure silicon conducts poorly, so makers add a tiny amount of a different element to it. This deliberate contamination is called doping, and the element chosen decides which carrier does most of the conducting.</p>
+      <ul>
+        <li>Doping is adding a very small amount of a different element (an impurity) to a pure semiconductor crystal to increase its conductivity, which means decreasing its resistivity.</li>
+        <li>n-type: dope with an element that has five outer electrons, such as phosphorus or arsenic. Four of its electrons bond with neighbouring silicon atoms; the fifth is only loosely held, so it is free to move.</li>
+        <li>In n-type material the extra free electrons are the majority carriers (the more numerous kind). The few holes made by heat are the minority carriers.</li>
+        <li>p-type: dope with an element that has three outer electrons, such as boron, aluminium or gallium. It makes only three bonds, which leaves one bond with a missing electron: a hole.</li>
+        <li>In p-type material the extra holes are the majority carriers, and the few electrons made by heat are the minority carriers.</li>
+        <li>Both types are electrically neutral overall, because a doped atom has equal numbers of protons and electrons. The n stands for negative carriers (electrons) and the p for positive carriers (holes); it does not mean the material is charged.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a silicon crystal as a grid of atoms with bonds drawn as pairs of dots. Draw one version with a phosphorus atom and a spare free electron (n-type), and one with a boron atom and an empty bond marked as a hole (p-type).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-p-n-junction-and-the-depletion-layer">
+      <h2>The p-n junction and the depletion layer</h2>
+      <p class="np-lead">A diode is built from p-type and n-type material joined together. Where they meet, a thin layer forms with almost no free carriers, and this layer decides how the diode behaves.</p>
+      <ul>
+        <li>A p-n junction is where a piece of p-type and a piece of n-type semiconductor meet in one crystal. It is the basic structure of a diode.</li>
+        <li>When they are joined, free electrons from the n side diffuse (spread from where there are many to where there are few) across the junction into the p side and combine with holes. Holes from the p side diffuse across and combine with electrons.</li>
+        <li>Electrons leaving the n side leave fixed positive atoms behind (the dopant atoms that lost their spare electron). On the p side the filled holes leave fixed negative atoms. So near the junction the n side is positively charged and the p side negatively charged; everything further away is neutral.</li>
+        <li>The depletion layer is the thin region either side of the junction that has been emptied of free charge carriers, because electrons and holes have combined. It is a poor conductor (high resistance), so it acts as an insulating region between the p and n sides.</li>
+        <li>The charged layers set up an electric field across the junction that opposes any further diffusion. The layer stops growing when the field balances the diffusion. This field means a minimum voltage, the junction voltage, is needed to push carriers across.</li>
+        <li>The depletion layer forms by diffusion and recombination, not by an applied voltage, so it exists with no battery connected.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a p-n junction, p region on the left and n on the right. Shade the depletion layer, put minus signs on its p side and plus signs on its n side, label the rest neutral, and show the field direction.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the structure of a diode, p-type joined to n-type. Label the connection to the p side the anode and the connection to the n side the cathode.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-diode-in-forward-and-reverse-bias">
+      <h2>The diode in forward and reverse bias</h2>
+      <p class="np-lead">A diode is useful because it behaves differently depending on which way round it is connected. Bias is just the word for how the supply is connected across it.</p>
+      <ul>
+        <li>A diode is a component that conducts well in one direction and hardly at all in the other. Its circuit symbol is a triangle with a bar at its tip. The triangle points the way conventional current flows in forward bias.</li>
+        <li>The anode is the p side (the triangle) and the cathode is the n side (the bar).</li>
+        <li>Forward bias: the anode is connected to the positive terminal of the supply and the cathode to the negative. The applied voltage opposes the field across the junction, so the depletion layer becomes narrower and carriers are pushed towards the junction.</li>
+        <li>Below the junction voltage the current is almost zero. Once the applied voltage reaches the junction voltage, the depletion layer is effectively removed and carriers cross the junction freely, so the current rises very steeply for a small further rise in voltage.</li>
+        <li>For silicon the junction voltage is typically about 0.6 to 0.7 V; for germanium it is about 0.3 V. In a question or data set, use the junction voltage the data show, which may be a little different.</li>
+        <li>Reverse bias: the anode is connected to the negative terminal and the cathode to the positive. The applied voltage adds to the field across the junction, so the depletion layer becomes wider and practically no current flows. A tiny leakage current (microamperes or less) comes from the few minority carriers.</li>
+        <li>So a diode allows current in one direction only and blocks it in the other. One use is to protect a circuit against a supply connected the wrong way round.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-diode-i-v-graph-and-why-a-diode-is-not-ohmic">
+      <h2>The diode I–V graph and why a diode is not ohmic</h2>
+      <p class="np-lead">A graph of current against voltage shows a diode's behaviour at a glance. Its shape also shows that a diode does not obey Ohm's law, and it explains why a diode needs a resistor in series.</p>
+      <ul>
+        <li>Forward bias: the graph is flat near zero until the junction voltage, then curves upward ever more steeply. Mark the junction voltage on the voltage axis.</li>
+        <li>Reverse bias: almost no current flows, so the graph stays flat along the voltage axis.</li>
+        <li>A diode does not obey Ohm's law, because its graph is not a straight line through the origin. Its resistance, V/I, is very large below the junction voltage and falls sharply above it.</li>
+        <li>A protective resistor is put in series with a diode because above the junction voltage the diode's own resistance is tiny. A small rise in supply voltage would send a very large current that overheats and destroys the diode, and the resistor limits that current.</li>
+        <li>Choose the resistor from R = (supply voltage − junction voltage) ÷ the largest safe current.</li>
+        <li>If the diode is connected the wrong way round in such a circuit (reverse bias), the current is almost zero: the diode blocks it.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> current I (mA) on the vertical axis against voltage V (V) on the horizontal axis. Forward: flat until the junction voltage, marked on the V axis, then a curve rising steeply. Reverse: a flat line along the V axis at almost zero current.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-calculations-diode-resistance-and-the">
+      <h2>Worked calculations: diode resistance and the protective resistor</h2>
+      <p class="np-lead">Two calculations come from the diode: finding its resistance at a point on the graph, and choosing the protective resistor. Each uses a formula you already know, applied step by step.</p>
+      <ul>
+        <li>Resistance at a point is R = V/I using that point's own values, with the current converted from mA to A first. It is not the gradient of the graph.</li>
+        <li>Sample data, forward-biased silicon diode, V (V) against I (mA): 0 → 0, 0.2 → 0, 0.4 → 0.1, 0.5 → 0.5, 0.6 → 3, 0.65 → 11, 0.70 → 38.</li>
+        <li>At 0.5 V: R = V/I = 0.5 ÷ 0.0005 = 1000 Ω. At 0.6 V: R = 0.6 ÷ 0.003 = 200 Ω.</li>
+        <li>At 0.70 V: R = 0.70 ÷ 0.038 = 18 Ω (to 2 significant figures).</li>
+        <li>The resistance falls from 1000 Ω to 18 Ω, so it is not constant and the diode is not ohmic. The current starts to rise steeply at about 0.5 to 0.6 V, which is the junction voltage estimate for these data.</li>
+        <li>Reverse bias, sample data: 0 to −5 V gives a current below 1 µA.</li>
+        <li>Protective resistor, sample data: supply 6.0 V, diode voltage about 0.7 V when conducting, largest safe current 20 mA.</li>
+        <li>R = (6.0 − 0.7) ÷ 0.020 = 5.3 ÷ 0.020 = 265 Ω.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-current-and-voltage-for-a-diode">
+      <h2>Investigation: current and voltage for a diode (circuit and method)</h2>
+      <p class="np-lead">This experiment asks how the current through a diode depends on the voltage across it, in forward and in reverse bias, and whether Ohm's law is obeyed. You change the voltage in steps and measure both quantities.</p>
+      <ul>
+        <li>Apparatus: a d.c. supply (variable, or a fixed supply with a variable resistor to change the voltage across the diode), a silicon diode, a protective resistor in series with it, a milliammeter, a voltmeter, a switch and connecting leads. A microammeter is needed for reverse bias.</li>
+        <li>1. Forward bias: connect the supply, switch, protective resistor, diode and milliammeter in series, with the diode's anode on the positive side. Connect the voltmeter across the diode only.</li>
+        <li>2. Start at 0 V and raise the voltage in small steps (for example 0.1 V), recording V and I at each step.</li>
+        <li>3. Take smaller steps as the current begins to rise, because the graph is steepest there. Never let the current exceed the diode's maximum rating, which is given with the diode.</li>
+        <li>Reverse bias: reverse the diode, replace the milliammeter with a microammeter, and remove the protective resistor, because the current is tiny and needs no limiting. Raise the voltage in steps of a volt or so up to a safe value, recording V and I.</li>
+        <li>Move the voltmeter across the diode and the microammeter together. The reverse current is only microamperes, so a voltmeter across the diode alone would add its own small current to the ammeter's reading. Across both, the ammeter reads only the diode's current.</li>
+        <li>Diagram (forward bias): supply, switch, protective resistor and diode in series with the anode on the positive side, a milliammeter in series, and a voltmeter across the diode only. Label each component.</li>
+        <li>Diagram (reverse bias): the same circuit with the diode reversed, a microammeter in place of the milliammeter, no protective resistor, and the voltmeter across the diode and the microammeter together.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 35 flashcards on Doping, the diode and non-ohmic conductors are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="investigation-diode-graph-conclusion-and">
+      <h2>Investigation: diode graph, conclusion and precautions</h2>
+      <p class="np-lead">Once the readings are in, you plot them, read off the junction voltage and decide whether Ohm's law is obeyed. Good precautions and an honest account of errors finish the write-up.</p>
+      <ul>
+        <li>Plot I (vertical) against V (horizontal): a smooth curve for forward bias, and near-zero current for reverse bias.</li>
+        <li>Read the junction voltage from the point where the curve leaves the axis and begins to rise steeply. This is an estimate, so say how you found it.</li>
+        <li>Calculate V/I at two points to show that the resistance is not constant.</li>
+        <li>Conclusion: the curve is not a straight line through the origin, so the diode does not obey Ohm's law. Current is almost zero until the junction voltage and rises steeply after it; in reverse bias it is almost zero.</li>
+        <li>Precautions: do not exceed the maximum current; check the diode's direction before switching on; read meters straight on to avoid parallax error; take extra points where the graph is steep.</li>
+        <li>Errors: a meter zero error is systematic (it shifts every reading the same way). The limited resolution of a meter at small currents is random. At high current the diode warms and its readings drift, so keep readings brief or let them settle.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="non-ohmic-conductors-and-the-filament-bulb">
+      <h2>Non-ohmic conductors and the filament bulb</h2>
+      <p class="np-lead">Ohm's law holds for some conductors only. The filament bulb and the diode are the two non-ohmic conductors named on the specification, and they break the law in different ways.</p>
+      <ul>
+        <li>An ohmic conductor obeys Ohm's law: at constant temperature the current is directly proportional to the voltage, so its I–V graph is a straight line through the origin and V/I is constant.</li>
+        <li>A non-ohmic conductor does not obey Ohm's law. Its I–V graph is not a straight line through the origin, so V/I, its resistance, changes.</li>
+        <li>A filament bulb contains a thin coil of tungsten wire that the current heats white-hot. As the voltage rises, the current rises less and less steeply, so the graph curves towards the voltage axis.</li>
+        <li>Reversing the supply gives the same shape the other way, so the graph is symmetrical about the origin. A bulb works equally well in either direction.</li>
+        <li>Resistance at any point is V/I using that point's own values. It is not the gradient of the I–V graph. For the bulb, the resistance at higher voltage is bigger than at lower voltage.</li>
+        <li>At low voltage the filament is nearly cold and the graph is nearly straight, so the bulb is nearly ohmic there.</li>
+        <li>The bulb's graph is a curve through the origin that flattens, because its resistance rises with current. The diode's graph has almost no current at first and then rises steeply, because its resistance falls with voltage.</li>
+        <li>The thermistor and the LDR are also non-ohmic. There is more on these in Transistors and semiconductors in the real world.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-a-filaments-resistance-rises-with-voltage">
+      <h2>Why a filament's resistance rises with voltage</h2>
+      <p class="np-lead">Saying that the resistance changes is not an explanation. To explain the bulb's curved graph you need the chain of cause and effect, from the voltage through to the electrons.</p>
+      <ul>
+        <li>1. Increasing the voltage increases the current through the filament.</li>
+        <li>2. The current heats the filament, so its temperature rises.</li>
+        <li>3. At a higher temperature the metal ions (the lattice, the regular arrangement of ions that stays in place) vibrate with larger amplitude.</li>
+        <li>4. The free electrons collide with the vibrating ions more often, so they move less freely: their average drift for the same field is smaller.</li>
+        <li>5. So the resistance rises, and the current is smaller than direct proportionality would give.</li>
+        <li>The number of free electrons does not change much, so the rise comes from more collisions, not from fewer carriers.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> current I (vertical) against voltage V (horizontal) for a filament bulb. Draw a curve through the origin that bends towards the voltage axis, with the matching curve in the opposite quadrant for reversed polarity.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-current-and-voltage-for-a-filament">
+      <h2>Investigation: current and voltage for a filament bulb</h2>
+      <p class="np-lead">This experiment asks whether a filament bulb obeys Ohm's law and how its resistance changes with the voltage across it. The key is to let the filament settle at each reading, because its temperature controls its resistance.</p>
+      <ul>
+        <li>Apparatus: a d.c. power supply (variable, or fixed with a variable resistor), a filament bulb with its rated voltage given, an ammeter, a voltmeter, a switch and leads.</li>
+        <li>1. Connect the supply, switch, variable resistor (or use a variable supply), bulb and ammeter in series. Connect the voltmeter across the bulb only.</li>
+        <li>2. Start at 0 V and raise the voltage in steps (for example 1 V) up to the bulb's rated voltage, but not above it.</li>
+        <li>3. At each step wait a few seconds for the filament to reach a steady temperature, then record V and I.</li>
+        <li>4. Repeat the readings, or reduce the voltage again and compare, to check that they are consistent.</li>
+        <li>Optional extension: reverse the connections to the bulb and repeat, to show that the I–V graph is symmetrical.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> supply, switch, variable resistor (or variable supply) and bulb in series, with an ammeter in series and a voltmeter across the bulb only. Label each component.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-bulb-analysis-conclusion-and-errors">
+      <h2>Investigation: bulb analysis, conclusion and errors</h2>
+      <p class="np-lead">The graph and a table of V/I values turn the readings into evidence. Your conclusion must use that evidence and the temperature explanation.</p>
+      <ul>
+        <li>Plot I (vertical) against V (horizontal) and draw a smooth curve. It is not a straight line, so Ohm's law is not obeyed.</li>
+        <li>Calculate R = V/I at each point, using a table. R increases as V increases.</li>
+        <li>Conclusion: the bulb is non-ohmic because the filament's temperature rises with the current, which raises its resistance. Quote the resistance at a low voltage and at a high voltage from the table.</li>
+        <li>Safety: do not exceed the rated voltage; the glass and filament get hot, so avoid touching the bulb after use; check the meter polarity and ranges.</li>
+        <li>Random errors: reading the meters, and small fluctuations in the supply. Systematic errors: a meter zero error, and the voltmeter taking a little current.</li>
+        <li>Improvements: repeat each reading, use digital meters, and allow longer for the filament to settle.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-calculation-resistance-of-a-filament-bulb">
+      <h2>Worked calculation: resistance of a filament bulb</h2>
+      <p class="np-lead">The bulb's resistance is found at each reading from V/I, and the values show how it climbs. Work with the current in amperes.</p>
+      <ul>
+        <li>Sample data, filament bulb, V (V) against I (mA): 1 → 30, 2 → 55, 3 → 76, 4 → 94, 5 → 110, 6 → 124.</li>
+        <li>At 2 V: R = V/I = 2 ÷ 0.055 = 36 Ω.</li>
+        <li>At 6 V: R = 6 ÷ 0.124 = 48 Ω.</li>
+        <li>All six resistances are 33 Ω, 36 Ω, 39 Ω, 43 Ω, 45 Ω and 48 Ω. The resistance rises with voltage, so the bulb is not ohmic.</li>
+        <li>The ratio I ÷ V falls from 30 to 21 mA per volt, so the graph bends towards the voltage axis.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="secondary-data-analysing-data-on-diodes-and-bulbs">
+      <h2>Secondary data: analysing data on diodes and bulbs</h2>
+      <p class="np-lead">Secondary data are readings that someone else collected. You analyse them rather than describe how they were taken, and the same steps work for a diode or a bulb.</p>
+      <ul>
+        <li>Check the units (mA or A, V), the range and the number of points. Do not describe how the data were collected, because you did not collect them.</li>
+        <li>Plot I against V, or read the graph supplied. State whether the points lie on a straight line through the origin; if not, say the component is non-ohmic.</li>
+        <li>Calculate V/I at several points in a table, converting mA to A first, and say whether it is constant, rises or falls.</li>
+        <li>For a diode: find the junction voltage (where the current begins to rise steeply), state the current in reverse bias, and compare the forward resistance below and above the junction voltage.</li>
+        <li>For a bulb: describe how R changes with V and explain it with the sequence of temperature, lattice vibration and collisions.</li>
+        <li>Write a conclusion that names the component, gives the evidence (two values from the table or graph) and states the reason.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Semiconductor</dt><dd>A material whose resistivity lies between those of a good conductor and a good insulator, such as silicon or germanium.</dd></div>
+        <div><dt>Hole</dt><dd>The gap left where a bound electron has broken free; it behaves as a positive charge carrier.</dd></div>
+        <div><dt>Electron–hole pair</dt><dd>A freed electron and the hole it leaves behind, made when heat or light breaks an electron free from its bond.</dd></div>
+        <div><dt>Doping</dt><dd>Adding a very small amount of a different element (an impurity) to a pure semiconductor to increase its conductivity.</dd></div>
+        <div><dt>n-type semiconductor</dt><dd>A semiconductor doped with an element that has five outer electrons, such as phosphorus, so that free electrons are the majority carriers.</dd></div>
+        <div><dt>p-type semiconductor</dt><dd>A semiconductor doped with an element that has three outer electrons, such as boron, so that holes are the majority carriers.</dd></div>
+        <div><dt>Majority carriers</dt><dd>The more numerous charge carriers in a doped semiconductor: electrons in n-type material and holes in p-type material.</dd></div>
+        <div><dt>p-n junction</dt><dd>The boundary where p-type and n-type semiconductor meet in one crystal; it is the basic structure of a diode.</dd></div>
+        <div><dt>Depletion layer</dt><dd>The thin region either side of a p-n junction that is emptied of free charge carriers because electrons and holes have combined; it is a poor conductor.</dd></div>
+        <div><dt>Junction voltage</dt><dd>The minimum forward voltage needed before a diode conducts well, typically about 0.6 to 0.7 V for silicon.</dd></div>
+        <div><dt>Diode</dt><dd>A component that conducts well in one direction (forward bias) and hardly at all in the other (reverse bias).</dd></div>
+        <div><dt>Forward bias</dt><dd>Connecting a diode with the anode (p side) to the positive terminal and the cathode (n side) to the negative terminal, so the depletion layer narrows.</dd></div>
+        <div><dt>Reverse bias</dt><dd>Connecting a diode with the anode to the negative terminal and the cathode to the positive, so the depletion layer widens and almost no current flows.</dd></div>
+        <div><dt>Anode and cathode</dt><dd>The two connections of a diode: the anode joins the p side (the triangle in the symbol) and the cathode joins the n side (the bar).</dd></div>
+        <div><dt>Ohmic conductor</dt><dd>A conductor that obeys Ohm's law: at constant temperature its current is directly proportional to the voltage, giving a straight-line I–V graph through the origin.</dd></div>
+        <div><dt>Non-ohmic conductor</dt><dd>A conductor whose I–V graph is not a straight line through the origin, so its resistance V/I changes; the filament bulb and the diode are examples.</dd></div>
+        <div><dt>Filament bulb</dt><dd>A lamp containing a thin coil of tungsten wire that the current heats white-hot.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Explain what is meant by doping a semiconductor and how n-type and p-type material differ. Give one dopant for each.</p><span class="np-marks">8 marks</span></li>
+        <li><p>A p-n junction is formed. Describe how the depletion layer forms and state which regions near the junction are positively charged, which negatively, and which neutral. Draw a labelled diagram.</p><span class="np-marks">9 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/"><span>Chapter</span>Semiconductors and Non-Ohmic Conductors</a>
+      <a class="next" href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/transistors-and-semiconductors-in-the-real-world/"><span>Next</span>Transistors and semiconductors in the real world</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/">Semiconductors and Non-Ohmic Conductors</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Doping, the diode and non-ohmic conductors</span></li>
+          <li><a href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/transistors-and-semiconductors-in-the-real-world/">Transistors and semiconductors in the real world</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>35 flashcards</strong> for this section and <strong>7 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Semiconductors and Non-Ohmic Conductors.</h2>
+        <p>Reading is step one. In the app, Semiconductors and Non-Ohmic Conductors becomes 66 flashcards and 7 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

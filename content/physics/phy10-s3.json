@@ -1,0 +1,378 @@
+{
+  "loId": "phy10-s3",
+  "chapterId": "phy10",
+  "subsection": "3. Latent heat and heat problems",
+  "syllabusRef": "2.1 LA, 2.1.3, 2.1.4, 2.1.5",
+  "notes": [
+    {
+      "h": "Changes of state and latent heat",
+      "b": "When a substance melts or boils, energy goes in but the temperature does not rise. That hidden energy is called latent heat, and it explains many everyday effects.",
+      "points": [
+        "The changes of state are melting (fusion) and freezing, and vaporisation (boiling or evaporation) and condensation. Energy is absorbed in melting and vaporising and released in freezing and condensing.",
+        "While a pure substance changes state at its melting or boiling point, its temperature stays constant even though energy is being added or removed. The energy goes into changing the arrangement of the particles, not into raising the temperature.",
+        "Latent heat L = Q is the energy absorbed or released when a substance changes state at constant temperature. Its unit is the joule, J.",
+        "The same energy absorbed on melting is released on freezing, and the same energy absorbed on vaporising is released on condensing.",
+        "Vaporisation needs far more energy than fusion for the same mass, because the particles must be separated completely rather than just loosened."
+      ],
+      "tip": "During a change of state the temperature is constant, so do not use Q = mcΔθ for that stage. Latent energy is energy absorbed or released with no temperature change; it is not 'stored temperature', and the particles do not 'stop moving' while the substance melts."
+    },
+    {
+      "h": "Specific latent heat (Higher Level only)",
+      "b": "Latent heat depends on how much substance changes state. Specific latent heat removes the mass, so substances can be compared.",
+      "points": [
+        "Specific latent heat l = Q/m is the energy needed to change the state of 1 kg of a substance at constant temperature (with no change in temperature). Its unit is J kg⁻¹, and rearranged Q = ml.",
+        "The mass in l = Q/m is the mass that changed state, not the mass of the whole sample. The unit is J kg⁻¹, not J kg⁻¹ K⁻¹.",
+        "The specific latent heat of fusion l_f is for solid to liquid, and of vaporisation l_v is for liquid to gas.",
+        "Values: l_f (ice) = 3.3 × 10⁵ J kg⁻¹ and l_v (water) = 2.3 × 10⁶ J kg⁻¹. Papers give 2.23, 2.26 or 2.3 × 10⁶ for vaporisation, so use the value the question gives.",
+        "Worked example (sample data): 0.25 kg of ice at 0 °C melts, so Q = 0.25 × 3.3 × 10⁵ = 8.25 × 10⁴ J.",
+        "Worked example (sample data): 0.050 kg of steam at 100 °C condenses, so Q = 0.050 × 2.3 × 10⁶ = 1.15 × 10⁵ J.",
+        "If the water then cools to 20 °C, a further 0.050 × 4180 × 80 = 1.67 × 10⁴ J is released, a total of 1.32 × 10⁵ J."
+      ],
+      "tip": "Exams ask you to define latent heat or specific latent heat. Give the energy, the 1 kg and the constant temperature, then the unit."
+    },
+    {
+      "h": "The heating curve of water",
+      "b": "A heating curve shows what happens to the temperature as energy is added steadily. It has sloping parts where the temperature rises and flat parts where the state changes.",
+      "points": [
+        "The graph plots temperature against energy added (or against time at constant power). A sloping section for each state (ice, water, steam) shows a temperature rise without a change of state. The slope depends on the specific heat capacity.",
+        "A horizontal section shows a change of state at constant temperature: melting at 0 °C and boiling at 100 °C.",
+        "The horizontal section for boiling is much longer than for melting, because vaporisation needs far more energy than fusion for the same mass.",
+        "Diagram: a graph with temperature (°C) on the vertical axis and energy added (or time) on the horizontal axis.",
+        "Draw a rising line for ice, a flat line at 0 °C, a rising line for water, a long flat line at 100 °C and a rising line for steam. Label each section."
+      ],
+      "tip": "To explain the shape of a heating curve: a sloping part is a temperature rise without change of state, and a flat part is a change of state at constant temperature."
+    },
+    {
+      "h": "Latent heat in everyday life",
+      "b": "Latent heat shows up in cooling, burns and refrigeration. In each case the key idea is a large energy exchange with no change in temperature.",
+      "points": [
+        "Ice cools drinks and keeps a cool box cold because it absorbs a lot of energy when it melts at 0 °C. A high latent heat of fusion makes ice a good coolant.",
+        "A steam burn is worse than a burn from boiling water at the same temperature, because steam releases its latent heat as it condenses on the skin.",
+        "Sweat cools the body when it evaporates, because evaporation absorbs energy.",
+        "In a heat pump or refrigerator, the working fluid absorbs latent heat as it evaporates and releases it as it condenses."
+      ],
+      "tip": "Exams ask why a steam burn is worse and why ice is a good coolant. The reasons are latent heat released on condensing, and the large energy absorbed on melting."
+    },
+    {
+      "h": "Investigation 1: the latent heat of fusion of ice",
+      "b": "In this investigation, ice melts in warm water and the energy the warm water loses tells you how much energy the ice absorbed. You measure everything yourself (primary data).",
+      "points": [
+        "Aim: to find how much energy the ice takes in to melt to water at 0 °C (the latent heat, in J).",
+        "Apparatus: a copper calorimeter with a lid, in lagging; warm water; crushed ice at 0 °C (melting ice taken from a mixture of ice and water); a balance; a thermometer reading to 0.1 °C or finer; a stirrer; a towel or filter paper; tongs.",
+        "1. Weigh the calorimeter (m_cal), then with warm water, to get m_w by subtraction. 2. Record the initial temperature θ₁ of the water and calorimeter, stirring.",
+        "3. Dry the crushed melting ice with a towel or filter paper and add it without splashing. 4. Stir until all the ice has melted and record the lowest steady temperature θf. 5. Weigh again to get the mass of ice m_i (final mass minus mass before adding ice).",
+        "Heat lost by the warm water and calorimeter = heat gained by the ice to melt and then warm as water to θf.",
+        "So (m_w c_w + m_cal c_cal)(θ₁ − θf) = Q + m_i c_w (θf − 0), where Q is the energy to melt the ice (the latent heat L).",
+        "Rearranged, Q = (m_w c_w + m_cal c_cal)(θ₁ − θf) − m_i c_w θf. Do not leave out the term m_i c_w θf, because the melted ice then warms as water from 0 °C to θf, and omitting it is the commonest error.",
+        "Diagram: a copper calorimeter inside lagging with warm water, thermometer, stirrer and lid, ice being added, and a balance. Label each part."
+      ],
+      "tip": "Use melting ice at 0 °C. Ice from a freezer is below 0 °C and would also need warming, an extra unknown."
+    },
+    {
+      "h": "Investigation 1: why each step, precautions and safety",
+      "b": "Every step in the ice experiment has a reason. Examiners ask why the ice is crushed and dried and why warm water is used.",
+      "points": [
+        "Crush the ice so it is all at 0 °C, melts faster and has a larger surface area.",
+        "Dry the ice so that only ice is added, not extra water that has not taken in latent heat. The mass added is then the mass of ice.",
+        "Use melting ice to be sure it is at 0 °C.",
+        "Use warm water so the ice melts quickly and the temperature fall is large enough to measure, and so the final temperature is below room temperature by about as much as the initial one is above. Then the losses cancel the gains.",
+        "Use a lid and lagging, and stir. Stir and read the lowest steady temperature, and use a thermometer of small heat capacity and fine resolution.",
+        "Errors: reading the thermometer is a random error. Water on the ice makes the measured result too low, and heat gained from the room makes it too low. An unstirred bath is a systematic error. Ice not at 0 °C makes it too high.",
+        "A very large mass of warm water gives a small temperature change and so a larger percentage error in Δθ.",
+        "Safety: use warm water only (no scald), take care with glassware, wipe up spills and wear eye protection."
+      ],
+      "tip": "Exams ask why the ice is crushed, why it is dried, why warm water is used and why melting ice is used. Give a reason with each."
+    },
+    {
+      "h": "Specific latent heat of fusion from the experiment (Higher Level only)",
+      "b": "The experiment gives the energy Q that melted the ice. Dividing by the mass of ice that melted gives the specific latent heat of fusion.",
+      "points": [
+        "Divide Q by the mass of ice: l_f = Q/m_i, so l_f = [(m_w c_w + m_cal c_cal)(θ₁ − θf) − m_i c_w θf] / m_i.",
+        "Worked example (sample data): calorimeter 60.0 g; calorimeter + water 210.0 g, so the water is 150.0 g. Initial temperature 30.0 °C, final temperature 15.0 °C. Mass after adding ice 235.0 g, so the ice is 25.0 g.",
+        "Heat lost by the water = 0.150 × 4180 × 15.0 = 9405 J; by the calorimeter = 0.0600 × 390 × 15.0 = 351 J; total 9756 J.",
+        "Heat to warm the melted ice = 0.0250 × 4180 × 15.0 = 1568 J.",
+        "So m_i l_f = 9756 − 1568 = 8189 J, which is Q, the latent heat.",
+        "l_f = 8189/0.0250 = 3.28 × 10⁵ J kg⁻¹."
+      ],
+      "tip": "Mass in l = Q/m is the mass of ice that melted. The result is a value within the uncertainty, not a proof."
+    },
+    {
+      "h": "Investigation 2: the latent heat of vaporisation of steam",
+      "b": "Here steam condenses in cool water. The energy the steam releases is gained by the water, and it tells you the latent heat of vaporisation.",
+      "points": [
+        "Aim: to find how much energy the steam gives out when it condenses to water at 100 °C (the latent heat, in J).",
+        "Apparatus: a steam generator (a flask or kettle with a tube), a steam trap and an insulated or upward-sloping delivery tube, a lagged calorimeter or polystyrene cup with cool water, a thermometer, a balance, a stirrer and a lid.",
+        "1. Weigh the dry calorimeter, then with cool water, to get m_w by subtraction. 2. Record the initial temperature θ₁ (below room temperature).",
+        "3. Pass in dry steam at 100 °C for a short time, stirring, until the water has risen to a final temperature a few degrees above room temperature. 4. Stop the steam, stir and record θf. 5. Weigh again; the increase in mass is the mass of steam condensed, m_s.",
+        "Heat lost by the steam (condensing, then cooling from 100 °C to θf) = heat gained by the cool water and calorimeter. So Q + m_s c_w (100 − θf) = (m_w c_w + m_cal c_cal)(θf − θ₁), where Q is the energy released on condensing.",
+        "Rearranged, Q = (m_w c_w + m_cal c_cal)(θf − θ₁) − m_s c_w (100 − θf). With a polystyrene cup, assume it is a good insulator and its heat capacity is negligible.",
+        "Diagram: a steam generator, delivery tube with steam trap, a lagged calorimeter with cool water, thermometer, stirrer and lid, and a balance. Label each part."
+      ],
+      "tip": "Marks go for the steam generator, cup or calorimeter, thermometer, balance, lagging and steam trap, and for stating dry steam, cool water and heat lost = heat gained. In the steam experiment the condensed steam cools from 100 °C to θf."
+    },
+    {
+      "h": "Investigation 2: why each step, precautions and safety",
+      "b": "The steam experiment is full of reasons: dry steam, cool water, short exposures. They all aim to make the energy balance fair.",
+      "points": [
+        "Dry the steam with a steam trap, so only steam, not liquid water that has already lost its latent heat, is added. The mass added is then the mass of steam condensed.",
+        "Start with cool water below room temperature, so heat gained from the surroundings cancels heat lost. The cool water also condenses the steam quickly.",
+        "Use a lid and lagging, and stir. Keep the steam generator and trap away from the balance. Use short exposures, make sure the delivery tube is not blocked, and do not heat the thermometer with steam.",
+        "Random error: reading the thermometer. The mass of steam, a few grams out of 100, has a large percentage error.",
+        "Systematic errors: water droplets in the steam make the result too low and m_s too big, and heat lost from the calorimeter and delivery tube makes it too low.",
+        "Safety: steam at 100 °C scalds severely, so keep hands and face away from the delivery tube. Use a heat-proof stand and clamp, never block the delivery tube (the flask must not be a closed vessel), wear eye protection and let the apparatus cool before handling."
+      ],
+      "tip": "The steam must be dry, because wet steam carries liquid water that has already lost its latent heat. Exams ask about the assumptions made for the cup."
+    },
+    {
+      "h": "Specific latent heat of vaporisation from the experiment (Higher Level only)",
+      "b": "As with ice, dividing the energy Q by the mass that changed state gives the specific latent heat, this time of vaporisation.",
+      "points": [
+        "Divide Q by the mass of steam: l_v = Q/m_s, so l_v = [(m_w c_w + m_cal c_cal)(θf − θ₁) − m_s c_w (100 − θf)] / m_s.",
+        "Worked example (sample data): a polystyrene cup (negligible heat capacity) holds water 100.0 g at 8.0 °C. The final temperature is 33.0 °C and the mass of steam condensed is 4.0 g.",
+        "Heat gained by the water = 0.100 × 4180 × 25.0 = 10 450 J. Heat lost by the condensed steam cooling from 100 °C to 33.0 °C = 0.0040 × 4180 × 67.0 = 1120 J.",
+        "So m_s l_v = 10 450 − 1120 = 9330 J, which is Q, the latent heat.",
+        "l_v = 9330/0.0040 = 2.33 × 10⁶ J kg⁻¹."
+      ],
+      "tip": "Leaving out the term for the condensed steam cooling to the final temperature is a common mistake."
+    },
+    {
+      "h": "Secondary data: heating curves and experiment tables",
+      "b": "With secondary data, someone else made the measurements, and you work out values and judge them. A heating-curve table at constant power is a common form.",
+      "points": [
+        "Secondary data are measurements made by someone else, such as a table of masses and temperatures or a heating-curve table of temperature against time at constant power. Assess units, precision and source; do not describe how the student took them.",
+        "At constant power P, the energy for each segment is Pt. A sloping segment gives c = P/(m × gradient).",
+        "Worked example (sample data): 0.050 kg of ice from −10 °C at a constant 200 W reaches 0 °C at 6 s. The energy is 200 × 6 = 1200 J, so c = 1200/(0.050 × 10) = 2400 J kg⁻¹ K⁻¹.",
+        "This is 14% above the accepted 2100, and a short stage gives a large uncertainty.",
+        "The water stage runs from 92 s to 202 s: energy 200 × 110 = 22 000 J, so c = 22 000/(0.050 × 100) = 4400 J kg⁻¹ K⁻¹, which is 5% above the accepted 4180.",
+        "Conclusion: quote the value with its unit, compare it with the accepted value as a percentage difference, and give a reason for the difference. Percentage difference = |measured − accepted|/accepted × 100."
+      ],
+      "tip": "Secondary-data answers assess the data only; they must not describe how it was collected. All the values here come out high, which is consistent with some of the supplied energy being lost to the surroundings."
+    },
+    {
+      "h": "Secondary data: finding l from a plateau (Higher Level only)",
+      "b": "The flat part of a heating curve gives the specific latent heat directly, because all the energy supplied goes into the change of state.",
+      "points": [
+        "A horizontal segment of duration Δt at constant power P gives l = PΔt/m.",
+        "For fusion and vaporisation data from an experiment table, use the same calculations as in the experiments, and say which assumptions the data suggest were made, such as a negligible heat capacity and no losses.",
+        "Worked example (sample data, the same table): ice melts from 6 s to 92 s. The energy is 200 × 86 = 17 200 J, so l_f = 17 200/0.050 = 3.44 × 10⁵ J kg⁻¹, which is 4% above the accepted 3.3 × 10⁵.",
+        "Boiling runs from 202 s to 790 s: 200 × 588 = 1.176 × 10⁵ J, so l_v = 1.176 × 10⁵/0.050 = 2.35 × 10⁶ J kg⁻¹, which is 2% above the accepted 2.3 × 10⁶.",
+        "All four values come out high, which is consistent with some of the supplied energy being lost to the surroundings and the container, which the model ignores.",
+        "The ratio of the plateaus is 588/86 ≈ 6.8, close to the accepted values' ratio of 2.3 × 10⁶/3.3 × 10⁵ ≈ 7.0."
+      ],
+      "tip": "Give the value with its unit, the percentage difference from the accepted value and a reason for the difference."
+    },
+    {
+      "h": "Verifying the heat models",
+      "b": "A model is verified when data show that it predicts what was measured, within the uncertainty. Several checks do this.",
+      "points": [
+        "The models are Q = mcΔθ (temperature change at a fixed state) and conservation of energy (heat lost = heat gained). 'Verify' means use data to show that the model predicts the measurement, within the uncertainty.",
+        "For a heating-curve data set: (a) check each horizontal section has constant temperature and the sloping sections are straight; (b) calculate c from the sloping sections.",
+        "Then, for the same data set: (c) calculate the percentage difference from the accepted value; (d) check consistency, such as the boiling stage being much longer than the melting stage; (e) conclude.",
+        "For a mixing data set, predict the final temperature (or the energy) from the model and compare it with the measured value. Give the percentage difference.",
+        "A verified model needs the numbers from the data, the calculation, the size of the difference and a reason why it is not exactly zero, such as heat lost to the surroundings, the container or reading uncertainty.",
+        "If the apparatus loses heat, more energy than predicted is needed, so c comes out too high. If heat enters from the surroundings, less is needed, so c comes out too low."
+      ],
+      "tip": "For 'verify', give numbers from the table and the size of the difference, and show each substitution step. Say the data are consistent with the model, not that they prove it."
+    },
+    {
+      "h": "Verifying the latent heat model (Higher Level only)",
+      "b": "Q = ml is also a model, and the same verifying steps apply to it.",
+      "points": [
+        "The model for a change of state at constant temperature is Q = ml.",
+        "From a heating-curve data set, calculate l from each horizontal section, as PΔt/m, and the percentage difference from the accepted value.",
+        "Check consistency: the vaporisation segment should be much longer than the fusion segment, in the ratio of the two l values.",
+        "If the apparatus loses heat, more energy than predicted is needed, so l comes out too high. If heat enters from the surroundings, less is needed, so l comes out too low."
+      ],
+      "tip": "Use the percentage difference formula |measured − accepted|/accepted × 100 and do not get the sign wrong."
+    },
+    {
+      "h": "Solving problems: temperature changes and mixtures",
+      "b": "Real heat problems have several stages. The trick is to take them one at a time and then add up.",
+      "points": [
+        "Write each stage on the temperature line: warm the solid, melt, warm the liquid, vaporise, warm the gas. Use Q = mcΔθ for a temperature change. Add the stages for the total energy. For a mixture, set heat lost = heat gained.",
+        "Power and time: Q = Pt, so t = Q/P, assuming no loss.",
+        "Worked example (sample data): 1.2 kg of water from 20 °C to 100 °C needs Q = 1.2 × 4180 × 80 = 4.01 × 10⁵ J. A 2.0 kW kettle with no loss takes t = 4.01 × 10⁵/2000 ≈ 201 s.",
+        "Do not use Q = mcΔθ during a change of state. A problem often needs both a temperature-change stage and a change-of-state stage."
+      ],
+      "tip": "Mix-up to avoid: Q = mcΔθ is for a temperature change and the latent heat term is for a change of state. Efficiency and U-values belong to the heat-transfer notes; lagging here is only a precaution."
+    },
+    {
+      "h": "Solving problems with change of state: heating from ice to steam (Higher Level only)",
+      "b": "When a problem includes melting or boiling, you add a Q = ml stage, and before mixing with ice you check whether all the ice melts.",
+      "points": [
+        "Total energy to take 0.50 kg of ice from −10 °C to steam at 100 °C (sample data): warm ice 0.50 × 2100 × 10 = 1.05 × 10⁴ J; melt 0.50 × 3.3 × 10⁵ = 1.65 × 10⁵ J.",
+        "Continuing the same problem: warm water 0.50 × 4180 × 100 = 2.09 × 10⁵ J; vaporise 0.50 × 2.3 × 10⁶ = 1.15 × 10⁶ J.",
+        "The total is 1.5345 × 10⁶ J ≈ 1.53 × 10⁶ J. Vaporising takes about three quarters of the total.",
+        "Before solving a mixture with ice, check whether all the ice melts: compare the energy the warm body could give out as it cools to 0 °C with the energy needed to warm and melt the ice."
+      ],
+      "tip": "Check whether all the ice melts before assuming the final temperature is above 0 °C. The new sample paper has a part where 15 kJ is given to 25 g of ice, which means melting the ice first and then heating the water with what is left."
+    },
+    {
+      "h": "Solving problems with change of state: mixtures, burns and kettles (Higher Level only)",
+      "b": "These worked examples apply Q = ml and Q = mcΔθ to ice in warm water, a steam burn and a kettle.",
+      "points": [
+        "Ice in warm water (sample data): 40 g of ice at 0 °C is added to 300 g of water at 40 °C in a container of negligible heat capacity.",
+        "In this example, heat lost by water = 0.300 × 4180 × (40 − θ) = 1254(40 − θ); heat gained = 0.040 × 3.3 × 10⁵ + 0.040 × 4180 × θ = 13 200 + 167.2θ.",
+        "So 50 160 − 1254θ = 13 200 + 167.2θ; 36 960 = 1421.2θ; θ = 26.0 °C.",
+        "Steam burn (sample data): 10 g of water at 100 °C cooling to 40 °C on skin releases 0.010 × 4180 × 60 = 2508 J ≈ 2.5 × 10³ J.",
+        "In the same steam burn, 10 g of steam condensing releases 0.010 × 2.3 × 10⁶ = 2.3 × 10⁴ J, plus 2508 J on cooling, a total of 2.55 × 10⁴ J, about ten times as much.",
+        "Kettle (sample data): boiling off 0.10 kg needs 0.10 × 2.3 × 10⁶ = 2.3 × 10⁵ J, which at 2.0 kW takes 115 s."
+      ]
+    },
+    {
+      "h": "An ice pack in a cool box (Higher Level only)",
+      "b": "This problem combines the check for whether the ice melts with a final temperature. It is a typical longer question.",
+      "points": [
+        "Setup (sample data): 0.30 kg of ice at −15 °C is put in a box with food of heat capacity 15 kJ K⁻¹ at 12 °C.",
+        "Check: the food cooling to 0 °C gives 15 000 × 12 = 1.8 × 10⁵ J.",
+        "Warming the ice to 0 °C takes 0.30 × 2100 × 15 = 9450 J and melting it takes 0.30 × 3.3 × 10⁵ = 9.9 × 10⁴ J, a total of 1.0845 × 10⁵ J.",
+        "This is less than 1.8 × 10⁵ J, so all the ice melts.",
+        "Then 1.0845 × 10⁵ + 0.30 × 4180 × θ = 15 000 × (12 − θ), so 1254θ + 15 000θ = 1.8 × 10⁵ − 1.0845 × 10⁵ = 71 550, and θ = 4.4 °C."
+      ],
+      "tip": "Compare the energy the warm body can give out with the energy needed to warm and melt the ice before choosing the final temperature."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Latent heat",
+      "definition": "The energy absorbed or released when a substance changes state at constant temperature; L = Q, in joules."
+    },
+    {
+      "term": "Specific latent heat",
+      "definition": "The energy needed to change the state of 1 kg of a substance at constant temperature; l = Q/m, in J kg⁻¹."
+    },
+    {
+      "term": "Specific latent heat of fusion",
+      "definition": "The specific latent heat for a solid changing to a liquid, 3.3 × 10⁵ J kg⁻¹ for ice."
+    },
+    {
+      "term": "Specific latent heat of vaporisation",
+      "definition": "The specific latent heat for a liquid changing to a gas, 2.3 × 10⁶ J kg⁻¹ for water."
+    },
+    {
+      "term": "Fusion",
+      "definition": "Melting, the change from solid to liquid."
+    },
+    {
+      "term": "Vaporisation",
+      "definition": "The change from liquid to gas, by boiling or evaporation."
+    },
+    {
+      "term": "Condensation",
+      "definition": "The change from gas to liquid, which releases energy."
+    },
+    {
+      "term": "Heating curve",
+      "definition": "A graph of temperature against energy added (or time at constant power), with sloping parts for each state and flat parts for changes of state."
+    },
+    {
+      "term": "Steam trap",
+      "definition": "A part of the apparatus that removes liquid water so that only dry steam is passed into the calorimeter."
+    },
+    {
+      "term": "Conservation of energy",
+      "definition": "In an isolated mixture, heat lost by the hot body equals heat gained by the cold body and its container."
+    },
+    {
+      "term": "Percentage difference",
+      "definition": "|measured − accepted|/accepted × 100, the size of the difference from the accepted value."
+    },
+    {
+      "term": "Verify a model",
+      "definition": "To use data to show that a model predicts what was measured, within the uncertainty."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Latent heat L = Q: definition and unit",
+      "definition": "The energy absorbed or released when a substance changes state at constant temperature; unit J."
+    },
+    {
+      "term": "Specific latent heat l = Q/m (HL): definition and unit",
+      "definition": "The energy needed to change the state of 1 kg of a substance at constant temperature; unit J kg⁻¹, and Q = ml."
+    },
+    {
+      "term": "Values of l_f and l_v (HL)",
+      "definition": "l_f (ice) = 3.3 × 10⁵ J kg⁻¹; l_v (water) = 2.3 × 10⁶ J kg⁻¹; other papers use 2.23 or 2.26 × 10⁶ for l_v. Use the value the question gives."
+    },
+    {
+      "term": "Specific heat capacities used with latent heat",
+      "definition": "c_water = 4180, c_ice = 2100 and c_copper = 390 J kg⁻¹ K⁻¹ (other papers use 4200 for water)."
+    },
+    {
+      "term": "Shape of the heating curve of water",
+      "definition": "Sloping sections for ice, water and steam; flat sections at 0 °C (melting) and 100 °C (boiling); the boiling section is much longer."
+    },
+    {
+      "term": "Why is a steam burn worse than a boiling-water burn?",
+      "definition": "Steam releases its latent heat as it condenses on the skin, on top of the energy released when the water cools."
+    },
+    {
+      "term": "Why is ice a good coolant?",
+      "definition": "It absorbs a lot of energy when it melts at 0 °C."
+    },
+    {
+      "term": "Why crush the ice in the fusion experiment?",
+      "definition": "So it is all at 0 °C, melts faster and has a larger surface area."
+    },
+    {
+      "term": "Why dry the ice?",
+      "definition": "So that only ice is added, not extra water that has not taken in latent heat; the mass added is then the mass of ice."
+    },
+    {
+      "term": "Why use warm water in the ice experiment?",
+      "definition": "So the ice melts quickly, the temperature fall is large enough to measure, and the final temperature is below room temperature by about as much as the initial one is above, so losses cancel gains."
+    },
+    {
+      "term": "Equation for the ice experiment",
+      "definition": "(m_w c_w + m_cal c_cal)(θ₁ − θf) = Q + m_i c_w θf, where Q is the energy to melt the ice; [HL] l_f = Q/m_i."
+    },
+    {
+      "term": "Equation for the steam experiment",
+      "definition": "Q + m_s c_w (100 − θf) = (m_w c_w + m_cal c_cal)(θf − θ₁), where Q is the energy released on condensing; [HL] l_v = Q/m_s."
+    },
+    {
+      "term": "Why dry steam and cool water in the steam experiment?",
+      "definition": "Dry steam means only steam is added, not liquid that has already lost its latent heat; cool water below room temperature lets heat gained from the surroundings cancel heat lost."
+    },
+    {
+      "term": "Heating-curve calculations at constant power",
+      "definition": "Energy = Pt; a sloping segment gives c = P/(m × gradient); [HL] a flat segment of duration Δt gives l = PΔt/m."
+    },
+    {
+      "term": "Which way do heat losses push the result?",
+      "definition": "If the apparatus loses heat, more energy than predicted is needed, so c or l comes out too high; heat entering from the surroundings makes it too low."
+    },
+    {
+      "term": "Steps for a multi-stage heat problem",
+      "definition": "Write each stage on the temperature line; use Q = mcΔθ for temperature changes and [HL] Q = ml for changes of state; add the stages, or for a mixture set heat lost = heat gained."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "[HL] (i) Explain what is meant by specific latent heat. (ii) Calculate the energy needed to melt 0.40 kg of ice at 0 °C. (iii) Why does the temperature stay constant while the ice melts?",
+      "model": "(i) The specific latent heat of a substance is the energy needed to change the state of 1 kg of it at constant temperature; l = Q/m, unit J kg⁻¹. (ii) Q = ml = 0.40 × 3.3 × 10⁵ = 1.32 × 10⁵ J. (iii) The energy goes into changing the arrangement of the particles, not into raising the temperature."
+    },
+    {
+      "marks": 14,
+      "prompt": "(Higher Level) (i) Describe, with a labelled diagram, an experiment to find the energy needed to melt ice (the latent heat of fusion). (ii) Say why the ice is crushed and dried, and give the equation used to find that energy. (iii) [HL] Say how the specific latent heat of fusion is then found.",
+      "model": "(i) Diagram: a copper calorimeter inside lagging containing warm water, with a thermometer, stirrer and lid, ice being added, and a balance. Weigh the calorimeter, then with warm water, so the mass of water is the difference. Record the initial temperature θ₁ while stirring. Add dry, crushed melting ice without splashing, stir until it has all melted and record the lowest steady temperature θf. Weigh again to get the mass of ice. (ii) The ice is crushed so it is all at 0 °C, melts faster and has a larger surface area. It is dried so that only ice is added, not extra water, so the mass added is the mass of ice. Heat lost by warm water and calorimeter = heat gained by the ice melting and the melted ice warming to θf: (m_w c_w + m_cal c_cal)(θ₁ − θf) = Q + m_i c_w θf, so Q = (m_w c_w + m_cal c_cal)(θ₁ − θf) − m_i c_w θf. (iii) [HL] Divide Q by the mass of ice: l_f = Q/m_i."
+    },
+    {
+      "marks": 12,
+      "prompt": "[HL] 2.6 g of steam at 100 °C is passed into 0.080 kg of water at 10 °C in a calorimeter of negligible heat capacity. The final temperature is 30 °C. (i) Calculate the energy gained by the water. (ii) Calculate the energy lost by the condensed steam in cooling to 30 °C. (iii) Calculate the specific latent heat of vaporisation. (iv) Give one reason the true value may differ.",
+      "model": "(i) Energy gained by the water = 0.080 × 4180 × 20 = 6688 J. (ii) Energy lost by the condensed steam cooling from 100 °C to 30 °C = 0.0026 × 4180 × 70 = 761 J. (iii) The energy released on condensing = 6688 − 761, so l_v = (6688 − 761)/0.0026 = 2.28 × 10⁶ J kg⁻¹. (iv) Heat lost to the surroundings, or water droplets in the steam, make the measured value too low."
+    },
+    {
+      "marks": 14,
+      "prompt": "(Higher Level) A sealed box contains drink cans of total heat capacity 12 kJ K⁻¹ at 14.0 °C. A 0.25 kg ice pack at −12 °C is put in and the contents reach thermal equilibrium. (i) Show that all the ice melts. (ii) Calculate the final temperature. (iii) State two assumptions you made.",
+      "model": "(i) The cans cooling to 0 °C give 12 000 × 14.0 = 1.68 × 10⁵ J. Warming the ice to 0 °C takes 0.25 × 2100 × 12 = 6300 J and melting it takes 0.25 × 3.3 × 10⁵ = 8.25 × 10⁴ J, a total of 8.88 × 10⁴ J. This is less than 1.68 × 10⁵ J, so all the ice melts. (ii) 8.88 × 10⁴ + 0.25 × 4180 × θ = 12 000 × (14 − θ), so 1045θ + 12 000θ = 1.68 × 10⁵ − 8.88 × 10⁴ = 7.92 × 10⁴, and θ = 6.1 °C. (iii) No energy is exchanged with the surroundings, and the box has negligible heat capacity."
+    },
+    {
+      "marks": 10,
+      "prompt": "[HL] Secondary data: 0.080 kg of a solid at its melting point is heated at a constant 150 W; it melts completely in 160 s with the temperature constant at the melting point. (i) Calculate the energy supplied during melting. (ii) Calculate the specific latent heat of fusion. (iii) Evaluate whether the value is consistent with a solid whose accepted value is 2.8 × 10⁵ J kg⁻¹.",
+      "model": "(i) E = Pt = 150 × 160 = 2.4 × 10⁴ J. (ii) l = Q/m = 2.4 × 10⁴/0.080 = 3.0 × 10⁵ J kg⁻¹. (iii) The difference from the accepted value is (3.0 × 10⁵ − 2.8 × 10⁵)/2.8 × 10⁵ × 100 = 7% above. The value is 7% above the accepted value. The data alone do not show whether that is within the uncertainty. The excess is consistent with energy lost to the surroundings, because more energy than the solid needed was supplied."
+    }
+  ]
+}

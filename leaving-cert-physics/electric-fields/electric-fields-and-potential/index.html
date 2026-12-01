@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Electric fields and potential Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Electric fields and potential. Two charges push or pull on each other across empty space. The electric field is the model…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electric-fields/electric-fields-and-potential/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electric-fields/electric-fields-and-potential/" />
+<meta property="og:title" content="Leaving Cert Physics: Electric fields and potential Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Electric fields and potential. Two charges push or pull on each other across empty space. The electric field is the model…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electric Fields",
+     "item": "https://barebones.ie/leaving-cert-physics/electric-fields/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Electric fields and potential",
+     "item": "https://barebones.ie/leaving-cert-physics/electric-fields/electric-fields-and-potential/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electric-fields/electric-fields-and-potential/#notes",
+   "name": "Electric fields and potential: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Electric fields and potential. Two charges push or pull on each other across empty space. The electric field is the model…",
+   "url": "https://barebones.ie/leaving-cert-physics/electric-fields/electric-fields-and-potential/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Electric fields and potential"
+   },
+   "teaches": [
+    "The electric field as a model",
+    "Electric field strength",
+    "Field strength and the force on a charge (Higher Level only)",
+    "The field of a point charge",
+    "Calculating the field of a point charge: formula and single charges (Higher Level only)",
+    "Finding a charge and the field of two point charges (Higher Level only)",
+    "Field lines",
+    "Field patterns to draw: shapes",
+    "Field patterns to draw: diagrams to sketch",
+    "Investigation: showing an electric field pattern",
+    "Electric potential",
+    "Work and potential difference calculations (Higher Level only)"
+   ],
+   "keywords": "Electric field, Electric field strength (E), Field line, Uniform field, Radial field, Vector field, Test charge, Neutral point, Electric potential difference (V), Volt (V), Electric potential energy, Scalar, Vector sum",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electric-fields/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electric-fields/">Electric Fields</a></li><li aria-current="page">Electric fields and potential</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electric Fields</span>Electric fields and potential</h1>
+        <p class="np-meta">12 sections · 13 key terms · Syllabus 3.2.2, 3.2 LA, 3.2.3, 3.2.4</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-electric-field-as-a-model">The electric field as a model</a></li><li><a href="#electric-field-strength">Electric field strength</a></li><li><a href="#field-strength-and-the-force-on-a-charge-higher">Field strength and the force on a charge (Higher Level only)</a></li><li><a href="#the-field-of-a-point-charge">The field of a point charge</a></li><li><a href="#calculating-the-field-of-a-point-charge-formula">Calculating the field of a point charge: formula and single charges (Higher Level only)</a></li><li><a href="#finding-a-charge-and-the-field-of-two-point">Finding a charge and the field of two point charges (Higher Level only)</a></li><li><a href="#field-lines">Field lines</a></li><li><a href="#field-patterns-to-draw-shapes">Field patterns to draw: shapes</a></li><li><a href="#field-patterns-to-draw-diagrams-to-sketch">Field patterns to draw: diagrams to sketch</a></li><li><a href="#investigation-showing-an-electric-field-pattern">Investigation: showing an electric field pattern</a></li><li><a href="#electric-potential">Electric potential</a></li><li><a href="#work-and-potential-difference-calculations-higher">Work and potential difference calculations (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="the-electric-field-as-a-model">
+      <h2>The electric field as a model</h2>
+      <p class="np-lead">Two charges push or pull on each other across empty space. The electric field is the model physics uses to explain this: the first charge changes the space around it, and the second charge reacts to that change.</p>
+      <ul>
+        <li>An electric field is the region of space around a charged object in which another charged object experiences a force. The first charge sets up the field, and the second feels the force from the field at its own position.</li>
+        <li>A charge does not feel its own field; it feels the field made by the other charges. Without a second charge there is still a field, because the field belongs to the charge that makes it.</li>
+        <li>The electric field is a vector field: at each point it has a size (magnitude) and a direction. By convention, the direction of the field at a point is the direction of the force on a small positive charge placed there.</li>
+        <li>A positive charge in the field is pushed in the direction of the field. A negative charge is pushed in the opposite direction to the field, so the force on an electron points against the field arrow.</li>
+        <li>The test charge is small so that it does not disturb the field it is measuring; the field is not caused by the test charge.</li>
+        <li>Compared with gravity: both are fields of force that act across empty space and have a size and direction at each point.</li>
+        <li>Gravitational field strength is force per unit mass (g = F/m) and always points towards the mass. Electric field strength is force per unit charge and points away from positive charges and towards negative charges, so electric forces can push or pull.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="electric-field-strength">
+      <h2>Electric field strength</h2>
+      <p class="np-lead">The field exists everywhere around a charge, but to compare fields you need a number. Electric field strength measures how big the force is per unit of charge at a point.</p>
+      <ul>
+        <li>Electric field strength (E) at a point is the force per unit (positive) charge acting on a small charge placed at that point.</li>
+        <li>Its unit is the newton per coulomb (N C⁻¹), which is a force divided by a charge. It is also correct to write volt per metre (V m⁻¹), because the two units are the same thing: 1 N C⁻¹ = 1 V m⁻¹.</li>
+        <li>E is a vector pointing in the direction of the force on a positive charge.</li>
+        <li>The field strength at a point depends on the charges that make the field and on the position, not on the size of the small charge placed there, because the small charge cancels in force divided by charge.</li>
+        <li>A larger field strength means a larger force on the same charge.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="field-strength-and-the-force-on-a-charge-higher">
+      <h2>Field strength and the force on a charge (Higher Level only)</h2>
+      <p class="np-lead">At Higher Level the definition of field strength becomes a formula, and the same formula rearranged gives the force on any charge placed in a known field.</p>
+      <ul>
+        <li>Formula: E = F/q. E is the field strength in N C⁻¹, F is the force on the charge in N, and q is the (small test) charge in C.</li>
+        <li>Force on a charge in a field: F = qE. The force on a positive charge is in the direction of E; on a negative charge it is opposite to E. This is the form used when finding the force on an electron, which has charge −1.60 × 10⁻¹⁹ C.</li>
+        <li>Worked example (sample data): a charge of +2.0 nC feels a force of 3.0 × 10⁻⁵ N at a point. E = F/q = 3.0 × 10⁻⁵/2.0 × 10⁻⁹ = 1.5 × 10⁴ N C⁻¹, in the direction of the force.</li>
+        <li>Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-field-of-a-point-charge">
+      <h2>The field of a point charge</h2>
+      <p class="np-lead">The simplest field is the one around a single point charge or a charged sphere. It is the same in every direction, and it gets weaker as you move away.</p>
+      <ul>
+        <li>The field of a point charge (or of a charged sphere, outside it) is radial: the field lines point directly away from a positive charge and directly towards a negative charge. The size of the field falls as the distance increases.</li>
+        <li>The field strength is inversely proportional to d², so doubling the distance divides E by 4, and it is directly proportional to the charge Q. This follows from Coulomb's law, which is also an inverse square law.</li>
+        <li>The direction is away from the sphere or point charge if it is positive, and towards it if it is negative.</li>
+        <li>For a charged sphere, d is measured from the centre of the sphere, not from its surface: for a point at a distance x from the surface of a sphere of radius r, d = r + x. A sphere of diameter 10 cm has r = 5 cm.</li>
+        <li>Outside the sphere the field is the same as if all the charge were at the centre.</li>
+        <li>Fields from more than one charge add as vectors: the field at a point is the vector sum of the fields from each charge there. Two fields in the same direction add; two in opposite directions subtract, and the larger one wins; at right angles they combine as a vector.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="calculating-the-field-of-a-point-charge-formula">
+      <h2>Calculating the field of a point charge: formula and single charges (Higher Level only)</h2>
+      <p class="np-lead">Putting Coulomb's law into E = F/q gives a formula for the field of a point charge.</p>
+      <ul>
+        <li>Formula: E = (1/4πε₀)(Q/d²). It comes from putting the force from Coulomb's law, F = (1/4πε₀)(Qq/d²), into E = F/q, where the test charge q cancels. Here Q is the charge making the field and d is the distance from it.</li>
+        <li>With 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻², the field is E = 8.99 × 10⁹ × Q/d², with Q in coulombs and d in metres. The force on a charge q placed in this field is F = qE, which agrees with Coulomb's law.</li>
+        <li>Worked example (sample data): E at 0.20 m from a point charge of +5.0 nC. E = 8.99 × 10⁹ × 5.0 × 10⁻⁹/(0.20)² = 1.1 × 10³ N C⁻¹, directed away from the charge. At 0.40 m the field is a quarter of this: 2.8 × 10² N C⁻¹.</li>
+        <li>Worked example (sample data): a metal sphere of diameter 10 cm carries +4.0 µC. For a point 2.0 cm from its surface, d = 5.0 + 2.0 = 7.0 cm = 0.070 m. E = 8.99 × 10⁹ × 4.0 × 10⁻⁶/(0.070)² = 7.3 × 10⁶ N C⁻¹, radially outwards.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="finding-a-charge-and-the-field-of-two-point">
+      <h2>Finding a charge and the field of two point charges (Higher Level only)</h2>
+      <p class="np-lead">The same formula lets you find an unknown charge and add the fields of two charges.</p>
+      <ul>
+        <li>Finding a charge (sample data): E = 1.5 × 10³ N C⁻¹ at 0.10 m from a point charge.</li>
+        <li>Q = E d² × 4πε₀ = 1.5 × 10³ × (0.10)²/8.99 × 10⁹ = 1.7 × 10⁻⁹ C, so about 1.7 nC. Decide the sign from the direction of the field.</li>
+        <li>Two point charges: find E from each charge, then add if the fields point the same way and subtract if they point in opposite directions.</li>
+        <li>Worked example (sample data): a point X lies between a +2.0 nC and a −2.0 nC charge, each 0.10 m from X.</li>
+        <li>Each gives E = 8.99 × 10⁹ × 2.0 × 10⁻⁹/(0.10)² = 1.8 × 10³ N C⁻¹, and both point from + towards − (the same direction), so E = 3.6 × 10³ N C⁻¹ towards the negative charge.</li>
+        <li>At a point beyond the two charges the contributions oppose, so you subtract them instead.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 28 flashcards on Electric fields and potential are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="field-lines">
+      <h2>Field lines</h2>
+      <p class="np-lead">Field lines are a drawing convention that shows both the direction and the relative strength of a field. They are a model, not real lines in space.</p>
+      <ul>
+        <li>A field line shows the direction in which a small positive charge would move if it were free to move. Draw an arrowhead on every line, because without one the direction is lost.</li>
+        <li>Field lines start on positive charges and end on negative charges. Lines never cross, because the field at a point has only one direction.</li>
+        <li>The tangent to a field line at a point gives the direction of the field at that point.</li>
+        <li>Closer lines mean a stronger field and lines further apart mean a weaker field. The spacing shows relative strength only.</li>
+        <li>Field lines meet the surface of a conductor at right angles in a static situation.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="field-patterns-to-draw-shapes">
+      <h2>Field patterns to draw: shapes</h2>
+      <p class="np-lead">Exam questions ask you to draw the field around charges, and each pattern has a recognisable shape.</p>
+      <ul>
+        <li>Isolated positive point charge or positively charged sphere: straight radial lines pointing outwards, evenly spaced around it and further apart at larger distances. An isolated negative charge has the same pattern with the arrows pointing inwards.</li>
+        <li>Two opposite charges (+ and −): lines curve from the positive charge to the negative charge, close together between the two charges (a stronger field) and spreading out at the sides.</li>
+        <li>Two like charges (+ and +, or − and −): lines curve away from each other and do not join. Midway between equal charges the field is zero (a neutral point), where the lines from each are bent away.</li>
+        <li>Two oppositely charged parallel plates: straight, parallel, equally spaced lines from the positive plate to the negative plate. This is a uniform field, one with the same size and direction at every point, and the lines bulge outwards slightly at the edges where the field is not uniform.</li>
+        <li>A small positive charge near a large charged sphere: the field lines near the surface look straight and parallel but are radial overall.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="field-patterns-to-draw-diagrams-to-sketch">
+      <h2>Field patterns to draw: diagrams to sketch</h2>
+      <p class="np-lead">Each diagram needs arrows showing the direction of the field.</p>
+      <ul>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a small circle marked + with 8 straight lines radiating outwards with arrowheads; a second sketch of − with the arrows pointing inwards.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> + and − circles side by side with curved lines running from + to −, arrowheads pointing away from + and towards −.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two + circles with curved lines pushing away from each other, with the neutral point marked midway between them.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two horizontal plates, + on top and − below, with evenly spaced vertical arrows pointing down from the + plate to the − plate, bulging slightly at the edges.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-showing-an-electric-field-pattern">
+      <h2>Investigation: showing an electric field pattern</h2>
+      <p class="np-lead">You can make a field pattern visible with a simple experiment. Small insulating grains line up along the field lines in an oil bath, which shows the shape of the field between two electrodes.</p>
+      <ul>
+        <li>Aim: to show the field pattern between charged electrodes.</li>
+        <li>1. Pour castor oil (or another insulating oil) into a shallow dish and sprinkle semolina or grass seeds on top.</li>
+        <li>2. Place two metal electrodes in the oil and connect them to a high voltage supply of several kilovolts, which the teacher controls.</li>
+        <li>3. Switch on and watch. The seeds line up along the field lines, so the pattern becomes visible.</li>
+        <li>Different shaped electrodes (a point and a plate, two points, two parallel plates) give different patterns. The lines run from the positive electrode to the negative one.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a dish of oil with semolina on it, two electrodes labelled + and −, the high voltage supply connected to them, and the seed lines drawn between the electrodes.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="electric-potential">
+      <h2>Electric potential</h2>
+      <p class="np-lead">Moving a charge through a field takes work or releases it, just as lifting a mass in gravity does. Electric potential difference measures that energy per unit charge.</p>
+      <ul>
+        <li>Electric potential difference (V) between two points is the work done per unit charge in moving a positive charge from one point to the other.</li>
+        <li>Its unit is the volt (V), which is the joule per coulomb: 1 V = 1 J C⁻¹. So 1 volt means that 1 joule of work is done in moving 1 coulomb of charge between the two points.</li>
+        <li>Moving a positive charge against the direction of the field requires work to be done on it, so it gains electric potential energy and goes to a higher potential. Moving it in the direction of the field, the field does the work and the charge goes to a lower potential.</li>
+        <li>Potential is a scalar, so it has no direction. The potential of a point is its potential difference from a chosen zero, which for an isolated charge is a point infinitely far away and in practice is earth. Only differences between points matter in calculations.</li>
+        <li>In a uniform field between parallel plates, the potential falls from the positive plate to the negative plate, so the positive plate is at the higher potential.</li>
+        <li>Comparison with gravity: raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the electric field gives it electric potential energy. A higher potential for a positive charge is like a greater height.</li>
+        <li>The same relationship is used for circuits: the potential difference across a component is the energy transferred per coulomb passing through it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="work-and-potential-difference-calculations-higher">
+      <h2>Work and potential difference calculations (Higher Level only)</h2>
+      <p class="np-lead">At Higher Level the definition of potential difference is written as a formula and used to find the work done on a charge or the potential difference between two points.</p>
+      <ul>
+        <li>Formula: V = W/q. V is the potential difference in volts (V), W is the work done in joules (J) and q is the charge in coulombs (C). Rearranged, W = qV and q = W/V.</li>
+        <li>Worked example (sample data): 0.60 J of work moves 0.20 C between two points. V = W/q = 0.60/0.20 = 3.0 V.</li>
+        <li>Worked example (sample data): the work done moving 3.0 µC through 4.0 V is W = qV = 12 µJ. Equally, 12 µJ for 3.0 µC gives 4.0 V.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Electric field</dt><dd>The region of space around a charged object in which another charged object experiences a force.</dd></div>
+        <div><dt>Electric field strength (E)</dt><dd>The force per unit (positive) charge acting on a small charge placed at a point, in N C⁻¹.</dd></div>
+        <div><dt>Field line</dt><dd>A line showing the direction in which a small positive charge would move if free to move; closer lines mean a stronger field.</dd></div>
+        <div><dt>Uniform field</dt><dd>A field with the same size and direction at every point, shown by equally spaced parallel field lines.</dd></div>
+        <div><dt>Radial field</dt><dd>The field of a point charge, with field lines pointing directly away from a positive charge or towards a negative one.</dd></div>
+        <div><dt>Vector field</dt><dd>A field with a size and a direction at every point.</dd></div>
+        <div><dt>Test charge</dt><dd>A small positive charge placed in a field to find its strength and direction without disturbing it.</dd></div>
+        <div><dt>Neutral point</dt><dd>A point where the field is zero, such as midway between two equal like charges.</dd></div>
+        <div><dt>Electric potential difference (V)</dt><dd>The work done per unit charge in moving a positive charge from one point to the other, in volts.</dd></div>
+        <div><dt>Volt (V)</dt><dd>The unit of potential difference: 1 volt is 1 joule per coulomb.</dd></div>
+        <div><dt>Electric potential energy</dt><dd>The energy a charge gains when work is done on it against the field.</dd></div>
+        <div><dt>Scalar</dt><dd>A quantity with a size but no direction, such as potential.</dd></div>
+        <div><dt>Vector sum</dt><dd>The total found by adding fields with their directions, as when the fields of two charges meet at a point.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>(Higher Level) Define electric field strength. State its unit. A charge of +3.0 nC feels a force of 6.0 × 10⁻⁶ N in a uniform field. Calculate the field strength.</p><span class="np-marks">6 marks</span></li>
+        <li><p>Draw the electric field lines (a) around a positive point charge and (b) between two oppositely charged parallel plates. Explain what the spacing of the lines in each drawing shows.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electric-fields/coulombs-law/"><span>Previous</span>Coulomb's law</a>
+      <a class="next" href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/"><span>Next chapter</span>Electric Current, Potential Difference and Resistance</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electric-fields/">Electric Fields</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/electric-fields/coulombs-law/">Coulomb's law</a></li>
+          <li aria-current="page"><span>Electric fields and potential</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>28 flashcards</strong> for this section and <strong>7 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electric Fields.</h2>
+        <p>Reading is step one. In the app, Electric Fields becomes 52 flashcards and 7 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

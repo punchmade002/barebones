@@ -1,0 +1,308 @@
+{
+  "loId": "phy24-s1",
+  "chapterId": "phy24",
+  "subsection": "1. The electron and thermionic emission",
+  "syllabusRef": "4.1.1, 4.1 LA, 4.1.2, 4.1.3",
+  "notes": [
+    {
+      "h": "Cathode rays and the discovery of the electron",
+      "b": "Before anyone knew what an electron was, physicists saw a glow in a pumped-out glass tube. Working out what caused it led to the discovery of the first particle smaller than an atom.",
+      "points": [
+        "Pump most of the air out of a glass tube and put a high voltage across two metal electrodes (the cathode is the negative one, the anode the positive one). The glass opposite the cathode glows, so something must travel from the cathode. These were named cathode rays.",
+        "The rays are a stream of negatively charged particles. They travel in straight lines, so an object in the way casts a sharp shadow on the glowing screen.",
+        "They are deflected by electric fields towards the positive plate, and by magnetic fields, in the directions expected for negative charge.",
+        "They behave the same whatever metal the cathode is made of and whatever gas is left in the tube, so the particles are part of every kind of matter.",
+        "In 1897 J. J. Thomson measured how far known electric and magnetic fields bent the rays. This gave their charge-to-mass ratio, about 1.76 × 10¹¹ C kg⁻¹, which is about 1800 times that of a hydrogen ion (the lightest charged atom).",
+        "With the same charge, such a large ratio means the particles have a mass about 1800 times smaller than the lightest atom. Thomson's work is the traditional discovery of the electron, and he won the Nobel Prize in Physics in 1906."
+      ],
+      "tip": "Exams ask for evidence for the electron, such as a passage on Thomson and the 1897 discovery. Give the straight-line shadow, the deflection by electric and magnetic fields, and the charge-to-mass ratio, not just the date."
+    },
+    {
+      "h": "Properties of the electron and the charge e",
+      "b": "The electron has a small set of properties that questions return to again and again. One of them, its charge, is the smallest amount of charge that has been found.",
+      "points": [
+        "Charge: negative, −e. The electron's mass is 9.11 × 10⁻³¹ kg, about 1/1800 of the mass of a proton (1.67 × 10⁻²⁷ kg), so the proton is about 1800 times heavier.",
+        "Electrons are found outside the nucleus of an atom. The electron is a fundamental particle, which means it is not made of smaller particles, as far as is known.",
+        "Electrons are deflected by electric and magnetic fields. In a metal, some electrons are free to move, which is why metals conduct.",
+        "The electron carries the indivisible quantity of charge, e = 1.602 × 10⁻¹⁹ C (written 1.60 × 10⁻¹⁹ C in calculations, and this subsection uses 1.60). Indivisible means no smaller charge has been found on any isolated object.",
+        "So any charge on an object is a whole-number multiple of e. That is the idea behind Q = ne, where n is the number of electrons.",
+        "Optional evidence: in Millikan's oil-drop experiment (about 1909 to 1913), the charge on tiny oil drops held still between charged plates was always a whole-number multiple of one smallest value, 1.6 × 10⁻¹⁹ C."
+      ],
+      "tip": "When asked for two properties of the electron, give its negative charge and its tiny mass (about 1/1800 of a proton's). A comparison with the proton needs the numbers, not just 'smaller'."
+    },
+    {
+      "h": "Electrons absorbed by metals",
+      "b": "Most of a beam's electrons are absorbed by the metal rather than bouncing off it. What happens to the electrons, and to their energy, explains why targets and anodes get hot.",
+      "points": [
+        "When a beam of electrons hits a metal, most of the electrons are absorbed. They join the electrons already in the metal and are carried away as a current, which is why the anode of a tube collects the electrons.",
+        "The kinetic energy of the absorbed electrons becomes heat in the metal, which is why a target hit by a beam gets hot."
+      ],
+      "tip": "Say the electrons are absorbed, not reflected, and that their energy becomes heat."
+    },
+    {
+      "h": "Thermionic emission and the hot cathode",
+      "b": "Metals are full of free electrons, but they stay inside the metal when it is cold. Heating the metal is the simplest way to get them out and into a beam.",
+      "points": [
+        "Thermionic emission is the emission of electrons from the surface of a hot metal.",
+        "A metal contains free electrons moving at random inside it. At room temperature they do not have enough energy to leave the surface. Heating gives the electrons more kinetic energy, and those with enough energy escape through the surface.",
+        "The number of electrons emitted per second rises very rapidly as the temperature rises, and is almost zero when the metal is cold.",
+        "The emitting electrode is the cathode, and it is negative because it is joined to the negative terminal of the high-voltage supply. The emitted electrons are repelled away from it and attracted to the positive anode.",
+        "The cathode is hot because it is heated, and negative because of how it is connected. These are two different ideas.",
+        "In practice the cathode is heated by a current in a filament (a heating coil) from a low-voltage supply. The high voltage is a separate supply between the cathode and the anode."
+      ],
+      "tip": "Thermionic emission is the emission of electrons from a hot surface: give both parts. Do not say the cathode is hot because it is negative, or that the anode is the source of electrons."
+    },
+    {
+      "h": "The cathode ray tube",
+      "b": "A cathode ray tube makes thermionic emission useful. It produces a beam of electrons, speeds it up and shows where it lands.",
+      "points": [
+        "A heated filament or cathode emits electrons by thermionic emission. An anode, positive and with a hole through it, attracts and accelerates the electrons, and they pass through the hole as a beam.",
+        "A high voltage between cathode and anode, of the order of kilovolts, is the source of the acceleration. The electrons speed up in a straight line, and the kinetic energy each gains equals the energy it gains from the voltage.",
+        "Deflection plates or coils control where the beam goes. A fluorescent screen (a screen coated with a material that glows when struck) shows where the beam arrives. Zinc sulphide is an example of such a coating.",
+        "Each electron that hits the screen turns some of its kinetic energy into light, so a spot of light shows where the beam strikes. The beam is detected as light on the screen.",
+        "The tube is a vacuum. If it held air, the electrons would collide with gas molecules, lose energy and be stopped or scattered, so they could not travel as a beam. The hot filament would also burn in air.",
+        "Uses include oscilloscopes, older television and computer screens, and ECG monitors. They have largely been replaced by flat screens.",
+        "Diagram: a glass tube widening to a screen; filament and cathode on the negative terminal of a high-voltage supply; anode with a hole on the positive; beam as a line to the screen; deflection plates. Label heated cathode, anode, high voltage, vacuum, electron beam, deflection plates, screen, heater supply."
+      ],
+      "tip": "Exams ask how the beam is produced and accelerated: thermionic emission at the hot cathode, then a high voltage between cathode and anode. For why there is a vacuum, say the electrons would be stopped or scattered by gas. Do not call cathode rays waves or light."
+    },
+    {
+      "h": "Investigation: does a hot metal emit electrons? (secondary data)",
+      "b": "The specification asks you to verify thermionic emission using data collected by someone else. The setting is a vacuum diode, and four principles are checked against its results.",
+      "points": [
+        "Question: what is the evidence that heating a metal makes it emit electrons, that the electrons are negative, and how does the emission depend on temperature?",
+        "A vacuum diode is a heated filament as cathode and a metal anode in an evacuated glass tube. A low-voltage supply and ammeter run the heater, and a high-voltage supply and microammeter sit between anode and cathode, with a switch or reversing connection for the polarity of the anode.",
+        "Diagram: the evacuated tube with filament cathode and metal anode, a heater circuit (low-voltage supply, ammeter), and an anode circuit (high-voltage supply, microammeter, reversing switch). Label each part and show which terminal of the supply is joined to the anode.",
+        "Principle 1: no current flows when the cathode is cold. Principle 2: current flows when it is hot and rises steeply with temperature, which is set by the heater current.",
+        "Principle 3: current flows only when the anode is positive, and reversing it gives zero. Principle 4: at a fixed temperature the current rises with anode voltage and then levels off (saturates), because all the electrons emitted each second are being collected."
+      ],
+      "tip": "Read the table before you answer: name the trend you see (no current when cold, a steep rise with heater current, zero when the anode is negative) and say what it shows about emission."
+    },
+    {
+      "h": "Reading the sample data and judging it",
+      "b": "Here are two sets of sample data, not real measurements. Work out what each shows, then ask how far the data can be trusted.",
+      "points": [
+        "Sample data A (anode at +200 V): heater current in A, anode current in µA: 0.0 → 0; 0.8 → 0; 1.0 → 2; 1.2 → 14; 1.4 → 90; 1.6 → 500. There is no current when cold or only warm, then a small rise and a steeper one.",
+        "A graph of anode current against heater current curves upwards, so emission increases rapidly with temperature.",
+        "Sample data B (heater 1.4 A): anode voltage in V, anode current in µA: 0 → 4; 20 → 45; 50 → 80; 100 → 89; 150 → 90; 200 → 90. The current rises, then stays constant at 90 µA. That is saturation: every emitted electron is collected.",
+        "At zero voltage a few electrons still reach the anode because they leave the cathode with some kinetic energy. With the anode at −200 V and the heater at 1.4 A the current is 0 µA, because electrons are negative and a negative anode repels them.",
+        "Conclusion: electrons are emitted by the hot cathode only, since the current vanishes when it is cold. They are negative, since they flow only to a positive anode. Emission rises rapidly with temperature, and at saturation the anode collects all the emitted electrons.",
+        "To judge secondary data, ask who collected it and how (a laboratory or textbook that states its method), whether repeated results agree, whether the conclusion follows from the numbers, and whether other sources show the same trend.",
+        "A limit of this sample: it is for one filament and one tube, so it shows the trend but cannot say how another cathode behaves."
+      ],
+      "tip": "When asked what data show, tie each conclusion to a number or a condition in the table, and name one limit of the data."
+    },
+    {
+      "h": "Energy and speed of an accelerated electron",
+      "b": "An electron accelerated by a voltage gains energy, and that energy decides how fast the electron moves. Physicists measure these small energies in a unit called the electronvolt.",
+      "points": [
+        "One electronvolt (eV) is the kinetic energy gained by an electron accelerated through a potential difference of 1 V: 1 eV = 1.60 × 10⁻¹⁹ J.",
+        "An electron accelerated through V volts gains kinetic energy eV, in joules (e in C, V in V), or V electronvolts.",
+        "Speed from rest: ½mv² = eV, so v = √(2eV/m). Use m = 9.11 × 10⁻³¹ kg and e = 1.60 × 10⁻¹⁹ C. Exam questions accept this formula even at tens of kilovolts, although it overestimates the speed at the higher voltages.",
+        "Worked example (sample data): an electron accelerated from rest through 2500 V. Kinetic energy = eV = 1.60 × 10⁻¹⁹ × 2500 = 4.0 × 10⁻¹⁶ J (2500 eV).",
+        "Speed: v = √(2 × 4.0 × 10⁻¹⁶ ÷ 9.11 × 10⁻³¹) = √(8.78 × 10¹⁴) = 2.96 × 10⁷ m s⁻¹, about 10% of the speed of light."
+      ],
+      "tip": "Convert the kinetic energy to joules or keep everything in electronvolts, and give the speed with its unit. Use the formula even at high voltage."
+    },
+    {
+      "h": "Deflection of an electron beam: direction",
+      "b": "A beam of electrons can be steered by electric and magnetic fields. Before any numbers, you need to know which way the beam bends.",
+      "points": [
+        "In a uniform electric field (the same strength and direction everywhere between two plates) an electron feels a force opposite to the field direction, towards the positive plate, because its charge is negative. A positive charge would feel a force along the field.",
+        "So a beam passing between a positive and a negative plate bends towards the positive plate.",
+        "In a magnetic field, the force on a moving electron is perpendicular both to its velocity and to the magnetic field. It acts only on a moving charge.",
+        "The magnetic force changes the direction of the electron without changing its speed, because the force does no work. An electric field does change the electron's speed.",
+        "To find the direction, use Fleming's left-hand rule. Electrons flow opposite to the conventional current, so point the second finger (current) opposite to the electron's velocity.",
+        "Worked example (sample data): an electron moving to the right in a field pointing into the page is pushed down the page. A positive charge moving the same way would be pushed up the page.",
+        "Diagram: (i) two horizontal plates, top positive, bottom negative, field arrows downwards, the beam entering left and curving up. (ii) a beam moving right through crosses (field into the page), curving down in a circular arc. Label B into page, force perpendicular to velocity, radius r."
+      ],
+      "tip": "Electrons go the opposite way to the field lines in an electric field, and you must reverse the direction of the current in Fleming's rule. Describe the magnetic deflection as sideways, not along or against the field."
+    },
+    {
+      "h": "Predicting the effect of a change",
+      "b": "Questions often ask what happens to the path if something is altered. The answer follows from the direction rules and how fast the beam travels.",
+      "points": [
+        "A faster beam, from a higher accelerating voltage, spends less time in the field and is deflected less by the same field, so the new path is straighter.",
+        "A stronger electric or magnetic field deflects the beam more.",
+        "Reversing the field reverses the direction of the deflection."
+      ],
+      "tip": "A 'predict' question wants the direction of the deflection and the effect of the change on its size."
+    },
+    {
+      "h": "Electric deflection: force and path (Higher Level only)",
+      "b": "In a uniform electric field the force on the electron is constant, so the beam follows the same kind of path as a projectile. The size of the deflection can be calculated step by step.",
+      "points": [
+        "The size of the force is F = qE = eE, where E is the electric field strength. The force is constant in size and always points the same way, perpendicular to the original direction of the beam.",
+        "So the acceleration a = eE/m is constant, and the path in the field is a parabola, like a projectile. The speed along the beam stays constant between the plates, because no force acts that way.",
+        "Weight is negligible: an electron's weight is 9.11 × 10⁻³¹ × 9.8 = 8.9 × 10⁻³⁰ N, against 1.60 × 10⁻¹⁵ N for the electric force in the example below, about 10¹⁴ times smaller.",
+        "Method: find the speed v along the beam, then the time between the plates t = L/v (L is the length of the plates), then a = eE/m, then the sideways displacement y = ½at².",
+        "Worked example (sample data): E = 1.0 × 10⁴ N C⁻¹ (given), plate length 0.040 m, v = 2.96 × 10⁷ m s⁻¹. F = eE = 1.60 × 10⁻¹⁵ N.",
+        "a = 1.60 × 10⁻¹⁵ ÷ 9.11 × 10⁻³¹ = 1.76 × 10¹⁵ m s⁻². t = 0.040 ÷ 2.96 × 10⁷ = 1.35 × 10⁻⁹ s.",
+        "y = ½ × 1.76 × 10¹⁵ × (1.35 × 10⁻⁹)² = 1.6 × 10⁻³ m, which is 1.6 mm, towards the positive plate."
+      ],
+      "tip": "State the direction of the displacement with the number, and treat the motion along the beam and the motion sideways separately."
+    },
+    {
+      "h": "Circular path in a magnetic field (Higher Level only)",
+      "b": "A magnetic force is always at right angles to the electron's velocity and constant in size. That is exactly the condition for motion in a circle, so the radius of the circle can be found.",
+      "points": [
+        "The force on a charge q moving at speed v perpendicular to a uniform field B is F = Bqv, and for an electron F = Bev.",
+        "A force of constant size, perpendicular to the velocity, makes the electron move in a circle: Bev = mv²/r, so r = mv/(Be).",
+        "A faster electron has a bigger radius, and a stronger field gives a smaller radius.",
+        "Worked example (sample data): the electron from the 2500 V example (v = 2.96 × 10⁷ m s⁻¹) enters a uniform field of 3.0 mT perpendicular to its motion. F = Bev = 3.0 × 10⁻³ × 1.60 × 10⁻¹⁹ × 2.96 × 10⁷ = 1.42 × 10⁻¹⁴ N.",
+        "r = mv/(Be) = (9.11 × 10⁻³¹ × 2.96 × 10⁷) ÷ (3.0 × 10⁻³ × 1.60 × 10⁻¹⁹) = 5.6 × 10⁻² m, which is 5.6 cm."
+      ],
+      "tip": "Convert millitesla to tesla before substituting, and remember the force changes the direction, not the speed."
+    },
+    {
+      "h": "Both fields together (Higher Level only)",
+      "b": "Thomson used an electric and a magnetic field together. If their forces on the electron are made equal and opposite, the beam goes straight, and that fixes the speed.",
+      "points": [
+        "The electric force eE and the magnetic force Bev can be made equal and opposite so that the beam is not deflected: eE = Bev, so v = E/B.",
+        "Worked example (sample data): E = 1.0 × 10⁴ N C⁻¹ and B = 2.0 mT. v = 1.0 × 10⁴ ÷ 2.0 × 10⁻³ = 5.0 × 10⁶ m s⁻¹."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Cathode ray",
+      "definition": "A beam of electrons travelling from the negative electrode (cathode) through a tube from which most of the air has been removed."
+    },
+    {
+      "term": "Electron",
+      "definition": "A fundamental particle with negative charge −e and mass 9.11 × 10⁻³¹ kg, found outside the nucleus of an atom."
+    },
+    {
+      "term": "Elementary charge (e)",
+      "definition": "The indivisible quantity of charge carried by an electron, e = 1.602 × 10⁻¹⁹ C, so any charge is a whole-number multiple of e."
+    },
+    {
+      "term": "Thermionic emission",
+      "definition": "The emission of electrons from the surface of a hot metal."
+    },
+    {
+      "term": "Cathode",
+      "definition": "The negative electrode, joined to the negative terminal of the high-voltage supply, from which electrons are emitted."
+    },
+    {
+      "term": "Anode",
+      "definition": "The positive electrode, which attracts and accelerates the electrons and collects them."
+    },
+    {
+      "term": "Filament",
+      "definition": "A heating coil, carrying a current from a low-voltage supply, that heats the cathode."
+    },
+    {
+      "term": "Cathode ray tube",
+      "definition": "An evacuated tube with a hot cathode, an anode with a hole, deflection plates and a fluorescent screen, used to produce, steer and display a beam of electrons."
+    },
+    {
+      "term": "Fluorescent screen",
+      "definition": "A screen coated with a material that glows when electrons hit it, showing where the beam arrives."
+    },
+    {
+      "term": "Vacuum",
+      "definition": "A space with almost all the gas removed, so electrons are not scattered or stopped by gas molecules."
+    },
+    {
+      "term": "Electronvolt (eV)",
+      "definition": "The kinetic energy gained by an electron accelerated through a potential difference of 1 V, equal to 1.60 × 10⁻¹⁹ J."
+    },
+    {
+      "term": "Uniform field",
+      "definition": "A field with the same strength and direction at every point in the region considered."
+    },
+    {
+      "term": "Saturation",
+      "definition": "The levelling off of the anode current when all the electrons emitted each second are being collected."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data collected by someone else, which you analyse and judge rather than measure yourself."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Evidence that cathode rays are negative particles",
+      "definition": "They travel in straight lines (sharp shadows), are deflected by electric fields towards the positive plate and by magnetic fields, and behave the same for any cathode metal or gas."
+    },
+    {
+      "term": "Thomson, 1897: what he found",
+      "definition": "A charge-to-mass ratio for cathode ray particles of about 1.76 × 10¹¹ C kg⁻¹, about 1800 times that of a hydrogen ion; he won the Nobel Prize in Physics in 1906."
+    },
+    {
+      "term": "Electron: mass and charge compared with the proton",
+      "definition": "Charge −e, mass 9.11 × 10⁻³¹ kg, about 1/1800 of the proton's mass (1.67 × 10⁻²⁷ kg)."
+    },
+    {
+      "term": "Millikan's oil-drop result",
+      "definition": "About 1909 to 1913, the charges on oil drops were always whole-number multiples of 1.6 × 10⁻¹⁹ C."
+    },
+    {
+      "term": "Thermionic emission: why heating frees electrons",
+      "definition": "Heating gives the free electrons in the metal more kinetic energy, and those with enough energy escape through the surface."
+    },
+    {
+      "term": "Cathode ray tube: function of each part",
+      "definition": "Hot cathode emits electrons; anode with a hole accelerates them into a beam; high voltage gives the acceleration; vacuum prevents scattering; deflection plates steer; screen shows the beam."
+    },
+    {
+      "term": "Why the cathode ray tube has a vacuum",
+      "definition": "Air molecules would collide with the electrons, stop or scatter them, and burn the hot filament."
+    },
+    {
+      "term": "Four principles shown by the vacuum diode data",
+      "definition": "No current when cold; current rises steeply with temperature; current only when the anode is positive; current saturates as anode voltage rises."
+    },
+    {
+      "term": "Electron kinetic energy from a voltage",
+      "definition": "Kinetic energy = eV, with e = 1.60 × 10⁻¹⁹ C and V in volts, giving joules; 1 eV = 1.60 × 10⁻¹⁹ J."
+    },
+    {
+      "term": "Speed of an electron accelerated from rest",
+      "definition": "v = √(2eV/m), where e is the charge (C), V the voltage (V) and m = 9.11 × 10⁻³¹ kg; the answer is in m s⁻¹."
+    },
+    {
+      "term": "Direction of deflection in an electric field",
+      "definition": "An electron is pushed towards the positive plate, opposite to the field direction."
+    },
+    {
+      "term": "Magnetic force on an electron: what it does",
+      "definition": "It acts perpendicular to the velocity and the field, changes the direction but not the speed, and does no work."
+    },
+    {
+      "term": "(Higher Level) Force on an electron in an electric field",
+      "definition": "F = qE = eE, where E is the electric field strength (N C⁻¹); the acceleration a = eE/m is constant, so the path is a parabola."
+    },
+    {
+      "term": "(Higher Level) Radius of an electron's path in a magnetic field",
+      "definition": "r = mv/(Be), from Bev = mv²/r, where B is the field (T), v the speed (m s⁻¹) and e the charge (C); faster means bigger, stronger field means smaller."
+    },
+    {
+      "term": "(Higher Level) Speed when the beam goes straight",
+      "definition": "eE = Bev, so v = E/B, with E in N C⁻¹ and B in T."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "(i) State two properties of the electron. (ii) Describe how a beam of electrons is produced and accelerated in a cathode ray tube. (iii) Why must there be a vacuum in the tube?",
+      "model": "(i) The electron has a negative charge (−e) and a very small mass of 9.11 × 10⁻³¹ kg, about 1/1800 of a proton's. It is also a fundamental particle, found outside the nucleus. (ii) A heated filament heats the cathode, which emits electrons by thermionic emission, the emission of electrons from the surface of a hot metal. The cathode is joined to the negative terminal of a high-voltage supply, so the electrons are repelled from it and attracted to the positive anode. The high voltage between cathode and anode accelerates them, and they pass through a hole in the anode as a beam. (iii) If there were air in the tube, the electrons would collide with gas molecules and be stopped or scattered, so they could not travel as a beam."
+    },
+    {
+      "marks": 7,
+      "prompt": "Draw a labelled diagram of a cathode ray tube. State how the beam is detected and give one use.",
+      "model": "Diagram: a long glass tube widening to a screen. At the left a filament and cathode joined to the negative terminal of a high-voltage supply, with a low-voltage heater supply; an anode with a hole joined to the positive terminal; a line for the electron beam from the cathode through the hole to the screen; two pairs of deflection plates after the anode; labels for the heated cathode, anode, high voltage, vacuum, electron beam, deflection plates and fluorescent screen. The beam is detected as light: each electron that hits the fluorescent screen turns some of its energy into light, so a spot shows where the beam lands. One use is an oscilloscope (or an older television)."
+    },
+    {
+      "marks": 10,
+      "prompt": "(Higher Level) (i) An electron is accelerated from rest through a potential difference of 1800 V in a vacuum. Calculate its speed. (ii) It then enters a uniform magnetic field of flux density 2.5 mT, perpendicular to its direction of motion. Calculate the force on it and the radius of its path. (iii) The electron is moving to the right and the field points out of the page. State the direction of the force on it, and say whether the electron's speed changes.",
+      "model": "(i) Kinetic energy = eV, so ½mv² = eV and v = √(2eV/m) = √(2 × 1.60 × 10⁻¹⁹ × 1800 ÷ 9.11 × 10⁻³¹) = 2.51 × 10⁷ m s⁻¹. (ii) F = Bev = 2.5 × 10⁻³ × 1.60 × 10⁻¹⁹ × 2.51 × 10⁷ = 1.0 × 10⁻¹⁴ N. The force makes the electron move in a circle, Bev = mv²/r, so r = mv/(Be) = (9.11 × 10⁻³¹ × 2.51 × 10⁷) ÷ (2.5 × 10⁻³ × 1.60 × 10⁻¹⁹) = 5.7 × 10⁻² m. (iii) The force is up the page. Fleming's left-hand rule gives the direction for a positive charge, and an electron is negative, so the force is reversed. The speed does not change: the magnetic force is perpendicular to the velocity, does no work and only changes the direction."
+    },
+    {
+      "marks": 8,
+      "prompt": "The table gives the current in a vacuum diode for different heater currents: 0.0 A, 0 µA; 0.8 A, 0 µA; 1.2 A, 10 µA; 1.6 A, 400 µA. The current is zero when the anode is made negative. State what the data show about thermionic emission.",
+      "model": "There is no current when the cathode is cold or only warm (0.0 A and 0.8 A), so no electrons are emitted until the cathode is hot. As the heater current rises the anode current rises steeply, from 10 µA to 400 µA, so the emission increases rapidly with temperature. The current is zero when the anode is negative, because electrons are negative and a negative anode repels them. So the particles emitted are negative, and electrons are emitted by the hot cathode only."
+    }
+  ]
+}

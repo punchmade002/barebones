@@ -4989,5 +4989,268 @@ window.AAC_GUIDES = {
     "url": "https://www.seai.ie/data-and-insights/seai-statistics/residential"
    }
   ]
+ },
+ "economics": {
+  "subject": "economics",
+  "subjectTitle": "Economics",
+  "title": "Research Study Report",
+  "short": "Research study",
+  "weight": "20%",
+  "marks": 100,
+  "level": "Both levels",
+  "summary": "A report worth 100 marks, 20% of Leaving Cert Economics. For 2027 you pick one of two topics, one challenge and one of ten Least Developed Countries. You judge whether government policy (Topic 1) or Irish aid (Topic 2) has helped. Write at most 1500 words in the SEC 2027 digital booklet. Due to your teacher on 11 December 2026.",
+  "brief": {
+   "task": "Analyse and evaluate one challenge to economic development in one Least Developed Country, and whether the LDC government's policy (Topic 1) or Irish assistance (Topic 2) has helped overcome it.",
+   "facts": [
+    [
+     "Topics",
+     "Topic 1: LDC government policy. Topic 2: Irish aid (ODA or one Irish NGO). Choose ONE"
+    ],
+    [
+     "LDCs",
+     "Bangladesh, Ethiopia, Lesotho, Malawi, Mozambique, Rwanda, Sierra Leone, Tanzania, Uganda, Zambia"
+    ],
+    [
+     "You submit",
+     "A report of 1,500 words at most, with at least two reliable sources, in the 2027 digital booklet"
+    ],
+    [
+     "Due",
+     "11 December 2026, to your teacher"
+    ]
+   ],
+   "source": {
+    "label": "SEC 2027 Research Study brief",
+    "url": "https://exams.ie/project-files/lc/economics/2026-27-research-study-brief.pdf"
+   }
+  },
+  "stages": [
+   {
+    "name": "Introduction and line of inquiry",
+    "marks": null,
+    "marksNote": "Mark split not published",
+    "checklist": [
+     "Choose Topic 1 or 2, one challenge and one listed LDC, then write one economic question and get it approved.",
+     "Find at least two reliable sources, with numbers and written evidence.",
+     "Say who wrote each source, when, and how reliable or biased it is."
+    ],
+    "guide": [
+     {
+      "h": "What the 2027 brief says",
+      "points": [
+       "The theme: economic development. The brief says students 'explore how an economy develops according to its endowment of resources' and 'assess the costs and benefits of economic development'.",
+       "The rule: 'Candidates must choose ONE of the two research topics below'.",
+       "Research Topic 1, word for word: 'Candidates are required to pursue an individual line of inquiry analysing and evaluating the impact of one challenge to economic development in one Least Developed Country (LDC) and the effectiveness of the LDC government's economic response in helping to overcome the challenge under the following two headings'. You analyse one challenge, then judge whether your chosen LDC's own government policy has helped.",
+       "Topic 1 challenges (pick one): debt burden; high population growth and rapid urbanisation; high unemployment and underemployment; inadequate education and low literacy levels; inadequate infrastructure for digital communications or energy or healthcare or transport or water and sanitation (choose one); income and wealth inequality; low incomes and widespread poverty; overdependence on primary products and declining terms of trade.",
+       "Research Topic 2, word for word: 'Candidates are required to pursue an individual line of inquiry analysing and evaluating the impact of one challenge to economic development in one Least Developed Country (LDC) and the effectiveness of Irish assistance in helping to overcome the challenge under the following two headings'. You analyse one challenge, then judge whether Irish aid has helped.",
+       "Topic 2 challenges (pick one): dependence on foreign aid/assistance; environmental/climate vulnerability; food insecurity and hunger; inadequate education and low literacy levels; inadequate infrastructure for healthcare or water and sanitation (choose one); low incomes and widespread poverty.",
+       "For Topic 2 you judge 'Irish Government Official Development Assistance (ODA) or aid from one Irish non-governmental organisation (NGO)'. Pick one of those two, not both.",
+       "The ten LDCs you can choose from: Bangladesh, Ethiopia, Lesotho, Malawi, Mozambique, Rwanda, Sierra Leone, Tanzania, Uganda, Zambia. The SEC says the list is confined 'to allow candidates to research accurately an LDC with current, reliable, and accessible data'."
+      ]
+     },
+     {
+      "h": "Pick your line of inquiry",
+      "points": [
+       "The NCCA says to write your line of inquiry as 'an economic question, problem or issue'. Make it narrow: one LDC, one challenge, one policy or one aid programme.",
+       "The NCCA says not to start 'substantive work' until your teacher has approved your line of inquiry. With 10 days left, get that approval now.",
+       "The NCCA's four questions to ask: What do I already know? What else do I need to know? What is the central question or issue? Why is it important?",
+       "Check data is easy to find before you commit. Pick the LDC and challenge where you can find recent numbers (for example GDP per capita, poverty rate, literacy rate, aid received).",
+       "You must study 'an individual line of inquiry'. Classmates may discuss ideas, but the report must be your own work."
+      ]
+     },
+     {
+      "h": "Start a research folder today",
+      "points": [
+       "The NCCA strongly recommends a portfolio or folder (paper or digital) of your research process. It helps you write the report and helps your teacher confirm it is your work.",
+       "Save every source with the author, title, website address and the date you read it. You will need these for your references.",
+       "The NCCA says the whole study should take about 20 hours over 6 to 8 weeks. You have much less time left, so plan your days now."
+      ]
+     },
+     {
+      "h": "What the SEC requires",
+      "points": [
+       "'You must provide at least two relevant and reliable sources of information/data in your report.' Aim for more than two.",
+       "'All secondary sources used (books, journals, web-sites etc.) must be acknowledged in the report.'",
+       "The NCCA wants sources that are both qualitative (words, reports, case studies) and quantitative (numbers, tables, graphs).",
+       "Primary research (your own survey or interview) is allowed. The NCCA says it 'must be original'. It is not needed for a good report."
+      ]
+     },
+     {
+      "h": "Where to look (my suggestions, not an SEC list)",
+      "points": [
+       "For data on your LDC: World Bank, UN agencies, IMF and the country's own statistics office.",
+       "For Topic 1 policy: the government's published development plans and reports from the World Bank or IMF.",
+       "For Topic 2: Irish Aid and Department of Foreign Affairs reports, or the annual report and project pages of one Irish NGO.",
+       "The SEC brief itself points to the World Bank (Ajay Banga, October 2025) and Irish Aid (Minister of State Neale Richmond, January 2026) as starting points on development and aid."
+      ]
+     },
+     {
+      "h": "Judge each source",
+      "points": [
+       "The NCCA asks: How do I know the information is valid and reliable? Do I need to consider bias? Is it quantitative, qualitative or both? What parts support my line of inquiry and what parts do not?",
+       "Say who wrote it, why, and when. An NGO wants donations and a government wants to look good. Name that bias.",
+       "Check the year. Use the latest data you can and say if figures are old.",
+       "Direct copying is not allowed. The NCCA says 'Direct copying of material from secondary sources' is not permitted, except 'essential references, e.g. definitions, short quotations'."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "The research process",
+    "marks": null,
+    "marksNote": "Mark split not published",
+    "checklist": [
+     "Explain one economic concept in your own words and apply it to your data.",
+     "Analyse the impact of your challenge using correct figures in labelled tables or graphs.",
+     "Judge whether the policy or aid worked, with evidence for and against."
+    ],
+    "guide": [
+     {
+      "h": "The two parts the brief asks for",
+      "points": [
+       "Part 1 (both topics): 'Analyse and evaluate the economic implications' of your chosen challenge in your LDC. Show what the challenge does to people and the economy, using data.",
+       "Part 2 (Topic 1): 'Analyse and evaluate whether government economic policy in the LDC has effectively helped to overcome your chosen challenge'.",
+       "Part 2 (Topic 2): 'Analyse and evaluate whether Irish Government Official Development Assistance (ODA) or aid from one Irish non-governmental organisation (NGO) has effectively helped to overcome your chosen challenge'.",
+       "Analyse means break it down with evidence. Evaluate means weigh it up and give a judgement: how well did it work, and what are the limits?"
+      ]
+     },
+     {
+      "h": "Use an economic concept",
+      "points": [
+       "The NCCA says students 'must reference and explain at least one economic concept as the basis of their research'. Pick a concept from your course that fits your challenge.",
+       "Ideas from the course (my suggestions): opportunity cost, GDP and GNP, income per head, inequality and poverty measures, economic growth and development, balance of payments, terms of trade, national debt, human development indicators, aid and its effects.",
+       "Explain the concept in your own words, then use it on your data. Do not just define it and move on.",
+       "Where you use numbers, calculate them correctly. For example, show a change over time as a percentage and say what it means."
+      ]
+     },
+     {
+      "h": "Make it an evaluation",
+      "points": [
+       "Look at costs and benefits. The theme says to 'assess the costs and benefits of economic development'.",
+       "Compare before and after the policy or aid started. Did the numbers move? Could something else explain it?",
+       "Say what the evidence does not show. A good evaluation names its limits.",
+       "Show data in tables or graphs with a title, labels and a source. Label every image or graph you refer to."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Conclusions and reflection",
+    "marks": null,
+    "marksNote": "Mark split not published",
+    "checklist": [
+     "Answer your line of inquiry using only what your evidence supports.",
+     "Link the conclusion back to your economic concept.",
+     "Say how your thinking or opinions changed, and why."
+    ],
+    "guide": [
+     {
+      "h": "Conclusions",
+      "points": [
+       "The NCCA says conclusions must 'relate to the stated line of inquiry'. Answer your own question directly.",
+       "The NCCA's questions: What is my conclusion and why? How well does it connect with my line of inquiry? How do the conclusions relate to the economic concept? Does my research raise new questions?",
+       "Only use what your evidence supports. The top descriptor says 'informed conclusions which are clearly based on evidence'.",
+       "Do not bring in new facts in the conclusion."
+      ]
+     },
+     {
+      "h": "Reflection",
+      "points": [
+       "The top descriptor wants 'a clear capacity to reflect on how the topic relates to his/her own life and how his/her attitudes, opinions and/or behaviour has been influenced'.",
+       "The NCCA's prompts: What new knowledge or understanding did I gain? Was my research process effective? What skill did I develop? Has my thinking, behaviour or opinions changed? What new questions came up?",
+       "Be specific. 'I learned a lot' earns little. Say what you believed before, what the evidence showed and what you think now.",
+       "Link it to your own life, for example Ireland's aid, what you buy, or how you see global inequality."
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Presentation and hand-in",
+    "marks": null,
+    "marksNote": "Whole report",
+    "checklist": [
+     "Use the 2027 digital completion booklet and stay within 1,500 words.",
+     "Reference every source with the author, web address and date read.",
+     "Hand it to your teacher by 11 December 2026."
+    ],
+    "guide": [
+     {
+      "h": "Format and length",
+      "points": [
+       "'Your report must not exceed 1500 words (excluding references, diagrams, graphs etc.).'",
+       "'Your report must be presented in the digital completion booklet for 2027'. 'Candidates must complete their report in the 2027 version of the digital completion booklet.' Download it from www.examinations.ie.",
+       "The NCCA lists the report parts as Introduction, The research process, Conclusions, Reflection, and Communication, presentation and overall coherence. The 2027 booklet's own headings were not available to check, so follow the booklet.",
+       "Label every graph, chart or image you refer to in the text.",
+       "The report must be done 'in term one of sixth year'."
+      ]
+     },
+     {
+      "h": "References",
+      "points": [
+       "Name the author or organisation, title, year, web address and the date you read it. The NCCA example: 'Central Bank of Ireland (2017) Is Brexit Keeping a Lid on Irish Inflation? available https://... [Accessed on 6/11/2019]'.",
+       "For your own survey or interview, give the details in the references, for example the date, method and number of people. You do not need to include the full questionnaire.",
+       "If you use any AI tool, the 2027 booklet instructions will say how to acknowledge it. Check them and follow them."
+      ]
+     },
+     {
+      "h": "Hand-in",
+      "points": [
+       "Give your finished report to your class teacher by 11 December 2026.",
+       "Your teacher must supervise you. The SEC says the report must be 'authenticated by the candidate, the teacher and the school management authorities'.",
+       "Your school keeps a copy and submits it through the SEC student portal in the New Year. Ask your teacher what format they need."
+      ]
+     },
+     {
+      "h": "Rules you can't break",
+      "points": [
+       "Choose ONE of the two research topics. One LDC from the list of ten. One challenge from the chosen topic's list.",
+       "Your report must not exceed 1500 words (excluding references, diagrams, graphs etc.).",
+       "You must provide at least two relevant and reliable sources of information/data in your report.",
+       "All secondary sources (books, journals, web-sites etc.) must be acknowledged in the report.",
+       "Complete the report in the 2027 version of the digital completion booklet, from www.examinations.ie.",
+       "The Research Study must be completed and handed to your class teacher by 11 December 2026.",
+       "The Research Study and report must be completed under the supervision of your class teacher, following SEC Circulars S69/04 and S68/08.",
+       "The report must be your own individual work, authenticated by you, your teacher and the school management. If it cannot be authenticated, 'it will not be accepted for assessment' and you lose the marks.",
+       "Copying, improper help, plagiarism or getting work from someone else is investigated. Penalties can include loss of the coursework marks, the subject or the whole examination.",
+       "The same brief covers Higher and Ordinary level, so you do not have to choose your level when you submit."
+      ]
+     },
+     {
+      "h": "Mistakes that cost marks",
+      "points": [
+       "Going over 1500 words of report text.",
+       "Writing a general essay about poverty in Africa. Your report must be about one challenge in one of the ten listed LDCs.",
+       "Mixing Topic 1 and Topic 2. Topic 1 judges the LDC government's policy. Topic 2 judges Irish aid.",
+       "Picking a challenge that is not on your chosen topic's list. For example, 'debt burden' is only on Topic 1 and 'food insecurity and hunger' is only on Topic 2.",
+       "Using only one source, or sources with no author, date or web address.",
+       "Only describing what the challenge is. The brief says to 'analyse and evaluate', so give a judgement with evidence.",
+       "Defining an economic concept but never using it on your data.",
+       "Using old data without saying it is old, or numbers with no source.",
+       "Copying text from websites. The NCCA says direct copying is not permitted other than short quotations and definitions.",
+       "A vague reflection such as 'I learned a lot'. Say what changed in your thinking and why.",
+       "Leaving it to the last days. The report is due to your teacher on 11 December 2026."
+      ]
+     }
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "label": "State Examinations Commission: Leaving Certificate 2027 Economics Research Study brief (Higher and Ordinary Level)",
+    "url": "https://exams.ie/project-files/lc/economics/2026-27-research-study-brief.pdf"
+   },
+   {
+    "label": "NCCA: Leaving Certificate Economics, Guidelines to support the Research Study (September 2021)",
+    "url": "https://www.curriculumonline.ie/getmedia/bb757072-78d6-46a2-bb06-ee8d66dc7ed8/LCEconomics_GL_1119.pdf"
+   },
+   {
+    "label": "NCCA / curriculumonline.ie: Leaving Certificate Economics curriculum specification (research study section)",
+    "url": "https://www.curriculumonline.ie/getmedia/3342d8a2-1e22-4f17-b82b-a8134fe16eb3/LCEconomics_0219_EN.pdf"
+   },
+   {
+    "label": "PDST / Scoilnet: Leaving Certificate Economics official documents page",
+    "url": "https://www.scoilnet.ie/pdst/economics/official/"
+   }
+  ]
  }
 };

@@ -1,0 +1,150 @@
+TARGET phy2-s2: 2. The equations of motion
+[phy2-s2.0.b] The three equations of motion are a shortcut for one particular kind of motion: a straight line with an acceleration that never changes. Knowing when they apply, and what each symbol means, comes before using them.
+[phy2-s2.0.0] The three kinematic equations are a model of straight-line motion under constant (uniform) acceleration. The acceleration does not change in size or direction during the motion.
+[phy2-s2.0.1] The symbols are u = initial velocity, v = final velocity, a = acceleration, s = displacement and t = time. All are measured in the same chosen positive direction, so u, v, a and s can each be negative.
+[phy2-s2.0.2] Units are u and v in m s⁻¹, a in m s⁻², s in m and t in s. Convert km h⁻¹, cm and minutes to SI units first.
+[phy2-s2.0.3] The equations do not apply when the acceleration varies, for example a car with a changing engine force, or a falling object once air resistance becomes large. In that case use a graph, with its gradient and area.
+[phy2-s2.0.4] On a velocity–time graph the gradient is the acceleration and the area under the line is the displacement, so for constant acceleration the equations can be read straight from the graph.
+[phy2-s2.0.5] Constant velocity is the special case a = 0. Then v = u and s = ut, which is the same as s = vt.
+[phy2-s2.1.b] There are three equations, and each one leaves out one of the five quantities. The skill is picking the one that matches the data you have.
+[phy2-s2.1.0] v = u + at gives the final velocity from the initial velocity, acceleration and time. It has no s.
+[phy2-s2.1.1] s = ut + ½at² gives the displacement from the initial velocity, acceleration and time. It has no v.
+[phy2-s2.1.2] v² = u² + 2as gives the final velocity from the initial velocity, acceleration and displacement. It has no t.
+[phy2-s2.2.b] To pick the right equation, ask which quantity is neither given nor wanted, then check that the units balance.
+[phy2-s2.2.0] Choose the equation by asking which quantity is neither given nor wanted. If it is s, use v = u + at. If it is v, use s = ut + ½at². If it is t, use v² = u² + 2as.
+[phy2-s2.2.1] Starting from rest means u = 0, so the equations become v = at, s = ½at² and v² = 2as. Coming to rest means v = 0.
+[phy2-s2.2.2] A fourth form for constant acceleration is s = ½(u + v)t. It says displacement = average velocity × time, where the average velocity is (u + v)/2 only when the acceleration is constant. It is used in the derivations.
+[phy2-s2.2.3] A units check catches mistakes, because every term in an equation has the same unit. In v = u + at: m s⁻¹ = m s⁻¹ + (m s⁻²)(s).
+[phy2-s2.2.4] Units check for the other two equations. In s = ut + ½at²: m = (m s⁻¹)(s) + (m s⁻²)(s²). In v² = u² + 2as: m² s⁻² = m² s⁻² + (m s⁻²)(m).
+[phy2-s2.2.5] The number ½ and the 2 have no units. A formula whose terms have different units is wrong.
+[phy2-s2.3.b] Most equation questions can be solved with the same six steps. Following them in order stops the sign and unit mistakes that cost the most marks.
+[phy2-s2.3.0] 1. Draw a sketch and choose the positive direction.
+[phy2-s2.3.1] 2. List u, v, a, s and t. Mark the one you want, and write 0 for "from rest" (u = 0) or "to rest" (v = 0).
+[phy2-s2.3.2] 3. Choose the equation that contains the three known quantities and the wanted one.
+[phy2-s2.3.3] 4. Rearrange, substitute with units and calculate.
+[phy2-s2.3.4] 5. State the answer with its unit, sign and direction.
+[phy2-s2.3.5] 6. Check that it is sensible.
+[phy2-s2.3.6] Wording gives known values: "from rest" means u = 0, "comes to rest" means v = 0, and "uniformly" or "constant" means the acceleration is constant.
+[phy2-s2.4.b] These worked examples show the two most common jobs for the equations: finding an acceleration from a change in velocity, and finding how far something goes while it accelerates.
+[phy2-s2.4.0] To find acceleration from a change in velocity and a time, use v = u + at.
+[phy2-s2.4.1] Worked example (sample data): a plane accelerates uniformly from rest and reaches 250 km h⁻¹ in 30 s. v = 250/3.6 = 69.4 m s⁻¹, so a = (69.4 − 0)/30 = 2.31 m s⁻². As a multiple of g this is 2.31/9.8 = 0.236 g.
+[phy2-s2.4.2] To find displacement while accelerating, use s = ut + ½at² when t is known, and v² = u² + 2as when t is not.
+[phy2-s2.4.3] Worked example (sample data): a trolley with u = 0.50 m s⁻¹ accelerates at 0.80 m s⁻² for 3.0 s. s = 0.50 × 3.0 + ½ × 0.80 × 3.0² = 1.5 + 3.6 = 5.1 m, and v = 0.50 + 0.80 × 3.0 = 2.9 m s⁻¹.
+[phy2-s2.4.4] Check with s = ½(u + v)t = ½ × 3.4 × 3.0 = 5.1 m, which agrees.
+[phy2-s2.4.5] Using v = Δs/Δt here would be wrong when velocity is changing, because Δs/Δt gives only the average velocity.
+[phy2-s2.5.b] Some problems need a little more care: braking has a negative acceleration, motion in two stages passes a velocity from one stage to the next, and a quadratic equation gives two answers of which only one is real.
+[phy2-s2.5.0] For stopping distance or braking acceleration, v = 0, so use v² = u² + 2as. The acceleration comes out negative because it is opposite to the motion.
+[phy2-s2.5.1] Worked example (sample data): a car at 25 m s⁻¹ stops in 50 m with constant braking. 0 = 625 + 2a(50), so a = −6.25 m s⁻², which is 6.25 m s⁻² opposite to the motion. Time: t = (0 − 25)/(−6.25) = 4.0 s.
+[phy2-s2.5.2] In two-stage problems the final velocity of stage 1 is the initial velocity of stage 2. Add the displacements and the times, and draw a velocity–time graph to check.
+[phy2-s2.5.3] Worked example (sample data): a car goes from rest at 2.0 m s⁻² for 5.0 s, then at constant velocity for 8.0 s. Stage 1: v = 2.0 × 5.0 = 10 m s⁻¹ and s₁ = ½ × 2.0 × 25 = 25 m.
+[phy2-s2.5.4] In the same example, stage 2 is at constant velocity: s₂ = 10 × 8.0 = 80 m.
+[phy2-s2.5.5] The total is 105 m in 13 s, so the average speed is 105/13 = 8.1 m s⁻¹.
+[phy2-s2.5.6] When a quadratic in t arises (s = ut + ½at² with s, u and a known), take the positive root that makes physical sense. The other root is a time before the motion began or after the object has returned.
+[phy2-s2.5.7] Worked example (sample data): from rest at 4.0 m s⁻², how long to cover 50 m? 50 = ½ × 4.0 × t², so t² = 25 and t = 5.0 s.
+[phy2-s2.6.b] An object moving freely under gravity has a constant acceleration, so the same three equations solve falling and thrown-up problems. Here g is simply a known acceleration.
+[phy2-s2.6.0] Free-fall problems use a = g = 9.8 m s⁻². Use the value the question gives, because one sample paper also uses 9.81.
+[phy2-s2.6.1] Take down as positive for a falling object, so a = +9.8 m s⁻². Or take up as positive, so a = −9.8 m s⁻². The answer must be consistent with your choice.
+[phy2-s2.6.2] For an object thrown up, v = 0 at the highest point. At that point the acceleration is still 9.8 m s⁻² downwards, so it is not zero.
+[phy2-s2.6.3] Worked example (sample data): a ball is thrown up at 14 m s⁻¹, with up as positive and a = −9.8 m s⁻². At the top v = 0, so 0 = 14² + 2(−9.8)s and s = 196/19.6 = 10 m.
+[phy2-s2.6.4] Time up: 0 = 14 − 9.8t, so t = 1.43 s. The time to return to the thrower's hand is 2 × 1.43 = 2.86 s, and it returns with a speed of 14 m s⁻¹ downward.
+[phy2-s2.6.5] Worked example (sample data): an object is dropped from rest from a height of 20 m, with down as positive. v² = 0 + 2(9.8)(20) = 392, so v = 19.8 m s⁻¹ (3 s.f.), and t = 19.8/9.8 = 2.02 s.
+[phy2-s2.6.6] In free fall with air resistance ignored, all objects have the same acceleration, so the equations do not depend on mass. Air resistance makes this model less accurate for light objects or high speeds, where the model breaks down.
+[phy2-s2.7.b] At Higher Level you must be able to derive the equations, starting from the definition of acceleration or from a velocity–time graph. Every derivation assumes motion in a straight line with constant acceleration.
+[phy2-s2.7.0] To derive v = u + at, start from the definition of acceleration as the rate of change of velocity: a = Δv/Δt = (v − u)/t.
+[phy2-s2.7.1] 1. Multiply both sides by t: at = v − u. 2. Add u to both sides: v = u + at.
+[phy2-s2.7.2] To derive s = ut + ½at² from a velocity–time graph, note that for uniform acceleration the graph is a straight line from u at t = 0 to v at time t. The displacement is the area under the line.
+[phy2-s2.7.3] That area is a rectangle (height u, width t) plus a triangle (base t, height v − u), so s = ut + ½t(v − u). Substituting v − u = at gives s = ut + ½at².
+[phy2-s2.7.4] The same result comes from the average velocity. For uniform acceleration it is (u + v)/2, so s = ½(u + v)t. Substituting v = u + at gives s = ½(2u + at)t = ut + ½at².
+[phy2-s2.8.b] Two routes give the third equation: one squares v = u + at, and the other removes the time.
+[phy2-s2.8.0] Route 1 for v² = u² + 2as: 1. Start with v = u + at. 2. Square both sides: v² = u² + 2uat + a²t².
+[phy2-s2.8.1] Route 1, continued: 3. Take 2a out of the last two terms: v² = u² + 2a(ut + ½at²). 4. The bracket is s, so v² = u² + 2as.
+[phy2-s2.8.2] Route 2 for v² = u² + 2as: from v = u + at write t = (v − u)/a. Substitute in s = ½(u + v)t to get s = (v + u)(v − u)/2a = (v² − u²)/2a, so v² = u² + 2as.
+[phy2-s2.8.3] State the starting definitions (a = (v − u)/t, or the graph), show every algebraic step and end with the required formula. State the assumption of straight-line motion with constant acceleration.
+
+CANDIDATES phy2-s1: 1. Describing motion and motion graphs
+[phy2-s1.0.b] Physics begins by simplifying. To describe how something moves, we picture it as a single point travelling along one straight line, and then ask only where it is and how that changes with time.
+[phy2-s1.0.0] In the particle model the object is treated as a single point, so its size and spin are ignored. Only its position, and how that position changes with time, matter. This is the "model" the specification asks you to use.
+[phy2-s1.0.1] Motion in a straight line is motion in one dimension. Choose a fixed starting point, called the origin, and choose which way along the line is positive.
+[phy2-s1.0.2] Positions on one side of the origin are then positive and positions on the other side are negative. Direction is shown by a plus or minus sign, so no arrows are needed.
+[phy2-s1.0.3] Four quantities are enough to describe this motion: displacement, velocity, acceleration and time. Each is defined from the one before it, as the next blocks show.
+[phy2-s1.1.b] Displacement and distance both measure "how far", but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.
+[phy2-s1.1.0] Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).
+[phy2-s1.1.1] In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.
+[phy2-s1.1.2] Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.
+[phy2-s1.1.3] This is why a round trip can have zero displacement but a large distance: you end up where you began, yet you have still travelled.
+[phy2-s1.1.4] Time interval (Δt) is the time taken for a change. Its SI unit is the second (s). The symbol Δ means "change in", which is the final value minus the initial value.
+[phy2-s1.1.5] Change in displacement is Δs = s_final − s_initial. A negative Δs means the object moved in the negative direction.
+[phy2-s1.2.b] Velocity tells you how fast an object's position is changing and in which direction. Speed is the same idea with the direction thrown away, so the two must be kept apart.
+[phy2-s1.2.0] Velocity is the rate of change of displacement: v = Δs/Δt. Its SI unit is m s⁻¹ (metres per second).
+[phy2-s1.2.1] Velocity has a direction, shown by a sign in one dimension. A negative velocity means motion in the negative direction.
+[phy2-s1.2.2] Speed is distance travelled per unit time. It has no direction and is never negative. Average speed = total distance ÷ total time.
+[phy2-s1.2.3] Average velocity = total displacement ÷ total time. For a return trip it is zero, even though the average speed is not.
+[phy2-s1.2.4] Worked example (sample data): a runner goes 400 m along a straight track and back to the start in 100 s. Average speed = 800 m ÷ 100 s = 8 m s⁻¹. Average velocity = 0 ÷ 100 s = 0 m s⁻¹.
+[phy2-s1.2.5] Instantaneous speed is the size (magnitude) of the instantaneous velocity. Average speed is not the magnitude of the average velocity, as the runner shows: zero average velocity, non-zero average speed.
+[phy2-s1.2.6] Constant (uniform) velocity means displacement changes by equal amounts in equal times, in a straight line. The object keeps the same speed and the same direction throughout. For this case v = Δs/Δt rearranges to s = vt.
+[phy2-s1.3.b] In real motion the velocity usually changes. The formula v = Δs/Δt still works, but it then gives an average, and the size of the time interval decides how well it describes one moment.
+[phy2-s1.3.0] When velocity varies, v = Δs/Δt gives the average velocity over the interval Δt.
+[phy2-s1.3.1] The smaller the interval, the closer this average gets to the velocity at one instant, called the instantaneous velocity. A speedometer reading is (close to) an instantaneous speed.
+[phy2-s1.3.2] Speeds are often given in km h⁻¹, but formulas need SI units (m and s). Since 1 km h⁻¹ = 1000 m ÷ 3600 s = (1/3.6) m s⁻¹, divide by 3.6 to go from km h⁻¹ to m s⁻¹ and multiply by 3.6 to go back.
+[phy2-s1.3.3] Sample data: 36 km h⁻¹ = 10 m s⁻¹; 72 km h⁻¹ = 20 m s⁻¹; 90 km h⁻¹ = 25 m s⁻¹.
+[phy2-s1.3.4] Convert km, minutes and hours to metres and seconds before substituting in a formula, because Δt in the denominator must be a time in seconds.
+[phy2-s1.4.b] Acceleration measures how quickly velocity changes. Because velocity has a direction, acceleration has one too, and the signs of velocity and acceleration together tell you whether an object is speeding up or slowing down.
+[phy2-s1.4.0] Acceleration is the rate of change of velocity: a = Δv/Δt, where Δv = v_final − v_initial. Its SI unit is m s⁻², which means the velocity changes by that many m s⁻¹ every second.
+[phy2-s1.4.1] Acceleration needs a direction, shown by a sign in one dimension. It is positive if the velocity is increasing in the positive direction.
+[phy2-s1.4.2] Velocity and acceleration in the same direction (the same sign) mean the object is speeding up. In opposite directions (opposite signs) it is slowing down.
+[phy2-s1.4.3] Deceleration is the everyday word for slowing down: an acceleration opposite to the velocity. When the motion is in the positive direction, that is a negative acceleration.
+[phy2-s1.4.4] A negative acceleration does not always mean slowing down. An object moving in the negative direction with a negative acceleration speeds up, because the two signs agree.
+[phy2-s1.4.5] Constant (uniform) acceleration means the velocity changes by equal amounts in equal times: a = 2 m s⁻² means the velocity goes up by 2 m s⁻¹ every second. Zero acceleration means constant velocity, including zero velocity (at rest).
+[phy2-s1.4.6] An object at rest for an instant can still be accelerating. A ball at the top of its flight has v = 0 for an instant, but its velocity is still changing.
+[phy2-s1.4.7] Worked example (sample data): a car moving east at 20 m s⁻¹ brakes to rest in 8 s. Taking east as positive, a = (0 − 20)/8 = −2.5 m s⁻², which is 2.5 m s⁻² west, a deceleration.
+[phy2-s1.5.b] Displacement, velocity, acceleration and time form a chain: each quantity is the rate of change of the one before it. A short table keeps them straight.
+[phy2-s1.5.0] Displacement is measured in metres (m), and time in seconds (s).
+[phy2-s1.5.1] Velocity is measured in m s⁻¹ and is defined from displacement: v = Δs/Δt.
+[phy2-s1.5.2] Acceleration is measured in m s⁻² and is defined from velocity: a = Δv/Δt.
+[phy2-s1.5.3] Worked example (sample data): a car speeds up from 4 m s⁻¹ to 16 m s⁻¹ in 6 s, heading east. a = (16 − 4)/6 = 2 m s⁻² east.
+[phy2-s1.6.b] A graph turns motion into a picture. On a displacement–time graph the steepness of the line tells you the velocity, so you can read a whole journey from its shape.
+[phy2-s1.6.0] Time (s) goes on the horizontal axis and displacement (m) on the vertical axis.
+[phy2-s1.6.1] The gradient (slope) of the graph is the velocity: gradient = Δs/Δt = v.
+[phy2-s1.6.2] A horizontal line means at rest (zero velocity). A straight sloping line means constant velocity, and a steeper line means a higher speed.
+[phy2-s1.6.3] A line sloping downwards has a negative gradient, so the object is moving in the negative direction.
+[phy2-s1.6.4] A curve means the gradient, and so the velocity, is changing, which is acceleration. A curve getting steeper means speeding up; one getting flatter means slowing down (for motion in the positive direction).
+[phy2-s1.6.5] Uniform acceleration from rest gives a curve that bends upwards, a parabola.
+[phy2-s1.6.6] The velocity at one instant is the gradient of the tangent to the curve at that point. Draw a straight line touching the curve there and find its Δs/Δt using a large triangle.
+[phy2-s1.6.7] Worked example (sample data): a straight line from (0 s, 0 m) to (8 s, 20 m) has gradient 20/8 = 2.5 m s⁻¹.
+[phy2-s1.7.b] A few more features of s–t graphs are easy to misread, so it pays to know what the line cannot show as well as what it can.
+[phy2-s1.7.0] The graph returns to s = 0 when the object is back at its starting point. Where it crosses the time axis the displacement is zero, which is not the same as being at rest.
+[phy2-s1.7.1] A displacement–time graph can never have two values of s at the same time, because an object cannot be in two places at once.
+[phy2-s1.7.2] It shows motion along one line only, so it cannot show direction of travel in two dimensions.
+[phy2-s1.7.3] The area under a displacement–time graph has no use in this course.
+[phy2-s1.7.4] Diagram: three small s–t graphs side by side. (a) horizontal line, "at rest"; (b) straight rising line, "constant velocity"; (c) curve steepening, "accelerating". Label the axes "Time (s)" and "Displacement (m)".
+[phy2-s1.8.b] A velocity–time graph gives two things at once. Its gradient is the acceleration, and the area between the line and the time axis is the displacement.
+[phy2-s1.8.0] Time (s) goes on the horizontal axis and velocity (m s⁻¹) on the vertical axis.
+[phy2-s1.8.1] The gradient is the acceleration: gradient = Δv/Δt = a.
+[phy2-s1.8.2] A horizontal line means constant velocity (zero acceleration). A straight sloping line means constant acceleration, and a line along the time axis means at rest.
+[phy2-s1.8.3] A line sloping up in the positive region means speeding up. A line sloping down towards the time axis means slowing down (deceleration). A curve means the acceleration is changing.
+[phy2-s1.8.4] The area between the graph and the time axis is the displacement: area = Σ v Δt, where velocity × time has the unit m.
+[phy2-s1.8.5] Area above the time axis is displacement in the positive direction, and area below it is displacement in the negative direction. So displacement = (area above) − (area below), while total distance is the sum of all the areas counted as positive.
+[phy2-s1.9.b] To use the area under a velocity–time graph you break it into simple shapes. A line that crosses the time axis shows the object turning round.
+[phy2-s1.9.0] Rectangle: base × height, for constant velocity.
+[phy2-s1.9.1] Triangle: ½ × base × height, for uniform acceleration from rest or to rest.
+[phy2-s1.9.2] Trapezium: ½ × (sum of the parallel sides) × width, when the graph slopes between two non-zero values.
+[phy2-s1.9.3] For a curve, count the squares on the graph paper and multiply by the value of one square.
+[phy2-s1.9.4] A graph that crosses the time axis shows the velocity changing direction, so the object turns round. The gradient can keep the same sign on both sides: a ball thrown up has constant gradient −g while its velocity goes from positive through zero to negative.
+[phy2-s1.9.5] Worked example (sample data): a straight line from (0 s, +10 m s⁻¹) to (4 s, −10 m s⁻¹) has gradient (−10 − 10)/4 = −5 m s⁻². It crosses the axis at 2 s.
+[phy2-s1.9.6] In the same example (sample data), displacement = area above (½ × 2 × 10 = 10 m) minus area below (½ × 2 × 10 = 10 m) = 0 m, but the distance is 20 m.
+[phy2-s1.10.b] Most graph questions describe a journey and ask for a sketch, then for a displacement or average speed. The method is the same each time: build the graph stage by stage, then use gradients and areas.
+[phy2-s1.10.0] To sketch a v–t graph, label both axes with quantity and unit. Draw a sloping straight line for each stage of constant acceleration, a horizontal line for each stage of constant velocity, and a line back down to the axis for braking to rest.
+[phy2-s1.10.1] Mark the key values on the axes of a v–t sketch.
+[phy2-s1.10.2] Worked journey (sample data): a car starts from rest and accelerates uniformly at 0.5 m s⁻² to 20 m s⁻¹, travels at that speed for 100 s, then brakes uniformly to rest in 25 s.
+[phy2-s1.10.3] Stage 1: time = 20/0.5 = 40 s, and displacement = ½ × 40 × 20 = 400 m. Stage 2: 20 × 100 = 2000 m.
+[phy2-s1.10.4] Stage 3: a = (0 − 20)/25 = −0.8 m s⁻², and displacement = ½ × 25 × 20 = 250 m.
+[phy2-s1.10.5] Total time is 165 s and total displacement is 400 + 2000 + 250 = 2650 m. Average speed = 2650/165 = 16.1 m s⁻¹ (3 s.f.).
+[phy2-s1.10.6] The same total comes from one trapezium: ½ × (165 + 100) × 20 = 2650 m.
+[phy2-s1.10.7] Diagram: a velocity–time graph with three stages (speeding up uniformly from rest, constant velocity, braking uniformly to rest). Shade the area under it and label it "displacement". Label the stages "a > 0", "a = 0" and "a < 0".
+[phy2-s1.11.b] The two graphs describe the same motion, so they fit together. Knowing what each gradient and area means lets you move from one to the other.
+[phy2-s1.11.0] On an s–t graph, the gradient is the velocity. On a v–t graph, the gradient is the acceleration and the area is the displacement.
+[phy2-s1.11.1] So the velocity at an instant comes from the gradient of the s–t graph, the displacement over an interval comes from the area under the v–t graph, and the acceleration comes from the gradient of the v–t graph.
+[phy2-s1.11.2] Worked example (sample data), from a table: v = 0, 2.0, 3.5, 4.5, 5.0 m s⁻¹ at t = 0, 1, 2, 3, 4 s. Each 1 s strip is a trapezium, giving 1.0, 2.75, 4.0 and 4.75 m, a total of 12.5 m.
+[phy2-s1.11.3] In the same table the acceleration falls from 2.0 to 0.5 m s⁻², which is a curve flattening out.
+[phy2-s1.11.4] A graph of motion is a model. It uses a smooth line through measured points, but real motion has small irregularities and the measurements have uncertainty.
+[phy2-s1.11.5] Graph questions often give a described journey and ask for a sketch, or give a graph and ask for the acceleration, distance or average speed. The routes are the gradient (for v or a) and the area (for displacement or distance).

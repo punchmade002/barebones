@@ -27,7 +27,9 @@ AAC = {"biology": {"name": "Biology in Practice Investigation", "weight": 0.4},
        "geography": {"name": "Geographical Investigation", "weight": 0.2},
        "history": {"name": "Research Study Report", "weight": 0.2},
        # PE's coursework is two parts, the Physical Activity Project (20%) and the Performance Assessment (30%)
-       "pe": {"name": "coursework (project and performance)", "short": "coursework", "weight": 0.5}}
+       "pe": {"name": "coursework (project and performance)", "short": "coursework", "weight": 0.5},
+       "physics": {"name": "Physics in Practice Investigation", "weight": 0.4},
+       "economics": {"name": "Research Study Report", "short": "Research study", "weight": 0.2}}
 
 
 def geo_track(sid):
@@ -98,7 +100,27 @@ SUBJECTS = {
     # Section C best 3 of 5 long questions (120). Physical activity areas are left out (crunch_points.LEFT_OUT).
     "pe": {"groups": {"A": [80 / 250, 10], "B": [50 / 250, None], "C": [120 / 250, 3]},
            "question": lambda q: (q["sectionId"][-1], ""), "track": lambda sid: ""},
+    # 2027 paper: Q1 short parts compulsory (50 of 300), then the best 5 of 6 (250). Old papers are re-marked that
+    # way, as Biology's are. Off-spec parts are skipped. Only the two 2027 sample papers are new-course, so each
+    # weighs SAMPLE_WEIGHT old papers (user's call, 2026-12-01); the app says the plan rests on old-course data.
+    "physics": {"groups": {"Q1": [1 / 6, None], "rest": [5 / 6, 5 / 6]},
+                "question": lambda q: ("Q1" if q["sectionId"] == "phy-shortParts" else "rest", ""), "track": lambda sid: "",
+                "skipOffSpec": True, "year": lambda q: sitting_year(q), "weight": lambda y: 4 if y >= 2027 else 1},
+    # HL (2023+): Section A best 8 of 10 short questions (100 of 400), Section B best 4 of 6 long questions (300).
+    # Every paper is re-marked that way by share: old papers (2015-2020: A 9 questions, B 8) answer the same share of
+    # each section. Old-course papers weigh half a current one and their off-spec parts are skipped. Their Section B
+    # is keyed q101+, so only 2021+ q101+ is a second sitting (the 2022 deferred paper, 2022.5).
+    "economics": {"groups": {"A": [0.25, 0.8], "B": [0.75, 4 / 6]},
+                  "question": lambda q: (q["sectionId"][-1], ""), "track": lambda sid: "",
+                  "skipOffSpec": True, "year": lambda q: q["year"] + (0.5 if q["year"] >= 2021 and int(q["id"].rsplit("-q", 1)[1]) > 100 else 0),
+                  "weight": lambda y: 0.5 if y < 2021 else 1},
 }
+
+
+def sitting_year(q):
+    """A second sitting gets its own paper: deferred (q101+ before 2027) and Sample 2 (q201+) are year + 0.5."""
+    n = int(q["id"].rsplit("-q", 1)[1])
+    return q["year"] + (0.5 if n > 200 or (n > 100 and q["year"] < 2027) else 0)
 
 
 def paragraph_slots(part, all_items, pos, idf, vec):
@@ -136,15 +158,34 @@ def higher_questions(subject):
     return [q for q in json.loads(s[s.index("[", s.index("concat(")):s.rindex("]") + 1]) if q.get("level") == "higher"]
 
 
-def exam_marks(qs, track):
+def counted(p, cfg):
+    """A part that scores: it has marks, and it isn't off the current spec when the subject skips those."""
+    return p.get("marks") and not (cfg.get("skipOffSpec") and p.get("offSpec"))
+
+
+def fill_marks(qs):
+    """Parts with no printed marks (Physics' sample papers print 50 per question only) share the question's marks evenly."""
+    for q in qs:
+        if q["parts"] and not all(p.get("marks") for p in q["parts"]) and q.get("totalMarks"):
+            known = sum(p.get("marks") or 0 for p in q["parts"])
+            blank = [p for p in q["parts"] if not p.get("marks")]
+            for p in blank:
+                p["marks"] = max(q["totalMarks"] - known, 0) / len(blank)
+    return qs
+
+
+def exam_marks(qs, cfg):
     """Higher Level past-paper marks and years per subsection; a part tagged to several subsections splits its marks evenly."""
     marks, years = {}, {}
+    year = cfg.get("year", lambda q: q["year"])
     for q in qs:
         for p in q["parts"]:
-            for refs in variants(p.get("notesRefs") or [], track):
+            if not counted(p, cfg):
+                continue
+            for refs in variants(p.get("notesRefs") or [], cfg["track"]):
                 for r in refs:
                     marks[r] = marks.get(r, 0) + p["marks"] / len(refs)
-                    years.setdefault(r, set()).add(q["year"])
+                    years.setdefault(r, set()).add(year(q))
     return marks, years
 
 
@@ -162,11 +203,14 @@ def papers(qs, all_items, pos, tags, cfg):
     if cfg.get("split"):  # a choice of titles inside one question: each title is a question of its own
         qs = [q for q0 in qs for q in ([q0] if cfg["question"](q0)[0] == "docs" else [{**q0, "parts": [p]} for p in q0["parts"]])]
     untagged = set()  # years with questions a point-tagged subject hasn't tagged yet (e.g. a new paper)
+    year = cfg.get("year", lambda q: q["year"])
     for q in qs:
         slots = []
         if tags and q["id"] not in tags and not cfg.get("paragraphs"):
-            untagged.add(q["year"])
+            untagged.add(year(q))
         for p in q["parts"]:
+            if not counted(p, cfg):
+                continue
             if cfg.get("paragraphs") and q["id"] not in tags:
                 slots += paragraph_slots(p, all_items, pos, idf, vec)
                 continue
@@ -193,11 +237,13 @@ def papers(qs, all_items, pos, tags, cfg):
                     slots += [[p["marks"] / len(pts), 1, [i]] for i in pts]
         if slots:
             g, need = cfg["question"](q)
-            by_year.setdefault(q["year"], []).append({"g": g, **({"need": need} if need else {}),
+            by_year.setdefault(year(q), []).append({"g": g, **({"need": need} if need else {}),
                                                       "slots": [[round(m, 4), k, o] for m, k, o in slots]})
     # An untagged year is marked the fallback way (every point of its subsections), far harsher than tagged years:
     # the page trains on it but doesn't use it as a backtest year (crunchBacktest).
-    return [{"year": y, "qs": by_year[y], **({"untagged": True} if y in untagged else {})} for y in sorted(by_year)]
+    weight = cfg.get("weight", lambda y: 1)
+    return [{"year": y, "qs": by_year[y], **({"untagged": True} if y in untagged else {}),
+             **({"w": weight(y)} if weight(y) != 1 else {})} for y in sorted(by_year)]
 
 
 def main(subject):
@@ -214,8 +260,8 @@ def main(subject):
     ch_index = {c: i for i, (c, _) in enumerate(chapters)}
     sids = sorted(all_items, key=lambda s: (ch_index[chap(s)], int(s.rsplit("-s", 1)[1])))
     ALL_SIDS[:] = sids
-    qs = higher_questions(subject)
-    marks, years = exam_marks(qs, cfg["track"])
+    qs = fill_marks(higher_questions(subject))
+    marks, years = exam_marks(qs, cfg)
     subs, rows = [], []
     for si, sid in enumerate(sids):
         title, its = all_items[sid]

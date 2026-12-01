@@ -1,0 +1,437 @@
+{
+  "loId": "phy25-s2",
+  "chapterId": "phy25",
+  "subsection": "2. Radioactivity: detection and the three emissions",
+  "syllabusRef": "4.4.1, 4.4 LA, 4.4.2",
+  "notes": [
+    {
+      "h": "What radioactivity is",
+      "b": "Some nuclei are unstable and break up without being pushed. That break-up, and the radiation it gives out, is radioactivity.",
+      "points": [
+        "Radioactivity is the spontaneous disintegration (decay) of an unstable nucleus, with the emission of radiation: alpha particles, beta particles and/or gamma rays.",
+        "Spontaneous means the decay needs no outside cause. It cannot be started, stopped or sped up by heating, pressure or chemical change, because it is a property of the nucleus and not of the atom's chemistry.",
+        "A nucleus is unstable when it has too many or too few neutrons for its protons, when it is too large, or when it is in an excited state (a state with extra energy). It decays to a more stable nucleus.",
+        "The original nucleus is called the parent and the nucleus formed is the daughter.",
+        "Ionising radiation is radiation with enough energy to ionise the atoms it passes through. Alpha, beta and gamma radiation are ionising, and so are X-rays."
+      ],
+      "tip": "Define radioactivity as the spontaneous disintegration of a nucleus with the emission of radiation. Write 'nucleus', not 'atom', because radioactivity is a property of the nucleus."
+    },
+    {
+      "h": "Becquerel and the Curies",
+      "b": "Radioactivity was found by accident, and then a husband and wife turned it into a new field of research.",
+      "points": [
+        "Becquerel discovered radioactivity in 1896 when a uranium salt darkened a photographic plate even though the plate had not been exposed to sunlight. He concluded that the uranium emitted an unknown radiation.",
+        "Marie Curie pioneered research on radioactivity. She and Pierre Curie discovered polonium and radium in 1898.",
+        "Marie Curie won the Nobel Prize in Physics in 1903, shared with Becquerel and Pierre Curie, and the Nobel Prize in Chemistry in 1911."
+      ],
+      "tip": "The polonium the Curies discovered is polonium-210. It is a different isotope from the polonium-218 formed when radon decays."
+    },
+    {
+      "h": "Ionisation",
+      "b": "Radiation is dangerous and detectable because it ionises the matter it passes through. Ionisation is also why different radiations stop at different thicknesses.",
+      "points": [
+        "Ionisation is the removal of an electron (or electrons) from an atom, which then becomes a positive ion. An ion pair is the positive ion and the free electron produced.",
+        "Radiation ionises matter by collisions with the atoms or molecules it passes through. Each ionisation takes energy from the radiation, so it slows down and is eventually stopped.",
+        "The more strongly a radiation ionises, the more quickly it loses energy and the shorter its range. So the most ionising radiation (alpha) is the least penetrating, and the least ionising (gamma) is the most penetrating.",
+        "Ionising the molecules in living cells, such as DNA, is why ionising radiation is hazardous.",
+        "Demonstrating ionisation: a detector such as the Geiger–Müller tube works only because the radiation ionises the gas in the tube. Counts from a source placed near the tube therefore show that ionisation is happening."
+      ],
+      "tip": "Ionisation and penetration go in opposite directions. Don't say alpha is the most dangerous without saying where: inside the body."
+    },
+    {
+      "h": "Counting ion pairs",
+      "b": "A particle that stops in a gas uses up all its kinetic energy making ion pairs, so the number of ion pairs follows from its energy.",
+      "points": [
+        "Number of ion pairs = the particle's kinetic energy ÷ the energy needed per ion pair. This gives the maximum number, assuming all the energy goes into ionisation.",
+        "About 5.6 × 10⁻¹⁸ J is needed per ion pair in air.",
+        "Worked example (sample data): an alpha particle of kinetic energy 8.0 × 10⁻¹³ J stops in air. Number of ion pairs = 8.0 × 10⁻¹³ ÷ 5.6 × 10⁻¹⁸ = 1.4 × 10⁵ ion pairs (maximum)."
+      ],
+      "tip": "Write the relationship first, then substitute with units, and give the answer as a number of ion pairs."
+    },
+    {
+      "h": "Detecting radiation: the Geiger–Müller tube",
+      "b": "We can't see or feel radiation, so detectors turn the ionisation it causes into an electrical pulse that can be counted. The Geiger–Müller (GM) tube is the standard example.",
+      "points": [
+        "All common detectors rely on the ionisation, or the freed electrons, that radiation produces. Each detected particle or photon gives a short pulse of current that a counter or ratemeter registers.",
+        "Parts of a GM tube: a sealed tube whose wall (or an inner metal sleeve) is the cathode (negative), and a thin central wire, the anode (positive). It contains a low-pressure inert gas, with a high potential difference between anode and cathode.",
+        "A very thin window at one end lets alpha particles enter. The tube is connected to a counter, ratemeter or loudspeaker.",
+        "1. Radiation enters through the window and ionises the gas, producing ions and free electrons.",
+        "2. The electrons are accelerated towards the anode by the high potential difference and ionise more gas atoms on the way, an avalanche.",
+        "3. A pulse of current flows in the circuit, and the counter records one count per pulse.",
+        "Diagram: a GM tube labelled cathode, wire anode, gas, window and case, connected to a high-voltage supply and a counter."
+      ],
+      "tip": "A good description of a detector gives the parts first, then ionisation, then the pulse of current. Name the detector and say how it works in those two ideas: ionisation and current."
+    },
+    {
+      "h": "Reading a count rate, and the solid-state detector",
+      "b": "A detector's count is not a perfect measure of the source, and counts vary from reading to reading. There is also a second type of detector, made from a semiconductor.",
+      "points": [
+        "The count rate is quoted in counts per second or per minute. It is less than the number of decays per second in the source, because the source emits in all directions and some radiation is absorbed before it reaches the tube.",
+        "Gamma rays often pass through the gas without ionising it, so they are under-counted.",
+        "Count for a fixed time, for example one minute, and repeat, because the count varies randomly from one reading to the next.",
+        "A solid-state detector is a semiconductor, a reverse-biased p–n junction (diode), in a housing with contacts and a potential difference across it.",
+        "Radiation produces free electrons and holes (electron–hole pairs) in the semiconductor. The charge gives a pulse of current that is counted.",
+        "Diagram: a solid-state detector labelled semiconductor, contacts, housing, supply and counter."
+      ],
+      "tip": "Accepted detectors are the GM tube and the solid-state detector. Photographic film also detects radiation: it is darkened, which is how Becquerel found radioactivity."
+    },
+    {
+      "h": "Natural background radiation: the evidence",
+      "b": "Even with no source nearby, a detector keeps counting. That low level of ionising radiation, always present in the environment, is background radiation.",
+      "points": [
+        "Most background radiation is natural, and a smaller part comes from artificial sources.",
+        "Evidence: a detector placed with no source nearby still records counts. Record the count over a fixed time, for example one minute, several times. The readings differ a little because decay is random, but they average to a steady value, the background count rate in counts per minute.",
+        "Using the evidence: subtract the background count rate from a reading taken with a source. Corrected count rate = measured count rate − background count rate.",
+        "The background changes with place, for example in a basement, in a stone building or at altitude. This supports the idea that it comes from natural surroundings and not from the equipment.",
+        "Analysing data: given a table or graph of counts, find the average, comment on the variation, subtract the background, and say whether the data support a natural source."
+      ],
+      "tip": "Always subtract the background from a measured count rate. Count rate in a detector is not the same as the activity of the source."
+    },
+    {
+      "h": "Sources of background radiation",
+      "b": "Background radiation comes from the rocks beneath us, the air we breathe, space and even our food, plus a smaller artificial part.",
+      "points": [
+        "Radon gas is produced by the decay of uranium in rocks, soil and building materials, and seeps into buildings. It is usually the largest single natural source of the average person's radiation dose.",
+        "Cosmic rays are high-energy particles from space and the Sun, and they are stronger at high altitude.",
+        "Rocks and soil contain radioactive isotopes such as uranium, thorium and potassium-40, and building materials such as stone, brick and concrete contain traces of them.",
+        "Food, drink and the human body contain radioactive isotopes, for example potassium-40, which is in bananas, and carbon-14.",
+        "Artificial sources are medical X-rays and nuclear medicine, fallout from past weapons tests and the nuclear industry. For most people they are a smaller part of the total than natural sources."
+      ],
+      "tip": "If asked for two natural sources, name them specifically, such as radon gas and cosmic rays, not just 'the environment'."
+    },
+    {
+      "h": "Radon: what it is and why it is dangerous",
+      "b": "Radon is a gas that you cannot see, smell or taste, so you can only know it is there by measuring it. It is dangerous because of where its radiation ends up.",
+      "points": [
+        "Radon is a radioactive noble gas with no colour, smell or taste. Radon-222 is an alpha emitter formed by the decay of radium-226 in the uranium series, and its half-life is 3.8 days.",
+        "It decays to polonium-218: ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He. The polonium daughter is a solid and is radioactive too.",
+        "It is inhaled, so the alpha particles that it and its daughters emit inside the lungs are absorbed in a very small volume of lung tissue. They ionise and damage cells, which increases the risk of lung cancer.",
+        "It builds up in buildings because it seeps up through the ground and through cracks and gaps in floors, then collects in poorly ventilated rooms, especially ground floors and basements."
+      ],
+      "tip": "Say radon is a radioactive gas that is inhaled. Its danger is mainly an internal hazard from alpha particles."
+    },
+    {
+      "h": "Measuring and reducing radon",
+      "b": "Because radon can't be sensed, houses are tested, and if the level is high it can be reduced by stopping the gas getting in or by clearing it out.",
+      "points": [
+        "Radon in a house is measured with a detector left in place for a long time, typically a few months, because levels change from day to day.",
+        "A sump is a small pit under the floor with a pipe that carries radon from under the house to the outside, sometimes with a fan.",
+        "A radon barrier or membrane under the floor stops the gas rising into the house.",
+        "Sealing cracks reduces the ways in, and improving ventilation clears the gas that has got in."
+      ],
+      "tip": "For ways to reduce radon, give two different methods, such as a sump, a membrane under the floor or better ventilation."
+    },
+    {
+      "h": "Alpha, beta and gamma: what they are",
+      "b": "The three emissions are different in what they are made of. That difference decides how they behave in matter and in fields.",
+      "points": [
+        "Alpha particle (α): a helium nucleus, ⁴₂He, made of two protons and two neutrons. Its charge is +2e (+3.2 × 10⁻¹⁹ C) and its mass about 4 u (6.64 × 10⁻²⁷ kg), about 7300 times the mass of an electron. It is emitted by large nuclei.",
+        "Beta particle (β⁻): a fast-moving electron, ⁰₋₁e, with charge −e and mass about 1/1800 of a proton's. It is created in the nucleus when a neutron changes into a proton. It is not an electron from the electron cloud of the atom.",
+        "Beta-plus (β⁺): a positron, ⁰₊₁e, the antiparticle of the electron, with the same mass and charge +e. It is emitted when a proton changes into a neutron.",
+        "Gamma ray (γ): high-frequency electromagnetic radiation, photons of very high energy and very short wavelength, with no charge and no mass. It travels at the speed of light and is emitted when a nucleus falls from an excited state, usually just after an alpha or beta decay."
+      ],
+      "tip": "A beta particle is formed in the nucleus when a neutron changes. The nucleus does not contain electrons, and beta is not a stream of electrons from the atom's shells."
+    },
+    {
+      "h": "Alpha, beta and gamma: ionising and penetrating powers",
+      "b": "The more strongly a radiation ionises, the sooner it is stopped. So the order for ionising is the reverse of the order for penetrating.",
+      "points": [
+        "Ionising ability: alpha is strong, because its large charge and mass and slow speed make many ion pairs along a short path. Beta is moderate and gamma is weak.",
+        "Penetrating power, in the reverse order: alpha is stopped by a sheet of paper, the outer layer of skin, or a few centimetres of air.",
+        "Beta is stopped by a few millimetres of aluminium, and it passes through paper.",
+        "Gamma is not completely stopped by any thickness, but its intensity is reduced greatly by thick lead or concrete.",
+        "Summary: alpha is a helium nucleus, charge +2e, relatively heavy, strongly ionising, weakly penetrating and deflected. Beta is an electron, charge −e, light, moderately ionising and penetrating, and deflected. Gamma is an electromagnetic wave, no charge, weakly ionising, very penetrating and not deflected."
+      ],
+      "tip": "Say gamma is reduced by lead, not completely absorbed. Alpha is the most ionising but the least penetrating."
+    },
+    {
+      "h": "Alpha, beta and gamma: deflection in fields",
+      "b": "Charged particles bend in electric and magnetic fields and uncharged radiation does not. The bending shows the sign of the charge and tells the three emissions apart.",
+      "points": [
+        "Alpha and beta are charged and are deflected by magnetic and electric fields. Gamma has no charge and is not deflected.",
+        "Alpha and beta are deflected in opposite directions because their charges have opposite signs. Alpha is deflected less than beta because its mass is so much greater.",
+        "In a magnetic field use the left-hand rule. Beta⁻ is a negative charge, so take the current direction as opposite to its motion.",
+        "Worked direction: with the field into the page and particles moving up the page, alpha bends to the left and beta⁻ bends to the right.",
+        "In an electric field between two plates, alpha is attracted to the negative plate and beta⁻ to the positive plate.",
+        "Diagram: a source in a lead box with a narrow opening and a magnetic field into the page (crosses). Draw three paths from the opening: one bending slightly left (alpha), one bending strongly right (beta) and one straight (gamma). Draw a second diagram with two charged plates instead."
+      ],
+      "tip": "Alpha is deflected less than beta, not more, even though both are deflected. Say alpha and beta bend in opposite directions."
+    },
+    {
+      "h": "Nuclear equations: notation and rules",
+      "b": "A nuclear equation shows what a nucleus turns into when it decays. It uses a notation that records protons and neutrons, and it follows two simple conservation rules.",
+      "points": [
+        "In the notation ᴬ_Z X, Z is the atomic number (the number of protons) and A is the mass number (the number of protons plus neutrons). The number of neutrons = A − Z.",
+        "Examples: radon-222 has 86 protons and 136 neutrons; gold-197 has 79 protons and 118 neutrons; iodine-131 has 53 protons and 78 neutrons.",
+        "In every nuclear equation the total mass number and the total atomic number (charge) are the same on the two sides.",
+        "In alpha and beta decay the element changes, which is called transmutation. In gamma decay it does not."
+      ],
+      "tip": "Check both totals, mass number and atomic number, on each side of every equation."
+    },
+    {
+      "h": "Nuclear equations: alpha and beta decay",
+      "b": "Alpha decay shrinks the nucleus, while beta decay changes a neutron into a proton or a proton into a neutron. Each type changes A and Z in a fixed way.",
+      "points": [
+        "Alpha decay: ᴬ_Z X → ᴬ⁻⁴_(Z−2) Y + ⁴₂He. The mass number falls by 4 and the atomic number falls by 2. Example: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. Others: ²²⁴₈₈Ra → ²²⁰₈₆Rn + ⁴₂He; ²³⁸₉₄Pu → ²³⁴₉₂U + ⁴₂He; ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He.",
+        "Beta-minus decay: ᴬ_Z X → ᴬ_(Z+1) Y + ⁰₋₁e + ν̄. The mass number is unchanged and the atomic number rises by 1, because a neutron becomes a proton: n → p + e⁻ + ν̄.",
+        "Beta-minus examples: ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e + ν̄; ⁴⁰₁₉K → ⁴⁰₂₀Ca + ⁰₋₁e + ν̄; ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄; ²⁴¹₉₄Pu → ²⁴¹₉₅Am + ⁰₋₁e + ν̄.",
+        "Beta-plus decay: ᴬ_Z X → ᴬ_(Z−1) Y + ⁰₊₁e + ν, where a proton becomes a neutron. Example: ¹⁸₉F → ¹⁸₈O + ⁰₊₁e + ν. Fluorine-18 is the positron emitter used in PET scanners.",
+        "The ν̄ is an antineutrino, and ν is a neutrino. Each is a neutral particle of very small mass that interacts very weakly with matter. It is emitted with the beta particle and carries off part of the energy, so beta particles are emitted with a range of energies.",
+        "Pauli proposed the neutrino to save the conservation of energy and momentum."
+      ],
+      "tip": "A beta particle has mass number 0 and atomic number −1, and a positron +1. The antineutrino has neither a mass number nor a charge, so it does not affect the balancing, but write it in beta decay equations to give the complete equation."
+    },
+    {
+      "h": "Nuclear equations: gamma decay and decay series",
+      "b": "Gamma decay changes the energy of a nucleus but not its make-up. A long chain of alpha and beta decays can be worked out from only its start and end.",
+      "points": [
+        "Gamma decay: the mass number and atomic number do not change. The nucleus goes from an excited state, written with *, to a lower state and emits a gamma photon.",
+        "Example: cobalt-60 decays by beta emission to an excited nickel-60 nucleus, which emits gamma rays of average energy 1.25 MeV: ⁶⁰₂₈Ni* → ⁶⁰₂₈Ni + γ.",
+        "Counting particles in a decay series: alpha particles = (A start − A end) ÷ 4. Do the alphas first, because beta decay does not change the mass number.",
+        "Then find the atomic number after those alphas = Z start − 2 × (number of alphas). Beta particles = Z end − that value.",
+        "Examples: thorium-232 to thorium-228 is 1 alpha and 2 beta. Radium-224 to lead-208 is 4 alpha and 2 beta. Uranium-238 to lead-206 is 8 alpha and 6 beta."
+      ],
+      "tip": "In a decay series, count the alphas from the change in mass number first, then balance the charge with betas."
+    },
+    {
+      "h": "Isotopes and nuclear stability",
+      "b": "Whether a nucleus is stable depends on the balance between two forces. That balance explains which isotopes are radioactive and how they decay.",
+      "points": [
+        "Isotopes are nuclei (atoms) of the same element with the same number of protons, the same atomic number, but different numbers of neutrons and so different mass numbers.",
+        "Isotopes of an element have the same chemical properties but different nuclear properties, so one may be stable and another radioactive. Carbon-12 has 6 protons and 6 neutrons and is stable. Carbon-14 has 6 protons and 8 neutrons and is a radioactive beta emitter.",
+        "Stability is a balance. The strong nuclear force attracts all nucleons (protons and neutrons) to each other, while the electrostatic force repels the protons from each other.",
+        "Light stable nuclei have about equal numbers of protons and neutrons. Heavier stable nuclei need more neutrons than protons, because extra neutrons add attraction without adding repulsion.",
+        "Too many neutrons for the protons: the nucleus decays by beta-minus, as a neutron changes to a proton. Too few neutrons: it decays by beta-plus, as a proton changes to a neutron.",
+        "Very large nuclei, beyond lead in the periodic table, are unstable and tend to decay by alpha emission, which reduces their size.",
+        "Stability is explained more fully by binding energy: a nucleus with more binding energy per nucleon is more stable. This is taught in the subsection on mass–energy, binding energy and accelerators.",
+        "Graph: plot neutrons N (y-axis) against protons Z (x-axis). Stable nuclei lie on a narrow band that follows N = Z for small Z and curves above it for large Z. Label the regions 'too many neutrons: beta-minus', 'too few neutrons: beta-plus' and 'too big: alpha'."
+      ],
+      "tip": "Isotopes have the same proton number, not the same mass number, and they are not different elements. For protons and neutrons in a nuclide, neutrons = mass number − atomic number."
+    },
+    {
+      "h": "The strong and weak nuclear forces (Higher Level only)",
+      "b": "Two of nature's four fundamental forces act only inside the nucleus. One holds the nucleus together, and the other makes certain nuclei decay.",
+      "points": [
+        "The four fundamental forces of nature are gravity, the electromagnetic force, the strong nuclear force and the weak nuclear force.",
+        "The strong nuclear force acts between nucleons. It attracts them and holds the nucleus together against the repulsion between protons. Its range is very short, about the size of a nucleus (10⁻¹⁵ m), where it is stronger than the electromagnetic repulsion. It has no effect at larger distances.",
+        "The weak nuclear force is responsible for beta decay, because it changes a neutron into a proton or a proton into a neutron. It is the force that makes certain nuclei decay, and it also has a very short range.",
+        "From strongest to weakest the forces are the strong, electromagnetic, weak and gravitational forces. The strong and weak forces act only at nuclear distances, but the electromagnetic and gravitational forces have unlimited range."
+      ],
+      "tip": "If asked which force allows beta decay, the answer is the weak nuclear force."
+    },
+    {
+      "h": "Safety with ionising radiation",
+      "b": "Radiation damages living cells, so how dangerous a source is depends on its type, where it is and how it is handled. Simple precautions cut the risk a great deal.",
+      "points": [
+        "Ionising radiation damages living cells by ionising molecules such as DNA. At high doses it can kill cells and cause burns and radiation sickness. It can also cause mutations that may lead to cancer. The harm depends on the dose (the amount absorbed), the type of radiation and the tissue.",
+        "Alpha outside the body is stopped by skin and air, so it is a small hazard. Alpha inside the body, for example radon in the lungs, is very harmful because all its energy goes into a small volume of tissue.",
+        "Beta penetrates skin and is a hazard outside and inside the body. Gamma passes through the body, so it is a hazard from outside.",
+        "Precautions with a source: keep the time of exposure short, and stay as far away as possible by handling it with tongs and never with the hands, because the intensity falls as the distance increases.",
+        "Use the right shielding, for example a lead-lined container, and wear protective clothing and gloves.",
+        "Do not eat or drink, and wash hands afterwards. Store the source in a labelled, locked, shielded store, and wear a film badge or dosimeter where exposure is monitored."
+      ],
+      "tip": "When asked for a safety precaution, name a specific one with its reason: short time, distance, shielding or protective clothing."
+    },
+    {
+      "h": "Uses of radioactive materials",
+      "b": "Radioactive materials are useful in medicine, industry and power generation. The type of radiation and the half-life are chosen to suit the job.",
+      "points": [
+        "Smoke detector: it contains americium-241, an alpha emitter in a small sealed chamber. Alpha particles ionise the air between two electrodes, giving a small current, and smoke reduces the current and sets off the alarm. Americium-241 has a half-life of 432 years.",
+        "The alpha particles in a smoke detector are not a health hazard, because they are stopped by a few centimetres of air and the casing and cannot penetrate skin.",
+        "Cobalt-60, made artificially in a nuclear reactor, is a source of gamma rays used to irradiate food and food packaging to kill microorganisms and delay spoilage.",
+        "Fluorine-18, a positron emitter, is used in PET scanners to see how a patient with cancer responds to treatment.",
+        "Benefit against risk: because the materials are useful, the aim is to keep exposure as low as is reasonably possible. Long-lived radioactive waste needs safe storage for a very long time."
+      ],
+      "tip": "To explain why smoke detector alpha particles are safe, say they are easily stopped and have a short range. Radon in the lungs is different because it is inside the body. In applied questions, add a one-line comment on benefit or risk."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Radioactivity",
+      "definition": "The spontaneous disintegration of an unstable nucleus with the emission of radiation."
+    },
+    {
+      "term": "Spontaneous",
+      "definition": "Happening with no outside cause, so it cannot be started, stopped or sped up by heating, pressure or chemical change."
+    },
+    {
+      "term": "Parent and daughter nucleus",
+      "definition": "The parent is the original unstable nucleus and the daughter is the nucleus formed when it decays."
+    },
+    {
+      "term": "Ionising radiation",
+      "definition": "Radiation with enough energy to ionise the atoms it passes through, such as alpha, beta, gamma and X-rays."
+    },
+    {
+      "term": "Ionisation",
+      "definition": "The removal of an electron from an atom, which then becomes a positive ion."
+    },
+    {
+      "term": "Ion pair",
+      "definition": "The positive ion and the free electron produced by one ionisation."
+    },
+    {
+      "term": "Geiger–Müller tube",
+      "definition": "A detector in which radiation ionises a low-pressure gas between a cathode and a central wire anode, giving a pulse of current for each particle."
+    },
+    {
+      "term": "Background radiation",
+      "definition": "The low level of ionising radiation always present in the environment, mostly from natural sources."
+    },
+    {
+      "term": "Radon",
+      "definition": "A radioactive noble gas, formed from uranium in rocks, that seeps into buildings and is a risk to the lungs."
+    },
+    {
+      "term": "Alpha particle",
+      "definition": "A helium nucleus of two protons and two neutrons, with charge +2e; strongly ionising and weakly penetrating."
+    },
+    {
+      "term": "Beta particle",
+      "definition": "A fast electron created in the nucleus when a neutron changes into a proton; moderately ionising and penetrating."
+    },
+    {
+      "term": "Gamma ray",
+      "definition": "High-energy electromagnetic radiation emitted when a nucleus falls from an excited state; weakly ionising and very penetrating."
+    },
+    {
+      "term": "Positron",
+      "definition": "The antiparticle of the electron, with the same mass and charge +e."
+    },
+    {
+      "term": "Atomic number",
+      "definition": "The number of protons in a nucleus, written Z."
+    },
+    {
+      "term": "Mass number",
+      "definition": "The number of protons plus neutrons in a nucleus, written A."
+    },
+    {
+      "term": "Isotopes",
+      "definition": "Nuclei of the same element with the same number of protons but different numbers of neutrons."
+    },
+    {
+      "term": "Transmutation",
+      "definition": "The change of one element into another when a nucleus emits an alpha or beta particle."
+    },
+    {
+      "term": "(Higher Level) Strong nuclear force",
+      "definition": "The very short-range attractive force between nucleons that holds the nucleus together against the repulsion between protons."
+    },
+    {
+      "term": "(Higher Level) Weak nuclear force",
+      "definition": "The short-range force responsible for beta decay, which changes a neutron into a proton or a proton into a neutron."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Geiger–Müller tube: parts",
+      "definition": "A sealed tube with a cathode wall, a thin central wire anode, low-pressure inert gas, a high potential difference, and a thin window, connected to a counter, ratemeter or loudspeaker."
+    },
+    {
+      "term": "Geiger–Müller tube: how it works in four steps",
+      "definition": "Radiation ionises the gas. The freed electrons accelerate to the anode and ionise more atoms in an avalanche. A pulse of current flows. The counter records one count per pulse."
+    },
+    {
+      "term": "Solid-state detector: principle",
+      "definition": "Radiation makes electron–hole pairs in a reverse-biased p–n junction. The charge gives a pulse of current that is counted."
+    },
+    {
+      "term": "Why the count rate is less than the decay rate",
+      "definition": "The source emits in all directions, some radiation is absorbed before reaching the tube, and gamma rays often pass through the gas without ionising it."
+    },
+    {
+      "term": "Measuring and using background radiation",
+      "definition": "Count for a fixed time with no source, repeat, and average. Subtract this from a measured count rate: corrected rate = measured rate − background rate."
+    },
+    {
+      "term": "Natural sources of background radiation",
+      "definition": "Radon gas, cosmic rays, rocks and soil, food and drink and the body (such as potassium-40 and carbon-14), and building materials."
+    },
+    {
+      "term": "Radon: three facts and why it is dangerous",
+      "definition": "A radioactive gas with no colour, smell or taste; radon-222 is an alpha emitter with half-life 3.8 days. It is inhaled, and its alpha particles ionise and damage lung cells, which raises the risk of lung cancer."
+    },
+    {
+      "term": "Reducing radon in a house: methods",
+      "definition": "A sump with a pipe to the outside, a radon barrier or membrane under the floor, sealing cracks, and better ventilation."
+    },
+    {
+      "term": "Alpha, beta and gamma: penetrating power",
+      "definition": "Alpha is stopped by paper, skin or a few centimetres of air. Beta is stopped by a few millimetres of aluminium. Gamma is reduced greatly by thick lead or concrete but never completely stopped."
+    },
+    {
+      "term": "Alpha, beta and gamma: ionising ability",
+      "definition": "Alpha is strongly ionising, beta moderately and gamma weakly. The order for penetrating power is the reverse."
+    },
+    {
+      "term": "Alpha, beta and gamma: deflection",
+      "definition": "Alpha and beta are deflected in opposite directions because their charges have opposite signs; alpha is deflected less than beta because it is much heavier. Gamma is not deflected."
+    },
+    {
+      "term": "Alpha decay: change in A and Z",
+      "definition": "The mass number falls by 4 and the atomic number falls by 2, as in ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He."
+    },
+    {
+      "term": "Beta-minus decay: change in A and Z",
+      "definition": "The mass number is unchanged and the atomic number rises by 1, as a neutron becomes a proton: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄."
+    },
+    {
+      "term": "Counting alpha and beta particles in a decay series",
+      "definition": "Alphas = (A start − A end) ÷ 4. Betas = Z end − (Z start − 2 × alphas). Uranium-238 to lead-206 is 8 alpha and 6 beta."
+    },
+    {
+      "term": "Stable and unstable nuclei: neutron to proton balance",
+      "definition": "Light stable nuclei have about equal protons and neutrons; heavier ones need more neutrons. Too many neutrons gives beta-minus decay, too few gives beta-plus, and very large nuclei decay by alpha emission."
+    },
+    {
+      "term": "Safety precautions with radioactive sources",
+      "definition": "Short time of exposure, distance (use tongs), shielding such as lead, protective clothing and gloves, no eating or drinking, a labelled locked store, and a film badge."
+    },
+    {
+      "term": "Uses of radioactive materials: three examples",
+      "definition": "Americium-241 in smoke detectors, cobalt-60 gamma rays to irradiate food, and fluorine-18 in PET scanners."
+    },
+    {
+      "term": "(Higher Level) The four fundamental forces",
+      "definition": "Gravity, the electromagnetic force, the strong nuclear force and the weak nuclear force. The strong force holds the nucleus together and the weak force is responsible for beta decay."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Describe, with a labelled diagram, how a Geiger–Müller tube detects radiation.",
+      "model": "The tube is sealed and contains a low-pressure inert gas. Its wall is the cathode (negative) and a thin central wire is the anode (positive), with a high potential difference between them. A very thin window at one end lets alpha particles in, and the tube is connected to a counter. Radiation enters through the window and ionises the gas, producing ions and free electrons. The electrons are accelerated towards the anode by the high potential difference and ionise more gas atoms on the way, an avalanche. A pulse of current flows in the circuit, and the counter records one count per pulse. The count rate is less than the decay rate of the source because the source emits in all directions and some radiation is absorbed before it reaches the tube. The diagram shows the tube labelled cathode, wire anode, gas, window and case, joined to a high-voltage supply and a counter."
+    },
+    {
+      "marks": 8,
+      "prompt": "Compare alpha particles, beta particles and gamma rays under four headings: what they are, charge, penetrating power and deflection in a magnetic field. State which is most ionising.",
+      "model": "An alpha particle is a helium nucleus of two protons and two neutrons, with charge +2e. It is stopped by paper, skin or a few centimetres of air, and it is deflected in a magnetic field, but less than a beta particle. A beta particle is a fast-moving electron created in the nucleus when a neutron changes into a proton, with charge −e. It is stopped by a few millimetres of aluminium and is deflected in a magnetic field in the opposite direction to alpha, and by more because it is much lighter. A gamma ray is high-frequency electromagnetic radiation, with no charge. It is not completely stopped by any thickness, but thick lead or concrete reduces its intensity greatly, and it is not deflected by a magnetic field. Alpha is the most ionising, so it loses energy quickly and has the shortest range."
+    },
+    {
+      "marks": 7,
+      "prompt": "(a) Write a nuclear equation for the alpha decay of radium-226 into radon-222. (b) Write an equation for the beta-minus decay of lead-210 into bismuth-210. (c) Uranium-235 decays in a series to lead-207. How many alpha and beta particles are emitted?",
+      "model": "(a) ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. The mass number falls by 4 and the atomic number by 2, and both totals balance. (b) ²¹⁰₈₂Pb → ²¹⁰₈₃Bi + ⁰₋₁e + ν̄. The mass number is unchanged, the atomic number rises by 1 because a neutron becomes a proton, and the antineutrino carries no mass number or charge. (c) Alpha particles = (235 − 207) ÷ 4 = 7. After 7 alpha particles the atomic number is 92 − 2 × 7 = 78. The end nucleus has atomic number 82, so beta particles = 82 − 78 = 4. So 7 alpha and 4 beta particles are emitted."
+    },
+    {
+      "marks": 5,
+      "prompt": "A student measures the count rate with no source present and gets counts of 22, 19, 25, 21 and 23 in successive minutes. (a) What is the average background count rate? (b) With a source, the count is 410 in one minute. What is the corrected count rate? (c) Give two natural sources of background radiation.",
+      "model": "(a) The average is (22 + 19 + 25 + 21 + 23) ÷ 5 = 110 ÷ 5 = 22 counts per minute. The readings differ a little because decay is random. (b) Corrected count rate = measured count rate − background count rate = 410 − 22 = 388 counts per minute. (c) Two natural sources are radon gas, which seeps from rocks and soil into buildings, and cosmic rays from space and the Sun. Others are radioactive isotopes in rocks and soil, and in food such as potassium-40 in bananas."
+    },
+    {
+      "marks": 5,
+      "prompt": "Explain why radon is a health hazard and describe two ways of reducing the amount in a house.",
+      "model": "Radon is a radioactive gas with no colour, smell or taste, formed by the decay of radium in the uranium series. It is inhaled, and radon-222 is an alpha emitter, so the alpha particles that it and its radioactive daughters emit inside the lungs are absorbed in a very small volume of lung tissue. They ionise and damage cells, which increases the risk of lung cancer. It builds up in buildings because it seeps up through the ground and cracks in floors and collects in poorly ventilated rooms. Two ways to reduce it are a sump, a pit under the floor with a pipe that carries the radon from under the house to the outside, and improved ventilation, which clears the gas. A radon barrier under the floor or sealing cracks also helps."
+    },
+    {
+      "marks": 3,
+      "prompt": "(Higher Level) Name the two nuclear forces and say which is responsible for beta decay.",
+      "model": "The two nuclear forces are the strong nuclear force and the weak nuclear force. The weak nuclear force is responsible for beta decay, because it changes a neutron into a proton or a proton into a neutron. The strong nuclear force attracts nucleons to each other and holds the nucleus together against the repulsion between protons."
+    },
+    {
+      "marks": 3,
+      "prompt": "Explain why the alpha particles in a smoke detector are not a health hazard but radon in the lungs is.",
+      "model": "Alpha particles are strongly ionising but weakly penetrating, so they are stopped by a few centimetres of air, by the casing of the detector and by the outer layer of skin. They cannot reach living cells, so a smoke detector is not a hazard. Radon is a gas that is inhaled, so its alpha particles are emitted inside the lungs, where all their energy is absorbed in a very small volume of tissue. They ionise and damage the cells there, which is very harmful."
+    }
+  ]
+}

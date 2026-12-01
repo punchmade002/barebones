@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Describing motion and motion graphs Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Describing motion and motion graphs. Physics begins by simplifying. To describe how something moves, we picture it as a single…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/describing-motion-and-motion-graphs/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/describing-motion-and-motion-graphs/" />
+<meta property="og:title" content="Leaving Cert Physics: Describing motion and motion graphs Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Describing motion and motion graphs. Physics begins by simplifying. To describe how something moves, we picture it as a single…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Motion in a Straight Line",
+     "item": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Describing motion and motion graphs",
+     "item": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/describing-motion-and-motion-graphs/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/describing-motion-and-motion-graphs/#notes",
+   "name": "Describing motion and motion graphs: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Describing motion and motion graphs. Physics begins by simplifying. To describe how something moves, we picture it as a single…",
+   "url": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/describing-motion-and-motion-graphs/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Describing motion and motion graphs"
+   },
+   "teaches": [
+    "Modelling motion in a straight line",
+    "Displacement, distance and time",
+    "Velocity, speed and average values",
+    "Velocity that varies, and converting units",
+    "Acceleration",
+    "The four quantities together",
+    "Displacement–time graphs",
+    "Reading and limits of displacement–time graphs",
+    "Velocity–time graphs",
+    "Calculating areas and crossing the time axis",
+    "Worked journey and sketching a velocity–time graph",
+    "Using the graphs together"
+   ],
+   "keywords": "Particle model, Displacement, Distance, Time interval, Velocity, Speed, Average velocity, Instantaneous velocity, Acceleration, Deceleration, Uniform acceleration, Constant velocity, Displacement–time graph, Velocity–time graph, Gradient, Tangent",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/motion-in-a-straight-line/">Motion in a Straight Line</a></li><li aria-current="page">Describing motion and motion graphs</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Motion in a Straight Line</span>Describing motion and motion graphs</h1>
+        <p class="np-meta">12 sections · 16 key terms · Syllabus 1.1.1, 1.1 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#modelling-motion-in-a-straight-line">Modelling motion in a straight line</a></li><li><a href="#displacement-distance-and-time">Displacement, distance and time</a></li><li><a href="#velocity-speed-and-average-values">Velocity, speed and average values</a></li><li><a href="#velocity-that-varies-and-converting-units">Velocity that varies, and converting units</a></li><li><a href="#acceleration">Acceleration</a></li><li><a href="#the-four-quantities-together">The four quantities together</a></li><li><a href="#displacement-time-graphs">Displacement–time graphs</a></li><li><a href="#reading-and-limits-of-displacement-time-graphs">Reading and limits of displacement–time graphs</a></li><li><a href="#velocity-time-graphs">Velocity–time graphs</a></li><li><a href="#calculating-areas-and-crossing-the-time-axis">Calculating areas and crossing the time axis</a></li><li><a href="#worked-journey-and-sketching-a-velocity-time-graph">Worked journey and sketching a velocity–time graph</a></li><li><a href="#using-the-graphs-together">Using the graphs together</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="modelling-motion-in-a-straight-line">
+      <h2>Modelling motion in a straight line</h2>
+      <p class="np-lead">Physics begins by simplifying. To describe how something moves, we picture it as a single point travelling along one straight line, and then ask only where it is and how that changes with time.</p>
+      <ul>
+        <li>In the particle model the object is treated as a single point, so its size and spin are ignored. Only its position, and how that position changes with time, matter. This is the &quot;model&quot; the specification asks you to use.</li>
+        <li>Motion in a straight line is motion in one dimension. Choose a fixed starting point, called the origin, and choose which way along the line is positive.</li>
+        <li>Positions on one side of the origin are then positive and positions on the other side are negative. Direction is shown by a plus or minus sign, so no arrows are needed.</li>
+        <li>Four quantities are enough to describe this motion: displacement, velocity, acceleration and time. Each is defined from the one before it, as the next blocks show.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="displacement-distance-and-time">
+      <h2>Displacement, distance and time</h2>
+      <p class="np-lead">Displacement and distance both measure &quot;how far&quot;, but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.</p>
+      <ul>
+        <li>Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).</li>
+        <li>In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.</li>
+        <li>Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.</li>
+        <li>This is why a round trip can have zero displacement but a large distance: you end up where you began, yet you have still travelled.</li>
+        <li>Time interval (Δt) is the time taken for a change. Its SI unit is the second (s). The symbol Δ means &quot;change in&quot;, which is the final value minus the initial value.</li>
+        <li>Change in displacement is Δs = s_final − s_initial. A negative Δs means the object moved in the negative direction.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="velocity-speed-and-average-values">
+      <h2>Velocity, speed and average values</h2>
+      <p class="np-lead">Velocity tells you how fast an object's position is changing and in which direction. Speed is the same idea with the direction thrown away, so the two must be kept apart.</p>
+      <ul>
+        <li>Velocity is the rate of change of displacement: v = Δs/Δt. Its SI unit is m s⁻¹ (metres per second).</li>
+        <li>Velocity has a direction, shown by a sign in one dimension. A negative velocity means motion in the negative direction.</li>
+        <li>Speed is distance travelled per unit time. It has no direction and is never negative. Average speed = total distance ÷ total time.</li>
+        <li>Average velocity = total displacement ÷ total time. For a return trip it is zero, even though the average speed is not.</li>
+        <li>Worked example (sample data): a runner goes 400 m along a straight track and back to the start in 100 s. Average speed = 800 m ÷ 100 s = 8 m s⁻¹. Average velocity = 0 ÷ 100 s = 0 m s⁻¹.</li>
+        <li>Instantaneous speed is the size (magnitude) of the instantaneous velocity. Average speed is not the magnitude of the average velocity, as the runner shows: zero average velocity, non-zero average speed.</li>
+        <li>Constant (uniform) velocity means displacement changes by equal amounts in equal times, in a straight line. The object keeps the same speed and the same direction throughout. For this case v = Δs/Δt rearranges to s = vt.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="velocity-that-varies-and-converting-units">
+      <h2>Velocity that varies, and converting units</h2>
+      <p class="np-lead">In real motion the velocity usually changes. The formula v = Δs/Δt still works, but it then gives an average, and the size of the time interval decides how well it describes one moment.</p>
+      <ul>
+        <li>When velocity varies, v = Δs/Δt gives the average velocity over the interval Δt.</li>
+        <li>The smaller the interval, the closer this average gets to the velocity at one instant, called the instantaneous velocity. A speedometer reading is (close to) an instantaneous speed.</li>
+        <li>Speeds are often given in km h⁻¹, but formulas need SI units (m and s). Since 1 km h⁻¹ = 1000 m ÷ 3600 s = (1/3.6) m s⁻¹, divide by 3.6 to go from km h⁻¹ to m s⁻¹ and multiply by 3.6 to go back.</li>
+        <li>Sample data: 36 km h⁻¹ = 10 m s⁻¹; 72 km h⁻¹ = 20 m s⁻¹; 90 km h⁻¹ = 25 m s⁻¹.</li>
+        <li>Convert km, minutes and hours to metres and seconds before substituting in a formula, because Δt in the denominator must be a time in seconds.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="acceleration">
+      <h2>Acceleration</h2>
+      <p class="np-lead">Acceleration measures how quickly velocity changes. Because velocity has a direction, acceleration has one too, and the signs of velocity and acceleration together tell you whether an object is speeding up or slowing down.</p>
+      <ul>
+        <li>Acceleration is the rate of change of velocity: a = Δv/Δt, where Δv = v_final − v_initial. Its SI unit is m s⁻², which means the velocity changes by that many m s⁻¹ every second.</li>
+        <li>Acceleration needs a direction, shown by a sign in one dimension. It is positive if the velocity is increasing in the positive direction.</li>
+        <li>Velocity and acceleration in the same direction (the same sign) mean the object is speeding up. In opposite directions (opposite signs) it is slowing down.</li>
+        <li>Deceleration is the everyday word for slowing down: an acceleration opposite to the velocity. When the motion is in the positive direction, that is a negative acceleration.</li>
+        <li>A negative acceleration does not always mean slowing down. An object moving in the negative direction with a negative acceleration speeds up, because the two signs agree.</li>
+        <li>Constant (uniform) acceleration means the velocity changes by equal amounts in equal times: a = 2 m s⁻² means the velocity goes up by 2 m s⁻¹ every second. Zero acceleration means constant velocity, including zero velocity (at rest).</li>
+        <li>An object at rest for an instant can still be accelerating. A ball at the top of its flight has v = 0 for an instant, but its velocity is still changing.</li>
+        <li>Worked example (sample data): a car moving east at 20 m s⁻¹ brakes to rest in 8 s. Taking east as positive, a = (0 − 20)/8 = −2.5 m s⁻², which is 2.5 m s⁻² west, a deceleration.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-four-quantities-together">
+      <h2>The four quantities together</h2>
+      <p class="np-lead">Displacement, velocity, acceleration and time form a chain: each quantity is the rate of change of the one before it. A short table keeps them straight.</p>
+      <ul>
+        <li>Displacement is measured in metres (m), and time in seconds (s).</li>
+        <li>Velocity is measured in m s⁻¹ and is defined from displacement: v = Δs/Δt.</li>
+        <li>Acceleration is measured in m s⁻² and is defined from velocity: a = Δv/Δt.</li>
+        <li>Worked example (sample data): a car speeds up from 4 m s⁻¹ to 16 m s⁻¹ in 6 s, heading east. a = (16 − 4)/6 = 2 m s⁻² east.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 31 flashcards on Describing motion and motion graphs are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="displacement-time-graphs">
+      <h2>Displacement–time graphs</h2>
+      <p class="np-lead">A graph turns motion into a picture. On a displacement–time graph the steepness of the line tells you the velocity, so you can read a whole journey from its shape.</p>
+      <ul>
+        <li>Time (s) goes on the horizontal axis and displacement (m) on the vertical axis.</li>
+        <li>The gradient (slope) of the graph is the velocity: gradient = Δs/Δt = v.</li>
+        <li>A horizontal line means at rest (zero velocity). A straight sloping line means constant velocity, and a steeper line means a higher speed.</li>
+        <li>A line sloping downwards has a negative gradient, so the object is moving in the negative direction.</li>
+        <li>A curve means the gradient, and so the velocity, is changing, which is acceleration. A curve getting steeper means speeding up; one getting flatter means slowing down (for motion in the positive direction).</li>
+        <li>Uniform acceleration from rest gives a curve that bends upwards, a parabola.</li>
+        <li>The velocity at one instant is the gradient of the tangent to the curve at that point. Draw a straight line touching the curve there and find its Δs/Δt using a large triangle.</li>
+        <li>Worked example (sample data): a straight line from (0 s, 0 m) to (8 s, 20 m) has gradient 20/8 = 2.5 m s⁻¹.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="reading-and-limits-of-displacement-time-graphs">
+      <h2>Reading and limits of displacement–time graphs</h2>
+      <p class="np-lead">A few more features of s–t graphs are easy to misread, so it pays to know what the line cannot show as well as what it can.</p>
+      <ul>
+        <li>The graph returns to s = 0 when the object is back at its starting point. Where it crosses the time axis the displacement is zero, which is not the same as being at rest.</li>
+        <li>A displacement–time graph can never have two values of s at the same time, because an object cannot be in two places at once.</li>
+        <li>It shows motion along one line only, so it cannot show direction of travel in two dimensions.</li>
+        <li>The area under a displacement–time graph has no use in this course.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> three small s–t graphs side by side. (a) horizontal line, &quot;at rest&quot;; (b) straight rising line, &quot;constant velocity&quot;; (c) curve steepening, &quot;accelerating&quot;. Label the axes &quot;Time (s)&quot; and &quot;Displacement (m)&quot;.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="velocity-time-graphs">
+      <h2>Velocity–time graphs</h2>
+      <p class="np-lead">A velocity–time graph gives two things at once. Its gradient is the acceleration, and the area between the line and the time axis is the displacement.</p>
+      <ul>
+        <li>Time (s) goes on the horizontal axis and velocity (m s⁻¹) on the vertical axis.</li>
+        <li>The gradient is the acceleration: gradient = Δv/Δt = a.</li>
+        <li>A horizontal line means constant velocity (zero acceleration). A straight sloping line means constant acceleration, and a line along the time axis means at rest.</li>
+        <li>A line sloping up in the positive region means speeding up. A line sloping down towards the time axis means slowing down (deceleration). A curve means the acceleration is changing.</li>
+        <li>The area between the graph and the time axis is the displacement: area = Σ v Δt, where velocity × time has the unit m.</li>
+        <li>Area above the time axis is displacement in the positive direction, and area below it is displacement in the negative direction. So displacement = (area above) − (area below), while total distance is the sum of all the areas counted as positive.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="calculating-areas-and-crossing-the-time-axis">
+      <h2>Calculating areas and crossing the time axis</h2>
+      <p class="np-lead">To use the area under a velocity–time graph you break it into simple shapes. A line that crosses the time axis shows the object turning round.</p>
+      <ul>
+        <li>Rectangle: base × height, for constant velocity.</li>
+        <li>Triangle: ½ × base × height, for uniform acceleration from rest or to rest.</li>
+        <li>Trapezium: ½ × (sum of the parallel sides) × width, when the graph slopes between two non-zero values.</li>
+        <li>For a curve, count the squares on the graph paper and multiply by the value of one square.</li>
+        <li>A graph that crosses the time axis shows the velocity changing direction, so the object turns round. The gradient can keep the same sign on both sides: a ball thrown up has constant gradient −g while its velocity goes from positive through zero to negative.</li>
+        <li>Worked example (sample data): a straight line from (0 s, +10 m s⁻¹) to (4 s, −10 m s⁻¹) has gradient (−10 − 10)/4 = −5 m s⁻². It crosses the axis at 2 s.</li>
+        <li>In the same example (sample data), displacement = area above (½ × 2 × 10 = 10 m) minus area below (½ × 2 × 10 = 10 m) = 0 m, but the distance is 20 m.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-journey-and-sketching-a-velocity-time-graph">
+      <h2>Worked journey and sketching a velocity–time graph</h2>
+      <p class="np-lead">Most graph questions describe a journey and ask for a sketch, then for a displacement or average speed. The method is the same each time: build the graph stage by stage, then use gradients and areas.</p>
+      <ul>
+        <li>To sketch a v–t graph, label both axes with quantity and unit. Draw a sloping straight line for each stage of constant acceleration, a horizontal line for each stage of constant velocity, and a line back down to the axis for braking to rest.</li>
+        <li>Mark the key values on the axes of a v–t sketch.</li>
+        <li>Worked journey (sample data): a car starts from rest and accelerates uniformly at 0.5 m s⁻² to 20 m s⁻¹, travels at that speed for 100 s, then brakes uniformly to rest in 25 s.</li>
+        <li>Stage 1: time = 20/0.5 = 40 s, and displacement = ½ × 40 × 20 = 400 m. Stage 2: 20 × 100 = 2000 m.</li>
+        <li>Stage 3: a = (0 − 20)/25 = −0.8 m s⁻², and displacement = ½ × 25 × 20 = 250 m.</li>
+        <li>Total time is 165 s and total displacement is 400 + 2000 + 250 = 2650 m. Average speed = 2650/165 = 16.1 m s⁻¹ (3 s.f.).</li>
+        <li>The same total comes from one trapezium: ½ × (165 + 100) × 20 = 2650 m.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a velocity–time graph with three stages (speeding up uniformly from rest, constant velocity, braking uniformly to rest). Shade the area under it and label it &quot;displacement&quot;. Label the stages &quot;a &gt; 0&quot;, &quot;a = 0&quot; and &quot;a &lt; 0&quot;.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="using-the-graphs-together">
+      <h2>Using the graphs together</h2>
+      <p class="np-lead">The two graphs describe the same motion, so they fit together. Knowing what each gradient and area means lets you move from one to the other.</p>
+      <ul>
+        <li>On an s–t graph, the gradient is the velocity. On a v–t graph, the gradient is the acceleration and the area is the displacement.</li>
+        <li>So the velocity at an instant comes from the gradient of the s–t graph, the displacement over an interval comes from the area under the v–t graph, and the acceleration comes from the gradient of the v–t graph.</li>
+        <li>Worked example (sample data), from a table: v = 0, 2.0, 3.5, 4.5, 5.0 m s⁻¹ at t = 0, 1, 2, 3, 4 s. Each 1 s strip is a trapezium, giving 1.0, 2.75, 4.0 and 4.75 m, a total of 12.5 m.</li>
+        <li>In the same table the acceleration falls from 2.0 to 0.5 m s⁻², which is a curve flattening out.</li>
+        <li>A graph of motion is a model. It uses a smooth line through measured points, but real motion has small irregularities and the measurements have uncertainty.</li>
+        <li>Graph questions often give a described journey and ask for a sketch, or give a graph and ask for the acceleration, distance or average speed. The routes are the gradient (for v or a) and the area (for displacement or distance).</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Particle model</dt><dd>Treating an object as a single point, so its size and spin are ignored and only its position and how that changes with time matter.</dd></div>
+        <div><dt>Displacement</dt><dd>The distance of an object from its starting point in a stated direction, which is its change in position; measured in metres (m).</dd></div>
+        <div><dt>Distance</dt><dd>The total length of path travelled, whatever the direction; it is never negative and never decreases.</dd></div>
+        <div><dt>Time interval</dt><dd>The time taken for a change, Δt, measured in seconds (s).</dd></div>
+        <div><dt>Velocity</dt><dd>The rate of change of displacement, v = Δs/Δt, measured in m s⁻¹, with a direction.</dd></div>
+        <div><dt>Speed</dt><dd>Distance travelled per unit time; it has no direction and is never negative.</dd></div>
+        <div><dt>Average velocity</dt><dd>Total displacement divided by total time; it is zero for a return trip.</dd></div>
+        <div><dt>Instantaneous velocity</dt><dd>The velocity at one instant, found as the average velocity over a very small time interval or from the gradient of a tangent.</dd></div>
+        <div><dt>Acceleration</dt><dd>The rate of change of velocity, a = Δv/Δt, measured in m s⁻².</dd></div>
+        <div><dt>Deceleration</dt><dd>Slowing down: an acceleration in the direction opposite to the velocity.</dd></div>
+        <div><dt>Uniform acceleration</dt><dd>Acceleration that stays the same, so the velocity changes by equal amounts in equal times.</dd></div>
+        <div><dt>Constant velocity</dt><dd>Motion with the same speed and direction throughout, so the acceleration is zero.</dd></div>
+        <div><dt>Displacement–time graph</dt><dd>A graph of displacement (m) against time (s) whose gradient is the velocity.</dd></div>
+        <div><dt>Velocity–time graph</dt><dd>A graph of velocity (m s⁻¹) against time (s) whose gradient is the acceleration and whose area is the displacement.</dd></div>
+        <div><dt>Gradient</dt><dd>The slope of a graph line, found as change in the vertical quantity divided by change in the horizontal quantity.</dd></div>
+        <div><dt>Tangent</dt><dd>A straight line touching a curve at one point, whose gradient gives the instantaneous value there.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A train moving in a straight line east slows from 30 m s⁻¹ to 12 m s⁻¹ in 9.0 s. Taking east as positive, calculate its acceleration and say in words what its sign shows.</p><span class="np-marks">6 marks</span></li>
+        <li><p>A cyclist's velocity increases uniformly from 0 to 8.0 m s⁻¹ in 4.0 s, stays at 8.0 m s⁻¹ for 10 s, then falls uniformly to 0 in 2.0 s. Sketch the velocity–time graph, then calculate the total displacement and the average speed.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/motion-in-a-straight-line/"><span>Chapter</span>Motion in a Straight Line</a>
+      <a class="next" href="/leaving-cert-physics/motion-in-a-straight-line/the-equations-of-motion/"><span>Next</span>The equations of motion</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/motion-in-a-straight-line/">Motion in a Straight Line</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Describing motion and motion graphs</span></li>
+          <li><a href="/leaving-cert-physics/motion-in-a-straight-line/the-equations-of-motion/">The equations of motion</a></li>
+          <li><a href="/leaving-cert-physics/motion-in-a-straight-line/investigation-constant-and-varying-motion/">Investigation: constant and varying motion</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>31 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Motion in a Straight Line.</h2>
+        <p>Reading is step one. In the app, Motion in a Straight Line becomes 88 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+{
+  "loId": "phy13-s1",
+  "chapterId": "phy13",
+  "subsection": "1. Refraction and total internal reflection",
+  "syllabusRef": "2.3 LA, 2.3.2",
+  "notes": [
+    {
+      "h": "What refraction is",
+      "b": "Light does not always travel in a straight line. When it crosses the boundary between two transparent materials it can change direction, and this bending is called refraction.",
+      "points": [
+        "Refraction is the change in direction of a ray of light when it passes from one transparent medium (material) into another, for example from air into glass. It happens because the speed of the light changes at the boundary.",
+        "Angles are measured from the normal, the line at 90° to the boundary at the point where the ray meets it. i is the angle of incidence (in the first medium) and r is the angle of refraction (in the second). Never measure from the surface itself.",
+        "Light slows down when it enters a medium that bends it more (a more optically dense one, such as glass or water compared with air). It then bends towards the normal, so r < i.",
+        "Going the other way, from glass or water into air, light speeds up and bends away from the normal, so r > i. The ray is reversible: it follows the same path in the opposite direction.",
+        "A ray travelling along the normal (i = 0°) is not bent. It goes straight on, with only its speed changing.",
+        "At a boundary some light is also reflected. The weak reflected ray obeys angle of reflection = angle of incidence, and most of the light is transmitted unless total internal reflection occurs.",
+        "Diagram: a ray passing from air into glass. Draw the boundary, the normal, the incident ray with i, the refracted ray bent towards the normal with r, and a weak reflected ray."
+      ],
+      "tip": "Angles are measured from the normal, not the surface. If a question gives the angle between the ray and the boundary, use 90° minus that angle."
+    },
+    {
+      "h": "Why light bends: speed, frequency and wavelength",
+      "b": "Light bends because it changes speed. The wave picture shows how a change of speed turns the ray, and what happens to the frequency and wavelength.",
+      "points": [
+        "The frequency of the light does not change at a boundary, because the source sets it. Only the speed and the wavelength change.",
+        "Since v = fλ and f stays the same, a drop in speed means a shorter wavelength in the denser medium, and a rise in speed means a longer wavelength. The wavelength in air is therefore longer than in glass.",
+        "Wavefronts (lines joining points of the wave that are in step) are closer together in the slower medium, because each wavelength is shorter there.",
+        "When a wavefront meets a boundary at an angle, the part that enters the slower medium first slows first. This turns the wavefront, and so the ray turns with it.",
+        "Diagram: a plane wavefront reaching a boundary at an angle, with wavefronts drawn closer together in the second medium. Show the incident ray and the refracted ray, the normal, and the angles i and r."
+      ],
+      "tip": "The frequency is the same on both sides of the boundary. The wavelength and the speed change."
+    },
+    {
+      "h": "Everyday effects of refraction",
+      "b": "Refraction is not only a lab idea. It explains several things you see every day.",
+      "points": [
+        "A straw or pencil looks bent where it enters water, because the light from the part under water bends as it leaves the water.",
+        "A pool looks shallower than it is, because rays from the bottom bend away from the normal as they leave the water.",
+        "Objects seen through a glass block are shifted sideways, because the ray is bent when it enters the block and bent back when it leaves."
+      ]
+    },
+    {
+      "h": "The law of refraction and the refractive index",
+      "b": "The bending of light follows an exact rule. This rule lets you calculate the angle of refraction, or measure how strongly a material bends light.",
+      "points": [
+        "The law of refraction (Snell's law) has two parts. The incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane.",
+        "Also, sin i is proportional to sin r (sin i ∝ sin r), so sin i / sin r is a constant for a given pair of media and a given colour of light.",
+        "The refractive index n of a medium, for light going from air into the medium, is n = sin i / sin r. It is a ratio of two sines, so it has no unit.",
+        "A larger n means the light is bent more towards the normal. For all everyday transparent materials in the course, n is greater than 1, because air is taken as 1.",
+        "Typical values of n for light of a typical visible colour: air 1.00, water 1.33, acrylic (Perspex) 1.49, glass about 1.5, diamond 2.42.",
+        "The value of n depends slightly on the colour of the light, so a quoted value is for a stated colour or is a typical value. The effect on white light is dispersion (colours bent by different amounts)."
+      ],
+      "tip": "n has no unit. n = sin i / sin r uses i in air and r in the glass, for light going into the glass. For glass to air the ratio is inverted."
+    },
+    {
+      "h": "Calculations with the law of refraction",
+      "b": "There are two calculations. Either you find r from n and i, or you find n from i and r. Set the calculator to degree mode and use the sin⁻¹ key to turn a sine back into an angle.",
+      "points": [
+        "Finding r: rearrange to sin r = sin i / n. Worked (sample data): air to glass, n = 1.52, i = 50°.",
+        "sin r = sin 50° ÷ 1.52 = 0.766 ÷ 1.52 = 0.504, so r = 30.3°. The ray bends towards the normal, as expected for n > 1.",
+        "Finding n: worked (sample data) for i = 40° and r = 25°. n = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 = 1.52.",
+        "Glass to air: use sin r = n sin i, because the ratio is inverted. Worked (sample data): n = 1.5, i = 30°, so sin r = 1.5 sin 30° = 0.75 and r = 48.6°. The ray bends away from the normal.",
+        "Give the angle to the nearest 0.1° or 1°, and say which side of the normal the ray bends."
+      ],
+      "tip": "Use the angles measured from the normal. A question that gives the angle to the surface needs 90° minus that angle first."
+    },
+    {
+      "h": "A ray through a parallel-sided block",
+      "b": "A rectangular glass block has two parallel faces. The second face undoes the bending of the first, which gives a neat result you can use in the experiment.",
+      "points": [
+        "A ray that enters and leaves a glass block emerges parallel to its original direction but shifted sideways.",
+        "This is because the angle inside the block at the second face equals r, so the bending at the first face is undone at the second.",
+        "Diagram: a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (parallel to the incident ray), both normals, and the angles i, r, r, i."
+      ]
+    },
+    {
+      "h": "Refraction and the speed of light (Higher Level only)",
+      "b": "The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.",
+      "points": [
+        "n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.",
+        "With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.",
+        "So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.",
+        "The same factor links wavelengths. With the frequency unchanged, n = λ₁/λ₂, so λ in the medium = λ in air ÷ n. Worked (sample data): 600 nm light in air entering glass of n = 1.5 has λ = 600 ÷ 1.5 = 400 nm.",
+        "Speeds from c₂ = c/n, using c = 3.0 × 10⁸ m s⁻¹: water 3.0 × 10⁸ ÷ 1.33 = 2.26 × 10⁸ m s⁻¹; glass (n = 1.5) 2.0 × 10⁸ m s⁻¹; diamond 3.0 × 10⁸ ÷ 2.42 = 1.24 × 10⁸ m s⁻¹.",
+        "Calculations: the speed in a material from n; n from a measured speed, or from the time taken to cross a known distance; and the difference in speed of two colours when n is different for the two colours."
+      ],
+      "tip": "Larger n means a slower speed. Do not write c = n × c₂ for the speed; the speed is c₂ = c/n."
+    },
+    {
+      "h": "Critical angle and total internal reflection",
+      "b": "Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.",
+      "points": [
+        "Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.",
+        "The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.",
+        "Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.",
+        "There are two conditions for TIR. (a) The light travels from a denser to a less dense medium, for example glass to air. (b) The angle of incidence is greater than C.",
+        "At exactly C the refracted ray skims along the surface. For angles of incidence less than C, most light passes out and a weak reflected ray is also present.",
+        "TIR cannot happen for light going from air into glass, because r is always smaller than i that way, so there is no critical angle.",
+        "A larger n gives a smaller C, so the material and the colour of the light both affect the critical angle, because n depends on both.",
+        "Diagram: three rays from a point in glass meeting a glass-air boundary. (a) i < C: refracted ray bending away from the normal plus a weak reflected ray. (b) i = C: refracted ray along the surface. (c) i > C: total internal reflection. Label the normal and the angles."
+      ],
+      "tip": "Write total internal reflection, not total internal refraction: the light is reflected, not refracted. TIR needs both conditions, and at exactly C the ray is refracted along the surface."
+    },
+    {
+      "h": "Where total internal reflection is used",
+      "b": "TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.",
+      "points": [
+        "Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.",
+        "Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.",
+        "A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.",
+        "An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.",
+        "A lamp under water sends rays in all directions. Rays reaching the surface at less than C leave, and rays at more than C are totally internally reflected back down. So from above, the light comes out of a circular disc.",
+        "A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool."
+      ],
+      "tip": "Questions about an underwater lamp or diver ask for the area of the disc of light, why the region around it is dark (TIR), and n from the diameter of the disc."
+    },
+    {
+      "h": "The critical angle formula (Higher Level only)",
+      "b": "The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.",
+      "points": [
+        "n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).",
+        "Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.",
+        "Step 2: for light going from glass to air the law gives sin r / sin i = n.",
+        "Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.",
+        "Critical angles: water (n = 1.33) 48.8°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 24.4°.",
+        "n from C: worked (sample data) for C = 40°. n = 1/sin 40° = 1/0.643 = 1.56, and the speed in the material is 3.0 × 10⁸ ÷ 1.56 = 1.9 × 10⁸ m s⁻¹.",
+        "Does TIR occur? Compare the angle of incidence with C. Worked (sample data): glass with n = 1.5, C = 41.8°. At i = 45° inside the glass, 45° > C, so TIR occurs. At i = 30° it does not: r = 48.6°.",
+        "Experiment: from the averaged critical angle C found with the semicircular block, calculate n = 1/sin C."
+      ],
+      "tip": "Do not use n = 1/sin C when the light is going from air into glass."
+    },
+    {
+      "h": "The disc of light from an underwater lamp (Higher Level only)",
+      "b": "The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.",
+      "points": [
+        "Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.",
+        "Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.",
+        "Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.",
+        "Area = πr² = π × 2.28² = 16.3 m².",
+        "The diver's circular window in the same pool is the same disc, reversed."
+      ],
+      "tip": "A question may give the diameter of the disc and ask for n. Work back: find the radius, then C from tan C = r/d, then n = 1/sin C."
+    },
+    {
+      "h": "Investigation: verifying the law of refraction",
+      "b": "The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.",
+      "points": [
+        "Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.",
+        "Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).",
+        "Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.",
+        "1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.",
+        "3. Send a narrow ray into the block at a measured angle i, marking two points on the incident ray and two on the emergent ray. 4. Remove the block and join the emergent marks to the opposite face.",
+        "5. Join the point of incidence to the point where the ray left the block (the ray inside the glass). 6. Measure r from the normal at the point of incidence with a protractor.",
+        "7. Repeat for at least six values of i and tabulate. Table headings: i (°); r (°); sin i; sin r; n = sin i / sin r. Safety: a ray box lamp gets hot, and never look into a laser beam or shine it at anyone's eyes.",
+        "Diagram: plan view of the block on paper, with the ray box and narrow beam, the incident ray at angle i to the normal, the ray in the block, the emergent ray, the normal at the point of incidence, marks along each ray, and the protractor measuring r."
+      ],
+      "tip": "Show how r was found: draw the normal, join the entry and exit points, and measure from the normal. If i = 0° the ray goes straight through without bending, which is a useful check that the normal is correct."
+    },
+    {
+      "h": "Results, graph and errors for the refraction experiment",
+      "b": "Plotting the right graph turns the results into a straight line, and the gradient gives n. The graph also shows whether the model holds.",
+      "points": [
+        "Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, which verifies sin i ∝ sin r. The gradient is n.",
+        "A graph of i against r is a curve, so it is not used. (Putting sin r on the y-axis is also accepted; then n = 1/gradient.)",
+        "Worked (sample data): i = 15°, 30°, 45°, 60°, 70°, 80° and r = 10°, 19°, 28°, 35°, 39°, 41°. sin i = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985; sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.",
+        "Gradient from the end points of the line: (0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.",
+        "Single values of n: 1.49, 1.54, 1.51, 1.51, 1.49, 1.50, with average 1.51. The graph is a straight line through the origin, so sin i ∝ sin r, and n = 1.5 for this glass.",
+        "Sources of error: the protractor can only be read to about ±1° (or ±0.5°), and the percentage error in r is larger for small angles, so i is not chosen too small. Thick ray lines or pin marks, and an imprecise block outline, also add error.",
+        "Further errors: the normal not exactly 90° to the boundary, pins not lined up by eye, and a beam that is not narrow. Precautions: sight along the pins from far away, use a sharp pencil, keep the block still, and repeat and average."
+      ],
+      "tip": "Use sin on the graph, not the angles. A small angle of incidence gives a less accurate r because the same reading error is a greater percentage of a small angle."
+    },
+    {
+      "h": "Investigation: critical angle and total internal reflection",
+      "b": "A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.",
+      "points": [
+        "Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.",
+        "1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.",
+        "2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.",
+        "3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).",
+        "4. Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is C.",
+        "5. Increase i further. The refracted ray disappears and a bright reflected ray remains, which is total internal reflection. 6. Repeat to average C.",
+        "Observed: below C most light emerges, with a weak reflected ray. At C the emerging ray runs along the flat face. Above C there is no emerging ray and the reflected ray is bright.",
+        "Diagram: the semicircular block with its flat side facing the ray box. Show the ray entering along a radius, striking the flat face at the centre, the normal there, the refracted ray along the flat face at C, and the reflected ray."
+      ],
+      "tip": "When asked to describe an experiment to demonstrate TIR, give the apparatus, the method, and what you observe. The main source of error is judging when the emergent ray lies exactly along the surface, because the beam is not infinitely narrow."
+    },
+    {
+      "h": "Verifying refraction with secondary data",
+      "b": "Secondary data are results collected by someone else and given to you. You analyse them the same way as your own, then judge how well they support the model.",
+      "points": [
+        "Secondary data are tables of i and r (or of sin i and sin r, or of the speed of light in different materials) given in a question. Calculate sin i and sin r, plot, find the gradient, say what the straight line through the origin shows, and state n.",
+        "Judge the data: points close to a straight line through the origin support the model. Calculate n for each pair and see whether the values agree within the uncertainty. A spread of a few percent from reading the protractor is expected.",
+        "An obviously deviating point at small i has the largest percentage error. Compare the value with the accepted n for the material (glass about 1.5), and give the percentage difference."
+      ]
+    },
+    {
+      "h": "Apparent depth: a second model for n",
+      "b": "A different measurement also gives n. An object under water seems nearer the surface than it is, and the ratio of the two depths is the refractive index.",
+      "points": [
+        "Apparent depth is a second model, not printed in the specification. For an object under a transparent medium viewed from directly above, n = real depth ÷ apparent depth. It applies only to rays nearly perpendicular to the surface.",
+        "Method: put a pin or coin at the bottom of a beaker of water. Move a second pin, in a clamp, above the water until it lines up with the image of the first with no parallax (no relative movement when the eye moves).",
+        "The height of this pin above the surface is the apparent depth, and the real depth is measured from the surface to the object.",
+        "A graph of real depth (y) against apparent depth (x) is a straight line through the origin with gradient n. Worked (sample data): a coin at the bottom of a beaker of water, real depth 12.0 cm, appears at 12.0 ÷ 1.33 = 9.0 cm below the surface.",
+        "Why an object under water appears nearer the surface: rays from the object bend away from the normal as they leave the water. The eye extends those rays backwards in straight lines, so the image appears at a shallower depth.",
+        "Diagram: a ray from an object under water leaving the surface and bending away from the normal. Show the dotted backward extension to the apparent position nearer the surface, the normal, and the real depth and apparent depth."
+      ],
+      "tip": "For apparent depth, n = real ÷ apparent (not the other way round), and only for viewing from nearly above. The image is nearer the surface than the object."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Refraction",
+      "definition": "The change in direction of a ray of light when it passes from one transparent medium into another, because its speed changes at the boundary."
+    },
+    {
+      "term": "Normal",
+      "definition": "The line at 90° to a boundary at the point where a ray meets it; all angles in refraction are measured from it."
+    },
+    {
+      "term": "Angle of incidence",
+      "definition": "The angle i between the incident ray (in the first medium) and the normal."
+    },
+    {
+      "term": "Angle of refraction",
+      "definition": "The angle r between the refracted ray (in the second medium) and the normal."
+    },
+    {
+      "term": "Optically dense medium",
+      "definition": "A medium such as glass or water that slows light more than air does and bends it more."
+    },
+    {
+      "term": "Law of refraction (Snell's law)",
+      "definition": "The incident ray, refracted ray and normal lie in the same plane, and sin i ∝ sin r, so sin i / sin r is constant for a given pair of media and colour of light."
+    },
+    {
+      "term": "Refractive index",
+      "definition": "For light going from air into a medium, n = sin i / sin r; it has no unit."
+    },
+    {
+      "term": "Critical angle",
+      "definition": "The angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°."
+    },
+    {
+      "term": "Total internal reflection",
+      "definition": "The reflection of all the light back into the denser medium when the angle of incidence is greater than the critical angle."
+    },
+    {
+      "term": "Wavefront",
+      "definition": "A line joining points of a wave that are in step; wavefronts are closer together in a slower medium."
+    },
+    {
+      "term": "Apparent depth",
+      "definition": "The depth an object under a transparent medium seems to have when viewed from above; n = real depth ÷ apparent depth."
+    },
+    {
+      "term": "Parallax",
+      "definition": "The apparent shift of one object relative to another when the eye moves; no parallax means the two lie at the same position."
+    },
+    {
+      "term": "Dispersion",
+      "definition": "The spreading of white light into colours because n depends slightly on the colour of the light."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Law of refraction: the two parts",
+      "definition": "The incident ray, refracted ray and normal lie in the same plane, and sin i / sin r is a constant for a given pair of media and a given colour of light."
+    },
+    {
+      "term": "Refractive index formula (air into medium)",
+      "definition": "n = sin i / sin r, where i is the angle of incidence in air and r the angle of refraction in the medium; n has no unit."
+    },
+    {
+      "term": "Typical refractive indices",
+      "definition": "Air 1.00, water 1.33, acrylic (Perspex) 1.49, glass about 1.5, diamond 2.42."
+    },
+    {
+      "term": "Which way does light bend entering glass from air?",
+      "definition": "Towards the normal (r < i), because it slows down. From glass to air it bends away from the normal."
+    },
+    {
+      "term": "What stays the same at a boundary?",
+      "definition": "The frequency. The speed and wavelength change, with v = fλ."
+    },
+    {
+      "term": "Block of glass: emergent ray",
+      "definition": "Parallel to the incident ray but shifted sideways, because the bending at the first face is undone at the second."
+    },
+    {
+      "term": "Critical angle and TIR: the two conditions",
+      "definition": "Light goes from a denser to a less dense medium, and the angle of incidence is greater than the critical angle."
+    },
+    {
+      "term": "Refractive index and speed (HL)",
+      "definition": "n = c₁/c₂, so the speed in a material is c₂ = c/n, using c = 3.0 × 10⁸ m s⁻¹ (2.998 × 10⁸ m s⁻¹ in the booklet)."
+    },
+    {
+      "term": "Critical angle formula (HL)",
+      "definition": "n = 1/sin C, so sin C = 1/n and C = sin⁻¹(1/n). Water 48.8°, glass 41.8°, diamond 24.4°."
+    },
+    {
+      "term": "Radius of the disc of light (HL)",
+      "definition": "r = d tan C, where d is the depth of the lamp and C the critical angle; the area is πr²."
+    },
+    {
+      "term": "Refraction experiment: graph",
+      "definition": "sin i (y-axis) against sin r (x-axis): a straight line through the origin; the gradient is n."
+    },
+    {
+      "term": "Refraction experiment: sources of error",
+      "definition": "Protractor reading about ±1°, a larger percentage error in r at small angles, thick ray lines, an imprecise block outline, and pins not lined up."
+    },
+    {
+      "term": "Critical angle experiment: method in brief",
+      "definition": "Send a ray along a radius of a semicircular block to the centre of the flat face; increase i until the refracted ray runs along the flat face; measure C."
+    },
+    {
+      "term": "Apparent depth: the formula and its limit",
+      "definition": "n = real depth ÷ apparent depth, for viewing from nearly above; the image appears nearer the surface."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Light travels from air into a block of glass at an angle of incidence of 50.0°. The refractive index of the glass is 1.52. (a) Calculate the angle of refraction. (b) The ray leaves the block through a parallel face. State the direction of the emergent ray relative to the incident ray.",
+      "model": "(a) n = sin i / sin r, so sin r = sin i / n = sin 50° ÷ 1.52 = 0.766 ÷ 1.52 = 0.504, and r = 30.3°. (b) The bending at the first face is undone at the second face, so the emergent ray is parallel to the incident ray, shifted sideways."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) Explain what is meant by the critical angle and by total internal reflection. Calculate the critical angle of diamond (n = 2.42), and explain why a diamond sparkles more than glass.",
+      "model": "The critical angle is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. Total internal reflection happens when the light goes from a denser to a less dense medium and the angle of incidence is greater than the critical angle: all the light is reflected back. n = 1/sin C, so C = sin⁻¹(1/2.42) = 24.4°. Diamond has a smaller critical angle than glass because its n is larger, so more light is totally internally reflected inside. Less escapes through the sides, so more leaves the top face and the diamond sparkles."
+    },
+    {
+      "marks": 8,
+      "prompt": "In an experiment to verify the law of refraction a student measured i and r for light entering a block of glass: i = 20°, 30°, 40°, 50°, 60°, 70°; r = 13°, 19°, 25°, 30°, 35°, 38°. (a) Describe how r was found. (b) Calculate sin i and sin r, draw a suitable graph and say what it shows. (c) Use the graph to calculate n. (d) Why would using a smaller i be less accurate?",
+      "model": "(a) The normal was drawn at the point of incidence, the point of entry was joined to the point where the ray left the block, and r was measured from the normal with a protractor. (b) sin i = 0.342, 0.500, 0.643, 0.766, 0.866, 0.940 and sin r = 0.225, 0.326, 0.423, 0.500, 0.574, 0.616. Plot sin i (y-axis) against sin r (x-axis). The points lie on a straight line through the origin, which shows sin i ∝ sin r. (c) The gradient is n, which is about 1.5. (d) At small angles a fixed reading error of 1° is a bigger percentage of r."
+    },
+    {
+      "marks": 7,
+      "prompt": "(Higher Level) A small lamp is 1.5 m below the surface of a pool of water (n = 1.33). (a) Calculate the critical angle. (b) Calculate the radius of the circle of light on the surface. (c) Explain why the surface outside the circle is dark when viewed from above.",
+      "model": "(a) n = 1/sin C, so C = sin⁻¹(1/1.33) = 48.8°. (b) Radius = d tan C = 1.5 × tan 48.8° = 1.5 × 1.14 = 1.7 m. (c) Outside the circle the rays strike the surface at more than C, so they are totally internally reflected back down and no light from the lamp leaves."
+    }
+  ]
+}

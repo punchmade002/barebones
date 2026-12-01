@@ -114,3 +114,40 @@ test("the Test tab keeps authored questions on their own outcome in multi-outcom
   assert.match(appSource, /function authoredQuestionsForChapter\(chapter\)/);
   assert.match(appSource, /outcomeIds\.has\(`\$\{lo\.id\}-core`\) \? `\$\{lo\.id\}-core` : fallbackId/);
 });
+
+// Physics has only syllabus subsections (no chapter review), so its Test set is every
+// subsection's notes questions plus physics-test-questions.js, counted per chapter.
+test("physics has at least 10 written questions in every chapter", () => {
+  const context = createContext(["data.js", "physics-notes.js"]);
+  const physicsChapters = () =>
+    context.__courseData.chapters.filter((chapter) => chapter.subject === "physics");
+  const prompts = () =>
+    physicsChapters().flatMap((chapter) => chapter.learningOutcomes).flatMap(shortQuestions);
+  const before = new Set(prompts().map((question) => question.prompt.trim().toLowerCase()));
+  const flashcardPrompts = new Set(
+    physicsChapters().flatMap((chapter) => chapter.learningOutcomes)
+      .flatMap((outcome) => outcome.keyTerms || [])
+      .map((card) => card.term.trim().toLowerCase())
+  );
+
+  vm.runInContext(fs.readFileSync(path.join(root, "physics-test-questions.js"), "utf8"), context, {
+    filename: "physics-test-questions.js",
+  });
+
+  assert.equal(physicsChapters().length, 26);
+  physicsChapters().forEach((chapter) => {
+    const count = chapter.learningOutcomes.flatMap(shortQuestions).length;
+    assert.ok(count >= 10, `${chapter.id} should have at least 10 written questions (has ${count})`);
+  });
+  const added = prompts().filter((question) => !before.has(question.prompt.trim().toLowerCase()));
+  assert.equal(added.length, 24);
+  added.forEach((question) => {
+    assert.ok(question.prompt.length >= 35, "new prompt should be exam-style");
+    assert.ok(question.model.length >= 140, "new question should have substantive marking content");
+    assert.ok(question.marks >= 6, "new question should carry a meaningful mark allocation");
+    assert.ok(!flashcardPrompts.has(question.prompt.trim().toLowerCase()), "should not copy a flashcard front");
+    assert.ok(!/\$|\\frac|\\times/.test(question.model), "model should be plain text, not LaTeX");
+  });
+  const newPrompts = added.map((question) => question.prompt.trim().toLowerCase());
+  assert.equal(newPrompts.length, new Set(newPrompts).size, "new prompts should be unique");
+});

@@ -58,7 +58,9 @@ def main(subject, journals):
             share = round((total - given) / len(missing), 1)
             for p in missing:
                 marks.setdefault(p['label'], {'schemePoints': [], 'fullMarksRule': ''})['marks'] = share
-        if not any(marks.get(p['label'], {}).get('marks') for p in scan['parts']):
+        # ...but a paper with no published scheme (the Physics sample papers) prints only question
+        # totals, so its parts keep no marks rather than an invented split.
+        if scheme.get('schemePages') and not any(marks.get(p['label'], {}).get('marks') for p in scan['parts']):
             share = round(total / max(len(scan['parts']), 1), 1)
             for p in scan['parts']:
                 marks.setdefault(p['label'], {'schemePoints': [], 'fullMarksRule': ''})['marks'] = share

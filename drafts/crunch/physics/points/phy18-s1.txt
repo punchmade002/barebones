@@ -1,0 +1,294 @@
+TARGET phy18-s1: 1. Coulomb's law
+[phy18-s1.0.b] Charged objects push or pull on each other without touching. To describe that force with a simple rule, physics replaces each object with a point charge and measures charge in coulombs.
+[phy18-s1.0.0] Like charges repel and unlike charges attract. This is a non-contact force, which means the two charged objects exert it across the gap between them without touching.
+[phy18-s1.0.1] Charge is written q or Q and measured in coulombs (C). The charge of an electron is −e and of a proton is +e, where e = 1.60 × 10⁻¹⁹ C.
+[phy18-s1.0.2] A point charge is a charged object so small, compared with its distance from other charges, that all its charge can be treated as sitting at one point. This is the model the specification asks you to use.
+[phy18-s1.0.3] A charged sphere acts like a point charge at its centre for points outside it, so distances are measured from the centre of the sphere.
+[phy18-s1.0.4] The coulomb is a very large amount of charge for static electricity, so the charges you meet are tiny fractions of it: micro (µC, 10⁻⁶ C), nano (nC, 10⁻⁹ C) and pico (pC, 10⁻¹² C).
+[phy18-s1.1.b] Coulomb's law tells you how the size of the force between two point charges depends on the charges and on the distance between them. It is the rule behind every electrostatic force in this course.
+[phy18-s1.1.0] Coulomb's law: the force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them. In symbols, F ∝ q₁q₂/d².
+[phy18-s1.1.1] The force acts along the straight line joining the two charges, so its direction is always along that line.
+[phy18-s1.1.2] The two charges exert forces on each other that are equal in size and opposite in direction (a Newton's third law pair), even if the charges are different sizes. The larger charge does not feel the larger force.
+[phy18-s1.1.3] For like charges the force is repulsion: each charge is pushed along the line, away from the other charge. For unlike charges it is attraction: each charge is pulled along the line, towards the other charge.
+[phy18-s1.1.4] Diagram: two small circles labelled q₁ and q₂ a distance d apart on a line, with arrows showing equal and opposite forces: pointing apart for like charges, pointing together for unlike charges.
+[phy18-s1.2.b] Coulomb's law is an example of an inverse square law, one of the most common patterns in physics. Knowing how the force scales lets you answer many questions without a calculator.
+[phy18-s1.2.0] An inverse square law is one in which a quantity is proportional to 1/d². When the distance doubles, the force falls to one quarter (÷4); when it triples, the force falls to one ninth (÷9); when it halves, the force becomes four times larger (×4).
+[phy18-s1.2.1] The force is directly proportional to each charge, so doubling one charge doubles the force, and doubling both charges makes the force four times larger (×4).
+[phy18-s1.2.2] Combined changes are found by multiplying the factors. For example, one charge doubled and the distance tripled gives a force of 2 × (1/9) = 2/9 of the original.
+[phy18-s1.2.3] The force never becomes exactly zero at any finite distance, but it becomes very small at large distances because 1/d² keeps shrinking.
+[phy18-s1.2.4] A graph of F against d is a curve that falls steeply and then flattens out, never touching the d axis. A graph of F against 1/d² is a straight line through the origin, so the law can be checked from data.
+[phy18-s1.2.5] Newton's law of universal gravitation, F = Gm₁m₂/r², is the other inverse square law you need. Coulomb's law is the electrostatic example.
+[phy18-s1.2.6] Diagram: a graph of force F (N) on the vertical axis against distance d (m) on the horizontal axis, a curve falling steeply then levelling off, with F, F/4 and F/9 marked at d, 2d and 3d.
+[phy18-s1.3.b] Coulomb's law and Newton's law of gravitation have the same mathematical form, but the forces behave very differently. Comparing them is a common way to test whether you understand both.
+[phy18-s1.3.0] Similarities: both forces act across empty space without contact, both are inverse square laws, both depend on a product (of masses or of charges), and both act along the line joining the two bodies.
+[phy18-s1.3.1] Gravity is always attractive, but the electrostatic force can attract or repel, because there are two kinds of charge but only one kind of mass.
+[phy18-s1.3.2] Gravity depends on mass, but the electrostatic force depends on charge.
+[phy18-s1.3.3] For charged particles the electrostatic force is vastly stronger than the gravitational force: for an electron and a proton it is about 10³⁹ times larger.
+[phy18-s1.3.4] Large objects are usually neutral overall, so their positive and negative charges cancel and gravity dominates at large scales.
+[phy18-s1.3.5] The constants show the difference in strength. G = 6.67 × 10⁻¹¹ N m² kg⁻² is tiny, and the constant in Coulomb's law is far larger (given in the Higher Level block below).
+[phy18-s1.4.b] At Higher Level the proportionality becomes an equation with a constant, so you can calculate the actual force in newtons. The method is always: convert units, substitute, then decide the direction from the signs.
+[phy18-s1.4.0] Formula: F = (1/4πε₀)(q₁q₂/d²). F is the force in newtons (N), q₁ and q₂ are the charges in coulombs (C), d is the distance between the charges in metres (m), and ε₀ is the permittivity of free space.
+[phy18-s1.4.1] ε₀ = 8.85 × 10⁻¹² F m⁻¹, so the constant 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻² (about 9.0 × 10⁹). The law as written is for charges in a vacuum; air gives almost the same result.
+[phy18-s1.4.2] Use the sizes of the charges, without their signs, to find the size of the force, then decide attraction or repulsion from the signs. A negative answer is confusing, so keep signs out of the formula.
+[phy18-s1.4.3] Method for a force: 1. write the law; 2. convert to coulombs and metres; 3. substitute; 4. calculate; 5. give the answer in newtons with its direction (attractive or repulsive, along the line joining the charges).
+[phy18-s1.4.4] Worked example (sample data): charges +2.0 µC and +3.0 µC are 0.30 m apart in air. F = 8.99 × 10⁹ × (2.0 × 10⁻⁶)(3.0 × 10⁻⁶)/(0.30)² = 0.60 N, repulsive, so each charge is pushed away from the other.
+[phy18-s1.4.5] Worked example (sample data): a proton and an electron in a hydrogen atom, 53 pm apart (53 × 10⁻¹² m). F = 8.99 × 10⁹ × (1.60 × 10⁻¹⁹)²/(53 × 10⁻¹²)² = 8.2 × 10⁻⁸ N, attractive.
+[phy18-s1.4.6] Method for scaling: write F₂/F₁ as the ratio of the changed factors (charges up, distance down) and multiply, so no ε₀ is needed. In the first example, 0.60 m instead of 0.30 m gives one quarter, 0.15 N, and 0.10 m gives 9 times as much, 5.4 N.
+[phy18-s1.5.b] Sometimes the force is given and you must find an unknown charge or distance. You rearrange Coulomb's law first, then substitute.
+[phy18-s1.5.0] Method for an unknown: rearrange the law first, for example d = √(1/(4πε₀) × q₁q₂/F) or q₂ = F d² × 4πε₀/q₁, then substitute in coulombs and metres.
+[phy18-s1.5.1] Worked example (sample data): two equal charges repel each other with a force of 0.040 N when 0.050 m apart. q² = F d²/8.99 × 10⁹ = 0.040 × 0.0025/8.99 × 10⁹ = 1.11 × 10⁻¹⁴ C², so q = 1.05 × 10⁻⁷ C = 0.11 µC (2 s.f.).
+[phy18-s1.5.2] For equal charges, q₁q₂ becomes q², so take a square root at the end to find q.
+
+CANDIDATES phy17-s1: 1. Charge and charging
+[phy17-s1.0.b] Everything around you is made of atoms, and atoms contain charged particles. Yet most objects show no sign of charge, because the positive and negative charges inside them cancel exactly.
+[phy17-s1.0.0] Matter is made of atoms. An atom has a very small, dense nucleus at its centre, made of protons and neutrons, with electrons moving in the space around it.
+[phy17-s1.0.1] An atom is about 10⁻¹⁰ m across and its nucleus about 10⁻¹⁵ m, which shows how small the nucleus is.
+[phy17-s1.0.2] Protons carry positive charge, electrons carry negative charge and neutrons carry no charge. The proton and electron charges are equal in size and opposite in sign.
+[phy17-s1.0.3] An atom has equal numbers of protons and electrons, so its positive and negative charges cancel and it is electrically neutral. A neutral object is not 'without charge': it holds equal amounts of positive and negative charge.
+[phy17-s1.0.4] An ion is an atom (or group of atoms) with unequal numbers of protons and electrons. Losing electrons gives a positive ion; gaining electrons gives a negative ion.
+[phy17-s1.1.b] Charge is measured in coulombs, and the charge on an object is a whole number of electron charges.
+[phy17-s1.1.0] The unit of charge is the coulomb (C). The charge on one electron is −e and on one proton is +e, where e = 1.6 × 10⁻¹⁹ C.
+[phy17-s1.1.1] One coulomb is the charge of about 6.25 × 10¹⁸ electrons (about 6 × 10¹⁸), because 1 ÷ (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸.
+[phy17-s1.1.2] Charge comes in whole multiples of e, so the charge on an object is Q = ne, where n is the number of electrons gained or lost. The number of electrons is n = Q/e.
+[phy17-s1.1.3] Sample data: a rod that has gained 3.0 × 10¹⁰ electrons has Q = −(3.0 × 10¹⁰)(1.6 × 10⁻¹⁹) = −4.8 × 10⁻⁹ C. A charge of +8.0 × 10⁻⁹ C means n = 8.0 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 5.0 × 10¹⁰ electrons lost.
+[phy17-s1.2.b] Not every electron is held equally tightly. Whether electrons can wander through a material decides whether it can carry charge, and it explains why only electrons ever move when an object is charged.
+[phy17-s1.2.0] Electrons are held to the nucleus by the attraction between opposite charges. In an insulator all the electrons are bound: each stays with its own atom or molecule and cannot move through the material.
+[phy17-s1.2.1] In a metal the outer electrons of each atom are not tied to one atom. These free electrons move throughout the metal, while the positive ions (the atoms minus those electrons) stay fixed in a lattice, a regular array.
+[phy17-s1.2.2] In a solid only electrons move from place to place, because protons are fixed in the nuclei. So an object becomes positively charged by losing electrons and negatively charged by gaining them.
+[phy17-s1.2.3] Positive charge is never 'added' by moving protons. The mass change when electrons are gained or lost is far too small to notice.
+[phy17-s1.2.4] Diagram: draw a metal as a regular array of fixed circled '+' ions with small '−' electrons moving between them. Beside it draw an insulator, atoms each with its own electrons close by. Label 'fixed positive ions', 'free electrons', 'bound electrons'.
+[phy17-s1.3.b] Charging an object does not make new charge. It moves charge that was already there, and the total never changes. This principle lets you predict the result of any charging process.
+[phy17-s1.3.0] Charge is never created or destroyed; it is only transferred from one object to another. The total charge before an interaction equals the total charge after it. This is the principle of conservation of charge.
+[phy17-s1.3.1] When two objects are charged by rubbing, one gains the electrons that the other loses, so they get equal and opposite charges and the total stays zero. Friction does not create charge.
+[phy17-s1.3.2] When two identical conducting spheres touch, their total charge is shared equally. Each ends with half of the total, and the sum is kept including signs.
+[phy17-s1.3.3] Sample data: two identical conducting spheres on insulating stands carry +6.0 µC and −2.0 µC. They are touched together and separated. The total is +6.0 + (−2.0) = +4.0 µC, so each sphere gets +4.0 ÷ 2 = +2.0 µC.
+[phy17-s1.3.4] A sphere with +6.0 µC touched to an identical neutral sphere leaves +3.0 µC on each, because the total of +6.0 µC is shared equally.
+[phy17-s1.4.b] Rubbing two materials together is the oldest way to charge them. It works because rubbing brings the surfaces into close contact, and electrons can then move from one surface to the other.
+[phy17-s1.4.0] Two different insulating materials rubbed together can exchange electrons. The material that gains electrons becomes negatively charged; the material that loses them becomes positively charged. The two charges are equal in size and opposite in sign.
+[phy17-s1.4.1] Which material gains electrons depends on the pair of materials, so the sign of the charge on a rod is only known for a given pair. A polythene rod rubbed with a cloth (or wool or fur) becomes negative.
+[phy17-s1.4.2] A glass rod rubbed with silk becomes positive and the silk negative. A cellulose acetate rod rubbed with a cloth becomes positive. These pairs are the ones to remember: the sign depends on the pair.
+[phy17-s1.4.3] Rubbing brings the surfaces into close contact over a large area and then separates them. The charge stays where it formed because the materials are insulators, and bound electrons cannot spread it away.
+[phy17-s1.4.4] A metal rod held in the hand cannot be charged by rubbing, because the charge flows away through the hand and body to the Earth. It can be charged if it has an insulating handle.
+[phy17-s1.4.5] Charge builds up best in dry air. In humid air a thin film of water on surfaces conducts the charge away.
+[phy17-s1.5.b] Touching is the simplest way to give charge to a conductor. The charge is shared between the two objects, so the result is easy to predict.
+[phy17-s1.5.0] In charging by contact (conduction), touching a neutral conductor with a charged object shares charge between them. Both end with the same sign of charge.
+[phy17-s1.5.1] This is not the same as induction. Contact leaves the conductor with the same sign as the charged object, whereas induction leaves it with the opposite sign.
+[phy17-s1.6.b] Charged objects can be made neutral by connecting them to the ground. The Earth acts as an enormous store of electrons that can give or take any number the object needs.
+[phy17-s1.6.0] Grounding (earthing) is connecting an object to the ground by a conductor. The Earth is so large that it can supply electrons to an object or take electrons from it without any noticeable change in the Earth.
+[phy17-s1.6.1] A positively charged object that is earthed gains electrons from the Earth and becomes neutral. A negatively charged object that is earthed loses electrons to the Earth and becomes neutral.
+[phy17-s1.6.2] Earthing a charged object therefore discharges it. Charge is still conserved overall, because the Earth gains or loses the same amount.
+[phy17-s1.6.3] Touching a conductor with a hand earths it, because the body is a conductor and leads to the ground.
+[phy17-s1.7.b] Induction charges an object without touching it. Using an insulated metal sphere, a charged rod and an earth connection, the sphere ends up with the opposite sign to the rod.
+[phy17-s1.7.0] Induction charges an object without touching it. The sphere ends with a charge of the opposite sign to the charged object brought near.
+[phy17-s1.7.1] 1. The metal sphere is neutral and sits on an insulating stand. 2. Bring the negatively charged rod close to the sphere without touching it.
+[phy17-s1.7.2] 3. The rod repels free electrons in the sphere to the far side, so the near side becomes positive and the far side negative. The induced charges are equal and opposite, and the sphere is still neutral overall.
+[phy17-s1.7.3] 4. Earth the sphere by touching it with a finger or connecting it to the ground. Electrons flow from the far side to the Earth, leaving the sphere with a net positive charge.
+[phy17-s1.7.4] 5. Remove the earth connection first, while the rod is still near. 6. Then remove the rod. The positive charge spreads evenly over the sphere.
+[phy17-s1.8.b] The order of the steps matters, and the same method works with a positively charged rod.
+[phy17-s1.8.0] The order matters. If the rod is taken away while the sphere is still earthed, the electrons flow back and the sphere ends neutral. So take away the earth first, then the rod.
+[phy17-s1.8.1] With a positively charged rod the electrons are attracted to the near side of the sphere. On earthing, electrons flow from the Earth onto the sphere, and it ends negatively charged. The rod loses no charge, so it can be used again.
+[phy17-s1.8.2] Diagram of four sketches in a row: (a) negative rod near an insulated sphere, + on the near side and − on the far side; (b) sphere earthed, arrow showing electrons to Earth; (c) earth removed, rod still there; (d) rod removed, + evenly spread.
+[phy17-s1.8.3] Label the diagram 'insulating stand', 'negatively charged rod', 'to earth' and 'induced charges'.
+[phy17-s1.9.b] This investigation finds out, by observation, which pairs of objects attract and which repel. The question is what forces act between two charged objects, and between a charged and a neutral object.
+[phy17-s1.9.0] Aim: to show that objects with the same sign of charge repel, objects with opposite signs attract, and a charged object attracts a neutral object.
+[phy17-s1.9.1] Apparatus: two rods (for example polythene, and cellulose acetate or glass), cloth and fur or wool, and a thread or a pivot (a watch glass) to hang or balance one rod.
+[phy17-s1.9.2] Also needed: small pieces of paper or aluminium foil, a light foil-covered ball on a thread, an insulating stand, a thin stream of tap water and an inflated balloon.
+[phy17-s1.9.3] Method A (rod and rod): rub one rod with its cloth and suspend it so it can turn freely. Rub a second rod and bring it near the first. Record attraction or repulsion. Try the same material against the same material, then different materials.
+[phy17-s1.9.4] Method B (charged and neutral): bring a charged rod near small pieces of paper, a thin stream of water or a hanging neutral foil-covered ball, and record what happens. Method C: rub a balloon on hair or wool and hold it against a wall or door; it sticks.
+[phy17-s1.9.5] Record each result in a table: what was charged, with what, and whether the force was attraction or repulsion. The independent variable is the combination of charges (like, unlike, charged with neutral); the observation is the direction of the force.
+[phy17-s1.9.6] Control the variables: keep the distance and the amount of rubbing the same (the same number of strokes) and keep everything dry.
+[phy17-s1.9.7] Safety: the charges are small and harmless, but keep the apparatus dry and away from sensitive electronic equipment, and don't use it near flammable liquids or vapours, because a spark could ignite them. Don't rub hard enough to break equipment. The balloon is latex, so take care with anyone allergic.
+[phy17-s1.10.b] The results show which pairs attract and which repel, and the sources of error explain how to improve them.
+[phy17-s1.10.0] Results: charged rods of the same kind repel. A rod of one kind and a rod of a different kind (with opposite charge) attract.
+[phy17-s1.10.1] Any charged rod picks up small neutral pieces of paper and attracts a neutral foil ball, which may then repel it after touching. A stream of water is attracted to a charged rod of either sign.
+[phy17-s1.10.2] Conclusion: like charges repel, unlike charges attract, and charged objects attract neutral objects. The force is bigger when the charges are bigger and closer together, and weaker when far apart.
+[phy17-s1.10.3] Sources of error: stray charge on the apparatus or the student, humidity making charge leak away, air currents moving the suspended rod, and a force that is hard to compare by eye. Reduce them by drying and wiping the apparatus, working away from draughts and repeating.
+[phy17-s1.10.4] Diagram: draw a charged rod hung from a thread and a second charged rod held near one end, with arrows showing attraction or repulsion. Label 'thread', 'suspended rod', 'second rod', 'force'.
+[phy17-s1.11.b] A neutral object has no net charge, yet it is pulled towards any charged object. This happens because the charged object makes the neutral one's charges shift slightly.
+[phy17-s1.11.0] Neutral conductor: the charged object induces a separation of charge, as in induction. The side of the neutral object nearest the charged object gets the opposite charge, and the far side gets the same charge.
+[phy17-s1.11.1] Neutral insulator: the electrons stay bound, but each atom or molecule is slightly distorted, with its charges pulled a little to one side. This leaves a thin layer of opposite charge on the surface nearest the charged object. This is polarisation.
+[phy17-s1.11.2] In both cases the nearer, opposite charge is pulled harder than the farther, same-sign charge is pushed, because the force gets weaker as the distance grows. So there is a net attraction, whichever sign the charged object has.
+[phy17-s1.11.3] A balloon sticks to a wall because the charged balloon polarises the surface of the wall, or induces opposite charge, and is attracted. It stays up until the charge leaks away.
+[phy17-s1.11.4] After touching, a neutral conductor such as a foil ball takes some of the charge and is then repelled by the charged object, since both now have the same sign.
+
+CANDIDATES phy8-s1: 1. Universal gravitation and field strength
+[phy8-s1.0.b] Gravity is not only the force that pulls things to the ground. Newton showed that every body in the universe attracts every other body, and that one rule gives the size of that pull.
+[phy8-s1.0.0] The law: every body attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between them (between their centres, for spheres).
+[phy8-s1.0.1] In symbols, F = Gm₁m₂/r². F is the gravitational force in newtons (N), m₁ and m₂ are the two masses in kg, r is the distance between their centres in m, and G is the universal gravitational constant.
+[phy8-s1.0.2] G = 6.67 × 10⁻¹¹ N m² kg⁻². It is a constant of nature, with the same value everywhere and for all bodies. Use the value the exam or the Formulae and Tables booklet gives.
+[phy8-s1.0.3] The force is always attractive and acts along the straight line joining the two bodies. It never pushes the bodies apart.
+[phy8-s1.0.4] By Newton's third law, each body pulls on the other with an equal force in the opposite direction, whatever the masses. The Earth pulls on you with the same size of force as you pull on the Earth.
+[phy8-s1.0.5] Spheres such as planets and moons act as if all their mass were at their centre. This is why r is the distance between centres, not between surfaces.
+[phy8-s1.0.6] G is very small, so the force between everyday objects is tiny and unnoticeable. Gravity only matters when at least one body is enormous, such as a planet, a moon or the Sun.
+[phy8-s1.0.7] Diagram: two spheres of masses m₁ and m₂ with centres a distance r apart. Draw an equal and opposite force arrow F on each, along the line joining the centres, pointing towards the other sphere.
+[phy8-s1.1.b] The law tells you what happens to the force when the masses or the distance change. The distance matters most, because it is squared.
+[phy8-s1.1.0] The factors that affect the force are the two masses and the distance between them (and the constant G). Doubling one mass doubles F, so doubling both masses makes F four times larger.
+[phy8-s1.1.1] Inverse square means F ∝ 1/r². Doubling the distance makes the force one quarter, tripling it makes the force one ninth, and halving it makes the force four times larger.
+[phy8-s1.1.2] The force gets weaker with distance but never becomes zero, because 1/r² only gets smaller and smaller. The range of gravity is unlimited.
+[phy8-s1.1.3] A graph of F (N) against r (m) is a curve that falls steeply and then flattens out. It never reaches the r-axis.
+[phy8-s1.1.4] A graph of F against 1/r² is a straight line through the origin, because F = (Gm₁m₂) × (1/r²). Its gradient is Gm₁m₂.
+[phy8-s1.1.5] Diagram: graph of F (y-axis, N) against r (x-axis, m), a decreasing curve that never reaches the r-axis. Mark F at r and F/4 at 2r.
+[phy8-s1.2.b] Gravity is one of the fundamental forces of nature. Comparing it with the electric force explains why it dominates for planets but not for atoms.
+[phy8-s1.2.0] The law of gravitation is one of two inverse square laws among the fundamental forces. The other is the electric (electromagnetic) force between charges, given by Coulomb's law.
+[phy8-s1.2.1] Gravity is the weakest of the four fundamental forces, it is always attractive and it has unlimited range.
+[phy8-s1.2.2] Gravity is negligible between sub-atomic particles because their masses are so small, so F = Gm₁m₂/r² gives a tiny force.
+[phy8-s1.2.3] Gravity matters on the scale of planets, stars and galaxies, because the masses are enormous and the force always attracts, so the effects add up.
+[phy8-s1.3.b] A planet pulls on any mass near it, even without touching. Physicists describe this with a field, and measure it with the field strength g.
+[phy8-s1.3.0] A gravitational field is a region of space in which a mass experiences a force because of the mass of another body. It is a field of force.
+[phy8-s1.3.1] Gravitational field strength g at a point is the force per unit mass that acts on a small mass placed at that point: g = F/m.
+[phy8-s1.3.2] The unit of g is N kg⁻¹, which is the same as m s⁻², the acceleration of free fall (falling with gravity as the only force). g is a vector that points towards the centre of the body creating the field.
+[phy8-s1.3.3] Derivation of g = GM/r²: 1. The force on a small mass m at distance r from the centre of a body of mass M is F = GMm/r². 2. By definition g = F/m. 3. So g = GM/r².
+[phy8-s1.3.4] In g = GM/r², M is the mass of the body producing the field (the planet) and r is the distance from the point to the centre of that body. The small mass m cancels, so g does not depend on m.
+[phy8-s1.3.5] Because g is independent of m, all objects at the same place accelerate at the same rate when only gravity acts. A heavier object feels a larger force but has more inertia (resistance to a change in motion), so F = ma with F = mg gives a = g.
+[phy8-s1.3.6] Air resistance is why a feather falls more slowly than a coin in air. In a vacuum they fall together, at the same rate.
+[phy8-s1.4.b] Because g = GM/r² depends on distance and on the mass of the body, it changes with height and differs from planet to planet. Everyday problems can treat it as constant, because near the ground it hardly changes.
+[phy8-s1.4.0] At the surface of a planet of radius R, g = GM/R². For the Earth, g = 9.8 m s⁻², the value used in this course and by the SEC.
+[phy8-s1.4.1] At a height h above the surface the distance from the centre is r = R + h, so g = GM/(R + h)². g is proportional to 1/r², so it falls with height but never reaches zero.
+[phy8-s1.4.2] At a distance of 2R from the centre (a height R above the surface) g is one quarter of the surface value. At 3R it is one ninth. Always measure r from the centre of the planet, not from the surface.
+[phy8-s1.4.3] Near the Earth's surface the field is effectively uniform. Up to about 30 km g changes by only about 0.9%, and over 100 m by about 0.003%, so g can be taken as 9.8 m s⁻² in everyday problems. Further out the field is radial and decreases with distance.
+[phy8-s1.4.4] g on other bodies: g = GM/R² depends on that body's mass and radius. The Moon's surface g is about 1.6 m s⁻², about one sixth of the Earth's, because the Moon has far less mass.
+[phy8-s1.4.5] Ratio reasoning for planets: if M doubles with R the same, g doubles. If R doubles with M the same, g falls to a quarter.
+[phy8-s1.4.6] The model assumes a spherical body with its mass at the centre and no other bodies nearby. The real g at the Earth's surface differs very slightly from GM/R² because the Earth rotates and is not a perfect sphere.
+[phy8-s1.4.7] Diagram: the Earth with field lines as arrows pointing radially inwards, closer together near the surface and further apart far away. Add a small patch of surface with parallel, evenly spaced downward arrows (uniform field).
+[phy8-s1.5.b] Weight and g are linked by W = mg, which explains why an astronaut weighs less on the Moon. It also explains why astronauts in orbit float even though gravity is still acting.
+[phy8-s1.5.0] Weight is the force of gravity on an object, W = mg, in newtons. Mass is the amount of matter in the object, in kg, and is the same everywhere.
+[phy8-s1.5.1] The same object weighs less on the Moon than on Earth, about one sixth as much, but has the same mass. It weighs less because g is smaller there, not because its mass is smaller.
+[phy8-s1.5.2] Astronauts in a space station float not because g is zero but because they and the station are in free fall around the Earth together. There is no normal reaction (the contact force from a surface) on them.
+[phy8-s1.5.3] g is still about 90% of its surface value at the height of the International Space Station, which orbits at roughly 400 km above the Earth. Using the inverse square law, g there is about 8.7 m s⁻².
+[phy8-s1.6.b] Gravity calculations follow the same steps every time. The commonest mistakes are in unit conversion and in using the wrong distance.
+[phy8-s1.6.0] Method: 1. Write the formula. 2. Convert every quantity to kg and m (km to m: multiply by 10³). 3. Substitute. 4. Give the answer with its unit and 2 or 3 significant figures. For height problems, use r = R + h.
+[phy8-s1.6.1] Worked (sample data): two 1.0 kg masses 1.0 m apart. F = 6.67 × 10⁻¹¹ × 1.0 × 1.0 ÷ 1.0² = 6.67 × 10⁻¹¹ N, which shows how small the force between everyday objects is.
+[phy8-s1.6.2] Worked (sample data): masses 2.0 kg and 3.0 kg, centres 0.50 m apart. F = 6.67 × 10⁻¹¹ × 6.0 ÷ 0.25 = 1.6 × 10⁻⁹ N. At 1.0 m the distance is doubled, so the force is one quarter: 4.0 × 10⁻¹⁰ N.
+[phy8-s1.6.3] Worked, Earth and Moon: M = 5.97 × 10²⁴ kg, m = 7.35 × 10²² kg, distance 3.84 × 10⁸ m (centre to centre). F = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 7.35 × 10²² ÷ (3.84 × 10⁸)² ≈ 2.0 × 10²⁰ N.
+[phy8-s1.6.4] Worked, g at the Earth's surface: g = GM/R² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ (6.371 × 10⁶)² = 9.81 m s⁻². If R is taken as 6.4 × 10⁶ m the answer is 9.7 m s⁻², so the result depends slightly on the data given.
+[phy8-s1.7.b] These examples find g and weight away from the Earth's surface: on the Moon, at a height above the Earth and on a sample planet.
+[phy8-s1.7.0] Worked, g on the Moon: g = 6.67 × 10⁻¹¹ × 7.35 × 10²² ÷ (1.737 × 10⁶)² = 1.6 m s⁻².
+[phy8-s1.7.1] A 60 kg astronaut weighs 60 × 1.62 = 97 N on the Moon and 60 × 9.8 = 588 N on Earth. The mass is 60 kg in both places.
+[phy8-s1.7.2] Worked, 500 km above the Earth: r = 6.371 × 10⁶ + 5.0 × 10⁵ = 6.871 × 10⁶ m, so g = 3.98 × 10¹⁴ ÷ (6.871 × 10⁶)² = 8.43 m s⁻². Here 3.98 × 10¹⁴ m³ s⁻² is GM for the Earth.
+[phy8-s1.7.3] Worked, ratio method: at a height R above the surface r = 2R, so g = 9.8 ÷ 4 = 2.45 m s⁻².
+[phy8-s1.7.4] Worked (sample data): a planet of mass 4.0 × 10²⁴ kg and radius 5.0 × 10⁶ m has g = 6.67 × 10⁻¹¹ × 4.0 × 10²⁴ ÷ (5.0 × 10⁶)² = 10.7 m s⁻².
+[phy8-s1.8.b] A ball thrown upwards comes back down, but a fast enough projectile never returns. Escape velocity is the speed at which the planet's pull can no longer bring it back.
+[phy8-s1.8.0] Escape velocity is the minimum speed at which an object must be projected from the surface of a body so that it escapes the body's gravitational field completely, never to return, with no further propulsion. It just reaches infinite distance with zero speed.
+[phy8-s1.8.1] v_e = √(2GM/r), where M is the mass of the body in kg, r is the distance from its centre in m (R at the surface) and v_e is in m s⁻¹.
+[phy8-s1.8.2] Reasoning, using an energy argument: 1. The energy needed to take a mass m from distance r to infinity is GMm/r (given as a result). 2. Set the kinetic energy at launch equal to this: ½mv² = GMm/r. 3. m cancels, so v² = 2GM/r. 4. v_e = √(2GM/r).
+[phy8-s1.8.3] v_e does not depend on the mass of the escaping object, because m cancels. A heavy rocket and a small probe launched from the same place need the same escape speed, though the heavier one needs more energy. v_e increases with M and decreases with r.
+[phy8-s1.8.4] Scaling: if M doubles, v_e is multiplied by √2. If r doubles, v_e is divided by √2.
+[phy8-s1.9.b] Escape velocity can be found from g and R, and the worked examples show how it changes with the body and the height.
+[phy8-s1.9.0] At the surface GM = gR², so v_e = √(2gR). This gives the escape velocity from g and R without needing G or M.
+[phy8-s1.9.1] Worked, Earth's surface: v_e = √(2 × 3.98 × 10¹⁴ ÷ 6.371 × 10⁶) ≈ 1.12 × 10⁴ m s⁻¹ (about 11.2 km s⁻¹). Worked, Moon's surface: v_e ≈ 2.4 × 10³ m s⁻¹, much smaller because of the Moon's smaller mass.
+[phy8-s1.9.2] Worked, 500 km above the Earth: r = 6.871 × 10⁶ m, so v_e ≈ 1.08 × 10⁴ m s⁻¹, smaller than at the surface because r is larger.
+[phy8-s1.9.3] Worked (sample data): a planet with M = 4.0 × 10²⁴ kg and R = 5.0 × 10⁶ m has v_e ≈ 1.03 × 10⁴ m s⁻¹.
+
+CANDIDATES phy4-s1: 1. Newton's laws and types of force
+[phy4-s1.0.b] To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.
+[phy4-s1.0.0] A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.
+[phy4-s1.0.1] Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.
+[phy4-s1.0.2] The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².
+[phy4-s1.0.3] Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons.
+[phy4-s1.0.4] Diagram: a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow for the weight.
+[phy4-s1.1.b] Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.
+[phy4-s1.1.0] Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).
+[phy4-s1.1.1] Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.
+[phy4-s1.1.2] Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.
+[phy4-s1.1.3] Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.
+[phy4-s1.1.4] Worked example: a 5 kg book has weight W = mg = 5 × 9.8 = 49 N, downwards. If it rests on a horizontal table with nothing else pressing on it, the table pushes up on it with a normal reaction R = 49 N.
+[phy4-s1.2.b] A real object is spread out in space, which makes its motion hard to describe. The centre of mass lets you treat the whole object as if it were a single point.
+[phy4-s1.2.0] The centre of mass of an object is the point at which the whole mass of the object can be taken to act (be concentrated) when its motion, or the effect of its weight, is being considered.
+[phy4-s1.2.1] For a regular object of uniform density the centre of mass is at its geometric centre. A uniform metre stick has its centre of mass at the 50 cm mark.
+[phy4-s1.2.2] The centre of mass need not lie inside the object. A ring has its centre of mass at its centre, which is empty space.
+[phy4-s1.2.3] For an irregular object, suspend it from one point and hang a plumb line (a string with a weight on the end) from the same point. Mark where the line falls, repeat from a second point, and the two lines cross at the centre of mass.
+[phy4-s1.2.4] The idea is useful because an object can be treated as a particle at its centre of mass. Its motion under forces is then modelled as the motion of a single point, and its weight is drawn as one arrow from that point.
+[phy4-s1.3.b] The first law answers a basic question: what does it take to keep something moving? The surprising answer is that it takes nothing at all, only a force is needed to change the motion.
+[phy4-s1.3.0] Statement: an object remains at rest, or moves with constant velocity (constant speed in a straight line), unless acted on by a resultant (net) force.
+[phy4-s1.3.1] A resultant force is needed to change velocity (speed or direction), not to keep an object moving. If the resultant force is zero the velocity does not change, so the acceleration is zero.
+[phy4-s1.3.2] Passengers lurch forwards when a car brakes suddenly because inertia keeps them moving at the old velocity, until the seat belts act on them. A coin on a card stays put when the card is flicked away for the same reason.
+[phy4-s1.3.3] A book slid along a table stops only because friction acts on it. Without that force it would carry on at constant velocity.
+[phy4-s1.3.4] A spacecraft far from any planet or star, with its engines off, keeps moving at constant velocity because (almost) no force acts on it.
+[phy4-s1.3.5] When the resultant force on an object is zero it is in equilibrium. It is then either at rest or moving with constant velocity, and in both cases a = 0.
+[phy4-s1.3.6] Common wrong idea: 'a moving object must have a force in the direction of motion.' Constant velocity needs zero resultant force. If a driving force acts, a friction or resistance force of equal size acts the opposite way.
+[phy4-s1.4.b] The second law says what happens when there is a resultant force: the motion changes. Newton stated it in terms of momentum, the quantity that combines mass and velocity.
+[phy4-s1.4.0] Momentum p = mv is the product of mass and velocity. It is a vector in kg m s⁻¹, pointing in the direction of the velocity.
+[phy4-s1.4.1] Statement: the rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force. In symbols, F ∝ (mv − mu)/t, where u is the initial velocity, v the final velocity and t the time.
+[phy4-s1.4.2] In the specification's notation, for constant mass the law is F_net = ma, where F_net is the resultant (net) force on the object, m its mass and a its acceleration.
+[phy4-s1.4.3] At constant mass, acceleration is proportional to the resultant force (a ∝ F). Double the force and you double the acceleration.
+[phy4-s1.4.4] For a constant resultant force, acceleration is inversely proportional to mass (a ∝ 1/m). The same push gives a lighter object a larger acceleration because it has less inertia.
+[phy4-s1.4.5] The acceleration is in the same direction as the resultant force. Since a = F_net/m, a zero resultant force gives zero acceleration, so the first law is a special case of the second.
+[phy4-s1.4.6] F = ma uses the resultant force, not any one force. It is the vector sum of all the forces on the object.
+[phy4-s1.5.b] F = ma is not a separate law. It follows from Newton's momentum statement once the mass is constant, and exams ask you to show the steps.
+[phy4-s1.5.0] 1. Start from the statement: F ∝ (mv − mu)/t.
+[phy4-s1.5.1] 2. Replace the proportionality sign with a constant k: F = k m(v − u)/t, where k is a constant.
+[phy4-s1.5.2] 3. The change of velocity per unit time is the acceleration, (v − u)/t = a, so F = k m a.
+[phy4-s1.5.3] 4. The newton is defined as the force that gives 1 kg an acceleration of 1 m s⁻². Putting F = 1 N, m = 1 kg and a = 1 m s⁻² into F = kma gives k = 1.
+[phy4-s1.5.4] 5. Therefore F = ma. This is why F = ma is called a special case of Newton's second law: it is the form that holds when the mass is constant.
+[phy4-s1.6.b] The same change of velocity can be produced by a large force acting briefly or a small force acting for longer. This is why so many safety devices work by stretching out the time.
+[phy4-s1.6.0] For a given change of velocity, a force acting for a longer time is smaller. A longer time means a smaller acceleration, a = (v − u)/t, and so a smaller force by F = ma.
+[phy4-s1.6.1] A cricketer draws her hands back while catching a fast ball. This lengthens the stopping time, so the acceleration of the ball, and the force on her hands, is smaller.
+[phy4-s1.6.2] The same idea explains crumple zones in cars, air bags, and landing with bent knees.
+[phy4-s1.7.b] Forces never act alone. Whenever one object pushes or pulls another, the second object pushes or pulls back, and this pairing explains how rockets, walkers and swimmers move.
+[phy4-s1.7.0] Statement: when object A exerts a force on object B, object B exerts an equal and opposite force on object A. Often given as 'to every action there is an equal and opposite reaction'.
+[phy4-s1.7.1] The two forces in a pair are equal in magnitude, opposite in direction, of the same type (both gravitational, or both contact), and act at the same time. They act on different objects, so they never cancel each other.
+[phy4-s1.7.2] A rocket pushes hot exhaust gas downwards (backwards), so the gas pushes the rocket upwards (forwards) with an equal and opposite force. The rocket accelerates when this force exceeds its weight, and it does not need air to push against.
+[phy4-s1.7.3] Walking: a foot pushes backwards on the ground (by friction), and the ground pushes forwards on the foot. Swimming: the swimmer pushes the water backwards and the water pushes the swimmer forwards.
+[phy4-s1.7.4] A book rests on a table. The pair for 'Earth pulls the book down (weight)' is 'the book pulls the Earth up'. The pair for 'the table pushes up on the book (normal reaction)' is 'the book pushes down on the table'.
+[phy4-s1.7.5] The weight and the normal reaction on the book are not a third-law pair. They act on the same object and are different types of force. They are equal and opposite because the resultant on the book is zero.
+[phy4-s1.7.6] Equal forces do not mean equal accelerations. The two objects have different masses, so by F = ma the lighter one accelerates more. A person stepping off a boat pushes the boat back as the boat pushes the person forwards, and the lighter object moves more.
+[phy4-s1.7.7] The third law is also the starting point for conservation of momentum, because the equal and opposite forces in a collision act for the same time.
+[phy4-s1.8.b] Newton's laws are not just facts about falling apples. They are a mathematical model: a set of rules that predict motion from forces, valid when certain assumptions hold.
+[phy4-s1.8.0] The model predicts the motion of an object from the forces on it. It assumes the object can be treated as a particle at its centre of mass, with constant mass, moving at speeds far below the speed of light.
+[phy4-s1.8.1] The laws have been confirmed by experiment and observation. They model systems as different as the planets of the solar system and helium atoms moving in a container.
+[phy4-s1.8.2] The model breaks down for objects moving close to the speed of light, and for objects at the subatomic scale, where quantum mechanics is the more appropriate model.
+[phy4-s1.9.b] Two forces act on almost every everyday object: gravity pulling it down and the surface it rests on pushing back.
+[phy4-s1.9.0] The gravitational force is the attraction between objects because of their masses. Near the Earth's surface it acts on an object as its weight, W = mg, directed downwards and acting at the centre of mass.
+[phy4-s1.9.1] The normal reaction (normal contact force), R, is the force a surface exerts on an object pressing on it. It acts perpendicular ('normal') to the surface, away from the surface.
+[phy4-s1.9.2] The normal reaction is a push, never a pull. Its size adjusts to what the situation needs.
+[phy4-s1.9.3] For an object at rest on a horizontal surface with no other vertical forces, R = mg. It is not always equal to the weight, for example if someone pulls upwards on the object, so work it out from the forces and F_net = ma.
+[phy4-s1.10.b] Friction is the force that stops things sliding. It is useful when you want grip and a nuisance when you want smooth motion.
+[phy4-s1.10.0] Friction, F_f, is the force between two surfaces in contact that opposes their relative motion, or the tendency to move. It acts along (parallel to) the surfaces.
+[phy4-s1.10.1] It arises from the roughness of the surfaces, so it is larger for rougher surfaces. It produces heat and wear.
+[phy4-s1.10.2] Friction is useful for walking, braking, gripping a rope and tyre grip on a road. It is a nuisance because of wear, wasted energy and the heating of moving parts.
+[phy4-s1.10.3] It can be reduced by lubrication (oil), air cushions (as on an air track), smooth surfaces, and wheels or ball bearings.
+[phy4-s1.10.4] Friction on an object at rest does not exceed what is needed to stop it sliding. If you push gently on a heavy box that does not move, the friction equals your push. Only when the push exceeds the maximum friction does the box start to move.
+[phy4-s1.10.5] Friction acts opposite to the relative motion (or tendency to move), not always opposite to the direction the object travels. The friction on a foot in walking points forwards.
+[phy4-s1.11.b] Objects moving through air or water are slowed by the fluid. Unlike friction between solids, this force grows with speed, which leads to a steady maximum speed for a falling object.
+[phy4-s1.11.0] A resistant force (fluid resistance: air resistance or drag) is the force opposing the motion of an object through a fluid (air or a liquid). It acts opposite to the velocity, and it increases as the speed increases.
+[phy4-s1.11.1] For a falling object, weight acts downwards and stays constant. Air resistance acts upwards and grows with speed.
+[phy4-s1.11.2] The resultant force, and so the acceleration, decreases as the object speeds up, because the air resistance gets closer to the weight.
+[phy4-s1.11.3] When the air resistance equals the weight, the resultant force is zero, the acceleration is zero, and the object falls at constant velocity. This is the terminal velocity.
+[phy4-s1.11.4] A parachute increases the air resistance, so the terminal velocity is smaller.
+[phy4-s1.12.b] A rope, string or cable can pull but not push. The pull it transmits is called tension.
+[phy4-s1.12.0] Tension, T, is the pulling force transmitted along a string, rope, cable or rod when it is stretched. It acts along the string, pulling on whatever is attached to its ends.
+[phy4-s1.12.1] For a light string passing over a smooth pulley the tension is the same throughout.
+[phy4-s1.12.2] An example is the tension in a lift cable, which pulls the lift upwards.
+[phy4-s1.13.b] A fluid pushes up on objects placed in it. This upward force explains why boats float and why things feel lighter in water.
+[phy4-s1.13.0] Buoyancy (upthrust), U, is the upward force a fluid exerts on an object that is partly or wholly in it.
+[phy4-s1.13.1] It arises because the pressure in a fluid increases with depth. The push up on the bottom of the object is therefore greater than the push down on its top.
+[phy4-s1.13.2] Archimedes' principle: the upthrust equals the weight of the fluid displaced by the object. So U = ρ_fluid × V × g, where V is the volume of fluid displaced (the submerged volume).
+[phy4-s1.13.3] An object floats at rest when U equals its weight. It sinks if its weight is greater than the greatest upthrust it can have, which is when it is fully submerged.
+[phy4-s1.13.4] An object floats when its average density is less than the fluid's.
+[phy4-s1.13.5] Worked example (sample data): a block of volume 2.0 × 10⁻³ m³ fully under water of density 1000 kg m⁻³ has U = 1000 × 2.0 × 10⁻³ × 9.8 = 19.6 N upwards.
+[phy4-s1.14.b] Every situation in this topic uses some of the same few forces. This summary gives each one's symbol, direction, source and a typical example.
+[phy4-s1.14.0] Weight, W: acts down, exerted by the Earth. Example: a book.
+[phy4-s1.14.1] Normal reaction, R: acts perpendicular to the surface, exerted by the surface. Example: a table.
+[phy4-s1.14.2] Friction, F_f: acts along the surface, opposite to the motion. Example: a sliding box.
+[phy4-s1.14.3] Air resistance: acts opposite to the velocity, exerted by the air. Example: a falling parachutist.
+[phy4-s1.14.4] Tension, T: acts along the string, exerted by the string. Example: a lift cable.
+[phy4-s1.14.5] Upthrust, U: acts up, exerted by a fluid. Example: a floating boat.
+[phy4-s1.14.6] All these everyday forces result from a small number of fundamental interactions, gravitational and electromagnetic. Contact forces such as the normal reaction, friction and tension arise from electromagnetic forces between particles in the surfaces.
+[phy4-s1.15.b] Real objects usually have several forces acting at once. What matters for motion is their combined effect, called the resultant.
+[phy4-s1.15.0] The resultant (net) force is the single force that has the same effect as all the forces on the object together. It is the vector sum of all the forces.
+[phy4-s1.15.1] For forces on the same line, choose one direction as positive. Add forces in that direction and subtract forces in the opposite direction. The sign of the answer gives the direction.
+[phy4-s1.15.2] If the sum is zero the forces are balanced and the object is in equilibrium (first law). If not, the object accelerates in the direction of the resultant (second law).
+[phy4-s1.15.3] Worked example (sample data): a crate is pushed right with 40 N and friction on it is 15 N to the left. Taking right as positive, F_net = 40 − 15 = +25 N, so 25 N to the right.
+[phy4-s1.15.4] For a 10 kg crate in the same example, a = 25 ÷ 10 = 2.5 m s⁻² to the right.
+[phy4-s1.16.b] A second worked example and the case of forces at right angles show the same idea with different directions.
+[phy4-s1.16.0] Worked example (sample data): a body of mass 9 kg has forces of 6 N and 3 N acting to the left and 5 N to the right. With left positive, F_net = 6 + 3 − 5 = 4 N to the left.
+[phy4-s1.16.1] In the same example, a = 4 ÷ 9 = 0.44 m s⁻² to the left.
+[phy4-s1.16.2] For two forces at right angles, the resultant has magnitude √(F₁² + F₂²) (Pythagoras), at an angle θ to F₁ where tan θ = F₂/F₁.
+[phy4-s1.16.3] Worked example (sample data): forces of 3 N and 4 N at right angles give F_net = √(3² + 4²) = 5 N, at an angle θ to the 4 N force with tan θ = 3/4, so θ = 36.9°.
+[phy4-s1.17.b] A free-body diagram is the standard way to show every force on one object, so you don't miss one when you work out the resultant.
+[phy4-s1.17.0] A free-body diagram shows one object only, drawn as a box or dot, with an arrow for every force acting on it. Don't include forces it exerts on others.
+[phy4-s1.17.1] Each arrow starts on the object and points the way the force acts, with its length roughly proportional to the size of the force. Label each with its name and its value if known. Don't draw the velocity or the acceleration as a force.
+[phy4-s1.17.2] Steps to model a situation: (1) pick the object; (2) list every force on it and its direction; (3) draw the free-body diagram; (4) choose a positive direction; (5) find the resultant; (6) use F_net = ma.
+[phy4-s1.17.3] A free-body diagram never includes both members of a third-law pair, because those forces act on different objects. Forces on a stationary object are balanced and in equilibrium, but the forces in each interaction are on different objects.
+[phy4-s1.17.4] Diagram: five free-body diagrams. (a) Book at rest on a table: weight down, normal reaction up, equal. (b) Box pulled along a rough floor: weight, normal reaction, pull, friction.
+[phy4-s1.17.5] Diagram, continued: (c) Lift being lifted: tension up, weight down. (d) Parachutist: weight down, air resistance up. (e) Floating boat: weight down, upthrust up.

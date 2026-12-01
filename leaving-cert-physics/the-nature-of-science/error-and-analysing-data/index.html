@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Error and analysing data Notes | barebones</title>
+<meta name="description" content="Leaving Cert Physics notes: Error and analysing data. No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/the-nature-of-science/error-and-analysing-data/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/the-nature-of-science/error-and-analysing-data/" />
+<meta property="og:title" content="Leaving Cert Physics: Error and analysing data Notes | barebones" />
+<meta property="og:description" content="Leaving Cert Physics notes: Error and analysing data. No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "The Nature of Science",
+     "item": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Error and analysing data",
+     "item": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/error-and-analysing-data/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/error-and-analysing-data/#notes",
+   "name": "Error and analysing data: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Error and analysing data. No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and…",
+   "url": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/error-and-analysing-data/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Error and analysing data"
+   },
+   "teaches": [
+    "Measurement and uncertainty",
+    "Worked example: mean, half-range and percentage uncertainty",
+    "Percentage error: two meanings",
+    "Random and systematic error",
+    "Spotting and describing errors",
+    "Quality of data: accuracy, precision, repeatability and reproducibility",
+    "Recording and selecting data",
+    "Setting up a graph",
+    "Line of best fit and error bars",
+    "Reading shape, gradient, intercept and area",
+    "Interpolation and a worked gradient",
+    "Rearranging a model to a straight line",
+    "Drawing and justifying conclusions"
+   ],
+   "keywords": "Uncertainty, Resolution, Absolute uncertainty, Percentage uncertainty, Percentage difference, Error, Random error, Systematic error, Parallax error, Zero error, Accuracy, Precision, Repeatability, Reproducibility, Anomalous observation, Line of best fit, Error bar, Gradient, Intercept, Interpolation",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/the-nature-of-science/">The Nature of Science</a></li><li aria-current="page">Error and analysing data</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · The Nature of Science</span>Error and analysing data</h1>
+        <p class="np-meta">13 sections · 20 key terms · Syllabus U2 LA, U2.4</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#measurement-and-uncertainty">Measurement and uncertainty</a></li><li><a href="#worked-example-mean-half-range-and-percentage">Worked example: mean, half-range and percentage uncertainty</a></li><li><a href="#percentage-error-two-meanings">Percentage error: two meanings</a></li><li><a href="#random-and-systematic-error">Random and systematic error</a></li><li><a href="#spotting-and-describing-errors">Spotting and describing errors</a></li><li><a href="#quality-of-data-accuracy-precision-repeatability">Quality of data: accuracy, precision, repeatability and reproducibility</a></li><li><a href="#recording-and-selecting-data">Recording and selecting data</a></li><li><a href="#setting-up-a-graph">Setting up a graph</a></li><li><a href="#line-of-best-fit-and-error-bars">Line of best fit and error bars</a></li><li><a href="#reading-shape-gradient-intercept-and-area">Reading shape, gradient, intercept and area</a></li><li><a href="#interpolation-and-a-worked-gradient">Interpolation and a worked gradient</a></li><li><a href="#rearranging-a-model-to-a-straight-line">Rearranging a model to a straight line</a></li><li><a href="#drawing-and-justifying-conclusions">Drawing and justifying conclusions</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="measurement-and-uncertainty">
+      <h2>Measurement and uncertainty</h2>
+      <p class="np-lead">No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.</p>
+      <ul>
+        <li>Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.</li>
+        <li>Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.</li>
+        <li>Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.</li>
+        <li>Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.</li>
+        <li>The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.</li>
+        <li>To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.</li>
+        <li>Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.</li>
+        <li>For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-mean-half-range-and-percentage">
+      <h2>Worked example: mean, half-range and percentage uncertainty</h2>
+      <p class="np-lead">Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.</p>
+      <ul>
+        <li>Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.</li>
+        <li>1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.</li>
+        <li>2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.</li>
+        <li>3. The result is 2.31 ± 0.04 s.</li>
+        <li>4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.</li>
+        <li>The mean has the units of the readings, so write 2.31 s, not just 'average'.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="percentage-error-two-meanings">
+      <h2>Percentage error: two meanings</h2>
+      <p class="np-lead">The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.</p>
+      <ul>
+        <li>Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.</li>
+        <li>Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.</li>
+        <li>Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.</li>
+        <li>Use the meaning the question asks for. If it is unclear, state which one you are calculating.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="random-and-systematic-error">
+      <h2>Random and systematic error</h2>
+      <p class="np-lead">Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.</p>
+      <ul>
+        <li>Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.</li>
+        <li>Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.</li>
+        <li>Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.</li>
+        <li>Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="spotting-and-describing-errors">
+      <h2>Spotting and describing errors</h2>
+      <p class="np-lead">Common sources of error, and how to find and describe them in an answer.</p>
+      <ul>
+        <li>Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.</li>
+        <li>A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.</li>
+        <li>Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.</li>
+        <li>To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.</li>
+        <li>Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.</li>
+        <li>A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="quality-of-data-accuracy-precision-repeatability">
+      <h2>Quality of data: accuracy, precision, repeatability and reproducibility</h2>
+      <p class="np-lead">These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.</p>
+      <ul>
+        <li>Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.</li>
+        <li>Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.</li>
+        <li>A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.</li>
+        <li>Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.</li>
+        <li>Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.</li>
+        <li>Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.</li>
+        <li>To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="recording-and-selecting-data">
+      <h2>Recording and selecting data</h2>
+      <p class="np-lead">Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.</p>
+      <ul>
+        <li>A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).</li>
+        <li>Give readings to the same number of decimal places as the instrument's resolution.</li>
+        <li>Put repeats in separate columns with the mean, and put the independent variable in the first column.</li>
+        <li>Use all valid data. Don't discard a reading only because it does not fit.</li>
+        <li>An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.</li>
+        <li>Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.</li>
+        <li>Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 36 flashcards on Error and analysing data are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="setting-up-a-graph">
+      <h2>Setting up a graph</h2>
+      <p class="np-lead">A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.</p>
+      <ul>
+        <li>Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.</li>
+        <li>Label each axis with the quantity and unit.</li>
+        <li>Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.</li>
+        <li>Start at zero if the line is to pass through the origin or the intercept is needed.</li>
+        <li>Give the graph a title that says what it shows.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="line-of-best-fit-and-error-bars">
+      <h2>Line of best fit and error bars</h2>
+      <p class="np-lead">The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.</p>
+      <ul>
+        <li>Plot each point accurately as a small cross or dot. Don't join the dots.</li>
+        <li>The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.</li>
+        <li>It need not pass through any point or the origin unless the model says it should.</li>
+        <li>An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="reading-shape-gradient-intercept-and-area">
+      <h2>Reading shape, gradient, intercept and area</h2>
+      <p class="np-lead">The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.</p>
+      <ul>
+        <li>A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.</li>
+        <li>A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.</li>
+        <li>The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.</li>
+        <li>A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.</li>
+        <li>Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.</li>
+        <li>What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.</li>
+        <li>Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.</li>
+        <li>Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="interpolation-and-a-worked-gradient">
+      <h2>Interpolation and a worked gradient</h2>
+      <p class="np-lead">Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.</p>
+      <ul>
+        <li>Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.</li>
+        <li>Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².</li>
+        <li>For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.</li>
+        <li>The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².</li>
+      </ul>
+    </section>
+    <section class="np-block" id="rearranging-a-model-to-a-straight-line">
+      <h2>Rearranging a model to a straight line</h2>
+      <p class="np-lead">A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.</p>
+      <ul>
+        <li>Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.</li>
+        <li>y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.</li>
+        <li>s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.</li>
+        <li>v² = u² + 2as: plot v² against s. The gradient is 2a.</li>
+        <li>T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.</li>
+        <li>For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.</li>
+        <li>A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="drawing-and-justifying-conclusions">
+      <h2>Drawing and justifying conclusions</h2>
+      <p class="np-lead">A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.</p>
+      <ul>
+        <li>State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.</li>
+        <li>Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.</li>
+        <li>To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.</li>
+        <li>Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.</li>
+        <li>Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.</li>
+        <li>Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.</li>
+        <li>To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.</li>
+        <li>To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Uncertainty</dt><dd>The range within which the true value of a measurement is expected to lie, written as value ± uncertainty with a unit.</dd></div>
+        <div><dt>Resolution</dt><dd>The smallest division an instrument can read.</dd></div>
+        <div><dt>Absolute uncertainty</dt><dd>The uncertainty expressed in the unit of the measurement, such as ±0.5 mm.</dd></div>
+        <div><dt>Percentage uncertainty</dt><dd>The absolute uncertainty divided by the measured value, multiplied by 100.</dd></div>
+        <div><dt>Percentage difference</dt><dd>|measured − accepted| ÷ accepted × 100, comparing a measured value with an accepted or predicted one.</dd></div>
+        <div><dt>Error</dt><dd>The difference between a measurement and the true value.</dd></div>
+        <div><dt>Random error</dt><dd>Unpredictable variation from reading to reading, scattered above and below the true value, reduced by repeating and averaging.</dd></div>
+        <div><dt>Systematic error</dt><dd>A consistent shift of all readings in the same direction, not reduced by repeating or averaging.</dd></div>
+        <div><dt>Parallax error</dt><dd>An error from reading a scale at an angle, so the pointer seems to be in a different position.</dd></div>
+        <div><dt>Zero error</dt><dd>An error from an instrument that does not read zero when it should.</dd></div>
+        <div><dt>Accuracy</dt><dd>How close a measured value is to the true (accepted) value.</dd></div>
+        <div><dt>Precision</dt><dd>How close repeated measurements are to each other.</dd></div>
+        <div><dt>Repeatability</dt><dd>The same person with the same equipment and method getting the same results in repeated trials in a short time.</dd></div>
+        <div><dt>Reproducibility</dt><dd>Different people, using different equipment or a different laboratory, getting the same results by following the same method.</dd></div>
+        <div><dt>Anomalous observation</dt><dd>A reading that does not fit the pattern, also called an outlier.</dd></div>
+        <div><dt>Line of best fit</dt><dd>A smooth line drawn through the middle of the scatter, with roughly equal numbers of points on either side.</dd></div>
+        <div><dt>Error bar</dt><dd>A bar through a plotted point showing its uncertainty.</dd></div>
+        <div><dt>Gradient</dt><dd>The slope of the line, (y₂ − y₁) ÷ (x₂ − x₁), with unit of y per unit of x.</dd></div>
+        <div><dt>Intercept</dt><dd>The value of y where the line crosses the y-axis, when x = 0.</dd></div>
+        <div><dt>Interpolation</dt><dd>Reading a value between measured points, which is safer than extrapolation beyond them.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A student measures the time for a trolley to travel 1.00 m, four times, and obtains 2.31, 2.28, 2.35 and 2.30 s. (i) Calculate the mean. (ii) Estimate the uncertainty. (iii) Calculate the percentage uncertainty.</p><span class="np-marks">10 marks</span></li>
+        <li><p>Sample data: l = 0.40, 0.60, 0.80, 1.00 m and T = 1.27, 1.55, 1.79, 2.00 s. (i) Calculate T². (ii) Draw a graph of T² against l. (iii) Find the gradient and state its unit. (iv) Explain how the graph supports the model that T² is directly proportional to l.</p><span class="np-marks">10 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/the-nature-of-science/questions-hypotheses-and-designing-investigations/"><span>Previous</span>Questions, hypotheses and designing investigations</a>
+      <a class="next" href="/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/"><span>Next</span>Units, dimensions and orders of magnitude</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/the-nature-of-science/">The Nature of Science</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/the-nature-of-science/how-science-works-and-science-in-society/">How science works and science in society</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/questions-hypotheses-and-designing-investigations/">Questions, hypotheses and designing investigations</a></li>
+          <li aria-current="page"><span>Error and analysing data</span></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/">Units, dimensions and orders of magnitude</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/models-in-physics/">Models in physics</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/the-physics-in-practice-investigation/">The Physics in Practice Investigation</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>36 flashcards</strong> for this section and <strong>3 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill The Nature of Science.</h2>
+        <p>Reading is step one. In the app, The Nature of Science becomes 187 flashcards and 3 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

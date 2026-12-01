@@ -1,0 +1,293 @@
+{
+  "loId": "econ8-s5",
+  "chapterId": "econ8",
+  "subsection": "5. Market concentration and competition regulation",
+  "syllabusRef": "3.1.7, 3.1.8",
+  "notes": [
+    {
+      "h": "Measuring concentration: the Herfindahl-Hirschman index",
+      "b": "Market concentration shows how much of a market is controlled by a few firms. The Herfindahl-Hirschman index (HHI) turns the shares of all the firms into one number.",
+      "points": [
+        "Market concentration shows how much of a market's output or sales is controlled by a few firms. The more concentrated the market, the more market power the large firms hold.",
+        "HHI = s₁² + s₂² + s₃² + … for all firms, where s is each firm's market share as a percentage (a whole number). In other words, square each firm's share and add the squares.",
+        "The range is from near 0 (a very large number of tiny firms) up to 10,000 for a monopoly: one firm with a 100% share gives 100² = 10,000.",
+        "With n firms of equal size, HHI = 10,000 ÷ n. Four equal firms give 2,500.",
+        "Squaring gives much more weight to big firms than small ones. This is why HHI is a better measure of power than just counting the firms."
+      ],
+      "tip": "HHI uses squared shares: 40% contributes 1,600, not 40. Use percentages as whole numbers (40, not 0.4), so the answer stays on the 0 to 10,000 scale."
+    },
+    {
+      "h": "Calculating the HHI: steps and worked examples",
+      "b": "A calculation question gives shares in a table or chart. Follow the same steps each time and show the working line by line. All numbers below are sample data.",
+      "points": [
+        "Step 1: read each firm's share from the table or chart, in %. Step 2: square each share. Step 3: add the squares.",
+        "Step 4: compare the total with the benchmark. Step 5: state whether the market is competitive or concentrated and give a reason.",
+        "Example 1 (sample data): four firms with shares 40%, 30%, 20% and 10%. HHI = 40² + 30² + 20² + 10² = 1,600 + 900 + 400 + 100 = 3,000.",
+        "Example 2 (sample data): ten firms of 10% each. HHI = 10 × 10² = 1,000, which is a much less concentrated market.",
+        "Example 3 (sample data): three firms with shares 60%, 30% and 10%. HHI = 3,600 + 900 + 100 = 4,600. A monopoly gives 10,000.",
+        "If a chart groups small firms as others, or gives only the top firms, use the shares given and ignore the group, because its effect on the total is small. Say so in the answer.",
+        "Merger effect (optional): if two firms with shares a and b merge, HHI rises by 2 × a × b. Sample data: merging a 10% firm and a 5% firm raises HHI by 2 × 10 × 5 = 100."
+      ],
+      "tip": "Show every share squared on its own line, then the sum, then the conclusion in words. Do not add the shares themselves, which would just give 100."
+    },
+    {
+      "h": "Reading the HHI: benchmarks",
+      "b": "A number is useful only when compared with a benchmark. The papers give just one line.",
+      "points": [
+        "An HHI greater than 2,500 means a highly concentrated market. The 2025 paper attributes this line to the European Commission and the US Department of Justice. It applies even to a figure that has fallen from the monopoly maximum, such as a fall from 10,000 that still sits above 2,500.",
+        "Papers ask you to choose competitive, moderately concentrated or highly concentrated, but give no bands below 2,500. Write: above 2,500, highly concentrated. For lower values, say the market is less concentrated and give a reason.",
+        "A common textbook convention, which is not stated in the exam papers, is below 1,500 unconcentrated, 1,500 to 2,500 moderately concentrated and above 2,500 highly concentrated. Competition authorities' own thresholds differ and change over time, so do not quote any.",
+        "Justify with more than the number: the market is dominated by a few firms, and the top two or three firms hold a large share (quote the shares given).",
+        "Interpreting a change: a falling HHI means the market has become less concentrated, with more firms entering or large firms losing share. A rising HHI means the reverse.",
+        "Sample data: shares of 50%, 30%, 10%, 5% and 5% give 2,500 + 900 + 100 + 25 + 25 = 3,550. This is above 2,500, so the market is highly concentrated, and two firms hold 80%."
+      ],
+      "tip": "The benchmark is 2,500 for highly concentrated. Do not quote lower bands as if they were exam rules. A high HHI measures concentration, not profit or behaviour, and does not prove abuse."
+    },
+    {
+      "h": "The concentration ratio",
+      "b": "The concentration ratio is a simpler measure than the HHI. It only looks at the biggest firms.",
+      "points": [
+        "The n-firm concentration ratio (CRₙ) is the sum of the market shares of the n largest firms. For example, CR₃ is the share of the three largest firms. A high concentration ratio is a key feature of an oligopoly.",
+        "Sample data: shares of 40, 30, 20 and 10 give CR₂ = 70% and CR₃ = 90%.",
+        "Advantage: it is simple to calculate and understand.",
+        "Limit: it ignores the shares of firms outside the top n, and how the shares are spread among the top firms. CR₂ = 70% is the same whether the split is 35 and 35 or 60 and 10, which the HHI does reflect."
+      ],
+      "tip": "Concentration ratio and HHI are different measures. CRₙ adds the top n shares, while HHI squares all of them."
+    },
+    {
+      "h": "Collecting data and the limits of the HHI",
+      "b": "The HHI is only as good as the data and the market definition behind it. Knowing the limits helps you evaluate any HHI result.",
+      "points": [
+        "Market share is measured as a firm's sales (revenue) or output as a percentage of total sales in the market, in a stated year.",
+        "Sources: published reports of the regulator, the CSO, company annual reports, trade bodies and market research. Data must be for the same period and the same market, and shares must add to about 100%.",
+        "The market must be defined clearly: which product, which place and which period. A local market may be more concentrated than the national one.",
+        "The HHI ignores imports and international competition, and ignores potential entrants and how easy entry is.",
+        "It says nothing about behaviour: a market with a high HHI may still be competitive, and one with a low HHI may have a cartel. Shares can change quickly and data may be out of date."
+      ],
+      "tip": "For limits of the HHI, give two from this list and explain why each could mislead, for example that it ignores imports."
+    },
+    {
+      "h": "Implications of high concentration",
+      "b": "A concentrated market is not automatically bad. Evaluation weighs the possible harm to consumers against the possible benefits.",
+      "points": [
+        "Possible harm: higher prices, less choice, lower quality or less innovation, supernormal profit, barriers to entry, and a risk of collusion because few firms can coordinate easily.",
+        "Possible benefits: economies of scale and lower costs, profits to fund research and development, the ability to compete internationally, stable prices, and secure employment.",
+        "What decides the outcome: whether firms compete or collude, barriers to entry (potential entrants can discipline firms even in a concentrated market), how large economies of scale are, and regulation.",
+        "Effect of entry: a new entrant, such as a new health insurer, can lower the HHI, put pressure on prices and profit margins, increase choice and innovation, and risk a price war. Incumbents (existing firms) may merge or exit."
+      ],
+      "tip": "For effects of a new firm on existing firms, give two effects with reasons, such as lost market share and pressure on margins, then one effect on consumers."
+    },
+    {
+      "h": "Why concentration is a problem",
+      "b": "Competition authorities exist because concentrated markets may not correct themselves. This block explains what regulators worry about.",
+      "points": [
+        "When a few firms control a market they can restrict output and raise price above the competitive level. Consumers pay more and get less, which is exploitation. Research and development, quantity and choice may also fall.",
+        "Anti-competitive practices include cartels (price fixing, market sharing, limiting output and bid rigging), abuse of a dominant position, and mergers that reduce competition.",
+        "Abuse of a dominant position includes charging unfair prices, selling below cost to drive out rivals, and tying or exclusive deals.",
+        "Barriers stop entry, so markets may not correct themselves. This is why governments set laws and appoint authorities to protect competition.",
+        "Concentration alone is not illegal. Dominance and large size are not unlawful, but abusing dominance, forming cartels and certain mergers are."
+      ],
+      "tip": "A cartel (an agreement between competitors) is not the same as a merger (one firm combining with another). Being a monopoly is not illegal. Abusing the position is."
+    },
+    {
+      "h": "Irish competition law and the CCPC",
+      "b": "In Ireland, competition law is enforced by one body, the CCPC. It works alongside sector regulators.",
+      "points": [
+        "Irish competition law is the Competition Act 2002 (as amended). It prohibits agreements between firms that prevent, restrict or distort competition, such as price fixing and market sharing, and prohibits abuse of a dominant position. These parallel the EU rules.",
+        "The Competition and Consumer Protection Commission (CCPC) enforces competition law and consumer protection law. It investigates suspected breaches, can bring cases to court, and reviews mergers above the thresholds, which firms must notify to it.",
+        "On mergers the CCPC may clear a merger, clear it subject to conditions, or block it.",
+        "Cartels, for example price fixing or market sharing between competitors, are a criminal offence in Ireland, as well as a civil breach.",
+        "Measures to discourage anti-competitive practices: effective enforcement, heavy fines, imprisonment for serious cartels, merger control, lower barriers to entry, public information on prices and encouraging whistleblowing (people reporting wrongdoing).",
+        "Regulation of a monopoly can reduce prices and increase choice and quality, but may reduce investment. Sector regulators, such as the Commission for Regulation of Utilities, also promote competition in their sectors."
+      ],
+      "tip": "The CCPC enforces competition law in Ireland. The European Commission handles EU-wide cases, and does not regulate Irish industries generally."
+    },
+    {
+      "h": "European competition law and the European Commission",
+      "b": "Where a case affects trade between EU member states, the European Commission takes over. It has strong powers over firms of any size and nationality.",
+      "points": [
+        "The European Commission (its competition department) enforces EU competition rules where trade between member states is affected. EU rules prohibit anti-competitive agreements and cartels (Article 101 of the Treaty on the Functioning of the European Union) and abuse of a dominant position (Article 102).",
+        "Merger control: mergers with an EU dimension must be notified to the Commission, which may clear them, clear them with conditions, or prohibit them.",
+        "Siemens and Alstom's proposed merger of train manufacturers was blocked. Reasons: exploitation of consumers, higher prices, reduced research and development, and reduced quantity and choice. The European Commission also prohibited Ryanair's takeover of Aer Lingus in 2007 and again in 2013.",
+        "Fines: the Commission can fine firms found in breach. Daimler, Volvo/Renault, Iveco, DAF and MAN were fined €2.93 billion in 2016 for colluding in a price-fixing cartel, the trucks cartel.",
+        "State aid control: EU rules ban a member state from giving aid to firms that distorts competition, unless an exception applies. In 2016 the European Commission found that Ireland had given Apple illegal State aid, and in 2024 the EU Court of Justice upheld that decision.",
+        "The CCPC handles competition cases in Ireland, and the Commission those with an EU-wide effect."
+      ],
+      "tip": "Quote the one fine figure given here, €2.93 billion for the trucks cartel in 2016. Do not give any other fine amounts or a percentage of turnover."
+    },
+    {
+      "h": "Evaluating competition policy",
+      "b": "Competition policy protects consumers, but it has limits. A good answer states the problem, names the authority and its power, gives one case and judges.",
+      "points": [
+        "Benefits: lower prices, wider choice, innovation, deterrence of cartels, and fairness to smaller firms and consumers.",
+        "Limits: cartels are secret and hard to prove, investigations are slow and costly, and fines may be smaller than the gains. Large global firms are hard to regulate.",
+        "Blocking a merger may prevent economies of scale or a firm's survival, and regulators may lack resources.",
+        "Answer shape: state the problem (the harm to consumers), name the authority and its power, give one case, and judge whether it is effective."
+      ],
+      "tip": "For why authorities may block a merger between two large firms, give exploitation of consumers, higher prices and less choice, and name the CCPC or the European Commission."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Market concentration",
+      "definition": "The extent to which a few firms control a market's output or sales."
+    },
+    {
+      "term": "Herfindahl-Hirschman index (HHI)",
+      "definition": "The sum of the squares of each firm's market share (as a percentage); it runs from near 0 to 10,000."
+    },
+    {
+      "term": "Market share",
+      "definition": "A firm's sales or output as a percentage of total sales or output in the market."
+    },
+    {
+      "term": "Concentration ratio (CRₙ)",
+      "definition": "The sum of the market shares of the n largest firms."
+    },
+    {
+      "term": "Highly concentrated market",
+      "definition": "A market with an HHI above 2,500, dominated by a few firms."
+    },
+    {
+      "term": "Cartel",
+      "definition": "An agreement between competitors to fix prices, share markets or limit output."
+    },
+    {
+      "term": "Abuse of a dominant position",
+      "definition": "Using a firm's market power unfairly, such as charging unfair prices, selling below cost to drive out rivals, or tying or exclusive deals."
+    },
+    {
+      "term": "Merger",
+      "definition": "One firm combining with another."
+    },
+    {
+      "term": "Exploitation",
+      "definition": "Charging higher prices or giving less quantity and choice because consumers have no alternative."
+    },
+    {
+      "term": "Competition Act 2002",
+      "definition": "The Irish law that bans anti-competitive agreements and abuse of a dominant position."
+    },
+    {
+      "term": "Competition and Consumer Protection Commission (CCPC)",
+      "definition": "The Irish authority that enforces competition and consumer protection law and reviews mergers."
+    },
+    {
+      "term": "European Commission",
+      "definition": "The EU body whose competition department enforces EU competition rules where trade between member states is affected."
+    },
+    {
+      "term": "State aid",
+      "definition": "Aid from a member state to firms that distorts competition, which EU rules ban unless an exception applies."
+    },
+    {
+      "term": "Whistleblowing",
+      "definition": "People reporting wrongdoing, such as a cartel, to the authorities."
+    },
+    {
+      "term": "Incumbent",
+      "definition": "A firm already operating in a market, as opposed to a new entrant."
+    },
+    {
+      "term": "Merger control",
+      "definition": "The power to clear, clear with conditions, or block mergers."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "HHI formula",
+      "definition": "HHI = s₁² + s₂² + s₃² + … , where s is each firm's market share as a whole-number percentage."
+    },
+    {
+      "term": "HHI range",
+      "definition": "From near 0 for very many tiny firms up to 10,000 for a monopoly (100²)."
+    },
+    {
+      "term": "HHI of n equal firms",
+      "definition": "10,000 ÷ n, so four equal firms give 2,500."
+    },
+    {
+      "term": "HHI calculation: five steps",
+      "definition": "Read each share, square each, add the squares, compare with the benchmark, state whether competitive or concentrated with a reason."
+    },
+    {
+      "term": "HHI benchmark",
+      "definition": "Above 2,500 means a highly concentrated market. No bands below 2,500 are given in the exam papers."
+    },
+    {
+      "term": "Sample data: shares 40, 30, 20, 10",
+      "definition": "HHI = 1,600 + 900 + 400 + 100 = 3,000. CR₂ = 70% and CR₃ = 90%."
+    },
+    {
+      "term": "Sample data: shares 50, 30, 10, 5, 5",
+      "definition": "HHI = 2,500 + 900 + 100 + 25 + 25 = 3,550, which is highly concentrated."
+    },
+    {
+      "term": "Sample data: ten firms of 10%",
+      "definition": "HHI = 10 × 100 = 1,000."
+    },
+    {
+      "term": "Merger effect on HHI",
+      "definition": "If two firms with shares a and b merge, HHI rises by 2 × a × b."
+    },
+    {
+      "term": "Limits of the HHI: list",
+      "definition": "Depends on market definition, ignores imports, ignores potential entrants, says nothing about behaviour, and data may be out of date."
+    },
+    {
+      "term": "Why concentration harms consumers",
+      "definition": "Firms can restrict output, raise price, and cut research, quantity and choice, so consumers are exploited."
+    },
+    {
+      "term": "Anti-competitive practices: list",
+      "definition": "Cartels, abuse of a dominant position and mergers that reduce competition."
+    },
+    {
+      "term": "Irish competition law and enforcer",
+      "definition": "The Competition Act 2002, enforced by the Competition and Consumer Protection Commission (CCPC)."
+    },
+    {
+      "term": "EU competition rules",
+      "definition": "Article 101 bans anti-competitive agreements and cartels. Article 102 bans abuse of a dominant position."
+    },
+    {
+      "term": "Mergers blocked by the EU",
+      "definition": "Siemens and Alstom (train manufacturers), and Ryanair's takeover of Aer Lingus in 2007 and 2013."
+    },
+    {
+      "term": "Trucks cartel fine",
+      "definition": "Daimler, Volvo/Renault, Iveco, DAF and MAN were fined €2.93 billion in 2016 for a price-fixing cartel."
+    },
+    {
+      "term": "Measures to discourage anti-competitive practices",
+      "definition": "Enforcement, heavy fines, imprisonment for serious cartels, merger control, lower barriers, public price information and whistleblowing."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "The table shows the market shares of five firms in a market: Firm A 50%, Firm B 30%, Firm C 10%, Firm D 5%, Firm E 5%. Calculate the Herfindahl-Hirschman index. Is the market competitive or highly concentrated? Explain.",
+      "model": "HHI = the sum of the squared market shares. HHI = 50² + 30² + 10² + 5² + 5² = 2,500 + 900 + 100 + 25 + 25 = 3,550. An HHI above 2,500 means a highly concentrated market. This market is highly concentrated, because 3,550 is above 2,500 and the market is dominated by a few firms: Firms A and B together hold 80% of the market."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain why a market with a high HHI may be a problem for consumers.",
+      "model": "A high HHI means a few firms control the market. With little competition they can restrict output and raise price above the competitive level, so consumers pay more and get less choice. Barriers to entry stop new firms entering, so the problem does not correct itself. Few firms can also coordinate easily, which makes collusion more likely, and with less competition there may be less innovation and lower quality."
+    },
+    {
+      "marks": 6,
+      "prompt": "Outline two limits of using the HHI to judge competition in a market.",
+      "model": "First, the HHI depends on how the market is defined. A local market may be more concentrated than the national one, so a figure for the whole country can be misleading. Second, it says nothing about behaviour. A market with a high HHI may still be competitive if entry is easy, and a market with a low HHI may have a cartel. It also ignores imports and potential entrants."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain why competition authorities may block a merger between two large firms. Name one authority.",
+      "model": "A merger between two large firms can reduce competition and raise concentration, so the combined firm can restrict output, raise prices and cut choice, which is exploitation of consumers. It may also reduce research and development. Competition authorities may therefore block it. The European Commission blocked the proposed merger of Siemens and Alstom, the train manufacturers, for these reasons. In Ireland the Competition and Consumer Protection Commission reviews mergers above the thresholds and may clear, clear with conditions, or block them."
+    },
+    {
+      "marks": 6,
+      "prompt": "A cartel of firms fixes prices. Explain the effect on consumers and outline one way the authorities can respond.",
+      "model": "A cartel is an agreement between competitors to fix prices. Consumers pay higher prices and get less choice, because the firms behave like a monopolist instead of competing, which is exploitation. Response: the authorities can investigate and fine the firms. In Ireland the CCPC enforces the Competition Act 2002 and cartels are a criminal offence, and the European Commission fined five truck makers €2.93 billion in 2016 for a price-fixing cartel."
+    }
+  ]
+}

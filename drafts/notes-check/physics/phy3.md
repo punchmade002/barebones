@@ -1,0 +1,3 @@
+## phy3-s1
+- Tip, "Scalar and vector quantities" (2019 Ordinary Level reference): the tip says the 2019 question was about the Moon orbiting; the package (S7) says part (iii) asked about an astronaut standing on the Moon → change to "The 2019 Ordinary Level question, part (iii), asked about an astronaut standing on the Moon; say what changes about the velocity and why, in terms of direction."
+- Points, "Scalar and vector quantities", scalar examples bullet: "None of these points anywhere, so a number and a unit say everything about them" is garbled and does not say what it means → "None of these has a direction, so a number and a unit say everything about them."

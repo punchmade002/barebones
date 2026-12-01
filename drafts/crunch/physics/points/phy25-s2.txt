@@ -1,0 +1,538 @@
+TARGET phy25-s2: 2. Radioactivity: detection and the three emissions
+[phy25-s2.0.b] Some nuclei are unstable and break up without being pushed. That break-up, and the radiation it gives out, is radioactivity.
+[phy25-s2.0.0] Radioactivity is the spontaneous disintegration (decay) of an unstable nucleus, with the emission of radiation: alpha particles, beta particles and/or gamma rays.
+[phy25-s2.0.1] Spontaneous means the decay needs no outside cause. It cannot be started, stopped or sped up by heating, pressure or chemical change, because it is a property of the nucleus and not of the atom's chemistry.
+[phy25-s2.0.2] A nucleus is unstable when it has too many or too few neutrons for its protons, when it is too large, or when it is in an excited state (a state with extra energy). It decays to a more stable nucleus.
+[phy25-s2.0.3] The original nucleus is called the parent and the nucleus formed is the daughter.
+[phy25-s2.0.4] Ionising radiation is radiation with enough energy to ionise the atoms it passes through. Alpha, beta and gamma radiation are ionising, and so are X-rays.
+[phy25-s2.1.b] Radioactivity was found by accident, and then a husband and wife turned it into a new field of research.
+[phy25-s2.1.0] Becquerel discovered radioactivity in 1896 when a uranium salt darkened a photographic plate even though the plate had not been exposed to sunlight. He concluded that the uranium emitted an unknown radiation.
+[phy25-s2.1.1] Marie Curie pioneered research on radioactivity. She and Pierre Curie discovered polonium and radium in 1898.
+[phy25-s2.1.2] Marie Curie won the Nobel Prize in Physics in 1903, shared with Becquerel and Pierre Curie, and the Nobel Prize in Chemistry in 1911.
+[phy25-s2.2.b] Radiation is dangerous and detectable because it ionises the matter it passes through. Ionisation is also why different radiations stop at different thicknesses.
+[phy25-s2.2.0] Ionisation is the removal of an electron (or electrons) from an atom, which then becomes a positive ion. An ion pair is the positive ion and the free electron produced.
+[phy25-s2.2.1] Radiation ionises matter by collisions with the atoms or molecules it passes through. Each ionisation takes energy from the radiation, so it slows down and is eventually stopped.
+[phy25-s2.2.2] The more strongly a radiation ionises, the more quickly it loses energy and the shorter its range. So the most ionising radiation (alpha) is the least penetrating, and the least ionising (gamma) is the most penetrating.
+[phy25-s2.2.3] Ionising the molecules in living cells, such as DNA, is why ionising radiation is hazardous.
+[phy25-s2.2.4] Demonstrating ionisation: a detector such as the Geiger–Müller tube works only because the radiation ionises the gas in the tube. Counts from a source placed near the tube therefore show that ionisation is happening.
+[phy25-s2.3.b] A particle that stops in a gas uses up all its kinetic energy making ion pairs, so the number of ion pairs follows from its energy.
+[phy25-s2.3.0] Number of ion pairs = the particle's kinetic energy ÷ the energy needed per ion pair. This gives the maximum number, assuming all the energy goes into ionisation.
+[phy25-s2.3.1] About 5.6 × 10⁻¹⁸ J is needed per ion pair in air.
+[phy25-s2.3.2] Worked example (sample data): an alpha particle of kinetic energy 8.0 × 10⁻¹³ J stops in air. Number of ion pairs = 8.0 × 10⁻¹³ ÷ 5.6 × 10⁻¹⁸ = 1.4 × 10⁵ ion pairs (maximum).
+[phy25-s2.4.b] We can't see or feel radiation, so detectors turn the ionisation it causes into an electrical pulse that can be counted. The Geiger–Müller (GM) tube is the standard example.
+[phy25-s2.4.0] All common detectors rely on the ionisation, or the freed electrons, that radiation produces. Each detected particle or photon gives a short pulse of current that a counter or ratemeter registers.
+[phy25-s2.4.1] Parts of a GM tube: a sealed tube whose wall (or an inner metal sleeve) is the cathode (negative), and a thin central wire, the anode (positive). It contains a low-pressure inert gas, with a high potential difference between anode and cathode.
+[phy25-s2.4.2] A very thin window at one end lets alpha particles enter. The tube is connected to a counter, ratemeter or loudspeaker.
+[phy25-s2.4.3] 1. Radiation enters through the window and ionises the gas, producing ions and free electrons.
+[phy25-s2.4.4] 2. The electrons are accelerated towards the anode by the high potential difference and ionise more gas atoms on the way, an avalanche.
+[phy25-s2.4.5] 3. A pulse of current flows in the circuit, and the counter records one count per pulse.
+[phy25-s2.4.6] Diagram: a GM tube labelled cathode, wire anode, gas, window and case, connected to a high-voltage supply and a counter.
+[phy25-s2.5.b] A detector's count is not a perfect measure of the source, and counts vary from reading to reading. There is also a second type of detector, made from a semiconductor.
+[phy25-s2.5.0] The count rate is quoted in counts per second or per minute. It is less than the number of decays per second in the source, because the source emits in all directions and some radiation is absorbed before it reaches the tube.
+[phy25-s2.5.1] Gamma rays often pass through the gas without ionising it, so they are under-counted.
+[phy25-s2.5.2] Count for a fixed time, for example one minute, and repeat, because the count varies randomly from one reading to the next.
+[phy25-s2.5.3] A solid-state detector is a semiconductor, a reverse-biased p–n junction (diode), in a housing with contacts and a potential difference across it.
+[phy25-s2.5.4] Radiation produces free electrons and holes (electron–hole pairs) in the semiconductor. The charge gives a pulse of current that is counted.
+[phy25-s2.5.5] Diagram: a solid-state detector labelled semiconductor, contacts, housing, supply and counter.
+[phy25-s2.6.b] Even with no source nearby, a detector keeps counting. That low level of ionising radiation, always present in the environment, is background radiation.
+[phy25-s2.6.0] Most background radiation is natural, and a smaller part comes from artificial sources.
+[phy25-s2.6.1] Evidence: a detector placed with no source nearby still records counts. Record the count over a fixed time, for example one minute, several times. The readings differ a little because decay is random, but they average to a steady value, the background count rate in counts per minute.
+[phy25-s2.6.2] Using the evidence: subtract the background count rate from a reading taken with a source. Corrected count rate = measured count rate − background count rate.
+[phy25-s2.6.3] The background changes with place, for example in a basement, in a stone building or at altitude. This supports the idea that it comes from natural surroundings and not from the equipment.
+[phy25-s2.6.4] Analysing data: given a table or graph of counts, find the average, comment on the variation, subtract the background, and say whether the data support a natural source.
+[phy25-s2.7.b] Background radiation comes from the rocks beneath us, the air we breathe, space and even our food, plus a smaller artificial part.
+[phy25-s2.7.0] Radon gas is produced by the decay of uranium in rocks, soil and building materials, and seeps into buildings. It is usually the largest single natural source of the average person's radiation dose.
+[phy25-s2.7.1] Cosmic rays are high-energy particles from space and the Sun, and they are stronger at high altitude.
+[phy25-s2.7.2] Rocks and soil contain radioactive isotopes such as uranium, thorium and potassium-40, and building materials such as stone, brick and concrete contain traces of them.
+[phy25-s2.7.3] Food, drink and the human body contain radioactive isotopes, for example potassium-40, which is in bananas, and carbon-14.
+[phy25-s2.7.4] Artificial sources are medical X-rays and nuclear medicine, fallout from past weapons tests and the nuclear industry. For most people they are a smaller part of the total than natural sources.
+[phy25-s2.8.b] Radon is a gas that you cannot see, smell or taste, so you can only know it is there by measuring it. It is dangerous because of where its radiation ends up.
+[phy25-s2.8.0] Radon is a radioactive noble gas with no colour, smell or taste. Radon-222 is an alpha emitter formed by the decay of radium-226 in the uranium series, and its half-life is 3.8 days.
+[phy25-s2.8.1] It decays to polonium-218: ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He. The polonium daughter is a solid and is radioactive too.
+[phy25-s2.8.2] It is inhaled, so the alpha particles that it and its daughters emit inside the lungs are absorbed in a very small volume of lung tissue. They ionise and damage cells, which increases the risk of lung cancer.
+[phy25-s2.8.3] It builds up in buildings because it seeps up through the ground and through cracks and gaps in floors, then collects in poorly ventilated rooms, especially ground floors and basements.
+[phy25-s2.9.b] Because radon can't be sensed, houses are tested, and if the level is high it can be reduced by stopping the gas getting in or by clearing it out.
+[phy25-s2.9.0] Radon in a house is measured with a detector left in place for a long time, typically a few months, because levels change from day to day.
+[phy25-s2.9.1] A sump is a small pit under the floor with a pipe that carries radon from under the house to the outside, sometimes with a fan.
+[phy25-s2.9.2] A radon barrier or membrane under the floor stops the gas rising into the house.
+[phy25-s2.9.3] Sealing cracks reduces the ways in, and improving ventilation clears the gas that has got in.
+[phy25-s2.10.b] The three emissions are different in what they are made of. That difference decides how they behave in matter and in fields.
+[phy25-s2.10.0] Alpha particle (α): a helium nucleus, ⁴₂He, made of two protons and two neutrons. Its charge is +2e (+3.2 × 10⁻¹⁹ C) and its mass about 4 u (6.64 × 10⁻²⁷ kg), about 7300 times the mass of an electron. It is emitted by large nuclei.
+[phy25-s2.10.1] Beta particle (β⁻): a fast-moving electron, ⁰₋₁e, with charge −e and mass about 1/1800 of a proton's. It is created in the nucleus when a neutron changes into a proton. It is not an electron from the electron cloud of the atom.
+[phy25-s2.10.2] Beta-plus (β⁺): a positron, ⁰₊₁e, the antiparticle of the electron, with the same mass and charge +e. It is emitted when a proton changes into a neutron.
+[phy25-s2.10.3] Gamma ray (γ): high-frequency electromagnetic radiation, photons of very high energy and very short wavelength, with no charge and no mass. It travels at the speed of light and is emitted when a nucleus falls from an excited state, usually just after an alpha or beta decay.
+[phy25-s2.11.b] The more strongly a radiation ionises, the sooner it is stopped. So the order for ionising is the reverse of the order for penetrating.
+[phy25-s2.11.0] Ionising ability: alpha is strong, because its large charge and mass and slow speed make many ion pairs along a short path. Beta is moderate and gamma is weak.
+[phy25-s2.11.1] Penetrating power, in the reverse order: alpha is stopped by a sheet of paper, the outer layer of skin, or a few centimetres of air.
+[phy25-s2.11.2] Beta is stopped by a few millimetres of aluminium, and it passes through paper.
+[phy25-s2.11.3] Gamma is not completely stopped by any thickness, but its intensity is reduced greatly by thick lead or concrete.
+[phy25-s2.11.4] Summary: alpha is a helium nucleus, charge +2e, relatively heavy, strongly ionising, weakly penetrating and deflected. Beta is an electron, charge −e, light, moderately ionising and penetrating, and deflected. Gamma is an electromagnetic wave, no charge, weakly ionising, very penetrating and not deflected.
+[phy25-s2.12.b] Charged particles bend in electric and magnetic fields and uncharged radiation does not. The bending shows the sign of the charge and tells the three emissions apart.
+[phy25-s2.12.0] Alpha and beta are charged and are deflected by magnetic and electric fields. Gamma has no charge and is not deflected.
+[phy25-s2.12.1] Alpha and beta are deflected in opposite directions because their charges have opposite signs. Alpha is deflected less than beta because its mass is so much greater.
+[phy25-s2.12.2] In a magnetic field use the left-hand rule. Beta⁻ is a negative charge, so take the current direction as opposite to its motion.
+[phy25-s2.12.3] Worked direction: with the field into the page and particles moving up the page, alpha bends to the left and beta⁻ bends to the right.
+[phy25-s2.12.4] In an electric field between two plates, alpha is attracted to the negative plate and beta⁻ to the positive plate.
+[phy25-s2.12.5] Diagram: a source in a lead box with a narrow opening and a magnetic field into the page (crosses). Draw three paths from the opening: one bending slightly left (alpha), one bending strongly right (beta) and one straight (gamma). Draw a second diagram with two charged plates instead.
+[phy25-s2.13.b] A nuclear equation shows what a nucleus turns into when it decays. It uses a notation that records protons and neutrons, and it follows two simple conservation rules.
+[phy25-s2.13.0] In the notation ᴬ_Z X, Z is the atomic number (the number of protons) and A is the mass number (the number of protons plus neutrons). The number of neutrons = A − Z.
+[phy25-s2.13.1] Examples: radon-222 has 86 protons and 136 neutrons; gold-197 has 79 protons and 118 neutrons; iodine-131 has 53 protons and 78 neutrons.
+[phy25-s2.13.2] In every nuclear equation the total mass number and the total atomic number (charge) are the same on the two sides.
+[phy25-s2.13.3] In alpha and beta decay the element changes, which is called transmutation. In gamma decay it does not.
+[phy25-s2.14.b] Alpha decay shrinks the nucleus, while beta decay changes a neutron into a proton or a proton into a neutron. Each type changes A and Z in a fixed way.
+[phy25-s2.14.0] Alpha decay: ᴬ_Z X → ᴬ⁻⁴_(Z−2) Y + ⁴₂He. The mass number falls by 4 and the atomic number falls by 2. Example: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. Others: ²²⁴₈₈Ra → ²²⁰₈₆Rn + ⁴₂He; ²³⁸₉₄Pu → ²³⁴₉₂U + ⁴₂He; ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He.
+[phy25-s2.14.1] Beta-minus decay: ᴬ_Z X → ᴬ_(Z+1) Y + ⁰₋₁e + ν̄. The mass number is unchanged and the atomic number rises by 1, because a neutron becomes a proton: n → p + e⁻ + ν̄.
+[phy25-s2.14.2] Beta-minus examples: ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e + ν̄; ⁴⁰₁₉K → ⁴⁰₂₀Ca + ⁰₋₁e + ν̄; ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄; ²⁴¹₉₄Pu → ²⁴¹₉₅Am + ⁰₋₁e + ν̄.
+[phy25-s2.14.3] Beta-plus decay: ᴬ_Z X → ᴬ_(Z−1) Y + ⁰₊₁e + ν, where a proton becomes a neutron. Example: ¹⁸₉F → ¹⁸₈O + ⁰₊₁e + ν. Fluorine-18 is the positron emitter used in PET scanners.
+[phy25-s2.14.4] The ν̄ is an antineutrino, and ν is a neutrino. Each is a neutral particle of very small mass that interacts very weakly with matter. It is emitted with the beta particle and carries off part of the energy, so beta particles are emitted with a range of energies.
+[phy25-s2.14.5] Pauli proposed the neutrino to save the conservation of energy and momentum.
+[phy25-s2.15.b] Gamma decay changes the energy of a nucleus but not its make-up. A long chain of alpha and beta decays can be worked out from only its start and end.
+[phy25-s2.15.0] Gamma decay: the mass number and atomic number do not change. The nucleus goes from an excited state, written with *, to a lower state and emits a gamma photon.
+[phy25-s2.15.1] Example: cobalt-60 decays by beta emission to an excited nickel-60 nucleus, which emits gamma rays of average energy 1.25 MeV: ⁶⁰₂₈Ni* → ⁶⁰₂₈Ni + γ.
+[phy25-s2.15.2] Counting particles in a decay series: alpha particles = (A start − A end) ÷ 4. Do the alphas first, because beta decay does not change the mass number.
+[phy25-s2.15.3] Then find the atomic number after those alphas = Z start − 2 × (number of alphas). Beta particles = Z end − that value.
+[phy25-s2.15.4] Examples: thorium-232 to thorium-228 is 1 alpha and 2 beta. Radium-224 to lead-208 is 4 alpha and 2 beta. Uranium-238 to lead-206 is 8 alpha and 6 beta.
+[phy25-s2.16.b] Whether a nucleus is stable depends on the balance between two forces. That balance explains which isotopes are radioactive and how they decay.
+[phy25-s2.16.0] Isotopes are nuclei (atoms) of the same element with the same number of protons, the same atomic number, but different numbers of neutrons and so different mass numbers.
+[phy25-s2.16.1] Isotopes of an element have the same chemical properties but different nuclear properties, so one may be stable and another radioactive. Carbon-12 has 6 protons and 6 neutrons and is stable. Carbon-14 has 6 protons and 8 neutrons and is a radioactive beta emitter.
+[phy25-s2.16.2] Stability is a balance. The strong nuclear force attracts all nucleons (protons and neutrons) to each other, while the electrostatic force repels the protons from each other.
+[phy25-s2.16.3] Light stable nuclei have about equal numbers of protons and neutrons. Heavier stable nuclei need more neutrons than protons, because extra neutrons add attraction without adding repulsion.
+[phy25-s2.16.4] Too many neutrons for the protons: the nucleus decays by beta-minus, as a neutron changes to a proton. Too few neutrons: it decays by beta-plus, as a proton changes to a neutron.
+[phy25-s2.16.5] Very large nuclei, beyond lead in the periodic table, are unstable and tend to decay by alpha emission, which reduces their size.
+[phy25-s2.16.6] Stability is explained more fully by binding energy: a nucleus with more binding energy per nucleon is more stable. This is taught in the subsection on mass–energy, binding energy and accelerators.
+[phy25-s2.16.7] Graph: plot neutrons N (y-axis) against protons Z (x-axis). Stable nuclei lie on a narrow band that follows N = Z for small Z and curves above it for large Z. Label the regions 'too many neutrons: beta-minus', 'too few neutrons: beta-plus' and 'too big: alpha'.
+[phy25-s2.17.b] Two of nature's four fundamental forces act only inside the nucleus. One holds the nucleus together, and the other makes certain nuclei decay.
+[phy25-s2.17.0] The four fundamental forces of nature are gravity, the electromagnetic force, the strong nuclear force and the weak nuclear force.
+[phy25-s2.17.1] The strong nuclear force acts between nucleons. It attracts them and holds the nucleus together against the repulsion between protons. Its range is very short, about the size of a nucleus (10⁻¹⁵ m), where it is stronger than the electromagnetic repulsion. It has no effect at larger distances.
+[phy25-s2.17.2] The weak nuclear force is responsible for beta decay, because it changes a neutron into a proton or a proton into a neutron. It is the force that makes certain nuclei decay, and it also has a very short range.
+[phy25-s2.17.3] From strongest to weakest the forces are the strong, electromagnetic, weak and gravitational forces. The strong and weak forces act only at nuclear distances, but the electromagnetic and gravitational forces have unlimited range.
+[phy25-s2.18.b] Radiation damages living cells, so how dangerous a source is depends on its type, where it is and how it is handled. Simple precautions cut the risk a great deal.
+[phy25-s2.18.0] Ionising radiation damages living cells by ionising molecules such as DNA. At high doses it can kill cells and cause burns and radiation sickness. It can also cause mutations that may lead to cancer. The harm depends on the dose (the amount absorbed), the type of radiation and the tissue.
+[phy25-s2.18.1] Alpha outside the body is stopped by skin and air, so it is a small hazard. Alpha inside the body, for example radon in the lungs, is very harmful because all its energy goes into a small volume of tissue.
+[phy25-s2.18.2] Beta penetrates skin and is a hazard outside and inside the body. Gamma passes through the body, so it is a hazard from outside.
+[phy25-s2.18.3] Precautions with a source: keep the time of exposure short, and stay as far away as possible by handling it with tongs and never with the hands, because the intensity falls as the distance increases.
+[phy25-s2.18.4] Use the right shielding, for example a lead-lined container, and wear protective clothing and gloves.
+[phy25-s2.18.5] Do not eat or drink, and wash hands afterwards. Store the source in a labelled, locked, shielded store, and wear a film badge or dosimeter where exposure is monitored.
+[phy25-s2.19.b] Radioactive materials are useful in medicine, industry and power generation. The type of radiation and the half-life are chosen to suit the job.
+[phy25-s2.19.0] Smoke detector: it contains americium-241, an alpha emitter in a small sealed chamber. Alpha particles ionise the air between two electrodes, giving a small current, and smoke reduces the current and sets off the alarm. Americium-241 has a half-life of 432 years.
+[phy25-s2.19.1] The alpha particles in a smoke detector are not a health hazard, because they are stopped by a few centimetres of air and the casing and cannot penetrate skin.
+[phy25-s2.19.2] Cobalt-60, made artificially in a nuclear reactor, is a source of gamma rays used to irradiate food and food packaging to kill microorganisms and delay spoilage.
+[phy25-s2.19.3] Fluorine-18, a positron emitter, is used in PET scanners to see how a patient with cancer responds to treatment.
+[phy25-s2.19.4] Benefit against risk: because the materials are useful, the aim is to keep exposure as low as is reasonably possible. Long-lived radioactive waste needs safe storage for a very long time.
+
+CANDIDATES phy25-s1: 1. Atomic models and emission spectra
+[phy25-s1.0.b] A model in physics is a simplified picture of something we can't see directly. The picture of the atom has been replaced several times, each time because experiments showed the old picture was incomplete.
+[phy25-s1.0.0] A model explains the observations made so far and predicts new ones. It is kept while its predictions match experiments, and changed or replaced when they do not. The models of the atom are the standard example of this.
+[phy25-s1.0.1] Atom basics: an atom is electrically neutral. Its nucleus (the central core) contains protons, with charge +e, and neutrons, with no charge. Electrons, with charge −e, are outside it, and their number equals the number of protons. e = 1.602 × 10⁻¹⁹ C.
+[phy25-s1.0.2] In 1897 J. J. Thomson identified the electron from cathode rays, which are very light negative particles that come out of atoms. This showed that atoms have parts and are not indivisible, so any model had to say where the electrons are.
+[phy25-s1.0.3] An alpha particle is a helium nucleus: two protons and two neutrons, with charge +2e. Some radioactive substances emit it, and it is the projectile (the fired particle) in Rutherford's experiment.
+[phy25-s1.0.4] An atom is about 10⁻¹⁰ m across, but its nucleus is about 10⁻¹⁵ to 10⁻¹⁴ m across, so the nucleus is roughly ten thousand to a hundred thousand times smaller. Nearly all the mass of an atom is in the nucleus.
+[phy25-s1.0.5] The neutron was not discovered until 1932, by Chadwick, so the early models describe the nucleus only as a positive core.
+[phy25-s1.1.b] In 1904 Thomson proposed the first model of an atom with parts inside it. It had to explain two things: atoms are neutral, yet electrons can be pulled out of them.
+[phy25-s1.1.0] The plum pudding model: the atom is a sphere of uniform positive charge with electrons embedded in it, like plums in a pudding or raisins in a bun.
+[phy25-s1.1.1] The model explains why atoms are neutral, because the positive charge cancels the charge of the electrons, and why electrons can be removed from atoms.
+[phy25-s1.1.2] It makes a prediction. The positive charge is spread out and electrons are far too light to deflect a heavy alpha particle, so fast alpha particles fired at a thin foil should pass straight through with only very small deflections.
+[phy25-s1.1.3] Limit 1: it could not explain the large deflections later seen in the gold-foil experiment.
+[phy25-s1.1.4] Limit 2: it could not explain why atoms emit light only at particular frequencies, which gives a line spectrum.
+[phy25-s1.1.5] Diagram: a large circle shaded to show positive charge, with small dots marked − (electrons) scattered inside it. Label 'positive charge spread through the atom' and 'electrons'.
+[phy25-s1.2.b] In 1909 Geiger and Marsden, working under Rutherford, fired alpha particles at a thin gold foil and watched where they went. Their results did not match the plum pudding prediction.
+[phy25-s1.2.0] Source: alpha particles from a source in a lead container with a narrow opening, which gives a narrow beam.
+[phy25-s1.2.1] Target: a very thin gold foil. Gold can be beaten into very thin foil, so each alpha particle meets only a few layers of atoms.
+[phy25-s1.2.2] Detector: a zinc sulfide screen that gives a tiny flash of light when an alpha particle strikes it, viewed through a microscope. The screen can be moved round the foil to count flashes at different angles.
+[phy25-s1.2.3] The whole apparatus is in a vacuum, so that air does not absorb the alpha particles.
+[phy25-s1.2.4] Observation 1: most alpha particles passed straight through the foil or were deflected only slightly.
+[phy25-s1.2.5] Observation 2: a small number were deflected through large angles.
+[phy25-s1.2.6] Observation 3: a very few rebounded almost straight back towards the source.
+[phy25-s1.2.7] Diagram: alpha source in a lead box with a narrow opening, thin gold foil, and a movable zinc sulfide screen with a microscope. Draw four alpha paths (straight through, small deflection, large deflection, rebound) and label each.
+[phy25-s1.3.b] Each observation points to a feature of the atom that the plum pudding model could not explain. In 1911 Rutherford put them together as the nuclear model.
+[phy25-s1.3.0] Most alpha particles pass straight through, so the atom is mostly empty space.
+[phy25-s1.3.1] A few are deflected through large angles, so the positive charge of the atom is concentrated in a very small region, the nucleus. A positive alpha particle passing close to a positive nucleus is strongly repelled, which cannot happen if the positive charge is spread through a sphere.
+[phy25-s1.3.2] A few rebound, so the nucleus is also very massive (dense) and holds almost all the mass of the atom. An alpha particle can only bounce back from something much heavier than itself.
+[phy25-s1.3.3] The nuclear model: a small, dense, positively charged nucleus at the centre, with electrons around it at relatively great distances. The electrons are too light to deflect alpha particles noticeably.
+[phy25-s1.3.4] Limit 1: in classical physics (physics before quantum ideas) an electron moving round a nucleus is accelerating, so it should radiate electromagnetic waves, lose energy and spiral into the nucleus. Atoms are stable, so the model is incomplete.
+[phy25-s1.3.5] Limit 2: it could not explain line spectra.
+[phy25-s1.3.6] Diagram: a dot for the nucleus, with an alpha path curving away from it. Label 'alpha particle repelled by the nucleus'.
+[phy25-s1.4.b] Rutherford's atom could not explain why atoms are stable or why they give out light at only certain frequencies. In 1913 Bohr built on the nuclear model to explain the line spectrum of hydrogen.
+[phy25-s1.4.0] Electrons move round the nucleus only in certain allowed orbits, each with a definite fixed energy. These energies are the energy levels of the atom.
+[phy25-s1.4.1] An electron in an allowed level does not radiate energy. This went against classical physics, but Bohr accepted it because it explained the hydrogen spectrum.
+[phy25-s1.4.2] The energy of an electron in an atom is quantised, which means restricted to certain separate amounts, with no values in between.
+[phy25-s1.4.3] Success: the model gave the correct frequencies for the hydrogen spectrum.
+[phy25-s1.5.b] Light comes from electrons changing level. Each change is a jump, and each fall gives out one photon (a packet of light energy).
+[phy25-s1.5.0] An electron can move from one level to another, a quantum leap or quantum jump, only by gaining or losing exactly the energy difference between the two levels. It cannot exist between levels.
+[phy25-s1.5.1] When an electron falls from a higher level to a lower level, the atom emits one photon whose energy equals the difference in energy between the two levels.
+[phy25-s1.5.2] The lowest level is the ground state; any higher level is an excited state. An atom in its ground state can absorb energy from heating, an electric current, collisions or a photon of exactly the right energy, and an electron jumps up to a higher level.
+[phy25-s1.5.3] Energies of bound electrons are written as negative numbers, because zero is the energy of a free electron that has just escaped the atom. The energy needed to remove an electron completely is the ionisation energy.
+[phy25-s1.5.4] Diagram 1: nucleus at the centre and three circles for the first three levels. Show an electron on an outer circle with an arrow to an inner circle, and a wavy arrow labelled 'photon emitted'.
+[phy25-s1.5.5] Diagram 2: an energy-level diagram of horizontal lines with energies in eV, ground state at the bottom. Draw upward arrows labelled 'absorbs energy' and downward arrows labelled 'emits photon'.
+[phy25-s1.6.b] Bohr's model works for hydrogen and was a big step, but it is a model, and it was improved on as new evidence arrived. The accepted picture today is the quantum-mechanical model.
+[phy25-s1.6.0] Limits of Bohr's model: it worked well for hydrogen, which has one electron, but not for atoms with more electrons. It did not explain why only certain orbits are allowed, and it pictures the electron as a particle in a definite circular orbit.
+[phy25-s1.6.1] In 1924 de Broglie suggested that matter, including electrons, has wave properties.
+[phy25-s1.6.2] Schrödinger (1926) and Heisenberg (1927) developed the quantum-mechanical model. The electron is described by a wave function, and its position is given only as a probability, an 'electron cloud'. Heisenberg showed that exact position and momentum cannot both be known.
+[phy25-s1.6.3] The quantum-mechanical model keeps discrete energy levels but drops definite orbits. It is the model accepted today, though the specification says models are changed or abandoned when further experiments require it.
+[phy25-s1.6.4] Summary: Thomson (1904), a positive sphere with electrons, from the discovery of the electron. Rutherford (1911), the nuclear model, from the gold-foil experiment. Bohr (1913), energy levels, from the hydrogen line spectrum. Quantum-mechanical model (1920s), from the wave properties of electrons.
+[phy25-s1.6.5] Each model replaced the one before because new evidence did not fit it.
+[phy25-s1.7.b] Hot or excited matter gives out light. Spreading that light into its separate wavelengths shows what kind of source it came from, and there are two kinds of emission spectrum.
+[phy25-s1.7.0] A continuous spectrum contains all wavelengths (colours) in a range with no gaps. It is emitted by a hot solid, for example the filament of a lamp.
+[phy25-s1.7.1] A line emission spectrum is bright lines at certain specific wavelengths (frequencies) on a dark background. It is emitted by an excited gas of separate atoms at low pressure, for example hydrogen in a gas-discharge tube or a sodium lamp, whose yellow light is strongest at about 589 nm.
+[phy25-s1.7.2] Each element has its own pattern of lines, which acts like a fingerprint, so the pattern can be used to identify the element.
+[phy25-s1.7.3] To show the lines, the light is spread out into its separate wavelengths by a prism or a diffraction grating.
+[phy25-s1.7.4] An atom absorbs photons of exactly the same energies it emits. Cooler gas in front of a source of continuous light therefore removes those wavelengths, leaving dark lines (an absorption spectrum) at the positions of the element's emission lines.
+[phy25-s1.8.b] A line spectrum is direct evidence for energy levels. In a gas-discharge tube the steps follow the Bohr model.
+[phy25-s1.8.0] 1. Energy is supplied to the gas, by an electric current or by heat.
+[phy25-s1.8.1] 2. Electrons in the atoms absorb energy and jump to higher (excited) energy levels.
+[phy25-s1.8.2] 3. The electrons are unstable there, so they fall back to lower levels, directly or in steps.
+[phy25-s1.8.3] 4. Each fall emits one photon whose energy equals the difference between the two levels.
+[phy25-s1.8.4] The result is lines and not a continuous band because the levels have only certain energies. So only certain energy gaps exist, and only photons of certain energies, and therefore certain frequencies and wavelengths, are emitted.
+[phy25-s1.8.5] This is the main evidence that energy levels in atoms are quantised.
+[phy25-s1.9.b] Higher Level adds the equation that links the size of an energy gap to the light given out. It lets you work out the frequency and wavelength of a spectral line from the energy levels.
+[phy25-s1.9.0] E₂ − E₁ = hf, where E₂ is the energy of the higher level, E₁ the energy of the lower level, h Planck's constant and f the frequency of the photon emitted when an electron falls from E₂ to E₁. It is the same photon energy as E = hf.
+[phy25-s1.9.1] h = 6.626 × 10⁻³⁴ J s. Frequency and wavelength are linked by c = fλ, with c = 2.998 × 10⁸ m s⁻¹, so E₂ − E₁ = hc/λ.
+[phy25-s1.9.2] Use joules in the equation. Convert from electronvolts first, using 1 eV = 1.602 × 10⁻¹⁹ J (the energy gained by one electron through 1 V). Mixing eV and J is the usual mistake.
+[phy25-s1.9.3] The bigger the energy gap, the larger the photon energy, the higher the frequency and the shorter the wavelength. To rank transitions by wavelength, rank the gaps and reverse the order.
+[phy25-s1.9.4] A photon is absorbed only if its energy matches an energy gap exactly. A photon with too little energy is not absorbed, and extra energy does not get stored.
+[phy25-s1.9.5] Level energies are negative, so keep the sign when subtracting. E₂ is the higher level, which is the less negative one.
+[phy25-s1.10.b] Exam questions give the level energies in a diagram or table, so use the values you are given. These worked examples show the method for each type of question.
+[phy25-s1.10.0] Hydrogen (Bohr model) levels: level 1 is −13.6 eV, level 2 is −3.40 eV and level 3 is −1.51 eV. For the fall from level 3 to level 2, E₂ − E₁ = −1.51 − (−3.40) = 1.89 eV.
+[phy25-s1.10.1] Convert to joules: 1.89 × 1.602 × 10⁻¹⁹ = 3.03 × 10⁻¹⁹ J.
+[phy25-s1.10.2] Frequency: f = (3.03 × 10⁻¹⁹) ÷ (6.626 × 10⁻³⁴) = 4.57 × 10¹⁴ Hz.
+[phy25-s1.10.3] Wavelength: λ = c ÷ f = (2.998 × 10⁸) ÷ (4.57 × 10¹⁴) = 6.56 × 10⁻⁷ m = 656 nm, which is red light.
+[phy25-s1.10.4] The fall from level 2 to level 1 gives 10.2 eV and λ = 122 nm, which is ultraviolet and not visible. The fall 4 → 2 (level 4 is −0.85 eV) gives 2.55 eV and 486 nm, shorter than 3 → 2 because its gap is larger.
+[phy25-s1.10.5] Finding a level (sample data): an electron falls from a level of −1.0 × 10⁻¹⁹ J and gives light of frequency 5.0 × 10¹⁴ Hz. hf = 6.626 × 10⁻³⁴ × 5.0 × 10¹⁴ = 3.31 × 10⁻¹⁹ J.
+[phy25-s1.10.6] So E₁ = E₂ − hf = −1.0 × 10⁻¹⁹ − 3.31 × 10⁻¹⁹ = −4.31 × 10⁻¹⁹ J.
+[phy25-s1.10.7] Ranking (sample data): four falls have gaps of 2.0, 3.0, 1.5 and 4.5 × 10⁻¹⁹ J. The shortest wavelength comes from the 4.5 gap, then 3.0, then 2.0, and the longest from the 1.5 gap.
+[phy25-s1.11.b] A star is too far away to sample, but its light carries a record of what it is made of. Matching that record to laboratory spectra identifies its elements.
+[phy25-s1.11.0] The light from a star passes through the star's cooler outer gas, which absorbs particular wavelengths and leaves dark lines. Matching these lines with line spectra of elements measured in the laboratory identifies which elements are in the star.
+[phy25-s1.11.1] The Sun and other stars are made mostly of hydrogen and helium.
+[phy25-s1.11.2] Helium: in 1868 a bright yellow line in the Sun's spectrum matched no known element, so it was named helium after the Greek word for the Sun. Helium was found on Earth only in 1895, the standard example of an element found in space first.
+[phy25-s1.11.3] Spectra are also used in the laboratory to identify the elements in a sample.
+[phy25-s1.12.b] Spectra also show how galaxies move. The lines of a given element appear in the light from a distant galaxy, but not quite where they appear in the laboratory.
+[phy25-s1.12.0] Red shift: lines in the light from distant galaxies appear at longer wavelengths (lower frequencies) than the same lines produced in the laboratory, shifted towards the red end of the spectrum.
+[phy25-s1.12.1] It is the Doppler effect (a change in observed frequency caused by relative motion) for light from a source moving away from us. The speed can be found from the shift. Light from a source moving towards us is blue-shifted.
+[phy25-s1.12.2] The more distant galaxies show larger red shifts, so they are moving away faster. The galaxies are moving apart, which shows that the universe is expanding. Hubble found this in 1929, and it leads to the Big Bang model.
+[phy25-s1.12.3] Red shift does not mean the light turns red or that the galaxy is red. It means the lines have moved to longer wavelengths.
+
+CANDIDATES phy14-s1: 1. The electromagnetic spectrum and dispersion
+[phy14-s1.0.b] Light, radio waves and X-rays look very different, but they are all the same kind of wave. Together they make up the electromagnetic (EM) spectrum, and the only real differences between them are wavelength and frequency.
+[phy14-s1.0.0] An electromagnetic wave is a transverse wave (the oscillation is at right angles to the direction of travel) made of oscillating electric and magnetic fields. It carries energy and needs no medium, so it can cross empty space.
+[phy14-s1.0.1] In a vacuum every EM wave travels at the same speed, c = 3.0 × 10⁸ m s⁻¹. In air the speed is almost the same.
+[phy14-s1.0.2] The electromagnetic spectrum is the whole family of EM waves arranged in order of wavelength or frequency. It is continuous, so the bands have no sharp edges and neighbouring bands overlap.
+[phy14-s1.0.3] The specification describes the spectrum as a family of radiation travelling at the speed of light as a stream of photons with wave-like properties. A photon is a packet of EM energy.
+[phy14-s1.0.4] The energy of one photon depends on frequency: E = hf, where h = 6.63 × 10⁻³⁴ J s. Higher frequency means more energy per photon, which is why X-rays are far more damaging than radio waves.
+[phy14-s1.0.5] Because c is fixed, c = fλ holds for every EM wave in a vacuum, so higher frequency means shorter wavelength. Use λ in m, f in Hz and c in m s⁻¹.
+[phy14-s1.1.b] The spectrum is divided into seven named bands. You need to put them in order and know that increasing frequency means decreasing wavelength.
+[phy14-s1.1.0] In order of increasing frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Radio has the lowest frequency and gamma rays the highest.
+[phy14-s1.1.1] In order of decreasing wavelength the list is the same, because a longer wavelength means a lower frequency. The two orders are not opposite lists of names; they are the same list read with the other quantity.
+[phy14-s1.1.2] Typical wavelengths (textbook values; the edges are not sharp): radio, longer than about 1 m up to kilometres; microwaves, about 1 mm to 1 m; infrared, about 700 nm to 1 mm.
+[phy14-s1.1.3] Visible light is about 400 nm to 700 nm. Ultraviolet is about 10 nm to 400 nm, X-rays about 0.01 nm to 10 nm, and gamma rays are shorter than about 0.01 nm.
+[phy14-s1.1.4] Prefixes: kHz is 10³ Hz, MHz is 10⁶ Hz, GHz is 10⁹ Hz and THz is 10¹² Hz. A nanometre (nm) is 10⁻⁹ m.
+[phy14-s1.2.b] Visible light is a very narrow slice of the spectrum, the only part the human eye detects. Inside it, each colour has its own wavelength and frequency.
+[phy14-s1.2.0] Visible light runs from about 400 nm (violet) to about 700 nm (red). Using f = c/λ, 700 nm gives a frequency of about 4.3 × 10¹⁴ Hz and 400 nm gives about 7.5 × 10¹⁴ Hz.
+[phy14-s1.2.1] From the longest wavelength to the shortest, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.2.2] Red has the longest wavelength and the lowest frequency. Violet has the shortest wavelength and the highest frequency, so a violet photon carries more energy than a red one.
+[phy14-s1.3.b] The bands are the same kind of wave, so they obey the same wave laws. What changes from band to band is how each is made, detected, absorbed and used.
+[phy14-s1.3.0] All EM waves travel at c in a vacuum, carry energy, and can be reflected, refracted, diffracted (spread out round an edge or through a gap), made to interfere and polarised.
+[phy14-s1.3.1] They differ in how they are produced, how they are detected, how materials absorb them, and what they are used for.
+[phy14-s1.3.2] Diffraction is noticeable only when the wavelength is comparable to the size of the gap or obstacle. This is why long radio waves bend round hills and buildings, while light, with a far smaller wavelength, shows no such bending at everyday scales.
+[phy14-s1.4.b] The parts of the spectrum beyond visible light were found one at a time, by people who looked for effects just past the ends of the visible spectrum.
+[phy14-s1.4.0] In 1800 William Herschel found infrared: a thermometer placed beyond the red end of a prism's spectrum warmed up even though no light was visible there.
+[phy14-s1.4.1] In 1801 Johann Ritter found ultraviolet: silver chloride darkened beyond the violet end of the spectrum.
+[phy14-s1.4.2] In the 1860s James Clerk Maxwell showed that light is an electromagnetic wave and predicted that other EM waves should exist.
+[phy14-s1.4.3] In the late 1880s Heinrich Hertz made and detected radio waves, confirming Maxwell's prediction.
+[phy14-s1.5.b] EM waves are made whenever electric charges accelerate or change energy. Different ways of doing this produce different bands.
+[phy14-s1.5.0] Charges oscillating in a conductor, such as alternating current in a radio aerial or transmitter, produce radio waves and microwaves.
+[phy14-s1.5.1] Hot objects emit a spread of wavelengths, and the hotter the object, the shorter the typical wavelength. Warm everyday objects emit infrared, a hot filament glows, and the Sun is hot enough to emit mostly visible light with infrared and ultraviolet.
+[phy14-s1.5.2] Every object above absolute zero emits infrared radiation. The hotter it is, the more it emits and the shorter the typical wavelength.
+[phy14-s1.5.3] Electrons changing energy level inside atoms emit visible and ultraviolet light, and X-rays when the electrons involved are the inner ones.
+[phy14-s1.5.4] Fast electrons suddenly stopped by a metal target produce X-rays.
+[phy14-s1.5.5] Changes in the nucleus (the tiny central part of an atom) produce gamma rays.
+[phy14-s1.6.b] These two bands have the longest wavelengths, and they carry most of our communications. Their sources are mainly electrical circuits.
+[phy14-s1.6.0] Radio waves are made by transmitter aerials, where charges oscillate, and by natural sources such as stars and galaxies, which radio telescopes study. They are detected by an aerial connected to a receiver.
+[phy14-s1.6.1] Uses of radio waves: radio and television broadcasting, radar, communicating with satellites and spacecraft, and mobile and wireless systems at the short-wavelength end. FM radio broadcasts are at about 88 to 108 MHz.
+[phy14-s1.6.2] Radio waves have wavelengths from metres to kilometres, so they diffract round hills and buildings. At everyday levels they are not a hazard.
+[phy14-s1.6.3] Microwaves are made by a magnetron (the device inside a microwave oven) and by transmitter circuits for phones, Wi-Fi, satellites and radar. They are detected by an aerial and receiver. Wi-Fi uses microwaves at about 2.4 GHz.
+[phy14-s1.6.4] Uses of microwaves: microwave ovens, mobile-phone and Wi-Fi signals, satellite communication and radar. In an oven, water molecules in the food absorb the energy and the food heats.
+[phy14-s1.6.5] The hazard of microwaves is that absorption heats body tissue, which is why the oven door is shielded.
+[phy14-s1.7.b] Infrared is the heat radiation given out by anything warm. Visible light is the narrow band our eyes use, and it is also the basis of much technology.
+[phy14-s1.7.0] Infrared sources are all warm objects: people, fires, radiators, the Sun and filament lamps.
+[phy14-s1.7.1] Uses of infrared: heating and cooking (grills, radiant heaters), TV and other remote controls (an infrared remote typically uses a wavelength of about 940 nm), thermal imaging and night vision, forehead thermometers, and weather-satellite images of cloud and temperature.
+[phy14-s1.7.2] Infrared is detected by a thermometer with a blackened bulb (black absorbs radiation well, so the bulb warms), a thermopile, an infrared camera, a digital camera, or heat-sensitive skin. A phone camera shows a remote control's infrared as a white or purple glow.
+[phy14-s1.7.3] The hazard of infrared is its heating effect, which can cause burns.
+[phy14-s1.7.4] Visible light comes from the Sun, flames, filament lamps, LEDs and other hot or luminous objects. Uses include seeing, photography, optical fibres and lasers.
+[phy14-s1.7.5] Visible light is detected by the retina (the light-sensitive layer at the back of the eye), photographic film, light-dependent resistors, photocells and camera sensors.
+[phy14-s1.7.6] The hazard of visible light is that very bright sources, such as the Sun or lasers, can damage the retina.
+[phy14-s1.8.b] Ultraviolet (UV) lies just beyond violet, with a shorter wavelength and a higher frequency. Each UV photon carries more energy than a visible photon, which makes UV both useful and harmful.
+[phy14-s1.8.0] UV sources are the Sun, UV lamps and tubes, electric arcs such as those in welding, and very hot objects.
+[phy14-s1.8.1] Uses: sterilising water and surfaces (UV kills microbes), fluorescent effects such as security marks on notes that detect forgeries, curing dental fillings and glues, sunbeds, and causing the skin to make vitamin D.
+[phy14-s1.8.2] UV is detected by fluorescent materials (which glow when UV falls on them), photographic film, UV-sensitive paper and sensors.
+[phy14-s1.8.3] Hazards: sunburn, skin ageing, skin cancer and eye damage, because UV photons carry enough energy to damage cells.
+[phy14-s1.8.4] UV is partly ionising: the highest-frequency UV can knock electrons out of atoms.
+[phy14-s1.9.b] These two bands have the shortest wavelengths and the highest frequencies, so their photons carry the most energy. They overlap in wavelength, and the difference between them is where they come from.
+[phy14-s1.9.0] X-rays are made when a beam of fast electrons strikes a metal target, and by some hot cosmic objects. They are detected by photographic film, fluorescent screens, digital detectors and a Geiger–Müller tube.
+[phy14-s1.9.1] Uses of X-rays: imaging bones, airport baggage scanners, checking welds and castings for cracks, and treating cancer. They pass through soft tissue but are absorbed more by bone and denser material, which is why bones show up on an X-ray image.
+[phy14-s1.9.2] Gamma rays come from the nucleus of a radioactive atom, from nuclear reactions and from some cosmic events. They are detected by a Geiger–Müller tube or a scintillation detector.
+[phy14-s1.9.3] Uses of gamma rays: sterilising medical equipment, food irradiation, killing cancer cells (radiotherapy), tracing and imaging in medicine, and finding flaws in metal. Cobalt-60 is a gamma-ray source used for sterilising and food irradiation.
+[phy14-s1.9.4] Both X-rays and gamma rays are ionising, so they damage cells. Gamma rays are also highly penetrating, so they are shielded with thick lead or concrete.
+[phy14-s1.9.5] X-rays and gamma rays overlap in wavelength and frequency. The difference is origin: X-rays come from electrons in atoms or electrons being stopped, gamma rays from the nucleus. Penetration and energy depend on the individual ray, not on its name.
+[phy14-s1.10.b] Some radiation carries enough energy per photon to wreck atoms. This is the dividing line between harmless-at-low-levels and dangerous radiation, and it depends on frequency, not brightness.
+[phy14-s1.10.0] Ionising radiation is radiation whose photons carry enough energy to knock electrons out of atoms and molecules, forming ions (charged particles). This can damage living cells and DNA, and can cause cancer.
+[phy14-s1.10.1] Ionising: X-rays, gamma rays and the highest-frequency ultraviolet. Non-ionising: radio waves, microwaves, infrared and visible light. Ionising ability increases with frequency.
+[phy14-s1.10.2] The reason is photon energy, E = hf. One photon must carry enough energy to free an electron, and many weak photons do not add up to one strong one.
+[phy14-s1.10.3] A very powerful beam of low-frequency radiation, such as a powerful microwave source, does not ionise, though it can still heat tissue. A faint X-ray beam does ionise.
+[phy14-s1.10.4] Safety: limit the time exposed, keep your distance and use shielding (lead for X-rays and gamma rays). For UV, use sunscreen, clothing and sunglasses. Medical X-rays are used only when the benefit outweighs the risk.
+[phy14-s1.10.5] Alpha and beta radiation are particles, not EM waves. Only gamma radiation is part of the EM spectrum.
+[phy14-s1.11.b] These are sample data calculations. Each uses c = fλ, with c = 3.0 × 10⁸ m s⁻¹ and everything converted to hertz and metres first.
+[phy14-s1.11.0] Radio at 100 MHz: convert 100 MHz to 1.0 × 10⁸ Hz. Then λ = c/f = 3.0 × 10⁸ ÷ 1.0 × 10⁸ = 3.0 m.
+[phy14-s1.11.1] Wi-Fi at 2.4 GHz: convert to 2.4 × 10⁹ Hz. Then λ = 3.0 × 10⁸ ÷ 2.4 × 10⁹ = 0.125 m, which is about 0.13 m.
+[phy14-s1.11.2] Visible light of wavelength 500 nm: convert to 5.0 × 10⁻⁷ m. Then f = c/λ = 3.0 × 10⁸ ÷ 5.0 × 10⁻⁷ = 6.0 × 10¹⁴ Hz.
+[phy14-s1.11.3] An X-ray of wavelength 0.10 nm: convert to 1.0 × 10⁻¹⁰ m. Then f = 3.0 × 10⁸ ÷ 1.0 × 10⁻¹⁰ = 3.0 × 10¹⁸ Hz.
+[phy14-s1.12.b] Comparing the energy of one visible and one ultraviolet photon shows why higher frequency means more energy per photon. This is sample data, with h = 6.63 × 10⁻³⁴ J s.
+[phy14-s1.12.0] Visible photon, 500 nm: f = 6.0 × 10¹⁴ Hz from the previous block. E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = 4.0 × 10⁻¹⁹ J.
+[phy14-s1.12.1] Ultraviolet photon, 300 nm = 3.0 × 10⁻⁷ m: f = 3.0 × 10⁸ ÷ 3.0 × 10⁻⁷ = 1.0 × 10¹⁵ Hz.
+[phy14-s1.12.2] Then E = hf = 6.63 × 10⁻³⁴ × 1.0 × 10¹⁵ = 6.6 × 10⁻¹⁹ J.
+[phy14-s1.12.3] The UV photon carries about 1.7 times as much energy as the visible photon, because its frequency is higher. This is why UV can ionise atoms and damage cells, while ordinary visible light cannot ionise.
+[phy14-s1.13.b] Exams often ask you to categorise: put wavelengths or frequencies in order and name the band for each. A short set of comparisons settles most of them.
+[phy14-s1.13.0] Radio waves have longer wavelengths and lower frequencies than visible light.
+[phy14-s1.13.1] Infrared has a longer wavelength than visible light, and ultraviolet has a shorter wavelength than infrared.
+[phy14-s1.13.2] To order a list, convert everything to the same unit and powers of ten, then match each value to its band using the typical ranges. Name the band beside each value.
+[phy14-s1.14.b] Dispersion is what a prism does to white light. It shows that white light is not a plain colourless beam but a mixture of colours.
+[phy14-s1.14.0] Dispersion is the splitting of white light into its constituent colours (a spectrum) because the different colours (wavelengths) are bent by different amounts when they are refracted.
+[phy14-s1.14.1] It shows that white light is a mixture of all the colours of the spectrum. The prism does not add colour.
+[phy14-s1.14.2] The cause is that the refractive index of a transparent material is slightly different for each wavelength. In glass, violet travels slowest and has the largest refractive index, while red travels fastest and has the smallest.
+[phy14-s1.14.3] So violet is bent most and red least when the light is refracted.
+[phy14-s1.14.4] The frequency of each colour does not change in the glass; its speed and wavelength do.
+[phy14-s1.14.5] In a vacuum all colours travel at c, so there is no dispersion in a vacuum.
+[phy14-s1.15.b] A triangular prism spreads white light into a clear spectrum, but a rectangular glass block does not. The difference comes from whether the two faces are parallel.
+[phy14-s1.15.0] In a triangular prism, white light is refracted towards the base on entering the first face and refracted again on leaving the second face, in the same direction. The spread of colours adds up.
+[phy14-s1.15.1] From least to most deviated, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.15.2] A rectangular glass block has parallel faces, so the second refraction undoes the angular spread of the first. All colours leave parallel to each other and to the incident ray, and only a thin coloured edge appears.
+[phy14-s1.15.3] Diagram: a white ray entering a triangular prism, the two refractions marked at the faces, and a spectrum on a screen with the colours named, red nearest the apex side and violet nearest the base.
+[phy14-s1.16.b] Isaac Newton's work in the 1660s settled an argument about where colour comes from: the glass, or the light itself.
+[phy14-s1.16.0] Newton passed sunlight through a small hole and then a prism, making a spectrum on a screen.
+[phy14-s1.16.1] He passed one colour from that spectrum through a second prism and it was not split further. The prism therefore does not create the colours; they are already in the white light.
+[phy14-s1.16.2] A second, inverted prism can recombine the colours into white light.
+[phy14-s1.16.3] Significance: white light is made up of colours, so it is a mixture.
+[phy14-s1.17.b] A rainbow is dispersion by millions of water droplets. Each droplet acts like a tiny prism that also reflects the light back towards you.
+[phy14-s1.17.0] Sunlight enters a raindrop and is refracted and dispersed. It is internally reflected at the back of the drop and refracted again as it leaves.
+[phy14-s1.17.1] Red is bent least and violet most, so the colours leave at slightly different angles and reach the eye from different parts of the sky.
+[phy14-s1.17.2] To see a rainbow, the Sun must be behind the observer (low in the sky) and the rain, or water droplets, must be in front.
+[phy14-s1.17.3] In the primary bow, red is on the outside and violet on the inside. The light returning to the observer makes an angle of about 42° (red) and 40° (violet) with the line through the observer's shadow (the antisolar point, directly opposite the Sun).
+[phy14-s1.17.4] A fainter secondary bow lies outside the main one, and its colours are reversed.
+[phy14-s1.18.b] A prism and raindrops are not the only things that separate colours. Some use refraction and some use diffraction, and the exam accepts a second technique to cause dispersion.
+[phy14-s1.18.0] Dispersion by refraction occurs in a prism, in water droplets (a rainbow, or a garden hose or spray in sunshine) and in cut glass, crystal chandeliers and diamonds, where it gives coloured flashes. A glass ball lens shows coloured edges because different colours have different refractive indices.
+[phy14-s1.18.1] A diffraction grating or a CD separates colours by diffraction (spreading at narrow gaps or lines), which is a different process from refraction. Do not call it refraction.
+[phy14-s1.18.2] Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction.
+[phy14-s1.19.b] The refractive index tells you how much slower light travels in a material than in a vacuum. Because red and violet have slightly different indices, they travel at slightly different speeds in the same glass. This is sample data.
+[phy14-s1.19.0] n = c₁/c₂, where c₁ is the speed of light in a vacuum and c₂ is the speed in the material. Rearranged, c₂ = c₁/n.
+[phy14-s1.19.1] Take n = 1.50 for red and n = 1.53 for violet, with c₁ = 3.0 × 10⁸ m s⁻¹.
+[phy14-s1.19.2] Red: c₂ = 3.0 × 10⁸ ÷ 1.50 = 2.00 × 10⁸ m s⁻¹.
+[phy14-s1.19.3] Violet: c₂ = 3.0 × 10⁸ ÷ 1.53 = 1.96 × 10⁸ m s⁻¹.
+[phy14-s1.19.4] Difference = 3.0 × 10⁸ ÷ 1.50 − 3.0 × 10⁸ ÷ 1.53 = 3.92 × 10⁶ m s⁻¹, which is 3.9 × 10⁶ m s⁻¹ to two significant figures. Red is faster.
+[phy14-s1.19.5] Use the unrounded working for the difference: subtracting the rounded speeds 2.00 × 10⁸ and 1.96 × 10⁸ would give 4.0 × 10⁶ m s⁻¹.
+[phy14-s1.20.b] This demonstration splits a narrow white beam with a prism to find which colour is bent most. These are its aim, apparatus, variables and diagram.
+[phy14-s1.20.0] Aim: to demonstrate that white light is dispersed by a prism and to find which colour is bent most.
+[phy14-s1.20.1] Apparatus: a white-light source (a ray box with a single slit, or a torch with a card with a thin slit), a glass or perspex 60° prism, a white screen (plain paper on card), a darkened room and a ruler.
+[phy14-s1.20.2] Optional apparatus: a protractor, a second identical prism, and a diffraction grating or CD.
+[phy14-s1.20.3] Variables: independent, the colour (wavelength) of the light; dependent, the angle of deviation or position on the screen; controlled, the angle of incidence, the same prism, the same slit width and the same distance to the screen.
+[phy14-s1.20.4] Diagram: the lamp and slit, the narrow white beam, the prism, the spectrum on the screen with the colours in order and the colour bent most and least marked, and the normal and angle of incidence at the first face.
+[phy14-s1.21.b] You observe and measure the spectrum yourself (primary data). Follow the steps in order.
+[phy14-s1.21.0] 1. Darken the room. 2. Direct a narrow white beam onto one face of the prism at a moderate angle (about 40° to the normal).
+[phy14-s1.21.1] 3. Turn the prism slowly until a spectrum appears clearly on the screen. 4. Move the screen back to widen the spectrum and note the colour order.
+[phy14-s1.21.2] 5. Optionally mark and measure the angle of deviation of the red and violet beams from the original direction. 6. Repeat with a different angle of incidence. 7. Optionally place an inverted second prism to recombine the colours.
+[phy14-s1.21.3] 8. As a second technique, repeat with a diffraction grating or CD and compare the spectrum.
+[phy14-s1.22.b] The results show a band of colours, and the conclusion links them to the refractive index. Safety and error points show you can run the demonstration well.
+[phy14-s1.22.0] Observation: a band of colours from red to violet. Violet is nearest the base of the prism and is deviated most, and red is deviated least.
+[phy14-s1.22.1] If you measure angles, a table of deviation for each colour is enough; there is no required graph. Sample data at about 40° incidence: n = 1.50 (red) gives a deviation of 38.5° and n = 1.53 (violet) gives 41.8°, a spread of 3.3°, with violet deviated more.
+[phy14-s1.22.2] Conclusion: white light is a mixture of colours. The prism bends the colours by different amounts because the refractive index depends on wavelength. Violet is bent most and red least.
+[phy14-s1.22.3] Safety: do not look into the beam or the lamp. The lamp and ray box are hot. Keep stray reflected beams away from eye level and take care with mains safety for the ray box. A glass prism can chip, so handle it by the ends.
+[phy14-s1.22.4] Precautions: a narrow slit gives sharper colours, a dark room improves contrast, keep the screen perpendicular to the beam, and keep the prism fixed once it is set.
+[phy14-s1.22.5] Random errors: judging where each colour begins and ends (the colours merge gradually) and reading the protractor. Systematic errors: a protractor misaligned with the incident beam, or an incident beam not along the marked line.
+[phy14-s1.22.6] Improvements: a longer path to the screen, a narrower slit, marking the spectrum edges with pencil, or a camera against a scale.
+
+CANDIDATES phy22-s2: 2. The motor effect and the DC motor
+[phy22-s2.0.b] A wire carrying a current is surrounded by its own magnetic field. Place it in another magnetic field and the two fields interact, which pushes the wire. This push is the motor effect, and it is how electric motors work.
+[phy22-s2.0.0] A current-carrying conductor placed in a magnetic field, with the current not parallel to the field, experiences a force. This is the motor effect, also called the electromagnetic force on a conductor.
+[phy22-s2.0.1] It happens because the current (moving charges) has its own magnetic field, which interacts with the external field. The force is sideways to both the current and the field.
+[phy22-s2.0.2] Model: the circular field of the wire and the uniform field of the magnet add together on one side of the wire, making the field stronger there, and partly cancel on the other side. The wire is pushed from the stronger side towards the weaker side.
+[phy22-s2.0.3] The force reverses if the current is reversed, and it reverses if the field is reversed. If both are reversed, the force is unchanged.
+[phy22-s2.0.4] The force is greatest when the conductor is at right angles to the field, and zero when it is parallel to the field.
+[phy22-s2.0.5] Energy: electrical energy is converted to kinetic energy, the principal conversion in a motor. Some energy also goes to heat in the wire.
+[phy22-s2.0.6] The motor effect is used in the DC motor, and in the moving-coil loudspeaker, which here is only an example of a use.
+[phy22-s2.1.b] The force on a conductor is not fixed. Four things control its size, and they explain how to make the force bigger or smaller in an experiment or a device.
+[phy22-s2.1.0] Magnetic flux density: the strength of the field. A stronger field gives a bigger force.
+[phy22-s2.1.1] Current: a larger current in the conductor gives a bigger force, because more moving charge means a stronger field around the wire.
+[phy22-s2.1.2] Length of conductor in the field: only the part of the wire inside the field feels the force, so a longer length in the field gives a bigger force.
+[phy22-s2.1.3] Angle between the conductor and the field: the force is greatest at right angles and zero when the conductor is parallel to the field.
+[phy22-s2.1.4] Any two or three of these can be asked for. A coil of many turns in the field multiplies the force, because each turn adds its own length of wire in the field.
+[phy22-s2.2.b] A simple demonstration shows that a current in a field gives a force, and that the force depends on the directions of the current and the field.
+[phy22-s2.2.0] Apparatus: a strip of aluminium foil (or a light wire or a rod on rails) held loosely between the poles of a horseshoe magnet, connected to a low-voltage d.c. supply with a switch.
+[phy22-s2.2.1] Method: close the switch to pass a current through the foil.
+[phy22-s2.2.2] Observation: the foil moves, jumping or being pushed sideways.
+[phy22-s2.2.3] Reverse the current, or turn the magnet over: the movement reverses. Switch the current off: there is no movement.
+[phy22-s2.2.4] Place the foil parallel to the field: there is no movement, because the force is zero when the conductor is parallel to the field.
+[phy22-s2.2.5] Diagram: the foil between the N and S poles of a horseshoe magnet, with the supply and switch in series, the field direction and current direction marked and an arrow for the movement.
+[phy22-s2.3.b] To test how the force depends on the current, the force must be measured. A balance can do this, because the force on the wire has an equal and opposite force on the magnet.
+[phy22-s2.3.0] The question: how does the force on a current-carrying conductor depend on the current? With the field and the length in the field fixed, the force should be directly proportional to the current, so a graph of force against current should be a straight line through the origin.
+[phy22-s2.3.1] Apparatus: a pair of identical permanent magnets on a steel yoke, or a U-shaped magnet, placed on an electronic balance. A rigid straight horizontal copper wire is clamped to a stand in the gap between the poles, at right angles to the field and not touching the magnet.
+[phy22-s2.3.2] The wire is connected to a d.c. supply with a variable resistor (or a variable supply), a switch and an ammeter in series. The balance carries only the magnet, not the wire.
+[phy22-s2.3.3] Variables: the independent variable is the current I, read on the ammeter. The dependent variable is the force F. Controlled: the magnets and their field, the length of wire in the field, the right angle, and the position of the wire.
+[phy22-s2.3.4] To test the length instead, use the same current with 1, 2 and 3 identical magnet pairs side by side, which increases the length of conductor in the field, and plot the force against that length.
+[phy22-s2.3.5] Safety: high currents make the wire hot, so switch off between readings and use thick wire and a low-voltage supply. Strong magnets can pinch fingers and damage watches, cards and phones, and must be kept away from pacemakers and electronics. Keep other iron objects away so they are not pulled.
+[phy22-s2.3.6] Diagram: the magnets on the balance, the wire clamped between the poles at right angles to the field, and the circuit with supply, variable resistor, switch and ammeter in series.
+[phy22-s2.4.b] The method turns a change in the balance reading into a force, and the graph shows the relationship. Knowing the sources of error is part of the answer.
+[phy22-s2.4.0] 1. Switch the balance on and zero it with the magnet in place and no current.
+[phy22-s2.4.1] 2. Switch the current on and read the new mass. The equal and opposite force on the magnet changes the reading by Δm. The force is F = Δm g, with Δm in kg (convert grams) and g = 9.8 m s⁻².
+[phy22-s2.4.2] 3. Increase the current in equal steps, for example 1.0 A to 5.0 A, switching off between readings to avoid heating. Take at least five values and repeat each reading and average.
+[phy22-s2.4.3] 4. Plot F (y-axis, N) against I (x-axis, A). The graph is a straight line through the origin, so F is directly proportional to I.
+[phy22-s2.4.4] Conclusion: F is directly proportional to I, and to the length of wire in the field. A graph that does not pass through the origin shows a systematic error, such as a zero error on the balance.
+[phy22-s2.4.5] Errors: the balance resolution is small compared with the force (0.01 g is about 1 × 10⁻⁴ N). The field is not uniform near the edges of the poles, so the length in the field is uncertain (systematic). The wire may not be exactly at right angles (systematic).
+[phy22-s2.4.6] More errors: heating changes the wire's resistance and so the current (random and systematic), the balance reading drifts (random), and iron or other magnets nearby disturb the field. To improve, use more turns of wire (a coil multiplies the force), a stronger field and repeats.
+[phy22-s2.5.b] The gradient of the force-current graph gives the flux density, which links the experiment to the formula F = BIL.
+[phy22-s2.5.0] The model being tested is F = BIL, so the gradient of the graph of F against I is BL. Hence B = gradient ÷ L, where L is the length of wire in the field (the width of the pole faces).
+[phy22-s2.5.1] Sample data: the wire in the field has L = 0.050 m. The balance changes Δm (g) for I = 1.0, 2.0, 3.0, 4.0, 5.0 A are 0.31, 0.61, 0.92, 1.22, 1.53 g.
+[phy22-s2.5.2] Force F = Δm g gives 0.0030, 0.0060, 0.0090, 0.0120, 0.0150 N for the same currents.
+[phy22-s2.5.3] The gradient of the line is 0.0030 N A⁻¹.
+[phy22-s2.5.4] B = gradient ÷ L = 0.0030 ÷ 0.050 = 0.060 T.
+[phy22-s2.5.5] The straight line through the origin supports F = BIL, so the graph checks the formula.
+[phy22-s2.6.b] The force on a current in a field has a definite direction, found with a hand rule. For the motor effect the rule uses the left hand.
+[phy22-s2.6.0] Hold the left hand with thumb and first two fingers at right angles. First finger points along the magnetic Field (N to S), the seCond finger along the Current (conventional, positive to negative), and the Thumb gives the Thrust (the force) and motion.
+[phy22-s2.6.1] Right-hand version: with the right hand flat, fingers pointing along the field and thumb along the conventional current, the force on the conductor comes out of the palm. It is the equivalent convention.
+[phy22-s2.6.2] The force is perpendicular to both the field and the current. It is never along the wire and never along the field.
+[phy22-s2.6.3] Worked direction example (sample data): the field runs from left to right across the page and the current comes out of the page (a dot). The force on the wire is up the page. Reverse the current (a cross) and the force is down the page.
+[phy22-s2.6.4] Fleming's right-hand rule is a different rule, used for the generator effect, which makes a current by moving a conductor in a field. There is more on this in Electromagnetic Induction, Generators and Transformers.
+[phy22-s2.6.5] Diagram: a side-view of a conductor between N and S poles, with the field lines, the current direction as a dot or cross and the force arrow, all labelled.
+[phy22-s2.7.b] A moving charge is a tiny current, so a charged particle moving in a magnetic field feels a force just as a wire does. This force has a special feature: it never speeds the particle up.
+[phy22-s2.7.0] A charged particle moving in a magnetic field experiences a force, because a moving charge is a current. A charge at rest, or moving parallel to the field, experiences no magnetic force.
+[phy22-s2.7.1] The direction of the force is perpendicular to both the field and the velocity, found with Fleming's left-hand rule, with the second finger along the motion of a positive charge.
+[phy22-s2.7.2] For a negative charge such as an electron, the conventional current is opposite to its velocity. Point the second finger opposite to the electron's motion; the force is then opposite to that on a positive charge moving the same way.
+[phy22-s2.7.3] Because the force is always perpendicular to the velocity, it does no work. It changes the direction of the velocity but not the speed or the kinetic energy.
+[phy22-s2.7.4] In a uniform field, a charge entering at right angles to the field moves in a circular arc, because the force supplies the centripetal force.
+[phy22-s2.7.5] An electric field is different: it exerts a force along or against the field, so it can speed the charge up. There is more on electron beams in The Electron, the Photoelectric Effect and X-Rays.
+[phy22-s2.8.b] The size of the force on a conductor at right angles to a field is given by a formula that also defines the unit of magnetic flux density, the tesla.
+[phy22-s2.8.0] F = BIL, for a conductor of length L in a uniform field B, carrying current I at right angles to the field. F is in newtons, B in tesla, I in amperes and L in metres.
+[phy22-s2.8.1] The magnetic flux density B is the force per unit length per unit current on a conductor at right angles to the field: B = F/(IL). Its SI unit is the tesla (T), where 1 T = 1 N A⁻¹ m⁻¹.
+[phy22-s2.8.2] A field of 1 T exerts a force of 1 N on a 1 m length carrying 1 A at right angles. Smaller units: 1 mT = 10⁻³ T and 1 μT = 10⁻⁶ T.
+[phy22-s2.8.3] The force is greatest when the conductor is at right angles to the field. At another angle θ it is F = BIL sin θ. When a question says "at right angles" or "maximum force", use F = BIL.
+[phy22-s2.8.4] Rearrangements: B = F/(IL), I = F/(BL) and L = F/(BI). Convert units first: cm to m, mA to A, mN or μN to N, mT to T.
+[phy22-s2.8.5] A coil of N turns, each with a length L in the field, has N times the force: F = N BIL, which is used in the motor.
+[phy22-s2.8.6] Diagram: a conductor of length L in a uniform field with B, I and F labelled and the right angles marked.
+[phy22-s2.9.b] Each example uses sample data and follows the same pattern: choose the form of the formula, convert units, substitute, and state the answer with its unit.
+[phy22-s2.9.0] (a) Find F, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL = 0.50 × 4.0 × 0.10 = 0.20 N.
+[phy22-s2.9.1] (b) Find B, with F = 0.036 N, I = 2.5 A and L = 12 cm = 0.12 m: B = F/(IL) = 0.036 ÷ (2.5 × 0.12) = 0.12 T.
+[phy22-s2.9.2] (c) A wire of length 15 cm carries 40 mA and the maximum force on it is 90 μN. Convert first: L = 0.15 m, I = 0.040 A, F = 90 × 10⁻⁶ N. Then B = 90 × 10⁻⁶ ÷ (0.040 × 0.15) = 0.015 T.
+[phy22-s2.9.3] (d) At 30° to the field, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL sin θ = 0.50 × 4.0 × 0.10 × sin 30° = 0.10 N, half the right-angle value.
+[phy22-s2.10.b] For a single charge the force is given by a formula like F = BIL, with the charge and speed in place of the current and length.
+[phy22-s2.10.0] F = Bqv, for a charge q moving at speed v at right angles to a field B. F is in newtons, B in tesla, q in coulombs and v in m s⁻¹.
+[phy22-s2.10.1] A charge moving at an angle θ to the field has F = Bqv sin θ. Use F = Bqv when told "perpendicular" or "maximum".
+[phy22-s2.10.2] Worked example (sample data): an electron at 2.0 × 10⁶ m s⁻¹ at right angles to B = 0.040 T, with e = 1.60 × 10⁻¹⁹ C. F = 0.040 × 1.60 × 10⁻¹⁹ × 2.0 × 10⁶ = 1.28 × 10⁻¹⁴ N.
+[phy22-s2.10.3] Finding v (sample data): a proton (q = 1.60 × 10⁻¹⁹ C) feels a force of 3.2 × 10⁻¹⁶ N at right angles to B = 0.020 T. v = F/(Bq) = 3.2 × 10⁻¹⁶ ÷ (0.020 × 1.60 × 10⁻¹⁹) = 1.0 × 10⁵ m s⁻¹.
+[phy22-s2.11.b] F = Bqv follows from F = BIL by writing the current as moving charge. Each step is short, so learn the order.
+[phy22-s2.11.0] 1. For a conductor of length L at right angles to the field, F = BIL.
+[phy22-s2.11.1] 2. The current is charge per unit time: I = q/t.
+[phy22-s2.11.2] 3. The charge moves the length L in time t, so L = vt.
+[phy22-s2.11.3] 4. Substituting both into the formula: F = B(q/t)(vt).
+[phy22-s2.11.4] 5. The t's cancel: F = Bqv.
+[phy22-s2.12.b] A charge entering a uniform field at right angles moves in a circle, because the magnetic force acts as the centripetal force. This gives the radius of the circle.
+[phy22-s2.12.0] Set the magnetic force equal to the centripetal force: Bqv = mv²/r, so r = mv/(Bq).
+[phy22-s2.12.1] A faster particle or a heavier particle gives a larger circle, because it takes more force to turn it. A stronger field gives a smaller circle.
+[phy22-s2.12.2] Radius of the electron's path (sample data), with m = 9.11 × 10⁻³¹ kg: r = (9.11 × 10⁻³¹ × 2.0 × 10⁶) ÷ (0.040 × 1.60 × 10⁻¹⁹) = 2.85 × 10⁻⁴ m, or 0.29 mm.
+[phy22-s2.12.3] The force does no work, so the kinetic energy and the speed stay constant around the circle.
+[phy22-s2.13.b] A DC motor turns electrical energy into rotation. Four parts do the job, and each one has a role you may be asked about.
+[phy22-s2.13.0] Coil (armature): a rectangular coil of insulated wire mounted on an axle so that it can turn.
+[phy22-s2.13.1] Magnets: two permanent magnets (or electromagnets) with opposite poles facing each other, giving a uniform field across the coil.
+[phy22-s2.13.2] Split-ring commutator: a ring cut into two halves, insulated from each other, fixed to the axle and turning with the coil.
+[phy22-s2.13.3] Brushes: two carbon blocks that press on the commutator and connect it to the d.c. supply. They stay still and make a sliding electrical contact with the rotating commutator. Carbon conducts well and is soft and slippery, so it wears the commutator little.
+[phy22-s2.13.4] Diagram: a labelled DC motor with N and S magnets, rectangular coil ABCD with the current direction marked, axle, the two halves of the split ring, two carbon brushes, the d.c. supply, and arrows for the forces on the two sides.
+[phy22-s2.14.b] The coil turns because the two long sides of the coil are pushed in opposite directions at the same moment.
+[phy22-s2.14.0] The two long sides of the coil carry current in opposite directions, so in the field they feel forces in opposite directions (Fleming's left-hand rule).
+[phy22-s2.14.1] These forces form a turning effect on the coil, and it rotates about the axle. The coil turns because both sides are pushed, not because one side is pushed alone.
+[phy22-s2.14.2] When the coil reaches the vertical position, its plane is at right angles to the field and the forces on the sides act through the axis. They give no turning effect there, and the coil's momentum carries it past this position.
+[phy22-s2.14.3] Energy: electrical energy from the supply is converted to kinetic energy of rotation, plus some heat and sound.
+[phy22-s2.14.4] Torque, moments and couples are not needed. Describe it as a turning effect in words.
+[phy22-s2.15.b] Without something extra, the coil would stop. The commutator keeps it turning the same way by reversing the current every half-turn.
+[phy22-s2.15.0] At the vertical position each brush crosses the gap and now touches the other half of the ring, so the current in the coil reverses.
+[phy22-s2.15.1] The force on each side reverses too, so it pushes in the direction that keeps the coil turning the same way.
+[phy22-s2.15.2] Without the commutator, the coil would swing back and settle in the vertical position. The commutator changes the direction of the current in the coil every half-turn so that the turning effect keeps the same sense.
+[phy22-s2.15.3] The commutator reverses the current in the coil, not the supply, and it does not make the motor alternating. The brushes stay fixed; the commutator turns.
+[phy22-s2.16.b] The speed and the turning effect of a motor, and its direction, can be changed. Real motors improve on the simple design.
+[phy22-s2.16.0] To make the motor turn faster or give a bigger turning effect: increase the current, use stronger magnets, or use more turns on the coil. A larger coil also increases it.
+[phy22-s2.16.1] A larger current also heats the wire, so it can't be raised without limit.
+[phy22-s2.16.2] To reverse the direction of rotation: reverse the current, or reverse the magnetic poles, but not both.
+[phy22-s2.16.3] Real motors use several coils at different angles and a commutator with several segments, to give a smoother turning effect, and a soft iron core to strengthen the field.
+[phy22-s2.16.4] The DC generator has the same parts but is turned by a mechanical energy source to produce a current. There is more on this in Electromagnetic Induction, Generators and Transformers.
+[phy22-s2.16.5] Motors are used in appliances, vehicles and industrial machines. The main faults of a motor with a commutator are brush wear and sparking at the brushes.
+
+CANDIDATES phy18-s2: 2. Electric fields and potential
+[phy18-s2.0.b] Two charges push or pull on each other across empty space. The electric field is the model physics uses to explain this: the first charge changes the space around it, and the second charge reacts to that change.
+[phy18-s2.0.0] An electric field is the region of space around a charged object in which another charged object experiences a force. The first charge sets up the field, and the second feels the force from the field at its own position.
+[phy18-s2.0.1] A charge does not feel its own field; it feels the field made by the other charges. Without a second charge there is still a field, because the field belongs to the charge that makes it.
+[phy18-s2.0.2] The electric field is a vector field: at each point it has a size (magnitude) and a direction. By convention, the direction of the field at a point is the direction of the force on a small positive charge placed there.
+[phy18-s2.0.3] A positive charge in the field is pushed in the direction of the field. A negative charge is pushed in the opposite direction to the field, so the force on an electron points against the field arrow.
+[phy18-s2.0.4] The test charge is small so that it does not disturb the field it is measuring; the field is not caused by the test charge.
+[phy18-s2.0.5] Compared with gravity: both are fields of force that act across empty space and have a size and direction at each point.
+[phy18-s2.0.6] Gravitational field strength is force per unit mass (g = F/m) and always points towards the mass. Electric field strength is force per unit charge and points away from positive charges and towards negative charges, so electric forces can push or pull.
+[phy18-s2.1.b] The field exists everywhere around a charge, but to compare fields you need a number. Electric field strength measures how big the force is per unit of charge at a point.
+[phy18-s2.1.0] Electric field strength (E) at a point is the force per unit (positive) charge acting on a small charge placed at that point.
+[phy18-s2.1.1] Its unit is the newton per coulomb (N C⁻¹), which is a force divided by a charge. It is also correct to write volt per metre (V m⁻¹), because the two units are the same thing: 1 N C⁻¹ = 1 V m⁻¹.
+[phy18-s2.1.2] E is a vector pointing in the direction of the force on a positive charge.
+[phy18-s2.1.3] The field strength at a point depends on the charges that make the field and on the position, not on the size of the small charge placed there, because the small charge cancels in force divided by charge.
+[phy18-s2.1.4] A larger field strength means a larger force on the same charge.
+[phy18-s2.2.b] At Higher Level the definition of field strength becomes a formula, and the same formula rearranged gives the force on any charge placed in a known field.
+[phy18-s2.2.0] Formula: E = F/q. E is the field strength in N C⁻¹, F is the force on the charge in N, and q is the (small test) charge in C.
+[phy18-s2.2.1] Force on a charge in a field: F = qE. The force on a positive charge is in the direction of E; on a negative charge it is opposite to E. This is the form used when finding the force on an electron, which has charge −1.60 × 10⁻¹⁹ C.
+[phy18-s2.2.2] Worked example (sample data): a charge of +2.0 nC feels a force of 3.0 × 10⁻⁵ N at a point. E = F/q = 3.0 × 10⁻⁵/2.0 × 10⁻⁹ = 1.5 × 10⁴ N C⁻¹, in the direction of the force.
+[phy18-s2.2.3] Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field.
+[phy18-s2.3.b] The simplest field is the one around a single point charge or a charged sphere. It is the same in every direction, and it gets weaker as you move away.
+[phy18-s2.3.0] The field of a point charge (or of a charged sphere, outside it) is radial: the field lines point directly away from a positive charge and directly towards a negative charge. The size of the field falls as the distance increases.
+[phy18-s2.3.1] The field strength is inversely proportional to d², so doubling the distance divides E by 4, and it is directly proportional to the charge Q. This follows from Coulomb's law, which is also an inverse square law.
+[phy18-s2.3.2] The direction is away from the sphere or point charge if it is positive, and towards it if it is negative.
+[phy18-s2.3.3] For a charged sphere, d is measured from the centre of the sphere, not from its surface: for a point at a distance x from the surface of a sphere of radius r, d = r + x. A sphere of diameter 10 cm has r = 5 cm.
+[phy18-s2.3.4] Outside the sphere the field is the same as if all the charge were at the centre.
+[phy18-s2.3.5] Fields from more than one charge add as vectors: the field at a point is the vector sum of the fields from each charge there. Two fields in the same direction add; two in opposite directions subtract, and the larger one wins; at right angles they combine as a vector.
+[phy18-s2.4.b] Putting Coulomb's law into E = F/q gives a formula for the field of a point charge.
+[phy18-s2.4.0] Formula: E = (1/4πε₀)(Q/d²). It comes from putting the force from Coulomb's law, F = (1/4πε₀)(Qq/d²), into E = F/q, where the test charge q cancels. Here Q is the charge making the field and d is the distance from it.
+[phy18-s2.4.1] With 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻², the field is E = 8.99 × 10⁹ × Q/d², with Q in coulombs and d in metres. The force on a charge q placed in this field is F = qE, which agrees with Coulomb's law.
+[phy18-s2.4.2] Worked example (sample data): E at 0.20 m from a point charge of +5.0 nC. E = 8.99 × 10⁹ × 5.0 × 10⁻⁹/(0.20)² = 1.1 × 10³ N C⁻¹, directed away from the charge. At 0.40 m the field is a quarter of this: 2.8 × 10² N C⁻¹.
+[phy18-s2.4.3] Worked example (sample data): a metal sphere of diameter 10 cm carries +4.0 µC. For a point 2.0 cm from its surface, d = 5.0 + 2.0 = 7.0 cm = 0.070 m. E = 8.99 × 10⁹ × 4.0 × 10⁻⁶/(0.070)² = 7.3 × 10⁶ N C⁻¹, radially outwards.
+[phy18-s2.5.b] The same formula lets you find an unknown charge and add the fields of two charges.
+[phy18-s2.5.0] Finding a charge (sample data): E = 1.5 × 10³ N C⁻¹ at 0.10 m from a point charge.
+[phy18-s2.5.1] Q = E d² × 4πε₀ = 1.5 × 10³ × (0.10)²/8.99 × 10⁹ = 1.7 × 10⁻⁹ C, so about 1.7 nC. Decide the sign from the direction of the field.
+[phy18-s2.5.2] Two point charges: find E from each charge, then add if the fields point the same way and subtract if they point in opposite directions.
+[phy18-s2.5.3] Worked example (sample data): a point X lies between a +2.0 nC and a −2.0 nC charge, each 0.10 m from X.
+[phy18-s2.5.4] Each gives E = 8.99 × 10⁹ × 2.0 × 10⁻⁹/(0.10)² = 1.8 × 10³ N C⁻¹, and both point from + towards − (the same direction), so E = 3.6 × 10³ N C⁻¹ towards the negative charge.
+[phy18-s2.5.5] At a point beyond the two charges the contributions oppose, so you subtract them instead.
+[phy18-s2.6.b] Field lines are a drawing convention that shows both the direction and the relative strength of a field. They are a model, not real lines in space.
+[phy18-s2.6.0] A field line shows the direction in which a small positive charge would move if it were free to move. Draw an arrowhead on every line, because without one the direction is lost.
+[phy18-s2.6.1] Field lines start on positive charges and end on negative charges. Lines never cross, because the field at a point has only one direction.
+[phy18-s2.6.2] The tangent to a field line at a point gives the direction of the field at that point.
+[phy18-s2.6.3] Closer lines mean a stronger field and lines further apart mean a weaker field. The spacing shows relative strength only.
+[phy18-s2.6.4] Field lines meet the surface of a conductor at right angles in a static situation.
+[phy18-s2.7.b] Exam questions ask you to draw the field around charges, and each pattern has a recognisable shape.
+[phy18-s2.7.0] Isolated positive point charge or positively charged sphere: straight radial lines pointing outwards, evenly spaced around it and further apart at larger distances. An isolated negative charge has the same pattern with the arrows pointing inwards.
+[phy18-s2.7.1] Two opposite charges (+ and −): lines curve from the positive charge to the negative charge, close together between the two charges (a stronger field) and spreading out at the sides.
+[phy18-s2.7.2] Two like charges (+ and +, or − and −): lines curve away from each other and do not join. Midway between equal charges the field is zero (a neutral point), where the lines from each are bent away.
+[phy18-s2.7.3] Two oppositely charged parallel plates: straight, parallel, equally spaced lines from the positive plate to the negative plate. This is a uniform field, one with the same size and direction at every point, and the lines bulge outwards slightly at the edges where the field is not uniform.
+[phy18-s2.7.4] A small positive charge near a large charged sphere: the field lines near the surface look straight and parallel but are radial overall.
+[phy18-s2.8.b] Each diagram needs arrows showing the direction of the field.
+[phy18-s2.8.0] Diagram: a small circle marked + with 8 straight lines radiating outwards with arrowheads; a second sketch of − with the arrows pointing inwards.
+[phy18-s2.8.1] Diagram: + and − circles side by side with curved lines running from + to −, arrowheads pointing away from + and towards −.
+[phy18-s2.8.2] Diagram: two + circles with curved lines pushing away from each other, with the neutral point marked midway between them.
+[phy18-s2.8.3] Diagram: two horizontal plates, + on top and − below, with evenly spaced vertical arrows pointing down from the + plate to the − plate, bulging slightly at the edges.
+[phy18-s2.9.b] You can make a field pattern visible with a simple experiment. Small insulating grains line up along the field lines in an oil bath, which shows the shape of the field between two electrodes.
+[phy18-s2.9.0] Aim: to show the field pattern between charged electrodes.
+[phy18-s2.9.1] 1. Pour castor oil (or another insulating oil) into a shallow dish and sprinkle semolina or grass seeds on top.
+[phy18-s2.9.2] 2. Place two metal electrodes in the oil and connect them to a high voltage supply of several kilovolts, which the teacher controls.
+[phy18-s2.9.3] 3. Switch on and watch. The seeds line up along the field lines, so the pattern becomes visible.
+[phy18-s2.9.4] Different shaped electrodes (a point and a plate, two points, two parallel plates) give different patterns. The lines run from the positive electrode to the negative one.
+[phy18-s2.9.5] Diagram: a dish of oil with semolina on it, two electrodes labelled + and −, the high voltage supply connected to them, and the seed lines drawn between the electrodes.
+[phy18-s2.10.b] Moving a charge through a field takes work or releases it, just as lifting a mass in gravity does. Electric potential difference measures that energy per unit charge.
+[phy18-s2.10.0] Electric potential difference (V) between two points is the work done per unit charge in moving a positive charge from one point to the other.
+[phy18-s2.10.1] Its unit is the volt (V), which is the joule per coulomb: 1 V = 1 J C⁻¹. So 1 volt means that 1 joule of work is done in moving 1 coulomb of charge between the two points.
+[phy18-s2.10.2] Moving a positive charge against the direction of the field requires work to be done on it, so it gains electric potential energy and goes to a higher potential. Moving it in the direction of the field, the field does the work and the charge goes to a lower potential.
+[phy18-s2.10.3] Potential is a scalar, so it has no direction. The potential of a point is its potential difference from a chosen zero, which for an isolated charge is a point infinitely far away and in practice is earth. Only differences between points matter in calculations.
+[phy18-s2.10.4] In a uniform field between parallel plates, the potential falls from the positive plate to the negative plate, so the positive plate is at the higher potential.
+[phy18-s2.10.5] Comparison with gravity: raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the electric field gives it electric potential energy. A higher potential for a positive charge is like a greater height.
+[phy18-s2.10.6] The same relationship is used for circuits: the potential difference across a component is the energy transferred per coulomb passing through it.
+[phy18-s2.11.b] At Higher Level the definition of potential difference is written as a formula and used to find the work done on a charge or the potential difference between two points.
+[phy18-s2.11.0] Formula: V = W/q. V is the potential difference in volts (V), W is the work done in joules (J) and q is the charge in coulombs (C). Rearranged, W = qV and q = W/V.
+[phy18-s2.11.1] Worked example (sample data): 0.60 J of work moves 0.20 C between two points. V = W/q = 0.60/0.20 = 3.0 V.
+[phy18-s2.11.2] Worked example (sample data): the work done moving 3.0 µC through 4.0 V is W = qV = 12 µJ. Equally, 12 µJ for 3.0 µC gives 4.0 V.

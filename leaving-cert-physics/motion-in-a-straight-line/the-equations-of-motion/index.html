@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: The equations of motion Notes | barebones</title>
+<meta name="description" content="Leaving Cert Physics notes: The equations of motion. The three equations of motion are a shortcut for one particular kind of motion: a straight line with an…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/the-equations-of-motion/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/the-equations-of-motion/" />
+<meta property="og:title" content="Leaving Cert Physics: The equations of motion Notes | barebones" />
+<meta property="og:description" content="Leaving Cert Physics notes: The equations of motion. The three equations of motion are a shortcut for one particular kind of motion: a straight line with an…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Motion in a Straight Line",
+     "item": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "The equations of motion",
+     "item": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/the-equations-of-motion/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/the-equations-of-motion/#notes",
+   "name": "The equations of motion: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: The equations of motion. The three equations of motion are a shortcut for one particular kind of motion: a straight line with an…",
+   "url": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/the-equations-of-motion/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "The equations of motion"
+   },
+   "teaches": [
+    "When the equations apply",
+    "The three equations",
+    "Choosing an equation and checking units",
+    "A method for solving problems",
+    "Finding acceleration and displacement",
+    "Stopping, two-stage motion and quadratics",
+    "Free fall",
+    "Deriving v = u + at and s = ut + ½at² (Higher Level only)",
+    "Deriving v² = u² + 2as (Higher Level only)"
+   ],
+   "keywords": "Uniform (constant) acceleration, Initial velocity (u), Final velocity (v), Kinematic equations, Positive direction, Free fall, Average velocity under constant acceleration, Unit analysis, From rest, Comes to rest, Derive",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/motion-in-a-straight-line/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/motion-in-a-straight-line/">Motion in a Straight Line</a></li><li aria-current="page">The equations of motion</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Motion in a Straight Line</span>The equations of motion</h1>
+        <p class="np-meta">9 sections · 11 key terms · Syllabus 1.1.3, 1.1 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#when-the-equations-apply">When the equations apply</a></li><li><a href="#the-three-equations">The three equations</a></li><li><a href="#choosing-an-equation-and-checking-units">Choosing an equation and checking units</a></li><li><a href="#a-method-for-solving-problems">A method for solving problems</a></li><li><a href="#finding-acceleration-and-displacement">Finding acceleration and displacement</a></li><li><a href="#stopping-two-stage-motion-and-quadratics">Stopping, two-stage motion and quadratics</a></li><li><a href="#free-fall">Free fall</a></li><li><a href="#deriving-v-u-at-and-s-ut-1-2at2-higher-level-only">Deriving v = u + at and s = ut + ½at² (Higher Level only)</a></li><li><a href="#deriving-v2-u2-2as-higher-level-only">Deriving v² = u² + 2as (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="when-the-equations-apply">
+      <h2>When the equations apply</h2>
+      <p class="np-lead">The three equations of motion are a shortcut for one particular kind of motion: a straight line with an acceleration that never changes. Knowing when they apply, and what each symbol means, comes before using them.</p>
+      <ul>
+        <li>The three kinematic equations are a model of straight-line motion under constant (uniform) acceleration. The acceleration does not change in size or direction during the motion.</li>
+        <li>The symbols are u = initial velocity, v = final velocity, a = acceleration, s = displacement and t = time. All are measured in the same chosen positive direction, so u, v, a and s can each be negative.</li>
+        <li>Units are u and v in m s⁻¹, a in m s⁻², s in m and t in s. Convert km h⁻¹, cm and minutes to SI units first.</li>
+        <li>The equations do not apply when the acceleration varies, for example a car with a changing engine force, or a falling object once air resistance becomes large. In that case use a graph, with its gradient and area.</li>
+        <li>On a velocity–time graph the gradient is the acceleration and the area under the line is the displacement, so for constant acceleration the equations can be read straight from the graph.</li>
+        <li>Constant velocity is the special case a = 0. Then v = u and s = ut, which is the same as s = vt.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-three-equations">
+      <h2>The three equations</h2>
+      <p class="np-lead">There are three equations, and each one leaves out one of the five quantities. The skill is picking the one that matches the data you have.</p>
+      <ul>
+        <li>v = u + at gives the final velocity from the initial velocity, acceleration and time. It has no s.</li>
+        <li>s = ut + ½at² gives the displacement from the initial velocity, acceleration and time. It has no v.</li>
+        <li>v² = u² + 2as gives the final velocity from the initial velocity, acceleration and displacement. It has no t.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="choosing-an-equation-and-checking-units">
+      <h2>Choosing an equation and checking units</h2>
+      <p class="np-lead">To pick the right equation, ask which quantity is neither given nor wanted, then check that the units balance.</p>
+      <ul>
+        <li>Choose the equation by asking which quantity is neither given nor wanted. If it is s, use v = u + at. If it is v, use s = ut + ½at². If it is t, use v² = u² + 2as.</li>
+        <li>Starting from rest means u = 0, so the equations become v = at, s = ½at² and v² = 2as. Coming to rest means v = 0.</li>
+        <li>A fourth form for constant acceleration is s = ½(u + v)t. It says displacement = average velocity × time, where the average velocity is (u + v)/2 only when the acceleration is constant. It is used in the derivations.</li>
+        <li>A units check catches mistakes, because every term in an equation has the same unit. In v = u + at: m s⁻¹ = m s⁻¹ + (m s⁻²)(s).</li>
+        <li>Units check for the other two equations. In s = ut + ½at²: m = (m s⁻¹)(s) + (m s⁻²)(s²). In v² = u² + 2as: m² s⁻² = m² s⁻² + (m s⁻²)(m).</li>
+        <li>The number ½ and the 2 have no units. A formula whose terms have different units is wrong.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="a-method-for-solving-problems">
+      <h2>A method for solving problems</h2>
+      <p class="np-lead">Most equation questions can be solved with the same six steps. Following them in order stops the sign and unit mistakes that cost the most marks.</p>
+      <ul>
+        <li>1. Draw a sketch and choose the positive direction.</li>
+        <li>2. List u, v, a, s and t. Mark the one you want, and write 0 for &quot;from rest&quot; (u = 0) or &quot;to rest&quot; (v = 0).</li>
+        <li>3. Choose the equation that contains the three known quantities and the wanted one.</li>
+        <li>4. Rearrange, substitute with units and calculate.</li>
+        <li>5. State the answer with its unit, sign and direction.</li>
+        <li>6. Check that it is sensible.</li>
+        <li>Wording gives known values: &quot;from rest&quot; means u = 0, &quot;comes to rest&quot; means v = 0, and &quot;uniformly&quot; or &quot;constant&quot; means the acceleration is constant.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="finding-acceleration-and-displacement">
+      <h2>Finding acceleration and displacement</h2>
+      <p class="np-lead">These worked examples show the two most common jobs for the equations: finding an acceleration from a change in velocity, and finding how far something goes while it accelerates.</p>
+      <ul>
+        <li>To find acceleration from a change in velocity and a time, use v = u + at.</li>
+        <li>Worked example (sample data): a plane accelerates uniformly from rest and reaches 250 km h⁻¹ in 30 s. v = 250/3.6 = 69.4 m s⁻¹, so a = (69.4 − 0)/30 = 2.31 m s⁻². As a multiple of g this is 2.31/9.8 = 0.236 g.</li>
+        <li>To find displacement while accelerating, use s = ut + ½at² when t is known, and v² = u² + 2as when t is not.</li>
+        <li>Worked example (sample data): a trolley with u = 0.50 m s⁻¹ accelerates at 0.80 m s⁻² for 3.0 s. s = 0.50 × 3.0 + ½ × 0.80 × 3.0² = 1.5 + 3.6 = 5.1 m, and v = 0.50 + 0.80 × 3.0 = 2.9 m s⁻¹.</li>
+        <li>Check with s = ½(u + v)t = ½ × 3.4 × 3.0 = 5.1 m, which agrees.</li>
+        <li>Using v = Δs/Δt here would be wrong when velocity is changing, because Δs/Δt gives only the average velocity.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 26 flashcards on The equations of motion are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="stopping-two-stage-motion-and-quadratics">
+      <h2>Stopping, two-stage motion and quadratics</h2>
+      <p class="np-lead">Some problems need a little more care: braking has a negative acceleration, motion in two stages passes a velocity from one stage to the next, and a quadratic equation gives two answers of which only one is real.</p>
+      <ul>
+        <li>For stopping distance or braking acceleration, v = 0, so use v² = u² + 2as. The acceleration comes out negative because it is opposite to the motion.</li>
+        <li>Worked example (sample data): a car at 25 m s⁻¹ stops in 50 m with constant braking. 0 = 625 + 2a(50), so a = −6.25 m s⁻², which is 6.25 m s⁻² opposite to the motion. Time: t = (0 − 25)/(−6.25) = 4.0 s.</li>
+        <li>In two-stage problems the final velocity of stage 1 is the initial velocity of stage 2. Add the displacements and the times, and draw a velocity–time graph to check.</li>
+        <li>Worked example (sample data): a car goes from rest at 2.0 m s⁻² for 5.0 s, then at constant velocity for 8.0 s. Stage 1: v = 2.0 × 5.0 = 10 m s⁻¹ and s₁ = ½ × 2.0 × 25 = 25 m.</li>
+        <li>In the same example, stage 2 is at constant velocity: s₂ = 10 × 8.0 = 80 m.</li>
+        <li>The total is 105 m in 13 s, so the average speed is 105/13 = 8.1 m s⁻¹.</li>
+        <li>When a quadratic in t arises (s = ut + ½at² with s, u and a known), take the positive root that makes physical sense. The other root is a time before the motion began or after the object has returned.</li>
+        <li>Worked example (sample data): from rest at 4.0 m s⁻², how long to cover 50 m? 50 = ½ × 4.0 × t², so t² = 25 and t = 5.0 s.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="free-fall">
+      <h2>Free fall</h2>
+      <p class="np-lead">An object moving freely under gravity has a constant acceleration, so the same three equations solve falling and thrown-up problems. Here g is simply a known acceleration.</p>
+      <ul>
+        <li>Free-fall problems use a = g = 9.8 m s⁻². Use the value the question gives, because one sample paper also uses 9.81.</li>
+        <li>Take down as positive for a falling object, so a = +9.8 m s⁻². Or take up as positive, so a = −9.8 m s⁻². The answer must be consistent with your choice.</li>
+        <li>For an object thrown up, v = 0 at the highest point. At that point the acceleration is still 9.8 m s⁻² downwards, so it is not zero.</li>
+        <li>Worked example (sample data): a ball is thrown up at 14 m s⁻¹, with up as positive and a = −9.8 m s⁻². At the top v = 0, so 0 = 14² + 2(−9.8)s and s = 196/19.6 = 10 m.</li>
+        <li>Time up: 0 = 14 − 9.8t, so t = 1.43 s. The time to return to the thrower's hand is 2 × 1.43 = 2.86 s, and it returns with a speed of 14 m s⁻¹ downward.</li>
+        <li>Worked example (sample data): an object is dropped from rest from a height of 20 m, with down as positive. v² = 0 + 2(9.8)(20) = 392, so v = 19.8 m s⁻¹ (3 s.f.), and t = 19.8/9.8 = 2.02 s.</li>
+        <li>In free fall with air resistance ignored, all objects have the same acceleration, so the equations do not depend on mass. Air resistance makes this model less accurate for light objects or high speeds, where the model breaks down.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="deriving-v-u-at-and-s-ut-1-2at2-higher-level-only">
+      <h2>Deriving v = u + at and s = ut + ½at² (Higher Level only)</h2>
+      <p class="np-lead">At Higher Level you must be able to derive the equations, starting from the definition of acceleration or from a velocity–time graph. Every derivation assumes motion in a straight line with constant acceleration.</p>
+      <ul>
+        <li>To derive v = u + at, start from the definition of acceleration as the rate of change of velocity: a = Δv/Δt = (v − u)/t.</li>
+        <li>1. Multiply both sides by t: at = v − u. 2. Add u to both sides: v = u + at.</li>
+        <li>To derive s = ut + ½at² from a velocity–time graph, note that for uniform acceleration the graph is a straight line from u at t = 0 to v at time t. The displacement is the area under the line.</li>
+        <li>That area is a rectangle (height u, width t) plus a triangle (base t, height v − u), so s = ut + ½t(v − u). Substituting v − u = at gives s = ut + ½at².</li>
+        <li>The same result comes from the average velocity. For uniform acceleration it is (u + v)/2, so s = ½(u + v)t. Substituting v = u + at gives s = ½(2u + at)t = ut + ½at².</li>
+      </ul>
+    </section>
+    <section class="np-block" id="deriving-v2-u2-2as-higher-level-only">
+      <h2>Deriving v² = u² + 2as (Higher Level only)</h2>
+      <p class="np-lead">Two routes give the third equation: one squares v = u + at, and the other removes the time.</p>
+      <ul>
+        <li>Route 1 for v² = u² + 2as: 1. Start with v = u + at. 2. Square both sides: v² = u² + 2uat + a²t².</li>
+        <li>Route 1, continued: 3. Take 2a out of the last two terms: v² = u² + 2a(ut + ½at²). 4. The bracket is s, so v² = u² + 2as.</li>
+        <li>Route 2 for v² = u² + 2as: from v = u + at write t = (v − u)/a. Substitute in s = ½(u + v)t to get s = (v + u)(v − u)/2a = (v² − u²)/2a, so v² = u² + 2as.</li>
+        <li>State the starting definitions (a = (v − u)/t, or the graph), show every algebraic step and end with the required formula. State the assumption of straight-line motion with constant acceleration.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Uniform (constant) acceleration</dt><dd>Acceleration that does not change in size or direction, so the velocity changes by equal amounts in equal times.</dd></div>
+        <div><dt>Initial velocity (u)</dt><dd>The velocity at the start of the time interval, in m s⁻¹.</dd></div>
+        <div><dt>Final velocity (v)</dt><dd>The velocity at the end of the time interval, in m s⁻¹.</dd></div>
+        <div><dt>Kinematic equations</dt><dd>Three equations, v = u + at, s = ut + ½at² and v² = u² + 2as, that describe straight-line motion with constant acceleration.</dd></div>
+        <div><dt>Positive direction</dt><dd>The direction chosen as positive; every quantity is given a sign relative to it and the choice must be kept throughout a problem.</dd></div>
+        <div><dt>Free fall</dt><dd>Motion under gravity alone, ignoring air resistance, with constant acceleration g = 9.8 m s⁻² downwards.</dd></div>
+        <div><dt>Average velocity under constant acceleration</dt><dd>Half the sum of the initial and final velocities, (u + v)/2, true only when the acceleration is constant.</dd></div>
+        <div><dt>Unit analysis</dt><dd>Checking an equation by confirming that every term has the same unit.</dd></div>
+        <div><dt>From rest</dt><dd>Starting with zero velocity, so u = 0.</dd></div>
+        <div><dt>Comes to rest</dt><dd>Ending with zero velocity, so v = 0.</dd></div>
+        <div><dt>Derive</dt><dd>To show how an equation follows from definitions or a graph, with each algebraic step written out (Higher Level only).</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A van travelling at 12 m s⁻¹ accelerates uniformly at 1.5 m s⁻² for 6.0 s. Calculate (i) its final velocity, (ii) the distance it travels in the 6.0 s.</p><span class="np-marks">8 marks</span></li>
+        <li><p>A cyclist moving at 11 m s⁻¹ brakes uniformly and stops in 22 m. Calculate her acceleration and the time to stop.</p><span class="np-marks">6 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/motion-in-a-straight-line/describing-motion-and-motion-graphs/"><span>Previous</span>Describing motion and motion graphs</a>
+      <a class="next" href="/leaving-cert-physics/motion-in-a-straight-line/investigation-constant-and-varying-motion/"><span>Next</span>Investigation: constant and varying motion</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/motion-in-a-straight-line/">Motion in a Straight Line</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/motion-in-a-straight-line/describing-motion-and-motion-graphs/">Describing motion and motion graphs</a></li>
+          <li aria-current="page"><span>The equations of motion</span></li>
+          <li><a href="/leaving-cert-physics/motion-in-a-straight-line/investigation-constant-and-varying-motion/">Investigation: constant and varying motion</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>26 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Motion in a Straight Line.</h2>
+        <p>Reading is step one. In the app, Motion in a Straight Line becomes 88 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

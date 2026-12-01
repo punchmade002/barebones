@@ -36,6 +36,8 @@
       "./home-economics-test-questions.js?v=2",
       "./home-economics-notes.js?v=5",
     ],
+    physics: ["./physics-notes.js?v=4", "./physics-test-questions.js?v=1"],
+    economics: ["./economics-notes.js?v=4", "./economics-test-questions.js?v=1"],
     geography: [
       "./geography-test-questions.js?v=1",
       "./geography-notes.js?v=26",

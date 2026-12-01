@@ -1,0 +1,111 @@
+{
+  "subject": "physics",
+  "field": "Leaving Certificate Physics — Higher Level",
+  "note": "Chapters mirror the app's phy1..phy26 (data.js, course-outlines/physics.md). Every past paper (2002-2026) is from the previous syllabus: tag each part to the single chapter it best fits and flag parts on topics outside the 2025 specification (outline header, \"Do not use the previous syllabus\").",
+  "chapters": [
+    {
+      "id": "phy1",
+      "title": "The Nature of Science"
+    },
+    {
+      "id": "phy2",
+      "title": "Motion in a Straight Line"
+    },
+    {
+      "id": "phy3",
+      "title": "Vectors and Scalars"
+    },
+    {
+      "id": "phy4",
+      "title": "Forces and Newton's Laws of Motion"
+    },
+    {
+      "id": "phy5",
+      "title": "Density and Pressure"
+    },
+    {
+      "id": "phy6",
+      "title": "Momentum and Collisions"
+    },
+    {
+      "id": "phy7",
+      "title": "Hooke's Law, Work and Energy"
+    },
+    {
+      "id": "phy8",
+      "title": "Gravity"
+    },
+    {
+      "id": "phy9",
+      "title": "Circular Motion and Orbits"
+    },
+    {
+      "id": "phy10",
+      "title": "Temperature, Heat Capacity and Latent Heat"
+    },
+    {
+      "id": "phy11",
+      "title": "Heat Transfer, Efficiency and Insulation"
+    },
+    {
+      "id": "phy12",
+      "title": "Waves, Wave Motion and Resonance"
+    },
+    {
+      "id": "phy13",
+      "title": "Refraction, Lenses and Optics"
+    },
+    {
+      "id": "phy14",
+      "title": "The Electromagnetic Spectrum"
+    },
+    {
+      "id": "phy15",
+      "title": "Sound, Ultrasound and the Doppler Effect"
+    },
+    {
+      "id": "phy16",
+      "title": "Superposition: Stationary Waves and the Wave Nature of Light"
+    },
+    {
+      "id": "phy17",
+      "title": "Static Electricity"
+    },
+    {
+      "id": "phy18",
+      "title": "Electric Fields"
+    },
+    {
+      "id": "phy19",
+      "title": "Electric Current, Potential Difference and Resistance"
+    },
+    {
+      "id": "phy20",
+      "title": "Semiconductors and Non-Ohmic Conductors"
+    },
+    {
+      "id": "phy21",
+      "title": "Electrical Energy, Power and Safety"
+    },
+    {
+      "id": "phy22",
+      "title": "Magnetism and the Motor Effect"
+    },
+    {
+      "id": "phy23",
+      "title": "Electromagnetic Induction, Generators and Transformers"
+    },
+    {
+      "id": "phy24",
+      "title": "The Electron, the Photoelectric Effect and X-Rays"
+    },
+    {
+      "id": "phy25",
+      "title": "Atomic Models and Radioactivity"
+    },
+    {
+      "id": "phy26",
+      "title": "Nuclear Energy and Particle Physics"
+    }
+  ]
+}

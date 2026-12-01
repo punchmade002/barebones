@@ -1,0 +1,305 @@
+{
+  "loId": "phy10-s2",
+  "chapterId": "phy10",
+  "subsection": "2. Specific heat capacity",
+  "syllabusRef": "2.1 LA, 2.1.2",
+  "notes": [
+    {
+      "h": "Heat and temperature",
+      "b": "Heat and temperature are different things, and you need to keep them apart before you can talk about heat capacity. One is an amount of energy; the other is a measure of hotness.",
+      "points": [
+        "Heat (heat energy, Q or ΔE) is energy transferred between objects because of a temperature difference. It is measured in joules (J).",
+        "Temperature is a measure of hotness, in °C or K. It does not depend on how much material there is, but heat does.",
+        "A bath and a cup of water at the same temperature are at the same temperature, but the bath holds far more energy because it has far more mass. A large cool object can hold or give out more heat than a small hot one.",
+        "For one material, the energy needed to raise the temperature is proportional to the temperature change Δθ and to the mass m. Different materials need different energies for the same m and Δθ.",
+        "Δθ = final temperature − initial temperature. A change in °C equals the same change in K, so use either."
+      ],
+      "tip": "The statement that two bodies at the same temperature hold the same energy is false. Heat is energy; temperature is a measure of hotness."
+    },
+    {
+      "h": "Heat capacity and specific heat capacity",
+      "b": "To compare how much energy different objects and materials need, we define two quantities. One belongs to a whole object; the other belongs to the material.",
+      "points": [
+        "Heat capacity C of an object is the energy needed to raise its temperature by 1 K (1 °C). C = Q/Δθ, with unit J K⁻¹ (or J °C⁻¹). It depends on the object, because a bigger object or a different material needs a different energy.",
+        "Specific heat capacity c of a material is the energy needed to raise the temperature of 1 kg of the material by 1 K. c = Q/(mΔθ), with unit J kg⁻¹ K⁻¹. It depends only on the material.",
+        "The two are linked by C = mc, so Q = CΔθ = mcΔθ. Q is in J, C in J K⁻¹, c in J kg⁻¹ K⁻¹ and Δθ in °C or K.",
+        "The same equation works for heating (Δθ positive, energy gained) and cooling (Δθ negative, energy lost).",
+        "A material with a high specific heat capacity needs a lot of energy per kg per degree, so it heats up and cools down slowly. Water has a high specific heat capacity."
+      ],
+      "tip": "C (J K⁻¹, for an object) and c (J kg⁻¹ K⁻¹, for a material) are different, and mixing up their units loses the unit mark. In a definition give the '1 kg' and the '1 K', then the unit. A high specific heat capacity means slow heating and slow cooling."
+    },
+    {
+      "h": "Values and uses of specific heat capacity",
+      "b": "A high specific heat capacity is useful when you want to store energy or carry it away without a large temperature change. Water and storage-heater bricks are the standard examples.",
+      "points": [
+        "Values: water 4180 J kg⁻¹ K⁻¹, copper 390 J kg⁻¹ K⁻¹, ice 2100 J kg⁻¹ K⁻¹. Past papers give slightly different values (4200 for water, 385 for copper, 2200 for ice), so always use the value the question gives and do not change it halfway through a calculation.",
+        "Water is used as a coolant and a heat store because a given mass can absorb or store a large amount of energy for a small rise in temperature. Examples are radiator and engine cooling, hot water bottles, central heating and cooking.",
+        "A storage heater has bricks (or other material) with a high specific heat capacity. They store energy when heated overnight and release it slowly during the day.",
+        "A fulacht fiadh is a hot stone heating a trough of water: hot stones were put into water, and the energy they lost raised the water's temperature. The heat lost by the stones equals the heat gained by the water."
+      ],
+      "tip": "Exams ask why a storage heater's bricks, or a coolant, need a high specific heat capacity. Say that it lets the material store or carry a lot of energy for a small temperature change."
+    },
+    {
+      "h": "Worked calculations with Q = mcΔθ",
+      "b": "Most problems use Q = mcΔθ in one of three ways: find the energy, find the heat capacity or find c. Write the formula, the numbers with units, the substitution and the answer.",
+      "points": [
+        "Energy to heat a mass (sample data): 2.0 kg of water from 15 °C to 65 °C. Δθ = 50 K, so Q = 2.0 × 4180 × 50 = 4.18 × 10⁵ J.",
+        "Heat capacity (sample data): a block needs 3600 J to rise by 6.0 °C, so C = Q/Δθ = 3600/6.0 = 600 J K⁻¹.",
+        "If that block has mass 0.50 kg, c = C/m = 600/0.50 = 1200 J kg⁻¹ K⁻¹.",
+        "Electrical energy: E = VIt, so with 12.0 V and 2.5 A the power is 30 W. Electrical power is covered in the electricity notes."
+      ],
+      "tip": "Δθ is the change, not the final temperature, and a change in °C is the same number of kelvin, so do not add 273 to a change. Exams ask you to calculate the energy to heat a mass of water, or c from energy, mass and Δθ; show each step."
+    },
+    {
+      "h": "The method of mixtures: the principle",
+      "b": "When a hot body is dropped into cooler water, energy passes from one to the other. If nothing escapes, the energy the hot body loses is exactly what the cold body gains, and that lets you find an unknown c.",
+      "points": [
+        "In a mixture of a hot and a cold body in an insulated container, heat lost by the hot body = heat gained by the cold body and its container. This is conservation of energy, and holds provided no heat escapes to the surroundings.",
+        "With a calorimeter (a small metal container for the liquid): m₁c₁(θ₁ − θf) = m₂c₂(θf − θ₂) + m_cal c_cal (θf − θ₂), where the calorimeter and the liquid start at θ₂ and finish at θf.",
+        "Assumptions: no energy is lost to or gained from the surroundings; the calorimeter's heat capacity is included (or is negligible, which a polystyrene cup is near enough); the thermometer's heat capacity is negligible; and the water and the metal are each at one temperature at the start and end.",
+        "The final temperature lies between the two starting temperatures, and nearer to that of the body with the larger heat capacity. A final temperature outside the starting range is a mistake."
+      ],
+      "tip": "The calorimeter's heat capacity (m_cal c_cal) must be included unless the question says to ignore it or it is polystyrene; say so as an assumption. In the mixtures method the metal loses energy (θ₁ − θf) and the water gains it (θf − θ₂)."
+    },
+    {
+      "h": "Mixture calculations",
+      "b": "These two worked examples run the mixture equation both ways: first finding c, then finding the final temperature.",
+      "points": [
+        "Finding c (sample data): metal m_m = 0.200 kg heated to 100 °C; water m_w = 0.250 kg and copper calorimeter m_cal = 0.080 kg both at 18.0 °C; final temperature 23.5 °C. Δθ for the water side is 5.5 K.",
+        "Heat gained by the water = 0.250 × 4180 × 5.5 = 5748 J; by the calorimeter = 0.080 × 390 × 5.5 = 172 J; total 5919 J.",
+        "Heat lost by the metal = 0.200 × c × 76.5 = 15.3 c, so c = 5919/15.3 = 387 J kg⁻¹ K⁻¹.",
+        "Finding θ (sample data): a 0.25 kg copper piece at 100 °C is dropped into 0.30 kg of water at 15.0 °C in a copper calorimeter of mass 0.10 kg at 15.0 °C. Heat lost = 0.25 × 390 × (100 − θ) = 97.5(100 − θ).",
+        "Heat gained = (0.30 × 4180 + 0.10 × 390)(θ − 15) = 1293(θ − 15).",
+        "Set them equal: 9750 − 97.5θ = 1293θ − 19 395, so 29 145 = 1390.5θ and θ = 21.0 °C. This lies between 15.0 °C and 100 °C and is close to the water's starting temperature, which is sensible because the water and calorimeter have the larger heat capacity."
+      ],
+      "tip": "Use the c value given in the question. Water is 4180 in some papers and 4200 in others."
+    },
+    {
+      "h": "Investigation 1: c of a solid by the method of mixtures",
+      "b": "In this investigation you heat a known mass of metal, drop it into cooler water and use the energy exchange to find the metal's specific heat capacity. It uses your own measurements (primary data).",
+      "points": [
+        "Aim: to find the specific heat capacity of a metal by heating a known mass to a known temperature and transferring it to cooler water.",
+        "Apparatus: a metal block or lumps of metal on a thread; a beaker and heat source for boiling water (or a kettle); a copper calorimeter with a lid (or a polystyrene cup), lagged in a larger beaker; a balance; a thermometer reading to 0.1 °C or finer; a stirrer; tongs.",
+        "1. Weigh the dry calorimeter (m_cal). 2. Half-fill it with cool water and weigh again; the difference is the mass of water m_w. 3. Weigh the metal, m_m.",
+        "4. Heat the metal in boiling water for several minutes so it is at the temperature of the boiling water, θ₁ (read from the thermometer). 5. Read the temperature θ₂ of the water and stir.",
+        "6. Move the metal quickly into the calorimeter and stir. 7. Record the highest steady temperature θf.",
+        "Calculation: m_m c_m (θ₁ − θf) = (m_w c_w + m_cal c_cal)(θf − θ₂), so c_m = (m_w c_w + m_cal c_cal)(θf − θ₂) / [m_m (θ₁ − θf)].",
+        "Diagram: the metal hanging on a thread in a boiling-water beaker over a heat source, and the lagged calorimeter with water, thermometer, stirrer and lid. Label the balance, thermometer, calorimeter, stirrer, lagging, lid, thread and heat source."
+      ],
+      "tip": "Exams ask for the labelled diagram, the mass of water as the difference of two weighings, the temperature change and the equation ΔE = m_w c_w Δθ + m_cal c_cal Δθ. Do not describe the solid method when the question asks for a liquid; give both methods."
+    },
+    {
+      "h": "Investigation 1: precautions, safety and errors",
+      "b": "The mixtures method loses energy at several points. Good precautions reduce the losses, and knowing which way each error pushes the result lets you explain a value that is not exact.",
+      "points": [
+        "Leave the metal in boiling water long enough to be at 100 °C. Transfer it quickly and without splashing hot water in, and put the lid and lagging on.",
+        "Stir before every reading. Cool the water a few degrees below room temperature so that the final temperature is a similar amount above it, which means gains and losses to the surroundings roughly cancel.",
+        "Use a fine thermometer with a small heat capacity.",
+        "Safety: boiling water and steam burn, so use tongs or a thread, wear eye protection and never lift a beaker of boiling water by hand. Keep the kettle lead dry.",
+        "Random errors come from reading the thermometer and timing the transfer. Energy lost to the air during the transfer (the metal is below 100 °C when it enters), or lost from the calorimeter, makes the measured c too low.",
+        "Water carried over with the metal is hot water that adds energy to the calorimeter which the metal did not lose, so it makes c too high. A thermometer that reads wrongly can push the result either way.",
+        "The effect of these errors is smaller if the temperature rise is large and the transfer is quick."
+      ],
+      "tip": "If asked for two precautions, give the reason with each, such as leaving the metal in boiling water until it is at 100 °C, or a lid and lagging to reduce losses. Say the results are close to the accepted value, within the uncertainty; don't say the experiment proved c."
+    },
+    {
+      "h": "Investigation 2: c of a solid by electrical heating",
+      "b": "An electric heater lets you measure the energy supplied directly, so no hot transfer is needed. You find c by dividing the energy by the mass and the temperature rise.",
+      "points": [
+        "Apparatus: a block of the metal with two drilled holes, an immersion heater in one and a thermometer in the other (a few drops of oil in the thermometer hole make thermal contact).",
+        "Further apparatus: a joulemeter (or a power supply with ammeter, voltmeter and stopwatch); a balance; and lagging (insulation) around the block.",
+        "1. Weigh the block (m) and note its starting temperature. 2. Switch on and run the heater for a measured time.",
+        "3. Record the joulemeter reading ΔE (or use E = VIt) and the highest temperature reached after switching off, because it keeps rising a little after the heater is off. 4. Calculate Δθ and repeat for several times.",
+        "Calculation: c = ΔE/(mΔθ). Graph option: plot E (vertical) against Δθ; a straight line through the origin has gradient mc, so c = gradient ÷ m.",
+        "Precautions: lag the block, make sure the heater fits tightly and is fully in the block, and allow the temperature to peak.",
+        "Energy lost to the surroundings makes the measured c too high, because more energy was needed than the block gained.",
+        "Diagram: the lagged block with the immersion heater and thermometer in drilled holes, connected to a joulemeter or to a supply with ammeter and voltmeter. Label the block, heater, thermometer, lagging and meters."
+      ],
+      "tip": "Heat lost to the surroundings makes c too high here, because the energy supplied is more than the block gained."
+    },
+    {
+      "h": "Investigation 3: c of a liquid by electrical heating",
+      "b": "To find c of a liquid, supply a known amount of energy to a known mass of it and measure the temperature rise. The calorimeter takes up some of the energy, so you may have to allow for it.",
+      "points": [
+        "Aim: to find the specific heat capacity of water (or another liquid such as oil) by supplying a known amount of energy to a known mass.",
+        "Apparatus: a copper calorimeter with a lid, lagging and a stirrer; an immersion heater (fully submerged) with a joulemeter or ammeter, voltmeter and stopwatch; a thermometer; a balance.",
+        "1. Weigh the empty calorimeter, then weigh it with liquid, so m_cal and m_liquid come from the difference. 2. Record the starting temperature θ₁.",
+        "3. Switch on the heater for a measured time while stirring. 4. Record the energy ΔE (from the joulemeter, or E = VIt) and the highest final temperature θ₂. 5. Repeat with different energies, with the starting temperature the same each time.",
+        "Calculation: ΔE = m c Δθ + m_cal c_cal Δθ, so c = [ΔE/Δθ − m_cal c_cal] / m_liquid. If the calorimeter's heat capacity is negligible, c = ΔE/(mΔθ).",
+        "Graph option: plot E against Δθ. A straight line through the origin shows Q ∝ Δθ (the heat model). Its gradient = mc (+ m_cal c_cal), so c = (gradient − m_cal c_cal)/m.",
+        "Another variant uses Joule heating of a coil of known resistance, E = I²Rt. Plot Δθ against I² (same t, same mass); the gradient = Rt/(mc), so c = Rt/(m × gradient).",
+        "Diagram: the calorimeter inside lagging with the heater, thermometer, stirrer and lid, and the balance. Label the power supply and meters."
+      ],
+      "tip": "Past exam questions on this experiment ask about the heat capacity of the container, two precautions for measuring θ, how to insulate, a graph of E against Δθ and finding c from its slope."
+    },
+    {
+      "h": "Investigation 3: precautions, safety and errors",
+      "b": "Electrical heating of a liquid has its own hazards and its own sources of error. Each precaution is there to make the energy go into the liquid and the temperature reading be true.",
+      "points": [
+        "The heater must be fully submerged. Otherwise it overheats and the heating is not transferred to the liquid.",
+        "Stir all the time and read the highest steady temperature. Use the lid, lagging and a polished calorimeter to reduce losses. The thermometer must not touch the heater or the walls.",
+        "Start a few degrees below room temperature so that gains and losses roughly cancel.",
+        "Safety: keep the heater in the liquid when it is on. Mains and water are a hazard, so keep electrical leads and connections away from spills. Hot water, steam and oil burn, and hot oil is flammable.",
+        "Random errors come from reading the thermometer and the joulemeter. Systematic errors: heat lost through the lid or sides makes the measured c too high; heat lost to the thermometer; stirring adds a little energy; and not allowing for the calorimeter's heat capacity.",
+        "To improve: more lagging, a lid, repeating and averaging, and a larger temperature rise, which gives a smaller percentage uncertainty in Δθ."
+      ],
+      "tip": "A joulemeter, or E = VIt, tells you the energy supplied. Say how the energy was supplied and how the mass of liquid was found, as a difference of two weighings."
+    },
+    {
+      "h": "Secondary data and a worked graph",
+      "b": "With secondary data, someone else has already taken the measurements. Your job is to judge the data, find c from it and compare it with the accepted value.",
+      "points": [
+        "Secondary data are results measured by someone else, such as a table or graph of energy, mass, temperature or time. Judge the quality (units, precision, number of points, source) and do not describe how they were collected.",
+        "For a solid, you may get temperature against time for a heated block of known mass and a known power P. Then E = Pt and c = P/(m × gradient of the θ–t graph).",
+        "Worked example (sample data): a block of mass 0.80 kg heated at 50 W; temperature 20.0, 26.9, 33.9, 40.8, 47.8 °C at times 0, 100, 200, 300, 400 s. The gradient ≈ 0.0695 K s⁻¹, so c = 50/(0.80 × 0.0695) ≈ 900 J kg⁻¹ K⁻¹.",
+        "For a liquid, you may get energy against temperature rise for a known mass. Plot E against Δθ; the gradient = mc, so c = gradient/m.",
+        "Worked example (sample data): water in a calorimeter of negligible heat capacity, m = 0.250 kg. Δθ (K) = 5, 10, 15, 20, 25 and E (J) = 5300, 10 400, 15 800, 20 800, 26 200. The gradient of the line through the origin ≈ 1046 J K⁻¹.",
+        "So c = 1046/0.250 ≈ 4184 J kg⁻¹ K⁻¹, i.e. 4.18 × 10³ J kg⁻¹ K⁻¹ to 3 s.f.",
+        "Conclusion: state c with a unit and compare it with the accepted value. Percentage difference = difference ÷ accepted value × 100. Give one reason for any difference, such as heat lost to the surroundings or the calorimeter being ignored.",
+        "For large data sets from digital sources, use a spreadsheet or graphing software to plot and fit the line. The same checks apply: is it straight, does it go through the origin, what is the gradient and how large is the scatter?"
+      ],
+      "tip": "For a secondary-data answer, assess the data only; do not describe how it was collected. For a graph, state what is on each axis, find the gradient and say what it means (mc here). Say the results are 'close to the accepted value, within the uncertainty'."
+    },
+    {
+      "h": "Hot stones in water",
+      "b": "The fulacht fiadh problem is a mixture problem on a large scale. The stones lose the energy that the water gains.",
+      "points": [
+        "Setup (sample data): 600 kg of water at 5 °C, with 40 stones at 250 °C, each of heat capacity 9.0 kJ K⁻¹, so the total is 360 kJ K⁻¹. A litre of water has a mass of 1 kg.",
+        "Heat lost by the stones = 3.6 × 10⁵ × (250 − θ). Heat gained by the water = 600 × 4180 × (θ − 5) = 2.508 × 10⁶ (θ − 5).",
+        "Set them equal: 9.0 × 10⁷ − 3.6 × 10⁵θ = 2.508 × 10⁶θ − 1.254 × 10⁷, so 1.0254 × 10⁸ = 2.868 × 10⁶θ and θ ≈ 35.8 °C.",
+        "The water warms only a little because it has a far larger heat capacity than the stones, so the final temperature is much nearer to the water's starting temperature."
+      ],
+      "tip": "Exams use a hot-stone problem or a hot block in water, and assume no heat loss. A lid or a position nearer the fire is the sort of change suggested to improve a trough design."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Heat (heat energy)",
+      "definition": "Energy transferred between objects because of a temperature difference, measured in joules."
+    },
+    {
+      "term": "Heat capacity",
+      "definition": "The energy needed to raise the temperature of an object by 1 K; C = Q/Δθ, in J K⁻¹."
+    },
+    {
+      "term": "Specific heat capacity",
+      "definition": "The energy needed to raise the temperature of 1 kg of a material by 1 K; c = Q/(mΔθ), in J kg⁻¹ K⁻¹."
+    },
+    {
+      "term": "Temperature change (Δθ)",
+      "definition": "Final temperature minus initial temperature; a change of 1 °C equals a change of 1 K."
+    },
+    {
+      "term": "Calorimeter",
+      "definition": "A small container, usually of copper, in which a liquid is heated or mixed; its own heat capacity may have to be included."
+    },
+    {
+      "term": "Method of mixtures",
+      "definition": "A method in which heat lost by a hot body equals heat gained by the cold body and its container, used to find an unknown c."
+    },
+    {
+      "term": "Joulemeter",
+      "definition": "A meter that reads the electrical energy supplied to a heater, in joules."
+    },
+    {
+      "term": "Lagging",
+      "definition": "Insulation around a container to reduce energy lost to the surroundings."
+    },
+    {
+      "term": "Storage heater",
+      "definition": "A heater with bricks of high specific heat capacity that store energy overnight and release it slowly during the day."
+    },
+    {
+      "term": "Fulacht fiadh",
+      "definition": "A hot stone heating a trough of water, where the heat lost by the stones equals the heat gained by the water."
+    },
+    {
+      "term": "Percentage difference",
+      "definition": "The difference from the accepted value divided by the accepted value, times 100."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Results measured by someone else, given as a table or graph."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Heat capacity: definition, formula and unit",
+      "definition": "The energy to raise an object's temperature by 1 K; C = Q/Δθ, unit J K⁻¹ (or J °C⁻¹)."
+    },
+    {
+      "term": "Specific heat capacity: definition, formula and unit",
+      "definition": "The energy to raise 1 kg of a material by 1 K; c = Q/(mΔθ), unit J kg⁻¹ K⁻¹."
+    },
+    {
+      "term": "Link between C and c",
+      "definition": "C = mc, so Q = CΔθ = mcΔθ; the same equation works for heating and cooling."
+    },
+    {
+      "term": "Values of specific heat capacity",
+      "definition": "Water 4180, copper 390 and ice 2100 J kg⁻¹ K⁻¹; other papers use 4200, 385 and 2200. Use the value the question gives."
+    },
+    {
+      "term": "Why is water a good coolant and heat store?",
+      "definition": "Its high specific heat capacity lets a given mass absorb or store a lot of energy for a small rise in temperature."
+    },
+    {
+      "term": "Equation for the method of mixtures with a calorimeter",
+      "definition": "m₁c₁(θ₁ − θf) = m₂c₂(θf − θ₂) + m_cal c_cal (θf − θ₂): heat lost by the hot body = heat gained by the cold body and the calorimeter."
+    },
+    {
+      "term": "c of a solid by mixtures",
+      "definition": "c_m = (m_w c_w + m_cal c_cal)(θf − θ₂) / [m_m (θ₁ − θf)]."
+    },
+    {
+      "term": "Mass of water in a calorimeter experiment",
+      "definition": "Found as the difference between the weighings of the calorimeter with and without the water."
+    },
+    {
+      "term": "c of a liquid by electrical heating",
+      "definition": "c = [ΔE/Δθ − m_cal c_cal] / m_liquid; with a negligible calorimeter c = ΔE/(mΔθ)."
+    },
+    {
+      "term": "Graph of E against Δθ",
+      "definition": "A straight line through the origin; its gradient is mc (for a calorimeter, mc + m_cal c_cal), so c = gradient ÷ m."
+    },
+    {
+      "term": "Why is c too high with heat loss in electrical heating?",
+      "definition": "More energy was supplied than the sample gained, so the energy divided by mΔθ is too large."
+    },
+    {
+      "term": "Errors in the mixtures method",
+      "definition": "Energy lost to the air or from the calorimeter makes c too low; water carried over with the metal makes c too high; a thermometer that reads wrongly can push it either way."
+    },
+    {
+      "term": "c of a block from a θ–t graph",
+      "definition": "c = P/(m × gradient), where P is the power and the gradient is in K s⁻¹; sample data of 50 W and 0.80 kg gave about 900 J kg⁻¹ K⁻¹."
+    },
+    {
+      "term": "Percentage difference from an accepted value",
+      "definition": "(difference ÷ accepted value) × 100; give one reason for the difference, such as heat lost to the surroundings."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Explain what is meant by (i) heat capacity, (ii) specific heat capacity. State the unit of each.",
+      "model": "(i) The heat capacity of an object is the energy needed to raise its temperature by 1 K (1 °C); C = Q/Δθ. Its unit is J K⁻¹. (ii) The specific heat capacity of a material is the energy needed to raise the temperature of 1 kg of the material by 1 K; c = Q/(mΔθ). Its unit is J kg⁻¹ K⁻¹. The two are related by C = mc."
+    },
+    {
+      "marks": 10,
+      "prompt": "A student determines the specific heat capacity of a metal by dropping a 0.150 kg piece, heated to 100 °C, into 0.200 kg of water at 20.0 °C in a calorimeter of negligible heat capacity. The final temperature is 24.0 °C. (i) Calculate the energy gained by the water. (ii) Calculate c of the metal. (iii) State two precautions.",
+      "model": "(i) Energy gained by the water = mcΔθ = 0.200 × 4180 × 4.0 = 3344 J. (ii) Heat lost by the metal = heat gained by the water, so 0.150 × c × (100 − 24.0) = 3344. c = 3344/(0.150 × 76.0) = 293 J kg⁻¹ K⁻¹. (iii) Leave the metal in boiling water long enough to be at 100 °C. Transfer it quickly without splashing, and use a lid and lagging to reduce losses. Stir before reading the temperature."
+    },
+    {
+      "marks": 12,
+      "prompt": "Describe, with a labelled diagram, an experiment to measure the specific heat capacity of water using an electric heater. Say how c is found from a graph.",
+      "model": "Diagram: a copper calorimeter inside lagging, containing water, with an immersion heater fully submerged, a thermometer, a stirrer and a lid. The heater is connected to a power supply with a joulemeter (or an ammeter and voltmeter), and the calorimeter stands on a balance. Method: weigh the empty calorimeter and again with water, so the mass of water is the difference. Record the starting temperature. Switch on the heater for a measured time while stirring, and record the energy ΔE (joulemeter, or E = VIt) and the highest final temperature, so Δθ is known. Repeat with different energies from the same starting temperature. Graph: plot E against Δθ. A straight line through the origin has gradient mc (plus m_cal c_cal), so c = (gradient − m_cal c_cal)/m, or gradient ÷ m if the calorimeter's heat capacity is negligible. Precaution: keep the heater fully under the water and stir all the time. Safety: keep electrical leads and connections away from spills."
+    },
+    {
+      "marks": 8,
+      "prompt": "Sample data: a 0.500 kg block is heated electrically at 60 W. Its temperature rises from 18.0 °C to 42.0 °C in 200 s. (i) Calculate the energy supplied. (ii) Calculate the specific heat capacity of the block. (iii) Explain why the true value may be less than your answer.",
+      "model": "(i) E = Pt = 60 × 200 = 12 000 J. (ii) Δθ = 42.0 − 18.0 = 24.0 K. c = E/(mΔθ) = 12 000/(0.500 × 24.0) = 1000 J kg⁻¹ K⁻¹. (iii) Some of the energy was lost to the surroundings, so the block gained less than the energy supplied. More energy was supplied than the block gained, so the calculated c is too high."
+    }
+  ]
+}

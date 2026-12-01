@@ -1,0 +1,146 @@
+TARGET econ13-s1: 1. Ireland's labour force
+[econ13-s1.0.b] Every labour-market statistic depends on who is counted as working, unemployed or neither. The Central Statistics Office (CSO) follows the definitions of the International Labour Organization (ILO), so learn them exactly.
+[econ13-s1.0.0] The working-age population is the population aged 15 and over in the CSO's Labour Force Survey, which measures the labour force and unemployment for people aged 15 and over. The employment rate is commonly quoted for ages 15 to 64, so always say which age base is used.
+[econ13-s1.0.1] Employed means a person did at least one hour of paid work in the reference week, or has a job but was temporarily absent from it. Part-time and self-employed people count as employed.
+[econ13-s1.0.2] Unemployed means a person had no work in the reference week, is available to start within the next two weeks and has actively looked for work in the previous four weeks. All three tests must be met.
+[econ13-s1.0.3] The labour force is the employed plus the unemployed: everyone working, or willing and able to work and looking for it.
+[econ13-s1.0.4] People outside the labour force (the economically inactive) include full-time students, people looking after home or family, retired people, people unable to work through illness or disability, and discouraged workers who have stopped looking. They are not unemployed.
+[econ13-s1.0.5] Long-term unemployed means unemployed for 12 months or more. The youth unemployment rate is the unemployment rate for ages 15 to 24, measured as a share of the labour force of that age group.
+[econ13-s1.0.6] Underemployment means working fewer hours than the person would like, or in a job below their skills. These people count as employed, so the unemployment rate does not show underemployment.
+[econ13-s1.1.b] Three rates describe a labour market. They look alike, but each divides by a different base, and mixing up the base is the most common mistake.
+[econ13-s1.1.0] Unemployment rate = (number unemployed ÷ labour force) × 100. The denominator is the labour force, not the whole population.
+[econ13-s1.1.1] Participation rate = (labour force ÷ working-age population) × 100. It shows what share of the working-age population is working or looking for work.
+[econ13-s1.1.2] Employment rate = (number employed ÷ working-age population) × 100. Use the same population base as the participation rate, and say if you use ages 15 to 64.
+[econ13-s1.1.3] The rates differ because the unemployment rate divides by the labour force, while the participation and employment rates divide by the whole working-age population.
+[econ13-s1.1.4] A rise in the participation rate means a larger labour force, which is more labour supply, because more people are working or looking for work.
+[econ13-s1.1.5] Recent papers give no worked labour-force formula, and older ones define the participation and employment rates in words (2016 and 2019 Higher Level, old course). So use the three forms above and state the age base.
+[econ13-s1.2.b] Work through the formulas with sample data until the steps are automatic. The last two examples show how a rate can mislead.
+[econ13-s1.2.0] Sample data: working-age population 4,000 (thousand), employed 2,400, unemployed 120. Labour force = 2,400 + 120 = 2,520.
+[econ13-s1.2.1] Unemployment rate = 120 ÷ 2,520 × 100 = 4.76% (4.8%). Participation rate = 2,520 ÷ 4,000 × 100 = 63.0%. Employment rate = 2,400 ÷ 4,000 × 100 = 60.0%.
+[econ13-s1.2.2] Why the unemployment rate can fall with no new job (sample data): of the 120 unemployed, 60 stop looking and leave the labour force. Employed stays at 2,400, unemployed falls to 60 and the labour force to 2,460.
+[econ13-s1.2.3] New unemployment rate = 60 ÷ 2,460 × 100 = 2.44% (2.4%). Participation = 2,460 ÷ 4,000 × 100 = 61.5%. The rate fell but employment did not change, because people left the labour force.
+[econ13-s1.2.4] Youth example (sample data): in the 15 to 24 group, a labour force of 300 (thousand) with 36 unemployed gives 36 ÷ 300 × 100 = 12.0%, compared with 4.76% for all ages above.
+[econ13-s1.2.5] A change in a rate is a change in percentage points. A rate going from 6.0% to 4.5% is a fall of 1.5 percentage points, which is a 25% fall in the rate itself (1.5 ÷ 6.0 × 100).
+[econ13-s1.2.6] A change in a rate is often quoted as a simple difference, such as a fall from 7.6% to 4.2%, a decrease of 3.4%. Give both figures and the difference, and say which kind of change you mean.
+[econ13-s1.3.b] Ireland has two main sources, and they count different things. Exam charts use one or the other, so know which is which.
+[econ13-s1.3.0] The CSO Labour Force Survey (LFS) is a household survey of a large sample of households each quarter. It uses the ILO definitions of employed and unemployed. The CSO also publishes a seasonally adjusted monthly unemployment rate estimated from it.
+[econ13-s1.3.1] The LFS was called the Quarterly National Household Survey (QNHS) in earlier years, and the old-course papers (2015 to 2018) use that name.
+[econ13-s1.3.2] The Live Register is a monthly CSO count based on Department of Social Protection records of people signing on for jobseeker-type payments. It counts claimants, not unemployment.
+[econ13-s1.3.3] The Live Register overstates unemployment for three reasons. It includes people on a partial payment who work part time, people who work, often illegally, in the hidden economy while claiming, and people who are not actively seeking work.
+[econ13-s1.3.4] The LFS is preferred because it uses the ILO definition and a large sample, so it is more accurate and comparable across countries.
+[econ13-s1.3.5] The Live Register can also understate unemployment. A person not entitled to a payment, such as someone living with a working partner, or a recent entrant with no contributions, is unemployed on the ILO definition but is not on the Register.
+[econ13-s1.3.6] Seasonally adjusted figures have regular seasonal movements removed, such as summer tourism jobs, so that real changes show through. Exam charts use the seasonally adjusted monthly unemployment rate.
+[econ13-s1.4.b] Exams usually give a chart of the unemployment rate and ask for the trend with figures. A fixed method gets you the marks quickly.
+[econ13-s1.4.0] 1. Read the title, axis labels, units (% or thousands) and source.
+[econ13-s1.4.1] 2. Find the highest and lowest points and their dates. 3. State the overall trend using figures from the start and the end. 4. Note any turning points.
+[econ13-s1.4.2] 5. Calculate the change in percentage points. 6. Explain the cause using economics, such as recession, pandemic closures, recovery or migration. 7. Say what the chart does not show: one measure, one period, and averages that hide groups.
+[econ13-s1.4.3] Sample data, unemployment rate (% of the labour force), Year 1 to Year 5: 6.0, 5.2, 7.8, 5.5, 4.5.
+[econ13-s1.4.4] Reading it: the rate rose from 5.2% to 7.8% between Years 2 and 3, a rise of 2.6 percentage points. It then fell to 4.5% by Year 5, a fall of 3.3 percentage points from the peak. This is a downturn, such as crisis closures, then recovery.
+[econ13-s1.4.5] A single year can mislead, so prefer a trend over several years and say which measure the chart uses, the LFS rate or the Live Register count.
+[econ13-s1.5.b] The CSO Labour Force Survey for the third quarter of 2026 (published 19 November 2026) is the latest. Quote the source and quarter with any figure.
+[econ13-s1.5.0] The labour force was 3,034,800 and employment 2,884,100, both record highs; 150,700 people were unemployed (CSO, Q3 2026).
+[econ13-s1.5.1] Unemployment rate 5.0% (5.3% a year earlier), employment rate for ages 15–64 75.4%, participation rate 66.7%.
+[econ13-s1.5.2] By gender: participation was 71.8% for men and 61.8% for women; unemployment was 4.9% for men and 5.1% for women.
+[econ13-s1.5.3] By age: youth unemployment (15–24) was 12.6%, against 3.9% for ages 25–74. The employment rate was highest at ages 45–54 (86.3%) and lowest at 15–19 (28.0%).
+[econ13-s1.5.4] The long-term unemployment rate was 1.2% (37,100 people). Part-time workers were 20.0% of employment.
+[econ13-s1.5.5] Over the year, population growth added 31,800 to the labour force and higher participation added 22,100.
+[econ13-s1.5.6] By region: unemployment was highest in the Midland (6.2%) and Mid-East (6.0%) and lowest in the West (3.8%). Participation was highest in Dublin (69.6%) and lowest in the South-East (61.8%).
+[econ13-s1.5.7] By sector: employment rose most in education (+30,200) and fell most in professional, scientific and technical activities (−19,500).
+[econ13-s1.6.b] The size and age of the population decide how many people can work. Age also changes who is likely to be unemployed.
+[econ13-s1.6.0] The 15 to 64 group supplies most of the labour force. An ageing population, with a rising share aged 65 and over, raises the share outside the labour force and the dependency ratio.
+[econ13-s1.6.1] Dependency ratio = (people aged under 15 plus people aged 65 and over) ÷ people aged 15 to 64, shown as a ratio or percentage. More workers lower it, while a rise in births or in retirees raises it (2017 Higher Level scheme, old course).
+[econ13-s1.6.2] Youth unemployment is higher than the all-age rate. Young people are new entrants with little experience, they are more likely to be in temporary or part-time jobs, and they are last in, first out in a downturn.
+[econ13-s1.6.3] Effects of high youth unemployment (2016 Higher Level, old course): lost return on education spending, emigration (brain drain), lower tax receipts and higher welfare costs, and social problems.
+[econ13-s1.6.4] Older workers have lower unemployment rates but, if made unemployed, are more likely to be long-term unemployed. Participation falls sharply at retirement age.
+[econ13-s1.6.5] Population change comes from natural increase (births minus deaths) and net migration (immigration minus emigration). Net inward migration adds to the labour force and to the supply of skills.
+[econ13-s1.6.6] Emigration waves in the 1950s, the 1980s and after the 2008 crash removed many young workers. The 2023 Higher Level paper recalls very high unemployment and trade protection in the 1950s and 1960s.
+[econ13-s1.6.7] A growing population raises demand for goods and services, housing and public services, and the number joining the labour market, so job creation must keep pace (2017 Higher Level scheme, old course).
+[econ13-s1.7.b] Men and women take part in work differently. Female participation has changed more than almost any other feature of the Irish labour force.
+[econ13-s1.7.0] Female participation has risen over many decades because of more education, legal changes, more jobs in services and childcare. It is still below the male rate in most age groups, and women are more likely to work part time.
+[econ13-s1.7.1] The gap persists because of caring responsibilities, the cost of childcare, part-time work, career breaks and pay gaps.
+[econ13-s1.7.2] Policy link: childcare supports and flexible work raise participation, because they make it easier to combine paid work with caring.
+[econ13-s1.7.3] Male and female unemployment rates differ by period and sector. A downturn that hits male-dominated sectors such as construction raises male unemployment first, as after the 2008 crash.
+[econ13-s1.8.b] Jobs are not spread evenly across the country or across industries, so employment and unemployment rates differ between regions and sectors.
+[econ13-s1.8.0] The CSO publishes Labour Force Survey results by region. Ireland has eight NUTS3 regions used in statistics, and employment and unemployment rates differ between them.
+[econ13-s1.8.1] Rates differ by region because of the sector mix, the location of foreign direct investment (FDI), infrastructure such as transport and broadband, housing costs and availability, commuting distance, and skills. Balanced regional development is a government aim (2023 Higher Level scheme).
+[econ13-s1.8.2] Urban areas, especially Dublin, have the largest number of jobs and the largest population. Housing shortages, poor transport and lack of infrastructure are barriers to filling jobs (2024 Ordinary Level and 2023 Higher Level).
+[econ13-s1.8.3] Services (health and social work, retail, hospitality, information and communication, professional services) employ the large majority of workers. Industry (including construction) and agriculture, forestry and fishing employ smaller shares.
+[econ13-s1.8.4] Agriculture is a small and long-term declining share of national employment, but it is important in rural areas.
+[econ13-s1.8.5] Sectors respond differently to the business cycle. Construction and hospitality are sensitive to downturns.
+[econ13-s1.8.6] Skilled-labour shortages appear in sectors such as science and engineering, ICT, health and social care, construction and hospitality (2025 Ordinary Level list).
+[econ13-s1.9.b] You should be able to describe the shape of the trend since the 2008 crash and explain the cause of each turn, using whatever chart the exam gives.
+[econ13-s1.9.0] Unemployment rose sharply after the 2008 crash and fell steadily through the recovery. It rose again in 2020 because of the COVID-19 closures in hospitality and retail, then fell back in 2021 and 2022 to a low level.
+[econ13-s1.9.1] Recent papers (2025 and 2026) describe Ireland as close to full employment.
+[econ13-s1.9.2] Present any trend as a pattern: peak, fall, low level, and the cause of each turn.
+[econ13-s1.9.3] When the economy grows, employment rises and participation can rise too as people re-enter the labour force. Unemployment falls with a lag, because firms hire only once demand has recovered.
+[econ13-s1.9.4] The headline unemployment rate has limits. It excludes discouraged workers and underemployment, it counts part-time work as employed, and it hides differences by age, region and sector.
+
+CANDIDATES econ1-s3: 3. Working with economic data
+[econ1-s3.0.b] Before you can use data you need to know what kind it is and where it came from. The kind of data decides how it can be collected, shown and trusted.
+[econ1-s3.0.0] Primary data are collected first-hand for a purpose, for example by a survey, an interview, an experiment or a count by the researcher.
+[econ1-s3.0.1] Secondary data were collected by someone else and are used again. Examples are CSO, Central Bank, Eurostat and ECB publications, newspapers and company reports.
+[econ1-s3.0.2] Primary data are specific, up to date and under the researcher's control, but they are slow, costly and often small in sample.
+[econ1-s3.0.3] Secondary data are quick, cheap and often large and reliable, but they may be out of date, collected for another purpose or defined differently.
+[econ1-s3.0.4] Qualitative data describe opinions, attitudes and reasons, such as why shoppers choose a brand. Quantitative data are numbers, such as prices, quantities, incomes and rates.
+[econ1-s3.0.5] Time-series data follow one variable over time, such as inflation each month. Cross-section data compare many units at one time, such as unemployment in different countries in one year.
+[econ1-s3.0.6] A variable is something that can change, such as price or income. A sample is part of a population studied, and a bigger, random sample is more representative.
+[econ1-s3.1.b] Knowing which body publishes which data saves time and points you to reliable evidence. Official sources follow set definitions and methods.
+[econ1-s3.1.0] The CSO (Central Statistics Office) publishes Irish official statistics on prices, employment, national accounts, population and households. Its online database is PxStat.
+[econ1-s3.1.1] The Central Bank of Ireland publishes bulletins and statistics on banking, credit and the economy. The Department of Finance publishes budget and public finance data.
+[econ1-s3.1.2] The ECB publishes euro area data such as interest rates, inflation and the money supply. Eurostat publishes EU-wide comparable data.
+[econ1-s3.1.3] Other bodies that publish data or research include the ESRI (Economic and Social Research Institute), the Revenue Commissioners, the OECD, the IMF and the World Bank.
+[econ1-s3.1.4] Official sources are generally more reliable because they follow set definitions and methods. Cite the source and the date with every figure.
+[econ1-s3.1.5] Technology collects data through online databases, spreadsheets such as Excel or Google Sheets, downloaded CSV files and online surveys. Without technology you can use a paper questionnaire, interviews or counting.
+[econ1-s3.2.b] Raw data are hard to read. Organising them into a clear table makes patterns visible and prepares them for calculation and charts.
+[econ1-s3.2.0] Put raw data into a table with clear headings, units and a source line. Order the rows by time or size, and add totals, averages and changes in extra columns.
+[econ1-s3.2.1] A frequency table counts how often each value or group occurs. A percentage column shows each group as a share of the total.
+[econ1-s3.2.2] Average (mean) = total of the values ÷ number of values. An outlier (a value far from the pattern) can distort the mean.
+[econ1-s3.2.3] The median is the middle value when the values are ranked. It is less affected by an outlier than the mean.
+[econ1-s3.2.4] A spreadsheet can sort, filter, calculate columns and draw charts automatically. Without technology, do it by hand with a calculator and ruler.
+[econ1-s3.3.b] Each type of chart suits one purpose. Choosing the right one, and labelling it properly, is part of presenting data well.
+[econ1-s3.3.0] A table gives exact values and is best when exact figures matter or there are several variables.
+[econ1-s3.3.1] A line graph shows a trend over time, using time-series data, with time on the horizontal axis.
+[econ1-s3.3.2] A bar chart compares quantities between categories or places at one time, or a few time points. Bars should start at zero.
+[econ1-s3.3.3] A pie chart shows the shares of a whole, with percentages adding to 100%, and works only with few categories.
+[econ1-s3.3.4] A scatter diagram plots two variables against each other, such as income and spending, to see whether they move together.
+[econ1-s3.3.5] Choosing a chart: trend over time means a line graph, comparing categories means a bar chart, shares of a whole means a pie chart, and a relationship between two variables means a scatter diagram.
+[econ1-s3.3.6] Every chart needs a title, labelled axes with units, a scale that starts at a sensible point, a key if there is more than one series, and a source.
+[econ1-s3.3.7] Diagram: line graph of the sample inflation series. Horizontal axis 'Year' (2019 to 2023); vertical axis 'Inflation (% per year)'; one line through 1.0, −0.5, 2.0, 7.5, 6.0; label the 2022 peak; title and source line.
+[econ1-s3.4.b] Every Higher Level paper from 2021 to 2026 asks for at least one of these calculations or a trend comment. Show the formula and finish with the unit.
+[econ1-s3.4.0] Percentage change = (new value − old value) ÷ old value × 100. Always divide by the old (earlier) value, not the new one. Write the % sign, because a mark is deducted if it is missing.
+[econ1-s3.4.1] Sample data: jobs in a town rose from 4,000 to 4,600. Change = 4,600 − 4,000 = 600. Percentage change = 600 ÷ 4,000 × 100 = 15%.
+[econ1-s3.4.2] A fall is a negative change. Sample data: a price falls from €20 to €17. Change = −3, so −3 ÷ 20 × 100 = −15%. Say 'fell by 15%'.
+[econ1-s3.4.3] Percentage-point change = the new rate − the old rate, when both are percentages. Sample data: an unemployment rate rises from 6% to 8%, which is 2 percentage points.
+[econ1-s3.4.4] As a percentage change the same rise is 2 ÷ 6 × 100 = 33.3%. Do not mix the two up, and name which one you calculate.
+[econ1-s3.4.5] A rate or share as a percentage = part ÷ whole × 100. Sample data: savings of €5 bn and disposable income of €40 bn give 5 ÷ 40 × 100 = 12.5%.
+[econ1-s3.4.6] The same percentage change form works for any two readings of an index, such as a property price index: later minus earlier, divided by earlier, times 100.
+[econ1-s3.5.b] These calculations make figures comparable. Each one removes a difference, such as units, population size or price changes.
+[econ1-s3.5.0] An index number sets a base year to 100. Index for another year = (value in that year ÷ value in the base year) × 100. Indices compare change when the units differ.
+[econ1-s3.5.1] Sample data with base year 2020 = 100: values of 80 in 2020, 84 in 2021 and 92 in 2022. Index 2021 = 84 ÷ 80 × 100 = 105. Index 2022 = 92 ÷ 80 × 100 = 115, so 15% above the base year.
+[econ1-s3.5.2] A simple price index is current price ÷ base price × 100, for example 55 ÷ 50 × 100 = 110. The base year is 100, not 0, and 115 means 15% above the base, not 115% higher.
+[econ1-s3.5.3] Per capita = total ÷ population. Sample data: output of €120 bn and a population of 5 million gives €120 bn ÷ 5 m = €24,000 per person. It allows fair comparison between countries or years of different size.
+[econ1-s3.5.4] Nominal values are measured at the prices of the time. Real values are adjusted for price changes, so they show purchasing power. A nominal rise can be a real fall if prices rise faster.
+[econ1-s3.5.5] The approximation is: real change ≈ nominal change − inflation. Sample data: nominal wages rise 4% while prices rise 6%, so real wages change by 4 − 6 = −2% and purchasing power falls.
+[econ1-s3.5.6] To deflate a value, use real value = nominal value ÷ price index × 100. Sample data: pay of €600 when the price index is 120 gives 600 ÷ 120 × 100 = €500 in base-year prices.
+[econ1-s3.5.7] In a spreadsheet, write the formula once (for example a percentage change column) and copy it down the series. Check one value by hand.
+[econ1-s3.6.b] Describing a chart is not enough. Quote figures from the chart, the size of the change and a reason.
+[econ1-s3.6.0] To describe a trend, say what happened, quote start and end values with units and dates, give the size of the change and say whether it rose, fell or was stable.
+[econ1-s3.6.1] Sample data trend comment: inflation rose from 2.0% in 2021 to a peak of 7.5% in 2022, a rise of 5.5 percentage points, then fell to 6.0% in 2023, still above its 2019 level.
+[econ1-s3.6.2] Find the highest and lowest values and the turning points. An outlier is a value far from the pattern, caused by a one-off event, an error or a real shock. Identify and explain it, do not ignore it.
+[econ1-s3.6.3] When you compare two series, such as country against country or one period against another, use the same measure and period.
+[econ1-s3.6.4] To interpret, say what the pattern means for the economy or a group, give a reason that links back to an economic concept, and say what it might mean for policy.
+[econ1-s3.6.5] Correlation is not causation. Two series moving together may be linked by a third factor or by chance, so do not conclude a cause from a chart alone.
+[econ1-s3.6.6] Time periods and base years matter. A trend depends on the start and end dates chosen, and a growth rate depends on the base year.
+[econ1-s3.7.b] Data can mislead even when the arithmetic is right. Judging reliability is part of evaluating evidence.
+[econ1-s3.7.0] Reliable data come from a trusted source, use a clear definition, have a large and representative sample, are recent and can be checked by others.
+[econ1-s3.7.1] Sources of bias include a small or unrepresentative sample, leading questions, missing data, a source with an interest in the result and selective use of figures.
+[econ1-s3.7.2] Limits of data: they may be out of date, revised later, defined differently across countries, or be estimates rather than exact counts.
+[econ1-s3.7.3] A bar chart whose vertical axis does not start at zero exaggerates differences. A line graph may use a shortened axis if it is marked.
+[econ1-s3.7.4] Other misleading features are uneven or unlabelled scales, a very short or hand-picked time period, two different scales on one chart, 3D effects and missing units or source.
+[econ1-s3.7.5] Comparing nominal amounts across years, or total amounts across countries of different size, can mislead. A real value, a rate or a per capita figure is fairer.
+[econ1-s3.8.b] The specification asks you to use data to reach and justify a view on a current issue or policy. This is also the process behind the Research Study.
+[econ1-s3.8.0] Follow the steps in order. State the question, choose and collect suitable data, organise and present it, analyse it by calculating, finding the trend and comparing, interpret what it means, evaluate the limits, reliability and other factors, and conclude with a view.
+[econ1-s3.8.1] Say what further data would help.
+[econ1-s3.8.2] A justified view uses the data as evidence, quoting figures, links them to economic reasoning, weighs the other side and states the limits. Do not state an opinion without data, or data without a conclusion.
+[econ1-s3.8.3] To evaluate a current issue or policy, ask whether the measured value moved as the policy intended, who gained or lost, and what else changed in the same period.
+[econ1-s3.8.4] The Research Study is assessed on collecting and presenting data, analysing it and reaching a justified conclusion. It is worth 20% of the marks and uses the same process.

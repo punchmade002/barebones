@@ -1,0 +1,330 @@
+TARGET econ9-s2: 2. Marginal productivity: MPP and MRP
+[econ9-s2.0.b] A firm decides how many workers to hire by asking what each extra worker adds. There are two answers: what each adds to output, and what each adds to revenue.
+[econ9-s2.0.0] Marginal physical product (MPP) of labour is the additional output produced by employing one more worker, with other inputs unchanged.
+[econ9-s2.0.1] Marginal revenue product (MRP) of labour is the additional revenue a firm earns from employing one more worker.
+[econ9-s2.0.2] Total product is the total output produced by a given number of workers. MPP is the change in total product when one worker is added.
+[econ9-s2.0.3] Marginal revenue (MR) is the extra revenue from selling one more unit of output. In perfect competition the firm sells at the market price, so MR equals the price.
+[econ9-s2.0.4] MPP is measured in units of output, and MRP is measured in money. This is the difference to remember.
+[econ9-s2.1.b] MPP does not fall straight away. It usually rises with the first few workers and then falls, so be ready to find the point where it turns.
+[econ9-s2.1.0] Law of diminishing marginal returns: as extra workers are added to a fixed amount of capital and land, beyond a certain point each extra worker adds less to output than the one before, so MPP falls.
+[econ9-s2.1.1] Diminishing returns sets in after the worker whose MPP is the highest. Find it by spotting the first worker whose MPP is lower than the previous worker's.
+[econ9-s2.1.2] MPP may rise at first because, with very few workers, extra workers allow specialisation and better use of equipment. Then diminishing returns takes over.
+[econ9-s2.2.b] The calculation always follows two steps: subtract to get MPP, then multiply to get MRP. Show every working line.
+[econ9-s2.2.0] MPP = change in total output ÷ change in labour. With one worker added at a time, MPP of the nth worker = total product with n workers − total product with n − 1 workers.
+[econ9-s2.2.1] The first worker's MPP equals total product with one worker.
+[econ9-s2.2.2] MRP = MPP × MR. In perfect competition, where MR = price, MRP = MPP × price of the product.
+[econ9-s2.2.3] Show your workings: write each subtraction for MPP (for example, 25 − 10 = 15) and each multiplication for MRP (for example, 15 × 20 = 300), in a labelled table.
+[econ9-s2.2.4] The MRP figure is the most the worker adds to the firm's revenue, so it is the most the firm would pay for that worker.
+[econ9-s2.3.b] Here is a full table so you can see the method. All figures are sample data, with the product price at €10.
+[econ9-s2.3.0] Sample data: workers 1 to 7 give total product 12, 28, 46, 60, 70, 76 and 80 units.
+[econ9-s2.3.1] MPP, by subtracting each total from the next: 12, 16, 18, 14, 10, 6 and 4. For example, MPP₂ = 28 − 12 = 16.
+[econ9-s2.3.2] MRP = MPP × €10: €120, €160, €180, €140, €100, €60 and €40. For example, MRP₃ = 18 × 10 = 180.
+[econ9-s2.3.3] Diminishing returns sets in after the third worker, because the fourth adds 14, which is less than the third's 18. MPP and MRP fall from then on.
+[econ9-s2.4.b] When a firm has market power, it must cut its price to sell more. So marginal revenue falls, and MRP uses MR instead of the price.
+[econ9-s2.4.0] Sample data: workers 1 to 5 have MPP 10, 12, 10, 8 and 6.
+[econ9-s2.4.1] Marginal revenue (€ per unit) falls as the firm cuts its price to sell more: 9, 8, 7, 6 and 5.
+[econ9-s2.4.2] MRP = MPP × MR: €90, €96, €70, €48 and €30. For example, 12 × 8 = 96.
+[econ9-s2.4.3] MRP falls faster than MPP × price would, because MR itself falls as the firm sells more at a lower price.
+[econ9-s2.5.b] A firm hires as long as an extra worker brings in at least as much as that worker costs. The wage is the marginal cost of employing a worker, so the rule compares MRP with the wage.
+[econ9-s2.5.0] A profit-maximising firm hires workers up to the point where the MRP of the last worker equals the wage (the marginal cost of employing that worker).
+[econ9-s2.5.1] If MRP is greater than the wage, the extra worker adds more to revenue than to cost, so profit rises and the firm hires more.
+[econ9-s2.5.2] If MRP is less than the wage, that worker adds more to cost than to revenue, so the firm cuts back.
+[econ9-s2.5.3] Sample data from the perfect competition table: at a wage of €100 an hour the fifth worker's MRP is €100, equal to the wage, so the firm hires five. A sixth would add only €60 of revenue for a €100 cost.
+[econ9-s2.5.4] At a wage of €120 the firm hires four, because the fourth worker's MRP is €140 and the fifth's is only €100. In the imperfect competition example, at a wage of €70 the firm hires three.
+[econ9-s2.5.5] This is the same marginal reasoning as MC = MR for output: keep going while the extra benefit is at least the extra cost.
+[econ9-s2.6.b] Because the firm hires until MRP equals the wage, the MRP curve tells us how many workers it hires at each wage. That makes it the firm's demand curve for labour.
+[econ9-s2.6.0] For a competitive, profit-maximising firm, the MRP curve is the firm's demand curve for labour. It shows the number of workers hired at each wage, because at each wage the firm hires until MRP equals that wage.
+[econ9-s2.6.1] It slopes downward for two reasons. First, diminishing returns: MPP falls as more workers are hired, so each extra worker adds less revenue than the last.
+[econ9-s2.6.2] Second, the law of demand: the firm has to cut its price to sell more output, which lowers marginal revenue. In perfect competition, where the price is constant, only the first reason applies.
+[econ9-s2.6.3] A change in the wage moves the firm along its MRP curve: a fall in the wage means more workers hired, and a rise means fewer.
+[econ9-s2.6.4] Productivity, the price of the product, technology and capital per worker shift the curve. A higher product price raises MRP in perfect competition. Diminishing returns is a movement down the curve, not a shift.
+[econ9-s2.6.5] Diagram: MRP / wage rate (€) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Draw a downward-sloping curve MRP_L = D_L. Mark wage W on the vertical axis, a horizontal line to the curve, then down to Q_L. Label the intersection 'wage = MRP'.
+[econ9-s2.7.b] For an employer, MRP is a decision tool. It answers how many workers to hire, how much to pay and where training pays off.
+[econ9-s2.7.0] Hiring decisions: comparing MRP with the wage tells the employer how many workers to take on and when to stop.
+[econ9-s2.7.1] Pay: it shows the most the firm can afford to pay a worker without making a loss on that worker, which guides the wage offered and pay negotiations.
+[econ9-s2.7.2] Training and productivity: a rise in MPP raises MRP, so it shows the payoff from training or better equipment, and which jobs or skills add most revenue.
+[econ9-s2.7.3] Comparing labour with capital: the employer can compare a worker's MRP with the extra revenue from another machine.
+[econ9-s2.7.4] Forecasting: it helps predict the effect on hiring of a change in the product price or in productivity.
+[econ9-s2.8.b] Employees can use the same idea to understand and argue for their pay. It also warns them when their pay is out of line with what they add.
+[econ9-s2.8.0] Pay bargaining: an employee who knows the MRP of their job can argue that higher productivity, or a higher product price, justifies a higher wage.
+[econ9-s2.8.1] Job security: a worker whose wage rises above their MRP is at risk of losing the job, because the firm loses money employing them.
+[econ9-s2.8.2] Training: raising skills raises MRP, and so the pay the worker can bargain for and the chance of being hired.
+[econ9-s2.8.3] Wage differences: wages are influenced by MRP, so firms in less developed countries with little capital and low-value output have a lower MRP of labour and can pay less.
+[econ9-s2.9.b] A critical answer weighs the uses against the limits and then reaches a judgement. MRP is a good guide in some jobs and a poor one in others.
+[econ9-s2.9.0] Physical output is not always produced. In services such as teaching, nursing and public administration there is no tangible end product, so MPP is hard to measure and so is MRP.
+[econ9-s2.9.1] Many public-sector goods and services are not sold at market prices, so marginal revenue is hard to estimate. This makes MRP unsuitable for setting public-sector pay.
+[econ9-s2.9.2] Joint production: when labour and capital are used together, or workers work in teams, one worker's contribution is hard to separate from the others'.
+[econ9-s2.9.3] Pay is not set by MRP alone. Bargaining power, trade unions, the minimum wage, discrimination and imperfect competition all influence wages, and the theory assumes the firm can hire at the going wage and sell at a known price.
+[econ9-s2.9.4] Short run and long run: MRP assumes other inputs are fixed, but in the long run firms change capital too.
+[econ9-s2.9.5] Fairness: workers whose output is socially valuable but hard to sell at a market price, such as carers and teachers, may be low paid if MRP alone decides pay.
+[econ9-s2.9.6] Verdict: MRP is a useful guide for private firms whose output and prices can be measured, and a good starting point in pay bargaining. It is unreliable for services and the public sector, and is only one of several influences on pay.
+
+CANDIDATES econ9-s1: 1. Factor markets and the demand for labour
+[econ9-s1.0.b] Every economy has two kinds of market, and the buyers and sellers swap roles between them. Telling them apart is the starting point for everything in this chapter.
+[econ9-s1.0.0] A goods and services (product) market is where finished goods and services are bought and sold. Households (consumers) are the buyers, so they create the demand, and firms are the sellers, so they create the supply. The price is the price of the good.
+[econ9-s1.0.1] A factor market is where the factors of production (the resources used to make goods) are bought or hired. Firms are the buyers, because they demand factors to produce output. Households are the sellers, because they own land, labour, capital and enterprise.
+[econ9-s1.0.2] The price in a factor market is the reward for the factor: rent, wages, interest or profit.
+[econ9-s1.0.3] The roles are reversed. In the product market households demand and firms supply. In the factor market firms demand and households supply.
+[econ9-s1.0.4] The two markets are linked in the circular flow (the flow of money and resources between households and firms). Income that households earn selling factors is what they spend buying goods and services.
+[econ9-s1.0.5] The demand for a factor depends on the demand for the goods it helps to make. This is called derived demand and is explained in a later block.
+[econ9-s1.0.6] The labour market is the factor market for labour. Employers demand workers, workers supply their labour, and the price is the wage rate.
+[econ9-s1.1.b] Factors of production are the resources used to produce goods and services. There are four, and each earns a different reward that becomes a household's income.
+[econ9-s1.1.0] Land means all natural resources, the gifts of nature, such as the ground a factory stands on, minerals, forests, fisheries, water and raw materials. Its reward is rent.
+[econ9-s1.1.1] Labour means all human effort, physical and mental, used in producing goods, services and wealth. Its reward is wages (and salaries).
+[econ9-s1.1.2] Capital means man-made goods used to produce other goods and services, such as machinery, equipment, vehicles and factory buildings. Its reward is interest.
+[econ9-s1.1.3] In economics capital means these real assets. Money used to buy them is financial capital, not the factor of production.
+[econ9-s1.1.4] Enterprise is the factor that organises land, labour and capital, makes the business decisions and bears the risk of production, in the hope of profit. Its reward is profit, which can be a loss.
+[econ9-s1.1.5] In summary: land earns rent, labour earns wages, capital earns interest and enterprise earns profit. These rewards are the incomes households receive for supplying the factors.
+[econ9-s1.1.6] Example from a yogurt maker: milk, sugar and the factory site are land, and the owner or family who takes the risk is enterprise.
+[econ9-s1.2.b] Each factor behaves differently, and these differences explain how it is used and why it is priced as it is. Exam questions often ask for characteristics other than the obvious one.
+[econ9-s1.2.0] Land is fixed in total supply, because nature supplies a set amount.
+[econ9-s1.2.1] Land has no cost of production to society as a whole, because nature provides it.
+[econ9-s1.2.2] Land is non-specific, which means it can be used for many purposes, such as farming, building or recreation.
+[econ9-s1.2.3] Land is completely immobile geographically, because it cannot be moved from place to place. Its ownership and use can change, though.
+[econ9-s1.2.4] Labour is supplied by people who choose whether, where and how long to work. Labour cannot be separated from the worker, so conditions of work matter.
+[econ9-s1.2.5] Labour is only partly mobile, and its productivity can be raised by education and training.
+[econ9-s1.2.6] Capital is produced, so creating it means giving up current consumption, which is an opportunity cost (the next best alternative given up). Capital also wears out (depreciation) and must be replaced.
+[econ9-s1.3.b] The amount of capital each worker uses affects how productive labour is. Economists name the two ways the capital stock can grow, and add human capital as the labour-side equivalent.
+[econ9-s1.3.0] Capital deepening means the amount of capital per worker rises, a higher capital-labour ratio. For example, two machines per worker instead of one.
+[econ9-s1.3.1] Capital widening means the capital stock grows in line with the workforce, so capital per worker stays the same. New workers get the same equipment as existing ones.
+[econ9-s1.3.2] To tell them apart, work out capital divided by workers before and after. If the ratio rises it is deepening, and if it stays the same it is widening.
+[econ9-s1.3.3] Human capital is the knowledge, skills and health of the workforce, built up by education and training. It raises the productivity of labour and so the demand for it.
+[econ9-s1.4.b] Mobility is how easily a factor can move between uses or places. When factors cannot move, the market cannot reallocate them quickly, so this idea underpins unemployment and shortages.
+[econ9-s1.4.0] Land is geographically immobile. Capital goods vary: a machine can be moved but a building cannot. Labour is only partly mobile.
+[econ9-s1.4.1] Occupational mobility of labour is how easily workers can move from one job or occupation to another.
+[econ9-s1.4.2] Geographic mobility of labour is how easily workers can move from one area, or country, to another for work.
+[econ9-s1.4.3] Housing is a key limit on geographic mobility, because high rents and prices, or a shortage of homes, in the area where the jobs are make it hard to move.
+[econ9-s1.4.4] Other limits are poor transport and communications (including broadband), the financial cost of moving (selling a home, removal costs), and family and social ties, including children's schooling.
+[econ9-s1.4.5] Further limits are migration controls and work visas, cultural and language barriers, whether schools, childcare and amenities exist in the new area, and the availability of well-paid jobs elsewhere.
+[econ9-s1.5.b] Mobility can be limited by skills as well as by place. Governments can act to improve it, and low mobility has costs for the whole economy.
+[econ9-s1.5.0] Limits on occupational mobility are a lack of the skills or qualifications the new job needs, the time and cost of retraining, legal or professional entry requirements, lack of information about vacancies, and age.
+[econ9-s1.5.1] Ways to improve mobility are retraining and education, and information and matching services for job vacancies.
+[econ9-s1.5.2] Housing and transport measures also help: more affordable housing where jobs are, better transport, broadband and local remote-working hubs, and financial help with relocation.
+[econ9-s1.5.3] A more efficient work-visa system makes it easier for workers from abroad to fill vacancies.
+[econ9-s1.5.4] Low mobility means unemployment in some places or occupations alongside vacancies in others, and labour shortages in key sectors.
+[econ9-s1.5.5] Low mobility also pushes wages and costs up in areas short of workers and slows economic growth, because resources are not where they are needed.
+[econ9-s1.6.b] Nobody wants a pilot, a hectare or a machine for its own sake. Firms hire factors only because of what they help to produce, which makes demand for factors a derived demand.
+[econ9-s1.6.0] Derived demand means a factor of production is demanded not for its own sake but for its contribution to producing goods and services that are in demand.
+[econ9-s1.6.1] For labour, the demand depends on the demand for the product. For example, when demand for flights falls, demand falls for pilots, airport security staff, airport shop and catering staff and taxi drivers.
+[econ9-s1.6.2] For land, people buy or rent land to farm it or build on it, not for its own sake. So the demand for land is derived from the demand for the farm produce or the buildings.
+[econ9-s1.6.3] A recession, which cuts demand for goods, therefore cuts the demand for labour and raises unemployment. An expansion raises the demand for labour.
+[econ9-s1.6.4] Derived demand is the demand of firms for factors. It is not consumers' demand for goods.
+[econ9-s1.7.b] The demand for labour is the number of workers, or hours, that employers are willing and able to hire at each wage rate, other things equal. The wage itself moves you along the curve, and every other factor shifts the whole curve.
+[econ9-s1.7.0] The wage rate: the lower the wage, the more workers a firm demands, because labour costs less. A change in the wage causes a movement along the demand curve.
+[econ9-s1.7.1] Demand for the firm's output: higher demand for the product raises the demand for labour at every wage, and lower demand cuts it. This is derived demand, and it shifts the curve.
+[econ9-s1.7.2] Productivity of labour: more productive workers add more output and revenue, so the firm demands more of them. Training and better skills raise productivity.
+[econ9-s1.7.3] Price of other factors: if capital becomes cheaper relative to labour, firms may replace workers with machines, lowering the demand for labour. If labour becomes relatively cheaper, firms use more of it.
+[econ9-s1.7.4] Technology: self-service checkouts and online check-in replace workers and lower the demand for some labour. Technology can also raise productivity and create demand for new skills, so the net effect depends on the case.
+[econ9-s1.7.5] Entrepreneurs' expectations: optimistic owners invest and hire, and pessimistic owners cut back.
+[econ9-s1.8.b] Costs and policy also change what firms are willing to pay for workers. The key skill is to say whether an event moves the firm along its demand curve or shifts it.
+[econ9-s1.8.0] Other costs of employing labour: employer PRSI (Pay Related Social Insurance, paid by employers and employees) and other costs on top of the wage raise the cost of a worker and reduce demand. Cutting them raises demand.
+[econ9-s1.8.1] Government grants or incentives that help firms employ more workers raise the demand for labour. Examples are a cut in employers' PRSI or Local Enterprise Office employment grants for small firms.
+[econ9-s1.8.2] Higher taxes on a firm's profits reduce the profit available for expansion, and so the demand for extra workers.
+[econ9-s1.8.3] A minimum wage raises the cost of low-paid labour.
+[econ9-s1.8.4] A change in the wage rate moves us along the demand curve. A rise in the wage lowers the quantity of labour demanded, and a fall raises it.
+[econ9-s1.8.5] A change in any other factor shifts the whole curve to the right (more labour demanded at every wage) or to the left (less).
+[econ9-s1.9.b] The demand curve for labour shows how many workers a firm wants at each wage. It slopes downward, and the reasons come from how output and revenue change as a firm hires more.
+[econ9-s1.9.0] The demand curve for labour shows the relationship between the wage rate and the quantity of labour demanded, other things equal. It slopes downward: the lower the wage rate, the greater the quantity of labour demanded.
+[econ9-s1.9.1] Reason 1, diminishing marginal returns: a firm adds workers to a fixed amount of capital and land, so each extra worker adds less to output than the one before.
+[econ9-s1.9.2] A worker is worth hiring only if the extra revenue they bring is at least the wage. So the firm will take on more workers only if the wage is lower.
+[econ9-s1.9.3] Reason 2, falling marginal revenue: a firm with some market power must lower its price to sell the larger output, so the extra revenue from each further worker falls. Together with reason 1, this is why marginal revenue product (MRP, developed in the next subsection) slopes downward.
+[econ9-s1.9.4] Reason 3, substitution: when labour becomes cheaper relative to capital, firms switch towards more labour-intensive methods.
+[econ9-s1.9.5] Diagram: wage rate (€ per hour) on the vertical axis, quantity of labour on the horizontal axis. Draw a downward-sloping D_L. Show a wage fall from W₁ to W₂ as a movement down the curve from L₁ to L₂. Add D₂ to the right to show a shift.
+[econ9-s1.10.b] A schedule shows the difference between a movement along the curve and a shift of the whole curve. All numbers here are sample data.
+[econ9-s1.10.0] Sample data: wage rate (€ per hour) 24, 20, 16, 12, 8 with workers demanded 10, 20, 30, 40, 50.
+[econ9-s1.10.1] Each €4 fall in the wage raises the quantity demanded by 10 workers. This is a movement along D_L.
+[econ9-s1.10.2] Now demand for the firm's product rises. The firm might demand 20, 30, 40, 50, 60 workers at the same wages, so the whole curve shifts right from D₁ to D₂.
+[econ9-s1.10.3] At €16 the firm now demands 40 workers rather than 30, so a shift means more labour at the same wage.
+
+CANDIDATES econ6-s3: 3. Short run, long run and profit maximisation
+[econ6-s3.0.b] Economists split time into the short run and the long run according to what a firm can change, not according to the calendar. This split decides which costs a firm can still avoid, and so whether it should produce, close, expand or leave.
+[econ6-s3.0.0] The short run is the period in which at least one factor of production is fixed, such as a firm's premises or machinery, while others, such as labour and materials, can be varied.
+[econ6-s3.0.1] The long run is the period in which all factors, including the scale of the plant, can be varied.
+[econ6-s3.0.2] They are defined by what can be varied, not by calendar time. The length differs between industries, for example a market stall against a car factory.
+[econ6-s3.0.3] Fixed costs exist only in the short run. In the long run all costs are variable.
+[econ6-s3.0.4] In the short run a firm can change output only by changing its variable inputs. In the long run it can change its scale, enter or leave the industry, and adopt new technology.
+[econ6-s3.0.5] Each short-run average cost curve (SRAC) applies to one plant size, and a different plant size has a different SRAC.
+[econ6-s3.1.b] Adding workers to a fixed amount of equipment does not raise output at the same rate forever. This law is the reason cost curves turn upwards.
+[econ6-s3.1.0] The law: as more and more of a variable factor, such as labour, is added to a fixed amount of other factors, a point is reached beyond which the addition to total output from each extra unit of the variable factor starts to fall.
+[econ6-s3.1.1] It applies only in the short run, because it needs at least one fixed factor.
+[econ6-s3.1.2] Why it happens: the fixed factor (a machine, a kitchen, a field) is shared by more and more workers, who get in each other's way and have less equipment each.
+[econ6-s3.1.3] Marginal physical product (MPP) is the extra output from one more unit of the variable input. It rises at first, because workers can specialise, then falls.
+[econ6-s3.1.4] Sample data, one machine and variable labour. Workers 1 to 5: total output 10, 24, 36, 44, 48, so MPP is 10, 14, 12, 8, 4 (for example 24 − 10 = 14).
+[econ6-s3.1.5] MPP rises to the 2nd worker (specialisation) and falls from the 3rd, so diminishing marginal returns set in after the 2nd worker. Total output still rises.
+[econ6-s3.1.6] Effect on costs: when MPP falls, each extra unit of output needs more workers, so marginal cost rises. An agricultural example is that adding more fertiliser or workers to a fixed field gives less and less extra crop.
+[econ6-s3.2.b] The average cost curve falls and then rises. The two halves have different causes, and you need to explain each.
+[econ6-s3.2.0] The downward-sloping part of SRAC has two accepted reasons. Specialisation and division of labour mean workers concentrate on fewer tasks and become more efficient.
+[econ6-s3.2.1] The second reason is the greater spread of fixed costs: the fixed cost per unit falls as output rises.
+[econ6-s3.2.2] The upward-sloping part of SRAC is due to the law of diminishing marginal returns. More workers are needed per unit of output, so average and marginal costs rise.
+[econ6-s3.2.3] MC falls and then rises for the same reasons, and it cuts AC at its lowest point.
+[econ6-s3.2.4] AFC falls throughout and AVC is U-shaped. AC is the sum of the two, so its minimum is at a higher output than AVC's minimum.
+[econ6-s3.2.5] Diagram: axes 'Costs (€)' and 'Output (Q)'. Draw SRAC and MC, with MC cutting SRAC from below at SRAC's lowest point. Label SRAC, MC and the minimum point, and say which reason explains each part.
+[econ6-s3.3.b] A firm losing money does not always close. In the short run the right question is which loses less: producing or shutting down.
+[econ6-s3.3.0] In the short run fixed costs must be paid whether the firm produces or not, so the firm loses TFC (total fixed cost) if it shuts down.
+[econ6-s3.3.1] If it produces, it earns revenue and pays variable costs. If revenue covers variable costs, the surplus helps pay fixed costs, so the loss is smaller than TFC.
+[econ6-s3.3.2] The short-run shutdown rule: continue to produce if price (AR) is at least average variable cost (AVC), equivalently TR ≥ TVC. Shut down if price falls below AVC.
+[econ6-s3.3.3] So a firm can survive in the short run while making a loss (AC above price but price above AVC), because continuing loses less than closing.
+[econ6-s3.3.4] The shutdown point is the output at the lowest point of AVC. The price there, minimum AVC, is the lowest price at which the firm would still produce.
+[econ6-s3.3.5] To stay in production a firm must cover its average variable costs in the short run, not its average total cost.
+[econ6-s3.3.6] Reasons a firm may stay open at a loss: it expects price to rise, hopes to cut costs, has contracts, may lose customers or staff if it closes, and is contributing to fixed costs.
+[econ6-s3.4.b] The sample cost table makes the rule concrete. It uses the costs from the notes on costs and revenue, with TFC = €60 and a lowest AVC of €29 at Q = 4.
+[econ6-s3.4.0] Price €25 is below the lowest AVC, so produce nothing. The loss equals TFC, €60. Producing any output loses more: the smallest loss from producing is €75.
+[econ6-s3.4.1] Price €29: at 4 units the loss is TR 116 − TC 176 = −€60, the same as shutting down, so the firm is indifferent. This is the shutdown point.
+[econ6-s3.4.2] Price €35: MC is €34 at Q = 5 (below MR) and €50 at Q = 6 (above), so Q = 5. TR is 175 and TC 210, a loss of €35, less than €60, so keep producing.
+[econ6-s3.4.3] Check: AR €35 is above AVC €30 at Q = 5, so each unit contributes €5 to fixed cost. 5 × €5 = €25, and €60 − €25 = €35.
+[econ6-s3.4.4] Price €42: at Q = 5, TR 210 = TC 210, so the firm breaks even and earns normal profit only. €42 is the minimum AC, at Q = 5.
+[econ6-s3.5.b] In the long run there are no fixed costs, so the firm must cover all its costs, including normal profit. If it cannot, it leaves.
+[econ6-s3.5.0] In the long run a firm must cover all its costs, including normal profit: price (AR) at least average cost (AC).
+[econ6-s3.5.1] If AR is below AC in the long run, the firm is not earning normal profit and will leave the industry. The plant is not replaced or is sold.
+[econ6-s3.5.2] Break-even is where AR = AC, so total revenue equals total cost and the firm earns normal profit only (zero supernormal profit).
+[econ6-s3.5.3] If firms earn supernormal profit, new firms may enter when there are no barriers. If firms make losses, some leave.
+[econ6-s3.5.4] Only the most efficient firms survive in a competitive industry in the long run. A firm that cannot produce at the lowest point of its AC curve cannot cover its costs once rivals do.
+[econ6-s3.5.5] Decisions for a firm in the long run: change scale, change technology, merge, diversify or exit.
+[econ6-s3.5.6] Profit matters in the long run because a firm that does not earn at least normal profit cannot keep owners' and investors' funds.
+[econ6-s3.6.b] A firm that wants the most profit asks one question: does the next unit add more to revenue than to cost? The answer gives the rule MC = MR, plus a condition to make sure it picks a maximum.
+[econ6-s3.6.0] The first condition: a profit-maximising firm chooses the output at which MC = MR.
+[econ6-s3.6.1] The second condition: MC must be rising and cut MR from below at that output.
+[econ6-s3.6.2] Why MC = MR: if MR is greater than MC, one more unit adds more to revenue than to cost, so output should expand. If MC is greater than MR, the last unit lost money, so cut output. At MC = MR profit cannot be raised.
+[econ6-s3.6.3] Why the second condition: MC can equal MR at more than one output. Where MC is falling and cuts MR from above, the next unit adds more revenue than cost, so profit is not at its maximum. Only where MC cuts MR from below is profit highest.
+[econ6-s3.6.4] The total approach gives the same answer: profit is highest where TR − TC is greatest.
+[econ6-s3.6.5] The rule applies to every market structure (perfect competition, monopoly, monopolistic competition, oligopoly). MR differs between them but the rule is the same.
+[econ6-s3.6.6] Price taker: MR = AR = price (horizontal), and output is where MC cuts the price line from below. Price maker: MR is below AR, so find Q where MC = MR, then read the price from the demand (AR) curve above that quantity.
+[econ6-s3.6.7] Profit from the diagram: total profit = (AR − AC) × Q*, the rectangle between the AR and AC curves at Q*. It is a loss if AC is above AR.
+[econ6-s3.7.b] Exams ask you to find the profit-maximising output from a diagram or a table. Use the same steps each time and confirm with profit.
+[econ6-s3.7.0] Diagram: axes 'Costs and revenue (€)' and 'Output (Q)'. Draw MR (horizontal for a price-taker, falling below AR for a price-maker) and a U-shaped MC cutting MR from below at E. Drop Q* from E to the axis and read the price. Add AC and shade the profit rectangle.
+[econ6-s3.7.1] Table method: calculate MC and MR for each output, find where MC equals MR (or the last output at which MR is at least MC), check MC is rising, and confirm with profit = TR − TC.
+[econ6-s3.7.2] SEC wording: the firm should produce the output where its marginal cost equals marginal revenue, because the extra cost of the last unit equals its extra revenue.
+[econ6-s3.7.3] When the two columns never exactly meet, produce up to the last unit with MR ≥ MC.
+[econ6-s3.7.4] Sample data, price-taker at €45, so MR = €45. Profit for Q = 0 to 6: −60, −55, −40, −15, 4, 15, 10. MC for Q = 1 to 6: 40, 30, 20, 26, 34, 50.
+[econ6-s3.7.5] MC (€34) is below MR at Q = 5 and MC (€50) is above it at Q = 6, so MC cuts MR from below between Q = 5 and Q = 6. The firm produces 5 units: profit €225 − €210 = €15, the highest.
+[econ6-s3.7.6] At Q = 6 the 6th unit adds €45 to revenue and €50 to cost, so profit falls to €10. AC at Q = 5 is €42, so profit per unit is 45 − 42 = €3 and total profit is 3 × 5 = €15.
+[econ6-s3.8.b] MC can equal MR at two outputs. The sample table shows why the one where MC is falling is not the maximum.
+[econ6-s3.8.0] Sample data, price €30, so MR = €30. MC equals €30 at Q = 2, where MC is falling. MC then rises through €26 at Q = 4 to €34 at Q = 5, so it cuts MR from below between Q = 4 and Q = 5.
+[econ6-s3.8.1] Profit at price €30 for Q = 1 to 6: −€70, −€70, −€60, −€56, −€60, −€80. The highest profit, the smallest loss, is −€56 at Q = 4.
+[econ6-s3.8.2] At Q = 2, MC equals MR but MC is falling. The next unit costs €20 against €30 of revenue and still adds profit, so MC = MR with MC falling is not a maximum.
+[econ6-s3.8.3] The firm still produces rather than closes, because its loss of €56 is less than TFC of €60 and the price is above the lowest AVC of €29.
+
+CANDIDATES econ6-s2: 2. Costs and revenue
+[econ6-s2.0.b] A firm's costs are what it must pay to use factors of production. The first step in every cost question is to sort costs into those that change with output and those that do not.
+[econ6-s2.0.0] The cost of production is the payment a firm must make to use factors of production, for example wages, rent, raw materials and interest, plus the return the owner could have earned elsewhere.
+[econ6-s2.0.1] Fixed costs do not change as output changes and must be paid even if nothing is produced, for example rent, insurance, loan repayments, rates, depreciation of equipment and a marketing budget.
+[econ6-s2.0.2] Variable costs change directly with output, so the more is produced, the more they cost. Examples are raw materials, packaging, wages paid by output, fuel and payment processing fees.
+[econ6-s2.0.3] Classification depends on the firm and the time. Wages of salaried staff are fixed in the short run, wages by the lesson or the hour are variable, and electricity is mostly variable. State your assumption when you classify.
+[econ6-s2.0.4] A surf school's fixed costs are premises rent, insurance and equipment loan repayments, and its variable costs are instructor pay per lesson and fuel. On an Irish farm, land rent or loan repayments are fixed, and feed, fertiliser, fuel and contractor charges are variable.
+[econ6-s2.0.5] Explicit costs are payments made to others. Implicit costs are the value of the owner's own resources (time and money) used in the business.
+[econ6-s2.0.6] Normal profit is the minimum profit needed to keep the firm in the industry. It counts as an implicit cost, so it is included in total cost. Supernormal (abnormal) profit is profit above normal, and a loss is below normal.
+[econ6-s2.1.b] Total costs add up all the money a firm spends at a given output. There are three totals, and they fit together through one equation.
+[econ6-s2.1.0] Total fixed cost (TFC) is the sum of fixed costs. It is constant at every output, including zero.
+[econ6-s2.1.1] Total variable cost (TVC) is the sum of variable costs. It is zero at zero output and rises with output.
+[econ6-s2.1.2] Total cost: TC = TFC + TVC. At zero output, TC = TFC.
+[econ6-s2.1.3] Shape: TFC is a horizontal line. TVC starts at the origin and rises, first more slowly and then faster, because of diminishing marginal returns (each extra worker adds less). TC runs parallel to TVC, starting at the TFC level, so the gap between TC and TVC is always TFC.
+[econ6-s2.1.4] Sample data, TFC = €60. TVC for 1 to 6 units: 40, 70, 90, 116, 150, 200. TC = 60 + TVC: 100, 130, 150, 176, 210, 260.
+[econ6-s2.1.5] Diagram: x-axis 'Output (units)', y-axis 'Costs (€)'. Plot each point from the table. Draw TFC horizontal at 60, TVC from the origin to 200 at Q = 6, and TC from 60 to 260, parallel to TVC. Label all three curves and put a scale on both axes.
+[econ6-s2.2.b] Average costs divide totals by output. They tell you the cost of each unit on average, which is what the firm compares with the price.
+[econ6-s2.2.0] Average fixed cost AFC = TFC ÷ Q. It falls as output rises, because the same fixed cost is spread over more units, and it never reaches zero.
+[econ6-s2.2.1] Average variable cost AVC = TVC ÷ Q. It usually falls and then rises.
+[econ6-s2.2.2] Average (total) cost AC = TC ÷ Q = AFC + AVC. The SEC writes AC = total cost ÷ output.
+[econ6-s2.2.3] The gap between the AC and AVC curves equals AFC and gets smaller as output rises, so AVC reaches its lowest point at a smaller output than AC.
+[econ6-s2.2.4] AC and AVC are U-shaped in the short run, falling at first (spreading fixed costs, specialisation) and then rising (diminishing marginal returns).
+[econ6-s2.2.5] Sample data: AFC for 1 to 6 units: 60, 30, 20, 15, 12, 10. AVC: 40, 35, 30, 29, 30, 33.33. AC: 100, 65, 50, 44, 42, 43.33. AVC is lowest (€29) at Q = 4 and AC is lowest (€42) at Q = 5.
+[econ6-s2.3.b] Marginal cost is the cost of the next unit, which is the figure a firm compares with the extra revenue from selling it. It is different from average cost.
+[econ6-s2.3.0] Marginal cost MC is the addition to total cost from producing one more unit: MC = ΔTC ÷ ΔQ, where ΔQ = 1 in a one-unit table. Work it as the new TC minus the old TC.
+[econ6-s2.3.1] MC is the same whether worked from TC or TVC: ΔTC = ΔTVC, because fixed costs do not change. MC is not affected by fixed costs.
+[econ6-s2.3.2] If output rises by more than one unit between rows, divide the change in TC by the change in output to get the cost per unit.
+[econ6-s2.3.3] Marginal cost is usually U-shaped (or shaped like a tick). It falls at first and then rises because of diminishing marginal returns.
+[econ6-s2.3.4] Sample data: MC for 1 to 6 units: 40, 30, 20, 26, 34, 50. For example, at Q = 4, MC = 176 − 150 = €26.
+[econ6-s2.3.5] Very low marginal cost: a digital service, such as streaming, has high fixed costs but almost zero marginal cost for each extra user, because the service is delivered automatically and needs no extra product or labour per user.
+[econ6-s2.4.b] The marginal curve and the average curve are linked by simple arithmetic, the same as your average mark in a series of tests. Be ready to explain this relationship with a diagram.
+[econ6-s2.4.0] When MC is less than AC, AC is falling. When MC is greater than AC, AC is rising. When MC equals AC, AC is at its minimum.
+[econ6-s2.4.1] Why: the marginal unit is added to the average. A new unit costing less than the average pulls it down, one costing more pulls it up, and one at equal cost leaves it unchanged. A test score below or above your average mark does the same.
+[econ6-s2.4.2] The same holds for MC and AVC: MC cuts AVC at the lowest point of AVC. MC does not cut AFC, because AFC has no minimum.
+[econ6-s2.4.3] So the MC curve cuts the AC curve from below at AC's lowest point, and rises above AC after that.
+[econ6-s2.4.4] Sample table: MC (€26) is below AVC (€29) at Q = 4 and above it (€34 against €30) at Q = 5, so MC cuts AVC between Q = 4 and Q = 5.
+[econ6-s2.4.5] Sample table: MC (€34) is below AC (€42) at Q = 5 and above it (€50 against €43.33) at Q = 6, so MC cuts AC between Q = 5 and Q = 6.
+[econ6-s2.4.6] The lowest point of AC is the lowest cost per unit for this plant. The 2022 HL scheme calls it the most efficient level of production.
+[econ6-s2.4.7] Diagram: axes 'Costs (€)' and 'Output (Q)'. Draw AFC falling, AVC and AC U-shaped, and MC U-shaped, cutting AVC and AC from below just after their lowest points. Label each curve and mark the minimum of AC.
+[econ6-s2.5.b] Revenue is the money a firm receives from selling its output. Total, average and marginal revenue mirror total, average and marginal cost.
+[econ6-s2.5.0] Total revenue TR = price × quantity sold (P × Q).
+[econ6-s2.5.1] Average revenue AR = TR ÷ Q = price, so the AR curve is the firm's demand curve.
+[econ6-s2.5.2] Marginal revenue MR = ΔTR ÷ ΔQ, the addition to total revenue from selling one more unit. Work out the change in total revenue; where output rises by more than one unit, divide by the change in output.
+[econ6-s2.5.3] Profit = TR − TC. Per unit, profit per unit = AR − AC, and total profit = (AR − AC) × Q.
+[econ6-s2.5.4] Required price for a target profit: required TR = TC + target profit, then price = required TR ÷ Q.
+[econ6-s2.5.5] Sample data: a firm has total cost €480 at 30 units and wants €60 profit. Required TR = 480 + 60 = €540, so P = 540 ÷ 30 = €18.
+[econ6-s2.6.b] The shape of the revenue curves depends on whether the firm can set its price. A firm that takes the market price and a firm with market power face different curves.
+[econ6-s2.6.0] A price-taker (a firm in perfect competition) sells any quantity at the market price, so P = AR = MR = demand, a horizontal line. TR rises in a straight line from the origin.
+[econ6-s2.6.1] Sample data, price-taker at €45: TR for 1 to 6 units is 45, 90, 135, 180, 225, 270, and AR = MR = €45 at every output.
+[econ6-s2.6.2] A price-maker (a firm with market power) must lower its price to sell more, so AR slopes downward. MR lies below AR, because the lower price applies to all units, so the extra revenue from one more unit is less than its price.
+[econ6-s2.6.3] For a straight-line demand curve, MR starts at the same point on the price axis and falls twice as steeply.
+[econ6-s2.6.4] Sample data, price-maker, 1 to 7 units: price (AR) 100, 90, 80, 70, 60, 50, 40; TR 100, 180, 240, 280, 300, 300, 280; MR 100, 80, 60, 40, 20, 0, −20.
+[econ6-s2.6.5] For example, at Q = 3, TR = 80 × 3 = 240 and MR = 240 − 180 = €60.
+[econ6-s2.6.6] TR for a price-maker rises, reaches a maximum where MR = 0 (€300 here), and then falls when MR is negative. A horizontal curve belongs to perfect competition, and a downward curve to monopoly, monopolistic competition and oligopoly.
+[econ6-s2.6.7] Diagram: two panels, axes 'Price/Revenue (€)' and 'Quantity'. Panel 1: horizontal AR = MR = D at €45. Panel 2: downward AR (= D) and MR below it, twice as steep, reaching zero at Q = 6. Label every curve.
+[econ6-s2.7.b] Calculation questions give a partly filled table and ask you to complete it or use it. The method is the same each time, and showing it is part of the answer.
+[econ6-s2.7.0] Work every column from the table. Show each formula, then the substitution, then the answer with the € sign; leaving the € sign off loses a mark.
+[econ6-s2.7.1] Cost table method: TC = TFC + TVC; AFC = TFC ÷ Q; AVC = TVC ÷ Q; AC = TC ÷ Q (or AFC + AVC as a check); MC = change in TC.
+[econ6-s2.7.2] Revenue table method: TR = AR × Q; MR = change in TR, divided by the change in Q if Q rises by more than one. Profit: TR − TC at each output, then choose the highest.
+[econ6-s2.7.3] Check numbers: AC must equal AFC + AVC, and the MC figures must add up to the final TVC.
+[econ6-s2.7.4] Worked example, Q = 4 (sample data): TC = 60 + 116 = €176; AFC = 60 ÷ 4 = €15; AVC = 116 ÷ 4 = €29; AC = 176 ÷ 4 = €44 = 15 + 29; MC = 176 − 150 = €26.
+[econ6-s2.7.5] Worked profit, price-taker at €45 (sample data), Q = 5: TR = 45 × 5 = €225; TC = €210; profit = €15.
+[econ6-s2.7.6] Check per unit: AR − AC = 45 − 42 = €3, and 3 × 5 = €15. At Q = 6, TR is €270 and TC €260, so profit is €10.
+[econ6-s2.7.7] Drawing from a table: label both axes with units and fill in the scale, plot each point, join with a smooth curve and label each curve.
+
+CANDIDATES econ8-s1: 1. Market structures and their features
+[econ8-s1.0.b] Real markets are too complicated to analyse in full. Economists build simplified models so they can see cause and effect, and market structures are models of the competition in a market.
+[econ8-s1.0.0] A model is a simplified picture of how part of the economy works, built on stated assumptions. It leaves out detail so that cause and effect can be seen. Models change one variable and hold others constant (ceteris paribus).
+[econ8-s1.0.1] A market structure is a model of the type of competition in a market. It describes the features that decide how firms behave: number of firms, type of product, ease of entry, information available and power over price.
+[econ8-s1.0.2] Economists group markets into four structures: perfect competition, monopolistic competition, oligopoly and monopoly. They run from the most competition (perfect competition) to the least (monopoly). The two in between are called imperfect competition.
+[econ8-s1.0.3] Why models help: they make a complex economy manageable, they allow the effect of a change (a new firm, a cost rise) to be predicted and shown on a diagram, and they give a benchmark (perfect competition) for judging real markets.
+[econ8-s1.0.4] Models point to solutions. High concentration and high prices suggest competition policy and regulation, a natural monopoly suggests price regulation, and barriers to entry suggest deregulation or removing the barrier. An over-competitive market of tiny firms may lack the scale to compete with imports or to invest.
+[econ8-s1.0.5] Limits: the assumptions (perfect knowledge, identical goods, rational profit maximisers) are unrealistic, real markets lie between the models, and the conclusions hold only if the assumptions roughly hold. Models cannot capture everything, such as innovation or the behaviour of rivals.
+[econ8-s1.1.b] Seven features decide which structure a market fits. Check each one in turn and you can classify any market.
+[econ8-s1.1.0] Number and size of firms: many small firms, many firms, a few large firms, or one firm.
+[econ8-s1.1.1] Type of product: identical (homogeneous) or differentiated, meaning close substitutes that differ in brand, quality, location or service.
+[econ8-s1.1.2] Barriers to entry: obstacles that make it hard or impossible for new firms to enter, such as legal rights, high cost or control of resources. Free entry and exit means there are none.
+[econ8-s1.1.3] Information: whether buyers and sellers know prices, products and profits, which may be perfect, reasonable or limited.
+[econ8-s1.1.4] Control over price: a price taker must accept the market price. A price maker can set price (or quantity, but not both) because it faces a downward-sloping demand curve.
+[econ8-s1.1.5] Competition: price competition (cutting price) or non-price competition (advertising, branding, quality, service, loyalty schemes, guarantees, promotions).
+[econ8-s1.1.6] Profit in the long run: normal profit only (the minimum reward needed to stay in business) in perfect and monopolistic competition, or supernormal profit (profit above normal) possible in monopoly and oligopoly.
+[econ8-s1.2.b] Perfect competition is the benchmark model, with the most competition possible. Almost no real market matches it, but it shows what an ideal outcome would look like.
+[econ8-s1.2.0] Features: many buyers, so none can affect price, and many sellers, each a price taker. Goods are homogeneous, so there is no advertising. There is free entry and exit and perfect knowledge of prices, products and profits.
+[econ8-s1.2.1] Firms aim to maximise profit (where MC = MR) and minimise costs. There is no collusion (secret agreements between firms), and supply of factors of production is elastic at existing prices.
+[econ8-s1.2.2] The firm faces a horizontal (perfectly elastic) demand curve at the market price, so D = AR = MR. The firm can sell as much as it likes at that price and nothing at a higher price.
+[econ8-s1.2.3] Realism: very few markets match all the assumptions. The closest are farm produce and open-air markets, such as the outdoor flower market in Stoneybatter, Dublin. Irish milk was once closer to perfect competition.
+[econ8-s1.2.4] Real markets today have brand names, advertising, a few large firms and imperfect information.
+[econ8-s1.2.5] Critique: as a benchmark it shows the best outcome, with a low price, efficiency, normal profit and no waste on advertising. But it assumes away product variety, economies of scale and innovation, so it does not describe most markets.
+[econ8-s1.3.b] A monopoly is the opposite extreme to perfect competition. One firm supplies the whole market and barriers keep rivals out.
+[econ8-s1.3.0] Features: one seller, so the firm is the industry and the sole supplier. Barriers to entry stop new firms entering.
+[econ8-s1.3.1] The firm is a price maker. It can control price or quantity supplied, but not both, and it faces a downward-sloping demand curve, so to sell more it must cut price.
+[econ8-s1.3.2] The aim is to maximise profit where MC = MR, and supernormal profit can last into the long run because barriers keep new firms out.
+[econ8-s1.3.3] A pure monopoly (one firm and no substitute at all) is rare. Economists speak of monopoly power, a large market share and the ability to set prices. A legal monopoly exists where the law gives one firm the sole right.
+[econ8-s1.3.4] Realism: the model suits utilities and networks, such as an electricity line or a railway. But most monopolies face some competition from substitutes (a railway competes with buses and cars), and technology and regulation can open monopoly markets.
+[econ8-s1.3.5] One example is the plan to end ESB Networks' monopoly on electricity lines.
+[econ8-s1.4.b] Monopolistic competition combines many firms with products that are not identical. It describes everyday markets such as cafés and hairdressers.
+[econ8-s1.4.0] Features: many buyers and many sellers, and differentiated products that are close substitutes. There are no barriers to entry and exit, and consumers and firms have reasonable knowledge of prices and profits.
+[econ8-s1.4.1] Each firm aims to maximise profit (MC = MR). Because its product is differentiated, it has some control over its own price and faces a downward-sloping demand curve.
+[econ8-s1.4.2] There is heavy non-price competition, such as advertising, branding and special offers like an early bird special.
+[econ8-s1.4.3] Realism: this is the structure of most service industries and is close to everyday experience. The SEC examples are restaurants, takeaways, hair and beauty, coffee shops and gyms.
+[econ8-s1.4.4] Critique: it is realistic about product variety and branding. But free entry is not always true (high rents and licences are barriers), and the simple model does not show how large firms in a differentiated market behave.
+[econ8-s1.5.b] Oligopoly is the structure of many concentrated Irish markets. Its key feature is not just that there are few firms, but that they depend on each other.
+[econ8-s1.5.0] A few large firms dominate the market, giving a high concentration ratio (a few firms hold most of the output). Firms are interdependent, so each firm's decision depends on the likely reaction of its rivals.
+[econ8-s1.5.1] There are barriers to entry, such as high start-up costs, brand loyalty, economies of scale and regulation. Products may be identical or differentiated.
+[econ8-s1.5.2] Firms avoid price wars (rounds of price cutting) and prefer non-price competition, so prices tend to be rigid. Collusion, explicit or tacit, is possible, and supernormal profit is possible in the long run.
+[econ8-s1.5.3] Realism: Irish examples include banking, electricity supply, supermarkets, mobile phones, broadband, insurance and health insurance.
+[econ8-s1.5.4] Critique: there is no single model of oligopoly behaviour, because competition, collusion and price leadership all occur. Outcomes are harder to predict than in the other structures.
+[econ8-s1.5.5] The kinked demand curve explains price rigidity but not how the price is set in the first place.
+[econ8-s1.6.b] The structures differ in a small set of features. Read across the rows to see competition fall from perfect competition to monopoly.
+[econ8-s1.6.0] Number of firms: many (perfect competition); many (monopolistic competition); few (oligopoly); one (monopoly).
+[econ8-s1.6.1] Product: identical; differentiated close substitutes; identical or differentiated; one product with no close substitute.
+[econ8-s1.6.2] Barriers to entry: none; none; significant; very high or complete.
+[econ8-s1.6.3] Control over price: price taker; some; some, but interdependent; price maker.
+[econ8-s1.6.4] Demand curve facing the firm: horizontal; downward-sloping and fairly elastic; downward-sloping (kinked in one model); downward-sloping (the market demand).
+[econ8-s1.6.5] Non-price competition: none; heavy; heavy; little needed.
+[econ8-s1.6.6] Long-run profit: normal; normal; supernormal possible; supernormal possible.
+[econ8-s1.6.7] Efficiency: perfect competition produces at minimum average cost. The other three produce above minimum average cost, and monopolistic competition has excess capacity (spare capacity).
+[econ8-s1.7.b] As competition falls, outcomes get worse for consumers, and a market can move between structures over time. Naming Irish examples shows you can apply the models.
+[econ8-s1.7.0] As competition falls from perfect competition towards monopoly, price tends to rise and output to fall.
+[econ8-s1.7.1] The structure of a market can change. The Irish milk market moved from closer to perfect competition towards differentiated products and a few large sellers, and Irish electricity supply moved from one firm to a few.
+[econ8-s1.7.2] Monopoly examples: Irish Rail, Irish Water and An Post. Monopolistic competition: takeaway outlets, restaurants, hair and beauty, coffee shops and gyms. Oligopoly: banking, electricity supply, supermarkets and health insurance.
+[econ8-s1.7.3] Perfect competition: no Irish industry matches fully. The closest are farm produce and open-air markets.
+[econ8-s1.7.4] Market definition matters. A firm may be a monopoly in a local market (the only shop in a village) and one of many in the national market, so say which market is meant.
+[econ8-s1.7.5] Exam answer shape: state the structure, then give one reason in terms of the features, for example banking is an oligopoly because a few large firms dominate it.

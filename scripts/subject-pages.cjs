@@ -20,6 +20,8 @@ const SUBJECTS = [
   { id: "business", name: "Business", covers: "people in business, enterprise, management and the domestic and international environment" },
   { id: "home-economics", name: "Home Economics", covers: "food science, nutrition, the family and resource management" },
   { id: "pe", name: "PE", covers: "physiology, skill learning, sport psychology and physical activity" },
+  { id: "physics", name: "Physics", covers: "motion and forces, energy, waves and light, electricity and magnetism, and modern physics" },
+  { id: "economics", name: "Economics", covers: "markets, firms, market failure, national income, policy and international trade" },
   {
     id: "maths", name: "Maths",
     title: "Leaving Cert Maths: Past Paper Questions & Paper Guide",
@@ -28,7 +30,7 @@ const SUBJECTS = [
   // Papers-only subjects (PAPERS_ONLY_SUBJECTS in dashboard.js), each paged once its archive is built
   ...papersOnly([
     ["english", "English"], ["irish", "Irish"], ["french", "French"], ["construction-studies", "Construction Studies"],
-    ["spanish", "Spanish"], ["art", "Art"], ["physics", "Physics"],
+    ["spanish", "Spanish"], ["art", "Art"],
   ]),
 ];
 

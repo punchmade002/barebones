@@ -1,0 +1,455 @@
+TARGET phy23-s3: 3. Transformers
+[phy23-s3.0.b] A transformer changes the size of an alternating voltage. It does this with electromagnetic induction and has no moving parts, so it is cheap, quiet and long-lasting.
+[phy23-s3.0.0] A transformer is a device that changes the size of an alternating voltage (and current) using electromagnetic induction.
+[phy23-s3.0.1] It has two coils of insulated wire. The primary coil is connected to the a.c. input. The secondary coil is connected to the load, which is the output.
+[phy23-s3.0.2] Both coils are wound on a common core of laminated soft iron. The core links the two coils magnetically, so that almost all the magnetic flux made by the primary passes through the secondary.
+[phy23-s3.0.3] Soft iron is used because it is easily magnetised and demagnetised. The core is made of thin laminated sheets, insulated from each other, to reduce energy loss.
+[phy23-s3.0.4] The two coils are not connected electrically. Energy passes between them only through the changing magnetic field, and the core carries magnetic flux only.
+[phy23-s3.0.5] Diagram: two coils of insulated wire on a laminated soft-iron core. Label the primary coil, the secondary coil, the iron core, the input voltage V_p, the output voltage V_s, and the numbers of turns N_p and N_s.
+[phy23-s3.1.b] A transformer works because a changing current in one coil induces an emf in a neighbouring coil. This effect is called mutual inductance.
+[phy23-s3.1.0] An alternating current in the primary coil makes a magnetic field that is continually changing in size and direction. The soft iron core carries this changing magnetic flux through the secondary coil.
+[phy23-s3.1.1] By Faraday's law, the changing flux induces an alternating emf in the secondary coil. This effect is called mutual inductance: a changing current in one coil induces an emf in a neighbouring coil.
+[phy23-s3.1.2] The induced emf is greater when the secondary has more turns, because each turn has the same flux change and the emf is proportional to the number of turns.
+[phy23-s3.1.3] A transformer does not work with direct current. A steady d.c. in the primary gives a constant magnetic field, so there is no changing flux through the secondary and no emf. There is only a brief emf when the d.c. is switched on or off.
+[phy23-s3.1.4] A transformer changes voltages without changing the frequency. The output has the same frequency as the input.
+[phy23-s3.2.b] The voltages across the two coils are in the same ratio as their numbers of turns. This equation lets us design a transformer for any output voltage.
+[phy23-s3.2.0] V_s/V_p = N_s/N_p, where V_p and V_s are the primary and secondary voltages and N_p and N_s are the numbers of turns on the primary and secondary coils. The voltage ratio equals the turns ratio.
+[phy23-s3.2.1] The voltage and turns go together: V with N, never N with I. Writing V_s/V_p = N_p/N_s is the usual slip.
+[phy23-s3.2.2] Rearranged: V_s = V_p × N_s/N_p and N_s = N_p × V_s/V_p. Use two r.m.s. values or two peak values, never one of each.
+[phy23-s3.2.3] State the turns ratio as N_p : N_s. For example, a transformer that cuts the voltage to one twentieth has a turns ratio of 20 : 1.
+[phy23-s3.3.b] A transformer is step-up or step-down depending on which coil has more turns. The turns-ratio equation gives the new voltage directly.
+[phy23-s3.3.0] A step-up transformer has N_s > N_p, so V_s > V_p and the voltage is increased. A step-down transformer has N_s < N_p, so V_s < V_p and the voltage is decreased.
+[phy23-s3.3.1] Step-down example (sample data): the primary has 500 turns, the secondary has 100 turns and V_p = 230 V. V_s = 230 × 100 ÷ 500 = 46 V.
+[phy23-s3.3.2] Step-up example (sample data): the primary has 100 turns, the secondary has 2000 turns and V_p = 12 V. V_s = 12 × 2000 ÷ 100 = 240 V.
+[phy23-s3.3.3] Finding a turns ratio (sample data): to change 230 V to 11.5 V, N_p : N_s = 230 ÷ 11.5 = 20 : 1.
+[phy23-s3.3.4] A step-down transformer from 345 kV to 230 V has N_p : N_s = 345 000 ÷ 230 = 1500 : 1.
+[phy23-s3.3.5] Uses: a step-down transformer in a phone charger or doorbell, and at a sub-station that brings the voltage down to 230 V for homes. A step-up transformer at a power station raises the voltage for transmission.
+[phy23-s3.4.b] A transformer can change the voltage, but it cannot create energy. So when the voltage goes up, the current must come down.
+[phy23-s3.4.0] For an ideal transformer, which has no energy losses, the power in the secondary equals the power in the primary: I_pV_p = I_sV_s, since power = voltage × current.
+[phy23-s3.4.1] So a transformer that steps the voltage up steps the current down by the same factor. One that steps the voltage down steps the current up: I_s/I_p = V_p/V_s = N_p/N_s.
+[phy23-s3.4.2] A step-up transformer gives a larger voltage but a smaller current, not more power. A transformer does not create energy.
+[phy23-s3.4.3] Worked example (sample data): an ideal step-down transformer has V_p = 230 V and I_p = 0.50 A, and its output voltage is 23 V. Then I_s = 230 × 0.50 ÷ 23 = 5.0 A.
+[phy23-s3.4.4] The coil that carries the larger current is wound from thicker wire, which has a lower resistance and so limits heating.
+[phy23-s3.5.b] A real transformer wastes a little energy as heat. Efficiency tells us what fraction of the input power comes out as useful output.
+[phy23-s3.5.0] Efficiency = (useful power output ÷ power input) × 100%. For a transformer, efficiency = (I_sV_s)/(I_pV_p) × 100%.
+[phy23-s3.5.1] An ideal transformer has an efficiency of 100%. A real transformer has an efficiency below 100%. The power lost is the power input minus the power output, and the energy goes to heat.
+[phy23-s3.5.2] Resistance of the copper coils produces heat (an I²R loss). Using thick wire reduces it.
+[phy23-s3.5.3] Currents are induced in the iron core itself, called eddy currents, and they produce heat. A laminated core reduces them.
+[phy23-s3.5.4] Energy is used to magnetise and demagnetise the core every cycle. Soft iron, which is easily magnetised and demagnetised, reduces this loss.
+[phy23-s3.5.5] Not all of the flux from the primary passes through the secondary, which is called flux leakage. Winding both coils on the same core reduces it.
+[phy23-s3.5.6] Transformers are very efficient: most of the input power appears at the output, and the large transformers in the grid are the most efficient.
+[phy23-s3.6.b] Efficiency problems give voltages and currents for both coils. Work through them in four steps, using the primary values for the input and the secondary values for the output.
+[phy23-s3.6.0] 1. Find the input power: P_in = I_pV_p. If a power and a voltage are given instead of a current, use I = P/V.
+[phy23-s3.6.1] 2. Find the output power: P_out = I_sV_s.
+[phy23-s3.6.2] 3. Efficiency = P_out ÷ P_in × 100.
+[phy23-s3.6.3] 4. Power lost = P_in − P_out.
+[phy23-s3.6.4] Worked example (sample data): a charger takes 0.20 A at 230 V and delivers 8.0 A at 5.0 V. P_in = 230 × 0.20 = 46 W and P_out = 5.0 × 8.0 = 40 W.
+[phy23-s3.6.5] So the efficiency = 40 ÷ 46 × 100 = 87%, and the power lost = 46 − 40 = 6 W.
+[phy23-s3.6.6] Reversed problem (sample data): a transformer takes 10 A at 230 V and is 95% efficient. The output power is 0.95 × 2300 = 2185 W, about 2.2 × 10³ W. With V_s = 23 V, I_s = 2185 ÷ 23 = 95 A.
+[phy23-s3.6.7] In problems that also use V_s/V_p = N_s/N_p, the voltage ratio still holds when the efficiency is below 100%. The ratio depends only on the turns, and only the currents and powers are changed by losses.
+[phy23-s3.7.b] Transformers are used wherever a voltage must be changed, in the home and in the electricity network.
+[phy23-s3.7.0] Mobile phone and laptop chargers: a transformer steps the 230 V mains down to a much lower a.c. voltage, and the electronics then convert it to d.c.
+[phy23-s3.7.1] Sub-stations and pole transformers reduce the high voltage of the grid to 230 V for houses.
+[phy23-s3.7.2] Step-up transformers at power stations raise the voltage so that the current in the transmission lines is small, and less energy is lost as heat in the cables. There is more on this in Generation and the National Grid.
+[phy23-s3.7.3] A transformer works only on a.c., so a device that needs d.c., such as a phone, has the transformer followed by other electronics.
+
+CANDIDATES phy23-s1: 1. Flux and the laws of induction
+[phy23-s1.0.b] A current in a wire produces a magnetic field. Michael Faraday discovered the reverse: a changing magnetic field can produce a current. This effect, called electromagnetic induction, is the basis of generators and transformers.
+[phy23-s1.0.0] Electromagnetic induction is the production of an emf (a potential difference) in a conductor when the magnetic flux linked with it, meaning the magnetic field through it, changes.
+[phy23-s1.0.1] If the conductor is part of a closed circuit, the induced emf drives a current round the circuit. This is called the induced current.
+[phy23-s1.0.2] An emf can be induced in four ways: by moving a magnet relative to a coil, by moving a coil in a magnetic field, by changing the current in a nearby coil, or by turning a coil in a field.
+[phy23-s1.0.3] What matters is the change in flux, not the flux itself. A magnet held still inside a coil induces no emf and no current, however strong the magnet is, because nothing is changing.
+[phy23-s1.0.4] The emf lasts only while the flux is changing. When the movement stops, the emf and the current fall back to zero.
+[phy23-s1.0.5] This is called the generator effect: the kinetic (movement) energy used to change the flux is converted into electrical energy. The last of the four ways above is the basis of the generator, and changing the current in a nearby coil is the basis of the transformer.
+[phy23-s1.1.b] In this investigation you collect your own measurements (primary data) to find out how a change in magnetic flux through a coil affects the induced emf and the current in the coil.
+[phy23-s1.1.0] Question being tested: how does a change in the magnetic flux through a coil affect the induced emf and the current in the coil?
+[phy23-s1.1.1] Apparatus: a coil (solenoid) of many turns of insulated copper wire; a centre-zero galvanometer connected to the coil by leads (a very sensitive meter whose zero is in the middle of the scale); a bar magnet.
+[phy23-s1.1.2] A galvanometer is used rather than an ammeter because the induced current is very small and the galvanometer is much more sensitive. Its centre-zero scale also shows the direction of the current.
+[phy23-s1.1.3] A sensitive voltmeter or a data-logger (an instrument that records readings against time) can be used instead of the galvanometer.
+[phy23-s1.1.4] Safety: nothing special is needed, but keep the magnet away from phones, bank cards and electronic equipment.
+[phy23-s1.1.5] Diagram: a bar magnet with N and S poles marked, being moved towards a coil. Label the coil, the galvanometer, the connecting leads and the direction of movement of the magnet.
+[phy23-s1.2.b] The method changes one thing at a time and watches the galvanometer. The pattern of deflections shows that an emf appears only while the flux is changing.
+[phy23-s1.2.0] 1. Push the N pole of the magnet into the coil. The galvanometer needle deflects one way.
+[phy23-s1.2.1] 2. Hold the magnet still inside the coil. The needle returns to zero, because the flux is no longer changing.
+[phy23-s1.2.2] 3. Pull the magnet out of the coil. The needle deflects the opposite way, so the induced current has reversed.
+[phy23-s1.2.3] 4. Repeat steps 1 to 3 with the S pole going in first. All the deflections are reversed compared with the N pole.
+[phy23-s1.2.4] 5. Move the magnet faster. The deflection is larger, because the flux changes more quickly.
+[phy23-s1.2.5] 6. Use a stronger magnet, or a coil with more turns. The deflection is larger again.
+[phy23-s1.2.6] 7. Move a copper rod of similar size in and out of the coil. There is no deflection, because copper is not a magnet and nothing changes the flux through the coil.
+[phy23-s1.3.b] The observations lead to a conclusion, but a good investigation also controls its variables and checks for sources of error.
+[phy23-s1.3.0] Conclusion: an emf and a current are induced only while the flux is changing. Reversing the direction of motion, or the pole, reverses the direction of the current.
+[phy23-s1.3.1] The size of the emf increases with the rate of change of flux, so it grows with the speed of the magnet, the strength of the magnet and the number of turns on the coil.
+[phy23-s1.3.2] Variables: change one factor at a time, such as the speed of the magnet, the number of turns or the strength of the magnet. The dependent variable is the galvanometer reading, or the peak emf from a data-logger.
+[phy23-s1.3.3] Control the other factors: use the same coil, the same magnet and the same distance moved each time, so that only the factor you are testing differs.
+[phy23-s1.3.4] To make it quantitative with a data-logger, record the peak emf for coils with different numbers of turns N, using the same magnet at the same speed. A straight line through the origin on a graph of peak emf against N shows emf is proportional to turns.
+[phy23-s1.3.5] Error: moving the magnet by hand gives an uneven speed. Dropping the magnet through the coil from a fixed height, or using a trolley, gives a steadier speed.
+[phy23-s1.3.6] Further errors: the needle moves quickly and is read by eye; stray fields from nearby magnets and equipment; the turns not counted exactly; a zero error on the galvanometer.
+[phy23-s1.4.b] To put numbers on induction we need a measure of how much magnetic field passes through a coil. This measure is called magnetic flux.
+[phy23-s1.4.0] Magnetic flux Φ through a surface is the magnetic flux density B multiplied by the area A of the surface, when the field is perpendicular (at right angles) to the surface: Φ = BA.
+[phy23-s1.4.1] B is in tesla (T), A is in m² and Φ is in weber (Wb). So 1 Wb = 1 T m², and 1 T = 1 Wb m⁻². This is why B is also called the flux density, meaning flux per unit area. Flux is a scalar.
+[phy23-s1.4.2] Picture the flux as the number of magnetic field lines passing through the surface. A stronger field (lines closer together) or a larger area gives more flux.
+[phy23-s1.4.3] The flux through a coil changes if B changes, if the area A changes, or if the angle between the field and the coil changes. A coil turned from perpendicular to the field to parallel to it has its flux fall to zero.
+[phy23-s1.4.4] For a coil of N turns, the flux linked with the whole coil is NΦ, which is the flux through each turn multiplied by the number of turns.
+[phy23-s1.4.5] Worked example (sample data): B = 0.20 T is perpendicular to a coil of area 0.030 m². Φ = BA = 0.20 × 0.030 = 6.0 × 10⁻³ Wb.
+[phy23-s1.5.b] The investigation showed that a faster change gives a larger emf. Faraday's law states this exactly: the emf depends on how quickly the flux changes.
+[phy23-s1.5.0] Faraday's law: the magnitude of the emf induced in a circuit is proportional to the rate of change of magnetic flux linked with the circuit.
+[phy23-s1.5.1] The rate of change of flux is the flux change divided by the time taken, in Wb s⁻¹. As a unit check, 1 Wb s⁻¹ = 1 V.
+[phy23-s1.5.2] The emf in a coil increases with a stronger magnet or field, more turns, a larger area, and faster relative motion or a faster change. Each of these makes the flux change more quickly, or makes more turns share the change.
+[phy23-s1.5.3] Only relative motion matters. A coil moving into a field and a magnet moving into a coil give the same induced emf.
+[phy23-s1.5.4] A single loop pulled wholly into a uniform field has an emf only while the flux is changing. Once the loop is completely inside the field, the flux is constant, so the emf is zero.
+[phy23-s1.6.b] The law is written as an equation so that we can calculate the emf. For a coil, the average emf also depends on the number of turns.
+[phy23-s1.6.0] In symbols, E = −dΦ/dt, where dΦ/dt is the rate of change of flux. For a change over a measured time, the average emf is E = −ΔΦ/Δt.
+[phy23-s1.6.1] For a coil of N turns, each turn has the same flux change, so the emfs add up: E = −N ΔΦ/Δt. For a single loop, N = 1.
+[phy23-s1.6.2] The minus sign shows that the induced emf acts to oppose the change in flux, which is Lenz's law. It does not make the emf negative or smaller.
+[phy23-s1.6.3] When a question asks for the size (magnitude) of the emf, drop the minus sign and give a positive value.
+[phy23-s1.6.4] Don't multiply by N twice. Either find the flux through one turn and multiply by N once in the emf, or work with the whole-coil flux NΦ throughout.
+[phy23-s1.7.b] Every induced-emf calculation follows the same five steps. Working through them one at a time keeps the units and the number of turns right.
+[phy23-s1.7.0] 1. Find the initial and final flux using Φ = BA, with the area in m². Convert cm² or cm to m² or m first.
+[phy23-s1.7.1] 2. Find the change in flux, ΔΦ = final flux − initial flux.
+[phy23-s1.7.2] 3. Find the time Δt. For a loop moving into a field, Δt = distance ÷ speed.
+[phy23-s1.7.3] 4. Use E = N ΔΦ/Δt for the size of the emf.
+[phy23-s1.7.4] 5. If the resistance R of the coil is given, find the current from I = E/R.
+[phy23-s1.7.5] Worked example (sample data): a coil has 200 turns and the flux through each turn rises by 4.0 × 10⁻³ Wb in 0.050 s. E = N ΔΦ/Δt = 200 × 4.0 × 10⁻³ ÷ 0.050 = 16 V.
+[phy23-s1.8.b] Two common situations are a loop moving into a magnetic field and a coil turning from perpendicular to parallel. Both use the same five steps.
+[phy23-s1.8.0] Loop entering a field (sample data): a square loop of side 0.10 m moves into a field B = 0.50 T at 2.0 m s⁻¹, with the field perpendicular to the loop. Its area is A = 0.10 × 0.10 = 0.010 m².
+[phy23-s1.8.1] The flux at the end is Φ = BA = 0.50 × 0.010 = 5.0 × 10⁻³ Wb. The time taken is Δt = 0.10 ÷ 2.0 = 0.050 s.
+[phy23-s1.8.2] So E = ΔΦ/Δt = 5.0 × 10⁻³ ÷ 0.050 = 0.10 V. If the loop has resistance 0.50 Ω, then I = E/R = 0.10 ÷ 0.50 = 0.20 A.
+[phy23-s1.8.3] Shortcut: for a square or rectangular loop of side length ℓ moving at speed v into a field B, the flux changes at the rate Bℓv, so E = Bℓv. Check: 0.50 × 0.10 × 2.0 = 0.10 V. This is a shortcut only, not a formula from the specification.
+[phy23-s1.8.4] Turning coil (sample data): a coil of 100 turns and area 0.020 m² turns from perpendicular to the field B = 0.30 T to parallel to it in 0.10 s.
+[phy23-s1.8.5] The initial flux is 0.30 × 0.020 = 6.0 × 10⁻³ Wb and the final flux is 0, so ΔΦ = 6.0 × 10⁻³ Wb in magnitude.
+[phy23-s1.8.6] E = N ΔΦ/Δt = 100 × 6.0 × 10⁻³ ÷ 0.10 = 6.0 V.
+[phy23-s1.9.b] Faraday's law gives the size of the induced emf. Lenz's law tells us its direction, and it is the reason for the minus sign in the equation.
+[phy23-s1.9.0] Lenz's law: the direction of an induced current (or emf) is such as to oppose the change that causes it.
+[phy23-s1.9.1] Push the N pole of a magnet into a coil. The induced current makes that end of the coil a N pole, which repels the approaching magnet.
+[phy23-s1.9.2] Pull the N pole away. The induced current now makes that end of the coil a S pole, which attracts the retreating magnet. In both cases the induced current resists the motion.
+[phy23-s1.9.3] Lenz's law is conservation of energy applied to induction. Whoever moves the magnet must do work against the opposing force, and that work becomes the electrical energy of the induced current.
+[phy23-s1.9.4] If the induced current helped the motion instead, the magnet would speed up by itself and energy would be created from nothing, which cannot happen.
+[phy23-s1.9.5] Lenz's law says the induced current opposes the change, not the original field. Pulling a magnet away induces a field that attracts it, which points the same way as the original field.
+[phy23-s1.10.b] Lenz's law gives a short method for finding which way the induced current flows, using the poles it creates.
+[phy23-s1.10.0] 1. Say what is changing: for example, the N pole of a magnet is moving towards the coil.
+[phy23-s1.10.1] 2. Say what the induced field must do: it must oppose that change, so the end of the coil nearest the magnet becomes a N pole and repels it.
+[phy23-s1.10.2] 3. The direction of the current follows from the pole produced at that end of the coil.
+[phy23-s1.10.3] For an approaching N pole, the near end becomes N. For a receding N pole, the near end becomes S.
+[phy23-s1.10.4] Diagram: a bar magnet's N pole moving towards a coil connected to a galvanometer. Label the direction of motion, the induced N pole at the end of the coil nearest the magnet, and the direction of the induced current.
+
+CANDIDATES phy23-s2: 2. Generators, alternating current and uses of induction
+[phy23-s2.0.b] A changing magnetic flux through a coil induces an emf. A generator puts this to work: it uses movement to change the flux, and so turns kinetic energy into electrical energy.
+[phy23-s2.0.0] The generator effect is the production of an emf by moving a conductor in a magnetic field, or by moving a magnetic field past a conductor.
+[phy23-s2.0.1] A generator uses this to convert kinetic (movement) energy into electrical energy. It is the reverse of the motor effect, which converts electrical energy into kinetic energy.
+[phy23-s2.0.2] A wire moving across magnetic field lines (cutting them) has an emf induced across its ends. The emf is zero if the wire moves parallel to the field lines, because it then cuts none.
+[phy23-s2.0.3] Fleming's right-hand rule gives the direction of the induced current. Hold the thumb and first two fingers of the right hand at right angles. The first finger points along the field (N to S), the thumb along the motion of the conductor, and the second finger along the induced current.
+[phy23-s2.0.4] Remember the pair: motors use the left hand and generators use the right hand.
+[phy23-s2.0.5] Lenz's law applies to a generator. The induced current opposes the motion that causes it, so work has to be done to turn the generator, and the more current drawn, the harder it is to turn. The energy comes from the turning, not from nothing.
+[phy23-s2.1.b] A simple a.c. generator is a coil that is turned between the poles of a magnet. Each part has a job in changing the flux and carrying the current out.
+[phy23-s2.1.0] A rectangular coil of many turns of insulated wire, called the armature, is mounted on a shaft so that it can turn. More turns give a larger emf.
+[phy23-s2.1.1] A permanent magnet or an electromagnet provides the magnetic field between its N and S poles.
+[phy23-s2.1.2] Two slip rings are fixed to the shaft, and each is joined to one end of the coil. They turn with the coil.
+[phy23-s2.1.3] Two carbon brushes press against the slip rings and connect them to the external circuit, so the current can leave the turning coil.
+[phy23-s2.1.4] Real generators, such as the car alternator and the generators in power stations, are a.c. generators. The Irish mains supply is 230 V a.c. at 50 Hz.
+[phy23-s2.1.5] Diagram: a rectangular coil on a shaft between the N and S poles of a magnet, with two slip rings and two carbon brushes connected to an external load. Label coil, magnet poles, slip rings, brushes, axis of rotation and load.
+[phy23-s2.2.b] Turning the coil makes the flux through it change continuously, so an emf is induced all the time. Its direction reverses every half turn.
+[phy23-s2.2.0] A source of kinetic energy, such as a turbine, turns the coil in the field. The sides of the coil cut the field lines, so the flux through the coil changes and an emf is induced.
+[phy23-s2.2.1] Current flows in the external circuit through the slip rings and brushes. The slip rings keep the current alternating; they do not make it direct.
+[phy23-s2.2.2] When the coil turns at a steady rate, the emf changes continuously in size and direction. The output is alternating current (a.c.), shown on a graph of voltage against time as a sine-shaped curve.
+[phy23-s2.2.3] Each half turn the current direction reverses, because the sides of the coil swap places and now cut the field the other way.
+[phy23-s2.2.4] The energy change in an a.c. generator is kinetic energy to electrical energy.
+[phy23-s2.3.b] The emf depends on how fast the flux is changing, not on how much flux there is. This explains where the emf is zero and where it is greatest as the coil turns.
+[phy23-s2.3.0] When the plane of the coil is perpendicular to the field, the flux through it is a maximum but its rate of change is zero. The sides move along the field lines, so the emf is zero.
+[phy23-s2.3.1] When the plane of the coil is parallel to the field, the flux is zero but is changing at its fastest rate, so the emf is a maximum.
+[phy23-s2.3.2] Every turn, the emf is zero twice and reaches its maximum twice, once in each direction.
+[phy23-s2.3.3] The frequency f of the a.c. equals the number of complete turns per second of the coil, for a simple one-coil, two-pole generator. The period is T = 1/f. A coil turning 50 times each second gives 50 Hz, which is 3000 revolutions per minute.
+[phy23-s2.3.4] To convert revolutions per minute to hertz, divide by 60.
+[phy23-s2.3.5] To raise the emf: turn the coil faster, use a stronger magnet, add more turns or use a coil of larger area. Turning faster also raises the frequency, so both the peak voltage and the frequency increase.
+[phy23-s2.4.b] If the slip rings are replaced by a split ring, the same machine gives a current that always flows the same way. This is direct current (d.c.).
+[phy23-s2.4.0] The d.c. generator has the same coil, magnet and shaft, but one split-ring commutator (a ring cut into two halves, each joined to one end of the coil) presses against two carbon brushes in place of the two slip rings.
+[phy23-s2.4.1] Every half turn, just as the emf in the coil reverses, each commutator half moves from one brush to the other. The connections to the external circuit swap, so the current there always flows the same way.
+[phy23-s2.4.2] The output is direct but not steady. It rises from zero to a maximum and falls to zero twice per turn, a pulsating d.c.
+[phy23-s2.4.3] The voltage inside the coil is still alternating. The commutator changes it into one-directional output.
+[phy23-s2.4.4] The same split ring is used in the d.c. motor. A d.c. generator is the same machine run backwards.
+[phy23-s2.4.5] Diagram: the coil and magnet as in the a.c. generator, but with a split-ring commutator touching two carbon brushes. Label coil, magnet poles, commutator, brushes, load and direction of rotation.
+[phy23-s2.5.b] The two generators are almost the same machine. Only the connection to the outside circuit is different, and this changes the shape of the output.
+[phy23-s2.5.0] The a.c. generator uses two slip rings and gives a sine-shaped output that reverses direction every half turn.
+[phy23-s2.5.1] The d.c. generator uses a split-ring commutator and gives a pulsating output that stays in one direction.
+[phy23-s2.5.2] Both have the same coil, magnet and brushes, and both convert kinetic energy to electrical energy.
+[phy23-s2.5.3] Graph for a.c.: voltage in V on the vertical axis and time in s on the horizontal axis. Draw a sine curve that goes above and below the time axis.
+[phy23-s2.5.4] Graph for d.c. from the generator: the same axes, with a series of humps that all stay above the time axis and fall to zero between them.
+[phy23-s2.5.5] Steady d.c. from a battery is a horizontal straight line on a voltage–time graph.
+[phy23-s2.6.b] Because an a.c. voltage keeps changing, we need a few quantities to describe it. One of them, the r.m.s. value, lets us compare a.c. with d.c.
+[phy23-s2.6.0] Alternating current (a.c.) changes direction regularly, and its voltage varies with time as a sine curve. Direct current (d.c.) flows in one direction only.
+[phy23-s2.6.1] The peak value (V₀ or I₀) is the maximum value of the voltage or current in either direction.
+[phy23-s2.6.2] The frequency f is the number of complete cycles per second, in hertz (Hz). The period T = 1/f is the time for one cycle. The Irish mains has f = 50 Hz, so T = 1/50 = 0.020 s.
+[phy23-s2.6.3] The average value of an a.c. over a whole cycle is zero, because the positive and negative halves cancel. So the average cannot describe its heating effect.
+[phy23-s2.6.4] The r.m.s. (root-mean-square) value is the value of the direct voltage or current that would deliver the same average power to a resistor. This is why an a.c. of r.m.s. 230 V heats a resistor as much as a 230 V d.c.
+[phy23-s2.6.5] The r.m.s. value is the one quoted for mains and read by a.c. meters. A 230 V supply means 230 V r.m.s.
+[phy23-s2.7.b] For a sine wave, the r.m.s. value is a fixed fraction of the peak value. This lets us convert between the two.
+[phy23-s2.7.0] For a sinusoidal supply, V_rms = V₀/√2 and I_rms = I₀/√2, where V₀ and I₀ are the peak values. So V_rms = 0.707 V₀.
+[phy23-s2.7.1] Why this works: 1. The power in a resistor is P = I²R. 2. The current rises and falls, so I² varies between 0 and I₀².
+[phy23-s2.7.2] 3. The average of sine-squared is ½, so the average power is ½I₀²R = (I₀/√2)²R. 4. The direct current giving the same power is I₀/√2, which is defined as I_rms.
+[phy23-s2.7.3] To find the peak from the r.m.s. value, use V₀ = √2 V_rms. For the Irish 230 V mains, the peak voltage is 230 × √2 = 325 V.
+[phy23-s2.7.4] Worked example (sample data): a peak voltage of 325 V gives V_rms = 325 ÷ √2 = 230 V.
+[phy23-s2.7.5] Worked example (sample data): an a.c. with a peak current of 6.0 A has I_rms = 6.0 ÷ √2 = 4.2 A.
+[phy23-s2.7.6] These formulas are for a sine wave only. Don't apply them to a d.c. supply.
+[phy23-s2.8.b] Graph questions and power questions use the same r.m.s. formulas. Read the peak and the period from the graph, then calculate.
+[phy23-s2.8.0] Reading a graph: read the peak value from the highest point of the current–time or voltage–time graph, then divide by √2 to find the r.m.s. value.
+[phy23-s2.8.1] Read the period T from the graph, as the time for one complete cycle, and then use f = 1/T.
+[phy23-s2.8.2] Worked example (sample data): a graph has maximum current 8.0 A and period 0.040 s. The frequency is f = 1 ÷ 0.040 = 25 Hz. The r.m.s. current is I_rms = 8.0 ÷ √2 = 5.7 A.
+[phy23-s2.8.3] Power in an a.c. circuit uses r.m.s. values: for a resistor, P = I_rms² R = V_rms I_rms.
+[phy23-s2.8.4] Worked example (sample data): an a.c. of peak current 4.0 A flows through a 50 Ω resistor. I_rms = 4.0 ÷ √2 = 2.83 A.
+[phy23-s2.8.5] The average power is P = I_rms² R = (2.83)² × 50 = 400 W. Check: ½ × 4.0² × 50 = 400 W.
+[phy23-s2.9.b] This part of the course asks you to investigate how induction is used in everyday technology, using secondary sources (information that others have published). Your conclusion must be supported by evidence.
+[phy23-s2.9.0] Research question: how is induced emf used in everyday technology, and why does each application work?
+[phy23-s2.9.1] Kinds of source: manufacturers' manuals and websites for induction hobs and wireless chargers; an energy agency or a cycling organisation; a university physics department's educational pages; science museum pages; a textbook.
+[phy23-s2.9.2] Judge a source by who wrote it and why (a seller or an educator), whether it gives a physical explanation, whether two independent sources agree, and its date.
+[phy23-s2.9.3] Every application has a changing magnetic flux through a conductor, caused by a moving magnet or a changing current in a coil. So an emf is induced, and the induced current opposes the change.
+[phy23-s2.9.4] For each application, state three things: what changes the flux, what is induced, and what is done with the emf.
+[phy23-s2.10.b] In both devices a moving magnet or magnetised string changes the flux through a coil, so an a.c. emf is induced.
+[phy23-s2.10.0] Bicycle dynamo: a small generator in which the wheel turns a magnet, or a coil, in a hub or in a roller on the tyre. The changing flux through the coil induces an a.c. emf that powers the lamp.
+[phy23-s2.10.1] The faster the wheel turns, the brighter the lamp, because the emf rises with speed. The lamp dims or goes out when the cyclist stops.
+[phy23-s2.10.2] Electric guitar pickup: a permanent magnet with a coil wound around it sits below the steel strings. A vibrating steel string is magnetised by the magnet and moves, so the flux through the coil changes at the frequency of the string.
+[phy23-s2.10.3] An a.c. emf of the same frequency is induced in the coil, and an amplifier turns it into sound.
+[phy23-s2.10.4] A nylon string would not work, because nylon is not magnetic and so does not change the flux through the coil.
+[phy23-s2.11.b] Both devices use an alternating current in a coil to make a rapidly changing magnetic field. That field induces currents in a nearby piece of metal.
+[phy23-s2.11.0] Metal detector: a transmitter coil carries an alternating current and produces a changing magnetic field. If the field reaches a metal object, the changing flux induces currents in the metal, often called eddy currents (loops of current in the metal itself).
+[phy23-s2.11.1] These currents make their own changing magnetic field, which changes the signal in the detector's receiver coil. The electronics detect that change and sound an alert.
+[phy23-s2.11.2] Induction hob: an a.c. in a flat coil below the glass surface makes a rapidly changing magnetic field. This induces large currents in the base of a suitable pan, such as one made of iron or magnetic steel.
+[phy23-s2.11.3] The resistance of the pan heats it, so the pan, not the hob, is the heat source. The glass stays cooler, and the hob does not heat when no pan is on it.
+[phy23-s2.12.b] These two applications use induction to move energy without a direct electrical contact, or to recover movement energy that would otherwise be wasted.
+[phy23-s2.12.0] Wireless phone charging: an a.c. in a transmitter coil in the charging pad makes a changing magnetic field. An emf is induced in a receiver coil in the phone. This is mutual induction, as in a transformer.
+[phy23-s2.12.1] The phone's circuit converts the induced emf to d.c. to charge the battery. The coils must be close and aligned so that the flux links both coils.
+[phy23-s2.12.2] Regenerative braking: in an electric or hybrid vehicle or train, the motor is run as a generator when slowing. The wheels turn the motor and the induced current charges the battery or feeds the supply line.
+[phy23-s2.12.3] By Lenz's law the induced current opposes the motion, so the vehicle slows. Some kinetic energy is stored as electrical energy instead of all being wasted as heat in friction brakes.
+[phy23-s2.13.b] A research conclusion weighs benefits against limits and gives evidence for the view taken.
+[phy23-s2.13.0] Benefit: induction transfers energy without direct electrical contact, as in the hob and the wireless charger.
+[phy23-s2.13.1] Benefit: induction changes kinetic energy into electrical energy, as in the dynamo and regenerative braking.
+[phy23-s2.13.2] Limit: wireless charging and hobs lose some energy as heat.
+[phy23-s2.13.3] Limit: the dynamo adds drag, because the induced current opposes the motion, so the cyclist must work harder to turn it.
+[phy23-s2.13.4] A justified conclusion states a view, gives evidence from at least two sources, and says what further information would settle it.
+
+CANDIDATES phy21-s1: 1. Electrical energy, power and the heating effect
+[phy21-s1.0.b] A circuit takes energy from its supply and converts it into other forms in its components. Power measures how fast that conversion happens, and P = VI is the starting point for everything else in this subsection.
+[phy21-s1.0.0] Current is the rate of flow of charge, I = Q/t, in amperes (A = C s⁻¹), where the coulomb (C) is the unit of charge. Potential difference is the energy converted per coulomb moving between two points, V = W/q, in volts (V = J C⁻¹).
+[phy21-s1.0.1] Conventional current is drawn flowing from the positive terminal of the supply to the negative terminal, the way positive charge would move. Electrons in a metal move the opposite way. The power formulae use only the size of I, so direction does not matter.
+[phy21-s1.0.2] When charge q moves through a potential difference V, the energy converted is W = qV. Since q = It, this becomes W = VIt. The energy comes from the supply (a battery or generator) and is converted into other forms in the components.
+[phy21-s1.0.3] Power is the rate of conversion of energy, P = W/t, measured in watts (1 W = 1 J s⁻¹). Putting W = VIt into this gives P = VI, so the rate at which a component converts electrical energy is its potential difference times its current.
+[phy21-s1.0.4] Check the unit: volt × ampere = (J C⁻¹)(C s⁻¹) = J s⁻¹ = watt. Larger units are 1 kW = 1000 W and 1 MW = 10⁶ W.
+[phy21-s1.0.5] P = VI applies to every component, whether it is a resistor, a lamp, a motor, a heater or a diode. V must be the potential difference across that component and I the current through it.
+[phy21-s1.0.6] Energy is conserved, so the power supplied by the source equals the sum of the powers converted in all the components. In other words, the supply's V × total current equals the sum of the VI values of the components.
+[phy21-s1.0.7] Diagram: a circuit with a supply, a resistor (or heater), an ammeter in series with it and a voltmeter in parallel with it. Label V across the component and I through it, and write P = VI beside it.
+[phy21-s1.1.b] When a current passes through a conductor, the conductor gets hotter. This is called the heating effect, and it is sometimes the whole point of an appliance and sometimes an unwanted loss.
+[phy21-s1.1.0] Electrical energy is converted into thermal energy (heat) in the conductor whenever a current flows through it.
+[phy21-s1.1.1] The model: a potential difference makes the free electrons (electrons not tied to one atom) in a metal drift along it. They collide repeatedly with the vibrating positive ions of the lattice (the regular arrangement of ions) and give them energy. The ions vibrate more, which means a higher temperature.
+[phy21-s1.1.2] Electric heaters, kettles, toasters, immersion heaters, hair dryers and electric cookers are designed so that this conversion is the useful effect. Their heating element is made of an alloy such as nichrome, which has a high resistance and a high melting point.
+[phy21-s1.1.3] The same effect heats the cables, the wires inside appliances and the coils of motors. There the heat is waste, because the energy is released as heat and not as the useful effect. It is also the reason a fuse works.
+[phy21-s1.1.4] A filament lamp is a heating effect meant to glow: the current heats its filament until it gives out light. Most of the energy becomes heat and only a little becomes light. An LED has no filament to heat, so it gives more light for the same power.
+[phy21-s1.2.b] Joule's heating formulae come from the energy formula W = VIt and Ohm's law. Following the algebra once shows why three different-looking power formulae all describe the same thing for a resistor.
+[phy21-s1.2.0] 1. Start from the electrical energy converted, W = VIt, which comes from W = qV with q = It.
+[phy21-s1.2.1] 2. For a resistor of resistance R, Ohm's law gives V = IR. Replace V with IR.
+[phy21-s1.2.2] 3. So W = (IR) × I × t = I²Rt. This is the electrical energy converted into heat in a resistor of resistance R carrying a current I for a time t, in joules (J).
+[phy21-s1.2.3] 4. Power is energy per second, so P = W/t = I²Rt/t = I²R, in watts (W). The specification prints both W = I²Rt and P = I²R.
+[phy21-s1.2.4] 5. Since I = V/R, P = VI becomes P = V²/R. This form is not printed in the specification, but it follows from P = VI and V = IR, and it saves time when V and R are known.
+[phy21-s1.2.5] For a resistor the three forms P = VI, P = I²R and P = V²/R are equal, so you can choose whichever uses the quantities you are given.
+[phy21-s1.2.6] The State Examinations Commission (SEC) used the name Joule's law for the result that, for a constant resistance, the heat produced per second is proportional to the square of the current, P ∝ I². For a given current it is also proportional to the resistance.
+[phy21-s1.3.b] Each of the three power formulae is easiest when you already know a particular pair of quantities. Picking the right one saves a step, and knowing where each one is valid avoids a common mistake.
+[phy21-s1.3.0] Use P = VI when V and I are both known, and for any component. It is the only form that works for a component that is not just a resistor.
+[phy21-s1.3.1] Use P = I²R when the current and resistance are known. This is the natural choice for resistors in series, because the same current flows through each.
+[phy21-s1.3.2] Use P = V²/R when the potential difference across a resistor and its resistance are known. This is the natural choice for resistors in parallel, because the same potential difference is across each.
+[phy21-s1.3.3] P = I²R and P = V²/R apply to a resistor, where all the energy becomes heat. A motor is different: P = VI is its input power, and I²R (with R the resistance of its coil) is only the part wasted as heat in the coil.
+[phy21-s1.3.4] Doubling the voltage across a fixed resistance quadruples the power, because P = V²/R. So "double the voltage, double the power" is wrong for a fixed resistor.
+[phy21-s1.4.b] These two short calculations show P = VI when the current is known and P = V²/R when the resistance is known. Both use sample data.
+[phy21-s1.4.0] Sample data: an electric heater draws 6.5 A from a 230 V supply. Use P = VI.
+[phy21-s1.4.1] P = VI = 230 × 6.5 = 1495 W, which is about 1.5 kW.
+[phy21-s1.4.2] Sample data: a 24 Ω resistor is connected to a 12 V supply. Use P = V²/R because V and R are known.
+[phy21-s1.4.3] P = V²/R = 12² / 24 = 144 / 24 = 6.0 W.
+[phy21-s1.4.4] Check with the other forms: I = V/R = 12 / 24 = 0.50 A, so P = I²R = 0.50² × 24 = 6.0 W and P = VI = 12 × 0.50 = 6.0 W. All three agree, as they must for a resistor.
+[phy21-s1.5.b] A power rating on an appliance gives you the current it draws and, for a resistive appliance, its resistance. This sample-data example uses all three power formulae as a check.
+[phy21-s1.5.0] Sample data: a kettle is rated 1840 W at 230 V. The rating means it converts 1840 W when connected to 230 V.
+[phy21-s1.5.1] Current: I = P/V = 1840 / 230 = 8.0 A.
+[phy21-s1.5.2] Resistance: R = V/I = 230 / 8.0 = 28.75 Ω, which is about 29 Ω.
+[phy21-s1.5.3] Check with P = I²R: 8.0² × 28.75 = 1840 W.
+[phy21-s1.5.4] Check with P = V²/R: 230² / 28.75 = 1840 W. Both forms give the rating, so the answers are consistent.
+[phy21-s1.6.b] This sample-data calculation uses W = I²Rt and then shows how strongly the power depends on the current. Notice that the time must be in seconds.
+[phy21-s1.6.0] Sample data: a heating coil of resistance 20 Ω carries 3.0 A for 2.0 minutes. First convert the time: t = 2.0 × 60 = 120 s.
+[phy21-s1.6.1] Energy converted to heat: W = I²Rt = 3.0² × 20 × 120 = 2.16 × 10⁴ J.
+[phy21-s1.6.2] Power: P = I²R = 3.0² × 20 = 180 W.
+[phy21-s1.6.3] Double the current to 6.0 A: P = 6.0² × 20 = 720 W.
+[phy21-s1.6.4] 720 W is 4 × 180 W. Doubling the current makes the power four times as great, because P is proportional to I².
+[phy21-s1.7.b] Because P depends on I², a small rise in current gives a much larger rise in heating. Which of two resistors gets hotter then depends on whether the current or the voltage is the same through both.
+[phy21-s1.7.0] For a fixed resistance, doubling the current makes the power four times as great (P ∝ I²), and trebling it makes the power nine times as great.
+[phy21-s1.7.1] The graph of power (y-axis, W) against current (x-axis, A) for a fixed resistor is a parabola through the origin. The graph of power against I² (x-axis, A²) is a straight line through the origin, with gradient R.
+[phy21-s1.7.2] Resistors in series carry the same current, so P = I²R means the resistor with the larger resistance gets hotter (P ∝ R).
+[phy21-s1.7.3] Resistors in parallel have the same potential difference across each, so P = V²/R means the resistor with the smaller resistance converts more power (P ∝ 1/R).
+[phy21-s1.7.4] Diagram: two graphs. (a) Power (W) against current (A): a parabola from the origin. (b) Power (W) against I² (A²): a straight line through the origin, labelled "gradient = R".
+[phy21-s1.8.b] The same two resistors behave in opposite ways depending on how they are connected. This sample-data example works out both cases.
+[phy21-s1.8.0] Sample data: a 4.0 Ω and a 12 Ω resistor.
+[phy21-s1.8.1] In series with 2.0 A, the same current flows through both. P₄ = 2.0² × 4.0 = 16 W and P₁₂ = 2.0² × 12 = 48 W.
+[phy21-s1.8.2] The 12 Ω resistor converts three times as much power, because its resistance is three times as big. The total is 64 W.
+[phy21-s1.8.3] In parallel across 12 V, the same potential difference is across both. P₄ = 12² / 4.0 = 36 W and P₁₂ = 12² / 12 = 12 W.
+[phy21-s1.8.4] Now the 4.0 Ω resistor converts three times as much power, because P ∝ 1/R. The total is 48 W.
+[phy21-s1.9.b] Every component converts electrical energy into other forms, and P = VI gives the rate at which it does so. What differs from one component to the next is the form of the output.
+[phy21-s1.9.0] A resistor or heater converts electrical energy into heat. A filament lamp converts it into heat and light, mostly heat. An LED converts it into light and a little heat.
+[phy21-s1.9.1] A motor converts electrical energy into kinetic energy of its rotor and heat. A loudspeaker converts it into sound and heat. A battery being charged converts it into chemical energy and heat. An electric fan converts it into kinetic energy of the moving air and heat.
+[phy21-s1.9.2] The useful part of the energy is the part in the form wanted, and the rest is wasted, usually as heat. Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ = VI is the electrical input power.
+[phy21-s1.9.3] The power rating on an appliance (for example 1840 W, 230 V) states the power it converts when connected to that voltage. From P = VI, the current it draws is I = P/V, and for a resistive appliance its resistance is R = V²/P.
+[phy21-s1.9.4] A filament lamp or a diode is non-ohmic, so its resistance is not constant. Use P = VI with the V and I at that moment. A formula that uses R applies only for the value of R at that moment.
+[phy21-s1.10.b] A motor is the case where P = V²/R must not be used. This sample-data example separates the input power from the heat wasted in the coil.
+[phy21-s1.10.0] Sample data: a motor on 230 V draws 4.0 A, and its coil has a resistance of 15 Ω.
+[phy21-s1.10.1] Input power: P = VI = 230 × 4.0 = 920 W.
+[phy21-s1.10.2] Heat wasted in the coil: P = I²R = 4.0² × 15 = 240 W.
+[phy21-s1.10.3] At most 920 − 240 = 680 W is available as useful output, so the efficiency is at most 680 × 100 / 920 = 73.9%, which is about 74%. Other losses, such as friction, lower it further.
+[phy21-s1.10.4] Do not use P = V²/R = 230² / 15 here, because that would treat the whole motor as a resistor and most of its input is not converted to heat.
+[phy21-s1.11.b] A heating coil in water lets you use data to check that the heat produced per second is proportional to I². Past papers set this as an experiment, but the specification does not require it, so treat it as a model of the relationship.
+[phy21-s1.11.0] A heating coil of resistance R carries a current I for a time t in a mass m of water. If all the heat goes into the water, I²Rt = mcΔθ, where c is the specific heat capacity and Δθ the temperature rise. So Δθ = (Rt/mc) I².
+[phy21-s1.11.1] Prediction: a graph of Δθ against I² (not against I) is a straight line through the origin, with gradient Rt/(mc). A graph of Δθ against I would be a curve (a parabola). The straight line is how P ∝ I² is checked.
+[phy21-s1.11.2] To find R from the gradient, rearrange: R = gradient × mc / t.
+[phy21-s1.11.3] Keep constant the mass of water, the time for which the current flows, the initial temperature and the same coil (so that R is constant). Use a lid and lagging (insulation), and stir, to reduce heat loss.
+[phy21-s1.11.4] Heat lost to the surroundings and absorbed by the container and thermometer makes the measured Δθ smaller than predicted. The gradient is then smaller, so R calculated from it is less than the true R.
+[phy21-s1.11.5] The coil's resistance rises slightly as it heats, so the line may curve slightly upward at high current.
+[phy21-s1.11.6] Diagram: a power supply with a variable resistor, an ammeter in series with the heating coil, the coil in a lagged beaker of water with a lid, a thermometer, a stirrer and a stopwatch.
+[phy21-s1.11.7] Diagram: a graph of temperature rise Δθ (y-axis, K or °C) against I² (x-axis, A²): a straight line through the origin, labelled "gradient = Rt/mc".
+[phy21-s1.12.b] This sample-data calculation combines W = I²Rt with Q = mcΔθ, taking the heat from the coil as all going into the water.
+[phy21-s1.12.0] Sample data: a 5.0 Ω coil carries 2.0 A for 150 s in 0.200 kg of water, with no heat lost. Use c = 4180 J kg⁻¹ K⁻¹ (or the value a question gives).
+[phy21-s1.12.1] Energy from the coil: W = I²Rt = 2.0² × 5.0 × 150 = 3000 J.
+[phy21-s1.12.2] This heat goes into the water, so W = mcΔθ and Δθ = W / mc.
+[phy21-s1.12.3] Δθ = 3000 / (0.200 × 4180) = 3000 / 836 = 3.6 K.
+[phy21-s1.13.b] This sample-data example shows how a table of current and temperature rise gives the coil's resistance. The key step is squaring the current before plotting.
+[phy21-s1.13.0] Sample data: coil of resistance 2.5 Ω, t = 120 s, m = 0.100 kg of water. Currents I = 1.0, 1.5, 2.0, 2.5, 3.0, 3.5 A gave Δθ = 0.7, 1.6, 2.9, 4.5, 6.5, 8.8 K.
+[phy21-s1.13.1] Square each current: I² = 1.00, 2.25, 4.00, 6.25, 9.00, 12.25 A². Plot Δθ against I²; the points lie on a straight line through the origin.
+[phy21-s1.13.2] Gradient = (8.8 − 0.7) / (12.25 − 1.00) = 8.1 / 11.25 = 0.72 K A⁻².
+[phy21-s1.13.3] R = gradient × mc / t = 0.72 × (0.100 × 4180) / 120 = 0.72 × 418 / 120 = 2.5 Ω.
+[phy21-s1.13.4] The result matches the coil's resistance, which shows the model works.
+[phy21-s1.14.b] Every cable has some resistance, so every cable heats when it carries current. If a cable gets too hot, its insulation can fail, so supply cables are chosen to suit the current they carry.
+[phy21-s1.14.0] A cable heats at the rate P = I²R_cable. Some of this heat is lost to the surroundings, but if the current is large enough that the cable gets too hot, the plastic insulation can melt or burn and cause a short circuit or fire.
+[phy21-s1.14.1] Every cable therefore has a current rating, the largest current it can carry safely. A large current needs a cable with a low resistance.
+[phy21-s1.14.2] A thicker cable (a larger cross-sectional area A) has a smaller resistance, because R = ρl/A, so less heat is produced at the same current. This is why a cooker or an electric shower, which draws a large current, needs a thicker cable than a lamp.
+[phy21-s1.14.3] Plugging several high-power appliances into one socket through adaptors draws a large total current. A long cable coiled up on a reel cannot lose its heat easily. Both can make a cable overheat. There is more on this in Fuses, circuit breakers and mains safety.
+[phy21-s1.14.4] Power wasted as heat in the supply cables is not available to the appliance, which is why cables should have a low resistance.
+[phy21-s1.14.5] Sample data: a cable section of resistance 0.10 Ω gives P = 10² × 0.10 = 10 W at 10 A and P = 20² × 0.10 = 40 W at 20 A. Double the current gives four times the heating.
+[phy21-s1.15.b] Power stations are far from homes, so electrical energy travels along long lines of wire. The heating effect in those lines wastes energy, and a high transmission voltage cuts that waste.
+[phy21-s1.15.0] The lines have a resistance R_line, so the power wasted as heat in them is P_loss = I²R_line, where I is the current in the line.
+[phy21-s1.15.1] The power delivered is P = VI. For the same power P, a higher transmission voltage V means a smaller current, I = P/V.
+[phy21-s1.15.2] The loss depends on I², so reducing the current by a factor of 10 reduces the power loss by a factor of 100. Raising the voltage by a factor of 10 for the same power therefore cuts the loss by a factor of 100.
+[phy21-s1.15.3] So electrical energy is transmitted at a high voltage and a small current to reduce the heating loss in the lines. A transformer (a device that changes the voltage) at the power station steps the voltage up, and transformers near homes step it down to the safe mains voltage.
+[phy21-s1.15.4] It is the smaller current that reduces the loss, not the high voltage itself.
+[phy21-s1.16.b] Comparing the same power sent at three different voltages shows how fast the loss falls. All the numbers here are invented sample data, not figures for the real grid.
+[phy21-s1.16.0] Sample data: 2.0 MW (2.0 × 10⁶ W) is sent through a line of resistance 5.0 Ω.
+[phy21-s1.16.1] At 230 V: I = P/V = 2.0 × 10⁶ / 230 = 8.7 × 10³ A. P_loss = I²R = (8.7 × 10³)² × 5.0 = 3.8 × 10⁸ W. This is far more than the 2.0 × 10⁶ W sent, so it is impossible.
+[phy21-s1.16.2] At 20 kV (2.0 × 10⁴ V): I = 100 A. P_loss = 100² × 5.0 = 5.0 × 10⁴ W (50 kW), which is 2.5% of 2.0 MW.
+[phy21-s1.16.3] At 200 kV (2.0 × 10⁵ V): I = 10 A. P_loss = 10² × 5.0 = 500 W, which is 0.025% of 2.0 MW.
+[phy21-s1.16.4] A tenfold rise in voltage gave a hundredfold fall in loss.
+[phy21-s1.17.b] Joules are far too small for household bills, so electrical energy is sold in kilowatt-hours. The calculation is a multiplication, but the units must be right.
+[phy21-s1.17.0] The energy used is E = Pt, in joules when P is in W and t is in s.
+[phy21-s1.17.1] For household use the unit is the kilowatt-hour (kWh), the energy used by a 1 kW device running for 1 hour: 1 kWh = 3.6 × 10⁶ J.
+[phy21-s1.17.2] Energy in kWh = power in kW × time in hours. Convert W to kW by dividing by 1000, and minutes to hours by dividing by 60. One "unit" on an electricity bill is one kWh.
+[phy21-s1.17.3] The electricity meter in a home measures the energy used in kWh. It is an energy meter, not a power meter.
+[phy21-s1.17.4] Cost = (number of kWh) × (price per kWh). A question gives the price, or you use a price labelled sample data.
+[phy21-s1.17.5] A kilowatt-hour is a unit of energy, not of power, so "kW per hour" is wrong.
+[phy21-s1.18.b] These two sample-data calculations turn a power and a time into kWh, a cost and joules.
+[phy21-s1.18.0] Sample data: a 2.0 kW heater runs for 2.5 h at 25 cent per unit (an invented price, not a real tariff).
+[phy21-s1.18.1] Energy = 2.0 × 2.5 = 5.0 kWh. Cost = 5.0 × 25 = 125 cent = €1.25.
+[phy21-s1.18.2] Sample data: the 1840 W kettle runs for 6.0 minutes. First t = 6.0 / 60 = 0.10 h, and P = 1.84 kW.
+[phy21-s1.18.3] Energy = 1.84 kW × 0.10 h = 0.184 kWh.
+[phy21-s1.18.4] In joules: 0.184 × 3.6 × 10⁶ = 6.6 × 10⁵ J. Check: 1840 W × 360 s = 6.62 × 10⁵ J.
+
+CANDIDATES phy11-s2: 2. Heat pumps, efficiency, U-values and insulation
+[phy11-s2.0.b] Heat flows by itself from hot to cold, never the other way. A heat pump is a device that forces it the other way, which is how a fridge keeps its inside colder than your kitchen.
+[phy11-s2.0.0] Heat flows naturally from a hotter to a colder region. A heat pump is a device that transfers energy from a colder region to a warmer one, a means of transferring heat from a cold region to a warm region.
+[phy11-s2.0.1] To do this it needs an energy input (work), usually electrical energy driving a compressor (a pump that squeezes a gas).
+[phy11-s2.0.2] A heat pump is a closed system of pipes containing a circulating fluid called the refrigerant. It has four parts: an evaporator, a compressor, a condenser and an expansion valve (a narrow valve or restriction).
+[phy11-s2.0.3] Energy balance: the heat delivered to the warm region equals the heat taken from the cold region plus the work done by the compressor, by conservation of energy. A heat pump does not create energy, it moves it.
+[phy11-s2.1.b] The refrigerant goes round the loop in a fixed order, absorbing heat where it evaporates and releasing it where it condenses. Each part changes the refrigerant's pressure, temperature or state to make that possible.
+[phy11-s2.1.0] 1. Evaporator (in the cold region, such as inside a fridge or in outside air): the refrigerant, a low-pressure liquid at a low temperature, evaporates and absorbs latent heat (the energy needed to change state) from its surroundings, which cool.
+[phy11-s2.1.1] 2. Compressor: the gas is compressed. Work is done on it, so its pressure and temperature rise to a temperature above that of the warm region.
+[phy11-s2.1.2] 3. Condenser (in the warm region, such as the coils at the back of a fridge or a radiator in a room): the hot, high-pressure gas condenses to a liquid and releases its latent heat to the surroundings, which warm.
+[phy11-s2.1.3] 4. Expansion valve: the liquid is forced through a narrow valve, so its pressure and temperature fall. It returns to the evaporator and the cycle repeats.
+[phy11-s2.1.4] The refrigerant absorbs and releases a large amount of energy at nearly constant temperature as it changes state, so a small mass can move a large amount of energy.
+[phy11-s2.1.5] The energy absorbed in evaporating a mass m is Q = ml, where l is its specific latent heat of vaporisation. There is more on this in Latent heat and heat problems.
+[phy11-s2.1.6] Diagram: a closed loop with arrows in the order evaporator, compressor, condenser, expansion valve, back to evaporator.
+[phy11-s2.1.7] Label the cold region with 'heat absorbed' at the evaporator, the warm region with 'heat released' at the condenser, 'work in' at the compressor, the low-pressure and high-pressure sides, and the liquid and gas.
+[phy11-s2.2.b] Not every liquid would work in a heat pump. The refrigerant has to move a lot of energy and evaporate at low temperatures. Once those properties are clear, the everyday uses make sense.
+[phy11-s2.2.0] A good refrigerant has a high specific latent heat of vaporisation, so each kilogram moves a lot of energy. It also has a low boiling point, so it evaporates at the low temperatures inside a fridge or in cold outside air.
+[phy11-s2.2.1] It also helps if the refrigerant is volatile (evaporates easily) with weak forces between its molecules, which is another way of saying it boils at a low temperature.
+[phy11-s2.2.2] A refrigerator or freezer takes heat from the inside and releases it into the room, which is why the back of a fridge is warm. An air-conditioner is the same, with the room as the cold region.
+[phy11-s2.2.3] A home heat pump takes heat from the outside air or the ground, even when it is cold, and delivers it indoors. Some units can run in reverse to heat or cool a building.
+[phy11-s2.2.4] A fridge with its door left open does not cool a room. The heat released at the back is more than the heat taken from the inside, because it includes the compressor's work, so the room warms slightly.
+[phy11-s2.2.5] Extension, not on the specification: the coefficient of performance of a heat pump used for heating is the heat delivered divided by the electrical energy used.
+[phy11-s2.2.6] It can be greater than 1, because most of the delivered energy was taken from outside. This does not break energy conservation, and it is not a percentage efficiency.
+[phy11-s2.3.b] Heat pump questions combine two earlier formulas: Q = ml for the refrigerant evaporating, and Q = mcΔθ for the cooling of the air or water. All figures here are sample data.
+[phy11-s2.3.0] Sample data: the refrigerant has l = 2.0 × 10⁵ J kg⁻¹ (an invented value, not a real refrigerant) and absorbs 8000 J as it evaporates. Using m = Q/l, m = 8000 / 2.0 × 10⁵ = 0.040 kg.
+[phy11-s2.3.1] The air in a fridge of volume 0.50 m³ has mass = density × volume = 1.23 × 0.50 = 0.615 kg (density of air 1.23 kg m⁻³).
+[phy11-s2.3.2] Fall in air temperature = Q / (mc) = 8000 / (0.615 × 1005) = 8000 / 618 = 12.9 K, with c for air = 1005 J kg⁻¹ K⁻¹. The air cools by about 13 °C. Use the values a question gives.
+[phy11-s2.3.3] Sample data: a fridge cools 1.5 kg of water from 28 °C to 6 °C in 600 s. The energy removed is Q = mcΔθ = 1.5 × 4180 × 22 = 1.379 × 10⁵ J, using c for water = 4180 J kg⁻¹ K⁻¹.
+[phy11-s2.3.4] The rate of removal of heat is energy divided by time = 1.379 × 10⁵ / 600 = 230 W. This is the rate of heat removal, not the electrical power the fridge uses, unless the question says so.
+[phy11-s2.3.5] Extension, sample data: a heat pump uses 1.0 kW of electrical power and delivers 3.0 kW of heat. Coefficient of performance = 3.0 / 1.0 = 3, and the other 2.0 kW is taken from outside.
+[phy11-s2.4.b] No machine turns all the energy it receives into the job you want. Efficiency measures what fraction of the input ends up as useful output, and the rest is waste.
+[phy11-s2.4.0] Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ is the input power (as printed in the specification). Equivalently, efficiency (%) = (useful energy out ÷ total energy in) × 100, over the same time.
+[phy11-s2.4.1] Efficiency has no unit. It is a percentage, or a decimal between 0 and 1. For a machine or appliance it can never exceed 100%, because the energy out cannot exceed the energy in.
+[phy11-s2.4.2] Energy is conserved: energy in = useful energy out + wasted energy. The wasted energy is usually released as heat (and sometimes sound) to the surroundings, where it is no longer useful. It is not destroyed.
+[phy11-s2.4.3] So the input power = useful output power + wasted power.
+[phy11-s2.4.4] Main sources of waste: friction in moving parts (heat and sound), the heating effect of a current in a resistor (I²R), heat lost through poor insulation, and air resistance.
+[phy11-s2.4.5] For electrical devices, the input power of an appliance is P = VI. The heat lost in the coil of a motor or drill is I²R, which is waste, not useful output.
+[phy11-s2.5.b] Efficiency questions come in a few standard types. Convert to SI units first, then follow the formula step by step. All figures here are sample data.
+[phy11-s2.5.0] Units: power is in watts (W = J s⁻¹) and energy in joules (J).
+[phy11-s2.5.1] 1 kilowatt-hour (kWh) is the energy used by a 1 kW device in 1 hour: 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J. Convert kWh to joules, kW to W and minutes to seconds before calculating.
+[phy11-s2.5.2] From power: a motor takes 600 W and delivers 450 W of useful output. Efficiency = 450 × 100 / 600 = 75%, and the wasted power = 600 − 450 = 150 W.
+[phy11-s2.5.3] From energy (a kettle): a 2.0 kW kettle heats 1.0 kg of water from 20 °C to 100 °C in 200 s.
+[phy11-s2.5.4] Useful energy = mcΔθ = 1.0 × 4180 × 80 = 3.344 × 10⁵ J, and energy supplied = Pt = 2000 × 200 = 4.0 × 10⁵ J.
+[phy11-s2.5.5] Efficiency of the kettle = 3.344 × 10⁵ × 100 / 4.0 × 10⁵ = 83.6% ≈ 84%.
+[phy11-s2.6.b] Three more kinds of efficiency question: a solar panel, two machines in series, and everyday devices.
+[phy11-s2.6.0] Solar panel: irradiance 800 W m⁻² and panel area 1.6 m² give a power falling on the panel of 800 × 1.6 = 1280 W. With efficiency 20%, useful output = 0.20 × 1280 = 256 W. Use the irradiance the question gives.
+[phy11-s2.6.1] Two stages in series: a motor of efficiency 80% drives a pump of efficiency 90%. The overall efficiency is the product of the two as decimals: 0.80 × 0.90 = 0.72, so 72%.
+[phy11-s2.6.2] Real-life contexts include a crane or lift (useful output = work done in lifting ÷ time), an electric kettle, a drill or motor, a solar panel, and an LED against a filament lamp.
+[phy11-s2.7.b] Improving efficiency means cutting the waste, so the same useful output needs less input. Less energy used also means lower cost and, where fuel is burned, fewer carbon dioxide emissions.
+[phy11-s2.7.0] Lubricate moving parts, so there is less friction. Add insulation or a lid so less heat escapes, for example a lid, or a fire closer to the water, for a pit that heats water with hot stones.
+[phy11-s2.7.1] Replace a filament lamp, which gives out most of its energy as heat, with an LED, which uses less power for the same light. Use a heat pump rather than direct electric heating. Switch devices off rather than leaving them on standby. Insulate a house.
+[phy11-s2.7.2] For the same useful output, a higher efficiency needs less input: Pᵢ = P₀ × 100 / efficiency (%). The saving in power is Pᵢ(old) − Pᵢ(new), and the energy saved is that power × time, in joules or in kWh.
+[phy11-s2.7.3] Sample data: a heater must deliver 2100 W of useful heat. At 70% efficiency it needs 2100 × 100 / 70 = 3000 W. At 90% it needs 2100 × 100 / 90 = 2333 W. The saving = 667 W ≈ 0.67 kW.
+[phy11-s2.7.4] Sample data: replacing a 60 W filament lamp with a 9 W LED of the same light output saves 51 W.
+[phy11-s2.7.5] In 5.0 h (18 000 s) that is 51 × 18 000 = 9.18 × 10⁵ J. In kWh: 0.051 kW × 5.0 h = 0.255 kWh, and 0.255 × 3.6 × 10⁶ = 9.18 × 10⁵ J.
+[phy11-s2.7.6] Diagram: an energy flow diagram with an arrow for the input energy splitting into one arrow for the useful output and one for the wasted energy (as heat). Label each arrow, with arrow widths in proportion.
+[phy11-s2.8.b] The U-value tells you how easily heat passes through a wall, roof, window or door. A low U-value means a good insulator.
+[phy11-s2.8.0] The specification's wording is: the U-value is the rate of transfer of heat through a material. Learn this wording and write it out in full.
+[phy11-s2.8.1] Standard definition: the U-value (thermal transmittance) of a structure (a wall, roof, floor, window or door) is the rate of heat transfer through 1 m² of it for a temperature difference of 1 K between its two sides.
+[phy11-s2.8.2] The unit of U-value is W m⁻² K⁻¹ (watts per square metre per kelvin).
+[phy11-s2.8.3] A low U-value means a good insulator, with little heat lost per m² per kelvin. A high U-value means a poor insulator. Halving U halves the heat loss for the same area and temperature difference.
+[phy11-s2.8.4] A U-value is a rate (power per area per kelvin), not an amount of heat. Do not confuse it with specific heat capacity, which is an energy per kg per kelvin.
+[phy11-s2.8.5] U-values describe heat loss through a structure. They do not include air leakage and ventilation.
+[phy11-s2.9.b] The specification prints no U-value formula, but the unit gives you one. The units W m⁻² K⁻¹ tell you to multiply the U-value by the area and the temperature difference to get watts.
+[phy11-s2.9.0] Built from the unit: P = UAΔθ, where P is the rate of heat loss in W, U is the U-value in W m⁻² K⁻¹ and A is the area in m².
+[phy11-s2.9.1] Δθ is the temperature difference between the inside and the outside in K (a difference in °C is the same number).
+[phy11-s2.9.2] Check by units: (W m⁻² K⁻¹) × m² × K = W. The energy lost in a time t is E = UAΔθt, and the rate of heat loss per square metre is UΔθ.
+[phy11-s2.9.3] Δθ is the difference between inside and outside. It is not the average of the two. Use the total area if the question says 'both doors' or 'all the windows'.
+[phy11-s2.9.4] Heat loss grows with the area, with the temperature difference and with the U-value. Upgrading a structure saves power (U₁ − U₂)AΔθ and energy (U₁ − U₂)AΔθt.
+[phy11-s2.10.b] These worked examples apply P = UAΔθ to a wall, a window and a whole house. All figures are sample data.
+[phy11-s2.10.0] Sample data: a wall of area 25 m², inside 20 °C, outside 4 °C (Δθ = 16 K). Before: U = 1.5, so P = 1.5 × 25 × 16 = 600 W.
+[phy11-s2.10.1] After: U = 0.30, so P = 0.30 × 25 × 16 = 120 W. The saving is 480 W.
+[phy11-s2.10.2] Energy saved in one hour = 480 × 3600 = 1.728 × 10⁶ J ≈ 1.73 × 10⁶ J (= 0.48 kWh).
+[phy11-s2.10.3] Sample data: U = 0.25 W m⁻² K⁻¹ and a temperature difference of 14 K give a heat loss per m² of 0.25 × 14 = 3.5 W (3.5 W m⁻²).
+[phy11-s2.10.4] Sample data (not real window values): a window of area 2.0 m² with Δθ = 15 K. Single glazing, U = 4.8: P = 4.8 × 2.0 × 15 = 144 W.
+[phy11-s2.10.5] Double glazing, U = 2.0: P = 2.0 × 2.0 × 15 = 60 W. The saving is 84 W.
+[phy11-s2.10.6] Whole house: the total heat loss is the sum of UAΔθ over all the walls, roof, floor, windows and doors, plus the heat lost by air leakage and ventilation.
+[phy11-s2.10.7] To keep the inside at a steady temperature the heating must supply power equal to the heat loss, for example 600 W for the wall above.
+[phy11-s2.11.b] Insulating a home is a research question: how does it change energy consumption, and how sustainable is it? The investigation uses secondary sources (reports, data and websites by others), not measurements by the student. First you need to know where the heat goes and what each measure targets.
+[phy11-s2.11.0] A house loses heat by conduction through walls, roof, floor, windows and doors. It also loses heat by convection and air leakage (draughts through gaps, and warm air rising and escaping through the roof) and by radiation, especially through windows.
+[phy11-s2.11.1] Roof or attic insulation: a thick layer of mineral wool or similar fibre or foam in the attic floor. It traps air (a poor conductor) and stops warm air rising and escaping.
+[phy11-s2.11.2] Wall insulation: a cavity wall has its cavity filled with insulating beads, foam or mineral wool, so the air cannot circulate and conduction is reduced. A solid wall is insulated with boards (for example polystyrene or mineral wool boards) fixed to the inside or outside.
+[phy11-s2.11.3] Polystyrene insulates because it traps air in small pockets.
+[phy11-s2.11.4] Single glazing has one pane. Double glazing has two panes with a sealed gap filled with air or argon, and triple glazing has three panes and two gaps.
+[phy11-s2.11.5] More panes with narrow gaps lower the U-value because the gas in the gap is a poor conductor and a narrow gap limits convection.
+[phy11-s2.11.6] A special coating on a window can reduce radiation, and draught-proofing strips around doors and windows reduce air leakage.
+[phy11-s2.11.7] Other measures: floor insulation, reflective foil behind a radiator (reflects radiation back into the room), thick curtains and a lagged hot-water cylinder (one wrapped in insulation).
+[phy11-s2.12.b] A good evaluation weighs the energy saved against the costs, including the energy used to make the insulation. Ireland rates the energy performance of homes on a scale that insulation can improve.
+[phy11-s2.12.0] The Building Energy Rating (BER) is a rating for a home from A (most efficient) to G (least efficient) that describes its energy performance. In Ireland it is administered by the Sustainable Energy Authority of Ireland (SEAI). Better insulation improves the rating.
+[phy11-s2.12.1] SEAI runs grants for home energy upgrades. Ireland's Building Regulations include a part on the conservation of fuel and energy (Technical Guidance Document L) that sets standards for new buildings.
+[phy11-s2.12.2] Benefits: less energy used for the same temperature, and lower bills. There are lower carbon dioxide emissions where the heating uses fossil fuels, and a warmer, drier home helps health by reducing damp and mould.
+[phy11-s2.12.3] Insulation also reduces energy poverty (households unable to heat their home affordably), and heat pumps work best in well-insulated homes. These link to the three themes: sustainability (energy and emissions), health (warmth and damp) and technology (materials and heat pumps).
+[phy11-s2.12.4] Embodied energy is the energy used to extract, manufacture, transport and install a material. Polystyrene is made from oil and mineral wool is made in furnaces. Sheep's wool and recycled paper are other insulating materials, with different embodied energies.
+[phy11-s2.12.5] A good evaluation compares the energy saved over the life of the insulation with its embodied energy.
+[phy11-s2.12.6] Limitations: the upfront cost and the payback time (payback = cost ÷ saving per year), and disruption. There is also the embodied energy and disposal of the materials, and the need for ventilation in a well-sealed home (fresh air, damp and health).
+[phy11-s2.12.7] The rebound effect means some households use the saving to heat to a higher temperature, so less energy is saved than predicted. The saving measured in real homes is often less than predicted.
+[phy11-s2.13.b] Research on insulation relies on secondary sources, and sources vary in how far they can be trusted. The physics gives you a way to check what a source claims and to build a justified conclusion.
+[phy11-s2.13.0] Check who published the source and why: a government agency such as SEAI, a university, an independent group, or a manufacturer selling a product. Check the date, because regulations, prices and technologies change.
+[phy11-s2.13.1] Check whether it gives measured data or a model prediction, and the sample size and the conditions. Check whether it gives units and defines terms (U-value against thermal resistance, kWh against MJ), and whether two or more independent sources agree.
+[phy11-s2.13.2] Use the physics as evidence: estimate the saving from UAΔθ before and after, convert the power to energy per day or year, and compare with the cost in the source. A numerical estimate beats a general statement.
+[phy11-s2.13.3] To reach a justified conclusion, state the evidence for (savings, health, emissions) and against (cost, embodied energy, ventilation, rebound). Weigh them with numbers where available.
+[phy11-s2.13.4] Say which measure gives the biggest saving for the least cost or embodied energy, and state what you are unsure of.
+[phy11-s2.13.5] The physics here (heat loss, U-values, insulation and efficiency) underlies a home-energy investigation. The year's brief is covered in the Physics in Practice notes.

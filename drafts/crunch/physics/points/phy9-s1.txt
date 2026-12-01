@@ -1,0 +1,383 @@
+TARGET phy9-s1: 1. Centripetal force and circular motion
+[phy9-s1.0.b] An object going round a circle at a steady speed is still accelerating. To see why, you have to keep speed and velocity apart.
+[phy9-s1.0.0] Speed is distance per unit time. Velocity is speed with a direction (a vector, meaning it has both size and direction).
+[phy9-s1.0.1] In uniform circular motion (a circle at constant speed) the speed never changes, but the direction of travel changes at every instant. The velocity is therefore not constant.
+[phy9-s1.0.2] The velocity points along the tangent, the straight line that just touches the circle at the object's position, at right angles to the radius at that point.
+[phy9-s1.0.3] A changing velocity means acceleration, so the object accelerates even though its speed is constant. The rest of this subsection explains in which direction, and what force causes it.
+[phy9-s1.1.b] Describing a circle by distance travelled is awkward, because points at different distances from the centre travel different distances. Angle is a better measure, and the radian is the angle unit that makes the formulas simple.
+[phy9-s1.1.0] The radian: an angle θ at the centre of a circle is θ = s/r, where s is the length of arc and r is the radius. θ is a ratio of two lengths, so it has no dimensions; rad is a unit label, not a physical unit.
+[phy9-s1.1.1] One full turn has arc length s = 2πr, so 2π rad = 360°, and 1 rad ≈ 57.3°. To convert degrees to radians, multiply by π/180.
+[phy9-s1.1.2] Angular velocity ω is the rate of change of angle: ω = θ/t, for constant angular velocity, with θ in radians and t in seconds. Its unit is rad s⁻¹ (often written s⁻¹).
+[phy9-s1.1.3] Every point on a rotating object has the same ω, whatever its distance from the axis, because the whole object turns through the same angle in the same time.
+[phy9-s1.1.4] The period T is the time for one complete revolution. The frequency f is the number of revolutions per second, f = 1/T, measured in hertz (Hz).
+[phy9-s1.1.5] For one revolution θ = 2π and t = T, so ω = 2π/T. In other words T = 2π/ω and ω = 2πf.
+[phy9-s1.1.6] To change revolutions per minute (rev/min) into rad s⁻¹, multiply by 2π and divide by 60. Worked example (sample data): a wheel turning at 300 rev/min has ω = 300 × 2π/60 = 31.4 rad s⁻¹, so T = 2π/ω = 0.200 s and f = 5.00 Hz.
+[phy9-s1.1.7] Diagram: a circle with centre O and radius r; a point P on it; the arc length s and the angle θ at O marked. Second panel: P moving with velocity v along the tangent.
+[phy9-s1.2.b] The speed along the path and the rate of turning are linked through the radius. Deriving the link from the two definitions is a standard exam task.
+[phy9-s1.2.0] In time t the object moves a distance s along the arc, so its linear speed is v = s/t. Its direction is along the tangent and keeps changing.
+[phy9-s1.2.1] Derivation of v = rω, one step at a time:
+[phy9-s1.2.2] 1. From the definition of the radian, θ = s/r, so s = rθ.
+[phy9-s1.2.3] 2. Linear speed is v = s/t, so v = rθ/t.
+[phy9-s1.2.4] 3. Angular velocity is ω = θ/t, so v = rω.
+[phy9-s1.2.5] Two points on the same rotating object have the same ω, but the point farther from the axis has the larger v because it covers a longer arc in the same time. v is in m s⁻¹ when r is in metres and ω in rad s⁻¹.
+[phy9-s1.2.6] Combined with ω = 2π/T this gives v = 2πr/T, which is just the circumference divided by the period.
+[phy9-s1.3.b] Because the velocity keeps changing direction, there must be an acceleration. It always points inwards, which is where its name comes from.
+[phy9-s1.3.0] The acceleration of an object in uniform circular motion is directed towards the centre of the circle, perpendicular to the velocity at every instant. It is called centripetal (centre-seeking) acceleration.
+[phy9-s1.3.1] Its size is a = v²/r. Using v = rω, this becomes a = rω². Its unit is m s⁻².
+[phy9-s1.3.2] Derivation of a = rω²: start with a = v²/r, substitute v = rω, then a = (rω)²/r = rω².
+[phy9-s1.3.3] Why a = v²/r (a short argument). 1. In a small time Δt the velocity turns through a small angle Δθ = ωΔt without changing size.
+[phy9-s1.3.4] 2. The change in velocity has size Δv ≈ vΔθ and points towards the centre.
+[phy9-s1.3.5] 3. So a = Δv/Δt = vω = v²/r.
+[phy9-s1.4.b] An acceleration needs a resultant force. For circular motion that force points to the centre, and its size follows directly from Newton's second law.
+[phy9-s1.4.0] Centripetal force is the force, directed towards the centre of the circle, that is required to keep an object moving in a circle.
+[phy9-s1.4.1] By Newton's second law F = ma, and with a = v²/r the force is F = mv²/r. Using v = rω, F = mrω². Its unit is the newton (N).
+[phy9-s1.4.2] Centripetal force is not a new kind of force. It is the name for the resultant force pointing to the centre, supplied by something real: tension in a string, friction between tyres and road, gravity on a satellite, a normal reaction, or a combination.
+[phy9-s1.4.3] The force is perpendicular to the velocity, so it does no work. It changes the direction of the velocity but not the speed.
+[phy9-s1.4.4] F is proportional to m and to v² (or ω²), and inversely proportional to r for fixed v. Doubling the speed needs four times the force; halving the radius at fixed speed doubles it; at fixed ω, F is proportional to r.
+[phy9-s1.4.5] If the force stops (a string is cut, a ball is released, tyre friction is lost) the object moves off in a straight line along the tangent at the speed it had, by Newton's first law.
+[phy9-s1.4.6] It does not fly outwards or keep circling. A discus or hammer released by an athlete does this.
+[phy9-s1.5.b] A worked example finds the speed, acceleration and force for a ball whirled on a string.
+[phy9-s1.5.0] Worked example (sample data): a 2.5 kg ball on a 0.90 m string is whirled in a horizontal circle at ω = 15 rad s⁻¹. v = rω = 0.90 × 15 = 13.5 m s⁻¹.
+[phy9-s1.5.1] In the same example, a = rω² = 0.90 × 15² = 202.5 m s⁻², towards the centre. F = ma = 2.5 × 202.5 = 506 N, the tension, along the string towards the centre. Check: mv²/r = 2.5 × 13.5²/0.90 = 506 N.
+[phy9-s1.5.2] Diagram: an object on a circular path; the velocity arrow along the tangent; the centripetal force arrow and the acceleration arrow both pointing to the centre.
+[phy9-s1.6.b] Every circular-motion problem follows the same recipe. Once you can name which real force points to the centre, the rest is algebra.
+[phy9-s1.6.0] Method: 1. Draw the free-body diagram of the object (the real forces only). 2. Take the direction towards the centre as positive. 3. Add the force components along the radius: net force towards the centre = mv²/r = mrω². 4. Solve for the unknown (a force, v, ω or r).
+[phy9-s1.6.1] Forces along the tangent, or perpendicular to the plane of the circle, must balance (or give the tangential acceleration, which is zero for constant ω).
+[phy9-s1.6.2] Object whirled in a horizontal circle on a string (weight ignored): the tension supplies the centripetal force, T = mv²/r = mrω². The tension is larger for a larger speed or a smaller radius.
+[phy9-s1.6.3] Car on a flat circular bend: friction between the tyres and the road supplies the centripetal force, F = mv²/r. If friction is not enough (wet or icy road, speed too high), the car cannot follow the circle and moves off along the tangent.
+[phy9-s1.6.4] The maximum safe speed on a flat bend satisfies v² = (F_max/m) r, where F_max is the largest friction force available.
+[phy9-s1.6.5] Worked example (sample data): a 1200 kg car takes a flat bend of radius 50 m at 15 m s⁻¹. F = mv²/r = 1200 × 15²/50 = 5400 N, supplied by friction towards the centre.
+[phy9-s1.6.6] In the same example, if the maximum friction force is 7000 N, v_max = √(7000 × 50/1200) = 17 m s⁻¹ (to 2 s.f.).
+[phy9-s1.6.7] Because F = mrω², doubling the rotation rate quadruples the force needed. This is why the tension in a whirled string, or the stress in a spinning flywheel, rises sharply with speed.
+[phy9-s1.7.b] In a vertical circle the weight points down at every position, so it helps the tension at the top and fights it at the bottom. Tracking those directions gives the maximum and minimum tension.
+[phy9-s1.7.0] Take a ball of mass m whirled on a string at constant ω. The weight mg acts down at every point, and the tension T acts along the string towards the centre.
+[phy9-s1.7.1] At the top, both the tension and the weight point towards the centre, so they add: T + mg = mrω². Therefore T = mrω² − mg, the minimum tension.
+[phy9-s1.7.2] At the bottom the tension points up (towards the centre) and the weight points down: T − mg = mrω². Therefore T = mrω² + mg, the maximum tension, so the string is most likely to break at the bottom.
+[phy9-s1.7.3] Worked example (sample data): a 0.50 kg ball on a 0.80 m string at ω = 8.0 rad s⁻¹ (g = 9.8 m s⁻²). mrω² = 0.50 × 0.80 × 8.0² = 25.6 N and mg = 0.50 × 9.8 = 4.9 N.
+[phy9-s1.7.4] In the same example, at the top T = 25.6 − 4.9 = 20.7 N and at the bottom T = 25.6 + 4.9 = 30.5 N. The speed is v = rω = 6.4 m s⁻¹ throughout.
+[phy9-s1.7.5] Diagram: two free-body diagrams of the ball with the centre of the circle labelled. At the top: weight down and tension down. At the bottom: weight down and tension up. No centripetal or centrifugal arrow.
+[phy9-s1.8.b] A swinging pendulum and a roller-coaster in a loop both change speed as they move, so the speed at each point has to be found before the centripetal force can be.
+[phy9-s1.8.0] A pendulum bob does not move at constant ω. The speed at any point comes from conservation of energy, and the centripetal acceleration there is a = v²/r.
+[phy9-s1.8.1] At the lowest point the net upward force provides the centripetal force: T − mg = mv²/r, so T = mg + mv²/r.
+[phy9-s1.8.2] At a point where the string makes an angle θ with the downward vertical, the component of the weight along the string is mg cos θ, so T − mg cos θ = mv²/r.
+[phy9-s1.8.3] Worked example (sample data): a 0.50 kg bob on a 1.0 m string passes the lowest point at 3.0 m s⁻¹. a = v²/r = 9.0 m s⁻² upwards, towards the pivot. T = mg + mv²/r = 4.9 + 0.50 × 9.0/1.0 = 4.9 + 4.5 = 9.4 N.
+[phy9-s1.8.4] A vehicle (such as a roller-coaster car) in a vertical loop: at the bottom the normal reaction N from the track points up and the weight down, so N − mg = mv²/r. Then N > mg, which is why riders feel heavier.
+[phy9-s1.8.5] At the top of the loop both N and the weight point down: N + mg = mv²/r. The track can only push, so N cannot be negative.
+[phy9-s1.8.6] The minimum speed is when N = 0: mg = mv²/r, so v_min = √(rg). Below this speed the car leaves the track.
+[phy9-s1.8.7] Worked example (sample data): for a loop of radius 5.0 m, v_min at the top = √(rg) = √(5.0 × 9.8) = 7.0 m s⁻¹.
+[phy9-s1.9.b] Even someone standing still on the Earth is moving in a circle, because the Earth rotates. The force needed is tiny, but it makes the scale reading slightly smaller than the weight.
+[phy9-s1.9.0] The Earth turns once in about 24 h (T = 86 400 s), so a person on the equator moves in a circle of radius R_E (about 6.4 × 10⁶ m) at speed v = 2πR_E/T.
+[phy9-s1.9.1] The centripetal force towards the Earth's centre is the difference between the weight (down) and the normal reaction N (up, the push of the ground or scale): mg − N = mv²/R_E.
+[phy9-s1.9.2] So N = mg − mv²/R_E, slightly less than mg. A scale reads N, not the weight.
+[phy9-s1.9.3] Worked example (sample data): a 60 kg person (g = 9.8 m s⁻²). v = 2πR_E/T = 465 m s⁻¹ and ω = 2π/T = 7.27 × 10⁻⁵ rad s⁻¹.
+[phy9-s1.9.4] In the same example, the centripetal force = mv²/R_E = 60 × 465²/(6.4 × 10⁶) = 2.0 N.
+[phy9-s1.9.5] Weight = 60 × 9.8 = 588 N, so N = 588 − 2.0 = 586 N, about 0.35 % less than the weight.
+[phy9-s1.9.6] Diagram: a person on the equator with weight mg down towards the centre of the Earth and the normal reaction N up; the Earth's axis and the direction of rotation marked.
+
+CANDIDATES phy2-s1: 1. Describing motion and motion graphs
+[phy2-s1.0.b] Physics begins by simplifying. To describe how something moves, we picture it as a single point travelling along one straight line, and then ask only where it is and how that changes with time.
+[phy2-s1.0.0] In the particle model the object is treated as a single point, so its size and spin are ignored. Only its position, and how that position changes with time, matter. This is the "model" the specification asks you to use.
+[phy2-s1.0.1] Motion in a straight line is motion in one dimension. Choose a fixed starting point, called the origin, and choose which way along the line is positive.
+[phy2-s1.0.2] Positions on one side of the origin are then positive and positions on the other side are negative. Direction is shown by a plus or minus sign, so no arrows are needed.
+[phy2-s1.0.3] Four quantities are enough to describe this motion: displacement, velocity, acceleration and time. Each is defined from the one before it, as the next blocks show.
+[phy2-s1.1.b] Displacement and distance both measure "how far", but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.
+[phy2-s1.1.0] Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).
+[phy2-s1.1.1] In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.
+[phy2-s1.1.2] Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.
+[phy2-s1.1.3] This is why a round trip can have zero displacement but a large distance: you end up where you began, yet you have still travelled.
+[phy2-s1.1.4] Time interval (Δt) is the time taken for a change. Its SI unit is the second (s). The symbol Δ means "change in", which is the final value minus the initial value.
+[phy2-s1.1.5] Change in displacement is Δs = s_final − s_initial. A negative Δs means the object moved in the negative direction.
+[phy2-s1.2.b] Velocity tells you how fast an object's position is changing and in which direction. Speed is the same idea with the direction thrown away, so the two must be kept apart.
+[phy2-s1.2.0] Velocity is the rate of change of displacement: v = Δs/Δt. Its SI unit is m s⁻¹ (metres per second).
+[phy2-s1.2.1] Velocity has a direction, shown by a sign in one dimension. A negative velocity means motion in the negative direction.
+[phy2-s1.2.2] Speed is distance travelled per unit time. It has no direction and is never negative. Average speed = total distance ÷ total time.
+[phy2-s1.2.3] Average velocity = total displacement ÷ total time. For a return trip it is zero, even though the average speed is not.
+[phy2-s1.2.4] Worked example (sample data): a runner goes 400 m along a straight track and back to the start in 100 s. Average speed = 800 m ÷ 100 s = 8 m s⁻¹. Average velocity = 0 ÷ 100 s = 0 m s⁻¹.
+[phy2-s1.2.5] Instantaneous speed is the size (magnitude) of the instantaneous velocity. Average speed is not the magnitude of the average velocity, as the runner shows: zero average velocity, non-zero average speed.
+[phy2-s1.2.6] Constant (uniform) velocity means displacement changes by equal amounts in equal times, in a straight line. The object keeps the same speed and the same direction throughout. For this case v = Δs/Δt rearranges to s = vt.
+[phy2-s1.3.b] In real motion the velocity usually changes. The formula v = Δs/Δt still works, but it then gives an average, and the size of the time interval decides how well it describes one moment.
+[phy2-s1.3.0] When velocity varies, v = Δs/Δt gives the average velocity over the interval Δt.
+[phy2-s1.3.1] The smaller the interval, the closer this average gets to the velocity at one instant, called the instantaneous velocity. A speedometer reading is (close to) an instantaneous speed.
+[phy2-s1.3.2] Speeds are often given in km h⁻¹, but formulas need SI units (m and s). Since 1 km h⁻¹ = 1000 m ÷ 3600 s = (1/3.6) m s⁻¹, divide by 3.6 to go from km h⁻¹ to m s⁻¹ and multiply by 3.6 to go back.
+[phy2-s1.3.3] Sample data: 36 km h⁻¹ = 10 m s⁻¹; 72 km h⁻¹ = 20 m s⁻¹; 90 km h⁻¹ = 25 m s⁻¹.
+[phy2-s1.3.4] Convert km, minutes and hours to metres and seconds before substituting in a formula, because Δt in the denominator must be a time in seconds.
+[phy2-s1.4.b] Acceleration measures how quickly velocity changes. Because velocity has a direction, acceleration has one too, and the signs of velocity and acceleration together tell you whether an object is speeding up or slowing down.
+[phy2-s1.4.0] Acceleration is the rate of change of velocity: a = Δv/Δt, where Δv = v_final − v_initial. Its SI unit is m s⁻², which means the velocity changes by that many m s⁻¹ every second.
+[phy2-s1.4.1] Acceleration needs a direction, shown by a sign in one dimension. It is positive if the velocity is increasing in the positive direction.
+[phy2-s1.4.2] Velocity and acceleration in the same direction (the same sign) mean the object is speeding up. In opposite directions (opposite signs) it is slowing down.
+[phy2-s1.4.3] Deceleration is the everyday word for slowing down: an acceleration opposite to the velocity. When the motion is in the positive direction, that is a negative acceleration.
+[phy2-s1.4.4] A negative acceleration does not always mean slowing down. An object moving in the negative direction with a negative acceleration speeds up, because the two signs agree.
+[phy2-s1.4.5] Constant (uniform) acceleration means the velocity changes by equal amounts in equal times: a = 2 m s⁻² means the velocity goes up by 2 m s⁻¹ every second. Zero acceleration means constant velocity, including zero velocity (at rest).
+[phy2-s1.4.6] An object at rest for an instant can still be accelerating. A ball at the top of its flight has v = 0 for an instant, but its velocity is still changing.
+[phy2-s1.4.7] Worked example (sample data): a car moving east at 20 m s⁻¹ brakes to rest in 8 s. Taking east as positive, a = (0 − 20)/8 = −2.5 m s⁻², which is 2.5 m s⁻² west, a deceleration.
+[phy2-s1.5.b] Displacement, velocity, acceleration and time form a chain: each quantity is the rate of change of the one before it. A short table keeps them straight.
+[phy2-s1.5.0] Displacement is measured in metres (m), and time in seconds (s).
+[phy2-s1.5.1] Velocity is measured in m s⁻¹ and is defined from displacement: v = Δs/Δt.
+[phy2-s1.5.2] Acceleration is measured in m s⁻² and is defined from velocity: a = Δv/Δt.
+[phy2-s1.5.3] Worked example (sample data): a car speeds up from 4 m s⁻¹ to 16 m s⁻¹ in 6 s, heading east. a = (16 − 4)/6 = 2 m s⁻² east.
+[phy2-s1.6.b] A graph turns motion into a picture. On a displacement–time graph the steepness of the line tells you the velocity, so you can read a whole journey from its shape.
+[phy2-s1.6.0] Time (s) goes on the horizontal axis and displacement (m) on the vertical axis.
+[phy2-s1.6.1] The gradient (slope) of the graph is the velocity: gradient = Δs/Δt = v.
+[phy2-s1.6.2] A horizontal line means at rest (zero velocity). A straight sloping line means constant velocity, and a steeper line means a higher speed.
+[phy2-s1.6.3] A line sloping downwards has a negative gradient, so the object is moving in the negative direction.
+[phy2-s1.6.4] A curve means the gradient, and so the velocity, is changing, which is acceleration. A curve getting steeper means speeding up; one getting flatter means slowing down (for motion in the positive direction).
+[phy2-s1.6.5] Uniform acceleration from rest gives a curve that bends upwards, a parabola.
+[phy2-s1.6.6] The velocity at one instant is the gradient of the tangent to the curve at that point. Draw a straight line touching the curve there and find its Δs/Δt using a large triangle.
+[phy2-s1.6.7] Worked example (sample data): a straight line from (0 s, 0 m) to (8 s, 20 m) has gradient 20/8 = 2.5 m s⁻¹.
+[phy2-s1.7.b] A few more features of s–t graphs are easy to misread, so it pays to know what the line cannot show as well as what it can.
+[phy2-s1.7.0] The graph returns to s = 0 when the object is back at its starting point. Where it crosses the time axis the displacement is zero, which is not the same as being at rest.
+[phy2-s1.7.1] A displacement–time graph can never have two values of s at the same time, because an object cannot be in two places at once.
+[phy2-s1.7.2] It shows motion along one line only, so it cannot show direction of travel in two dimensions.
+[phy2-s1.7.3] The area under a displacement–time graph has no use in this course.
+[phy2-s1.7.4] Diagram: three small s–t graphs side by side. (a) horizontal line, "at rest"; (b) straight rising line, "constant velocity"; (c) curve steepening, "accelerating". Label the axes "Time (s)" and "Displacement (m)".
+[phy2-s1.8.b] A velocity–time graph gives two things at once. Its gradient is the acceleration, and the area between the line and the time axis is the displacement.
+[phy2-s1.8.0] Time (s) goes on the horizontal axis and velocity (m s⁻¹) on the vertical axis.
+[phy2-s1.8.1] The gradient is the acceleration: gradient = Δv/Δt = a.
+[phy2-s1.8.2] A horizontal line means constant velocity (zero acceleration). A straight sloping line means constant acceleration, and a line along the time axis means at rest.
+[phy2-s1.8.3] A line sloping up in the positive region means speeding up. A line sloping down towards the time axis means slowing down (deceleration). A curve means the acceleration is changing.
+[phy2-s1.8.4] The area between the graph and the time axis is the displacement: area = Σ v Δt, where velocity × time has the unit m.
+[phy2-s1.8.5] Area above the time axis is displacement in the positive direction, and area below it is displacement in the negative direction. So displacement = (area above) − (area below), while total distance is the sum of all the areas counted as positive.
+[phy2-s1.9.b] To use the area under a velocity–time graph you break it into simple shapes. A line that crosses the time axis shows the object turning round.
+[phy2-s1.9.0] Rectangle: base × height, for constant velocity.
+[phy2-s1.9.1] Triangle: ½ × base × height, for uniform acceleration from rest or to rest.
+[phy2-s1.9.2] Trapezium: ½ × (sum of the parallel sides) × width, when the graph slopes between two non-zero values.
+[phy2-s1.9.3] For a curve, count the squares on the graph paper and multiply by the value of one square.
+[phy2-s1.9.4] A graph that crosses the time axis shows the velocity changing direction, so the object turns round. The gradient can keep the same sign on both sides: a ball thrown up has constant gradient −g while its velocity goes from positive through zero to negative.
+[phy2-s1.9.5] Worked example (sample data): a straight line from (0 s, +10 m s⁻¹) to (4 s, −10 m s⁻¹) has gradient (−10 − 10)/4 = −5 m s⁻². It crosses the axis at 2 s.
+[phy2-s1.9.6] In the same example (sample data), displacement = area above (½ × 2 × 10 = 10 m) minus area below (½ × 2 × 10 = 10 m) = 0 m, but the distance is 20 m.
+[phy2-s1.10.b] Most graph questions describe a journey and ask for a sketch, then for a displacement or average speed. The method is the same each time: build the graph stage by stage, then use gradients and areas.
+[phy2-s1.10.0] To sketch a v–t graph, label both axes with quantity and unit. Draw a sloping straight line for each stage of constant acceleration, a horizontal line for each stage of constant velocity, and a line back down to the axis for braking to rest.
+[phy2-s1.10.1] Mark the key values on the axes of a v–t sketch.
+[phy2-s1.10.2] Worked journey (sample data): a car starts from rest and accelerates uniformly at 0.5 m s⁻² to 20 m s⁻¹, travels at that speed for 100 s, then brakes uniformly to rest in 25 s.
+[phy2-s1.10.3] Stage 1: time = 20/0.5 = 40 s, and displacement = ½ × 40 × 20 = 400 m. Stage 2: 20 × 100 = 2000 m.
+[phy2-s1.10.4] Stage 3: a = (0 − 20)/25 = −0.8 m s⁻², and displacement = ½ × 25 × 20 = 250 m.
+[phy2-s1.10.5] Total time is 165 s and total displacement is 400 + 2000 + 250 = 2650 m. Average speed = 2650/165 = 16.1 m s⁻¹ (3 s.f.).
+[phy2-s1.10.6] The same total comes from one trapezium: ½ × (165 + 100) × 20 = 2650 m.
+[phy2-s1.10.7] Diagram: a velocity–time graph with three stages (speeding up uniformly from rest, constant velocity, braking uniformly to rest). Shade the area under it and label it "displacement". Label the stages "a > 0", "a = 0" and "a < 0".
+[phy2-s1.11.b] The two graphs describe the same motion, so they fit together. Knowing what each gradient and area means lets you move from one to the other.
+[phy2-s1.11.0] On an s–t graph, the gradient is the velocity. On a v–t graph, the gradient is the acceleration and the area is the displacement.
+[phy2-s1.11.1] So the velocity at an instant comes from the gradient of the s–t graph, the displacement over an interval comes from the area under the v–t graph, and the acceleration comes from the gradient of the v–t graph.
+[phy2-s1.11.2] Worked example (sample data), from a table: v = 0, 2.0, 3.5, 4.5, 5.0 m s⁻¹ at t = 0, 1, 2, 3, 4 s. Each 1 s strip is a trapezium, giving 1.0, 2.75, 4.0 and 4.75 m, a total of 12.5 m.
+[phy2-s1.11.3] In the same table the acceleration falls from 2.0 to 0.5 m s⁻², which is a curve flattening out.
+[phy2-s1.11.4] A graph of motion is a model. It uses a smooth line through measured points, but real motion has small irregularities and the measurements have uncertainty.
+[phy2-s1.11.5] Graph questions often give a described journey and ask for a sketch, or give a graph and ask for the acceleration, distance or average speed. The routes are the gradient (for v or a) and the area (for displacement or distance).
+
+CANDIDATES phy3-s1: 1. Scalars, vectors and resultants
+[phy3-s1.0.b] Some quantities are fully described by a number and a unit. Others also need a direction. Physics splits every measurable quantity into these two groups, scalar and vector, because they follow different rules when combined.
+[phy3-s1.0.0] A scalar quantity has magnitude (size) only. A vector quantity has both magnitude and direction. These are the two wordings to use whenever a question asks you to distinguish them.
+[phy3-s1.0.1] Scalar examples: distance, speed, mass, time, energy, work, power, temperature, density, volume, pressure and electric charge. None of these has a direction, so a number and a unit say everything about them.
+[phy3-s1.0.2] Vector examples: displacement, velocity, acceleration, force (including weight), momentum, electric field strength and magnetic flux density. Each only makes sense with a direction, such as 20 N to the left.
+[phy3-s1.0.3] Distance (scalar) pairs with displacement (vector). Distance is the length of the path travelled. Displacement is the straight-line change in position, with a direction.
+[phy3-s1.0.4] Speed (scalar) pairs with velocity (vector). Speed is the magnitude of the velocity, which means it is the velocity with the direction removed.
+[phy3-s1.0.5] A vector changes whenever its direction changes, even if its size stays the same. The Moon orbiting the Earth at constant speed has a changing velocity because its direction of motion keeps changing.
+[phy3-s1.0.6] A quantity that seems to have a direction in everyday speech is not automatically a vector. Electric current has a direction round a circuit but is a scalar, and pressure acts in all directions and is a scalar.
+[phy3-s1.1.b] A vector answer is incomplete without a direction. This also changes how quantities are added: scalars add as ordinary numbers, vectors do not.
+[phy3-s1.1.0] A vector is stated by giving its size, its unit and its direction, for example 20 N to the left, 5 m s⁻¹ due north, or 30 N at 40° above the horizontal. A number alone, such as "force is 20", is not a full statement of a vector.
+[phy3-s1.1.1] On a straight line, the direction is given by a sign. Choose one direction as positive, and then a vector in the opposite direction is negative.
+[phy3-s1.1.2] A scalar is added by ordinary arithmetic: 2 kg + 3 kg = 5 kg. Vectors must be added with their directions taken into account.
+[phy3-s1.1.3] The size of a resultant (the single vector that has the same effect as all those added) can be smaller than, equal to, or larger than the sizes of the vectors added.
+[phy3-s1.1.4] Forces of 3 N and 4 N can give 1 N, 5 N or 7 N, or any value between.
+[phy3-s1.1.5] Adding the magnitudes only works when the vectors point the same way. For 3 N and 4 N at right angles the answer is 5 N, not 7 N.
+[phy3-s1.2.b] A vector can be drawn as an arrow, which shows its size and its direction at a glance. Scale drawings and every force diagram rely on this.
+[phy3-s1.2.0] The length of the arrow is proportional to the magnitude, using a stated scale such as 1 cm = 2 N. The arrowhead shows the direction, and the tail is where the vector starts.
+[phy3-s1.2.1] In writing, a vector is shown in bold or with an arrow over the letter, F or F⃗. The plain letter F, or |F|, stands for its magnitude only.
+[phy3-s1.2.2] Label every arrow in a diagram with its name and, where known, its size and unit. An arrow without an arrowhead or a label is incomplete.
+[phy3-s1.2.3] Two vectors are equal if they have the same magnitude and the same direction, wherever they are drawn. So a vector can be moved across a diagram without turning it or changing its length.
+[phy3-s1.2.4] The negative of a vector, −A, has the same magnitude and the opposite direction. This is why a vector pointing left is −F when right is chosen as positive.
+[phy3-s1.2.5] Diagram: two arrows from separate starting points, A drawn 3 units long to the right and B drawn 4 units long pointing up. Show the scale, arrowheads on both, and the labels A and B.
+[phy3-s1.3.b] Once you can draw vectors, you can combine them. The result is the resultant, and for two special cases (along one line, or at right angles) it needs only simple arithmetic or Pythagoras.
+[phy3-s1.3.0] The resultant of two or more vectors is the single vector that has the same effect as all of them together: their vector sum. For forces, it is the net (resultant) force.
+[phy3-s1.3.1] Vectors added must be the same kind of quantity, forces with forces or velocities with velocities. The resultant has the same unit as the vectors added.
+[phy3-s1.3.2] Along the same line, choose a positive direction and add with signs. In the same direction the sizes add: 3 N + 4 N = 7 N.
+[phy3-s1.3.3] In opposite directions you subtract, and the resultant points the way the larger one does: 4 N right and 3 N left give 1 N right.
+[phy3-s1.3.4] Worked example (sample data): forces of 12 N to the right and 5 N to the left act on a block. Taking right as positive, 12 − 5 = +7, so the resultant is 7 N to the right.
+[phy3-s1.4.b] When two vectors are at right angles they are the two shorter sides of a right-angled triangle, and the resultant is the longest side.
+[phy3-s1.4.0] At right angles, draw the vectors head to tail (the second starts where the first ends). The resultant is the hypotenuse (longest side) of the right-angled triangle, so its magnitude is R = √(A² + B²), by Pythagoras.
+[phy3-s1.4.1] Its direction is θ = tan⁻¹(B/A), the angle measured from A. Say which vector the angle is measured from, since the angle means nothing without a reference line.
+[phy3-s1.4.2] Worked example (sample data): a hiker walks 3.0 km east then 4.0 km north. The distance walked is 3.0 + 4.0 = 7.0 km. The displacement is √(3.0² + 4.0²) = 5.0 km at tan⁻¹(4.0/3.0) = 53.1° north of east.
+[phy3-s1.4.3] This shows why distance (scalar) and displacement (vector) differ: the hiker walked 7.0 km but ended only 5.0 km from the start, and the displacement has a direction.
+[phy3-s1.5.b] Most real vectors are not along one line or at right angles. Two drawing methods give the resultant for any angle, and both give the same answer.
+[phy3-s1.5.0] Triangle (head-to-tail) method: draw the first vector, then draw the second starting at the head of the first. The resultant goes from the tail of the first to the head of the second.
+[phy3-s1.5.1] The order does not matter, A + B = B + A, so you get the same resultant whichever vector you draw first.
+[phy3-s1.5.2] Parallelogram method: draw both vectors from the same point, then complete the parallelogram. The resultant is the diagonal from that starting point, and it is the same resultant as the triangle gives.
+[phy3-s1.5.3] A scale drawing finds the resultant by measuring. Measure the diagonal with a ruler and the angle with a protractor, then convert the length back to a size using the scale.
+[phy3-s1.5.4] For more than two vectors, add them one at a time head to tail, or use components (the method in the later blocks). Components are more accurate than a drawing.
+[phy3-s1.5.5] Diagram: the parallelogram for two forces F₁ and F₂ at an angle, with the diagonal labelled R (resultant) and arrowheads on all vectors. Draw the triangle version beside it.
+[phy3-s1.6.b] Resolving is the reverse of finding a resultant. A slanted vector is replaced by two perpendicular vectors, called components, which together have the same effect. This turns a two-dimensional problem into two one-dimensional ones.
+[phy3-s1.6.0] Resolving a vector means replacing it with two perpendicular vectors (components) whose sum is the original vector. They are usually along two perpendicular axes, horizontal and vertical or parallel and perpendicular to a surface.
+[phy3-s1.6.1] For a vector F at an angle θ to the x-axis, the component along x is Fx = F cos θ and the component along y is Fy = F sin θ. Cos goes with the component next to the angle, and sin with the component opposite it.
+[phy3-s1.6.2] To get back from components: F = √(Fx² + Fy²) and θ = tan⁻¹(Fy/Fx).
+[phy3-s1.6.3] If the angle φ is measured from the vertical instead, cos and sin swap: the vertical component is F cos φ and the horizontal component is F sin φ.
+[phy3-s1.6.4] Perpendicular components act independently, so the horizontal component has no effect on the vertical balance of forces or the vertical motion, and vice versa.
+[phy3-s1.6.5] Signs follow your chosen positive directions, so a component pointing left or down is negative.
+[phy3-s1.6.6] Worked example (sample data): a force of 50 N acts at 30° above the horizontal. Horizontal component = 50 cos 30° = 43.3 N. Vertical component = 50 sin 30° = 25.0 N. Check: 43.3² + 25.0² = 2500, which is 50².
+[phy3-s1.6.7] Diagram: an arrow F at angle θ above a horizontal axis. Add dashed lines to the axes to make a right-angled triangle, and label Fx = F cos θ along the axis and Fy = F sin θ vertical, with arrowheads.
+[phy3-s1.7.b] The method for resolving is the same every time. Once you can resolve, you can add any number of vectors at any angles by adding their components.
+[phy3-s1.7.0] Method for resolving: 1. Draw the vector and choose two perpendicular axes.
+[phy3-s1.7.1] 2. Mark the angle θ between the vector and one axis.
+[phy3-s1.7.2] 3. Draw the right-angled triangle with the vector as the hypotenuse.
+[phy3-s1.7.3] 4. The component next to θ is F cos θ, and the component opposite θ is F sin θ.
+[phy3-s1.7.4] 5. Give each component its direction and unit. 6. Check that Fx² + Fy² = F².
+[phy3-s1.7.5] Worked example (sample data): a velocity of 40 m s⁻¹ at 25° to the horizontal has a horizontal component 40 cos 25° = 36.3 m s⁻¹ and a vertical component 40 sin 25° = 16.9 m s⁻¹.
+[phy3-s1.8.b] To add vectors at any angle without a scale drawing, resolve each one along the same two axes, add the components, and recombine. This is the exact method, and it includes combined velocities such as a boat in a river.
+[phy3-s1.8.0] Method: 1. Resolve each vector along the same two axes. 2. Add the x-components, with signs, to get Rx. 3. Add the y-components to get Ry.
+[phy3-s1.8.1] 4. R = √(Rx² + Ry²). 5. θ = tan⁻¹(Ry/Rx), and state which axis it is measured from. 6. Give the direction in words, for example "12.5° to the water flow".
+[phy3-s1.8.2] Use the signs of Rx and Ry to place the angle in the right quadrant (quarter of the plane). If Rx is negative and Ry is positive, the resultant points up and to the left.
+[phy3-s1.8.3] Worked example (sample data): 8.0 N along the x-axis and 6.0 N at 60° to it. Rx = 8.0 + 6.0 cos 60° = 11.0 N. Ry = 6.0 sin 60° = 5.20 N.
+[phy3-s1.8.4] In the same example, R = √(11.0² + 5.20²) = 12.2 N, at θ = tan⁻¹(5.20/11.0) = 25.3° from the 8.0 N force.
+[phy3-s1.8.5] Check by the cosine rule (an optional check, not the main method): R² = 8.0² + 6.0² + 2(8.0)(6.0) cos 60° = 148, so R = 12.2 N.
+[phy3-s1.9.b] A swimmer or boat in a flowing river has two velocities, and components give the velocity over the ground.
+[phy3-s1.9.0] Worked example (sample data): a swimmer heads straight across a river at 1.2 m s⁻¹ and the current is 0.9 m s⁻¹. The resultant velocity is √(1.2² + 0.9²) = 1.5 m s⁻¹, at tan⁻¹(0.9/1.2) = 36.9° from the line across, downstream.
+[phy3-s1.9.1] Worked example in the style of a boat question (sample data): a boat moves at 3.0 m s⁻¹ at 30° to a water flow of 1.0 m s⁻¹, both measured downstream. Parallel component = 3.0 cos 30° = 2.60 m s⁻¹.
+[phy3-s1.9.2] In the same boat example, the perpendicular component = 3.0 sin 30° = 1.50 m s⁻¹.
+[phy3-s1.9.3] Add the flow to the parallel component: 2.60 + 1.0 = 3.60 m s⁻¹. The resultant is √(3.60² + 1.50²) = 3.90 m s⁻¹, at tan⁻¹(1.50/3.60) = 22.6° to the water flow.
+[phy3-s1.10.b] A push or pull that is not along the surface has two effects. Resolving it shows which part moves the object along and which part changes how hard the surface pushes back.
+[phy3-s1.10.0] For an object on a horizontal surface pulled at angle θ above the horizontal, the horizontal component F cos θ pulls it along. The vertical component F sin θ partly lifts it.
+[phy3-s1.10.1] The normal reaction (the push of the surface on the object, at right angles to the surface) is therefore N = mg − F sin θ for a pull, less than mg. For a downward push at an angle it is N = mg + F sin θ.
+[phy3-s1.10.2] Worked example (sample data): a 20 kg case is pulled with 60 N at 35° above the horizontal. Horizontal component = 60 cos 35° = 49.1 N. Vertical component = 60 sin 35° = 34.4 N.
+[phy3-s1.10.3] Weight = 20 × 9.8 = 196 N, so N = 196 − 34.4 = 162 N. If the surface is smooth (no friction), a = 49.1/20 = 2.46 m s⁻², using F_net = ma.
+[phy3-s1.10.4] Equilibrium means the resultant is zero, so the components in each direction add to zero separately: ΣFx = 0 and ΣFy = 0. Three forces in equilibrium form a closed triangle when drawn head to tail.
+[phy3-s1.11.b] On a slope, horizontal and vertical axes are awkward. It is easier to resolve the weight along and at right angles to the slope, so that the motion is along one axis only.
+[phy3-s1.11.0] For a slope at angle θ to the horizontal, resolve the weight W = mg into a component parallel to the slope, mg sin θ (down the slope), and a component perpendicular to the slope, mg cos θ (into the slope). Choose axes parallel and perpendicular to the plane.
+[phy3-s1.11.1] The angle between the weight and the perpendicular to the slope equals the angle of the slope, θ. This is why the perpendicular component is mg cos θ and the parallel one is mg sin θ.
+[phy3-s1.11.2] There is no acceleration perpendicular to the slope, so the normal reaction is N = mg cos θ, when no other force has a perpendicular component. It is not mg.
+[phy3-s1.11.3] Along the slope, F_net = mg sin θ − friction if the object slides down, and a = F_net/m. On a smooth slope a = g sin θ, which does not depend on the mass.
+[phy3-s1.11.4] Worked example (sample data): a 5.0 kg block on a smooth 30° slope. W = 5.0 × 9.8 = 49 N. Down the slope: 49 sin 30° = 24.5 N. Perpendicular: 49 cos 30° = 42.4 N, so N = 42.4 N.
+[phy3-s1.11.5] In the same example, a = 24.5/5.0 = 4.9 m s⁻² down the slope, which equals g sin 30°.
+[phy3-s1.12.b] Friction and a driving force change the sums along the slope, and a labelled diagram shows all the forces.
+[phy3-s1.12.0] With friction (sample data): the same block with a friction force of 10 N up the slope has F_net = 24.5 − 10 = 14.5 N down the slope, so a = 14.5/5.0 = 2.9 m s⁻².
+[phy3-s1.12.1] A car moving at constant speed up a hill has zero resultant force. The driving force equals friction plus mg sin θ, and the normal reaction is mg cos θ.
+[phy3-s1.12.2] The car's four forces are the weight (vertical), the normal reaction (perpendicular to the slope), friction (down the slope) and the driving force (up the slope).
+[phy3-s1.12.3] Diagram: a block on a slope with the angle θ marked. Draw weight mg vertical, dashed components mg sin θ (down the slope) and mg cos θ (into the slope), and normal reaction N out of the slope. Mark θ again between mg and the perpendicular.
+[phy3-s1.13.b] This experiment tests the idea behind the whole chapter. If a third force balances two others, then the third must be equal in size and opposite in direction to the resultant of those two.
+[phy3-s1.13.0] Aim and law: the vector sum (resultant) of two forces is equal in size and opposite in direction to the third force that balances them. Equivalently, the three forces F₁, F₂ and F₃ in equilibrium add to zero as vectors.
+[phy3-s1.13.1] Apparatus: a ring (or knotted string) joined to three newton balances (spring balances that read force in newtons), with a drawing board and paper under the ring, the balances hooked to pins or fixed points, a protractor, a ruler and a pencil.
+[phy3-s1.13.2] Three systems of weights and pulleys can replace the balances.
+[phy3-s1.14.b] The method balances two forces with a third, then compares the third force with the drawn resultant of the other two.
+[phy3-s1.14.0] Method: 1. Pull the three balances to different positions so the ring rests at the centre of the paper with the strings at different angles. 2. When the ring is stationary, read each force F₁, F₂ and F₃, after checking the zero error of each balance.
+[phy3-s1.14.1] 3. Mark the direction of each string on the paper with pencil dots. 4. Remove the paper and draw the three forces from the ring along those directions. 5. Choose a scale, for example 1 cm = 1 N.
+[phy3-s1.14.2] 6. Draw F₁ and F₂ head to tail (or as a parallelogram), and measure the diagonal (the resultant) and its angle. 7. Compare it with F₃: it should have the same size and the opposite direction. 8. Repeat for different angles and forces.
+[phy3-s1.14.3] Result: the resultant of F₁ and F₂ equals F₃ in magnitude within the experimental uncertainty and points opposite to F₃, along the same line. The three forces form a closed triangle. Equivalently, the x-components of the three forces add to zero, and so do the y-components.
+[phy3-s1.14.4] Precautions: zero the balances and read them with the eye level with the pointer, to avoid parallax error. Hold the balances horizontal and in the plane of the paper, and take readings only when the ring is stationary. Measure angles carefully. A zero error is a systematic error.
+[phy3-s1.14.5] Diagram: a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, with the angles shown. Beside it draw the scale diagram, the parallelogram or triangle.
+[phy3-s1.15.b] The law also has to be checked along a straight line, and from readings someone else collected. The method is the same comparison.
+[phy3-s1.15.0] One dimension: two balances (or two forces) act along one straight line on a trolley or ring, with a third force balancing them. The resultant of two opposite forces is their difference, in the direction of the larger.
+[phy3-s1.15.1] Secondary data (readings taken by someone else): given a table of F₁, F₂ and F₃ and the angles between them, resolve the forces into components or draw to scale. Check that the components in each direction add to zero, or that the resultant equals F₃ in size.
+[phy3-s1.15.2] To decide whether the law is verified, calculate the percentage difference between the calculated resultant and F₃ and compare it with the uncertainty.
+[phy3-s1.15.3] Worked example (sample data): F₁ = 3.1 N along the x-axis, F₂ = 4.0 N along the y-axis, and the third balance reads F₃ = 5.1 N. The resultant of F₁ and F₂ is √(3.1² + 4.0²) = 5.06 N at tan⁻¹(4.0/3.1) = 52.2° above the x-axis.
+[phy3-s1.15.4] F₃ = 5.1 N should point opposite to this, at 52.2° below the negative x-axis. The resultant equals F₃ to within 1%, so the law is verified.
+[phy3-s1.15.5] No graph is needed because the check is a comparison of size and direction. For several trials, an optional graph of calculated resultant (y) against measured F₃ (x) should be a straight line through the origin with gradient 1.
+
+CANDIDATES phy4-s1: 1. Newton's laws and types of force
+[phy4-s1.0.b] To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.
+[phy4-s1.0.0] A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.
+[phy4-s1.0.1] Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.
+[phy4-s1.0.2] The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².
+[phy4-s1.0.3] Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons.
+[phy4-s1.0.4] Diagram: a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow for the weight.
+[phy4-s1.1.b] Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.
+[phy4-s1.1.0] Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).
+[phy4-s1.1.1] Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.
+[phy4-s1.1.2] Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.
+[phy4-s1.1.3] Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.
+[phy4-s1.1.4] Worked example: a 5 kg book has weight W = mg = 5 × 9.8 = 49 N, downwards. If it rests on a horizontal table with nothing else pressing on it, the table pushes up on it with a normal reaction R = 49 N.
+[phy4-s1.2.b] A real object is spread out in space, which makes its motion hard to describe. The centre of mass lets you treat the whole object as if it were a single point.
+[phy4-s1.2.0] The centre of mass of an object is the point at which the whole mass of the object can be taken to act (be concentrated) when its motion, or the effect of its weight, is being considered.
+[phy4-s1.2.1] For a regular object of uniform density the centre of mass is at its geometric centre. A uniform metre stick has its centre of mass at the 50 cm mark.
+[phy4-s1.2.2] The centre of mass need not lie inside the object. A ring has its centre of mass at its centre, which is empty space.
+[phy4-s1.2.3] For an irregular object, suspend it from one point and hang a plumb line (a string with a weight on the end) from the same point. Mark where the line falls, repeat from a second point, and the two lines cross at the centre of mass.
+[phy4-s1.2.4] The idea is useful because an object can be treated as a particle at its centre of mass. Its motion under forces is then modelled as the motion of a single point, and its weight is drawn as one arrow from that point.
+[phy4-s1.3.b] The first law answers a basic question: what does it take to keep something moving? The surprising answer is that it takes nothing at all, only a force is needed to change the motion.
+[phy4-s1.3.0] Statement: an object remains at rest, or moves with constant velocity (constant speed in a straight line), unless acted on by a resultant (net) force.
+[phy4-s1.3.1] A resultant force is needed to change velocity (speed or direction), not to keep an object moving. If the resultant force is zero the velocity does not change, so the acceleration is zero.
+[phy4-s1.3.2] Passengers lurch forwards when a car brakes suddenly because inertia keeps them moving at the old velocity, until the seat belts act on them. A coin on a card stays put when the card is flicked away for the same reason.
+[phy4-s1.3.3] A book slid along a table stops only because friction acts on it. Without that force it would carry on at constant velocity.
+[phy4-s1.3.4] A spacecraft far from any planet or star, with its engines off, keeps moving at constant velocity because (almost) no force acts on it.
+[phy4-s1.3.5] When the resultant force on an object is zero it is in equilibrium. It is then either at rest or moving with constant velocity, and in both cases a = 0.
+[phy4-s1.3.6] Common wrong idea: 'a moving object must have a force in the direction of motion.' Constant velocity needs zero resultant force. If a driving force acts, a friction or resistance force of equal size acts the opposite way.
+[phy4-s1.4.b] The second law says what happens when there is a resultant force: the motion changes. Newton stated it in terms of momentum, the quantity that combines mass and velocity.
+[phy4-s1.4.0] Momentum p = mv is the product of mass and velocity. It is a vector in kg m s⁻¹, pointing in the direction of the velocity.
+[phy4-s1.4.1] Statement: the rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force. In symbols, F ∝ (mv − mu)/t, where u is the initial velocity, v the final velocity and t the time.
+[phy4-s1.4.2] In the specification's notation, for constant mass the law is F_net = ma, where F_net is the resultant (net) force on the object, m its mass and a its acceleration.
+[phy4-s1.4.3] At constant mass, acceleration is proportional to the resultant force (a ∝ F). Double the force and you double the acceleration.
+[phy4-s1.4.4] For a constant resultant force, acceleration is inversely proportional to mass (a ∝ 1/m). The same push gives a lighter object a larger acceleration because it has less inertia.
+[phy4-s1.4.5] The acceleration is in the same direction as the resultant force. Since a = F_net/m, a zero resultant force gives zero acceleration, so the first law is a special case of the second.
+[phy4-s1.4.6] F = ma uses the resultant force, not any one force. It is the vector sum of all the forces on the object.
+[phy4-s1.5.b] F = ma is not a separate law. It follows from Newton's momentum statement once the mass is constant, and exams ask you to show the steps.
+[phy4-s1.5.0] 1. Start from the statement: F ∝ (mv − mu)/t.
+[phy4-s1.5.1] 2. Replace the proportionality sign with a constant k: F = k m(v − u)/t, where k is a constant.
+[phy4-s1.5.2] 3. The change of velocity per unit time is the acceleration, (v − u)/t = a, so F = k m a.
+[phy4-s1.5.3] 4. The newton is defined as the force that gives 1 kg an acceleration of 1 m s⁻². Putting F = 1 N, m = 1 kg and a = 1 m s⁻² into F = kma gives k = 1.
+[phy4-s1.5.4] 5. Therefore F = ma. This is why F = ma is called a special case of Newton's second law: it is the form that holds when the mass is constant.
+[phy4-s1.6.b] The same change of velocity can be produced by a large force acting briefly or a small force acting for longer. This is why so many safety devices work by stretching out the time.
+[phy4-s1.6.0] For a given change of velocity, a force acting for a longer time is smaller. A longer time means a smaller acceleration, a = (v − u)/t, and so a smaller force by F = ma.
+[phy4-s1.6.1] A cricketer draws her hands back while catching a fast ball. This lengthens the stopping time, so the acceleration of the ball, and the force on her hands, is smaller.
+[phy4-s1.6.2] The same idea explains crumple zones in cars, air bags, and landing with bent knees.
+[phy4-s1.7.b] Forces never act alone. Whenever one object pushes or pulls another, the second object pushes or pulls back, and this pairing explains how rockets, walkers and swimmers move.
+[phy4-s1.7.0] Statement: when object A exerts a force on object B, object B exerts an equal and opposite force on object A. Often given as 'to every action there is an equal and opposite reaction'.
+[phy4-s1.7.1] The two forces in a pair are equal in magnitude, opposite in direction, of the same type (both gravitational, or both contact), and act at the same time. They act on different objects, so they never cancel each other.
+[phy4-s1.7.2] A rocket pushes hot exhaust gas downwards (backwards), so the gas pushes the rocket upwards (forwards) with an equal and opposite force. The rocket accelerates when this force exceeds its weight, and it does not need air to push against.
+[phy4-s1.7.3] Walking: a foot pushes backwards on the ground (by friction), and the ground pushes forwards on the foot. Swimming: the swimmer pushes the water backwards and the water pushes the swimmer forwards.
+[phy4-s1.7.4] A book rests on a table. The pair for 'Earth pulls the book down (weight)' is 'the book pulls the Earth up'. The pair for 'the table pushes up on the book (normal reaction)' is 'the book pushes down on the table'.
+[phy4-s1.7.5] The weight and the normal reaction on the book are not a third-law pair. They act on the same object and are different types of force. They are equal and opposite because the resultant on the book is zero.
+[phy4-s1.7.6] Equal forces do not mean equal accelerations. The two objects have different masses, so by F = ma the lighter one accelerates more. A person stepping off a boat pushes the boat back as the boat pushes the person forwards, and the lighter object moves more.
+[phy4-s1.7.7] The third law is also the starting point for conservation of momentum, because the equal and opposite forces in a collision act for the same time.
+[phy4-s1.8.b] Newton's laws are not just facts about falling apples. They are a mathematical model: a set of rules that predict motion from forces, valid when certain assumptions hold.
+[phy4-s1.8.0] The model predicts the motion of an object from the forces on it. It assumes the object can be treated as a particle at its centre of mass, with constant mass, moving at speeds far below the speed of light.
+[phy4-s1.8.1] The laws have been confirmed by experiment and observation. They model systems as different as the planets of the solar system and helium atoms moving in a container.
+[phy4-s1.8.2] The model breaks down for objects moving close to the speed of light, and for objects at the subatomic scale, where quantum mechanics is the more appropriate model.
+[phy4-s1.9.b] Two forces act on almost every everyday object: gravity pulling it down and the surface it rests on pushing back.
+[phy4-s1.9.0] The gravitational force is the attraction between objects because of their masses. Near the Earth's surface it acts on an object as its weight, W = mg, directed downwards and acting at the centre of mass.
+[phy4-s1.9.1] The normal reaction (normal contact force), R, is the force a surface exerts on an object pressing on it. It acts perpendicular ('normal') to the surface, away from the surface.
+[phy4-s1.9.2] The normal reaction is a push, never a pull. Its size adjusts to what the situation needs.
+[phy4-s1.9.3] For an object at rest on a horizontal surface with no other vertical forces, R = mg. It is not always equal to the weight, for example if someone pulls upwards on the object, so work it out from the forces and F_net = ma.
+[phy4-s1.10.b] Friction is the force that stops things sliding. It is useful when you want grip and a nuisance when you want smooth motion.
+[phy4-s1.10.0] Friction, F_f, is the force between two surfaces in contact that opposes their relative motion, or the tendency to move. It acts along (parallel to) the surfaces.
+[phy4-s1.10.1] It arises from the roughness of the surfaces, so it is larger for rougher surfaces. It produces heat and wear.
+[phy4-s1.10.2] Friction is useful for walking, braking, gripping a rope and tyre grip on a road. It is a nuisance because of wear, wasted energy and the heating of moving parts.
+[phy4-s1.10.3] It can be reduced by lubrication (oil), air cushions (as on an air track), smooth surfaces, and wheels or ball bearings.
+[phy4-s1.10.4] Friction on an object at rest does not exceed what is needed to stop it sliding. If you push gently on a heavy box that does not move, the friction equals your push. Only when the push exceeds the maximum friction does the box start to move.
+[phy4-s1.10.5] Friction acts opposite to the relative motion (or tendency to move), not always opposite to the direction the object travels. The friction on a foot in walking points forwards.
+[phy4-s1.11.b] Objects moving through air or water are slowed by the fluid. Unlike friction between solids, this force grows with speed, which leads to a steady maximum speed for a falling object.
+[phy4-s1.11.0] A resistant force (fluid resistance: air resistance or drag) is the force opposing the motion of an object through a fluid (air or a liquid). It acts opposite to the velocity, and it increases as the speed increases.
+[phy4-s1.11.1] For a falling object, weight acts downwards and stays constant. Air resistance acts upwards and grows with speed.
+[phy4-s1.11.2] The resultant force, and so the acceleration, decreases as the object speeds up, because the air resistance gets closer to the weight.
+[phy4-s1.11.3] When the air resistance equals the weight, the resultant force is zero, the acceleration is zero, and the object falls at constant velocity. This is the terminal velocity.
+[phy4-s1.11.4] A parachute increases the air resistance, so the terminal velocity is smaller.
+[phy4-s1.12.b] A rope, string or cable can pull but not push. The pull it transmits is called tension.
+[phy4-s1.12.0] Tension, T, is the pulling force transmitted along a string, rope, cable or rod when it is stretched. It acts along the string, pulling on whatever is attached to its ends.
+[phy4-s1.12.1] For a light string passing over a smooth pulley the tension is the same throughout.
+[phy4-s1.12.2] An example is the tension in a lift cable, which pulls the lift upwards.
+[phy4-s1.13.b] A fluid pushes up on objects placed in it. This upward force explains why boats float and why things feel lighter in water.
+[phy4-s1.13.0] Buoyancy (upthrust), U, is the upward force a fluid exerts on an object that is partly or wholly in it.
+[phy4-s1.13.1] It arises because the pressure in a fluid increases with depth. The push up on the bottom of the object is therefore greater than the push down on its top.
+[phy4-s1.13.2] Archimedes' principle: the upthrust equals the weight of the fluid displaced by the object. So U = ρ_fluid × V × g, where V is the volume of fluid displaced (the submerged volume).
+[phy4-s1.13.3] An object floats at rest when U equals its weight. It sinks if its weight is greater than the greatest upthrust it can have, which is when it is fully submerged.
+[phy4-s1.13.4] An object floats when its average density is less than the fluid's.
+[phy4-s1.13.5] Worked example (sample data): a block of volume 2.0 × 10⁻³ m³ fully under water of density 1000 kg m⁻³ has U = 1000 × 2.0 × 10⁻³ × 9.8 = 19.6 N upwards.
+[phy4-s1.14.b] Every situation in this topic uses some of the same few forces. This summary gives each one's symbol, direction, source and a typical example.
+[phy4-s1.14.0] Weight, W: acts down, exerted by the Earth. Example: a book.
+[phy4-s1.14.1] Normal reaction, R: acts perpendicular to the surface, exerted by the surface. Example: a table.
+[phy4-s1.14.2] Friction, F_f: acts along the surface, opposite to the motion. Example: a sliding box.
+[phy4-s1.14.3] Air resistance: acts opposite to the velocity, exerted by the air. Example: a falling parachutist.
+[phy4-s1.14.4] Tension, T: acts along the string, exerted by the string. Example: a lift cable.
+[phy4-s1.14.5] Upthrust, U: acts up, exerted by a fluid. Example: a floating boat.
+[phy4-s1.14.6] All these everyday forces result from a small number of fundamental interactions, gravitational and electromagnetic. Contact forces such as the normal reaction, friction and tension arise from electromagnetic forces between particles in the surfaces.
+[phy4-s1.15.b] Real objects usually have several forces acting at once. What matters for motion is their combined effect, called the resultant.
+[phy4-s1.15.0] The resultant (net) force is the single force that has the same effect as all the forces on the object together. It is the vector sum of all the forces.
+[phy4-s1.15.1] For forces on the same line, choose one direction as positive. Add forces in that direction and subtract forces in the opposite direction. The sign of the answer gives the direction.
+[phy4-s1.15.2] If the sum is zero the forces are balanced and the object is in equilibrium (first law). If not, the object accelerates in the direction of the resultant (second law).
+[phy4-s1.15.3] Worked example (sample data): a crate is pushed right with 40 N and friction on it is 15 N to the left. Taking right as positive, F_net = 40 − 15 = +25 N, so 25 N to the right.
+[phy4-s1.15.4] For a 10 kg crate in the same example, a = 25 ÷ 10 = 2.5 m s⁻² to the right.
+[phy4-s1.16.b] A second worked example and the case of forces at right angles show the same idea with different directions.
+[phy4-s1.16.0] Worked example (sample data): a body of mass 9 kg has forces of 6 N and 3 N acting to the left and 5 N to the right. With left positive, F_net = 6 + 3 − 5 = 4 N to the left.
+[phy4-s1.16.1] In the same example, a = 4 ÷ 9 = 0.44 m s⁻² to the left.
+[phy4-s1.16.2] For two forces at right angles, the resultant has magnitude √(F₁² + F₂²) (Pythagoras), at an angle θ to F₁ where tan θ = F₂/F₁.
+[phy4-s1.16.3] Worked example (sample data): forces of 3 N and 4 N at right angles give F_net = √(3² + 4²) = 5 N, at an angle θ to the 4 N force with tan θ = 3/4, so θ = 36.9°.
+[phy4-s1.17.b] A free-body diagram is the standard way to show every force on one object, so you don't miss one when you work out the resultant.
+[phy4-s1.17.0] A free-body diagram shows one object only, drawn as a box or dot, with an arrow for every force acting on it. Don't include forces it exerts on others.
+[phy4-s1.17.1] Each arrow starts on the object and points the way the force acts, with its length roughly proportional to the size of the force. Label each with its name and its value if known. Don't draw the velocity or the acceleration as a force.
+[phy4-s1.17.2] Steps to model a situation: (1) pick the object; (2) list every force on it and its direction; (3) draw the free-body diagram; (4) choose a positive direction; (5) find the resultant; (6) use F_net = ma.
+[phy4-s1.17.3] A free-body diagram never includes both members of a third-law pair, because those forces act on different objects. Forces on a stationary object are balanced and in equilibrium, but the forces in each interaction are on different objects.
+[phy4-s1.17.4] Diagram: five free-body diagrams. (a) Book at rest on a table: weight down, normal reaction up, equal. (b) Box pulled along a rough floor: weight, normal reaction, pull, friction.
+[phy4-s1.17.5] Diagram, continued: (c) Lift being lifted: tension up, weight down. (d) Parachutist: weight down, air resistance up. (e) Floating boat: weight down, upthrust up.

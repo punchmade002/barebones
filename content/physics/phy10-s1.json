@@ -1,0 +1,309 @@
+{
+  "loId": "phy10-s1",
+  "chapterId": "phy10",
+  "subsection": "1. Temperature and thermometers",
+  "syllabusRef": "2.1 LA, 2.1.1",
+  "notes": [
+    {
+      "h": "What temperature is",
+      "b": "Temperature tells you how hot or cold something is. It is easy to mix up with heat, but the two are different quantities, and a thermometer works because of how energy moves between objects.",
+      "points": [
+        "Temperature is a measure of how hot or cold an object is (its degree of hotness). It is not energy, so a large cool object can hold more energy than a small hot one.",
+        "When two objects touch, energy passes from the hotter one to the colder one until they reach the same temperature. This state is called thermal equilibrium (no more net energy flow).",
+        "A thermometer works because it ends up at the same temperature as whatever it touches. The reading is the thermometer's own temperature, which equals the object's once equilibrium is reached.",
+        "A thermometer must not change the temperature it measures, so it needs a small heat capacity (a small amount of energy raises its temperature) compared with the object. It then takes little energy from the object and reaches equilibrium quickly."
+      ],
+      "tip": "Temperature is not heat. Two cups at 60 °C can hold different amounts of energy, because the one with more mass holds more. A thermometer with a large heat capacity changes the temperature it is measuring."
+    },
+    {
+      "h": "The Celsius and kelvin scales",
+      "b": "Two temperature scales are in use. Celsius is the everyday one; the kelvin is the SI unit (the standard scientific unit) and is the one used in science calculations.",
+      "points": [
+        "The Celsius scale (°C, symbol θ) was originally defined by two fixed points of water: 0 °C for pure melting ice and 100 °C for pure water boiling at standard atmospheric pressure. The gap between them is divided into 100 equal steps.",
+        "Water boils at 100 °C only at standard atmospheric pressure, because the boiling point changes with pressure. Say this when you use 100 °C as the steam point.",
+        "The kelvin (K, symbol T) is the SI unit of temperature. Its scale starts at absolute zero, 0 K, the lowest possible temperature, so T is never negative.",
+        "A change of 1 K equals a change of 1 °C, so a temperature difference is the same number in both. A rise of 15 °C is a rise of 15 K.",
+        "To convert: θ/°C = T/K − 273.15, so T = θ + 273.15. Using 273 is accepted in calculations. Absolute zero, 0 K, is about −273 °C.",
+        "Kelvin is used in science because it is always positive and the gas laws and energy relationships use it. Celsius is used every day because it was developed first and is based on the melting and freezing point of water."
+      ],
+      "tip": "Add 273 only to convert a temperature, never to a temperature change. A change of 20 °C is a change of 20 K."
+    },
+    {
+      "h": "Converting between the scales",
+      "b": "Conversions are a one-step job once you remember which direction adds 273 and which subtracts it. These worked values cover both directions.",
+      "points": [
+        "Celsius to kelvin: add 273. Body temperature 37 °C = 37 + 273 = 310 K, and 20 °C = 293 K.",
+        "The fixed points of water: 0 °C = 273 K and 100 °C = 373 K.",
+        "Kelvin to Celsius: subtract 273. A temperature of 300 K = 300 − 273 = 27 °C.",
+        "For a change, no conversion is needed. If a temperature rises by 15 °C, it rises by 15 K."
+      ],
+      "tip": "Exam questions ask you to define temperature and to convert a given temperature (such as 37 °C or 20 °C) to kelvin. They also ask you to state the SI unit and a reason for using it: it is always positive and links to the gas laws."
+    },
+    {
+      "h": "Thermometric properties and the thermometer as a device",
+      "b": "A thermometer needs something that changes in a measurable way as temperature changes. That something is the thermometric property, and the whole device is built around measuring it.",
+      "points": [
+        "A thermometric property is a measurable physical property of a material that changes (measurably) with temperature. It is the property, not the thermometer or the liquid: mercury is the material, and the length of its column is the property.",
+        "Examples: the length or volume of a liquid column (mercury or alcohol); the emf (a voltage produced by a source) of a thermocouple; the resistance of a thermistor or a metal wire; the pressure of a gas at constant volume; the colour of a liquid-crystal strip.",
+        "An infrared forehead thermometer uses the infrared radiation (heat radiation) that the body emits, which changes with temperature.",
+        "A thermometer is a device that uses a thermometric property and a scale to give a number for temperature. It has three parts: the sensing material, a way of measuring the property (a ruler scale, a voltmeter or an ohmmeter), and a calibrated scale.",
+        "Two thermometers that use different properties (or different materials) agree at the temperatures where both are calibrated but may disagree in between. Their properties do not change with temperature in the same way, so a standard thermometer is needed to calibrate the others."
+      ],
+      "tip": "Marks go for saying a thermometric property changes (measurably) with temperature, and for a correct example. Two working thermometers can read differently because they use different properties, so do not blame faults."
+    },
+    {
+      "h": "Fixed points, calibration and interpolation",
+      "b": "A blank thermometer has no scale. Calibrating it means matching its property to known temperatures, and then reading unknown temperatures from that match.",
+      "points": [
+        "To calibrate, measure the thermometric property at fixed points or against a standard thermometer, then label the scale. The two fixed points are the ice point (melting ice, 0 °C) and the steam point (boiling water, 100 °C).",
+        "A linear scale from two fixed points assumes the property changes in equal steps for equal temperature steps.",
+        "Then θ = (X − X₀)/(X₁₀₀ − X₀) × 100 °C, where X is the value of the property (such as column length), X₀ is its value at 0 °C and X₁₀₀ its value at 100 °C.",
+        "Worked example (sample data): an unmarked mercury-in-glass thermometer has a column 4.0 cm long at 0 °C and 24.0 cm at 100 °C. Each °C moves the column 20.0/100 = 0.20 cm, which is 2.0 mm.",
+        "At 35 °C the column length is l = 4.0 + 0.20 × 35 = 11.0 cm.",
+        "In reverse, a column of 17.0 cm gives θ = (17.0 − 4.0)/(24.0 − 4.0) × 100 = 65 °C.",
+        "If the property does not change linearly, measure it at many known temperatures using a standard thermometer and plot a graph, with temperature on the horizontal axis. Unknown temperatures are then read from the calibration curve (the graph used to turn a reading into a temperature).",
+        "Diagram: a graph of column length against temperature, with the fixed points at 0 °C and 100 °C marked and a straight line joining them. Show a length on the vertical axis being read across to a temperature on the horizontal axis."
+      ],
+      "tip": "You may be asked to describe a calibration experiment with a labelled diagram, or to read a temperature from a calibration curve. Interpolating from two fixed points also appears: label the axes and plot the points."
+    },
+    {
+      "h": "Judging a thermometer",
+      "b": "There is no best thermometer, only the best one for a job, so compare thermometers using a fixed set of criteria.",
+      "points": [
+        "Range is the lowest to the highest temperature a thermometer can measure. Sensitivity is the change in the reading per degree. Resolution is the smallest change it can show. Do not use these three words interchangeably.",
+        "Linearity means equal reading steps for equal temperature steps. Response time is how fast it reaches the temperature, which is quick when the heat capacity is small.",
+        "Also consider accuracy, robustness and safety, cost, ease of reading, and whether it can feed a data logger (a device that records readings automatically)."
+      ],
+      "tip": "Advantage of a thermocouple over a mercury thermometer: wider range, less fragile, and mercury is toxic. Properties that improve accuracy in a heat experiment include a small heat capacity, a quick response and reading to at least one or two decimal places."
+    },
+    {
+      "h": "Liquid-in-glass thermometers",
+      "b": "Mercury and alcohol thermometers both use the length of a liquid column, and each has its own strengths and limits.",
+      "points": [
+        "Mercury-in-glass: the property is the length (volume) of the mercury column. It has a wide useful range, reads well and expands fairly evenly.",
+        "Mercury freezes at about −39 °C, so a mercury thermometer cannot measure very low temperatures, and mercury boils at about 357 °C. It is also toxic and the glass is fragile.",
+        "Alcohol-in-glass: the property is the length (volume) of a dyed alcohol column. It can measure lower temperatures than mercury because ethanol freezes at about −114 °C.",
+        "Alcohol boils at about 78 °C, so an alcohol thermometer cannot measure high temperatures. It expands more than mercury per degree, so it is more sensitive, and it is less toxic."
+      ]
+    },
+    {
+      "h": "Thermocouples and other thermometers",
+      "b": "Other thermometers use an electrical or gas property instead of the length of a liquid column, and each suits particular jobs.",
+      "points": [
+        "Thermocouple: two different metals joined at two junctions produce an emf when the junctions are at different temperatures, and the emf is the property.",
+        "A thermocouple has a wider range than mercury, a small heat capacity so it responds quickly, is robust (not glass) and gives an electrical signal for a logger.",
+        "A thermocouple needs a reference junction at a known temperature and a sensitive voltmeter, because the emf is small.",
+        "Thermistor: a semiconductor resistor whose resistance changes strongly with temperature, so the property is resistance. It is small, quick and very sensitive, but its response is not linear and its range is limited. The usual school thermistor has resistance that falls as temperature rises.",
+        "Resistance thermometer (metal wire): the resistance rises with temperature. It is accurate, stable and fairly linear over a wide range, but slower and bulkier than a thermocouple.",
+        "Constant-volume gas thermometer: the pressure of a fixed mass of gas at constant volume rises with temperature. It is very accurate and fairly linear and is used as a laboratory standard, but it is bulky and slow, so it is not used for everyday measurement."
+      ]
+    },
+    {
+      "h": "Choosing a thermometer for a job",
+      "b": "Choosing a thermometer means matching its strengths to what the job needs. The same criteria also decide which liquid works in a liquid-in-glass thermometer.",
+      "points": [
+        "A clinical thermometer needs a small range and high resolution near 37 °C, so that small changes in body temperature show clearly.",
+        "An oven or furnace needs a wide range. A freezer needs a thermometer that works at low temperatures. A data-logging experiment needs a fast electrical sensor.",
+        "A liquid for a liquid-in-glass thermometer must be liquid over the range wanted (check its freezing and boiling points), expand noticeably and evenly, not stick to the glass and be easy to see.",
+        "Water is a poor choice near 4 °C. It is densest at about 4 °C, so it contracts as it warms from 0 °C to 4 °C and the reading goes the wrong way."
+      ],
+      "tip": "When asked to choose a thermometer, name the job's key need (range, speed or resolution) and give the property that meets it. Say 'range' for lowest to highest, 'sensitivity' for change per degree and 'resolution' for the smallest change."
+    },
+    {
+      "h": "Investigation 1: apparatus and method",
+      "b": "In this investigation you test alcohol as a thermometer liquid with your own measurements (primary data).",
+      "points": [
+        "Aim: to find out whether the length of an alcohol column changes evenly with temperature over the range tested, and how sensitive it is.",
+        "Apparatus: a boiling tube or small flask of dyed alcohol sealed with a bung carrying a narrow glass capillary tube (the thermometer under test); a beaker of water as a water bath.",
+        "Further apparatus: ice and hot water from a kettle; a standard thermometer; a stirrer; a ruler with a millimetre scale; a clamp; a stopwatch.",
+        "Variables: the independent variable is temperature (changed in the bath); the dependent variable is column length; controlled variables are the same alcohol and capillary, the same bulb depth and the same time allowed at each step.",
+        "1. Record the column length at the ice point, with the bulb in melting ice and water. 2. Raise the bath temperature in steps of about 10 °C using hot water.",
+        "3. At each step, stir, wait for the column to stop moving, read the standard thermometer and then read the column length at eye level. 4. Repeat while cooling to check the readings agree, and record temperature θ and length l in a table."
+      ],
+      "tip": "Describe the method with a labelled diagram: water bath, standard thermometer, stirrer, ruler beside the capillary and a graph of length against temperature. A straight line shows linearity and the gradient is the sensitivity."
+    },
+    {
+      "h": "Investigation 1: graph and worked example",
+      "b": "The graph shows whether the column length changes evenly with temperature and how sensitive it is.",
+      "points": [
+        "Graph: plot l (mm, vertical) against θ (°C, horizontal). A straight line means the alcohol is linear over this range. Its gradient (mm per °C) is the sensitivity. The range is the span tested, limited by the bath and by the boiling point of alcohol, about 78 °C.",
+        "Worked example (sample data), l in mm at θ in °C: 10→25, 20→34, 30→43, 40→52, 50→62, 60→71, 70→80.",
+        "For these data the gradient from the ends is (80 − 25)/(70 − 10) = 0.92 mm per °C. Each 10 °C step moves the column 9 or 10 mm, so the line is straight within the scatter.",
+        "To read a temperature, a column of 57 mm lies midway between 52 mm (40 °C) and 62 mm (50 °C), so the temperature is 45 °C."
+      ]
+    },
+    {
+      "h": "Investigation 1: diagram, safety, precautions and errors",
+      "b": "A good answer draws the apparatus, makes the experiment safe and says what limits the accuracy. Each precaution has a reason.",
+      "points": [
+        "Diagram: a boiling tube of dyed alcohol with a bung and capillary tube, with the column and a mark at its top. Label the standard thermometer, the water bath, the stirrer, the ruler beside the capillary and the support.",
+        "Safety: alcohol is flammable, so use hot water from a kettle rather than a naked flame and keep the alcohol away from the kettle's electrical connections. Wear eye protection and handle hot water and glassware carefully. Mercury is toxic, so avoid it.",
+        "Stir so the bath is at one temperature, and wait for thermal equilibrium so the alcohol is at the same temperature as the standard thermometer.",
+        "Read at eye level to avoid parallax (an apparent shift in the reading when you look from the side). Keep the bulb fully immersed and the capillary unheated, and use the same standard thermometer throughout.",
+        "Random errors come from reading the scale and from reaction time. Systematic errors (those that push every reading the same way) include a standard thermometer with a zero error, a capillary that is not uniform in bore (the width of the hole), and a stem not at the bath temperature.",
+        "To improve: use smaller steps, a fine-bore tube, a digital thermometer, or a camera against a scale."
+      ],
+      "tip": "In the conclusion, say whether the line is straight within the scatter and give the sensitivity with a unit. Add the working range and one limitation, then say whether alcohol is suitable and for which jobs. Say the data are consistent with linearity, never that they prove it."
+    },
+    {
+      "h": "Investigation 2: judging thermometers from secondary data",
+      "b": "Here the readings were taken by someone else (secondary data), so you assess the data rather than describe how they were collected. The same graph skills apply.",
+      "points": [
+        "First check the data: the units, the precision, the number of points and the source. Do not describe how the readings were collected.",
+        "Tabulate the readings and plot the property against temperature. Decide whether the graph is straight (linear), find the sensitivity as the gradient (or between pairs of points) and give the range of the data.",
+        "To compare two thermometers, plot both against the standard temperature. The one whose graph is straight and steeper is more linear and more sensitive. Compare ranges and response times if they are given.",
+        "Worked example (sample data), a thermistor with resistance R in Ω at θ in °C: 0→3200, 20→1500, 40→760, 60→410, 80→240. The change per °C over each 20 °C step is −85, −37, −17.5 and −8.5 Ω per °C.",
+        "So the response is non-linear: the sensitivity is highest where the graph is steepest, at low temperature, and falls as temperature rises. A calibration curve is needed to read temperatures from it.",
+        "Compared with the alcohol data above (linear over 10–70 °C with 0.92 mm per °C), the thermistor is steeper at low temperatures but not linear.",
+        "Conclusion: name the best thermometer for a stated job and justify it with two numbers from the data. Say what the data cannot show, such as response time that was not tested."
+      ],
+      "tip": "Secondary-data answers assess the data only; they must not describe how you collected it. Use 'the data support' or 'are consistent with', never 'prove'."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Temperature",
+      "definition": "A measure of how hot or cold an object is; it is not energy."
+    },
+    {
+      "term": "Thermal equilibrium",
+      "definition": "The state in which two objects in contact are at the same temperature, so there is no net flow of energy between them."
+    },
+    {
+      "term": "Celsius scale",
+      "definition": "The temperature scale (°C) defined by the ice point at 0 °C and the steam point at 100 °C, divided into 100 equal steps."
+    },
+    {
+      "term": "Kelvin",
+      "definition": "The SI unit of temperature (K), on a scale that starts at absolute zero, 0 K, so it is never negative."
+    },
+    {
+      "term": "Absolute zero",
+      "definition": "The lowest possible temperature, 0 K, which is about −273 °C."
+    },
+    {
+      "term": "Thermometric property",
+      "definition": "A measurable physical property of a material that changes measurably with temperature."
+    },
+    {
+      "term": "Thermometer",
+      "definition": "A device that uses a thermometric property and a calibrated scale to give a number for temperature."
+    },
+    {
+      "term": "Fixed points",
+      "definition": "Reference temperatures used to calibrate a thermometer: the ice point (0 °C) and the steam point (100 °C)."
+    },
+    {
+      "term": "Calibration",
+      "definition": "Measuring a thermometric property at known temperatures so that its readings can be labelled with a temperature scale."
+    },
+    {
+      "term": "Range",
+      "definition": "The lowest to the highest temperature a thermometer can measure."
+    },
+    {
+      "term": "Sensitivity",
+      "definition": "The change in a thermometer's reading per degree of temperature change."
+    },
+    {
+      "term": "Linearity",
+      "definition": "A property changing in equal steps for equal steps of temperature, giving a straight-line graph."
+    },
+    {
+      "term": "Resolution",
+      "definition": "The smallest change in temperature that a thermometer can show."
+    },
+    {
+      "term": "Response time",
+      "definition": "How quickly a thermometer reaches the temperature of the object; it is short when the thermometer's heat capacity is small."
+    },
+    {
+      "term": "Thermocouple",
+      "definition": "Two different metals joined at two junctions that produce an emf when the junctions are at different temperatures."
+    },
+    {
+      "term": "Thermistor",
+      "definition": "A semiconductor resistor whose resistance changes strongly with temperature."
+    },
+    {
+      "term": "Primary data",
+      "definition": "Data measured by the student in their own experiment."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data measured by someone else and given as a table or graph."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Convert °C to K and back",
+      "definition": "θ/°C = T/K − 273.15, so T = θ + 273.15; 273 is accepted. For example 37 °C = 310 K and 300 K = 27 °C."
+    },
+    {
+      "term": "Fixed points of the Celsius scale",
+      "definition": "Ice point 0 °C (pure melting ice); steam point 100 °C (pure water boiling at standard atmospheric pressure)."
+    },
+    {
+      "term": "Linear scale from two fixed points",
+      "definition": "θ = (X − X₀)/(X₁₀₀ − X₀) × 100 °C, where X is the value of the property, X₀ at 0 °C and X₁₀₀ at 100 °C."
+    },
+    {
+      "term": "Sample data: column of 4.0 cm at 0 °C and 24.0 cm at 100 °C",
+      "definition": "Each °C moves the column 0.20 cm. At 35 °C the length is 11.0 cm; a column of 17.0 cm is 65 °C."
+    },
+    {
+      "term": "Criteria for judging a thermometer",
+      "definition": "Range, sensitivity, linearity, response time, accuracy and resolution, robustness and safety, cost and ease of reading, and whether it can feed a data logger."
+    },
+    {
+      "term": "Mercury versus alcohol thermometer",
+      "definition": "Mercury freezes at about −39 °C and is toxic; alcohol (ethanol) freezes at about −114 °C, boils at about 78 °C and is more sensitive."
+    },
+    {
+      "term": "Thermometric property of each thermometer",
+      "definition": "Mercury or alcohol: length (volume) of the column. Thermocouple: emf. Thermistor or wire: resistance. Constant-volume gas thermometer: pressure."
+    },
+    {
+      "term": "Advantages of a thermocouple",
+      "definition": "Wider range than mercury, small heat capacity so a quick response, robust, and gives an electrical signal for a logger."
+    },
+    {
+      "term": "Why do two working thermometers disagree?",
+      "definition": "They use different thermometric properties, which do not change with temperature in the same way between the calibration points."
+    },
+    {
+      "term": "Graph for the alcohol investigation",
+      "definition": "Column length l (mm, vertical) against temperature θ (°C, horizontal); a straight line shows linearity and its gradient (mm per °C) is the sensitivity."
+    },
+    {
+      "term": "Why is water a poor thermometer liquid near 4 °C?",
+      "definition": "Water is densest at about 4 °C, so it contracts as it warms from 0 °C to 4 °C and the reading goes the wrong way."
+    },
+    {
+      "term": "Sample data: thermistor changes per °C",
+      "definition": "Resistances 3200, 1500, 760, 410, 240 Ω at 0, 20, 40, 60, 80 °C give −85, −37, −17.5 and −8.5 Ω per °C: non-linear, sensitivity falls with temperature."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "(i) What is meant by temperature? (ii) What is meant by a thermometric property? (iii) State the thermometric property of (a) an alcohol-in-glass thermometer, (b) a thermocouple. (iv) A person's temperature is 38 °C. Convert it to kelvin.",
+      "model": "(i) Temperature is a measure of how hot or cold an object is (its degree of hotness); it is not the same as heat energy. (ii) A thermometric property is a physical property of a material that changes measurably with temperature. (iii) (a) The length (volume) of the alcohol column. (b) The emf produced between the junctions of the two metals. (iv) T = θ + 273 = 38 + 273 = 311 K."
+    },
+    {
+      "marks": 10,
+      "prompt": "An unmarked liquid-in-glass thermometer has a column of 3.0 cm in melting ice and 21.0 cm in boiling water. (i) Calculate the length of the column at 40 °C. (ii) Calculate the temperature when the column is 15.0 cm. (iii) Explain why the temperature read from this thermometer may differ from that on a thermocouple at 40 °C.",
+      "model": "(i) The column grows 21.0 − 3.0 = 18.0 cm over 100 °C, which is 0.18 cm per °C. At 40 °C the length is 3.0 + 0.18 × 40 = 3.0 + 7.2 = 10.2 cm. (ii) θ = (15.0 − 3.0)/(21.0 − 3.0) × 100 = 66.7 °C. (iii) The two thermometers use different thermometric properties (column length and emf), which do not change with temperature in the same way between the fixed points, so they agree only where both are calibrated."
+    },
+    {
+      "marks": 12,
+      "prompt": "Describe, with a labelled diagram, an experiment to investigate whether the length of an alcohol column is a suitable thermometric property. Say what graph you would plot and what it would show.",
+      "model": "Diagram: a boiling tube of dyed alcohol sealed with a bung carrying a capillary tube, standing in a beaker of water (the water bath), with a standard thermometer, a stirrer, a ruler beside the capillary and a clamp. Method: record the column length at the ice point. Raise the bath temperature in steps of about 10 °C with hot water from a kettle. At each step stir, wait for the column to stop moving, read the standard thermometer, then read the column length at eye level. Repeat while cooling to check the readings agree and record temperature and length in a table. Graph: column length (vertical) against temperature (horizontal). A straight line shows the alcohol is linear over the range, and the gradient is the sensitivity in mm per °C. Safety: alcohol is flammable, so use hot water from a kettle, not a naked flame, and wear eye protection."
+    },
+    {
+      "marks": 10,
+      "prompt": "A student has the following secondary data: a thermistor has resistances of 2800, 1300, 650, 350 and 200 Ω at 0, 20, 40, 60 and 80 °C. (i) Find the change in resistance per °C over each 20 °C step. (ii) Is the thermistor a linear thermometer? (iii) Give one advantage and one disadvantage of using it.",
+      "model": "(i) 0 to 20 °C: (1300 − 2800)/20 = −75 Ω per °C. 20 to 40 °C: (650 − 1300)/20 = −32.5 Ω per °C. 40 to 60 °C: (350 − 650)/20 = −15 Ω per °C. 60 to 80 °C: (200 − 350)/20 = −7.5 Ω per °C. (ii) No. The change per °C is not constant, so the response is non-linear: the sensitivity falls as the temperature rises. (iii) Advantage: it is small and quick, and very sensitive at low temperature. Disadvantage: it is non-linear, so a calibration curve is needed to read temperatures."
+    }
+  ]
+}

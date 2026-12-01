@@ -1,0 +1,314 @@
+{
+  "loId": "phy19-s3",
+  "chapterId": "phy19",
+  "subsection": "3. Series and parallel circuits",
+  "syllabusRef": "3.3.1, 3.3.7, 3.3.8, 3.3 LA",
+  "notes": [
+    {
+      "h": "Series circuits",
+      "b": "In a series circuit the components are lined up one after another, so the charge has only one route to follow. That single route fixes how current and p.d. behave.",
+      "points": [
+        "In a series circuit the components are connected one after another in a single path, so there is only one route for the charge.",
+        "The current is the same at every point: I = I₁ = I₂ = I₃.",
+        "The p.d. across the source is shared among the components: V = V₁ + V₂ + V₃. A larger resistance gets a larger share of the p.d., because V = IR with the same I.",
+        "The total (effective) resistance is the sum: R = R₁ + R₂ + R₃ + … It is bigger than the biggest single resistance. For n equal resistors of R each, it is nR.",
+        "If one component fails or the switch opens, the single path is broken and the current is zero everywhere.",
+        "Diagram: a cell with three resistors R₁, R₂, R₃ in a single loop, an ammeter in the loop and a voltmeter across each resistor and across the cell."
+      ],
+      "tip": "Series: the same current, and the p.d.s add. Students often reverse these with the parallel rules, so check which circuit you have first."
+    },
+    {
+      "h": "Parallel circuits",
+      "b": "In a parallel circuit the charge has a choice of routes. Each route sees the same push from the source, and the current divides between them.",
+      "points": [
+        "In a parallel circuit the components are connected on separate branches between the same two points, so charge has more than one route.",
+        "The p.d. across each branch is the same, and equal to the p.d. across the source: V = V₁ = V₂ = V₃.",
+        "The current from the source divides between the branches, and the branch currents add up: I = I₁ + I₂ + I₃. The branch with the smaller resistance carries the larger current, because I = V/R with the same V.",
+        "The total (effective) resistance is given by 1/R = 1/R₁ + 1/R₂ + 1/R₃ + … It is smaller than the smallest single resistance. For n equal resistors of R each, it is R/n.",
+        "Adding another resistor in parallel lowers the total resistance, because the charge has one more route, and so raises the total current.",
+        "For two resistors only: R = R₁R₂/(R₁ + R₂), or product over sum. This does not work for three or more resistors.",
+        "If one branch is broken, the other branches still work, because each has the full p.d. across it.",
+        "Diagram: a cell with three resistors on three branches between the same two junctions, an ammeter in the main wire, an ammeter in each branch and one voltmeter across a branch."
+      ],
+      "tip": "Parallel: the same p.d., and the currents add. A parallel total is always smaller than the smallest branch, so use this to catch errors."
+    },
+    {
+      "h": "Why the rules hold: conservation of charge and energy",
+      "b": "The rules for series and parallel circuits are not extra facts to memorise. They follow from two ideas: charge is not created or destroyed, and energy is conserved.",
+      "points": [
+        "Conservation of charge: charge is not made or destroyed. At a junction the total current flowing in equals the total current flowing out, so I = I₁ + I₂ in a parallel circuit.",
+        "Conservation of energy: each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s) as it goes round a complete loop. Around a series circuit the p.d.s add up to the emf: V = V₁ + V₂ + V₃.",
+        "Together these give the rules: charge gives the same current in series and currents that add in parallel. Energy gives p.d.s that add in series and the same p.d. across parallel branches.",
+        "Each coulomb passes through only one branch, so it gives up the same energy whichever branch it takes. This is why the p.d. across every branch is the same."
+      ],
+      "tip": "Give conservation of charge and of energy as the reasons for the rules. Don't treat them as extra formulae."
+    },
+    {
+      "h": "Deriving the series formula (Higher Level only)",
+      "b": "To derive the formula, start from the two conservation ideas and the definition V = IR. The steps give R = R₁ + R₂.",
+      "points": [
+        "1. Draw two resistors R₁ and R₂ in series across a supply. Label the p.d.s V₁ and V₂ and the total p.d. V.",
+        "2. The same current I passes through both, because charge is conserved. The total p.d. is the sum of the p.d.s across the resistors, because energy is conserved: V = V₁ + V₂.",
+        "3. Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination of effective resistance R, V = IR.",
+        "4. Substitute: IR = IR₁ + IR₂.",
+        "5. Divide by I: R = R₁ + R₂. For three resistors, R = R₁ + R₂ + R₃.",
+        "Layout of a derivation answer: a labelled diagram, the current or p.d. relationship, the substitution with V = IR, then the final formula."
+      ],
+      "tip": "Draw the diagram first. Then give the two reasons (charge, then energy), then substitute V = IR and write the final formula."
+    },
+    {
+      "h": "Deriving the parallel formula (Higher Level only)",
+      "b": "The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.",
+      "points": [
+        "1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.",
+        "2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.",
+        "3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.",
+        "4. Substitute: V/R = V/R₁ + V/R₂.",
+        "5. Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃."
+      ],
+      "tip": "Show the current relationship I = I₁ + I₂, then the substitution of V/R, then the final line. Divide by V, not I, at the end."
+    },
+    {
+      "h": "Calculating equivalent resistance",
+      "b": "Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.",
+      "points": [
+        "Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.",
+        "Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.",
+        "Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.",
+        "Convert kΩ to Ω before adding.",
+        "Worked example (sample data), 5 Ω and 20 Ω. Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω (or 5 × 20/25 = 4.0 Ω).",
+        "With 10 V across the parallel pair, I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 10/2.5 = 4.0 Ω agrees.",
+        "Three in parallel: 4 Ω, 6 Ω and 12 Ω give 1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω, smaller than 4 Ω.",
+        "A very large resistance in parallel with a small one has almost no effect: a 20 000 Ω voltmeter in parallel with a 2.5 Ω coil gives 2.5 Ω (2 s.f.)."
+      ],
+      "tip": "Invert at the end of a parallel calculation. A total of 1/R = 0.25 means R = 4.0 Ω, not 0.25 Ω. Write the formula, the substitution and the answer."
+    },
+    {
+      "h": "Current and p.d. in simple series and parallel circuits",
+      "b": "Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.",
+      "points": [
+        "Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.",
+        "Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.",
+        "Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.",
+        "Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors."
+      ]
+    },
+    {
+      "h": "Mixed networks",
+      "b": "A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.",
+      "points": [
+        "1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.",
+        "4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.",
+        "The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.",
+        "Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.",
+        "Total R = 5 + 4.0 = 9.0 Ω, so I = 18/9.0 = 2.0 A. P.d. across the series 5 Ω: 2.0 × 5 = 10 V. P.d. across the pair: 2.0 × 4.0 = 8.0 V. Check: 10 + 8 = 18 V.",
+        "Branch currents: 8.0/20 = 0.40 A and 8.0/5 = 1.6 A. Check: 0.40 + 1.6 = 2.0 A.",
+        "Diagram: a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the total current I, the branch currents and the p.d. across the pair."
+      ],
+      "tip": "Combine step by step and check each part. The branch currents must add to the total, and the series p.d.s must add to the supply p.d."
+    },
+    {
+      "h": "What happens when a circuit changes",
+      "b": "Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.",
+      "points": [
+        "Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.",
+        "Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.",
+        "The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.",
+        "Opening a switch in a series path stops the current in every component.",
+        "For identical bulbs, the bulb carrying more current is brighter. In one bulb in series with two identical bulbs in parallel, the single bulb carries the full current and the other two carry half each. The single bulb is brightest, and the pair are equal and dimmer.",
+        "Removing one identical bulb from a series string puts them all out. Removing one from a parallel arrangement leaves the others at the same brightness.",
+        "Household appliances are wired in parallel because each gets the full supply p.d. and can be switched on and off independently.",
+        "Adding more appliances in parallel increases the total current from the supply, because the total resistance falls."
+      ],
+      "tip": "State the circuit before saying what the p.d. does when a switch opens. The p.d. across the other parallel parts rises only when something in series takes part of the supply p.d."
+    },
+    {
+      "h": "Investigation: modelling resistors in series and parallel with primary data (set-up)",
+      "b": "The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.",
+      "points": [
+        "Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?",
+        "Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.",
+        "Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.",
+        "Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.",
+        "Diagram: two circuits side by side, (a) two resistors in series and (b) two resistors in parallel, each connected to an ohmmeter (or a supply with an ammeter in series and a voltmeter across the combination). Label every part."
+      ]
+    },
+    {
+      "h": "Investigation: modelling resistors in series and parallel with primary data (methods and analysis)",
+      "b": "There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.",
+      "points": [
+        "Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.",
+        "Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.",
+        "In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.",
+        "Analysis: calculate the predicted R from the formula and compare it with the measured value. Agreement within the resistors' tolerance (a few per cent) verifies the formulae.",
+        "A graph of measured R against predicted R is a straight line of gradient 1 through the origin.",
+        "Safety: use a low voltage and don't exceed the resistors' current rating, because the resistors may become warm.",
+        "Errors: resistor tolerance (so measure each one first); contact resistance at clips and joints; the ohmmeter's zero error and range; heating of resistors if the current is large; and parallax when reading meters."
+      ],
+      "tip": "Measure each resistor on its own before combining them. Compare the measured total with the predicted total within the resistors' tolerance."
+    },
+    {
+      "h": "Investigation: modelling resistors in series and parallel with secondary data",
+      "b": "With secondary data you work out what the formula predicts and see how far the measured totals are from it.",
+      "points": [
+        "Given a table of individual resistances and measured totals for series and parallel arrangements, calculate each predicted total. Then find the difference between measured and predicted values as a percentage.",
+        "Worked example (sample data): resistors of 10 Ω and 22 Ω, measured separately as 9.9 Ω and 22.1 Ω. Predicted series: 32.0 Ω. Measured: 31.8 Ω, a difference of 0.6%.",
+        "Predicted parallel: 10 × 22/32 = 6.9 Ω (6.875). Measured: 6.8 Ω, a difference of 1.1%. Both are inside a few per cent. Using the separately measured values the predictions are 32.0 Ω and 6.84 Ω.",
+        "Conclusion: if the differences lie within the quoted tolerance, the data support the formulae. A systematic difference (always bigger or always smaller) suggests contact resistance or meter error.",
+        "Evaluate: how many arrangements there were, how the resistors were measured, whether the tolerance is stated, and the precision of the meter."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Series circuit",
+      "definition": "A circuit whose components are connected one after another in a single path, so the current is the same everywhere."
+    },
+    {
+      "term": "Parallel circuit",
+      "definition": "A circuit whose components are on separate branches between the same two points, so the p.d. is the same across each branch."
+    },
+    {
+      "term": "Effective resistance",
+      "definition": "The single resistance that could replace a group of resistors and give the same current for the same p.d."
+    },
+    {
+      "term": "Junction",
+      "definition": "A point where wires meet and the current divides or combines."
+    },
+    {
+      "term": "Branch",
+      "definition": "One of the separate routes of a parallel circuit between two junctions."
+    },
+    {
+      "term": "Conservation of charge",
+      "definition": "Charge is neither made nor destroyed, so the total current into a junction equals the total current out."
+    },
+    {
+      "term": "Conservation of energy",
+      "definition": "The energy each coulomb gains from the source equals the energy it gives up in the components, so the p.d.s add up to the emf."
+    },
+    {
+      "term": "Equivalent resistance in series",
+      "definition": "R = R₁ + R₂ + R₃ …, always larger than the largest single resistance."
+    },
+    {
+      "term": "Equivalent resistance in parallel",
+      "definition": "1/R = 1/R₁ + 1/R₂ + 1/R₃ …, always smaller than the smallest single resistance."
+    },
+    {
+      "term": "Mixed network",
+      "definition": "A circuit with both series and parallel parts, solved by replacing each parallel group with its equivalent resistance."
+    },
+    {
+      "term": "Tolerance",
+      "definition": "How far a resistor's actual value may differ from its stated value, usually a few per cent."
+    },
+    {
+      "term": "Contact resistance",
+      "definition": "Extra resistance at clips and joints, which can cause a systematic error in readings."
+    },
+    {
+      "term": "Primary data",
+      "definition": "Readings you collect yourself in an investigation."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Readings collected by someone else, which you analyse and evaluate."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Series circuit: rules for current, p.d. and resistance",
+      "definition": "Current is the same everywhere (I = I₁ = I₂ = I₃), the p.d.s add (V = V₁ + V₂ + V₃) and R = R₁ + R₂ + R₃ …"
+    },
+    {
+      "term": "Parallel circuit: rules for current, p.d. and resistance",
+      "definition": "The p.d. is the same across each branch (V = V₁ = V₂ = V₃), the currents add (I = I₁ + I₂ + I₃) and 1/R = 1/R₁ + 1/R₂ + 1/R₃ …"
+    },
+    {
+      "term": "Two resistors in parallel: product over sum",
+      "definition": "R = R₁R₂/(R₁ + R₂); this works for two resistors only."
+    },
+    {
+      "term": "n equal resistors R in series and in parallel",
+      "definition": "In series the total is nR; in parallel it is R/n."
+    },
+    {
+      "term": "Checks for a total resistance",
+      "definition": "A series total is bigger than the largest resistor; a parallel total is smaller than the smallest."
+    },
+    {
+      "term": "Common error with parallel resistors",
+      "definition": "Stopping at 1/R: invert at the end, so 1/R = 0.25 means R = 4.0 Ω."
+    },
+    {
+      "term": "Why the p.d. is the same across every parallel branch",
+      "definition": "Each coulomb passes through only one branch, so it gives up the same energy whichever branch it takes."
+    },
+    {
+      "term": "Method for a mixed network",
+      "definition": "Replace each parallel group by its equivalent, add the series parts for total R, find I = V/R, find the p.d.s, then the branch currents, and check they add to the total."
+    },
+    {
+      "term": "Effect of opening a switch in a parallel branch",
+      "definition": "Total resistance rises and total current falls; with a series resistor present, the p.d. across the remaining parallel part rises."
+    },
+    {
+      "term": "Why household appliances are wired in parallel",
+      "definition": "Each gets the full supply p.d. and can be switched on and off independently."
+    },
+    {
+      "term": "Bulb brightness: one bulb in series with two identical bulbs in parallel",
+      "definition": "The single bulb carries the full current and is brightest; the pair carry half each and are equal and dimmer."
+    },
+    {
+      "term": "Worked example: 5 Ω and 20 Ω in series and in parallel",
+      "definition": "Series: 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω (sample data)."
+    },
+    {
+      "term": "Worked example: 4 Ω, 6 Ω and 12 Ω in parallel",
+      "definition": "1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω (sample data)."
+    },
+    {
+      "term": "(Higher Level) Steps to derive the series formula",
+      "definition": "Draw the diagram, note the same current and V = V₁ + V₂, use V = IR for each, then IR = IR₁ + IR₂ and divide by I to get R = R₁ + R₂."
+    },
+    {
+      "term": "(Higher Level) Steps to derive the parallel formula",
+      "definition": "Draw the diagram, note the same V and I = I₁ + I₂, use I = V/R for each, then V/R = V/R₁ + V/R₂ and divide by V to get 1/R = 1/R₁ + 1/R₂."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Two resistors of 5 Ω and 20 Ω are connected (a) in series, (b) in parallel, across a 10 V supply. Calculate the total resistance and the total current in each case.",
+      "model": "(a) In series, R = 5 + 20 = 25 Ω and I = V/R = 10/25 = 0.40 A. (b) In parallel, 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω and I = 10/4.0 = 2.5 A. Check: the branch currents are 10/5 = 2.0 A and 10/20 = 0.50 A, which add to 2.5 A. The series total is bigger than 20 Ω and the parallel total is smaller than 5 Ω, as they should be."
+    },
+    {
+      "marks": 9,
+      "prompt": "(Higher Level) Derive an expression for the effective resistance of two resistors R₁ and R₂ connected in parallel.",
+      "model": "Draw R₁ and R₂ in parallel across a supply with p.d. V, with currents I₁ and I₂ in the branches and I in the main wire. Charge is conserved, so I = I₁ + I₂. Energy is conserved, so the p.d. V is the same across both branches. Using I = V/R, I₁ = V/R₁, I₂ = V/R₂ and I = V/R for the combination. Substitute: V/R = V/R₁ + V/R₂. Divide by V: 1/R = 1/R₁ + 1/R₂."
+    },
+    {
+      "marks": 9,
+      "prompt": "(Higher Level) Using a diagram, derive the formula for the effective resistance of two resistors in series.",
+      "model": "Draw R₁ and R₂ in series across a supply with total p.d. V, and label the p.d.s across them V₁ and V₂. The same current I passes through both, because charge is conserved. The total p.d. is the sum of the p.d.s, because energy is conserved: V = V₁ + V₂. Using V = IR, V₁ = IR₁, V₂ = IR₂ and V = IR for the combination. Substitute: IR = IR₁ + IR₂. Divide by I: R = R₁ + R₂."
+    },
+    {
+      "marks": 12,
+      "prompt": "A 24 V supply is connected to a 4 Ω resistor in series with a 6 Ω and a 12 Ω resistor in parallel. Find (a) the total resistance, (b) the total current, (c) the p.d. across the parallel pair, (d) the current in each of the 6 Ω and 12 Ω resistors.",
+      "model": "(a) The parallel pair: 6 × 12/(6 + 12) = 72/18 = 4.0 Ω. The total is R = 4 + 4.0 = 8.0 Ω. (b) I = V/R = 24/8.0 = 3.0 A. (c) The p.d. across the pair is V = I × R(pair) = 3.0 × 4.0 = 12 V. (d) The current in the 6 Ω resistor is 12/6 = 2.0 A and in the 12 Ω resistor is 12/12 = 1.0 A. Check: 2.0 + 1.0 = 3.0 A."
+    },
+    {
+      "marks": 6,
+      "prompt": "Three identical lamps are connected as follows: lamp A is in series with lamps B and C, which are in parallel. Which lamp is brightest? Explain. What happens to lamp B if lamp C is removed?",
+      "model": "Lamp A is brightest because it carries the full current from the supply, while B and C carry half each, so the pair are equal and dimmer. If lamp C is removed, A and B are in series and carry the same current. The total resistance rises, so the total current falls. B gets brighter, because its current rises from a third to a half of V/R, and A gets dimmer, because its current falls by a quarter, from two thirds to a half of V/R."
+    },
+    {
+      "marks": 6,
+      "prompt": "A student measured two resistors separately as 33 Ω and 47 Ω. In series the total measured was 79.6 Ω, and in parallel 19.3 Ω. Do these data support the formulae?",
+      "model": "Series prediction: R = 33 + 47 = 80 Ω. The measured 79.6 Ω differs by 0.4/80 = 0.5%. Parallel prediction: R = 33 × 47/(33 + 47) = 19.4 Ω. The measured 19.3 Ω differs by about 0.5%. Both differences are within the few per cent tolerance of resistors, so the data support the formulae."
+    }
+  ]
+}

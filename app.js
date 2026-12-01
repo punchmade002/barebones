@@ -60,6 +60,18 @@ const HISTORY_SUBJECT = {
   chapters: initialSubjectChapters("history"),
 };
 
+const PHYSICS_SUBJECT = {
+  id: "physics",
+  title: "Physics",
+  chapters: initialSubjectChapters("physics"),
+};
+
+const ECONOMICS_SUBJECT = {
+  id: "economics",
+  title: "Economics",
+  chapters: initialSubjectChapters("economics"),
+};
+
 const SUBJECTS = [
   BUSINESS_SUBJECT,
   PE_SUBJECT,
@@ -69,6 +81,8 @@ const SUBJECTS = [
   CHEMISTRY_SUBJECT,
   HOME_ECONOMICS_SUBJECT,
   HISTORY_SUBJECT,
+  PHYSICS_SUBJECT,
+  ECONOMICS_SUBJECT,
   // Papers only for now (dashboard.js); exam-papers.js loads first so we know which have an archive
   ...Object.entries(PAPERS_ONLY_SUBJECTS)
     .filter(([id]) => window.EXAM_PAPERS?.[id])
@@ -4108,7 +4122,9 @@ function compactExamSource(group) {
     ? (/^\d+$/.test(namedSection) ? `S${namedSection}` : namedSection.toUpperCase())
     : letterSection.toUpperCase();
   const level = group?.level === "higher" ? "HL" : group?.level === "ordinary" ? "OL" : "";
-  const pieces = [year, level, paper ? `P${paper}` : section, question ? `Q${question}` : ""].filter(Boolean);
+  // A second sitting of the same year (Physics deferred and sample papers) names itself in the source.
+  const sitting = source.match(/\bDeferred\b/) ? "Deferred" : source.match(/\bSample\s*(\d)\b/)?.[0] || "";
+  const pieces = [year, level, sitting, paper ? `P${paper}` : section, question ? `Q${question}` : ""].filter(Boolean);
   return pieces.length >= 2 ? pieces.join(" ") : compactText(source).slice(0, 32);
 }
 
@@ -4128,6 +4144,16 @@ function getExamDisclaimer(subject) {
       tone: "warning",
       status: "Old course",
       body: "Chemistry moved to a new specification in September 2025 and is first examined in 2027. These papers are from the previous syllabus: questions on topics not in the new specification have been removed, and the rest still help with content practice, but they do not show the new exam structure or Chemistry in Practice investigation.",
+    },
+    physics: {
+      tone: "warning",
+      status: "Old course",
+      body: "Physics moved to a new specification in September 2025 and is first examined in 2027. These papers are from the previous syllabus: questions on topics not in the new specification are hidden, and the paper layout is different from the 2027 exam.",
+    },
+    economics: {
+      tone: "info",
+      status: "Check the year",
+      body: "The current Economics specification was first examined in 2021. Papers from 2021 on match it; earlier papers were set on the previous syllabus, so some of their questions are off the course.",
     },
     maths: {
       tone: "info",
@@ -4194,7 +4220,7 @@ function examGroupHtml(group) {
         <div class="exam-part">
           <div class="exam-part-header">
             <span class="exam-part-label">${escapeHtml(part.label)}</span>
-            <span class="exam-marks muted small">${part.marks} mark${part.marks === 1 ? "" : "s"}${timingStr}</span>
+            ${part.marks ? `<span class="exam-marks muted small">${part.marks} mark${part.marks === 1 ? "" : "s"}${timingStr}</span>` : ""}
             ${diagramBtn}
           </div>
           ${part.question ? `<p class="exam-question-text">${escapeHtml(part.question)}</p>` : ""}
@@ -5082,7 +5108,7 @@ function crunchPageNote() {
 }
 
 // Subjects with Crunch data. The file loads with the subject page itself: the home shows the Crunch bar or tile.
-const CRUNCH_FILES = { biology: "./biology-crunch.js?v=4", pe: "./pe-crunch.js?v=4", geography: "./geography-crunch.js?v=2", history: "./history-crunch.js?v=2", maths: ["./maths-crunch.js?v=1", "./maths-ordinary-crunch.js?v=1"] };
+const CRUNCH_FILES = { biology: "./biology-crunch.js?v=4", pe: "./pe-crunch.js?v=4", geography: "./geography-crunch.js?v=2", history: "./history-crunch.js?v=2", economics: "./economics-crunch.js?v=1", physics: "./physics-crunch.js?v=1", maths: ["./maths-crunch.js?v=1", "./maths-ordinary-crunch.js?v=1"] };
 let crunchDraft = null; // the bar's setup before it is saved: { grade, aac }
 let crunchJustSet = false; // the tile's first appearance gets an entrance
 
@@ -5198,6 +5224,7 @@ function crunchPicksHtml(data, s) {
 
 function crunchControlsHtml(data, s) {
   return `
+    ${data.note ? `<p class="crunch-why">${escapeHtml(data.note)}</p>` : ""}
     ${crunchPicksHtml(data, s)}
     <div class="crunch-field">
       <span class="crunch-label" id="crunchGradeLabel">Target grade</span>
@@ -5905,8 +5932,8 @@ function getLearnedByOutcome() {
 
 function formatModelAnswer(rawText, subject) {
   if (!rawText) return '';
-  // History answers are written one point or one paragraph per line; sentence-splitting would break paragraphs.
-  if (subject === 'history') return formatAuthoredModel(rawText);
+  // History and Physics answers are written one point (or calculation step) per line; sentence-splitting would merge them.
+  if (subject === 'history' || subject === 'physics') return formatAuthoredModel(rawText);
 
   // Match "Heading Text: " at the start of the string or immediately after a sentence-ending period
   const re = /([A-Z][A-Za-z0-9\s\-–—()\/&~]{1,60}?):\s+/g;

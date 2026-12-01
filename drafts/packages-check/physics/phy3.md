@@ -1,0 +1,4 @@
+## phy3-s1
+- S7: the 2019 OL example is misdescribed. The question (the Armstrong question, part (iii)) asks why an astronaut standing on the Moon has a constant speed but a changing velocity, because the Moon orbits the Earth. It is not an object moving round a bend → reword the example as the Moon orbiting the Earth (2019 OL, part (iii)).
+- Section 4, "What exams ask", SEC sample-paper item: the wording is pasted from the paper ("Draw labelled vectors on the diagram to represent the forces acting on the car at the top of the loop") → paraphrase it, e.g. "a new-format item asks for labelled vectors for the forces on a car at the top of a loop".
+- Section 2, E2 row: the 2020 HL marking scheme text gives only "Apparatus 3" for the resultant experiment and does not show the newton-balance or weights-and-pulleys wording → confirm against the 2020 scheme, or remove 2020 from the claim that these alternatives are accepted (2022 and 2026 do show them).

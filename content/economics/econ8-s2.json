@@ -1,0 +1,252 @@
+{
+  "loId": "econ8-s2",
+  "chapterId": "econ8",
+  "subsection": "2. Perfect competition",
+  "syllabusRef": "3.1.3, 3.1.4, 3.1.5",
+  "notes": [
+    {
+      "h": "The perfectly competitive firm and industry",
+      "b": "In perfect competition the market, not the firm, sets the price. That one fact explains the shape of the firm's demand curve and everything that follows.",
+      "points": [
+        "The assumptions that matter here: many sellers, each too small to affect price; identical (homogeneous) goods; free entry and exit; perfect knowledge, including of profits; and firms that aim to maximise profit.",
+        "The industry (market) price is set by market demand and market supply. The firm is a price taker: it can sell as much as it likes at that price and nothing at a higher price.",
+        "So the demand curve facing the firm is horizontal (perfectly elastic) at the market price: D = AR = MR. Each extra unit sold adds the same amount to revenue, the price, so MR = AR = price.",
+        "Draw two diagrams side by side. The market has a downward-sloping D, an upward-sloping S and an equilibrium price and quantity. The firm has a horizontal line at that price, with its cost curves. The firm's output is tiny compared with the market's."
+      ],
+      "tip": "The firm's demand curve is horizontal and the industry's is downward-sloping. Never draw a downward-sloping demand curve for the firm. Do not use perfect competition to mean fair or very competitive in the everyday sense."
+    },
+    {
+      "h": "Profit maximisation",
+      "b": "A firm that cannot change the price can only choose its output. It picks the output where the last unit adds exactly as much to cost as to revenue.",
+      "points": [
+        "The firm maximises profit at the output where MC = MR (here MC = price), and MC is rising so that MC cuts MR from below. Beyond this output each extra unit costs more than it earns. Before it, an extra unit adds more to revenue than to cost.",
+        "MC must be rising. Where MC cuts MR from above, producing slightly more would add more to revenue than to cost, so profit is not at a maximum.",
+        "Profit = (AR − AC) × Q, which equals TR − TC. Normal profit is included in costs: it is the minimum reward needed to keep the entrepreneur in the industry. Supernormal (abnormal) profit is profit above normal, where AR > AC.",
+        "Evaluation: this is the best output for the firm. But it assumes the firm knows its costs and revenue and ignores other aims such as growth and survival. The firm cannot influence price, so it can only choose output.",
+        "Diagram: Price/Cost (€) axis and Quantity axis. Draw D = AR = MR horizontal, MC rising, AC U-shaped. Label E where MC = MR, and mark P (price), C (average cost at that output) and Q (output)."
+      ],
+      "tip": "Profit is maximised where MC = MR with MC rising. It is not where AR = AC, and not where MC is at its lowest. Normal profit is not zero profit: it is zero supernormal profit."
+    },
+    {
+      "h": "Short-run equilibrium: profit, normal profit and loss",
+      "b": "In the short run capital is fixed and firms cannot enter or leave, so a firm's profit depends on where the market price sits compared with its costs. Three cases are possible.",
+      "points": [
+        "The short run is a period in which at least one factor (capital) is fixed. Firms cannot enter or leave the industry, so profit can be above or below normal.",
+        "Supernormal profit: if the market price (AR) is above AC at the profit-maximising output, supernormal profit = (AR − AC) × Q. On the diagram, D = AR = MR sits above the AC curve at Q and the rectangle between price and AC is shaded.",
+        "Normal profit: if price equals AC at that output (the AR curve touches AC), the firm earns only normal profit, so it breaks even.",
+        "Loss: if price is below AC but above AVC (average variable cost), the firm makes a loss but keeps producing in the short run. AR covers its variable costs and contributes towards fixed costs, so shutting down would make the loss larger, the whole of its fixed costs.",
+        "Shutdown point: if price is below AVC, the firm cannot cover its variable costs and shuts down in the short run, so its loss equals its fixed costs. In the long run it leaves the industry if price is below AC.",
+        "Diagram: Price/Cost (€) and Quantity axes. Draw D = AR = MR horizontal, rising MC cutting AC and AVC at their lowest points, and E at MC = MR. Mark P, Q and C and shade supernormal profit. Draw a second version with price below AC for the loss."
+      ],
+      "tip": "A loss does not mean shut down. Shut down only if price is below AVC in the short run, or below AC in the long run. Firms can survive in the short run even if they are making a loss."
+    },
+    {
+      "h": "Worked example: price decisions in the short run",
+      "b": "This sample firm shows how the rules above give a different answer at three prices. All numbers are sample data.",
+      "points": [
+        "Sample data: fixed costs are €20. Total cost for outputs 0 to 7 is €20, 30, 38, 44, 52, 62, 76 and 94. Variable cost is total cost minus €20.",
+        "Marginal cost for outputs 1 to 7 is €10, 8, 6, 8, 10, 14 and 18. The lowest AVC is €8 (at outputs 3 and 4) and the lowest AC is €12.40, at output 5.",
+        "At a price of €13, the best output is 5. TR is €65, TC is €62 and profit is €3. MC of €10 is below €13 and the next unit's MC of €14 is above it. AR of €13 is above AC of €12.40.",
+        "At a price of €9, the best output is 4. TR is €36, TC is €52 and the loss is €16. AR of €9 is above AVC of €8, so the firm covers its variable costs.",
+        "Shutting down at €9 would lose all fixed costs, €20, which is more than the €16 loss. So the firm continues to produce.",
+        "At a price of €7, the price is below the lowest AVC (€8) at every output, so revenue cannot cover variable costs. The firm shuts down and its loss is its fixed costs, €20.",
+        "Rule used: choose the output with the highest TR − TC (the last unit on the rising part of MC whose MC does not exceed the price). Shut down only if price is below minimum AVC."
+      ],
+      "tip": "In a question with AC, AVC and price, compare price with AC first (profit or loss), then with AVC (continue or shut down). Show the comparison in the answer."
+    },
+    {
+      "h": "Long-run equilibrium",
+      "b": "In the long run all factors are variable and firms can enter and leave. Free entry and perfect knowledge then wipe out any supernormal profit, leaving only normal profit.",
+      "points": [
+        "With free entry and exit and perfect knowledge, supernormal profit attracts new firms and losses drive firms out.",
+        "Supernormal profit: firms see it and enter. Market supply shifts right (S₁ to S₂) and price falls (P₁ to P₂). The firm's horizontal demand curve moves down (D₁ = AR₁ = MR₁ to D₂ = AR₂ = MR₂). Entry continues until supernormal profit is gone.",
+        "Loss: firms leave, market supply shifts left, and price rises until losses are removed.",
+        "Long-run equilibrium: AR = AC, so the firm earns only normal profit, and no firm wants to enter or leave. The firm produces at the minimum point of its AC curve, where MC = AC = MR = AR = price.",
+        "A firm that is not producing at the minimum point of its AC in the long run will not earn normal profit and will be forced out. In the long run only the most efficient firms will survive.",
+        "Diagram: Price/Cost (€) and Quantity axes. Draw D = AR = MR horizontal touching the lowest point of AC at E, with MC cutting AC at that point. Label P, C, Q, MC, AC, D/AR/MR and E.",
+        "Explanation points: equilibrium at E where MC = MR; output Q; sold at price P; costs at level C; normal profit as AR = AC; efficient as costs are at the lowest point of AC."
+      ],
+      "tip": "Entry shifts the market supply curve, not the firm's cost curves. The firm's price falls because the market price falls. Do not draw the firm's price above AC in the long run."
+    },
+    {
+      "h": "Adjusting to a change in demand or supply",
+      "b": "When demand or supply changes, a perfectly competitive industry adjusts in two stages. Prices move first and the number of firms follows.",
+      "points": [
+        "A rise in industry demand (market D shifts right) raises price and industry output. Each firm's horizontal demand curve moves up, and in the short run existing firms earn supernormal profit.",
+        "In the long run new firms enter, supply shifts right, price falls back and output rises further. Each firm returns to normal profit at the minimum of its AC, if firms' costs do not change.",
+        "A fall in industry demand (market D shifts left) lowers price and firms earn losses. In the long run firms leave, supply shifts left, price rises back and each remaining firm returns to normal profit.",
+        "A rise in industry costs or a fall in supply (S shifts left) raises price and cuts industry output. A fall in costs or a rise in supply (S shifts right) lowers price and raises output. A tax or subsidy has the same effect.",
+        "Compare short run and long run. Short run: price may be above or below AC, and profit may be supernormal, normal or a loss. Long run: price equals minimum AC, profit is normal and the firm produces at minimum AC.",
+        "Diagram: draw the market on the left (D₁ to D₂, new price P₂ and quantity Q₂, then S₁ to S₂). Draw the firm on the right, with the horizontal line moving from P₁ to P₂ and back as supply increases. Label short-run and long-run points."
+      ],
+      "tip": "For the effect of a cost rise, say supply shifts left, price rises, some firms leave, and the remaining firms return to normal profit."
+    },
+    {
+      "h": "Efficiency of perfect competition",
+      "b": "Perfect competition is the benchmark for efficiency. In the long run it achieves two kinds of efficiency that other structures do not.",
+      "points": [
+        "Productive efficiency means producing at the lowest possible average cost, the minimum of AC. It is achieved in the long run, so there is no waste of scarce resources.",
+        "Allocative efficiency means price equals marginal cost (P = MC), so resources are used to make the goods consumers value at least as much as the cost of the extra unit.",
+        "Perfect competition achieves both in the long run, so it is the benchmark for judging other structures."
+      ],
+      "tip": "Efficiency in an answer means producing at the minimum of AC. Add allocative efficiency (P = MC) only if the question asks for efficiency in general."
+    },
+    {
+      "h": "Advantages and disadvantages of perfect competition",
+      "b": "The outcome is good for consumers but rests on assumptions that rarely hold. A balanced answer gives one of each, with the reason.",
+      "points": [
+        "Advantages: low prices, because price equals minimum AC and consumers are not exploited. There is efficiency, with no waste of scarce resources.",
+        "Further advantages: only normal profit, so consumers are not exploited. There is no spending on advertising, which saves consumers paying higher prices, and free entry and exit for firms.",
+        "Disadvantages: little scope for economies of scale (cost savings from large output), so firms stay small. There is little choice, because goods are identical.",
+        "Further disadvantages: little scope for research and development, because there is no supernormal profit to fund it. The assumptions also rarely hold in real markets."
+      ],
+      "tip": "For one advantage and one disadvantage, give a heading and a reason. Do not discuss monopoly or oligopoly in an answer on perfect competition."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Price taker",
+      "definition": "A firm that must accept the market price because it is too small to influence it."
+    },
+    {
+      "term": "D = AR = MR",
+      "definition": "For a perfectly competitive firm, demand, average revenue and marginal revenue are all the same horizontal line at the market price."
+    },
+    {
+      "term": "Marginal cost (MC)",
+      "definition": "The extra cost of producing one more unit."
+    },
+    {
+      "term": "Average cost (AC)",
+      "definition": "Total cost divided by output."
+    },
+    {
+      "term": "Average variable cost (AVC)",
+      "definition": "Variable cost divided by output."
+    },
+    {
+      "term": "Normal profit",
+      "definition": "The minimum reward needed to keep the entrepreneur in the industry, included in costs."
+    },
+    {
+      "term": "Supernormal profit",
+      "definition": "Profit above normal profit, earned when AR is greater than AC."
+    },
+    {
+      "term": "Short run",
+      "definition": "A period in which at least one factor of production is fixed and firms cannot enter or leave the industry."
+    },
+    {
+      "term": "Long run",
+      "definition": "A period in which all factors are variable and firms can enter and leave the industry."
+    },
+    {
+      "term": "Shutdown point",
+      "definition": "The price below minimum AVC, at which a firm cannot cover its variable costs and stops producing in the short run."
+    },
+    {
+      "term": "Productive efficiency",
+      "definition": "Producing at the lowest possible average cost, at the minimum of the AC curve."
+    },
+    {
+      "term": "Allocative efficiency",
+      "definition": "Producing where price equals marginal cost, so resources go to goods consumers value."
+    },
+    {
+      "term": "Free entry and exit",
+      "definition": "No barriers stop firms entering or leaving the industry."
+    },
+    {
+      "term": "Profit maximisation",
+      "definition": "Producing the output where MC = MR, with MC rising."
+    },
+    {
+      "term": "Homogeneous goods",
+      "definition": "Goods that are identical from every seller."
+    },
+    {
+      "term": "Economies of scale",
+      "definition": "The fall in average cost as a firm's output rises."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Profit-maximising rule",
+      "definition": "Produce where MC = MR, with MC cutting MR from below. For a perfectly competitive firm MR equals price."
+    },
+    {
+      "term": "Profit formula",
+      "definition": "Profit = (AR − AC) × Q, which equals TR − TC."
+    },
+    {
+      "term": "Demand curve facing a perfectly competitive firm",
+      "definition": "Horizontal at the market price, so D = AR = MR."
+    },
+    {
+      "term": "Labels on a perfect competition diagram",
+      "definition": "Price axis, quantity axis, P, C, Q, MC, AC, D = AR = MR and E (where MC = MR)."
+    },
+    {
+      "term": "Short-run cases for a perfectly competitive firm",
+      "definition": "Supernormal profit if AR > AC, normal profit if AR = AC, loss if AR < AC."
+    },
+    {
+      "term": "Shutdown rule, short run",
+      "definition": "Keep producing if price is above AVC even if there is a loss. Shut down if price is below AVC."
+    },
+    {
+      "term": "Shutdown rule, long run",
+      "definition": "A firm leaves the industry if price is below AC."
+    },
+    {
+      "term": "Long-run equilibrium conditions",
+      "definition": "MC = AC = MR = AR = price. The firm produces at the minimum of AC and earns normal profit."
+    },
+    {
+      "term": "What entry does to a perfectly competitive industry",
+      "definition": "Market supply shifts right, price falls, the firm's horizontal demand curve moves down, and supernormal profit disappears."
+    },
+    {
+      "term": "Sample data: price €13",
+      "definition": "Output 5, TR €65, TC €62, profit €3."
+    },
+    {
+      "term": "Sample data: price €9",
+      "definition": "Output 4, TR €36, TC €52, loss €16. The firm continues, because shutting down would lose its €20 of fixed costs."
+    },
+    {
+      "term": "Sample data: price €7",
+      "definition": "Price is below the lowest AVC of €8, so the firm shuts down and loses its fixed costs of €20."
+    },
+    {
+      "term": "Advantages of perfect competition",
+      "definition": "Low prices, efficiency, normal profit only, no advertising spending and free entry and exit."
+    },
+    {
+      "term": "Disadvantages of perfect competition",
+      "definition": "Little scope for economies of scale, little choice, little research and development and unrealistic assumptions."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 17,
+      "prompt": "A wheat farmer sells at the market price in a perfectly competitive market. Using a fully labelled diagram, explain how the farm reaches long-run equilibrium and why it then earns only normal profit.",
+      "model": "Diagram: Price/Cost (€) on the vertical axis and Quantity on the horizontal. Draw a horizontal line D = AR = MR touching the lowest point of a U-shaped AC curve at E. Draw MC rising and cutting AC at its lowest point. Label P (price), C (average cost), Q (output), MC, AC, D/AR/MR and E. Explanation: equilibrium is at E where MC = MR, with MC rising. The firm produces output Q. It sells at price P, and its costs are at level C. The firm earns only normal profit, because AR = AC, so supernormal profit has been competed away by new firms entering. The firm is productively efficient, because it produces at the lowest point of the AC curve, so no scarce resources are wasted."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain, using two diagrams (the market and the firm), what happens when a perfectly competitive industry earns supernormal profit.",
+      "model": "Market diagram: D and S₁ give price P₁. Firm diagram: the horizontal D₁ = AR₁ = MR₁ at P₁ is above AC at the profit-maximising output, so the firm earns supernormal profit. With perfect knowledge, other firms see the profit, and with free entry they enter. Market supply shifts right from S₁ to S₂, so market price falls from P₁ to P₂. The firm's horizontal demand curve moves down from D₁ = AR₁ = MR₁ to D₂ = AR₂ = MR₂. Entry continues until price equals the minimum of AC and supernormal profit is gone, leaving normal profit."
+    },
+    {
+      "marks": 6,
+      "prompt": "A perfectly competitive firm's price is €9, its AC at the profit-maximising output is €13 and its AVC is €8. Should it continue to produce in the short run? Explain.",
+      "model": "Yes. Price (AR) of €9 is below AC of €13, so the firm makes a loss. But AR of €9 is above AVC of €8, so it covers its variable costs and contributes towards its fixed costs. If it shut down it would lose all of its fixed costs, which is a larger loss. In the sample data used in these notes, the loss at €9 was €16, which is less than the fixed costs of €20. So the firm should continue to produce in the short run. In the long run, if price stays below AC, it should leave the industry."
+    },
+    {
+      "marks": 8,
+      "prompt": "A perfectly competitive firm's costs rise. Show and explain the effect on the industry in the short and long run.",
+      "model": "A rise in costs shifts market supply to the left, so price rises and industry output falls. Each firm's AC and MC shift up. In the short run, if the price rise is smaller than the rise in costs, firms earn less than normal profit or make a loss. They continue if price is above AVC. In the long run some firms leave the industry, so supply shifts further left and price rises until the remaining firms again earn only normal profit, producing at the new, higher minimum of AC, where price equals that minimum AC."
+    }
+  ]
+}

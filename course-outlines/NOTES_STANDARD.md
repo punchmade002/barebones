@@ -172,6 +172,58 @@ at a time**; the build warns about part-written chapters.
 - **Past papers** in the app are from the previous (1999) syllabus. Packages list only the
   question topics that are still on the 2025 specification.
 
+## Subject notes: physics
+
+- **Higher Level only.** As for chemistry: where the package marks an item [HL], put it in its
+  own block whose heading ends with " (Higher Level only)". Don't mark anything the package
+  doesn't mark. Where an outcome is partly bold, the normal part stays in an unmarked block.
+- **Formulas, symbols and units** are plain Unicode: v = u + at, s = ut + ½at², v² = u² + 2as,
+  F = ma, p = mv, ρ = m/V, E = mc², ω, λ, Δ, Ω, μ, m s⁻¹, m s⁻², kg m s⁻¹, N m⁻², J kg⁻¹ K⁻¹,
+  3.0 × 10⁸ m s⁻¹. Never use `$` or LaTeX. Write symbols the way the package writes them, which
+  follows the SEC *Formulae and Tables* booklet; say a formula is "in the Formulae and Tables
+  booklet" only where the package says so.
+- **Calculations** are worked step by step, one step per bullet: the formula, the known
+  quantities with units (convert prefixes such as km, g, ms first), the substitution, the answer
+  with its unit and sensible significant figures. Label invented numbers "sample data". Give
+  every vector its direction.
+- **Derivations** the package lists are written as numbered bullets, one algebraic step each,
+  starting from the definitions they use.
+- **Graphs:** say what goes on each axis (quantity and unit), the shape, and what the gradient
+  and the area under the line mean. Diagram bullets cover graphs as well as apparatus.
+- **Experiments and investigations** use the "Investigation" block type. Every piece of
+  apparatus or circuit gets a "Diagram:" bullet saying what to draw and label (for circuits,
+  the components and where each meter goes).
+- **Past papers** in the app are from the previous syllabus (examined to June 2026). Packages
+  list only the question topics that are still on the 2025 specification, plus what the 2025
+  SEC sample papers show about the new paper.
+
+## Subject notes: economics
+
+- **No Higher Level marking.** The specification marks no outcome as Higher Level only, so no
+  heading gets " (Higher Level only)". Higher Level depth comes from explanation and evaluation.
+- **Diagrams:** every diagram the package names gets a "Diagram:" bullet, last in its block:
+  the axis labels (e.g. "Price (€)", "Quantity"), each curve and its label (D, S, MC, AC, MR,
+  AR), the equilibrium or profit-maximising point, and any shift with its direction (D₁ to D₂).
+  Keep it under 50 words. The block's points explain what the diagram shows.
+- **Calculations** (elasticities, multipliers, national income, index numbers, costs and
+  revenue) are worked step by step, one step per bullet: the formula, the substitution, the
+  answer, then what the answer means (e.g. "PED is −1.8, so demand is price elastic"). Use
+  plain Unicode (Δ, ×, ÷, ≥, %). Label invented numbers "sample data".
+- **Teach the answer shape examiners reward:** define the concept, explain the mechanism (cause
+  then effect, step by step), apply it to a context, then evaluate (limitations, who gains and
+  who loses, what it depends on). Evaluation points are good `tip` and "Comparison / evaluation"
+  material.
+- **Figures that change** (inflation, unemployment, interest rates, tax rates, budget amounts,
+  GDP, GNI*, debt): use only figures in the package's "Checked facts" table, each with its
+  source and period ("CSO, Q2 2026"). Without one, explain how the measure works and leave the
+  number out. Stable definitions and formulas are fine.
+- **Irish and EU context:** name the bodies the package names (CSO, Central Bank of Ireland,
+  ECB, Department of Finance, Irish Fiscal Advisory Council, ESRI, CCPC, ComReg, CRU, Eurostat)
+  rather than generic ones.
+- **Lists examiners ask for** ("three causes of…", "two effects of…") are good fact cards.
+- **Past papers** from 2021 are on the 2019 specification. Earlier papers (2015–2020) were set
+  on the previous syllabus; packages use them only for topics still on the specification.
+
 ## Subject notes: history
 
 - **Scope** comes from `course-outlines/history.md`: each subsection's Syllabus, Case study, Key

@@ -1,0 +1,364 @@
+{
+  "loId": "phy3-s1",
+  "chapterId": "phy3",
+  "subsection": "1. Scalars, vectors and resultants",
+  "syllabusRef": "1.1 LA, 1.1.4",
+  "notes": [
+    {
+      "h": "Scalar and vector quantities",
+      "b": "Some quantities are fully described by a number and a unit. Others also need a direction. Physics splits every measurable quantity into these two groups, scalar and vector, because they follow different rules when combined.",
+      "points": [
+        "A scalar quantity has magnitude (size) only. A vector quantity has both magnitude and direction. These are the two wordings to use whenever a question asks you to distinguish them.",
+        "Scalar examples: distance, speed, mass, time, energy, work, power, temperature, density, volume, pressure and electric charge. None of these has a direction, so a number and a unit say everything about them.",
+        "Vector examples: displacement, velocity, acceleration, force (including weight), momentum, electric field strength and magnetic flux density. Each only makes sense with a direction, such as 20 N to the left.",
+        "Distance (scalar) pairs with displacement (vector). Distance is the length of the path travelled. Displacement is the straight-line change in position, with a direction.",
+        "Speed (scalar) pairs with velocity (vector). Speed is the magnitude of the velocity, which means it is the velocity with the direction removed.",
+        "A vector changes whenever its direction changes, even if its size stays the same. The Moon orbiting the Earth at constant speed has a changing velocity because its direction of motion keeps changing.",
+        "A quantity that seems to have a direction in everyday speech is not automatically a vector. Electric current has a direction round a circuit but is a scalar, and pressure acts in all directions and is a scalar."
+      ],
+      "tip": "Give magnitude and direction for a vector and magnitude only for a scalar, with a valid named example of each (not current for a vector). A 2019 Ordinary Level question on an orbiting astronaut wanted: speed constant, direction changing, so velocity changes."
+    },
+    {
+      "h": "Stating a vector and adding scalars and vectors",
+      "b": "A vector answer is incomplete without a direction. This also changes how quantities are added: scalars add as ordinary numbers, vectors do not.",
+      "points": [
+        "A vector is stated by giving its size, its unit and its direction, for example 20 N to the left, 5 m s⁻¹ due north, or 30 N at 40° above the horizontal. A number alone, such as \"force is 20\", is not a full statement of a vector.",
+        "On a straight line, the direction is given by a sign. Choose one direction as positive, and then a vector in the opposite direction is negative.",
+        "A scalar is added by ordinary arithmetic: 2 kg + 3 kg = 5 kg. Vectors must be added with their directions taken into account.",
+        "The size of a resultant (the single vector that has the same effect as all those added) can be smaller than, equal to, or larger than the sizes of the vectors added.",
+        "Forces of 3 N and 4 N can give 1 N, 5 N or 7 N, or any value between.",
+        "Adding the magnitudes only works when the vectors point the same way. For 3 N and 4 N at right angles the answer is 5 N, not 7 N."
+      ],
+      "tip": "Always put a direction in the answer for a vector, and the unit. Don't add the sizes of two vectors that are not in the same direction."
+    },
+    {
+      "h": "Representing vectors with arrows",
+      "b": "A vector can be drawn as an arrow, which shows its size and its direction at a glance. Scale drawings and every force diagram rely on this.",
+      "points": [
+        "The length of the arrow is proportional to the magnitude, using a stated scale such as 1 cm = 2 N. The arrowhead shows the direction, and the tail is where the vector starts.",
+        "In writing, a vector is shown in bold or with an arrow over the letter, F or F⃗. The plain letter F, or |F|, stands for its magnitude only.",
+        "Label every arrow in a diagram with its name and, where known, its size and unit. An arrow without an arrowhead or a label is incomplete.",
+        "Two vectors are equal if they have the same magnitude and the same direction, wherever they are drawn. So a vector can be moved across a diagram without turning it or changing its length.",
+        "The negative of a vector, −A, has the same magnitude and the opposite direction. This is why a vector pointing left is −F when right is chosen as positive.",
+        "Diagram: two arrows from separate starting points, A drawn 3 units long to the right and B drawn 4 units long pointing up. Show the scale, arrowheads on both, and the labels A and B."
+      ],
+      "tip": "Put an arrowhead on every vector and label each one."
+    },
+    {
+      "h": "The resultant of vectors along one line",
+      "b": "Once you can draw vectors, you can combine them. The result is the resultant, and for two special cases (along one line, or at right angles) it needs only simple arithmetic or Pythagoras.",
+      "points": [
+        "The resultant of two or more vectors is the single vector that has the same effect as all of them together: their vector sum. For forces, it is the net (resultant) force.",
+        "Vectors added must be the same kind of quantity, forces with forces or velocities with velocities. The resultant has the same unit as the vectors added.",
+        "Along the same line, choose a positive direction and add with signs. In the same direction the sizes add: 3 N + 4 N = 7 N.",
+        "In opposite directions you subtract, and the resultant points the way the larger one does: 4 N right and 3 N left give 1 N right.",
+        "Worked example (sample data): forces of 12 N to the right and 5 N to the left act on a block. Taking right as positive, 12 − 5 = +7, so the resultant is 7 N to the right."
+      ]
+    },
+    {
+      "h": "The resultant of vectors at right angles",
+      "b": "When two vectors are at right angles they are the two shorter sides of a right-angled triangle, and the resultant is the longest side.",
+      "points": [
+        "At right angles, draw the vectors head to tail (the second starts where the first ends). The resultant is the hypotenuse (longest side) of the right-angled triangle, so its magnitude is R = √(A² + B²), by Pythagoras.",
+        "Its direction is θ = tan⁻¹(B/A), the angle measured from A. Say which vector the angle is measured from, since the angle means nothing without a reference line.",
+        "Worked example (sample data): a hiker walks 3.0 km east then 4.0 km north. The distance walked is 3.0 + 4.0 = 7.0 km. The displacement is √(3.0² + 4.0²) = 5.0 km at tan⁻¹(4.0/3.0) = 53.1° north of east.",
+        "This shows why distance (scalar) and displacement (vector) differ: the hiker walked 7.0 km but ended only 5.0 km from the start, and the displacement has a direction."
+      ],
+      "tip": "Pythagoras only works when the two vectors are at right angles. For any other angle use the methods in the next blocks. Put your calculator in degree mode, not radians, for angles."
+    },
+    {
+      "h": "Adding vectors at any angle (Higher Level only)",
+      "b": "Most real vectors are not along one line or at right angles. Two drawing methods give the resultant for any angle, and both give the same answer.",
+      "points": [
+        "Triangle (head-to-tail) method: draw the first vector, then draw the second starting at the head of the first. The resultant goes from the tail of the first to the head of the second.",
+        "The order does not matter, A + B = B + A, so you get the same resultant whichever vector you draw first.",
+        "Parallelogram method: draw both vectors from the same point, then complete the parallelogram. The resultant is the diagonal from that starting point, and it is the same resultant as the triangle gives.",
+        "A scale drawing finds the resultant by measuring. Measure the diagonal with a ruler and the angle with a protractor, then convert the length back to a size using the scale.",
+        "For more than two vectors, add them one at a time head to tail, or use components (the method in the later blocks). Components are more accurate than a drawing.",
+        "Diagram: the parallelogram for two forces F₁ and F₂ at an angle, with the diagonal labelled R (resultant) and arrowheads on all vectors. Draw the triangle version beside it."
+      ],
+      "tip": "Draw a ruler-and-protractor scale drawing carefully, with a stated scale. Don't use Pythagoras for two vectors that are not at right angles."
+    },
+    {
+      "h": "Resolving a vector into components (Higher Level only)",
+      "b": "Resolving is the reverse of finding a resultant. A slanted vector is replaced by two perpendicular vectors, called components, which together have the same effect. This turns a two-dimensional problem into two one-dimensional ones.",
+      "points": [
+        "Resolving a vector means replacing it with two perpendicular vectors (components) whose sum is the original vector. They are usually along two perpendicular axes, horizontal and vertical or parallel and perpendicular to a surface.",
+        "For a vector F at an angle θ to the x-axis, the component along x is Fx = F cos θ and the component along y is Fy = F sin θ. Cos goes with the component next to the angle, and sin with the component opposite it.",
+        "To get back from components: F = √(Fx² + Fy²) and θ = tan⁻¹(Fy/Fx).",
+        "If the angle φ is measured from the vertical instead, cos and sin swap: the vertical component is F cos φ and the horizontal component is F sin φ.",
+        "Perpendicular components act independently, so the horizontal component has no effect on the vertical balance of forces or the vertical motion, and vice versa.",
+        "Signs follow your chosen positive directions, so a component pointing left or down is negative.",
+        "Worked example (sample data): a force of 50 N acts at 30° above the horizontal. Horizontal component = 50 cos 30° = 43.3 N. Vertical component = 50 sin 30° = 25.0 N. Check: 43.3² + 25.0² = 2500, which is 50².",
+        "Diagram: an arrow F at angle θ above a horizontal axis. Add dashed lines to the axes to make a right-angled triangle, and label Fx = F cos θ along the axis and Fy = F sin θ vertical, with arrowheads."
+      ],
+      "tip": "Resolve a velocity into horizontal and vertical components with the cos form for the horizontal and the sin form for the vertical, measured from the horizontal. Check which axis the angle is measured from before you choose cos or sin. Both components need a labelled diagram with arrowheads."
+    },
+    {
+      "h": "Resolving step by step, and the resultant by components (Higher Level only)",
+      "b": "The method for resolving is the same every time. Once you can resolve, you can add any number of vectors at any angles by adding their components.",
+      "points": [
+        "Method for resolving: 1. Draw the vector and choose two perpendicular axes.",
+        "2. Mark the angle θ between the vector and one axis.",
+        "3. Draw the right-angled triangle with the vector as the hypotenuse.",
+        "4. The component next to θ is F cos θ, and the component opposite θ is F sin θ.",
+        "5. Give each component its direction and unit. 6. Check that Fx² + Fy² = F².",
+        "Worked example (sample data): a velocity of 40 m s⁻¹ at 25° to the horizontal has a horizontal component 40 cos 25° = 36.3 m s⁻¹ and a vertical component 40 sin 25° = 16.9 m s⁻¹."
+      ],
+      "tip": "Don't draw a component as an extra force beside the original. Draw components dashed, and never count them in the resultant as well."
+    },
+    {
+      "h": "The resultant by components: method and worked example (Higher Level only)",
+      "b": "To add vectors at any angle without a scale drawing, resolve each one along the same two axes, add the components, and recombine. This is the exact method, and it includes combined velocities such as a boat in a river.",
+      "points": [
+        "Method: 1. Resolve each vector along the same two axes. 2. Add the x-components, with signs, to get Rx. 3. Add the y-components to get Ry.",
+        "4. R = √(Rx² + Ry²). 5. θ = tan⁻¹(Ry/Rx), and state which axis it is measured from. 6. Give the direction in words, for example \"12.5° to the water flow\".",
+        "Use the signs of Rx and Ry to place the angle in the right quadrant (quarter of the plane). If Rx is negative and Ry is positive, the resultant points up and to the left.",
+        "Worked example (sample data): 8.0 N along the x-axis and 6.0 N at 60° to it. Rx = 8.0 + 6.0 cos 60° = 11.0 N. Ry = 6.0 sin 60° = 5.20 N.",
+        "In the same example, R = √(11.0² + 5.20²) = 12.2 N, at θ = tan⁻¹(5.20/11.0) = 25.3° from the 8.0 N force.",
+        "Check by the cosine rule (an optional check, not the main method): R² = 8.0² + 6.0² + 2(8.0)(6.0) cos 60° = 148, so R = 12.2 N."
+      ]
+    },
+    {
+      "h": "Combined velocities: river and boat questions (Higher Level only)",
+      "b": "A swimmer or boat in a flowing river has two velocities, and components give the velocity over the ground.",
+      "points": [
+        "Worked example (sample data): a swimmer heads straight across a river at 1.2 m s⁻¹ and the current is 0.9 m s⁻¹. The resultant velocity is √(1.2² + 0.9²) = 1.5 m s⁻¹, at tan⁻¹(0.9/1.2) = 36.9° from the line across, downstream.",
+        "Worked example in the style of a boat question (sample data): a boat moves at 3.0 m s⁻¹ at 30° to a water flow of 1.0 m s⁻¹, both measured downstream. Parallel component = 3.0 cos 30° = 2.60 m s⁻¹.",
+        "In the same boat example, the perpendicular component = 3.0 sin 30° = 1.50 m s⁻¹.",
+        "Add the flow to the parallel component: 2.60 + 1.0 = 3.60 m s⁻¹. The resultant is √(3.60² + 1.50²) = 3.90 m s⁻¹, at tan⁻¹(1.50/3.60) = 22.6° to the water flow."
+      ],
+      "tip": "For a boat or river question, resolve the boat's velocity into components parallel and perpendicular to the flow, add the flow to the parallel part, then combine with Pythagoras. State the angle and the line it is measured from, because tan⁻¹ gives the angle only from the x-axis."
+    },
+    {
+      "h": "Forces at an angle (Higher Level only)",
+      "b": "A push or pull that is not along the surface has two effects. Resolving it shows which part moves the object along and which part changes how hard the surface pushes back.",
+      "points": [
+        "For an object on a horizontal surface pulled at angle θ above the horizontal, the horizontal component F cos θ pulls it along. The vertical component F sin θ partly lifts it.",
+        "The normal reaction (the push of the surface on the object, at right angles to the surface) is therefore N = mg − F sin θ for a pull, less than mg. For a downward push at an angle it is N = mg + F sin θ.",
+        "Worked example (sample data): a 20 kg case is pulled with 60 N at 35° above the horizontal. Horizontal component = 60 cos 35° = 49.1 N. Vertical component = 60 sin 35° = 34.4 N.",
+        "Weight = 20 × 9.8 = 196 N, so N = 196 − 34.4 = 162 N. If the surface is smooth (no friction), a = 49.1/20 = 2.46 m s⁻², using F_net = ma.",
+        "Equilibrium means the resultant is zero, so the components in each direction add to zero separately: ΣFx = 0 and ΣFy = 0. Three forces in equilibrium form a closed triangle when drawn head to tail."
+      ],
+      "tip": "When a force pulls up at an angle, the normal reaction is smaller than mg."
+    },
+    {
+      "h": "Inclined planes: components of the weight and a worked block (Higher Level only)",
+      "b": "On a slope, horizontal and vertical axes are awkward. It is easier to resolve the weight along and at right angles to the slope, so that the motion is along one axis only.",
+      "points": [
+        "For a slope at angle θ to the horizontal, resolve the weight W = mg into a component parallel to the slope, mg sin θ (down the slope), and a component perpendicular to the slope, mg cos θ (into the slope). Choose axes parallel and perpendicular to the plane.",
+        "The angle between the weight and the perpendicular to the slope equals the angle of the slope, θ. This is why the perpendicular component is mg cos θ and the parallel one is mg sin θ.",
+        "There is no acceleration perpendicular to the slope, so the normal reaction is N = mg cos θ, when no other force has a perpendicular component. It is not mg.",
+        "Along the slope, F_net = mg sin θ − friction if the object slides down, and a = F_net/m. On a smooth slope a = g sin θ, which does not depend on the mass.",
+        "Worked example (sample data): a 5.0 kg block on a smooth 30° slope. W = 5.0 × 9.8 = 49 N. Down the slope: 49 sin 30° = 24.5 N. Perpendicular: 49 cos 30° = 42.4 N, so N = 42.4 N.",
+        "In the same example, a = 24.5/5.0 = 4.9 m s⁻² down the slope, which equals g sin 30°."
+      ]
+    },
+    {
+      "h": "Inclined planes: friction, a car on a hill and a diagram (Higher Level only)",
+      "b": "Friction and a driving force change the sums along the slope, and a labelled diagram shows all the forces.",
+      "points": [
+        "With friction (sample data): the same block with a friction force of 10 N up the slope has F_net = 24.5 − 10 = 14.5 N down the slope, so a = 14.5/5.0 = 2.9 m s⁻².",
+        "A car moving at constant speed up a hill has zero resultant force. The driving force equals friction plus mg sin θ, and the normal reaction is mg cos θ.",
+        "The car's four forces are the weight (vertical), the normal reaction (perpendicular to the slope), friction (down the slope) and the driving force (up the slope).",
+        "Diagram: a block on a slope with the angle θ marked. Draw weight mg vertical, dashed components mg sin θ (down the slope) and mg cos θ (into the slope), and normal reaction N out of the slope. Mark θ again between mg and the perpendicular."
+      ],
+      "tip": "On a slope the weight's parallel component is mg sin θ, not mg cos θ. Draw the weight's components dashed and don't count them as extra forces. For a car on a hill, mark the applied force, friction, the weight and the normal reaction, each labelled, with no extra forces."
+    },
+    {
+      "h": "Investigation: verifying the law of addition of vectors, aim and apparatus (Higher Level only)",
+      "b": "This experiment tests the idea behind the whole chapter. If a third force balances two others, then the third must be equal in size and opposite in direction to the resultant of those two.",
+      "points": [
+        "Aim and law: the vector sum (resultant) of two forces is equal in size and opposite in direction to the third force that balances them. Equivalently, the three forces F₁, F₂ and F₃ in equilibrium add to zero as vectors.",
+        "Apparatus: a ring (or knotted string) joined to three newton balances (spring balances that read force in newtons), with a drawing board and paper under the ring, the balances hooked to pins or fixed points, a protractor, a ruler and a pencil.",
+        "Three systems of weights and pulleys can replace the balances."
+      ]
+    },
+    {
+      "h": "Investigation: verifying the law of addition of vectors, method and results (Higher Level only)",
+      "b": "The method balances two forces with a third, then compares the third force with the drawn resultant of the other two.",
+      "points": [
+        "Method: 1. Pull the three balances to different positions so the ring rests at the centre of the paper with the strings at different angles. 2. When the ring is stationary, read each force F₁, F₂ and F₃, after checking the zero error of each balance.",
+        "3. Mark the direction of each string on the paper with pencil dots. 4. Remove the paper and draw the three forces from the ring along those directions. 5. Choose a scale, for example 1 cm = 1 N.",
+        "6. Draw F₁ and F₂ head to tail (or as a parallelogram), and measure the diagonal (the resultant) and its angle. 7. Compare it with F₃: it should have the same size and the opposite direction. 8. Repeat for different angles and forces.",
+        "Result: the resultant of F₁ and F₂ equals F₃ in magnitude within the experimental uncertainty and points opposite to F₃, along the same line. The three forces form a closed triangle. Equivalently, the x-components of the three forces add to zero, and so do the y-components.",
+        "Precautions: zero the balances and read them with the eye level with the pointer, to avoid parallax error. Hold the balances horizontal and in the plane of the paper, and take readings only when the ring is stationary. Measure angles carefully. A zero error is a systematic error.",
+        "Diagram: a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, with the angles shown. Beside it draw the scale diagram, the parallelogram or triangle."
+      ],
+      "tip": "\"Verify\" means compare your results with the law and conclude within experimental error. It does not mean getting an exact match. The resultant of F₁ and F₂ is equal and opposite to F₃, not equal to it in direction. The ring must be at rest."
+    },
+    {
+      "h": "Investigation: one dimension and secondary data (Higher Level only)",
+      "b": "The law also has to be checked along a straight line, and from readings someone else collected. The method is the same comparison.",
+      "points": [
+        "One dimension: two balances (or two forces) act along one straight line on a trolley or ring, with a third force balancing them. The resultant of two opposite forces is their difference, in the direction of the larger.",
+        "Secondary data (readings taken by someone else): given a table of F₁, F₂ and F₃ and the angles between them, resolve the forces into components or draw to scale. Check that the components in each direction add to zero, or that the resultant equals F₃ in size.",
+        "To decide whether the law is verified, calculate the percentage difference between the calculated resultant and F₃ and compare it with the uncertainty.",
+        "Worked example (sample data): F₁ = 3.1 N along the x-axis, F₂ = 4.0 N along the y-axis, and the third balance reads F₃ = 5.1 N. The resultant of F₁ and F₂ is √(3.1² + 4.0²) = 5.06 N at tan⁻¹(4.0/3.1) = 52.2° above the x-axis.",
+        "F₃ = 5.1 N should point opposite to this, at 52.2° below the negative x-axis. The resultant equals F₃ to within 1%, so the law is verified.",
+        "No graph is needed because the check is a comparison of size and direction. For several trials, an optional graph of calculated resultant (y) against measured F₃ (x) should be a straight line through the origin with gradient 1."
+      ],
+      "tip": "For a described experiment, include apparatus, method and observation. A new-format paper may ask you to describe, draw, calculate or show that, so label every arrow and give a conclusion."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Scalar quantity",
+      "definition": "A quantity with magnitude (size) only, such as distance, speed, mass or energy."
+    },
+    {
+      "term": "Vector quantity",
+      "definition": "A quantity with both magnitude and direction, such as displacement, velocity, force or momentum."
+    },
+    {
+      "term": "Magnitude",
+      "definition": "The size of a quantity, without its direction."
+    },
+    {
+      "term": "Distance",
+      "definition": "The total length of the path travelled; a scalar."
+    },
+    {
+      "term": "Displacement",
+      "definition": "The straight-line change in position, with a direction; a vector."
+    },
+    {
+      "term": "Speed",
+      "definition": "The magnitude of the velocity; a scalar."
+    },
+    {
+      "term": "Velocity",
+      "definition": "Speed in a stated direction; a vector."
+    },
+    {
+      "term": "Resultant",
+      "definition": "The single vector that has the same effect as all the vectors added together, their vector sum."
+    },
+    {
+      "term": "Net force",
+      "definition": "The resultant of all the forces acting on an object."
+    },
+    {
+      "term": "Component",
+      "definition": "One of two perpendicular vectors whose sum is the original vector."
+    },
+    {
+      "term": "Resolving a vector",
+      "definition": "Replacing a vector with two perpendicular components that together have the same effect."
+    },
+    {
+      "term": "Head-to-tail method",
+      "definition": "Drawing the second vector from the head of the first; the resultant runs from the tail of the first to the head of the second."
+    },
+    {
+      "term": "Parallelogram method",
+      "definition": "Drawing two vectors from the same point and completing the parallelogram; the diagonal is the resultant."
+    },
+    {
+      "term": "Normal reaction",
+      "definition": "The force of a surface on an object, acting at right angles to the surface."
+    },
+    {
+      "term": "Equilibrium",
+      "definition": "The state of an object when the resultant force on it is zero."
+    },
+    {
+      "term": "Verify",
+      "definition": "To compare results with a law and conclude whether they agree within experimental error."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Fx and Fy: components of a force F at angle θ",
+      "definition": "Fx = F cos θ along the axis the angle is measured from, and Fy = F sin θ at right angles to it. F is the size of the force in N, θ is the angle in degrees. The components have the same unit as F."
+    },
+    {
+      "term": "Resultant of two perpendicular vectors",
+      "definition": "R = √(A² + B²), where A and B are the sizes of the two vectors, with direction θ = tan⁻¹(B/A) measured from A. R has the same unit as A and B."
+    },
+    {
+      "term": "Method: resolving a vector",
+      "definition": "Draw the vector and two perpendicular axes; mark θ; draw the right-angled triangle; component next to θ is F cos θ, opposite is F sin θ; give directions and units; check Fx² + Fy² = F²."
+    },
+    {
+      "term": "Method: resultant by components",
+      "definition": "Resolve each vector along the same axes; add x-components to get Rx; add y-components to get Ry; R = √(Rx² + Ry²); θ = tan⁻¹(Ry/Rx), and state which axis it is from."
+    },
+    {
+      "term": "Weight components on a slope of angle θ",
+      "definition": "Parallel to the slope, down it: mg sin θ. Perpendicular to the slope, into it: mg cos θ. Here m is mass in kg, g = 9.8 m s⁻², and the weight mg is in N."
+    },
+    {
+      "term": "Acceleration on a smooth slope",
+      "definition": "a = g sin θ, in m s⁻², with g = 9.8 m s⁻². It does not depend on the mass."
+    },
+    {
+      "term": "Normal reaction on a slope; and for an upward pull on a horizontal surface",
+      "definition": "On a slope with no other perpendicular force, N = mg cos θ. When pulled at angle θ above the horizontal with force F, N = mg − F sin θ."
+    },
+    {
+      "term": "Scalars: examples",
+      "definition": "Distance, speed, mass, time, energy, work, power, temperature, density, volume, pressure, electric charge."
+    },
+    {
+      "term": "Vectors: examples",
+      "definition": "Displacement, velocity, acceleration, force (including weight), momentum, electric field strength, magnetic flux density."
+    },
+    {
+      "term": "Definition of scalar and vector (exam wording)",
+      "definition": "A scalar has magnitude only. A vector has magnitude and direction."
+    },
+    {
+      "term": "Pitfalls with vectors: three common mistakes",
+      "definition": "Adding sizes for vectors not in line (3 N and 4 N at right angles give 5 N, not 7 N); using Pythagoras for an angle that isn't 90°; mixing up sin and cos by using the wrong axis for θ."
+    },
+    {
+      "term": "Vector-addition experiment: the law tested",
+      "definition": "The resultant of two forces is equal in size and opposite in direction to the third force that balances them; the three forces add to zero, so they form a closed triangle."
+    },
+    {
+      "term": "Vector-addition experiment: two precautions",
+      "definition": "Zero the balances (zero error) and read with the eye level with the pointer (parallax). Hold the balances horizontal in the plane of the paper and read only when the ring is at rest."
+    },
+    {
+      "term": "Worked result: 3.0 km east then 4.0 km north",
+      "definition": "Distance 7.0 km. Displacement 5.0 km at 53.1° north of east, since tan⁻¹(4.0/3.0) = 53.1°."
+    },
+    {
+      "term": "Worked result: 50 N at 30° above the horizontal",
+      "definition": "Horizontal component 50 cos 30° = 43.3 N. Vertical component 50 sin 30° = 25.0 N."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Distinguish between a scalar quantity and a vector quantity. Name one example of each.",
+      "model": "A scalar quantity has magnitude (size) only. A vector quantity has both magnitude and direction. For example, mass or speed is a scalar, because it needs only a number and a unit. Force or velocity is a vector, because it needs a direction as well, such as 20 N to the left. A related pair is distance (scalar) and displacement (vector): distance is the length of the path travelled, while displacement is the straight-line change in position with a direction. Speed is the magnitude of velocity."
+    },
+    {
+      "marks": 8,
+      "prompt": "A girl walks 60 m due east and then 80 m due north. Find (i) the distance walked, (ii) the magnitude and direction of her displacement.",
+      "model": "(i) Distance is the length of the path travelled, a scalar: 60 + 80 = 140 m. (ii) Displacement is a vector. The two legs are at right angles, so draw them head to tail; the displacement is the hypotenuse. Magnitude = √(60² + 80²) = √10000 = 100 m. Direction θ = tan⁻¹(80/60) = 53.1°, so the displacement is 100 m at 53.1° north of east."
+    },
+    {
+      "marks": 9,
+      "prompt": "(Higher Level) A force of 80 N acts at 40° above the horizontal on a box. (i) Resolve it into horizontal and vertical components, with the aid of a labelled diagram. (ii) The box has a mass of 12 kg and is on a smooth horizontal floor. Calculate its acceleration and the normal reaction. (g = 9.8 m s⁻².)",
+      "model": "(i) Diagram: an arrow of 80 N at 40° above a horizontal axis, with dashed lines to the axes forming a right-angled triangle and the components labelled with arrowheads. Resolving a vector means replacing it with two perpendicular components. Horizontal component Fx = 80 cos 40° = 61.3 N. Vertical component Fy = 80 sin 40° = 51.4 N. (ii) The floor is smooth, so the horizontal component is the net force: a = F_net/m = 61.3/12 = 5.11 m s⁻². Vertically there is no acceleration, so N + 51.4 = mg = 12 × 9.8 = 117.6 N, giving N = 117.6 − 51.4 = 66.2 N."
+    },
+    {
+      "marks": 10,
+      "prompt": "(Higher Level) A 2.0 kg trolley is on a smooth slope at 25° to the horizontal. (i) Draw a labelled diagram showing the weight, the normal reaction and the components of the weight along and perpendicular to the slope. (ii) Calculate the acceleration of the trolley down the slope and the normal reaction. (g = 9.8 m s⁻².)",
+      "model": "(i) Diagram: a slope at 25° with the trolley on it. Draw the weight mg vertically down, the normal reaction N perpendicular to the slope and out of it, and the weight's dashed components mg sin θ down the slope and mg cos θ into the slope, with θ = 25° marked between the slope and the horizontal and again between mg and the perpendicular. (ii) W = 2.0 × 9.8 = 19.6 N. Component down the slope = 19.6 sin 25° = 8.28 N. Smooth slope, so this is the net force: a = 8.28/2.0 = 4.14 m s⁻² down the slope (equal to g sin 25°). There is no acceleration perpendicular to the slope, so N = mg cos θ = 19.6 cos 25° = 17.8 N."
+    },
+    {
+      "marks": 15,
+      "prompt": "(Higher Level) Describe a laboratory experiment to verify the law of addition of vectors (to find the resultant of two vectors). Your answer should include a labelled diagram, the measurements taken, how the results are analysed and two precautions.",
+      "model": "Law tested: the resultant of two forces is equal in size and opposite in direction to the third force that balances them. Diagram: a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, angles shown. Method: join three newton balances to a ring and pull them to different positions so the ring rests at the centre of the paper, after checking each balance for zero error. When the ring is stationary read F₁, F₂ and F₃. Mark the direction of each string with pencil dots, remove the paper and draw the three forces from the ring. Choose a scale, for example 1 cm = 1 N. Analysis: draw F₁ and F₂ head to tail (or as a parallelogram) and measure the diagonal and its angle. Compare it with F₃: it should be equal in size and opposite in direction, within experimental uncertainty, so the three forces form a closed triangle. Repeat for different angles and forces. Precautions: zero the balances, and read them with the eye level with the pointer to avoid parallax. Hold the balances horizontal and in the plane of the paper, and read only when the ring is stationary."
+    },
+    {
+      "marks": 9,
+      "prompt": "(Higher Level) A boat can travel at 4.0 m s⁻¹ in still water. It heads at 40° to the direction of a river's current of 2.0 m s⁻¹, both measured downstream. Find the magnitude of the resultant velocity and its angle to the current.",
+      "model": "Resolve the boat's velocity along and across the current. Parallel component = 4.0 cos 40° = 3.06 m s⁻¹. Perpendicular component = 4.0 sin 40° = 2.57 m s⁻¹. Add the current to the parallel part: total parallel = 3.06 + 2.0 = 5.06 m s⁻¹. Resultant = √(5.06² + 2.57²) = 5.68 m s⁻¹. Angle = tan⁻¹(2.57/5.06) = 26.9° to the current, so the resultant velocity is 5.68 m s⁻¹ at 26.9° to the direction of the current."
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Conservation of energy Notes | barebones</title>
+<meta name="description" content="Leaving Cert Physics notes: Conservation of energy. Energy changes form constantly, but the total never changes. This one principle lets you predict speeds…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/conservation-of-energy/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/conservation-of-energy/" />
+<meta property="og:title" content="Leaving Cert Physics: Conservation of energy Notes | barebones" />
+<meta property="og:description" content="Leaving Cert Physics notes: Conservation of energy. Energy changes form constantly, but the total never changes. This one principle lets you predict speeds…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Hooke's Law, Work and Energy",
+     "item": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Conservation of energy",
+     "item": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/conservation-of-energy/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/conservation-of-energy/#notes",
+   "name": "Conservation of energy: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Conservation of energy. Energy changes form constantly, but the total never changes. This one principle lets you predict speeds…",
+   "url": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/conservation-of-energy/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Conservation of energy"
+   },
+   "teaches": [
+    "The principle of conservation of energy",
+    "Mechanical energy when nothing is lost",
+    "When friction or air resistance acts",
+    "Energy changes in a falling object and a pendulum",
+    "Roller coasters, slides, pole vaulting and bouncing",
+    "Energy conversions in power stations, wind and brakes",
+    "Investigation: aim and variables",
+    "Investigation: apparatus, diagram and safety",
+    "Investigation: method",
+    "Investigation: results, graph and analysis",
+    "Investigation: errors and other set-ups",
+    "Secondary data: testing energy conservation",
+    "Applying the principle: method and standard problems",
+    "Applying the principle with friction",
+    "Springs and energy (Higher Level only)",
+    "Real-life reasoning with energy"
+   ],
+   "keywords": "Principle of conservation of energy, Isolated system, Mechanical energy, Energy transformation, Kinetic energy, Gravitational potential energy, Friction, Air resistance, Light gate, Reference level, Secondary data, Perpetual-motion machine, Elastic potential energy (Higher Level only)",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/hookes-law-work-and-energy/">Hooke's Law, Work and Energy</a></li><li aria-current="page">Conservation of energy</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Hooke's Law, Work and Energy</span>Conservation of energy</h1>
+        <p class="np-meta">16 sections · 13 key terms · Syllabus 1.4.4, 1.4 LA, 1.4.5</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-principle-of-conservation-of-energy">The principle of conservation of energy</a></li><li><a href="#mechanical-energy-when-nothing-is-lost">Mechanical energy when nothing is lost</a></li><li><a href="#when-friction-or-air-resistance-acts">When friction or air resistance acts</a></li><li><a href="#energy-changes-in-a-falling-object-and-a-pendulum">Energy changes in a falling object and a pendulum</a></li><li><a href="#roller-coasters-slides-pole-vaulting-and-bouncing">Roller coasters, slides, pole vaulting and bouncing</a></li><li><a href="#energy-conversions-in-power-stations-wind-and">Energy conversions in power stations, wind and brakes</a></li><li><a href="#investigation-aim-and-variables">Investigation: aim and variables</a></li><li><a href="#investigation-apparatus-diagram-and-safety">Investigation: apparatus, diagram and safety</a></li><li><a href="#investigation-method">Investigation: method</a></li><li><a href="#investigation-results-graph-and-analysis">Investigation: results, graph and analysis</a></li><li><a href="#investigation-errors-and-other-set-ups">Investigation: errors and other set-ups</a></li><li><a href="#secondary-data-testing-energy-conservation">Secondary data: testing energy conservation</a></li><li><a href="#applying-the-principle-method-and-standard">Applying the principle: method and standard problems</a></li><li><a href="#applying-the-principle-with-friction">Applying the principle with friction</a></li><li><a href="#springs-and-energy-higher-level-only">Springs and energy (Higher Level only)</a></li><li><a href="#real-life-reasoning-with-energy">Real-life reasoning with energy</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="the-principle-of-conservation-of-energy">
+      <h2>The principle of conservation of energy</h2>
+      <p class="np-lead">Energy changes form constantly, but the total never changes. This one principle lets you predict speeds and heights without working out forces.</p>
+      <ul>
+        <li>The principle of conservation of energy: energy cannot be created or destroyed. It can only be changed from one form to another, or transferred from one object to another.</li>
+        <li>The total amount of energy of an isolated system (one that exchanges nothing with its surroundings) stays constant.</li>
+        <li>Energy forms are transformed in everyday devices. The forms are kinetic, gravitational potential, elastic potential, heat, sound, light, electrical, chemical and nuclear. Examples are a falling object, a battery and a bulb, and a wind turbine.</li>
+        <li>Work done is the energy transferred. So the work done by the resultant force equals the change in kinetic energy, and the work done in lifting equals the increase in gravitational potential energy.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="mechanical-energy-when-nothing-is-lost">
+      <h2>Mechanical energy when nothing is lost</h2>
+      <p class="np-lead">When only gravity and elastic forces do work, kinetic and potential energy trade places and their sum stays fixed. This is the case most calculations use.</p>
+      <ul>
+        <li>Mechanical energy = E_k + E_P (gravitational and elastic). When only gravity and elastic forces do work, with no friction or air resistance, the mechanical energy stays constant.</li>
+        <li>So the loss in E_P equals the gain in E_k. In symbols, ½mu² + mgh₁ = ½mv² + mgh₂, where u is the starting speed, v is the final speed, and h₁ and h₂ are the starting and final heights.</li>
+        <li>The mass cancels in the frictionless case: mgh = ½mv² gives v = √(2gh).</li>
+        <li>This is the same as for free fall from rest through a height h (v² = u² + 2as). The speed depends only on the vertical drop h, not on the mass or the shape of the path.</li>
+        <li>A heavier ball therefore does not reach the bottom faster, ignoring air resistance. The speed at a given height is the same whatever the path, though the direction of motion and the time taken do depend on the path.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="when-friction-or-air-resistance-acts">
+      <h2>When friction or air resistance acts</h2>
+      <p class="np-lead">In real situations, some mechanical energy always escapes. The energy is not destroyed, though: it changes into a less useful form.</p>
+      <ul>
+        <li>When friction or air resistance acts, mechanical energy is not conserved. Some of it is transferred to the surroundings as heat (and sound), so the final kinetic energy is less than the potential energy lost.</li>
+        <li>The total energy, including the heat, is still conserved. Energy is never lost; it becomes less useful.</li>
+        <li>The loss in mechanical energy equals the work done against the friction force: friction force × distance along the surface.</li>
+        <li>Don't apply conservation of mechanical energy when friction or air resistance matters unless you include the energy converted to heat.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="energy-changes-in-a-falling-object-and-a-pendulum">
+      <h2>Energy changes in a falling object and a pendulum</h2>
+      <p class="np-lead">Two simple cases show the exchange between kinetic and potential energy clearly. In both, the energy at the top is all potential and at the bottom all kinetic.</p>
+      <ul>
+        <li>A falling or thrown object: on the way up E_k becomes E_P, and on the way down E_P becomes E_k.</li>
+        <li>At the highest point v = 0, so all the energy is E_P. Just before landing all the energy is E_k, if the zero of E_P is the ground.</li>
+        <li>A pendulum: at the top of the swing all the energy is E_P, because the speed is zero. At the bottom all of it is E_k and the speed is a maximum.</li>
+        <li>The bob rises to the same height on the other side if nothing is lost. It eventually stops because of air resistance and friction at the pivot, which turn the energy into heat.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> energy bars for a pendulum at the top, middle and bottom. Show E_P, E_k and their sum, which is a horizontal line (conserved). Draw a second version with friction, where the sum falls and an extra bar is labelled heat.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="roller-coasters-slides-pole-vaulting-and-bouncing">
+      <h2>Roller coasters, slides, pole vaulting and bouncing</h2>
+      <p class="np-lead">Because only heights matter, the shape of a track or the path of an athlete does not change the energy accounting.</p>
+      <ul>
+        <li>A roller coaster or a slide: the car or person speeds up as it drops and slows as it rises. With no friction, its speed at any point depends on the vertical height lost or gained, not on the track's shape.</li>
+        <li>The first hill must be the highest, because energy is lost to friction and air resistance as the car goes round.</li>
+        <li>Pole vault and high jump: the kinetic energy of the run-up is changed to elastic potential energy in the pole, then to gravitational potential energy as the athlete rises.</li>
+        <li>Some kinetic energy remains at the top, because the athlete is still moving horizontally.</li>
+        <li>A mass on a spring or an elastic cord, in words only: gravitational potential energy changes to kinetic energy and then to elastic potential energy when a bungee cord stretches.</li>
+        <li>At the lowest point the speed is zero and the elastic energy is a maximum. The total of the three forms stays constant when no energy is lost.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="energy-conversions-in-power-stations-wind-and">
+      <h2>Energy conversions in power stations, wind and brakes</h2>
+      <p class="np-lead">The same principle explains how machines produce useful energy and why some of the input is always wasted.</p>
+      <ul>
+        <li>A hydroelectric station: the gravitational potential energy of the water in the reservoir changes to kinetic energy as it falls. It then drives a turbine and generator, which give electrical energy. Some energy is lost as heat and sound.</li>
+        <li>Worked example (sample data): 1.0 × 10⁶ kg of water falls through 50 m. The gravitational energy released is 1.0 × 10⁶ × 9.8 × 50 = 4.9 × 10⁸ J.</li>
+        <li>A wind turbine: the kinetic energy of the wind is partly transferred to the turbine, so the air leaving has less kinetic energy (the wind is slower after it). The rest becomes electrical energy and heat.</li>
+        <li>Braking: the kinetic energy of a moving vehicle is changed to heat in the brakes and tyres.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-aim-and-variables">
+      <h2>Investigation: aim and variables</h2>
+      <p class="np-lead">The investigation tests whether the gravitational potential energy a trolley loses rolling down a ramp equals the kinetic energy it gains.</p>
+      <ul>
+        <li>Aim: to investigate whether the gravitational potential energy lost by a trolley rolling down a ramp equals the kinetic energy it gains, which tests conservation of energy.</li>
+        <li>The independent variable (the one you change) is the vertical height h from which the trolley is released from rest, changed by moving the top of the ramp.</li>
+        <li>The dependent variable (the one you measure) is the speed v at the bottom, found from a light gate.</li>
+        <li>Control variables: the mass of the trolley, the ramp surface, the width of the card, the position of the light gate at the bottom of the ramp, and the release from rest with no push.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-apparatus-diagram-and-safety">
+      <h2>Investigation: apparatus, diagram and safety</h2>
+      <p class="np-lead">A light gate and timer measure the speed of the trolley at the bottom, using a card of known width.</p>
+      <ul>
+        <li>Apparatus: a runway or ramp with an adjustable slope (books or a stand hold the top end); a low-friction trolley; a card of known width d fixed on top of the trolley so it passes through the light gate.</li>
+        <li>Apparatus, continued: a light gate connected to a timer (or data logger) at the bottom; a metre stick; a balance to find the mass m of the trolley and card; and a buffer or sandbox at the end.</li>
+        <li>Safety: keep fingers and feet out of the trolley's path, because it can hit them. Use a buffer or a box to stop the trolley and keep the runway secure.</li>
+        <li>Keep the floor free of masses and cables, so no one trips.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the inclined ramp with the trolley at the top. Mark the vertical height h of the release point above the bottom with a vertical dashed line, not the distance along the slope.</li>
+        <li>Diagram, continued: show the light gate at the bottom with the card passing through, the timer, and the stop buffer. Label m, h, d and the light gate.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 27 flashcards on Conservation of energy are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="investigation-method">
+      <h2>Investigation: method</h2>
+      <p class="np-lead">The method releases the trolley from several heights and compares the energy lost with the energy gained at each one.</p>
+      <ul>
+        <li>1. Measure the mass m of the trolley with a balance and the width d of the card with a ruler.</li>
+        <li>2. Set up the ramp with a gentle slope and put the light gate at the bottom.</li>
+        <li>3. Measure the vertical height h of the release point above the level of the card at the light gate.</li>
+        <li>4. Release the trolley from rest at the marked point, without a push. Read the time t for which the card blocks the light gate.</li>
+        <li>5. Calculate the speed at the bottom, v = d/t. This is the average speed over the card width, close to the speed at the gate.</li>
+        <li>6. Repeat for the same h at least three times and take the mean t.</li>
+        <li>7. Raise the ramp to a new h, keeping the same distance of the gate from the bottom, and repeat for about five heights.</li>
+        <li>8. For each h calculate the loss in potential energy mgh and the gain in kinetic energy ½mv².</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-results-graph-and-analysis">
+      <h2>Investigation: results, graph and analysis</h2>
+      <p class="np-lead">The results table and a graph of v² against h show how closely the trolley's energy is conserved and how much is lost to friction.</p>
+      <ul>
+        <li>Table columns: height h (m); time t (s); speed v = d/t (m s⁻¹); v² (m² s⁻²); loss in E_P = mgh (J); gain in E_k = ½mv² (J); (E_k gain ÷ E_P loss) × 100 (%).</li>
+        <li>Sample data: m = 0.50 kg and d = 0.050 m. At h = 0.05, 0.10, 0.15, 0.20 and 0.25 m the loss in E_P = mgh is 0.245, 0.490, 0.735, 0.980 and 1.225 J.</li>
+        <li>Measured speeds (sample data) are 0.96, 1.36, 1.67, 1.93 and 2.15 m s⁻¹, so v² = 0.92, 1.85, 2.79, 3.72 and 4.62 m² s⁻². The gain in E_k = ½mv² is 0.230, 0.462, 0.697, 0.931 and 1.156 J, which is 94%, 94%, 95%, 95% and 94% of the E_P lost.</li>
+        <li>Compare the two energy columns for each h. They would be equal if energy were conserved, and E_k is slightly smaller because of friction and air resistance.</li>
+        <li>Plot v² against h. The points lie on a straight line through the origin, since v² = 2gh. If energy is exactly conserved the gradient is 2g = 19.6 m s⁻².</li>
+        <li>The sample gradient is (4.62 − 0.92)/(0.25 − 0.05) = 3.70/0.20 = 18.5 m s⁻², which is 94% of 19.6. A gradient slightly smaller than 19.6 shows some mechanical energy goes to heat.</li>
+        <li>At h = 0.25 m the energy converted to heat and sound is 1.225 − 1.156 = 0.069 J, about 5.7% of the potential energy lost.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a graph of v² (m² s⁻²) vertical against h (m) horizontal. Show the points, the best-fit line through the origin, and a dashed line of gradient 2g for comparison.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-errors-and-other-set-ups">
+      <h2>Investigation: errors and other set-ups</h2>
+      <p class="np-lead">Every source of error in the ramp experiment either removes energy from the trolley or makes the speed or height reading inaccurate. Each has a matching improvement.</p>
+      <ul>
+        <li>Friction takes some energy, so use a low-friction trolley or an air track. The trolley's wheels also turn, which takes a small amount of the energy, so a small part of the energy is in the rotation of the wheels.</li>
+        <li>Air resistance also takes energy, so the kinetic energy gained is always slightly less than the potential energy lost.</li>
+        <li>The average speed over the card is not the exact speed at the gate. Use a narrower card to get closer to it.</li>
+        <li>Measuring h to the wrong point gives errors. Measure vertically from the same reference point to the centre of the card at the gate. Read the metre stick straight on to avoid parallax.</li>
+        <li>Timer resolution and reading the mass on the balance also limit accuracy. Improve with more heights, repeated timings and a good best-fit line.</li>
+        <li>Other set-ups give the same result. A pendulum bob swinging through a light gate at the bottom (h is the vertical rise of the bob from the lowest point), and a freely falling object timed through a light gate (v² = 2gh, the same relation).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="secondary-data-testing-energy-conservation">
+      <h2>Secondary data: testing energy conservation</h2>
+      <p class="np-lead">Secondary data are data collected by someone else. You test the same claim, that no energy is lost, using their numbers.</p>
+      <ul>
+        <li>Check the units and convert them to SI. For each row, calculate mgh and ½mv², or plot v² against h, and compare the numbers. Show the working in a table.</li>
+        <li>Calculate the percentage of the energy accounted for. Find the gradient and compare it with 2g = 19.6 m s⁻². Comment on what the difference tells you about friction.</li>
+        <li>Judge the quality of the data by the number of readings, the instrument resolution, repeats and the source.</li>
+        <li>The claim to test is ΔE_k = −ΔE_P, which says no energy is lost. The data support it if the two columns agree within the uncertainty.</li>
+        <li>The data show energy loss if E_k is systematically less than the E_P lost. A shortfall of a similar percentage at each h is a sign of friction or air resistance.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="applying-the-principle-method-and-standard">
+      <h2>Applying the principle: method and standard problems</h2>
+      <p class="np-lead">A fixed method turns any energy question into one equation. Choose the start and end positions, then equate the energies.</p>
+      <ul>
+        <li>1. Pick two positions, the start and the end. 2. List the energy forms at each. 3. Write the energy equation: E at the start = E at the end, plus the heat if there is friction.</li>
+        <li>4. Cancel the mass where possible. 5. Solve and give the answer with the unit.</li>
+        <li>Speed at the bottom of a drop or slope with no friction: ½mv² = mgh, so v = √(2gh). Sample data: a drop of 2.0 m gives v = √(2 × 9.8 × 2.0) = √39.2 = 6.3 m s⁻¹.</li>
+        <li>Greatest height of an object thrown upwards at u: ½mu² = mgh, so h = u²/2g. Sample data: u = 12 m s⁻¹ gives h = 12²/(2 × 9.8) = 144/19.6 = 7.3 m. This matches v² = u² + 2as with v = 0 and a = −g.</li>
+        <li>Speed of a pendulum bob at the bottom: ½mv² = mgh. Sample data: raised 0.20 m, v = √(2 × 9.8 × 0.20) = √3.92 = 2.0 m s⁻¹.</li>
+        <li>With a starting speed: ½mu² + mgh₁ = ½mv² + mgh₂. Sample data: a 0.50 kg stone is thrown horizontally at 6.0 m s⁻¹ from a height of 10 m.</li>
+        <li>In the same example, v² = 6.0² + 2 × 9.8 × 10 = 36 + 196 = 232, so v = 15 m s⁻¹ on landing. The speed is the same whatever the angle of throw.</li>
+        <li>A past-paper style question found the speed of a slider at the bottom from the height of the platform, using mgh = ½mv².</li>
+      </ul>
+    </section>
+    <section class="np-block" id="applying-the-principle-with-friction">
+      <h2>Applying the principle with friction</h2>
+      <p class="np-lead">When friction acts, the energy equation needs an extra term for the energy converted to heat, which is the work done against friction.</p>
+      <ul>
+        <li>Initial energy = final energy + work against friction. For example, mgh = ½mv² + F_f × (distance travelled along the slope). So the friction force F_f = (mgh − ½mv²)/distance.</li>
+        <li>Worked example (sample data): a block of mass 2.0 kg slides from rest down a rough slope 3.0 m long, with a vertical drop of 1.5 m, and reaches the bottom at 4.0 m s⁻¹.</li>
+        <li>E_P lost = 2.0 × 9.8 × 1.5 = 29.4 J. E_k gained = ½ × 2.0 × 4.0² = 16 J.</li>
+        <li>Energy converted to heat = 29.4 − 16 = 13.4 J, which is the work done against friction.</li>
+        <li>The friction force = 13.4/3.0 = 4.5 N (to 2 s.f.). Here the distance is the length along the slope, 3.0 m, not the height.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="springs-and-energy-higher-level-only">
+      <h2>Springs and energy (Higher Level only)</h2>
+      <p class="np-lead">When a spring is part of the problem, its stored energy ½ks² joins the equation. This is Higher Level only.</p>
+      <ul>
+        <li>A spring-loaded launcher: the elastic potential energy ½ks² of a compressed spring becomes the kinetic energy ½mv² of the object on a smooth horizontal surface, so v = s√(k/m).</li>
+        <li>Worked example (sample data): a spring with k = 200 N m⁻¹ compressed 0.10 m launches a 0.050 kg ball. ½ks² = ½ × 200 × 0.10² = 1.0 J = ½mv², so v² = 2 × 1.0/0.050 = 40 and v = 6.3 m s⁻¹ (to 2 s.f.).</li>
+        <li>A mass dropped onto a spring, or a bungee jump: all the energy at the lowest point is elastic and gravitational, so mgh + ½mu² = ½ks². Solve for the compression or the speed.</li>
+        <li>Worked example (sample data): a 0.50 kg ball is dropped from rest 0.80 m above a vertical spring (k = 98 N m⁻¹) and compresses it by s before it stops. Taking the lowest point as the zero, mg(0.80 + s) = ½ks².</li>
+        <li>This gives 4.9(0.80 + s) = 49s², so 10s² − s − 0.80 = 0. Then s = (1 + √(1 + 32))/20 = (1 + 5.745)/20 = 0.337 m (3 s.f.).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="real-life-reasoning-with-energy">
+      <h2>Real-life reasoning with energy</h2>
+      <p class="np-lead">Examiners also ask why things happen. The answer is usually that energy changes form, and that some becomes heat and sound.</p>
+      <ul>
+        <li>The second hill on a roller coaster is lower because some mechanical energy has been turned into heat by friction and air resistance, so the car cannot rise as high as the start.</li>
+        <li>A bouncing ball rises to less than its starting height each time, because some energy goes to heat and sound in each impact.</li>
+        <li>A car's stopping distance quadruples if its speed doubles, because the kinetic energy to be removed, ½mv², quadruples.</li>
+        <li>A perpetual-motion machine cannot work, because it would have to create energy. Some energy is always converted to heat.</li>
+        <li>The energy method is simpler than Newton's laws. It uses scalars and only the start and end heights, so the shape of the track and the direction of motion need not be worked out.</li>
+        <li>Devices waste energy as heat, so the useful output is less than the input, but the total is conserved. This is the link to sustainability: wasted heat energy is spread into the surroundings.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Principle of conservation of energy</dt><dd>Energy cannot be created or destroyed, only changed from one form to another or transferred from one object to another.</dd></div>
+        <div><dt>Isolated system</dt><dd>A system that exchanges nothing with its surroundings, so its total energy stays constant.</dd></div>
+        <div><dt>Mechanical energy</dt><dd>The sum of the kinetic energy and the potential energy of an object.</dd></div>
+        <div><dt>Energy transformation</dt><dd>A change of energy from one form to another, such as potential energy becoming kinetic energy.</dd></div>
+        <div><dt>Kinetic energy</dt><dd>The energy an object has because of its motion, E_k = ½mv².</dd></div>
+        <div><dt>Gravitational potential energy</dt><dd>The energy an object has because of its height above a reference level, E_P = mgh.</dd></div>
+        <div><dt>Friction</dt><dd>A force that opposes motion between surfaces in contact, transferring mechanical energy to heat.</dd></div>
+        <div><dt>Air resistance</dt><dd>The force of the air opposing the motion of an object through it, which transfers mechanical energy to heat.</dd></div>
+        <div><dt>Light gate</dt><dd>A sensor that records the time for which a card on a moving object blocks a beam of light, used to find the object's speed.</dd></div>
+        <div><dt>Reference level</dt><dd>The height chosen as zero for gravitational potential energy.</dd></div>
+        <div><dt>Secondary data</dt><dd>Data collected by someone else, such as a textbook, an online data set or another group.</dd></div>
+        <div><dt>Perpetual-motion machine</dt><dd>A machine that would keep working forever without an energy supply; it cannot exist because it would create energy.</dd></div>
+        <div><dt>Elastic potential energy (Higher Level only)</dt><dd>The energy stored in a stretched or compressed elastic object, E_P = ½ks².</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>State the principle of conservation of energy. A stone of mass 0.20 kg is dropped from a height of 15 m. Using the principle, calculate its speed just before it hits the ground. Ignore air resistance.</p><span class="np-marks">6 marks</span></li>
+        <li><p>Describe an experiment to investigate whether energy is conserved when a trolley runs down a ramp. Say what you would measure, how you would find the speed at the bottom, and how you would analyse your results. Give two reasons why the kinetic energy gained is less than the potential energy lost.</p><span class="np-marks">12 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/"><span>Previous</span>Work, energy and power</a>
+      <a class="next" href="/leaving-cert-physics/gravity/"><span>Next chapter</span>Gravity</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/hookes-law-work-and-energy/">Hooke's Law, Work and Energy</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/hookes-law-work-and-energy/stretching-compressing-and-hookes-law/">Stretching, compressing and Hooke's law</a></li>
+          <li><a href="/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/">Work, energy and power</a></li>
+          <li aria-current="page"><span>Conservation of energy</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>27 flashcards</strong> for this section and <strong>13 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Hooke's Law, Work and Energy.</h2>
+        <p>Reading is step one. In the app, Hooke's Law, Work and Energy becomes 79 flashcards and 13 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

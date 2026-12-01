@@ -1,0 +1,284 @@
+{
+  "loId": "econ13-s1",
+  "chapterId": "econ13",
+  "subsection": "1. Ireland's labour force",
+  "syllabusRef": "4.3.1",
+  "notes": [
+    {
+      "h": "Labour-market vocabulary",
+      "b": "Every labour-market statistic depends on who is counted as working, unemployed or neither. The Central Statistics Office (CSO) follows the definitions of the International Labour Organization (ILO), so learn them exactly.",
+      "points": [
+        "The working-age population is the population aged 15 and over in the CSO's Labour Force Survey, which measures the labour force and unemployment for people aged 15 and over. The employment rate is commonly quoted for ages 15 to 64, so always say which age base is used.",
+        "Employed means a person did at least one hour of paid work in the reference week, or has a job but was temporarily absent from it. Part-time and self-employed people count as employed.",
+        "Unemployed means a person had no work in the reference week, is available to start within the next two weeks and has actively looked for work in the previous four weeks. All three tests must be met.",
+        "The labour force is the employed plus the unemployed: everyone working, or willing and able to work and looking for it.",
+        "People outside the labour force (the economically inactive) include full-time students, people looking after home or family, retired people, people unable to work through illness or disability, and discouraged workers who have stopped looking. They are not unemployed.",
+        "Long-term unemployed means unemployed for 12 months or more. The youth unemployment rate is the unemployment rate for ages 15 to 24, measured as a share of the labour force of that age group.",
+        "Underemployment means working fewer hours than the person would like, or in a job below their skills. These people count as employed, so the unemployment rate does not show underemployment."
+      ],
+      "tip": "Students, homemakers and retired people are outside the labour force, not unemployed. A part-time worker is employed even if they want more hours. The 2017 Higher Level paper (old course) tested that the labour force includes part-time workers."
+    },
+    {
+      "h": "The three labour-force rates",
+      "b": "Three rates describe a labour market. They look alike, but each divides by a different base, and mixing up the base is the most common mistake.",
+      "points": [
+        "Unemployment rate = (number unemployed ÷ labour force) × 100. The denominator is the labour force, not the whole population.",
+        "Participation rate = (labour force ÷ working-age population) × 100. It shows what share of the working-age population is working or looking for work.",
+        "Employment rate = (number employed ÷ working-age population) × 100. Use the same population base as the participation rate, and say if you use ages 15 to 64.",
+        "The rates differ because the unemployment rate divides by the labour force, while the participation and employment rates divide by the whole working-age population.",
+        "A rise in the participation rate means a larger labour force, which is more labour supply, because more people are working or looking for work.",
+        "Recent papers give no worked labour-force formula, and older ones define the participation and employment rates in words (2016 and 2019 Higher Level, old course). So use the three forms above and state the age base."
+      ],
+      "tip": "Do not divide the unemployed by the population. The old-course schemes (2016 and 2019 Higher Level) define the participation rate as the proportion of the active-age population in the labour force, so state the age base."
+    },
+    {
+      "h": "Worked calculations",
+      "b": "Work through the formulas with sample data until the steps are automatic. The last two examples show how a rate can mislead.",
+      "points": [
+        "Sample data: working-age population 4,000 (thousand), employed 2,400, unemployed 120. Labour force = 2,400 + 120 = 2,520.",
+        "Unemployment rate = 120 ÷ 2,520 × 100 = 4.76% (4.8%). Participation rate = 2,520 ÷ 4,000 × 100 = 63.0%. Employment rate = 2,400 ÷ 4,000 × 100 = 60.0%.",
+        "Why the unemployment rate can fall with no new job (sample data): of the 120 unemployed, 60 stop looking and leave the labour force. Employed stays at 2,400, unemployed falls to 60 and the labour force to 2,460.",
+        "New unemployment rate = 60 ÷ 2,460 × 100 = 2.44% (2.4%). Participation = 2,460 ÷ 4,000 × 100 = 61.5%. The rate fell but employment did not change, because people left the labour force.",
+        "Youth example (sample data): in the 15 to 24 group, a labour force of 300 (thousand) with 36 unemployed gives 36 ÷ 300 × 100 = 12.0%, compared with 4.76% for all ages above.",
+        "A change in a rate is a change in percentage points. A rate going from 6.0% to 4.5% is a fall of 1.5 percentage points, which is a 25% fall in the rate itself (1.5 ÷ 6.0 × 100).",
+        "A change in a rate is often quoted as a simple difference, such as a fall from 7.6% to 4.2%, a decrease of 3.4%. Give both figures and the difference, and say which kind of change you mean."
+      ],
+      "tip": "A falling unemployment rate is not always good news. Check the participation rate too, because the rate falls when people leave the labour force."
+    },
+    {
+      "h": "Sources of unemployment data",
+      "b": "Ireland has two main sources, and they count different things. Exam charts use one or the other, so know which is which.",
+      "points": [
+        "The CSO Labour Force Survey (LFS) is a household survey of a large sample of households each quarter. It uses the ILO definitions of employed and unemployed. The CSO also publishes a seasonally adjusted monthly unemployment rate estimated from it.",
+        "The LFS was called the Quarterly National Household Survey (QNHS) in earlier years, and the old-course papers (2015 to 2018) use that name.",
+        "The Live Register is a monthly CSO count based on Department of Social Protection records of people signing on for jobseeker-type payments. It counts claimants, not unemployment.",
+        "The Live Register overstates unemployment for three reasons. It includes people on a partial payment who work part time, people who work, often illegally, in the hidden economy while claiming, and people who are not actively seeking work.",
+        "The LFS is preferred because it uses the ILO definition and a large sample, so it is more accurate and comparable across countries.",
+        "The Live Register can also understate unemployment. A person not entitled to a payment, such as someone living with a working partner, or a recent entrant with no contributions, is unemployed on the ILO definition but is not on the Register.",
+        "Seasonally adjusted figures have regular seasonal movements removed, such as summer tourism jobs, so that real changes show through. Exam charts use the seasonally adjusted monthly unemployment rate."
+      ],
+      "tip": "The Live Register is not the unemployment rate, and saying it is the most accurate measure is false (2019 Higher Level, old course). Exam charts are sometimes labelled Live Register for a rate the CSO estimates from the LFS, so rely on the definitions, not the label."
+    },
+    {
+      "h": "Reading data patterns",
+      "b": "Exams usually give a chart of the unemployment rate and ask for the trend with figures. A fixed method gets you the marks quickly.",
+      "points": [
+        "1. Read the title, axis labels, units (% or thousands) and source.",
+        "2. Find the highest and lowest points and their dates. 3. State the overall trend using figures from the start and the end. 4. Note any turning points.",
+        "5. Calculate the change in percentage points. 6. Explain the cause using economics, such as recession, pandemic closures, recovery or migration. 7. Say what the chart does not show: one measure, one period, and averages that hide groups.",
+        "Sample data, unemployment rate (% of the labour force), Year 1 to Year 5: 6.0, 5.2, 7.8, 5.5, 4.5.",
+        "Reading it: the rate rose from 5.2% to 7.8% between Years 2 and 3, a rise of 2.6 percentage points. It then fell to 4.5% by Year 5, a fall of 3.3 percentage points from the peak. This is a downturn, such as crisis closures, then recovery.",
+        "A single year can mislead, so prefer a trend over several years and say which measure the chart uses, the LFS rate or the Live Register count."
+      ],
+      "tip": "For a trend question, say rose or fell, quote two figures from the chart and give the size of the change, then add a reason if asked. In the 2023 Higher Level question each part carried 3 marks, and it asked for a trend with figures."
+    },
+    {
+      "h": "Ireland's labour force now: checked figures",
+      "b": "The CSO Labour Force Survey for the third quarter of 2026 (published 19 November 2026) is the latest. Quote the source and quarter with any figure.",
+      "points": [
+        "The labour force was 3,034,800 and employment 2,884,100, both record highs; 150,700 people were unemployed (CSO, Q3 2026).",
+        "Unemployment rate 5.0% (5.3% a year earlier), employment rate for ages 15–64 75.4%, participation rate 66.7%.",
+        "By gender: participation was 71.8% for men and 61.8% for women; unemployment was 4.9% for men and 5.1% for women.",
+        "By age: youth unemployment (15–24) was 12.6%, against 3.9% for ages 25–74. The employment rate was highest at ages 45–54 (86.3%) and lowest at 15–19 (28.0%).",
+        "The long-term unemployment rate was 1.2% (37,100 people). Part-time workers were 20.0% of employment.",
+        "Over the year, population growth added 31,800 to the labour force and higher participation added 22,100.",
+        "By region: unemployment was highest in the Midland (6.2%) and Mid-East (6.0%) and lowest in the West (3.8%). Participation was highest in Dublin (69.6%) and lowest in the South-East (61.8%).",
+        "By sector: employment rose most in education (+30,200) and fell most in professional, scientific and technical activities (−19,500)."
+      ],
+      "tip": "Monthly and quarterly figures differ slightly: the CSO's seasonally adjusted monthly rate for October 2026 was 4.8%. Say which measure and period you use."
+    },
+    {
+      "h": "Age and population",
+      "b": "The size and age of the population decide how many people can work. Age also changes who is likely to be unemployed.",
+      "points": [
+        "The 15 to 64 group supplies most of the labour force. An ageing population, with a rising share aged 65 and over, raises the share outside the labour force and the dependency ratio.",
+        "Dependency ratio = (people aged under 15 plus people aged 65 and over) ÷ people aged 15 to 64, shown as a ratio or percentage. More workers lower it, while a rise in births or in retirees raises it (2017 Higher Level scheme, old course).",
+        "Youth unemployment is higher than the all-age rate. Young people are new entrants with little experience, they are more likely to be in temporary or part-time jobs, and they are last in, first out in a downturn.",
+        "Effects of high youth unemployment (2016 Higher Level, old course): lost return on education spending, emigration (brain drain), lower tax receipts and higher welfare costs, and social problems.",
+        "Older workers have lower unemployment rates but, if made unemployed, are more likely to be long-term unemployed. Participation falls sharply at retirement age.",
+        "Population change comes from natural increase (births minus deaths) and net migration (immigration minus emigration). Net inward migration adds to the labour force and to the supply of skills.",
+        "Emigration waves in the 1950s, the 1980s and after the 2008 crash removed many young workers. The 2023 Higher Level paper recalls very high unemployment and trade protection in the 1950s and 1960s.",
+        "A growing population raises demand for goods and services, housing and public services, and the number joining the labour market, so job creation must keep pace (2017 Higher Level scheme, old course)."
+      ],
+      "tip": "Do not quote an Irish population, migration or participation figure from memory. Use the figures the question gives."
+    },
+    {
+      "h": "Gender and the labour force",
+      "b": "Men and women take part in work differently. Female participation has changed more than almost any other feature of the Irish labour force.",
+      "points": [
+        "Female participation has risen over many decades because of more education, legal changes, more jobs in services and childcare. It is still below the male rate in most age groups, and women are more likely to work part time.",
+        "The gap persists because of caring responsibilities, the cost of childcare, part-time work, career breaks and pay gaps.",
+        "Policy link: childcare supports and flexible work raise participation, because they make it easier to combine paid work with caring.",
+        "Male and female unemployment rates differ by period and sector. A downturn that hits male-dominated sectors such as construction raises male unemployment first, as after the 2008 crash."
+      ]
+    },
+    {
+      "h": "Geographic location and sector",
+      "b": "Jobs are not spread evenly across the country or across industries, so employment and unemployment rates differ between regions and sectors.",
+      "points": [
+        "The CSO publishes Labour Force Survey results by region. Ireland has eight NUTS3 regions used in statistics, and employment and unemployment rates differ between them.",
+        "Rates differ by region because of the sector mix, the location of foreign direct investment (FDI), infrastructure such as transport and broadband, housing costs and availability, commuting distance, and skills. Balanced regional development is a government aim (2023 Higher Level scheme).",
+        "Urban areas, especially Dublin, have the largest number of jobs and the largest population. Housing shortages, poor transport and lack of infrastructure are barriers to filling jobs (2024 Ordinary Level and 2023 Higher Level).",
+        "Services (health and social work, retail, hospitality, information and communication, professional services) employ the large majority of workers. Industry (including construction) and agriculture, forestry and fishing employ smaller shares.",
+        "Agriculture is a small and long-term declining share of national employment, but it is important in rural areas.",
+        "Sectors respond differently to the business cycle. Construction and hospitality are sensitive to downturns.",
+        "Skilled-labour shortages appear in sectors such as science and engineering, ICT, health and social care, construction and hospitality (2025 Ordinary Level list)."
+      ],
+      "tip": "Give a named barrier, such as housing shortages, poor transport or lack of infrastructure, and say how it stops a job being filled. No regional or sector figures are needed from memory."
+    },
+    {
+      "h": "Employment and unemployment trends",
+      "b": "You should be able to describe the shape of the trend since the 2008 crash and explain the cause of each turn, using whatever chart the exam gives.",
+      "points": [
+        "Unemployment rose sharply after the 2008 crash and fell steadily through the recovery. It rose again in 2020 because of the COVID-19 closures in hospitality and retail, then fell back in 2021 and 2022 to a low level.",
+        "Recent papers (2025 and 2026) describe Ireland as close to full employment.",
+        "Present any trend as a pattern: peak, fall, low level, and the cause of each turn.",
+        "When the economy grows, employment rises and participation can rise too as people re-enter the labour force. Unemployment falls with a lag, because firms hire only once demand has recovered.",
+        "The headline unemployment rate has limits. It excludes discouraged workers and underemployment, it counts part-time work as employed, and it hides differences by age, region and sector."
+      ],
+      "tip": "Link each turn in the trend to a cause, such as lockdown, recovery or employers hiring. The 2022 Ordinary Level paper expected the national lockdown as the reason for a rise."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Working-age population",
+      "definition": "The population aged 15 and over in the CSO's Labour Force Survey; the employment rate is commonly quoted for ages 15 to 64."
+    },
+    {
+      "term": "Employed",
+      "definition": "A person who did at least one hour of paid work in the reference week, or who has a job but was temporarily absent from it."
+    },
+    {
+      "term": "Unemployed",
+      "definition": "A person without work who is available to start within two weeks and has actively looked for work in the previous four weeks."
+    },
+    {
+      "term": "Labour force",
+      "definition": "The employed plus the unemployed: all those working, or willing and able to work and looking for it."
+    },
+    {
+      "term": "Economically inactive",
+      "definition": "People outside the labour force, such as students, carers, retired people, people unable to work and discouraged workers."
+    },
+    {
+      "term": "Long-term unemployed",
+      "definition": "People who have been unemployed for 12 months or more."
+    },
+    {
+      "term": "Youth unemployment rate",
+      "definition": "The unemployment rate for ages 15 to 24, as a share of the labour force of that age group."
+    },
+    {
+      "term": "Underemployment",
+      "definition": "Working fewer hours than wanted, or in a job below one's skills; these people count as employed."
+    },
+    {
+      "term": "Unemployment rate",
+      "definition": "The number unemployed divided by the labour force, multiplied by 100."
+    },
+    {
+      "term": "Participation rate",
+      "definition": "The labour force divided by the working-age population, multiplied by 100."
+    },
+    {
+      "term": "Employment rate",
+      "definition": "The number employed divided by the working-age population, multiplied by 100."
+    },
+    {
+      "term": "Labour Force Survey",
+      "definition": "The CSO's quarterly household survey that measures employment and unemployment using ILO definitions; earlier called the QNHS."
+    },
+    {
+      "term": "Live Register",
+      "definition": "A monthly CSO count of people signing on for jobseeker-type payments; it counts claimants, not unemployment."
+    },
+    {
+      "term": "Seasonally adjusted",
+      "definition": "Figures with regular seasonal movements removed, so that real changes are visible."
+    },
+    {
+      "term": "Dependency ratio",
+      "definition": "People aged under 15 plus people aged 65 and over, divided by people aged 15 to 64."
+    },
+    {
+      "term": "Net migration",
+      "definition": "Immigration minus emigration."
+    },
+    {
+      "term": "Discouraged worker",
+      "definition": "A person who has stopped looking for work and so is outside the labour force, not counted as unemployed."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "ILO test for unemployed: three conditions",
+      "definition": "Without work in the reference week, available to start within two weeks, and actively looked for work in the previous four weeks. All three must be met."
+    },
+    {
+      "term": "Unemployment rate formula",
+      "definition": "(Number unemployed ÷ labour force) × 100. The base is the labour force, not the population."
+    },
+    {
+      "term": "Participation rate formula",
+      "definition": "(Labour force ÷ working-age population) × 100. State the age base used."
+    },
+    {
+      "term": "Employment rate formula",
+      "definition": "(Number employed ÷ working-age population) × 100, using the same population base as participation."
+    },
+    {
+      "term": "Sample data: unemployment, participation and employment rates",
+      "definition": "Population 4,000, employed 2,400, unemployed 120: labour force 2,520, unemployment 4.76%, participation 63.0%, employment 60.0%."
+    },
+    {
+      "term": "Why can unemployment fall with no new job?",
+      "definition": "Unemployed people stop looking and leave the labour force. In the sample, 60 leave: the rate falls from 4.76% to 2.44% and participation from 63.0% to 61.5%."
+    },
+    {
+      "term": "Three reasons the Live Register overstates unemployment",
+      "definition": "It includes people on partial payments who work part time, people in the hidden economy while claiming, and people not actively seeking work."
+    },
+    {
+      "term": "Seven steps for reading a chart",
+      "definition": "Title and units; highest and lowest points; overall trend with figures; turning points; change in percentage points; cause; what it does not show."
+    },
+    {
+      "term": "Dependency ratio formula",
+      "definition": "(People aged under 15 + people aged 65 and over) ÷ people aged 15 to 64."
+    },
+    {
+      "term": "Why is youth unemployment higher?",
+      "definition": "Young people are new entrants with little experience, more often in temporary or part-time jobs, and last in, first out in a downturn."
+    },
+    {
+      "term": "Four effects of high youth unemployment",
+      "definition": "Lost return on education spending, emigration (brain drain), lower tax receipts and higher welfare costs, and social problems."
+    },
+    {
+      "term": "Percentage-point change in a rate",
+      "definition": "From 6.0% to 4.5% is a fall of 1.5 percentage points, which is a 25% fall in the rate itself."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Sample data: working-age population 3,000 (thousand), employed 1,800, unemployed 90. Calculate the unemployment rate, the participation rate and the employment rate.",
+      "model": "Labour force = employed + unemployed = 1,800 + 90 = 1,890 (thousand). Unemployment rate = unemployed ÷ labour force × 100 = 90 ÷ 1,890 × 100 = 4.76% (4.8%). Participation rate = labour force ÷ working-age population × 100 = 1,890 ÷ 3,000 × 100 = 63.0%. Employment rate = employed ÷ working-age population × 100 = 1,800 ÷ 3,000 × 100 = 60.0%. The unemployment rate divides by the labour force, while the other two divide by the working-age population."
+    },
+    {
+      "marks": 8,
+      "prompt": "A chart shows an unemployment rate of 6.4% in March and 4.1% in October of the same year. Describe the trend using figures and give one possible reason.",
+      "model": "The unemployment rate fell from 6.4% in March to 4.1% in October, a fall of 2.3 percentage points over the period. One possible reason is a recovery in demand and hiring after a downturn, for example the reopening of hospitality after closures, so more people found work and unemployment fell. Taken alone, a single chart does not show whether people also left the labour force, so the participation rate should be checked."
+    },
+    {
+      "marks": 6,
+      "prompt": "Give two reasons why the Live Register is not an accurate measure of unemployment.",
+      "model": "The Live Register is a monthly CSO count of people signing on for jobseeker-type payments, so it counts claimants, not unemployment. First, it includes people on a partial social welfare payment who work part time. Second, it includes people who work in the hidden economy while claiming, and people who are not actively seeking work. By contrast, the Labour Force Survey uses the ILO definition and a large sample, so it is more accurate and comparable across countries."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain why the unemployment rate might fall when no new jobs are created.",
+      "model": "The unemployment rate is the number unemployed divided by the labour force, multiplied by 100. If unemployed people stop looking for work, they are no longer counted as unemployed because they leave the labour force, as discouraged workers or students, for example. Both the number unemployed and the labour force fall while employment is unchanged. In the sample, with 2,400 employed and 120 unemployed, the rate is 4.76%. If 60 stop looking, unemployment is 60 and the labour force 2,460, so the rate is 2.44%, and participation falls from 63.0% to 61.5%. The fall in the rate is not a sign of more jobs, so participation must be checked as well."
+    }
+  ]
+}

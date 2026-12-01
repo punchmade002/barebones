@@ -23,15 +23,31 @@ from fill_packages import BASE, lab, old_answers, order  # noqa: E402
 from assemble import LEVEL_NAME, SUBJECTS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-NAMES = {'pe': 'Physical Education', 'chemistry': 'Chemistry', 'biology': 'Biology', 'geography': 'Geography', 'history': 'History'}
+NAMES = {'pe': 'Physical Education', 'chemistry': 'Chemistry', 'biology': 'Biology', 'geography': 'Geography', 'history': 'History', 'physics': 'Physics', 'economics': 'Economics'}
 # Papers set on the specification students sit now; everything else is legacy.
 CURRENT_SPEC = {'pe': lambda year: True,
                 # Geography: the 2003 syllabus is examined to June 2027; its replacement starts in 2028.
                 'geography': lambda year: True,
                 # History: the 2003 Later Modern syllabus is still examined.
-                'history': lambda year: True}
+                'history': lambda year: True,
+                # Physics: every paper to 2026 is the previous syllabus; the 2027 sample papers are the new one.
+                'physics': lambda year: year >= 2027,
+                # Economics: the 2019 specification was first examined in 2021.
+                'economics': lambda year: year >= 2021}
 # History scans name sections DBQ/IRL/EUR; the app's sections (exam-breakdown.js) are 1/2/3.
 SECTION_NO = {'history': {'DBQ': 1, 'IRL': 2, 'EUR': 3}}
+
+
+def section_id(subject, cfg, section, crops, key):
+    """Physics' compulsory short-parts question opens Section B (Q5 to 2020, Q6 from 2021, when
+    Section A grew to five experiments): it gets its own id so the guide's Question 1 can find it."""
+    if subject == 'physics' and section == 'B':
+        crop = crops[key]
+        first_b = min(c['number'] for k, c in crops.items() if c['year'] == crop['year']
+                      and c['level'] == crop['level'] and c['paper'] == crop['paper'] and c['section'] == 'B')
+        if crop['number'] == first_b:
+            return 'phy-shortParts'
+    return f'{cfg["prefix"]}-section{section}'
 
 
 def load(path):
@@ -107,16 +123,19 @@ def main(subject):
             if p['model'] and not p['notesRefs']:
                 p['notesRefs'] = [chapter]
         # Geography keys Part Two as q101+; students see the number printed on the paper.
-        printed = crop['number'] % 100 if subject == 'geography' else crop['number']
+        printed = crop['number'] % 100 if subject in ('geography', 'physics', 'economics') else crop['number']
+        # Physics deferred and sample papers (keyed q101+/q201+) name their sitting in the source.
+        variant = {'deferred': ' Deferred', 'sample-1': ' Sample 1', 'sample-2': ' Sample 2'}.get(
+            crop['paper'].split('-', 2)[2] if crop['paper'].count('-') >= 2 else '', '')
         section = SECTION_NO.get(subject, {}).get(crop['section'], crop['section'])
         bank.append({
             'id': f'{subject}-pp-{key}',
             'subject': subject,
             'chapterId': chapter,
-            'sectionId': f'{cfg["prefix"]}-section{section}',
-            'source': f'LC {NAMES.get(subject, subject.title())} {LEVEL_NAME[crop["level"]]} {crop["year"]} — '
+            'sectionId': section_id(subject, cfg, section, crops, key),
+            'source': f'LC {NAMES.get(subject, subject.title())} {LEVEL_NAME[crop["level"]]} {crop["year"]}{variant} — '
                       + (f'{cfg["paper"](crop["section"])} — Q{printed}' if subject == 'geography'
-                         else f'Section {section} — Q{crop["number"]}'),
+                         else f'Q{printed}' if 'Sample' in variant else f'Section {section} — Q{printed}'),
             'year': crop['year'],
             'level': crop['level'],
             'paper': cfg['paper'](crop['section']),

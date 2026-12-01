@@ -1863,5 +1863,403 @@ const COURSE_DATA = {
         { id: "hom-unemployment-poverty-s6", code: "HOM36.6", syllabusRef: "6.7", title: "Statutory responses", notes: [], keyTerms: [], questions: [] },
         { id: "hom-unemployment-poverty-s7", code: "HOM36.7", syllabusRef: "6.7", title: "Community responses", notes: [], keyTerms: [], questions: [] }
     ] },
+
+    /* =================== LC PHYSICS HL =================== */
+    /* Chapters and subsections follow course-outlines/physics.md (NCCA specification introduced
+       Sept 2025, first examined June 2027). <chapter>-s<n> are the outline's subsections; notes
+       will come from content/physics/. No "-1" chapter review: there are no legacy test questions. */
+    {
+      id: "phy1", number: 1, subject: "physics", title: "The Nature of Science",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy1-s1", code: "PHY1.1", syllabusRef: "U1.1, U1 LA, U1.2, U3 LA, U3.1–U3.2", title: "How science works and science in society", notes: [], keyTerms: [], questions: [] },
+        { id: "phy1-s2", code: "PHY1.2", syllabusRef: "U2.1–U2.2, U2 LA, U2.3, U2.5–U2.6", title: "Questions, hypotheses and designing investigations", notes: [], keyTerms: [], questions: [] },
+        { id: "phy1-s3", code: "PHY1.3", syllabusRef: "U2 LA, U2.4", title: "Error and analysing data", notes: [], keyTerms: [], questions: [] },
+        { id: "phy1-s4", code: "PHY1.4", syllabusRef: "U2 LA, U4b.1, U4b LA", title: "Units, dimensions and orders of magnitude", notes: [], keyTerms: [], questions: [] },
+        { id: "phy1-s5", code: "PHY1.5", syllabusRef: "U4.1–U4.2, U4 LA", title: "Models in physics", notes: [], keyTerms: [], questions: [] },
+        { id: "phy1-s6", code: "PHY1.6", syllabusRef: "Assessment", title: "The Physics in Practice Investigation", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy2", number: 2, subject: "physics", title: "Motion in a Straight Line",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy2-s1", code: "PHY2.1", syllabusRef: "1.1.1, 1.1 LA", title: "Describing motion and motion graphs", notes: [], keyTerms: [], questions: [] },
+        { id: "phy2-s2", code: "PHY2.2", syllabusRef: "1.1.3, 1.1 LA", title: "The equations of motion", notes: [], keyTerms: [], questions: [] },
+        { id: "phy2-s3", code: "PHY2.3", syllabusRef: "1.1.2", title: "Investigation: constant and varying motion", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy3", number: 3, subject: "physics", title: "Vectors and Scalars",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy3-s1", code: "PHY3.1", syllabusRef: "1.1 LA, 1.1.4", title: "Scalars, vectors and resultants", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy4", number: 4, subject: "physics", title: "Forces and Newton's Laws of Motion",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy4-s1", code: "PHY4.1", syllabusRef: "1.2.1, 1.2 LA", title: "Newton's laws and types of force", notes: [], keyTerms: [], questions: [] },
+        { id: "phy4-s2", code: "PHY4.2", syllabusRef: "1.2.2, 1.2.3", title: "Newton's second law: verifying and applying", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy5", number: 5, subject: "physics", title: "Density and Pressure",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy5-s1", code: "PHY5.1", syllabusRef: "1.2.5, 1.2 LA, 1.2.4", title: "Density and pressure", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy6", number: 6, subject: "physics", title: "Momentum and Collisions",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy6-s1", code: "PHY6.1", syllabusRef: "1.2 LA, 1.2.6", title: "Momentum and its conservation", notes: [], keyTerms: [], questions: [] },
+        { id: "phy6-s2", code: "PHY6.2", syllabusRef: "1.2.7, 1.2 LA, 1.2.8", title: "Modelling collisions", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy7", number: 7, subject: "physics", title: "Hooke's Law, Work and Energy",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy7-s1", code: "PHY7.1", syllabusRef: "1.3.1, 1.3 LA, 1.3.2, 1.3.3", title: "Stretching, compressing and Hooke's law", notes: [], keyTerms: [], questions: [] },
+        { id: "phy7-s2", code: "PHY7.2", syllabusRef: "1.4.1, 1.4 LA, 1.4.2, 1.4.3", title: "Work, energy and power", notes: [], keyTerms: [], questions: [] },
+        { id: "phy7-s3", code: "PHY7.3", syllabusRef: "1.4.4, 1.4 LA, 1.4.5", title: "Conservation of energy", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy8", number: 8, subject: "physics", title: "Gravity",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy8-s1", code: "PHY8.1", syllabusRef: "1.5 LA, 1.5.2, 1.5.3", title: "Universal gravitation and field strength", notes: [], keyTerms: [], questions: [] },
+        { id: "phy8-s2", code: "PHY8.2", syllabusRef: "1.5.1, 1.5 LA", title: "Measuring g: four models", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy9", number: 9, subject: "physics", title: "Circular Motion and Orbits",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy9-s1", code: "PHY9.1", syllabusRef: "1.6.1, 1.6 LA, 1.6.2", title: "Centripetal force and circular motion", notes: [], keyTerms: [], questions: [] },
+        { id: "phy9-s2", code: "PHY9.2", syllabusRef: "1.6.3, 1.6 LA, 1.6.4", title: "Orbits, Kepler's third law and satellites", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy10", number: 10, subject: "physics", title: "Temperature, Heat Capacity and Latent Heat",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy10-s1", code: "PHY10.1", syllabusRef: "2.1 LA, 2.1.1", title: "Temperature and thermometers", notes: [], keyTerms: [], questions: [] },
+        { id: "phy10-s2", code: "PHY10.2", syllabusRef: "2.1 LA, 2.1.2", title: "Specific heat capacity", notes: [], keyTerms: [], questions: [] },
+        { id: "phy10-s3", code: "PHY10.3", syllabusRef: "2.1 LA, 2.1.3, 2.1.4, 2.1.5", title: "Latent heat and heat problems", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy11", number: 11, subject: "physics", title: "Heat Transfer, Efficiency and Insulation",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy11-s1", code: "PHY11.1", syllabusRef: "2.1 LA", title: "The particle model of heat transfer", notes: [], keyTerms: [], questions: [] },
+        { id: "phy11-s2", code: "PHY11.2", syllabusRef: "2.1 LA, 2.1.5, 2.1.6", title: "Heat pumps, efficiency, U-values and insulation", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy12", number: 12, subject: "physics", title: "Waves, Wave Motion and Resonance",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy12-s1", code: "PHY12.1", syllabusRef: "2.2.1, 2.2 LA", title: "Travelling waves and their characteristics", notes: [], keyTerms: [], questions: [] },
+        { id: "phy12-s2", code: "PHY12.2", syllabusRef: "2.2.2, 2.2 LA", title: "Resonance", notes: [], keyTerms: [], questions: [] },
+        { id: "phy12-s3", code: "PHY12.3", syllabusRef: "2.3.1, 2.3 LA", title: "Wave behaviour", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy13", number: 13, subject: "physics", title: "Refraction, Lenses and Optics",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy13-s1", code: "PHY13.1", syllabusRef: "2.3 LA, 2.3.2", title: "Refraction and total internal reflection", notes: [], keyTerms: [], questions: [] },
+        { id: "phy13-s2", code: "PHY13.2", syllabusRef: "2.3 LA, 2.3.3", title: "Lenses", notes: [], keyTerms: [], questions: [] },
+        { id: "phy13-s3", code: "PHY13.3", syllabusRef: "2.3.4", title: "Optics in technology and medicine", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy14", number: 14, subject: "physics", title: "The Electromagnetic Spectrum",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy14-s1", code: "PHY14.1", syllabusRef: "2.4.1, 2.4 LA, 2.4.2", title: "The electromagnetic spectrum and dispersion", notes: [], keyTerms: [], questions: [] },
+        { id: "phy14-s2", code: "PHY14.2", syllabusRef: "2.4.3, 2.4 LA", title: "Solar irradiance", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy15", number: 15, subject: "physics", title: "Sound, Ultrasound and the Doppler Effect",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy15-s1", code: "PHY15.1", syllabusRef: "2.5.1, 2.5 LA, 2.5.2", title: "Sound: wave nature, pitch and loudness", notes: [], keyTerms: [], questions: [] },
+        { id: "phy15-s2", code: "PHY15.2", syllabusRef: "2.5.3, 2.5 LA", title: "Ultrasound", notes: [], keyTerms: [], questions: [] },
+        { id: "phy15-s3", code: "PHY15.3", syllabusRef: "2.7 LA, 2.7.1, 2.7.2", title: "The Doppler effect", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy16", number: 16, subject: "physics", title: "Superposition: Stationary Waves and the Wave Nature of Light",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy16-s1", code: "PHY16.1", syllabusRef: "2.6.1, 2.6 LA, 2.6.2, 2.6.3", title: "Stationary waves on strings", notes: [], keyTerms: [], questions: [] },
+        { id: "phy16-s2", code: "PHY16.2", syllabusRef: "2.6 LA, 2.6.4", title: "Interference and the wavelength of light", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy17", number: 17, subject: "physics", title: "Static Electricity",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy17-s1", code: "PHY17.1", syllabusRef: "3.1 LA, 3.1.1", title: "Charge and charging", notes: [], keyTerms: [], questions: [] },
+        { id: "phy17-s2", code: "PHY17.2", syllabusRef: "3.1.2–3.1.3, 3.1 LA, 3.1.4", title: "Conductors, insulators and static phenomena", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy18", number: 18, subject: "physics", title: "Electric Fields",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy18-s1", code: "PHY18.1", syllabusRef: "3.2.1, 3.2 LA", title: "Coulomb's law", notes: [], keyTerms: [], questions: [] },
+        { id: "phy18-s2", code: "PHY18.2", syllabusRef: "3.2.2, 3.2 LA, 3.2.3, 3.2.4", title: "Electric fields and potential", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy19", number: 19, subject: "physics", title: "Electric Current, Potential Difference and Resistance",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy19-s1", code: "PHY19.1", syllabusRef: "3.3.1, 3.3 LA", title: "Current, potential difference and emf", notes: [], keyTerms: [], questions: [] },
+        { id: "phy19-s2", code: "PHY19.2", syllabusRef: "3.3.4, 3.3 LA, 3.3.6", title: "Ohm's law, resistivity and temperature", notes: [], keyTerms: [], questions: [] },
+        { id: "phy19-s3", code: "PHY19.3", syllabusRef: "3.3.1, 3.3.7, 3.3.8, 3.3 LA", title: "Series and parallel circuits", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy20", number: 20, subject: "physics", title: "Semiconductors and Non-Ohmic Conductors",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy20-s1", code: "PHY20.1", syllabusRef: "3.3 LA, 3.3.3, 3.3.5", title: "Doping, the diode and non-ohmic conductors", notes: [], keyTerms: [], questions: [] },
+        { id: "phy20-s2", code: "PHY20.2", syllabusRef: "3.3 LA, 3.3.2", title: "Transistors and semiconductors in the real world", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy21", number: 21, subject: "physics", title: "Electrical Energy, Power and Safety",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy21-s1", code: "PHY21.1", syllabusRef: "3.3.1, 3.3 LA", title: "Electrical energy, power and the heating effect", notes: [], keyTerms: [], questions: [] },
+        { id: "phy21-s2", code: "PHY21.2", syllabusRef: "3.3.1, 3.3 LA", title: "Fuses, circuit breakers and mains safety", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy22", number: 22, subject: "physics", title: "Magnetism and the Motor Effect",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy22-s1", code: "PHY22.1", syllabusRef: "3.4.1, 3.4 LA, 3.4.2", title: "Magnetic fields and magnets", notes: [], keyTerms: [], questions: [] },
+        { id: "phy22-s2", code: "PHY22.2", syllabusRef: "3.4 LA, 3.5.1, 3.5.2, 3.5 LA, 3.5.3", title: "The motor effect and the DC motor", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy23", number: 23, subject: "physics", title: "Electromagnetic Induction, Generators and Transformers",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy23-s1", code: "PHY23.1", syllabusRef: "3.6 LA, 3.6.1", title: "Flux and the laws of induction", notes: [], keyTerms: [], questions: [] },
+        { id: "phy23-s2", code: "PHY23.2", syllabusRef: "3.6.2, 3.6 LA, 3.6.3", title: "Generators, alternating current and uses of induction", notes: [], keyTerms: [], questions: [] },
+        { id: "phy23-s3", code: "PHY23.3", syllabusRef: "3.6.2, 3.6.4, 3.6 LA", title: "Transformers", notes: [], keyTerms: [], questions: [] },
+        { id: "phy23-s4", code: "PHY23.4", syllabusRef: "3.6.5, 3.6.6", title: "Generation and the National Grid", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy24", number: 24, subject: "physics", title: "The Electron, the Photoelectric Effect and X-Rays",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy24-s1", code: "PHY24.1", syllabusRef: "4.1.1, 4.1 LA, 4.1.2, 4.1.3", title: "The electron and thermionic emission", notes: [], keyTerms: [], questions: [] },
+        { id: "phy24-s2", code: "PHY24.2", syllabusRef: "4.2.1, 4.2 LA, 4.2.2", title: "The photoelectric effect", notes: [], keyTerms: [], questions: [] },
+        { id: "phy24-s3", code: "PHY24.3", syllabusRef: "4.2.3, 4.2.4, 4.2 LA, 4.2.5", title: "Photocells, sensors and X-rays", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy25", number: 25, subject: "physics", title: "Atomic Models and Radioactivity",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy25-s1", code: "PHY25.1", syllabusRef: "4.3.1, 4.3 LA, 4.3.2", title: "Atomic models and emission spectra", notes: [], keyTerms: [], questions: [] },
+        { id: "phy25-s2", code: "PHY25.2", syllabusRef: "4.4.1, 4.4 LA, 4.4.2", title: "Radioactivity: detection and the three emissions", notes: [], keyTerms: [], questions: [] },
+        { id: "phy25-s3", code: "PHY25.3", syllabusRef: "4.4.3, 4.4.4, 4.4 LA", title: "Radioactive decay and half-life", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "phy26", number: 26, subject: "physics", title: "Nuclear Energy and Particle Physics",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "phy26-s1", code: "PHY26.1", syllabusRef: "4.5 LA, 4.4 LA, 4.5.1", title: "Mass–energy, binding energy and accelerators", notes: [], keyTerms: [], questions: [] },
+        { id: "phy26-s2", code: "PHY26.2", syllabusRef: "4.5.2, 4.5.3, 4.5 LA", title: "The standard model of matter", notes: [], keyTerms: [], questions: [] },
+        { id: "phy26-s3", code: "PHY26.3", syllabusRef: "4.6.1, 4.6 LA, 4.6.2", title: "Fission, fusion and nuclear power", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+
+    /* =================== LC ECONOMICS HL =================== */
+    /* Chapters and subsections follow course-outlines/economics.md (NCCA 2019 specification, first
+       examined 2021). syllabusRef numbers the spec's unnumbered outcome bullets in printed order. */
+    {
+      id: "econ1", number: 1, subject: "economics", title: "Economics as a Way of Thinking",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ1-s1", code: "ECON1.1", syllabusRef: "1.1.1, 1.1.2", title: "Thinking like an economist: models, data, positive and normative", notes: [], keyTerms: [], questions: [] },
+        { id: "econ1-s2", code: "ECON1.2", syllabusRef: "1.1.3, 1.1.4", title: "Why economists disagree, and the events that changed economics", notes: [], keyTerms: [], questions: [] },
+        { id: "econ1-s3", code: "ECON1.3", syllabusRef: "1.1.5", title: "Working with economic data", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ2", number: 2, subject: "economics", title: "The Economic Concepts of Scarcity and Choice",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ2-s1", code: "ECON2.1", syllabusRef: "1.2.1, 1.2.3", title: "Scarcity, choice and opportunity cost", notes: [], keyTerms: [], questions: [] },
+        { id: "econ2-s2", code: "ECON2.2", syllabusRef: "1.2.2, 1.2.4, 1.2.5", title: "Economic agents, incentives, micro and macro", notes: [], keyTerms: [], questions: [] },
+        { id: "econ2-s3", code: "ECON2.3", syllabusRef: "1.2.6, 1.2.7", title: "Specialisation and cost-benefit analysis", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ3", number: 3, subject: "economics", title: "Economic, Social and Environmental Sustainability",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ3-s1", code: "ECON3.1", syllabusRef: "1.3.1, 1.3.2", title: "Sustainability and its indicators", notes: [], keyTerms: [], questions: [] },
+        { id: "econ3-s2", code: "ECON3.2", syllabusRef: "1.3.3", title: "What sustainable development means for people, firms and government", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ4", number: 4, subject: "economics", title: "The Market Economy",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ4-s1", code: "ECON4.1", syllabusRef: "2.1.1", title: "Demand, supply and the price mechanism", notes: [], keyTerms: [], questions: [] },
+        { id: "econ4-s2", code: "ECON4.2", syllabusRef: "2.1.2, 2.1.3", title: "Changes in demand and supply, and technology", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ5", number: 5, subject: "economics", title: "The Consumer (Demand)",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ5-s1", code: "ECON5.1", syllabusRef: "2.2.1, 2.2.2, 2.2.4", title: "Consumers: role, incentives, rationality and Irish spending", notes: [], keyTerms: [], questions: [] },
+        { id: "econ5-s2", code: "ECON5.2", syllabusRef: "2.2.3", title: "Price elasticity of demand", notes: [], keyTerms: [], questions: [] },
+        { id: "econ5-s3", code: "ECON5.3", syllabusRef: "2.2.3", title: "Income elasticity of demand and using elasticities", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ6", number: 6, subject: "economics", title: "The Firm (Supply)",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ6-s1", code: "ECON6.1", syllabusRef: "2.3.1, 2.3.6", title: "Firms: role, incentives and objectives", notes: [], keyTerms: [], questions: [] },
+        { id: "econ6-s2", code: "ECON6.2", syllabusRef: "2.3.2", title: "Costs and revenue", notes: [], keyTerms: [], questions: [] },
+        { id: "econ6-s3", code: "ECON6.3", syllabusRef: "2.3.3, 2.3.4", title: "Short run, long run and profit maximisation", notes: [], keyTerms: [], questions: [] },
+        { id: "econ6-s4", code: "ECON6.4", syllabusRef: "2.3.5", title: "Economies and diseconomies of scale", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ7", number: 7, subject: "economics", title: "Government Intervention in the Market",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ7-s1", code: "ECON7.1", syllabusRef: "2.4.1", title: "The government in a mixed economy", notes: [], keyTerms: [], questions: [] },
+        { id: "econ7-s2", code: "ECON7.2", syllabusRef: "2.4.2", title: "Taxes, subsidies, price controls and legislation in markets", notes: [], keyTerms: [], questions: [] },
+        { id: "econ7-s3", code: "ECON7.3", syllabusRef: "2.4.3", title: "Regulation in the Irish economy", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ8", number: 8, subject: "economics", title: "Market Structures",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ8-s1", code: "ECON8.1", syllabusRef: "3.1.1, 3.1.2", title: "Market structures and their features", notes: [], keyTerms: [], questions: [] },
+        { id: "econ8-s2", code: "ECON8.2", syllabusRef: "3.1.3, 3.1.4, 3.1.5", title: "Perfect competition", notes: [], keyTerms: [], questions: [] },
+        { id: "econ8-s3", code: "ECON8.3", syllabusRef: "3.1.3, 3.1.4, 3.1.5", title: "Monopoly", notes: [], keyTerms: [], questions: [] },
+        { id: "econ8-s4", code: "ECON8.4", syllabusRef: "3.1.3, 3.1.4, 3.1.6", title: "Monopolistic competition and oligopoly", notes: [], keyTerms: [], questions: [] },
+        { id: "econ8-s5", code: "ECON8.5", syllabusRef: "3.1.7, 3.1.8", title: "Market concentration and competition regulation", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ9", number: 9, subject: "economics", title: "The Labour Market",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ9-s1", code: "ECON9.1", syllabusRef: "3.2.1, 3.2.2, 3.2.3, 3.2.4", title: "Factor markets and the demand for labour", notes: [], keyTerms: [], questions: [] },
+        { id: "econ9-s2", code: "ECON9.2", syllabusRef: "3.2.5", title: "Marginal productivity: MPP and MRP", notes: [], keyTerms: [], questions: [] },
+        { id: "econ9-s3", code: "ECON9.3", syllabusRef: "3.2.6, 3.2.7", title: "The supply of labour", notes: [], keyTerms: [], questions: [] },
+        { id: "econ9-s4", code: "ECON9.4", syllabusRef: "3.2.8, 3.2.9", title: "Labour market equilibrium, intervention and wage differentials", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ10", number: 10, subject: "economics", title: "Market Failure",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ10-s1", code: "ECON10.1", syllabusRef: "3.3.1", title: "Causes of market failure", notes: [], keyTerms: [], questions: [] },
+        { id: "econ10-s2", code: "ECON10.2", syllabusRef: "3.3.2", title: "Correcting market failure, and government failure", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ11", number: 11, subject: "economics", title: "National Income",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ11-s1", code: "ECON11.1", syllabusRef: "4.1.1", title: "The circular flow of income", notes: [], keyTerms: [], questions: [] },
+        { id: "econ11-s2", code: "ECON11.2", syllabusRef: "4.1.2", title: "Measuring national income: GDP, GNP, GNI, GNDI and GNI*", notes: [], keyTerms: [], questions: [] },
+        { id: "econ11-s3", code: "ECON11.3", syllabusRef: "4.1.3, 4.1.4", title: "Limits of national income measures and the hidden economy", notes: [], keyTerms: [], questions: [] },
+        { id: "econ11-s4", code: "ECON11.4", syllabusRef: "4.1.5", title: "The multiplier", notes: [], keyTerms: [], questions: [] },
+        { id: "econ11-s5", code: "ECON11.5", syllabusRef: "4.1.6", title: "Irish macro data and the business cycle", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ12", number: 12, subject: "economics", title: "Fiscal Policy and the Budget Framework",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ12-s1", code: "ECON12.1", syllabusRef: "4.2.1, 4.2.2", title: "Government revenue, expenditure and the budget balance", notes: [], keyTerms: [], questions: [] },
+        { id: "econ12-s2", code: "ECON12.2", syllabusRef: "4.2.3, 4.2.4", title: "Fiscal policy and the business cycle", notes: [], keyTerms: [], questions: [] },
+        { id: "econ12-s3", code: "ECON12.3", syllabusRef: "4.2.5", title: "Fiscal policy in the EU and the eurozone", notes: [], keyTerms: [], questions: [] },
+        { id: "econ12-s4", code: "ECON12.4", syllabusRef: "4.2.6", title: "Taxation and inequality", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ13", number: 13, subject: "economics", title: "Employment and Unemployment",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ13-s1", code: "ECON13.1", syllabusRef: "4.3.1", title: "Ireland's labour force", notes: [], keyTerms: [], questions: [] },
+        { id: "econ13-s2", code: "ECON13.2", syllabusRef: "4.3.2", title: "Unemployment: causes and impact", notes: [], keyTerms: [], questions: [] },
+        { id: "econ13-s3", code: "ECON13.3", syllabusRef: "4.3.3", title: "Employment and poverty", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ14", number: 14, subject: "economics", title: "Monetary Policy and the Price Level",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ14-s1", code: "ECON14.1", syllabusRef: "4.4.1", title: "Inflation and the Consumer Price Index", notes: [], keyTerms: [], questions: [] },
+        { id: "econ14-s2", code: "ECON14.2", syllabusRef: "4.4.2", title: "Causes and consequences of inflation and deflation", notes: [], keyTerms: [], questions: [] },
+        { id: "econ14-s3", code: "ECON14.3", syllabusRef: "4.4.3, 4.4.4", title: "Central banks, the ECB and Ireland in the eurozone", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ15", number: 15, subject: "economics", title: "The Financial Sector",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ15-s1", code: "ECON15.1", syllabusRef: "4.5.1, 4.5.3", title: "The money market and interest rates", notes: [], keyTerms: [], questions: [] },
+        { id: "econ15-s2", code: "ECON15.2", syllabusRef: "4.5.2", title: "Credit creation", notes: [], keyTerms: [], questions: [] },
+        { id: "econ15-s3", code: "ECON15.3", syllabusRef: "4.5.4", title: "Financial institutions and regulators", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ16", number: 16, subject: "economics", title: "Economic Growth and Development",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ16-s1", code: "ECON16.1", syllabusRef: "5.1.1, 5.1.2", title: "Profiling countries and the sources of growth", notes: [], keyTerms: [], questions: [] },
+        { id: "econ16-s2", code: "ECON16.2", syllabusRef: "5.1.3", title: "Ireland and a less-developed country: the IHDI", notes: [], keyTerms: [], questions: [] },
+        { id: "econ16-s3", code: "ECON16.3", syllabusRef: "5.1.4", title: "Ireland's overseas development programme", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ17", number: 17, subject: "economics", title: "Globalisation",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ17-s1", code: "ECON17.1", syllabusRef: "5.2.1", title: "Globalisation and its implications", notes: [], keyTerms: [], questions: [] },
+        { id: "econ17-s2", code: "ECON17.2", syllabusRef: "5.2.2, 5.2.3", title: "Multinationals and FDI in Ireland", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
+    {
+      id: "econ18", number: 18, subject: "economics", title: "International Trade and Competitiveness",
+      examQuestions: [],
+      learningOutcomes: [
+        { id: "econ18-s1", code: "ECON18.1", syllabusRef: "5.3.1, 5.3.2", title: "Irish trade and the balance of payments", notes: [], keyTerms: [], questions: [] },
+        { id: "econ18-s2", code: "ECON18.2", syllabusRef: "5.3.3, 5.3.4", title: "Competitiveness and comparative advantage", notes: [], keyTerms: [], questions: [] },
+        { id: "econ18-s3", code: "ECON18.3", syllabusRef: "5.3.5", title: "Free trade, protection and fair trade", notes: [], keyTerms: [], questions: [] },
+        { id: "econ18-s4", code: "ECON18.4", syllabusRef: "5.3.6", title: "Exchange rates", notes: [], keyTerms: [], questions: [] },
+        { id: "econ18-s5", code: "ECON18.5", syllabusRef: "5.3.7", title: "Trade agreements and global institutions", notes: [], keyTerms: [], questions: [] },
+      ],
+    },
   ],
 };

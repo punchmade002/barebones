@@ -1,0 +1,333 @@
+{
+  "loId": "phy23-s2",
+  "chapterId": "phy23",
+  "subsection": "2. Generators, alternating current and uses of induction",
+  "syllabusRef": "3.6.2, 3.6 LA, 3.6.3",
+  "notes": [
+    {
+      "h": "The generator effect",
+      "b": "A changing magnetic flux through a coil induces an emf. A generator puts this to work: it uses movement to change the flux, and so turns kinetic energy into electrical energy.",
+      "points": [
+        "The generator effect is the production of an emf by moving a conductor in a magnetic field, or by moving a magnetic field past a conductor.",
+        "A generator uses this to convert kinetic (movement) energy into electrical energy. It is the reverse of the motor effect, which converts electrical energy into kinetic energy.",
+        "A wire moving across magnetic field lines (cutting them) has an emf induced across its ends. The emf is zero if the wire moves parallel to the field lines, because it then cuts none.",
+        "Fleming's right-hand rule gives the direction of the induced current. Hold the thumb and first two fingers of the right hand at right angles. The first finger points along the field (N to S), the thumb along the motion of the conductor, and the second finger along the induced current.",
+        "Remember the pair: motors use the left hand and generators use the right hand.",
+        "Lenz's law applies to a generator. The induced current opposes the motion that causes it, so work has to be done to turn the generator, and the more current drawn, the harder it is to turn. The energy comes from the turning, not from nothing."
+      ],
+      "tip": "A generator converts kinetic energy into electrical energy. It does not make energy, so avoid saying that it creates it."
+    },
+    {
+      "h": "The a.c. generator: construction",
+      "b": "A simple a.c. generator is a coil that is turned between the poles of a magnet. Each part has a job in changing the flux and carrying the current out.",
+      "points": [
+        "A rectangular coil of many turns of insulated wire, called the armature, is mounted on a shaft so that it can turn. More turns give a larger emf.",
+        "A permanent magnet or an electromagnet provides the magnetic field between its N and S poles.",
+        "Two slip rings are fixed to the shaft, and each is joined to one end of the coil. They turn with the coil.",
+        "Two carbon brushes press against the slip rings and connect them to the external circuit, so the current can leave the turning coil.",
+        "Real generators, such as the car alternator and the generators in power stations, are a.c. generators. The Irish mains supply is 230 V a.c. at 50 Hz.",
+        "Diagram: a rectangular coil on a shaft between the N and S poles of a magnet, with two slip rings and two carbon brushes connected to an external load. Label coil, magnet poles, slip rings, brushes, axis of rotation and load."
+      ],
+      "tip": "A labelled diagram needs the magnet, the coil, and the slip rings with brushes. State the energy change as kinetic to electrical."
+    },
+    {
+      "h": "The a.c. generator: how it works and its output",
+      "b": "Turning the coil makes the flux through it change continuously, so an emf is induced all the time. Its direction reverses every half turn.",
+      "points": [
+        "A source of kinetic energy, such as a turbine, turns the coil in the field. The sides of the coil cut the field lines, so the flux through the coil changes and an emf is induced.",
+        "Current flows in the external circuit through the slip rings and brushes. The slip rings keep the current alternating; they do not make it direct.",
+        "When the coil turns at a steady rate, the emf changes continuously in size and direction. The output is alternating current (a.c.), shown on a graph of voltage against time as a sine-shaped curve.",
+        "Each half turn the current direction reverses, because the sides of the coil swap places and now cut the field the other way.",
+        "The energy change in an a.c. generator is kinetic energy to electrical energy."
+      ],
+      "tip": "Don't call the output direct just because it passes through slip rings. Slip rings keep it alternating."
+    },
+    {
+      "h": "Coil position, emf and frequency",
+      "b": "The emf depends on how fast the flux is changing, not on how much flux there is. This explains where the emf is zero and where it is greatest as the coil turns.",
+      "points": [
+        "When the plane of the coil is perpendicular to the field, the flux through it is a maximum but its rate of change is zero. The sides move along the field lines, so the emf is zero.",
+        "When the plane of the coil is parallel to the field, the flux is zero but is changing at its fastest rate, so the emf is a maximum.",
+        "Every turn, the emf is zero twice and reaches its maximum twice, once in each direction.",
+        "The frequency f of the a.c. equals the number of complete turns per second of the coil, for a simple one-coil, two-pole generator. The period is T = 1/f. A coil turning 50 times each second gives 50 Hz, which is 3000 revolutions per minute.",
+        "To convert revolutions per minute to hertz, divide by 60.",
+        "To raise the emf: turn the coil faster, use a stronger magnet, add more turns or use a coil of larger area. Turning faster also raises the frequency, so both the peak voltage and the frequency increase."
+      ],
+      "tip": "The emf is greatest when the coil is parallel to the field and zero when it is perpendicular. This is the most common slip, so give the reason in terms of the rate of change of flux."
+    },
+    {
+      "h": "The d.c. generator",
+      "b": "If the slip rings are replaced by a split ring, the same machine gives a current that always flows the same way. This is direct current (d.c.).",
+      "points": [
+        "The d.c. generator has the same coil, magnet and shaft, but one split-ring commutator (a ring cut into two halves, each joined to one end of the coil) presses against two carbon brushes in place of the two slip rings.",
+        "Every half turn, just as the emf in the coil reverses, each commutator half moves from one brush to the other. The connections to the external circuit swap, so the current there always flows the same way.",
+        "The output is direct but not steady. It rises from zero to a maximum and falls to zero twice per turn, a pulsating d.c.",
+        "The voltage inside the coil is still alternating. The commutator changes it into one-directional output.",
+        "The same split ring is used in the d.c. motor. A d.c. generator is the same machine run backwards.",
+        "Diagram: the coil and magnet as in the a.c. generator, but with a split-ring commutator touching two carbon brushes. Label coil, magnet poles, commutator, brushes, load and direction of rotation."
+      ],
+      "tip": "Describe the split ring as a switch that reverses the connections every half turn, so the external current keeps one direction."
+    },
+    {
+      "h": "Comparing the a.c. and d.c. generators",
+      "b": "The two generators are almost the same machine. Only the connection to the outside circuit is different, and this changes the shape of the output.",
+      "points": [
+        "The a.c. generator uses two slip rings and gives a sine-shaped output that reverses direction every half turn.",
+        "The d.c. generator uses a split-ring commutator and gives a pulsating output that stays in one direction.",
+        "Both have the same coil, magnet and brushes, and both convert kinetic energy to electrical energy.",
+        "Graph for a.c.: voltage in V on the vertical axis and time in s on the horizontal axis. Draw a sine curve that goes above and below the time axis.",
+        "Graph for d.c. from the generator: the same axes, with a series of humps that all stay above the time axis and fall to zero between them.",
+        "Steady d.c. from a battery is a horizontal straight line on a voltage–time graph."
+      ],
+      "tip": "When asked to sketch a.c. or d.c. graphs, label both axes with quantity and unit and make the a.c. curve cross the time axis."
+    },
+    {
+      "h": "Alternating current: peak value, frequency and r.m.s. value",
+      "b": "Because an a.c. voltage keeps changing, we need a few quantities to describe it. One of them, the r.m.s. value, lets us compare a.c. with d.c.",
+      "points": [
+        "Alternating current (a.c.) changes direction regularly, and its voltage varies with time as a sine curve. Direct current (d.c.) flows in one direction only.",
+        "The peak value (V₀ or I₀) is the maximum value of the voltage or current in either direction.",
+        "The frequency f is the number of complete cycles per second, in hertz (Hz). The period T = 1/f is the time for one cycle. The Irish mains has f = 50 Hz, so T = 1/50 = 0.020 s.",
+        "The average value of an a.c. over a whole cycle is zero, because the positive and negative halves cancel. So the average cannot describe its heating effect.",
+        "The r.m.s. (root-mean-square) value is the value of the direct voltage or current that would deliver the same average power to a resistor. This is why an a.c. of r.m.s. 230 V heats a resistor as much as a 230 V d.c.",
+        "The r.m.s. value is the one quoted for mains and read by a.c. meters. A 230 V supply means 230 V r.m.s."
+      ],
+      "tip": "The r.m.s. value is neither the average nor the peak. If asked why r.m.s. values are used, say that they let a.c. and d.c. be compared because they give the same power."
+    },
+    {
+      "h": "Peak and r.m.s. values (Higher Level only)",
+      "b": "For a sine wave, the r.m.s. value is a fixed fraction of the peak value. This lets us convert between the two.",
+      "points": [
+        "For a sinusoidal supply, V_rms = V₀/√2 and I_rms = I₀/√2, where V₀ and I₀ are the peak values. So V_rms = 0.707 V₀.",
+        "Why this works: 1. The power in a resistor is P = I²R. 2. The current rises and falls, so I² varies between 0 and I₀².",
+        "3. The average of sine-squared is ½, so the average power is ½I₀²R = (I₀/√2)²R. 4. The direct current giving the same power is I₀/√2, which is defined as I_rms.",
+        "To find the peak from the r.m.s. value, use V₀ = √2 V_rms. For the Irish 230 V mains, the peak voltage is 230 × √2 = 325 V.",
+        "Worked example (sample data): a peak voltage of 325 V gives V_rms = 325 ÷ √2 = 230 V.",
+        "Worked example (sample data): an a.c. with a peak current of 6.0 A has I_rms = 6.0 ÷ √2 = 4.2 A.",
+        "These formulas are for a sine wave only. Don't apply them to a d.c. supply."
+      ],
+      "tip": "Divide the peak by √2 to get r.m.s., and multiply by √2 to get the peak. Check the direction before you calculate."
+    },
+    {
+      "h": "Calculations with r.m.s. values and graphs (Higher Level only)",
+      "b": "Graph questions and power questions use the same r.m.s. formulas. Read the peak and the period from the graph, then calculate.",
+      "points": [
+        "Reading a graph: read the peak value from the highest point of the current–time or voltage–time graph, then divide by √2 to find the r.m.s. value.",
+        "Read the period T from the graph, as the time for one complete cycle, and then use f = 1/T.",
+        "Worked example (sample data): a graph has maximum current 8.0 A and period 0.040 s. The frequency is f = 1 ÷ 0.040 = 25 Hz. The r.m.s. current is I_rms = 8.0 ÷ √2 = 5.7 A.",
+        "Power in an a.c. circuit uses r.m.s. values: for a resistor, P = I_rms² R = V_rms I_rms.",
+        "Worked example (sample data): an a.c. of peak current 4.0 A flows through a 50 Ω resistor. I_rms = 4.0 ÷ √2 = 2.83 A.",
+        "The average power is P = I_rms² R = (2.83)² × 50 = 400 W. Check: ½ × 4.0² × 50 = 400 W."
+      ],
+      "tip": "Read the peak value off the graph, not the value at some other point. Show the division by √2 as its own step, with the unit."
+    },
+    {
+      "h": "Researching uses of induction: method and common principle",
+      "b": "This part of the course asks you to investigate how induction is used in everyday technology, using secondary sources (information that others have published). Your conclusion must be supported by evidence.",
+      "points": [
+        "Research question: how is induced emf used in everyday technology, and why does each application work?",
+        "Kinds of source: manufacturers' manuals and websites for induction hobs and wireless chargers; an energy agency or a cycling organisation; a university physics department's educational pages; science museum pages; a textbook.",
+        "Judge a source by who wrote it and why (a seller or an educator), whether it gives a physical explanation, whether two independent sources agree, and its date.",
+        "Every application has a changing magnetic flux through a conductor, caused by a moving magnet or a changing current in a coil. So an emf is induced, and the induced current opposes the change.",
+        "For each application, state three things: what changes the flux, what is induced, and what is done with the emf."
+      ],
+      "tip": "Use the three-part answer for every device: what changes the flux, what is induced, and what is done with the emf."
+    },
+    {
+      "h": "Uses of induction: bicycle dynamo and guitar pickup",
+      "b": "In both devices a moving magnet or magnetised string changes the flux through a coil, so an a.c. emf is induced.",
+      "points": [
+        "Bicycle dynamo: a small generator in which the wheel turns a magnet, or a coil, in a hub or in a roller on the tyre. The changing flux through the coil induces an a.c. emf that powers the lamp.",
+        "The faster the wheel turns, the brighter the lamp, because the emf rises with speed. The lamp dims or goes out when the cyclist stops.",
+        "Electric guitar pickup: a permanent magnet with a coil wound around it sits below the steel strings. A vibrating steel string is magnetised by the magnet and moves, so the flux through the coil changes at the frequency of the string.",
+        "An a.c. emf of the same frequency is induced in the coil, and an amplifier turns it into sound.",
+        "A nylon string would not work, because nylon is not magnetic and so does not change the flux through the coil."
+      ],
+      "tip": "For the guitar, say the steel string moves in the magnet's field, the flux through the coil changes, and an emf of the same frequency as the string is induced."
+    },
+    {
+      "h": "Uses of induction: metal detector and induction hob",
+      "b": "Both devices use an alternating current in a coil to make a rapidly changing magnetic field. That field induces currents in a nearby piece of metal.",
+      "points": [
+        "Metal detector: a transmitter coil carries an alternating current and produces a changing magnetic field. If the field reaches a metal object, the changing flux induces currents in the metal, often called eddy currents (loops of current in the metal itself).",
+        "These currents make their own changing magnetic field, which changes the signal in the detector's receiver coil. The electronics detect that change and sound an alert.",
+        "Induction hob: an a.c. in a flat coil below the glass surface makes a rapidly changing magnetic field. This induces large currents in the base of a suitable pan, such as one made of iron or magnetic steel.",
+        "The resistance of the pan heats it, so the pan, not the hob, is the heat source. The glass stays cooler, and the hob does not heat when no pan is on it."
+      ],
+      "tip": "For the metal detector, give the chain in order: changing magnetic field, cutting the metal, emf induced, current flows."
+    },
+    {
+      "h": "Uses of induction: wireless charging and regenerative braking",
+      "b": "These two applications use induction to move energy without a direct electrical contact, or to recover movement energy that would otherwise be wasted.",
+      "points": [
+        "Wireless phone charging: an a.c. in a transmitter coil in the charging pad makes a changing magnetic field. An emf is induced in a receiver coil in the phone. This is mutual induction, as in a transformer.",
+        "The phone's circuit converts the induced emf to d.c. to charge the battery. The coils must be close and aligned so that the flux links both coils.",
+        "Regenerative braking: in an electric or hybrid vehicle or train, the motor is run as a generator when slowing. The wheels turn the motor and the induced current charges the battery or feeds the supply line.",
+        "By Lenz's law the induced current opposes the motion, so the vehicle slows. Some kinetic energy is stored as electrical energy instead of all being wasted as heat in friction brakes."
+      ],
+      "tip": "For regenerative braking, say that the motor works as a generator, the induced current opposes the motion, and some kinetic energy is stored rather than lost as heat."
+    },
+    {
+      "h": "Evaluating the uses of induction",
+      "b": "A research conclusion weighs benefits against limits and gives evidence for the view taken.",
+      "points": [
+        "Benefit: induction transfers energy without direct electrical contact, as in the hob and the wireless charger.",
+        "Benefit: induction changes kinetic energy into electrical energy, as in the dynamo and regenerative braking.",
+        "Limit: wireless charging and hobs lose some energy as heat.",
+        "Limit: the dynamo adds drag, because the induced current opposes the motion, so the cyclist must work harder to turn it.",
+        "A justified conclusion states a view, gives evidence from at least two sources, and says what further information would settle it."
+      ],
+      "tip": "Give a judgement, not just a list. State a view about one application and support it with a benefit and a limit."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Generator effect",
+      "definition": "The production of an emf by moving a conductor in a magnetic field, which converts kinetic energy into electrical energy."
+    },
+    {
+      "term": "Armature",
+      "definition": "The coil of insulated wire on the shaft of a generator that turns in the magnetic field."
+    },
+    {
+      "term": "Slip rings",
+      "definition": "Two rings fixed to the shaft of an a.c. generator, each joined to one end of the coil, that keep the output alternating."
+    },
+    {
+      "term": "Carbon brushes",
+      "definition": "Carbon contacts that press on the slip rings or commutator and connect the turning coil to the external circuit."
+    },
+    {
+      "term": "Commutator (split ring)",
+      "definition": "A ring cut into two halves that reverses the connections every half turn, so a d.c. generator gives current in one direction."
+    },
+    {
+      "term": "Alternating current (a.c.)",
+      "definition": "A current that changes direction regularly, with its voltage varying with time as a sine curve."
+    },
+    {
+      "term": "Direct current (d.c.)",
+      "definition": "A current that flows in one direction only."
+    },
+    {
+      "term": "Peak value",
+      "definition": "The maximum value of the voltage or current in either direction, V₀ or I₀."
+    },
+    {
+      "term": "Frequency",
+      "definition": "The number of complete cycles per second, in hertz (Hz)."
+    },
+    {
+      "term": "Period",
+      "definition": "The time for one complete cycle, T = 1/f."
+    },
+    {
+      "term": "r.m.s. value",
+      "definition": "The value of the direct voltage or current that would deliver the same average power to a resistor as the a.c."
+    },
+    {
+      "term": "Fleming's right-hand rule",
+      "definition": "A rule for the direction of the induced current in a generator: first finger along the field, thumb along the motion, second finger along the current."
+    },
+    {
+      "term": "Pulsating d.c.",
+      "definition": "The output of a simple d.c. generator: one direction, rising to a maximum and falling to zero twice per turn."
+    },
+    {
+      "term": "Eddy currents",
+      "definition": "Loops of current induced in a piece of metal by a changing magnetic field, as in a metal detector or an induction hob."
+    },
+    {
+      "term": "Mutual induction",
+      "definition": "The induction of an emf in one coil by a changing current in a neighbouring coil."
+    },
+    {
+      "term": "Regenerative braking",
+      "definition": "Braking in which the motor works as a generator and stores some kinetic energy as electrical energy."
+    },
+    {
+      "term": "(Higher Level) V_rms and I_rms",
+      "definition": "For a sine wave, V_rms = V₀/√2 and I_rms = I₀/√2, where V₀ and I₀ are the peak values."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Energy change in an a.c. generator",
+      "definition": "Kinetic energy to electrical energy."
+    },
+    {
+      "term": "Parts of a simple a.c. generator",
+      "definition": "A coil (armature) on a shaft, a magnet, two slip rings and two carbon brushes."
+    },
+    {
+      "term": "Difference between the a.c. and d.c. generators",
+      "definition": "The a.c. generator has two slip rings and an alternating output. The d.c. generator has a split-ring commutator and a one-direction pulsating output."
+    },
+    {
+      "term": "Coil position for zero emf and for maximum emf",
+      "definition": "Zero emf when the coil plane is perpendicular to the field (flux a maximum, rate of change zero). Maximum emf when the plane is parallel to the field (flux zero, rate of change greatest)."
+    },
+    {
+      "term": "Frequency of the output of a generator",
+      "definition": "Equal to the number of complete turns of the coil per second, so 50 turns per second gives 50 Hz, which is 3000 revolutions per minute."
+    },
+    {
+      "term": "Four ways to raise the emf of a generator",
+      "definition": "Turn the coil faster, use a stronger magnet, use more turns, or use a coil of larger area."
+    },
+    {
+      "term": "Which hand for motors and for generators",
+      "definition": "The left hand for motors and the right hand for generators."
+    },
+    {
+      "term": "Why the r.m.s. value is used",
+      "definition": "It gives the same average power as a d.c. of that value, so a.c. and d.c. can be compared."
+    },
+    {
+      "term": "Irish mains supply",
+      "definition": "230 V r.m.s. a.c. at 50 Hz, with a period of 0.020 s."
+    },
+    {
+      "term": "r.m.s. formulas for a sine wave",
+      "definition": "(Higher Level) V_rms = V₀/√2 and I_rms = I₀/√2. Peak from r.m.s.: V₀ = √2 V_rms, so 230 V r.m.s. has a peak of 325 V."
+    },
+    {
+      "term": "Power in an a.c. circuit with a resistor",
+      "definition": "(Higher Level) P = I_rms² R = V_rms I_rms, using r.m.s. values."
+    },
+    {
+      "term": "Three parts of an answer on a use of induction",
+      "definition": "What changes the flux, what is induced, and what is done with the emf."
+    },
+    {
+      "term": "How an electric guitar pickup works",
+      "definition": "A vibrating steel string changes the flux through a coil wound on a magnet, so an a.c. emf with the string's frequency is induced and amplified."
+    },
+    {
+      "term": "How an induction hob heats a pan",
+      "definition": "A changing magnetic field from an a.c. coil induces large currents in the base of the pan, whose resistance heats the pan."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Draw a labelled diagram of a simple a.c. generator. State the energy change that takes place in it.",
+      "model": "Diagram: a rectangular coil of many turns on a shaft between the N and S poles of a magnet. Two slip rings are fixed to the shaft, each joined to one end of the coil. Two carbon brushes press on the slip rings and connect to an external load. The axis of rotation is marked. Energy change: kinetic energy is converted to electrical energy."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain how the a.c. generator becomes a d.c. generator and describe the difference in the output.",
+      "model": "Replace the two slip rings with a split-ring commutator, a ring cut into two halves, each joined to one end of the coil, pressing on the two carbon brushes. Every half turn, just as the emf in the coil reverses, each half of the commutator moves from one brush to the other, so the connections to the external circuit swap. The current in the external circuit therefore always flows in the same direction. The a.c. output is a sine curve that goes above and below zero. The d.c. output is a series of humps above zero, rising from zero to a maximum and back to zero twice per turn."
+    },
+    {
+      "marks": 7,
+      "prompt": "(Higher Level) The peak voltage of a supply is 170 V. (a) Calculate the r.m.s. voltage. (b) Explain why r.m.s. values are used when comparing a.c. and d.c. supplies. (c) A coil in a generator rotates 40 times each second. State the frequency of the output.",
+      "model": "(a) V_rms = V₀/√2 = 170 ÷ √2 = 120 V. (b) The r.m.s. value of an a.c. is the value of the direct voltage that would deliver the same average power to a resistor. Using it lets a.c. and d.c. be compared fairly. (c) The frequency equals the number of turns per second, so f = 40 Hz."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain how the electric guitar pickup (or the bicycle dynamo) produces an emf. State what happens to the emf if the string vibrates with a higher frequency (or the wheel turns faster).",
+      "model": "Guitar pickup: a permanent magnet with a coil wound around it sits below the steel strings. The magnet magnetises the steel string. When the string vibrates, it moves, so the magnetic flux through the coil changes at the frequency of the string. By Faraday's law of induction, a changing flux induces an a.c. emf in the coil with the same frequency, which an amplifier turns into sound. If the string vibrates at a higher frequency, the emf has a higher frequency. Bicycle dynamo: the wheel turns a magnet (or coil), so the flux through a coil changes and an a.c. emf is induced to power the lamp. If the wheel turns faster, the flux changes more quickly, so the emf is larger and the lamp is brighter."
+    }
+  ]
+}

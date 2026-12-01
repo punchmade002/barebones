@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Travelling waves and their characteristics | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Travelling waves and their characteristics. Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/waves-wave-motion-and-resonance/travelling-waves-and-their-characteristics/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/waves-wave-motion-and-resonance/travelling-waves-and-their-characteristics/" />
+<meta property="og:title" content="Travelling waves and their characteristics | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Travelling waves and their characteristics. Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Waves, Wave Motion and Resonance",
+     "item": "https://barebones.ie/leaving-cert-physics/waves-wave-motion-and-resonance/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Travelling waves and their characteristics",
+     "item": "https://barebones.ie/leaving-cert-physics/waves-wave-motion-and-resonance/travelling-waves-and-their-characteristics/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/waves-wave-motion-and-resonance/travelling-waves-and-their-characteristics/#notes",
+   "name": "Travelling waves and their characteristics: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Travelling waves and their characteristics. Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A…",
+   "url": "https://barebones.ie/leaving-cert-physics/waves-wave-motion-and-resonance/travelling-waves-and-their-characteristics/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Travelling waves and their characteristics"
+   },
+   "teaches": [
+    "What a travelling wave is",
+    "Mechanical and electromagnetic waves",
+    "Transverse and longitudinal waves",
+    "Describing a wave: the characteristics",
+    "Two graphs of the same wave",
+    "Frequency, period and the wave equation",
+    "Worked examples with the wave equation",
+    "Amplitude and the energy a wave carries",
+    "Using the wave model"
+   ],
+   "keywords": "Wave, Medium, Mechanical wave, Electromagnetic wave, Radiation, Transverse wave, Longitudinal wave, Compression, Rarefaction, Rest position, Displacement, Crest, Trough, Amplitude, Wavelength, Time period, Frequency, Wave speed",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/waves-wave-motion-and-resonance/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/waves-wave-motion-and-resonance/">Waves, Wave Motion and Resonance</a></li><li aria-current="page">Travelling waves and their characteristics</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Waves, Wave Motion and Resonance</span>Travelling waves and their characteristics</h1>
+        <p class="np-meta">9 sections · 18 key terms · Syllabus 2.2.1, 2.2 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-a-travelling-wave-is">What a travelling wave is</a></li><li><a href="#mechanical-and-electromagnetic-waves">Mechanical and electromagnetic waves</a></li><li><a href="#transverse-and-longitudinal-waves">Transverse and longitudinal waves</a></li><li><a href="#describing-a-wave-the-characteristics">Describing a wave: the characteristics</a></li><li><a href="#two-graphs-of-the-same-wave">Two graphs of the same wave</a></li><li><a href="#frequency-period-and-the-wave-equation">Frequency, period and the wave equation</a></li><li><a href="#worked-examples-with-the-wave-equation">Worked examples with the wave equation</a></li><li><a href="#amplitude-and-the-energy-a-wave-carries">Amplitude and the energy a wave carries</a></li><li><a href="#using-the-wave-model">Using the wave model</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="what-a-travelling-wave-is">
+      <h2>What a travelling wave is</h2>
+      <p class="np-lead">Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A wave is a way of thinking about a disturbance that moves from place to place while the material it moves through stays where it is.</p>
+      <ul>
+        <li>A wave is a model for a disturbance (a vibration or oscillation) that travels from one place to another. Each particle of the medium (the material the wave moves through) only vibrates about its rest position, while the disturbance moves on.</li>
+        <li>A travelling wave transfers energy from the source to other places without transferring matter. This is the key idea of the whole chapter.</li>
+        <li>Evidence: a floating cork or duck on water bobs up and down and stays in about the same place as the ripples pass. In a Mexican wave in a stadium, people move up and down but nobody travels round the stadium.</li>
+        <li>A wave is started by a vibrating source, such as a hand shaking a rope, a vibrating tuning fork or a vibrating charge (an electric charge that is shaken back and forth).</li>
+        <li>Waves model many things: sound, light, water ripples, waves on a rope or spring, seismic waves (waves from earthquakes) and radio waves. The model lets us make predictions about speed, wavelength and behaviour, in words, diagrams and equations.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="mechanical-and-electromagnetic-waves">
+      <h2>Mechanical and electromagnetic waves</h2>
+      <p class="np-lead">Waves fall into two families depending on whether they need something to travel through. Knowing which family a wave belongs to tells you whether it can cross empty space.</p>
+      <ul>
+        <li>A mechanical wave needs a material medium (a solid, liquid or gas) to travel through, because the disturbance is passed on from particle to particle. Examples are sound, waves on a rope or spring, water ripples and seismic waves.</li>
+        <li>An electromagnetic wave needs no medium and can travel through a vacuum (empty space). It is a disturbance of electric and magnetic fields. Examples are light, radio waves, microwaves and X-rays.</li>
+        <li>All electromagnetic waves travel at the same speed in a vacuum. This speed is called c.</li>
+        <li>Evidence for the difference: sound cannot cross a vacuum, but light from the Sun and stars reaches us across the vacuum of space.</li>
+        <li>Radiation is energy transferred by electromagnetic waves, which need no medium. Sunlight is the example: it reaches the Earth through space.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="transverse-and-longitudinal-waves">
+      <h2>Transverse and longitudinal waves</h2>
+      <p class="np-lead">Waves also differ in the direction the vibration takes compared with the direction the wave travels. This one comparison sorts every wave into a transverse or a longitudinal type.</p>
+      <ul>
+        <li>In a transverse wave, the vibration of the particles or fields is at right angles (perpendicular) to the direction in which the wave travels. Examples are waves on a stretched rope, and light and all other electromagnetic waves.</li>
+        <li>In a longitudinal wave, the vibration of the particles is parallel to the direction in which the wave travels. Examples are sound and a pushed-and-pulled spring (a slinky).</li>
+        <li>A transverse wave is a series of crests (the high points) and troughs (the low points). A longitudinal wave is a series of compressions (particles close together, high pressure) and rarefactions (particles spread apart, low pressure).</li>
+        <li>A longitudinal wave always needs a medium. A transverse wave may be mechanical, like a wave on a rope, or electromagnetic, like light.</li>
+        <li>Only transverse waves can be polarised (have their vibrations restricted to one plane). This is why the difference matters when you study wave behaviour.</li>
+        <li>Optional example: earthquake waves include P waves, which are longitudinal, and S waves, which are transverse.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vibration at 90° to direction of travel. In the other, a push-pull gives compressions and rarefactions, with both directions parallel.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="describing-a-wave-the-characteristics">
+      <h2>Describing a wave: the characteristics</h2>
+      <p class="np-lead">To compare waves, physicists use a small set of measurable quantities. Each has a precise definition and an SI unit, and the definitions are often asked for in exams.</p>
+      <ul>
+        <li>Rest position (equilibrium position) is where a particle sits when no wave passes. Displacement (s or y) is how far a particle is from its rest position at an instant, in a stated direction: positive above, negative below. Unit m.</li>
+        <li>A crest is the point of maximum positive displacement and a trough is the point of maximum negative displacement. These apply to transverse waves.</li>
+        <li>Amplitude (A) is the maximum displacement from the rest position. Unit m. It is measured from the rest line to a crest or to a trough, not from crest to trough.</li>
+        <li>Wavelength (λ) is the distance between two consecutive crests or two consecutive troughs, or between any two successive points in phase (moving the same way together). Unit m. For a longitudinal wave, it is the distance between two consecutive compressions.</li>
+        <li>Time period (T) is the time for one complete wave, one full vibration, to pass a point. Unit s.</li>
+        <li>Frequency (f) is the number of complete waves (vibrations) passing a point per second. Unit hertz (Hz), where 1 Hz is 1 wave per second, which is 1 s⁻¹.</li>
+        <li>Velocity or speed (v) of the wave is the distance the wave travels per second. Unit m s⁻¹. This is not the speed of a vibrating particle, because each particle only vibrates about its rest position.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a smooth sine curve on a rest line, labelled with crest, trough, rest position, amplitude (rest line to crest), wavelength (crest to next crest) and the direction of travel.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="two-graphs-of-the-same-wave">
+      <h2>Two graphs of the same wave</h2>
+      <p class="np-lead">One wave can be drawn in two different ways, and the two graphs look alike but tell you different things. Knowing which axis is which is how you read the right quantity.</p>
+      <ul>
+        <li>A displacement–distance graph is a snapshot of the whole wave at one instant. The horizontal axis is distance along the wave (m), so the wavelength is read off it.</li>
+        <li>A displacement–time graph follows one particle over time. The horizontal axis is time (s), so the time period is read off it.</li>
+        <li>Both graphs have displacement (m) on the vertical axis and both show the same amplitude.</li>
+        <li>Reading a wavelength from a time axis is wrong, because a time axis measures seconds, not metres. Always check the label on the horizontal axis first.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the two graphs side by side, with axes labelled Distance (m) or Time (s) and Displacement (m). Mark λ on the first graph and T on the second.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 29 flashcards on Travelling waves and their characteristics are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="frequency-period-and-the-wave-equation">
+      <h2>Frequency, period and the wave equation</h2>
+      <p class="np-lead">Frequency, period, wavelength and speed are linked by short equations.</p>
+      <ul>
+        <li>Frequency and period are inverses: T = 1/f, and f = 1/T. T is in s and f in Hz, so a higher frequency means a shorter time period.</li>
+        <li>Sample data: f = 50 Hz gives T = 1/50 = 0.020 s, and T = 0.25 s gives f = 1/0.25 = 4.0 Hz.</li>
+        <li>The wave equation is v = fλ, with v in m s⁻¹, f in Hz and λ in m. It holds because in one period T the wave moves forward one wavelength, so v = λ/T = fλ.</li>
+        <li>For electromagnetic waves in a vacuum the same equation is written c = fλ, where c is the speed of light.</li>
+        <li>Rearrangements are λ = v/f and f = v/λ. Use SI units: convert MHz (× 10⁶), GHz (× 10⁹), km, cm and nm (× 10⁻⁹) to Hz and m before substituting.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-examples-with-the-wave-equation">
+      <h2>Worked examples with the wave equation</h2>
+      <p class="np-lead">With the equations you can find any one of these quantities from the others, and the speed depends on the medium.</p>
+      <ul>
+        <li>Sample data, rope wave: f = 2.0 Hz and λ = 0.60 m give v = 2.0 × 0.60 = 1.2 m s⁻¹.</li>
+        <li>Sample data, sound: take the speed of sound in air as 340 m s⁻¹. A note of 512 Hz has λ = 340/512 = 0.66 m, and a note of 340 Hz has λ = 1.0 m.</li>
+        <li>Speed of light in a vacuum: c = 2.998 × 10⁸ m s⁻¹ in the Formulae and Tables booklet, though calculations often use 3.0 × 10⁸ m s⁻¹. Sample data: a 100 MHz radio wave has λ = 3.0 × 10⁸ / 1.0 × 10⁸ = 3.0 m.</li>
+        <li>When the source fixes the frequency and the medium changes, the speed and wavelength change together but the frequency does not. Sample data: a 10 Hz wave at 5.0 m s⁻¹ has λ = 0.50 m, and at 3.0 m s⁻¹ has λ = 0.30 m.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="amplitude-and-the-energy-a-wave-carries">
+      <h2>Amplitude and the energy a wave carries</h2>
+      <p class="np-lead">A wave is mainly a way of moving energy, so it matters how much it carries. The amount depends on how large the vibration is.</p>
+      <ul>
+        <li>The larger the amplitude, the more energy the wave carries, because a bigger vibration at the source puts in more energy.</li>
+        <li>Everyday links: a sound wave of larger amplitude is heard as louder, a light wave of larger amplitude is brighter, and a bigger ocean wave carries more energy. Pitch is linked to frequency, not amplitude.</li>
+        <li>At a fixed frequency, the energy carried is proportional to the square of the amplitude, E ∝ A². Doubling the amplitude gives four times the energy and tripling it gives nine times. This result is not printed in the Formulae and Tables booklet.</li>
+        <li>Sample data: amplitude 2.0 cm to 4.0 cm gives energy × 4, and amplitude 1.0 cm to 3.0 cm gives energy × 9.</li>
+        <li>Changing the amplitude does not change the frequency or the wavelength of the wave.</li>
+        <li>As a wave spreads out or is absorbed by the medium, its amplitude falls, and so does the energy it carries per unit area. The frequency stays the same.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="using-the-wave-model">
+      <h2>Using the wave model</h2>
+      <p class="np-lead">The wave model is useful because it turns a picture into numbers. You can read a graph, calculate, and predict what a wave will do.</p>
+      <ul>
+        <li>Given a wave graph, read off the amplitude, the wavelength or the period, then calculate the frequency and the speed. This lets you describe and compare waves.</li>
+        <li>To model means to make justified predictions, describe phenomena and solve problems using words, diagrams, numbers, graphs and equations. A wave graph with its equation does all of these.</li>
+        <li>Radio, television and mobile signals are electromagnetic waves, so the wave model supports technology.</li>
+        <li>Ultrasound scanning in medicine uses mechanical waves, so the wave model also supports health.</li>
+        <li>Ocean waves carry energy that can be used for power, which links the model to sustainability.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Wave</dt><dd>A model for a disturbance that travels from one place to another, transferring energy without transferring matter.</dd></div>
+        <div><dt>Medium</dt><dd>The material (solid, liquid or gas) that a mechanical wave travels through.</dd></div>
+        <div><dt>Mechanical wave</dt><dd>A wave that needs a material medium to travel through, such as sound or a wave on a rope.</dd></div>
+        <div><dt>Electromagnetic wave</dt><dd>A disturbance of electric and magnetic fields that needs no medium and can travel through a vacuum, such as light.</dd></div>
+        <div><dt>Radiation</dt><dd>Energy transferred by electromagnetic waves, which need no medium.</dd></div>
+        <div><dt>Transverse wave</dt><dd>A wave in which the vibration is at right angles to the direction the wave travels.</dd></div>
+        <div><dt>Longitudinal wave</dt><dd>A wave in which the vibration is parallel to the direction the wave travels.</dd></div>
+        <div><dt>Compression</dt><dd>A region of a longitudinal wave where the particles are close together and the pressure is high.</dd></div>
+        <div><dt>Rarefaction</dt><dd>A region of a longitudinal wave where the particles are spread apart and the pressure is low.</dd></div>
+        <div><dt>Rest position</dt><dd>The position of a particle when no wave passes; also called the equilibrium position.</dd></div>
+        <div><dt>Displacement</dt><dd>How far a particle is from its rest position at an instant, in a stated direction, measured in metres.</dd></div>
+        <div><dt>Crest</dt><dd>The point of maximum positive displacement in a transverse wave.</dd></div>
+        <div><dt>Trough</dt><dd>The point of maximum negative displacement in a transverse wave.</dd></div>
+        <div><dt>Amplitude</dt><dd>The maximum displacement from the rest position, measured in metres.</dd></div>
+        <div><dt>Wavelength</dt><dd>The distance between two consecutive crests, two consecutive troughs, or any two successive points in phase, measured in metres.</dd></div>
+        <div><dt>Time period</dt><dd>The time for one complete wave to pass a point, measured in seconds.</dd></div>
+        <div><dt>Frequency</dt><dd>The number of complete waves passing a point per second, measured in hertz (Hz).</dd></div>
+        <div><dt>Wave speed</dt><dd>The distance the wave travels per second, in m s⁻¹; it is not the speed of a vibrating particle.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A student shakes the end of a long rope and sends a wave along it. Explain what is meant by a transverse wave and say what is transferred along the rope.</p><span class="np-marks">6 marks</span></li>
+        <li><p>A wave on a rope has crests 0.80 m apart, passes a fixed point 3.0 times each second and has a maximum height 5.0 cm above the rest position. State the wavelength, frequency, amplitude and period, and calculate the speed.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/waves-wave-motion-and-resonance/"><span>Chapter</span>Waves, Wave Motion and Resonance</a>
+      <a class="next" href="/leaving-cert-physics/waves-wave-motion-and-resonance/resonance/"><span>Next</span>Resonance</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/waves-wave-motion-and-resonance/">Waves, Wave Motion and Resonance</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Travelling waves and their characteristics</span></li>
+          <li><a href="/leaving-cert-physics/waves-wave-motion-and-resonance/resonance/">Resonance</a></li>
+          <li><a href="/leaving-cert-physics/waves-wave-motion-and-resonance/wave-behaviour/">Wave behaviour</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>29 flashcards</strong> for this section and <strong>17 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Waves, Wave Motion and Resonance.</h2>
+        <p>Reading is step one. In the app, Waves, Wave Motion and Resonance becomes 81 flashcards and 17 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

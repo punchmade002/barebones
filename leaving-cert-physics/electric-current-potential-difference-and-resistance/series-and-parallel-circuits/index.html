@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Series and parallel circuits Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Series and parallel circuits. In a series circuit the components are lined up one after another, so the charge has only one…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/series-and-parallel-circuits/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/series-and-parallel-circuits/" />
+<meta property="og:title" content="Leaving Cert Physics: Series and parallel circuits Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Series and parallel circuits. In a series circuit the components are lined up one after another, so the charge has only one…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electric Current, Potential Difference and Resistance",
+     "item": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Series and parallel circuits",
+     "item": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/series-and-parallel-circuits/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/series-and-parallel-circuits/#notes",
+   "name": "Series and parallel circuits: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Series and parallel circuits. In a series circuit the components are lined up one after another, so the charge has only one…",
+   "url": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/series-and-parallel-circuits/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Series and parallel circuits"
+   },
+   "teaches": [
+    "Series circuits",
+    "Parallel circuits",
+    "Why the rules hold: conservation of charge and energy",
+    "Deriving the series formula (Higher Level only)",
+    "Deriving the parallel formula (Higher Level only)",
+    "Calculating equivalent resistance",
+    "Current and p.d. in simple series and parallel circuits",
+    "Mixed networks",
+    "What happens when a circuit changes",
+    "Investigation: modelling resistors in series and parallel with primary data (set-up)",
+    "Investigation: modelling resistors in series and parallel with primary data (methods and analysis)",
+    "Investigation: modelling resistors in series and parallel with secondary data"
+   ],
+   "keywords": "Series circuit, Parallel circuit, Effective resistance, Junction, Branch, Conservation of charge, Conservation of energy, Equivalent resistance in series, Equivalent resistance in parallel, Mixed network, Tolerance, Contact resistance, Primary data, Secondary data",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/">Electric Current, Potential Difference and Resistance</a></li><li aria-current="page">Series and parallel circuits</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electric Current, Potential Difference and Resistance</span>Series and parallel circuits</h1>
+        <p class="np-meta">12 sections · 14 key terms · Syllabus 3.3.1, 3.3.7, 3.3.8, 3.3 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#series-circuits">Series circuits</a></li><li><a href="#parallel-circuits">Parallel circuits</a></li><li><a href="#why-the-rules-hold-conservation-of-charge-and">Why the rules hold: conservation of charge and energy</a></li><li><a href="#deriving-the-series-formula-higher-level-only">Deriving the series formula (Higher Level only)</a></li><li><a href="#deriving-the-parallel-formula-higher-level-only">Deriving the parallel formula (Higher Level only)</a></li><li><a href="#calculating-equivalent-resistance">Calculating equivalent resistance</a></li><li><a href="#current-and-p-d-in-simple-series-and-parallel">Current and p.d. in simple series and parallel circuits</a></li><li><a href="#mixed-networks">Mixed networks</a></li><li><a href="#what-happens-when-a-circuit-changes">What happens when a circuit changes</a></li><li><a href="#investigation-modelling-resistors-in-series-and">Investigation: modelling resistors in series and parallel with primary data (set-up)</a></li><li><a href="#investigation-modelling-resistors-in-series-and-2">Investigation: modelling resistors in series and parallel with primary data (methods and analysis)</a></li><li><a href="#investigation-modelling-resistors-in-series-and-3">Investigation: modelling resistors in series and parallel with secondary data</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="series-circuits">
+      <h2>Series circuits</h2>
+      <p class="np-lead">In a series circuit the components are lined up one after another, so the charge has only one route to follow. That single route fixes how current and p.d. behave.</p>
+      <ul>
+        <li>In a series circuit the components are connected one after another in a single path, so there is only one route for the charge.</li>
+        <li>The current is the same at every point: I = I₁ = I₂ = I₃.</li>
+        <li>The p.d. across the source is shared among the components: V = V₁ + V₂ + V₃. A larger resistance gets a larger share of the p.d., because V = IR with the same I.</li>
+        <li>The total (effective) resistance is the sum: R = R₁ + R₂ + R₃ + … It is bigger than the biggest single resistance. For n equal resistors of R each, it is nR.</li>
+        <li>If one component fails or the switch opens, the single path is broken and the current is zero everywhere.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a cell with three resistors R₁, R₂, R₃ in a single loop, an ammeter in the loop and a voltmeter across each resistor and across the cell.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="parallel-circuits">
+      <h2>Parallel circuits</h2>
+      <p class="np-lead">In a parallel circuit the charge has a choice of routes. Each route sees the same push from the source, and the current divides between them.</p>
+      <ul>
+        <li>In a parallel circuit the components are connected on separate branches between the same two points, so charge has more than one route.</li>
+        <li>The p.d. across each branch is the same, and equal to the p.d. across the source: V = V₁ = V₂ = V₃.</li>
+        <li>The current from the source divides between the branches, and the branch currents add up: I = I₁ + I₂ + I₃. The branch with the smaller resistance carries the larger current, because I = V/R with the same V.</li>
+        <li>The total (effective) resistance is given by 1/R = 1/R₁ + 1/R₂ + 1/R₃ + … It is smaller than the smallest single resistance. For n equal resistors of R each, it is R/n.</li>
+        <li>Adding another resistor in parallel lowers the total resistance, because the charge has one more route, and so raises the total current.</li>
+        <li>For two resistors only: R = R₁R₂/(R₁ + R₂), or product over sum. This does not work for three or more resistors.</li>
+        <li>If one branch is broken, the other branches still work, because each has the full p.d. across it.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a cell with three resistors on three branches between the same two junctions, an ammeter in the main wire, an ammeter in each branch and one voltmeter across a branch.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-the-rules-hold-conservation-of-charge-and">
+      <h2>Why the rules hold: conservation of charge and energy</h2>
+      <p class="np-lead">The rules for series and parallel circuits are not extra facts to memorise. They follow from two ideas: charge is not created or destroyed, and energy is conserved.</p>
+      <ul>
+        <li>Conservation of charge: charge is not made or destroyed. At a junction the total current flowing in equals the total current flowing out, so I = I₁ + I₂ in a parallel circuit.</li>
+        <li>Conservation of energy: each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s) as it goes round a complete loop. Around a series circuit the p.d.s add up to the emf: V = V₁ + V₂ + V₃.</li>
+        <li>Together these give the rules: charge gives the same current in series and currents that add in parallel. Energy gives p.d.s that add in series and the same p.d. across parallel branches.</li>
+        <li>Each coulomb passes through only one branch, so it gives up the same energy whichever branch it takes. This is why the p.d. across every branch is the same.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="deriving-the-series-formula-higher-level-only">
+      <h2>Deriving the series formula (Higher Level only)</h2>
+      <p class="np-lead">To derive the formula, start from the two conservation ideas and the definition V = IR. The steps give R = R₁ + R₂.</p>
+      <ul>
+        <li>1. Draw two resistors R₁ and R₂ in series across a supply. Label the p.d.s V₁ and V₂ and the total p.d. V.</li>
+        <li>2. The same current I passes through both, because charge is conserved. The total p.d. is the sum of the p.d.s across the resistors, because energy is conserved: V = V₁ + V₂.</li>
+        <li>3. Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination of effective resistance R, V = IR.</li>
+        <li>4. Substitute: IR = IR₁ + IR₂.</li>
+        <li>5. Divide by I: R = R₁ + R₂. For three resistors, R = R₁ + R₂ + R₃.</li>
+        <li>Layout of a derivation answer: a labelled diagram, the current or p.d. relationship, the substitution with V = IR, then the final formula.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="deriving-the-parallel-formula-higher-level-only">
+      <h2>Deriving the parallel formula (Higher Level only)</h2>
+      <p class="np-lead">The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.</p>
+      <ul>
+        <li>1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.</li>
+        <li>2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.</li>
+        <li>3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.</li>
+        <li>4. Substitute: V/R = V/R₁ + V/R₂.</li>
+        <li>5. Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="calculating-equivalent-resistance">
+      <h2>Calculating equivalent resistance</h2>
+      <p class="np-lead">Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.</p>
+      <ul>
+        <li>Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.</li>
+        <li>Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.</li>
+        <li>Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.</li>
+        <li>Convert kΩ to Ω before adding.</li>
+        <li>Worked example (sample data), 5 Ω and 20 Ω. Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω (or 5 × 20/25 = 4.0 Ω).</li>
+        <li>With 10 V across the parallel pair, I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 10/2.5 = 4.0 Ω agrees.</li>
+        <li>Three in parallel: 4 Ω, 6 Ω and 12 Ω give 1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω, smaller than 4 Ω.</li>
+        <li>A very large resistance in parallel with a small one has almost no effect: a 20 000 Ω voltmeter in parallel with a 2.5 Ω coil gives 2.5 Ω (2 s.f.).</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 29 flashcards on Series and parallel circuits are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="current-and-p-d-in-simple-series-and-parallel">
+      <h2>Current and p.d. in simple series and parallel circuits</h2>
+      <p class="np-lead">Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.</p>
+      <ul>
+        <li>Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.</li>
+        <li>Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.</li>
+        <li>Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.</li>
+        <li>Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="mixed-networks">
+      <h2>Mixed networks</h2>
+      <p class="np-lead">A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.</p>
+      <ul>
+        <li>1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.</li>
+        <li>4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.</li>
+        <li>The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.</li>
+        <li>Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.</li>
+        <li>Total R = 5 + 4.0 = 9.0 Ω, so I = 18/9.0 = 2.0 A. P.d. across the series 5 Ω: 2.0 × 5 = 10 V. P.d. across the pair: 2.0 × 4.0 = 8.0 V. Check: 10 + 8 = 18 V.</li>
+        <li>Branch currents: 8.0/20 = 0.40 A and 8.0/5 = 1.6 A. Check: 0.40 + 1.6 = 2.0 A.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the total current I, the branch currents and the p.d. across the pair.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="what-happens-when-a-circuit-changes">
+      <h2>What happens when a circuit changes</h2>
+      <p class="np-lead">Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.</p>
+      <ul>
+        <li>Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.</li>
+        <li>Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.</li>
+        <li>The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.</li>
+        <li>Opening a switch in a series path stops the current in every component.</li>
+        <li>For identical bulbs, the bulb carrying more current is brighter. In one bulb in series with two identical bulbs in parallel, the single bulb carries the full current and the other two carry half each. The single bulb is brightest, and the pair are equal and dimmer.</li>
+        <li>Removing one identical bulb from a series string puts them all out. Removing one from a parallel arrangement leaves the others at the same brightness.</li>
+        <li>Household appliances are wired in parallel because each gets the full supply p.d. and can be switched on and off independently.</li>
+        <li>Adding more appliances in parallel increases the total current from the supply, because the total resistance falls.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-modelling-resistors-in-series-and">
+      <h2>Investigation: modelling resistors in series and parallel with primary data (set-up)</h2>
+      <p class="np-lead">The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.</p>
+      <ul>
+        <li>Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?</li>
+        <li>Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.</li>
+        <li>Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.</li>
+        <li>Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two circuits side by side, (a) two resistors in series and (b) two resistors in parallel, each connected to an ohmmeter (or a supply with an ammeter in series and a voltmeter across the combination). Label every part.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-modelling-resistors-in-series-and-2">
+      <h2>Investigation: modelling resistors in series and parallel with primary data (methods and analysis)</h2>
+      <p class="np-lead">There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.</p>
+      <ul>
+        <li>Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.</li>
+        <li>Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.</li>
+        <li>In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.</li>
+        <li>Analysis: calculate the predicted R from the formula and compare it with the measured value. Agreement within the resistors' tolerance (a few per cent) verifies the formulae.</li>
+        <li>A graph of measured R against predicted R is a straight line of gradient 1 through the origin.</li>
+        <li>Safety: use a low voltage and don't exceed the resistors' current rating, because the resistors may become warm.</li>
+        <li>Errors: resistor tolerance (so measure each one first); contact resistance at clips and joints; the ohmmeter's zero error and range; heating of resistors if the current is large; and parallax when reading meters.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-modelling-resistors-in-series-and-3">
+      <h2>Investigation: modelling resistors in series and parallel with secondary data</h2>
+      <p class="np-lead">With secondary data you work out what the formula predicts and see how far the measured totals are from it.</p>
+      <ul>
+        <li>Given a table of individual resistances and measured totals for series and parallel arrangements, calculate each predicted total. Then find the difference between measured and predicted values as a percentage.</li>
+        <li>Worked example (sample data): resistors of 10 Ω and 22 Ω, measured separately as 9.9 Ω and 22.1 Ω. Predicted series: 32.0 Ω. Measured: 31.8 Ω, a difference of 0.6%.</li>
+        <li>Predicted parallel: 10 × 22/32 = 6.9 Ω (6.875). Measured: 6.8 Ω, a difference of 1.1%. Both are inside a few per cent. Using the separately measured values the predictions are 32.0 Ω and 6.84 Ω.</li>
+        <li>Conclusion: if the differences lie within the quoted tolerance, the data support the formulae. A systematic difference (always bigger or always smaller) suggests contact resistance or meter error.</li>
+        <li>Evaluate: how many arrangements there were, how the resistors were measured, whether the tolerance is stated, and the precision of the meter.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Series circuit</dt><dd>A circuit whose components are connected one after another in a single path, so the current is the same everywhere.</dd></div>
+        <div><dt>Parallel circuit</dt><dd>A circuit whose components are on separate branches between the same two points, so the p.d. is the same across each branch.</dd></div>
+        <div><dt>Effective resistance</dt><dd>The single resistance that could replace a group of resistors and give the same current for the same p.d.</dd></div>
+        <div><dt>Junction</dt><dd>A point where wires meet and the current divides or combines.</dd></div>
+        <div><dt>Branch</dt><dd>One of the separate routes of a parallel circuit between two junctions.</dd></div>
+        <div><dt>Conservation of charge</dt><dd>Charge is neither made nor destroyed, so the total current into a junction equals the total current out.</dd></div>
+        <div><dt>Conservation of energy</dt><dd>The energy each coulomb gains from the source equals the energy it gives up in the components, so the p.d.s add up to the emf.</dd></div>
+        <div><dt>Equivalent resistance in series</dt><dd>R = R₁ + R₂ + R₃ …, always larger than the largest single resistance.</dd></div>
+        <div><dt>Equivalent resistance in parallel</dt><dd>1/R = 1/R₁ + 1/R₂ + 1/R₃ …, always smaller than the smallest single resistance.</dd></div>
+        <div><dt>Mixed network</dt><dd>A circuit with both series and parallel parts, solved by replacing each parallel group with its equivalent resistance.</dd></div>
+        <div><dt>Tolerance</dt><dd>How far a resistor's actual value may differ from its stated value, usually a few per cent.</dd></div>
+        <div><dt>Contact resistance</dt><dd>Extra resistance at clips and joints, which can cause a systematic error in readings.</dd></div>
+        <div><dt>Primary data</dt><dd>Readings you collect yourself in an investigation.</dd></div>
+        <div><dt>Secondary data</dt><dd>Readings collected by someone else, which you analyse and evaluate.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Two resistors of 5 Ω and 20 Ω are connected (a) in series, (b) in parallel, across a 10 V supply. Calculate the total resistance and the total current in each case.</p><span class="np-marks">8 marks</span></li>
+        <li><p>(Higher Level) Derive an expression for the effective resistance of two resistors R₁ and R₂ connected in parallel.</p><span class="np-marks">9 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 6 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/ohms-law-resistivity-and-temperature/"><span>Previous</span>Ohm's law, resistivity and temperature</a>
+      <a class="next" href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/"><span>Next chapter</span>Semiconductors and Non-Ohmic Conductors</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/">Electric Current, Potential Difference and Resistance</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/current-potential-difference-and-emf/">Current, potential difference and emf</a></li>
+          <li><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/ohms-law-resistivity-and-temperature/">Ohm's law, resistivity and temperature</a></li>
+          <li aria-current="page"><span>Series and parallel circuits</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>29 flashcards</strong> for this section and <strong>39 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electric Current, Potential Difference and Resistance.</h2>
+        <p>Reading is step one. In the app, Electric Current, Potential Difference and Resistance becomes 90 flashcards and 39 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

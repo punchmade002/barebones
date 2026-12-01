@@ -1,0 +1,537 @@
+TARGET phy25-s1: 1. Atomic models and emission spectra
+[phy25-s1.0.b] A model in physics is a simplified picture of something we can't see directly. The picture of the atom has been replaced several times, each time because experiments showed the old picture was incomplete.
+[phy25-s1.0.0] A model explains the observations made so far and predicts new ones. It is kept while its predictions match experiments, and changed or replaced when they do not. The models of the atom are the standard example of this.
+[phy25-s1.0.1] Atom basics: an atom is electrically neutral. Its nucleus (the central core) contains protons, with charge +e, and neutrons, with no charge. Electrons, with charge −e, are outside it, and their number equals the number of protons. e = 1.602 × 10⁻¹⁹ C.
+[phy25-s1.0.2] In 1897 J. J. Thomson identified the electron from cathode rays, which are very light negative particles that come out of atoms. This showed that atoms have parts and are not indivisible, so any model had to say where the electrons are.
+[phy25-s1.0.3] An alpha particle is a helium nucleus: two protons and two neutrons, with charge +2e. Some radioactive substances emit it, and it is the projectile (the fired particle) in Rutherford's experiment.
+[phy25-s1.0.4] An atom is about 10⁻¹⁰ m across, but its nucleus is about 10⁻¹⁵ to 10⁻¹⁴ m across, so the nucleus is roughly ten thousand to a hundred thousand times smaller. Nearly all the mass of an atom is in the nucleus.
+[phy25-s1.0.5] The neutron was not discovered until 1932, by Chadwick, so the early models describe the nucleus only as a positive core.
+[phy25-s1.1.b] In 1904 Thomson proposed the first model of an atom with parts inside it. It had to explain two things: atoms are neutral, yet electrons can be pulled out of them.
+[phy25-s1.1.0] The plum pudding model: the atom is a sphere of uniform positive charge with electrons embedded in it, like plums in a pudding or raisins in a bun.
+[phy25-s1.1.1] The model explains why atoms are neutral, because the positive charge cancels the charge of the electrons, and why electrons can be removed from atoms.
+[phy25-s1.1.2] It makes a prediction. The positive charge is spread out and electrons are far too light to deflect a heavy alpha particle, so fast alpha particles fired at a thin foil should pass straight through with only very small deflections.
+[phy25-s1.1.3] Limit 1: it could not explain the large deflections later seen in the gold-foil experiment.
+[phy25-s1.1.4] Limit 2: it could not explain why atoms emit light only at particular frequencies, which gives a line spectrum.
+[phy25-s1.1.5] Diagram: a large circle shaded to show positive charge, with small dots marked − (electrons) scattered inside it. Label 'positive charge spread through the atom' and 'electrons'.
+[phy25-s1.2.b] In 1909 Geiger and Marsden, working under Rutherford, fired alpha particles at a thin gold foil and watched where they went. Their results did not match the plum pudding prediction.
+[phy25-s1.2.0] Source: alpha particles from a source in a lead container with a narrow opening, which gives a narrow beam.
+[phy25-s1.2.1] Target: a very thin gold foil. Gold can be beaten into very thin foil, so each alpha particle meets only a few layers of atoms.
+[phy25-s1.2.2] Detector: a zinc sulfide screen that gives a tiny flash of light when an alpha particle strikes it, viewed through a microscope. The screen can be moved round the foil to count flashes at different angles.
+[phy25-s1.2.3] The whole apparatus is in a vacuum, so that air does not absorb the alpha particles.
+[phy25-s1.2.4] Observation 1: most alpha particles passed straight through the foil or were deflected only slightly.
+[phy25-s1.2.5] Observation 2: a small number were deflected through large angles.
+[phy25-s1.2.6] Observation 3: a very few rebounded almost straight back towards the source.
+[phy25-s1.2.7] Diagram: alpha source in a lead box with a narrow opening, thin gold foil, and a movable zinc sulfide screen with a microscope. Draw four alpha paths (straight through, small deflection, large deflection, rebound) and label each.
+[phy25-s1.3.b] Each observation points to a feature of the atom that the plum pudding model could not explain. In 1911 Rutherford put them together as the nuclear model.
+[phy25-s1.3.0] Most alpha particles pass straight through, so the atom is mostly empty space.
+[phy25-s1.3.1] A few are deflected through large angles, so the positive charge of the atom is concentrated in a very small region, the nucleus. A positive alpha particle passing close to a positive nucleus is strongly repelled, which cannot happen if the positive charge is spread through a sphere.
+[phy25-s1.3.2] A few rebound, so the nucleus is also very massive (dense) and holds almost all the mass of the atom. An alpha particle can only bounce back from something much heavier than itself.
+[phy25-s1.3.3] The nuclear model: a small, dense, positively charged nucleus at the centre, with electrons around it at relatively great distances. The electrons are too light to deflect alpha particles noticeably.
+[phy25-s1.3.4] Limit 1: in classical physics (physics before quantum ideas) an electron moving round a nucleus is accelerating, so it should radiate electromagnetic waves, lose energy and spiral into the nucleus. Atoms are stable, so the model is incomplete.
+[phy25-s1.3.5] Limit 2: it could not explain line spectra.
+[phy25-s1.3.6] Diagram: a dot for the nucleus, with an alpha path curving away from it. Label 'alpha particle repelled by the nucleus'.
+[phy25-s1.4.b] Rutherford's atom could not explain why atoms are stable or why they give out light at only certain frequencies. In 1913 Bohr built on the nuclear model to explain the line spectrum of hydrogen.
+[phy25-s1.4.0] Electrons move round the nucleus only in certain allowed orbits, each with a definite fixed energy. These energies are the energy levels of the atom.
+[phy25-s1.4.1] An electron in an allowed level does not radiate energy. This went against classical physics, but Bohr accepted it because it explained the hydrogen spectrum.
+[phy25-s1.4.2] The energy of an electron in an atom is quantised, which means restricted to certain separate amounts, with no values in between.
+[phy25-s1.4.3] Success: the model gave the correct frequencies for the hydrogen spectrum.
+[phy25-s1.5.b] Light comes from electrons changing level. Each change is a jump, and each fall gives out one photon (a packet of light energy).
+[phy25-s1.5.0] An electron can move from one level to another, a quantum leap or quantum jump, only by gaining or losing exactly the energy difference between the two levels. It cannot exist between levels.
+[phy25-s1.5.1] When an electron falls from a higher level to a lower level, the atom emits one photon whose energy equals the difference in energy between the two levels.
+[phy25-s1.5.2] The lowest level is the ground state; any higher level is an excited state. An atom in its ground state can absorb energy from heating, an electric current, collisions or a photon of exactly the right energy, and an electron jumps up to a higher level.
+[phy25-s1.5.3] Energies of bound electrons are written as negative numbers, because zero is the energy of a free electron that has just escaped the atom. The energy needed to remove an electron completely is the ionisation energy.
+[phy25-s1.5.4] Diagram 1: nucleus at the centre and three circles for the first three levels. Show an electron on an outer circle with an arrow to an inner circle, and a wavy arrow labelled 'photon emitted'.
+[phy25-s1.5.5] Diagram 2: an energy-level diagram of horizontal lines with energies in eV, ground state at the bottom. Draw upward arrows labelled 'absorbs energy' and downward arrows labelled 'emits photon'.
+[phy25-s1.6.b] Bohr's model works for hydrogen and was a big step, but it is a model, and it was improved on as new evidence arrived. The accepted picture today is the quantum-mechanical model.
+[phy25-s1.6.0] Limits of Bohr's model: it worked well for hydrogen, which has one electron, but not for atoms with more electrons. It did not explain why only certain orbits are allowed, and it pictures the electron as a particle in a definite circular orbit.
+[phy25-s1.6.1] In 1924 de Broglie suggested that matter, including electrons, has wave properties.
+[phy25-s1.6.2] Schrödinger (1926) and Heisenberg (1927) developed the quantum-mechanical model. The electron is described by a wave function, and its position is given only as a probability, an 'electron cloud'. Heisenberg showed that exact position and momentum cannot both be known.
+[phy25-s1.6.3] The quantum-mechanical model keeps discrete energy levels but drops definite orbits. It is the model accepted today, though the specification says models are changed or abandoned when further experiments require it.
+[phy25-s1.6.4] Summary: Thomson (1904), a positive sphere with electrons, from the discovery of the electron. Rutherford (1911), the nuclear model, from the gold-foil experiment. Bohr (1913), energy levels, from the hydrogen line spectrum. Quantum-mechanical model (1920s), from the wave properties of electrons.
+[phy25-s1.6.5] Each model replaced the one before because new evidence did not fit it.
+[phy25-s1.7.b] Hot or excited matter gives out light. Spreading that light into its separate wavelengths shows what kind of source it came from, and there are two kinds of emission spectrum.
+[phy25-s1.7.0] A continuous spectrum contains all wavelengths (colours) in a range with no gaps. It is emitted by a hot solid, for example the filament of a lamp.
+[phy25-s1.7.1] A line emission spectrum is bright lines at certain specific wavelengths (frequencies) on a dark background. It is emitted by an excited gas of separate atoms at low pressure, for example hydrogen in a gas-discharge tube or a sodium lamp, whose yellow light is strongest at about 589 nm.
+[phy25-s1.7.2] Each element has its own pattern of lines, which acts like a fingerprint, so the pattern can be used to identify the element.
+[phy25-s1.7.3] To show the lines, the light is spread out into its separate wavelengths by a prism or a diffraction grating.
+[phy25-s1.7.4] An atom absorbs photons of exactly the same energies it emits. Cooler gas in front of a source of continuous light therefore removes those wavelengths, leaving dark lines (an absorption spectrum) at the positions of the element's emission lines.
+[phy25-s1.8.b] A line spectrum is direct evidence for energy levels. In a gas-discharge tube the steps follow the Bohr model.
+[phy25-s1.8.0] 1. Energy is supplied to the gas, by an electric current or by heat.
+[phy25-s1.8.1] 2. Electrons in the atoms absorb energy and jump to higher (excited) energy levels.
+[phy25-s1.8.2] 3. The electrons are unstable there, so they fall back to lower levels, directly or in steps.
+[phy25-s1.8.3] 4. Each fall emits one photon whose energy equals the difference between the two levels.
+[phy25-s1.8.4] The result is lines and not a continuous band because the levels have only certain energies. So only certain energy gaps exist, and only photons of certain energies, and therefore certain frequencies and wavelengths, are emitted.
+[phy25-s1.8.5] This is the main evidence that energy levels in atoms are quantised.
+[phy25-s1.9.b] Higher Level adds the equation that links the size of an energy gap to the light given out. It lets you work out the frequency and wavelength of a spectral line from the energy levels.
+[phy25-s1.9.0] E₂ − E₁ = hf, where E₂ is the energy of the higher level, E₁ the energy of the lower level, h Planck's constant and f the frequency of the photon emitted when an electron falls from E₂ to E₁. It is the same photon energy as E = hf.
+[phy25-s1.9.1] h = 6.626 × 10⁻³⁴ J s. Frequency and wavelength are linked by c = fλ, with c = 2.998 × 10⁸ m s⁻¹, so E₂ − E₁ = hc/λ.
+[phy25-s1.9.2] Use joules in the equation. Convert from electronvolts first, using 1 eV = 1.602 × 10⁻¹⁹ J (the energy gained by one electron through 1 V). Mixing eV and J is the usual mistake.
+[phy25-s1.9.3] The bigger the energy gap, the larger the photon energy, the higher the frequency and the shorter the wavelength. To rank transitions by wavelength, rank the gaps and reverse the order.
+[phy25-s1.9.4] A photon is absorbed only if its energy matches an energy gap exactly. A photon with too little energy is not absorbed, and extra energy does not get stored.
+[phy25-s1.9.5] Level energies are negative, so keep the sign when subtracting. E₂ is the higher level, which is the less negative one.
+[phy25-s1.10.b] Exam questions give the level energies in a diagram or table, so use the values you are given. These worked examples show the method for each type of question.
+[phy25-s1.10.0] Hydrogen (Bohr model) levels: level 1 is −13.6 eV, level 2 is −3.40 eV and level 3 is −1.51 eV. For the fall from level 3 to level 2, E₂ − E₁ = −1.51 − (−3.40) = 1.89 eV.
+[phy25-s1.10.1] Convert to joules: 1.89 × 1.602 × 10⁻¹⁹ = 3.03 × 10⁻¹⁹ J.
+[phy25-s1.10.2] Frequency: f = (3.03 × 10⁻¹⁹) ÷ (6.626 × 10⁻³⁴) = 4.57 × 10¹⁴ Hz.
+[phy25-s1.10.3] Wavelength: λ = c ÷ f = (2.998 × 10⁸) ÷ (4.57 × 10¹⁴) = 6.56 × 10⁻⁷ m = 656 nm, which is red light.
+[phy25-s1.10.4] The fall from level 2 to level 1 gives 10.2 eV and λ = 122 nm, which is ultraviolet and not visible. The fall 4 → 2 (level 4 is −0.85 eV) gives 2.55 eV and 486 nm, shorter than 3 → 2 because its gap is larger.
+[phy25-s1.10.5] Finding a level (sample data): an electron falls from a level of −1.0 × 10⁻¹⁹ J and gives light of frequency 5.0 × 10¹⁴ Hz. hf = 6.626 × 10⁻³⁴ × 5.0 × 10¹⁴ = 3.31 × 10⁻¹⁹ J.
+[phy25-s1.10.6] So E₁ = E₂ − hf = −1.0 × 10⁻¹⁹ − 3.31 × 10⁻¹⁹ = −4.31 × 10⁻¹⁹ J.
+[phy25-s1.10.7] Ranking (sample data): four falls have gaps of 2.0, 3.0, 1.5 and 4.5 × 10⁻¹⁹ J. The shortest wavelength comes from the 4.5 gap, then 3.0, then 2.0, and the longest from the 1.5 gap.
+[phy25-s1.11.b] A star is too far away to sample, but its light carries a record of what it is made of. Matching that record to laboratory spectra identifies its elements.
+[phy25-s1.11.0] The light from a star passes through the star's cooler outer gas, which absorbs particular wavelengths and leaves dark lines. Matching these lines with line spectra of elements measured in the laboratory identifies which elements are in the star.
+[phy25-s1.11.1] The Sun and other stars are made mostly of hydrogen and helium.
+[phy25-s1.11.2] Helium: in 1868 a bright yellow line in the Sun's spectrum matched no known element, so it was named helium after the Greek word for the Sun. Helium was found on Earth only in 1895, the standard example of an element found in space first.
+[phy25-s1.11.3] Spectra are also used in the laboratory to identify the elements in a sample.
+[phy25-s1.12.b] Spectra also show how galaxies move. The lines of a given element appear in the light from a distant galaxy, but not quite where they appear in the laboratory.
+[phy25-s1.12.0] Red shift: lines in the light from distant galaxies appear at longer wavelengths (lower frequencies) than the same lines produced in the laboratory, shifted towards the red end of the spectrum.
+[phy25-s1.12.1] It is the Doppler effect (a change in observed frequency caused by relative motion) for light from a source moving away from us. The speed can be found from the shift. Light from a source moving towards us is blue-shifted.
+[phy25-s1.12.2] The more distant galaxies show larger red shifts, so they are moving away faster. The galaxies are moving apart, which shows that the universe is expanding. Hubble found this in 1929, and it leads to the Big Bang model.
+[phy25-s1.12.3] Red shift does not mean the light turns red or that the galaxy is red. It means the lines have moved to longer wavelengths.
+
+CANDIDATES phy24-s2: 2. The photoelectric effect
+[phy24-s2.0.b] Shine the right light on a metal and electrons come out of its surface. This simple observation turned out to be impossible to explain with the wave theory of light, and it led to the photon model.
+[phy24-s2.0.0] Light is electromagnetic radiation. All of it travels at c = 3.0 × 10⁸ m s⁻¹ in a vacuum, and its frequency f and wavelength λ are linked by c = fλ.
+[phy24-s2.0.1] The photoelectric effect is the emission (ejection) of electrons from the surface of a material, generally a metal, when light of a suitable frequency falls on it. The electrons emitted are called photoelectrons.
+[phy24-s2.0.2] Ultraviolet light is often needed. Visible light is enough for some metals, namely those that hold their electrons less tightly.
+[phy24-s2.0.3] The effect occurs for most metals, and the minimum frequency that works is different for each metal.
+[phy24-s2.0.4] Intensity means the energy arriving per second per unit area, so a brighter light has a greater intensity. Brightness is intensity, and colour is frequency.
+[phy24-s2.0.5] Heinrich Hertz first saw the effect in 1887. Albert Einstein explained it in 1905 and won the Nobel Prize in Physics in 1921 for it.
+[phy24-s2.1.b] Four observations describe the effect. Each one matters later, because the wave theory gets some of them wrong and the photon model gets them all right.
+[phy24-s2.1.0] Below a certain frequency, called the threshold frequency, no electrons are emitted, however bright the light. Not fewer electrons: none at all.
+[phy24-s2.1.1] Above the threshold frequency, electrons are emitted at once, with no measurable delay (less than about 10⁻⁹ s), even for very dim light.
+[phy24-s2.1.2] The number of electrons emitted per second (the photocurrent) is proportional to the intensity of the light.
+[phy24-s2.1.3] The maximum kinetic energy of the electrons does not depend on the intensity, but it increases with the frequency.
+[phy24-s2.2.b] The specification asks you to verify the effect using data collected by someone else. The data come from a vacuum photocell, and the aim is to see how intensity and frequency each change the emission.
+[phy24-s2.2.0] Question: how do the intensity and the frequency of the light affect the photoelectric emission from a metal?
+[phy24-s2.2.1] The data come from a vacuum photocell: a metal cathode in an evacuated tube with a window for the light, an anode, a microammeter and a reversible variable voltage supply. The frequency is chosen with filters or different lamps. The intensity is changed with the distance or the lamp power.
+[phy24-s2.2.2] Diagram: an evacuated tube with a metal cathode facing a window and an anode. Draw the incident light, a microammeter and a variable supply. Label cathode, anode, window, microammeter, variable supply and incident light.
+[phy24-s2.2.3] To find the maximum kinetic energy, reverse the voltage across the photocell until the photocurrent just falls to zero. The stopping voltage Vs then satisfies eVs = the maximum kinetic energy.
+[phy24-s2.2.4] Worked example (sample data): Vs = 0.81 V gives maximum kinetic energy = 1.60 × 10⁻¹⁹ × 0.81 = 1.3 × 10⁻¹⁹ J, which is 0.81 eV.
+[phy24-s2.3.b] Two sets of sample data, not real measurements, show the effect of intensity and of frequency. Reading them gives the three conclusions the photon model has to explain.
+[phy24-s2.3.0] Sample data A (frequency fixed at 8.0 × 10¹⁴ Hz, above the threshold): relative intensity 1, 2, 3, 4, 5 gives photocurrent 0.8, 1.6, 2.4, 3.2, 4.0 µA. The maximum kinetic energy is 1.62 × 10⁻¹⁹ J for every intensity.
+[phy24-s2.3.1] Analysis of A: current is proportional to intensity (a straight line through the origin) and the kinetic energy is constant. More intense light ejects more electrons per second, not faster ones.
+[phy24-s2.3.2] Sample data B (the same metal, intensity fixed): frequency in 10¹⁴ Hz, maximum kinetic energy in 10⁻¹⁹ J: 4.0 → no current; 5.0 → no current; 6.0 → 0.30; 7.0 → 0.96; 8.0 → 1.62; 9.0 → 2.29.
+[phy24-s2.3.3] Analysis of B: no electrons are emitted below about 5.5 × 10¹⁴ Hz. Above it the kinetic energy rises in a straight line with frequency. At 4.0 × 10¹⁴ Hz, even ten times the lamp's intensity still gives zero current.
+[phy24-s2.3.4] Conclusions: the effect has a threshold frequency; above it the current is proportional to the intensity; the maximum kinetic energy depends on the frequency and not on the intensity.
+[phy24-s2.3.5] To judge the data, ask for the source and how the voltage and current were measured, whether results were repeated, which metal was used and how clean its surface was (an oxide layer changes the result), and whether another source agrees.
+[phy24-s2.4.b] Before Einstein, light was understood as a wave. That theory makes three predictions about the photoelectric effect, and experiments contradict all three.
+[phy24-s2.4.0] In the wave theory, light is a continuous wave. Its energy is spread over the wavefront (the whole front of the wave), and the energy it carries depends on the amplitude, which is the intensity. So any frequency should work if the light is bright enough.
+[phy24-s2.4.1] Prediction one: brighter light, a bigger amplitude, should give the electrons more energy and so a greater maximum kinetic energy. Observed: the energy does not depend on the intensity.
+[phy24-s2.4.2] Prediction two: light of any frequency should eject electrons if it is intense enough, or if given time. Observed: below the threshold frequency there is no emission however intense the light.
+[phy24-s2.4.3] Prediction three: a dim light should take time for an electron to collect enough energy. Observed: emission is at once, even in dim light.
+[phy24-s2.4.4] So the wave theory cannot account for the observed dependence on frequency: the threshold, and the kinetic energy rising with frequency.
+[phy24-s2.5.b] In 1905 Einstein proposed that light arrives in packets of energy. This one idea explains every observation the wave theory could not.
+[phy24-s2.5.0] Light consists of packets of energy called photons. Each photon has energy E = hf, where h is the Planck constant, h = 6.63 × 10⁻³⁴ J s, and f is the frequency. So radiation is a stream of photons with wave-like properties.
+[phy24-s2.5.1] Intensity is the number of photons arriving per second (per unit area) for light of one frequency. The frequency decides the energy of each photon.
+[phy24-s2.5.2] An electron absorbs the energy of one photon only, all of it, at once. Electrons do not collect energy from many photons.
+[phy24-s2.5.3] Threshold: an electron is emitted only if the photon's energy is at least the energy needed to escape the metal. Below the threshold frequency no photon is energetic enough, however many arrive.
+[phy24-s2.5.4] No delay: one photon gives its energy to one electron at once. More intensity: doubling the intensity doubles the number of photons, so it doubles the electrons per second.
+[phy24-s2.5.5] Kinetic energy: it depends on the energy of one photon, so on f. Any photon energy above the minimum needed to escape is kinetic energy.
+[phy24-s2.5.6] So photoelectric emission supports the particle model of light. Light also behaves as a wave, in interference and diffraction, so do not say light is just particles.
+[phy24-s2.6.b] Because each photon has energy hf, you can work out the energy of one photon and count how many arrive or how many electrons leave each second.
+[phy24-s2.6.0] Photon energy is E = hf, or E = hc/λ when the wavelength is given. Worked example (sample data): f = 7.5 × 10¹⁴ Hz gives E = 6.63 × 10⁻³⁴ × 7.5 × 10¹⁴ = 4.97 × 10⁻¹⁹ J.
+[phy24-s2.6.1] From a wavelength of 400 nm, f = c/λ = 3.0 × 10⁸ ÷ 4.00 × 10⁻⁷ = 7.5 × 10¹⁴ Hz. Convert nm to m by multiplying by 10⁻⁹.
+[phy24-s2.6.2] Photons per second from a beam's power: N per second = P ÷ hf, because P is energy per second and each photon carries hf.
+[phy24-s2.6.3] Worked example (sample data): a 2.0 mW beam of wavelength 400 nm gives 2.0 × 10⁻³ ÷ 4.97 × 10⁻¹⁹ = 4.0 × 10¹⁵ photons per second.
+[phy24-s2.6.4] Electrons per second from a photocurrent: n per second = I ÷ e, because current is charge per second and each electron carries e.
+[phy24-s2.6.5] Worked example (sample data): a photocurrent of 0.16 µA is 1.6 × 10⁻⁷ ÷ 1.60 × 10⁻¹⁹ = 1.0 × 10¹² electrons per second.
+[phy24-s2.6.6] Compared with 4.0 × 10¹⁵ photons per second, about 1 photon in 4000 (0.025%) ejects an electron. Most photons are reflected or absorbed without freeing an electron, so do not say each photon always ejects one.
+[phy24-s2.7.b] The photon model turns into one equation by asking where each photon's energy goes: some frees the electron and the rest becomes its kinetic energy.
+[phy24-s2.7.0] The work function Φ of a metal is the minimum energy needed to remove an electron from its surface. It is different for each metal and is measured in joules or electronvolts.
+[phy24-s2.7.1] The threshold frequency f₀ is the lowest frequency that causes emission. A photon of frequency f₀ has just enough energy, so Φ = hf₀. The matching threshold wavelength is λ₀ = c/f₀.
+[phy24-s2.7.2] Conservation of energy: the photon's energy goes partly to free the electron and the rest is kinetic energy, so hf = Φ + ½mv²max, that is E = Φ + ½mv²max.
+[phy24-s2.7.3] Electrons freed at the surface keep the most energy. Those from deeper in the metal lose some on the way out, so ½mv²max is the largest value.
+[phy24-s2.7.4] Reading the equation: if hf < Φ there is no emission; if hf = Φ the electrons have zero kinetic energy; if hf > Φ the kinetic energy is hf − Φ. So ½mv²max = hf − hf₀ = h(f − f₀).
+[phy24-s2.7.5] Symbols: h the Planck constant (J s); f the frequency of the incident radiation (Hz); Φ the work function (J); m the electron mass (9.11 × 10⁻³¹ kg); vmax the maximum speed (m s⁻¹).
+[phy24-s2.7.6] Units: 1 eV = 1.60 × 10⁻¹⁹ J. Work functions are often given in eV, so convert to J first by multiplying by 1.60 × 10⁻¹⁹, or convert everything to eV by dividing by 1.60 × 10⁻¹⁹.
+[phy24-s2.8.b] Plotting maximum kinetic energy against frequency turns the equation into a straight line, and the line shows h, the threshold frequency and the work function at a glance.
+[phy24-s2.8.0] From ½mv²max = hf − Φ, a graph of maximum kinetic energy (y, in J) against frequency (x, in Hz) is a straight line. Its gradient is h, its intercept on the frequency axis is f₀, and its intercept on the energy axis is −Φ.
+[phy24-s2.8.1] The line begins at f₀, because there is no emission below it. Metals with different Φ give parallel lines with the same gradient h, and the line for a smaller Φ lies to the left.
+[phy24-s2.8.2] Diagram: axes labelled Frequency f (Hz) and Maximum kinetic energy (J). Draw a straight line starting on the f axis at f₀, with a dashed extension below to −Φ. Label gradient = h.
+[phy24-s2.8.3] Graphs for intensity (frequency above f₀): photocurrent against intensity is a straight line through the origin, and maximum kinetic energy against intensity is a horizontal line. Below f₀, photocurrent is zero.
+[phy24-s2.8.4] Analysing sample data B: the points lie on a straight line. The gradient from 6.0 to 9.0 × 10¹⁴ Hz is (2.29 − 0.30) × 10⁻¹⁹ ÷ 3.0 × 10¹⁴ = 6.6 × 10⁻³⁴ J s, equal to the Planck constant h.
+[phy24-s2.8.5] The line meets the frequency axis at f₀ = 5.5 × 10¹⁴ Hz, the threshold frequency. Extended back to zero frequency, it meets the energy axis at −Φ = −3.7 × 10⁻¹⁹ J.
+[phy24-s2.9.b] All four worked examples below use one metal with a work function of 2.30 eV (sample data). Each shows a different question the equation can answer.
+[phy24-s2.9.0] Threshold: Φ = 2.30 × 1.60 × 10⁻¹⁹ = 3.68 × 10⁻¹⁹ J. f₀ = Φ/h = 3.68 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 5.55 × 10¹⁴ Hz. λ₀ = 3.0 × 10⁸ ÷ 5.55 × 10¹⁴ = 5.4 × 10⁻⁷ m (540 nm, green light).
+[phy24-s2.9.1] Light of wavelength 400 nm: f = c/λ = 7.5 × 10¹⁴ Hz and hf = 4.97 × 10⁻¹⁹ J. So ½mv²max = 4.97 × 10⁻¹⁹ − 3.68 × 10⁻¹⁹ = 1.29 × 10⁻¹⁹ J.
+[phy24-s2.9.2] Then vmax = √(2 × 1.29 × 10⁻¹⁹ ÷ 9.11 × 10⁻³¹) = 5.3 × 10⁵ m s⁻¹. In eV: 1.29 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 0.81 eV.
+[phy24-s2.9.3] Light of wavelength 600 nm: f = 5.0 × 10¹⁴ Hz is below f₀ = 5.55 × 10¹⁴ Hz, and hf = 3.3 × 10⁻¹⁹ J is less than 3.68 × 10⁻¹⁹ J. No electrons are emitted, however intense the light.
+[phy24-s2.9.4] Frequency for electrons of maximum kinetic energy 1.0 × 10⁻¹⁹ J: hf = 3.68 × 10⁻¹⁹ + 1.0 × 10⁻¹⁹ = 4.68 × 10⁻¹⁹ J, so f = 4.68 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 7.06 × 10¹⁴ Hz.
+[phy24-s2.10.b] Both release electrons from a metal, so they are easy to confuse. The difference is where the energy comes from.
+[phy24-s2.10.0] Both release electrons from a metal surface, and in both an electron must receive enough energy to escape from the metal.
+[phy24-s2.10.1] Thermionic emission: the energy comes from heat, because the metal is heated. The electrons leave over a range of energies that rises with temperature. There is no threshold frequency of light, and it needs no light.
+[phy24-s2.10.2] The photoelectric effect: the energy comes from electromagnetic radiation (photons). The metal need not be hot, there is a threshold frequency, and each electron takes the energy of one photon.
+[phy24-s2.10.3] In one line: thermionic emission is caused by heat, and the photoelectric effect is caused by light (electromagnetic radiation).
+
+CANDIDATES phy24-s1: 1. The electron and thermionic emission
+[phy24-s1.0.b] Before anyone knew what an electron was, physicists saw a glow in a pumped-out glass tube. Working out what caused it led to the discovery of the first particle smaller than an atom.
+[phy24-s1.0.0] Pump most of the air out of a glass tube and put a high voltage across two metal electrodes (the cathode is the negative one, the anode the positive one). The glass opposite the cathode glows, so something must travel from the cathode. These were named cathode rays.
+[phy24-s1.0.1] The rays are a stream of negatively charged particles. They travel in straight lines, so an object in the way casts a sharp shadow on the glowing screen.
+[phy24-s1.0.2] They are deflected by electric fields towards the positive plate, and by magnetic fields, in the directions expected for negative charge.
+[phy24-s1.0.3] They behave the same whatever metal the cathode is made of and whatever gas is left in the tube, so the particles are part of every kind of matter.
+[phy24-s1.0.4] In 1897 J. J. Thomson measured how far known electric and magnetic fields bent the rays. This gave their charge-to-mass ratio, about 1.76 × 10¹¹ C kg⁻¹, which is about 1800 times that of a hydrogen ion (the lightest charged atom).
+[phy24-s1.0.5] With the same charge, such a large ratio means the particles have a mass about 1800 times smaller than the lightest atom. Thomson's work is the traditional discovery of the electron, and he won the Nobel Prize in Physics in 1906.
+[phy24-s1.1.b] The electron has a small set of properties that questions return to again and again. One of them, its charge, is the smallest amount of charge that has been found.
+[phy24-s1.1.0] Charge: negative, −e. The electron's mass is 9.11 × 10⁻³¹ kg, about 1/1800 of the mass of a proton (1.67 × 10⁻²⁷ kg), so the proton is about 1800 times heavier.
+[phy24-s1.1.1] Electrons are found outside the nucleus of an atom. The electron is a fundamental particle, which means it is not made of smaller particles, as far as is known.
+[phy24-s1.1.2] Electrons are deflected by electric and magnetic fields. In a metal, some electrons are free to move, which is why metals conduct.
+[phy24-s1.1.3] The electron carries the indivisible quantity of charge, e = 1.602 × 10⁻¹⁹ C (written 1.60 × 10⁻¹⁹ C in calculations, and this subsection uses 1.60). Indivisible means no smaller charge has been found on any isolated object.
+[phy24-s1.1.4] So any charge on an object is a whole-number multiple of e. That is the idea behind Q = ne, where n is the number of electrons.
+[phy24-s1.1.5] Optional evidence: in Millikan's oil-drop experiment (about 1909 to 1913), the charge on tiny oil drops held still between charged plates was always a whole-number multiple of one smallest value, 1.6 × 10⁻¹⁹ C.
+[phy24-s1.2.b] Most of a beam's electrons are absorbed by the metal rather than bouncing off it. What happens to the electrons, and to their energy, explains why targets and anodes get hot.
+[phy24-s1.2.0] When a beam of electrons hits a metal, most of the electrons are absorbed. They join the electrons already in the metal and are carried away as a current, which is why the anode of a tube collects the electrons.
+[phy24-s1.2.1] The kinetic energy of the absorbed electrons becomes heat in the metal, which is why a target hit by a beam gets hot.
+[phy24-s1.3.b] Metals are full of free electrons, but they stay inside the metal when it is cold. Heating the metal is the simplest way to get them out and into a beam.
+[phy24-s1.3.0] Thermionic emission is the emission of electrons from the surface of a hot metal.
+[phy24-s1.3.1] A metal contains free electrons moving at random inside it. At room temperature they do not have enough energy to leave the surface. Heating gives the electrons more kinetic energy, and those with enough energy escape through the surface.
+[phy24-s1.3.2] The number of electrons emitted per second rises very rapidly as the temperature rises, and is almost zero when the metal is cold.
+[phy24-s1.3.3] The emitting electrode is the cathode, and it is negative because it is joined to the negative terminal of the high-voltage supply. The emitted electrons are repelled away from it and attracted to the positive anode.
+[phy24-s1.3.4] The cathode is hot because it is heated, and negative because of how it is connected. These are two different ideas.
+[phy24-s1.3.5] In practice the cathode is heated by a current in a filament (a heating coil) from a low-voltage supply. The high voltage is a separate supply between the cathode and the anode.
+[phy24-s1.4.b] A cathode ray tube makes thermionic emission useful. It produces a beam of electrons, speeds it up and shows where it lands.
+[phy24-s1.4.0] A heated filament or cathode emits electrons by thermionic emission. An anode, positive and with a hole through it, attracts and accelerates the electrons, and they pass through the hole as a beam.
+[phy24-s1.4.1] A high voltage between cathode and anode, of the order of kilovolts, is the source of the acceleration. The electrons speed up in a straight line, and the kinetic energy each gains equals the energy it gains from the voltage.
+[phy24-s1.4.2] Deflection plates or coils control where the beam goes. A fluorescent screen (a screen coated with a material that glows when struck) shows where the beam arrives. Zinc sulphide is an example of such a coating.
+[phy24-s1.4.3] Each electron that hits the screen turns some of its kinetic energy into light, so a spot of light shows where the beam strikes. The beam is detected as light on the screen.
+[phy24-s1.4.4] The tube is a vacuum. If it held air, the electrons would collide with gas molecules, lose energy and be stopped or scattered, so they could not travel as a beam. The hot filament would also burn in air.
+[phy24-s1.4.5] Uses include oscilloscopes, older television and computer screens, and ECG monitors. They have largely been replaced by flat screens.
+[phy24-s1.4.6] Diagram: a glass tube widening to a screen; filament and cathode on the negative terminal of a high-voltage supply; anode with a hole on the positive; beam as a line to the screen; deflection plates. Label heated cathode, anode, high voltage, vacuum, electron beam, deflection plates, screen, heater supply.
+[phy24-s1.5.b] The specification asks you to verify thermionic emission using data collected by someone else. The setting is a vacuum diode, and four principles are checked against its results.
+[phy24-s1.5.0] Question: what is the evidence that heating a metal makes it emit electrons, that the electrons are negative, and how does the emission depend on temperature?
+[phy24-s1.5.1] A vacuum diode is a heated filament as cathode and a metal anode in an evacuated glass tube. A low-voltage supply and ammeter run the heater, and a high-voltage supply and microammeter sit between anode and cathode, with a switch or reversing connection for the polarity of the anode.
+[phy24-s1.5.2] Diagram: the evacuated tube with filament cathode and metal anode, a heater circuit (low-voltage supply, ammeter), and an anode circuit (high-voltage supply, microammeter, reversing switch). Label each part and show which terminal of the supply is joined to the anode.
+[phy24-s1.5.3] Principle 1: no current flows when the cathode is cold. Principle 2: current flows when it is hot and rises steeply with temperature, which is set by the heater current.
+[phy24-s1.5.4] Principle 3: current flows only when the anode is positive, and reversing it gives zero. Principle 4: at a fixed temperature the current rises with anode voltage and then levels off (saturates), because all the electrons emitted each second are being collected.
+[phy24-s1.6.b] Here are two sets of sample data, not real measurements. Work out what each shows, then ask how far the data can be trusted.
+[phy24-s1.6.0] Sample data A (anode at +200 V): heater current in A, anode current in µA: 0.0 → 0; 0.8 → 0; 1.0 → 2; 1.2 → 14; 1.4 → 90; 1.6 → 500. There is no current when cold or only warm, then a small rise and a steeper one.
+[phy24-s1.6.1] A graph of anode current against heater current curves upwards, so emission increases rapidly with temperature.
+[phy24-s1.6.2] Sample data B (heater 1.4 A): anode voltage in V, anode current in µA: 0 → 4; 20 → 45; 50 → 80; 100 → 89; 150 → 90; 200 → 90. The current rises, then stays constant at 90 µA. That is saturation: every emitted electron is collected.
+[phy24-s1.6.3] At zero voltage a few electrons still reach the anode because they leave the cathode with some kinetic energy. With the anode at −200 V and the heater at 1.4 A the current is 0 µA, because electrons are negative and a negative anode repels them.
+[phy24-s1.6.4] Conclusion: electrons are emitted by the hot cathode only, since the current vanishes when it is cold. They are negative, since they flow only to a positive anode. Emission rises rapidly with temperature, and at saturation the anode collects all the emitted electrons.
+[phy24-s1.6.5] To judge secondary data, ask who collected it and how (a laboratory or textbook that states its method), whether repeated results agree, whether the conclusion follows from the numbers, and whether other sources show the same trend.
+[phy24-s1.6.6] A limit of this sample: it is for one filament and one tube, so it shows the trend but cannot say how another cathode behaves.
+[phy24-s1.7.b] An electron accelerated by a voltage gains energy, and that energy decides how fast the electron moves. Physicists measure these small energies in a unit called the electronvolt.
+[phy24-s1.7.0] One electronvolt (eV) is the kinetic energy gained by an electron accelerated through a potential difference of 1 V: 1 eV = 1.60 × 10⁻¹⁹ J.
+[phy24-s1.7.1] An electron accelerated through V volts gains kinetic energy eV, in joules (e in C, V in V), or V electronvolts.
+[phy24-s1.7.2] Speed from rest: ½mv² = eV, so v = √(2eV/m). Use m = 9.11 × 10⁻³¹ kg and e = 1.60 × 10⁻¹⁹ C. Exam questions accept this formula even at tens of kilovolts, although it overestimates the speed at the higher voltages.
+[phy24-s1.7.3] Worked example (sample data): an electron accelerated from rest through 2500 V. Kinetic energy = eV = 1.60 × 10⁻¹⁹ × 2500 = 4.0 × 10⁻¹⁶ J (2500 eV).
+[phy24-s1.7.4] Speed: v = √(2 × 4.0 × 10⁻¹⁶ ÷ 9.11 × 10⁻³¹) = √(8.78 × 10¹⁴) = 2.96 × 10⁷ m s⁻¹, about 10% of the speed of light.
+[phy24-s1.8.b] A beam of electrons can be steered by electric and magnetic fields. Before any numbers, you need to know which way the beam bends.
+[phy24-s1.8.0] In a uniform electric field (the same strength and direction everywhere between two plates) an electron feels a force opposite to the field direction, towards the positive plate, because its charge is negative. A positive charge would feel a force along the field.
+[phy24-s1.8.1] So a beam passing between a positive and a negative plate bends towards the positive plate.
+[phy24-s1.8.2] In a magnetic field, the force on a moving electron is perpendicular both to its velocity and to the magnetic field. It acts only on a moving charge.
+[phy24-s1.8.3] The magnetic force changes the direction of the electron without changing its speed, because the force does no work. An electric field does change the electron's speed.
+[phy24-s1.8.4] To find the direction, use Fleming's left-hand rule. Electrons flow opposite to the conventional current, so point the second finger (current) opposite to the electron's velocity.
+[phy24-s1.8.5] Worked example (sample data): an electron moving to the right in a field pointing into the page is pushed down the page. A positive charge moving the same way would be pushed up the page.
+[phy24-s1.8.6] Diagram: (i) two horizontal plates, top positive, bottom negative, field arrows downwards, the beam entering left and curving up. (ii) a beam moving right through crosses (field into the page), curving down in a circular arc. Label B into page, force perpendicular to velocity, radius r.
+[phy24-s1.9.b] Questions often ask what happens to the path if something is altered. The answer follows from the direction rules and how fast the beam travels.
+[phy24-s1.9.0] A faster beam, from a higher accelerating voltage, spends less time in the field and is deflected less by the same field, so the new path is straighter.
+[phy24-s1.9.1] A stronger electric or magnetic field deflects the beam more.
+[phy24-s1.9.2] Reversing the field reverses the direction of the deflection.
+[phy24-s1.10.b] In a uniform electric field the force on the electron is constant, so the beam follows the same kind of path as a projectile. The size of the deflection can be calculated step by step.
+[phy24-s1.10.0] The size of the force is F = qE = eE, where E is the electric field strength. The force is constant in size and always points the same way, perpendicular to the original direction of the beam.
+[phy24-s1.10.1] So the acceleration a = eE/m is constant, and the path in the field is a parabola, like a projectile. The speed along the beam stays constant between the plates, because no force acts that way.
+[phy24-s1.10.2] Weight is negligible: an electron's weight is 9.11 × 10⁻³¹ × 9.8 = 8.9 × 10⁻³⁰ N, against 1.60 × 10⁻¹⁵ N for the electric force in the example below, about 10¹⁴ times smaller.
+[phy24-s1.10.3] Method: find the speed v along the beam, then the time between the plates t = L/v (L is the length of the plates), then a = eE/m, then the sideways displacement y = ½at².
+[phy24-s1.10.4] Worked example (sample data): E = 1.0 × 10⁴ N C⁻¹ (given), plate length 0.040 m, v = 2.96 × 10⁷ m s⁻¹. F = eE = 1.60 × 10⁻¹⁵ N.
+[phy24-s1.10.5] a = 1.60 × 10⁻¹⁵ ÷ 9.11 × 10⁻³¹ = 1.76 × 10¹⁵ m s⁻². t = 0.040 ÷ 2.96 × 10⁷ = 1.35 × 10⁻⁹ s.
+[phy24-s1.10.6] y = ½ × 1.76 × 10¹⁵ × (1.35 × 10⁻⁹)² = 1.6 × 10⁻³ m, which is 1.6 mm, towards the positive plate.
+[phy24-s1.11.b] A magnetic force is always at right angles to the electron's velocity and constant in size. That is exactly the condition for motion in a circle, so the radius of the circle can be found.
+[phy24-s1.11.0] The force on a charge q moving at speed v perpendicular to a uniform field B is F = Bqv, and for an electron F = Bev.
+[phy24-s1.11.1] A force of constant size, perpendicular to the velocity, makes the electron move in a circle: Bev = mv²/r, so r = mv/(Be).
+[phy24-s1.11.2] A faster electron has a bigger radius, and a stronger field gives a smaller radius.
+[phy24-s1.11.3] Worked example (sample data): the electron from the 2500 V example (v = 2.96 × 10⁷ m s⁻¹) enters a uniform field of 3.0 mT perpendicular to its motion. F = Bev = 3.0 × 10⁻³ × 1.60 × 10⁻¹⁹ × 2.96 × 10⁷ = 1.42 × 10⁻¹⁴ N.
+[phy24-s1.11.4] r = mv/(Be) = (9.11 × 10⁻³¹ × 2.96 × 10⁷) ÷ (3.0 × 10⁻³ × 1.60 × 10⁻¹⁹) = 5.6 × 10⁻² m, which is 5.6 cm.
+[phy24-s1.12.b] Thomson used an electric and a magnetic field together. If their forces on the electron are made equal and opposite, the beam goes straight, and that fixes the speed.
+[phy24-s1.12.0] The electric force eE and the magnetic force Bev can be made equal and opposite so that the beam is not deflected: eE = Bev, so v = E/B.
+[phy24-s1.12.1] Worked example (sample data): E = 1.0 × 10⁴ N C⁻¹ and B = 2.0 mT. v = 1.0 × 10⁴ ÷ 2.0 × 10⁻³ = 5.0 × 10⁶ m s⁻¹.
+
+CANDIDATES phy14-s1: 1. The electromagnetic spectrum and dispersion
+[phy14-s1.0.b] Light, radio waves and X-rays look very different, but they are all the same kind of wave. Together they make up the electromagnetic (EM) spectrum, and the only real differences between them are wavelength and frequency.
+[phy14-s1.0.0] An electromagnetic wave is a transverse wave (the oscillation is at right angles to the direction of travel) made of oscillating electric and magnetic fields. It carries energy and needs no medium, so it can cross empty space.
+[phy14-s1.0.1] In a vacuum every EM wave travels at the same speed, c = 3.0 × 10⁸ m s⁻¹. In air the speed is almost the same.
+[phy14-s1.0.2] The electromagnetic spectrum is the whole family of EM waves arranged in order of wavelength or frequency. It is continuous, so the bands have no sharp edges and neighbouring bands overlap.
+[phy14-s1.0.3] The specification describes the spectrum as a family of radiation travelling at the speed of light as a stream of photons with wave-like properties. A photon is a packet of EM energy.
+[phy14-s1.0.4] The energy of one photon depends on frequency: E = hf, where h = 6.63 × 10⁻³⁴ J s. Higher frequency means more energy per photon, which is why X-rays are far more damaging than radio waves.
+[phy14-s1.0.5] Because c is fixed, c = fλ holds for every EM wave in a vacuum, so higher frequency means shorter wavelength. Use λ in m, f in Hz and c in m s⁻¹.
+[phy14-s1.1.b] The spectrum is divided into seven named bands. You need to put them in order and know that increasing frequency means decreasing wavelength.
+[phy14-s1.1.0] In order of increasing frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Radio has the lowest frequency and gamma rays the highest.
+[phy14-s1.1.1] In order of decreasing wavelength the list is the same, because a longer wavelength means a lower frequency. The two orders are not opposite lists of names; they are the same list read with the other quantity.
+[phy14-s1.1.2] Typical wavelengths (textbook values; the edges are not sharp): radio, longer than about 1 m up to kilometres; microwaves, about 1 mm to 1 m; infrared, about 700 nm to 1 mm.
+[phy14-s1.1.3] Visible light is about 400 nm to 700 nm. Ultraviolet is about 10 nm to 400 nm, X-rays about 0.01 nm to 10 nm, and gamma rays are shorter than about 0.01 nm.
+[phy14-s1.1.4] Prefixes: kHz is 10³ Hz, MHz is 10⁶ Hz, GHz is 10⁹ Hz and THz is 10¹² Hz. A nanometre (nm) is 10⁻⁹ m.
+[phy14-s1.2.b] Visible light is a very narrow slice of the spectrum, the only part the human eye detects. Inside it, each colour has its own wavelength and frequency.
+[phy14-s1.2.0] Visible light runs from about 400 nm (violet) to about 700 nm (red). Using f = c/λ, 700 nm gives a frequency of about 4.3 × 10¹⁴ Hz and 400 nm gives about 7.5 × 10¹⁴ Hz.
+[phy14-s1.2.1] From the longest wavelength to the shortest, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.2.2] Red has the longest wavelength and the lowest frequency. Violet has the shortest wavelength and the highest frequency, so a violet photon carries more energy than a red one.
+[phy14-s1.3.b] The bands are the same kind of wave, so they obey the same wave laws. What changes from band to band is how each is made, detected, absorbed and used.
+[phy14-s1.3.0] All EM waves travel at c in a vacuum, carry energy, and can be reflected, refracted, diffracted (spread out round an edge or through a gap), made to interfere and polarised.
+[phy14-s1.3.1] They differ in how they are produced, how they are detected, how materials absorb them, and what they are used for.
+[phy14-s1.3.2] Diffraction is noticeable only when the wavelength is comparable to the size of the gap or obstacle. This is why long radio waves bend round hills and buildings, while light, with a far smaller wavelength, shows no such bending at everyday scales.
+[phy14-s1.4.b] The parts of the spectrum beyond visible light were found one at a time, by people who looked for effects just past the ends of the visible spectrum.
+[phy14-s1.4.0] In 1800 William Herschel found infrared: a thermometer placed beyond the red end of a prism's spectrum warmed up even though no light was visible there.
+[phy14-s1.4.1] In 1801 Johann Ritter found ultraviolet: silver chloride darkened beyond the violet end of the spectrum.
+[phy14-s1.4.2] In the 1860s James Clerk Maxwell showed that light is an electromagnetic wave and predicted that other EM waves should exist.
+[phy14-s1.4.3] In the late 1880s Heinrich Hertz made and detected radio waves, confirming Maxwell's prediction.
+[phy14-s1.5.b] EM waves are made whenever electric charges accelerate or change energy. Different ways of doing this produce different bands.
+[phy14-s1.5.0] Charges oscillating in a conductor, such as alternating current in a radio aerial or transmitter, produce radio waves and microwaves.
+[phy14-s1.5.1] Hot objects emit a spread of wavelengths, and the hotter the object, the shorter the typical wavelength. Warm everyday objects emit infrared, a hot filament glows, and the Sun is hot enough to emit mostly visible light with infrared and ultraviolet.
+[phy14-s1.5.2] Every object above absolute zero emits infrared radiation. The hotter it is, the more it emits and the shorter the typical wavelength.
+[phy14-s1.5.3] Electrons changing energy level inside atoms emit visible and ultraviolet light, and X-rays when the electrons involved are the inner ones.
+[phy14-s1.5.4] Fast electrons suddenly stopped by a metal target produce X-rays.
+[phy14-s1.5.5] Changes in the nucleus (the tiny central part of an atom) produce gamma rays.
+[phy14-s1.6.b] These two bands have the longest wavelengths, and they carry most of our communications. Their sources are mainly electrical circuits.
+[phy14-s1.6.0] Radio waves are made by transmitter aerials, where charges oscillate, and by natural sources such as stars and galaxies, which radio telescopes study. They are detected by an aerial connected to a receiver.
+[phy14-s1.6.1] Uses of radio waves: radio and television broadcasting, radar, communicating with satellites and spacecraft, and mobile and wireless systems at the short-wavelength end. FM radio broadcasts are at about 88 to 108 MHz.
+[phy14-s1.6.2] Radio waves have wavelengths from metres to kilometres, so they diffract round hills and buildings. At everyday levels they are not a hazard.
+[phy14-s1.6.3] Microwaves are made by a magnetron (the device inside a microwave oven) and by transmitter circuits for phones, Wi-Fi, satellites and radar. They are detected by an aerial and receiver. Wi-Fi uses microwaves at about 2.4 GHz.
+[phy14-s1.6.4] Uses of microwaves: microwave ovens, mobile-phone and Wi-Fi signals, satellite communication and radar. In an oven, water molecules in the food absorb the energy and the food heats.
+[phy14-s1.6.5] The hazard of microwaves is that absorption heats body tissue, which is why the oven door is shielded.
+[phy14-s1.7.b] Infrared is the heat radiation given out by anything warm. Visible light is the narrow band our eyes use, and it is also the basis of much technology.
+[phy14-s1.7.0] Infrared sources are all warm objects: people, fires, radiators, the Sun and filament lamps.
+[phy14-s1.7.1] Uses of infrared: heating and cooking (grills, radiant heaters), TV and other remote controls (an infrared remote typically uses a wavelength of about 940 nm), thermal imaging and night vision, forehead thermometers, and weather-satellite images of cloud and temperature.
+[phy14-s1.7.2] Infrared is detected by a thermometer with a blackened bulb (black absorbs radiation well, so the bulb warms), a thermopile, an infrared camera, a digital camera, or heat-sensitive skin. A phone camera shows a remote control's infrared as a white or purple glow.
+[phy14-s1.7.3] The hazard of infrared is its heating effect, which can cause burns.
+[phy14-s1.7.4] Visible light comes from the Sun, flames, filament lamps, LEDs and other hot or luminous objects. Uses include seeing, photography, optical fibres and lasers.
+[phy14-s1.7.5] Visible light is detected by the retina (the light-sensitive layer at the back of the eye), photographic film, light-dependent resistors, photocells and camera sensors.
+[phy14-s1.7.6] The hazard of visible light is that very bright sources, such as the Sun or lasers, can damage the retina.
+[phy14-s1.8.b] Ultraviolet (UV) lies just beyond violet, with a shorter wavelength and a higher frequency. Each UV photon carries more energy than a visible photon, which makes UV both useful and harmful.
+[phy14-s1.8.0] UV sources are the Sun, UV lamps and tubes, electric arcs such as those in welding, and very hot objects.
+[phy14-s1.8.1] Uses: sterilising water and surfaces (UV kills microbes), fluorescent effects such as security marks on notes that detect forgeries, curing dental fillings and glues, sunbeds, and causing the skin to make vitamin D.
+[phy14-s1.8.2] UV is detected by fluorescent materials (which glow when UV falls on them), photographic film, UV-sensitive paper and sensors.
+[phy14-s1.8.3] Hazards: sunburn, skin ageing, skin cancer and eye damage, because UV photons carry enough energy to damage cells.
+[phy14-s1.8.4] UV is partly ionising: the highest-frequency UV can knock electrons out of atoms.
+[phy14-s1.9.b] These two bands have the shortest wavelengths and the highest frequencies, so their photons carry the most energy. They overlap in wavelength, and the difference between them is where they come from.
+[phy14-s1.9.0] X-rays are made when a beam of fast electrons strikes a metal target, and by some hot cosmic objects. They are detected by photographic film, fluorescent screens, digital detectors and a Geiger–Müller tube.
+[phy14-s1.9.1] Uses of X-rays: imaging bones, airport baggage scanners, checking welds and castings for cracks, and treating cancer. They pass through soft tissue but are absorbed more by bone and denser material, which is why bones show up on an X-ray image.
+[phy14-s1.9.2] Gamma rays come from the nucleus of a radioactive atom, from nuclear reactions and from some cosmic events. They are detected by a Geiger–Müller tube or a scintillation detector.
+[phy14-s1.9.3] Uses of gamma rays: sterilising medical equipment, food irradiation, killing cancer cells (radiotherapy), tracing and imaging in medicine, and finding flaws in metal. Cobalt-60 is a gamma-ray source used for sterilising and food irradiation.
+[phy14-s1.9.4] Both X-rays and gamma rays are ionising, so they damage cells. Gamma rays are also highly penetrating, so they are shielded with thick lead or concrete.
+[phy14-s1.9.5] X-rays and gamma rays overlap in wavelength and frequency. The difference is origin: X-rays come from electrons in atoms or electrons being stopped, gamma rays from the nucleus. Penetration and energy depend on the individual ray, not on its name.
+[phy14-s1.10.b] Some radiation carries enough energy per photon to wreck atoms. This is the dividing line between harmless-at-low-levels and dangerous radiation, and it depends on frequency, not brightness.
+[phy14-s1.10.0] Ionising radiation is radiation whose photons carry enough energy to knock electrons out of atoms and molecules, forming ions (charged particles). This can damage living cells and DNA, and can cause cancer.
+[phy14-s1.10.1] Ionising: X-rays, gamma rays and the highest-frequency ultraviolet. Non-ionising: radio waves, microwaves, infrared and visible light. Ionising ability increases with frequency.
+[phy14-s1.10.2] The reason is photon energy, E = hf. One photon must carry enough energy to free an electron, and many weak photons do not add up to one strong one.
+[phy14-s1.10.3] A very powerful beam of low-frequency radiation, such as a powerful microwave source, does not ionise, though it can still heat tissue. A faint X-ray beam does ionise.
+[phy14-s1.10.4] Safety: limit the time exposed, keep your distance and use shielding (lead for X-rays and gamma rays). For UV, use sunscreen, clothing and sunglasses. Medical X-rays are used only when the benefit outweighs the risk.
+[phy14-s1.10.5] Alpha and beta radiation are particles, not EM waves. Only gamma radiation is part of the EM spectrum.
+[phy14-s1.11.b] These are sample data calculations. Each uses c = fλ, with c = 3.0 × 10⁸ m s⁻¹ and everything converted to hertz and metres first.
+[phy14-s1.11.0] Radio at 100 MHz: convert 100 MHz to 1.0 × 10⁸ Hz. Then λ = c/f = 3.0 × 10⁸ ÷ 1.0 × 10⁸ = 3.0 m.
+[phy14-s1.11.1] Wi-Fi at 2.4 GHz: convert to 2.4 × 10⁹ Hz. Then λ = 3.0 × 10⁸ ÷ 2.4 × 10⁹ = 0.125 m, which is about 0.13 m.
+[phy14-s1.11.2] Visible light of wavelength 500 nm: convert to 5.0 × 10⁻⁷ m. Then f = c/λ = 3.0 × 10⁸ ÷ 5.0 × 10⁻⁷ = 6.0 × 10¹⁴ Hz.
+[phy14-s1.11.3] An X-ray of wavelength 0.10 nm: convert to 1.0 × 10⁻¹⁰ m. Then f = 3.0 × 10⁸ ÷ 1.0 × 10⁻¹⁰ = 3.0 × 10¹⁸ Hz.
+[phy14-s1.12.b] Comparing the energy of one visible and one ultraviolet photon shows why higher frequency means more energy per photon. This is sample data, with h = 6.63 × 10⁻³⁴ J s.
+[phy14-s1.12.0] Visible photon, 500 nm: f = 6.0 × 10¹⁴ Hz from the previous block. E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = 4.0 × 10⁻¹⁹ J.
+[phy14-s1.12.1] Ultraviolet photon, 300 nm = 3.0 × 10⁻⁷ m: f = 3.0 × 10⁸ ÷ 3.0 × 10⁻⁷ = 1.0 × 10¹⁵ Hz.
+[phy14-s1.12.2] Then E = hf = 6.63 × 10⁻³⁴ × 1.0 × 10¹⁵ = 6.6 × 10⁻¹⁹ J.
+[phy14-s1.12.3] The UV photon carries about 1.7 times as much energy as the visible photon, because its frequency is higher. This is why UV can ionise atoms and damage cells, while ordinary visible light cannot ionise.
+[phy14-s1.13.b] Exams often ask you to categorise: put wavelengths or frequencies in order and name the band for each. A short set of comparisons settles most of them.
+[phy14-s1.13.0] Radio waves have longer wavelengths and lower frequencies than visible light.
+[phy14-s1.13.1] Infrared has a longer wavelength than visible light, and ultraviolet has a shorter wavelength than infrared.
+[phy14-s1.13.2] To order a list, convert everything to the same unit and powers of ten, then match each value to its band using the typical ranges. Name the band beside each value.
+[phy14-s1.14.b] Dispersion is what a prism does to white light. It shows that white light is not a plain colourless beam but a mixture of colours.
+[phy14-s1.14.0] Dispersion is the splitting of white light into its constituent colours (a spectrum) because the different colours (wavelengths) are bent by different amounts when they are refracted.
+[phy14-s1.14.1] It shows that white light is a mixture of all the colours of the spectrum. The prism does not add colour.
+[phy14-s1.14.2] The cause is that the refractive index of a transparent material is slightly different for each wavelength. In glass, violet travels slowest and has the largest refractive index, while red travels fastest and has the smallest.
+[phy14-s1.14.3] So violet is bent most and red least when the light is refracted.
+[phy14-s1.14.4] The frequency of each colour does not change in the glass; its speed and wavelength do.
+[phy14-s1.14.5] In a vacuum all colours travel at c, so there is no dispersion in a vacuum.
+[phy14-s1.15.b] A triangular prism spreads white light into a clear spectrum, but a rectangular glass block does not. The difference comes from whether the two faces are parallel.
+[phy14-s1.15.0] In a triangular prism, white light is refracted towards the base on entering the first face and refracted again on leaving the second face, in the same direction. The spread of colours adds up.
+[phy14-s1.15.1] From least to most deviated, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.15.2] A rectangular glass block has parallel faces, so the second refraction undoes the angular spread of the first. All colours leave parallel to each other and to the incident ray, and only a thin coloured edge appears.
+[phy14-s1.15.3] Diagram: a white ray entering a triangular prism, the two refractions marked at the faces, and a spectrum on a screen with the colours named, red nearest the apex side and violet nearest the base.
+[phy14-s1.16.b] Isaac Newton's work in the 1660s settled an argument about where colour comes from: the glass, or the light itself.
+[phy14-s1.16.0] Newton passed sunlight through a small hole and then a prism, making a spectrum on a screen.
+[phy14-s1.16.1] He passed one colour from that spectrum through a second prism and it was not split further. The prism therefore does not create the colours; they are already in the white light.
+[phy14-s1.16.2] A second, inverted prism can recombine the colours into white light.
+[phy14-s1.16.3] Significance: white light is made up of colours, so it is a mixture.
+[phy14-s1.17.b] A rainbow is dispersion by millions of water droplets. Each droplet acts like a tiny prism that also reflects the light back towards you.
+[phy14-s1.17.0] Sunlight enters a raindrop and is refracted and dispersed. It is internally reflected at the back of the drop and refracted again as it leaves.
+[phy14-s1.17.1] Red is bent least and violet most, so the colours leave at slightly different angles and reach the eye from different parts of the sky.
+[phy14-s1.17.2] To see a rainbow, the Sun must be behind the observer (low in the sky) and the rain, or water droplets, must be in front.
+[phy14-s1.17.3] In the primary bow, red is on the outside and violet on the inside. The light returning to the observer makes an angle of about 42° (red) and 40° (violet) with the line through the observer's shadow (the antisolar point, directly opposite the Sun).
+[phy14-s1.17.4] A fainter secondary bow lies outside the main one, and its colours are reversed.
+[phy14-s1.18.b] A prism and raindrops are not the only things that separate colours. Some use refraction and some use diffraction, and the exam accepts a second technique to cause dispersion.
+[phy14-s1.18.0] Dispersion by refraction occurs in a prism, in water droplets (a rainbow, or a garden hose or spray in sunshine) and in cut glass, crystal chandeliers and diamonds, where it gives coloured flashes. A glass ball lens shows coloured edges because different colours have different refractive indices.
+[phy14-s1.18.1] A diffraction grating or a CD separates colours by diffraction (spreading at narrow gaps or lines), which is a different process from refraction. Do not call it refraction.
+[phy14-s1.18.2] Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction.
+[phy14-s1.19.b] The refractive index tells you how much slower light travels in a material than in a vacuum. Because red and violet have slightly different indices, they travel at slightly different speeds in the same glass. This is sample data.
+[phy14-s1.19.0] n = c₁/c₂, where c₁ is the speed of light in a vacuum and c₂ is the speed in the material. Rearranged, c₂ = c₁/n.
+[phy14-s1.19.1] Take n = 1.50 for red and n = 1.53 for violet, with c₁ = 3.0 × 10⁸ m s⁻¹.
+[phy14-s1.19.2] Red: c₂ = 3.0 × 10⁸ ÷ 1.50 = 2.00 × 10⁸ m s⁻¹.
+[phy14-s1.19.3] Violet: c₂ = 3.0 × 10⁸ ÷ 1.53 = 1.96 × 10⁸ m s⁻¹.
+[phy14-s1.19.4] Difference = 3.0 × 10⁸ ÷ 1.50 − 3.0 × 10⁸ ÷ 1.53 = 3.92 × 10⁶ m s⁻¹, which is 3.9 × 10⁶ m s⁻¹ to two significant figures. Red is faster.
+[phy14-s1.19.5] Use the unrounded working for the difference: subtracting the rounded speeds 2.00 × 10⁸ and 1.96 × 10⁸ would give 4.0 × 10⁶ m s⁻¹.
+[phy14-s1.20.b] This demonstration splits a narrow white beam with a prism to find which colour is bent most. These are its aim, apparatus, variables and diagram.
+[phy14-s1.20.0] Aim: to demonstrate that white light is dispersed by a prism and to find which colour is bent most.
+[phy14-s1.20.1] Apparatus: a white-light source (a ray box with a single slit, or a torch with a card with a thin slit), a glass or perspex 60° prism, a white screen (plain paper on card), a darkened room and a ruler.
+[phy14-s1.20.2] Optional apparatus: a protractor, a second identical prism, and a diffraction grating or CD.
+[phy14-s1.20.3] Variables: independent, the colour (wavelength) of the light; dependent, the angle of deviation or position on the screen; controlled, the angle of incidence, the same prism, the same slit width and the same distance to the screen.
+[phy14-s1.20.4] Diagram: the lamp and slit, the narrow white beam, the prism, the spectrum on the screen with the colours in order and the colour bent most and least marked, and the normal and angle of incidence at the first face.
+[phy14-s1.21.b] You observe and measure the spectrum yourself (primary data). Follow the steps in order.
+[phy14-s1.21.0] 1. Darken the room. 2. Direct a narrow white beam onto one face of the prism at a moderate angle (about 40° to the normal).
+[phy14-s1.21.1] 3. Turn the prism slowly until a spectrum appears clearly on the screen. 4. Move the screen back to widen the spectrum and note the colour order.
+[phy14-s1.21.2] 5. Optionally mark and measure the angle of deviation of the red and violet beams from the original direction. 6. Repeat with a different angle of incidence. 7. Optionally place an inverted second prism to recombine the colours.
+[phy14-s1.21.3] 8. As a second technique, repeat with a diffraction grating or CD and compare the spectrum.
+[phy14-s1.22.b] The results show a band of colours, and the conclusion links them to the refractive index. Safety and error points show you can run the demonstration well.
+[phy14-s1.22.0] Observation: a band of colours from red to violet. Violet is nearest the base of the prism and is deviated most, and red is deviated least.
+[phy14-s1.22.1] If you measure angles, a table of deviation for each colour is enough; there is no required graph. Sample data at about 40° incidence: n = 1.50 (red) gives a deviation of 38.5° and n = 1.53 (violet) gives 41.8°, a spread of 3.3°, with violet deviated more.
+[phy14-s1.22.2] Conclusion: white light is a mixture of colours. The prism bends the colours by different amounts because the refractive index depends on wavelength. Violet is bent most and red least.
+[phy14-s1.22.3] Safety: do not look into the beam or the lamp. The lamp and ray box are hot. Keep stray reflected beams away from eye level and take care with mains safety for the ray box. A glass prism can chip, so handle it by the ends.
+[phy14-s1.22.4] Precautions: a narrow slit gives sharper colours, a dark room improves contrast, keep the screen perpendicular to the beam, and keep the prism fixed once it is set.
+[phy14-s1.22.5] Random errors: judging where each colour begins and ends (the colours merge gradually) and reading the protractor. Systematic errors: a protractor misaligned with the incident beam, or an incident beam not along the marked line.
+[phy14-s1.22.6] Improvements: a longer path to the screen, a narrower slit, marking the spectrum edges with pencil, or a camera against a scale.
+
+CANDIDATES phy15-s3: 3. The Doppler effect
+[phy15-s3.0.b] A siren sounds higher as it comes towards you and lower as it goes away, even though the siren itself never changes its note. This is the Doppler effect, and it comes from the motion, not from the source.
+[phy15-s3.0.0] The Doppler effect is the apparent change in the frequency (and wavelength) of a wave, as received by an observer, caused by relative motion between the source of the wave and the observer.
+[phy15-s3.0.1] It is called 'apparent' because the source still emits the same frequency. Only the frequency detected changes.
+[phy15-s3.0.2] It happens with all waves, including sound, light and other electromagnetic waves (such as microwaves and radio waves) and water waves.
+[phy15-s3.0.3] Everyday example: the pitch of a siren or horn is higher as the vehicle approaches and lower as it moves away, and it drops as the vehicle passes. The siren's own frequency has not changed, and the driver hears the same note throughout.
+[phy15-s3.0.4] Direction rule: if the source and the observer are moving closer together, the observed frequency is higher than the emitted frequency. If they are moving apart, it is lower.
+[phy15-s3.0.5] Where the source and the observer move together, for example the driver sitting in the moving car, there is no relative motion between them and no change in frequency.
+[phy15-s3.1.b] The explanation comes from how the waves are spaced. A wavefront is a crest of the wave, drawn as a circle spreading out from where it was emitted.
+[phy15-s3.1.0] A source of sound emits waves at a steady frequency, so successive wavefronts are sent out at equal time intervals.
+[phy15-s3.1.1] The speed of the wave depends only on the medium, so each wavefront spreads out from the point where it was emitted at the same speed, whatever the source is doing.
+[phy15-s3.1.2] If the source is stationary, the wavefronts are concentric circles (circles with the same centre), so an observer anywhere receives the emitted frequency.
+[phy15-s3.1.3] If the source moves, each wavefront starts from a new point further along its path, so the circles are not concentric. In front of the source the wavefronts are bunched together (a shorter wavelength). Behind the source they are spread apart (a longer wavelength).
+[phy15-s3.1.4] The speed of the wave in the air is unchanged, so a shorter wavelength reaches the observer in front at a higher frequency, from c = fλ. The observer ahead of the source hears a higher pitch.
+[phy15-s3.1.5] Behind the source, the longer wavelength means a lower frequency and a lower pitch.
+[phy15-s3.2.b] A moving observer also detects a changed frequency, and a labelled diagram shows the wavefront pattern.
+[phy15-s3.2.0] A moving observer, in words only: an observer moving towards a stationary source meets the wavefronts more often, so detects a higher frequency. Moving away, the observer detects a lower one.
+[phy15-s3.2.1] Diagram: a source with a dot marking its position at four successive moments, and circular wavefronts, each centred on a different point along the line of motion, closest together in the direction of travel and furthest apart behind.
+[phy15-s3.2.2] Label 'source moving this way', an observer in front 'higher frequency, shorter wavelength', and an observer behind 'lower frequency, longer wavelength'.
+[phy15-s3.3.b] The size of the change can be calculated for a source moving in a straight line towards or away from a stationary observer. The formula has one sign to choose, and the direction rule tells you which.
+[phy15-s3.3.0] f′ = fc/(c ± u), where f′ is the observed frequency, f is the frequency emitted by the source, c is the speed of the wave and u is the speed of the source. For sound in air, use c = 340 m s⁻¹ or the value the question gives.
+[phy15-s3.3.1] Use the minus sign, c − u, when the source is approaching. The denominator is smaller, so f′ is larger than f.
+[phy15-s3.3.2] Use the plus sign, c + u, when the source is receding, so f′ is smaller than f.
+[phy15-s3.3.3] Units: f and f′ are in hertz (Hz), and c and u are in m s⁻¹. Convert km h⁻¹ to m s⁻¹ by dividing by 3.6 first.
+[phy15-s3.3.4] The formula applies only if u is smaller than c, so for sound the source moves slower than sound. Here u is the component of the source's velocity along the line to the observer.
+[phy15-s3.3.5] The specification prints the speed of the source as μ. These notes use u, as the past marking schemes do, so always define u at the point of use: it is the speed of the source, not the initial velocity in v = u + at.
+[phy15-s3.4.b] The formula follows from the wavefront picture. In one period of the source, the wave and the source both move, and the gap between them is the new wavelength.
+[phy15-s3.4.0] 1. The source emits one wave in the period T = 1/f. In that time the wave front moves a distance cT, and the source moves a distance uT in the direction of the observer.
+[phy15-s3.4.1] 2. The distance between two successive wavefronts ahead of the source is the new wavelength, λ′ = cT − uT = (c − u)/f.
+[phy15-s3.4.2] 3. The observer's frequency is f′ = c/λ′ = fc/(c − u), since the speed of the wave is still c.
+[phy15-s3.4.3] 4. Behind the source the wavefronts are stretched, so λ′ = (c + u)/f and f′ = fc/(c + u).
+[phy15-s3.4.4] Worked example (sample data): f = 400 Hz, u = 25 m s⁻¹, c = 340 m s⁻¹. At rest, λ = 340/400 = 0.85 m. In front, λ′ = (340 − 25)/400 = 0.79 m (0.7875 m). Behind, λ′ = (340 + 25)/400 = 0.91 m (0.9125 m).
+[phy15-s3.4.5] Check: f′ = c/λ′ = 340/0.7875 = 432 Hz in front, matching the formula.
+[phy15-s3.5.b] Higher Level questions put the formula to work on real situations, such as a siren, a whirled buzzer or a falling whistle. The same five-step method works every time.
+[phy15-s3.5.0] Method: 1. Decide whether the source is approaching (minus) or receding (plus). 2. Write f′ = fc/(c ± u) with the sign chosen. 3. Convert units. 4. Substitute and solve. 5. Check against the direction rule.
+[phy15-s3.5.1] Observed frequency (sample data): a siren of 400 Hz on a vehicle moving at 25 m s⁻¹. Approaching: f′ = 400 × 340/(340 − 25) = 136 000/315 = 432 Hz. Receding: f′ = 136 000/(340 + 25) = 136 000/365 = 373 Hz. The driver hears 400 Hz.
+[phy15-s3.5.2] Speed from a percentage change (sample data): a source approaching is detected 10% higher, so f′ = 1.10 f. Then 1.10 f = fc/(c − u), so c − u = c/1.10 = 340/1.10 = 309.1 m s⁻¹, and u = 340 − 309.1 = 30.9 m s⁻¹.
+[phy15-s3.5.3] Rearranged for an approaching source: u = c(1 − f/f′), since c − u = cf/f′.
+[phy15-s3.5.4] Speed and true frequency from two observed frequencies (sample data): a stationary observer measures 440 Hz as a car approaches and 400 Hz as it recedes. Dividing the two equations removes f: (c + u)/(c − u) = 440/400 = 1.10.
+[phy15-s3.5.5] Then 1.10 × (340 − u) = 340 + u, so 374 − 1.10u = 340 + u, 34 = 2.10u and u = 16.2 m s⁻¹. The true frequency is f = 440 × (340 − 16.2)/340 = 419 Hz, which the driver of the moving vehicle hears.
+[phy15-s3.6.b] A buzzer whirled in a circle gives a greatest and a least frequency.
+[phy15-s3.6.0] A source moving in a circle, such as a buzzer whirled on a string: the greatest frequency is when the buzzer moves directly towards the observer (use c − u, with u the speed in the circle).
+[phy15-s3.6.1] The least is when it moves directly away (c + u). Where the velocity is across the line of sight, the observed frequency is about f.
+[phy15-s3.6.2] Sample data: a 1100 Hz buzzer whirled at 12 m s⁻¹ gives a greatest frequency of 1100 × 340/(340 − 12) = 1140 Hz and a least of 1100 × 340/(340 + 12) = 1060 Hz.
+[phy15-s3.7.b] Two further kinds of question reuse the same formula. One needs a speed from the kinematics equations first, and one applies the formula to light.
+[phy15-s3.7.0] A source accelerating, such as a falling object that emits a note: find its speed at the stated time from v = u + at.
+[phy15-s3.7.1] Here u in the kinematic equation means the initial speed, and the speed of the source in the Doppler formula is the speed v at that time.
+[phy15-s3.7.2] The travel time of the sound to the observer is ignored unless the question says otherwise.
+[phy15-s3.7.3] Sample data: a whistle emitting 800 Hz is dropped from rest by someone at the top of a high platform; an observer standing beside them at the top hears it move away.
+[phy15-s3.7.4] After 2.0 s its speed is v = 0 + (9.8)(2.0) = 19.6 m s⁻¹. Then f′ = 800 × 340/(340 + 19.6) = 272 000/359.6 = 756 Hz.
+[phy15-s3.8.b] The same formula, used as an approximation, gives the observed frequency of light from a receding galaxy.
+[phy15-s3.8.0] Light from a receding galaxy: when the speed u is much smaller than the speed of light, c = 3.0 × 10⁸ m s⁻¹, the same formula gives an approximate observed frequency. Use the plus sign for a receding galaxy.
+[phy15-s3.8.1] This is an approximation, so use it only where a question uses it.
+[phy15-s3.8.2] Sample data: emitted frequency 6.00 × 10¹⁴ Hz and galaxy speed 3.0 × 10⁷ m s⁻¹ (one tenth of c).
+[phy15-s3.8.3] f′ = 6.00 × 10¹⁴ × 3.0 × 10⁸/(3.0 × 10⁸ + 3.0 × 10⁷) = 6.00 × 10¹⁴/1.1 = 5.45 × 10¹⁴ Hz, lower than the emitted frequency, so it is red-shifted.
+[phy15-s3.9.b] Light shows the Doppler effect too. Astronomers use it to find how stars and galaxies are moving, and it led to a major discovery about the universe.
+[phy15-s3.9.0] For light, the Doppler effect is a change in the observed wavelength and frequency of the light.
+[phy15-s3.9.1] Light from a source moving away is shifted towards longer wavelengths, towards the red end of the spectrum, and is red-shifted.
+[phy15-s3.9.2] Light from a source moving towards us is shifted towards shorter wavelengths, towards the blue end, and is blue-shifted.
+[phy15-s3.9.3] Astronomers identify the shift by comparing the pattern of spectral lines from the star or galaxy, for example the lines of hydrogen, with the same lines measured in a laboratory. The whole pattern is displaced, and the size of the displacement gives the speed along the line of sight.
+[phy15-s3.9.4] In the 1920s Edwin Hubble found that most galaxies show a red shift, so they are moving away from us. The more distant the galaxy, the larger the red shift and the faster it is moving away. The conclusion is that the universe is expanding.
+[phy15-s3.9.5] A named example: the Andromeda galaxy shows a blue shift, so it is moving towards our own galaxy.
+[phy15-s3.10.b] A buzzer whirled on a string is a safe, simple way to make a source move towards and then away from a listener. You can hear the pitch rise and fall.
+[phy15-s3.10.0] Aim: to show that the frequency of sound detected changes when the source moves relative to the observer.
+[phy15-s3.10.1] Apparatus: a small battery-powered buzzer (or a signal generator with a small loudspeaker) emitting a steady note, a string about 1 m long, firmly knotted because the buzzer is light, and a stationary observer or a microphone connected to an oscilloscope or a frequency-analysis app.
+[phy15-s3.10.2] Method: 1. Tie the buzzer securely to the end of the string and switch it on. 2. From a clear space, whirl the buzzer in a horizontal circle above your head at a steady speed. The observer stands several metres away, and nobody stands inside the circle.
+[phy15-s3.10.3] 3. Listen, or record, from a fixed position at the side of the circle. 4. Repeat at a slower and a faster speed.
+[phy15-s3.10.4] Observation: the note rises in pitch as the buzzer moves towards the observer and falls as it moves away, so the pitch rises and falls once every revolution. The buzzer's pitch is steady when it is held still or heard by the swinger. A faster speed gives a bigger change.
+[phy15-s3.10.5] Conclusion: the observed frequency depends on the motion of the source.
+[phy15-s3.11.b] An alternative set-up, the safety points and the diagram complete the demonstration.
+[phy15-s3.11.0] Alternative: a battery-operated sounding source on a trolley, car or moving bicycle, passing the observer or a microphone. The same observation applies.
+[phy15-s3.11.1] Safety: tie the knot securely, use a light buzzer, whirl only in a clear space, and keep other people back.
+[phy15-s3.11.2] Diagram: the buzzer on a string whirled in a circle, viewed from above, with the direction of motion marked at two positions and a stationary observer (or microphone and oscilloscope) to one side. Label 'higher pitch' where the buzzer moves towards the observer and 'lower pitch' where it moves away.
+[phy15-s3.12.b] Two applications use the Doppler effect of waves reflected from moving objects. In both, the change in frequency tells you how fast something is moving along the line of sight.
+[phy15-s3.12.0] Speed guns: a radar gun sends out microwaves of a fixed frequency at a moving vehicle. The microwaves reflect from the vehicle and come back with a different frequency, because the vehicle is a moving reflector.
+[phy15-s3.12.1] The gun compares the frequency sent with the frequency received. The size of the change gives the speed, and a vehicle moving towards the gun gives a higher frequency.
+[phy15-s3.12.2] The gun measures the speed along its line of sight, so an angled gun under-reads.
+[phy15-s3.12.3] Some speed guns use a laser (lidar) that times pulses between the gun and the vehicle. That is not the Doppler effect, so say 'radar speed gun'.
+[phy15-s3.12.4] Weather radar: radar waves reflect from raindrops, hail and snow. The Doppler shift gives the speed at which they move towards or away from the radar, which shows wind speed and rotation inside storms. This is used in forecasting and warnings.
+[phy15-s3.13.b] The Doppler effect also reaches inside the body and out to the stars. Each use depends on what moves and what is measured.
+[phy15-s3.13.0] Doppler ultrasound: ultrasound is sent into the body and reflects from moving red blood cells. The echo has a changed frequency, which shows how fast the blood is flowing and in which direction.
+[phy15-s3.13.1] It is used to find narrowed or blocked blood vessels, because blood flows faster through a narrowing, and to listen to a baby's heartbeat before birth. Echoes from stationary tissue have no change in frequency.
+[phy15-s3.13.2] Astronomy: red shift shows the motion of stars and galaxies, and shows that the universe is expanding.
+[phy15-s3.13.3] Sirens: the changing pitch tells a listener that an ambulance or police vehicle is approaching or leaving.
+[phy15-s3.13.4] Radar and sonar measure the speeds of ships and aircraft.
+[phy15-s3.13.5] Detecting planets orbiting other stars: the planet pulls its star to and fro, so the star's light shows a small, repeating Doppler shift.
+[phy15-s3.14.b] This outcome asks you to research a real-life application and judge how useful it is. The answer has a fixed shape, and it is the shape that gets the credit.
+[phy15-s3.14.0] How to write the research answer: 1. Choose an application. 2. Say what source you used and how you judged it: the author, the date, the evidence, the independence of the source and its agreement with others.
+[phy15-s3.14.1] 3. Explain the physics: what moves, what is measured, and how the frequency change gives the speed. 4. Give the benefits and the limits. 5. Reach a conclusion with a reason.
+[phy15-s3.14.2] Cross-cutting themes: Technology (speed guns, radar), Health (blood flow imaging), and Sustainability and safety (speed enforcement can reduce road deaths, and weather warnings protect people).
+
+CANDIDATES phy1-s5: 5. Models in physics
+[phy1-s5.0.b] Real systems are far too complicated to describe completely. Physicists work with models: simplified representations that keep what matters for the question and leave out the rest.
+[phy1-s5.0.0] A model is a simplified representation of a complex system or phenomenon. It can be expressed in words, diagrams, numbers, graphs and equations.
+[phy1-s5.0.1] A model leaves out detail on purpose. It keeps what matters for the question and ignores the rest, which is what makes it useful.
+[phy1-s5.0.2] Every model has underlying assumptions (what is taken to be true or negligible). A model is valid only where its assumptions hold, so stating the assumptions and the range of validity is part of using it.
+[phy1-s5.0.3] One model can have several representations: a sentence ('the force is proportional to the extension'), an equation (F = ks), a table of values, a graph (a straight line through the origin) and a diagram. Each gives the same information in a different way.
+[phy1-s5.0.4] Physical models (a scale model, an analogy, a diagram of field lines) and mathematical models (an equation) both count as models.
+[phy1-s5.0.5] Models are not copies of reality, and they are not simply true or false. They are better or worse for a purpose, judged on how well they describe and predict within their range.
+[phy1-s5.1.b] Models are built, not found. The usual route is from observation to a proposed relationship, and then back to the data to test it.
+[phy1-s5.1.0] 1. Observe a system.
+[phy1-s5.1.1] 2. Identify the quantities that matter.
+[phy1-s5.1.2] 3. Make simplifying assumptions.
+[phy1-s5.1.3] 4. Propose a relationship (a rule, graph or equation) between the quantities.
+[phy1-s5.1.4] 5. Use it to make a prediction, then test the prediction against data.
+[phy1-s5.1.5] Data can suggest a model. Plot the data: a straight line through the origin suggests y is directly proportional to x, and if y against x² is a straight line the model is y ∝ x². The method is in the notes on error and analysing data.
+[phy1-s5.1.6] Choosing what to include is a judgement about what is negligible. A model of a falling object may ignore air resistance for a dense object over a short fall, but not for a feather or a parachute.
+[phy1-s5.2.b] The point of a model is what it lets you do: predict how a system behaves, explain why, and choose between options. Proportional reasoning is the quickest way to use one.
+[phy1-s5.2.0] A model can predict the behaviour of a system. Given the values of some quantities it gives the value of another, or the way one changes when another changes.
+[phy1-s5.2.1] If y ∝ x, doubling x doubles y. If y ∝ x², doubling x multiplies y by 4. If y ∝ 1/x, doubling x halves y.
+[phy1-s5.2.2] If y ∝ 1/x², doubling x divides y by 4 and tripling x divides y by 9. If y ∝ √x, doubling x multiplies y by √2 ≈ 1.4. If y ∝ x³, doubling x multiplies y by 8.
+[phy1-s5.2.3] Sample model: the power output of a wind turbine is proportional to v³ (a sample model, not a checked formula), so doubling v multiplies the power by 2³ = 8. Sample model: intensity from a point source ∝ 1/r², so tripling the distance divides the intensity by 9.
+[phy1-s5.2.4] A model can show that a quantity does not matter, as well as that it does. In the model for escape velocity, the mass of the escaping object does not appear, so a heavy and a light rocket have the same escape velocity.
+[phy1-s5.2.5] A justified prediction states the model, substitutes, gives the prediction with a unit, and says what assumption is being made. Where asked, say what it would take for the prediction to be wrong.
+[phy1-s5.2.6] Use a model to explain a phenomenon, not only to calculate, by linking the cause to the effect in the model's terms. You can also use a model to compare two options and justify the choice with a calculation.
+[phy1-s5.3.b] For each model, know what it represents, its key assumption, one thing it predicts and one limit.
+[phy1-s5.3.0] Newton's laws and the kinematic equations represent the motion of objects. They predict the acceleration from the net force.
+[phy1-s5.3.1] The assumptions are that the object is a point mass, with constant acceleration for the kinematic equations and resistive forces negligible unless included. The limit is that they fail near the speed of light and at the subatomic scale.
+[phy1-s5.3.2] The particle model of heat says matter is made of particles in constant motion, and a hotter object's particles have more energy on average. It predicts how heat flows and how a substance heats. The simple version ignores forces between particles.
+[phy1-s5.3.3] The wave model says energy is carried by a disturbance with wavelength, frequency and speed (v = fλ). It explains reflection, refraction, diffraction and interference. It does not explain the photoelectric effect.
+[phy1-s5.4.b] These models follow the same pattern of representation, assumption, prediction and limit, and one phenomenon can need more than one model.
+[phy1-s5.4.0] The field-line model uses lines to show the direction of the force on a test object, and the closeness of the lines to show the strength. The lines are a way to draw the field, not physical objects.
+[phy1-s5.4.1] The photon model says light and other electromagnetic radiation come in packets of energy, and a photon's energy is hf. It explains the photoelectric effect, but it needs the wave model to describe diffraction.
+[phy1-s5.4.2] Atomic models: Thomson (electrons in a positive sphere), Rutherford (a small dense nucleus), Bohr (electron energy levels) and the quantum-mechanical model (probability).
+[phy1-s5.4.3] The standard model says matter is made of fermions (quarks and leptons) and forces are communicated by bosons.
+[phy1-s5.4.4] The same phenomenon can need different models. Light is modelled as a wave to explain interference and diffraction, and as photons to explain the photoelectric effect. Neither model alone covers everything, and the photon model does not replace the wave model.
+[phy1-s5.5.b] To verify a model is to give evidence to support its truth by predicting, measuring and comparing.
+[phy1-s5.5.0] 'Verify' means to give evidence to support the truth of a statement. A model is verified (supported) when its predictions agree with measurements.
+[phy1-s5.5.1] 1. State the model's prediction, for example a straight line through the origin of y against x.
+[phy1-s5.5.2] 2. Collect data under controlled conditions.
+[phy1-s5.5.3] 3. Compare the data with the prediction, and decide whether the difference is within the uncertainty.
+[phy1-s5.6.b] Good evidence and an agreement within the uncertainty are what make a verification convincing.
+[phy1-s5.6.0] The model's equation says what to plot. The gradient, or the constant ratio from the data, gives the value of a quantity in the model, which can be compared with a value found another way.
+[phy1-s5.6.1] The evidence must be of good quality (reliable, accurate and precise), obtained with integrity (honest recording, all data included), from a safe and fair experiment (one variable changed at a time, the others controlled).
+[phy1-s5.6.2] Agreement means the measured and predicted values differ by less than the combined uncertainty, or the points lie on the predicted line within the error bars, or a predicted ratio or product is constant within the uncertainty.
+[phy1-s5.6.3] Worked example (sample data): s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s. The model s = ½at² predicts s ∝ t². Then s/t² = 0.49, 0.50, 0.50 m s⁻², constant to about 3%, so a ≈ 1.0 m s⁻².
+[phy1-s5.6.4] Worked example (sample data): the predicted value is 0.52 m s⁻² and the measured value is 0.50 m s⁻². The difference of 0.02 m s⁻² is 4% of 0.50. With an estimated uncertainty of 5%, the values agree.
+[phy1-s5.6.5] With secondary data, such as a table in the question, check the same prediction with the same decision rule and give the numbers from the table.
+[phy1-s5.7.b] A mismatch is information, but it does not automatically mean the model is wrong. The order in which you look for the cause matters.
+[phy1-s5.7.0] A mismatch means either the model does not apply (an assumption fails) or the data have an error.
+[phy1-s5.7.1] Check the method first, for example for a systematic error, and then check the model's assumptions.
+[phy1-s5.7.2] A repeated, well-controlled mismatch means the model needs changing.
+[phy1-s5.7.3] A verified model has been supported, not proved. A later test might fail, and the model holds only over the range tested.
+[phy1-s5.7.4] A straight line supports the model only if the quantities plotted are the ones the model says should be linear.
+[phy1-s5.8.b] Models are never finished. Each new measurement can confirm, refine or overturn them, and the best evidence for a model is often something it predicted before anyone saw it.
+[phy1-s5.8.0] Models are modified as more data become available. When a measurement contradicts a prediction, the model is revised (an assumption removed or a term added) or replaced.
+[phy1-s5.8.1] A newer model usually includes the older one as a limiting case. Newtonian mechanics still gives the right answer at everyday speeds even though relativity is the better model near the speed of light.
+[phy1-s5.8.2] Examples of change are the atomic model, from Thomson to Rutherford to Bohr to the quantum-mechanical model of de Broglie, Schrödinger and Heisenberg, and the standard model, which is 'forever being updated'.
+[phy1-s5.8.3] A model that predicts something not yet seen can be tested by looking for it. The Higgs boson was predicted in 1964 and observed at CERN in 2012, which supports the standard model.
+[phy1-s5.8.4] Rival models can coexist until data decide between them. The test is which fits all the data better and which makes testable predictions.
+[phy1-s5.8.5] To evaluate a model, say the range over which it works, how well it fits the data, which assumptions are unrealistic, and what it cannot explain.

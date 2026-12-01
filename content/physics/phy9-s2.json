@@ -1,0 +1,318 @@
+{
+  "loId": "phy9-s2",
+  "chapterId": "phy9",
+  "subsection": "2. Orbits, Kepler's third law and satellites",
+  "syllabusRef": "1.6.3, 1.6 LA, 1.6.4",
+  "notes": [
+    {
+      "h": "What an orbit is",
+      "b": "An orbit is what you get when gravity keeps pulling a moving body towards a larger one without ever bringing it down. Planets, moons and satellites all follow orbits.",
+      "points": [
+        "An orbit is the path of one body round another under gravity: a planet round the Sun, a moon round a planet, or an artificial satellite round the Earth.",
+        "A satellite is any object that orbits a larger body. The Moon is the Earth's natural satellite; the International Space Station (ISS) and weather satellites are artificial satellites. On this course orbits are treated as circles, which is a good approximation for the planets.",
+        "The force that keeps an orbiting body on its path is the gravitational force of the central body (the Sun or the Earth). It always points towards the centre of the orbit.",
+        "The period T is the time for one complete orbit. The number of orbits in a day is 24 h divided by T, with T in hours. When a question says full orbits, count only whole orbits.",
+        "An orbiting body has constant speed but changing velocity, because its direction of travel keeps changing. It is accelerating towards the centre of the orbit, not moving at constant velocity.",
+        "Worked example (sample data): a space station that orbits once every 90 minutes makes 1440/90 = 16 full orbits in 24 h (1440 minutes)."
+      ],
+      "tip": "Constant speed does not mean constant velocity: an orbiting body's velocity changes because its direction changes. For the number of full orbits per day, divide 24 hours by the period and keep only the whole number."
+    },
+    {
+      "h": "Why satellites do not fall, and weightlessness",
+      "b": "Gravity is pulling a satellite all the time, yet it never reaches the ground. The reason is its sideways speed.",
+      "points": [
+        "A satellite is falling continuously towards the Earth, but it also has a large velocity at right angles to the pull of gravity. The Earth's surface curves away beneath it as fast as it falls, so it never gets closer.",
+        "Without the sideways velocity the satellite would fall straight down. Without gravity it would move off in a straight line along the tangent (the line touching the orbit at that point).",
+        "Astronauts in orbit appear weightless because they and the spacecraft are in free fall together, with the same acceleration (the acceleration due to gravity at that height). So there is no contact force (normal reaction) between them and the floor.",
+        "Gravity has not disappeared: at the height of the ISS, g is still about 90 % of its value at the Earth's surface. Their mass is unchanged and the gravitational force on them is not zero.",
+        "Diagram: the Earth with a circular orbit round it. A satellite at two points, each with the velocity along the tangent and the gravitational force towards the centre. The orbit radius r marked from the centre of the Earth."
+      ],
+      "tip": "A satellite does not escape gravity or have zero gravity: gravity is what holds it in orbit. Astronauts float because they are in free fall, with no normal reaction, not because g is zero."
+    },
+    {
+      "h": "Gravity as the centripetal force: speed and period (Higher Level only)",
+      "b": "If gravity alone keeps a satellite on its circle, then the gravitational force is the centripetal force. Setting the two equal gives the speed and period of any circular orbit.",
+      "points": [
+        "Condition for a circular orbit: GMm/R² = mv²/R, where M is the mass of the central body, m the mass of the satellite, R the distance between their centres and G the gravitational constant.",
+        "Cancelling m and one R gives v² = GM/R, so the orbital speed is v = √(GM/R). It depends on the central mass and the radius, not on the satellite's mass, so all satellites at the same radius move at the same speed.",
+        "Derivation of T² = 4π²R³/GM: 1. Centripetal force = gravitational force. 2. mv²/R = GMm/R². 3. v² = GM/R.",
+        "4. The period is circumference over speed, T = 2πR/v, so v = 2πR/T. 5. Substitute: 4π²R²/T² = GM/R. 6. T² = 4π²R³/GM.",
+        "The specification writes this as T² = 4π²R³/GM, with R the radius of the orbit. In terms of angular velocity (ω = 2π/T) it is ω²R³ = GM.",
+        "The centripetal acceleration of the satellite, v²/R = GM/R², equals the acceleration due to gravity at that height, so it does not depend on the satellite's mass.",
+        "R is the distance from the centre of the central body, so R = (radius of the planet) + (height above its surface). Using the height alone is the commonest error. Convert the period to seconds and distances to metres first.",
+        "Unit check: G is in N m² kg⁻² = m³ kg⁻¹ s⁻², so GM is in m³ s⁻², R³/GM is in s², and T² is in s². The formula is dimensionally consistent."
+      ],
+      "tip": "In every step, R is measured from the centre of the Earth. The height of a satellite is R − R_E, and marks are lost for leaving the answer as the radius. Each step of the derivation is marked, so write them all."
+    },
+    {
+      "h": "Using the orbit formulas (Higher Level only)",
+      "b": "Once T² = 4π²R³/GM is known, a satellite problem is a matter of choosing the right rearrangement and converting units.",
+      "points": [
+        "To find the radius of an orbit of known period: R = (GMT²/4π²)^(1/3). To find the speed: v = 2πR/T (or √(GM/R)).",
+        "To find the mass of the central body: M = 4π²R³/(GT²). This works for any satellite whose period and radius are known: the Moon for the Earth, a moon for its planet.",
+        "Scaling: T² ∝ R³, so T ∝ R^(3/2). Doubling the radius multiplies the period by 2^(3/2) = 2.83 and multiplies the speed by 1/√2 = 0.71. A higher orbit has a longer period and a lower speed.",
+        "Method: 1. Write down which of M, R, T, v, ω is known. 2. Convert to SI units. 3. Choose from T² = 4π²R³/GM, v = 2πR/T, v = √(GM/R) and ω = 2π/T.",
+        "4. Find R from the Earth's centre, and subtract the Earth's radius to get the height. 5. Give the answer with units and sensible significant figures. If the speed is given instead of the period, use v = √(GM/R) to find R, then T = 2πR/v and ω = v/R.",
+        "Constants: G = 6.67 × 10⁻¹¹ N m² kg⁻², mass of the Earth M_E = 5.97 × 10²⁴ kg, mean radius of the Earth R_E = 6371 km = 6.371 × 10⁶ m. Use the values given in the question, because exam papers use their own roundings.",
+        "Worked example (sample data): a satellite has a period of 6.0 h, so T = 21 600 s. R = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 21 600²/4π²)^(1/3) = 1.68 × 10⁷ m.",
+        "Then h = 1.68 × 10⁷ − 6.371 × 10⁶ = 1.04 × 10⁷ m, and v = 2πR/T = 4.87 × 10³ m s⁻¹. Check: √(GM/R) gives the same 4.87 × 10³ m s⁻¹."
+      ],
+      "tip": "A period in days or hours used as seconds, or a radius in km used as m, makes the answer wrong by powers of ten. Convert first. Orbital speed is not escape velocity, and a heavier satellite at the same radius has the same speed and period."
+    },
+    {
+      "h": "Evidence that gravity is the centripetal force (Higher Level only)",
+      "b": "The claim that the Earth's gravity holds the Moon in orbit has to be tested. Newton's test compares two numbers that are calculated in completely different ways.",
+      "points": [
+        "Newton's test with the Moon: the Moon moves in a circle of radius R_m = 3.84 × 10⁸ m with period 27.3 days (2.36 × 10⁶ s). Its centripetal acceleration is a = 4π²R_m/T² = 2.7 × 10⁻³ m s⁻².",
+        "If gravity follows an inverse-square law, then at 60 times the Earth's radius (R_m/R_E = 60) g is reduced by 60²: 9.8/3600 = 2.7 × 10⁻³ m s⁻².",
+        "The two values agree to about 1 %. So the force that holds the Moon in orbit is the same gravitational force that makes an apple fall, and gravity is an inverse-square force.",
+        "The orbits of all the planets obey T² ∝ R³ with the same constant for one central body. This is exactly what T² = 4π²R³/GM predicts if gravity provides the centripetal force, so matching data is further evidence.",
+        "The constant T²/R³ = 4π²/GM depends only on the central mass. It is the same for every planet round the Sun, and has a different value for the moons of Jupiter or satellites of the Earth.",
+        "The Earth's force on the Moon is F = GM_E M_m/R_m² = 1.98 × 10²⁰ N, using M_m = 7.35 × 10²² kg for the Moon. The same force acts on the Earth in the opposite direction, by Newton's third law.",
+        "Worked example: the Moon's orbit gives the mass of the Earth, M = 4π²R_m³/(GT_m²) = 6.02 × 10²⁴ kg, which is 0.9 % above the accepted 5.97 × 10²⁴ kg."
+      ],
+      "tip": "In the Moon test the factor is the ratio of distances (60) squared, not 60. The Moon does not fall onto the Earth because it has a tangential velocity."
+    },
+    {
+      "h": "Kepler's third law and how to verify it (Higher Level only)",
+      "b": "Kepler's third law links the time a planet takes to orbit with the size of its orbit. You can verify it using secondary data, which are periods and radii that other people have already measured.",
+      "points": [
+        "Kepler's third law: the square of the period of a planet's orbit is proportional to the cube of its average orbital radius, T² ∝ R³. In other words T²/R³ is the same for all the planets orbiting the Sun.",
+        "Johannes Kepler found it from observation, and Newton's law of gravitation explains it. Only the third law is on the specification. For an elliptical orbit, R is the average distance from the central body.",
+        "Aim: to verify T² ∝ R³, and to find the mass of the central body, using the orbital periods and radii of several planets (about the Sun) or several moons (about one planet).",
+        "Method: 1. Convert each period to seconds and each radius to metres. 2. Calculate T² and R³ for each body. 3. Either calculate T²/R³ for each, which should be constant within error, or plot T² (y-axis, s²) against R³ (x-axis, m³) and draw the line of best fit.",
+        "4. A straight line through the origin verifies T² ∝ R³. The gradient is 4π²/GM, so the mass of the central body is M = 4π²/(G × gradient).",
+        "Compare with the accepted mass: percentage error = |experimental − accepted|/accepted × 100. Alternatively, plot lg T against lg R: the line is straight with gradient 3/2, because T = kR^(3/2).",
+        "Quote values from the table to make the case, and draw the conclusion from the numbers, not from the graph's shape alone. Example: the ratio T²/R³ is 2.976 × 10⁻¹⁹ s² m⁻³ for Mercury and 2.970 × 10⁻¹⁹ s² m⁻³ for Jupiter, the same within rounding, so T²/R³ is constant.",
+        "Limitations: orbits are treated as circles, the mass of each orbiting body is ignored compared with the central body, the data are rounded, and the data were collected by others, so their uncertainty is unknown. A result within a percent or two of the accepted value is a good verification."
+      ],
+      "tip": "Put T² on the y-axis and R³ on the x-axis; the gradient is 4π²/GM, not GM/4π². Write T² ∝ R³, not T ∝ R³. Do not mix the Moon's data with the planets' on one graph, since each central body has its own constant."
+    },
+    {
+      "h": "Checked data for Kepler's third law (Higher Level only)",
+      "b": "These are the periods and radii to use as sample data when you practise the verification. In every row R is the mean orbital radius and T the period.",
+      "points": [
+        "Planets: Mercury R = 5.79 × 10¹⁰ m, T = 87.97 days. Venus R = 1.082 × 10¹¹ m, T = 224.7 days. Earth R = 1.496 × 10¹¹ m, T = 365.25 days.",
+        "Mars R = 2.279 × 10¹¹ m, T = 687.0 days. Jupiter R = 7.785 × 10¹¹ m, T = 4333 days.",
+        "T²/R³ for these five (in s² m⁻³) is 2.976, 2.975, 2.974, 2.977 and 2.970, all × 10⁻¹⁹: they agree to 0.3 %. The mean is 2.974 × 10⁻¹⁹ s² m⁻³.",
+        "So M_Sun = 4π²/(G × 2.974 × 10⁻¹⁹) = 1.99 × 10³⁰ kg, which is the accepted value.",
+        "Jupiter's moons: Io R = 4.217 × 10⁸ m, T = 1.769 days. Europa R = 6.711 × 10⁸ m, T = 3.551 days. Ganymede R = 1.0704 × 10⁹ m, T = 7.155 days. Callisto R = 1.8827 × 10⁹ m, T = 16.69 days.",
+        "T²/R³ for the four moons is 3.115, 3.114, 3.116 and 3.116, all × 10⁻¹⁶ s² m⁻³. So M_Jupiter = 4π²/(G × 3.115 × 10⁻¹⁶) = 1.90 × 10²⁷ kg, against the accepted 1.898 × 10²⁷ kg. Io alone gives the same, 1.90 × 10²⁷ kg.",
+        "Diagram: a graph with T² (s²) on the y-axis and R³ (m³) on the x-axis; a straight line through the origin with the plotted points scattered closely about it; a gradient triangle marked on the line."
+      ],
+      "tip": "A question that gives the periods and radii of three moons expects you to show the numbers: calculate T²/R³ for each, say they match, then find the planet's mass and the percentage error."
+    },
+    {
+      "h": "Low Earth orbit and polar orbits",
+      "b": "Satellites that stay close to the Earth go round quickly and see the ground in detail. That makes them the choice for observation.",
+      "points": [
+        "Near-Earth (low Earth) orbit is a few hundred kilometres above the Earth's surface; the ISS is at about 400 km, and the Hubble Space Telescope is also in low Earth orbit.",
+        "A satellite there completes an orbit in about 90 minutes at about 7.7 km s⁻¹, about 15 orbits per day.",
+        "Low orbits are used for observing the Earth (images, mapping, weather and environmental monitoring), for space telescopes above the atmosphere, and for crewed space stations.",
+        "Because the satellite is close to the ground, it gives detailed images. But it sees only a small part of the Earth at once and passes over a place for only a short time.",
+        "A polar orbit is a low orbit passing close to the poles. As the Earth turns beneath it, the satellite sees the whole surface over a day or so, which suits mapping and environmental monitoring.",
+        "Qualitative rule: the higher the orbit, the longer the period and the slower the speed. The lower the orbit, the shorter the period and the faster the speed."
+      ],
+      "tip": "For the rule linking height to period and speed, say a higher orbit is slower, not faster, and its period is longer."
+    },
+    {
+      "h": "The lowest possible orbit and ISS figures (Higher Level only)",
+      "b": "The smallest possible orbit grazes the Earth's surface. Its speed and period set the limit for every real near-Earth orbit.",
+      "points": [
+        "The smallest orbit is just above the surface, R ≈ R_E. There the centripetal acceleration is g, so g = v²/R_E and v = √(gR_E) = √(9.8 × 6.371 × 10⁶) = 7.90 × 10³ m s⁻¹, or 7.9 km s⁻¹.",
+        "The period is T = 2π√(R_E/g) = 5.06 × 10³ s = 84 minutes. Real near-Earth orbits are a little higher, so their speed is a little lower and their period a little longer.",
+        "Worked example for the ISS (400 km): R = 6.771 × 10⁶ m, v = √(GM/R) = 7.67 × 10³ m s⁻¹ (7.7 km s⁻¹), T = 2πR/v = 5.55 × 10³ s = 92.5 minutes.",
+        "Orbits per day = 86 400/5.55 × 10³ = 15.6, so 15 full orbits. At that height g = 9.8 × (6371/6771)² = 8.7 m s⁻², which is 89 % of 9.8 m s⁻²."
+      ],
+      "tip": "Use the figures the question gives for the ISS height and period. The notes give about 400 km and about 90 minutes."
+    },
+    {
+      "h": "Geostationary satellites",
+      "b": "A geostationary satellite appears to hang motionless in the sky. That is useful for anything that needs to point at a fixed spot, such as communications and weather monitoring.",
+      "points": [
+        "A geostationary orbit is directly above the equator, with a period equal to the Earth's period of rotation (24 hours), moving in the same direction as the Earth (west to east). The satellite stays above the same point on the Earth's surface.",
+        "The orbit must be in the plane of the equator because the centre of the orbit must be the centre of the Earth, and only an equatorial orbit keeps the satellite above one point on the surface.",
+        "Only one orbital radius gives a period of 24 h, so all geostationary satellites are at the same height above the surface.",
+        "Uses: communications (television broadcasting and telephone links) and weather monitoring. Meteosat satellites, for example, provide Met Éireann with images.",
+        "Advantages: a fixed dish on the ground can point at the satellite permanently, and one satellite sees the same large area all the time. Limits: a delay in the signal, and poor coverage near the poles."
+      ],
+      "tip": "A geostationary orbit is above the equator with a period of 24 h and stays above the same place. Geostationary and geosynchronous are not the same: use geostationary only."
+    },
+    {
+      "h": "Geostationary and GPS orbits: calculations (Higher Level only)",
+      "b": "The same formulas give the height of a geostationary orbit and show why a satellite with a different period cannot be geostationary.",
+      "points": [
+        "Height of a geostationary orbit: R = (GMT²/4π²)^(1/3) with T = 24 h = 86 400 s (the exam uses 24 h). This gives R = 4.2225 × 10⁷ m from the Earth's centre.",
+        "The height above the surface is h = R − R_E = 3.59 × 10⁷ m (about 3.6 × 10⁷ m, or 36 000 km). The speed is about 3.07 × 10³ m s⁻¹ and ω = 7.27 × 10⁻⁵ rad s⁻¹.",
+        "Using the true rotation period of 23 h 56 min instead gives a height of about 3.58 × 10⁷ m.",
+        "Signal delay: the minimum one-way time for a signal from the satellite to the ground directly below is h/c = 3.59 × 10⁷/3.00 × 10⁸ = 0.12 s.",
+        "A satellite with a 12 h period has R = 2.66 × 10⁷ m, h = 2.02 × 10⁷ m and v = 3.87 × 10³ m s⁻¹. Its minimum signal time directly overhead is t = h/c = 0.067 s (c = 3.00 × 10⁸ m s⁻¹).",
+        "Because T² = 4π²R³/GM, a 12 h orbit has a smaller radius than a 24 h orbit, so it cannot be geostationary."
+      ],
+      "tip": "For the signal time, divide the height (not R) by the speed of light, c. A time to reach the ground is a distance over c."
+    },
+    {
+      "h": "Medium Earth orbit, GPS and an orbit summary",
+      "b": "Between low and geostationary heights sit the navigation satellites. Their different periods mean they move across the sky instead of staying put.",
+      "points": [
+        "Medium Earth orbit (MEO) lies between low and geostationary heights. Navigation satellites such as GPS (32 satellites) orbit here with a period of about 12 hours.",
+        "A GPS satellite is not geostationary because its period is not 24 h, so it does not stay above one point; it moves across the sky.",
+        "Because the satellites move, a receiver needs signals from several satellites at once (at least four) to fix its position.",
+        "Summary table. Low Earth: height a few hundred km, period about 90 min, used for imaging and space stations. Medium Earth: about 2 × 10⁴ km, about 12 h, used for navigation. Geostationary: about 3.6 × 10⁴ km, 24 h, used for communications and weather."
+      ],
+      "tip": "To explain why a GPS satellite is not geostationary, say its period is 12 h, not 24 h, so it does not stay above the same place."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Orbit",
+      "definition": "The path of one body round another under gravity, treated as a circle on this course."
+    },
+    {
+      "term": "Satellite",
+      "definition": "Any object that orbits a larger body; the Moon is a natural satellite and the ISS is an artificial one."
+    },
+    {
+      "term": "Period of an orbit",
+      "definition": "The time T for one complete orbit."
+    },
+    {
+      "term": "Free fall",
+      "definition": "Motion under gravity alone; an orbiting spacecraft and its astronauts are in free fall together, which is why they seem weightless."
+    },
+    {
+      "term": "Weightlessness",
+      "definition": "The feeling of floating when there is no normal reaction between a person and their surroundings, because both accelerate equally under gravity."
+    },
+    {
+      "term": "Kepler's third law",
+      "definition": "The square of the period of an orbit is proportional to the cube of its average radius, T² ∝ R³."
+    },
+    {
+      "term": "Gravitational constant",
+      "definition": "The constant G = 6.67 × 10⁻¹¹ N m² kg⁻² in the law of gravitation."
+    },
+    {
+      "term": "Near-Earth orbit",
+      "definition": "An orbit a few hundred kilometres above the Earth's surface, with a period of about 90 minutes."
+    },
+    {
+      "term": "Geostationary orbit",
+      "definition": "A 24 hour orbit directly above the equator, in the same direction as the Earth's rotation, so the satellite stays over one point on the surface."
+    },
+    {
+      "term": "Medium Earth orbit",
+      "definition": "An orbit between low and geostationary heights, used for navigation satellites with a period of about 12 hours."
+    },
+    {
+      "term": "Polar orbit",
+      "definition": "A low orbit passing close to the poles, which lets a satellite see the whole surface over a day or so."
+    },
+    {
+      "term": "GPS",
+      "definition": "A navigation system of 32 satellites in medium Earth orbit; a receiver needs signals from at least four to fix its position."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data that were collected by other people, such as published orbital periods and radii."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Gravity as the centripetal force: equation",
+      "definition": "GMm/R² = mv²/R, so v = √(GM/R); M is the central mass, m the satellite mass, R the distance between centres, G the gravitational constant."
+    },
+    {
+      "term": "Derive T² = 4π²R³/GM: six steps",
+      "definition": "Centripetal force = gravitational force; mv²/R = GMm/R²; v² = GM/R; T = 2πR/v; substitute v = 2πR/T; T² = 4π²R³/GM."
+    },
+    {
+      "term": "Kepler's third law: statement and constant",
+      "definition": "T² ∝ R³, so T²/R³ is the same for all planets orbiting the Sun; R is the average orbital radius."
+    },
+    {
+      "term": "Verifying Kepler's third law from data: steps",
+      "definition": "Convert T to seconds and R to metres; calculate T² and R³; check that T²/R³ is constant, or plot T² against R³ for a straight line through the origin."
+    },
+    {
+      "term": "Gradient of the T² against R³ graph",
+      "definition": "4π²/GM, so the central mass is M = 4π²/(G × gradient)."
+    },
+    {
+      "term": "Radius R in orbit problems",
+      "definition": "R is measured from the centre of the Earth: R = R_E + h, where h is the height above the surface."
+    },
+    {
+      "term": "Scaling T and v with R",
+      "definition": "T ∝ R^(3/2) and v ∝ 1/√R; doubling R multiplies T by 2.83 and v by 0.71."
+    },
+    {
+      "term": "Mass of a planet from a moon's orbit",
+      "definition": "M = 4π²R³/(GT²), using the moon's orbital radius and period."
+    },
+    {
+      "term": "Why a satellite does not fall to Earth",
+      "definition": "It is falling continuously, but its large velocity at right angles to gravity makes the Earth's surface curve away as fast as it falls."
+    },
+    {
+      "term": "Why astronauts appear weightless",
+      "definition": "They and the spacecraft are in free fall with the same acceleration, so there is no normal reaction; g at the ISS is still about 90 % of its surface value."
+    },
+    {
+      "term": "Geostationary orbit: three features",
+      "definition": "Directly above the equator, period 24 h, moving west to east, so it stays above one point."
+    },
+    {
+      "term": "Geostationary height",
+      "definition": "R = 4.2225 × 10⁷ m from the Earth's centre, so h = 3.59 × 10⁷ m (about 36 000 km) above the surface, at about 3.07 × 10³ m s⁻¹."
+    },
+    {
+      "term": "Uses of geostationary satellites",
+      "definition": "Communications (television and telephone links) and weather monitoring, such as Meteosat images for Met Éireann."
+    },
+    {
+      "term": "Orbit types: height, period and use",
+      "definition": "Low Earth: a few hundred km, about 90 min, imaging and space stations. Medium Earth: about 2 × 10⁴ km, about 12 h, navigation. Geostationary: about 3.6 × 10⁴ km, 24 h, communications and weather."
+    },
+    {
+      "term": "Newton's test with the Moon",
+      "definition": "The Moon's centripetal acceleration 4π²R_m/T² = 2.7 × 10⁻³ m s⁻² matches 9.8/60² = 2.7 × 10⁻³ m s⁻², showing that gravity is an inverse-square force."
+    },
+    {
+      "term": "Number of orbits per day",
+      "definition": "24 h divided by the period T in hours; count only whole orbits for full orbits."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "(a) State Newton's law of universal gravitation. (b) A satellite of mass m orbits a planet of mass M in a circular orbit of radius R. Derive an expression for the period T of the satellite. (c) State Kepler's third law and explain how your result is consistent with it.",
+      "model": "(a) Every point mass attracts every other point mass with a force that is proportional to the product of their masses and inversely proportional to the square of the distance between them, F = GMm/R². (b) The gravitational force provides the centripetal force: mv²/R = GMm/R². So v² = GM/R. The period is the circumference divided by the speed, T = 2πR/v, so v = 2πR/T. Substituting, 4π²R²/T² = GM/R, so T² = 4π²R³/GM. (c) Kepler's third law states that the square of the period is proportional to the cube of the average orbital radius, T² ∝ R³. Since 4π²/GM is a constant for one central body, T² is proportional to R³, which is consistent with the law."
+    },
+    {
+      "marks": 12,
+      "prompt": "A communications satellite has a period of 6.0 h. (M_E = 5.97 × 10²⁴ kg; R_E = 6371 km; G = 6.67 × 10⁻¹¹ N m² kg⁻².) (a) Calculate the radius of its orbit. (b) Calculate its height above the Earth's surface. (c) Calculate its speed. (d) The satellite is moved to an orbit of twice the radius. By what factor does its period change?",
+      "model": "(a) T = 6.0 × 3600 = 21 600 s. From T² = 4π²R³/GM, R = (GMT²/4π²)^(1/3) = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 21 600²/4π²)^(1/3) = 1.68 × 10⁷ m. (b) The height is h = R − R_E = 1.68 × 10⁷ − 6.371 × 10⁶ = 1.04 × 10⁷ m. (c) v = 2πR/T = 2π × 1.68 × 10⁷/21 600 = 4.87 × 10³ m s⁻¹. (d) T² ∝ R³, so T ∝ R^(3/2). Doubling R multiplies T by 2^(3/2) = 2.83."
+    },
+    {
+      "marks": 10,
+      "prompt": "The table gives the orbital radius and period of three of Jupiter's moons: Io (R = 4.217 × 10⁸ m, T = 1.769 days), Europa (R = 6.711 × 10⁸ m, T = 3.551 days) and Ganymede (R = 1.0704 × 10⁹ m, T = 7.155 days). (a) Use the data to verify Kepler's third law. (b) Use a graph of T² against R³ (or the ratio) to find the mass of Jupiter. (c) The accepted mass is 1.898 × 10²⁷ kg: calculate the percentage error.",
+      "model": "(a) Convert each period to seconds and each radius to metres (they already are in metres). Calculate T²/R³ for each moon: Io 3.115 × 10⁻¹⁶, Europa 3.114 × 10⁻¹⁶, Ganymede 3.116 × 10⁻¹⁶ s² m⁻³. The ratio is the same within rounding, so T²/R³ is constant and T² ∝ R³: Kepler's third law is verified. (b) A graph of T² (y-axis) against R³ (x-axis) is a straight line through the origin with gradient 4π²/GM = 3.115 × 10⁻¹⁶ s² m⁻³. So M = 4π²/(G × gradient) = 4π²/(6.67 × 10⁻¹¹ × 3.115 × 10⁻¹⁶) = 1.90 × 10²⁷ kg. (c) Percentage error = (1.90 × 10²⁷ − 1.898 × 10²⁷)/1.898 × 10²⁷ × 100 = about 0.1 %."
+    },
+    {
+      "marks": 7,
+      "prompt": "(a) What is meant by a geostationary orbit? (b) State one use of a geostationary satellite. (c) A GPS satellite takes 12 hours to orbit the Earth. Explain why it is not a geostationary satellite. (d) A space station orbits the Earth once every 90 minutes. How many full orbits does it make in one day?",
+      "model": "(a) A geostationary orbit is directly above the equator, with a period of 24 hours, moving in the same direction as the Earth rotates, so the satellite stays above the same point on the Earth's surface. (b) Communications (television broadcasting or telephone links), or weather monitoring. (c) Its period is 12 hours, not 24 hours, so it does not stay above one point on the Earth: it moves across the sky. (d) One day is 24 h = 1440 minutes. 1440/90 = 16, so the station makes 16 full orbits."
+    },
+    {
+      "marks": 8,
+      "prompt": "(a) Explain why the Moon does not fall onto the Earth. (b) Newton compared the Moon's centripetal acceleration with the Earth's gravitational field strength at the Moon's distance, which is 60 times the Earth's radius. Calculate both quantities and state what the comparison shows. (Moon: orbital radius 3.84 × 10⁸ m, period 27.3 days.)",
+      "model": "(a) The Moon is falling towards the Earth all the time, but it also has a large velocity at right angles to the pull of gravity (along the tangent). The Earth's surface curves away as fast as the Moon falls, so it stays in orbit. (b) T = 27.3 days = 2.36 × 10⁶ s. The centripetal acceleration is a = 4π²R_m/T² = 4π² × 3.84 × 10⁸/(2.36 × 10⁶)² = 2.7 × 10⁻³ m s⁻². At 60 times the Earth's radius, g is smaller by 60², so g = 9.8/3600 = 2.7 × 10⁻³ m s⁻². The two values agree. So the gravitational force that makes an apple fall also holds the Moon in orbit, and gravity is an inverse-square force."
+    },
+    {
+      "marks": 6,
+      "prompt": "An astronaut on the International Space Station seems to float. (a) Is the gravitational pull on the astronaut zero? Explain. (b) Explain why the astronaut appears weightless. (c) Explain why the station does not fall to the Earth.",
+      "model": "(a) No. At the height of the station g is still about 90 % of its value at the Earth's surface, so the gravitational pull on the astronaut is not zero. (b) The astronaut and the station are in free fall together, with the same acceleration (the acceleration due to gravity at that height). So there is no contact force (normal reaction) between the astronaut and the floor, and the astronaut seems weightless. (c) The station has a large sideways velocity at right angles to the pull of gravity, so the Earth's surface curves away beneath it as fast as it falls."
+    }
+  ]
+}
