@@ -16,7 +16,9 @@ const GrindsBillInner: React.FC = () => {
 	const euros = Math.round(interpolate(frame, [20, 44], [0, 1500], {...clamp, easing: out}) / 10) * 10;
 	return (
 		<Window length={80}>
-			<div style={{...title, top: 40, fontSize: 150, lineHeight: 1, fontVariantNumeric: 'tabular-nums', opacity: interpolate(frame, [19, 20], [0, 1], clamp)}}>
+			{/* The bill clears as the CRUNCH banner lands on "this". */}
+			<div style={{position: 'absolute', inset: 0, opacity: interpolate(frame, [64, 67], [1, 0], clamp), scale: interpolate(frame, [64, 68], [1, 0.9], clamp)}}>
+			<div style={{...title, top: 40, fontSize: 150, lineHeight: 1, fontVariantNumeric: 'tabular-nums', opacity: interpolate(frame, [3, 5], [0, 1], clamp)}}>
 				€{euros.toLocaleString('en-IE')}
 			</div>
 			<div style={{position: 'absolute', top: 210, left: 0, right: 0, display: 'flex', justifyContent: 'center', rotate: '-4deg', ...stamp(frame, 34)}}>
@@ -24,6 +26,7 @@ const GrindsBillInner: React.FC = () => {
 			</div>
 			<div style={{...title, top: 318, fontSize: 26, fontWeight: 800, color: '#6b6760', letterSpacing: '0.02em', opacity: interpolate(frame, [40, 44], [0, 1], clamp)}}>
 				€50 an hour · once a week · 30 weeks
+			</div>
 			</div>
 			<CrunchBanner
 				style={{
@@ -124,7 +127,7 @@ const CutLineInner: React.FC = () => {
 			<div style={{position: 'absolute', left: 650, width: 180, top: 70, textAlign: 'center', fontFamily, fontWeight: 900, fontSize: 30, lineHeight: 1.05, color: ORANGE, ...stamp(frame, 30)}}>
 				KEEP
 			</div>
-			<Sfx at={7} src="window-open" volume={0.4} />
+			<Sfx at={7} src="window-open" volume={0.22} />
 			<Sfx at={29} src="drop" volume={0.45} />
 		</Window>
 	);
@@ -202,7 +205,7 @@ const NotesVanishInner: React.FC = () => {
 					</div>
 				);
 			})}
-			<div style={{position: 'absolute', left: 560, width: 260, top: 300, textAlign: 'center', rotate: '-4deg', ...stamp(frame, 64)}}>
+			<div style={{position: 'absolute', left: 340, width: 460, top: 300, textAlign: 'center', whiteSpace: 'nowrap', rotate: '-4deg', ...stamp(frame, 64)}}>
 				<span style={{fontFamily, fontWeight: 900, fontSize: 36, color: '#ffffff', backgroundColor: INK, borderRadius: 10, padding: '2px 14px 6px'}}>JUST WHAT COUNTS</span>
 			</div>
 			<Sfx at={31} src="tick" volume={0.4} />
