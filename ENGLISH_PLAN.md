@@ -138,6 +138,14 @@ Tests: `tests/english.test.cjs`.
    case, punctuation, one-letter slips and Donne's old spellings are forgiven; a miss un-learns
    the quote. Still to do: the roadmap's "highlight a quote in the poem" (needs poem texts, so
    public-domain poets only), text-to-speech, spaced repetition across days.
+   **Full poem texts (2026-12-01):** `english-poems.js`, built by `scripts/english_poems.py` from
+   Project Gutenberg editions: 8 of 13 Yeats, all 10 Donne (Grierson 1912, the circular's spelling),
+   Sonnet 18, Ozymandias, Reuben Bright. Students read a poem and tap lines to save a quote. Every
+   starter quote is now letter for letter from a named edition (Othello #1531, Gatsby #64317,
+   Dracula #345), and a test checks the poem ones. Not done: Dickinson (the dashed Johnson text
+   students learn is claimed by Harvard; the free 1890s texts are edited and miss stanzas) and five
+   late Yeats poems (1933–39: public domain in Ireland, US copyright until 2029–35, not on Gutenberg).
+   Their starter quotes were removed until the texts are settled.
 4. **Poet + text packs** (notes). Per poet: poems, themes, style, quotes, sample paragraphs. Per
    text: characters, themes, key moments, comparative-mode notes. This is the big content job:
    8 poets + 5 single texts + the comparative list.

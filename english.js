@@ -5,7 +5,9 @@
   const COURSE = window.ENGLISH_COURSE;
   const BANK = window.ENGLISH_BANK;
   const esc = (s) => escapeHtml(String(s ?? ""));
-  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "" };
+  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", picked: [], draft: null };
+  // Full poem text, where the poem is public domain (english-poems.js)
+  const poemText = (srcId, title) => window.ENGLISH_POEMS?.[srcId]?.[title];
 
   // ── Quote checking ──────────────────────────
   // Words are compared without case or punctuation ("/" line breaks and dashes too); a one-letter slip in a
@@ -133,6 +135,7 @@
     let body;
     if (ui.practice) body = practiceHtml(src);
     else if (ui.adding) body = addFormHtml(src);
+    else if (ui.reading && poemText(src.id, ui.reading)) body = poemHtml(src);
     else body = quoteListHtml(src);
     return `${tabs}<div class="section-card eng">${body}</div>`;
   }
@@ -148,11 +151,16 @@
           <button type="button" class="button-secondary" onclick="English.adding(true)">+ Add quote</button>
         </div>
       </header>`;
-    if (!qs.length) return `${head}<p class="field-hint">Add the quotes from your class notes. You'll be tested by typing them out.</p>`;
+    const withText = (src.poems || []).filter((t) => poemText(src.id, t));
+    const poems = !src.poems ? "" : withText.length ? `
+      <p class="field-hint">Read a poem and tap its lines to save them as a quote, word for word.</p>
+      <div class="exam-type-chips">${withText.map((t) => `<button type="button" class="exam-type-chip" onclick="English.read(${src.poems.indexOf(t)})">${esc(t)}</button>`).join("")}</div>`
+      : `<p class="field-hint">${esc(src.title)}'s poems are still in copyright, so the full texts aren't here. Add quotes from your anthology.</p>`;
+    if (!qs.length) return `${head}${poems}<p class="field-hint">Add the quotes from your class notes. You'll be tested by typing them out.</p>`;
     // Group by poem / scene, in the order the course lists them
     const order = src.poems || [];
     const works = [...new Set(qs.map((q) => q.work || ""))].sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
-    return head + works.map((w) => `
+    return head + poems + works.map((w) => `
       ${w ? `<h3 class="eng-work">${esc(w)}</h3>` : ""}
       <ul class="eng-quote-list">${qs.filter((q) => (q.work || "") === w).map((q) => `
         <li class="${learned[q.id] ? "is-learned" : ""}">
@@ -161,16 +169,33 @@
         </li>`).join("")}</ul>`).join("");
   }
 
+  function poemHtml(src) {
+    const poem = poemText(src.id, ui.reading);
+    const lines = poem.text.split("\n");
+    return `
+      <header class="eng-quotes-head">
+        <div><h2>${esc(ui.reading)}</h2><p class="field-hint">${esc(poem.source)}</p></div>
+        <div class="eng-actions"><button type="button" class="button-secondary" onclick="English.read(-1)">Back to quotes</button></div>
+      </header>
+      <div class="eng-poem">${lines.map((l, i) => l.trim()
+        ? `<button type="button" class="eng-line" aria-pressed="${ui.picked.includes(i)}" onclick="English.line(${i})">${esc(l)}</button>`
+        : `<span class="eng-stanza-break"></span>`).join("")}</div>
+      <div class="study-controls eng-poem-actions">
+        <button type="button" class="button-primary" ${ui.picked.length ? "" : "disabled"} onclick="English.quoteLines()">${ui.picked.length ? `Save ${ui.picked.length === 1 ? "line" : `${ui.picked.length} lines`} as a quote` : "Tap lines to pick a quote"}</button>
+      </div>`;
+  }
+
   function addFormHtml(src) {
+    const d = ui.draft || {};
     const work = src.poems
-      ? `<select name="work" class="feedback-textarea" required>${src.poems.map((p) => `<option>${esc(p)}</option>`).join("")}</select>`
+      ? `<select name="work" class="feedback-textarea" required>${src.poems.map((p) => `<option ${p === d.work ? "selected" : ""}>${esc(p)}</option>`).join("")}</select>`
       : `<input name="work" class="feedback-textarea" maxlength="80" placeholder="${src.kind === "Single text" || src.kind === "Comparative" ? "Act 3, Chapter 5…" : ""}" />`;
     return `
       <form class="own-card-form" onsubmit="English.add(event)">
         <strong class="own-card-heading">New quote for ${esc(src.title)}</strong>
         <label class="own-card-field">${src.poems ? "Poem" : "Where it's from (optional)"} ${work}</label>
         <label class="own-card-field">Quote
-          <textarea name="text" class="feedback-textarea" rows="3" maxlength="400" required data-autofocus placeholder="Use / for a line break"></textarea>
+          <textarea name="text" class="feedback-textarea" rows="3" maxlength="400" required data-autofocus placeholder="Use / for a line break">${esc(d.text || "")}</textarea>
         </label>
         <label class="own-card-field">Prompt to show when you practise (optional)
           <input name="cue" class="feedback-textarea" maxlength="120" placeholder="Who says it, or what it's about" />
@@ -289,8 +314,16 @@
     SECTIONS, html, checkQuote,
     pick(id) { const m = mine(); m.single = m.single === id ? "" : id; m.comparative = m.comparative.filter((c) => c !== m.single); save(); },
     toggle(key, id) { const m = mine(); m[key] = m[key].includes(id) ? m[key].filter((x) => x !== id) : [...m[key], id]; save(); },
-    source(id) { ui.source = id; ui.adding = false; ui.practice = null; redraw(); },
-    adding(on) { ui.adding = on; redraw(); },
+    source(id) { ui.source = id; ui.adding = false; ui.practice = null; ui.reading = ""; redraw(); },
+    adding(on) { ui.adding = on; if (!on) ui.draft = null; redraw(); },
+    read(i) { ui.reading = sources().find((x) => x.id === ui.source)?.poems?.[i] || ""; ui.picked = []; redraw(); window.scrollTo?.(0, 0); },
+    line(i) { ui.picked = ui.picked.includes(i) ? ui.picked.filter((x) => x !== i) : [...ui.picked, i].sort((a, b) => a - b); redraw(); },
+    quoteLines() {
+      const lines = poemText(ui.source, ui.reading).text.split("\n");
+      ui.draft = { work: ui.reading, text: ui.picked.map((i) => lines[i].trim()).join(" / ") };
+      ui.adding = true; ui.reading = ""; ui.picked = [];
+      redraw();
+    },
     add(event) {
       event.preventDefault();
       const f = new FormData(event.target);
@@ -298,7 +331,7 @@
       if (!text) return;
       mine().quotes.push({ id: `own-${Date.now().toString(36)}`, own: true, source: ui.source,
         work: String(f.get("work") || "").trim(), cue: String(f.get("cue") || "").trim(), text });
-      ui.adding = false;
+      ui.adding = false; ui.draft = null;
       save();
     },
     remove(id) {

@@ -8,10 +8,10 @@ const root = path.resolve(__dirname, "..");
 const context = { escapeHtml: (s) => s };
 context.window = context;
 vm.createContext(context);
-for (const file of ["english-course.js", "english-bank.js", "english.js"]) {
+for (const file of ["english-course.js", "english-poems.js", "english-bank.js", "english.js"]) {
   vm.runInContext(fs.readFileSync(path.join(root, file), "utf8"), context);
 }
-const { ENGLISH_COURSE: course, ENGLISH_BANK: bank, ENGLISH_QUOTES: quotes, English } = context;
+const { ENGLISH_COURSE: course, ENGLISH_BANK: bank, ENGLISH_QUOTES: quotes, ENGLISH_POEMS: poems, English } = context;
 
 test("quote checker forgives case, punctuation and one-letter slips, not missing or extra words", () => {
   const target = "Things fall apart; the centre cannot hold;";
@@ -51,5 +51,24 @@ test("starter quotes point at a real source and poem, with unique ids", () => {
     assert.ok(poet || course.singleTexts.some((t) => t.id === q.source), `${q.source} is on the course`);
     if (poet) assert.ok(poet.higher.includes(q.work), `${q.work} is a prescribed ${poet.name} poem`);
     assert.ok(q.cue && q.text, `${q.id} has a cue and text`);
+  }
+});
+
+test("poem texts are prescribed poems, and poem quotes appear in them letter for letter", () => {
+  // Only apostrophe style and line breaks (" / " in a quote) may differ
+  const norm = (t) => t.replace(/[‘’]/g, "'").replace(/\s*\n\s*(\n\s*)?/g, " / ");
+  for (const [id, set] of Object.entries(poems)) {
+    const poet = course.poets.find((p) => p.id === id);
+    for (const [title, poem] of Object.entries(set)) {
+      assert.ok([...poet.higher, ...poet.ordinary].includes(title), `${title} is a prescribed ${poet.name} poem`);
+      assert.ok(poem.source && poem.text.split("\n").length >= 14, `${title} has a source and full text`);
+    }
+  }
+  const poemQuotes = quotes.filter((q) => poems[q.source]);
+  assert.ok(poemQuotes.length >= 20);
+  for (const q of poemQuotes) {
+    const poem = poems[q.source][q.work];
+    assert.ok(poem, `${q.work} has its text, so its quote can be checked`);
+    assert.ok(norm(poem.text).includes(norm(q.text)), `"${q.text}" is word for word in ${q.work}`);
   }
 });

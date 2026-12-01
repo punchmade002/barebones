@@ -1,0 +1,67 @@
+"""Builds english-poems.js: full texts of the prescribed poems that are public domain everywhere,
+cut from Project Gutenberg editions (fetched from the pglaf mirror into pipeline/resources/english/gutenberg/).
+Run: python3 scripts/english_poems.py"""
+import json, os, re, subprocess
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PD = os.path.join(ROOT, "pipeline/resources/english/gutenberg")
+GB = "Project Gutenberg #"
+# (poet, poem title as on the 2027 circular, file id, heading line (1-based), edition)
+JOBS = [
+  ("yeats", "The Lake Isle of Innisfree", 38877, 3282, "Poems (Fisher Unwin, 1920 printing)"),
+  ("yeats", "September 1913", 36865, 652, "Responsibilities (Macmillan, 1916)"),
+  ("yeats", "The Wild Swans at Coole", 32491, 212, "The Wild Swans at Coole (Macmillan, 1919)"),
+  ("yeats", "An Irish Airman Foresees his Death", 32491, 402, "The Wild Swans at Coole (Macmillan, 1919)"),
+  ("yeats", "Easter 1916", 72987, 367, "Michael Robartes and the Dancer (Cuala, 1920)"),
+  ("yeats", "The Second Coming", 72987, 662, "Michael Robartes and the Dancer (Cuala, 1920)"),
+  ("yeats", "Sailing to Byzantium", 72985, 79, "The Tower (Macmillan, 1928)"),
+  ("yeats", "The Stare’s Nest by My Window", 72985, 544, "The Tower (Macmillan, 1928), Meditations in Time of Civil War VI"),
+  ("donne", "Song: Go, and catch a falling star", 48688, 1291, "Grierson, Poems of John Donne (1912)"),
+  ("donne", "The Sunne Rising", 48688, 1433, "Grierson, Poems of John Donne (1912)"),
+  ("donne", "Song: Sweetest love, I do not goe", 48688, 1877, "Grierson, Poems of John Donne (1912)"),
+  ("donne", "The Anniversarie", 48688, 2223, "Grierson, Poems of John Donne (1912)"),
+  ("donne", "The Dreame", 48688, 2936, "Grierson, Poems of John Donne (1912)"),
+  ("donne", "The Flea", 48688, 3124, "Grierson, Poems of John Donne (1912)"),
+  ("donne", "A Valediction Forbidding Mourning", 48688, 3663, "Grierson, Poems of John Donne (1912)"),
+  ("donne", "Thou hast made me", 48688, 18777, "Grierson, Poems of John Donne (1912), Holy Sonnets I"),
+  ("donne", "At the round earth’s imagined corners", 48688, 18988, "Grierson, Poems of John Donne (1912), Holy Sonnets VII"),
+  ("donne", "Batter my heart", 48688, 19246, "Grierson, Poems of John Donne (1912), Holy Sonnets XIV"),
+  ("shakespeare", "Sonnet XVIII: Shall I Compare Thee", 1041, 325, "Shakespeare's Sonnets (1609)"),
+  ("shelley", "Ozymandias", 4800, 33786, "Complete Poetical Works, ed. Hutchinson (1914)"),
+  ("robinson", "Reuben Bright", 313, 1221, "The Children of the Night (1897)"),
+]
+COUNTS = {'The Lake Isle of Innisfree': 12, 'September 1913': 32, 'The Wild Swans at Coole': 30, 'An Irish Airman Foresees his Death': 16, 'Easter 1916': 80, 'The Second Coming': 22, 'Sailing to Byzantium': 32, 'The Stare’s Nest by My Window': 20, 'Song: Go, and catch a falling star': 27, 'The Sunne Rising': 30, 'Song: Sweetest love, I do not goe': 40, 'The Anniversarie': 30, 'The Dreame': 30, 'The Flea': 27, 'A Valediction Forbidding Mourning': 36, 'Thou hast made me': 14, 'At the round earth’s imagined corners': 14, 'Batter my heart': 14, 'Sonnet XVIII: Shall I Compare Thee': 14, 'Ozymandias': 14, 'Reuben Bright': 14}
+def fetch(fid):
+    path = f"{PD}/pg{fid}.txt"
+    if not os.path.exists(path):
+        os.makedirs(PD, exist_ok=True)
+        subprocess.run(["curl", "-sf", "-m", "120", "-o", path, f"https://gutenberg.pglaf.org/cache/epub/{fid}/pg{fid}.txt"], check=True)
+    return path
+def cut(fid, start, n):
+    lines = open(fetch(fid), encoding="utf-8-sig").read().split("\n")
+    out, blank, i = [], 0, start
+    while i < len(lines):
+        l = lines[i].rstrip(); i += 1
+        has = any(x.strip() for x in out)
+        if l.lstrip().startswith("[") and not has:
+            while not lines[i - 1].rstrip().endswith("]"): i += 1
+            continue
+        if l.lstrip().startswith("[") or re.fullmatch(r"\s*(\d{4}|[A-Z][a-z]+ \d+\w*, \d{4}\.?)", l): break
+        if re.fullmatch(r"\s*[IVX]+\.?", l) and not any(x.strip() for x in out): continue
+        if re.fullmatch(r"\s*[IVX]+\.?", l): continue  # section numerals
+        if sum(1 for x in out if x.strip()) == n: break
+        out.append(re.sub(r"\s{3,}_?\d+$", "", l).replace("--", "—").replace("_", ""))
+    while out and not out[-1].strip(): out.pop()
+    while out and not out[0].strip(): out.pop(0)
+    text = "\n".join(re.sub(r"\n{3,}", "\n\n", "\n".join(out)).split("\n"))
+    ind = min(len(l) - len(l.lstrip()) for l in text.split("\n") if l.strip())
+    return "\n".join(l[ind:] for l in text.split("\n"))
+poems = {}
+for poet, title, fid, start, ed in JOBS:
+    poems.setdefault(poet, {})[title] = {"source": f"{ed}, {GB}{fid}", "text": cut(fid, start, COUNTS[title])}
+for ps in poems.values():
+    for t, p in ps.items(): assert p["text"].count("\n") >= COUNTS[t] - 1 and "_" not in p["text"], t
+with open(os.path.join(ROOT, "english-poems.js"), "w") as f:
+    f.write("// Generated by scripts/english_poems.py. Full texts of prescribed poems that are public domain everywhere.\n")
+    f.write("// Letter for letter as in the named edition (Gutenberg's -- printed as an em dash).\n")
+    f.write("window.ENGLISH_POEMS = " + json.dumps(poems, ensure_ascii=False, indent=1) + ";\n")
+print(sum(len(p) for p in poems.values()), "poems")

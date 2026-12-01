@@ -671,3 +671,13 @@ body:not([data-subject]) .auth-close { display: none; }
 .eng-practice-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
 .eng-practice-head .field-hint { margin: 0; }
 .eng-practice-head button { width: auto; }
+
+/* Poem reader: each line is a tap target; picked lines get the same marker as a saved quote */
+.eng-poem { margin: 0.75rem 0 1rem; max-width: 62ch; }
+.eng-line { display: block; width: 100%; margin: 0; padding: 0.15rem 0.6rem; border: 0; border-left: 3px solid transparent; border-radius: 0; background: none; color: var(--ink); font: inherit; font-size: 1.02rem; line-height: 1.6; text-align: left; white-space: pre-wrap; cursor: pointer; }
+.eng-line:hover { background: var(--accent-xlight); }
+.eng-line[aria-pressed="true"] { border-left-color: var(--accent); background: var(--accent-xlight); color: var(--accent-strong); }
+.eng-stanza-break { display: block; height: 0.9rem; }
+.eng-poem-actions { position: sticky; bottom: 0.75rem; }
+.eng-poem-actions button { width: auto; padding-inline: 1.25rem; }
+.eng .exam-type-chips { margin: 0.4rem 0 0.75rem; }
