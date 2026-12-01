@@ -5,7 +5,7 @@ import {Video} from '@remotion/media';
 import React from 'react';
 import {AbsoluteFill, Easing, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {CrunchWord} from '../CrunchWord';
-import {Sfx, clamp, fontFamily, out, snap} from '../Graphics';
+import {Sfx as BaseSfx, clamp, fontFamily, out, snap} from '../Graphics';
 import {RANKED, VALUE, SHUFFLED} from '../Graphics02';
 
 const INK = '#1A1916';
@@ -18,6 +18,7 @@ const ORIGIN_Y = 576; // zoom origin is 50% 30% of 1920; chin (y 930 at 1x) land
 type Word = readonly [string, number, number]; // text, startMs, endMs (source)
 type Shot = {name: string; start: number; len: number; base: number; dir: 1 | -1; words: Word[]; punches: readonly (readonly [number, number])[]; Gfx: React.FC};
 
+const Sfx: React.FC<{at: number; src: string; volume: number}> = ({volume, ...p}) => <BaseSfx {...p} volume={volume * 0.75} />; // keeps effects under the voice and the true peak < 0
 const ms2f = (ms: number) => Math.round((ms / 1000) * 30);
 
 // ── Footage with punch zooms ────────────────────────────────────────────────────────────────

@@ -1,0 +1,4 @@
+V1 "Face-first, minimal": the speaker is on screen throughout (Reel 02 cuts, tan grade, 1.08 punch-ins kept). Captions are the main visual: 1-2 words per page, 138px max, fixed pill at y 1020-1188 (below the chin), whole-pill 6-frame pop so text never leaves the pill, spoken word orange.
+Per line, one small card (700 wide, x 190-890, y 1240+): Grinds = EUR1,500 count-up labelled estimate, then CRUNCH word slams on "this"; Ranks = six real Biology chapters sort + colour; Cut = Transport in Plants/Immunity struck out and dropped; Choose = time-to-save slider; Notes = bottom notes dissolve; Free = FREE card + "until next Friday".
+SFX: soft window-open/close, 3 ticks on the count-up, stamp on CRUNCH and FREE, drop on sort/cut, one whoosh on notes vanishing. Peak -0.7 dBFS.
+Not done: no transitions between shots (hard cuts); "FREE" card appears on the word, not a barebones.ie graphic (the caption carries the URL).

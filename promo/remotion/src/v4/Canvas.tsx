@@ -36,7 +36,7 @@ export const Canvas: React.FC = () => {
 	const cx = I([64, 74, S6, S6 + 12], [400, 668, 668, 400], {easing: out});
 	const cy = I([64, 74, S6, S6 + 12], [215, 63, 63, 215], {easing: out});
 	const sc = I([64, 74, S6, S6 + 12, S6 + 17], [1, 0.27, 0.27, 1.12, 1.05], {easing: out});
-	const moneyColor = euros === 0 && frame >= S6 + 12 ? ORANGE : interpolateColors(frame, [64, 74, S6, S6 + 4], [INK, BONE, BONE, INK]);
+	const moneyColor = euros === 0 && frame >= S6 + 12 ? ORANGE : interpolateColors(frame, [64, 74, S6, S6 + 1], [INK, BONE, BONE, INK]);
 
 	// ── the course list ──
 	const sort = I([S2 + 28, S2 + 40], [0, 1], {easing: snap});
