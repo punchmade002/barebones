@@ -7,9 +7,9 @@ import {Reel02} from './Reel02';
 const Root = () => (
   <>
     <Composition id="Reel01" component={Reel01} durationInFrames={538} fps={30} width={1080} height={1920} />
-    <Composition id="Reel02" component={Reel02} durationInFrames={506} fps={30} width={1080} height={1920} />
+    <Composition id="Reel02" component={Reel02} durationInFrames={482} fps={30} width={1080} height={1920} />
     <Folder name="Graphics02">
-      {([['GrindsBill', GrindsBill, 80], ['Ranking', Ranking, 123], ['CutLine', CutLine, 50], ['TargetSlider', TargetSlider, 66], ['NotesVanish', NotesVanish, 82], ['FreeUntilFriday', FreeUntilFriday, 105]] as const).map(([id, C, d]) => (
+      {([['GrindsBill', GrindsBill, 80], ['Ranking', Ranking, 123], ['CutLine', CutLine, 50], ['TargetSlider', TargetSlider, 66], ['NotesVanish', NotesVanish, 82], ['FreeUntilFriday', FreeUntilFriday, 81]] as const).map(([id, C, d]) => (
         <Composition key={id} id={id} component={C} durationInFrames={d} fps={30} width={1080} height={1920} defaultProps={{style: {backgroundColor: '#3a3631'}}} />
       ))}
     </Folder>

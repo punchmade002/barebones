@@ -217,8 +217,8 @@ const NotesVanishInner: React.FC = () => {
 
 export const NotesVanish = Interactive.create({Component: NotesVanishInner, layout: 'absolute-fill', schema: {}});
 
-// ── "It's free until next Friday at barebones.ie." (105 frames) ─────────────────────────────────
+// ── "It's free until next Friday at barebones.ie." (81 frames) ─────────────────────────────────
 // free +12, Friday +34, barebones.ie +50.
-const FreeUntilFridayInner: React.FC = () => <FreeOfferInner freeAt={12} fridayAt={34} urlAt={50} length={105} ticks={[4, 6, 8, 9, 10, 11]} />;
+const FreeUntilFridayInner: React.FC = () => <FreeOfferInner freeAt={12} fridayAt={34} urlAt={50} length={81} ticks={[4, 6, 8, 9, 10, 11]} />;
 
 export const FreeUntilFriday = Interactive.create({Component: FreeUntilFridayInner, layout: 'absolute-fill', schema: {}});
