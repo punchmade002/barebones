@@ -153,7 +153,7 @@ def rows_of(page):
                        f'{pt} {t}' if b[0] >= pb[0] else f'{t} {pt}')
         else:
             out.append((b, t))
-    return [(b, re.sub(r'\s+', ' ', t)) for b, t in out]
+    return [(b, re.sub(r'\s+', ' ', t).replace('Ɵ', 'ti')) for b, t in out]   # Calibri's "ti" ligature
 
 
 def find_history(paper):
@@ -215,10 +215,104 @@ def find_history(paper):
     return doc, questions
 
 
+# Business numbering restarts per section, so keys are offset as Geography's Part Two is:
+# Section 1 short questions q1-q15, the HL Applied Business Question (Section 2) q201,
+# HL Section 3 "Question N" q300+N, OL Section 2 "Question N" q200+N. Students see N % 100.
+BUS_SECTION = re.compile(r'^SECTION\s*([123])\b', re.I)
+BUS_QUESTION = re.compile(r'^QUESTIO\s*O?N\s+(\d{1,2})\b', re.I)   # 2011 OL splits it as "QUESTIO" + "ON 8"
+BUS_TAIL = re.compile(r'remember to return|is on the next page', re.I)   # page-end notes, not question text
+BUS_JUNK = re.compile(r"^([A-Z][A-Z /&,'’-]*|Page \d+ of \d+|((people|in|business|enterprise|managing|action|domestic|"
+                      r"international|environment|part|unit|and|\d)[\s/&,-]*)+)(\s*\(\d+ marks\))?$", re.I)   # unit/part headings
+BUS_SHORT = re.compile(r'^(\d{1,2})\.')
+
+
+def tail_top(page, line):
+    """Top of a page-end note, or of the box drawn round it."""
+    boxes = [d['rect'].y0 for d in page.get_drawings() if d['rect'].y0 <= line[1] and d['rect'].y1 >= line[3]
+             and d['rect'].height < 60]
+    return min(boxes + [line[1]]) - 3
+
+
+def find_business(paper):
+    doc = fitz.open(paper_pdf(SUBJECT, paper))
+    higher = '-higher' in paper
+    shorts = [b[0] for page in doc for b, t in rows_of(page) if BUS_SHORT.match(t) and b[0] < 80]
+    margin = min(shorts, default=57)
+    questions, current, section, last_short = [], None, None, 0
+
+    def close(pno, y0, y1):
+        nonlocal current
+        if current is not None:
+            current['segments'].append((pno, y0, y1))
+            questions.append(current)
+            current = None
+
+    for pno, page in enumerate(doc):
+        if pno == 0:
+            continue                     # cover
+        lines = rows_of(page)
+        pictures = [fitz.Rect(i['bbox']) for i in page.get_image_info()]
+        footer = footer_y(page, lines)
+        stop = stop_y(lines, footer)
+        limit = min([stop if stop is not None else footer, footer] + [tail_top(page, b) for b, t in lines if BUS_TAIL.search(t) and b[1] > page.rect.height / 2])
+        body = [(b, t) for b, t in lines if b[1] < limit]
+        while section in (2, 3) and body and BUS_JUNK.match(body[-1][1]) and re.search(r'[A-Za-z]{4}', body[-1][1]) \
+                and body[-1][0][1] > page.rect.height / 2:
+            limit = min(limit, tail_top(page, body.pop()[0]))   # a section heading ending the page
+        cursor = TOP_Y
+        for (x0, y0, _, _), text in lines:
+            if y0 >= limit:
+                continue
+            s, q, n = BUS_SECTION.match(text), BUS_QUESTION.match(text), BUS_SHORT.match(text)
+            if s:
+                close(pno, cursor, y0 - 3)
+                section, cursor = int(s.group(1)), y0 - 3
+                if section == 2 and higher:
+                    current = {'number': 201, 'section': '2', 'segments': []}
+                continue
+            if section == 1 and n and x0 <= margin + 20 and int(n.group(1)) == last_short + 1:
+                number = last_short = int(n.group(1))
+            elif section in (2, 3) and q and not (higher and section == 2):
+                number = (300 if higher else 200) + int(q.group(1))
+            else:
+                continue
+            # a figure printed beside a question's first lines goes with that question
+            cut = min([r.y0 - 3 for r in pictures if r.y0 < y0 - 3 < r.y1 and r.y0 > cursor] + [y0 - 3])
+            end = cut
+            if section in (2, 3):            # a section heading just above the question goes with neither
+                above = [(r, t) for r, t in lines if cursor < r[1] < y0 - 1]
+                while above and BUS_JUNK.match(above[-1][1]) and re.search(r'[A-Za-z]{4}', above[-1][1]):
+                    end = min(end, tail_top(page, above.pop()[0]))
+            close(pno, cursor, max(end, cursor))
+            current = {'number': number, 'section': str(section), 'segments': []}
+            cursor = cut
+        if current is not None:
+            current['segments'].append((pno, cursor, limit))
+            if stop is not None:
+                questions.append(current)
+                current = None
+    if current is not None:
+        questions.append(current)
+    seen, clean = set(), []
+    for q in questions:                  # a number only counts once
+        if q['number'] in seen:
+            clean[-1]['segments'].extend(q['segments'])
+            continue
+        seen.add(q['number'])
+        clean.append(q)
+    for q in clean:                      # drop pieces holding only a part heading ("Business in Action")
+        kept = [(p, a, b) for p, a, b in q['segments']
+                if any(not BUS_JUNK.match(t) for r, t in rows_of(doc[p]) if a <= r[1] < b)]
+        q['segments'] = kept or q['segments']
+    return doc, clean
+
+
 def find_questions(paper):
     """Return [{number, section, segments: [(page_index, y0, y1)]}] for one paper file."""
     if SUBJECT == 'history':
         return find_history(paper)
+    if SUBJECT == 'business':
+        return find_business(paper)
     doc = fitz.open(paper_pdf(SUBJECT, paper))
     anchor = HEADED if SUBJECT == 'pe' else ANCHOR
     margins = [min((b[0] for b, t in lines_of(page) if b[0] < 80 and (m := ANCHOR.match(t)) and m.group(2)),

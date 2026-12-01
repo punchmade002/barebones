@@ -194,6 +194,10 @@ def build(subject):
                 hint = next((prior[o] for o in prior if o and (o.startswith(L) or L.startswith(o))), prior.get(L, ''))
                 if hint:
                     item['hint_unchecked'] = hint[:HINT_CHARS]
+            # Business ABQ schemes list many alternatives: trim the longest points to fit Read's line limit
+            while item['scheme'] and len(json.dumps(item, ensure_ascii=False)) > 1950:
+                i = max(range(len(item['scheme'])), key=lambda j: len(item['scheme'][j]))
+                item['scheme'][i] = item['scheme'][i][:len(item['scheme'][i]) * 3 // 4].rstrip() + '…'
             if is_notes(subject, key, p):
                 chapter = (p.get('loIds') or ['?'])[0].rsplit('-s', 1)[0]
                 item['notes'] = chapter

@@ -125,3 +125,22 @@ are regular, so most of the scan is local and only the documents-based question 
 ### History fill (Nov 2026)
 
 Short parts: fill_workflow.js with notes packages (nNN, one chapter each) for Ordinary B/C and DBQ Q4, then a full Sonnet check after the sample failed. Long parts (Higher essays, Higher DBQ Q4), 2016–2026 only: hist_long_packages.py regroups them 3 per package by chapter; hist_long_workflow.js writes, checks every answer and gives one fix round. Checkers get script-measured word counts, because Sonnet's own estimates ran 100–300 words high and failed good essays. 2006–2015 followed as packages gNNN (hist_long_packages.py 2006 2015 g); 16 long parts in all ship flagged.
+
+## Business scan (Nov 2026)
+
+1997 syllabus, examined to June 2026, so every paper is `legacy` (the 2025 specification starts in
+2027). 2004–2026, 46 papers: 1999–2003 are scans or have no scheme. 2020+ papers come as two
+booklets; the raw `<year>-<level>-EV-papers.pdf` is Section 1 (minus its blank answerbook) plus
+Sections 2–3.
+
+1. `crops.py business <papers>` (`find_business`): numbering restarts per section, so keys are
+   q1–q15 (Section 1), q201 (HL ABQ), q301+ (HL Section 3), q201+ (OL Section 2); students see
+   N % 100. Unit headings ("Business in Action"), "Remember to return…" and "Question 7 is on the
+   next page" are trimmed. 2025 HL Q6/Q7 is split in `crop-overrides.json`. 967 questions.
+2. `prep_inputs.py business`, then one Haiku agent per group with `rebuild/BUSINESS_SCAN_BRIEF.md`:
+   S1 (Section 1), L1 (HL ABQ + Q1–4, OL Q1–4), L2 (the rest). Output `scan/<paper>-<group>.json`.
+   The brief must send agents to the detailed scheme pages by grepping a word from the task:
+   without that Haiku stopped at the mark-summary table and wrote mark structure as points.
+3. `scan_journal.py business <out.jsonl>` checks coverage and labels and writes the journal for
+   `state.py`. Contract law and the factors of production are not in the 2025-spec notes, so
+   those parts are off-spec.

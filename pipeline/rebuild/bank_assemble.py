@@ -23,13 +23,16 @@ from fill_packages import BASE, lab, old_answers, order  # noqa: E402
 from assemble import LEVEL_NAME, SUBJECTS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-NAMES = {'pe': 'Physical Education', 'chemistry': 'Chemistry', 'biology': 'Biology', 'geography': 'Geography', 'history': 'History'}
+NAMES = {'pe': 'Physical Education', 'chemistry': 'Chemistry', 'biology': 'Biology', 'geography': 'Geography', 'history': 'History',
+         'business': 'Business'}
 # Papers set on the specification students sit now; everything else is legacy.
 CURRENT_SPEC = {'pe': lambda year: True,
                 # Geography: the 2003 syllabus is examined to June 2027; its replacement starts in 2028.
                 'geography': lambda year: True,
                 # History: the 2003 Later Modern syllabus is still examined.
-                'history': lambda year: True}
+                'history': lambda year: True,
+                # Business: the 1997 syllabus was last examined June 2026; the 2025 specification starts 2027.
+                'business': lambda year: False}
 # History scans name sections DBQ/IRL/EUR; the app's sections (exam-breakdown.js) are 1/2/3.
 SECTION_NO = {'history': {'DBQ': 1, 'IRL': 2, 'EUR': 3}}
 
@@ -106,8 +109,8 @@ def main(subject):
             del p['_chapter']
             if p['model'] and not p['notesRefs']:
                 p['notesRefs'] = [chapter]
-        # Geography keys Part Two as q101+; students see the number printed on the paper.
-        printed = crop['number'] % 100 if subject == 'geography' else crop['number']
+        # Geography keys Part Two as q101+, Business Sections 2/3 as q201+/q301+; students see the printed number.
+        printed = crop['number'] % 100 if subject in ('geography', 'business') else crop['number']
         section = SECTION_NO.get(subject, {}).get(crop['section'], crop['section'])
         bank.append({
             'id': f'{subject}-pp-{key}',
@@ -116,6 +119,8 @@ def main(subject):
             'sectionId': f'{cfg["prefix"]}-section{section}',
             'source': f'LC {NAMES.get(subject, subject.title())} {LEVEL_NAME[crop["level"]]} {crop["year"]} — '
                       + (f'{cfg["paper"](crop["section"])} — Q{printed}' if subject == 'geography'
+                         else 'Section 2 — Applied Business Question' if subject == 'business' and crop['number'] == 201 and crop['level'] == 'higher'
+                         else f'Section {section} — Q{printed}' if subject == 'business'
                          else f'Section {section} — Q{crop["number"]}'),
             'year': crop['year'],
             'level': crop['level'],
