@@ -1,0 +1,4 @@
+V4 — persistent split screen. Face shifted up 180px (chin ~y750), captions in a fixed pill band (bottom edge y965), ink ground below with ONE bone card (x140–940, y1010–1590) that never closes (src/v4/Canvas.tsx, driven by the output frame).
+1 Grinds: €0→€1,500 counts up (labelled estimate) -> shrinks into a header chip. 2 Ranks: CRUNCH word slams big, flies to the header; 6 Biology rows pop in, sort, MOST/LEAST. 3 Cut: dashed line sweeps, bottom two drop, MOST -> KEEP.
+4 Choose: the dashed line becomes the target-grade slider; study-time bar shrinks, TIME SAVED. 5 Notes: three chapters collapse, note lines appear, flagged ones vanish, "come back with one tap". 6 Free: the €1,500 chip grows back to a big counting-down €0, UNTIL FRIDAY, barebones.ie.
+Not done: no per-shot punch-in (one fixed framing); true peak -0.4 dBFS (voice-driven, SFX low).

@@ -41,14 +41,14 @@ const Rise: React.FC<{readonly text: string; readonly at: number; readonly y: nu
 const PanelBody: React.FC<{readonly len: number; readonly bg: string; readonly children: React.ReactNode}> = ({len, bg, children}) => {
 	const f = useCurrentFrame();
 	const enter = interpolate(f, [0, 6], [0, 1], {...clamp, easing: out});
-	const exit = interpolate(f, [len - 5, len], [0, 1], clamp);
+	const exit = len > 70 && bg === INK ? 0 : interpolate(f, [len - 5, len], [0, 1], clamp); // the last panel holds to the end
 	return (
 		<>
 			<div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: PANEL_H, backgroundColor: bg, borderBottom: `12px solid ${ORANGE}`, boxSizing: 'content-box', clipPath: `inset(${exit * 100}% 0 ${(1 - enter) * 100}% 0)`}}>
 				{children}
 			</div>
 			<Sfx at={0} src="window-open" volume={0.22} />
-			<Sfx at={len - 5} src="window-close" volume={0.28} />
+			{!(len > 70 && bg === INK) && <Sfx at={len - 5} src="window-close" volume={0.28} />}
 		</>
 	);
 };
@@ -140,7 +140,7 @@ export const MostLeast: React.FC = () => (
 );
 
 // ── CUT: the word is sliced in two ───────────────────────────────────────────────────────────
-const CUT = 440;
+const CUT = 380;
 export const Cut: React.FC = () => (
 	<P at={478} len={44} bg={INK}>
 		{(f) => {
@@ -153,11 +153,11 @@ export const Cut: React.FC = () => (
 			});
 			return (
 				<>
-					<Line y={300} size={CUT} color={ORANGE} style={{...half(true), ...pop(f, 1)}}>CUT</Line>
-					<Line y={300} size={CUT} color={ORANGE} style={{...half(false), ...pop(f, 1)}}>CUT</Line>
-					<div style={{position: 'absolute', left: 0, top: 300 + CUT * 0.5 - 4, height: 8, width: sweep, backgroundColor: BONE, opacity: interpolate(f, [11, 16], [1, 0], clamp)}} />
+					<Line y={320} size={CUT} color={ORANGE} style={{...half(true), ...pop(f, 1)}}>CUT</Line>
+					<Line y={320} size={CUT} color={ORANGE} style={{...half(false), ...pop(f, 1)}}>CUT</Line>
+					<div style={{position: 'absolute', left: 0, top: 320 + CUT * 0.5 - 4, height: 8, width: sweep, backgroundColor: BONE, opacity: interpolate(f, [11, 16], [1, 0], clamp)}} />
 					{['Transport in Plants', 'Immunity'].map((n, i) => (
-						<div key={n} style={{position: 'absolute', left: 40, width: 1000, top: 820 + i * 80, textAlign: 'center', fontFamily, fontWeight: 800, fontSize: 52, lineHeight: 1, color: '#8d877c', textTransform: 'uppercase', whiteSpace: 'nowrap', opacity: interpolate(f, [18 + i * 2, 21 + i * 2], [0, 1], clamp) * (1 - fall), translate: `0px ${fall * 150}px`}}>
+						<div key={n} style={{position: 'absolute', left: 40, width: 1000, top: 800 + i * 80, textAlign: 'center', fontFamily, fontWeight: 800, fontSize: 52, lineHeight: 1, color: '#8d877c', textTransform: 'uppercase', whiteSpace: 'nowrap', opacity: interpolate(f, [18 + i * 2, 21 + i * 2], [0, 1], clamp) * (1 - fall), translate: `0px ${fall * 150}px`}}>
 							<span style={{textDecoration: `line-through ${ORANGE} 6px`}}>{n}</span>
 						</div>
 					))}
@@ -220,14 +220,14 @@ export const Disappear: React.FC = () => (
 						const keptAbove = LINES.slice(0, i).filter((x) => x.keep).length;
 						const y = 350 + (i + (keptAbove - i) * close) * 64;
 						return (
-							<div key={i} style={{position: 'absolute', left: 540 - 400, width: 800, top: y, height: 28, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 18, opacity: interpolate(f, [3 + i, 5 + i], [0, 1], clamp) * (l.keep ? 1 : 1 - gone), scale: l.keep ? undefined : `${1 + gone * 0.1} ${1 - gone}`, filter: l.keep ? undefined : `blur(${gone * 8}px)`}}>
+							<div key={i} style={{position: 'absolute', left: 540 - 400, width: 800, top: y, height: 28, display: 'flex', alignItems: 'center', justifyContent: 'flex-start', gap: 18, opacity: interpolate(f, [3 + i, 5 + i], [0, 1], clamp) * (l.keep ? 1 : 1 - gone), scale: l.keep ? undefined : `${1 + gone * 0.1} ${1 - gone}`, filter: l.keep ? undefined : `blur(${gone * 8}px)`}}>
 								<div style={{width: 20, height: 20, borderRadius: 10, boxSizing: 'border-box', backgroundColor: l.keep ? ORANGE : 'transparent', border: `4px solid ${l.keep ? ORANGE : '#B3ADA2'}`}} />
 								<div style={{width: l.w - 90, height: 20, borderRadius: 10, backgroundColor: !l.keep && flag > 0.5 ? '#f3b9a0' : '#B9B3A8'}} />
 							</div>
 						);
 					})}
 					<Line y={760} size={52} color={ORANGE} style={{letterSpacing: '0.06em', opacity: interpolate(f, [36, 38], [0, 1], clamp)}}>COMPLETELY</Line>
-					<Line y={830} size={140} color={INK}>
+					<Line y={840} size={146} color={INK}>
 						{[...WORD].map((c, i) => {
 							const a = 37 + i; // letters appear on "completely", vanish on "disappear"
 							const v = interpolate(f, [56 + i * 1.4, 61 + i * 1.4], [0, 1], {...clamp, easing: Easing.in(Easing.cubic)});
