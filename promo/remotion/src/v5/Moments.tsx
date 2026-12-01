@@ -4,8 +4,11 @@
 import React from 'react';
 import {Easing, Sequence, interpolate, useCurrentFrame} from 'remotion';
 import {CrunchWord} from '../CrunchWord';
-import {Sfx, clamp, fontFamily, out, snap} from '../Graphics';
+import {Sfx as BaseSfx, clamp, fontFamily, out, snap} from '../Graphics';
 import {RANKED, SHUFFLED, VALUE} from '../Graphics02';
+
+// Quieter than the shared mix so voice + effects stay under 0 dBFS.
+const Sfx: React.FC<{readonly at: number; readonly src: string; readonly volume: number}> = ({volume, ...r}) => <BaseSfx {...r} volume={volume * 0.55} />;
 
 const INK = '#1A1916';
 const BONE = '#EDEBE6';

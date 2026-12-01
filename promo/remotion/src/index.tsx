@@ -4,6 +4,11 @@ import {CutLine, FreeUntilFriday, GrindsBill, NotesVanish, Ranking, TargetSlider
 import {Reel01} from './Reel01';
 import {Reel02} from './Reel02';
 import {Reel02b} from './Reel02b';
+import {V1, V1_FRAMES} from './v1/Reel';
+import {V2, V2_FRAMES} from './v2/Reel';
+import {V3, V3_FRAMES} from './v3/Reel';
+import {V4, V4_FRAMES} from './v4/Reel';
+import {V5, V5_FRAMES} from './v5/Reel';
 import {FullFree, FullNotes, FullRanking} from './GraphicsFull';
 
 const Root = () => (
@@ -11,6 +16,13 @@ const Root = () => (
     <Composition id="Reel01" component={Reel01} durationInFrames={538} fps={30} width={1080} height={1920} />
     <Composition id="Reel02" component={Reel02} durationInFrames={482} fps={30} width={1080} height={1920} />
     <Composition id="Reel02b" component={Reel02b} durationInFrames={482} fps={30} width={1080} height={1920} />
+    <Folder name="Reel02-variants">
+      <Composition id="V1" component={V1} durationInFrames={V1_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="V2" component={V2} durationInFrames={V2_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="V3" component={V3} durationInFrames={V3_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="V4" component={V4} durationInFrames={V4_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="V5" component={V5} durationInFrames={V5_FRAMES} fps={30} width={1080} height={1920} />
+    </Folder>
     <Folder name="GraphicsFull">
       {([['FullRanking', FullRanking, 123], ['FullNotes', FullNotes, 82], ['FullFree', FullFree, 81]] as const).map(([id, C, d]) => (
         <Composition key={id} id={id} component={C} durationInFrames={d} fps={30} width={1080} height={1920} defaultProps={{style: {backgroundColor: '#3a3631'}}} />
