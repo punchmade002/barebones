@@ -38,6 +38,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -87,6 +90,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -136,6 +142,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -201,6 +210,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -265,6 +277,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -314,6 +329,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -393,6 +411,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -457,6 +478,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -521,6 +545,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -633,6 +660,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q101-ms-1.webp",
+   "exam-images/economics/2015/higher-q101-ms-2.webp",
+   "exam-images/economics/2015/higher-q101-ms-3.webp",
+   "exam-images/economics/2015/higher-q101-ms-4.webp"
   ]
  },
  {
@@ -728,6 +761,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q102-ms-1.webp",
+   "exam-images/economics/2015/higher-q102-ms-2.webp",
+   "exam-images/economics/2015/higher-q102-ms-3.webp",
+   "exam-images/economics/2015/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -824,6 +863,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q103-ms-1.webp",
+   "exam-images/economics/2015/higher-q103-ms-2.webp",
+   "exam-images/economics/2015/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -933,6 +977,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q104-ms-1.webp",
+   "exam-images/economics/2015/higher-q104-ms-2.webp",
+   "exam-images/economics/2015/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -1012,6 +1061,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q105-ms-1.webp",
+   "exam-images/economics/2015/higher-q105-ms-2.webp",
+   "exam-images/economics/2015/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -1136,6 +1190,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q106-ms-1.webp",
+   "exam-images/economics/2015/higher-q106-ms-2.webp",
+   "exam-images/economics/2015/higher-q106-ms-3.webp",
+   "exam-images/economics/2015/higher-q106-ms-4.webp"
   ]
  },
  {
@@ -1231,6 +1291,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q107-ms-1.webp",
+   "exam-images/economics/2015/higher-q107-ms-2.webp",
+   "exam-images/economics/2015/higher-q107-ms-3.webp"
   ]
  },
  {
@@ -1325,6 +1390,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/higher-q108-ms-1.webp",
+   "exam-images/economics/2015/higher-q108-ms-2.webp",
+   "exam-images/economics/2015/higher-q108-ms-3.webp",
+   "exam-images/economics/2015/higher-q108-ms-4.webp"
   ]
  },
  {
@@ -1404,6 +1475,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -1483,6 +1557,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -1532,6 +1609,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -1581,6 +1661,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -1630,6 +1713,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -1694,6 +1780,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -1743,6 +1832,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -1792,6 +1884,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -1841,6 +1936,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -1980,6 +2078,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q101-ms-1.webp",
+   "exam-images/economics/2015/ordinary-q101-ms-2.webp",
+   "exam-images/economics/2015/ordinary-q101-ms-3.webp"
   ]
  },
  {
@@ -2119,6 +2222,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q102-ms-1.webp",
+   "exam-images/economics/2015/ordinary-q102-ms-2.webp",
+   "exam-images/economics/2015/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -2243,6 +2351,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q103-ms-1.webp",
+   "exam-images/economics/2015/ordinary-q103-ms-2.webp",
+   "exam-images/economics/2015/ordinary-q103-ms-3.webp",
+   "exam-images/economics/2015/ordinary-q103-ms-4.webp"
   ]
  },
  {
@@ -2352,6 +2466,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q104-ms-1.webp",
+   "exam-images/economics/2015/ordinary-q104-ms-2.webp",
+   "exam-images/economics/2015/ordinary-q104-ms-3.webp"
   ]
  },
  {
@@ -2506,6 +2625,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q105-ms-1.webp",
+   "exam-images/economics/2015/ordinary-q105-ms-2.webp",
+   "exam-images/economics/2015/ordinary-q105-ms-3.webp"
   ]
  },
  {
@@ -2660,6 +2784,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q106-ms-1.webp",
+   "exam-images/economics/2015/ordinary-q106-ms-2.webp",
+   "exam-images/economics/2015/ordinary-q106-ms-3.webp"
   ]
  },
  {
@@ -2784,6 +2913,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q107-ms-1.webp",
+   "exam-images/economics/2015/ordinary-q107-ms-2.webp",
+   "exam-images/economics/2015/ordinary-q107-ms-3.webp"
   ]
  },
  {
@@ -2923,6 +3057,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2015/ordinary-q108-ms-1.webp",
+   "exam-images/economics/2015/ordinary-q108-ms-2.webp",
+   "exam-images/economics/2015/ordinary-q108-ms-3.webp"
   ]
  },
  {
@@ -2987,6 +3126,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -3036,6 +3178,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -3085,6 +3230,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -3134,6 +3282,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -3198,6 +3349,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -3247,6 +3401,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -3311,6 +3468,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -3375,6 +3535,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -3439,6 +3602,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -3566,6 +3732,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q101-ms-1.webp",
+   "exam-images/economics/2016/higher-q101-ms-2.webp",
+   "exam-images/economics/2016/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -3676,6 +3847,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q102-ms-1.webp",
+   "exam-images/economics/2016/higher-q102-ms-2.webp",
+   "exam-images/economics/2016/higher-q102-ms-3.webp",
+   "exam-images/economics/2016/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -3801,6 +3978,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q103-ms-1.webp",
+   "exam-images/economics/2016/higher-q103-ms-2.webp",
+   "exam-images/economics/2016/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -3926,6 +4108,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q104-ms-1.webp",
+   "exam-images/economics/2016/higher-q104-ms-2.webp",
+   "exam-images/economics/2016/higher-q104-ms-3.webp",
+   "exam-images/economics/2016/higher-q104-ms-4.webp"
   ]
  },
  {
@@ -4083,6 +4271,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q105-ms-1.webp",
+   "exam-images/economics/2016/higher-q105-ms-2.webp",
+   "exam-images/economics/2016/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -4193,6 +4386,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q106-ms-1.webp",
+   "exam-images/economics/2016/higher-q106-ms-2.webp",
+   "exam-images/economics/2016/higher-q106-ms-3.webp",
+   "exam-images/economics/2016/higher-q106-ms-4.webp"
   ]
  },
  {
@@ -4303,6 +4502,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q107-ms-1.webp",
+   "exam-images/economics/2016/higher-q107-ms-2.webp",
+   "exam-images/economics/2016/higher-q107-ms-3.webp",
+   "exam-images/economics/2016/higher-q107-ms-4.webp"
   ]
  },
  {
@@ -4386,6 +4591,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/higher-q108-ms-1.webp",
+   "exam-images/economics/2016/higher-q108-ms-2.webp",
+   "exam-images/economics/2016/higher-q108-ms-3.webp",
+   "exam-images/economics/2016/higher-q108-ms-4.webp"
   ]
  },
  {
@@ -4420,6 +4631,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -4454,6 +4668,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -4503,6 +4720,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -4567,6 +4787,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -4603,6 +4826,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -4652,6 +4878,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -4701,6 +4930,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -4750,6 +4982,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -4784,6 +5019,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -4923,6 +5161,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q101-ms-1.webp",
+   "exam-images/economics/2016/ordinary-q101-ms-2.webp",
+   "exam-images/economics/2016/ordinary-q101-ms-3.webp"
   ]
  },
  {
@@ -5092,6 +5335,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q102-ms-1.webp",
+   "exam-images/economics/2016/ordinary-q102-ms-2.webp",
+   "exam-images/economics/2016/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -5216,6 +5464,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q103-ms-1.webp",
+   "exam-images/economics/2016/ordinary-q103-ms-2.webp",
+   "exam-images/economics/2016/ordinary-q103-ms-3.webp"
   ]
  },
  {
@@ -5385,6 +5638,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q104-ms-1.webp",
+   "exam-images/economics/2016/ordinary-q104-ms-2.webp",
+   "exam-images/economics/2016/ordinary-q104-ms-3.webp"
   ]
  },
  {
@@ -5524,6 +5782,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q105-ms-1.webp",
+   "exam-images/economics/2016/ordinary-q105-ms-2.webp",
+   "exam-images/economics/2016/ordinary-q105-ms-3.webp",
+   "exam-images/economics/2016/ordinary-q105-ms-4.webp"
   ]
  },
  {
@@ -5678,6 +5942,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q106-ms-1.webp",
+   "exam-images/economics/2016/ordinary-q106-ms-2.webp",
+   "exam-images/economics/2016/ordinary-q106-ms-3.webp",
+   "exam-images/economics/2016/ordinary-q106-ms-4.webp"
   ]
  },
  {
@@ -5817,6 +6087,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q107-ms-1.webp",
+   "exam-images/economics/2016/ordinary-q107-ms-2.webp",
+   "exam-images/economics/2016/ordinary-q107-ms-3.webp"
   ]
  },
  {
@@ -5941,6 +6216,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2016/ordinary-q108-ms-1.webp",
+   "exam-images/economics/2016/ordinary-q108-ms-2.webp",
+   "exam-images/economics/2016/ordinary-q108-ms-3.webp",
+   "exam-images/economics/2016/ordinary-q108-ms-4.webp"
   ]
  },
  {
@@ -5990,6 +6271,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -6069,6 +6353,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -6118,6 +6405,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -6182,6 +6472,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -6231,6 +6524,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -6280,6 +6576,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -6329,6 +6628,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -6378,6 +6680,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -6427,6 +6732,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -6538,6 +6846,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q101-ms-1.webp",
+   "exam-images/economics/2017/higher-q101-ms-2.webp",
+   "exam-images/economics/2017/higher-q101-ms-3.webp",
+   "exam-images/economics/2017/higher-q101-ms-4.webp"
   ]
  },
  {
@@ -6647,6 +6961,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q102-ms-1.webp",
+   "exam-images/economics/2017/higher-q102-ms-2.webp",
+   "exam-images/economics/2017/higher-q102-ms-3.webp"
   ]
  },
  {
@@ -6787,6 +7106,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q103-ms-1.webp",
+   "exam-images/economics/2017/higher-q103-ms-2.webp",
+   "exam-images/economics/2017/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -6898,6 +7222,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q104-ms-1.webp",
+   "exam-images/economics/2017/higher-q104-ms-2.webp",
+   "exam-images/economics/2017/higher-q104-ms-3.webp",
+   "exam-images/economics/2017/higher-q104-ms-4.webp"
   ]
  },
  {
@@ -7022,6 +7352,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q105-ms-1.webp",
+   "exam-images/economics/2017/higher-q105-ms-2.webp",
+   "exam-images/economics/2017/higher-q105-ms-3.webp",
+   "exam-images/economics/2017/higher-q105-ms-4.webp"
   ]
  },
  {
@@ -7147,6 +7483,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q106-ms-1.webp",
+   "exam-images/economics/2017/higher-q106-ms-2.webp",
+   "exam-images/economics/2017/higher-q106-ms-3.webp",
+   "exam-images/economics/2017/higher-q106-ms-4.webp",
+   "exam-images/economics/2017/higher-q106-ms-5.webp"
   ]
  },
  {
@@ -7228,6 +7571,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q107-ms-1.webp",
+   "exam-images/economics/2017/higher-q107-ms-2.webp",
+   "exam-images/economics/2017/higher-q107-ms-3.webp",
+   "exam-images/economics/2017/higher-q107-ms-4.webp",
+   "exam-images/economics/2017/higher-q107-ms-5.webp"
   ]
  },
  {
@@ -7322,6 +7672,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/higher-q108-ms-1.webp",
+   "exam-images/economics/2017/higher-q108-ms-2.webp",
+   "exam-images/economics/2017/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -7356,6 +7711,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -7405,6 +7763,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -7439,6 +7800,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -7473,6 +7837,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -7507,6 +7874,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -7541,6 +7911,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -7590,6 +7963,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -7624,6 +8000,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -7673,6 +8052,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -7782,6 +8164,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q101-ms-1.webp",
+   "exam-images/economics/2017/ordinary-q101-ms-2.webp",
+   "exam-images/economics/2017/ordinary-q101-ms-3.webp"
   ]
  },
  {
@@ -7906,6 +8293,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q102-ms-1.webp",
+   "exam-images/economics/2017/ordinary-q102-ms-2.webp",
+   "exam-images/economics/2017/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -8015,6 +8407,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q103-ms-1.webp",
+   "exam-images/economics/2017/ordinary-q103-ms-2.webp",
+   "exam-images/economics/2017/ordinary-q103-ms-3.webp"
   ]
  },
  {
@@ -8139,6 +8536,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q104-ms-1.webp",
+   "exam-images/economics/2017/ordinary-q104-ms-2.webp",
+   "exam-images/economics/2017/ordinary-q104-ms-3.webp"
   ]
  },
  {
@@ -8278,6 +8680,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q105-ms-1.webp",
+   "exam-images/economics/2017/ordinary-q105-ms-2.webp",
+   "exam-images/economics/2017/ordinary-q105-ms-3.webp"
   ]
  },
  {
@@ -8390,6 +8797,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q106-ms-1.webp",
+   "exam-images/economics/2017/ordinary-q106-ms-2.webp",
+   "exam-images/economics/2017/ordinary-q106-ms-3.webp",
+   "exam-images/economics/2017/ordinary-q106-ms-4.webp"
   ]
  },
  {
@@ -8515,6 +8928,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q107-ms-1.webp",
+   "exam-images/economics/2017/ordinary-q107-ms-2.webp",
+   "exam-images/economics/2017/ordinary-q107-ms-3.webp"
   ]
  },
  {
@@ -8626,6 +9044,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2017/ordinary-q108-ms-1.webp",
+   "exam-images/economics/2017/ordinary-q108-ms-2.webp",
+   "exam-images/economics/2017/ordinary-q108-ms-3.webp"
   ]
  },
  {
@@ -8690,6 +9113,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -8739,6 +9165,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -8773,6 +9202,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -8822,6 +9254,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -8857,6 +9292,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -8936,6 +9374,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -9000,6 +9441,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q7-ms-1.webp",
+   "exam-images/economics/2018/higher-q7-ms-2.webp"
   ]
  },
  {
@@ -9067,6 +9512,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -9146,6 +9594,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -9287,6 +9738,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q101-ms-1.webp",
+   "exam-images/economics/2018/higher-q101-ms-2.webp",
+   "exam-images/economics/2018/higher-q101-ms-3.webp"
   ]
  },
  {
@@ -9397,6 +9853,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q102-ms-1.webp",
+   "exam-images/economics/2018/higher-q102-ms-2.webp",
+   "exam-images/economics/2018/higher-q102-ms-3.webp",
+   "exam-images/economics/2018/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -9552,6 +10014,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q103-ms-1.webp",
+   "exam-images/economics/2018/higher-q103-ms-2.webp",
+   "exam-images/economics/2018/higher-q103-ms-3.webp",
+   "exam-images/economics/2018/higher-q103-ms-4.webp"
   ]
  },
  {
@@ -9691,6 +10159,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q104-ms-1.webp",
+   "exam-images/economics/2018/higher-q104-ms-2.webp",
+   "exam-images/economics/2018/higher-q104-ms-3.webp",
+   "exam-images/economics/2018/higher-q104-ms-4.webp",
+   "exam-images/economics/2018/higher-q104-ms-5.webp"
   ]
  },
  {
@@ -9833,6 +10308,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q105-ms-1.webp",
+   "exam-images/economics/2018/higher-q105-ms-2.webp",
+   "exam-images/economics/2018/higher-q105-ms-3.webp",
+   "exam-images/economics/2018/higher-q105-ms-4.webp",
+   "exam-images/economics/2018/higher-q105-ms-5.webp",
+   "exam-images/economics/2018/higher-q105-ms-6.webp"
   ]
  },
  {
@@ -9912,6 +10395,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q106-ms-1.webp",
+   "exam-images/economics/2018/higher-q106-ms-2.webp",
+   "exam-images/economics/2018/higher-q106-ms-3.webp",
+   "exam-images/economics/2018/higher-q106-ms-4.webp",
+   "exam-images/economics/2018/higher-q106-ms-5.webp",
+   "exam-images/economics/2018/higher-q106-ms-6.webp"
   ]
  },
  {
@@ -10038,6 +10529,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q107-ms-1.webp",
+   "exam-images/economics/2018/higher-q107-ms-2.webp",
+   "exam-images/economics/2018/higher-q107-ms-3.webp",
+   "exam-images/economics/2018/higher-q107-ms-4.webp",
+   "exam-images/economics/2018/higher-q107-ms-5.webp"
   ]
  },
  {
@@ -10163,6 +10661,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/higher-q108-ms-1.webp",
+   "exam-images/economics/2018/higher-q108-ms-2.webp",
+   "exam-images/economics/2018/higher-q108-ms-3.webp",
+   "exam-images/economics/2018/higher-q108-ms-4.webp",
+   "exam-images/economics/2018/higher-q108-ms-5.webp",
+   "exam-images/economics/2018/higher-q108-ms-6.webp"
   ]
  },
  {
@@ -10227,6 +10733,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -10276,6 +10785,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -10355,6 +10867,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -10404,6 +10919,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q4-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q4-ms-2.webp"
   ]
  },
  {
@@ -10438,6 +10957,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -10487,6 +11009,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -10536,6 +11061,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -10585,6 +11113,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -10619,6 +11150,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -10728,6 +11262,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q101-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q101-ms-2.webp"
   ]
  },
  {
@@ -10867,6 +11405,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q102-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q102-ms-2.webp",
+   "exam-images/economics/2018/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -10961,6 +11504,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q103-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q103-ms-2.webp"
   ]
  },
  {
@@ -11055,6 +11602,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q104-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q104-ms-2.webp",
+   "exam-images/economics/2018/ordinary-q104-ms-3.webp"
   ]
  },
  {
@@ -11198,6 +11750,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q105-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q105-ms-2.webp",
+   "exam-images/economics/2018/ordinary-q105-ms-3.webp",
+   "exam-images/economics/2018/ordinary-q105-ms-4.webp"
   ]
  },
  {
@@ -11338,6 +11896,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q106-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q106-ms-2.webp",
+   "exam-images/economics/2018/ordinary-q106-ms-3.webp",
+   "exam-images/economics/2018/ordinary-q106-ms-4.webp",
+   "exam-images/economics/2018/ordinary-q106-ms-5.webp"
   ]
  },
  {
@@ -11479,6 +12044,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q107-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q107-ms-2.webp",
+   "exam-images/economics/2018/ordinary-q107-ms-3.webp"
   ]
  },
  {
@@ -11576,6 +12146,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2018/ordinary-q108-ms-1.webp",
+   "exam-images/economics/2018/ordinary-q108-ms-2.webp",
+   "exam-images/economics/2018/ordinary-q108-ms-3.webp"
   ]
  },
  {
@@ -11625,6 +12200,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -11704,6 +12282,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -11738,6 +12319,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -11787,6 +12371,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -11851,6 +12438,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -11885,6 +12475,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -11949,6 +12542,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -12013,6 +12609,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -12077,6 +12676,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -12204,6 +12806,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q101-ms-1.webp",
+   "exam-images/economics/2019/higher-q101-ms-2.webp",
+   "exam-images/economics/2019/higher-q101-ms-3.webp",
+   "exam-images/economics/2019/higher-q101-ms-4.webp"
   ]
  },
  {
@@ -12315,6 +12923,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q102-ms-1.webp",
+   "exam-images/economics/2019/higher-q102-ms-2.webp",
+   "exam-images/economics/2019/higher-q102-ms-3.webp"
   ]
  },
  {
@@ -12441,6 +13054,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q103-ms-1.webp",
+   "exam-images/economics/2019/higher-q103-ms-2.webp",
+   "exam-images/economics/2019/higher-q103-ms-3.webp"
   ]
  },
  {
@@ -12581,6 +13199,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q104-ms-1.webp",
+   "exam-images/economics/2019/higher-q104-ms-2.webp",
+   "exam-images/economics/2019/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -12690,6 +13313,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q105-ms-1.webp",
+   "exam-images/economics/2019/higher-q105-ms-2.webp",
+   "exam-images/economics/2019/higher-q105-ms-3.webp",
+   "exam-images/economics/2019/higher-q105-ms-4.webp"
   ]
  },
  {
@@ -12814,6 +13443,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q106-ms-1.webp",
+   "exam-images/economics/2019/higher-q106-ms-2.webp",
+   "exam-images/economics/2019/higher-q106-ms-3.webp"
   ]
  },
  {
@@ -12954,6 +13588,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q107-ms-1.webp",
+   "exam-images/economics/2019/higher-q107-ms-2.webp",
+   "exam-images/economics/2019/higher-q107-ms-3.webp"
   ]
  },
  {
@@ -13063,6 +13702,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/higher-q108-ms-1.webp",
+   "exam-images/economics/2019/higher-q108-ms-2.webp",
+   "exam-images/economics/2019/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -13097,6 +13741,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -13146,6 +13793,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -13225,6 +13875,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -13304,6 +13957,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -13353,6 +14009,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -13387,6 +14046,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -13436,6 +14098,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -13500,6 +14165,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -13549,6 +14217,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -13658,6 +14329,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q101-ms-1.webp",
+   "exam-images/economics/2019/ordinary-q101-ms-2.webp",
+   "exam-images/economics/2019/ordinary-q101-ms-3.webp"
   ]
  },
  {
@@ -13812,6 +14488,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q102-ms-1.webp",
+   "exam-images/economics/2019/ordinary-q102-ms-2.webp",
+   "exam-images/economics/2019/ordinary-q102-ms-3.webp"
   ]
  },
  {
@@ -13922,6 +14603,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q103-ms-1.webp",
+   "exam-images/economics/2019/ordinary-q103-ms-2.webp",
+   "exam-images/economics/2019/ordinary-q103-ms-3.webp"
   ]
  },
  {
@@ -14048,6 +14734,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q104-ms-1.webp",
+   "exam-images/economics/2019/ordinary-q104-ms-2.webp",
+   "exam-images/economics/2019/ordinary-q104-ms-3.webp"
   ]
  },
  {
@@ -14128,6 +14819,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q105-ms-1.webp",
+   "exam-images/economics/2019/ordinary-q105-ms-2.webp",
+   "exam-images/economics/2019/ordinary-q105-ms-3.webp"
   ]
  },
  {
@@ -14239,6 +14935,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q106-ms-1.webp",
+   "exam-images/economics/2019/ordinary-q106-ms-2.webp",
+   "exam-images/economics/2019/ordinary-q106-ms-3.webp",
+   "exam-images/economics/2019/ordinary-q106-ms-4.webp"
   ]
  },
  {
@@ -14394,6 +15096,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q107-ms-1.webp",
+   "exam-images/economics/2019/ordinary-q107-ms-2.webp",
+   "exam-images/economics/2019/ordinary-q107-ms-3.webp",
+   "exam-images/economics/2019/ordinary-q107-ms-4.webp"
   ]
  },
  {
@@ -14508,6 +15216,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2019/ordinary-q108-ms-1.webp",
+   "exam-images/economics/2019/ordinary-q108-ms-2.webp",
+   "exam-images/economics/2019/ordinary-q108-ms-3.webp",
+   "exam-images/economics/2019/ordinary-q108-ms-4.webp"
   ]
  },
  {
@@ -14557,6 +15271,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -14621,6 +15338,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -14670,6 +15390,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -14719,6 +15442,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -14783,6 +15509,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -14832,6 +15561,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -14896,6 +15628,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -14960,6 +15695,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -15024,6 +15762,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -15165,6 +15906,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q101-ms-1.webp",
+   "exam-images/economics/2020/higher-q101-ms-2.webp",
+   "exam-images/economics/2020/higher-q101-ms-3.webp",
+   "exam-images/economics/2020/higher-q101-ms-4.webp"
   ]
  },
  {
@@ -15292,6 +16039,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q102-ms-1.webp",
+   "exam-images/economics/2020/higher-q102-ms-2.webp",
+   "exam-images/economics/2020/higher-q102-ms-3.webp",
+   "exam-images/economics/2020/higher-q102-ms-4.webp"
   ]
  },
  {
@@ -15386,6 +16139,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q103-ms-1.webp",
+   "exam-images/economics/2020/higher-q103-ms-2.webp",
+   "exam-images/economics/2020/higher-q103-ms-3.webp",
+   "exam-images/economics/2020/higher-q103-ms-4.webp"
   ]
  },
  {
@@ -15511,6 +16270,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q104-ms-1.webp",
+   "exam-images/economics/2020/higher-q104-ms-2.webp",
+   "exam-images/economics/2020/higher-q104-ms-3.webp"
   ]
  },
  {
@@ -15651,6 +16415,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q105-ms-1.webp",
+   "exam-images/economics/2020/higher-q105-ms-2.webp",
+   "exam-images/economics/2020/higher-q105-ms-3.webp"
   ]
  },
  {
@@ -15776,6 +16545,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q106-ms-1.webp",
+   "exam-images/economics/2020/higher-q106-ms-2.webp",
+   "exam-images/economics/2020/higher-q106-ms-3.webp",
+   "exam-images/economics/2020/higher-q106-ms-4.webp"
   ]
  },
  {
@@ -15902,6 +16677,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q107-ms-1.webp",
+   "exam-images/economics/2020/higher-q107-ms-2.webp",
+   "exam-images/economics/2020/higher-q107-ms-3.webp",
+   "exam-images/economics/2020/higher-q107-ms-4.webp"
   ]
  },
  {
@@ -16058,6 +16839,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2020/higher-q108-ms-1.webp",
+   "exam-images/economics/2020/higher-q108-ms-2.webp",
+   "exam-images/economics/2020/higher-q108-ms-3.webp"
   ]
  },
  {
@@ -16107,6 +16893,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -16141,6 +16930,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -16191,6 +16983,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -16256,6 +17051,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -16305,6 +17103,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -16370,6 +17171,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q6-ms-1.webp",
+   "exam-images/economics/2021/higher-q6-ms-2.webp"
   ]
  },
  {
@@ -16435,6 +17240,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q7-ms-1.webp",
+   "exam-images/economics/2021/higher-q7-ms-2.webp"
   ]
  },
  {
@@ -16484,6 +17293,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -16535,6 +17347,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -16584,6 +17399,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -16711,6 +17529,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q11-ms-1.webp",
+   "exam-images/economics/2021/higher-q11-ms-2.webp",
+   "exam-images/economics/2021/higher-q11-ms-3.webp"
   ]
  },
  {
@@ -16822,6 +17645,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q12-ms-1.webp",
+   "exam-images/economics/2021/higher-q12-ms-2.webp",
+   "exam-images/economics/2021/higher-q12-ms-3.webp",
+   "exam-images/economics/2021/higher-q12-ms-4.webp",
+   "exam-images/economics/2021/higher-q12-ms-5.webp",
+   "exam-images/economics/2021/higher-q12-ms-6.webp"
   ]
  },
  {
@@ -16964,6 +17795,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q13-ms-1.webp",
+   "exam-images/economics/2021/higher-q13-ms-2.webp",
+   "exam-images/economics/2021/higher-q13-ms-3.webp"
   ]
  },
  {
@@ -17091,6 +17927,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q14-ms-1.webp",
+   "exam-images/economics/2021/higher-q14-ms-2.webp",
+   "exam-images/economics/2021/higher-q14-ms-3.webp",
+   "exam-images/economics/2021/higher-q14-ms-4.webp"
   ]
  },
  {
@@ -17218,6 +18060,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q15-ms-1.webp",
+   "exam-images/economics/2021/higher-q15-ms-2.webp",
+   "exam-images/economics/2021/higher-q15-ms-3.webp"
   ]
  },
  {
@@ -17360,6 +18207,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/higher-q16-ms-1.webp",
+   "exam-images/economics/2021/higher-q16-ms-2.webp",
+   "exam-images/economics/2021/higher-q16-ms-3.webp",
+   "exam-images/economics/2021/higher-q16-ms-4.webp"
   ]
  },
  {
@@ -17409,6 +18262,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -17458,6 +18314,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -17507,6 +18366,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -17542,6 +18404,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -17576,6 +18441,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -17625,6 +18493,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -17659,6 +18530,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -17694,6 +18568,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -17743,6 +18620,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -17792,6 +18672,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -17918,6 +18801,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q11-ms-1.webp",
+   "exam-images/economics/2021/ordinary-q11-ms-2.webp",
+   "exam-images/economics/2021/ordinary-q11-ms-3.webp"
   ]
  },
  {
@@ -18014,6 +18902,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q12-ms-1.webp",
+   "exam-images/economics/2021/ordinary-q12-ms-2.webp"
   ]
  },
  {
@@ -18155,6 +19047,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q13-ms-1.webp",
+   "exam-images/economics/2021/ordinary-q13-ms-2.webp",
+   "exam-images/economics/2021/ordinary-q13-ms-3.webp"
   ]
  },
  {
@@ -18281,6 +19178,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q14-ms-1.webp",
+   "exam-images/economics/2021/ordinary-q14-ms-2.webp",
+   "exam-images/economics/2021/ordinary-q14-ms-3.webp"
   ]
  },
  {
@@ -18422,6 +19324,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q15-ms-1.webp",
+   "exam-images/economics/2021/ordinary-q15-ms-2.webp"
   ]
  },
  {
@@ -18518,6 +19424,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2021/ordinary-q16-ms-1.webp",
+   "exam-images/economics/2021/ordinary-q16-ms-2.webp",
+   "exam-images/economics/2021/ordinary-q16-ms-3.webp"
   ]
  },
  {
@@ -18567,6 +19478,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -18616,6 +19530,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -18665,6 +19582,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -18729,6 +19649,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -18793,6 +19716,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q5-ms-1.webp",
+   "exam-images/economics/2022/higher-q5-ms-2.webp"
   ]
  },
  {
@@ -18875,6 +19802,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -18939,6 +19869,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -18988,6 +19921,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -19037,6 +19973,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -19086,6 +20025,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -19229,6 +20171,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q11-ms-1.webp",
+   "exam-images/economics/2022/higher-q11-ms-2.webp",
+   "exam-images/economics/2022/higher-q11-ms-3.webp"
   ]
  },
  {
@@ -19389,6 +20336,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q12-ms-1.webp",
+   "exam-images/economics/2022/higher-q12-ms-2.webp",
+   "exam-images/economics/2022/higher-q12-ms-3.webp",
+   "exam-images/economics/2022/higher-q12-ms-4.webp",
+   "exam-images/economics/2022/higher-q12-ms-5.webp",
+   "exam-images/economics/2022/higher-q12-ms-6.webp"
   ]
  },
  {
@@ -19501,6 +20456,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q13-ms-1.webp",
+   "exam-images/economics/2022/higher-q13-ms-2.webp",
+   "exam-images/economics/2022/higher-q13-ms-3.webp",
+   "exam-images/economics/2022/higher-q13-ms-4.webp"
   ]
  },
  {
@@ -19643,6 +20604,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q14-ms-1.webp",
+   "exam-images/economics/2022/higher-q14-ms-2.webp",
+   "exam-images/economics/2022/higher-q14-ms-3.webp",
+   "exam-images/economics/2022/higher-q14-ms-4.webp"
   ]
  },
  {
@@ -19787,6 +20754,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q15-ms-1.webp",
+   "exam-images/economics/2022/higher-q15-ms-2.webp",
+   "exam-images/economics/2022/higher-q15-ms-3.webp",
+   "exam-images/economics/2022/higher-q15-ms-4.webp",
+   "exam-images/economics/2022/higher-q15-ms-5.webp",
+   "exam-images/economics/2022/higher-q15-ms-6.webp"
   ]
  },
  {
@@ -19915,6 +20890,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q16-ms-1.webp",
+   "exam-images/economics/2022/higher-q16-ms-2.webp",
+   "exam-images/economics/2022/higher-q16-ms-3.webp",
+   "exam-images/economics/2022/higher-q16-ms-4.webp",
+   "exam-images/economics/2022/higher-q16-ms-5.webp"
   ]
  },
  {
@@ -19964,6 +20946,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q101-ms-1.webp",
+   "exam-images/economics/2022/higher-q101-ms-2.webp"
   ]
  },
  {
@@ -20013,6 +20999,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q102-ms-1.webp",
+   "exam-images/economics/2022/higher-q102-ms-2.webp"
   ]
  },
  {
@@ -20062,6 +21052,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q103-ms-1.webp"
   ]
  },
  {
@@ -20112,6 +21105,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q104-ms-1.webp"
   ]
  },
  {
@@ -20177,6 +21173,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q105-ms-1.webp",
+   "exam-images/economics/2022/higher-q105-ms-2.webp"
   ]
  },
  {
@@ -20226,6 +21226,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q106-ms-1.webp",
+   "exam-images/economics/2022/higher-q106-ms-2.webp"
   ]
  },
  {
@@ -20291,6 +21295,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q107-ms-1.webp",
+   "exam-images/economics/2022/higher-q107-ms-2.webp"
   ]
  },
  {
@@ -20340,6 +21348,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q108-ms-1.webp"
   ]
  },
  {
@@ -20405,6 +21416,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q109-ms-1.webp"
   ]
  },
  {
@@ -20454,6 +21468,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q110-ms-1.webp"
   ]
  },
  {
@@ -20597,6 +21614,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q111-ms-1.webp",
+   "exam-images/economics/2022/higher-q111-ms-2.webp",
+   "exam-images/economics/2022/higher-q111-ms-3.webp"
   ]
  },
  {
@@ -20740,6 +21762,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q112-ms-1.webp",
+   "exam-images/economics/2022/higher-q112-ms-2.webp",
+   "exam-images/economics/2022/higher-q112-ms-3.webp",
+   "exam-images/economics/2022/higher-q112-ms-4.webp"
   ]
  },
  {
@@ -20882,6 +21910,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q113-ms-1.webp",
+   "exam-images/economics/2022/higher-q113-ms-2.webp",
+   "exam-images/economics/2022/higher-q113-ms-3.webp",
+   "exam-images/economics/2022/higher-q113-ms-4.webp"
   ]
  },
  {
@@ -21026,6 +22060,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q114-ms-1.webp",
+   "exam-images/economics/2022/higher-q114-ms-2.webp",
+   "exam-images/economics/2022/higher-q114-ms-3.webp",
+   "exam-images/economics/2022/higher-q114-ms-4.webp"
   ]
  },
  {
@@ -21156,6 +22196,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q115-ms-1.webp",
+   "exam-images/economics/2022/higher-q115-ms-2.webp",
+   "exam-images/economics/2022/higher-q115-ms-3.webp",
+   "exam-images/economics/2022/higher-q115-ms-4.webp"
   ]
  },
  {
@@ -21300,6 +22346,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/higher-q116-ms-1.webp",
+   "exam-images/economics/2022/higher-q116-ms-2.webp",
+   "exam-images/economics/2022/higher-q116-ms-3.webp",
+   "exam-images/economics/2022/higher-q116-ms-4.webp"
   ]
  },
  {
@@ -21349,6 +22401,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -21398,6 +22453,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -21447,6 +22505,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -21481,6 +22542,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -21530,6 +22594,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -21579,6 +22646,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -21658,6 +22728,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -21707,6 +22780,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -21756,6 +22832,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -21805,6 +22884,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -21931,6 +23013,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q11-ms-1.webp",
+   "exam-images/economics/2022/ordinary-q11-ms-2.webp",
+   "exam-images/economics/2022/ordinary-q11-ms-3.webp"
   ]
  },
  {
@@ -22072,6 +23159,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q12-ms-1.webp",
+   "exam-images/economics/2022/ordinary-q12-ms-2.webp",
+   "exam-images/economics/2022/ordinary-q12-ms-3.webp"
   ]
  },
  {
@@ -22198,6 +23290,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q13-ms-1.webp",
+   "exam-images/economics/2022/ordinary-q13-ms-2.webp",
+   "exam-images/economics/2022/ordinary-q13-ms-3.webp"
   ]
  },
  {
@@ -22324,6 +23421,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q14-ms-1.webp",
+   "exam-images/economics/2022/ordinary-q14-ms-2.webp",
+   "exam-images/economics/2022/ordinary-q14-ms-3.webp",
+   "exam-images/economics/2022/ordinary-q14-ms-4.webp"
   ]
  },
  {
@@ -22450,6 +23553,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q15-ms-1.webp",
+   "exam-images/economics/2022/ordinary-q15-ms-2.webp",
+   "exam-images/economics/2022/ordinary-q15-ms-3.webp"
   ]
  },
  {
@@ -22591,6 +23699,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2022/ordinary-q16-ms-1.webp",
+   "exam-images/economics/2022/ordinary-q16-ms-2.webp",
+   "exam-images/economics/2022/ordinary-q16-ms-3.webp",
+   "exam-images/economics/2022/ordinary-q16-ms-4.webp"
   ]
  },
  {
@@ -22641,6 +23755,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -22707,6 +23824,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q2-ms-1.webp",
+   "exam-images/economics/2023/higher-q2-ms-2.webp"
   ]
  },
  {
@@ -22772,6 +23893,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -22836,6 +23960,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -22885,6 +24012,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -22934,6 +24064,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -22987,6 +24120,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -23037,6 +24173,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -23088,6 +24227,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -23137,6 +24279,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -23294,6 +24439,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q11-ms-1.webp",
+   "exam-images/economics/2023/higher-q11-ms-2.webp",
+   "exam-images/economics/2023/higher-q11-ms-3.webp",
+   "exam-images/economics/2023/higher-q11-ms-4.webp"
   ]
  },
  {
@@ -23422,6 +24573,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q12-ms-1.webp",
+   "exam-images/economics/2023/higher-q12-ms-2.webp",
+   "exam-images/economics/2023/higher-q12-ms-3.webp",
+   "exam-images/economics/2023/higher-q12-ms-4.webp"
   ]
  },
  {
@@ -23564,6 +24721,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q13-ms-1.webp",
+   "exam-images/economics/2023/higher-q13-ms-2.webp",
+   "exam-images/economics/2023/higher-q13-ms-3.webp",
+   "exam-images/economics/2023/higher-q13-ms-4.webp"
   ]
  },
  {
@@ -23721,6 +24884,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q14-ms-1.webp",
+   "exam-images/economics/2023/higher-q14-ms-2.webp",
+   "exam-images/economics/2023/higher-q14-ms-3.webp",
+   "exam-images/economics/2023/higher-q14-ms-4.webp"
   ]
  },
  {
@@ -23878,6 +25047,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q15-ms-1.webp",
+   "exam-images/economics/2023/higher-q15-ms-2.webp",
+   "exam-images/economics/2023/higher-q15-ms-3.webp",
+   "exam-images/economics/2023/higher-q15-ms-4.webp"
   ]
  },
  {
@@ -24021,6 +25196,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/higher-q16-ms-1.webp",
+   "exam-images/economics/2023/higher-q16-ms-2.webp",
+   "exam-images/economics/2023/higher-q16-ms-3.webp",
+   "exam-images/economics/2023/higher-q16-ms-4.webp",
+   "exam-images/economics/2023/higher-q16-ms-5.webp"
   ]
  },
  {
@@ -24070,6 +25252,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -24119,6 +25304,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -24183,6 +25371,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -24247,6 +25438,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -24281,6 +25475,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -24330,6 +25527,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -24379,6 +25579,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -24428,6 +25631,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -24477,6 +25683,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -24526,6 +25735,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -24652,6 +25864,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q11-ms-1.webp",
+   "exam-images/economics/2023/ordinary-q11-ms-2.webp",
+   "exam-images/economics/2023/ordinary-q11-ms-3.webp"
   ]
  },
  {
@@ -24778,6 +25995,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q12-ms-1.webp",
+   "exam-images/economics/2023/ordinary-q12-ms-2.webp"
   ]
  },
  {
@@ -24904,6 +26125,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q13-ms-1.webp",
+   "exam-images/economics/2023/ordinary-q13-ms-2.webp",
+   "exam-images/economics/2023/ordinary-q13-ms-3.webp"
   ]
  },
  {
@@ -25030,6 +26256,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q14-ms-1.webp",
+   "exam-images/economics/2023/ordinary-q14-ms-2.webp",
+   "exam-images/economics/2023/ordinary-q14-ms-3.webp"
   ]
  },
  {
@@ -25157,6 +26388,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q15-ms-1.webp",
+   "exam-images/economics/2023/ordinary-q15-ms-2.webp",
+   "exam-images/economics/2023/ordinary-q15-ms-3.webp"
   ]
  },
  {
@@ -25283,6 +26519,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2023/ordinary-q16-ms-1.webp",
+   "exam-images/economics/2023/ordinary-q16-ms-2.webp",
+   "exam-images/economics/2023/ordinary-q16-ms-3.webp"
   ]
  },
  {
@@ -25332,6 +26573,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -25396,6 +26640,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q2-ms-1.webp"
   ]
  },
  {
@@ -25460,6 +26707,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q3-ms-1.webp"
   ]
  },
  {
@@ -25525,6 +26775,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q4-ms-1.webp"
   ]
  },
  {
@@ -25574,6 +26827,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -25625,6 +26881,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -25674,6 +26933,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -25723,6 +26985,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q8-ms-1.webp"
   ]
  },
  {
@@ -25773,6 +27038,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -25822,6 +27090,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q10-ms-1.webp"
   ]
  },
  {
@@ -25979,6 +27250,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q11-ms-1.webp",
+   "exam-images/economics/2024/higher-q11-ms-2.webp",
+   "exam-images/economics/2024/higher-q11-ms-3.webp",
+   "exam-images/economics/2024/higher-q11-ms-4.webp",
+   "exam-images/economics/2024/higher-q11-ms-5.webp",
+   "exam-images/economics/2024/higher-q11-ms-6.webp"
   ]
  },
  {
@@ -26136,6 +27415,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q12-ms-1.webp",
+   "exam-images/economics/2024/higher-q12-ms-2.webp",
+   "exam-images/economics/2024/higher-q12-ms-3.webp",
+   "exam-images/economics/2024/higher-q12-ms-4.webp",
+   "exam-images/economics/2024/higher-q12-ms-5.webp",
+   "exam-images/economics/2024/higher-q12-ms-6.webp"
   ]
  },
  {
@@ -26293,6 +27580,15 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q13-ms-1.webp",
+   "exam-images/economics/2024/higher-q13-ms-2.webp",
+   "exam-images/economics/2024/higher-q13-ms-3.webp",
+   "exam-images/economics/2024/higher-q13-ms-4.webp",
+   "exam-images/economics/2024/higher-q13-ms-5.webp",
+   "exam-images/economics/2024/higher-q13-ms-6.webp",
+   "exam-images/economics/2024/higher-q13-ms-7.webp"
   ]
  },
  {
@@ -26421,6 +27717,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q14-ms-1.webp",
+   "exam-images/economics/2024/higher-q14-ms-2.webp",
+   "exam-images/economics/2024/higher-q14-ms-3.webp",
+   "exam-images/economics/2024/higher-q14-ms-4.webp"
   ]
  },
  {
@@ -26578,6 +27880,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q15-ms-1.webp",
+   "exam-images/economics/2024/higher-q15-ms-2.webp",
+   "exam-images/economics/2024/higher-q15-ms-3.webp",
+   "exam-images/economics/2024/higher-q15-ms-4.webp",
+   "exam-images/economics/2024/higher-q15-ms-5.webp"
   ]
  },
  {
@@ -26720,6 +28029,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/higher-q16-ms-1.webp",
+   "exam-images/economics/2024/higher-q16-ms-2.webp",
+   "exam-images/economics/2024/higher-q16-ms-3.webp",
+   "exam-images/economics/2024/higher-q16-ms-4.webp",
+   "exam-images/economics/2024/higher-q16-ms-5.webp"
   ]
  },
  {
@@ -26769,6 +28085,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q1-ms-1.webp",
+   "exam-images/economics/2024/ordinary-q1-ms-2.webp"
   ]
  },
  {
@@ -26818,6 +28138,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q2-ms-1.webp",
+   "exam-images/economics/2024/ordinary-q2-ms-2.webp"
   ]
  },
  {
@@ -26867,6 +28191,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q3-ms-1.webp"
   ]
  },
  {
@@ -26916,6 +28243,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -26965,6 +28295,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -26999,6 +28332,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -27033,6 +28369,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -27082,6 +28421,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -27161,6 +28503,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -27195,6 +28540,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -27336,6 +28684,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q11-ms-1.webp",
+   "exam-images/economics/2024/ordinary-q11-ms-2.webp",
+   "exam-images/economics/2024/ordinary-q11-ms-3.webp",
+   "exam-images/economics/2024/ordinary-q11-ms-4.webp",
+   "exam-images/economics/2024/ordinary-q11-ms-5.webp"
   ]
  },
  {
@@ -27477,6 +28832,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q12-ms-1.webp",
+   "exam-images/economics/2024/ordinary-q12-ms-2.webp",
+   "exam-images/economics/2024/ordinary-q12-ms-3.webp",
+   "exam-images/economics/2024/ordinary-q12-ms-4.webp"
   ]
  },
  {
@@ -27603,6 +28964,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q13-ms-1.webp",
+   "exam-images/economics/2024/ordinary-q13-ms-2.webp",
+   "exam-images/economics/2024/ordinary-q13-ms-3.webp",
+   "exam-images/economics/2024/ordinary-q13-ms-4.webp",
+   "exam-images/economics/2024/ordinary-q13-ms-5.webp"
   ]
  },
  {
@@ -27744,6 +29112,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q14-ms-1.webp",
+   "exam-images/economics/2024/ordinary-q14-ms-2.webp",
+   "exam-images/economics/2024/ordinary-q14-ms-3.webp",
+   "exam-images/economics/2024/ordinary-q14-ms-4.webp",
+   "exam-images/economics/2024/ordinary-q14-ms-5.webp",
+   "exam-images/economics/2024/ordinary-q14-ms-6.webp"
   ]
  },
  {
@@ -27855,6 +29231,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q15-ms-1.webp",
+   "exam-images/economics/2024/ordinary-q15-ms-2.webp",
+   "exam-images/economics/2024/ordinary-q15-ms-3.webp"
   ]
  },
  {
@@ -27981,6 +29362,15 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2024/ordinary-q16-ms-1.webp",
+   "exam-images/economics/2024/ordinary-q16-ms-2.webp",
+   "exam-images/economics/2024/ordinary-q16-ms-3.webp",
+   "exam-images/economics/2024/ordinary-q16-ms-4.webp",
+   "exam-images/economics/2024/ordinary-q16-ms-5.webp",
+   "exam-images/economics/2024/ordinary-q16-ms-6.webp",
+   "exam-images/economics/2024/ordinary-q16-ms-7.webp"
   ]
  },
  {
@@ -28030,6 +29420,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q1-ms-1.webp"
   ]
  },
  {
@@ -28094,6 +29487,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q2-ms-1.webp",
+   "exam-images/economics/2025/higher-q2-ms-2.webp",
+   "exam-images/economics/2025/higher-q2-ms-3.webp"
   ]
  },
  {
@@ -28158,6 +29556,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q3-ms-1.webp",
+   "exam-images/economics/2025/higher-q3-ms-2.webp",
+   "exam-images/economics/2025/higher-q3-ms-3.webp"
   ]
  },
  {
@@ -28223,6 +29626,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ14-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q4-ms-1.webp",
+   "exam-images/economics/2025/higher-q4-ms-2.webp",
+   "exam-images/economics/2025/higher-q4-ms-3.webp",
+   "exam-images/economics/2025/higher-q4-ms-4.webp"
   ]
  },
  {
@@ -28272,6 +29681,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ1-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q5-ms-1.webp"
   ]
  },
  {
@@ -28322,6 +29734,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q6-ms-1.webp"
   ]
  },
  {
@@ -28371,6 +29786,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q7-ms-1.webp"
   ]
  },
  {
@@ -28421,6 +29839,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q8-ms-1.webp",
+   "exam-images/economics/2025/higher-q8-ms-2.webp"
   ]
  },
  {
@@ -28470,6 +29892,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q9-ms-1.webp"
   ]
  },
  {
@@ -28519,6 +29944,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q10-ms-1.webp",
+   "exam-images/economics/2025/higher-q10-ms-2.webp"
   ]
  },
  {
@@ -28662,6 +30091,15 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q11-ms-1.webp",
+   "exam-images/economics/2025/higher-q11-ms-2.webp",
+   "exam-images/economics/2025/higher-q11-ms-3.webp",
+   "exam-images/economics/2025/higher-q11-ms-4.webp",
+   "exam-images/economics/2025/higher-q11-ms-5.webp",
+   "exam-images/economics/2025/higher-q11-ms-6.webp",
+   "exam-images/economics/2025/higher-q11-ms-7.webp"
   ]
  },
  {
@@ -28804,6 +30242,16 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q12-ms-1.webp",
+   "exam-images/economics/2025/higher-q12-ms-2.webp",
+   "exam-images/economics/2025/higher-q12-ms-3.webp",
+   "exam-images/economics/2025/higher-q12-ms-4.webp",
+   "exam-images/economics/2025/higher-q12-ms-5.webp",
+   "exam-images/economics/2025/higher-q12-ms-6.webp",
+   "exam-images/economics/2025/higher-q12-ms-7.webp",
+   "exam-images/economics/2025/higher-q12-ms-8.webp"
   ]
  },
  {
@@ -28961,6 +30409,16 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q13-ms-1.webp",
+   "exam-images/economics/2025/higher-q13-ms-2.webp",
+   "exam-images/economics/2025/higher-q13-ms-3.webp",
+   "exam-images/economics/2025/higher-q13-ms-4.webp",
+   "exam-images/economics/2025/higher-q13-ms-5.webp",
+   "exam-images/economics/2025/higher-q13-ms-6.webp",
+   "exam-images/economics/2025/higher-q13-ms-7.webp",
+   "exam-images/economics/2025/higher-q13-ms-8.webp"
   ]
  },
  {
@@ -29088,6 +30546,17 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q14-ms-1.webp",
+   "exam-images/economics/2025/higher-q14-ms-2.webp",
+   "exam-images/economics/2025/higher-q14-ms-3.webp",
+   "exam-images/economics/2025/higher-q14-ms-4.webp",
+   "exam-images/economics/2025/higher-q14-ms-5.webp",
+   "exam-images/economics/2025/higher-q14-ms-6.webp",
+   "exam-images/economics/2025/higher-q14-ms-7.webp",
+   "exam-images/economics/2025/higher-q14-ms-8.webp",
+   "exam-images/economics/2025/higher-q14-ms-9.webp"
   ]
  },
  {
@@ -29245,6 +30714,17 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q15-ms-1.webp",
+   "exam-images/economics/2025/higher-q15-ms-2.webp",
+   "exam-images/economics/2025/higher-q15-ms-3.webp",
+   "exam-images/economics/2025/higher-q15-ms-4.webp",
+   "exam-images/economics/2025/higher-q15-ms-5.webp",
+   "exam-images/economics/2025/higher-q15-ms-6.webp",
+   "exam-images/economics/2025/higher-q15-ms-7.webp",
+   "exam-images/economics/2025/higher-q15-ms-8.webp",
+   "exam-images/economics/2025/higher-q15-ms-9.webp"
   ]
  },
  {
@@ -29389,6 +30869,15 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/higher-q16-ms-1.webp",
+   "exam-images/economics/2025/higher-q16-ms-2.webp",
+   "exam-images/economics/2025/higher-q16-ms-3.webp",
+   "exam-images/economics/2025/higher-q16-ms-4.webp",
+   "exam-images/economics/2025/higher-q16-ms-5.webp",
+   "exam-images/economics/2025/higher-q16-ms-6.webp",
+   "exam-images/economics/2025/higher-q16-ms-7.webp"
   ]
  },
  {
@@ -29438,6 +30927,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -29487,6 +30979,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q2-ms-1.webp"
   ]
  },
  {
@@ -29536,6 +31031,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q3-ms-1.webp",
+   "exam-images/economics/2025/ordinary-q3-ms-2.webp"
   ]
  },
  {
@@ -29585,6 +31084,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ2-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -29634,6 +31136,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -29683,6 +31188,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -29732,6 +31240,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -29781,6 +31292,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -29830,6 +31344,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -29879,6 +31396,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -30005,6 +31525,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q11-ms-1.webp",
+   "exam-images/economics/2025/ordinary-q11-ms-2.webp",
+   "exam-images/economics/2025/ordinary-q11-ms-3.webp"
   ]
  },
  {
@@ -30146,6 +31671,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q12-ms-1.webp",
+   "exam-images/economics/2025/ordinary-q12-ms-2.webp",
+   "exam-images/economics/2025/ordinary-q12-ms-3.webp"
   ]
  },
  {
@@ -30272,6 +31802,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q13-ms-1.webp",
+   "exam-images/economics/2025/ordinary-q13-ms-2.webp",
+   "exam-images/economics/2025/ordinary-q13-ms-3.webp",
+   "exam-images/economics/2025/ordinary-q13-ms-4.webp"
   ]
  },
  {
@@ -30398,6 +31934,14 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q14-ms-1.webp",
+   "exam-images/economics/2025/ordinary-q14-ms-2.webp",
+   "exam-images/economics/2025/ordinary-q14-ms-3.webp",
+   "exam-images/economics/2025/ordinary-q14-ms-4.webp",
+   "exam-images/economics/2025/ordinary-q14-ms-5.webp",
+   "exam-images/economics/2025/ordinary-q14-ms-6.webp"
   ]
  },
  {
@@ -30539,6 +32083,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q15-ms-1.webp",
+   "exam-images/economics/2025/ordinary-q15-ms-2.webp",
+   "exam-images/economics/2025/ordinary-q15-ms-3.webp",
+   "exam-images/economics/2025/ordinary-q15-ms-4.webp",
+   "exam-images/economics/2025/ordinary-q15-ms-5.webp"
   ]
  },
  {
@@ -30680,6 +32231,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2025/ordinary-q16-ms-1.webp",
+   "exam-images/economics/2025/ordinary-q16-ms-2.webp",
+   "exam-images/economics/2025/ordinary-q16-ms-3.webp",
+   "exam-images/economics/2025/ordinary-q16-ms-4.webp",
+   "exam-images/economics/2025/ordinary-q16-ms-5.webp"
   ]
  },
  {
@@ -30729,6 +32287,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q1-ms-1.webp",
+   "exam-images/economics/2026/higher-q1-ms-2.webp"
   ]
  },
  {
@@ -30793,6 +32355,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ6-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q2-ms-1.webp",
+   "exam-images/economics/2026/higher-q2-ms-2.webp"
   ]
  },
  {
@@ -30858,6 +32424,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q3-ms-1.webp",
+   "exam-images/economics/2026/higher-q3-ms-2.webp",
+   "exam-images/economics/2026/higher-q3-ms-3.webp",
+   "exam-images/economics/2026/higher-q3-ms-4.webp"
   ]
  },
  {
@@ -30923,6 +32495,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q4-ms-1.webp",
+   "exam-images/economics/2026/higher-q4-ms-2.webp",
+   "exam-images/economics/2026/higher-q4-ms-3.webp"
   ]
  },
  {
@@ -30972,6 +32549,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q5-ms-1.webp",
+   "exam-images/economics/2026/higher-q5-ms-2.webp"
   ]
  },
  {
@@ -31021,6 +32602,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q6-ms-1.webp",
+   "exam-images/economics/2026/higher-q6-ms-2.webp",
+   "exam-images/economics/2026/higher-q6-ms-3.webp"
   ]
  },
  {
@@ -31070,6 +32656,11 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q7-ms-1.webp",
+   "exam-images/economics/2026/higher-q7-ms-2.webp",
+   "exam-images/economics/2026/higher-q7-ms-3.webp"
   ]
  },
  {
@@ -31119,6 +32710,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q8-ms-1.webp",
+   "exam-images/economics/2026/higher-q8-ms-2.webp"
   ]
  },
  {
@@ -31169,6 +32764,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s5"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q9-ms-1.webp",
+   "exam-images/economics/2026/higher-q9-ms-2.webp"
   ]
  },
  {
@@ -31218,6 +32817,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q10-ms-1.webp",
+   "exam-images/economics/2026/higher-q10-ms-2.webp"
   ]
  },
  {
@@ -31346,6 +32949,16 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q11-ms-1.webp",
+   "exam-images/economics/2026/higher-q11-ms-2.webp",
+   "exam-images/economics/2026/higher-q11-ms-3.webp",
+   "exam-images/economics/2026/higher-q11-ms-4.webp",
+   "exam-images/economics/2026/higher-q11-ms-5.webp",
+   "exam-images/economics/2026/higher-q11-ms-6.webp",
+   "exam-images/economics/2026/higher-q11-ms-7.webp",
+   "exam-images/economics/2026/higher-q11-ms-8.webp"
   ]
  },
  {
@@ -31504,6 +33117,18 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q12-ms-1.webp",
+   "exam-images/economics/2026/higher-q12-ms-2.webp",
+   "exam-images/economics/2026/higher-q12-ms-3.webp",
+   "exam-images/economics/2026/higher-q12-ms-4.webp",
+   "exam-images/economics/2026/higher-q12-ms-5.webp",
+   "exam-images/economics/2026/higher-q12-ms-6.webp",
+   "exam-images/economics/2026/higher-q12-ms-7.webp",
+   "exam-images/economics/2026/higher-q12-ms-8.webp",
+   "exam-images/economics/2026/higher-q12-ms-9.webp",
+   "exam-images/economics/2026/higher-q12-ms-10.webp"
   ]
  },
  {
@@ -31646,6 +33271,17 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ10-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q13-ms-1.webp",
+   "exam-images/economics/2026/higher-q13-ms-2.webp",
+   "exam-images/economics/2026/higher-q13-ms-3.webp",
+   "exam-images/economics/2026/higher-q13-ms-4.webp",
+   "exam-images/economics/2026/higher-q13-ms-5.webp",
+   "exam-images/economics/2026/higher-q13-ms-6.webp",
+   "exam-images/economics/2026/higher-q13-ms-7.webp",
+   "exam-images/economics/2026/higher-q13-ms-8.webp",
+   "exam-images/economics/2026/higher-q13-ms-9.webp"
   ]
  },
  {
@@ -31808,6 +33444,18 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ4-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q14-ms-1.webp",
+   "exam-images/economics/2026/higher-q14-ms-2.webp",
+   "exam-images/economics/2026/higher-q14-ms-3.webp",
+   "exam-images/economics/2026/higher-q14-ms-4.webp",
+   "exam-images/economics/2026/higher-q14-ms-5.webp",
+   "exam-images/economics/2026/higher-q14-ms-6.webp",
+   "exam-images/economics/2026/higher-q14-ms-7.webp",
+   "exam-images/economics/2026/higher-q14-ms-8.webp",
+   "exam-images/economics/2026/higher-q14-ms-9.webp",
+   "exam-images/economics/2026/higher-q14-ms-10.webp"
   ]
  },
  {
@@ -31967,6 +33615,18 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q15-ms-1.webp",
+   "exam-images/economics/2026/higher-q15-ms-2.webp",
+   "exam-images/economics/2026/higher-q15-ms-3.webp",
+   "exam-images/economics/2026/higher-q15-ms-4.webp",
+   "exam-images/economics/2026/higher-q15-ms-5.webp",
+   "exam-images/economics/2026/higher-q15-ms-6.webp",
+   "exam-images/economics/2026/higher-q15-ms-7.webp",
+   "exam-images/economics/2026/higher-q15-ms-8.webp",
+   "exam-images/economics/2026/higher-q15-ms-9.webp",
+   "exam-images/economics/2026/higher-q15-ms-10.webp"
   ]
  },
  {
@@ -32128,6 +33788,15 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/higher-q16-ms-1.webp",
+   "exam-images/economics/2026/higher-q16-ms-2.webp",
+   "exam-images/economics/2026/higher-q16-ms-3.webp",
+   "exam-images/economics/2026/higher-q16-ms-4.webp",
+   "exam-images/economics/2026/higher-q16-ms-5.webp",
+   "exam-images/economics/2026/higher-q16-ms-6.webp",
+   "exam-images/economics/2026/higher-q16-ms-7.webp"
   ]
  },
  {
@@ -32177,6 +33846,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ18-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q1-ms-1.webp"
   ]
  },
  {
@@ -32226,6 +33898,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q2-ms-1.webp",
+   "exam-images/economics/2026/ordinary-q2-ms-2.webp"
   ]
  },
  {
@@ -32275,6 +33951,10 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ3-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q3-ms-1.webp",
+   "exam-images/economics/2026/ordinary-q3-ms-2.webp"
   ]
  },
  {
@@ -32324,6 +34004,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q4-ms-1.webp"
   ]
  },
  {
@@ -32358,6 +34041,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ16-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q5-ms-1.webp"
   ]
  },
  {
@@ -32392,6 +34078,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ7-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q6-ms-1.webp"
   ]
  },
  {
@@ -32426,6 +34115,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q7-ms-1.webp"
   ]
  },
  {
@@ -32460,6 +34152,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q8-ms-1.webp"
   ]
  },
  {
@@ -32494,6 +34189,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ13-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q9-ms-1.webp"
   ]
  },
  {
@@ -32543,6 +34241,9 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ12-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q10-ms-1.webp"
   ]
  },
  {
@@ -32669,6 +34370,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ8-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q11-ms-1.webp",
+   "exam-images/economics/2026/ordinary-q11-ms-2.webp",
+   "exam-images/economics/2026/ordinary-q11-ms-3.webp",
+   "exam-images/economics/2026/ordinary-q11-ms-4.webp"
   ]
  },
  {
@@ -32795,6 +34502,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ15-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q12-ms-1.webp",
+   "exam-images/economics/2026/ordinary-q12-ms-2.webp",
+   "exam-images/economics/2026/ordinary-q12-ms-3.webp",
+   "exam-images/economics/2026/ordinary-q12-ms-4.webp"
   ]
  },
  {
@@ -32936,6 +34649,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ17-s2"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q13-ms-1.webp",
+   "exam-images/economics/2026/ordinary-q13-ms-2.webp",
+   "exam-images/economics/2026/ordinary-q13-ms-3.webp",
+   "exam-images/economics/2026/ordinary-q13-ms-4.webp",
+   "exam-images/economics/2026/ordinary-q13-ms-5.webp"
   ]
  },
  {
@@ -33077,6 +34797,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ5-s1"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q14-ms-1.webp",
+   "exam-images/economics/2026/ordinary-q14-ms-2.webp",
+   "exam-images/economics/2026/ordinary-q14-ms-3.webp",
+   "exam-images/economics/2026/ordinary-q14-ms-4.webp"
   ]
  },
  {
@@ -33203,6 +34929,12 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ11-s3"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q15-ms-1.webp",
+   "exam-images/economics/2026/ordinary-q15-ms-2.webp",
+   "exam-images/economics/2026/ordinary-q15-ms-3.webp",
+   "exam-images/economics/2026/ordinary-q15-ms-4.webp"
   ]
  },
  {
@@ -33359,6 +35091,13 @@ window.EXAM_QUESTIONS_DB = (window.EXAM_QUESTIONS_DB || []).concat(
      "econ9-s4"
     ]
    }
+  ],
+  "schemeImages": [
+   "exam-images/economics/2026/ordinary-q16-ms-1.webp",
+   "exam-images/economics/2026/ordinary-q16-ms-2.webp",
+   "exam-images/economics/2026/ordinary-q16-ms-3.webp",
+   "exam-images/economics/2026/ordinary-q16-ms-4.webp",
+   "exam-images/economics/2026/ordinary-q16-ms-5.webp"
   ]
  }
 ]

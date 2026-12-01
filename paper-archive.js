@@ -206,7 +206,9 @@ function schemeForPaper(paper) {
   const schemes = (paperList(papersState.subjectId) || []).filter((p) => p.kind === "scheme" && p.year === paper.year
     && (p.level === paper.level || p.level === "common"));
   const period = paper.file.match(/(early|later)-modern/)?.[0];
-  return schemes.find((p) => period && p.file.includes(period)) || schemes[0] || null;
+  // a deferred paper opens the deferred scheme, and the main paper the main one (scheme_for in scheme_crops.py)
+  const sitting = schemes.find((p) => p.file.includes("deferred") === paper.file.includes("deferred"));
+  return schemes.find((p) => period && p.file.includes(period)) || sitting || schemes[0] || null;
 }
 
 // exam-images/<subject>/scheme-map.json (pipeline/rebuild/scheme_crops.py) says, for each page of

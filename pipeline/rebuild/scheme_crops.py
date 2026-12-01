@@ -252,6 +252,79 @@ def find_sectioned(doc):
 
 SECTIONED = {'home-economics'}
 
+# Subjects whose questions' scheme pages come from the exam-bank scan (the scheme agents' schemePages), because
+# their schemes' headings defeat find_questions: Economics' old Section B restarts at "1.", and several Physics
+# schemes print no margin numbers the detector trusts. Second sittings are keyed q101+ (crops.VARIANT_OFFSET).
+SCANNED = {'physics', 'economics'}
+
+
+def scanned_pages(subject):
+    """{bank key: [1-based scheme pages]} from the scheme scan results (later files win)."""
+    pages = {}
+    for f in sorted((DATA / subject).glob('old-run/*.jsonl')) + sorted((DATA / subject).glob('*.jsonl')):
+        for line in f.read_text().splitlines():
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            res = r.get('result')
+            if r.get('type') == 'result' and r.get('key', '').startswith('scheme:') and isinstance(res, dict) \
+                    and res.get('schemePages'):
+                pages[r['key'][7:]] = res['schemePages']
+    return pages
+
+
+def deferred_key(key):
+    """A q101+ key from 2021 on is the deferred sitting; before then (Economics) it is the main paper's Section B."""
+    year, _, q = key.split('-')
+    return int(q[1:]) > 100 and int(year) >= 2021
+
+
+# A scanned scheme's question start: "Question 12" anywhere on its line (current Economics centres it), or "Q1 ...",
+# "7. This diagram ..." at the very left margin (old Economics runs the number into the text; lists sit further in)
+QUESTION_WORD = re.compile(r'^Question\s+(?P<n>\d{1,2})\b', re.I)
+INLINE = re.compile(r'^(?:Q\.?\s?(?P<q>\d{1,2})\b|(?P<n>\d{1,2})\.(?:\s|$))')
+
+
+def printed_number(x0, text):
+    m = QUESTION_WORD.match(text) or (x0 < 110 and (HEADING.match(text) or BARE.match(text)))
+    if m:
+        return int(m.group('n'))
+    m = x0 < 60 and INLINE.match(text)
+    return int(m.group('q') or m.group('n')) if m else None
+
+
+def scanned_questions(doc, keys):
+    """find_questions' shape from scanned pages: [(key, pages)]. A question starts at its printed number
+    (n % 100) at the left margin of its first page, else the page top, and runs to the next question's start
+    or the end of its own last page."""
+    pages = [lines_of(page) for page in doc]
+
+    def cursor(pno):
+        head = [b[3] for b, t in pages[pno] if b[1] < HEAD_ZONE and HEAD.search(t) and not BREAK.match(t)]
+        return max(head) + 2 if head else TOP_Y
+
+    starts = []
+    for key, pnos in keys:
+        first, last = min(pnos) - 1, min(max(pnos), len(doc)) - 1
+        n = int(key.rsplit('-q', 1)[1]) % 100
+        ys = [b[1] for b, t in pages[first] if printed_number(b[0], t) == n]
+        starts.append((first, ys[0] - 3 if ys else cursor(first), key, last))
+    starts.sort()
+    out = []
+    for i, (first, y0, key, last) in enumerate(starts):
+        nxt = starts[i + 1] if i + 1 < len(starts) else None
+        end_p, end_y = (nxt[0], nxt[1]) if nxt and first <= nxt[0] <= last else (last, None)
+        segments = []
+        for pno in range(first, end_p + 1):
+            top = y0 if pno == first else cursor(pno)
+            bottom = end_y if pno == end_p and end_y is not None else scheme_footer(doc[pno], pages[pno])
+            if bottom - top < 20:            # two questions with no findable start on one page: give both the page
+                top, bottom = cursor(pno), scheme_footer(doc[pno], pages[pno])
+            segments.append((pno, top, bottom))
+        out.append({'number': int(key.rsplit('-q', 1)[1]), 'paper': 0, 'segments': segments, 'key': key})
+    return out
+
 
 def qkey_of(q):
     """A found question's key after year-level: q7, p2-q7 (Maths), partone (Geography), b3 (Home Ec)."""
@@ -347,16 +420,26 @@ def has_text(text):
 
 def crop(subject, wanted):
     manifest = {}
-    for pdf in sorted((ROOT / 'exam-papers' / subject).glob('*-marking-scheme.pdf')):
+    scanned = scanned_pages(subject) if subject in SCANNED else {}
+    deferred_done = set()
+    for pdf in sorted((ROOT / 'exam-papers' / subject).glob('*-marking-scheme*.pdf' if scanned else '*-marking-scheme.pdf')):
         year, level = pdf.name.split('-')[:2]
         if f'{year}-{level}' not in wanted or 'early-modern' in pdf.name:
             continue                     # a year the bank has no questions from, or History's other period
         doc = fitz.open(pdf)
         img_dir = ROOT / 'exam-images' / subject / year
         img_dir.mkdir(parents=True, exist_ok=True)
+        deferred = 'deferred' in pdf.name
         for old in img_dir.glob(f'{level}-*-ms-*.webp'):
-            old.unlink()                 # a rerun may cut a question into fewer pieces
-        for q in find_questions(doc, subject):
+            # a rerun may cut a question into fewer pieces; a year's two sittings share the folder
+            if not scanned or deferred_key(f'{year}-{level}-{old.name.split("-")[1]}') == deferred:
+                old.unlink()
+        if scanned:
+            keys = [(k, v) for k, v in scanned.items() if k.startswith(f'{year}-{level}-') and deferred_key(k) == deferred]
+            found = scanned_questions(doc, keys)
+        else:
+            found = find_questions(doc, subject)
+        for q in found:
             qkey = qkey_of(q)
             images = []
             for pno, y0, y1 in q['segments']:
@@ -370,7 +453,8 @@ def crop(subject, wanted):
                 images.append(f'exam-images/{subject}/{year}/{name}')
             manifest[f'{year}-{level}-{qkey}'] = {
                 'scheme': f'exam-papers/{subject}/{pdf.name}',
-                'pages': sorted({p + 1 for p, _, _ in q['segments']}), 'images': images}
+                'pages': sorted({p + 1 for p, _, _ in q['segments']}), 'images': images,
+                **({'start': [q['segments'][0][0] + 1, round(q['segments'][0][1])]} if scanned else {})}
         print(f'{pdf.name:40} {sum(k.startswith(f"{year}-{level}-") for k in manifest):3} questions')
     path = DATA / subject / 'scheme-crops.json'
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -395,7 +479,9 @@ def scheme_for(paper, schemes):
     year, level = paper.split('-')[:2]
     found = [f for f in schemes if f.startswith(f'{year}-{level}-') or f.startswith(f'{year}-common-')]
     period = re.search(r'(early|later)-modern', paper)
-    return next((f for f in found if period and period.group(0) in f), found[0] if found else None)
+    # a deferred paper opens the deferred scheme, and the main paper the main one
+    sitting = next((f for f in found if ('deferred' in f) == ('deferred' in paper)), None)
+    return next((f for f in found if period and period.group(0) in f), sitting or (found[0] if found else None))
 
 
 REAL_SHARE = 150    # points of a page: more than a question's last lines carried over
@@ -446,13 +532,17 @@ def page_map(subject):
     from hashlib import md5
     from crops import paper_pdf
     folder = ROOT / 'exam-papers' / subject
-    schemes = sorted(f.name for f in folder.glob('*-marking-scheme.pdf'))
+    schemes = sorted(f.name for f in folder.glob('*-marking-scheme*.pdf' if subject in SCANNED else '*-marking-scheme.pdf'))
+    crop_file = DATA / subject / 'scheme-crops.json'
+    scanned = json.loads(crop_file.read_text()) if subject in SCANNED and crop_file.exists() else {}
     papers = sorted(f for f in folder.glob('*.pdf') if 'marking-scheme' not in f.name)
     public = {md5(f.read_bytes()).hexdigest(): f.name for f in papers}
 
     starts = {}       # (scheme file, early modern?) -> {question key: [scheme page, y]}
 
     def scheme_starts(name, early):
+        if (name, early) not in starts and any(v['scheme'].endswith('/' + name) for v in scanned.values()):
+            starts[name, early] = {k: v['start'] for k, v in scanned.items() if v['scheme'].endswith('/' + name)}
         if (name, early) not in starts:
             year, level = name.split('-')[:2]
             starts[name, early] = {}
