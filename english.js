@@ -5,7 +5,7 @@
   const COURSE = window.ENGLISH_COURSE;
   const BANK = window.ENGLISH_BANK;
   const esc = (s) => escapeHtml(String(s ?? ""));
-  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", picked: [], draft: null, editingCopy: false, matches: {} };
+  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, draft: null, editingCopy: false, matches: {} };
   // Full poem text, where the poem is public domain (english-poems.js)
   const poemText = (srcId, title) => window.ENGLISH_POEMS?.[srcId]?.[title];
 
@@ -172,7 +172,7 @@
         </div>
       </header>`;
     const poems = !src.poems ? "" : `
-      <p class="field-hint">Open a poem to read it, then tap its lines to save them as a quote, word for word.</p>
+      <p class="field-hint">Open a poem, then tap the first and last word of a quote to save it, word for word.</p>
       <div class="exam-type-chips">${src.poems.map((t, i) => `<button type="button" class="exam-type-chip" onclick="English.read(${i})">${esc(t)}</button>`).join("")}</div>`;
     if (!qs.length) return `${head}${poems}<p class="field-hint">Add the quotes from your class notes. You'll be tested by typing them out.</p>`;
     // Group by poem / scene, in the order the course lists them
@@ -190,6 +190,9 @@
   const copyKey = () => `${ui.source}|${ui.reading}`;
   // The poem's lines: the public-domain text, else the copy the student pasted (kept in their account only)
   const readingLines = () => (poemText(ui.source, ui.reading)?.text ?? mine().texts?.[copyKey()] ?? "").split("\n");
+  // Every word of the poem in order, keeping its punctuation, so a picked span is copied exactly
+  const poemWords = (lines) => lines.flatMap((l, i) => l.trim().split(/\s+/).filter(Boolean).map((w) => ({ i, w })));
+  const inSel = (k) => ui.sel && k >= ui.sel.a && k <= ui.sel.b;
 
   function poemHtml(src) {
     const poem = poemText(src.id, ui.reading), set = lineSet(src.id, ui.reading);
@@ -223,12 +226,18 @@
       : `<span class="eng-line-mark is-off">Not exact</span>`);
     return `${head}
       ${own && checked.length ? `<p class="eng-copy-check ${exact === checked.length ? "is-right" : ""}">${exact} of ${checked.length} lines match the official text word for word${exact < checked.length ? ". Fix the ones marked Not exact." : "."}</p>` : ""}
-      <div class="eng-poem">${lines.map((l, i) => l.trim()
-        ? `<button type="button" class="eng-line" aria-pressed="${ui.picked.includes(i)}" onclick="English.line(${i})">${esc(l)}${mark(i)}</button>`
-        : `<span class="eng-stanza-break"></span>`).join("")}</div>
+      <div class="eng-poem">${(() => {
+        let k = 0; // running word index across the poem
+        return lines.map((l, i) => {
+          if (!l.trim()) return `<span class="eng-stanza-break"></span>`;
+          const ws = l.trim().split(/\s+/).map((w) => { const n = k++;
+            return `<button type="button" class="eng-word ${ui.sel && !ui.sel.done && n === ui.sel.a ? "is-start" : ""}" aria-pressed="${!!inSel(n)}" onclick="English.word(${n})">${esc(w)}</button>`; });
+          return `<div class="eng-line"><span class="eng-indent">${l.match(/^\s*/)[0]}</span>${ws.join(" ")}${mark(i)}</div>`;
+        }).join("");
+      })()}</div>
       <div class="study-controls eng-poem-actions">
         ${own ? `<button type="button" class="button-secondary" onclick="English.editCopy(true)">Edit my copy</button>` : ""}
-        <button type="button" class="button-primary" ${ui.picked.length ? "" : "disabled"} onclick="English.quoteLines()">${ui.picked.length ? `Save ${ui.picked.length === 1 ? "line" : `${ui.picked.length} lines`} as a quote` : "Tap lines to pick a quote"}</button>
+        <button type="button" class="button-primary" ${ui.sel?.done ? "" : "disabled"} onclick="English.quoteLines()">${!ui.sel ? "Tap the first word of a quote" : !ui.sel.done ? "Now tap its last word" : `Save ${ui.sel.b - ui.sel.a + 1} words as a quote`}</button>
       </div>`;
   }
 
@@ -365,7 +374,7 @@
     source(id) { ui.source = id; ui.adding = false; ui.practice = null; ui.reading = ""; redraw(); },
     adding(on) { ui.adding = on; if (!on) ui.draft = null; redraw(); },
     read(i) {
-      ui.reading = sources().find((x) => x.id === ui.source)?.poems?.[i] || ""; ui.picked = []; ui.editingCopy = false;
+      ui.reading = sources().find((x) => x.id === ui.source)?.poems?.[i] || ""; ui.sel = null; ui.editingCopy = false;
       redraw(); window.scrollTo?.(0, 0);
       if (ui.reading && !poemText(ui.source, ui.reading)) English.recheck();
     },
@@ -381,7 +390,7 @@
       const m = mine();
       m.texts = { ...(m.texts || {}), [copyKey()]: text };
       if (!text) delete m.texts[copyKey()];
-      ui.editingCopy = false; ui.picked = [];
+      ui.editingCopy = false; ui.sel = null;
       save(); English.recheck();
     },
     async recheck() {
@@ -393,21 +402,46 @@
     // Live check under the quote box: each line of the quote, against the poem's fingerprints
     async checkDraft(form) {
       const out = form.querySelector(".eng-draft-check"), title = form.work?.value;
-      if (!out || !lineSet(ui.source, title)?.lines) return;
-      const parts = form.text.value.split(/\s*(?:\/|\n)\s*/).filter((p) => p.trim());
-      const m = await matchLines(ui.source, title, parts);
-      const off = m.map((x, i) => (x === 0 ? i + 1 : 0)).filter(Boolean), ok = m.filter((x) => x > 0);
-      out.className = `field-hint eng-draft-check ${off.length ? "" : ok.length ? "is-right" : ""}`;
-      out.textContent = !parts.length ? "" : off.length
-        ? `${off.length === 1 && parts.length === 1 ? "This isn't" : `Line ${off.join(", ")} of your quote isn't`} a word-for-word line of the poem. Check it, or it may be part of a line.`
-        : ok.length ? `Word for word: line ${ok.join(", ")} of the poem.` : "";
+      if (!out || !title) return;
+      const q = words(form.text.value);
+      const say = (msg, right = false) => { out.textContent = msg; out.className = `field-hint eng-draft-check ${right ? "is-right" : ""}`; };
+      if (!q.length) return say("");
+      const key = `${ui.source}|${title}`, pd = poemText(ui.source, title)?.text, text = pd ?? mine().texts?.[key];
+      if (!text) {
+        // No text to look in: whole lines can still be checked against the fingerprints
+        const parts = form.text.value.split(/\s*(?:\/|\n)\s*/).filter((p) => p.trim());
+        const m = await matchLines(ui.source, title, parts);
+        if (!lineSet(ui.source, title)?.lines) return say("");
+        return m.every((x) => x > 0) ? say(`Word for word: line ${m.join(", ")} of the poem.`, true)
+          : say("Can't confirm this yet. Paste your copy of the poem (open it from the poem list) to check part-lines.");
+      }
+      // Look for the quote's words, in order, in the poem; with the student's copy, only lines confirmed
+      // against the official fingerprints count as word for word
+      const lines = text.split("\n");
+      const m = pd ? null : (ui.matches[key] ??= await matchLines(ui.source, title, lines));
+      let n = 0;
+      const nums = lines.map((l) => (l.trim() ? ++n : 0));
+      const flat = lines.flatMap((l, i) => words(l).map((w) => ({ w, i })));
+      let hit = null;
+      for (let st = 0; st + q.length <= flat.length && !hit; st++) if (q.every((w, j) => flat[st + j].w === w)) hit = flat.slice(st, st + q.length);
+      if (!hit) return say(`That isn't in ${pd ? "the poem" : "your copy"} word for word. Check the spelling, or tap it out from the poem.`);
+      const ls = [...new Set(hit.map((h) => h.i))];
+      if (m && ls.some((i) => m[i] === 0)) return say("It's in your copy, but that line of your copy doesn't match the official text.");
+      const where = ls.map((i) => (m ? m[i] : nums[i])).filter(Boolean);
+      say(`Word for word${where.length ? `: line ${where.join("–")}` : ""}.`, true);
     },
-    line(i) { ui.picked = ui.picked.includes(i) ? ui.picked.filter((x) => x !== i) : [...ui.picked, i].sort((a, b) => a - b); redraw(); },
-    quoteLines() {
-      const lines = readingLines();
-      ui.draft = { work: ui.reading, text: ui.picked.map((i) => lines[i].trim()).join(" / ") };
-      ui.adding = true; ui.reading = ""; ui.picked = [];
+    // First tap marks the start, second tap the end (either order); a third tap starts again
+    word(k) {
+      ui.sel = !ui.sel || ui.sel.done ? { a: k, b: k, done: false } : { a: Math.min(ui.sel.a, k), b: Math.max(ui.sel.a, k), done: true };
       redraw();
+    },
+    quoteLines() {
+      const picked = poemWords(readingLines()).slice(ui.sel.a, ui.sel.b + 1);
+      const text = picked.map((p, n) => (n && p.i !== picked[n - 1].i ? " / " : n ? " " : "") + p.w).join("");
+      ui.draft = { work: ui.reading, text };
+      ui.adding = true; ui.reading = ""; ui.sel = null;
+      redraw();
+      English.checkDraft(els.sectionPanel.querySelector(".own-card-form"));
     },
     add(event) {
       event.preventDefault();
