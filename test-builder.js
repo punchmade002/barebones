@@ -6,6 +6,8 @@
   // own marks-per-minute rate (EXAM_BREAKDOWN), so they match the real exam.
   const FLASHCARD_SECONDS = { "pick-term": 30, "pick-definition": 35, cloze: 45, recall: 90 };
   const QUICK_AUTHORED_SECONDS = { mcq: 40, tf: 25 };
+  // Near-miss questions on the top Crunch points (<subject>-point-mcqs.js): four sentence-length options.
+  const POINT_MCQ_SECONDS = 45;
   const FALLBACK_SECONDS_PER_MARK = 30;
   const MIN_EXAM_SECONDS = 60;
 
@@ -443,6 +445,7 @@
    *   examGroupsFor(chapter) -> EXAM_QUESTIONS_DB groups,
    *   authoredFor(chapter)   -> [{ outcomeId, question }] (hand-written outcome questions),
    *   prompts                -> FLASHCARD_TEST_PROMPTS[chapterId][term] = written prompt
+   *   pointMcqs              -> POINT_MCQS[subjectId]: { pointId: { c: chapterId, lv, q, a, d: [3] } }
    * }
    */
   function buildPool(input) {
@@ -485,6 +488,11 @@
       });
     });
 
+    const inScope = new Set(Object.keys(chapterTitles));
+    const pointQuestions = Object.entries(input.pointMcqs || {})
+      .filter(([, p]) => inScope.has(p.c) && p.q && p.a && p.d?.length === 3)
+      .map(([id, p]) => ({ id, chapterId: p.c, level: p.lv, q: p.q, a: p.a, d: p.d }));
+
     const clozeContext = {
       idf: buildIdf(corpusCards),
       termStems: new Set(
@@ -506,6 +514,7 @@
     return {
       subjectId: input.subjectId,
       cards,
+      pointQuestions,
       corpusCards,
       clozeVocab,
       examGroups,
@@ -638,6 +647,31 @@
     return items;
   }
 
+  // Point questions go first; old flashcards and exam questions only fill the time left.
+  // No outcomeId: these are not flashcards, so they must not tick cards off as learned.
+  function pickPointQuestions(pool, budget, random) {
+    const items = [];
+    let remaining = budget;
+    for (const p of interleaveByChapter(pool.pointQuestions || [], random)) {
+      if (remaining < POINT_MCQ_SECONDS) break;
+      items.push({
+        id: `pt-${p.id}`,
+        bucket: "flashcard",
+        kind: "mcq",
+        chapterId: p.chapterId,
+        pointId: p.id,
+        term: p.q,
+        definition: p.a,
+        prompt: p.q,
+        marks: 1,
+        seconds: POINT_MCQ_SECONDS,
+        ...withOptions(p.a, p.d, random),
+      });
+      remaining -= POINT_MCQ_SECONDS;
+    }
+    return items;
+  }
+
   function examPartItem(entry, slot, isContinuation) {
     const { group } = entry;
     const { part } = slot;
@@ -735,7 +769,13 @@
    */
   function assembleTest(pool, options = {}) {
     const random = options.random || Math.random;
-    const budget = Math.max(1, Number(options.minutes) || 10) * 60;
+    const fullBudget = Math.max(1, Number(options.minutes) || 10) * 60;
+    // "All exam questions" means past-paper style only, so it skips the point questions.
+    const points = options.mix === "all-exam" ? [] : pickPointQuestions(pool, fullBudget, random);
+    const budget = fullBudget - points.reduce((s, i) => s + i.seconds, 0);
+    if (budget < POINT_MCQ_SECONDS) {
+      return { items: points, budgetSeconds: fullBudget, plannedSeconds: fullBudget - budget, chapterIds: Array.from(new Set(points.map((i) => i.chapterId))) };
+    }
     const hasCards = pool.cards.length > 0;
     const hasExam = pool.examGroups.length > 0 || pool.authored.length > 0;
     const share = !hasExam ? 1 : !hasCards ? 0 : MIX_FLASHCARD_SHARE[options.mix] ?? 0.5;
@@ -765,11 +805,11 @@
       item.continuation = Boolean(item.groupId) && examItems[i - 1]?.groupId === item.groupId;
     });
 
-    const items = flashcards.concat(examItems);
+    const items = points.concat(flashcards, examItems);
     const plannedSeconds = items.reduce((s, i) => s + i.seconds, 0);
     return {
       items,
-      budgetSeconds: budget,
+      budgetSeconds: fullBudget,
       plannedSeconds,
       chapterIds: Array.from(new Set(items.map((i) => i.chapterId))),
     };

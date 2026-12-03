@@ -28,15 +28,28 @@ For every ID, write one multiple-choice question that tests the POINT.
     point. Each of the three gets something different wrong.
   - Never true by accident. Never nonsense, never a bare "does not" flip of the whole sentence, never
     "all/none of the above", never giveaway absolutes ("always", "never") that `a` lacks.
+  - **No majority giveaway.** If every wrong answer changes a different single detail of `a`, then `a`
+    is the option that agrees with the majority on every detail, and a student can find it without
+    knowing anything. Avoid that:
+    - Two testable details (e.g. which boundary + what the waves do): build the four options as a
+      2×2 grid (right/right = `a`, right/wrong, wrong/right, wrong/wrong), so each version of each
+      detail appears in exactly two options.
+    - One testable detail: three different wrong values for it (e.g. 2.5 cm → 25 cm, 2.5 m, 0.25 cm).
+    - Three or more details: make the wrong versions recur, so that on each detail at least one wrong
+      version appears in as many options as the right one. Check: going detail by detail and picking
+      the most common version must not rebuild `a`.
 
 Example. POINT: "Plates move a few centimetres a year; the Atlantic is widening by about 2.5 cm a year,
 roughly the rate a fingernail grows."
 
     {"q": "How fast is the Atlantic Ocean widening, and what is that rate usually compared to?",
      "a": "About 2.5 cm a year, roughly the rate a fingernail grows.",
-     "d": ["About 2.5 m a year, roughly the rate a hedge grows.",
-           "About 25 cm a year, roughly the rate hair grows.",
-           "About 2.5 cm a year, but only during major earthquakes."]}
+     "d": ["About 2.5 cm a year, roughly the rate a tree trunk thickens.",
+           "About 25 cm a year, roughly the rate a fingernail grows.",
+           "About 25 cm a year, roughly the rate a tree trunk thickens."]}
+
+(Two details, rate and comparison, as a 2×2 grid: "2.5 cm" and "25 cm" each appear twice, and so do
+"fingernail" and "tree trunk", so only knowing the point finds the answer.)
 
 If a POINT holds no testable fact (pure framing such as "Learn the clues below"), write
 `{"skip": true}` for that ID.

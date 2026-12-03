@@ -114,5 +114,22 @@ def merge(subject):
     print(f"{subject}: {len(bank)} questions, {len(skipped)} skipped, {len(problems)} rejected, {len(missing)} missing (see {out / 'problems.txt'})")
 
 
+def check_package(subject, n):
+    """Problems in one agent output, printed for the agent to fix. Writes nothing (agents run this in parallel)."""
+    out = ROOT / "drafts" / "point-mcqs" / subject
+    ids = re.findall(r"^ID (\S+)$", (out / "in" / f"{n}.txt").read_text(), re.M)
+    try:
+        result = json.loads((out / "out" / f"{n}.json").read_text())
+    except (OSError, ValueError) as e:
+        print(f"cannot read out/{n}.json: {e}")
+        return
+    errs = [f"missing {i}" for i in ids if i not in result] + [f"extra {i}" for i in result if i not in ids]
+    errs += [f"{i}: {e}" for i, q in result.items() if not q.get("skip") for e in check(q)]
+    print("\n".join(errs) if errs else f"OK: {len(ids)} ids, {sum(1 for q in result.values() if q.get('skip'))} skipped")
+
+
 if __name__ == "__main__":
-    {"package": package, "merge": merge}[sys.argv[2]](sys.argv[1])
+    if sys.argv[2] == "check":
+        check_package(sys.argv[1], sys.argv[3])
+    else:
+        {"package": package, "merge": merge}[sys.argv[2]](sys.argv[1])
