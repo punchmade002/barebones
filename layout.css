@@ -633,14 +633,42 @@ body:not([data-subject]) .auth-close { display: none; }
 .eng-group { margin: 0.9rem 0 0.45rem; color: var(--ink-2); font-size: 0.8rem; font-weight: 650; }
 .eng-warn { margin: 0 0 0.6rem; padding: 0.6rem 0.8rem; border-radius: var(--r-md); background: var(--highlight-orange-soft); color: var(--ink); font-size: 0.88rem; }
 .eng-next { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.5rem 0 0; }
-.eng-next a { width: auto; padding-inline: 1.25rem; text-decoration: none; }
+.eng-next a { width: auto; padding-inline: 1.25rem; border-radius: var(--r-full); text-decoration: none; }
 /* Many sources (single text + up to 8 poets + 3 texts): scroll sideways rather than wrap */
 .eng-tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 
 .eng-quotes-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.5rem; }
 .eng-quotes-head .field-hint { margin: 0.15rem 0 0; }
 .eng-actions { display: flex; gap: 0.5rem; }
-.eng-actions button { width: auto; padding-inline: 1.1rem; }
+.eng-actions { flex-wrap: wrap; }
+.eng-actions button, .eng-actions a { width: auto; padding-inline: 1.1rem; text-decoration: none; }
+.eng-lead { margin: 0 0 0.5rem; font-weight: 650; }
+.eng-copyright { margin: 0.25rem 0 0.75rem; padding: 0.7rem 0.9rem; border-radius: var(--r-sm); background: var(--accent-xlight); color: var(--ink-2); line-height: 1.5; }
+.eng-work span { margin-left: 0.4rem; color: var(--muted); font-weight: 500; }
+.eng-work span.is-done { color: var(--success); }
+
+/* Quotes overview: one row per text or poet, learned against the recommended number */
+.eng-ov { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.eng-ov li + li { border-top: 1px solid var(--line); }
+.eng-ov-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.35rem 1rem; width: 100%; padding: 0.8rem 0; border: 0; border-radius: 0; background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
+.eng-ov-row:hover strong { color: var(--accent-strong); }
+.eng-ov-name { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+.eng-ov-name .field-hint { margin: 0; }
+.eng-ov-count { align-self: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+.eng-ov-bar { grid-column: 1 / -1; height: 6px; border-radius: var(--r-full); background: var(--line); overflow: hidden; }
+.eng-ov-bar span { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+
+/* Phones: headers stack, actions go full width so nothing is pushed off screen */
+@media (max-width: 560px) {
+  .eng-quotes-head { flex-direction: column; align-items: stretch; }
+  .eng-actions { width: 100%; }
+  .eng-actions > * { flex: 1 1 auto; justify-content: center; text-align: center; }
+  .eng-poem { margin-inline: -0.4rem; }
+  .eng-line { padding-inline: 0.3rem; font-size: 0.98rem; }
+  .eng-poem-actions { flex-wrap: wrap; }
+  .eng-poem-actions button { flex: 1 1 auto; }
+  .eng-practice-head { flex-wrap: wrap; }
+}
 .eng-work { margin: 1.2rem 0 0.3rem; color: var(--ink-2); font-size: 0.85rem; font-weight: 650; }
 .eng-quote-list { list-style: none; margin: 0; padding: 0; }
 .eng-quote-list li { padding: 0.6rem 0; border-top: 1px solid var(--line); }
@@ -667,6 +695,8 @@ body:not([data-subject]) .auth-close { display: none; }
 .eng-q p { margin: 0 0 0.4rem; max-width: 75ch; line-height: 1.6; }
 .eng-q strong { display: block; margin-bottom: 0.25rem; }
 .eng-or { color: var(--muted); font-size: 0.8rem; font-style: italic; }
+.eng-q .eng-comp-type { margin: 0.75rem 0 0.15rem; font-size: 0.85rem; font-weight: 600; color: var(--ink); }
+.eng-marks { display: inline-block; margin-left: 0.25rem; padding: 0 0.45rem; border-radius: var(--r-full); background: var(--accent-xlight); color: var(--accent-strong); font-size: 0.75rem; font-weight: 700; white-space: nowrap; }
 .eng > .exam-type-chips { margin-bottom: 0.5rem; }
 .eng-practice-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
 .eng-practice-head .field-hint { margin: 0; }
