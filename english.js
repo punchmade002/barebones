@@ -424,7 +424,7 @@
     const counts = Object.fromEntries(COURSE.modes.higher.map((m) => [m, all.filter((x) => x.modes.includes(m)).length]));
     const shown = all.filter((x) => !ui.mMode || x.modes.includes(ui.mMode));
     return `${tabs}<div class="section-card eng">
-      <p class="field-hint">The moments that shape ${esc(src.title)}'s themes, cultural context and outlook, in the order they happen. Learn what happens, where, and why it matters.</p>
+      <p class="field-hint">The moments that shape the themes, cultural context and outlook of ${esc(src.title)}, in the order they happen. Learn what happens, where, and why it matters.</p>
       <div class="exam-type-chips">${chip(!ui.mMode, "English.mMode('')", "All", String(all.length))}${Object.entries(counts)
         .map(([m, n]) => chip(ui.mMode === m, `English.mMode('${esc(m)}')`, m, String(n))).join("")}</div>
       <ol class="eng-moments">${shown.map((x) => `<li>
