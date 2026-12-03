@@ -103,5 +103,9 @@ test("Paper 1 bank: every year has 3+ texts whose Question A and B marks add up,
       assert.equal(marks(t.qa.join(" ")), full, `${y.year} Question A marks`);
       assert.equal(marks(t.qb), full, `${y.year} Question B marks`);
     }
+    for (const c of y.compositions) {
+      assert.match(c.type, /^[A-Z]/, `${y.year} composition type is capitalised`);
+      assert.doesNotMatch(c.q, /Page \d+ of \d+|Acknowledg|examination material|https?:/i, `${y.year} composition has page furniture`);
+    }
   }
 });

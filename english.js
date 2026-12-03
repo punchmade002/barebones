@@ -1,11 +1,11 @@
-// English sections on /app/english/: Your course (picker), Quotes (learner) and Past questions (Paper 2 bank).
+// English sections on /app/english/: Your course (picker), Quotes (learner), Key moments and Past questions.
 // Loaded with the English subject pack (subject-packs.js) after english-course.js and english-bank.js.
 // Draws into app.js's section panel and uses its globals (els, subjectSection, getCurrentUser, persist, escapeHtml).
 (function () {
   const COURSE = window.ENGLISH_COURSE;
   const BANK = window.ENGLISH_BANK;
   const esc = (s) => escapeHtml(String(s ?? ""));
-  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, p1: "a", p1type: "", draft: null, editingCopy: false, matches: {}, picking: false };
+  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, p1type: "", draft: null, editingCopy: false, matches: {}, picking: false, mText: "", mMode: "" };
   // How many quotes to learn: 4 a poem (5 is ideal), 12 for the single text, 10 for each comparative text
   const TARGET = { poem: 4, poemIdeal: 5, "Single text": 12, Comparative: 10 };
   // Full poem text, where the poem is public domain (english-poems.js)
@@ -352,34 +352,17 @@
   const marks = (n) => `<span class="eng-marks">${n} marks</span>`;
   const withMarks = (text, fixed) => esc(text).replace(/\((\d{2})\)/g, (_, n) => marks(n)).replace(/ \(b\) /g, "<br>(b) ") + (fixed ? ` ${marks(fixed)}` : "");
   const partsHtml = (parts, fixed) => parts.map((p) => `<p>${withMarks(p, fixed)}</p>`).join(`<p class="eng-or">or</p>`);
-  // Paper 1: the three unseen texts (Question A on one, Question B on another) and the seven compositions
+  // Paper 1: the composing titles (Section II); students pick one of seven, so they filter by type
   function paper1Html() {
     const years = [...BANK.paper1].sort(yearsDesc);
-    const views = [["a", "Question A"], ["b", "Question B"], ["comp", "Composing"]];
-    const label = (t, i) => `<strong>Text ${i + 1}${t.title ? `: ${esc(t.title)}` : ""}</strong>`;
-    // Question B tasks and compositions filter by type (article, speech, short story...), most common first
-    const typeChips = (types) => {
-      const counts = {};
-      types.forEach((t) => { counts[t] = (counts[t] || 0) + 1; });
-      return `<div class="exam-type-chips">${chip(!ui.p1type, "English.p1type('')", "All")}${Object.entries(counts).sort((a, b) => b[1] - a[1])
-        .map(([t, n]) => chip(ui.p1type === t, `English.p1type('${esc(t)}')`, t, String(n))).join("")}</div>`;
-    };
+    const counts = {};
+    years.forEach((y) => y.compositions.forEach((c) => { counts[c.type] = (counts[c.type] || 0) + 1; }));
     const keep = (type) => !ui.p1type || type === ui.p1type;
-    let list = "";
-    if (ui.p1 === "b") {
-      list = typeChips(years.flatMap((y) => y.texts.map((t) => t.qbType))) + `<ol class="eng-qs">${years.filter((y) => y.texts.some((t) => keep(t.qbType))).map((y) =>
-        qItem(y.year, y.texts.map((t, i) => (keep(t.qbType) ? `${label(t, i)}<p>${withMarks(t.qb)} <span class="eng-tag">${esc(t.qbType)}</span></p>` : "")).join(""))).join("")}</ol>`;
-    } else if (ui.p1 === "comp") {
-      list = typeChips(years.flatMap((y) => y.compositions.map((c) => c.type))) + `<ol class="eng-qs">${years.filter((y) => y.compositions.some((c) => keep(c.type))).map((y) =>
-        qItem(y.year, `<p class="field-hint">Theme: ${esc(y.theme || "")}</p>${y.compositions.map((c, i) => (keep(c.type)
-          ? `<p>${i + 1}. ${withMarks(c.q, 100)} <span class="eng-tag">${esc(c.type)}</span></p>` : "")).join("")}`)).join("")}</ol>`;
-    } else {
-      list = `<ol class="eng-qs">${years.map((y) => qItem(y.year, `<p class="field-hint">Theme: ${esc(y.theme || "")}</p>${y.texts.map((t, i) =>
-        `${label(t, i)}${t.qa.map((p) => `<p>${withMarks(p)}</p>`).join("")}`).join("")}`)).join("")}</ol>`;
-    }
-    return `<div class="exam-type-chips">${views.map(([id, l]) => chip(ui.p1 === id, `English.p1('${id}')`, l)).join("")}</div>
-      <p class="field-hint">${ui.p1 === "comp" ? "Section II: write one composition from seven titles."
-        : "Section I: answer a Question A on one text and a Question B on a different text."}</p>${list}`;
+    const chips = `<div class="exam-type-chips">${chip(!ui.p1type, "English.p1type('')", "All")}${Object.entries(counts).sort((x, y) => y[1] - x[1])
+      .map(([t, n]) => chip(ui.p1type === t, `English.p1type('${esc(t)}')`, t, String(n))).join("")}</div>`;
+    return `<p class="field-hint">Composing: write one composition from seven titles, 100 marks.</p>${chips}<ol class="eng-qs">${years
+      .filter((y) => y.compositions.some((c) => keep(c.type))).map((y) => qItem(y.year, `<p class="field-hint">Theme: ${esc(y.theme || "")}</p>${y.compositions
+        .map((c, i) => (keep(c.type) ? `<h4 class="eng-comp-type">${esc(c.type)}</h4><p>${i + 1}. ${withMarks(c.q, 100)}</p>` : "")).join("")}`)).join("")}</ol>`;
   }
   const qItem = (year, body) => `<li><span class="eng-year">${year}</span><div class="eng-q">${body}</div></li>`;
 
@@ -426,13 +409,39 @@
     return `${nav}<div class="section-card eng">${note}${body}</div>`;
   }
 
+  // ── Key moments ─────────────────────────────
+  // Turning points in each studied text (english-moments.js), in our own words with a chapter or scene
+  // reference, tagged with the comparative modes they matter for
+  function momentsHtml() {
+    const list = sources().filter((s) => s.kind !== "Poet");
+    if (!list.length || ui.picking) return emptyHtml("Pick your texts to see their key moments.");
+    if (!list.some((s) => s.id === ui.mText)) ui.mText = list[0].id;
+    const src = list.find((s) => s.id === ui.mText);
+    const tabs = `<div><div class="exam-views eng-tabs" role="tablist" aria-label="Texts">${list.map((s) => `
+      <button type="button" role="tab" class="exam-view ${s.id === ui.mText ? "active" : ""}" aria-selected="${s.id === ui.mText}" onclick="English.mText('${s.id}')">${esc(s.title)}</button>`).join("")}</div></div>`;
+    const all = window.ENGLISH_MOMENTS?.[src.id];
+    if (!all) return `${tabs}<div class="section-card eng"><p class="eng-copyright">Key moments for ${esc(src.title)} aren't in the app yet.</p></div>`;
+    const counts = Object.fromEntries(COURSE.modes.higher.map((m) => [m, all.filter((x) => x.modes.includes(m)).length]));
+    const shown = all.filter((x) => !ui.mMode || x.modes.includes(ui.mMode));
+    return `${tabs}<div class="section-card eng">
+      <p class="field-hint">The moments that shape ${esc(src.title)}'s themes, cultural context and outlook, in the order they happen. Learn what happens, where, and why it matters.</p>
+      <div class="exam-type-chips">${chip(!ui.mMode, "English.mMode('')", "All", String(all.length))}${Object.entries(counts)
+        .map(([m, n]) => chip(ui.mMode === m, `English.mMode('${esc(m)}')`, m, String(n))).join("")}</div>
+      <ol class="eng-moments">${shown.map((x) => `<li>
+        <p class="eng-moment-ref">${esc(x.work)}</p>
+        <h3>${esc(x.title)}</h3>
+        <p>${esc(x.what)}</p>
+        <p class="eng-why"><strong>Why it matters.</strong> ${esc(x.why)}</p>
+        <p class="eng-modes">${x.modes.map((m) => `<span>${esc(m)}</span>`).join("")}</p></li>`).join("")}</ol></div>`;
+  }
+
   // Nothing picked yet: show the picker right here rather than sending the student to Your course
   const emptyHtml = (msg) => { ui.picking = true; return courseHtml(msg); };
 
   // ── Actions (called from inline handlers) ───
-  const SECTIONS = new Set(["course", "quotes", "questions"]);
+  const SECTIONS = new Set(["course", "quotes", "moments", "questions"]);
   function html(section) {
-    return section === "course" ? courseHtml() : section === "quotes" ? quotesHtml() : questionsHtml();
+    return section === "course" ? courseHtml() : section === "quotes" ? quotesHtml() : section === "moments" ? momentsHtml() : questionsHtml();
   }
   function startPractice() {
     const learned = mine().learned;
@@ -446,8 +455,9 @@
     SECTIONS, html, checkQuote, matchLines,
     pick(id) { const m = mine(); m.single = m.single === id ? "" : id; m.comparative = m.comparative.filter((c) => c !== m.single); save(); },
     toggle(key, id) { const m = mine(); m[key] = m[key].includes(id) ? m[key].filter((x) => x !== id) : [...m[key], id]; save(); },
-    p1(v) { ui.p1 = v; ui.p1type = ""; redraw(); },
     p1type(t) { ui.p1type = t; redraw(); },
+    mText(id) { ui.mText = id; ui.mMode = ""; redraw(); },
+    mMode(m) { ui.mMode = m; redraw(); },
     donePicking() { ui.picking = false; redraw(); },
     source(id) { ui.source = id; ui.adding = false; ui.practice = null; ui.reading = ""; redraw(); },
     adding(on) { ui.adding = on; if (!on) ui.draft = null; redraw(); },

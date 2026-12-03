@@ -67,6 +67,10 @@ def between(t, start, end):
     return rest[: e.start()] if e else rest
 
 
+def cap(s):
+    return s[:1].upper() + s[1:]
+
+
 def squash(s):
     return re.sub(r"\s+", " ", s).strip()
 
@@ -93,7 +97,9 @@ def year_record(y):
     r["questionB"] = [{"type": tag(task(b), QB), "q": squash(b)} for b in re.findall(
         r"^\s*QUESTION B\b[^\n]*\n([\s\S]*?)(?=^\s*TEXT [123]|^\s*SECTION II|^\s*Page \d|^\s*Leaving Cert)", p1, re.M)]
     comp = between(p1, r"SECTION II\s+COMPOSING\s+\(", r"Copyright notice|Blank Page")
-    r["compositions"] = [{"type": tag(task(c), COMP), "q": squash(c)}
+    # the last title runs into the page footer and acknowledgements; cut it there
+    junk = r"\s*(?:Page \d+ of \d+|BLANK PAGE|Leaving Certificate (?:Examination|–)|There is no examination material|Acknowledg|Copyright notice|This document will not).*"
+    r["compositions"] = [{"type": cap(tag(task(c), COMP)), "q": re.sub(junk, "", squash(c), flags=re.I)}
                          for c in re.split(r"^\s*[1-7]\.\s", comp, flags=re.M)[1:8]]
     # Section I per text: its title, Question A's parts (marks stay inline, "(15)") and Question B
     sec1 = between(pdf_text(PAPERS / f"{y}-higher-paper-one.pdf", strip_furniture=True),
