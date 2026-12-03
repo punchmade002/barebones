@@ -18,7 +18,7 @@
     />
     <!-- auth.js's Supabase client comes from here; connect while the stylesheets load -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="./styles.css?v=146" />
+    <link rel="stylesheet" href="./styles.css?v=147" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
     <link rel="stylesheet" href="./paper-archive.css?v=14" />
@@ -216,6 +216,11 @@
               <button class="button-primary auth-submit" type="submit">Create account</button>
             </form>
 
+            <form id="checkEmailPanel" class="auth-form hidden" novalidate>
+              <p class="auth-intro">We’ve sent a confirmation link to <strong id="checkEmailAddress"></strong>. Open it, then come back here and press Verified. Can’t find it? Check your spam or junk folder.</p>
+              <button class="button-primary auth-submit" type="submit">Verified</button>
+            </form>
+
             <form id="legacySetupForm" class="auth-form hidden" novalidate>
               <div class="legacy-badge">Existing account found</div>
               <p class="legacy-copy">Your progress for <strong id="legacyUsername"></strong> is still here. Add an email and password to secure it.</p>
@@ -284,7 +289,8 @@
             </div>
 
             <p id="accountStatus" class="auth-status" role="status" aria-live="polite"></p>
-            <button id="resendConfirmation" class="auth-text-button hidden" type="button">Didn’t get the email? Send it again</button>
+            <button id="checkEmailRestart" class="auth-text-button is-outlined hidden" type="button">Wrong email? Start again</button>
+            <button id="resendConfirmation" class="auth-text-button is-outlined hidden" type="button">Didn’t get the email? Send it again</button>
             <p class="auth-privacy">Your password is never stored by barebones. Authentication is encrypted and your study data is protected per account.</p>
             <a class="auth-privacy-link" href="privacy.html" target="_blank" rel="noopener">Privacy policy<span aria-hidden="true">↗</span></a>
           </div>
@@ -550,7 +556,7 @@
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=19"></script>
-    <script defer src="./app.js?v=175"></script>
+    <script defer src="./app.js?v=177"></script>
     <script defer src="./paper-archive.js?v=24"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>

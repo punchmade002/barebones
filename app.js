@@ -1,6 +1,9 @@
 const storageKey = "bare-bones-app-v4";
 const pendingAuthUsernameKey = "bb_pending_auth_username";
 const pendingAuthEmailKey = "bb_pending_auth_email";
+// Kept in memory only (never stored), so "Verified" can sign in a student who confirmed on another
+// device. Confirming in another tab of this browser signs this tab in by itself (SIGNED_IN event).
+let pendingSignUpPassword = "";
 const legacyBackupKeyPrefix = "bb-legacy-account-backup-v1:";
 const legacyAccountPriority = ["gabriel"];
 const isLocalMathsPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
@@ -189,6 +192,9 @@ const els = {
   forgotPasswordForm: document.getElementById("forgotPasswordForm"),
   newPasswordForm: document.getElementById("newPasswordForm"),
   accountDetails: document.getElementById("accountDetails"),
+  checkEmailPanel: document.getElementById("checkEmailPanel"),
+  checkEmailAddress: document.getElementById("checkEmailAddress"),
+  checkEmailRestart: document.getElementById("checkEmailRestart"),
   signInEmail: document.getElementById("signInEmail"),
   signInPassword: document.getElementById("signInPassword"),
   signUpUsername: document.getElementById("signUpUsername"),
@@ -435,6 +441,8 @@ function bindEvents() {
   els.signUpRole.addEventListener("change", syncTeacherFields);
   els.signUpForm.addEventListener("reset", () => setTimeout(syncTeacherFields));
   els.resendConfirmation.addEventListener("click", handleResendConfirmation);
+  els.checkEmailPanel.addEventListener("submit", handleCheckEmailVerified);
+  els.checkEmailRestart.addEventListener("click", () => showAuthMode("signup"));
   els.legacySetupForm.addEventListener("submit", handleLegacySetup);
   els.legacySignIn.addEventListener("click", () => {
     showExistingAccountSignIn(els.legacyEmail.value);
@@ -1159,10 +1167,37 @@ async function handleSignUp(event) {
     if (data.session) {
       await activateAuthenticatedSession(data.session);
     } else {
-      setAuthStatus("Account created! Check your inbox (and spam folder) for a confirmation link, then you’ll be signed in.", "success");
+      pendingSignUpPassword = els.signUpPassword.value;
+      els.checkEmailAddress.textContent = localStorage.getItem(pendingAuthEmailKey) || "";
       els.signUpForm.reset();
+      showAuthMode("check-email");
       showResendConfirmation(true);
     }
+  });
+}
+
+async function handleCheckEmailVerified(event) {
+  event.preventDefault();
+  const email = localStorage.getItem(pendingAuthEmailKey) || "";
+  const session = accountAuth.getSession();
+  if (session) return activateAuthenticatedSession(session);
+  if (!pendingSignUpPassword || !email) {
+    els.signInEmail.value = email;
+    showAuthMode("signin");
+    setAuthStatus("Sign in with your email and password to finish.", "neutral");
+    return;
+  }
+  await runAuthAction(els.checkEmailPanel, async () => {
+    try {
+      await accountAuth.signIn(email, pendingSignUpPassword);
+    } catch (error) {
+      if (!/email not confirmed/i.test(String(error?.message || ""))) throw error;
+      setAuthStatus("Not verified yet. Open the link in the email first, then press Verified.", "error");
+      showResendConfirmation(true);
+      return;
+    }
+    pendingSignUpPassword = "";
+    setAuthStatus("Signing you in…", "neutral");
   });
 }
 
@@ -1275,7 +1310,9 @@ function showAuthMode(mode) {
     forgot: els.forgotPasswordForm,
     "new-password": els.newPasswordForm,
     details: els.accountDetails,
+    "check-email": els.checkEmailPanel,
   };
+  if (mode !== "check-email") pendingSignUpPassword = "";
   Object.values(forms).forEach((form) => form.classList.add("hidden"));
   (forms[mode] || forms.signin).classList.remove("hidden");
   els.authPanel.classList.remove("hidden");
@@ -1288,6 +1325,7 @@ function showAuthMode(mode) {
   els.showSignUp.setAttribute("aria-selected", String(mode === "signup"));
   setAuthStatus("", "neutral");
   showResendConfirmation(false);
+  els.checkEmailRestart.classList.toggle("hidden", mode !== "check-email");
 
   const current = getCurrentUser();
   if (mode === "legacy") {
@@ -1320,6 +1358,9 @@ function showAuthMode(mode) {
     els.authTitle.textContent = "Your account.";
     els.authIntro.textContent = "The details connected to this study profile.";
     renderAccount();
+  } else if (mode === "check-email") {
+    els.authTitle.textContent = "Please check your email.";
+    els.authIntro.textContent = "";
   } else if (mode === "forgot") {
     els.authTitle.textContent = "Reset access.";
     els.authIntro.textContent = "";
@@ -1337,6 +1378,7 @@ function showAuthMode(mode) {
     legacy: els.legacyEmail,
     forgot: els.forgotEmail,
     "new-password": els.newPassword,
+    "check-email": els.checkEmailPanel.querySelector("[type='submit']"),
   }[mode];
   window.setTimeout(() => focusTarget?.focus(), 40);
 }
