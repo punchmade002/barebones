@@ -1,0 +1,199 @@
+ID phy19-s3.7.3
+TOPIC 3. Series and parallel circuits > Mixed networks
+POINT Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.
+NEARBY A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+NEARBY 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+NEARBY 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+NEARBY The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+
+ID phy19-s3.7.4
+TOPIC 3. Series and parallel circuits > Mixed networks
+POINT Total R = 5 + 4.0 = 9.0 Ω, so I = 18/9.0 = 2.0 A. P.d. across the series 5 Ω: 2.0 × 5 = 10 V. P.d. across the pair: 2.0 × 4.0 = 8.0 V. Check: 10 + 8 = 18 V.
+NEARBY A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+NEARBY 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+NEARBY 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+NEARBY The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+
+ID phy19-s3.7.5
+TOPIC 3. Series and parallel circuits > Mixed networks
+POINT Branch currents: 8.0/20 = 0.40 A and 8.0/5 = 1.6 A. Check: 0.40 + 1.6 = 2.0 A.
+NEARBY A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+NEARBY 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+NEARBY 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+NEARBY The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+
+ID phy19-s3.7.6
+TOPIC 3. Series and parallel circuits > Mixed networks
+POINT Diagram: a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the total current I, the branch currents and the p.d. across the pair.
+NEARBY A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+NEARBY 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+NEARBY 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+NEARBY The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+
+ID phy19-s3.7.b
+TOPIC 3. Series and parallel circuits > Mixed networks
+POINT A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+NEARBY 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+NEARBY 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+NEARBY The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+NEARBY Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.
+
+ID phy19-s3.8.1
+TOPIC 3. Series and parallel circuits > What happens when a circuit changes
+POINT Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+NEARBY Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+NEARBY Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+NEARBY The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+NEARBY Opening a switch in a series path stops the current in every component.
+
+ID phy19-s3.8.2
+TOPIC 3. Series and parallel circuits > What happens when a circuit changes
+POINT The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+NEARBY Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+NEARBY Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+NEARBY Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+NEARBY Opening a switch in a series path stops the current in every component.
+
+ID phy19-s3.8.3
+TOPIC 3. Series and parallel circuits > What happens when a circuit changes
+POINT Opening a switch in a series path stops the current in every component.
+NEARBY Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+NEARBY Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+NEARBY Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+NEARBY The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+
+ID phy19-s3.8.4
+TOPIC 3. Series and parallel circuits > What happens when a circuit changes
+POINT For identical bulbs, the bulb carrying more current is brighter. In one bulb in series with two identical bulbs in parallel, the single bulb carries the full current and the other two carry half each. The single bulb is brightest, and the pair are equal and dimmer.
+NEARBY Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+NEARBY Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+NEARBY Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+NEARBY The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+
+ID phy19-s3.8.5
+TOPIC 3. Series and parallel circuits > What happens when a circuit changes
+POINT Removing one identical bulb from a series string puts them all out. Removing one from a parallel arrangement leaves the others at the same brightness.
+NEARBY Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+NEARBY Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+NEARBY Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+NEARBY The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+
+ID phy19-s3.8.6
+TOPIC 3. Series and parallel circuits > What happens when a circuit changes
+POINT Household appliances are wired in parallel because each gets the full supply p.d. and can be switched on and off independently.
+NEARBY Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+NEARBY Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+NEARBY Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+NEARBY The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+
+ID phy19-s3.8.7
+TOPIC 3. Series and parallel circuits > What happens when a circuit changes
+POINT Adding more appliances in parallel increases the total current from the supply, because the total resistance falls.
+NEARBY Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+NEARBY Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+NEARBY Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+NEARBY The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+
+ID phy19-s3.8.b
+TOPIC 3. Series and parallel circuits > What happens when a circuit changes
+POINT Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+NEARBY Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+NEARBY Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+NEARBY The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+NEARBY Opening a switch in a series path stops the current in every component.
+
+ID phy19-s3.9.0
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (set-up)
+POINT Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+NEARBY The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+NEARBY Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+NEARBY Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+NEARBY Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.
+
+ID phy19-s3.9.1
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (set-up)
+POINT Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+NEARBY The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+NEARBY Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+NEARBY Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+NEARBY Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.
+
+ID phy19-s3.9.2
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (set-up)
+POINT Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+NEARBY The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+NEARBY Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+NEARBY Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+NEARBY Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.
+
+ID phy19-s3.9.3
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (set-up)
+POINT Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.
+NEARBY The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+NEARBY Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+NEARBY Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+NEARBY Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+
+ID phy19-s3.9.4
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (set-up)
+POINT Diagram: two circuits side by side, (a) two resistors in series and (b) two resistors in parallel, each connected to an ohmmeter (or a supply with an ammeter in series and a voltmeter across the combination). Label every part.
+NEARBY The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+NEARBY Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+NEARBY Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+NEARBY Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+
+ID phy19-s3.9.b
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (set-up)
+POINT The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+NEARBY Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+NEARBY Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+NEARBY Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+NEARBY Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.
+
+ID phy19-s3.10.2
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (methods and analysis)
+POINT In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.
+NEARBY There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.
+NEARBY Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.
+NEARBY Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.
+NEARBY Analysis: calculate the predicted R from the formula and compare it with the measured value. Agreement within the resistors' tolerance (a few per cent) verifies the formulae.
+
+ID phy19-s3.10.3
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (methods and analysis)
+POINT Analysis: calculate the predicted R from the formula and compare it with the measured value. Agreement within the resistors' tolerance (a few per cent) verifies the formulae.
+NEARBY There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.
+NEARBY Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.
+NEARBY Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.
+NEARBY In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.
+
+ID phy19-s3.10.4
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (methods and analysis)
+POINT A graph of measured R against predicted R is a straight line of gradient 1 through the origin.
+NEARBY There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.
+NEARBY Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.
+NEARBY Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.
+NEARBY In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.
+
+ID phy19-s3.10.5
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (methods and analysis)
+POINT Safety: use a low voltage and don't exceed the resistors' current rating, because the resistors may become warm.
+NEARBY There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.
+NEARBY Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.
+NEARBY Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.
+NEARBY In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.
+
+ID phy19-s3.10.b
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with primary data (methods and analysis)
+POINT There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.
+NEARBY Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.
+NEARBY Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.
+NEARBY In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.
+NEARBY Analysis: calculate the predicted R from the formula and compare it with the measured value. Agreement within the resistors' tolerance (a few per cent) verifies the formulae.
+
+ID phy19-s3.11.0
+TOPIC 3. Series and parallel circuits > Investigation: modelling resistors in series and parallel with secondary data
+POINT Given a table of individual resistances and measured totals for series and parallel arrangements, calculate each predicted total. Then find the difference between measured and predicted values as a percentage.
+NEARBY With secondary data you work out what the formula predicts and see how far the measured totals are from it.
+NEARBY Worked example (sample data): resistors of 10 Ω and 22 Ω, measured separately as 9.9 Ω and 22.1 Ω. Predicted series: 32.0 Ω. Measured: 31.8 Ω, a difference of 0.6%.
+NEARBY Predicted parallel: 10 × 22/32 = 6.9 Ω (6.875). Measured: 6.8 Ω, a difference of 1.1%. Both are inside a few per cent. Using the separately measured values the predictions are 32.0 Ω and 6.84 Ω.
+NEARBY Conclusion: if the differences lie within the quoted tolerance, the data support the formulae. A systematic difference (always bigger or always smaller) suggests contact resistance or meter error.

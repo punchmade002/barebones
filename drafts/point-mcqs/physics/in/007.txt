@@ -1,0 +1,198 @@
+ID phy1-s6.6.6
+TOPIC 6. The Physics in Practice Investigation > Doing it well
+POINT Reference every source, and acknowledge any other help or tools used as the guide in the app describes.
+NEARBY These habits apply to any brief. They follow from the skills above, and the same skills are examined in the written paper.
+NEARBY Start early and keep the log up to date, writing down why each decision was made as you make it.
+NEARBY Choose a question narrow enough to investigate in the time and with the equipment available, and with a physics reason for the expected result.
+NEARBY Plan repeats, a suitable range of values and safe methods before the experiment.
+
+ID phy1-s6.6.7
+TOPIC 6. The Physics in Practice Investigation > Doing it well
+POINT The written paper examines the same skills: questions on models, verifying and evaluating from data, error and units are part of the 60%.
+NEARBY These habits apply to any brief. They follow from the skills above, and the same skills are examined in the written paper.
+NEARBY Start early and keep the log up to date, writing down why each decision was made as you make it.
+NEARBY Choose a question narrow enough to investigate in the time and with the equipment available, and with a physics reason for the expected result.
+NEARBY Plan repeats, a suitable range of values and safe methods before the experiment.
+
+ID phy1-s6.6.b
+TOPIC 6. The Physics in Practice Investigation > Doing it well
+POINT These habits apply to any brief. They follow from the skills above, and the same skills are examined in the written paper.
+NEARBY Start early and keep the log up to date, writing down why each decision was made as you make it.
+NEARBY Choose a question narrow enough to investigate in the time and with the equipment available, and with a physics reason for the expected result.
+NEARBY Plan repeats, a suitable range of values and safe methods before the experiment.
+NEARBY Present the data so that a reader can see the pattern. Quote values with units and uncertainty, and explain trends with physics, not just describe them.
+
+ID phy2-s1.0.1
+TOPIC 1. Describing motion and motion graphs > Modelling motion in a straight line
+POINT Motion in a straight line is motion in one dimension. Choose a fixed starting point, called the origin, and choose which way along the line is positive.
+NEARBY Physics begins by simplifying. To describe how something moves, we picture it as a single point travelling along one straight line, and then ask only where it is and how that changes with time.
+NEARBY In the particle model the object is treated as a single point, so its size and spin are ignored. Only its position, and how that position changes with time, matter. This is the "model" the specification asks you to use.
+NEARBY Positions on one side of the origin are then positive and positions on the other side are negative. Direction is shown by a plus or minus sign, so no arrows are needed.
+NEARBY Four quantities are enough to describe this motion: displacement, velocity, acceleration and time. Each is defined from the one before it, as the next blocks show.
+
+ID phy2-s1.1.0
+TOPIC 1. Describing motion and motion graphs > Displacement, distance and time
+POINT Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).
+NEARBY Displacement and distance both measure "how far", but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.
+NEARBY In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.
+NEARBY Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.
+NEARBY This is why a round trip can have zero displacement but a large distance: you end up where you began, yet you have still travelled.
+
+ID phy2-s1.1.4
+TOPIC 1. Describing motion and motion graphs > Displacement, distance and time
+POINT Time interval (Δt) is the time taken for a change. Its SI unit is the second (s). The symbol Δ means "change in", which is the final value minus the initial value.
+NEARBY Displacement and distance both measure "how far", but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.
+NEARBY Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).
+NEARBY In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.
+NEARBY Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.
+
+ID phy2-s1.1.5
+TOPIC 1. Describing motion and motion graphs > Displacement, distance and time
+POINT Change in displacement is Δs = s_final − s_initial. A negative Δs means the object moved in the negative direction.
+NEARBY Displacement and distance both measure "how far", but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.
+NEARBY Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).
+NEARBY In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.
+NEARBY Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.
+
+ID phy2-s1.2.0
+TOPIC 1. Describing motion and motion graphs > Velocity, speed and average values
+POINT Velocity is the rate of change of displacement: v = Δs/Δt. Its SI unit is m s⁻¹ (metres per second).
+NEARBY Velocity tells you how fast an object's position is changing and in which direction. Speed is the same idea with the direction thrown away, so the two must be kept apart.
+NEARBY Velocity has a direction, shown by a sign in one dimension. A negative velocity means motion in the negative direction.
+NEARBY Speed is distance travelled per unit time. It has no direction and is never negative. Average speed = total distance ÷ total time.
+NEARBY Average velocity = total displacement ÷ total time. For a return trip it is zero, even though the average speed is not.
+
+ID phy2-s1.4.0
+TOPIC 1. Describing motion and motion graphs > Acceleration
+POINT Acceleration is the rate of change of velocity: a = Δv/Δt, where Δv = v_final − v_initial. Its SI unit is m s⁻², which means the velocity changes by that many m s⁻¹ every second.
+NEARBY Acceleration measures how quickly velocity changes. Because velocity has a direction, acceleration has one too, and the signs of velocity and acceleration together tell you whether an object is speeding up or slowing down.
+NEARBY Acceleration needs a direction, shown by a sign in one dimension. It is positive if the velocity is increasing in the positive direction.
+NEARBY Velocity and acceleration in the same direction (the same sign) mean the object is speeding up. In opposite directions (opposite signs) it is slowing down.
+NEARBY Deceleration is the everyday word for slowing down: an acceleration opposite to the velocity. When the motion is in the positive direction, that is a negative acceleration.
+
+ID phy3-s1.0.0
+TOPIC 1. Scalars, vectors and resultants > Scalar and vector quantities
+POINT A scalar quantity has magnitude (size) only. A vector quantity has both magnitude and direction. These are the two wordings to use whenever a question asks you to distinguish them.
+NEARBY Some quantities are fully described by a number and a unit. Others also need a direction. Physics splits every measurable quantity into these two groups, scalar and vector, because they follow different rules when combined.
+NEARBY Scalar examples: distance, speed, mass, time, energy, work, power, temperature, density, volume, pressure and electric charge. None of these has a direction, so a number and a unit say everything about them.
+NEARBY Vector examples: displacement, velocity, acceleration, force (including weight), momentum, electric field strength and magnetic flux density. Each only makes sense with a direction, such as 20 N to the left.
+NEARBY Distance (scalar) pairs with displacement (vector). Distance is the length of the path travelled. Displacement is the straight-line change in position, with a direction.
+
+ID phy3-s1.1.2
+TOPIC 1. Scalars, vectors and resultants > Stating a vector and adding scalars and vectors
+POINT A scalar is added by ordinary arithmetic: 2 kg + 3 kg = 5 kg. Vectors must be added with their directions taken into account.
+NEARBY A vector answer is incomplete without a direction. This also changes how quantities are added: scalars add as ordinary numbers, vectors do not.
+NEARBY A vector is stated by giving its size, its unit and its direction, for example 20 N to the left, 5 m s⁻¹ due north, or 30 N at 40° above the horizontal. A number alone, such as "force is 20", is not a full statement of a vector.
+NEARBY On a straight line, the direction is given by a sign. Choose one direction as positive, and then a vector in the opposite direction is negative.
+NEARBY The size of a resultant (the single vector that has the same effect as all those added) can be smaller than, equal to, or larger than the sizes of the vectors added.
+
+ID phy3-s1.3.0
+TOPIC 1. Scalars, vectors and resultants > The resultant of vectors along one line
+POINT The resultant of two or more vectors is the single vector that has the same effect as all of them together: their vector sum. For forces, it is the net (resultant) force.
+NEARBY Once you can draw vectors, you can combine them. The result is the resultant, and for two special cases (along one line, or at right angles) it needs only simple arithmetic or Pythagoras.
+NEARBY Vectors added must be the same kind of quantity, forces with forces or velocities with velocities. The resultant has the same unit as the vectors added.
+NEARBY Along the same line, choose a positive direction and add with signs. In the same direction the sizes add: 3 N + 4 N = 7 N.
+NEARBY In opposite directions you subtract, and the resultant points the way the larger one does: 4 N right and 3 N left give 1 N right.
+
+ID phy3-s1.4.0
+TOPIC 1. Scalars, vectors and resultants > The resultant of vectors at right angles
+POINT At right angles, draw the vectors head to tail (the second starts where the first ends). The resultant is the hypotenuse (longest side) of the right-angled triangle, so its magnitude is R = √(A² + B²), by Pythagoras.
+NEARBY When two vectors are at right angles they are the two shorter sides of a right-angled triangle, and the resultant is the longest side.
+NEARBY Its direction is θ = tan⁻¹(B/A), the angle measured from A. Say which vector the angle is measured from, since the angle means nothing without a reference line.
+NEARBY Worked example (sample data): a hiker walks 3.0 km east then 4.0 km north. The distance walked is 3.0 + 4.0 = 7.0 km. The displacement is √(3.0² + 4.0²) = 5.0 km at tan⁻¹(4.0/3.0) = 53.1° north of east.
+NEARBY This shows why distance (scalar) and displacement (vector) differ: the hiker walked 7.0 km but ended only 5.0 km from the start, and the displacement has a direction.
+
+ID phy4-s1.0.2
+TOPIC 1. Newton's laws and types of force > Force
+POINT The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².
+NEARBY To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.
+NEARBY A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.
+NEARBY Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.
+NEARBY Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons.
+
+ID phy4-s1.1.0
+TOPIC 1. Newton's laws and types of force > Mass, inertia and weight
+POINT Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).
+NEARBY Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.
+NEARBY Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.
+NEARBY Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.
+NEARBY Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.
+
+ID phy4-s1.1.2
+TOPIC 1. Newton's laws and types of force > Mass, inertia and weight
+POINT Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.
+NEARBY Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.
+NEARBY Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).
+NEARBY Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.
+NEARBY Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.
+
+ID phy7-s2.0.0
+TOPIC 2. Work, energy and power > Work done by a constant force
+POINT Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+NEARBY In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+NEARBY Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+NEARBY One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+NEARBY Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+
+ID phy7-s2.0.3
+TOPIC 2. Work, energy and power > Work done by a constant force
+POINT Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+NEARBY In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+NEARBY Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+NEARBY Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+NEARBY One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+
+ID phy7-s2.1.3
+TOPIC 2. Work, energy and power > Special cases: no work, lifting and friction
+POINT Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+NEARBY The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+NEARBY If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+NEARBY No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+NEARBY No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+
+ID phy7-s2.2.0
+TOPIC 2. Work, energy and power > Energy and its forms
+POINT Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+NEARBY Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+NEARBY Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+NEARBY Energy can be changed from one form to another (transformed) and transferred from one object to another.
+NEARBY Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+
+ID phy7-s2.6.0
+TOPIC 2. Work, energy and power > Gravitational potential energy
+POINT Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+NEARBY An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+NEARBY What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+NEARBY E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+NEARBY E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+
+ID phy8-s1.0.0
+TOPIC 1. Universal gravitation and field strength > Newton's law of universal gravitation
+POINT The law: every body attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between them (between their centres, for spheres).
+NEARBY Gravity is not only the force that pulls things to the ground. Newton showed that every body in the universe attracts every other body, and that one rule gives the size of that pull.
+NEARBY In symbols, F = Gm₁m₂/r². F is the gravitational force in newtons (N), m₁ and m₂ are the two masses in kg, r is the distance between their centres in m, and G is the universal gravitational constant.
+NEARBY G = 6.67 × 10⁻¹¹ N m² kg⁻². It is a constant of nature, with the same value everywhere and for all bodies. Use the value the exam or the Formulae and Tables booklet gives.
+NEARBY The force is always attractive and acts along the straight line joining the two bodies. It never pushes the bodies apart.
+
+ID phy8-s1.3.0
+TOPIC 1. Universal gravitation and field strength > Gravitational field and field strength
+POINT A gravitational field is a region of space in which a mass experiences a force because of the mass of another body. It is a field of force.
+NEARBY A planet pulls on any mass near it, even without touching. Physicists describe this with a field, and measure it with the field strength g.
+NEARBY Gravitational field strength g at a point is the force per unit mass that acts on a small mass placed at that point: g = F/m.
+NEARBY The unit of g is N kg⁻¹, which is the same as m s⁻², the acceleration of free fall (falling with gravity as the only force). g is a vector that points towards the centre of the body creating the field.
+NEARBY Derivation of g = GM/r²: 1. The force on a small mass m at distance r from the centre of a body of mass M is F = GMm/r². 2. By definition g = F/m. 3. So g = GM/r².
+
+ID phy8-s1.3.1
+TOPIC 1. Universal gravitation and field strength > Gravitational field and field strength
+POINT Gravitational field strength g at a point is the force per unit mass that acts on a small mass placed at that point: g = F/m.
+NEARBY A planet pulls on any mass near it, even without touching. Physicists describe this with a field, and measure it with the field strength g.
+NEARBY A gravitational field is a region of space in which a mass experiences a force because of the mass of another body. It is a field of force.
+NEARBY The unit of g is N kg⁻¹, which is the same as m s⁻², the acceleration of free fall (falling with gravity as the only force). g is a vector that points towards the centre of the body creating the field.
+NEARBY Derivation of g = GM/r²: 1. The force on a small mass m at distance r from the centre of a body of mass M is F = GMm/r². 2. By definition g = F/m. 3. So g = GM/r².
+
+ID phy12-s3.1.0
+TOPIC 3. Wave behaviour > Rays, wavefronts and ray diagrams
+POINT A wavefront joins points that are vibrating in step, for example all the crests. A ray is a line showing the direction of travel of the wave and is at right angles to the wavefronts.
+NEARBY To show how waves travel we use two kinds of line. Wavefronts show the wave itself, and rays show where it is going.
+NEARBY Ray diagrams show how a beam of light travels. Draw straight arrowed lines, mark the normal (the line at 90° to the surface) as a dotted line, and label the angles of incidence and reflection.
+NEARBY Diagram: draw plane wavefronts as parallel lines, with arrows (rays) at right angles to them.

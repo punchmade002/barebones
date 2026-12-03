@@ -188,12 +188,16 @@ function paperSheet(archive, paper) {
   const index = archive.papers.indexOf(paper);
   const scheme = paper.kind === "scheme";
   const marked = Object.keys(loadPaperInk(paper.file)).length > 0;
+  // A "common" item in a year with level papers is a handout (Geography's OS map, photo, legend), not a paper with its own scheme
+  const handout = paper.level === "common" && archive.papers.some((p) => p.year === paper.year && p.level !== "common");
+  const noScheme = !scheme && !handout && !schemeForPaper(paper);
   return `
     <button class="paper-sheet${scheme ? " paper-sheet--scheme" : ""}" type="button" data-paper="${index}"
       aria-label="${paper.year} ${LEVEL_NAMES[paper.level] || paper.level}, ${escapeHtml(paper.label)}">
       <span class="paper-sheet-kind">${scheme ? "Answers" : "Paper"}</span>
       <strong class="paper-sheet-label">${escapeHtml(paper.label)}</strong>
       ${marked ? `<span class="paper-sheet-marked">Your notes</span>` : ""}
+      ${noScheme ? `<span class="paper-sheet-noscheme">No marking scheme</span>` : ""}
     </button>`;
 }
 

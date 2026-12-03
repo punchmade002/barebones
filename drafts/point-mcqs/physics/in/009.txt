@@ -1,0 +1,195 @@
+ID phy13-s1.4.3
+TOPIC 1. Refraction and total internal reflection > Calculations with the law of refraction
+POINT Glass to air: use sin r = n sin i, because the ratio is inverted. Worked (sample data): n = 1.5, i = 30°, so sin r = 1.5 sin 30° = 0.75 and r = 48.6°. The ray bends away from the normal.
+NEARBY There are two calculations. Either you find r from n and i, or you find n from i and r. Set the calculator to degree mode and use the sin⁻¹ key to turn a sine back into an angle.
+NEARBY Finding r: rearrange to sin r = sin i / n. Worked (sample data): air to glass, n = 1.52, i = 50°.
+NEARBY sin r = sin 50° ÷ 1.52 = 0.766 ÷ 1.52 = 0.504, so r = 30.3°. The ray bends towards the normal, as expected for n > 1.
+NEARBY Finding n: worked (sample data) for i = 40° and r = 25°. n = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 = 1.52.
+
+ID phy13-s1.4.b
+TOPIC 1. Refraction and total internal reflection > Calculations with the law of refraction
+POINT There are two calculations. Either you find r from n and i, or you find n from i and r. Set the calculator to degree mode and use the sin⁻¹ key to turn a sine back into an angle.
+NEARBY Finding r: rearrange to sin r = sin i / n. Worked (sample data): air to glass, n = 1.52, i = 50°.
+NEARBY sin r = sin 50° ÷ 1.52 = 0.766 ÷ 1.52 = 0.504, so r = 30.3°. The ray bends towards the normal, as expected for n > 1.
+NEARBY Finding n: worked (sample data) for i = 40° and r = 25°. n = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 = 1.52.
+NEARBY Glass to air: use sin r = n sin i, because the ratio is inverted. Worked (sample data): n = 1.5, i = 30°, so sin r = 1.5 sin 30° = 0.75 and r = 48.6°. The ray bends away from the normal.
+
+ID phy13-s1.5.0
+TOPIC 1. Refraction and total internal reflection > A ray through a parallel-sided block
+POINT A ray that enters and leaves a glass block emerges parallel to its original direction but shifted sideways.
+NEARBY A rectangular glass block has two parallel faces. The second face undoes the bending of the first, which gives a neat result you can use in the experiment.
+NEARBY This is because the angle inside the block at the second face equals r, so the bending at the first face is undone at the second.
+NEARBY Diagram: a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (parallel to the incident ray), both normals, and the angles i, r, r, i.
+
+ID phy13-s1.5.1
+TOPIC 1. Refraction and total internal reflection > A ray through a parallel-sided block
+POINT This is because the angle inside the block at the second face equals r, so the bending at the first face is undone at the second.
+NEARBY A rectangular glass block has two parallel faces. The second face undoes the bending of the first, which gives a neat result you can use in the experiment.
+NEARBY A ray that enters and leaves a glass block emerges parallel to its original direction but shifted sideways.
+NEARBY Diagram: a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (parallel to the incident ray), both normals, and the angles i, r, r, i.
+
+ID phy13-s1.5.2
+TOPIC 1. Refraction and total internal reflection > A ray through a parallel-sided block
+POINT Diagram: a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (parallel to the incident ray), both normals, and the angles i, r, r, i.
+NEARBY A rectangular glass block has two parallel faces. The second face undoes the bending of the first, which gives a neat result you can use in the experiment.
+NEARBY A ray that enters and leaves a glass block emerges parallel to its original direction but shifted sideways.
+NEARBY This is because the angle inside the block at the second face equals r, so the bending at the first face is undone at the second.
+
+ID phy13-s1.5.b
+TOPIC 1. Refraction and total internal reflection > A ray through a parallel-sided block
+POINT A rectangular glass block has two parallel faces. The second face undoes the bending of the first, which gives a neat result you can use in the experiment.
+NEARBY A ray that enters and leaves a glass block emerges parallel to its original direction but shifted sideways.
+NEARBY This is because the angle inside the block at the second face equals r, so the bending at the first face is undone at the second.
+NEARBY Diagram: a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (parallel to the incident ray), both normals, and the angles i, r, r, i.
+
+ID phy13-s1.6.0
+TOPIC 1. Refraction and total internal reflection > Refraction and the speed of light (Higher Level only)
+POINT n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.
+NEARBY The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.
+NEARBY With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.
+NEARBY So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.
+NEARBY The same factor links wavelengths. With the frequency unchanged, n = λ₁/λ₂, so λ in the medium = λ in air ÷ n. Worked (sample data): 600 nm light in air entering glass of n = 1.5 has λ = 600 ÷ 1.5 = 400 nm.
+
+ID phy13-s1.6.1
+TOPIC 1. Refraction and total internal reflection > Refraction and the speed of light (Higher Level only)
+POINT With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.
+NEARBY The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.
+NEARBY n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.
+NEARBY So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.
+NEARBY The same factor links wavelengths. With the frequency unchanged, n = λ₁/λ₂, so λ in the medium = λ in air ÷ n. Worked (sample data): 600 nm light in air entering glass of n = 1.5 has λ = 600 ÷ 1.5 = 400 nm.
+
+ID phy13-s1.6.3
+TOPIC 1. Refraction and total internal reflection > Refraction and the speed of light (Higher Level only)
+POINT The same factor links wavelengths. With the frequency unchanged, n = λ₁/λ₂, so λ in the medium = λ in air ÷ n. Worked (sample data): 600 nm light in air entering glass of n = 1.5 has λ = 600 ÷ 1.5 = 400 nm.
+NEARBY The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.
+NEARBY n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.
+NEARBY With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.
+NEARBY So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.
+
+ID phy13-s1.6.4
+TOPIC 1. Refraction and total internal reflection > Refraction and the speed of light (Higher Level only)
+POINT Speeds from c₂ = c/n, using c = 3.0 × 10⁸ m s⁻¹: water 3.0 × 10⁸ ÷ 1.33 = 2.26 × 10⁸ m s⁻¹; glass (n = 1.5) 2.0 × 10⁸ m s⁻¹; diamond 3.0 × 10⁸ ÷ 2.42 = 1.24 × 10⁸ m s⁻¹.
+NEARBY The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.
+NEARBY n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.
+NEARBY With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.
+NEARBY So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.
+
+ID phy13-s1.6.b
+TOPIC 1. Refraction and total internal reflection > Refraction and the speed of light (Higher Level only)
+POINT The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.
+NEARBY n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.
+NEARBY With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.
+NEARBY So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.
+NEARBY The same factor links wavelengths. With the frequency unchanged, n = λ₁/λ₂, so λ in the medium = λ in air ÷ n. Worked (sample data): 600 nm light in air entering glass of n = 1.5 has λ = 600 ÷ 1.5 = 400 nm.
+
+ID phy13-s1.7.0
+TOPIC 1. Refraction and total internal reflection > Critical angle and total internal reflection
+POINT Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+NEARBY Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+NEARBY The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+NEARBY Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+NEARBY There are two conditions for TIR. (a) The light travels from a denser to a less dense medium, for example glass to air. (b) The angle of incidence is greater than C.
+
+ID phy13-s1.7.1
+TOPIC 1. Refraction and total internal reflection > Critical angle and total internal reflection
+POINT The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+NEARBY Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+NEARBY Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+NEARBY Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+NEARBY There are two conditions for TIR. (a) The light travels from a denser to a less dense medium, for example glass to air. (b) The angle of incidence is greater than C.
+
+ID phy13-s1.7.2
+TOPIC 1. Refraction and total internal reflection > Critical angle and total internal reflection
+POINT Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+NEARBY Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+NEARBY Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+NEARBY The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+NEARBY There are two conditions for TIR. (a) The light travels from a denser to a less dense medium, for example glass to air. (b) The angle of incidence is greater than C.
+
+ID phy13-s1.7.4
+TOPIC 1. Refraction and total internal reflection > Critical angle and total internal reflection
+POINT At exactly C the refracted ray skims along the surface. For angles of incidence less than C, most light passes out and a weak reflected ray is also present.
+NEARBY Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+NEARBY Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+NEARBY The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+NEARBY Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+
+ID phy13-s1.7.5
+TOPIC 1. Refraction and total internal reflection > Critical angle and total internal reflection
+POINT TIR cannot happen for light going from air into glass, because r is always smaller than i that way, so there is no critical angle.
+NEARBY Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+NEARBY Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+NEARBY The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+NEARBY Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+
+ID phy13-s1.7.6
+TOPIC 1. Refraction and total internal reflection > Critical angle and total internal reflection
+POINT A larger n gives a smaller C, so the material and the colour of the light both affect the critical angle, because n depends on both.
+NEARBY Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+NEARBY Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+NEARBY The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+NEARBY Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+
+ID phy13-s1.7.7
+TOPIC 1. Refraction and total internal reflection > Critical angle and total internal reflection
+POINT Diagram: three rays from a point in glass meeting a glass-air boundary. (a) i < C: refracted ray bending away from the normal plus a weak reflected ray. (b) i = C: refracted ray along the surface. (c) i > C: total internal reflection. Label the normal and the angles.
+NEARBY Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+NEARBY Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+NEARBY The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+NEARBY Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+
+ID phy13-s1.7.b
+TOPIC 1. Refraction and total internal reflection > Critical angle and total internal reflection
+POINT Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+NEARBY Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+NEARBY The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+NEARBY Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+NEARBY There are two conditions for TIR. (a) The light travels from a denser to a less dense medium, for example glass to air. (b) The angle of incidence is greater than C.
+
+ID phy13-s1.8.0
+TOPIC 1. Refraction and total internal reflection > Where total internal reflection is used
+POINT Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.
+NEARBY TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.
+NEARBY Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.
+NEARBY A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.
+NEARBY An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.
+
+ID phy13-s1.8.1
+TOPIC 1. Refraction and total internal reflection > Where total internal reflection is used
+POINT Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.
+NEARBY TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.
+NEARBY Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.
+NEARBY A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.
+NEARBY An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.
+
+ID phy13-s1.8.3
+TOPIC 1. Refraction and total internal reflection > Where total internal reflection is used
+POINT An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.
+NEARBY TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.
+NEARBY Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.
+NEARBY Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.
+NEARBY A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.
+
+ID phy13-s1.8.4
+TOPIC 1. Refraction and total internal reflection > Where total internal reflection is used
+POINT A lamp under water sends rays in all directions. Rays reaching the surface at less than C leave, and rays at more than C are totally internally reflected back down. So from above, the light comes out of a circular disc.
+NEARBY TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.
+NEARBY Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.
+NEARBY Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.
+NEARBY A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.
+
+ID phy13-s1.8.5
+TOPIC 1. Refraction and total internal reflection > Where total internal reflection is used
+POINT A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool.
+NEARBY TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.
+NEARBY Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.
+NEARBY Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.
+NEARBY A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.
+
+ID phy13-s1.9.0
+TOPIC 1. Refraction and total internal reflection > The critical angle formula (Higher Level only)
+POINT n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+NEARBY The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+NEARBY Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+NEARBY Step 2: for light going from glass to air the law gives sin r / sin i = n.
+NEARBY Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.

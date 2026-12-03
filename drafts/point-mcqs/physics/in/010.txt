@@ -1,0 +1,199 @@
+ID phy13-s1.9.1
+TOPIC 1. Refraction and total internal reflection > The critical angle formula (Higher Level only)
+POINT Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+NEARBY The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+NEARBY n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+NEARBY Step 2: for light going from glass to air the law gives sin r / sin i = n.
+NEARBY Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.
+
+ID phy13-s1.9.2
+TOPIC 1. Refraction and total internal reflection > The critical angle formula (Higher Level only)
+POINT Step 2: for light going from glass to air the law gives sin r / sin i = n.
+NEARBY The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+NEARBY n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+NEARBY Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+NEARBY Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.
+
+ID phy13-s1.9.3
+TOPIC 1. Refraction and total internal reflection > The critical angle formula (Higher Level only)
+POINT Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.
+NEARBY The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+NEARBY n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+NEARBY Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+NEARBY Step 2: for light going from glass to air the law gives sin r / sin i = n.
+
+ID phy13-s1.9.4
+TOPIC 1. Refraction and total internal reflection > The critical angle formula (Higher Level only)
+POINT Critical angles: water (n = 1.33) 48.8°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 24.4°.
+NEARBY The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+NEARBY n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+NEARBY Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+NEARBY Step 2: for light going from glass to air the law gives sin r / sin i = n.
+
+ID phy13-s1.9.7
+TOPIC 1. Refraction and total internal reflection > The critical angle formula (Higher Level only)
+POINT Experiment: from the averaged critical angle C found with the semicircular block, calculate n = 1/sin C.
+NEARBY The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+NEARBY n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+NEARBY Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+NEARBY Step 2: for light going from glass to air the law gives sin r / sin i = n.
+
+ID phy13-s1.9.b
+TOPIC 1. Refraction and total internal reflection > The critical angle formula (Higher Level only)
+POINT The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+NEARBY n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+NEARBY Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+NEARBY Step 2: for light going from glass to air the law gives sin r / sin i = n.
+NEARBY Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.
+
+ID phy13-s1.10.0
+TOPIC 1. Refraction and total internal reflection > The disc of light from an underwater lamp (Higher Level only)
+POINT Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.
+NEARBY The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.
+NEARBY Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.
+NEARBY Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.
+NEARBY Area = πr² = π × 2.28² = 16.3 m².
+
+ID phy13-s1.10.1
+TOPIC 1. Refraction and total internal reflection > The disc of light from an underwater lamp (Higher Level only)
+POINT Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.
+NEARBY The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.
+NEARBY Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.
+NEARBY Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.
+NEARBY Area = πr² = π × 2.28² = 16.3 m².
+
+ID phy13-s1.10.2
+TOPIC 1. Refraction and total internal reflection > The disc of light from an underwater lamp (Higher Level only)
+POINT Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.
+NEARBY The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.
+NEARBY Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.
+NEARBY Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.
+NEARBY Area = πr² = π × 2.28² = 16.3 m².
+
+ID phy13-s1.10.4
+TOPIC 1. Refraction and total internal reflection > The disc of light from an underwater lamp (Higher Level only)
+POINT The diver's circular window in the same pool is the same disc, reversed.
+NEARBY The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.
+NEARBY Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.
+NEARBY Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.
+NEARBY Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.
+
+ID phy13-s1.10.b
+TOPIC 1. Refraction and total internal reflection > The disc of light from an underwater lamp (Higher Level only)
+POINT The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.
+NEARBY Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.
+NEARBY Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.
+NEARBY Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.
+NEARBY Area = πr² = π × 2.28² = 16.3 m².
+
+ID phy13-s1.11.0
+TOPIC 1. Refraction and total internal reflection > Investigation: verifying the law of refraction
+POINT Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.
+NEARBY The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.
+NEARBY Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).
+NEARBY Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.
+NEARBY 1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.
+
+ID phy13-s1.11.1
+TOPIC 1. Refraction and total internal reflection > Investigation: verifying the law of refraction
+POINT Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).
+NEARBY The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.
+NEARBY Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.
+NEARBY Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.
+NEARBY 1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.
+
+ID phy13-s1.11.3
+TOPIC 1. Refraction and total internal reflection > Investigation: verifying the law of refraction
+POINT 1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.
+NEARBY The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.
+NEARBY Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.
+NEARBY Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).
+NEARBY Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.
+
+ID phy13-s1.11.6
+TOPIC 1. Refraction and total internal reflection > Investigation: verifying the law of refraction
+POINT 7. Repeat for at least six values of i and tabulate. Table headings: i (°); r (°); sin i; sin r; n = sin i / sin r. Safety: a ray box lamp gets hot, and never look into a laser beam or shine it at anyone's eyes.
+NEARBY The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.
+NEARBY Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.
+NEARBY Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).
+NEARBY Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.
+
+ID phy13-s1.11.b
+TOPIC 1. Refraction and total internal reflection > Investigation: verifying the law of refraction
+POINT The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.
+NEARBY Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.
+NEARBY Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).
+NEARBY Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.
+NEARBY 1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.
+
+ID phy13-s1.12.0
+TOPIC 1. Refraction and total internal reflection > Results, graph and errors for the refraction experiment
+POINT Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, which verifies sin i ∝ sin r. The gradient is n.
+NEARBY Plotting the right graph turns the results into a straight line, and the gradient gives n. The graph also shows whether the model holds.
+NEARBY A graph of i against r is a curve, so it is not used. (Putting sin r on the y-axis is also accepted; then n = 1/gradient.)
+NEARBY Worked (sample data): i = 15°, 30°, 45°, 60°, 70°, 80° and r = 10°, 19°, 28°, 35°, 39°, 41°. sin i = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985; sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.
+NEARBY Gradient from the end points of the line: (0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.
+
+ID phy13-s1.12.2
+TOPIC 1. Refraction and total internal reflection > Results, graph and errors for the refraction experiment
+POINT Worked (sample data): i = 15°, 30°, 45°, 60°, 70°, 80° and r = 10°, 19°, 28°, 35°, 39°, 41°. sin i = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985; sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.
+NEARBY Plotting the right graph turns the results into a straight line, and the gradient gives n. The graph also shows whether the model holds.
+NEARBY Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, which verifies sin i ∝ sin r. The gradient is n.
+NEARBY A graph of i against r is a curve, so it is not used. (Putting sin r on the y-axis is also accepted; then n = 1/gradient.)
+NEARBY Gradient from the end points of the line: (0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.
+
+ID phy13-s1.12.3
+TOPIC 1. Refraction and total internal reflection > Results, graph and errors for the refraction experiment
+POINT Gradient from the end points of the line: (0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.
+NEARBY Plotting the right graph turns the results into a straight line, and the gradient gives n. The graph also shows whether the model holds.
+NEARBY Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, which verifies sin i ∝ sin r. The gradient is n.
+NEARBY A graph of i against r is a curve, so it is not used. (Putting sin r on the y-axis is also accepted; then n = 1/gradient.)
+NEARBY Worked (sample data): i = 15°, 30°, 45°, 60°, 70°, 80° and r = 10°, 19°, 28°, 35°, 39°, 41°. sin i = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985; sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.
+
+ID phy13-s1.12.b
+TOPIC 1. Refraction and total internal reflection > Results, graph and errors for the refraction experiment
+POINT Plotting the right graph turns the results into a straight line, and the gradient gives n. The graph also shows whether the model holds.
+NEARBY Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, which verifies sin i ∝ sin r. The gradient is n.
+NEARBY A graph of i against r is a curve, so it is not used. (Putting sin r on the y-axis is also accepted; then n = 1/gradient.)
+NEARBY Worked (sample data): i = 15°, 30°, 45°, 60°, 70°, 80° and r = 10°, 19°, 28°, 35°, 39°, 41°. sin i = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985; sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.
+NEARBY Gradient from the end points of the line: (0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.
+
+ID phy13-s1.13.0
+TOPIC 1. Refraction and total internal reflection > Investigation: critical angle and total internal reflection
+POINT Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.
+NEARBY A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.
+NEARBY 1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.
+NEARBY 2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.
+NEARBY 3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).
+
+ID phy13-s1.13.1
+TOPIC 1. Refraction and total internal reflection > Investigation: critical angle and total internal reflection
+POINT 1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.
+NEARBY A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.
+NEARBY Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.
+NEARBY 2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.
+NEARBY 3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).
+
+ID phy13-s1.13.2
+TOPIC 1. Refraction and total internal reflection > Investigation: critical angle and total internal reflection
+POINT 2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.
+NEARBY A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.
+NEARBY Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.
+NEARBY 1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.
+NEARBY 3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).
+
+ID phy13-s1.13.3
+TOPIC 1. Refraction and total internal reflection > Investigation: critical angle and total internal reflection
+POINT 3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).
+NEARBY A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.
+NEARBY Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.
+NEARBY 1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.
+NEARBY 2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.
+
+ID phy13-s1.13.4
+TOPIC 1. Refraction and total internal reflection > Investigation: critical angle and total internal reflection
+POINT 4. Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is C.
+NEARBY A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.
+NEARBY Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.
+NEARBY 1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.
+NEARBY 2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.

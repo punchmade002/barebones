@@ -1,0 +1,199 @@
+ID phy19-s1.8.0
+TOPIC 1. Current, potential difference and emf > Meters and how they are connected
+POINT An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.
+NEARBY A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.
+NEARBY A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.
+NEARBY An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.
+NEARBY A multimeter can be set to read current, voltage or resistance.
+
+ID phy19-s1.8.1
+TOPIC 1. Current, potential difference and emf > Meters and how they are connected
+POINT A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.
+NEARBY A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.
+NEARBY An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.
+NEARBY An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.
+NEARBY A multimeter can be set to read current, voltage or resistance.
+
+ID phy19-s1.8.2
+TOPIC 1. Current, potential difference and emf > Meters and how they are connected
+POINT An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.
+NEARBY A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.
+NEARBY An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.
+NEARBY A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.
+NEARBY A multimeter can be set to read current, voltage or resistance.
+
+ID phy19-s2.0.0
+TOPIC 2. Ohm's law, resistivity and temperature > Resistance
+POINT Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+NEARBY Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+NEARBY The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+NEARBY In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+NEARBY A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.
+
+ID phy19-s2.0.1
+TOPIC 2. Ohm's law, resistivity and temperature > Resistance
+POINT The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+NEARBY Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+NEARBY Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+NEARBY In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+NEARBY A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.
+
+ID phy19-s2.0.3
+TOPIC 2. Ohm's law, resistivity and temperature > Resistance
+POINT A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.
+NEARBY Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+NEARBY Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+NEARBY The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+NEARBY In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+
+ID phy19-s2.0.4
+TOPIC 2. Ohm's law, resistivity and temperature > Resistance
+POINT A variable resistor (rheostat) changes the current by changing the length of wire the current passes through, because a longer length gives a larger resistance.
+NEARBY Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+NEARBY Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+NEARBY The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+NEARBY In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+
+ID phy19-s2.0.6
+TOPIC 2. Ohm's law, resistivity and temperature > Resistance
+POINT R = V/I is the definition of resistance and applies to any component. It does not mean R is constant. Whether R is constant is what Ohm's law is about.
+NEARBY Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+NEARBY Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+NEARBY The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+NEARBY In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+
+ID phy19-s2.0.b
+TOPIC 2. Ohm's law, resistivity and temperature > Resistance
+POINT Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+NEARBY Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+NEARBY The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+NEARBY In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+NEARBY A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.
+
+ID phy19-s2.1.0
+TOPIC 2. Ohm's law, resistivity and temperature > Ohm's law and ohmic conductors
+POINT Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+NEARBY For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+NEARBY Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+NEARBY An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+NEARBY A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+
+ID phy19-s2.1.1
+TOPIC 2. Ohm's law, resistivity and temperature > Ohm's law and ohmic conductors
+POINT Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+NEARBY For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+NEARBY Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+NEARBY An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+NEARBY A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+
+ID phy19-s2.1.2
+TOPIC 2. Ohm's law, resistivity and temperature > Ohm's law and ohmic conductors
+POINT An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+NEARBY For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+NEARBY Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+NEARBY Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+NEARBY A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+
+ID phy19-s2.1.3
+TOPIC 2. Ohm's law, resistivity and temperature > Ohm's law and ohmic conductors
+POINT A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+NEARBY For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+NEARBY Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+NEARBY Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+NEARBY An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+
+ID phy19-s2.1.4
+TOPIC 2. Ohm's law, resistivity and temperature > Ohm's law and ohmic conductors
+POINT Temperature must be constant because a conductor heats up as current passes, and a metal's resistance rises when it is hotter. A large current can make a metal look non-ohmic, so keep the current small and switch off between readings.
+NEARBY For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+NEARBY Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+NEARBY Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+NEARBY An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+
+ID phy19-s2.1.b
+TOPIC 2. Ohm's law, resistivity and temperature > Ohm's law and ohmic conductors
+POINT For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+NEARBY Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+NEARBY Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+NEARBY An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+NEARBY A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+
+ID phy19-s2.2.0
+TOPIC 2. Ohm's law, resistivity and temperature > The I–V graph and calculations with V = IR
+POINT On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+NEARBY A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+NEARBY A graph of V against I has gradient R instead, so say which axes you are using.
+NEARBY Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+NEARBY Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+
+ID phy19-s2.2.1
+TOPIC 2. Ohm's law, resistivity and temperature > The I–V graph and calculations with V = IR
+POINT A graph of V against I has gradient R instead, so say which axes you are using.
+NEARBY A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+NEARBY On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+NEARBY Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+NEARBY Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+
+ID phy19-s2.2.2
+TOPIC 2. Ohm's law, resistivity and temperature > The I–V graph and calculations with V = IR
+POINT Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+NEARBY A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+NEARBY On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+NEARBY A graph of V against I has gradient R instead, so say which axes you are using.
+NEARBY Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+
+ID phy19-s2.2.3
+TOPIC 2. Ohm's law, resistivity and temperature > The I–V graph and calculations with V = IR
+POINT Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+NEARBY A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+NEARBY On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+NEARBY A graph of V against I has gradient R instead, so say which axes you are using.
+NEARBY Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+
+ID phy19-s2.2.4
+TOPIC 2. Ohm's law, resistivity and temperature > The I–V graph and calculations with V = IR
+POINT Worked example (sample data): a lamp has 6.0 V across it and a current of 0.30 A. R = V/I = 6.0/0.30 = 20 Ω.
+NEARBY A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+NEARBY On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+NEARBY A graph of V against I has gradient R instead, so say which axes you are using.
+NEARBY Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+
+ID phy19-s2.2.5
+TOPIC 2. Ohm's law, resistivity and temperature > The I–V graph and calculations with V = IR
+POINT Diagram: a graph of I (A) against V (V) with a straight line through the origin labelled ohmic, gradient = 1/R, and a second, steeper line labelled smaller R.
+NEARBY A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+NEARBY On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+NEARBY A graph of V against I has gradient R instead, so say which axes you are using.
+NEARBY Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+
+ID phy19-s2.2.b
+TOPIC 2. Ohm's law, resistivity and temperature > The I–V graph and calculations with V = IR
+POINT A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+NEARBY On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+NEARBY A graph of V against I has gradient R instead, so say which axes you are using.
+NEARBY Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+NEARBY Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+
+ID phy19-s2.3.0
+TOPIC 2. Ohm's law, resistivity and temperature > Investigation: verifying Ohm's law with primary data (aim and set-up)
+POINT Question: is the current through a resistor directly proportional to the p.d. across it, at constant temperature?
+NEARBY The aim is to test whether the current through a resistor is directly proportional to the p.d. across it at constant temperature. Set up the circuit first and decide what you will change and what you will keep the same.
+NEARBY Apparatus: a variable d.c. power supply (or a battery with a variable resistor in series), a fixed resistor of known approximate size, an ammeter, a voltmeter, a switch and connecting leads.
+NEARBY Circuit: the resistor, ammeter, switch and supply in series, with the voltmeter across the resistor only. The voltmeter goes across so that it reads the p.d. between the resistor's two ends.
+NEARBY Independent variable: the p.d. V across the resistor, changed with the supply or the variable resistor. Dependent variable: the current I.
+
+ID phy19-s2.3.1
+TOPIC 2. Ohm's law, resistivity and temperature > Investigation: verifying Ohm's law with primary data (aim and set-up)
+POINT Apparatus: a variable d.c. power supply (or a battery with a variable resistor in series), a fixed resistor of known approximate size, an ammeter, a voltmeter, a switch and connecting leads.
+NEARBY The aim is to test whether the current through a resistor is directly proportional to the p.d. across it at constant temperature. Set up the circuit first and decide what you will change and what you will keep the same.
+NEARBY Question: is the current through a resistor directly proportional to the p.d. across it, at constant temperature?
+NEARBY Circuit: the resistor, ammeter, switch and supply in series, with the voltmeter across the resistor only. The voltmeter goes across so that it reads the p.d. between the resistor's two ends.
+NEARBY Independent variable: the p.d. V across the resistor, changed with the supply or the variable resistor. Dependent variable: the current I.
+
+ID phy19-s2.3.2
+TOPIC 2. Ohm's law, resistivity and temperature > Investigation: verifying Ohm's law with primary data (aim and set-up)
+POINT Circuit: the resistor, ammeter, switch and supply in series, with the voltmeter across the resistor only. The voltmeter goes across so that it reads the p.d. between the resistor's two ends.
+NEARBY The aim is to test whether the current through a resistor is directly proportional to the p.d. across it at constant temperature. Set up the circuit first and decide what you will change and what you will keep the same.
+NEARBY Question: is the current through a resistor directly proportional to the p.d. across it, at constant temperature?
+NEARBY Apparatus: a variable d.c. power supply (or a battery with a variable resistor in series), a fixed resistor of known approximate size, an ammeter, a voltmeter, a switch and connecting leads.
+NEARBY Independent variable: the p.d. V across the resistor, changed with the supply or the variable resistor. Dependent variable: the current I.

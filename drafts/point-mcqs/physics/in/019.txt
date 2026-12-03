@@ -1,0 +1,199 @@
+ID phy19-s3.3.5
+TOPIC 3. Series and parallel circuits > Deriving the series formula (Higher Level only)
+POINT Layout of a derivation answer: a labelled diagram, the current or p.d. relationship, the substitution with V = IR, then the final formula.
+NEARBY To derive the formula, start from the two conservation ideas and the definition V = IR. The steps give R = R₁ + R₂.
+NEARBY 1. Draw two resistors R₁ and R₂ in series across a supply. Label the p.d.s V₁ and V₂ and the total p.d. V.
+NEARBY 2. The same current I passes through both, because charge is conserved. The total p.d. is the sum of the p.d.s across the resistors, because energy is conserved: V = V₁ + V₂.
+NEARBY 3. Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination of effective resistance R, V = IR.
+
+ID phy19-s3.3.b
+TOPIC 3. Series and parallel circuits > Deriving the series formula (Higher Level only)
+POINT To derive the formula, start from the two conservation ideas and the definition V = IR. The steps give R = R₁ + R₂.
+NEARBY 1. Draw two resistors R₁ and R₂ in series across a supply. Label the p.d.s V₁ and V₂ and the total p.d. V.
+NEARBY 2. The same current I passes through both, because charge is conserved. The total p.d. is the sum of the p.d.s across the resistors, because energy is conserved: V = V₁ + V₂.
+NEARBY 3. Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination of effective resistance R, V = IR.
+NEARBY 4. Substitute: IR = IR₁ + IR₂.
+
+ID phy19-s3.4.0
+TOPIC 3. Series and parallel circuits > Deriving the parallel formula (Higher Level only)
+POINT 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+NEARBY The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+NEARBY 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+NEARBY 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+NEARBY 4. Substitute: V/R = V/R₁ + V/R₂.
+
+ID phy19-s3.4.1
+TOPIC 3. Series and parallel circuits > Deriving the parallel formula (Higher Level only)
+POINT 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+NEARBY The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+NEARBY 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+NEARBY 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+NEARBY 4. Substitute: V/R = V/R₁ + V/R₂.
+
+ID phy19-s3.4.2
+TOPIC 3. Series and parallel circuits > Deriving the parallel formula (Higher Level only)
+POINT 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+NEARBY The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+NEARBY 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+NEARBY 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+NEARBY 4. Substitute: V/R = V/R₁ + V/R₂.
+
+ID phy19-s3.4.3
+TOPIC 3. Series and parallel circuits > Deriving the parallel formula (Higher Level only)
+POINT 4. Substitute: V/R = V/R₁ + V/R₂.
+NEARBY The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+NEARBY 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+NEARBY 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+NEARBY 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+
+ID phy19-s3.4.4
+TOPIC 3. Series and parallel circuits > Deriving the parallel formula (Higher Level only)
+POINT 5. Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.
+NEARBY The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+NEARBY 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+NEARBY 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+NEARBY 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+
+ID phy19-s3.4.b
+TOPIC 3. Series and parallel circuits > Deriving the parallel formula (Higher Level only)
+POINT The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+NEARBY 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+NEARBY 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+NEARBY 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+NEARBY 4. Substitute: V/R = V/R₁ + V/R₂.
+
+ID phy19-s3.5.0
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+NEARBY Convert kΩ to Ω before adding.
+
+ID phy19-s3.5.1
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+NEARBY Convert kΩ to Ω before adding.
+
+ID phy19-s3.5.2
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+NEARBY Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Convert kΩ to Ω before adding.
+
+ID phy19-s3.5.3
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT Convert kΩ to Ω before adding.
+NEARBY Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+
+ID phy19-s3.5.4
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT Worked example (sample data), 5 Ω and 20 Ω. Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω (or 5 × 20/25 = 4.0 Ω).
+NEARBY Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+
+ID phy19-s3.5.5
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT With 10 V across the parallel pair, I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 10/2.5 = 4.0 Ω agrees.
+NEARBY Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+
+ID phy19-s3.5.6
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT Three in parallel: 4 Ω, 6 Ω and 12 Ω give 1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω, smaller than 4 Ω.
+NEARBY Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+
+ID phy19-s3.5.7
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT A very large resistance in parallel with a small one has almost no effect: a 20 000 Ω voltmeter in parallel with a 2.5 Ω coil gives 2.5 Ω (2 s.f.).
+NEARBY Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+
+ID phy19-s3.5.b
+TOPIC 3. Series and parallel circuits > Calculating equivalent resistance
+POINT Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+NEARBY Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+NEARBY Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+NEARBY Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+NEARBY Convert kΩ to Ω before adding.
+
+ID phy19-s3.6.0
+TOPIC 3. Series and parallel circuits > Current and p.d. in simple series and parallel circuits
+POINT Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.
+NEARBY Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.
+NEARBY Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.
+NEARBY Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.
+NEARBY Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.
+
+ID phy19-s3.6.1
+TOPIC 3. Series and parallel circuits > Current and p.d. in simple series and parallel circuits
+POINT Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.
+NEARBY Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.
+NEARBY Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.
+NEARBY Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.
+NEARBY Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.
+
+ID phy19-s3.6.2
+TOPIC 3. Series and parallel circuits > Current and p.d. in simple series and parallel circuits
+POINT Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.
+NEARBY Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.
+NEARBY Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.
+NEARBY Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.
+NEARBY Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.
+
+ID phy19-s3.6.3
+TOPIC 3. Series and parallel circuits > Current and p.d. in simple series and parallel circuits
+POINT Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.
+NEARBY Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.
+NEARBY Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.
+NEARBY Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.
+NEARBY Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.
+
+ID phy19-s3.6.b
+TOPIC 3. Series and parallel circuits > Current and p.d. in simple series and parallel circuits
+POINT Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.
+NEARBY Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.
+NEARBY Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.
+NEARBY Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.
+NEARBY Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.
+
+ID phy19-s3.7.0
+TOPIC 3. Series and parallel circuits > Mixed networks
+POINT 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+NEARBY A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+NEARBY 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+NEARBY The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+NEARBY Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.
+
+ID phy19-s3.7.1
+TOPIC 3. Series and parallel circuits > Mixed networks
+POINT 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+NEARBY A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+NEARBY 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+NEARBY The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+NEARBY Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.
+
+ID phy19-s3.7.2
+TOPIC 3. Series and parallel circuits > Mixed networks
+POINT The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+NEARBY A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+NEARBY 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+NEARBY 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+NEARBY Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.
