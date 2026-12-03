@@ -695,6 +695,7 @@ body:not([data-subject]) .auth-close { display: none; }
 .eng-q p { margin: 0 0 0.4rem; max-width: 75ch; line-height: 1.6; }
 .eng-q strong { display: block; margin-bottom: 0.25rem; }
 .eng-or { color: var(--muted); font-size: 0.8rem; font-style: italic; }
+.eng-marks { display: inline-block; margin-left: 0.25rem; padding: 0 0.45rem; border-radius: var(--r-full); background: var(--accent-xlight); color: var(--accent-strong); font-size: 0.75rem; font-weight: 700; white-space: nowrap; }
 .eng > .exam-type-chips { margin-bottom: 0.5rem; }
 .eng-practice-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
 .eng-practice-head .field-hint { margin: 0; }

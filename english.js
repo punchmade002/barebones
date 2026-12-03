@@ -347,7 +347,11 @@
 
   // ── Past questions ──────────────────────────
   const yearsDesc = (a, b) => b.year - a.year;
-  const partsHtml = (parts) => parts.map((p) => `<p>${esc(p)}</p>`).join(`<p class="eng-or">or</p>`);
+  // Marks: the paper prints comparative marks inline, "(70)" or "(30)" + "(40)"; every single-text question is
+  // 60 and every prescribed-poetry question 50 (the same on every HL paper since 2001)
+  const marks = (n) => `<span class="eng-marks">${n} marks</span>`;
+  const withMarks = (text, fixed) => esc(text).replace(/\((\d{2})\)/g, (_, n) => marks(n)).replace(/ \(b\) /g, "<br>(b) ") + (fixed ? ` ${marks(fixed)}` : "");
+  const partsHtml = (parts, fixed) => parts.map((p) => `<p>${withMarks(p, fixed)}</p>`).join(`<p class="eng-or">or</p>`);
   const qItem = (year, body) => `<li><span class="eng-year">${year}</span><div class="eng-q">${body}</div></li>`;
 
   function questionsHtml() {
@@ -365,11 +369,11 @@
       const others = BANK.single.filter((q) => q.text !== t.id && q.year >= 2023).sort(yearsDesc);
       body = `
         <h2>${esc(t.title)}</h2>
-        ${own.length ? `<ol class="eng-qs">${own.map((q) => qItem(q.year, partsHtml(q.parts))).join("")}</ol>`
+        ${own.length ? `<ol class="eng-qs">${own.map((q) => qItem(q.year, partsHtml(q.parts, 60))).join("")}</ol>`
           : `<p class="field-hint">${esc(t.title)} hasn't been on a Higher Level paper yet.</p>`}
         <h2>Recent questions on other texts</h2>
         <p class="field-hint">Since 2022 most single-text questions follow a template that works for any text. Practise them on ${esc(t.title)}.</p>
-        <ol class="eng-qs">${others.map((q) => qItem(q.year, `<strong>${esc(q.title)}</strong>${partsHtml(q.parts)}`)).join("")}</ol>`;
+        <ol class="eng-qs">${others.map((q) => qItem(q.year, `<strong>${esc(q.title)}</strong>${partsHtml(q.parts, 60)}`)).join("")}</ol>`;
     } else if (ui.qTab === "comparative") {
       const modes = [...new Set([...COURSE.modes.higher, ...BANK.comparative.map((q) => q.mode)])];
       if (!modes.includes(ui.mode)) ui.mode = modes[0];
@@ -386,7 +390,7 @@
         return `
           <h2>${esc(poet(id).name)}</h2>
           <p class="field-hint">${qs.length ? `On the paper ${qs.length} time${qs.length > 1 ? "s" : ""}: ${qs.map((q) => q.year).sort().join(", ")}.` : "Not on a Higher Level paper yet."}</p>
-          <ol class="eng-qs">${qs.map((q) => qItem(q.year, `<p>${esc(q.q)}</p>`)).join("")}</ol>`;
+          <ol class="eng-qs">${qs.map((q) => qItem(q.year, `<p>${withMarks(q.q, 50)}</p>`)).join("")}</ol>`;
       }).join("");
     }
     return `${nav}<div class="section-card eng">${note}${body}</div>`;

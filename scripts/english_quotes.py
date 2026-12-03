@@ -44,7 +44,8 @@ def main():
                 where = norm(text) if text else None
             else:
                 where = hay.setdefault(src, gutenberg(GUTENBERG[src])) if src in GUTENBERG else None
-            if not where or norm(q["text"]) not in where or not q.get("cue") or not q.get("work"):
+            # 2+ words and a real cue, so a stray placeholder can't pass just by occurring somewhere in the text
+            if not where or norm(q["text"]) not in where or len(q["text"].split()) < 2 or len(q.get("cue", "")) < 8 or not q.get("work"):
                 bad.append(f"{os.path.basename(f)}: [{q.get('work')}] {q['text']}")
             quotes.append(q)
     ids = [quote_id(q) for q in quotes]

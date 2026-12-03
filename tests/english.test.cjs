@@ -48,8 +48,8 @@ test("starter quotes point at a real source and poem, with unique ids", () => {
   assert.equal(ids.size, quotes.length);
   for (const q of quotes) {
     const poet = course.poets.find((p) => p.id === q.source);
-    assert.ok(poet || course.singleTexts.some((t) => t.id === q.source), `${q.source} is on the course`);
-    if (poet) assert.ok(poet.higher.includes(q.work), `${q.work} is a prescribed ${poet.name} poem`);
+    assert.ok(poet || [...course.singleTexts, ...course.comparativeTexts].some((t) => t.id === q.source), `${q.source} is on the course`);
+    if (poet) assert.ok([...poet.higher, ...poet.ordinary].includes(q.work), `${q.work} is a prescribed ${poet.name} poem`);
     assert.ok(q.cue && q.text, `${q.id} has a cue and text`);
   }
 });
@@ -83,4 +83,12 @@ test("line fingerprints confirm a line word for word without the poem's text", a
   const m = await English.matchLines("testpoet", "Test Poem", ["The grey sea’s long, slow breath —", "Hi", "and over the harbour wall", "And o'er the harbour wall;"]);
   assert.deepEqual(Array.from(m), [1, null, 0, 3], "case/punctuation ignored, short lines unchecked, a changed word fails");
   delete context.ENGLISH_LINES;
+});
+
+test("every comparative question in the bank shows its marks: 70, or 30 + 40", () => {
+  for (const q of bank.comparative) for (const p of q.parts) {
+    const m = (p.match(/\((\d{2})\)/g) || []).map((x) => Number(x.slice(1, 3)));
+    const total = m.reduce((a, b) => a + b, 0);
+    assert.ok(total === 70, `${q.year} ${q.mode}: marks ${m.join("+")} in "${p.slice(0, 60)}"`);
+  }
 });
