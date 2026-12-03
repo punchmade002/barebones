@@ -18,7 +18,7 @@
     />
     <!-- auth.js's Supabase client comes from here; connect while the stylesheets load -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="./styles.css?v=147" />
+    <link rel="stylesheet" href="./styles.css?v=148" />
 
     <link rel="stylesheet" href="./responsive.css?v=11" />
     <link rel="stylesheet" href="./paper-archive.css?v=15" />
@@ -83,6 +83,11 @@
           <button id="openUsageStats" class="profile-row hidden" type="button">
             <span class="profile-row-label">User stats</span>
             <span id="usageStatsCount" class="profile-row-value"></span>
+            <span class="profile-row-chevron" aria-hidden="true">›</span>
+          </button>
+          <button id="openPricing" class="profile-row" type="button">
+            <span class="profile-row-label">Plans</span>
+            <span class="profile-row-value">Free</span>
             <span class="profile-row-chevron" aria-hidden="true">›</span>
           </button>
           <button id="openStudyPlan" class="profile-row" type="button">
@@ -556,7 +561,7 @@
     <script defer src="./aac-guides.js?v=9"></script>
     <script defer src="./exam-papers.js?v=3"></script>
     <script defer src="./dashboard.js?v=19"></script>
-    <script defer src="./app.js?v=178"></script>
+    <script defer src="./app.js?v=179"></script>
     <script defer src="./paper-archive.js?v=25"></script>
     <script defer src="./timer.js?v=2"></script>
     <script defer src="./tour.js?v=12"></script>
@@ -573,6 +578,50 @@
         }
       });
     </script>
+
+    <!-- Pricing: display only, buttons not wired to billing yet -->
+    <dialog id="pricingDialog" class="pricing" aria-labelledby="pricingTitle">
+      <button class="pricing-close" type="button" aria-label="Close plans" data-close-pricing>×</button>
+      <header class="pricing-head">
+        <p class="pricing-kicker">Plans</p>
+        <h2 id="pricingTitle">Pick how far you want to go.</h2>
+      </header>
+      <div class="pricing-grid">
+        <article class="plan">
+          <h3>Free</h3>
+          <p class="plan-price"><span>€0</span>/mo</p>
+          <p class="plan-tagline">Try barebones on any subject.</p>
+          <ul class="plan-points">
+            <li>10 free notes</li>
+            <li>30 free flashcards</li>
+            <li>Basic exam breakdown</li>
+          </ul>
+          <button class="button-secondary plan-cta" type="button" disabled>Your plan</button>
+        </article>
+        <article class="plan plan-featured">
+          <p class="plan-badge">Most popular</p>
+          <h3>Scholar</h3>
+          <p class="plan-price"><span>€12.99</span>/mo</p>
+          <p class="plan-tagline">Everything you need to plan, learn, and ace your exams.</p>
+          <ul class="plan-points">
+            <li>All flashcards</li>
+            <li>All notes</li>
+            <li>Exam help</li>
+            <li>Tips</li>
+            <li>10 questions marked/mo</li>
+            <li>Crunch Mode</li>
+          </ul>
+          <button class="button-primary plan-cta" type="button">Choose Scholar</button>
+        </article>
+        <article class="plan plan-master">
+          <h3>Master</h3>
+          <p class="plan-price"><span>€32</span>/mo</p>
+          <p class="plan-tagline">For students chasing top points.</p>
+          <ul class="plan-points"></ul>
+          <button class="plan-cta plan-cta-dark" type="button">Choose Master</button>
+        </article>
+      </div>
+    </dialog>
 
     <!-- Vercel Speed Insights -->
     <script>
