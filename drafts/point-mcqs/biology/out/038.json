@@ -1,127 +1,227 @@
 {
-"bio33-s1.1.2": {"q": "What is the bacterial cell wall made of, and where does it lie relative to the membrane?",
- "a": "A rigid layer outside the membrane, made of peptidoglycan, a polymer of sugars and amino acids.",
- "d": ["A rigid layer inside the membrane, made of peptidoglycan, a polymer of sugars and amino acids.",
-       "A rigid layer outside the membrane, made of cellulose, a polymer of glucose units.",
-       "A rigid layer inside the membrane, made of cellulose, a polymer of glucose units."]},
-"bio33-s1.1.5": {"q": "What is the capsule of a bacterium made of, where does it lie, and how widespread is it?",
- "a": "A sticky layer of polysaccharide outside the wall, present in some bacteria.",
- "d": ["A sticky layer of protein outside the wall, present in all bacteria.",
-       "A sticky layer of polysaccharide inside the wall, present in all bacteria.",
-       "A sticky layer of protein inside the wall, present in some bacteria."]},
-"bio33-s1.2.2": {"q": "How many chromosomes does a bacterium have, what shape are they, and where does the DNA lie?",
- "a": "One circular chromosome lies free in the cytoplasm in a region called the nucleoid.",
- "d": ["One circular chromosome lies enclosed in a nuclear membrane in a region called the nucleoid.",
-       "Several linear chromosomes lie free in the cytoplasm in a region called the nucleoid.",
-       "Several linear chromosomes lie enclosed in a nuclear membrane in a region called the nucleoid."]},
-"bio33-s1.4.1": {"q": "What shape are bacilli, and which bacterium is the named example?",
- "a": "Rod-shaped, e.g. Escherichia coli.",
- "d": ["Rod-shaped, e.g. Streptococcus.",
-       "Spiral-shaped, e.g. Escherichia coli.",
-       "Spiral-shaped, e.g. Streptococcus."]},
-"bio33-s1.5.0": {"q": "How do bacteria reproduce, and in what order do the steps happen?",
- "a": "Asexually by binary fission: the circular chromosome is copied, the cell grows and the two copies move apart.",
- "d": ["Asexually by binary fission: the cell grows, the circular chromosome is copied and the two copies move apart.",
-       "Asexually by budding: the circular chromosome is copied, the cell grows and the two copies move apart.",
-       "Asexually by budding: the cell grows, the circular chromosome is copied and the two copies move apart."]},
-"bio33-s1.5.1": {"q": "Once the chromosome is copied in binary fission, how does the cell divide and what are the two products like?",
- "a": "It divides in two as a new wall forms across the middle, giving two genetically identical cells.",
- "d": ["It divides in two as a new wall forms across the middle, giving two genetically different cells.",
-       "It divides in two as a new wall forms at one end, giving two genetically identical cells.",
-       "It divides in two as a new wall forms at one end, giving two genetically different cells."]},
-"bio33-s1.5.4": {"q": "Which bacteria form an endospore, and what triggers it?",
- "a": "Clostridium and Bacillus, when conditions become unfavourable, such as a lack of nutrients or water.",
- "d": ["Clostridium and Bacillus, when conditions become unfavourable, such as a lack of oxygen or light.",
-       "Escherichia and Streptococcus, when conditions become unfavourable, such as a lack of nutrients or water.",
-       "Escherichia and Streptococcus, when conditions become unfavourable, such as a lack of oxygen or light."]},
-"bio33-s1.5.5": {"q": "What does an endospore enclose in its tough thick wall, and what happens to the rest of the cell?",
- "a": "The chromosome and a little cytoplasm are enclosed in a tough, thick wall inside the cell, and the rest of the cell breaks down.",
- "d": ["The chromosome and a little cytoplasm are enclosed in a tough, thick wall inside the cell, and the rest of the cell divides in two.",
-       "The plasmids and a little membrane are enclosed in a tough, thick wall inside the cell, and the rest of the cell breaks down.",
-       "The plasmids and a little membrane are enclosed in a tough, thick wall inside the cell, and the rest of the cell divides in two."]},
-"bio33-s1.7.0": {"q": "How do heterotrophic bacteria get their food, and are most bacteria heterotrophic or autotrophic?",
- "a": "They take in food made by other organisms, and most bacteria are heterotrophic.",
- "d": ["They take in food made by other organisms, and most bacteria are autotrophic.",
-       "They make food from simple inorganic substances, and most bacteria are heterotrophic.",
-       "They make food from simple inorganic substances, and most bacteria are autotrophic."]},
-"bio33-s1.7.3": {"q": "How do parasitic bacteria feed, and which bacterium causing which disease is the named example?",
- "a": "They feed on a living host and harm it, e.g. Mycobacterium tuberculosis, which causes tuberculosis.",
- "d": ["They feed on a living host and harm it, e.g. Mycobacterium tuberculosis, which causes cholera.",
-       "They feed on dead matter and decay it, e.g. Mycobacterium tuberculosis, which causes tuberculosis.",
-       "They feed on dead matter and decay it, e.g. Mycobacterium tuberculosis, which causes cholera."]},
-"bio33-s1.8.2": {"q": "Why can fungi not photosynthesise, and how do they store carbohydrate?",
- "a": "They have no chlorophyll; they store carbohydrate as glycogen and lipid, not starch.",
- "d": ["They have no chlorophyll; they store carbohydrate as starch, not glycogen and lipid.",
-       "They have no mitochondria; they store carbohydrate as glycogen and lipid, not starch.",
-       "They have no mitochondria; they store carbohydrate as starch, not glycogen and lipid."]},
-"bio33-s1.8.3": {"q": "What are the hyphae of most fungi like, and what is a mass of hyphae called?",
- "a": "Long, branching, thread-like tubes with a wall around cytoplasm containing many nuclei; a mass of them is a mycelium.",
- "d": ["Long, branching, thread-like tubes with a wall around cytoplasm containing many nuclei; a mass of them is a stolon.",
-       "Long, branching, thread-like tubes with a wall around cytoplasm containing one nucleus; a mass of them is a mycelium.",
-       "Long, branching, thread-like tubes with a wall around cytoplasm containing one nucleus; a mass of them is a stolon."]},
-"bio33-s1.8.4": {"q": "What are septa in fungal hyphae, and how many does Rhizopus have?",
- "a": "Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has none.",
- "d": ["Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has many.",
-       "Cross-walls anchoring the hyphae to the food, found in some fungi; Rhizopus has none.",
-       "Cross-walls anchoring the hyphae to the food, found in some fungi; Rhizopus has many."]},
-"bio33-s1.9.0": {"q": "What type of organism are yeasts, which species is the named example, and what shape are the cells?",
- "a": "Single-celled fungi, e.g. Saccharomyces cerevisiae, which are oval cells.",
- "d": ["Single-celled fungi, e.g. Rhizopus stolonifer, which are rod-shaped cells.",
-       "Multicellular fungi, e.g. Saccharomyces cerevisiae, which are rod-shaped cells.",
-       "Multicellular fungi, e.g. Rhizopus stolonifer, which are oval cells."]},
-"bio33-s1.9.1": {"q": "How do yeasts reproduce asexually by budding, including how the nucleus divides and what happens to the bud?",
- "a": "A small outgrowth grows from the parent cell, the nucleus divides by mitosis, and the bud separates as a new cell.",
- "d": ["A small outgrowth grows from the parent cell, the nucleus divides by meiosis, and the bud separates as a new cell.",
-       "A small outgrowth grows from the parent cell, the nucleus divides by mitosis, and the bud develops into a new hypha.",
-       "A small outgrowth grows from the parent cell, the nucleus divides by meiosis, and the bud develops into a new hypha."]},
-"bio33-s1.10.0": {"q": "What is Rhizopus stolonifer commonly called, and what kind of food does it grow on?",
- "a": "Black bread mould, which grows on bread, fruit and other moist, starchy or sugary food.",
- "d": ["Black bread mould, which grows on bread, fruit and other dry, starchy or sugary food.",
-       "Green bread mould, which grows on bread, fruit and other moist, starchy or sugary food.",
-       "Green bread mould, which grows on bread, fruit and other dry, starchy or sugary food."]},
-"bio33-s1.10.2": {"q": "What are Rhizopus hyphae like in terms of cross-walls and nuclei, and what do their walls contain?",
- "a": "Branched hyphae with no cross-walls, each a continuous tube of cytoplasm with many nuclei; the walls contain chitin.",
- "d": ["Branched hyphae with no cross-walls, each a continuous tube of cytoplasm with one nucleus; the walls contain chitin.",
-       "Branched hyphae with no cross-walls, each a continuous tube of cytoplasm with many nuclei; the walls contain cellulose.",
-       "Branched hyphae with no cross-walls, each a continuous tube of cytoplasm with one nucleus; the walls contain cellulose."]},
-"bio33-s1.10.3": {"q": "What are stolons in Rhizopus, where do they grow and what do they do?",
- "a": "Hyphae that grow horizontally over the surface of the food, spreading the mould to new areas.",
- "d": ["Hyphae that grow horizontally over the surface of the food, carrying a spore case at the tip.",
-       "Hyphae that grow down into the food, spreading the mould to new areas.",
-       "Hyphae that grow down into the food, carrying a spore case at the tip."]},
-"bio33-s1.10.4": {"q": "What are rhizoids in Rhizopus, and where do they grow?",
- "a": "Short, branched, root-like hyphae that grow down into the food where a stolon touches it.",
- "d": ["Short, branched, root-like hyphae that grow up into the air from the tip of a stolon.",
-       "Long, unbranched, spore-bearing hyphae that grow down into the food where a stolon touches it.",
-       "Long, unbranched, spore-bearing hyphae that grow up into the air from the tip of a stolon."]},
-"bio33-s1.10.6": {"q": "What are sporangiophores in Rhizopus, where do they grow from, and what does each carry at its tip?",
- "a": "Upright hyphae growing up from the stolons, above the rhizoids, each carrying a sporangium at its tip.",
- "d": ["Upright hyphae growing up from the stolons, above the rhizoids, each carrying a spore at its tip.",
-       "Downward hyphae growing from the rhizoids into the food, below the stolons, each carrying a sporangium at its tip.",
-       "Downward hyphae growing from the rhizoids into the food, below the stolons, each carrying a spore at its tip."]},
-"bio33-s1.11.0": {"q": "What is a Rhizopus sporangium, where is it found, and how does its colour change as it ripens?",
- "a": "A round spore case at the tip of a sporangiophore, white at first and black when ripe.",
- "d": ["A round spore case at the tip of a sporangiophore, black at first and white when ripe.",
-       "A round spore case at the tip of a rhizoid, white at first and black when ripe.",
-       "A round spore case at the tip of a rhizoid, black at first and white when ripe."]},
-"bio33-s1.11.2": {"q": "What happens when a Rhizopus sporangium is ripe, and what carries the spores away?",
- "a": "Its wall breaks and the spores are released and carried by air currents.",
- "d": ["Its wall breaks and the spores are released and carried by water currents.",
-       "Its stalk breaks and the spores are released and carried by air currents.",
-       "Its stalk breaks and the spores are released and carried by water currents."]},
-"bio33-s1.12.0": {"q": "How are fungi classed by their way of feeding, and why?",
- "a": "All fungi are heterotrophic, because they have no chlorophyll.",
- "d": ["All fungi are heterotrophic, because they have no mitochondria.",
-       "Most fungi are heterotrophic and a few are autotrophic, because they have little chlorophyll.",
-       "Most fungi are heterotrophic and a few are autotrophic, because their spores contain chloroplasts."]},
-"bio33-s1.12.1": {"q": "What do most fungi feed on, and how do they digest it?",
- "a": "Most are saprophytes, feeding on dead organic matter by digesting food outside the cell.",
- "d": ["Most are saprophytes, feeding on dead organic matter by digesting food inside the cell.",
-       "Most are parasites, feeding on living hosts by digesting food outside the cell.",
-       "Most are parasites, feeding on living hosts by digesting food inside the cell."]},
-"bio33-s1.12.5": {"q": "How do parasitic fungi feed, and which named diseases affect humans and ash trees?",
- "a": "They feed on living hosts and harm them, e.g. athlete's foot in humans and ash dieback in ash trees.",
- "d": ["They feed on living hosts and harm them, e.g. athlete's foot in ash trees and ash dieback in humans.",
-       "They feed on living hosts without harming them, e.g. athlete's foot in humans and ash dieback in ash trees.",
-       "They feed on living hosts without harming them, e.g. athlete's foot in ash trees and ash dieback in humans."]}
+ "bio33-s1.1.2": {
+  "q": "What is the bacterial cell wall made of, and where does it lie relative to the membrane?",
+  "a": "A rigid layer outside the membrane, made of peptidoglycan, a polymer of sugars and amino acids.",
+  "d": [
+   "A rigid layer inside the membrane, made of peptidoglycan, a polymer of sugars and amino acids.",
+   "A rigid layer outside the membrane, made of cellulose, a polymer of glucose units.",
+   "A rigid layer inside the membrane, made of cellulose, a polymer of glucose units."
+  ]
+ },
+ "bio33-s1.1.5": {
+  "q": "What is the capsule of a bacterium made of, where does it lie, and how widespread is it?",
+  "a": "A sticky layer of polysaccharide outside the wall, present in some bacteria.",
+  "d": [
+   "A sticky layer of protein outside the wall, present in all bacteria.",
+   "A sticky layer of polysaccharide inside the wall, present in all bacteria.",
+   "A sticky layer of protein inside the wall, present in some bacteria."
+  ]
+ },
+ "bio33-s1.2.2": {
+  "q": "How many chromosomes does a bacterium have, what shape are they, and where does the DNA lie?",
+  "a": "One circular chromosome lies free in the cytoplasm in a region called the nucleoid.",
+  "d": [
+   "One circular chromosome lies enclosed in a nuclear membrane in a region called the nucleoid.",
+   "Several linear chromosomes lie free in the cytoplasm in a region called the nucleoid.",
+   "Several linear chromosomes lie enclosed in a nuclear membrane in a region called the nucleoid."
+  ]
+ },
+ "bio33-s1.4.1": {
+  "q": "What shape are bacilli, and which bacterium is the named example?",
+  "a": "Rod-shaped, e.g. Escherichia coli.",
+  "d": [
+   "Rod-shaped, e.g. Streptococcus.",
+   "Spiral-shaped, e.g. Escherichia coli.",
+   "Spiral-shaped, e.g. Streptococcus."
+  ]
+ },
+ "bio33-s1.5.0": {
+  "q": "How do bacteria reproduce, and in what order do the steps happen?",
+  "a": "Asexually by binary fission: the circular chromosome is copied, the cell grows and the two copies move apart.",
+  "d": [
+   "Asexually by binary fission: the cell grows, the circular chromosome is copied and the two copies move apart.",
+   "Asexually by budding: the circular chromosome is copied, the cell grows and the two copies move apart.",
+   "Asexually by budding: the cell grows, the circular chromosome is copied and the two copies move apart."
+  ]
+ },
+ "bio33-s1.5.1": {
+  "q": "Once the chromosome is copied in binary fission, how does the cell divide and what are the two products like?",
+  "a": "It divides in two as a new wall forms across the middle, giving two genetically identical cells.",
+  "d": [
+   "It divides in two as a new wall forms across the middle, giving two genetically different cells.",
+   "It divides in two as a new wall forms at one end, giving two genetically identical cells.",
+   "It divides in two as a new wall forms at one end, giving two genetically different cells."
+  ]
+ },
+ "bio33-s1.5.4": {
+  "q": "Which bacteria form an endospore, and what triggers it?",
+  "a": "Clostridium and Bacillus, when conditions become unfavourable, such as a lack of nutrients or water.",
+  "d": [
+   "Clostridium and Bacillus, when conditions become unfavourable, such as a lack of warmth or light.",
+   "Escherichia and Streptococcus, when conditions become unfavourable, such as a lack of nutrients or water.",
+   "Escherichia and Streptococcus, when conditions become unfavourable, such as a lack of warmth or light."
+  ]
+ },
+ "bio33-s1.5.5": {
+  "q": "What does an endospore enclose in its tough thick wall, and what happens to the rest of the cell?",
+  "a": "The chromosome and a little cytoplasm are enclosed in a tough, thick wall inside the cell, and the rest of the cell breaks down.",
+  "d": [
+   "The chromosome and a little cytoplasm are enclosed in a tough, thick wall inside the cell, and the rest of the cell divides in two.",
+   "The plasmids and a little membrane are enclosed in a tough, thick wall inside the cell, and the rest of the cell breaks down.",
+   "The plasmids and a little membrane are enclosed in a tough, thick wall inside the cell, and the rest of the cell divides in two."
+  ]
+ },
+ "bio33-s1.7.0": {
+  "q": "How do heterotrophic bacteria get their food, and are most bacteria heterotrophic or autotrophic?",
+  "a": "They take in food made by other organisms, and most bacteria are heterotrophic.",
+  "d": [
+   "They take in food made by other organisms, and most bacteria are autotrophic.",
+   "They make food from simple inorganic substances, and most bacteria are heterotrophic.",
+   "They make food from simple inorganic substances, and most bacteria are autotrophic."
+  ]
+ },
+ "bio33-s1.7.3": {
+  "q": "How do parasitic bacteria feed, and which bacterium causing which disease is the named example?",
+  "a": "They feed on a living host and harm it, e.g. Mycobacterium tuberculosis, which causes tuberculosis.",
+  "d": [
+   "They feed on a living host and harm it, e.g. Mycobacterium tuberculosis, which causes cholera.",
+   "They feed on dead matter and decay it, e.g. Mycobacterium tuberculosis, which causes tuberculosis.",
+   "They feed on dead matter and decay it, e.g. Mycobacterium tuberculosis, which causes cholera."
+  ]
+ },
+ "bio33-s1.8.2": {
+  "q": "Why can fungi not photosynthesise, and how do they store carbohydrate?",
+  "a": "They have no chlorophyll; they store carbohydrate as glycogen and lipid, not starch.",
+  "d": [
+   "They have no chlorophyll; they store carbohydrate as starch, not glycogen and lipid.",
+   "They have no mitochondria; they store carbohydrate as glycogen and lipid, not starch.",
+   "They have no mitochondria; they store carbohydrate as starch, not glycogen and lipid."
+  ]
+ },
+ "bio33-s1.8.3": {
+  "q": "What are the hyphae of most fungi like, and what is a mass of hyphae called?",
+  "a": "Long, branching, thread-like tubes with a wall around cytoplasm containing many nuclei; a mass of them is a mycelium.",
+  "d": [
+   "Long, branching, thread-like tubes with a wall around cytoplasm containing many nuclei; a mass of them is a stolon.",
+   "Long, branching, thread-like tubes with a wall around cytoplasm containing one nucleus; a mass of them is a mycelium.",
+   "Long, branching, thread-like tubes with a wall around cytoplasm containing one nucleus; a mass of them is a stolon."
+  ]
+ },
+ "bio33-s1.8.4": {
+  "q": "What are septa in fungal hyphae, and how many does Rhizopus have?",
+  "a": "Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has none.",
+  "d": [
+   "Cross-walls dividing the hyphae into cells, found in some fungi; Rhizopus has many.",
+   "Cross-walls anchoring the hyphae to the food, found in some fungi; Rhizopus has none.",
+   "Cross-walls anchoring the hyphae to the food, found in some fungi; Rhizopus has many."
+  ]
+ },
+ "bio33-s1.9.0": {
+  "q": "What type of organism are yeasts, which species is the named example, and what shape are the cells?",
+  "a": "Single-celled fungi, e.g. Saccharomyces cerevisiae, which are oval cells.",
+  "d": [
+   "Single-celled fungi, e.g. Rhizopus stolonifer, which are rod-shaped cells.",
+   "Multicellular fungi, e.g. Saccharomyces cerevisiae, which are rod-shaped cells.",
+   "Multicellular fungi, e.g. Rhizopus stolonifer, which are oval cells."
+  ]
+ },
+ "bio33-s1.9.1": {
+  "q": "How do yeasts reproduce asexually by budding, including how the nucleus divides and what happens to the bud?",
+  "a": "A small outgrowth grows from the parent cell, the nucleus divides by mitosis, and the bud separates as a new cell.",
+  "d": [
+   "A small outgrowth grows from the parent cell, the nucleus divides by meiosis, and the bud separates as a new cell.",
+   "A small outgrowth grows from the parent cell, the nucleus divides by mitosis, and the bud develops into a new hypha.",
+   "A small outgrowth grows from the parent cell, the nucleus divides by meiosis, and the bud develops into a new hypha."
+  ]
+ },
+ "bio33-s1.10.0": {
+  "q": "What is Rhizopus stolonifer commonly called, and what kind of food does it grow on?",
+  "a": "Black bread mould, which grows on bread, fruit and other moist, starchy or sugary food.",
+  "d": [
+   "Black bread mould, which grows on bread, fruit and other dry, starchy or sugary food.",
+   "Green bread mould, which grows on bread, fruit and other moist, starchy or sugary food.",
+   "Green bread mould, which grows on bread, fruit and other dry, starchy or sugary food."
+  ]
+ },
+ "bio33-s1.10.2": {
+  "q": "What are Rhizopus hyphae like in terms of cross-walls and nuclei, and what do their walls contain?",
+  "a": "Branched hyphae with no cross-walls, each a continuous tube of cytoplasm with many nuclei; the walls contain chitin.",
+  "d": [
+   "Branched hyphae with no cross-walls, each a continuous tube of cytoplasm with one nucleus; the walls contain chitin.",
+   "Branched hyphae with no cross-walls, each a continuous tube of cytoplasm with many nuclei; the walls contain cellulose.",
+   "Branched hyphae with no cross-walls, each a continuous tube of cytoplasm with one nucleus; the walls contain cellulose."
+  ]
+ },
+ "bio33-s1.10.3": {
+  "q": "What are stolons in Rhizopus, where do they grow and what do they do?",
+  "a": "Hyphae that grow horizontally over the surface of the food, spreading the mould to new areas.",
+  "d": [
+   "Hyphae that grow horizontally over the surface of the food, carrying a spore case at the tip.",
+   "Hyphae that grow down into the food, spreading the mould to new areas.",
+   "Hyphae that grow down into the food, carrying a spore case at the tip."
+  ]
+ },
+ "bio33-s1.10.4": {
+  "q": "What are rhizoids in Rhizopus, and where do they grow?",
+  "a": "Short, branched, root-like hyphae that grow down into the food where a stolon touches it.",
+  "d": [
+   "Short, branched, root-like hyphae that grow up into the air from the tip of a stolon.",
+   "Long, unbranched, spore-bearing hyphae that grow down into the food where a stolon touches it.",
+   "Long, unbranched, spore-bearing hyphae that grow up into the air from the tip of a stolon."
+  ]
+ },
+ "bio33-s1.10.6": {
+  "q": "What are sporangiophores in Rhizopus, where do they grow from, and what does each carry at its tip?",
+  "a": "Upright hyphae growing up from the stolons, above the rhizoids, each carrying a sporangium at its tip.",
+  "d": [
+   "Upright hyphae growing up from the stolons, above the rhizoids, each carrying a spore at its tip.",
+   "Downward hyphae growing from the rhizoids into the food, below the stolons, each carrying a sporangium at its tip.",
+   "Downward hyphae growing from the rhizoids into the food, below the stolons, each carrying a spore at its tip."
+  ]
+ },
+ "bio33-s1.11.0": {
+  "q": "What is a Rhizopus sporangium, where is it found, and how does its colour change as it ripens?",
+  "a": "A round spore case at the tip of a sporangiophore, white at first and black when ripe.",
+  "d": [
+   "A round spore case at the tip of a sporangiophore, black at first and white when ripe.",
+   "A round spore case at the tip of a rhizoid, white at first and black when ripe.",
+   "A round spore case at the tip of a rhizoid, black at first and white when ripe."
+  ]
+ },
+ "bio33-s1.11.2": {
+  "q": "What happens when a Rhizopus sporangium is ripe, and what carries the spores away?",
+  "a": "Its wall breaks and the spores are released and carried by air currents.",
+  "d": [
+   "Its wall breaks and the spores are released and carried by water currents.",
+   "Its stalk breaks and the spores are released and carried by air currents.",
+   "Its stalk breaks and the spores are released and carried by water currents."
+  ]
+ },
+ "bio33-s1.12.0": {
+  "q": "Are fungi autotrophic or heterotrophic, and what is the reason?",
+  "a": "All fungi are heterotrophic, because they have no chlorophyll.",
+  "d": [
+   "All fungi are heterotrophic, because they have no mitochondria.",
+   "All fungi are autotrophic, because they have chlorophyll.",
+   "All fungi are autotrophic, because they have mitochondria."
+  ]
+ },
+ "bio33-s1.12.1": {
+  "q": "What do most fungi feed on, and how do they digest it?",
+  "a": "Most are saprophytes, feeding on dead organic matter by digesting food outside the cell.",
+  "d": [
+   "Most are saprophytes, feeding on dead organic matter by digesting food inside the cell.",
+   "Most are parasites, feeding on living hosts by digesting food outside the cell.",
+   "Most are parasites, feeding on living hosts by digesting food inside the cell."
+  ]
+ },
+ "bio33-s1.12.5": {
+  "q": "How do parasitic fungi feed, and which named diseases affect humans and ash trees?",
+  "a": "They feed on living hosts and harm them, e.g. athlete's foot in humans and ash dieback in ash trees.",
+  "d": [
+   "They feed on living hosts and harm them, e.g. athlete's foot in ash trees and ash dieback in humans.",
+   "They feed on living hosts without harming them, e.g. athlete's foot in humans and ash dieback in ash trees.",
+   "They feed on living hosts without harming them, e.g. athlete's foot in ash trees and ash dieback in humans."
+  ]
+ }
 }

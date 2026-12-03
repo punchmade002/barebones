@@ -1,127 +1,227 @@
 {
-"geo-option-geoecology-s3.5.3": {"q": "What are the human causes of desertification, and how does poorly managed irrigation cause salinisation?",
- "a": "Population growth, overgrazing, overcropping and fuelwood cutting, plus poorly managed irrigation, where salts build up in the soil as irrigation water evaporates.",
- "d": ["Population growth, overgrazing, overcropping and fuelwood cutting, plus poorly managed irrigation, where salts are washed out of the soil as irrigation water drains away.",
-       "Population growth, overgrazing, drought and high evaporation, plus poorly managed irrigation, where salts build up in the soil as irrigation water evaporates.",
-       "Population growth, overgrazing, drought and high evaporation, plus poorly managed irrigation, where salts are washed out of the soil as irrigation water drains away."]},
-"geo-option-geoecology-s3.5.4": {"q": "How do human pressure and drought usually act together to cause desertification?",
- "a": "Human pressure leaves the soil bare, then drought and storms remove it.",
- "d": ["Human pressure leaves the soil bare, then livestock and ploughing remove it.",
-       "Drought leaves the soil bare, then wind and storms remove it.",
-       "Drought leaves the soil bare, then livestock and ploughing remove it."]},
-"geo-option-geoecology-s3.5.b": {"q": "What is desertification really about, and what causes it?",
- "a": "Land losing its productive soil, through natural and human causes that usually work together.",
- "d": ["Land losing its productive soil, through human causes alone, with climate playing little part.",
-       "Sand dunes advancing from an existing desert, through natural and human causes that usually work together.",
-       "Sand dunes advancing from an existing desert, through human causes alone, with climate playing little part."]},
-"geo-option-geoecology-s3.6.0": {"q": "Which soil loss does desertification cause, and why does it lower fertility?",
- "a": "Loss of topsoil and humus, lowering fertility, because the nutrient-rich surface layer is the part removed.",
- "d": ["Loss of topsoil and humus, lowering fertility, because the nutrients are locked away in surface salt crusts.",
-       "Loss of subsoil and clay, lowering fertility, because the nutrient-rich deeper layer is the part removed.",
-       "Loss of subsoil and clay, lowering fertility, because the nutrients are locked away in surface salt crusts."]},
-"geo-option-geoecology-s3.6.1": {"q": "How does surface crusting affect rainfall on desertified land, and what happens to water retention?",
- "a": "Rain runs off rather than soaking in, and water retention is reduced.",
- "d": ["Rain runs off rather than soaking in, and water retention is increased.",
-       "Rain soaks in rather than running off, and water retention is reduced.",
-       "Rain soaks in rather than running off, and water retention is increased."]},
-"geo-option-geoecology-s3.6.2": {"q": "Why is there wind-blown sand and dust on desertified land?",
- "a": "Bare, dry soil has nothing to hold its particles down.",
- "d": ["Bare, dry soil has too much salt to hold its particles together.",
-       "Crusted, compacted soil has too little water to hold its particles down.",
-       "Dry, sandy soil has no nutrients to hold its particles down."]},
-"geo-option-geoecology-s3.6.3": {"q": "Where do salt crusts form on desertified land, and what can happen to the ground in extreme cases?",
- "a": "Where irrigation is poorly managed (salinisation); in extreme cases the ground becomes bare and sterile.",
- "d": ["Where overgrazing is heavy (compaction); in extreme cases the ground becomes bare and sterile.",
-       "Where irrigation is poorly managed (salinisation); in extreme cases the ground becomes flooded and boggy.",
-       "Where overgrazing is heavy (compaction); in extreme cases the ground becomes flooded and boggy."]},
-"geo-option-geoecology-s3.6.4": {"q": "What are the effects of desertification on the people who live there?",
- "a": "Falling yields, food shortages and famine, loss of livestock, and migration to cities and abroad.",
- "d": ["Falling yields, food surpluses and lower prices, loss of livestock, and migration from cities to farms.",
-       "Falling yields, food surpluses and lower prices, growth of livestock herds, and migration to cities and abroad.",
-       "Falling yields, food shortages and famine, growth of livestock herds, and migration from cities to farms."]},
-"geo-option-geoecology-s3.6.b": {"q": "What does desertified land lose, and what happens to the people who farm it?",
- "a": "It loses the qualities that make soil useful, and the people who farm it lose their living.",
- "d": ["It loses the qualities that make soil useful, and the people who farm it shift to cash crops.",
-       "It keeps its fertility but loses its water, and the people who farm it lose their living.",
-       "It keeps its fertility but loses its water, and the people who farm it shift to cash crops."]},
-"geo-option-geoecology-s3.7.0": {"q": "Where is the Sahel, and which countries does it stretch across?",
- "a": "A semi-arid belt along the southern edge of the Sahara, from Senegal and Mauritania in the west to Sudan in the east.",
- "d": ["A semi-arid belt along the southern edge of the Sahara, from Nigeria and Cameroon in the west to Ethiopia in the east.",
-       "A semi-arid belt along the northern edge of the Sahara, from Senegal and Mauritania in the west to Sudan in the east.",
-       "A semi-arid belt along the northern edge of the Sahara, from Nigeria and Cameroon in the west to Ethiopia in the east."]},
-"geo-option-geoecology-s3.7.1": {"q": "How much rain does the Sahel get a year, and what brings its one short wet season?",
- "a": "Roughly 200 to 600 mm, in one short summer wet season when the ITCZ rain belt moves north.",
- "d": ["Roughly 200 to 600 mm, in one short summer wet season when the ITCZ rain belt moves south.",
-       "Roughly 600 to 1,200 mm, in one short summer wet season when the ITCZ rain belt moves north.",
-       "Roughly 600 to 1,200 mm, in one short summer wet season when the ITCZ rain belt moves south."]},
-"geo-option-geoecology-s3.7.2": {"q": "How reliable is Sahel rainfall from year to year, and what can a run of dry years do?",
- "a": "Highly unreliable, so a run of dry years can strip the plant cover.",
- "d": ["Highly unreliable, so a run of dry years can salinise the soil.",
-       "Fairly steady but low, so a run of dry years can strip the plant cover.",
-       "Fairly steady but low, so a run of dry years can salinise the soil."]},
-"geo-option-geoecology-s3.7.b": {"q": "Which area is the main example of desertification, and what explains why its soils are so vulnerable?",
- "a": "The Sahel, whose climate explains why its soils are so vulnerable.",
- "d": ["The Sahara, whose climate explains why its soils are so vulnerable.",
-       "The Sahel, whose heavy irrigation explains why its soils are so vulnerable.",
-       "The Sahara, whose heavy irrigation explains why its soils are so vulnerable."]},
-"geo-option-geoecology-s3.8.0": {"q": "How did population growth in the Sahel add pressure on the land?",
- "a": "More livestock concentrated around wells and boreholes, shorter fallow periods, more cash crops and more fuelwood cutting.",
- "d": ["More livestock concentrated around rivers and lakes, longer fallow periods, more cash crops and more fuelwood cutting.",
-       "More livestock concentrated around rivers and lakes, shorter fallow periods, fewer cash crops and more fuelwood cutting.",
-       "More livestock concentrated around wells and boreholes, longer fallow periods, fewer cash crops and more fuelwood cutting."]},
-"geo-option-geoecology-s3.8.1": {"q": "Which cash crops took the best land in the Sahel, and where were food crops and herders pushed?",
- "a": "Groundnuts in Senegal and cotton took the best land, pushing food crops and herders onto marginal land.",
- "d": ["Coffee in Senegal and cocoa took the best land, pushing food crops and herders onto marginal land.",
-       "Groundnuts in Senegal and cotton took the best land, pushing food crops and herders onto irrigated floodplains.",
-       "Coffee in Senegal and cocoa took the best land, pushing food crops and herders onto irrigated floodplains."]},
-"geo-option-geoecology-s3.8.2": {"q": "How did the changing movements of nomadic Sahel herders affect grazing around their camps?",
- "a": "They became more settled, so the land around their camps was grazed continuously.",
- "d": ["They became more settled, so the land around their camps was grazed only seasonally.",
-       "They moved more widely, so the land around their camps was grazed continuously.",
-       "They moved more widely, so the land around their camps was grazed only seasonally."]},
-"geo-option-geoecology-s3.8.3": {"q": "When did the notable Sahel droughts occur, and what eroded the bare soil they left?",
- "a": "The 1970s and 1980s, with bare soil eroded by wind and the heavy rain of the short wet season.",
- "d": ["The 1970s and 1980s, with bare soil eroded by wind and the steady rain of the long wet season.",
-       "The 1990s and 2000s, with bare soil eroded by wind and the heavy rain of the short wet season.",
-       "The 1990s and 2000s, with bare soil eroded by wind and the steady rain of the long wet season."]},
-"geo-option-geoecology-s3.8.b": {"q": "How did human pressure and drought combine in the Sahel?",
- "a": "People left the soil bare, then drought and heavy rain removed it.",
- "d": ["People left the soil bare, then livestock and ploughing removed it.",
-       "Drought left the soil bare, then livestock and ploughing removed it.",
-       "Drought left the soil bare, then drought and heavy rain removed it."]},
-"geo-option-geoecology-s3.9.1": {"q": "Which countries border Lake Chad, how much has it shrunk since the 1960s (widely quoted UN figure), and why?",
- "a": "Chad, Niger, Nigeria and Cameroon; shrunk by about 90% through drought and water use for irrigation.",
- "d": ["Chad, Mali, Sudan and Libya; shrunk by about 50% through drought and water use for irrigation.",
-       "Chad, Mali, Sudan and Libya; shrunk by about 90% through heavy industry and water use for mining.",
-       "Chad, Niger, Nigeria and Cameroon; shrunk by about 50% through heavy industry and water use for mining."]},
-"geo-option-geoecology-s3.9.b": {"q": "What does the Sahel case study show about desertification?",
- "a": "The soil damage of desertification and its effect on water supply.",
- "d": ["The soil damage of desertification and its effect on crop prices.",
-       "The loss of biodiversity from desertification and its effect on water supply.",
-       "The loss of biodiversity from desertification and its effect on crop prices."]},
-"geo-option-geoecology-s3.10.0": {"q": "When was the UN Convention to Combat Desertification adopted, and which date is World Day to Combat Desertification?",
- "a": "Adopted in 1994, with 17 June as World Day to Combat Desertification.",
- "d": ["Adopted in 1994, with 5 June as World Day to Combat Desertification.",
-       "Adopted in 1992, with 17 June as World Day to Combat Desertification.",
-       "Adopted in 1992, with 5 June as World Day to Combat Desertification."]},
-"geo-option-geoecology-s3.10.1": {"q": "Who launched the Great Green Wall and when, how long is it planned to be, and what is its 2030 target?",
- "a": "Launched by the African Union in 2007; about 8,000 km long, from Senegal to Djibouti; aims to restore 100 million hectares by 2030.",
- "d": ["Launched by the United Nations in 1994; about 800 km long, from Senegal to Djibouti; aims to restore 100 million hectares by 2030.",
-       "Launched by the United Nations in 1994; about 8,000 km long, from Senegal to Djibouti; aims to restore 10 million hectares by 2030.",
-       "Launched by the African Union in 2007; about 800 km long, from Senegal to Djibouti; aims to restore 10 million hectares by 2030."]},
-"geo-option-geoecology-s3.10.2": {"q": "How has progress on the Great Green Wall compared with its target, and how has the project's approach changed?",
- "a": "Progress has been slow and well short of target, shifting from a line of planted trees to a mosaic of local land-restoration projects.",
- "d": ["Progress has been slow and well short of target, shifting from local land-restoration projects to a single continuous line of planted trees.",
-       "Progress has been fast and ahead of target, shifting from a line of planted trees to a mosaic of local land-restoration projects.",
-       "Progress has been fast and ahead of target, shifting from local land-restoration projects to a single continuous line of planted trees."]},
-"geo-option-geoecology-s3.10.b": {"q": "Why have governments tried to respond to desertification together rather than separately?",
- "a": "Because desertification crosses borders, so governments have tried to respond together.",
- "d": ["Because desertification only affects wealthy countries, so governments have tried to respond together.",
-       "Because desertification is caused by trade between countries, so governments have tried to respond together.",
-       "Because desertification spreads only along coastlines, so governments have tried to respond together."]},
-"geo-option-geoecology-s3.11.0": {"q": "Which farmer, and in which region of Burkina Faso, revived the traditional zaï technique?",
- "a": "Farmers such as Yacouba Sawadogo in the Yatenga region of northern Burkina Faso.",
- "d": ["Farmers such as Tony Rinaudo in the Yatenga region of northern Burkina Faso.",
-       "Farmers such as Yacouba Sawadogo in the Zinder region of southern Niger.",
-       "Farmers such as Tony Rinaudo in the Zinder region of southern Niger."]}
+ "geo-option-geoecology-s3.5.3": {
+  "q": "What are the human causes of desertification, and how does poorly managed irrigation cause salinisation?",
+  "a": "Population growth, overgrazing, overcropping and fuelwood cutting, plus poorly managed irrigation, where salts build up in the soil as irrigation water evaporates.",
+  "d": [
+   "Population growth, overgrazing, overcropping and fuelwood cutting, plus poorly managed irrigation, where salts are washed out of the soil as irrigation water drains away.",
+   "Population growth, overgrazing, drought and high evaporation, plus poorly managed irrigation, where salts build up in the soil as irrigation water evaporates.",
+   "Population growth, overgrazing, drought and high evaporation, plus poorly managed irrigation, where salts are washed out of the soil as irrigation water drains away."
+  ]
+ },
+ "geo-option-geoecology-s3.5.4": {
+  "q": "How do human pressure and drought usually act together to cause desertification?",
+  "a": "Human pressure leaves the soil bare, then drought and storms remove it.",
+  "d": [
+   "Human pressure leaves the soil bare, then overgrazing and ploughing remove it.",
+   "Human pressure leaves the soil bare, then irrigation and flooding remove it.",
+   "Human pressure leaves the soil bare, then fuelwood cutting and settlement remove it."
+  ]
+ },
+ "geo-option-geoecology-s3.5.b": {
+  "q": "What is desertification really about, and what causes it?",
+  "a": "Land losing its productive soil, through natural and human causes that usually work together.",
+  "d": [
+   "Land losing its productive soil, through human causes alone, with climate playing little part.",
+   "Sand dunes advancing from an existing desert, through natural and human causes that usually work together.",
+   "Sand dunes advancing from an existing desert, through human causes alone, with climate playing little part."
+  ]
+ },
+ "geo-option-geoecology-s3.6.0": {
+  "q": "Which soil loss does desertification cause, and why does it lower fertility?",
+  "a": "Loss of topsoil and humus, lowering fertility, because the nutrient-rich surface layer is the part removed.",
+  "d": [
+   "Loss of topsoil and humus, lowering fertility, because the nutrients are locked away in surface salt crusts.",
+   "Loss of subsoil and clay, lowering fertility, because the nutrient-rich deeper layer is the part removed.",
+   "Loss of subsoil and clay, lowering fertility, because the nutrients are locked away in surface salt crusts."
+  ]
+ },
+ "geo-option-geoecology-s3.6.1": {
+  "q": "How does surface crusting affect rainfall on desertified land, and what happens to water retention?",
+  "a": "Rain runs off rather than soaking in, and water retention is reduced.",
+  "d": [
+   "Rain runs off rather than soaking in, and water retention is increased.",
+   "Rain soaks in rather than running off, and water retention is reduced.",
+   "Rain soaks in rather than running off, and water retention is increased."
+  ]
+ },
+ "geo-option-geoecology-s3.6.2": {
+  "q": "Why is there wind-blown sand and dust on desertified land?",
+  "a": "Bare, dry soil has nothing to hold its particles down.",
+  "d": [
+   "Bare, dry soil has too much salt to hold its particles together.",
+   "Crusted, compacted soil has too little water to hold its particles down.",
+   "Dry, sandy soil has no nutrients to hold its particles down."
+  ]
+ },
+ "geo-option-geoecology-s3.6.3": {
+  "q": "Where do salt crusts form on desertified land, and what can happen to the ground in extreme cases?",
+  "a": "Where irrigation is poorly managed (salinisation); in extreme cases the ground becomes bare and sterile.",
+  "d": [
+   "Where overgrazing is heavy (compaction); in extreme cases the ground becomes bare and sterile.",
+   "Where irrigation is poorly managed (salinisation); in extreme cases the ground becomes flooded and boggy.",
+   "Where overgrazing is heavy (compaction); in extreme cases the ground becomes flooded and boggy."
+  ]
+ },
+ "geo-option-geoecology-s3.6.4": {
+  "q": "What are the effects of desertification on the people who live there?",
+  "a": "Falling yields, food shortages and famine, loss of livestock, and migration to cities and abroad.",
+  "d": [
+   "Falling yields, food surpluses and lower prices, loss of livestock, and migration from cities to farms.",
+   "Falling yields, food surpluses and lower prices, growth of livestock herds, and migration to cities and abroad.",
+   "Falling yields, food shortages and famine, growth of livestock herds, and migration from cities to farms."
+  ]
+ },
+ "geo-option-geoecology-s3.6.b": {
+  "q": "What does desertified land lose, and what happens to the people who farm it?",
+  "a": "It loses the qualities that make soil useful, and the people who farm it lose their living.",
+  "d": [
+   "It loses the qualities that make soil useful, and the people who farm it shift to cash crops.",
+   "It keeps its fertility but loses its water, and the people who farm it lose their living.",
+   "It keeps its fertility but loses its water, and the people who farm it shift to cash crops."
+  ]
+ },
+ "geo-option-geoecology-s3.7.0": {
+  "q": "Where is the Sahel, and which countries does it stretch across?",
+  "a": "A semi-arid belt along the southern edge of the Sahara, from Senegal and Mauritania in the west to Sudan in the east.",
+  "d": [
+   "A semi-arid belt along the southern edge of the Sahara, from Nigeria and Cameroon in the west to Ethiopia in the east.",
+   "A semi-arid belt along the northern edge of the Sahara, from Senegal and Mauritania in the west to Sudan in the east.",
+   "A semi-arid belt along the northern edge of the Sahara, from Nigeria and Cameroon in the west to Ethiopia in the east."
+  ]
+ },
+ "geo-option-geoecology-s3.7.1": {
+  "q": "How much rain does the Sahel get a year, and what brings its one short wet season?",
+  "a": "Roughly 200 to 600 mm, in one short summer wet season when the ITCZ rain belt moves north.",
+  "d": [
+   "Roughly 200 to 600 mm, in one short summer wet season when the ITCZ rain belt moves south.",
+   "Roughly 600 to 1,200 mm, in one short summer wet season when the ITCZ rain belt moves north.",
+   "Roughly 600 to 1,200 mm, in one short summer wet season when the ITCZ rain belt moves south."
+  ]
+ },
+ "geo-option-geoecology-s3.7.2": {
+  "q": "How reliable is Sahel rainfall from year to year, and what can a run of dry years do?",
+  "a": "Highly unreliable, so a run of dry years can strip the plant cover.",
+  "d": [
+   "Highly unreliable, so a run of dry years can salinise the soil.",
+   "Fairly steady but low, so a run of dry years can strip the plant cover.",
+   "Fairly steady but low, so a run of dry years can salinise the soil."
+  ]
+ },
+ "geo-option-geoecology-s3.7.b": {
+  "q": "Which area is the main example of desertification, and what explains why its soils are so vulnerable?",
+  "a": "The Sahel, whose climate explains why its soils are so vulnerable.",
+  "d": [
+   "The Sahara, whose climate explains why its soils are so vulnerable.",
+   "The Sahel, whose heavy irrigation explains why its soils are so vulnerable.",
+   "The Sahara, whose heavy irrigation explains why its soils are so vulnerable."
+  ]
+ },
+ "geo-option-geoecology-s3.8.0": {
+  "q": "How did population growth in the Sahel add pressure on the land?",
+  "a": "More livestock concentrated around wells and boreholes, shorter fallow periods, more cash crops and more fuelwood cutting.",
+  "d": [
+   "More livestock concentrated around rivers and lakes, longer fallow periods, more cash crops and more fuelwood cutting.",
+   "More livestock concentrated around rivers and lakes, shorter fallow periods, fewer cash crops and more fuelwood cutting.",
+   "More livestock concentrated around wells and boreholes, longer fallow periods, fewer cash crops and more fuelwood cutting."
+  ]
+ },
+ "geo-option-geoecology-s3.8.1": {
+  "q": "Which cash crops took the best land in the Sahel, and where were food crops and herders pushed?",
+  "a": "Groundnuts in Senegal and cotton took the best land, pushing food crops and herders onto marginal land.",
+  "d": [
+   "Coffee in Senegal and cocoa took the best land, pushing food crops and herders onto marginal land.",
+   "Groundnuts in Senegal and cotton took the best land, pushing food crops and herders onto irrigated floodplains.",
+   "Coffee in Senegal and cocoa took the best land, pushing food crops and herders onto irrigated floodplains."
+  ]
+ },
+ "geo-option-geoecology-s3.8.2": {
+  "q": "How did the changing movements of nomadic Sahel herders affect grazing around their camps?",
+  "a": "They became more settled, so the land around their camps was grazed continuously.",
+  "d": [
+   "They became more settled, so the land around their camps was grazed only seasonally.",
+   "They moved more widely, so the land around their camps was grazed continuously.",
+   "They moved more widely, so the land around their camps was grazed only seasonally."
+  ]
+ },
+ "geo-option-geoecology-s3.8.3": {
+  "q": "When did the notable Sahel droughts occur, and what eroded the bare soil they left?",
+  "a": "The 1970s and 1980s, with bare soil eroded by wind and the heavy rain of the short wet season.",
+  "d": [
+   "The 1970s and 1980s, with bare soil eroded by wind and the steady rain of the long wet season.",
+   "The 1990s and 2000s, with bare soil eroded by wind and the heavy rain of the short wet season.",
+   "The 1990s and 2000s, with bare soil eroded by wind and the steady rain of the long wet season."
+  ]
+ },
+ "geo-option-geoecology-s3.8.b": {
+  "q": "How did human pressure and drought combine in the Sahel?",
+  "a": "People left the soil bare, then drought and heavy rain removed it.",
+  "d": [
+   "People left the soil bare, then livestock and ploughing removed it.",
+   "People left the soil bare, then irrigation and salt crusts removed it.",
+   "People left the soil bare, then rising groundwater and flooding removed it."
+  ]
+ },
+ "geo-option-geoecology-s3.9.1": {
+  "q": "Which countries border Lake Chad, how much has it shrunk since the 1960s (widely quoted UN figure), and why?",
+  "a": "Chad, Niger, Nigeria and Cameroon; shrunk by about 90% through drought and water use for irrigation.",
+  "d": [
+   "Chad, Mali, Sudan and Libya; shrunk by about 50% through drought and water use for irrigation.",
+   "Chad, Mali, Sudan and Libya; shrunk by about 90% through heavy industry and water use for mining.",
+   "Chad, Niger, Nigeria and Cameroon; shrunk by about 50% through heavy industry and water use for mining."
+  ]
+ },
+ "geo-option-geoecology-s3.9.b": {
+  "q": "What does the Sahel case study show about desertification?",
+  "a": "The soil damage of desertification and its effect on water supply.",
+  "d": [
+   "The soil damage of desertification and its effect on crop prices.",
+   "The loss of biodiversity from desertification and its effect on water supply.",
+   "The loss of biodiversity from desertification and its effect on crop prices."
+  ]
+ },
+ "geo-option-geoecology-s3.10.0": {
+  "q": "When was the UN Convention to Combat Desertification adopted, and which date is World Day to Combat Desertification?",
+  "a": "Adopted in 1994, with 17 June as World Day to Combat Desertification.",
+  "d": [
+   "Adopted in 1994, with 5 June as World Day to Combat Desertification.",
+   "Adopted in 1992, with 17 June as World Day to Combat Desertification.",
+   "Adopted in 1992, with 5 June as World Day to Combat Desertification."
+  ]
+ },
+ "geo-option-geoecology-s3.10.1": {
+  "q": "Who launched the Great Green Wall and when, how long is it planned to be, and what is its 2030 target?",
+  "a": "Launched by the African Union in 2007; about 8,000 km long, from Senegal to Djibouti; aims to restore 100 million hectares by 2030.",
+  "d": [
+   "Launched by the United Nations in 1994; about 800 km long, from Senegal to Djibouti; aims to restore 100 million hectares by 2030.",
+   "Launched by the United Nations in 1994; about 8,000 km long, from Senegal to Djibouti; aims to restore 10 million hectares by 2030.",
+   "Launched by the African Union in 2007; about 800 km long, from Senegal to Djibouti; aims to restore 10 million hectares by 2030."
+  ]
+ },
+ "geo-option-geoecology-s3.10.2": {
+  "q": "How has progress on the Great Green Wall compared with its target, and how has the project's approach changed?",
+  "a": "Progress has been slow and well short of target, shifting from a line of planted trees to a mosaic of local land-restoration projects.",
+  "d": [
+   "Progress has been slow and well short of target, shifting from local land-restoration projects to a single continuous line of planted trees.",
+   "Progress has been fast and ahead of target, shifting from a line of planted trees to a mosaic of local land-restoration projects.",
+   "Progress has been fast and ahead of target, shifting from local land-restoration projects to a single continuous line of planted trees."
+  ]
+ },
+ "geo-option-geoecology-s3.10.b": {
+  "q": "Why have governments tried to respond to desertification together rather than separately?",
+  "a": "Because desertification crosses borders, so governments have tried to respond together.",
+  "d": [
+   "Because desertification is driven by global trade, so governments have tried to respond together.",
+   "Because desertification mostly harms wealthy countries, so governments have tried to respond together.",
+   "Because desertification follows coastlines and rivers, so governments have tried to respond together."
+  ]
+ },
+ "geo-option-geoecology-s3.11.0": {
+  "q": "Which farmer revived the traditional zaï technique, and in which region?",
+  "a": "Farmers such as Yacouba Sawadogo in the Yatenga region of northern Burkina Faso.",
+  "d": [
+   "Farmers such as Tony Rinaudo in the Yatenga region of northern Burkina Faso.",
+   "Farmers such as Yacouba Sawadogo in the Zinder region of southern Niger.",
+   "Farmers such as Tony Rinaudo in the Zinder region of southern Niger."
+  ]
+ }
 }

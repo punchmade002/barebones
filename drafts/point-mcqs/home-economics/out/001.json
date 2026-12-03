@@ -1,127 +1,227 @@
 {
-"hom-carbohydrates-s1.3.b": {"q": "Where does every carbohydrate in a person's diet originally come from, and so what opens any answer on its source?",
- "a": "Every carbohydrate in the diet starts in a plant, so the answer opens with the plant.",
- "d": ["Every carbohydrate in the diet starts in an animal, so the answer opens with the animal.",
-       "Every carbohydrate in the diet starts in milk, so the answer opens with the dairy.",
-       "Every carbohydrate in the diet starts in the liver, so the answer opens with the body."]},
-"hom-carbohydrates-s6.0.2": {"q": "Why does fibre (non-starch polysaccharide) give little usable energy, and how should its contribution be worded?",
- "a": "Human enzymes cannot digest it, so it gives little usable energy; say 'little', not 'none'.",
- "d": ["Human enzymes cannot digest it, so it gives no usable energy; say 'none', not 'little'.",
-       "Human enzymes digest it only slowly, so it gives little usable energy; say 'little', not 'none'.",
-       "Human enzymes digest it only slowly, so it gives no usable energy; say 'none', not 'little'."]},
-"hom-clothing-selection-s2.0.0": {"q": "What must clothing meet under the function requirement, and what fabric does a waterproof jacket need?",
- "a": "Protection from weather, movement for the activity and safety at work or play; a waterproof jacket needs a close-weave, water-repellent fabric.",
- "d": ["Protection from weather, movement for the activity and safety at work or play; a waterproof jacket needs a thick, heavily insulated fabric.",
-       "Appearance to suit the wearer, comfort in fit and good value for money; a waterproof jacket needs a close-weave, water-repellent fabric.",
-       "Appearance to suit the wearer, comfort in fit and good value for money; a waterproof jacket needs a thick, heavily insulated fabric."]},
-"hom-clothing-selection-s2.0.1": {"q": "What do climate and season decide about clothing, and why does this matter?",
- "a": "They decide the weight of fabric, amount of covering and need for waterproof or insulating layers, so the body stays comfortable in the weather.",
- "d": ["They decide the weight of fabric, amount of covering and need for waterproof or insulating layers, so the outfit matches the current fashion.",
-       "They decide the colour, style and brand of the garment, so the body stays comfortable in the weather.",
-       "They decide the colour, style and brand of the garment, so the outfit matches the current fashion."]},
-"hom-clothing-selection-s2.0.2": {"q": "How is the cost of a garment weighed against money available, and when can a dearer garment be better value?",
- "a": "Price is weighed against budget and balanced against durability and number of wears, so a dearer, hardwearing garment can be better value.",
- "d": ["Price is weighed against budget and balanced against durability and number of wears, so a cheaper, fast-fashion garment can be better value.",
-       "Price is weighed against budget and balanced against brand and current fashion, so a dearer, hardwearing garment can be better value.",
-       "Price is weighed against budget and balanced against brand and current fashion, so a cheaper, fast-fashion garment can be better value."]},
-"hom-clothing-selection-s2.0.3": {"q": "What must be true before clothing can be bought under availability, and how does this limit what a person wears?",
- "a": "It must be stocked in the right size, colour and style, so what a person wears is limited by what they can find.",
- "d": ["It must be stocked in the right size, colour and style, so what a person wears is limited by what they can afford.",
-       "It must be stocked in the right fabric, brand and price, so what a person wears is limited by what they can find.",
-       "It must be stocked in the right fabric, brand and price, so what a person wears is limited by what they can afford."]},
-"hom-clothing-selection-s2.0.4": {"q": "Which clothing factors guide the choice of style, colour and fit, and why?",
- "a": "Personal taste and body shape, because people want clothes that suit them and feel comfortable.",
- "d": ["Personal taste and body shape, because people want clothes that match the latest fashion trend.",
-       "Climate and season, because people want clothes that suit them and feel comfortable.",
-       "Climate and season, because people want clothes that match the latest fashion trend."]},
-"hom-clothing-selection-s2.0.5": {"q": "What do occasion and activity define in clothing, and which examples show it?",
- "a": "The level of formality, such as a school uniform, work wear, sportswear or a wedding outfit.",
- "d": ["The weight of fabric, such as a raincoat, thermal layers, a wool coat or a summer dress.",
-       "The source of the garment, such as a designer label, a high street brand, a charity shop or a hand-me-down.",
-       "The rank of the wearer, such as a judge's robe, a company director's suit, a chef's whites or a crown."]},
-"hom-clothing-selection-s2.0.b": {"q": "What are clothing requirements, and what is the first step in choosing what to buy?",
- "a": "The needs an outfit must meet, which vary between people and situations; the first step is working out which needs matter most.",
- "d": ["The needs an outfit must meet, which vary between people and situations; the first step is comparing prices across shops to find the cheapest.",
-       "The rules every outfit must follow, which are the same for everyone; the first step is working out which needs matter most.",
-       "The rules every outfit must follow, which are the same for everyone; the first step is comparing prices across shops to find the cheapest."]},
-"hom-clothing-selection-s2.1.1": {"q": "Which traditions influence clothing for ceremonies and festivals, and what are rites of passage?",
- "a": "Religious and national traditions; rites of passage are key events in life, such as a wedding or graduation.",
- "d": ["Religious and national traditions; rites of passage are daily routines, such as a school day or a commute.",
-       "Peer group and media trends; rites of passage are key events in life, such as a wedding or graduation.",
-       "Peer group and media trends; rites of passage are daily routines, such as a school day or a commute."]},
-"hom-clothing-selection-s2.1.2": {"q": "Who is influenced by peer groups when choosing clothes, and why do they copy the styles and brands of friends?",
- "a": "Teenagers adopt the styles and brands their friends wear to gain acceptance.",
- "d": ["Teenagers adopt the styles and brands their friends wear to keep costs down.",
-       "Adults adopt the styles and brands their colleagues wear to gain acceptance.",
-       "Adults adopt the styles and brands their colleagues wear to keep costs down."]},
-"hom-clothing-selection-s2.1.3": {"q": "What does clothing signal under the status influence, and what does it tell others?",
- "a": "It signals a person's rank, wealth or profession, so what someone wears tells others about their position.",
- "d": ["It signals a person's age, gender or nationality, so what someone wears tells others about their background.",
-       "It signals a person's taste, creativity or personality, so what someone wears tells others about their character.",
-       "It signals a person's religion, culture or traditions, so what someone wears tells others about their beliefs."]},
-"hom-clothing-selection-s2.1.4": {"q": "What does a uniform show about the wearer under identification, and what is an example?",
- "a": "That the wearer belongs to a group or holds a role, such as the uniform of a nurse.",
- "d": ["That the wearer has high rank or wealth, such as the suit of a company director.",
-       "That the wearer follows a cultural tradition, such as the sari worn at a wedding.",
-       "That the wearer follows the latest trend, such as the outfit of a celebrity."]},
-"hom-clothing-selection-s2.2.0": {"q": "Which media popularise fashion, and how do they do it?",
- "a": "Magazines, newspapers, television, film and advertising, by showing what is worn so people see new styles and want them.",
- "d": ["Magazines, newspapers, television, film and advertising, by cutting the price of new styles so people can afford them.",
-       "Seasonal shows, designer collections, high street retailers and shop windows, by showing what is worn so people see new styles and want them.",
-       "Seasonal shows, designer collections, high street retailers and shop windows, by cutting the price of new styles so people can afford them."]},
-"hom-clothing-selection-s2.2.1": {"q": "Whose clothes do young people copy as a media influence on fashion?",
- "a": "Those worn by actors, presenters, musicians and sports stars they admire.",
- "d": ["Those worn by politicians, newsreaders, business leaders and judges they respect.",
-       "Those worn by teachers, parents, neighbours and relatives they respect.",
-       "Those worn by fashion editors, shop buyers, retailers and designers they follow."]},
-"hom-clothing-selection-s2.2.2": {"q": "What are trendsetters, and which look is linked to James Dean?",
- "a": "Individuals or groups whose choices are copied and who set the direction for the mass market; James Dean wore jeans, a white T-shirt and a black leather jacket.",
- "d": ["Individuals or groups whose choices are copied and who set the direction for the mass market; James Dean wore an A-line suit and a pillbox hat.",
-       "Fashion houses whose collections are copied by high street retailers each season; James Dean wore jeans, a white T-shirt and a black leather jacket.",
-       "Fashion houses whose collections are copied by high street retailers each season; James Dean wore an A-line suit and a pillbox hat."]},
-"hom-clothing-selection-s2.2.3": {"q": "How do fashion houses and designers launch collections, and who then copies them?",
- "a": "They launch collections at seasonal shows, which are then copied by high street retailers.",
- "d": ["They launch collections at seasonal shows, which are then copied by other fashion houses.",
-       "They launch collections through magazines and television adverts, which are then copied by high street retailers.",
-       "They launch collections through magazines and television adverts, which are then copied by other fashion houses."]},
-"hom-clothing-selection-s2.2.4": {"q": "How is fashion defined, and what happens to clothing that was fashionable in one decade?",
- "a": "The currently accepted style, which changes over time, so clothing fashionable in one decade can look dated in the next.",
- "d": ["The currently accepted style, which changes only slowly, so clothing fashionable in one decade stays in style in the next.",
-       "A short-lived direction in style, which changes over time, so clothing fashionable in one decade can look dated in the next.",
-       "A short-lived direction in style, which changes only slowly, so clothing fashionable in one decade stays in style in the next."]},
-"hom-clothing-selection-s2.2.5": {"q": "What are trendsetters, what is fashion and what is a trend?",
- "a": "Trendsetters are people, fashion is the accepted style and a trend is a short-lived direction.",
- "d": ["Trendsetters are people, fashion is a short-lived direction and a trend is the accepted style.",
-       "Trendsetters are the media, fashion is the accepted style and a trend is a short-lived direction.",
-       "Trendsetters are the media, fashion is a short-lived direction and a trend is the accepted style."]},
-"hom-clothing-selection-s2.2.b": {"q": "Who decides which styles spread, and when do most people first see what is fashionable?",
- "a": "The media, admired public figures and designers decide; most people see what is fashionable long before they see it in a shop.",
- "d": ["The media, admired public figures and designers decide; most people see what is fashionable only once it reaches a shop.",
-       "Shops, manufacturers and fabric suppliers decide; most people see what is fashionable long before they see it in a shop.",
-       "Shops, manufacturers and fabric suppliers decide; most people see what is fashionable only once it reaches a shop."]},
-"hom-clothing-selection-s2.3.1": {"q": "How have changes in women's status and in male roles affected what designers offer, and which garment became common?",
- "a": "They altered the silhouettes and tailoring designers offer, so women's trouser suits became common.",
- "d": ["They altered the silhouettes and tailoring designers offer, so women's full crinoline skirts became common.",
-       "They reduced the range of fabrics and colours designers offer, so women's trouser suits became common.",
-       "They reduced the range of fabrics and colours designers offer, so women's full crinoline skirts became common."]},
-"hom-clothing-selection-s2.3.b": {"q": "How do changing social conditions affect what designers and makers produce, and why?",
- "a": "They change what people want to wear, so designers and makers change the garments they produce.",
- "d": ["They change the cost of raw materials, so designers and makers change the garments they produce.",
-       "Designers change what people want to wear, so society adapts to the garments they produce.",
-       "They make people copy what others wear, so designers and makers keep the garments they produce unchanged."]},
-"hom-clothing-selection-s2.4.0": {"q": "How does prosperity affect consumers' spending on clothing, and why?",
- "a": "It encourages spending on fashion, including power dressing and luxury items, because consumers have more money to spare.",
- "d": ["It encourages spending on fashion, including power dressing and luxury items, because production costs have fallen.",
-       "It encourages simpler, more sombre, lower-cost clothing, because consumers have more money to spare.",
-       "It encourages simpler, more sombre, lower-cost clothing, because production costs have fallen."]},
-"hom-clothing-selection-s2.4.1": {"q": "What happens to consumers' clothing choices and to manufacturers' materials in an economic downturn?",
- "a": "Consumers buy simpler, more sombre, lower-cost clothing, and manufacturers use cheaper materials to keep prices down.",
- "d": ["Consumers buy simpler, more sombre, lower-cost clothing, and manufacturers use finer materials to justify higher prices.",
-       "Consumers buy more luxury and power-dressing items, and manufacturers use cheaper materials to keep prices down.",
-       "Consumers buy more luxury and power-dressing items, and manufacturers use finer materials to justify higher prices."]},
-"hom-clothing-selection-s2.4.2": {"q": "What do production costs include, and what do they set for a garment?",
- "a": "They include raw materials and labour, and they set the price a garment must be sold at.",
- "d": ["They include raw materials and labour, and they set the season a garment must be launched in.",
-       "They include advertising and shop rent, and they set the price a garment must be sold at.",
-       "They include advertising and shop rent, and they set the season a garment must be launched in."]}
+ "hom-carbohydrates-s1.3.b": {
+  "q": "Where does every carbohydrate in a person's diet originally come from, and so what opens any answer on its source?",
+  "a": "Every carbohydrate in the diet starts in a plant, so the answer opens with the plant.",
+  "d": [
+   "Every carbohydrate in the diet starts in an animal, so the answer opens with the animal.",
+   "Every carbohydrate in the diet starts in milk, so the answer opens with the dairy.",
+   "Every carbohydrate in the diet starts in the liver, so the answer opens with the body."
+  ]
+ },
+ "hom-carbohydrates-s6.0.2": {
+  "q": "Why does fibre (non-starch polysaccharide) give little usable energy, and how should its contribution be worded?",
+  "a": "Human enzymes cannot digest it, so it gives little usable energy; say 'little', not 'none'.",
+  "d": [
+   "Human enzymes cannot digest it, so it gives no usable energy; say 'none', not 'little'.",
+   "Human enzymes digest it only slowly, so it gives little usable energy; say 'little', not 'none'.",
+   "Human enzymes digest it only slowly, so it gives no usable energy; say 'none', not 'little'."
+  ]
+ },
+ "hom-clothing-selection-s2.0.0": {
+  "q": "What must clothing meet under the function requirement, and what fabric does a waterproof jacket need?",
+  "a": "Protection from weather, movement for the activity and safety at work or play; a waterproof jacket needs a close-weave, water-repellent fabric.",
+  "d": [
+   "Protection from weather, movement for the activity and safety at work or play; a waterproof jacket needs a thick, heavily insulated fabric.",
+   "Appearance to suit the wearer, comfort in fit and good value for money; a waterproof jacket needs a close-weave, water-repellent fabric.",
+   "Appearance to suit the wearer, comfort in fit and good value for money; a waterproof jacket needs a thick, heavily insulated fabric."
+  ]
+ },
+ "hom-clothing-selection-s2.0.1": {
+  "q": "What do climate and season decide about clothing, and why does this matter?",
+  "a": "They decide the weight of fabric, amount of covering and need for waterproof or insulating layers, so the body stays comfortable in the weather.",
+  "d": [
+   "They decide the weight of fabric, amount of covering and need for waterproof or insulating layers, so the outfit matches the current fashion for the season.",
+   "They decide the colour, style, brand and price range of the garment, so the body stays comfortable in the weather.",
+   "They decide the colour, style, brand and price range of the garment, so the outfit matches the current fashion for the season."
+  ]
+ },
+ "hom-clothing-selection-s2.0.2": {
+  "q": "How is the cost of a garment weighed against money available, and when can a dearer garment be better value?",
+  "a": "Price is weighed against budget and balanced against durability and number of wears, so a dearer, hardwearing garment can be better value.",
+  "d": [
+   "Price is weighed against budget and balanced against durability and number of wears, so a cheaper, fast-fashion garment can be better value.",
+   "Price is weighed against budget and balanced against brand and current fashion, so a dearer, hardwearing garment can be better value.",
+   "Price is weighed against budget and balanced against brand and current fashion, so a cheaper, fast-fashion garment can be better value."
+  ]
+ },
+ "hom-clothing-selection-s2.0.3": {
+  "q": "What must be true before clothing can be bought under availability, and how does this limit what a person wears?",
+  "a": "It must be stocked in the right size, colour and style, so what a person wears is limited by what they can find.",
+  "d": [
+   "It must be stocked in the right size, colour and style, so what a person wears is limited by what they are allowed to wear.",
+   "It must be stocked in the right fabric, brand and price, so what a person wears is limited by what they can find.",
+   "It must be stocked in the right fabric, brand and price, so what a person wears is limited by what they are allowed to wear."
+  ]
+ },
+ "hom-clothing-selection-s2.0.4": {
+  "q": "Which clothing factors guide the choice of style, colour and fit, and why?",
+  "a": "Personal taste and body shape, because people want clothes that suit them and feel comfortable.",
+  "d": [
+   "Personal taste and body shape, because people want clothes that are cheap and hardwearing.",
+   "Climate and season, because people want clothes that suit them and feel comfortable.",
+   "Climate and season, because people want clothes that are cheap and hardwearing."
+  ]
+ },
+ "hom-clothing-selection-s2.0.5": {
+  "q": "What do occasion and activity define in clothing, and which examples show it?",
+  "a": "The level of formality, such as a school uniform, work wear, sportswear or a wedding outfit.",
+  "d": [
+   "The weight of fabric, such as a raincoat, thermal layers, a wool coat or a summer dress.",
+   "The source of the garment, such as a designer label, a high street brand, a charity shop or a hand-me-down.",
+   "The rank of the wearer, such as a judge's robe, a company director's suit, a chef's whites or a crown."
+  ]
+ },
+ "hom-clothing-selection-s2.0.b": {
+  "q": "What are clothing requirements, and what is the first step in choosing what to buy?",
+  "a": "The needs an outfit must meet, which vary between people and situations; the first step is working out which needs matter most.",
+  "d": [
+   "The needs an outfit must meet, which vary between people and situations; the first step is comparing prices across shops to find the cheapest.",
+   "The rules every outfit must follow, which are the same for everyone; the first step is working out which needs matter most.",
+   "The rules every outfit must follow, which are the same for everyone; the first step is comparing prices across shops to find the cheapest."
+  ]
+ },
+ "hom-clothing-selection-s2.1.1": {
+  "q": "Which traditions influence clothing for ceremonies and festivals, and what are rites of passage?",
+  "a": "Religious and national traditions; rites of passage are key events in life, such as a wedding or graduation.",
+  "d": [
+   "Religious and national traditions; rites of passage are daily routines, such as a school day or a commute.",
+   "Peer group and media trends; rites of passage are key events in life, such as a wedding or graduation.",
+   "Peer group and media trends; rites of passage are daily routines, such as a school day or a commute."
+  ]
+ },
+ "hom-clothing-selection-s2.1.2": {
+  "q": "Who is influenced by peer groups when choosing clothes, and why do they copy the styles and brands of friends?",
+  "a": "Teenagers adopt the styles and brands their friends wear to gain acceptance.",
+  "d": [
+   "Teenagers adopt the styles and brands their friends wear to keep costs down.",
+   "Adults adopt the styles and brands their colleagues wear to gain acceptance.",
+   "Adults adopt the styles and brands their colleagues wear to keep costs down."
+  ]
+ },
+ "hom-clothing-selection-s2.1.3": {
+  "q": "What does clothing signal under the status influence, and what does it tell others?",
+  "a": "It signals a person's rank, wealth or profession, so what someone wears tells others about their position.",
+  "d": [
+   "It signals a person's age, gender or nationality, so what someone wears tells others about their background.",
+   "It signals a person's taste, creativity or personality, so what someone wears tells others about their character.",
+   "It signals a person's religion, culture or traditions, so what someone wears tells others about their beliefs."
+  ]
+ },
+ "hom-clothing-selection-s2.1.4": {
+  "q": "What does a uniform show about the wearer under identification, and what is an example?",
+  "a": "That the wearer belongs to a group or holds a role, such as the uniform of a nurse.",
+  "d": [
+   "That the wearer has high rank or wealth, such as the suit of a company director.",
+   "That the wearer follows a cultural tradition, such as the sari worn at a wedding.",
+   "That the wearer follows the latest trend, such as the outfit of a celebrity."
+  ]
+ },
+ "hom-clothing-selection-s2.2.0": {
+  "q": "Which media popularise fashion, and how do they do it?",
+  "a": "Magazines, newspapers, television, film and advertising, by showing what is worn so people see new styles and want them.",
+  "d": [
+   "Magazines, newspapers, television, film and advertising, by cutting the price of new styles so people can afford them.",
+   "Seasonal shows, designer collections, high street retailers and shop windows, by showing what is worn so people see new styles and want them.",
+   "Seasonal shows, designer collections, high street retailers and shop windows, by cutting the price of new styles so people can afford them."
+  ]
+ },
+ "hom-clothing-selection-s2.2.1": {
+  "q": "Whose clothes do young people copy as a media influence on fashion?",
+  "a": "Those worn by actors, presenters, musicians and sports stars they admire.",
+  "d": [
+   "Those worn by politicians, newsreaders, business leaders and judges they respect.",
+   "Those worn by teachers, parents, neighbours and relatives they respect.",
+   "Those worn by models, hairdressers, shop assistants and photographers they follow."
+  ]
+ },
+ "hom-clothing-selection-s2.2.2": {
+  "q": "What are trendsetters, and which look is linked to James Dean?",
+  "a": "Individuals or groups whose choices are copied and who set the direction for the mass market; James Dean wore jeans, a white T-shirt and a black leather jacket.",
+  "d": [
+   "Individuals or groups whose choices are copied and who set the direction for the mass market; James Dean wore an A-line suit, a pillbox hat and white gloves.",
+   "Fashion houses whose collections are copied by high street retailers each season; James Dean wore jeans, a white T-shirt and a black leather jacket.",
+   "Fashion houses whose collections are copied by high street retailers each season; James Dean wore an A-line suit, a pillbox hat and white gloves."
+  ]
+ },
+ "hom-clothing-selection-s2.2.3": {
+  "q": "How do fashion houses and designers launch collections, and who then copies them?",
+  "a": "They launch collections at seasonal shows, which are then copied by high street retailers.",
+  "d": [
+   "They launch collections at seasonal shows, which are then copied by other fashion houses.",
+   "They launch collections through magazines and television adverts, which are then copied by high street retailers.",
+   "They launch collections through magazines and television adverts, which are then copied by other fashion houses."
+  ]
+ },
+ "hom-clothing-selection-s2.2.4": {
+  "q": "How is fashion defined, and what happens to clothing that was fashionable in one decade?",
+  "a": "The currently accepted style, which changes over time, so clothing fashionable in one decade can look dated in the next.",
+  "d": [
+   "The currently accepted style, which changes only slowly, so clothing fashionable in one decade stays in style in the next.",
+   "A short-lived direction in style, which changes over time, so clothing fashionable in one decade can look dated in the next.",
+   "A short-lived direction in style, which changes only slowly, so clothing fashionable in one decade stays in style in the next."
+  ]
+ },
+ "hom-clothing-selection-s2.2.5": {
+  "q": "What are trendsetters, what is fashion and what is a trend?",
+  "a": "Trendsetters are people, fashion is the accepted style and a trend is a short-lived direction.",
+  "d": [
+   "Trendsetters are people, fashion is a short-lived direction and a trend is the accepted style.",
+   "Trendsetters are the media, fashion is the accepted style and a trend is a short-lived direction.",
+   "Trendsetters are the media, fashion is a short-lived direction and a trend is the accepted style."
+  ]
+ },
+ "hom-clothing-selection-s2.2.b": {
+  "q": "Who decides which styles spread, and when do most people first see what is fashionable?",
+  "a": "The media, admired public figures and designers decide; most people see what is fashionable long before they see it in a shop.",
+  "d": [
+   "The media, admired public figures and designers decide; most people see what is fashionable only once it reaches a shop.",
+   "Shops, manufacturers and fabric suppliers decide; most people see what is fashionable long before they see it in a shop.",
+   "Shops, manufacturers and fabric suppliers decide; most people see what is fashionable only once it reaches a shop."
+  ]
+ },
+ "hom-clothing-selection-s2.3.1": {
+  "q": "How have changes in women's status and in male roles affected what designers offer, and which garment became common?",
+  "a": "They altered the silhouettes and tailoring designers offer, so women's trouser suits became common.",
+  "d": [
+   "They altered the silhouettes and tailoring designers offer, so women's full crinoline skirts became common.",
+   "They reduced the range of fabrics and colours designers offer, so women's trouser suits became common.",
+   "They reduced the range of fabrics and colours designers offer, so women's full crinoline skirts became common."
+  ]
+ },
+ "hom-clothing-selection-s2.3.b": {
+  "q": "How do changing social conditions affect what people want to wear, and what do designers and makers do as a result?",
+  "a": "They change what people want to wear, so designers and makers change the garments they produce.",
+  "d": [
+   "They change what people want to wear, so designers and makers keep the garments they produce unchanged.",
+   "They change the cost of raw materials, so designers and makers change the garments they produce.",
+   "They change the cost of raw materials, so designers and makers keep the garments they produce unchanged."
+  ]
+ },
+ "hom-clothing-selection-s2.4.0": {
+  "q": "How does prosperity affect consumers' spending on clothing, and why?",
+  "a": "It encourages spending on fashion, including power dressing and luxury items, because consumers have more money to spare.",
+  "d": [
+   "It encourages spending on fashion, including power dressing and luxury items, because production costs have fallen.",
+   "It encourages simpler, more sombre, lower-cost clothing choices and cheaper materials, because consumers have more money to spare.",
+   "It encourages simpler, more sombre, lower-cost clothing choices and cheaper materials, because production costs have fallen."
+  ]
+ },
+ "hom-clothing-selection-s2.4.1": {
+  "q": "What happens to consumers' clothing choices and to manufacturers' materials in an economic downturn?",
+  "a": "Consumers buy simpler, more sombre, lower-cost clothing, and manufacturers use cheaper materials to keep prices down.",
+  "d": [
+   "Consumers buy simpler, more sombre, lower-cost clothing, and manufacturers use finer materials to justify higher prices.",
+   "Consumers buy more luxury and power-dressing items, and manufacturers use cheaper materials to keep prices down.",
+   "Consumers buy more luxury and power-dressing items, and manufacturers use finer materials to justify higher prices."
+  ]
+ },
+ "hom-clothing-selection-s2.4.2": {
+  "q": "What do production costs include, and what do they set for a garment?",
+  "a": "They include raw materials and labour, and they set the price a garment must be sold at.",
+  "d": [
+   "They include raw materials and labour, and they set the season a garment must be launched in.",
+   "They include advertising and shop rent, and they set the price a garment must be sold at.",
+   "They include advertising and shop rent, and they set the season a garment must be launched in."
+  ]
+ }
 }

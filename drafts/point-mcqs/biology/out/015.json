@@ -1,123 +1,227 @@
 {
-"bio14-s3.2.2": {"q": "In the cyclic pathway, why is water not needed, and what is not made as a result?",
- "a": "The electrons return to the chlorophyll, so it needs no electrons from water; no oxygen is released and no NADPH is made.",
- "d": ["The electrons return to the chlorophyll, so it needs no electrons from water; no oxygen is released and no ATP is made.",
-       "The electrons return to the chlorophyll, so it needs no light energy from water; no oxygen is released and no NADPH is made.",
-       "The electrons return to the chlorophyll, so it needs no light energy from water; no oxygen is released and no ATP is made."]},
-"bio14-s3.2.3": {"q": "Which products does the cyclic pathway of the light-dependent reactions make?",
- "a": "The only product is ATP.",
- "d": ["The only product is NADPH.", "The only product is oxygen.", "The only product is glucose."]},
-"bio14-s3.2.b": {"q": "Where do the energised electrons go in the cyclic pathway, and what is made on the way?",
- "a": "They loop back to the chlorophyll they came from, making ATP on the way but nothing else.",
- "d": ["They loop back to the chlorophyll they came from, making ATP and NADPH on the way but nothing else.",
-       "They pass on to NADP⁺ instead of the chlorophyll they came from, making ATP on the way but nothing else.",
-       "They pass on to NADP⁺ instead of the chlorophyll they came from, making ATP and NADPH on the way."]},
-"bio14-s3.3.0": {"q": "How do the routes of the electrons differ in the non-cyclic and cyclic pathways?",
- "a": "Non-cyclic goes one way, from water to NADP⁺; cyclic goes from the chlorophyll round the carriers and back to the same chlorophyll.",
- "d": ["Non-cyclic goes one way, from NADP⁺ to water; cyclic goes from the chlorophyll round the carriers and back to the same chlorophyll.",
-       "Non-cyclic goes one way, from water to NADP⁺; cyclic goes from the chlorophyll round the carriers and on to water.",
-       "Non-cyclic goes one way, from NADP⁺ to water; cyclic goes from the chlorophyll round the carriers and on to water."]},
-"bio14-s3.3.1": {"q": "What is the final electron acceptor in the non-cyclic pathway, and in the cyclic pathway?",
- "a": "NADP⁺ in the non-cyclic pathway; the chlorophyll molecule itself in the cyclic pathway.",
- "d": ["NADP⁺ in the non-cyclic pathway; the NADPH molecule itself in the cyclic pathway.",
-       "Oxygen in the non-cyclic pathway; the chlorophyll molecule itself in the cyclic pathway.",
-       "Oxygen in the non-cyclic pathway; the NADPH molecule itself in the cyclic pathway."]},
-"bio14-s3.3.2": {"q": "How is water involved in the non-cyclic pathway compared with the cyclic pathway, and why?",
- "a": "Split by photolysis in the non-cyclic pathway, to replace the lost electrons; not needed in the cyclic pathway, because the electrons come back.",
- "d": ["Split by photolysis in the non-cyclic pathway, to replace the lost electrons; not needed in the cyclic pathway, because no light is absorbed.",
-       "Split by photolysis in the non-cyclic pathway, to supply the carbon dioxide; not needed in the cyclic pathway, because the electrons come back.",
-       "Split by photolysis in the non-cyclic pathway, to supply the carbon dioxide; not needed in the cyclic pathway, because no light is absorbed."]},
-"bio14-s3.3.3": {"q": "Which products does the non-cyclic pathway make, and which does the cyclic pathway make?",
- "a": "Non-cyclic makes ATP, NADPH and oxygen; cyclic makes ATP only.",
- "d": ["Non-cyclic makes ATP, NADPH and oxygen; cyclic makes NADPH only.",
-       "Non-cyclic makes ATP and NADPH only; cyclic makes ATP only.",
-       "Non-cyclic makes ATP and NADPH only; cyclic makes NADPH only."]},
-"bio14-s3.3.4": {"q": "What do the non-cyclic and cyclic pathways have in common?",
- "a": "Both start with light reaching the reaction centre and an energised electron leaving the chlorophyll, both pass electrons along carriers to make ATP, and both happen on the thylakoid membranes.",
- "d": ["Both start with light reaching the reaction centre and water being split by the chlorophyll, both pass electrons along carriers to make NADPH, and both happen on the thylakoid membranes.",
-       "Both start with light reaching the reaction centre and water being split by the chlorophyll, both pass electrons along carriers to make ATP, and both happen in the stroma.",
-       "Both start with light reaching the reaction centre and an energised electron leaving the chlorophyll, both pass electrons along carriers to make NADPH, and both happen in the stroma."]},
-"bio14-s3.3.5": {"q": "What did older Irish textbooks call the two pathways, and how did they describe NADP⁺ becoming NADPH?",
- "a": "Pathway 1 is the cyclic and pathway 2 the non-cyclic, with NADP⁺ first picking up two electrons and then a proton.",
- "d": ["Pathway 1 is the cyclic and pathway 2 the non-cyclic, with NADP⁺ first picking up a proton and then two electrons.",
-       "Pathway 1 is the non-cyclic and pathway 2 the cyclic, with NADP⁺ first picking up two electrons and then a proton.",
-       "Pathway 1 is the non-cyclic and pathway 2 the cyclic, with NADP⁺ first picking up a proton and then two electrons."]},
-"bio14-s3.3.b": {"q": "What single thing do all the differences between the cyclic and non-cyclic pathways come back to?",
- "a": "Where the electrons end up.",
- "d": ["Where the light is absorbed.", "How many photons arrive.", "Which pigment loses electrons."]},
-"bio14-s3.4.0": {"q": "Where in the chloroplast do the light-dependent reactions take place, and why there?",
- "a": "The thylakoid membranes (grana), because that is where the pigments and electron carriers are held.",
- "d": ["The thylakoid membranes (grana), because that is where the enzymes for carbon fixation are held.",
-       "The stroma (fluid), because that is where the pigments and electron carriers are held.",
-       "The stroma (fluid), because that is where the enzymes for carbon fixation are held."]},
-"bio14-s3.4.1": {"q": "What are the inputs of the light-dependent reactions?",
- "a": "Light energy, water, ADP + Pi and NADP⁺.",
- "d": ["Light energy, carbon dioxide, ATP and NADP⁺.",
-       "Light energy, carbon dioxide, ADP + Pi and NADPH.",
-       "Light energy, water, ATP and NADPH."]},
-"bio14-s3.4.2": {"q": "What are the outputs of the light-dependent reactions, and where do they go?",
- "a": "ATP and NADPH, which pass into the stroma for the light-independent reactions, and oxygen, released as a by-product.",
- "d": ["ATP and glucose, which pass into the thylakoid space for the light-independent reactions, and oxygen, released as a by-product.",
-       "ATP and glucose, which pass into the stroma for the light-independent reactions, and carbon dioxide, released as a by-product.",
-       "ATP and NADPH, which pass into the thylakoid space for the light-independent reactions, and carbon dioxide, released as a by-product."]},
-"bio14-s3.4.3": {"q": "In the light-dependent reactions, light energy becomes chemical energy. Where is that energy stored?",
- "a": "Stored in ATP and in the high-energy electrons carried by NADPH.",
- "d": ["Stored in glucose and in the high-energy electrons carried by NADPH.",
-       "Stored in ATP and in the high-energy electrons carried by NADH.",
-       "Stored in glucose and in the high-energy electrons carried by NADH."]},
-"bio14-s3.4.b": {"q": "What overall job do the light-dependent reactions do for the rest of the chloroplast?",
- "a": "They turn light into a form of energy the rest of the chloroplast can use, and hand it on to the second stage.",
- "d": ["They turn light into a form of energy the rest of the chloroplast can use, and keep it in the thylakoids for later.",
-       "They turn glucose into a form of energy the rest of the chloroplast can use, and hand it on to the second stage.",
-       "They turn glucose into a form of energy the rest of the chloroplast can use, and keep it in the thylakoids for later."]},
-"bio14-s4.0.0": {"q": "Where do the light-independent reactions happen, and how do they depend on the light-dependent reactions?",
- "a": "In the stroma, which holds the enzymes for these reactions; they need no light directly but depend on the ATP and NADPH made on the thylakoids.",
- "d": ["In the stroma, which holds the enzymes for these reactions; they need no light directly but depend on the glucose and oxygen made on the thylakoids.",
-       "In the thylakoid membranes, which hold the enzymes for these reactions; they need no light directly but depend on the ATP and NADPH made there.",
-       "In the thylakoid membranes, which hold the enzymes for these reactions; they need no light directly but depend on the glucose and oxygen made there."]},
-"bio14-s4.0.1": {"q": "How is carbon dioxide taken up and fixed in the light-independent reactions?",
- "a": "It diffuses into the stroma and is fixed by combining with a carbon dioxide-accepting compound already present there.",
- "d": ["It is pumped into the stroma and is fixed by combining with a carbon dioxide-accepting compound already present there.",
-       "It diffuses into the stroma and is fixed by being split by light energy into carbon and oxygen before it combines.",
-       "It is pumped into the stroma and is fixed by being split by light energy into carbon and oxygen before it combines."]},
-"bio14-s4.0.2": {"q": "Why do NADPH and ATP enter the light-independent reactions, and what does each supply?",
- "a": "NADPH supplies the hydrogen and ATP supplies the energy that CO₂ needs to become glucose.",
- "d": ["ATP supplies the hydrogen and NADPH supplies the energy that CO₂ needs to become glucose.",
-       "NADPH supplies the hydrogen and ATP supplies the energy that CO₂ needs to become oxygen.",
-       "ATP supplies the hydrogen and NADPH supplies the energy that CO₂ needs to become oxygen."]},
-"bio14-s4.0.3": {"q": "What happens to the hydrogen on NADPH in the light-independent reactions, and what is this process called?",
- "a": "Hydrogen is transferred from NADPH to the carbon compounds, which is reduction, turning CO₂ into carbohydrate.",
- "d": ["Hydrogen is transferred from the carbon compounds to NADPH, which is reduction, turning CO₂ into carbohydrate.",
-       "Hydrogen is transferred from NADPH to the carbon compounds, which is oxidation, turning carbohydrate into CO₂.",
-       "Hydrogen is transferred from the carbon compounds to NADPH, which is oxidation, turning carbohydrate into CO₂."]},
-"bio14-s4.0.4": {"q": "In the light-independent reactions, what provides the energy for converting CO₂ to glucose, and what is it broken down to?",
- "a": "ATP, which is broken down to ADP + Pi (phosphate).",
- "d": ["ATP, which is broken down to NADP⁺ + Pi (phosphate).",
-       "NADPH, which is broken down to ADP + Pi (phosphate).",
-       "NADPH, which is broken down to NADP⁺ + Pi (phosphate)."]},
-"bio14-s4.0.5": {"q": "What is the product of the light-independent reactions, and why are six CO₂ fixed for each one?",
- "a": "Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of its six carbon atoms.",
- "d": ["Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of its six hydrogen atoms.",
-       "Glucose; three molecules of CO₂ are fixed for each one, because each supplies two of its six carbon atoms.",
-       "Glucose; three molecules of CO₂ are fixed for each one, because each supplies two of its six hydrogen atoms."]},
-"bio14-s4.0.6": {"q": "What returns from the light-independent reactions, where does it go, and what happens to it there?",
- "a": "ADP + Pi and NADP⁺ return to the thylakoid membranes, where they are reloaded to ATP and NADPH and re-used.",
- "d": ["ADP + Pi and NADP⁺ return to the chloroplast envelope, where they are reloaded to ATP and NADPH and re-used.",
-       "ATP and NADPH return to the thylakoid membranes, where they are reloaded to ADP + Pi and NADP⁺ and re-used.",
-       "ATP and NADPH return to the chloroplast envelope, where they are reloaded to ADP + Pi and NADP⁺ and re-used."]},
-"bio14-s4.1.2": {"q": "Why does the supply of CO₂ affect the light-independent reactions?",
- "a": "CO₂ is the raw material of this stage, so its supply directly limits the rate of glucose production.",
- "d": ["CO₂ is the raw material of this stage, so its supply directly limits the rate of oxygen production.",
-       "CO₂ is the energy source of this stage, so its supply directly limits the rate of glucose production.",
-       "CO₂ is the energy source of this stage, so its supply directly limits the rate of oxygen production."]},
-"bio14-s4.2.2": {"q": "What do the transfer molecules carry between the two stages, in which direction, and what do they return as?",
- "a": "ATP carries energy and NADPH carries electrons and hydrogen from stage 1 to stage 2, and they return empty as ADP + Pi and NADP⁺.",
- "d": ["NADPH carries energy and ATP carries electrons and hydrogen from stage 1 to stage 2, and they return empty as ADP + Pi and NADP⁺.",
-       "ATP carries energy and NADPH carries electrons and hydrogen from stage 2 to stage 1, and they return empty as ADP + Pi and NADP⁺.",
-       "NADPH carries energy and ATP carries electrons and hydrogen from stage 2 to stage 1, and they return empty as ADP + Pi and NADP⁺."]},
-"bio14-s5.1.0": {"q": "What is an electron transport chain, and how does it release the electrons' energy?",
- "a": "A series of carriers that pass electrons from one to the next, each at a slightly lower energy level, releasing energy in small steps.",
- "d": ["A series of carriers that pass electrons from one to the next, each at a slightly higher energy level, releasing energy in small steps.",
-       "A series of carriers that pass electrons from one to the next, each at a slightly lower energy level, releasing energy in one large burst.",
-       "A series of carriers that pass electrons from one to the next, each at a slightly higher energy level, releasing energy in one large burst."]}
+ "bio14-s3.2.2": {
+  "q": "In the cyclic pathway, why is water not needed, and what is not made as a result?",
+  "a": "The electrons return to the chlorophyll, so it needs no electrons from water; no oxygen is released and no NADPH is made.",
+  "d": [
+   "The electrons return to the chlorophyll, so it needs no electrons from water; no oxygen is released and no ATP is made.",
+   "The electrons return to the chlorophyll, so it needs no electrons from NADP⁺; no oxygen is released and no NADPH is made.",
+   "The electrons return to the chlorophyll, so it needs no electrons from NADP⁺; no oxygen is released and no ATP is made."
+  ]
+ },
+ "bio14-s3.2.3": {
+  "q": "Which products does the cyclic pathway of the light-dependent reactions make?",
+  "a": "The only product is ATP.",
+  "d": [
+   "The only product is NADPH.",
+   "The only product is oxygen.",
+   "The only product is glucose."
+  ]
+ },
+ "bio14-s3.2.b": {
+  "q": "Where do the energised electrons go in the cyclic pathway, and what is made on the way?",
+  "a": "They loop back to the chlorophyll they came from, making ATP on the way but nothing else.",
+  "d": [
+   "They loop back to the chlorophyll they came from, making ATP and NADPH on the way but nothing else.",
+   "They pass on to NADP⁺ instead of the chlorophyll they came from, making ATP on the way but nothing else.",
+   "They pass on to NADP⁺ instead of the chlorophyll they came from, making ATP and NADPH on the way."
+  ]
+ },
+ "bio14-s3.3.0": {
+  "q": "How do the routes of the electrons differ in the non-cyclic and cyclic pathways?",
+  "a": "Non-cyclic goes one way, from water to NADP⁺; cyclic goes from the chlorophyll round the carriers and back to the same chlorophyll.",
+  "d": [
+   "Non-cyclic goes one way, from NADP⁺ to water; cyclic goes from the chlorophyll round the carriers and back to the same chlorophyll.",
+   "Non-cyclic goes one way, from water to NADP⁺; cyclic goes from the chlorophyll round the carriers and on to water.",
+   "Non-cyclic goes one way, from NADP⁺ to water; cyclic goes from the chlorophyll round the carriers and on to water."
+  ]
+ },
+ "bio14-s3.3.1": {
+  "q": "What is the final electron acceptor in the non-cyclic pathway, and in the cyclic pathway?",
+  "a": "NADP⁺ in the non-cyclic pathway; the chlorophyll molecule itself in the cyclic pathway.",
+  "d": [
+   "NADP⁺ in the non-cyclic pathway; the NADPH molecule itself in the cyclic pathway.",
+   "Oxygen in the non-cyclic pathway; the chlorophyll molecule itself in the cyclic pathway.",
+   "Oxygen in the non-cyclic pathway; the NADPH molecule itself in the cyclic pathway."
+  ]
+ },
+ "bio14-s3.3.2": {
+  "q": "How is water involved in the non-cyclic pathway compared with the cyclic pathway, and why?",
+  "a": "Split by photolysis in the non-cyclic pathway, to replace the lost electrons; not needed in the cyclic pathway, because the electrons come back.",
+  "d": [
+   "Split by photolysis in the non-cyclic pathway, to replace the lost electrons; not needed in the cyclic pathway, because no light is absorbed.",
+   "Split by photolysis in the non-cyclic pathway, to supply the carbon dioxide; not needed in the cyclic pathway, because the electrons come back.",
+   "Split by photolysis in the non-cyclic pathway, to supply the carbon dioxide; not needed in the cyclic pathway, because no light is absorbed."
+  ]
+ },
+ "bio14-s3.3.3": {
+  "q": "Which products does the non-cyclic pathway make, and which does the cyclic pathway make?",
+  "a": "Non-cyclic makes ATP, NADPH and oxygen; cyclic makes ATP only.",
+  "d": [
+   "Non-cyclic makes ATP, NADPH and oxygen; cyclic makes NADPH only.",
+   "Non-cyclic makes ATP and NADPH only; cyclic makes ATP only.",
+   "Non-cyclic makes ATP and NADPH only; cyclic makes NADPH only."
+  ]
+ },
+ "bio14-s3.3.4": {
+  "q": "What do the non-cyclic and cyclic pathways have in common?",
+  "a": "Both start with light reaching the reaction centre and an energised electron leaving the chlorophyll, both pass electrons along carriers to make ATP, and both happen on the thylakoid membranes.",
+  "d": [
+   "Both start with light reaching the reaction centre and water being split by the chlorophyll, both pass electrons along carriers to make NADPH, and both happen on the thylakoid membranes.",
+   "Both start with light reaching the reaction centre and water being split by the chlorophyll, both pass electrons along carriers to make ATP, and both happen in the stroma.",
+   "Both start with light reaching the reaction centre and an energised electron leaving the chlorophyll, both pass electrons along carriers to make NADPH, and both happen in the stroma."
+  ]
+ },
+ "bio14-s3.3.5": {
+  "q": "What did older Irish textbooks call the two pathways, and how did they describe NADP⁺ becoming NADPH?",
+  "a": "Pathway 1 is the cyclic and pathway 2 the non-cyclic, with NADP⁺ first picking up two electrons and then a proton.",
+  "d": [
+   "Pathway 1 is the cyclic and pathway 2 the non-cyclic, with NADP⁺ first picking up a proton and then two electrons.",
+   "Pathway 1 is the non-cyclic and pathway 2 the cyclic, with NADP⁺ first picking up two electrons and then a proton.",
+   "Pathway 1 is the non-cyclic and pathway 2 the cyclic, with NADP⁺ first picking up a proton and then two electrons."
+  ]
+ },
+ "bio14-s3.3.b": {
+  "q": "What single thing do all the differences between the cyclic and non-cyclic pathways come back to?",
+  "a": "Where the electrons end up.",
+  "d": [
+   "Where the light is absorbed.",
+   "How many photons arrive.",
+   "Which pigment loses electrons."
+  ]
+ },
+ "bio14-s3.4.0": {
+  "q": "Where in the chloroplast do the light-dependent reactions take place, and why there?",
+  "a": "The thylakoid membranes (grana), because that is where the pigments and electron carriers are held.",
+  "d": [
+   "The thylakoid membranes (grana), because that is where the enzymes for carbon fixation are held.",
+   "The stroma (fluid), because that is where the pigments and electron carriers are held.",
+   "The stroma (fluid), because that is where the enzymes for carbon fixation are held."
+  ]
+ },
+ "bio14-s3.4.1": {
+  "q": "What are the inputs of the light-dependent reactions?",
+  "a": "Light energy, water, ADP + Pi and NADP⁺.",
+  "d": [
+   "Light energy, carbon dioxide, ATP and NADP⁺.",
+   "Light energy, carbon dioxide, ADP + Pi and NADPH.",
+   "Light energy, water, ATP and NADPH."
+  ]
+ },
+ "bio14-s3.4.2": {
+  "q": "What are the outputs of the light-dependent reactions, and where do they go?",
+  "a": "ATP and NADPH, which pass into the stroma for the light-independent reactions, and oxygen, released as a by-product.",
+  "d": [
+   "ATP and glucose, which pass into the thylakoid space for the light-independent reactions, and oxygen, released as a by-product.",
+   "ATP and glucose, which pass into the stroma for the light-independent reactions, and carbon dioxide, released as a by-product.",
+   "ATP and NADPH, which pass into the thylakoid space for the light-independent reactions, and carbon dioxide, released as a by-product."
+  ]
+ },
+ "bio14-s3.4.3": {
+  "q": "In the light-dependent reactions, light energy becomes chemical energy. Where is that energy stored?",
+  "a": "Stored in ATP and in the high-energy electrons carried by NADPH.",
+  "d": [
+   "Stored in glucose and in the high-energy electrons carried by NADPH.",
+   "Stored in ATP and in the high-energy electrons carried by NADH.",
+   "Stored in glucose and in the high-energy electrons carried by NADH."
+  ]
+ },
+ "bio14-s3.4.b": {
+  "q": "What overall job do the light-dependent reactions do for the rest of the chloroplast?",
+  "a": "They turn light into a form of energy the rest of the chloroplast can use, and hand it on to the second stage.",
+  "d": [
+   "They turn light into a form of energy the rest of the chloroplast can use, and keep it in the thylakoids for later.",
+   "They turn heat into a form of energy the rest of the chloroplast can use, and hand it on to the second stage.",
+   "They turn heat into a form of energy the rest of the chloroplast can use, and keep it in the thylakoids for later."
+  ]
+ },
+ "bio14-s4.0.0": {
+  "q": "Where do the light-independent reactions happen, and how do they depend on the light-dependent reactions?",
+  "a": "In the stroma, which holds the enzymes for these reactions; they need no light directly but depend on the ATP and NADPH made on the thylakoids.",
+  "d": [
+   "In the stroma, which holds the enzymes for these reactions; they need no light directly but depend on the glucose and oxygen made on the thylakoids.",
+   "In the thylakoid membranes, which hold the enzymes for these reactions; they need no light directly but depend on the ATP and NADPH made there.",
+   "In the thylakoid membranes, which hold the enzymes for these reactions; they need no light directly but depend on the glucose and oxygen made there."
+  ]
+ },
+ "bio14-s4.0.1": {
+  "q": "How is carbon dioxide taken up and fixed in the light-independent reactions?",
+  "a": "It diffuses into the stroma and is fixed by combining with a carbon dioxide-accepting compound already present there.",
+  "d": [
+   "It is pumped into the stroma and is fixed by combining with a carbon dioxide-accepting compound already present there.",
+   "It diffuses into the stroma and is fixed by being split by light energy into carbon and oxygen before it combines.",
+   "It is pumped into the stroma and is fixed by being split by light energy into carbon and oxygen before it combines."
+  ]
+ },
+ "bio14-s4.0.2": {
+  "q": "Why do NADPH and ATP enter the light-independent reactions, and what does each supply?",
+  "a": "NADPH supplies the hydrogen and ATP supplies the energy that CO₂ needs to become glucose.",
+  "d": [
+   "ATP supplies the hydrogen and NADPH supplies the energy that CO₂ needs to become glucose.",
+   "NADPH supplies the hydrogen and ATP supplies the energy that CO₂ needs to become oxygen.",
+   "ATP supplies the hydrogen and NADPH supplies the energy that CO₂ needs to become oxygen."
+  ]
+ },
+ "bio14-s4.0.3": {
+  "q": "What happens to the hydrogen on NADPH in the light-independent reactions, and what is this process called?",
+  "a": "Hydrogen is transferred from NADPH to the carbon compounds, which is reduction, turning CO₂ into carbohydrate.",
+  "d": [
+   "Hydrogen is transferred from the carbon compounds to NADPH, which is reduction, turning CO₂ into carbohydrate.",
+   "Hydrogen is transferred from NADPH to the carbon compounds, which is oxidation, turning carbohydrate into CO₂.",
+   "Hydrogen is transferred from the carbon compounds to NADPH, which is oxidation, turning carbohydrate into CO₂."
+  ]
+ },
+ "bio14-s4.0.4": {
+  "q": "In the light-independent reactions, what provides the energy for converting CO₂ to glucose, and what is it broken down to?",
+  "a": "ATP, which is broken down to ADP + Pi (phosphate).",
+  "d": [
+   "ATP, which is broken down to NADP⁺ + Pi (phosphate).",
+   "NADPH, which is broken down to ADP + Pi (phosphate).",
+   "NADPH, which is broken down to NADP⁺ + Pi (phosphate)."
+  ]
+ },
+ "bio14-s4.0.5": {
+  "q": "What is the product of the light-independent reactions, and why are six CO₂ fixed for each one?",
+  "a": "Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of its six carbon atoms.",
+  "d": [
+   "Glucose; six molecules of CO₂ are fixed for each one, because each supplies one of its six hydrogen atoms.",
+   "Glucose; three molecules of CO₂ are fixed for each one, because each supplies two of its six carbon atoms.",
+   "Glucose; three molecules of CO₂ are fixed for each one, because each supplies two of its six hydrogen atoms."
+  ]
+ },
+ "bio14-s4.0.6": {
+  "q": "What returns from the light-independent reactions, where does it go, and what happens to it there?",
+  "a": "ADP + Pi and NADP⁺ return to the thylakoid membranes, where they are reloaded to ATP and NADPH and re-used.",
+  "d": [
+   "ADP + Pi and NADP⁺ return to the chloroplast envelope, where they are reloaded to ATP and NADPH and re-used.",
+   "ATP and NADPH return to the thylakoid membranes, where they are reloaded to ADP + Pi and NADP⁺ and re-used.",
+   "ATP and NADPH return to the chloroplast envelope, where they are reloaded to ADP + Pi and NADP⁺ and re-used."
+  ]
+ },
+ "bio14-s4.1.2": {
+  "q": "Why does the supply of CO₂ affect the light-independent reactions?",
+  "a": "CO₂ is the raw material of this stage, so its supply directly limits the rate of glucose production.",
+  "d": [
+   "CO₂ is the raw material of this stage, so its supply directly limits the rate of oxygen production.",
+   "CO₂ is the energy source of this stage, so its supply directly limits the rate of glucose production.",
+   "CO₂ is the energy source of this stage, so its supply directly limits the rate of oxygen production."
+  ]
+ },
+ "bio14-s4.2.2": {
+  "q": "What do the transfer molecules carry between the two stages, in which direction, and what do they return as?",
+  "a": "ATP carries energy and NADPH carries electrons and hydrogen from stage 1 to stage 2, and they return empty as ADP + Pi and NADP⁺.",
+  "d": [
+   "NADPH carries energy and ATP carries electrons and hydrogen from stage 1 to stage 2, and they return empty as ADP + Pi and NADP⁺.",
+   "ATP carries energy and NADPH carries electrons and hydrogen from stage 2 to stage 1, and they return empty as ADP + Pi and NADP⁺.",
+   "NADPH carries energy and ATP carries electrons and hydrogen from stage 2 to stage 1, and they return empty as ADP + Pi and NADP⁺."
+  ]
+ },
+ "bio14-s5.1.0": {
+  "q": "What is an electron transport chain, and how does it release the electrons' energy?",
+  "a": "A series of carriers that pass electrons from one to the next, each at a slightly lower energy level, releasing energy in small steps.",
+  "d": [
+   "A series of carriers that pass electrons from one to the next, each at a slightly higher energy level, releasing energy in small steps.",
+   "A series of carriers that pass electrons from one to the next, each at a slightly lower energy level, releasing energy in one large burst.",
+   "A series of carriers that pass electrons from one to the next, each at a slightly higher energy level, releasing energy in one large burst."
+  ]
+ }
 }

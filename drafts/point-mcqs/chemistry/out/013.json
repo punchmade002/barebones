@@ -1,119 +1,215 @@
 {
-"chem9-s2.11.2": {"q": "In paper chromatography, how is the paper stood in the solvent, and why must the solvent level be set that way?",
- "a": "Stand it in a little solvent in a covered container, with the solvent level below the spots, so the spots are not washed into the solvent.",
- "d": ["Stand it in a little solvent in an open container, with the solvent level below the spots, so the spots are not washed into the solvent.",
-       "Stand it in a little solvent in a covered container, with the solvent level above the spots, so the spots can dissolve and spread into the solvent.",
-       "Stand it in a little solvent in an open container, with the solvent level above the spots, so the spots can dissolve and spread into the solvent."]},
-"chem9-s2.11.3": {"q": "In paper chromatography, what is done once the solvent has risen up the paper, and what is then marked?",
- "a": "Let the solvent rise up the paper, then remove the paper and mark the solvent front, the highest point the solvent reached.",
- "d": ["Let the solvent rise up the paper, then remove the paper and mark the furthest spot, the highest point the dye reached.",
-       "Let the solvent rise up the paper, then leave the paper in place and mark the solvent front, the highest point the solvent reached.",
-       "Let the solvent rise up the paper, then leave the paper in place and mark the furthest spot, the highest point the dye reached."]},
-"chem9-s2.11.5": {"q": "How is the retention factor (Rf) of a spot calculated in paper chromatography?",
- "a": "Rf is the distance moved by the spot divided by the distance moved by the solvent.",
- "d": ["Rf is the distance moved by the solvent divided by the distance moved by the spot.",
-       "Rf is the distance moved by the spot multiplied by the distance moved by the solvent.",
-       "Rf is the distance moved by the solvent minus the distance moved by the spot."]},
-"chem9-s2.11.6": {"q": "How are the components of a mixture identified from a finished chromatogram?",
- "a": "Components are identified by matching their spots and Rf values with those of known substances.",
- "d": ["Components are identified by matching their spots and Rf values with those of the original mixture.",
-       "Components are identified by matching their spot sizes and start lines with those of known substances.",
-       "Components are identified by matching their spot sizes and start lines with those of the original mixture."]},
-"chem9-s2.11.7": {"skip": true},
-"chem9-s2.11.b": {"q": "What does paper chromatography separate, and what carries each substance up the paper?",
- "a": "It separates and identifies small amounts of soluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at its own speed.",
- "d": ["It separates and identifies large amounts of soluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at the same speed.",
-       "It separates and identifies small amounts of insoluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at the same speed.",
-       "It separates and identifies large amounts of insoluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at its own speed."]},
-"chem9-s2.12.0": {"q": "Give an example of liquids a separating funnel separates, and say what the organic layer separation is used to purify.",
- "a": "Oil and water, or an organic layer from an aqueous layer, which is used to purify an ester.",
- "d": ["Oil and water, or an organic layer from an aqueous layer, which is used to purify an alcohol.",
-       "Ethanol and water, or an organic layer from an aqueous layer, which is used to purify an ester.",
-       "Ethanol and water, or an organic layer from an aqueous layer, which is used to purify an alcohol."]},
-"chem9-s2.12.1": {"q": "What is the first step when using a separating funnel to separate a mixture?",
- "a": "Pour the mixture into the separating funnel and let the layers settle.",
- "d": ["Pour the mixture into the separating funnel and shake until the layers mix.",
-       "Pour the mixture in through the tap and let the layers settle.",
-       "Pour the mixture in through the tap and shake until the layers mix."]},
-"chem9-s2.12.2": {"q": "Once the layers have settled in a separating funnel, how is the first liquid drained and which layer comes off first?",
- "a": "Remove the stopper and run off the lower, denser layer through the tap.",
- "d": ["Keep the stopper in and run off the lower, denser layer through the tap.",
-       "Remove the stopper and run off the upper, lighter layer through the tap.",
-       "Keep the stopper in and run off the upper, lighter layer through the tap."]},
-"chem9-s2.12.3": {"q": "After the lower layer has been run off a separating funnel, what is done with the upper layer?",
- "a": "Collect the upper layer separately from the lower layer.",
- "d": ["Collect the upper layer together with the lower layer.",
-       "Discard the upper layer and keep only the lower layer.",
-       "Pour the upper layer back into the funnel again."]},
-"chem9-s2.12.4": {"skip": true},
-"chem9-s2.12.b": {"q": "What kind of liquids does a separating funnel separate, and how do they settle?",
- "a": "It separates two immiscible liquids of different density, which settle into layers with the denser liquid underneath.",
- "d": ["It separates two immiscible liquids of different boiling point, which settle into layers with the denser liquid on top.",
-       "It separates two miscible liquids of different density, which settle into layers with the denser liquid on top.",
-       "It separates two miscible liquids of different boiling point, which settle into layers with the denser liquid underneath."]},
-"chem9-s3.0.0": {"q": "State Boyle's law: at constant temperature, how are the volume and pressure of a fixed mass of gas related, and what equation shows it?",
- "a": "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁V₁ = P₂V₂.",
- "d": ["At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁/V₁ = P₂/V₂.",
-       "At constant temperature, the volume of a fixed mass of gas is directly proportional to its pressure: P₁V₁ = P₂V₂.",
-       "At constant temperature, the volume of a fixed mass of gas is directly proportional to its pressure: P₁/V₁ = P₂/V₂."]},
-"chem10-s1.6.0": {"q": "State the law of conservation of mass: what happens to matter, and what is equal in a reaction?",
- "a": "In a chemical reaction or physical change, matter is neither created nor destroyed, so the total mass of the products equals the total mass of the reactants.",
- "d": ["In a chemical reaction or physical change, matter can be created but not destroyed, so the total number of molecules of the products equals the total number of molecules of the reactants.",
-       "In a chemical reaction only, matter is neither created nor destroyed, so the total number of molecules of the products equals the total number of molecules of the reactants.",
-       "In a chemical reaction only, matter can be created but not destroyed, so the total mass of the products equals the total mass of the reactants."]},
-"chem10-s2.1.b": {"q": "What does percentage composition by mass tell you, and how are Ar and Mr defined?",
- "a": "It gives the fraction of a compound's mass made up by one element, using Ar, the mass of an atom compared with other atoms, and Mr, the sum of the Ar values of all the atoms in the formula.",
- "d": ["It gives the fraction of a compound's mass made up by one element, using Ar, the number of protons in an atom of the element, and Mr, the average of the Ar values of the elements in the formula.",
-       "It gives the fraction of a compound's atoms made up by one element, using Ar, the mass of an atom compared with other atoms, and Mr, the average of the Ar values of the elements in the formula.",
-       "It gives the fraction of a compound's atoms made up by one element, using Ar, the number of protons in an atom of the element, and Mr, the sum of the Ar values of all the atoms in the formula."]},
-"chem10-s2.7.1": {"q": "What does a balanced equation show about each side, and why must it be so?",
- "a": "A balanced equation has the same number of atoms of each element on both sides, because atoms are conserved.",
- "d": ["A balanced equation has the same number of molecules of each substance on both sides, because atoms are conserved.",
-       "A balanced equation has the same number of atoms of each element on both sides, because molecules are conserved.",
-       "A balanced equation has the same number of molecules of each substance on both sides, because molecules are conserved."]},
-"chem10-s2.7.3": {"q": "What do the coefficients, the large numbers in front of formulae in an equation, tell you?",
- "a": "They give the ratio of moles, or molecules, that react.",
- "d": ["They give the ratio of masses, or grams, that react.",
-       "They give the ratio of atoms, or elements, inside each molecule.",
-       "They give the ratio of relative formula masses, or Mr values, that react."]},
-"chem10-s2.12.0": {"q": "What does a balanced equation tell you about any two substances in the reaction?",
- "a": "It gives the mole ratio of any two substances in the reaction.",
- "d": ["It gives the mass ratio of any two substances in the reaction.",
-       "It gives the volume ratio of any two substances in the reaction.",
-       "It gives the concentration ratio of any two substances in the reaction."]},
-"chem11-s1.2.1": {"q": "What colours does phenolphthalein show in acid and in base, and over what pH range does it change colour?",
- "a": "Phenolphthalein is colourless in acid and pink in base; it changes colour between pH 8.3 and pH 10.",
- "d": ["Phenolphthalein is colourless in acid and pink in base; it changes colour between pH 3.1 and pH 4.4.",
-       "Phenolphthalein is pink in acid and colourless in base; it changes colour between pH 8.3 and pH 10.",
-       "Phenolphthalein is pink in acid and colourless in base; it changes colour between pH 3.1 and pH 4.4."]},
-"chem11-s1.2.2": {"q": "What colours does methyl orange show in acid and in base, and over what pH range does it change colour?",
- "a": "Methyl orange is red in acid and yellow in base; it changes colour between pH 3.1 and pH 4.4.",
- "d": ["Methyl orange is red in acid and yellow in base; it changes colour between pH 8.3 and pH 10.",
-       "Methyl orange is yellow in acid and red in base; it changes colour between pH 3.1 and pH 4.4.",
-       "Methyl orange is yellow in acid and red in base; it changes colour between pH 8.3 and pH 10."]},
-"chem11-s2.0.0": {"q": "How is an Arrhenius acid defined, and which ion does it produce in water?",
- "a": "An Arrhenius acid is a substance that dissociates in water to produce hydrogen ions (H⁺).",
- "d": ["An Arrhenius acid is a substance that dissociates in water to produce hydroxide ions (OH⁻).",
-       "An Arrhenius acid is a substance that accepts protons from water to produce hydrogen ions (H⁺).",
-       "An Arrhenius acid is a substance that accepts protons from water to produce hydroxide ions (OH⁻)."]},
-"chem11-s2.2.0": {"q": "In acid–base theory, what is a proton in terms of hydrogen, and what has happened to the atom?",
- "a": "A proton is the same particle as a hydrogen ion, H⁺, a hydrogen atom that has lost its electron.",
- "d": ["A proton is the same particle as a hydrogen ion, H⁺, a hydrogen atom that has gained an electron.",
-       "A proton is the same particle as a hydroxide ion, OH⁻, a hydrogen atom that has lost its electron.",
-       "A proton is the same particle as a hydroxide ion, OH⁻, a hydrogen atom that has gained an electron."]},
-"chem11-s2.2.1": {"q": "How do the Brønsted–Lowry theory define an acid and a base?",
- "a": "A Brønsted–Lowry acid is a proton donor; a Brønsted–Lowry base is a proton acceptor.",
- "d": ["A Brønsted–Lowry acid is a proton acceptor; a Brønsted–Lowry base is a proton donor.",
-       "A Brønsted–Lowry acid is an electron donor; a Brønsted–Lowry base is an electron acceptor.",
-       "A Brønsted–Lowry acid is an electron acceptor; a Brønsted–Lowry base is an electron donor."]},
-"chem11-s2.4.0": {"q": "After an acid donates a proton, what can the species left behind do, and what is it called?",
- "a": "When an acid donates a proton, what is left can accept a proton back: it is the conjugate base of that acid.",
- "d": ["When an acid donates a proton, what is left can accept a proton back: it is the conjugate acid of that acid.",
-       "When an acid donates a proton, what is left can donate another proton: it is the conjugate base of that acid.",
-       "When an acid donates a proton, what is left can donate another proton: it is the conjugate acid of that acid."]},
-"chem11-s2.8.0": {"q": "How far does a strong acid dissociate in water, and what arrow shows this in its equation?",
- "a": "A strong acid is completely dissociated into ions in water, shown with a single arrow: HCl(aq) → H⁺(aq) + Cl⁻(aq).",
- "d": ["A strong acid is completely dissociated into ions in water, shown with an equilibrium arrow: HCl(aq) ⇌ H⁺(aq) + Cl⁻(aq).",
-       "A strong acid is only slightly dissociated into ions in water, shown with a single arrow: HCl(aq) → H⁺(aq) + Cl⁻(aq).",
-       "A strong acid is only slightly dissociated into ions in water, shown with an equilibrium arrow: HCl(aq) ⇌ H⁺(aq) + Cl⁻(aq)."]}
+ "chem9-s2.11.2": {
+  "q": "In paper chromatography, how is the paper stood in the solvent, and why must the solvent level be set that way?",
+  "a": "Stand it in a little solvent in a covered container, with the solvent level below the spots, so the spots are not washed into the solvent.",
+  "d": [
+   "Stand it in a little solvent in an open container, with the solvent level below the spots, so the spots are not washed into the solvent.",
+   "Stand it in a little solvent in a covered container, with the solvent level above the spots, so the spots can dissolve and spread into the solvent.",
+   "Stand it in a little solvent in an open container, with the solvent level above the spots, so the spots can dissolve and spread into the solvent."
+  ]
+ },
+ "chem9-s2.11.3": {
+  "q": "In paper chromatography, what is done once the solvent has risen up the paper, and what is then marked?",
+  "a": "Let the solvent rise up the paper, then remove the paper and mark the solvent front, the highest point the solvent reached.",
+  "d": [
+   "Let the solvent rise up the paper, then remove the paper and mark the furthest spot, the highest point the dye reached.",
+   "Let the solvent rise up the paper, then leave the paper in place and mark the solvent front, the highest point the solvent reached.",
+   "Let the solvent rise up the paper, then leave the paper in place and mark the furthest spot, the highest point the dye reached."
+  ]
+ },
+ "chem9-s2.11.5": {
+  "q": "How is the retention factor (Rf) of a spot calculated in paper chromatography?",
+  "a": "Rf is the distance moved by the spot divided by the distance moved by the solvent.",
+  "d": [
+   "Rf is the distance moved by the solvent divided by the distance moved by the spot.",
+   "Rf is the distance moved by the spot multiplied by the distance moved by the solvent.",
+   "Rf is the distance moved by the solvent minus the distance moved by the spot."
+  ]
+ },
+ "chem9-s2.11.6": {
+  "q": "How are the components of a mixture identified from a finished chromatogram?",
+  "a": "Components are identified by matching their spots and Rf values with those of known substances.",
+  "d": [
+   "Components are identified by matching their spots and Rf values with those of the original mixture.",
+   "Components are identified by matching their spot sizes and start lines with those of known substances.",
+   "Components are identified by matching their spot sizes and start lines with those of the original mixture."
+  ]
+ },
+ "chem9-s2.11.7": {
+  "skip": true
+ },
+ "chem9-s2.11.b": {
+  "q": "What does paper chromatography separate, and what carries each substance up the paper?",
+  "a": "It separates and identifies small amounts of soluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at its own speed.",
+  "d": [
+   "It separates and identifies large amounts of soluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at the same speed.",
+   "It separates and identifies small amounts of insoluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at the same speed.",
+   "It separates and identifies large amounts of insoluble substances, such as the dyes in an ink, and a solvent carries each substance up the paper at its own speed."
+  ]
+ },
+ "chem9-s2.12.0": {
+  "q": "Give an example of liquids a separating funnel separates, and say what the organic layer separation is used to purify.",
+  "a": "Oil and water, or an organic layer from an aqueous layer, which is used to purify an ester.",
+  "d": [
+   "Oil and water, or an organic layer from an aqueous layer, which is used to purify an alcohol.",
+   "Ethanol and water, or an organic layer from an aqueous layer, which is used to purify an ester.",
+   "Ethanol and water, or an organic layer from an aqueous layer, which is used to purify an alcohol."
+  ]
+ },
+ "chem9-s2.12.1": {
+  "q": "What is the first step when using a separating funnel to separate a mixture?",
+  "a": "Pour the mixture into the separating funnel and let the layers settle.",
+  "d": [
+   "Pour the mixture into the separating funnel and shake until the layers mix.",
+   "Pour the mixture in through the tap and let the layers settle.",
+   "Pour the mixture in through the tap and shake until the layers mix."
+  ]
+ },
+ "chem9-s2.12.2": {
+  "q": "Once the layers have settled in a separating funnel, how is the first liquid drained and which layer comes off first?",
+  "a": "Remove the stopper and run off the lower, denser layer through the tap.",
+  "d": [
+   "Keep the stopper in and run off the lower, denser layer through the tap.",
+   "Remove the stopper and run off the upper, lighter layer through the tap.",
+   "Keep the stopper in and run off the upper, lighter layer through the tap."
+  ]
+ },
+ "chem9-s2.12.3": {
+  "q": "After the lower layer has been run off a separating funnel, what is done with the upper layer?",
+  "a": "Collect the upper layer separately, in a different container from the lower layer.",
+  "d": [
+   "Collect the upper layer together, in the same container as the lower layer.",
+   "Discard the upper layer, keeping only the lower layer in a clean container.",
+   "Return the upper layer to the funnel, then shake it with fresh solvent again."
+  ]
+ },
+ "chem9-s2.12.4": {
+  "skip": true
+ },
+ "chem9-s2.12.b": {
+  "q": "What kind of liquids does a separating funnel separate, and how do they settle?",
+  "a": "It separates two immiscible liquids of different density, which settle into layers with the denser liquid underneath.",
+  "d": [
+   "It separates two immiscible liquids of different boiling point, which settle into layers with the denser liquid on top.",
+   "It separates two miscible liquids of different density, which settle into layers with the denser liquid on top.",
+   "It separates two miscible liquids of different boiling point, which settle into layers with the denser liquid underneath."
+  ]
+ },
+ "chem9-s3.0.0": {
+  "q": "State Boyle's law: at constant temperature, how are the volume and pressure of a fixed mass of gas related, and what equation shows it?",
+  "a": "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁V₁ = P₂V₂.",
+  "d": [
+   "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁/V₁ = P₂/V₂.",
+   "At constant temperature, the volume of a fixed mass of gas is directly proportional to its pressure: P₁V₁ = P₂V₂.",
+   "At constant temperature, the volume of a fixed mass of gas is directly proportional to its pressure: P₁/V₁ = P₂/V₂."
+  ]
+ },
+ "chem10-s1.6.0": {
+  "q": "State the law of conservation of mass: what happens to matter, and what is equal in a reaction?",
+  "a": "In a chemical reaction or physical change, matter is neither created nor destroyed, so the total mass of the products equals the total mass of the reactants.",
+  "d": [
+   "In a chemical reaction or physical change, matter can be created but not destroyed, so the total number of molecules of the products equals the total number of molecules of the reactants.",
+   "In a chemical reaction only, matter is neither created nor destroyed, so the total number of molecules of the products equals the total number of molecules of the reactants.",
+   "In a chemical reaction only, matter can be created but not destroyed, so the total mass of the products equals the total mass of the reactants."
+  ]
+ },
+ "chem10-s2.1.b": {
+  "q": "What does percentage composition by mass tell you, and how are Ar and Mr defined?",
+  "a": "It gives the fraction of a compound's mass made up by one element, using Ar, the mass of an atom compared with other atoms, and Mr, the sum of the Ar values of all the atoms in the formula.",
+  "d": [
+   "It gives the fraction of a compound's mass made up by one element, using Ar, the number of protons in an atom of the element, and Mr, the average of the Ar values of the elements in the formula.",
+   "It gives the fraction of a compound's atoms made up by one element, using Ar, the mass of an atom compared with other atoms, and Mr, the average of the Ar values of the elements in the formula.",
+   "It gives the fraction of a compound's atoms made up by one element, using Ar, the number of protons in an atom of the element, and Mr, the sum of the Ar values of all the atoms in the formula."
+  ]
+ },
+ "chem10-s2.7.1": {
+  "q": "What does a balanced equation show about each side, and why must it be so?",
+  "a": "A balanced equation has the same number of atoms of each element on both sides, because atoms are conserved.",
+  "d": [
+   "A balanced equation has the same number of molecules of each substance on both sides, because atoms are conserved.",
+   "A balanced equation has the same number of atoms of each element on both sides, because molecules are conserved.",
+   "A balanced equation has the same number of molecules of each substance on both sides, because molecules are conserved."
+  ]
+ },
+ "chem10-s2.7.3": {
+  "q": "What do the coefficients, the large numbers in front of formulae in an equation, tell you?",
+  "a": "They give the ratio of moles, or molecules, that react.",
+  "d": [
+   "They give the ratio of masses, or grams, that react.",
+   "They give the ratio of atoms, or elements, inside each molecule.",
+   "They give the ratio of relative formula masses, or Mr values, that react."
+  ]
+ },
+ "chem10-s2.12.0": {
+  "q": "What does a balanced equation tell you about any two substances in the reaction?",
+  "a": "It gives the mole ratio of any two substances in the reaction.",
+  "d": [
+   "It gives the mass ratio of any two substances in the reaction.",
+   "It gives the concentration ratio of any two substances in the reaction.",
+   "It gives the relative formula mass ratio of any two substances in the reaction."
+  ]
+ },
+ "chem11-s1.2.1": {
+  "q": "What colours does phenolphthalein show in acid and in base, and over what pH range does it change colour?",
+  "a": "Phenolphthalein is colourless in acid and pink in base; it changes colour between pH 8.3 and pH 10.",
+  "d": [
+   "Phenolphthalein is colourless in acid and pink in base; it changes colour between pH 3.1 and pH 4.4.",
+   "Phenolphthalein is pink in acid and colourless in base; it changes colour between pH 8.3 and pH 10.",
+   "Phenolphthalein is pink in acid and colourless in base; it changes colour between pH 3.1 and pH 4.4."
+  ]
+ },
+ "chem11-s1.2.2": {
+  "q": "What colours does methyl orange show in acid and in base, and over what pH range does it change colour?",
+  "a": "Methyl orange is red in acid and yellow in base; it changes colour between pH 3.1 and pH 4.4.",
+  "d": [
+   "Methyl orange is red in acid and yellow in base; it changes colour between pH 8.3 and pH 10.",
+   "Methyl orange is yellow in acid and red in base; it changes colour between pH 3.1 and pH 4.4.",
+   "Methyl orange is yellow in acid and red in base; it changes colour between pH 8.3 and pH 10."
+  ]
+ },
+ "chem11-s2.0.0": {
+  "q": "How is an Arrhenius acid defined, and which ion does it produce in water?",
+  "a": "An Arrhenius acid is a substance that dissociates in water to produce hydrogen ions (H⁺).",
+  "d": [
+   "An Arrhenius acid is a substance that dissociates in water to produce hydroxide ions (OH⁻).",
+   "An Arrhenius acid is a substance that accepts protons from water to produce hydrogen ions (H⁺).",
+   "An Arrhenius acid is a substance that accepts protons from water to produce hydroxide ions (OH⁻)."
+  ]
+ },
+ "chem11-s2.2.0": {
+  "q": "In acid–base theory, what is a proton in terms of hydrogen, and what has happened to the atom?",
+  "a": "A proton is the same particle as a hydrogen ion, H⁺, a hydrogen atom that has lost its electron.",
+  "d": [
+   "A proton is the same particle as a hydrogen ion, H⁺, a hydrogen atom that has gained an electron.",
+   "A proton is the same particle as a hydroxide ion, OH⁻, a hydrogen atom that has lost its electron.",
+   "A proton is the same particle as a hydroxide ion, OH⁻, a hydrogen atom that has gained an electron."
+  ]
+ },
+ "chem11-s2.2.1": {
+  "q": "How do the Brønsted–Lowry theory define an acid and a base?",
+  "a": "A Brønsted–Lowry acid is a proton donor; a Brønsted–Lowry base is a proton acceptor.",
+  "d": [
+   "A Brønsted–Lowry acid is a proton acceptor; a Brønsted–Lowry base is a proton donor.",
+   "A Brønsted–Lowry acid is an electron donor; a Brønsted–Lowry base is an electron acceptor.",
+   "A Brønsted–Lowry acid is an electron acceptor; a Brønsted–Lowry base is an electron donor."
+  ]
+ },
+ "chem11-s2.4.0": {
+  "q": "After an acid donates a proton, what can the species left behind do, and what is it called?",
+  "a": "When an acid donates a proton, what is left can accept a proton back: it is the conjugate base of that acid.",
+  "d": [
+   "When an acid donates a proton, what is left can accept a proton back: it is the conjugate acid of that acid.",
+   "When an acid donates a proton, what is left can accept an electron back: it is the conjugate base of that acid.",
+   "When an acid donates a proton, what is left can accept an electron back: it is the conjugate acid of that acid."
+  ]
+ },
+ "chem11-s2.8.0": {
+  "q": "How far does a strong acid dissociate in water, and what arrow shows this in its equation?",
+  "a": "A strong acid is completely dissociated into ions in water, shown with a single arrow: HCl(aq) → H⁺(aq) + Cl⁻(aq).",
+  "d": [
+   "A strong acid is completely dissociated into ions in water, shown with an equilibrium arrow: HCl(aq) ⇌ H⁺(aq) + Cl⁻(aq).",
+   "A strong acid is only slightly dissociated into ions in water, shown with a single arrow: HCl(aq) → H⁺(aq) + Cl⁻(aq).",
+   "A strong acid is only slightly dissociated into ions in water, shown with an equilibrium arrow: HCl(aq) ⇌ H⁺(aq) + Cl⁻(aq)."
+  ]
+ }
 }

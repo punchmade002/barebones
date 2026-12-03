@@ -1,0 +1,227 @@
+{
+ "phy19-s3.0.1": {
+  "q": "What is the rule for the current at different points in a series circuit?",
+  "a": "The current is the same at every point: I = I₁ = I₂ = I₃.",
+  "d": [
+   "The current adds up across the components: I = I₁ + I₂ + I₃.",
+   "The current falls after each component: I > I₁ > I₂ > I₃.",
+   "The current is larger in the larger resistance: I₁ < I₂ < I₃."
+  ]
+ },
+ "phy19-s3.0.2": {
+  "q": "How is the source p.d. divided in a series circuit, and which resistance takes the biggest share?",
+  "a": "It is shared among the components, V = V₁ + V₂ + V₃, with the larger resistance taking the larger share.",
+  "d": [
+   "It is shared among the components, V = V₁ + V₂ + V₃, with the larger resistance taking the smaller share.",
+   "It is the same across every component, V = V₁ = V₂ = V₃, with the larger resistance taking the larger share.",
+   "It is the same across every component, V = V₁ = V₂ = V₃, with the larger resistance taking the smaller share."
+  ]
+ },
+ "phy19-s3.0.3": {
+  "q": "How is the total resistance of a series circuit found, how does it compare with the single resistances, and what is it for n equal resistors?",
+  "a": "R = R₁ + R₂ + R₃ + …, bigger than the biggest single resistance; n equal resistors of R give nR.",
+  "d": [
+   "1/R = 1/R₁ + 1/R₂ + 1/R₃ + …, bigger than the biggest single resistance; n equal resistors of R give R/n.",
+   "R = R₁ + R₂ + R₃ + …, smaller than the smallest single resistance; n equal resistors of R give R/n.",
+   "1/R = 1/R₁ + 1/R₂ + 1/R₃ + …, smaller than the smallest single resistance; n equal resistors of R give nR."
+  ]
+ },
+ "phy19-s3.0.4": {
+  "q": "What happens to the current in a series circuit if one component fails or the switch opens?",
+  "a": "The single path is broken, so the current drops to zero everywhere in the circuit.",
+  "d": [
+   "The single path is broken, so the current doubles in the remaining components.",
+   "The single path is broken, so the current drops to zero only in the failed component.",
+   "The single path is broken, so the remaining components share a larger current."
+  ]
+ },
+ "phy19-s3.0.b": {
+  "q": "How are components arranged in a series circuit, and what does the resulting single route fix?",
+  "a": "They are lined up one after another, so charge has only one route, and that route fixes how current and p.d. behave.",
+  "d": [
+   "They are lined up one after another, so charge has only one route, and that route fixes how resistance and charge behave.",
+   "They are lined up one after another, so charge has only one route, and that route fixes how power and energy behave.",
+   "They are lined up one after another, so charge has only one route, and that route fixes how current and resistance behave."
+  ]
+ },
+ "phy19-s3.1.0": {
+  "q": "How are components connected in a parallel circuit, and how many routes does the charge have?",
+  "a": "Components are on separate branches between the same two points, so charge has more than one route.",
+  "d": [
+   "Components are on separate branches between the same two points, so charge has only one route.",
+   "Components are in a single loop one after another, so charge has more than one route.",
+   "Components are in a single loop one after another, so charge has only one route."
+  ]
+ },
+ "phy19-s3.1.1": {
+  "q": "How does the p.d. across each parallel branch compare with the p.d. across the source and with the other branches?",
+  "a": "It is the same across every branch and equal to the p.d. across the source: V = V₁ = V₂ = V₃.",
+  "d": [
+   "It is the same across every branch but less than the p.d. across the source: V > V₁ = V₂ = V₃.",
+   "It is larger across the branch with the larger resistance, and the largest equals the p.d. across the source.",
+   "It is larger across the branch with the larger resistance, and all of them are less than the p.d. across the source."
+  ]
+ },
+ "phy19-s3.1.2": {
+  "q": "How does the source current divide between parallel branches, and which branch carries the larger current?",
+  "a": "The branch currents add up: I = I₁ + I₂ + I₃, and the branch with the smaller resistance carries the larger current.",
+  "d": [
+   "The branch currents add up: I = I₁ + I₂ + I₃, and the branch with the larger resistance carries the larger current.",
+   "The branch currents are equal: I = I₁ = I₂ = I₃, and the branch with the smaller resistance carries the larger current.",
+   "The branch currents are equal: I = I₁ = I₂ = I₃, and the branch with the larger resistance carries the larger current."
+  ]
+ },
+ "phy19-s3.1.3": {
+  "q": "How is the total resistance of parallel resistors found, how does it compare with the single resistances, and what is it for n equal resistors?",
+  "a": "1/R = 1/R₁ + 1/R₂ + 1/R₃ + …, smaller than the smallest single resistance; n equal resistors of R give R/n.",
+  "d": [
+   "R = R₁ + R₂ + R₃ + …, smaller than the smallest single resistance; n equal resistors of R give nR.",
+   "1/R = 1/R₁ + 1/R₂ + 1/R₃ + …, bigger than the biggest single resistance; n equal resistors of R give nR.",
+   "R = R₁ + R₂ + R₃ + …, bigger than the biggest single resistance; n equal resistors of R give R/n."
+  ]
+ },
+ "phy19-s3.1.4": {
+  "q": "What happens to the total resistance and the total current when another resistor is added in parallel?",
+  "a": "The total resistance falls and the total current rises, for the same source p.d.",
+  "d": [
+   "The total resistance falls and the total current falls, for the same source p.d.",
+   "The total resistance rises and the total current rises, for the same source p.d.",
+   "The total resistance rises and the total current falls, for the same source p.d."
+  ]
+ },
+ "phy19-s3.1.5": {
+  "q": "What shortcut formula gives the total resistance of parallel resistors, and when does it apply?",
+  "a": "R = R₁R₂/(R₁ + R₂), product over sum, which works for two resistors only, not for three or more.",
+  "d": [
+   "R = (R₁ + R₂)/R₁R₂, sum over product, which works for two resistors only, not for three or more.",
+   "R = R₁R₂/(R₁ + R₂), product over sum, which works for any number of resistors, including three or more.",
+   "R = (R₁ + R₂)/R₁R₂, sum over product, which works for any number of resistors, including three or more."
+  ]
+ },
+ "phy19-s3.1.6": {
+  "q": "What happens to the other branches of a parallel circuit if one branch is broken, and why?",
+  "a": "The other branches still work, because each has the full p.d. across it.",
+  "d": [
+   "The other branches still work, because the p.d. is now shared among them.",
+   "The other branches work with less current, because each has the full p.d. across it.",
+   "The other branches work with less current, because the p.d. is now shared among them."
+  ]
+ },
+ "phy19-s3.1.b": {
+  "q": "What choice does charge have in a parallel circuit, what push does each route see, and what happens to the current?",
+  "a": "Charge has a choice of routes, each route sees the same push from the source, and the current divides between them.",
+  "d": [
+   "Charge has a choice of routes, each route sees a different push from the source, and the current divides between them.",
+   "Charge has a choice of routes, each route sees the same push from the source, and the current stays the same in each.",
+   "Charge has a choice of routes, each route sees a different push from the source, and the current stays the same in each."
+  ]
+ },
+ "phy19-s3.2.0": {
+  "q": "What does conservation of charge say about a junction, and what equation follows in a parallel circuit?",
+  "a": "Charge is not made or destroyed, so at a junction the total current in equals the total current out: I = I₁ + I₂.",
+  "d": [
+   "Energy is not made or destroyed, so at a junction the total current in equals the total current out: I = I₁ + I₂.",
+   "Charge is not made or destroyed, so at a junction the total p.d. in equals the total p.d. out: V = V₁ + V₂.",
+   "Energy is not made or destroyed, so at a junction the total p.d. in equals the total p.d. out: V = V₁ + V₂."
+  ]
+ },
+ "phy19-s3.2.1": {
+  "q": "In terms of energy per coulomb, what happens around a series loop, and how do the p.d.s relate to the emf?",
+  "a": "Each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s), so the p.d.s add up to the emf: V = V₁ + V₂ + V₃.",
+  "d": [
+   "Each coulomb gains energy from the components (the p.d.s) and gives it up in the source (the emf), so the p.d.s add up to the emf: V = V₁ + V₂ + V₃.",
+   "Each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s), so each p.d. equals the emf: V = V₁ = V₂ = V₃.",
+   "Each coulomb gains energy from the components (the p.d.s) and gives it up in the source (the emf), so each p.d. equals the emf: V = V₁ = V₂ = V₃."
+  ]
+ },
+ "phy19-s3.2.2": {
+  "q": "Which circuit rules follow from conservation of charge and which from conservation of energy, in series and parallel?",
+  "a": "Charge gives the same current in series and currents that add in parallel; energy gives p.d.s that add in series and the same p.d. across parallel branches.",
+  "d": [
+   "Charge gives currents that add in series and the same current in parallel; energy gives p.d.s that add in series and the same p.d. across parallel branches.",
+   "Charge gives the same current in series and currents that add in parallel; energy gives p.d.s that add in parallel and the same p.d. across series components.",
+   "Charge gives currents that add in series and the same current in parallel; energy gives p.d.s that add in parallel and the same p.d. across series components."
+  ]
+ },
+ "phy19-s3.2.3": {
+  "q": "Why is the p.d. across every parallel branch the same, in terms of each coulomb of charge?",
+  "a": "Each coulomb passes through only one branch, so it gives up the same energy whichever branch it takes, making the p.d. across every branch the same.",
+  "d": [
+   "Each coulomb passes through only one branch, so it gives up more energy in the branch with more resistance, making the p.d. larger across that branch.",
+   "Each coulomb passes through every branch in turn, so it gives up the same energy in each one, making the p.d. across every branch the same.",
+   "Each coulomb passes through every branch in turn, so it gives up more energy in the branch with more resistance, making the p.d. larger across that branch."
+  ]
+ },
+ "phy19-s3.2.b": {
+  "q": "Which two ideas explain the series and parallel circuit rules, so that they need not be memorised as extra facts?",
+  "a": "They follow from two ideas: charge is not created or destroyed, and energy is conserved.",
+  "d": [
+   "They follow from two ideas: charge is not created or destroyed, and resistance stays constant.",
+   "They follow from two ideas: current is shared equally, and energy is conserved.",
+   "They follow from two ideas: current is shared equally, and resistance stays constant."
+  ]
+ },
+ "phy19-s3.3.1": {
+  "q": "In the series derivation, why is the current the same through both resistors, and why does V = V₁ + V₂?",
+  "a": "The same current I passes through both because charge is conserved, and V = V₁ + V₂ because energy is conserved.",
+  "d": [
+   "The same current I passes through both because charge is conserved, and V = V₁ + V₂ because charge is conserved.",
+   "The same current I passes through both because energy is conserved, and V = V₁ + V₂ because energy is conserved.",
+   "The same current I passes through both because energy is conserved, and V = V₁ + V₂ because charge is conserved."
+  ]
+ },
+ "phy19-s3.3.2": {
+  "q": "In the series derivation, which form of V = IR is used for each resistor and for the combination of effective resistance R?",
+  "a": "V₁ = IR₁ and V₂ = IR₂; for the combination of effective resistance R, V = IR.",
+  "d": [
+   "V₁ = IR₁ and V₂ = IR₂; for the combination of effective resistance R, V = I/R.",
+   "V₁ = I/R₁ and V₂ = I/R₂; for the combination of effective resistance R, V = IR.",
+   "V₁ = I/R₁ and V₂ = I/R₂; for the combination of effective resistance R, V = I/R."
+  ]
+ },
+ "phy19-s3.3.3": {
+  "q": "In the series derivation, what equation results from substituting V₁ = IR₁, V₂ = IR₂ and V = IR into V = V₁ + V₂?",
+  "a": "IR = IR₁ + IR₂, the sum of the two p.d.s.",
+  "d": [
+   "IR = IR₁ × IR₂, the product of the two p.d.s.",
+   "IR = IR₁ + R₂, the sum of one p.d. and one resistance.",
+   "IR = I/R₁ + I/R₂, the sum of the two currents."
+  ]
+ },
+ "phy19-s3.3.4": {
+  "q": "In the series derivation, what does dividing IR = IR₁ + IR₂ by I give, and what is the result for three resistors?",
+  "a": "R = R₁ + R₂, and for three resistors R = R₁ + R₂ + R₃.",
+  "d": [
+   "1/R = 1/R₁ + 1/R₂, and for three resistors R = R₁ + R₂ + R₃.",
+   "R = R₁ + R₂, and for three resistors R = R₁R₂R₃/(R₁ + R₂ + R₃).",
+   "1/R = 1/R₁ + 1/R₂, and for three resistors R = R₁R₂R₃/(R₁ + R₂ + R₃)."
+  ]
+ },
+ "phy19-s3.0.5": {
+  "q": "In the standard series circuit diagram with a cell and three resistors, where are the ammeter and the voltmeters placed?",
+  "a": "The ammeter is in the loop, and a voltmeter is across each resistor and across the cell.",
+  "d": [
+   "The ammeter is in the loop, and a single voltmeter is in the loop next to the cell.",
+   "The ammeter is across the cell, and a voltmeter is across each resistor and across the cell.",
+   "The ammeter is across the cell, and a single voltmeter is in the loop next to the cell."
+  ]
+ },
+ "phy19-s3.1.7": {
+  "q": "In the standard parallel circuit diagram with three branches, where are the ammeters and the voltmeter placed?",
+  "a": "An ammeter is in the main wire and in each branch, and one voltmeter is across a branch.",
+  "d": [
+   "An ammeter is in the main wire and in each branch, and one voltmeter is in the main wire.",
+   "An ammeter is in the main wire only, with none in the branches, and one voltmeter is across a branch.",
+   "An ammeter is in the main wire only, with none in the branches, and one voltmeter is in the main wire."
+  ]
+ },
+ "phy19-s3.3.0": {
+  "q": "What is the first step in deriving the series resistance formula, and what is labelled?",
+  "a": "Draw two resistors R₁ and R₂ in series across a supply, and label the p.d.s V₁ and V₂ and the total p.d. V.",
+  "d": [
+   "Draw two resistors R₁ and R₂ in series across a supply, and label the currents I₁ and I₂ and the total current I.",
+   "Draw two resistors R₁ and R₂ in parallel across a supply, and label the p.d.s V₁ and V₂ and the total p.d. V.",
+   "Draw two resistors R₁ and R₂ in parallel across a supply, and label the currents I₁ and I₂ and the total current I."
+  ]
+ }
+}

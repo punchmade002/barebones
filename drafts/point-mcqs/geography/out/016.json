@@ -1,77 +1,227 @@
 {
-"geo-option-culture-identity-s2.13.2": {"q": "What quota applies to French music radio stations, and in which year was the law passed?",
- "a": "At least 40% French-language songs, under a law of 1994.",
- "d": ["At least 40% French-language songs, under a law of 1977.", "At least 60% French-language songs, under a law of 1994.", "At least 60% French-language songs, under a law of 1977."]},
-"geo-option-culture-identity-s2.13.3": {"q": "What did Quebec's Charter of the French Language (Bill 101, 1977) do about official status and schooling?",
- "a": "It made French the sole official language of Quebec and requires most immigrant children to attend French-language schools.",
- "d": ["It made French the sole official language of Quebec and requires most immigrant children to attend English-language schools.", "It made French one of two official languages of Quebec and requires most immigrant children to attend French-language schools.", "It made French one of two official languages of Quebec and requires most immigrant children to attend English-language schools."]},
-"geo-option-culture-identity-s2.13.4": {"q": "How does Iceland protect its language from English, and which word is the example?",
- "a": "It coins new Icelandic words for new things, such as tölva for computer, so it need not borrow English words.",
- "d": ["It coins new Icelandic words for new things, such as tölva for telephone, so it need not borrow English words.", "It requires English terms to be translated by law for new things, such as tölva for computer, so it need not borrow English words.", "It requires English terms to be translated by law for new things, such as tölva for telephone, so it need not borrow English words."]},
-"geo-option-culture-identity-s2.13.b": {"q": "Which three places are the examples of states using law to protect their language from English and other dominant languages?",
- "a": "France, Quebec and Iceland.",
- "d": ["France, Flanders and Norway.", "Germany, Quebec and Norway.", "Germany, Flanders and Iceland."]},
-"geo-option-culture-identity-s2.14.0": {"q": "When did Raidió na Gaeltachta begin broadcasting, so that Irish was heard on the radio every day?",
- "a": "It began broadcasting in 1972.",
- "d": ["It began broadcasting in 1982.", "It began broadcasting in 1996.", "It began broadcasting in 1962."]},
-"geo-option-culture-identity-s2.14.1": {"q": "When did TG4 (originally Teilifís na Gaeilge) launch, and where is it based?",
- "a": "It launched on 31 October 1996 and is based in Baile na hAbhann, Conamara.",
- "d": ["It launched on 31 October 1996 and is based in Dublin.", "It launched on 1 November 1982 and is based in Baile na hAbhann, Conamara.", "It launched on 1 November 1982 and is based in Dublin."]},
-"geo-option-culture-identity-s2.14.2": {"q": "When did the Welsh-language channel S4C launch, and what had Gwynfor Evans threatened in 1980?",
- "a": "It launched on 1 November 1982, after Gwynfor Evans threatened a hunger strike in 1980.",
- "d": ["It launched on 1 November 1982, after Gwynfor Evans threatened a licence-fee boycott in 1980.", "It launched on 1 November 1992, after Gwynfor Evans threatened a hunger strike in 1980.", "It launched on 1 November 1992, after Gwynfor Evans threatened a licence-fee boycott in 1980."]},
-"geo-option-culture-identity-s2.14.3": {"q": "When did BBC Alba launch, and which language does this television service serve?",
- "a": "It launched in 2008 and serves Scottish Gaelic.",
- "d": ["It launched in 2008 and serves Welsh.", "It launched in 1998 and serves Scottish Gaelic.", "It launched in 1998 and serves Welsh."]},
-"geo-option-culture-identity-s2.14.4": {"q": "When did EITB, the Basque public broadcaster, begin television?",
- "a": "EITB began television in 1982.",
- "d": ["EITB began television in 1972.", "EITB began television in 1992.", "EITB began television in 2008."]},
-"geo-option-culture-identity-s2.14.5": {"q": "What do social media and online content let small languages do?",
- "a": "They let small languages reach young people.",
- "d": ["They let small languages replace schools.", "They let small languages gain legal status.", "They let small languages reach older speakers."]},
-"geo-option-culture-identity-s2.14.b": {"q": "How does a minority language survive better, and what does broadcasting in it do for the language?",
- "a": "People hear and see it every day, and broadcasting gives it a public presence and helps young people use it.",
- "d": ["People hear and see it every day, and broadcasting gives it a legal status and helps teachers use it.", "People meet it only in school lessons, and broadcasting gives it a public presence and helps young people use it.", "People meet it only in school lessons, and broadcasting gives it a legal status and helps teachers use it."]},
-"geo-option-culture-identity-s2.15.0": {"q": "What is a minority language, and which languages are the examples?",
- "a": "A language spoken by a minority of a state's population, e.g. Irish, Welsh, Breton, Basque, Scottish Gaelic and Sámi.",
- "d": ["A language spoken by a minority of a state's population, e.g. Irish, Welsh, Breton, Basque, Danish and Dutch.", "A language spoken by fewer than a million people worldwide, e.g. Irish, Welsh, Breton, Basque, Scottish Gaelic and Sámi.", "A language spoken by fewer than a million people worldwide, e.g. Irish, Welsh, Breton, Basque, Danish and Dutch."]},
-"geo-option-culture-identity-s2.15.1": {"q": "About what share of the world's languages are endangered, meaning they may stop being spoken?",
- "a": "About 40%.",
- "d": ["About 25%.", "About 60%.", "About 4%."]},
-"geo-option-culture-identity-s2.15.b": {"q": "How many languages are under threat, and which languages are most at risk?",
- "a": "Many languages are under threat, and minority languages are the most at risk.",
- "d": ["Many languages are under threat, and dominant languages are the most at risk.", "Only a few languages are under threat, and minority languages are the most at risk.", "Only a few languages are under threat, and dominant languages are the most at risk."]},
-"geo-option-culture-identity-s2.16.0": {"q": "How do conquest and official suppression harm a minority language?",
- "a": "A ruling power can ban the language from schools and public life.",
- "d": ["A ruling power can ban the language from homes and churches.", "A ruling power can ban the language from shops and farms.", "A ruling power can ban the language from media and workplaces."]},
-"geo-option-culture-identity-s2.16.1": {"q": "Why does needing a dominant language lead people away from a minority language?",
- "a": "It is needed for jobs, education and emigration, so people see the minority language as less useful.",
- "d": ["It is needed for jobs, education and emigration, so people see the minority language as less authentic.", "It is needed for religion, farming and tourism, so people see the minority language as less useful.", "It is needed for religion, farming and tourism, so people see the minority language as less authentic."]},
-"geo-option-culture-identity-s2.16.2": {"q": "Which population changes cut the number of minority-language speakers, and where?",
- "a": "Famine and emigration, plus the arrival of majority-language speakers, reduce speakers in the heartland.",
- "d": ["Famine and emigration, plus the arrival of majority-language speakers, reduce speakers in the cities.", "War and conquest, plus the arrival of majority-language speakers, reduce speakers in the heartland.", "War and conquest, plus the arrival of majority-language speakers, reduce speakers in the cities."]},
-"geo-option-culture-identity-s2.16.3": {"q": "Which three forces expose people to the dominant language?",
- "a": "Urbanisation, mass media and globalisation.",
- "d": ["Counter-urbanisation, mass media and decolonisation.", "Urbanisation, tourism and decolonisation.", "Counter-urbanisation, tourism and globalisation."]},
-"geo-option-culture-identity-s2.16.4": {"q": "Within families, who breaks inter-generational transmission of a minority language, and with what result?",
- "a": "Parents do not pass the language on to children, so inter-generational transmission breaks.",
- "d": ["Teachers do not pass the language on to children, so inter-generational transmission breaks.", "Parents do not pass the language on to children, so the language loses official status.", "Teachers do not pass the language on to children, so the language loses official status."]},
-"geo-option-culture-identity-s2.16.b": {"q": "Why do languages rarely die for one reason?",
- "a": "Pressure from outside combines with decisions made inside families.",
- "d": ["Pressure from outside combines with decisions made inside parliaments.", "Pressure from inside families combines with decisions made by outside governments.", "Pressure from outside replaces decisions made inside families."]},
-"geo-option-culture-identity-s2.17.0": {"q": "Who was the last native Manx speaker, when did he die, and what supports the revival?",
- "a": "Ned Maddrell died in 1974, and the revival includes a Manx-medium primary school.",
- "d": ["Ned Maddrell died in 1777, and the revival includes a Manx-medium primary school.", "Dolly Pentreath died in 1974, and the revival includes a Manx-medium primary school.", "Dolly Pentreath died in 1777, and the revival includes a Manx-medium primary school."]},
-"geo-option-culture-identity-s2.17.1": {"q": "When did the last traditional Cornish speaker, usually given as Dolly Pentreath, die, and when was Cornish revived?",
- "a": "She died in 1777, and Cornish was revived in the 20th century.",
- "d": ["She died in 1777, and Cornish was revived in the 19th century.", "She died in 1974, and Cornish was revived in the 20th century.", "She died in 1974, and Cornish was revived in the 19th century."]},
-"geo-option-culture-identity-s2.17.2": {"q": "In what year, and as what, were the Cornish recognised?",
- "a": "As a national minority in 2014.",
- "d": ["As a national minority in 2004.", "As an official language in 2014.", "As an official language in 2004."]},
-"geo-option-culture-identity-s2.17.b": {"q": "Which two languages are the examples of extinct languages that have been brought back?",
- "a": "Manx and Cornish.",
- "d": ["Manx and Basque.", "Breton and Cornish.", "Breton and Basque."]},
-"geo-option-culture-identity-s2.18.0": {"q": "Which survival strategy does Article 8 for Irish illustrate, and what does it give?",
- "a": "Official status in law (Article 8 for Irish), giving the language public standing.",
- "d": ["Official status in law (Article 8 for Irish), giving speakers affordable homes.", "Planning and housing controls (Article 8 for Irish), giving the language public standing.", "Planning and housing controls (Article 8 for Irish), giving speakers affordable homes."]}
+"geo-option-culture-identity-s2.13.2": {
+"q": "What quota applies to French music radio stations, and in which year was the law passed?",
+"a": "At least 40% French-language songs, under a law of 1994.",
+"d": [
+"At least 40% French-language songs, under a law of 1977.",
+"At least 60% French-language songs, under a law of 1994.",
+"At least 60% French-language songs, under a law of 1977."
+]
+},
+"geo-option-culture-identity-s2.13.3": {
+"q": "What did Quebec's Charter of the French Language (Bill 101, 1977) do about official status and schooling?",
+"a": "It made French the sole official language of Quebec and requires most immigrant children to attend French-language schools.",
+"d": [
+"It made French the sole official language of Quebec and requires most immigrant children to attend English-language schools.",
+"It made French one of two official languages of Quebec and requires most immigrant children to attend French-language schools.",
+"It made French one of two official languages of Quebec and requires most immigrant children to attend English-language schools."
+]
+},
+"geo-option-culture-identity-s2.13.4": {
+"q": "How does Iceland protect its language from English, and which word is the example?",
+"a": "It coins new Icelandic words for new things, such as tölva for computer.",
+"d": [
+"It coins new Icelandic words for new things, such as tölva for telephone.",
+"It respells English words for new things, such as tölva for computer.",
+"It respells English words for new things, such as tölva for telephone."
+]
+},
+"geo-option-culture-identity-s2.13.b": {
+"q": "Which three places are the examples of states using law to protect their language from English and other dominant languages?",
+"a": "France, Quebec and Iceland.",
+"d": [
+"France, Flanders and Norway.",
+"Germany, Quebec and Norway.",
+"Germany, Flanders and Iceland."
+]
+},
+"geo-option-culture-identity-s2.14.0": {
+"q": "When did Raidió na Gaeltachta begin broadcasting, so that Irish was heard on the radio every day?",
+"a": "It began broadcasting in 1972.",
+"d": [
+"It began broadcasting in 1982.",
+"It began broadcasting in 1996.",
+"It began broadcasting in 1962."
+]
+},
+"geo-option-culture-identity-s2.14.1": {
+"q": "When did TG4 (originally Teilifís na Gaeilge) launch, and where is it based?",
+"a": "It launched on 31 October 1996 and is based in Baile na hAbhann, Conamara.",
+"d": [
+"It launched on 31 October 1996 and is based in Dublin.",
+"It launched on 1 November 1982 and is based in Baile na hAbhann, Conamara.",
+"It launched on 1 November 1982 and is based in Dublin."
+]
+},
+"geo-option-culture-identity-s2.14.2": {
+"q": "When did the Welsh-language channel S4C launch, and what had Gwynfor Evans threatened in 1980?",
+"a": "It launched on 1 November 1982, after Gwynfor Evans threatened a hunger strike in 1980.",
+"d": [
+"It launched on 1 November 1982, after Gwynfor Evans threatened a licence-fee boycott in 1980.",
+"It launched on 1 November 1992, after Gwynfor Evans threatened a hunger strike in 1980.",
+"It launched on 1 November 1992, after Gwynfor Evans threatened a licence-fee boycott in 1980."
+]
+},
+"geo-option-culture-identity-s2.14.3": {
+"q": "When did BBC Alba launch, and which language does this television service serve?",
+"a": "It launched in 2008 and serves Scottish Gaelic.",
+"d": [
+"It launched in 2008 and serves Welsh.",
+"It launched in 1998 and serves Scottish Gaelic.",
+"It launched in 1998 and serves Welsh."
+]
+},
+"geo-option-culture-identity-s2.14.4": {
+"q": "When did EITB, the Basque public broadcaster, begin television?",
+"a": "EITB began television in 1982.",
+"d": [
+"EITB began television in 1972.",
+"EITB began television in 1992.",
+"EITB began television in 2008."
+]
+},
+"geo-option-culture-identity-s2.14.5": {
+"q": "What do social media and online content let small languages do?",
+"a": "They let small languages reach young people.",
+"d": [
+"They let small languages replace schools.",
+"They let small languages gain legal status.",
+"They let small languages reach older speakers."
+]
+},
+"geo-option-culture-identity-s2.14.b": {
+"q": "How does a minority language survive better, and what does broadcasting in it do for the language?",
+"a": "People hear and see it every day, and broadcasting gives it a public presence and helps young people use it.",
+"d": [
+"People hear and see it every day, and broadcasting gives it a legal status and helps teachers use it.",
+"People meet it only in school lessons, and broadcasting gives it a public presence and helps young people use it.",
+"People meet it only in school lessons, and broadcasting gives it a legal status and helps teachers use it."
+]
+},
+"geo-option-culture-identity-s2.15.0": {
+"q": "What is a minority language, and which languages are the examples?",
+"a": "A language spoken by a minority of a state's population, e.g. Irish, Welsh, Breton, Basque, Scottish Gaelic and Sámi.",
+"d": [
+"A language spoken by a minority of a state's population, e.g. Irish, Welsh, Breton, Basque, Danish and Dutch.",
+"A language spoken by fewer than a million people worldwide, e.g. Irish, Welsh, Breton, Basque, Scottish Gaelic and Sámi.",
+"A language spoken by fewer than a million people worldwide, e.g. Irish, Welsh, Breton, Basque, Danish and Dutch."
+]
+},
+"geo-option-culture-identity-s2.15.1": {
+"q": "About what share of the world's languages are endangered, meaning they may stop being spoken?",
+"a": "About 40%.",
+"d": [
+"About 25%.",
+"About 60%.",
+"About 4%."
+]
+},
+"geo-option-culture-identity-s2.15.b": {
+"q": "How many languages are under threat, and which languages are most at risk?",
+"a": "Many languages are under threat, and minority languages are the most at risk.",
+"d": [
+"Many languages are under threat, and dominant languages are the most at risk.",
+"Only a few languages are under threat, and minority languages are the most at risk.",
+"Only a few languages are under threat, and dominant languages are the most at risk."
+]
+},
+"geo-option-culture-identity-s2.16.0": {
+"q": "How do conquest and official suppression harm a minority language?",
+"a": "A ruling power can ban the language from schools and public life.",
+"d": [
+"A ruling power can ban the language from homes and churches.",
+"A ruling power can ban the language from shops and farms.",
+"A ruling power can ban the language from mines and fishing boats."
+]
+},
+"geo-option-culture-identity-s2.16.1": {
+"q": "Why does needing a dominant language lead people away from a minority language?",
+"a": "It is needed for jobs, education and emigration, so people see the minority language as less useful.",
+"d": [
+"It is needed for jobs, education and emigration, so people see the minority language as less authentic.",
+"It is needed for religion, farming and tourism, so people see the minority language as less useful.",
+"It is needed for religion, farming and tourism, so people see the minority language as less authentic."
+]
+},
+"geo-option-culture-identity-s2.16.2": {
+"q": "Which population changes cut the number of minority-language speakers, and where?",
+"a": "Famine and emigration, plus the arrival of majority-language speakers, reduce speakers in the heartland.",
+"d": [
+"Famine and emigration, plus the arrival of majority-language speakers, reduce speakers in the cities.",
+"War and plague, plus the arrival of majority-language speakers, reduce speakers in the heartland.",
+"War and plague, plus the arrival of majority-language speakers, reduce speakers in the cities."
+]
+},
+"geo-option-culture-identity-s2.16.3": {
+"q": "Which three forces expose people to the dominant language?",
+"a": "Urbanisation, mass media and globalisation.",
+"d": [
+"Counter-urbanisation, mass media and decolonisation.",
+"Urbanisation, land reform and decolonisation.",
+"Counter-urbanisation, land reform and globalisation."
+]
+},
+"geo-option-culture-identity-s2.16.4": {
+"q": "Within families, who breaks inter-generational transmission of a minority language, and with what result?",
+"a": "Parents do not pass the language on to children, so inter-generational transmission breaks.",
+"d": [
+"Teachers do not pass the language on to children, so inter-generational transmission breaks.",
+"Parents do not pass the language on to children, so the language loses official status.",
+"Teachers do not pass the language on to children, so the language loses official status."
+]
+},
+"geo-option-culture-identity-s2.16.b": {
+"q": "Why do languages rarely die for one reason?",
+"a": "Pressure from outside combines with decisions made inside families.",
+"d": [
+"Pressure from outside combines with decisions made inside parliaments.",
+"Pressure from natural disasters combines with decisions made inside families.",
+"Pressure from natural disasters combines with decisions made inside parliaments."
+]
+},
+"geo-option-culture-identity-s2.17.0": {
+"q": "Who was the last native Manx speaker, when did he die, and what supports the revival?",
+"a": "Ned Maddrell died in 1974, and the revival includes a Manx-medium primary school.",
+"d": [
+"Ned Maddrell died in 1777, and the revival includes a Manx-medium primary school.",
+"Dolly Pentreath died in 1974, and the revival includes a Manx-medium primary school.",
+"Dolly Pentreath died in 1777, and the revival includes a Manx-medium primary school."
+]
+},
+"geo-option-culture-identity-s2.17.1": {
+"q": "When did the last traditional Cornish speaker, usually given as Dolly Pentreath, die, and when was Cornish revived?",
+"a": "She died in 1777, and Cornish was revived in the 20th century.",
+"d": [
+"She died in 1777, and Cornish was revived in the 19th century.",
+"She died in 1974, and Cornish was revived in the 20th century.",
+"She died in 1974, and Cornish was revived in the 19th century."
+]
+},
+"geo-option-culture-identity-s2.17.2": {
+"q": "In what year, and as what, were the Cornish recognised?",
+"a": "As a national minority in 2014.",
+"d": [
+"As a national minority in 2004.",
+"As an official language in 2014.",
+"As an official language in 2004."
+]
+},
+"geo-option-culture-identity-s2.17.b": {
+"q": "Which two languages are the examples of extinct languages that have been brought back?",
+"a": "Manx and Cornish.",
+"d": [
+"Manx and Basque.",
+"Breton and Cornish.",
+"Breton and Basque."
+]
+},
+"geo-option-culture-identity-s2.18.0": {
+"q": "Which survival strategy does Article 8 for Irish illustrate, and what does it give?",
+"a": "Official status in law (Article 8 for Irish), giving the language public standing.",
+"d": [
+"Official status in law (Article 8 for Irish), giving speakers affordable homes.",
+"Planning and housing controls (Article 8 for Irish), giving the language public standing.",
+"Planning and housing controls (Article 8 for Irish), giving speakers affordable homes."
+]
+}
 }

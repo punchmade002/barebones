@@ -1,127 +1,227 @@
 {
-"chem8-s2.0.0": {"q": "What is a solution, and what does uniform mean for it?",
- "a": "A uniform mixture of a solute dissolved in a solvent, meaning it looks and behaves the same throughout, with no layers or visible particles.",
- "d": ["A uniform mixture of a solute dissolved in a solvent, meaning it looks the same on top but may settle into layers over time.",
-       "A compound of a solute chemically combined with a solvent, meaning it looks and behaves the same throughout, with no layers or visible particles.",
-       "A compound of a solute chemically combined with a solvent, meaning it looks the same on top but may settle into layers over time."]},
-"chem8-s2.0.1": {"q": "In a solution, which substance is the solute and which the solvent, and what is a solution with water as solvent called?",
- "a": "The solute is the substance that dissolves and the solvent is the substance it dissolves in; with water as the solvent it is an aqueous solution.",
- "d": ["The solute is the substance that dissolves and the solvent is the substance it dissolves in; with water as the solvent it is a saturated solution.",
-       "The solvent is the substance that dissolves and the solute is the substance it dissolves in; with water as the solvent it is an aqueous solution.",
-       "The solvent is the substance that dissolves and the solute is the substance it dissolves in; with water as the solvent it is a saturated solution."]},
-"chem8-s2.2.0": {"q": "What is concentration, and which units is it usually given in?",
- "a": "The amount of solute dissolved in a given volume of solution, usually in mol L⁻¹ (moles of solute per litre) or g L⁻¹ (grams of solute per litre).",
- "d": ["The amount of solute dissolved in a given mass of solvent, usually in mol L⁻¹ (moles of solute per litre) or g L⁻¹ (grams of solute per litre).",
-       "The amount of solute dissolved in a given volume of solution, usually in mol kg⁻¹ (moles of solute per kilogram) or g kg⁻¹ (grams of solute per kilogram).",
-       "The amount of solute dissolved in a given mass of solvent, usually in mol kg⁻¹ (moles of solute per kilogram) or g kg⁻¹ (grams of solute per kilogram)."]},
-"chem8-s2.2.1": {"q": "How is concentration in mol L⁻¹ calculated, and which volume is used?",
- "a": "Moles of solute divided by the volume of the whole solution in litres, so c = n ÷ V; the solvent volume alone is not used.",
- "d": ["Moles of solute divided by the volume of the solvent in litres, so c = n ÷ V; the whole solution volume is not used.",
-       "Moles of solute multiplied by the volume of the whole solution in litres, so c = n × V; the solvent volume alone is not used.",
-       "Moles of solute multiplied by the volume of the solvent in litres, so c = n × V; the whole solution volume is not used."]},
-"chem8-s2.2.3": {"q": "What is a standard solution, and what is it used for?",
- "a": "A solution whose concentration is accurately known, used as the starting point for finding the concentrations of other solutions.",
- "d": ["A solution whose concentration is accurately known, used as the starting point for finding the volumes of other solutions.",
-       "A solution whose volume is accurately measured, used as the starting point for finding the concentrations of other solutions.",
-       "A solution whose volume is accurately measured, used as the starting point for finding the volumes of other solutions."]},
-"chem8-s2.4.0": {"q": "What is a primary standard, and how is it used to make a standard solution?",
- "a": "A substance that can be weighed out accurately to make a standard solution directly.",
- "d": ["A substance that can be titrated accurately to find the concentration of a standard solution indirectly.",
-       "A substance that can be measured by volume accurately to make a standard solution directly.",
-       "A substance that can be weighed out accurately to make a standard solution only after standardising it."]},
-"chem8-s2.4.2": {"q": "A primary standard must be stable in air. What must it not do, and why does that matter?",
- "a": "It must not absorb water or carbon dioxide, or react with oxygen, because its mass would change while being weighed.",
- "d": ["It must not lose water or give off carbon dioxide, or react with nitrogen, because its mass would change while being weighed.",
-       "It must not absorb water or carbon dioxide, or react with oxygen, because its molar mass would change while being dissolved.",
-       "It must not lose water or give off carbon dioxide, or react with nitrogen, because its molar mass would change while being dissolved."]},
-"chem8-s2.5.0": {"q": "Which anhydrous sodium compound is a primary standard, and what type of titration is it used in?",
- "a": "Anhydrous sodium carbonate, used in acid–base titrations (reactions between an acid and a base).",
- "d": ["Anhydrous sodium carbonate, used in redox titrations (reactions involving the transfer of electrons).",
-       "Anhydrous sodium hydroxide, used in acid–base titrations (reactions between an acid and a base).",
-       "Anhydrous sodium hydroxide, used in redox titrations (reactions involving the transfer of electrons)."]},
-"chem8-s2.5.1": {"q": "Which iron compound, dissolved in which dilute acid, is the primary standard for redox titrations?",
- "a": "Ammonium iron(II) sulfate, dissolved in dilute sulfuric acid.",
- "d": ["Ammonium iron(II) sulfate, dissolved in dilute hydrochloric acid.",
-       "Ammonium iron(III) sulfate, dissolved in dilute sulfuric acid.",
-       "Ammonium iron(III) sulfate, dissolved in dilute hydrochloric acid."]},
-"chem8-s2.5.2": {"q": "Why is sodium hydroxide not a primary standard?",
- "a": "It absorbs water and carbon dioxide from the air, so its mass is not the true mass of sodium hydroxide.",
- "d": ["It absorbs water and carbon dioxide from the air, so it cannot be dissolved completely in water.",
-       "It gives off water and carbon dioxide into the air, so its mass is not the true mass of sodium hydroxide.",
-       "It gives off water and carbon dioxide into the air, so it cannot be dissolved completely in water."]},
-"chem8-s2.5.3": {"q": "Why is hydrochloric acid not a primary standard?",
- "a": "Its concentration changes over time because HCl gas evaporates from the solution.",
- "d": ["Its concentration changes over time because HCl reacts with oxygen in the air.",
-       "Its concentration changes over time because HCl absorbs carbon dioxide from the air.",
-       "Its concentration changes over time because HCl is not available in a very pure state."]},
-"chem9-s1.0.0": {"q": "What is all matter made of, how do those particles behave, and what lies between them?",
- "a": "Tiny particles (atoms, molecules or ions) that are constantly moving, with spaces between them.",
- "d": ["Tiny particles (atoms, molecules or ions) that stay fixed, with no spaces between them.",
-       "Tiny particles (atoms only) that are constantly moving, with no spaces between them.",
-       "Tiny particles (atoms only) that stay fixed, with spaces between them."]},
-"chem9-s1.0.1": {"q": "How are the particles in a solid arranged and moving, and what does that mean for its shape?",
- "a": "They are packed closely in a fixed, regular arrangement and vibrate about fixed positions, so a solid keeps its shape.",
- "d": ["They are packed closely in a fixed, regular arrangement and slide past one another, so a solid takes the shape of its container.",
-       "They are spread far apart in a random arrangement and vibrate about fixed positions, so a solid takes the shape of its container.",
-       "They are spread far apart in a random arrangement and slide past one another, so a solid keeps its shape."]},
-"chem9-s1.0.3": {"q": "How are gas particles spaced and moving, and what does that make a gas do?",
- "a": "They are far apart and move rapidly and randomly in all directions, so a gas spreads out to fill any space.",
- "d": ["They are far apart and move slowly in one direction, so a gas flows and keeps a fixed volume.",
-       "They are close together and move rapidly and randomly in all directions, so a gas flows and keeps a fixed volume.",
-       "They are close together and move slowly in one direction, so a gas spreads out to fill any space."]},
-"chem9-s1.2.1": {"q": "How can a mixture be separated, and how does it melt or boil?",
- "a": "By physical methods needing no chemical reaction, and it melts or boils over a range of temperatures rather than at a sharp point.",
- "d": ["By physical methods needing no chemical reaction, and it melts or boils at one sharp temperature rather than over a range.",
-       "Only by chemical reactions between its parts, and it melts or boils over a range of temperatures rather than at a sharp point.",
-       "Only by chemical reactions between its parts, and it melts or boils at one sharp temperature rather than over a range."]},
-"chem9-s1.2.2": {"q": "What composition and phases does a homogeneous mixture have, and which examples fit?",
- "a": "A uniform composition throughout and a single phase, such as salt solution, air or an alloy.",
- "d": ["A uniform composition throughout and a single phase, such as sand and water, oil and water or granite.",
-       "A non-uniform composition and visibly different phases, such as salt solution, air or an alloy.",
-       "A non-uniform composition and visibly different phases, such as sand and water, oil and water or granite."]},
-"chem9-s1.2.3": {"q": "What composition and phases does a heterogeneous mixture have, and which examples fit?",
- "a": "A non-uniform composition with visibly different parts or phases, such as sand and water, oil and water or granite.",
- "d": ["A non-uniform composition with visibly different parts or phases, such as salt solution, air or an alloy.",
-       "A uniform composition with one single phase, such as sand and water, oil and water or granite.",
-       "A uniform composition with one single phase, such as salt solution, air or an alloy."]},
-"chem9-s1.5.0": {"q": "What does the kinetic theory of matter state about what matter is made of and how its particles move?",
- "a": "All matter is made of particles that are in constant, random motion.",
- "d": ["All matter is made of particles that stay still until heated.",
-       "Only gases and liquids are made of particles in constant, random motion.",
-       "Only gases and liquids are made of particles that stay still until heated."]},
-"chem9-s1.5.1": {"q": "What kind of energy do particles have, and how does raising the temperature change their movement?",
- "a": "They have kinetic energy (energy of movement), so the higher the temperature, the faster they move.",
- "d": ["They have kinetic energy (energy of movement), so the higher the temperature, the slower they move.",
-       "They have potential energy (stored energy), so the higher the temperature, the faster they move.",
-       "They have potential energy (stored energy), so the higher the temperature, the slower they move."]},
-"chem9-s2.0.0": {"q": "What are the shape, volume and compressibility of a solid, and how do its particles explain this?",
- "a": "Fixed shape and volume and cannot be compressed, because the particles are held tightly by strong forces and only vibrate on the spot.",
- "d": ["Fixed shape and volume and cannot be compressed, because the particles are held loosely by weak forces and slide past one another.",
-       "Fixed volume but no fixed shape, and can be squeezed slightly, because the particles are held tightly by strong forces and only vibrate on the spot.",
-       "Fixed volume but no fixed shape, and can be squeezed slightly, because the particles are held loosely by weak forces and slide past one another."]},
-"chem9-s2.0.2": {"q": "How do gases behave in a container and under compression, and why, in terms of particle spacing and forces?",
- "a": "They fill their container and are easily compressed, because the particles are far apart with weak forces between them.",
- "d": ["They fill their container and are easily compressed, because the particles are packed closely with strong forces between them.",
-       "They fill their container but cannot be compressed, because the particles are far apart with weak forces between them.",
-       "They fill their container but cannot be compressed, because the particles are packed closely with strong forces between them."]},
-"chem9-s2.0.3": {"q": "What causes gas pressure, and why is the push on the container steady?",
- "a": "Gas particles colliding with the walls of the container; many fast collisions every second add up to a steady push.",
- "d": ["Gas particles colliding with the walls of the container; a few slow collisions every second add up to a steady push.",
-       "Gas particles colliding with one another; many fast collisions every second add up to a steady push.",
-       "Gas particles colliding with one another; a few slow collisions every second add up to a steady push."]},
-"chem9-s2.0.b": {"q": "On the kinetic theory, which features of always-moving particles explain why solids, liquids and gases behave differently?",
- "a": "Particles that are always moving; how close they are, how strongly they attract one another and how they move explain the differences.",
- "d": ["Particles that are always moving; how close they are, how large they are and how many there are explain the differences.",
-       "Particles that are always moving; how heavy they are, how strongly they attract one another and how many there are explain the differences.",
-       "Particles that are always moving; how heavy they are, how large they are and how they move explain the differences."]},
-"chem9-s2.1.0": {"q": "What happens to the particles of a solid as it melts, and at what temperature does this happen?",
- "a": "Heating makes the particles vibrate more until they overcome some of the forces holding them and move past one another, at the melting point.",
- "d": ["Heating makes the particles vibrate more until they overcome some of the forces holding them and spread out to fill the space, at the boiling point.",
-       "Heating makes the particles vibrate more until they overcome all of the forces holding them and move past one another, at the boiling point.",
-       "Heating makes the particles vibrate more until they overcome all of the forces holding them and spread out to fill the space, at the melting point."]},
-"chem9-s2.1.1": {"q": "What happens to the particles' energy, speed and positions when a liquid freezes?",
- "a": "Cooling removes energy, the particles slow down, and the forces pull them back into fixed positions.",
- "d": ["Cooling removes energy, the particles speed up, and the forces push them into random positions.",
-       "Cooling adds energy, the particles slow down, and the forces push them into random positions.",
-       "Cooling adds energy, the particles speed up, and the forces pull them back into fixed positions."]}
+ "chem8-s2.0.0": {
+  "q": "What is a solution, and what does uniform mean for it?",
+  "a": "A uniform mixture of a solute dissolved in a solvent, meaning it looks and behaves the same throughout, with no layers or visible particles.",
+  "d": [
+   "A uniform mixture of a solute dissolved in a solvent, meaning it looks the same on top but may settle into layers over time.",
+   "A compound of a solute chemically combined with a solvent, meaning it looks and behaves the same throughout, with no layers or visible particles.",
+   "A compound of a solute chemically combined with a solvent, meaning it looks the same on top but may settle into layers over time."
+  ]
+ },
+ "chem8-s2.0.1": {
+  "q": "In a solution, which substance is the solute and which the solvent, and what is a solution with water as solvent called?",
+  "a": "The solute is the substance that dissolves and the solvent is the substance it dissolves in; with water as the solvent it is an aqueous solution.",
+  "d": [
+   "The solute is the substance that dissolves and the solvent is the substance it dissolves in; with water as the solvent it is a saturated solution.",
+   "The solvent is the substance that dissolves and the solute is the substance it dissolves in; with water as the solvent it is an aqueous solution.",
+   "The solvent is the substance that dissolves and the solute is the substance it dissolves in; with water as the solvent it is a saturated solution."
+  ]
+ },
+ "chem8-s2.2.0": {
+  "q": "What is concentration, and which units is it usually given in?",
+  "a": "The amount of solute dissolved in a given volume of solution, usually in mol L⁻¹ (moles of solute per litre) or g L⁻¹ (grams of solute per litre).",
+  "d": [
+   "The amount of solute dissolved in a given mass of solvent, usually in mol L⁻¹ (moles of solute per litre) or g L⁻¹ (grams of solute per litre).",
+   "The amount of solute dissolved in a given volume of solution, usually in mol kg⁻¹ (moles of solute per kilogram) or g kg⁻¹ (grams of solute per kilogram).",
+   "The amount of solute dissolved in a given mass of solvent, usually in mol kg⁻¹ (moles of solute per kilogram) or g kg⁻¹ (grams of solute per kilogram)."
+  ]
+ },
+ "chem8-s2.2.1": {
+  "q": "How is concentration in mol L⁻¹ calculated, and which volume is used?",
+  "a": "Moles of solute divided by the volume of the whole solution in litres, so c = n ÷ V; the solvent volume alone is not used.",
+  "d": [
+   "Moles of solute divided by the volume of the solvent in litres, so c = n ÷ V; the whole solution volume is not used.",
+   "Moles of solute multiplied by the volume of the whole solution in litres, so c = n × V; the solvent volume alone is not used.",
+   "Moles of solute multiplied by the volume of the solvent in litres, so c = n × V; the whole solution volume is not used."
+  ]
+ },
+ "chem8-s2.2.3": {
+  "q": "What is a standard solution, and what is it used for?",
+  "a": "A solution whose concentration is accurately known, used as the starting point for finding the concentrations of other solutions.",
+  "d": [
+   "A solution whose concentration is accurately known, used as the starting point for finding the volumes of other solutions.",
+   "A solution whose volume is accurately measured, used as the starting point for finding the concentrations of other solutions.",
+   "A solution whose volume is accurately measured, used as the starting point for finding the volumes of other solutions."
+  ]
+ },
+ "chem8-s2.4.0": {
+  "q": "What is a primary standard, and how is it used to make a standard solution?",
+  "a": "A substance that can be weighed out accurately to make a standard solution directly.",
+  "d": [
+   "A substance that can be weighed out accurately to make a standard solution only after standardising.",
+   "A substance that can be measured by volume accurately to make a standard solution directly.",
+   "A substance that can be measured by volume accurately to make a standard solution only after standardising."
+  ]
+ },
+ "chem8-s2.4.2": {
+  "q": "A primary standard must be stable in air. What must it not do, and why does that matter?",
+  "a": "It must not absorb water or carbon dioxide, or react with oxygen, because its mass would change while being weighed.",
+  "d": [
+   "It must not absorb nitrogen or argon, or react with hydrogen, because its mass would change while being weighed.",
+   "It must not absorb water or carbon dioxide, or react with oxygen, because its molar mass would change while being dissolved.",
+   "It must not absorb nitrogen or argon, or react with hydrogen, because its molar mass would change while being dissolved."
+  ]
+ },
+ "chem8-s2.5.0": {
+  "q": "Which anhydrous sodium compound is a primary standard, and what type of titration is it used in?",
+  "a": "Anhydrous sodium carbonate, used in acid–base titrations (reactions between an acid and a base).",
+  "d": [
+   "Anhydrous sodium carbonate, used in redox titrations (reactions involving the transfer of electrons).",
+   "Anhydrous sodium hydroxide, used in acid–base titrations (reactions between an acid and a base).",
+   "Anhydrous sodium hydroxide, used in redox titrations (reactions involving the transfer of electrons)."
+  ]
+ },
+ "chem8-s2.5.1": {
+  "q": "Which iron compound, dissolved in which dilute acid, is the primary standard for redox titrations?",
+  "a": "Ammonium iron(II) sulfate, dissolved in dilute sulfuric acid.",
+  "d": [
+   "Ammonium iron(II) sulfate, dissolved in dilute hydrochloric acid.",
+   "Ammonium iron(III) sulfate, dissolved in dilute sulfuric acid.",
+   "Ammonium iron(III) sulfate, dissolved in dilute hydrochloric acid."
+  ]
+ },
+ "chem8-s2.5.2": {
+  "q": "Why is sodium hydroxide not a primary standard?",
+  "a": "It absorbs water and carbon dioxide from the air, so its mass is not the true mass of sodium hydroxide.",
+  "d": [
+   "It absorbs water and carbon dioxide from the air, so it cannot be dissolved completely in water.",
+   "It gives off water and carbon dioxide into the air, so its mass is not the true mass of sodium hydroxide.",
+   "It gives off water and carbon dioxide into the air, so it cannot be dissolved completely in water."
+  ]
+ },
+ "chem8-s2.5.3": {
+  "q": "Why is hydrochloric acid not a primary standard?",
+  "a": "Its concentration changes over time because HCl gas evaporates from the solution.",
+  "d": [
+   "Its concentration changes over time because HCl reacts with oxygen in the air.",
+   "Its concentration changes over time because HCl absorbs carbon dioxide from the air.",
+   "Its concentration changes over time because HCl decomposes into hydrogen and chlorine."
+  ]
+ },
+ "chem9-s1.0.0": {
+  "q": "What is all matter made of, how do those particles behave, and what lies between them?",
+  "a": "Tiny particles (atoms, molecules or ions) that are constantly moving, with spaces between them.",
+  "d": [
+   "Tiny particles (atoms, molecules or ions) that stay fixed, with no spaces between them.",
+   "Tiny particles (atoms only) that are constantly moving, with no spaces between them.",
+   "Tiny particles (atoms only) that stay fixed, with spaces between them."
+  ]
+ },
+ "chem9-s1.0.1": {
+  "q": "How are the particles in a solid arranged and moving, and what does that mean for its shape?",
+  "a": "They are packed closely in a fixed, regular arrangement and vibrate about fixed positions, so a solid keeps its shape.",
+  "d": [
+   "They are packed closely in a fixed, regular arrangement and slide past one another, so a solid takes the shape of its container.",
+   "They are spread far apart in a random arrangement and vibrate about fixed positions, so a solid takes the shape of its container.",
+   "They are spread far apart in a random arrangement and slide past one another, so a solid keeps its shape."
+  ]
+ },
+ "chem9-s1.0.3": {
+  "q": "How are gas particles spaced and moving, and what does that make a gas do?",
+  "a": "They are far apart and move rapidly and randomly in all directions, so a gas spreads out to fill any space.",
+  "d": [
+   "They are far apart and move slowly in one direction, so a gas flows and keeps a fixed volume.",
+   "They are close together and move rapidly and randomly in all directions, so a gas flows and keeps a fixed volume.",
+   "They are close together and move slowly in one direction, so a gas spreads out to fill any space."
+  ]
+ },
+ "chem9-s1.2.1": {
+  "q": "How can a mixture be separated, and how does it melt or boil?",
+  "a": "By physical methods needing no chemical reaction, and it melts or boils over a range of temperatures rather than at a sharp point.",
+  "d": [
+   "By physical methods needing no chemical reaction, and it melts or boils at one sharp temperature rather than over a range.",
+   "By chemical reactions that split up its parts, and it melts or boils over a range of temperatures rather than at a sharp point.",
+   "By chemical reactions that split up its parts, and it melts or boils at one sharp temperature rather than over a range."
+  ]
+ },
+ "chem9-s1.2.2": {
+  "q": "What composition and phases does a homogeneous mixture have, and which examples fit?",
+  "a": "A uniform composition throughout and a single phase, such as salt solution, air or an alloy.",
+  "d": [
+   "A uniform composition throughout and a single phase, such as sand and water, oil and water or granite.",
+   "A non-uniform composition and visibly different phases, such as salt solution, air or an alloy.",
+   "A non-uniform composition and visibly different phases, such as sand and water, oil and water or granite."
+  ]
+ },
+ "chem9-s1.2.3": {
+  "q": "What composition and phases does a heterogeneous mixture have, and which examples fit?",
+  "a": "A non-uniform composition with visibly different parts or phases, such as sand and water, oil and water or granite.",
+  "d": [
+   "A non-uniform composition with visibly different parts or phases, such as salt solution, air or an alloy.",
+   "A uniform composition with one single phase, such as sand and water, oil and water or granite.",
+   "A uniform composition with one single phase, such as salt solution, air or an alloy."
+  ]
+ },
+ "chem9-s1.5.0": {
+  "q": "What does the kinetic theory of matter state about what matter is made of and how its particles move?",
+  "a": "All matter is made of particles that are in constant, random motion.",
+  "d": [
+   "All matter is made of particles that stay still until heated.",
+   "Only gases and liquids are made of particles in constant, random motion.",
+   "Only gases and liquids are made of particles that stay still until heated."
+  ]
+ },
+ "chem9-s1.5.1": {
+  "q": "What kind of energy do particles have, and how does raising the temperature change their movement?",
+  "a": "They have kinetic energy (energy of movement), so the higher the temperature, the faster they move.",
+  "d": [
+   "They have kinetic energy (energy of movement), so the higher the temperature, the slower they move.",
+   "They have potential energy (stored energy), so the higher the temperature, the faster they move.",
+   "They have potential energy (stored energy), so the higher the temperature, the slower they move."
+  ]
+ },
+ "chem9-s2.0.0": {
+  "q": "What are the shape, volume and compressibility of a solid, and how do its particles explain this?",
+  "a": "Fixed shape and volume and cannot be compressed, because the particles are held tightly by strong forces and only vibrate on the spot.",
+  "d": [
+   "Fixed shape and volume and cannot be compressed, because the particles are held loosely by weak forces and slide past one another.",
+   "Fixed volume but no fixed shape, and can be squeezed slightly, because the particles are held tightly by strong forces and only vibrate on the spot.",
+   "Fixed volume but no fixed shape, and can be squeezed slightly, because the particles are held loosely by weak forces and slide past one another."
+  ]
+ },
+ "chem9-s2.0.2": {
+  "q": "How do gases behave in a container and under compression, and why, in terms of particle spacing and forces?",
+  "a": "They fill their container and are easily compressed, because the particles are far apart with weak forces between them.",
+  "d": [
+   "They fill their container and are easily compressed, because the particles are packed closely with strong forces between them.",
+   "They fill their container but cannot be compressed, because the particles are far apart with weak forces between them.",
+   "They fill their container but cannot be compressed, because the particles are packed closely with strong forces between them."
+  ]
+ },
+ "chem9-s2.0.3": {
+  "q": "What causes gas pressure, and why is the push on the container steady?",
+  "a": "Gas particles colliding with the walls of the container; many fast collisions every second add up to a steady push.",
+  "d": [
+   "Gas particles colliding with the walls of the container; a few slow collisions every second add up to a steady push.",
+   "Gas particles colliding with one another; many fast collisions every second add up to a steady push.",
+   "Gas particles colliding with one another; a few slow collisions every second add up to a steady push."
+  ]
+ },
+ "chem9-s2.0.b": {
+  "q": "On the kinetic theory, which features of always-moving particles explain why solids, liquids and gases behave differently?",
+  "a": "Particles that are always moving; how close they are, how strongly they attract one another and how they move explain the differences.",
+  "d": [
+   "Particles that are always moving; how close they are, how large they are and how many there are explain the differences.",
+   "Particles that are always moving; how heavy they are, how strongly they attract one another and how many there are explain the differences.",
+   "Particles that are always moving; how heavy they are, how large they are and how they move explain the differences."
+  ]
+ },
+ "chem9-s2.1.0": {
+  "q": "What happens to the particles of a solid as it melts, and at what temperature does this happen?",
+  "a": "Heating makes the particles vibrate more until they overcome some of the forces holding them and move past one another, at the melting point.",
+  "d": [
+   "Heating makes the particles vibrate more until they overcome some of the forces holding them and spread out to fill the space, at the boiling point.",
+   "Heating makes the particles vibrate more until they overcome all of the forces holding them and move past one another, at the boiling point.",
+   "Heating makes the particles vibrate more until they overcome all of the forces holding them and spread out to fill the space, at the melting point."
+  ]
+ },
+ "chem9-s2.1.1": {
+  "q": "What happens to the particles' energy, speed and positions when a liquid freezes?",
+  "a": "Cooling removes energy, the particles slow down, and the forces pull them back into fixed positions.",
+  "d": [
+   "Cooling removes energy, the particles speed up, and the forces push them into random positions.",
+   "Cooling adds energy, the particles slow down, and the forces push them into random positions.",
+   "Cooling adds energy, the particles speed up, and the forces pull them back into fixed positions."
+  ]
+ }
 }

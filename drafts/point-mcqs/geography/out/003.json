@@ -1,27 +1,227 @@
 {
-"geo-economic-activities-s2.21.0": {"q": "Where and in what year did Dell open its Irish plant?", "a": "Dell opened in Limerick (Raheen) in 1990.", "d": ["Dell opened in Limerick (Raheen) in 1999.", "Dell opened in Galway (Mervue) in 1990.", "Dell opened in Galway (Mervue) in 1999."]},
-"geo-economic-activities-s2.21.1": {"q": "What did Dell announce in January 2009 about its manufacturing, and which functions did it keep in Ireland?", "a": "In January 2009 Dell announced that manufacturing would move to Łódź, Poland, with about 1,900 jobs lost in Limerick. It kept sales and service functions in Ireland.", "d": ["In January 2009 Dell announced that manufacturing would move to Łódź, Poland, with about 1,900 jobs lost in Limerick. It kept research and development functions in Ireland.", "In January 2009 Dell announced that manufacturing would move to Brno, Czechia, with about 1,900 jobs lost in Limerick. It kept sales and service functions in Ireland.", "In January 2009 Dell announced that manufacturing would move to Brno, Czechia, with about 1,900 jobs lost in Limerick. It kept research and development functions in Ireland."]},
-"geo-economic-activities-s2.21.2": {"q": "When did Poland join the EU, with how many other states, and why did that make its plants attractive?", "a": "Poland joined the EU on 1 May 2004, with nine other states, so its plants lay inside the enlarged EU with lower costs.", "d": ["Poland joined the EU on 1 May 2004, with fifteen other states, so its plants lay inside the enlarged EU with lower costs.", "Poland joined the EU on 1 January 2007, with nine other states, so its plants lay inside the enlarged EU with lower costs.", "Poland joined the EU on 1 January 2007, with fifteen other states, so its plants lay inside the enlarged EU with lower costs."]},
-"geo-economic-activities-s2.24.1": {"q": "Which Irish body funds research so that jobs are harder to move, and when was it set up and made statutory?", "a": "Science Foundation Ireland, set up in 2000 and made a statutory body in 2003, funds research; it merged into Research Ireland in 2024.", "d": ["Science Foundation Ireland, set up in 2000 and made a statutory body in 2013, funds research; it merged into Research Ireland in 2024.", "Science Foundation Ireland, set up in 1990 and made a statutory body in 2003, funds research; it merged into Research Ireland in 2024.", "Science Foundation Ireland, set up in 1990 and made a statutory body in 2013, funds research; it merged into Research Ireland in 2024."]},
-"geo-economic-activities-s2.24.2": {"q": "What do universities supply that helps keep high-technology firms in a host country?", "a": "Universities supply the graduates that keep high-technology firms in place.", "d": ["Universities supply the tax relief that keeps high-technology firms in place.", "Universities supply the unskilled workers that keep high-technology firms in place.", "Universities supply the cheaper land that keeps high-technology firms in place."]},
-"geo-economic-activities-s2.29.0": {"q": "In a map or photograph answer on location, what do you name first and what evidence do you give?", "a": "Name the factor, then give evidence from the map or photograph: a grid reference, or the photograph's location in accepted notation.", "d": ["Name the factor, then give evidence from the map or photograph: a distance in kilometres, or the photograph's direction in compass points.", "Give evidence from the map or photograph, then name the factor: a grid reference, or the photograph's location in accepted notation.", "Give evidence from the map or photograph, then name the factor: a distance in kilometres, or the photograph's direction in compass points."]},
-"geo-economic-activities-s2.30.0": {"q": "Which land features on a map suit a factory or multinational, and why?", "a": "Flat land and an edge-of-town site, where there is room and land is cheaper.", "d": ["Flat land and a town-centre site, where services are close and land is dearer.", "Sloping land and an edge-of-town site, where there is room and land is cheaper.", "Sloping land and a town-centre site, where services are close and land is dearer."]},
-"geo-economic-activities-s2.30.1": {"q": "Which transport links on a map suit a factory or multinational that needs to move goods?", "a": "A national primary road or motorway, a railway, and a port or airport, for moving goods.", "d": ["A regional road, a railway, and a port or airport, for moving goods.", "A national primary road or motorway, a bus route, and a port or airport, for moving goods.", "A regional road, a bus route, and a port or airport, for moving goods."]},
-"geo-economic-activities-s2.30.2": {"q": "Which town features on a map supply workers and services for a factory or multinational?", "a": "A town labour force and services: schools, hospital and housing.", "d": ["A town labour force and services: banks, shops and a cinema.", "A rural labour force and services: schools, hospital and housing.", "A rural labour force and services: banks, shops and a cinema."]},
-"geo-economic-activities-s2.30.b": {"q": "What four kinds of feature should you look for on a map when judging a site for a factory or multinational?", "a": "Features that supply land, transport, workers and services.", "d": ["Features that supply land, climate, workers and services.", "Features that supply land, transport, workers and markets.", "Features that supply land, climate, workers and markets."]},
-"geo-economic-activities-s2.31.0": {"q": "Which coastal feature should a fish processing plant be next to on a map?", "a": "A pier, harbour or fishing port, on the coast.", "d": ["A lighthouse, headland or cliff, on the coast.", "A marina, beach or caravan park, on the coast.", "A river, lake or canal, inland."]},
-"geo-economic-activities-s2.31.1": {"q": "What transport link does a fish processing plant need, and what does it achieve?", "a": "Roads to markets, so that fresh fish reaches buyers quickly.", "d": ["Roads to markets, so that fishing boats reach the pier quickly.", "Railways to markets, so that fresh fish reaches buyers quickly.", "Railways to markets, so that fishing boats reach the pier quickly."]},
-"geo-economic-activities-s2.31.b": {"q": "Where should a fish processing plant be, and what is the reason based on the nature of fish?", "a": "A fish processing plant needs to be close to where fish are landed, because fish is a bulk-reducing, perishable raw material.", "d": ["A fish processing plant needs to be close to where fish are landed, because fish is a bulk-gaining, durable raw material.", "A fish processing plant needs to be close to the main consumer markets, because fish is a bulk-reducing, perishable raw material.", "A fish processing plant needs to be close to the main consumer markets, because fish is a bulk-gaining, durable raw material."]},
-"geo-economic-activities-s2.32.0": {"q": "Which natural and heritage attractions on a map draw visitors to a hotel?", "a": "Coast, beach and scenery; lakes or mountains; antiquities (ancient sites and monuments).", "d": ["Coast, beach and scenery; lakes or mountains; shopping centres (large retail units and malls).", "Coast, beach and scenery; bogs or quarries; antiquities (ancient sites and monuments).", "Coast, beach and scenery; bogs or quarries; shopping centres (large retail units and malls)."]},
-"geo-economic-activities-s2.32.2": {"q": "Which nearby services and access does a hotel need, and why?", "a": "Nearby town services and road access, so guests and staff can reach the hotel.", "d": ["Nearby town services and road access, so food and laundry can be delivered.", "Nearby airport services and rail access, so guests and staff can reach the hotel.", "Nearby airport services and rail access, so food and laundry can be delivered."]},
-"geo-economic-activities-s2.32.3": {"q": "Why is tourist information on a hotel's location checklist, and what does it help visitors do?", "a": "Tourist information, which helps visitors plan trips.", "d": ["Tourist information, which sets room prices for hotels.", "Tourist information, which gives guests golf and water sports.", "Tourist information, which supplies staff to hotels."]},
-"geo-economic-activities-s2.33.0": {"q": "Which relief feature is a reason against locating a factory at a site, and why?", "a": "Steep or high land, which is hard and costly to build on.", "d": ["Steep or high land, which is expensive to buy and close to housing.", "Flat or low land, which is hard and costly to build on.", "Flat or low land, which is expensive to buy and close to housing."]},
-"geo-economic-activities-s2.33.2": {"q": "Which kind of area is a reason against a site, and what problem is likely there?", "a": "A protected or scenic area, where planning conflict is likely.", "d": ["A protected or scenic area, where soil erosion is likely.", "A quarry or mining area, where planning conflict is likely.", "A quarry or mining area, where soil erosion is likely."]},
-"geo-economic-activities-s2.33.3": {"q": "Which road, labour, service and resident factors count as reasons against a site, and what do they do to the plant?", "a": "Poor roads, remoteness from labour, distance from services, and impact on residents, because each makes the plant harder to run or provokes opposition.", "d": ["Poor rail links, remoteness from markets, distance from services, and impact on residents, because each raises its taxes or attracts competitors.", "Poor roads, remoteness from labour, distance from the coast, and impact on wildlife, because each raises its taxes or attracts competitors.", "Poor rail links, remoteness from markets, distance from the coast, and impact on wildlife, because each makes the plant harder to run or provokes opposition."]},
-"geo-economic-development-s1.1.3": {"q": "Which term do the World Bank and UN now use, and which older measure is it essentially the same as?", "a": "Gross national income (GNI) is the term the World Bank and UN now use, and it is essentially the same as GNP. Data tables may use either term, so treat them as the same measure.", "d": ["Gross domestic income (GDI) is the term the World Bank and UN now use, and it is essentially the same as GNP. Data tables may use either term, so treat them as the same measure.", "Gross national income (GNI) is the term the World Bank and UN now use, and it is essentially the same as GDP. Data tables may use either term, so treat them as the same measure.", "Gross domestic income (GDI) is the term the World Bank and UN now use, and it is essentially the same as GDP. Data tables may use either term, so treat them as the same measure."]},
-"geo-economic-development-s1.5.3": {"q": "When did the CSO begin publishing modified gross national income (GNI*), and what does it remove?", "a": "From 2017 the Central Statistics Office (CSO) published GNI*, which removes the profits of redomiciled firms and depreciation on foreign-owned intellectual property and leased aircraft.", "d": ["From 2007 the Central Statistics Office (CSO) published GNI*, which removes the profits of redomiciled firms and depreciation on foreign-owned intellectual property and leased aircraft.", "From 2017 the Central Statistics Office (CSO) published GNI*, which removes the profits of Irish-owned firms and depreciation on domestic housing and farm machinery.", "From 2007 the Central Statistics Office (CSO) published GNI*, which removes the profits of Irish-owned firms and depreciation on domestic housing and farm machinery."]},
-"geo-economic-development-s1.5.4": {"q": "How did Ireland's GNI* compare with its GDP in the early 2020s?", "a": "In the early 2020s Ireland's GNI* was only a little over half of its GDP, which shows how large the distortion is.", "d": ["In the early 2020s Ireland's GNI* was a little over double its GDP, which shows how large the distortion is.", "In the early 2020s Ireland's GNI* was about three-quarters of its GDP, which shows how large the distortion is.", "In the early 2020s Ireland's GNI* was only about one-fifth of its GDP, which shows how large the distortion is."]},
-"geo-economic-development-s1.5.5": {"q": "Where does Ireland rank in the EU for GDP per head, and which measure should be used as the better guide to Irish living standards?", "a": "Ireland has the second-highest GDP per head in the EU, after Luxembourg (Eurostat, early 2020s), so GDP overstates Irish prosperity. Use GNI* as the better guide to Irish living standards.", "d": ["Ireland has the highest GDP per head in the EU, ahead of Luxembourg (Eurostat, early 2020s), so GDP overstates Irish prosperity. Use GNI* as the better guide to Irish living standards.", "Ireland has the second-highest GDP per head in the EU, after Luxembourg (Eurostat, early 2020s), so GDP understates Irish prosperity. Use GDP as the better guide to Irish living standards.", "Ireland has the highest GDP per head in the EU, ahead of Luxembourg (Eurostat, early 2020s), so GDP understates Irish prosperity. Use GDP as the better guide to Irish living standards."]},
-"geo-economic-development-s1.6.b": {"q": "What three things does the HDI combine into one value, and what was it designed to measure?", "a": "The HDI combines health, education and income into one value. It was designed to measure people's well-being, not just the economy.", "d": ["The HDI combines health, education and income into one value. It was designed to measure environmental damage, not just the economy.", "The HDI combines health, housing and income into one value. It was designed to measure people's well-being, not just the economy.", "The HDI combines health, housing and income into one value. It was designed to measure environmental damage, not just the economy."]},
-"geo-economic-development-s1.14.4": {"q": "How does Ireland rank in the EU for third-level educated 25 to 34-year-olds, and when was free secondary education introduced?", "a": "Ireland has one of the highest shares of 25 to 34-year-olds with third-level education in the EU (early 2020s, Eurostat). Free secondary education was introduced in 1967.", "d": ["Ireland has one of the highest shares of 25 to 34-year-olds with third-level education in the EU (early 2020s, Eurostat). Free secondary education was introduced in 1977.", "Ireland has about the average share of 25 to 34-year-olds with third-level education in the EU (early 2020s, Eurostat). Free secondary education was introduced in 1967.", "Ireland has about the average share of 25 to 34-year-olds with third-level education in the EU (early 2020s, Eurostat). Free secondary education was introduced in 1977."]}
+ "geo-economic-activities-s2.21.0": {
+  "q": "Where and in what year did Dell open its Irish plant?",
+  "a": "Dell opened in Limerick (Raheen) in 1990.",
+  "d": [
+   "Dell opened in Limerick (Raheen) in 1999.",
+   "Dell opened in Galway (Mervue) in 1990.",
+   "Dell opened in Galway (Mervue) in 1999."
+  ]
+ },
+ "geo-economic-activities-s2.21.1": {
+  "q": "What did Dell announce in January 2009 about its manufacturing, and which functions did it keep in Ireland?",
+  "a": "In January 2009 Dell announced that manufacturing would move to Łódź, Poland, with about 1,900 jobs lost in Limerick. It kept sales and service functions in Ireland.",
+  "d": [
+   "In January 2009 Dell announced that manufacturing would move to Łódź, Poland, with about 1,900 jobs lost in Limerick. It kept research and development functions in Ireland.",
+   "In January 2009 Dell announced that manufacturing would move to Brno, Czechia, with about 1,900 jobs lost in Limerick. It kept sales and service functions in Ireland.",
+   "In January 2009 Dell announced that manufacturing would move to Brno, Czechia, with about 1,900 jobs lost in Limerick. It kept research and development functions in Ireland."
+  ]
+ },
+ "geo-economic-activities-s2.21.2": {
+  "q": "When did Poland join the EU, with how many other states, and why did that make its plants attractive?",
+  "a": "Poland joined the EU on 1 May 2004, with nine other states, so its plants lay inside the enlarged EU with lower costs.",
+  "d": [
+   "Poland joined the EU on 1 May 2004, with fifteen other states, so its plants lay inside the enlarged EU with lower costs.",
+   "Poland joined the EU on 1 January 2007, with nine other states, so its plants lay inside the enlarged EU with lower costs.",
+   "Poland joined the EU on 1 January 2007, with fifteen other states, so its plants lay inside the enlarged EU with lower costs."
+  ]
+ },
+ "geo-economic-activities-s2.24.1": {
+  "q": "Which Irish body funds research so that jobs are harder to move, and when was it set up and made statutory?",
+  "a": "Science Foundation Ireland, set up in 2000 and made a statutory body in 2003, funds research; it merged into Research Ireland in 2024.",
+  "d": [
+   "Science Foundation Ireland, set up in 2000 and made a statutory body in 2013, funds research; it merged into Research Ireland in 2024.",
+   "Science Foundation Ireland, set up in 1990 and made a statutory body in 2003, funds research; it merged into Research Ireland in 2024.",
+   "Science Foundation Ireland, set up in 1990 and made a statutory body in 2013, funds research; it merged into Research Ireland in 2024."
+  ]
+ },
+ "geo-economic-activities-s2.24.2": {
+  "q": "What do universities supply that helps keep high-technology firms in a host country?",
+  "a": "Universities supply the graduates that keep high-technology firms in place.",
+  "d": [
+   "Universities supply the tax relief that keeps high-technology firms in place.",
+   "Universities supply the unskilled workers that keep high-technology firms in place.",
+   "Universities supply the cheaper land that keeps high-technology firms in place."
+  ]
+ },
+ "geo-economic-activities-s2.29.0": {
+  "q": "In a map or photograph answer on location, what do you name first and what evidence do you give?",
+  "a": "Name the factor, then give evidence from the map or photograph: a grid reference, or the photograph's location in accepted notation.",
+  "d": [
+   "Name the factor, then give evidence from the map or photograph: a distance in kilometres, or the photograph's direction in compass points.",
+   "Give evidence from the map or photograph, then name the factor: a grid reference, or the photograph's location in accepted notation.",
+   "Give evidence from the map or photograph, then name the factor: a distance in kilometres, or the photograph's direction in compass points."
+  ]
+ },
+ "geo-economic-activities-s2.30.0": {
+  "q": "Which land features on a map suit a factory or multinational, and why?",
+  "a": "Flat land and an edge-of-town site, where there is room and land is cheaper.",
+  "d": [
+   "Flat land and a town-centre site, where services are close and land is dearer.",
+   "Sloping land and an edge-of-town site, where there is room and land is cheaper.",
+   "Sloping land and a town-centre site, where services are close and land is dearer."
+  ]
+ },
+ "geo-economic-activities-s2.30.1": {
+  "q": "Which transport links on a map suit a factory or multinational that needs to move goods?",
+  "a": "A national primary road or motorway, a railway, and a port or airport, for moving goods.",
+  "d": [
+   "A local minor road, a railway, and a port or airport, for moving goods.",
+   "A national primary road or motorway, a bus route, and a port or airport, for moving goods.",
+   "A local minor road, a bus route, and a port or airport, for moving goods."
+  ]
+ },
+ "geo-economic-activities-s2.30.2": {
+  "q": "Which town features on a map supply workers and services for a factory or multinational?",
+  "a": "A town labour force and services: schools, hospital and housing.",
+  "d": [
+   "A town labour force and services: banks, shops and a cinema.",
+   "A rural labour force and services: schools, hospital and housing.",
+   "A rural labour force and services: banks, shops and a cinema."
+  ]
+ },
+ "geo-economic-activities-s2.30.b": {
+  "q": "What four kinds of feature should you look for on a map when judging a site for a factory or multinational?",
+  "a": "Features that supply land, transport, workers and services.",
+  "d": [
+   "Features that supply land, climate, workers and services.",
+   "Features that supply land, transport, workers and markets.",
+   "Features that supply land, climate, workers and markets."
+  ]
+ },
+ "geo-economic-activities-s2.31.0": {
+  "q": "Which coastal feature should a fish processing plant be next to on a map?",
+  "a": "A pier, harbour or fishing port, on the coast.",
+  "d": [
+   "A lighthouse, headland or cliff, on the coast.",
+   "A marina, beach or caravan park, on the coast.",
+   "A river, lake or canal, inland."
+  ]
+ },
+ "geo-economic-activities-s2.31.1": {
+  "q": "What transport link does a fish processing plant need, and what does it achieve?",
+  "a": "Roads to markets, so that fresh fish reaches buyers quickly.",
+  "d": [
+   "Roads to markets, so that fishing boats reach the pier quickly.",
+   "Railways to markets, so that fresh fish reaches buyers quickly.",
+   "Railways to markets, so that fishing boats reach the pier quickly."
+  ]
+ },
+ "geo-economic-activities-s2.31.b": {
+  "q": "Where should a fish processing plant be, and what is the reason based on the nature of fish?",
+  "a": "A fish processing plant needs to be close to where fish are landed, because fish is a bulk-reducing, perishable raw material.",
+  "d": [
+   "A fish processing plant needs to be close to where fish are landed, because fish is a bulk-gaining, durable raw material.",
+   "A fish processing plant needs to be close to the nearest town centre, because fish is a bulk-reducing, perishable raw material.",
+   "A fish processing plant needs to be close to the nearest town centre, because fish is a bulk-gaining, durable raw material."
+  ]
+ },
+ "geo-economic-activities-s2.32.0": {
+  "q": "Which natural and heritage attractions on a map draw visitors to a hotel?",
+  "a": "Coast, beach and scenery; lakes or mountains; antiquities (ancient sites and monuments).",
+  "d": [
+   "Coast, beach and scenery; lakes or mountains; shopping centres (large retail units and malls).",
+   "Coast, beach and scenery; bogs or quarries; antiquities (ancient sites and monuments).",
+   "Coast, beach and scenery; bogs or quarries; shopping centres (large retail units and malls)."
+  ]
+ },
+ "geo-economic-activities-s2.32.2": {
+  "q": "Which nearby services and access does a hotel need, and why?",
+  "a": "Nearby town services and road access, so guests and staff can reach the hotel.",
+  "d": [
+   "Nearby town services and road access, so food and laundry can be delivered.",
+   "Nearby airport services and rail access, so guests and staff can reach the hotel.",
+   "Nearby airport services and rail access, so food and laundry can be delivered."
+  ]
+ },
+ "geo-economic-activities-s2.32.3": {
+  "q": "Why is tourist information on a hotel's location checklist, and what does it help visitors do?",
+  "a": "Tourist information, which helps visitors plan trips.",
+  "d": [
+   "Tourist information, which sets room prices for hotels.",
+   "Tourist information, which gives guests golf and water sports.",
+   "Tourist information, which supplies staff to hotels."
+  ]
+ },
+ "geo-economic-activities-s2.33.0": {
+  "q": "Which relief feature is a reason against locating a factory at a site, and why?",
+  "a": "Steep or high land, which is hard and costly to build on.",
+  "d": [
+   "Steep or high land, which is expensive to buy and close to housing.",
+   "Flat or low land, which is hard and costly to build on.",
+   "Flat or low land, which is expensive to buy and close to housing."
+  ]
+ },
+ "geo-economic-activities-s2.33.2": {
+  "q": "Which kind of area is a reason against a site, and what problem is likely there?",
+  "a": "A protected or scenic area, where planning conflict is likely.",
+  "d": [
+   "A protected or scenic area, where soil erosion is likely.",
+   "A quarry or mining area, where planning conflict is likely.",
+   "A quarry or mining area, where soil erosion is likely."
+  ]
+ },
+ "geo-economic-activities-s2.33.3": {
+  "q": "Which road, labour, service and resident factors count as reasons against a site, and what do they do to the plant?",
+  "a": "Poor roads, remoteness from labour, distance from services, and impact on residents, because each makes the plant harder to run or provokes opposition.",
+  "d": [
+   "Poor rail links, remoteness from markets, distance from services, and impact on residents, because each raises its taxes or attracts competitors.",
+   "Poor roads, remoteness from labour, distance from the coast, and impact on wildlife, because each raises its taxes or attracts competitors.",
+   "Poor rail links, remoteness from markets, distance from the coast, and impact on wildlife, because each makes the plant harder to run or provokes opposition."
+  ]
+ },
+ "geo-economic-development-s1.1.3": {
+  "q": "Which term do the World Bank and UN now use, and which older measure is it essentially the same as?",
+  "a": "Gross national income (GNI) is the term the World Bank and UN now use, and it is essentially the same as GNP. Data tables may use either term, so treat them as the same measure.",
+  "d": [
+   "Gross domestic income (GDI) is the term the World Bank and UN now use, and it is essentially the same as GNP. Data tables may use either term, so treat them as the same measure.",
+   "Gross national income (GNI) is the term the World Bank and UN now use, and it is essentially the same as GDP. Data tables may use either term, so treat them as the same measure.",
+   "Gross domestic income (GDI) is the term the World Bank and UN now use, and it is essentially the same as GDP. Data tables may use either term, so treat them as the same measure."
+  ]
+ },
+ "geo-economic-development-s1.5.3": {
+  "q": "When did the CSO begin publishing modified gross national income (GNI*), and what does it remove?",
+  "a": "From 2017 the Central Statistics Office (CSO) published GNI*, which removes the profits of redomiciled firms and depreciation on foreign-owned intellectual property and leased aircraft.",
+  "d": [
+   "From 2007 the Central Statistics Office (CSO) published GNI*, which removes the profits of redomiciled firms and depreciation on foreign-owned intellectual property and leased aircraft.",
+   "From 2017 the Central Statistics Office (CSO) published GNI*, which removes the profits of Irish-owned firms and depreciation on domestic housing and farm machinery.",
+   "From 2007 the Central Statistics Office (CSO) published GNI*, which removes the profits of Irish-owned firms and depreciation on domestic housing and farm machinery."
+  ]
+ },
+ "geo-economic-development-s1.5.4": {
+  "q": "How did Ireland's GNI* compare with its GDP in the early 2020s?",
+  "a": "In the early 2020s Ireland's GNI* was only a little over half of its GDP, which shows how large the distortion is.",
+  "d": [
+   "In the early 2020s Ireland's GNI* was a little over double its GDP, which shows how large the distortion is.",
+   "In the early 2020s Ireland's GNI* was about three-quarters of its GDP, which shows how large the distortion is.",
+   "In the early 2020s Ireland's GNI* was only about one-fifth of its GDP, which shows how large the distortion is."
+  ]
+ },
+ "geo-economic-development-s1.5.5": {
+  "q": "Where does Ireland rank in the EU for GDP per head, and which measure should be used as the better guide to Irish living standards?",
+  "a": "Ireland has the second-highest GDP per head in the EU, after Luxembourg (Eurostat, early 2020s), so GDP overstates Irish prosperity. Use GNI* as the better guide to Irish living standards.",
+  "d": [
+   "Ireland has the highest GDP per head in the EU, ahead of Luxembourg (Eurostat, early 2020s), so GDP overstates Irish prosperity. Use GNI* as the better guide to Irish living standards.",
+   "Ireland has the second-highest GDP per head in the EU, after Luxembourg (Eurostat, early 2020s), so GDP understates Irish prosperity. Use GDP as the better guide to Irish living standards.",
+   "Ireland has the highest GDP per head in the EU, ahead of Luxembourg (Eurostat, early 2020s), so GDP understates Irish prosperity. Use GDP as the better guide to Irish living standards."
+  ]
+ },
+ "geo-economic-development-s1.6.b": {
+  "q": "What three things does the HDI combine into one value, and what was it designed to measure?",
+  "a": "The HDI combines health, education and income into one value. It was designed to measure people's well-being, not just the economy.",
+  "d": [
+   "The HDI combines health, education and income into one value. It was designed to measure environmental damage, not just the economy.",
+   "The HDI combines health, housing and income into one value. It was designed to measure people's well-being, not just the economy.",
+   "The HDI combines health, housing and income into one value. It was designed to measure environmental damage, not just the economy."
+  ]
+ },
+ "geo-economic-development-s1.14.4": {
+  "q": "How does Ireland rank in the EU for third-level educated 25 to 34-year-olds, and when was free secondary education introduced?",
+  "a": "Ireland has one of the highest shares of 25 to 34-year-olds with third-level education in the EU (early 2020s, Eurostat). Free secondary education was introduced in 1967.",
+  "d": [
+   "Ireland has one of the highest shares of 25 to 34-year-olds with third-level education in the EU (early 2020s, Eurostat). Free secondary education was introduced in 1977.",
+   "Ireland has about the average share of 25 to 34-year-olds with third-level education in the EU (early 2020s, Eurostat). Free secondary education was introduced in 1967.",
+   "Ireland has about the average share of 25 to 34-year-olds with third-level education in the EU (early 2020s, Eurostat). Free secondary education was introduced in 1977."
+  ]
+ }
 }

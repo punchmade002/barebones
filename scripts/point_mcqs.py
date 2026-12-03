@@ -96,7 +96,8 @@ def merge(subject):
         for i, q in json.loads(f.read_text()).items():
             if q.get("skip"):  # framing with no testable fact
                 skipped.add(i)
-            elif i not in lv:
+                continue
+            if i not in lv:
                 problems.append(f"{f.name} {i}: not a top point")
                 continue
             errs = check(q)

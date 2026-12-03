@@ -1,127 +1,227 @@
 {
-"bio14-s2.2.0": {"q": "What does the pondweed aim investigate, and how many factors does each investigation change?",
- "a": "The effect of light intensity, CO₂ concentration or temperature on the rate of photosynthesis, changing only one factor in each investigation.",
- "d": ["The effect of light intensity, CO₂ concentration or temperature on the rate of photosynthesis, changing all three factors together in each investigation.",
-       "The effect of light intensity, CO₂ concentration or temperature on the rate of respiration, changing only one factor in each investigation.",
-       "The effect of light intensity, CO₂ concentration or temperature on the rate of respiration, changing all three factors together in each investigation."]},
-"bio14-s2.2.4": {"q": "Why is Elodea the standard school plant for this investigation, and how is the rate seen?",
- "a": "It is aquatic, so the oxygen it gives off appears as visible bubbles from the cut stem, which can be counted.",
- "d": ["It is aquatic, so the carbon dioxide it gives off appears as visible bubbles from the cut stem, which can be counted.",
-       "It is aquatic, so the oxygen it gives off appears as visible bubbles from the leaf edges, which can be counted.",
-       "It is aquatic, so the carbon dioxide it gives off appears as visible bubbles from the leaf edges, which can be counted."]},
-"bio14-s2.3.1": {"q": "In the light-intensity investigation, what is the dependent variable and how is it measured?",
- "a": "The rate of oxygen production, measured as bubbles per minute or cm³ of gas per minute.",
- "d": ["The rate of carbon dioxide production, measured as bubbles per minute or cm³ of gas per minute.",
-       "The rate of oxygen production, measured as bubbles per hour or cm³ of gas per hour.",
-       "The rate of carbon dioxide production, measured as bubbles per hour or cm³ of gas per hour."]},
-"bio14-s2.4.5": {"q": "How long should the pondweed adjust to each new condition, and how many counts are taken at each setting?",
- "a": "About 5 minutes, then count the bubbles in one minute three times at each setting and calculate the mean.",
- "d": ["About 15 minutes, then count the bubbles in one minute three times at each setting and calculate the mean.",
-       "About 5 minutes, then count the bubbles in one minute once at each setting and record that result.",
-       "About 15 minutes, then count the bubbles in one minute once at each setting and record that result."]},
-"bio14-s2.5.4": {"q": "In the light-intensity investigation, what should you do about the water temperature as the lamp distance changes?",
- "a": "Check it at each distance and keep it constant by adding cold or warm water to the bath.",
- "d": ["Check it once at the start and keep it constant by adding cold or warm water to the bath.",
-       "Check it at each distance and keep it constant by adding more sodium hydrogencarbonate to the bath.",
-       "Check it once at the start and keep it constant by adding more sodium hydrogencarbonate to the bath."]},
-"bio14-s2.9.2": {"q": "How does the rate change as the lamp moves closer, and why does the curve plateau at high intensity?",
- "a": "The rate increases as the lamp moves closer, then plateaus at high intensity because CO₂ concentration or temperature has become limiting.",
- "d": ["The rate decreases as the lamp moves closer, then plateaus at high intensity because CO₂ concentration or temperature has become limiting.",
-       "The rate increases as the lamp moves closer, then plateaus at high intensity because light intensity itself has become limiting.",
-       "The rate decreases as the lamp moves closer, then plateaus at high intensity because light intensity itself has become limiting."]},
-"bio14-s2.11.3": {"q": "How do commercial glasshouse growers raise yields by applying limiting factors, and what does burning paraffin or propane give?",
- "a": "They supply extra light, heat and CO₂; burning paraffin or propane gives both heat and CO₂.",
- "d": ["They supply extra light, humidity and oxygen; burning paraffin or propane gives both heat and CO₂.",
-       "They supply extra light, heat and CO₂; burning paraffin or propane gives heat only, so CO₂ is added.",
-       "They supply extra light, humidity and oxygen; burning paraffin or propane gives heat only, so CO₂ is added."]},
-"bio14-s3.0.0": {"q": "What is light made of in the light-dependent reactions, and what does a pigment do with it?",
- "a": "Light travels as packets of energy called photons; a pigment is a molecule that absorbs light of particular wavelengths.",
- "d": ["Light travels as packets of energy called protons; a pigment is a molecule that absorbs light of particular wavelengths.",
-       "Light travels as packets of energy called photons; a pigment is a molecule that emits light of particular wavelengths.",
-       "Light travels as packets of energy called protons; a pigment is a molecule that emits light of particular wavelengths."]},
-"bio14-s3.0.1": {"q": "Which pigments do the thylakoid membranes hold, and why is having several useful?",
- "a": "Chlorophyll a, chlorophyll b and carotenoids; each absorbs slightly different colours, widening the range of light the plant can use.",
- "d": ["Chlorophyll a, chlorophyll b and anthocyanins; each absorbs slightly different colours, widening the range of light the plant can use.",
-       "Chlorophyll a, chlorophyll b and carotenoids; each absorbs the same colours, increasing the amount of light caught at one wavelength.",
-       "Chlorophyll a, chlorophyll b and anthocyanins; each absorbs the same colours, increasing the amount of light caught at one wavelength."]},
-"bio14-s3.0.2": {"q": "How are pigment molecules grouped around a reaction centre, and what is the cluster compared to?",
- "a": "Clusters of hundreds called antenna complexes, working like a satellite dish that collects light widely and focuses it on one point.",
- "d": ["Clusters of hundreds called electron carriers, working like a satellite dish that collects light widely and focuses it on one point.",
-       "Clusters of hundreds called antenna complexes, working like a torch reflector that gathers light at one point and spreads it widely.",
-       "Clusters of hundreds called electron carriers, working like a torch reflector that gathers light at one point and spreads it widely."]},
-"bio14-s3.0.3": {"q": "When a pigment in the cluster absorbs a photon, where does the energy end up and how does it get there?",
- "a": "It is passed from one pigment molecule to the next until it reaches the reaction centre, a special chlorophyll a molecule.",
- "d": ["It is passed from one pigment molecule to the next until it reaches the reaction centre, a special chlorophyll b molecule.",
-       "It is released as heat by each pigment molecule it meets, so only a little reaches the reaction centre, a special chlorophyll a molecule.",
-       "It is released as heat by each pigment molecule it meets, so only a little reaches the reaction centre, a special chlorophyll b molecule."]},
-"bio14-s3.0.4": {"q": "What happens to the reaction-centre chlorophyll's electron when energy arrives, and what takes it up?",
- "a": "One electron is excited to a high energy level, leaves the chlorophyll and is taken up by an electron acceptor, the first carrier of an electron transport chain.",
- "d": ["Two electrons are excited to a high energy level, leave the chlorophyll and are taken up by an electron acceptor, the first carrier of an electron transport chain.",
-       "One electron is excited to a high energy level, leaves the chlorophyll and is taken up by NADP⁺, the last carrier of an electron transport chain.",
-       "Two electrons are excited to a high energy level, leave the chlorophyll and are taken up by NADP⁺, the last carrier of an electron transport chain."]},
-"bio14-s3.0.5": {"q": "Why must the reaction-centre chlorophyll regain an electron, and where does it get it in the non-cyclic pathway?",
- "a": "Losing an electron leaves it positively charged, and in the non-cyclic pathway it takes an electron back from water.",
- "d": ["Losing an electron leaves it negatively charged, and in the non-cyclic pathway it takes an electron back from water.",
-       "Losing an electron leaves it positively charged, and in the non-cyclic pathway it takes an electron back from NADPH.",
-       "Losing an electron leaves it negatively charged, and in the non-cyclic pathway it takes an electron back from NADPH."]},
-"bio14-s3.0.b": {"q": "What must the plant do with light energy before any light-dependent chemistry can happen?",
- "a": "Catch it and channel it to one special chlorophyll molecule, which uses it to fire off an electron.",
- "d": ["Catch it and channel it to every chlorophyll molecule equally, which use it to fire off an electron.",
-       "Catch it and channel it to one special chlorophyll molecule, which uses it to split a water molecule.",
-       "Catch it and channel it to every chlorophyll molecule equally, which use it to split water molecules."]},
-"bio14-s3.1.0": {"q": "What is the first step of the non-cyclic pathway at the reaction centre?",
- "a": "Light energy reaches the reaction centre and energised electrons leave the chlorophyll.",
- "d": ["Light energy reaches the reaction centre and energised protons leave the chlorophyll.",
-       "Light energy reaches the reaction centre and energised electrons enter the chlorophyll.",
-       "Light energy reaches the reaction centre and energised protons enter the chlorophyll."]},
-"bio14-s3.1.1": {"q": "What happens to electrons passing along the electron transport chain, and what is the released energy used for?",
- "a": "They lose a little energy at each hand-over, and the released energy is used to make ATP from ADP and phosphate.",
- "d": ["They gain a little energy at each hand-over, and the absorbed energy is used to make ATP from ADP and phosphate.",
-       "They lose a little energy at each hand-over, and the released energy is used to make NADPH from NADP⁺ and hydrogen.",
-       "They gain a little energy at each hand-over, and the absorbed energy is used to make NADPH from NADP⁺ and hydrogen."]},
-"bio14-s3.1.2": {"q": "At the end of the chain, which hydrogen carrier receives the electrons, and what does each one take up?",
- "a": "NADP⁺; each takes two electrons and one proton (H⁺) to form NADPH.",
- "d": ["NAD⁺; each takes two electrons and one proton (H⁺) to form NADH.",
-       "NADP⁺; each takes one electron and two protons (H⁺) to form NADPH.",
-       "NAD⁺; each takes one electron and two protons (H⁺) to form NADH."]},
-"bio14-s3.1.3": {"q": "Where does the positively charged chlorophyll pull replacement electrons from, and what is that step called?",
- "a": "It pulls them from water molecules, splitting the water in a step called photolysis.",
- "d": ["It pulls them from carbon dioxide molecules, splitting the gas in a step called photolysis.",
-       "It pulls them from water molecules, splitting the water in a step called photophosphorylation.",
-       "It pulls them from carbon dioxide molecules, splitting the gas in a step called photophosphorylation."]},
-"bio14-s3.1.4": {"q": "What do the electrons from water do for the reaction-centre chlorophyll?",
- "a": "They replace the ones the chlorophyll lost, so it is neutral again and ready to absorb more energy.",
- "d": ["They replace the ones NADP⁺ lost, so it is neutral again and ready to absorb more energy.",
-       "They replace the ones the chlorophyll lost, so it is negatively charged and ready to absorb more energy.",
-       "They replace the ones NADP⁺ lost, so it is negatively charged and ready to absorb more energy."]},
-"bio14-s3.1.6": {"q": "What is the oxygen produced by photolysis, and what happens to it?",
- "a": "It is a by-product, used in the cell's respiration or released through the stomata.",
- "d": ["It is a raw material, used in the cell's respiration or released through the stomata.",
-       "It is a by-product, used to make NADPH or released through the stomata.",
-       "It is a raw material, used to make NADPH or released through the stomata."]},
-"bio14-s3.1.7": {"q": "Why is it called the non-cyclic pathway, and what happens to the electrons at the end?",
- "a": "The electrons go one way only, from water to NADP⁺, never return, and end up on NADPH.",
- "d": ["The electrons go round in a loop, from water to NADP⁺ and back, and end up on NADPH.",
-       "The electrons go one way only, from water to NADP⁺, never return, and are used up.",
-       "The electrons go round in a loop, from water to NADP⁺ and back, and are used up."]},
-"bio14-s3.1.8": {"q": "What are the products of the non-cyclic pathway?",
- "a": "ATP, NADPH and oxygen.",
- "d": ["ATP, NADP⁺ and oxygen.",
-       "ATP, NADPH and carbon dioxide.",
-       "ATP, NADP⁺ and carbon dioxide."]},
-"bio14-s3.1.b": {"q": "In the non-cyclic pathway, which way does the energised electron travel, and what does its energy make?",
- "a": "From water to NADP⁺, making ATP and NADPH for the second stage of photosynthesis.",
- "d": ["From NADP⁺ to water, making ATP and NADPH for the second stage of photosynthesis.",
-       "From water to NADP⁺, making glucose and oxygen for the second stage of photosynthesis.",
-       "From NADP⁺ to water, making glucose and oxygen for the second stage of photosynthesis."]},
-"bio14-s3.2.0": {"q": "In the cyclic pathway, where do the energised electrons go after passing along the carriers?",
- "a": "They pass along carriers and return to the same chlorophyll molecule, instead of going on to NADP⁺.",
- "d": ["They pass along carriers and return to a different chlorophyll molecule, instead of going on to NADP⁺.",
-       "They pass along carriers and return to the same chlorophyll molecule, as well as going on to NADP⁺.",
-       "They pass along carriers and return to a different chlorophyll molecule, as well as going on to NADP⁺."]},
-"bio14-s3.2.1": {"q": "What happens to the extra energy of electrons passing along the carriers in the cyclic pathway?",
- "a": "They give up their extra energy, which is used to make ATP from ADP and Pi.",
- "d": ["They absorb extra energy from the carriers, which is used to make ATP from ADP and Pi.",
-       "They give up their extra energy, which is used to split water and release oxygen.",
-       "They absorb extra energy from the carriers, which is used to split water and release oxygen."]}
+ "bio14-s2.2.0": {
+  "q": "What does the pondweed aim investigate, and how many factors does each investigation change?",
+  "a": "The effect of light intensity, CO₂ concentration or temperature on the rate of photosynthesis, changing only one factor in each investigation.",
+  "d": [
+   "The effect of light intensity, CO₂ concentration or temperature on the rate of photosynthesis, changing all three factors together in each investigation.",
+   "The effect of light intensity, CO₂ concentration or temperature on the rate of respiration, changing only one factor in each investigation.",
+   "The effect of light intensity, CO₂ concentration or temperature on the rate of respiration, changing all three factors together in each investigation."
+  ]
+ },
+ "bio14-s2.2.4": {
+  "q": "Why is Elodea the standard school plant for this investigation, and how is the rate seen?",
+  "a": "It is aquatic, so the oxygen it gives off appears as visible bubbles from the cut stem, which can be counted.",
+  "d": [
+   "It is aquatic, so the carbon dioxide it gives off appears as visible bubbles from the cut stem, which can be counted.",
+   "It is aquatic, so the oxygen it gives off appears as visible bubbles from the leaf edges, which can be counted.",
+   "It is aquatic, so the carbon dioxide it gives off appears as visible bubbles from the leaf edges, which can be counted."
+  ]
+ },
+ "bio14-s2.3.1": {
+  "q": "In the light-intensity investigation, what is the dependent variable and how is it measured?",
+  "a": "The rate of oxygen production, measured as bubbles per minute or cm³ of gas per minute.",
+  "d": [
+   "The rate of carbon dioxide production, measured as bubbles per minute or cm³ of gas per minute.",
+   "The rate of oxygen production, measured as bubbles per hour or cm³ of gas per hour.",
+   "The rate of carbon dioxide production, measured as bubbles per hour or cm³ of gas per hour."
+  ]
+ },
+ "bio14-s2.4.5": {
+  "q": "How long should the pondweed adjust to each new condition, and how many counts are taken at each setting?",
+  "a": "About 5 minutes, then count the bubbles in one minute three times at each setting and calculate the mean.",
+  "d": [
+   "About 15 minutes, then count the bubbles in one minute three times at each setting and calculate the mean.",
+   "About 5 minutes, then count the bubbles in one minute once at each setting and record that result.",
+   "About 15 minutes, then count the bubbles in one minute once at each setting and record that result."
+  ]
+ },
+ "bio14-s2.5.4": {
+  "q": "In the light-intensity investigation, what should you do about the water temperature as the lamp distance changes?",
+  "a": "Check it at each distance and keep it constant by adding cold or warm water to the bath.",
+  "d": [
+   "Check it once at the start and keep it constant by adding cold or warm water to the bath.",
+   "Check it at each distance and keep it constant by adding more sodium hydrogencarbonate to the bath.",
+   "Check it once at the start and keep it constant by adding more sodium hydrogencarbonate to the bath."
+  ]
+ },
+ "bio14-s2.9.2": {
+  "q": "How does the rate change as the lamp moves closer, and why does the curve plateau at high intensity?",
+  "a": "The rate increases as the lamp moves closer, then plateaus at high intensity because CO₂ concentration or temperature has become limiting.",
+  "d": [
+   "The rate decreases as the lamp moves closer, then plateaus at high intensity because CO₂ concentration or temperature has become limiting.",
+   "The rate increases as the lamp moves closer, then plateaus at high intensity because light intensity itself has become limiting.",
+   "The rate decreases as the lamp moves closer, then plateaus at high intensity because light intensity itself has become limiting."
+  ]
+ },
+ "bio14-s2.11.3": {
+  "q": "How do commercial glasshouse growers raise yields by applying limiting factors, and what does burning paraffin or propane give?",
+  "a": "They supply extra light, heat and CO₂; burning paraffin or propane gives both heat and CO₂.",
+  "d": [
+   "They supply extra light, humidity and oxygen; burning paraffin or propane gives both heat and CO₂.",
+   "They supply extra light, heat and CO₂; burning paraffin or propane gives heat only, so CO₂ is added.",
+   "They supply extra light, humidity and oxygen; burning paraffin or propane gives heat only, so CO₂ is added."
+  ]
+ },
+ "bio14-s3.0.0": {
+  "q": "What is light made of in the light-dependent reactions, and what does a pigment do with it?",
+  "a": "Light travels as packets of energy called photons; a pigment is a molecule that absorbs light of particular wavelengths.",
+  "d": [
+   "Light travels as packets of energy called protons; a pigment is a molecule that absorbs light of particular wavelengths.",
+   "Light travels as packets of energy called photons; a pigment is a molecule that emits light of particular wavelengths.",
+   "Light travels as packets of energy called protons; a pigment is a molecule that emits light of particular wavelengths."
+  ]
+ },
+ "bio14-s3.0.1": {
+  "q": "Which pigments do the thylakoid membranes hold, and why is having several useful?",
+  "a": "Chlorophyll a, chlorophyll b and carotenoids; each absorbs slightly different colours, widening the range of light the plant can use.",
+  "d": [
+   "Chlorophyll a, chlorophyll b and anthocyanins; each absorbs slightly different colours, widening the range of light the plant can use.",
+   "Chlorophyll a, chlorophyll b and carotenoids; each absorbs the same colours, increasing the amount of light caught at one wavelength.",
+   "Chlorophyll a, chlorophyll b and anthocyanins; each absorbs the same colours, increasing the amount of light caught at one wavelength."
+  ]
+ },
+ "bio14-s3.0.2": {
+  "q": "How are pigment molecules grouped around a reaction centre, and what is the cluster compared to?",
+  "a": "Clusters of hundreds called antenna complexes, working like a satellite dish that collects light widely and focuses it on one point.",
+  "d": [
+   "Clusters of hundreds called electron carriers, working like a satellite dish that collects light widely and focuses it on one point.",
+   "Clusters of hundreds called antenna complexes, working like a torch reflector that gathers light at one point and spreads it widely.",
+   "Clusters of hundreds called electron carriers, working like a torch reflector that gathers light at one point and spreads it widely."
+  ]
+ },
+ "bio14-s3.0.3": {
+  "q": "When a pigment in the cluster absorbs a photon, where does the energy end up and how does it get there?",
+  "a": "It is passed from one pigment molecule to the next until it reaches the reaction centre, a special chlorophyll a molecule.",
+  "d": [
+   "It is passed from one pigment molecule to the next until it reaches the reaction centre, a special chlorophyll b molecule.",
+   "It is released as heat by each pigment molecule it meets, so only a little reaches the reaction centre, a special chlorophyll a molecule.",
+   "It is released as heat by each pigment molecule it meets, so only a little reaches the reaction centre, a special chlorophyll b molecule."
+  ]
+ },
+ "bio14-s3.0.4": {
+  "q": "What happens to the reaction-centre chlorophyll's electron when energy arrives, and what takes it up?",
+  "a": "One electron is excited to a high energy level, leaves the chlorophyll and is taken up by an electron acceptor, the first carrier of an electron transport chain.",
+  "d": [
+   "Two electrons are excited to a high energy level, leave the chlorophyll and are taken up by an electron acceptor, the first carrier of an electron transport chain.",
+   "One electron is excited to a high energy level, leaves the chlorophyll and is taken up by NADP⁺, the last carrier of an electron transport chain.",
+   "Two electrons are excited to a high energy level, leave the chlorophyll and are taken up by NADP⁺, the last carrier of an electron transport chain."
+  ]
+ },
+ "bio14-s3.0.5": {
+  "q": "Why must the reaction-centre chlorophyll regain an electron, and where does it get it in the non-cyclic pathway?",
+  "a": "Losing an electron leaves it positively charged, and in the non-cyclic pathway it takes an electron back from water.",
+  "d": [
+   "Losing an electron leaves it negatively charged, and in the non-cyclic pathway it takes an electron back from water.",
+   "Losing an electron leaves it positively charged, and in the non-cyclic pathway it takes an electron back from NADPH.",
+   "Losing an electron leaves it negatively charged, and in the non-cyclic pathway it takes an electron back from NADPH."
+  ]
+ },
+ "bio14-s3.0.b": {
+  "q": "What must the plant do with light energy before any light-dependent chemistry can happen?",
+  "a": "Catch it and channel it to one special chlorophyll molecule, which uses it to fire off an electron.",
+  "d": [
+   "Catch it and channel it to every chlorophyll molecule equally, which use it to fire off an electron.",
+   "Catch it and channel it to one special chlorophyll molecule, which uses it to split a water molecule.",
+   "Catch it and channel it to every chlorophyll molecule equally, which use it to split water molecules."
+  ]
+ },
+ "bio14-s3.1.0": {
+  "q": "What is the first step of the non-cyclic pathway at the reaction centre?",
+  "a": "Light energy reaches the reaction centre and energised electrons leave the chlorophyll.",
+  "d": [
+   "Light energy reaches the reaction centre and energised protons leave the chlorophyll.",
+   "Light energy reaches the reaction centre and energised electrons enter the chlorophyll.",
+   "Light energy reaches the reaction centre and energised protons enter the chlorophyll."
+  ]
+ },
+ "bio14-s3.1.1": {
+  "q": "What happens to electrons passing along the electron transport chain, and what is the released energy used for?",
+  "a": "They lose a little energy at each hand-over, and the released energy is used to make ATP from ADP and phosphate.",
+  "d": [
+   "They gain a little energy at each hand-over, and the absorbed energy is used to make ATP from ADP and phosphate.",
+   "They lose a little energy at each hand-over, and the released energy is used to make NADPH from NADP⁺ and hydrogen.",
+   "They gain a little energy at each hand-over, and the absorbed energy is used to make NADPH from NADP⁺ and hydrogen."
+  ]
+ },
+ "bio14-s3.1.2": {
+  "q": "At the end of the chain, which hydrogen carrier receives the electrons, and what does each one take up?",
+  "a": "NADP⁺; each takes two electrons and one proton (H⁺) to form NADPH.",
+  "d": [
+   "NAD⁺; each takes two electrons and one proton (H⁺) to form NADH.",
+   "NADP⁺; each takes one electron and two protons (H⁺) to form NADPH.",
+   "NAD⁺; each takes one electron and two protons (H⁺) to form NADH."
+  ]
+ },
+ "bio14-s3.1.3": {
+  "q": "Where does the positively charged chlorophyll pull replacement electrons from, and what is that step called?",
+  "a": "It pulls them from water molecules, splitting the water in a step called photolysis.",
+  "d": [
+   "It pulls them from carbon dioxide molecules, splitting the gas in a step called photolysis.",
+   "It pulls them from water molecules, splitting the water in a step called photophosphorylation.",
+   "It pulls them from carbon dioxide molecules, splitting the gas in a step called photophosphorylation."
+  ]
+ },
+ "bio14-s3.1.4": {
+  "q": "What do the electrons from water do for the reaction-centre chlorophyll?",
+  "a": "They replace the ones the chlorophyll lost, so it is neutral again and ready to absorb more energy.",
+  "d": [
+   "They replace the ones NADP⁺ lost, so it is neutral again and ready to absorb more energy.",
+   "They replace the ones the chlorophyll lost, so it is negatively charged and ready to absorb more energy.",
+   "They replace the ones NADP⁺ lost, so it is negatively charged and ready to absorb more energy."
+  ]
+ },
+ "bio14-s3.1.6": {
+  "q": "What is the oxygen produced by photolysis, and what happens to it?",
+  "a": "It is a by-product, used in the cell's respiration or released through the stomata.",
+  "d": [
+   "It is a raw material, used in the cell's respiration or released through the stomata.",
+   "It is a by-product, used to make NADPH or released through the stomata.",
+   "It is a raw material, used to make NADPH or released through the stomata."
+  ]
+ },
+ "bio14-s3.1.7": {
+  "q": "Why is it called the non-cyclic pathway, and what happens to the electrons at the end?",
+  "a": "The electrons go one way only, from water to NADP⁺, never return, and end up on NADPH.",
+  "d": [
+   "The electrons go round in a loop, from water to NADP⁺ and back, and end up on NADPH.",
+   "The electrons go one way only, from water to NADP⁺, never return, and are used up.",
+   "The electrons go round in a loop, from water to NADP⁺ and back, and are used up."
+  ]
+ },
+ "bio14-s3.1.8": {
+  "q": "What are the products of the non-cyclic pathway?",
+  "a": "ATP, NADPH and oxygen.",
+  "d": [
+   "ATP, NADP⁺ and oxygen.",
+   "ATP, NADPH and carbon dioxide.",
+   "ATP, NADP⁺ and carbon dioxide."
+  ]
+ },
+ "bio14-s3.1.b": {
+  "q": "In the non-cyclic pathway, which way does the energised electron travel, and what does its energy make?",
+  "a": "From water to NADP⁺, making ATP and NADPH for the second stage of photosynthesis.",
+  "d": [
+   "From NADP⁺ to water, making ATP and NADPH for the second stage of photosynthesis.",
+   "From water to NADP⁺, making glucose and oxygen for the second stage of photosynthesis.",
+   "From NADP⁺ to water, making glucose and oxygen for the second stage of photosynthesis."
+  ]
+ },
+ "bio14-s3.2.0": {
+  "q": "In the cyclic pathway, where do the energised electrons go after passing along the carriers, and what do they do about NADP⁺?",
+  "a": "They pass along carriers and return to the same chlorophyll molecule, instead of going on to NADP⁺.",
+  "d": [
+   "They pass along carriers and return to a different chlorophyll molecule, instead of going on to NADP⁺.",
+   "They pass along carriers and return to the same chlorophyll molecule, after first going on to NADP⁺.",
+   "They pass along carriers and return to a different chlorophyll molecule, after first going on to NADP⁺."
+  ]
+ },
+ "bio14-s3.2.1": {
+  "q": "What happens to the extra energy of electrons passing along the carriers in the cyclic pathway?",
+  "a": "They give up their extra energy, which is used to make ATP from ADP and Pi.",
+  "d": [
+   "They absorb extra energy from the carriers, which is used to make ATP from ADP and Pi.",
+   "They give up their extra energy, which is used to split water and release oxygen.",
+   "They absorb extra energy from the carriers, which is used to split water and release oxygen."
+  ]
+ }
 }

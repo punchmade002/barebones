@@ -12,9 +12,9 @@
   "q": "Where does MC cut AVC, and why does MC not cut AFC?",
   "a": "MC cuts AVC at its lowest point; it does not cut AFC, because AFC has no minimum.",
   "d": [
-   "MC cuts AVC at its lowest point; it does not cut AFC, because AFC has no maximum.",
+   "MC cuts AVC at its lowest point; it does not cut AFC, because AFC keeps rising.",
    "MC cuts AVC at its highest point; it does not cut AFC, because AFC has no minimum.",
-   "MC cuts AVC at its highest point; it does not cut AFC, because AFC has no maximum."
+   "MC cuts AVC at its highest point; it does not cut AFC, because AFC keeps rising."
   ]
  },
  "econ6-s2.4.3": {
@@ -54,7 +54,13 @@
   ]
  },
  "econ6-s2.4.b": {
-  "skip": true
+  "q": "How are the marginal curve and the average curve linked, and what everyday example is it compared to?",
+  "a": "By simple arithmetic, the same as your average mark in a series of tests.",
+  "d": [
+   "By simple arithmetic, the same as your savings balance over a series of deposits.",
+   "By a fixed percentage mark-up, the same as your average mark in a series of tests.",
+   "By a fixed percentage mark-up, the same as your savings balance over a series of deposits."
+  ]
  },
  "econ6-s2.5.0": {
   "q": "How is a firm's total revenue calculated?",
@@ -174,7 +180,13 @@
   ]
  },
  "econ6-s2.7.b": {
-  "skip": true
+  "q": "What do calculation questions give you, and what is part of the answer every time?",
+  "a": "A partly filled table to complete or use; showing the method is part of the answer.",
+  "d": [
+   "A partly filled table to complete or use; the final figure alone is the answer.",
+   "A list of formulas to apply; showing the method is part of the answer.",
+   "A list of formulas to apply; the final figure alone is the answer."
+  ]
  },
  "econ7-s1.4.5": {
   "q": "What is privatisation?",
@@ -189,18 +201,18 @@
   "q": "What three judgements about a free market's outcome might lead a government to intervene?",
   "a": "That the market price is too high or too low, that too much or too little is produced or consumed, or that the result is unfair to some groups.",
   "d": [
-   "That the market wage is too high or too low, that too much or too little is produced or consumed, or that the result is too profitable for some firms.",
-   "That the market price is too high or too low, that too much or too little is imported or exported, or that the result is too profitable for some firms.",
-   "That the market wage is too high or too low, that too much or too little is imported or exported, or that the result is unfair to some groups."
+   "That the market price is too slow or too quick to adjust, that too much or too little is produced or consumed, or that the result is too profitable for some firms.",
+   "That the market price is too high or too low, that too much or too little is taxed or subsidised, or that the result is too profitable for some firms.",
+   "That the market price is too slow or too quick to adjust, that too much or too little is taxed or subsidised, or that the result is unfair to some groups."
   ]
  },
  "econ7-s2.0.2": {
   "q": "What are the main tools a government uses to intervene in markets?",
   "a": "Taxes, subsidies and grants, price controls, quotas, legislation and regulation, and information and education.",
   "d": [
-   "Taxes, subsidies and grants, wage controls, quotas, legislation and regulation, and advertising and sponsorship.",
-   "Taxes, subsidies and grants, price controls, tariffs, legislation and regulation, and advertising and sponsorship.",
-   "Taxes, subsidies and grants, wage controls, tariffs, legislation and regulation, and information and education."
+   "Taxes, subsidies and grants, profit controls, quotas, legislation and regulation, and advertising and sponsorship.",
+   "Taxes, subsidies and grants, price controls, monopolies, legislation and regulation, and advertising and sponsorship.",
+   "Taxes, subsidies and grants, profit controls, monopolies, legislation and regulation, and information and education."
   ]
  },
  "econ7-s2.0.3": {

@@ -1,115 +1,209 @@
 {
-"econ12-s4.0.0": {"q": "What is the revenue-raising purpose of taxation, and what does the revenue pay for?",
- "a": "Raise revenue to pay for public services, welfare, infrastructure and the interest on the national debt.",
- "d": ["Raise revenue to pay for public services, welfare, private business losses and the interest on the national debt.",
-       "Raise revenue to pay for public services, welfare, infrastructure and the repayment of private household debt.",
-       "Raise revenue to pay for public services, welfare, subsidies to exporters and the interest on foreign borrowing."]},
-"econ12-s4.0.1": {"q": "How does taxation redistribute income and wealth, and what happens to inequality?",
- "a": "Progressive taxes on higher incomes, with transfers to lower incomes, reduce inequality.",
- "d": ["Progressive taxes on higher incomes, with transfers to higher incomes, widen inequality.",
-       "Regressive taxes on lower incomes, with transfers to lower incomes, reduce inequality.",
-       "Regressive taxes on lower incomes, with transfers to higher incomes, widen inequality."]},
-"econ12-s4.0.3": {"q": "How does taxation stabilise the economy, and which type of tax acts as an automatic stabiliser?",
- "a": "Tax changes alter disposable income and aggregate demand, and progressive tax acts as an automatic stabiliser.",
- "d": ["Tax changes alter disposable income and aggregate demand, and regressive tax acts as an automatic stabiliser.",
-       "Tax changes alter production costs and aggregate supply, and progressive tax acts as an automatic stabiliser.",
-       "Tax changes alter production costs and aggregate supply, and regressive tax acts as an automatic stabiliser."]},
-"econ12-s4.0.4": {"q": "Give examples of taxes that influence behaviour: which corporation tax rate attracts investment, and what does a fossil fuel tax aim to do?",
- "a": "A low corporation tax rate to attract investment, and a carbon tax to discourage use of fossil fuels.",
- "d": ["A low corporation tax rate to attract investment, and a lower carbon tax to encourage use of fossil fuels.",
-       "A high corporation tax rate to attract investment, and a carbon tax to discourage use of fossil fuels.",
-       "A high corporation tax rate to attract investment, and a lower carbon tax to encourage use of fossil fuels."]},
-"econ12-s4.0.b": {"skip": true},
-"econ12-s4.1.0": {"q": "What are Adam Smith's four canons of a good tax, and what does each one mean?",
- "a": "Equity (fair, based on ability to pay), certainty (the taxpayer knows what is owed and when), convenience (easy to pay at a suitable time) and economy (low collection cost compared with the yield).",
- "d": ["Equity (fair, based on ability to pay), certainty (easy to pay at a suitable time), convenience (the taxpayer knows what is owed and when) and economy (low collection cost compared with the yield).",
-       "Equity (the same amount from everyone), certainty (the taxpayer knows what is owed and when), convenience (easy to pay at a suitable time) and economy (low collection cost compared with the yield).",
-       "Equity (the same amount from everyone), certainty (easy to pay at a suitable time), convenience (the taxpayer knows what is owed and when) and economy (low collection cost compared with the yield)."]},
-"econ12-s4.1.2": {"q": "How does the VAT example show the canons being used to judge a tax, and which canon does it fail?",
- "a": "VAT is convenient and cheap to collect (economy) but regressive (equity).",
- "d": ["VAT is convenient and cheap to collect (economy) but progressive (equity).",
-       "VAT is convenient and cheap to collect (convenience) but regressive (equity).",
-       "VAT is convenient and cheap to collect (convenience) but progressive (equity)."]},
-"econ12-s4.1.b": {"skip": true},
-"econ12-s4.2.0": {"q": "What is the difference between a direct and an indirect tax, and which taxes are examples of each?",
- "a": "Direct tax is charged on income or wealth, such as income tax and corporation tax; indirect tax is charged on spending, such as VAT and excise duties.",
- "d": ["Direct tax is charged on spending, such as VAT and excise duties; indirect tax is charged on income or wealth, such as income tax and corporation tax.",
-       "Direct tax is charged on income or wealth, such as income tax and VAT; indirect tax is charged on spending, such as corporation tax and excise duties.",
-       "Direct tax is charged on spending, such as income tax and corporation tax; indirect tax is charged on income or wealth, such as VAT and excise duties."]},
-"econ12-s4.2.1": {"q": "What does a progressive tax take as income rises, and which principle does it follow?",
- "a": "A rising percentage of income, so the rich pay a higher share; it follows the ability-to-pay principle.",
- "d": ["A rising percentage of income, so the rich pay a higher share; it follows the benefit-received principle.",
-       "A falling percentage of income, so the poor pay a higher share; it follows the ability-to-pay principle.",
-       "A falling percentage of income, so the poor pay a higher share; it follows the benefit-received principle."]},
-"econ12-s4.2.2": {"q": "What does a proportional tax take at each income level, and what is an example?",
- "a": "The same percentage of income at every income level, as with a flat-rate tax.",
- "d": ["A rising percentage of income at higher income levels, as with a banded-rate tax.",
-       "A falling percentage of income at higher income levels, as with a sales tax.",
-       "The same euro amount of income at every income level, as with a lump-sum tax."]},
-"econ12-s4.2.3": {"q": "What does a regressive tax take as income rises, and why is VAT regressive?",
- "a": "A falling percentage of income, so the poor pay a higher share; VAT is regressive because low earners spend a larger share of income.",
- "d": ["A rising percentage of income, so the rich pay a higher share; VAT is regressive because low earners spend a larger share of income.",
-       "A falling percentage of income, so the poor pay a higher share; VAT is regressive because high earners spend a larger share of income.",
-       "A rising percentage of income, so the rich pay a higher share; VAT is regressive because high earners spend a larger share of income."]},
-"econ12-s4.2.4": {"q": "Define the marginal and average tax rates, and say how they compare under a progressive tax.",
- "a": "Marginal rate is the tax on each extra euro of income, average rate is total tax divided by total income, and a progressive tax has a marginal rate above the average.",
- "d": ["Marginal rate is total tax divided by total income, average rate is the tax on each extra euro of income, and a progressive tax has a marginal rate above the average.",
-       "Marginal rate is the tax on each extra euro of income, average rate is total tax divided by total income, and a progressive tax has a marginal rate below the average.",
-       "Marginal rate is total tax divided by total income, average rate is the tax on each extra euro of income, and a progressive tax has a marginal rate below the average."]},
-"econ12-s4.2.5": {"q": "How are income tax and the Local Property Tax classified in Ireland, and why is VAT regressive?",
- "a": "Income tax is progressive, VAT is regressive because everyone pays the same rate, and the Local Property Tax is regressive because it ignores ability to pay.",
- "d": ["Income tax is proportional, VAT is regressive because everyone pays the same rate, and the Local Property Tax is regressive because it ignores ability to pay.",
-       "Income tax is progressive, VAT is regressive because everyone pays the same rate, and the Local Property Tax is progressive because it rises with property value.",
-       "Income tax is proportional, VAT is regressive because everyone pays the same rate, and the Local Property Tax is progressive because it rises with property value."]},
-"econ12-s4.2.b": {"q": "How are taxes classified in two ways, and how is the second classification judged?",
- "a": "By what is taxed (direct or indirect) and by how the burden changes with income, judged by the percentage of income taken.",
- "d": ["By what is taxed (direct or indirect) and by how the burden changes with income, judged by the amount of income taken.",
-       "By who collects it (central or local) and by how the burden changes with income, judged by the percentage of income taken.",
-       "By who collects it (central or local) and by how the burden changes with income, judged by the amount of income taken."]},
-"econ12-s4.3.1": {"q": "A tax takes €2,000 from an income of €20,000. What is the average rate, and how is the tax classified if that rate rises with income?",
- "a": "The average rate is 10%, and because it rises with income the tax is progressive.",
- "d": ["The average rate is 10%, and because it rises with income the tax is regressive.",
-       "The average rate is 20%, and because it rises with income the tax is progressive.",
-       "The average rate is 20%, and because it rises with income the tax is regressive."]},
-"econ12-s4.3.4": {"q": "Under a flat 15% tax, how much do incomes of €20,000 and €80,000 pay, and what share of income is that?",
- "a": "€3,000 and €12,000, which is 15% of each income.",
- "d": ["€3,000 and €9,000, which is 15% of each income.",
-       "€3,000 and €12,000, which is 15% and 20% respectively.",
-       "€2,000 and €8,000, which is 10% of each income."]},
-"econ12-s4.3.b": {"q": "How do you classify a tax as progressive, regressive or proportional when given figures?",
- "a": "Work out the percentage of income taken at each income level, then compare the percentages across levels.",
- "d": ["Work out the percentage of income taken at each income level, then compare them with total tax revenue.",
-       "Work out the euro amount of tax paid at each income level, then compare the amounts across levels.",
-       "Work out the euro amount of tax paid at each income level, then compare them with total tax revenue."]},
-"econ12-s4.4.0": {"q": "How can higher income tax affect work incentives, what counter-effect exists, and which rates matter most?",
- "a": "Higher income tax cuts take-home pay and may reduce hours worked, although some people work more to keep income; high marginal rates matter most.",
- "d": ["Higher income tax cuts take-home pay and may reduce hours worked, although some people work more to keep income; high average rates matter most.",
-       "Higher income tax cuts take-home pay and may reduce hours worked, although some people work more because wages rise; high marginal rates matter most.",
-       "Higher income tax cuts take-home pay and may reduce hours worked, although some people work more because wages rise; high average rates matter most."]},
-"econ12-s4.4.1": {"q": "Which taxes reduce the reward for saving and investing, and which lower tax raises after-tax profit and encourages investment?",
- "a": "Taxes on interest, profits and capital gains reduce the reward; lower corporation tax raises after-tax profit and encourages investment.",
- "d": ["Taxes on interest, profits and capital gains reduce the reward; lower VAT raises after-tax profit and encourages investment.",
-       "Taxes on imports, wages and property reduce the reward; lower corporation tax raises after-tax profit and encourages investment.",
-       "Taxes on imports, wages and property reduce the reward; lower VAT raises after-tax profit and encourages investment."]},
-"econ12-s4.4.2": {"q": "How do higher taxes affect consumption and output, and what does a lower marginal tax rate do to the multiplier?",
- "a": "Higher taxes reduce disposable income and spending, lowering aggregate demand and output; a lower marginal tax rate raises the multiplier.",
- "d": ["Higher taxes reduce disposable income and spending, lowering aggregate demand and output; a lower marginal tax rate lowers the multiplier.",
-       "Higher taxes reduce disposable income and spending, lowering aggregate supply and output; a lower marginal tax rate raises the multiplier.",
-       "Higher taxes reduce disposable income and spending, lowering aggregate supply and output; a lower marginal tax rate lowers the multiplier."]},
-"econ12-s4.4.3": {"q": "Which taxes raise prices, and what do a cut in VAT and a rise in VAT do to prices, demand and inflation?",
- "a": "Indirect taxes raise prices; a cut in VAT lowers prices and can raise demand, while a rise adds to inflation.",
- "d": ["Direct taxes raise prices; a cut in VAT lowers prices and can raise demand, while a rise adds to inflation.",
-       "Indirect taxes raise prices; a cut in VAT lowers prices and can raise demand, while a rise reduces inflation.",
-       "Direct taxes raise prices; a cut in VAT lowers prices and can raise demand, while a rise reduces inflation."]},
-"econ12-s4.4.4": {"q": "How do high business taxes affect foreign investment, what attracted FDI to Ireland, and what does FDI bring?",
- "a": "High business or labour taxes raise costs and may discourage foreign investment; Ireland's low corporation tax rate attracts FDI, which brings employment and tax revenue.",
- "d": ["High business or labour taxes raise costs and may discourage foreign investment; Ireland's low income tax rate attracts FDI, which brings employment and tax revenue.",
-       "High business or labour taxes raise costs and may discourage foreign investment; Ireland's low corporation tax rate attracts FDI, which brings cheaper imports and a trade surplus.",
-       "High business or labour taxes raise costs and may discourage foreign investment; Ireland's low income tax rate attracts FDI, which brings cheaper imports and a trade surplus."]},
-"econ12-s4.4.b": {"skip": true},
-"econ12-s4.5.0": {"q": "What is fiscal drag, what causes it, and what does it do to incomes?",
- "a": "If tax bands and credits are not raised with inflation, rising pay moves people into higher bands, so a higher share of income is taxed and real incomes fall.",
- "d": ["If tax rates are not cut with inflation, rising pay moves people into higher bands, so a higher share of income is taxed and real incomes fall.",
-       "If tax bands and credits are not raised with inflation, rising pay moves people into higher bands, so a higher share of income is taxed and tax revenue falls.",
-       "If tax rates are not cut with inflation, rising pay moves people into higher bands, so a higher share of income is taxed and tax revenue falls."]}
+ "econ12-s4.0.0": {
+  "q": "What is the revenue-raising purpose of taxation, and what does the revenue pay for?",
+  "a": "Raise revenue to pay for public services, welfare, infrastructure and the interest on the national debt.",
+  "d": [
+   "Raise revenue to pay for public services, welfare, infrastructure and the repayment of private household debt.",
+   "Raise revenue to pay for public services, welfare, private business losses and the interest on the national debt.",
+   "Raise revenue to pay for public services, welfare, private business losses and the repayment of private household debt."
+  ]
+ },
+ "econ12-s4.0.1": {
+  "q": "How does taxation redistribute income and wealth, and what happens to inequality?",
+  "a": "Progressive taxes on higher incomes, with transfers to lower incomes, reduce inequality.",
+  "d": [
+   "Progressive taxes on higher incomes, with transfers to higher incomes, widen inequality.",
+   "Regressive taxes on lower incomes, with transfers to lower incomes, reduce inequality.",
+   "Regressive taxes on lower incomes, with transfers to higher incomes, widen inequality."
+  ]
+ },
+ "econ12-s4.0.3": {
+  "q": "How does taxation stabilise the economy, and which type of tax acts as an automatic stabiliser?",
+  "a": "Tax changes alter disposable income and aggregate demand, and progressive tax acts as an automatic stabiliser.",
+  "d": [
+   "Tax changes alter disposable income and aggregate demand, and regressive tax acts as an automatic stabiliser.",
+   "Tax changes alter production costs and aggregate supply, and progressive tax acts as an automatic stabiliser.",
+   "Tax changes alter production costs and aggregate supply, and regressive tax acts as an automatic stabiliser."
+  ]
+ },
+ "econ12-s4.0.4": {
+  "q": "Give examples of taxes that influence behaviour: which corporation tax rate attracts investment, and what does a fossil fuel tax aim to do?",
+  "a": "A low corporation tax rate to attract investment, and a carbon tax to discourage use of fossil fuels.",
+  "d": [
+   "A low corporation tax rate to attract investment, and a lower carbon tax to encourage use of fossil fuels.",
+   "A high corporation tax rate to attract investment, and a carbon tax to discourage use of fossil fuels.",
+   "A high corporation tax rate to attract investment, and a lower carbon tax to encourage use of fossil fuels."
+  ]
+ },
+ "econ12-s4.0.b": {
+  "skip": true
+ },
+ "econ12-s4.1.0": {
+  "q": "What are Adam Smith's four canons of a good tax, and what does each one mean?",
+  "a": "Equity (fair, based on ability to pay), certainty (the taxpayer knows what is owed and when), convenience (easy to pay at a suitable time) and economy (low collection cost compared with the yield).",
+  "d": [
+   "Equity (fair, based on ability to pay), certainty (easy to pay at a suitable time), convenience (the taxpayer knows what is owed and when) and economy (low collection cost compared with the yield).",
+   "Equity (the same amount from everyone), certainty (the taxpayer knows what is owed and when), convenience (easy to pay at a suitable time) and economy (low collection cost compared with the yield).",
+   "Equity (the same amount from everyone), certainty (easy to pay at a suitable time), convenience (the taxpayer knows what is owed and when) and economy (low collection cost compared with the yield)."
+  ]
+ },
+ "econ12-s4.1.2": {
+  "q": "How does the VAT example show the canons being used to judge a tax, and which canon does it fail?",
+  "a": "VAT is convenient and cheap to collect (economy) but regressive (equity).",
+  "d": [
+   "VAT is convenient and cheap to collect (economy) but progressive (equity).",
+   "VAT is convenient and cheap to collect (certainty) but regressive (equity).",
+   "VAT is convenient and cheap to collect (certainty) but progressive (equity)."
+  ]
+ },
+ "econ12-s4.1.b": {
+  "skip": true
+ },
+ "econ12-s4.2.0": {
+  "q": "What is the difference between a direct and an indirect tax, and which taxes are examples of each?",
+  "a": "Direct tax is charged on income or wealth, such as income tax and corporation tax; indirect tax is charged on spending, such as VAT and excise duties.",
+  "d": [
+   "Direct tax is charged on income or wealth, such as income tax and VAT; indirect tax is charged on spending, such as corporation tax and excise duties.",
+   "Direct tax is charged on spending, such as income tax and corporation tax; indirect tax is charged on income or wealth, such as VAT and excise duties.",
+   "Direct tax is charged on spending, such as income tax and VAT; indirect tax is charged on income or wealth, such as corporation tax and excise duties."
+  ]
+ },
+ "econ12-s4.2.1": {
+  "q": "What does a progressive tax take as income rises, and which principle does it follow?",
+  "a": "A rising percentage of income, so the rich pay a higher share; it follows the ability-to-pay principle.",
+  "d": [
+   "A rising percentage of income, so the rich pay a higher share; it follows the benefit-received principle.",
+   "A falling percentage of income, so the poor pay a higher share; it follows the ability-to-pay principle.",
+   "A falling percentage of income, so the poor pay a higher share; it follows the benefit-received principle."
+  ]
+ },
+ "econ12-s4.2.2": {
+  "q": "What does a proportional tax take at each income level, and what is an example?",
+  "a": "The same percentage of income at every income level, as with a flat-rate tax.",
+  "d": [
+   "A rising percentage of income at higher income levels, as with a banded-rate tax.",
+   "A falling percentage of income at higher income levels, as with a sales tax.",
+   "The same euro amount of income at every income level, as with a lump-sum tax."
+  ]
+ },
+ "econ12-s4.2.3": {
+  "q": "What does a regressive tax take as income rises, and why is VAT regressive?",
+  "a": "A falling percentage of income, so the poor pay a higher share; VAT is regressive because low earners spend a larger share of income.",
+  "d": [
+   "A rising percentage of income, so the rich pay a higher share; VAT is regressive because low earners spend a larger share of income.",
+   "A falling percentage of income, so the poor pay a higher share; VAT is regressive because high earners spend a larger share of income.",
+   "A rising percentage of income, so the rich pay a higher share; VAT is regressive because high earners spend a larger share of income."
+  ]
+ },
+ "econ12-s4.2.4": {
+  "q": "Define the marginal and average tax rates, and say how they compare under a progressive tax.",
+  "a": "Marginal rate is the tax on each extra euro of income, average rate is total tax divided by total income, and a progressive tax has a marginal rate above the average.",
+  "d": [
+   "Marginal rate is total tax divided by total income, average rate is the tax on each extra euro of income, and a progressive tax has a marginal rate above the average.",
+   "Marginal rate is the tax on each extra euro of income, average rate is total tax divided by total income, and a progressive tax has a marginal rate below the average.",
+   "Marginal rate is total tax divided by total income, average rate is the tax on each extra euro of income, and a progressive tax has a marginal rate below the average."
+  ]
+ },
+ "econ12-s4.2.5": {
+  "q": "How are income tax and the Local Property Tax classified in Ireland, and why is VAT regressive?",
+  "a": "Income tax is progressive, VAT is regressive because everyone pays the same rate, and the Local Property Tax is regressive because it ignores ability to pay.",
+  "d": [
+   "Income tax is proportional, VAT is regressive because everyone pays the same rate, and the Local Property Tax is regressive because it ignores ability to pay.",
+   "Income tax is progressive, VAT is regressive because everyone pays the same rate, and the Local Property Tax is progressive because it rises with property value.",
+   "Income tax is proportional, VAT is regressive because everyone pays the same rate, and the Local Property Tax is progressive because it rises with property value."
+  ]
+ },
+ "econ12-s4.2.b": {
+  "q": "How are taxes classified in two ways, and how is the second classification judged?",
+  "a": "By what is taxed (direct or indirect) and by how the burden changes with income, judged by the percentage of income taken.",
+  "d": [
+   "By what is taxed (direct or indirect) and by how the burden changes with income, judged by the amount of income taken.",
+   "By who collects it (central or local) and by how the burden changes with income, judged by the percentage of income taken.",
+   "By who collects it (central or local) and by how the burden changes with income, judged by the amount of income taken."
+  ]
+ },
+ "econ12-s4.3.1": {
+  "q": "A tax takes €2,000 from an income of €20,000. What is the average rate, and how is the tax classified if that rate rises with income?",
+  "a": "The average rate is 10%, and because it rises with income the tax is progressive.",
+  "d": [
+   "The average rate is 10%, and because it rises with income the tax is regressive.",
+   "The average rate is 20%, and because it rises with income the tax is progressive.",
+   "The average rate is 20%, and because it rises with income the tax is regressive."
+  ]
+ },
+ "econ12-s4.3.4": {
+  "q": "Under a flat 15% tax, how much do incomes of €20,000 and €80,000 pay, and what share of income is that?",
+  "a": "€3,000 and €12,000, which is 15% of each income.",
+  "d": [
+   "€3,000 and €12,000, which is 10% of each income.",
+   "€2,000 and €8,000, which is 15% of each income.",
+   "€2,000 and €8,000, which is 10% of each income."
+  ]
+ },
+ "econ12-s4.3.b": {
+  "q": "How do you classify a tax as progressive, regressive or proportional when given figures?",
+  "a": "Work out the percentage of income taken at each income level, then compare the percentages across levels.",
+  "d": [
+   "Work out the percentage of income taken at each income level, then compare them with total tax revenue.",
+   "Work out the euro amount of tax paid at each income level, then compare the amounts across levels.",
+   "Work out the euro amount of tax paid at each income level, then compare them with total tax revenue."
+  ]
+ },
+ "econ12-s4.4.0": {
+  "q": "How can higher income tax affect work incentives, what counter-effect exists, and which rates matter most?",
+  "a": "Higher income tax cuts take-home pay and may reduce hours worked, although some people work more to keep income; high marginal rates matter most.",
+  "d": [
+   "Higher income tax cuts take-home pay and may reduce hours worked, although some people work more to keep income; high average rates matter most.",
+   "Higher income tax cuts take-home pay and may reduce hours worked, although some people work more because wages rise; high marginal rates matter most.",
+   "Higher income tax cuts take-home pay and may reduce hours worked, although some people work more because wages rise; high average rates matter most."
+  ]
+ },
+ "econ12-s4.4.1": {
+  "q": "Which taxes reduce the reward for saving and investing, and which lower tax raises after-tax profit and encourages investment?",
+  "a": "Taxes on interest, profits and capital gains reduce the reward; lower corporation tax raises after-tax profit and encourages investment.",
+  "d": [
+   "Taxes on interest, profits and capital gains reduce the reward; lower VAT raises after-tax profit and encourages investment.",
+   "Taxes on imports, wages and property reduce the reward; lower corporation tax raises after-tax profit and encourages investment.",
+   "Taxes on imports, wages and property reduce the reward; lower VAT raises after-tax profit and encourages investment."
+  ]
+ },
+ "econ12-s4.4.2": {
+  "q": "How do higher taxes affect consumption and output, and what does a lower marginal tax rate do to the multiplier?",
+  "a": "Higher taxes reduce disposable income and spending, lowering aggregate demand and output; a lower marginal tax rate raises the multiplier.",
+  "d": [
+   "Higher taxes reduce disposable income and spending, lowering aggregate demand and output; a lower marginal tax rate lowers the multiplier.",
+   "Higher taxes reduce disposable income and spending, lowering aggregate supply and output; a lower marginal tax rate raises the multiplier.",
+   "Higher taxes reduce disposable income and spending, lowering aggregate supply and output; a lower marginal tax rate lowers the multiplier."
+  ]
+ },
+ "econ12-s4.4.3": {
+  "q": "Which taxes raise prices, and what do a cut in VAT and a rise in VAT do to prices, demand and inflation?",
+  "a": "Indirect taxes raise prices; a cut in VAT lowers prices and can raise demand, while a rise adds to inflation.",
+  "d": [
+   "Direct taxes raise prices; a cut in VAT lowers prices and can raise demand, while a rise adds to inflation.",
+   "Indirect taxes raise prices; a cut in VAT lowers prices and can raise demand, while a rise reduces inflation.",
+   "Direct taxes raise prices; a cut in VAT lowers prices and can raise demand, while a rise reduces inflation."
+  ]
+ },
+ "econ12-s4.4.4": {
+  "q": "How do high business taxes affect foreign investment, what attracted FDI to Ireland, and what does FDI bring?",
+  "a": "High business or labour taxes raise costs and may discourage foreign investment; Ireland's low corporation tax rate attracts FDI, which brings employment and tax revenue.",
+  "d": [
+   "High business or labour taxes raise costs and may discourage foreign investment; Ireland's low income tax rate attracts FDI, which brings employment and tax revenue.",
+   "High business or labour taxes raise costs and may discourage foreign investment; Ireland's low corporation tax rate attracts FDI, which brings cheaper imports and a trade surplus.",
+   "High business or labour taxes raise costs and may discourage foreign investment; Ireland's low income tax rate attracts FDI, which brings cheaper imports and a trade surplus."
+  ]
+ },
+ "econ12-s4.4.b": {
+  "skip": true
+ },
+ "econ12-s4.5.0": {
+  "q": "What is fiscal drag, what causes it, and what does it do to incomes?",
+  "a": "If tax bands and credits are not raised with inflation, rising pay moves people into higher bands, so a higher share of income is taxed and real incomes fall.",
+  "d": [
+   "If tax rates and credits are not cut with inflation, rising pay moves people into higher bands, so a higher share of income is taxed and real incomes fall.",
+   "If tax bands and credits are not raised with inflation, rising pay moves people into higher bands, so a higher share of income is taxed and tax revenue falls.",
+   "If tax rates and credits are not cut with inflation, rising pay moves people into higher bands, so a higher share of income is taxed and tax revenue falls."
+  ]
+ }
 }

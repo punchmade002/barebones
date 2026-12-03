@@ -171,12 +171,12 @@
   ]
  },
  "geo-option-culture-identity-s2.21.0": {
-  "q": "What is Irish's status in the school system, and at which stages does it apply?",
+  "q": "What is Irish's status in the school system?",
   "a": "A compulsory subject through primary and post-primary school, with exemptions.",
   "d": [
-   "A compulsory subject through primary school only, with exemptions.",
-   "A compulsory subject through post-primary school only, with exemptions.",
-   "A compulsory subject through primary school and Junior Cycle only, with exemptions."
+   "A compulsory subject through primary and post-primary school, with no exemptions.",
+   "An optional subject through primary and post-primary school, with exemptions.",
+   "An optional subject through primary and post-primary school, with no exemptions."
   ]
  },
  "geo-option-culture-identity-s2.21.1": {
@@ -207,7 +207,13 @@
   ]
  },
  "geo-option-culture-identity-s2.19.b": {
-  "skip": true
+  "q": "How do Irish's legal status and its number of daily users compare in Ireland?",
+  "a": "Its legal status is strong, but the number of people using it every day is small.",
+  "d": [
+   "Its legal status is strong, and the number of people using it every day is large.",
+   "Its legal status is weak, but the number of people using it every day is small.",
+   "Its legal status is weak, and the number of people using it every day is large."
+  ]
  },
  "geo-option-culture-identity-s2.20.b": {
   "skip": true

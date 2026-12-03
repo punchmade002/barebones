@@ -14,7 +14,7 @@
   "d": [
    "A collision is effective only if the molecules strike each other at equal speeds.",
    "A collision is effective only if the heaviest atoms of the molecules face each other.",
-   "A collision is effective whatever way the molecules face, so long as they have enough energy."
+   "A collision is effective only if the molecules have the same mass as each other."
   ]
  },
  "chem17-s1.14.1": {
@@ -39,9 +39,9 @@
   "q": "Which metals are the catalysts in a car's catalytic converter, and which compounds poison them?",
   "a": "Platinum, palladium and rhodium, poisoned by lead compounds and by sulfur and phosphorus compounds.",
   "d": [
-   "Platinum, palladium and rhodium, poisoned by mercury compounds and by chlorine and nitrogen compounds.",
+   "Platinum, palladium and rhodium, poisoned by magnesium compounds and by sodium and calcium compounds.",
    "Nickel, copper and iron, poisoned by lead compounds and by sulfur and phosphorus compounds.",
-   "Nickel, copper and iron, poisoned by mercury compounds and by chlorine and nitrogen compounds."
+   "Nickel, copper and iron, poisoned by magnesium compounds and by sodium and calcium compounds."
   ]
  },
  "chem17-s1.14.b": {
@@ -138,18 +138,18 @@
   "q": "How is chemical equilibrium defined in terms of the rates of the forward and reverse reactions?",
   "a": "A state of dynamic balance in which the rate of the forward reaction equals the rate of the reverse reaction.",
   "d": [
-   "A state of dynamic balance in which the rate of the forward reaction and the rate of the reverse reaction both fall to zero.",
+   "A state of dynamic balance in which the rates of the forward and reverse reactions both fall to zero.",
    "A state of static balance in which the rate of the forward reaction equals the rate of the reverse reaction.",
-   "A state of static balance in which the rate of the forward reaction and the rate of the reverse reaction both fall to zero."
+   "A state of static balance in which the rates of the forward and reverse reactions both fall to zero."
   ]
  },
  "chem18-s1.1.1": {
   "q": "Why is chemical equilibrium called dynamic?",
   "a": "Both reactions are still happening, with reactants and products forming each other at the same rate.",
   "d": [
-   "Both reactions are still happening, with reactants forming products slightly faster than the reverse reaction.",
-   "Both reactions are still happening, with products forming reactants slightly faster than the forward reaction.",
-   "Both reactions have stopped, with reactants and products left mixed at the same concentration."
+   "Both reactions are still happening, with reactants and products present in equal amounts.",
+   "Only the forward reaction is still happening, with reactants turning into products at the same rate.",
+   "Only the forward reaction is still happening, with reactants and products present in equal amounts."
   ]
  },
  "chem18-s1.1.2": {
@@ -183,18 +183,18 @@
   "q": "How does a person walking up a down-escalator at the escalator's speed illustrate equilibrium?",
   "a": "The person stays in the same place although both movements continue, just as both reactions carry on at equilibrium.",
   "d": [
-   "The person slowly moves upward although both movements continue, just as the forward reaction wins at equilibrium.",
-   "The person slowly moves downward although both movements continue, just as the reverse reaction wins at equilibrium.",
-   "The person stays in the same place because both movements stop, just as both reactions stop at equilibrium."
+   "The person stays in the same place although both movements continue, just as only the forward reaction carries on at equilibrium.",
+   "The person slowly moves upward although both movements continue, just as both reactions carry on at equilibrium.",
+   "The person slowly moves upward although both movements continue, just as only the forward reaction carries on at equilibrium."
   ]
  },
  "chem18-s1.1.b": {
   "q": "What happens to a reversible reaction in a sealed container, and how do the two reaction rates compare?",
   "a": "The mixture settles into a balance in which both reactions continue and their rates are equal.",
   "d": [
-   "The mixture settles into a balance in which both reactions continue and the forward rate is higher.",
-   "The mixture settles into a balance in which both reactions continue and the reverse rate is higher.",
-   "The mixture settles into a balance in which only the forward reaction continues and its rate is constant."
+   "The mixture settles into a balance in which both reactions continue and their concentrations are equal.",
+   "The mixture settles into a balance in which both reactions stop and their rates are equal.",
+   "The mixture settles into a balance in which both reactions stop and their concentrations are equal."
   ]
  },
  "chem18-s1.2.0": {

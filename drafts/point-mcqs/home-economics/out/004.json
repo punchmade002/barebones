@@ -1,127 +1,227 @@
 {
-"hom-clothing-selection-s3.5.b": {"q": "What does a critical evaluation of a fashion trend involve, and how should the answer be organised?",
- "a": "It weighs the advantages and disadvantages of the trend, describing the trend first and then judging it under the headings the question gives.",
- "d": ["It weighs the advantages and disadvantages of the trend, judging the trend first and then describing it under headings you choose.",
-       "It lists the features and cost of the trend, describing the trend first and then summarising it under the headings the question gives.",
-       "It lists the features and cost of the trend, judging the trend first and then describing it under headings you choose."]},
-"hom-clothing-selection-s3.6.b": {"q": "What do elective questions on a current fashion trend ask you to do with an outfit?",
- "a": "Sketch and describe an outfit built around one current trend, showing the trend and explaining your choices.",
- "d": ["Sketch and describe an outfit built around two contrasting trends, comparing the trends and explaining your choices.",
-       "Name and list the garments in an outfit built around one current trend, showing the trend and explaining your choices.",
-       "Name and list the garments in an outfit built around two contrasting trends, comparing the trends and explaining your choices."]},
-"hom-clothing-selection-s4.0.0": {"q": "What is line as an element of design in clothing, what creates it, and how does it affect the way the garment looks?",
- "a": "A visible edge or direction created by seams, necklines, hemlines and pleats, which makes the garment seem to go the way the eye is led.",
- "d": ["A visible edge or direction created by fabric weave, dye and finish, which makes the garment seem to advance or recede.",
-       "The outline of a garment or area, created by seams, necklines, hemlines and pleats, which makes the garment seem to advance or recede.",
-       "The outline of a garment or area, created by fabric weave, dye and finish, which makes the garment seem to go the way the eye is led."]},
-"hom-clothing-selection-s4.0.1": {"q": "What is shape as an element of design in clothing, and what is the outline of the whole garment called?",
- "a": "The outline of a garment or an area within it, such as a neckline, sleeve or pocket; the outline of the whole garment is its silhouette.",
- "d": ["The outline of a garment or an area within it, such as a seam, hem or fastening; the outline of the whole garment is its proportion.",
-       "The visible direction of a garment or an area within it, such as a neckline, sleeve or pocket; the outline of the whole garment is its proportion.",
-       "The visible direction of a garment or an area within it, such as a seam, hem or fastening; the outline of the whole garment is its silhouette."]},
-"hom-clothing-selection-s4.0.2": {"q": "What do hue, tone and intensity mean in colour, and how do warm and cool colours appear to behave?",
- "a": "Hue is the actual colour, tone is how light or dark it is and intensity is how bright or dull it is; warm colours such as red advance and cool colours such as blue recede.",
- "d": ["Hue is the actual colour, tone is how light or dark it is and intensity is how bright or dull it is; warm colours such as red recede and cool colours such as blue advance.",
-       "Hue is the actual colour, tone is how bright or dull it is and intensity is how light or dark it is; warm colours such as red advance and cool colours such as blue recede.",
-       "Hue is the actual colour, tone is how bright or dull it is and intensity is how light or dark it is; warm colours such as red recede and cool colours such as blue advance."]},
-"hom-clothing-selection-s4.0.3": {"q": "What do monochrome or tonal colour schemes use, and what should the colour choice also suit?",
- "a": "Monochrome or tonal schemes use one colour in different shades, and colour should also suit the wearer's skin, hair and eye tones.",
- "d": ["Monochrome or tonal schemes use one colour in different shades, and colour should also suit the wearer's height, build and posture.",
-       "Monochrome or tonal schemes use two opposite colours on the colour wheel, and colour should also suit the wearer's skin, hair and eye tones.",
-       "Monochrome or tonal schemes use two opposite colours on the colour wheel, and colour should also suit the wearer's height, build and posture."]},
-"hom-clothing-selection-s4.0.4": {"q": "What is texture as an element of design in clothing, and which descriptions apply to it?",
- "a": "The surface quality of a fabric, which can be smooth, rough, shiny or matt, and which can be seen or felt.",
- "d": ["The surface quality of a fabric, which can be warm, cool, bright or dull, and which can be seen or felt.",
-       "The repeated design on a fabric, which can be smooth, rough, shiny or matt, and which can be seen or felt.",
-       "The repeated design on a fabric, which can be warm, cool, bright or dull, and which can be seen or felt."]},
-"hom-clothing-selection-s4.0.5": {"q": "What is pattern as an element of design in clothing, and which examples belong to it?",
- "a": "The repetition of line, shape or colour over a surface, such as stripes, checks, herringbone, polka dots or florals.",
- "d": ["The repetition of line, shape or colour over a surface, such as seams, pleats, hemlines, trims or fastenings.",
-       "A single motif of line, shape or colour placed at one spot on a surface, such as stripes, checks, herringbone, polka dots or florals.",
-       "A single motif of line, shape or colour placed at one spot on a surface, such as seams, pleats, hemlines, trims or fastenings."]},
-"hom-clothing-selection-s4.0.b": {"q": "What are the five elements of design in clothing, and what role do they play in a garment?",
- "a": "The five elements, the visual building blocks of a garment, are line, shape, colour, texture and pattern.",
- "d": ["The five elements, the visual building blocks of a garment, are line, shape, colour, balance and harmony.",
-       "The five elements, the rules for arranging the parts of a garment, are line, shape, colour, texture and pattern.",
-       "The five elements, the rules for arranging the parts of a garment, are line, shape, colour, balance and harmony."]},
-"hom-clothing-selection-s4.1.0": {"q": "What impression do vertical lines in a garment give, and how do they change the look of the figure?",
- "a": "Vertical lines give the impression of length, so the figure looks slimmer and taller.",
- "d": ["Vertical lines give the impression of length, so the figure looks wider and shorter.",
-       "Vertical lines give the impression of movement, so the figure looks slimmer and taller.",
-       "Vertical lines give the impression of movement, so the figure looks wider and shorter."]},
-"hom-clothing-selection-s4.1.1": {"q": "Where do horizontal lines in a garment draw the eye, and how do they change the look of the figure?",
- "a": "Horizontal lines draw the eye across the body, so the figure looks wider and shorter.",
- "d": ["Horizontal lines draw the eye across the body, so the figure looks slimmer and taller.",
-       "Horizontal lines draw the eye towards the face, so the figure looks wider and shorter.",
-       "Horizontal lines draw the eye towards the face, so the figure looks slimmer and taller."]},
-"hom-clothing-selection-s4.1.2": {"q": "What do diagonal lines add to a garment, and where do they lead the eye?",
- "a": "Diagonal lines add contrast and movement, and they lead the eye across the garment.",
- "d": ["Diagonal lines add contrast and movement, and they lead the eye up and down the garment.",
-       "Diagonal lines add calm and stability, and they lead the eye across the garment.",
-       "Diagonal lines add calm and stability, and they lead the eye up and down the garment."]},
-"hom-clothing-selection-s4.1.3": {"q": "What effect do curved lines have on an outfit, and which example illustrates it?",
- "a": "Curved lines soften an outfit and add a feminine feel, such as the curve of a rounded neckline.",
- "d": ["Curved lines soften an outfit and add a feminine feel, such as the line of a pointed collar.",
-       "Curved lines sharpen an outfit and add a formal feel, such as the curve of a rounded neckline.",
-       "Curved lines sharpen an outfit and add a formal feel, such as the line of a pointed collar."]},
-"hom-clothing-selection-s4.1.4": {"q": "Where does a princess seam run, how does it shape the garment, and how does it affect the wearer's height?",
- "a": "A princess seam runs from the shoulder or armhole to the hem, shapes the garment to the body without a waist seam, and its long unbroken line makes the wearer look taller.",
- "d": ["A princess seam runs from the shoulder or armhole to the hem, shapes the garment to the body with a waist seam, and its long unbroken line makes the wearer look shorter.",
-       "A princess seam runs from the neckline to the waist, shapes the garment to the body without a waist seam, and its long unbroken line makes the wearer look shorter.",
-       "A princess seam runs from the neckline to the waist, shapes the garment to the body with a waist seam, and its long unbroken line makes the wearer look taller."]},
-"hom-clothing-selection-s4.1.b": {"q": "Why does the direction of lines in a garment matter, and how do designers use this?",
- "a": "The eye follows lines, so their direction changes how tall, wide or soft the wearer appears, and designers use this to flatter the figure.",
- "d": ["The eye follows lines, so their direction changes how tall, wide or soft the wearer appears, and designers use this to match the garment to the occasion.",
-       "The eye follows lines, so their direction changes how warm, formal or bright the wearer appears, and designers use this to flatter the figure.",
-       "The eye follows lines, so their direction changes how warm, formal or bright the wearer appears, and designers use this to match the garment to the occasion."]},
-"hom-clothing-selection-s4.2.0": {"q": "How do dark and light colours change the apparent size of the figure, and what do dark navy and black do to the silhouette?",
- "a": "Dark colours appear to reduce the size of the figure because they absorb light, while light and bright colours enlarge it; navy and black also define and slim the silhouette.",
- "d": ["Dark colours appear to reduce the size of the figure because they absorb light, while light and bright colours enlarge it; navy and black also blur and widen the silhouette.",
-       "Dark colours appear to enlarge the size of the figure because they reflect light, while light and bright colours reduce it; navy and black also define and slim the silhouette.",
-       "Dark colours appear to enlarge the size of the figure because they reflect light, while light and bright colours reduce it; navy and black also blur and widen the silhouette."]},
-"hom-clothing-selection-s4.2.1": {"q": "What effect does one colour head to toe, or tonal shades of one colour, have on the figure, and what else do tonal shades add?",
- "a": "It creates a longer, unbroken line so the figure looks taller, and tonal shades also add depth.",
- "d": ["It creates a longer, unbroken line so the figure looks taller, and tonal shades also add movement.",
-       "It creates a divided, broken line so the figure looks shorter, and tonal shades also add depth.",
-       "It creates a divided, broken line so the figure looks shorter, and tonal shades also add movement."]},
-"hom-clothing-selection-s4.2.2": {"q": "What do contrasting or complementary colours at the top and bottom of an outfit do, and when does this help?",
- "a": "They divide the outfit and can balance the shape of the figure, for example when the shoulders and hips are different widths.",
- "d": ["They divide the outfit and can make the figure look taller, for example when the wearer is short.",
-       "They join the outfit into one line and can balance the shape of the figure, for example when the shoulders and hips are different widths.",
-       "They join the outfit into one line and can make the figure look taller, for example when the wearer is short."]},
-"hom-clothing-selection-s4.2.3": {"q": "How do shiny and matt fabrics each treat light, and what does that do to the apparent size of the figure?",
- "a": "Shiny fabrics reflect light and increase the apparent size of the figure, while matt fabrics absorb light and reduce it.",
- "d": ["Shiny fabrics absorb light and reduce the apparent size of the figure, while matt fabrics reflect light and increase it.",
-       "Shiny fabrics reflect light and reduce the apparent size of the figure, while matt fabrics absorb light and increase it.",
-       "Shiny fabrics absorb light and increase the apparent size of the figure, while matt fabrics reflect light and reduce it."]},
-"hom-clothing-selection-s4.2.4": {"q": "How do rough, thick or heavily textured fabrics compare with smooth fabrics in the way a garment looks?",
- "a": "Rough, thick or heavily textured fabrics look bulkier, while smooth fabrics give a neater, more streamlined finish.",
- "d": ["Rough, thick or heavily textured fabrics look bulkier, while smooth fabrics give a looser, more casual finish.",
-       "Rough, thick or heavily textured fabrics look slimmer, while smooth fabrics give a neater, more streamlined finish.",
-       "Rough, thick or heavily textured fabrics look slimmer, while smooth fabrics give a looser, more casual finish."]},
-"hom-clothing-selection-s4.2.b": {"q": "How do colour and texture change the apparent size of the wearer, and what kind of effect is this?",
- "a": "They change how much light a garment reflects or absorbs, so the wearer appears bigger or smaller; these are effects on appearance only.",
- "d": ["They change how much light a garment reflects or absorbs, so the wearer appears bigger or smaller; these are effects on comfort and fit as well.",
-       "They change how much heat a garment traps or releases, so the wearer feels warmer or cooler; these are effects on appearance only.",
-       "They change how much heat a garment traps or releases, so the wearer feels warmer or cooler; these are effects on comfort and fit as well."]},
-"hom-clothing-selection-s4.3.0": {"q": "Which pattern scale suits small figures, and which scale can a larger figure carry well?",
- "a": "Small patterns suit small figures, and a larger figure can carry a large pattern well.",
- "d": ["Small patterns suit small figures, and a larger figure is best in a small pattern.",
-       "Large patterns suit small figures, and a larger figure can carry a large pattern well.",
-       "Large patterns suit small figures, and a larger figure is best in a small pattern."]},
-"hom-clothing-selection-s4.3.1": {"q": "What do vertical and horizontal stripes each add to the figure, and where do horizontal stripes draw attention?",
- "a": "Vertical stripes add height, and horizontal stripes add width and draw attention to the middle of the figure.",
- "d": ["Vertical stripes add height, and horizontal stripes add width and draw attention to the hem of the figure.",
-       "Horizontal stripes add height, and vertical stripes add width and draw attention to the middle of the figure.",
-       "Horizontal stripes add height, and vertical stripes add width and draw attention to the hem of the figure."]},
-"hom-clothing-selection-s4.3.2": {"q": "What does a patterned area do to the eye, and where might it be placed to do this?",
- "a": "It draws the eye to the place where it is worn, for example near the face or neckline or at the hem.",
- "d": ["It draws the eye to the place where it is worn, for example near the waist or hips or at the shoulders.",
-       "It makes the place where it is worn look smaller, for example near the face or neckline or at the hem.",
-       "It makes the place where it is worn look smaller, for example near the waist or hips or at the shoulders."]},
-"hom-clothing-selection-s4.3.3": {"q": "How do narrow rectangular shapes and triangular or A-line shapes each affect the figure?",
- "a": "Narrow rectangular shapes slim the figure, while triangular or A-line shapes widen the hem or shoulders and so can balance the hips or shoulders.",
- "d": ["Narrow rectangular shapes slim the figure, while triangular or A-line shapes narrow the hem or shoulders and so can balance the bust or waist.",
-       "Wide, boxy shapes slim the figure, while triangular or A-line shapes widen the hem or shoulders and so can balance the hips or shoulders.",
-       "Wide, boxy shapes slim the figure, while triangular or A-line shapes narrow the hem or shoulders and so can balance the bust or waist."]}
+ "hom-clothing-selection-s3.5.b": {
+  "q": "What does a critical evaluation of a fashion trend involve, and how should the answer be organised?",
+  "a": "It weighs the advantages and disadvantages of the trend, describing the trend first and then judging it under the headings the question gives.",
+  "d": [
+   "It weighs the advantages and disadvantages of the trend, judging the trend first and then describing it under headings you choose.",
+   "It lists the features and cost of the trend, describing the trend first and then summarising it under the headings the question gives.",
+   "It lists the features and cost of the trend, judging the trend first and then describing it under headings you choose."
+  ]
+ },
+ "hom-clothing-selection-s3.6.b": {
+  "q": "What do elective questions on a current fashion trend ask you to do with an outfit?",
+  "a": "Sketch and describe an outfit built around one current trend, showing the trend and explaining your choices.",
+  "d": [
+   "Sketch and describe an outfit built around two contrasting trends, comparing the trends and explaining your choices.",
+   "Name and list the garments in an outfit built around one current trend, showing the trend and explaining your choices.",
+   "Name and list the garments in an outfit built around two contrasting trends, comparing the trends and explaining your choices."
+  ]
+ },
+ "hom-clothing-selection-s4.0.0": {
+  "q": "What is line as an element of design in clothing, what creates it, and how does it affect the way the garment looks?",
+  "a": "A visible edge or direction created by seams, necklines, hemlines and pleats, which makes the garment seem to go the way the eye is led.",
+  "d": [
+   "A visible edge or direction created by fabric weave, dye and finish, which makes the garment seem to advance or recede.",
+   "The outline of a garment or area, created by seams, necklines, hemlines and pleats, which makes the garment seem to advance or recede.",
+   "The outline of a garment or area, created by fabric weave, dye and finish, which makes the garment seem to go the way the eye is led."
+  ]
+ },
+ "hom-clothing-selection-s4.0.1": {
+  "q": "What is shape as an element of design in clothing, and what is the outline of the whole garment called?",
+  "a": "The outline of a garment or an area within it, such as a neckline, sleeve or pocket; the outline of the whole garment is its silhouette.",
+  "d": [
+   "The outline of a garment or an area within it, such as a seam, hem or fastening; the outline of the whole garment is its proportion.",
+   "The visible direction of a garment or an area within it, such as a neckline, sleeve or pocket; the outline of the whole garment is its proportion.",
+   "The visible direction of a garment or an area within it, such as a seam, hem or fastening; the outline of the whole garment is its silhouette."
+  ]
+ },
+ "hom-clothing-selection-s4.0.2": {
+  "q": "What do hue, tone and intensity mean in colour, and how do warm and cool colours appear to behave?",
+  "a": "Hue is the actual colour, tone is how light or dark it is and intensity is how bright or dull it is; warm colours such as red advance and cool colours such as blue recede.",
+  "d": [
+   "Hue is the actual colour, tone is how light or dark it is and intensity is how bright or dull it is; warm colours such as red recede and cool colours such as blue advance.",
+   "Hue is the actual colour, tone is how bright or dull it is and intensity is how light or dark it is; warm colours such as red advance and cool colours such as blue recede.",
+   "Hue is the actual colour, tone is how bright or dull it is and intensity is how light or dark it is; warm colours such as red recede and cool colours such as blue advance."
+  ]
+ },
+ "hom-clothing-selection-s4.0.3": {
+  "q": "What do monochrome or tonal colour schemes use, and what should the colour choice also suit?",
+  "a": "Monochrome or tonal schemes use one colour in different shades, and colour should also suit the wearer's skin, hair and eye tones.",
+  "d": [
+   "Monochrome or tonal schemes use one colour in different shades, and colour should also suit the wearer's height, build and posture.",
+   "Monochrome or tonal schemes use two opposite colours on the colour wheel, and colour should also suit the wearer's skin, hair and eye tones.",
+   "Monochrome or tonal schemes use two opposite colours on the colour wheel, and colour should also suit the wearer's height, build and posture."
+  ]
+ },
+ "hom-clothing-selection-s4.0.4": {
+  "q": "What is texture as an element of design in clothing, and which descriptions apply to it?",
+  "a": "The surface quality of a fabric, which can be smooth, rough, shiny or matt, and which can be seen or felt.",
+  "d": [
+   "The surface quality of a fabric, which can be warm, cool, bright or dull, and which can be seen or felt.",
+   "The repeated design on a fabric, which can be smooth, rough, shiny or matt, and which can be seen or felt.",
+   "The repeated design on a fabric, which can be warm, cool, bright or dull, and which can be seen or felt."
+  ]
+ },
+ "hom-clothing-selection-s4.0.5": {
+  "q": "What is pattern as an element of design in clothing, and which examples belong to it?",
+  "a": "The repetition of line, shape or colour over a surface, such as stripes, checks, herringbone, polka dots or florals.",
+  "d": [
+   "The repetition of line, shape or colour over a surface, such as seams, pleats, hemlines, trims or fastenings.",
+   "A single motif of line, shape or colour placed at one spot on a surface, such as stripes, checks, herringbone, polka dots or florals.",
+   "A single motif of line, shape or colour placed at one spot on a surface, such as seams, pleats, hemlines, trims or fastenings."
+  ]
+ },
+ "hom-clothing-selection-s4.0.b": {
+  "q": "What are the five elements of design in clothing, and what role do they play in a garment?",
+  "a": "The five elements, the visual building blocks of a garment, are line, shape, colour, texture and pattern.",
+  "d": [
+   "The five elements, the visual building blocks of a garment, are line, shape, colour, balance and harmony.",
+   "The five elements, the rules for arranging the parts of a garment, are line, shape, colour, texture and pattern.",
+   "The five elements, the rules for arranging the parts of a garment, are line, shape, colour, balance and harmony."
+  ]
+ },
+ "hom-clothing-selection-s4.1.0": {
+  "q": "What impression do vertical lines in a garment give, and how do they change the look of the figure?",
+  "a": "Vertical lines give the impression of length, so the figure looks slimmer and taller.",
+  "d": [
+   "Vertical lines give the impression of length, so the figure looks wider and shorter.",
+   "Vertical lines give the impression of movement, so the figure looks slimmer and taller.",
+   "Vertical lines give the impression of movement, so the figure looks wider and shorter."
+  ]
+ },
+ "hom-clothing-selection-s4.1.1": {
+  "q": "Where do horizontal lines in a garment draw the eye, and how do they change the look of the figure?",
+  "a": "Horizontal lines draw the eye across the body, so the figure looks wider and shorter.",
+  "d": [
+   "Horizontal lines draw the eye across the body, so the figure looks slimmer and taller.",
+   "Horizontal lines draw the eye towards the face, so the figure looks wider and shorter.",
+   "Horizontal lines draw the eye towards the face, so the figure looks slimmer and taller."
+  ]
+ },
+ "hom-clothing-selection-s4.1.2": {
+  "q": "What do diagonal lines add to a garment, and where do they lead the eye?",
+  "a": "Diagonal lines add contrast and movement, and they lead the eye across the garment.",
+  "d": [
+   "Diagonal lines add contrast and movement, and they lead the eye up and down the garment.",
+   "Diagonal lines add calm and stability, and they lead the eye across the garment.",
+   "Diagonal lines add calm and stability, and they lead the eye up and down the garment."
+  ]
+ },
+ "hom-clothing-selection-s4.1.3": {
+  "q": "What effect do curved lines have on an outfit, and which example illustrates it?",
+  "a": "Curved lines soften an outfit and add a feminine feel, such as the curve of a rounded neckline.",
+  "d": [
+   "Curved lines soften an outfit and add a feminine feel, such as the line of a pointed collar.",
+   "Curved lines sharpen an outfit and add a formal feel, such as the curve of a rounded neckline.",
+   "Curved lines sharpen an outfit and add a formal feel, such as the line of a pointed collar."
+  ]
+ },
+ "hom-clothing-selection-s4.1.4": {
+  "q": "Where does a princess seam run, how does it shape the garment, and how does it affect the wearer's height?",
+  "a": "A princess seam runs from the shoulder or armhole to the hem, shapes the garment to the body without a waist seam, and its long unbroken line makes the wearer look taller.",
+  "d": [
+   "A princess seam runs from the shoulder or armhole to the hem, shapes the garment to the body with a waist seam, and its long unbroken line makes the wearer look shorter.",
+   "A princess seam runs from the neckline to the waist, shapes the garment to the body without a waist seam, and its long unbroken line makes the wearer look shorter.",
+   "A princess seam runs from the neckline to the waist, shapes the garment to the body with a waist seam, and its long unbroken line makes the wearer look taller."
+  ]
+ },
+ "hom-clothing-selection-s4.1.b": {
+  "q": "Why does the direction of lines in a garment matter, and how do designers use this?",
+  "a": "The eye follows lines, so their direction changes how tall, wide or soft the wearer appears, and designers use this to flatter the figure.",
+  "d": [
+   "The eye follows lines, so their direction changes how tall, wide or soft the wearer appears, and designers use this to cut the cost of the garment.",
+   "The eye follows lines, so their direction changes how warm, formal or bright the wearer appears, and designers use this to flatter the figure.",
+   "The eye follows lines, so their direction changes how warm, formal or bright the wearer appears, and designers use this to cut the cost of the garment."
+  ]
+ },
+ "hom-clothing-selection-s4.2.0": {
+  "q": "How do dark and light colours change the apparent size of the figure, and what do dark navy and black do to the silhouette?",
+  "a": "Dark colours appear to reduce the size of the figure because they absorb light, while light and bright colours enlarge it; navy and black also define and slim the silhouette.",
+  "d": [
+   "Dark colours appear to reduce the size of the figure because they absorb light, while light and bright colours enlarge it; navy and black also blur and widen the silhouette.",
+   "Dark colours appear to enlarge the size of the figure because they reflect light, while light and bright colours reduce it; navy and black also define and slim the silhouette.",
+   "Dark colours appear to enlarge the size of the figure because they reflect light, while light and bright colours reduce it; navy and black also blur and widen the silhouette."
+  ]
+ },
+ "hom-clothing-selection-s4.2.1": {
+  "q": "What effect does one colour head to toe, or tonal shades of one colour, have on the figure, and what else do tonal shades add?",
+  "a": "It creates a longer, unbroken line so the figure looks taller, and tonal shades also add depth.",
+  "d": [
+   "It creates a longer, unbroken line so the figure looks taller, and tonal shades also add movement.",
+   "It creates a divided, broken line so the figure looks shorter, and tonal shades also add depth.",
+   "It creates a divided, broken line so the figure looks shorter, and tonal shades also add movement."
+  ]
+ },
+ "hom-clothing-selection-s4.2.2": {
+  "q": "What do contrasting or complementary colours at the top and bottom of an outfit do, and when does this help?",
+  "a": "They divide the outfit and can balance the shape of the figure, for example when the shoulders and hips are different widths.",
+  "d": [
+   "They divide the outfit and can make the figure look taller, for example when the wearer is short.",
+   "They join the outfit into one line and can balance the shape of the figure, for example when the shoulders and hips are different widths.",
+   "They join the outfit into one line and can make the figure look taller, for example when the wearer is short."
+  ]
+ },
+ "hom-clothing-selection-s4.2.3": {
+  "q": "How do shiny and matt fabrics each treat light, and what does that do to the apparent size of the figure?",
+  "a": "Shiny fabrics reflect light and increase the apparent size of the figure, while matt fabrics absorb light and reduce it.",
+  "d": [
+   "Shiny fabrics absorb light and reduce the apparent size of the figure, while matt fabrics reflect light and increase it.",
+   "Shiny fabrics reflect light and reduce the apparent size of the figure, while matt fabrics absorb light and increase it.",
+   "Shiny fabrics absorb light and increase the apparent size of the figure, while matt fabrics reflect light and reduce it."
+  ]
+ },
+ "hom-clothing-selection-s4.2.4": {
+  "q": "How do rough, thick or heavily textured fabrics compare with smooth fabrics in the way a garment looks?",
+  "a": "Rough, thick or heavily textured fabrics look bulkier, while smooth fabrics give a neater, more streamlined finish.",
+  "d": [
+   "Rough, thick or heavily textured fabrics look bulkier, while smooth fabrics give a looser, more casual finish.",
+   "Rough, thick or heavily textured fabrics look slimmer, while smooth fabrics give a neater, more streamlined finish.",
+   "Rough, thick or heavily textured fabrics look slimmer, while smooth fabrics give a looser, more casual finish."
+  ]
+ },
+ "hom-clothing-selection-s4.2.b": {
+  "q": "How do colour and texture change the apparent size of the wearer, and what kind of effect is this?",
+  "a": "They change how much light a garment reflects or absorbs, so the wearer appears bigger or smaller; these are effects on appearance only.",
+  "d": [
+   "They change how much light a garment reflects or absorbs, so the wearer appears bigger or smaller; these are effects on comfort and fit as well.",
+   "They change how much heat a garment traps or releases, so the wearer feels warmer or cooler; these are effects on appearance only.",
+   "They change how much heat a garment traps or releases, so the wearer feels warmer or cooler; these are effects on comfort and fit as well."
+  ]
+ },
+ "hom-clothing-selection-s4.3.0": {
+  "q": "Which pattern scale suits small figures, and which scale can a larger figure carry well?",
+  "a": "Small patterns suit small figures, and a larger figure can carry a large pattern well.",
+  "d": [
+   "Small patterns suit small figures, and a smaller figure can carry a large pattern well.",
+   "Large patterns suit small figures, and a larger figure can carry a large pattern well.",
+   "Large patterns suit small figures, and a smaller figure can carry a large pattern well."
+  ]
+ },
+ "hom-clothing-selection-s4.3.1": {
+  "q": "What do vertical and horizontal stripes each add to the figure, and where do horizontal stripes draw attention?",
+  "a": "Vertical stripes add height, and horizontal stripes add width and draw attention to the middle of the figure.",
+  "d": [
+   "Vertical stripes add height, and horizontal stripes add width and draw attention to the hem of the figure.",
+   "Horizontal stripes add height, and vertical stripes add width and draw attention to the middle of the figure.",
+   "Horizontal stripes add height, and vertical stripes add width and draw attention to the hem of the figure."
+  ]
+ },
+ "hom-clothing-selection-s4.3.2": {
+  "q": "What does a patterned area do to the eye?",
+  "a": "It draws the eye to the place where it is worn, such as near the neckline or at the hem.",
+  "d": [
+   "It makes the place where it is worn look smaller, such as near the neckline or at the hem.",
+   "It leads the eye away from the place where it is worn, such as near the neckline or at the hem.",
+   "It blends the place where it is worn into the garment, such as near the neckline or at the hem."
+  ]
+ },
+ "hom-clothing-selection-s4.3.3": {
+  "q": "How do narrow rectangular shapes and triangular or A-line shapes each affect the figure?",
+  "a": "Narrow rectangular shapes slim the figure, while triangular or A-line shapes widen the hem or shoulders and so can balance the hips or shoulders.",
+  "d": [
+   "Narrow rectangular shapes slim the figure, while triangular or A-line shapes narrow the hem or shoulders and so can balance the bust or waist.",
+   "Wide, boxy shapes slim the figure, while triangular or A-line shapes widen the hem or shoulders and so can balance the hips or shoulders.",
+   "Wide, boxy shapes slim the figure, while triangular or A-line shapes narrow the hem or shoulders and so can balance the bust or waist."
+  ]
+ }
 }

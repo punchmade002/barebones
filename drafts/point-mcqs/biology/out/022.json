@@ -1,127 +1,227 @@
 {
-"bio19-s3.4.0": {"q": "Where is the cell body of a motor neuron, and what does it have attached to it?",
- "a": "The cell body is at one end, inside the CNS, with many dendrites.",
- "d": ["The cell body is at one end, inside the CNS, with one long dendron.",
-       "The cell body is to one side, in a ganglion outside the CNS, with many dendrites.",
-       "The cell body is to one side, in a ganglion outside the CNS, with one long dendron."]},
-"bio19-s3.4.2": {"q": "What does a motor neuron's axon look like, and where does it end?",
- "a": "One long axon ending in axon terminals on a muscle or gland, so it reaches the effector wherever it lies.",
- "d": ["One long axon ending in axon terminals on an interneuron, so it reaches the next neuron wherever it lies.",
-       "Many short axons ending in axon terminals on a muscle or gland, so they reach the effector wherever it lies.",
-       "Many short axons ending in axon terminals on an interneuron, so they reach the next neuron wherever it lies."]},
-"bio19-s3.5.0": {"q": "Name the long fibre of a sensory neuron and say where it carries impulses.",
- "a": "The dendron, which carries impulses from the receptor to the cell body.",
- "d": ["The dendron, which carries impulses from the cell body to the CNS.",
-       "The dendrite, which carries impulses from the receptor to the cell body.",
-       "The dendrite, which carries impulses from the cell body to the CNS."]},
-"bio19-s3.5.1": {"q": "Where is the cell body of a sensory neuron, relative to its fibre and to the CNS?",
- "a": "To one side of the fibre, in a ganglion outside the CNS.",
- "d": ["At one end of the fibre, in a ganglion outside the CNS.",
-       "To one side of the fibre, in a cluster inside the spinal cord.",
-       "At one end of the fibre, in a cluster inside the spinal cord."]},
-"bio19-s4.0.1": {"q": "What form does the impulse take within a single neuron, and what causes it?",
- "a": "It is electrical, a wave of change along the membrane caused by ions moving in and out of the neuron.",
- "d": ["It is electrical, a wave of change along the membrane caused by neurotransmitter moving in and out of the neuron.",
-       "It is chemical, a wave of change along the membrane caused by ions moving in and out of the neuron.",
-       "It is chemical, a wave of change along the membrane caused by neurotransmitter moving in and out of the neuron."]},
-"bio19-s4.1.0": {"q": "What is a synapse, and what can it join besides two neurons?",
- "a": "The junction between two neurons, or between a neuron and an effector such as a muscle fibre.",
- "d": ["The junction between two neurons, or between a neuron and a receptor such as a skin cell.",
-       "The junction between two effectors, or between a neuron and an effector such as a muscle fibre.",
-       "The junction between two effectors, or between a neuron and a receptor such as a skin cell."]},
-"bio19-s4.1.1": {"q": "What is the tiny gap between the two cells at a synapse called, and why can the electrical impulse not carry on across it?",
- "a": "A tiny gap called the synaptic cleft, so the electrical impulse cannot simply carry on across.",
- "d": ["A tiny gap called the synaptic knob, so the electrical impulse cannot simply carry on across.",
-       "A tiny gap called the synaptic vesicle, so the electrical impulse cannot simply carry on across.",
-       "A tiny gap called the presynaptic gap, so the electrical impulse cannot simply carry on across."]},
-"bio19-s4.1.3": {"q": "What does the presynaptic axon end in, and what does that structure contain?",
- "a": "It ends in a swollen synaptic knob containing mitochondria, which supply energy, and vesicles of neurotransmitter.",
- "d": ["It ends in a swollen synaptic knob containing ribosomes, which make protein, and vesicles of enzyme.",
-       "It ends in a branched dendrite tip containing mitochondria, which supply energy, and vesicles of enzyme.",
-       "It ends in a branched dendrite tip containing ribosomes, which make protein, and vesicles of neurotransmitter."]},
-"bio19-s4.1.4": {"q": "What is a neurotransmitter, what releases it, and what does it carry the impulse across?",
- "a": "A chemical released by a neuron that carries the impulse across a synapse.",
- "d": ["A chemical released by a neuron that carries the impulse along an axon.",
-       "A chemical released by an endocrine gland that carries the impulse across a synapse.",
-       "A chemical released by an endocrine gland that carries the impulse along an axon."]},
-"bio19-s4.1.5": {"q": "Which list names four neurotransmitters?",
- "a": "Acetylcholine, noradrenaline, dopamine and serotonin.",
- "d": ["Acetylcholine, glucagon, insulin and serotonin.",
-       "Acetylcholinesterase, noradrenaline, insulin and thyroxine.",
-       "Acetylcholinesterase, glucagon, dopamine and thyroxine."]},
-"bio19-s4.3.0": {"q": "What is the first step when an impulse crosses a synapse?",
- "a": "The impulse arrives at the synaptic knob.",
- "d": ["Calcium ions move into the synaptic knob.",
-       "Vesicles fuse with the presynaptic membrane.",
-       "Neurotransmitter binds to receptors on the postsynaptic membrane."]},
-"bio19-s4.3.1": {"q": "What happens in the synaptic knob straight after the impulse arrives?",
- "a": "Calcium ions (Ca²⁺) move into the knob.",
- "d": ["Calcium ions (Ca²⁺) move out of the knob.",
-       "Sodium ions (Na⁺) move into the knob.",
-       "Sodium ions (Na⁺) move out of the knob."]},
-"bio19-s4.3.2": {"q": "What triggers the vesicles at a synapse, and which membrane do they fuse with to release neurotransmitter into the cleft?",
- "a": "Calcium ions trigger vesicles to fuse with the presynaptic membrane and release neurotransmitter into the cleft.",
- "d": ["Calcium ions trigger vesicles to fuse with the postsynaptic membrane and release neurotransmitter into the cleft.",
-       "Sodium ions trigger vesicles to fuse with the presynaptic membrane and release neurotransmitter into the cleft.",
-       "Sodium ions trigger vesicles to fuse with the postsynaptic membrane and release neurotransmitter into the cleft."]},
-"bio19-s4.3.3": {"q": "How does neurotransmitter cross the synaptic cleft, and how quick is this?",
- "a": "It diffuses across, and because the gap is tiny this is quick.",
- "d": ["It diffuses across, but because the gap is wide this is slow.",
-       "It moves by osmosis, and because the gap is tiny this is quick.",
-       "It moves by osmosis, but because the gap is wide this is slow."]},
-"bio19-s4.3.4": {"q": "Where does neurotransmitter bind after crossing the cleft, and to which proteins?",
- "a": "To receptor proteins on the postsynaptic membrane, each fitting only its own neurotransmitter, like a key in a lock.",
- "d": ["To carrier proteins on the postsynaptic membrane, each fitting only its own neurotransmitter, like a key in a lock.",
-       "To receptor proteins on the presynaptic membrane, each fitting only its own neurotransmitter, like a key in a lock.",
-       "To carrier proteins on the presynaptic membrane, each fitting only its own neurotransmitter, like a key in a lock."]},
-"bio19-s4.3.5": {"q": "What does binding of neurotransmitter do to the postsynaptic membrane, and when does a new impulse start?",
- "a": "Binding opens ion channels in the postsynaptic membrane, ions move in, and a new impulse starts if enough neurotransmitter binds.",
- "d": ["Binding opens ion channels in the postsynaptic membrane, ions move out, and a new impulse starts if any neurotransmitter binds.",
-       "Binding closes ion channels in the postsynaptic membrane, ions move in, and a new impulse starts if any neurotransmitter binds.",
-       "Binding closes ion channels in the postsynaptic membrane, ions move out, and a new impulse starts if enough neurotransmitter binds."]},
-"bio19-s5.1.0": {"q": "After it has passed on the impulse, what inactivates the neurotransmitter, and where?",
- "a": "An enzyme in the synaptic cleft inactivates it, so its message stops being delivered.",
- "d": ["An enzyme in the presynaptic knob inactivates it, so its message stops being delivered.",
-       "Calcium ions in the synaptic cleft inactivate it, so its message stops being delivered.",
-       "Calcium ions in the presynaptic knob inactivate it, so its message stops being delivered."]},
-"bio19-s5.7.2": {"q": "In Parkinson's disease, which neurons die and what symptoms result?",
- "a": "Dopamine-producing neurons in the brain die, causing tremor, stiffness and slow movement.",
- "d": ["Dopamine-producing neurons in the brain die, causing memory loss, confusion and disorientation.",
-       "Acetylcholine-producing neurons in the brain die, causing tremor, stiffness and slow movement.",
-       "Acetylcholine-producing neurons in the brain die, causing memory loss, confusion and disorientation."]},
-"bio20-s1.0.0": {"q": "What is a hormone, how does it travel, and which cells respond to it?",
- "a": "A chemical made by an endocrine gland, carried in the blood, to which only cells with receptors respond.",
- "d": ["A chemical made by an endocrine gland, carried along nerves, to which every cell it reaches responds.",
-       "A chemical made by an exocrine gland, carried in the blood, to which every cell it reaches responds.",
-       "A chemical made by an exocrine gland, carried along nerves, to which only cells with receptors respond."]},
-"bio20-s1.0.1": {"q": "Why are endocrine glands called ductless, and where do they secrete their hormones?",
- "a": "They have no tubes, so they secrete hormones directly into the blood, which carries them round the body.",
- "d": ["They have no tubes, so they secrete hormones directly into the lymph, which carries them round the body.",
-       "They have no tubes, so they secrete hormones directly into nerve fibres, which carry them round the body.",
-       "They have no tubes, so they secrete hormones directly into the gut, which carries them round the body."]},
-"bio20-s1.0.2": {"q": "How do exocrine glands secrete, and which glands are examples?",
- "a": "Through ducts to where the secretion is used, for example the salivary and sweat glands.",
- "d": ["Through ducts to where the secretion is used, for example the thyroid and adrenal glands.",
-       "Directly into the blood to be carried round the body, for example the salivary and sweat glands.",
-       "Directly into the blood to be carried round the body, for example the thyroid and adrenal glands."]},
-"bio20-s1.0.3": {"q": "Which kind of gland is the pancreas, and what does each part make?",
- "a": "Both: an exocrine gland making digestive enzymes and an endocrine gland making insulin.",
- "d": ["Both: an exocrine gland making insulin and an endocrine gland making digestive enzymes.",
-       "Both: an exocrine gland making digestive enzymes and an endocrine gland making adrenaline.",
-       "Both: an exocrine gland making insulin and an endocrine gland making adrenaline."]},
-"bio20-s1.3.1": {"q": "What does thyroxine control, and what does that set for the body?",
- "a": "The metabolic rate, the rate of respiration in cells, so it sets how quickly the body releases energy.",
- "d": ["The metabolic rate, the rate of respiration in cells, so it sets how quickly the body stores energy.",
-       "The breathing rate, the rate of ventilation in the lungs, so it sets how quickly the body releases energy.",
-       "The breathing rate, the rate of ventilation in the lungs, so it sets how quickly the body stores energy."]},
-"bio20-s1.5.0": {"q": "Where is each adrenal gland located, which gives the gland its name?",
- "a": "One on top of each kidney, which is why they are called adrenal.",
- "d": ["One below each kidney, which is why they are called adrenal.",
-       "One on top of each lung, which is why they are called adrenal.",
-       "One on each side of the trachea, which is why they are called adrenal."]},
-"bio20-s1.5.1": {"q": "What does adrenaline prepare the body for, and when is it released?",
- "a": "It prepares the body for fight or flight in stress or danger.",
- "d": ["It prepares the body for fight or flight when blood glucose falls.",
-       "It prepares the body for rest and repair in stress or danger.",
-       "It prepares the body for rest and repair when blood glucose falls."]}
+ "bio19-s3.4.0": {
+  "q": "Where is the cell body of a motor neuron, and what does it have attached to it?",
+  "a": "The cell body is at one end of the neuron, inside the CNS, with many dendrites.",
+  "d": [
+   "The cell body is at one end of the neuron, inside the CNS, with one long dendron.",
+   "The cell body is to one side of the fibre, in a ganglion outside the CNS, with many dendrites.",
+   "The cell body is to one side of the fibre, in a ganglion outside the CNS, with one long dendron."
+  ]
+ },
+ "bio19-s3.4.2": {
+  "q": "What does a motor neuron's axon look like, and where does it end?",
+  "a": "One long axon ending in axon terminals on a muscle or gland, so it reaches the effector wherever it lies.",
+  "d": [
+   "One long axon ending in axon terminals on an interneuron, so it reaches the next neuron wherever it lies.",
+   "Many short axons ending in axon terminals on a muscle or gland, so they reach the effector wherever it lies.",
+   "Many short axons ending in axon terminals on an interneuron, so they reach the next neuron wherever it lies."
+  ]
+ },
+ "bio19-s3.5.0": {
+  "q": "Name the long fibre of a sensory neuron and say where it carries impulses.",
+  "a": "The dendron, which carries impulses from the receptor to the cell body.",
+  "d": [
+   "The dendron, which carries impulses from the cell body to the CNS.",
+   "The dendrite, which carries impulses from the receptor to the cell body.",
+   "The dendrite, which carries impulses from the cell body to the CNS."
+  ]
+ },
+ "bio19-s3.5.1": {
+  "q": "Where is the cell body of a sensory neuron, relative to its fibre and to the CNS?",
+  "a": "To one side of the fibre, in a ganglion outside the CNS.",
+  "d": [
+   "At one end of the fibre, in a ganglion outside the CNS.",
+   "To one side of the fibre, in a cluster inside the spinal cord.",
+   "At one end of the fibre, in a cluster inside the spinal cord."
+  ]
+ },
+ "bio19-s4.0.1": {
+  "q": "What form does the impulse take within a single neuron, and what causes it?",
+  "a": "It is electrical, a wave of change along the membrane caused by ions moving in and out of the neuron.",
+  "d": [
+   "It is electrical, a wave of change along the membrane caused by neurotransmitter moving in and out of the neuron.",
+   "It is chemical, a wave of change along the membrane caused by ions moving in and out of the neuron.",
+   "It is chemical, a wave of change along the membrane caused by neurotransmitter moving in and out of the neuron."
+  ]
+ },
+ "bio19-s4.1.0": {
+  "q": "What is a synapse, and what can it join besides two neurons?",
+  "a": "The junction between two neurons, or between a neuron and an effector such as a muscle fibre.",
+  "d": [
+   "The junction between two neurons, or between a neuron and a receptor such as a skin cell.",
+   "The junction between two effectors, or between a neuron and an effector such as a muscle fibre.",
+   "The junction between two effectors, or between a neuron and a receptor such as a skin cell."
+  ]
+ },
+ "bio19-s4.1.1": {
+  "q": "What is the tiny gap between two cells at a synapse called, and why can the electrical impulse not simply carry on across it?",
+  "a": "The synaptic cleft; the two cells do not touch, so the electrical impulse cannot simply carry on across.",
+  "d": [
+   "The synaptic cleft; the two cells are joined by a bridge, so the electrical impulse carries straight on across.",
+   "The synaptic knob; the two cells do not touch, so the electrical impulse cannot simply carry on across.",
+   "The synaptic knob; the two cells are joined by a bridge, so the electrical impulse carries straight on across."
+  ]
+ },
+ "bio19-s4.1.3": {
+  "q": "What does the presynaptic axon end in, and what does that structure contain?",
+  "a": "It ends in a swollen synaptic knob containing mitochondria, which supply energy, and vesicles of neurotransmitter.",
+  "d": [
+   "It ends in a swollen synaptic knob containing ribosomes, which make protein, and vesicles of enzyme.",
+   "It ends in a branched dendrite tip containing mitochondria, which supply energy, and vesicles of enzyme.",
+   "It ends in a branched dendrite tip containing ribosomes, which make protein, and vesicles of neurotransmitter."
+  ]
+ },
+ "bio19-s4.1.4": {
+  "q": "What is a neurotransmitter, what releases it, and what does it carry the impulse across?",
+  "a": "A chemical released by a neuron that carries the impulse across a synapse.",
+  "d": [
+   "A chemical released by a neuron that carries the impulse along an axon.",
+   "A chemical released by an endocrine gland that carries the impulse across a synapse.",
+   "A chemical released by an endocrine gland that carries the impulse along an axon."
+  ]
+ },
+ "bio19-s4.1.5": {
+  "q": "Which list names four neurotransmitters?",
+  "a": "Acetylcholine, noradrenaline, dopamine and serotonin.",
+  "d": [
+   "Acetylcholine, glucagon, insulin and serotonin.",
+   "Acetylcholinesterase, noradrenaline, insulin and thyroxine.",
+   "Acetylcholinesterase, glucagon, dopamine and thyroxine."
+  ]
+ },
+ "bio19-s4.3.0": {
+  "q": "What is the first step when an impulse crosses a synapse?",
+  "a": "The impulse arrives at the synaptic knob.",
+  "d": [
+   "Calcium ions move into the synaptic knob.",
+   "Vesicles fuse with the presynaptic membrane.",
+   "Neurotransmitter binds to receptors on the postsynaptic membrane."
+  ]
+ },
+ "bio19-s4.3.1": {
+  "q": "What happens in the synaptic knob straight after the impulse arrives?",
+  "a": "Calcium ions (Ca²⁺) move into the knob.",
+  "d": [
+   "Calcium ions (Ca²⁺) move out of the knob.",
+   "Magnesium ions (Mg²⁺) move into the knob.",
+   "Magnesium ions (Mg²⁺) move out of the knob."
+  ]
+ },
+ "bio19-s4.3.2": {
+  "q": "What triggers the vesicles at a synapse, and which membrane do they fuse with to release neurotransmitter into the cleft?",
+  "a": "Calcium ions trigger vesicles to fuse with the presynaptic membrane and release neurotransmitter into the cleft.",
+  "d": [
+   "Calcium ions trigger vesicles to fuse with the postsynaptic membrane and release neurotransmitter into the cleft.",
+   "Sodium ions trigger vesicles to fuse with the presynaptic membrane and release neurotransmitter into the cleft.",
+   "Sodium ions trigger vesicles to fuse with the postsynaptic membrane and release neurotransmitter into the cleft."
+  ]
+ },
+ "bio19-s4.3.3": {
+  "q": "How does neurotransmitter cross the synaptic cleft, and how quick is this?",
+  "a": "It diffuses across, and because the gap is tiny this is quick.",
+  "d": [
+   "It diffuses across, but because the gap is wide this is slow.",
+   "It moves by osmosis, and because the gap is tiny this is quick.",
+   "It moves by osmosis, but because the gap is wide this is slow."
+  ]
+ },
+ "bio19-s4.3.4": {
+  "q": "Where does neurotransmitter bind after crossing the cleft, and to which proteins?",
+  "a": "To receptor proteins on the postsynaptic membrane, each fitting only its own neurotransmitter, like a key in a lock.",
+  "d": [
+   "To carrier proteins on the postsynaptic membrane, each fitting only its own neurotransmitter, like a key in a lock.",
+   "To receptor proteins on the presynaptic membrane, each fitting only its own neurotransmitter, like a key in a lock.",
+   "To carrier proteins on the presynaptic membrane, each fitting only its own neurotransmitter, like a key in a lock."
+  ]
+ },
+ "bio19-s4.3.5": {
+  "q": "What does binding of neurotransmitter do to the postsynaptic membrane, and when does a new impulse start?",
+  "a": "Binding opens ion channels in the postsynaptic membrane, ions move in, and a new impulse starts if enough neurotransmitter binds.",
+  "d": [
+   "Binding opens ion channels in the postsynaptic membrane, ions move out, and a new impulse starts if any neurotransmitter binds.",
+   "Binding closes ion channels in the postsynaptic membrane, ions move in, and a new impulse starts if any neurotransmitter binds.",
+   "Binding closes ion channels in the postsynaptic membrane, ions move out, and a new impulse starts if enough neurotransmitter binds."
+  ]
+ },
+ "bio19-s5.1.0": {
+  "q": "After it has passed on the impulse, what inactivates the neurotransmitter, and where?",
+  "a": "An enzyme in the synaptic cleft inactivates it, so its message stops being delivered.",
+  "d": [
+   "An enzyme in the presynaptic knob inactivates it, so its message stops being delivered.",
+   "Calcium ions in the synaptic cleft inactivate it, so its message stops being delivered.",
+   "Calcium ions in the presynaptic knob inactivate it, so its message stops being delivered."
+  ]
+ },
+ "bio19-s5.7.2": {
+  "q": "In Parkinson's disease, which neurons die and what symptoms result?",
+  "a": "Dopamine-producing neurons in the brain die, causing tremor, stiffness and slow movement.",
+  "d": [
+   "Dopamine-producing neurons in the brain die, causing memory loss, confusion and disorientation.",
+   "Acetylcholine-producing neurons in the brain die, causing tremor, stiffness and slow movement.",
+   "Acetylcholine-producing neurons in the brain die, causing memory loss, confusion and disorientation."
+  ]
+ },
+ "bio20-s1.0.0": {
+  "q": "What is a hormone, how does it travel, and which cells respond to it?",
+  "a": "A chemical made by an endocrine gland, carried in the blood, to which only cells with receptors respond.",
+  "d": [
+   "A chemical made by an endocrine gland, carried along nerves, to which every cell it reaches responds.",
+   "A chemical made by an exocrine gland, carried in the blood, to which every cell it reaches responds.",
+   "A chemical made by an exocrine gland, carried along nerves, to which only cells with receptors respond."
+  ]
+ },
+ "bio20-s1.0.1": {
+  "q": "Why are endocrine glands called ductless, and where do they secrete their hormones?",
+  "a": "They have no tubes, so they secrete hormones directly into the blood, which carries them round the body.",
+  "d": [
+   "They have no tubes, so they secrete hormones directly into the saliva, which carries them round the body.",
+   "They have no tubes, so they secrete hormones directly into nerve fibres, which carry them round the body.",
+   "They have no tubes, so they secrete hormones directly into the gut, which carries them round the body."
+  ]
+ },
+ "bio20-s1.0.2": {
+  "q": "How do exocrine glands secrete, and which glands are examples?",
+  "a": "Through ducts to where the secretion is used, for example the salivary and sweat glands.",
+  "d": [
+   "Through ducts to where the secretion is used, for example the thyroid and adrenal glands.",
+   "Directly into the blood to be carried round the body, for example the salivary and sweat glands.",
+   "Directly into the blood to be carried round the body, for example the thyroid and adrenal glands."
+  ]
+ },
+ "bio20-s1.0.3": {
+  "q": "Which kind of gland is the pancreas, and what does each part make?",
+  "a": "Both: an exocrine gland making digestive enzymes and an endocrine gland making insulin.",
+  "d": [
+   "Both: an exocrine gland making insulin and an endocrine gland making digestive enzymes.",
+   "Both: an exocrine gland making digestive enzymes and an endocrine gland making adrenaline.",
+   "Both: an exocrine gland making insulin and an endocrine gland making adrenaline."
+  ]
+ },
+ "bio20-s1.3.1": {
+  "q": "What does thyroxine control, and what does that set for the body?",
+  "a": "The metabolic rate, the rate of respiration in cells, so it sets how quickly the body releases energy.",
+  "d": [
+   "The metabolic rate, the rate of respiration in cells, so it sets how quickly the body stores energy.",
+   "The breathing rate, the rate of ventilation in the lungs, so it sets how quickly the body releases energy.",
+   "The breathing rate, the rate of ventilation in the lungs, so it sets how quickly the body stores energy."
+  ]
+ },
+ "bio20-s1.5.0": {
+  "q": "Where is each adrenal gland located, which gives the gland its name?",
+  "a": "One on top of each kidney, which is why they are called adrenal.",
+  "d": [
+   "One below each kidney, which is why they are called adrenal.",
+   "One on top of each lung, which is why they are called adrenal.",
+   "One on each side of the trachea, which is why they are called adrenal."
+  ]
+ },
+ "bio20-s1.5.1": {
+  "q": "What does adrenaline prepare the body for, and when is it released?",
+  "a": "It prepares the body for fight or flight in stress or danger.",
+  "d": [
+   "It prepares the body for fight or flight when blood glucose falls.",
+   "It prepares the body for rest and repair in stress or danger.",
+   "It prepares the body for rest and repair when blood glucose falls."
+  ]
+ }
 }

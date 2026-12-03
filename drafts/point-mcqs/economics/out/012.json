@@ -1,127 +1,227 @@
 {
-"econ12-s1.4.0": {"q": "How is the overall budget balance calculated, and what does a negative result mean?",
- "a": "Total revenue excluding borrowing minus total expenditure, current plus capital; a negative balance is a budget deficit.",
- "d": ["Total revenue excluding borrowing minus total expenditure, current plus capital; a negative balance is a budget surplus.",
-       "Total revenue including borrowing minus total expenditure, current plus capital; a negative balance is a budget deficit.",
-       "Total revenue including borrowing minus total expenditure, current plus capital; a negative balance is a budget surplus."]},
-"econ12-s1.4.3": {"q": "Which of a deficit and the national debt is a flow and which a stock, and how does a deficit affect the debt?",
- "a": "A deficit is a flow for one year, the debt is a stock of total borrowing owed; a deficit is paid for by borrowing, so it adds to the debt.",
- "d": ["A deficit is a flow for one year, the debt is a stock of total borrowing owed; a deficit is paid for by saving, so it reduces the debt.",
-       "A deficit is a stock at one date, the debt is a flow of borrowing each year; a deficit is paid for by borrowing, so it adds to the debt.",
-       "A deficit is a stock at one date, the debt is a flow of borrowing each year; a deficit is paid for by saving, so it reduces the debt."]},
-"econ12-s1.4.4": {"q": "How is the debt ratio calculated, and in what two ways can it fall?",
- "a": "National debt divided by national income, times 100; it falls if the debt falls or if national income grows.",
- "d": ["National debt divided by national income, times 100; it falls if the debt rises or if national income shrinks.",
-       "National debt divided by the budget deficit, times 100; it falls if the debt falls or if national income grows.",
-       "National debt divided by the budget deficit, times 100; it falls if the debt rises or if national income shrinks."]},
-"econ12-s1.4.5": {"q": "What steps make up the answer shape for a budget balance calculation?",
- "a": "Write the relationship, substitute the figures, state the answer with its sign and label, then say what it means.",
- "d": ["Substitute the figures, write the relationship, state the answer with its units and label, then say what it means.",
-       "Substitute the figures, write the relationship, state the answer with its sign and label, then recommend a policy response.",
-       "Write the relationship, substitute the figures, state the answer with its units and label, then recommend a policy response."]},
-"econ12-s1.4.6": {"q": "When reading a budget graph, how is a surplus year found, and what stance does a deficit with higher spending suggest?",
- "a": "A surplus year is one where revenue is above expenditure; a deficit with higher spending points to an expansionary stance.",
- "d": ["A surplus year is one where revenue is above expenditure; a deficit with higher spending points to a contractionary stance.",
-       "A surplus year is one where expenditure is above revenue; a deficit with higher spending points to an expansionary stance.",
-       "A surplus year is one where expenditure is above revenue; a deficit with higher spending points to a contractionary stance."]},
-"econ12-s1.4.b": {"q": "How is the budget balance calculated, and what must a calculation answer state?",
- "a": "Revenue minus expenditure; the answer must state whether it is a deficit or a surplus.",
- "d": ["Revenue minus expenditure; the answer must state whether it is measured against GDP or GNI*.",
-       "Expenditure minus revenue; the answer must state whether it is a deficit or a surplus.",
-       "Expenditure minus revenue; the answer must state whether it is measured against GDP or GNI*."]},
-"econ12-s1.5.0": {"q": "What does raising taxes do to close a deficit, and what are its costs?",
- "a": "It raises revenue, but it reduces disposable income and demand, and may harm incentives and competitiveness.",
- "d": ["It raises revenue, but it reduces disposable income and demand, and may add to the national debt and interest payments.",
-       "It raises revenue, but it cuts public services and demand, and may harm incentives and competitiveness.",
-       "It raises revenue, but it cuts public services and demand, and may add to the national debt and interest payments."]},
-"econ12-s1.5.1": {"q": "What does cutting spending do to a deficit, what are its costs, and what is this approach called?",
- "a": "It reduces the deficit, but it cuts services and demand and can raise unemployment; this is austerity.",
- "d": ["It reduces the deficit, but it cuts services and demand and can raise unemployment; this is fiscal stimulus.",
-       "It reduces the deficit, but it cuts services and demand and can raise inflation; this is austerity.",
-       "It reduces the deficit, but it cuts services and demand and can raise inflation; this is fiscal stimulus."]},
-"econ12-s1.5.2": {"q": "How does borrowing to cover a deficit affect demand, the national debt and the deficit itself?",
- "a": "It keeps spending and demand up but adds to the national debt and interest payments; it pays for the deficit rather than reducing it.",
- "d": ["It cuts spending and demand but adds to the national debt and interest payments; it reduces the deficit rather than paying for it.",
-       "It cuts spending and demand but lowers the national debt and interest payments; it pays for the deficit rather than reducing it.",
-       "It keeps spending and demand up but lowers the national debt and interest payments; it reduces the deficit rather than paying for it."]},
-"econ12-s1.5.3": {"q": "What kind of receipt does selling state assets give, and what does the government lose?",
- "a": "It is a one-off receipt that does not recur, and it loses the future income from the asset.",
- "d": ["It is a one-off receipt that does not recur, and it adds to future interest payments on the debt.",
-       "It is a regular receipt that recurs each year, and it loses the future income from the asset.",
-       "It is a regular receipt that recurs each year, and it adds to future interest payments on the debt."]},
-"econ12-s1.5.4": {"q": "How does growing the economy cut a deficit, and is it the short-term or longer-term route?",
- "a": "Higher incomes and employment raise tax revenue and cut welfare spending, cutting the deficit without policy changes; it is the longer-term route.",
- "d": ["Higher incomes and employment raise tax revenue and cut welfare spending, cutting the deficit without policy changes; it is the quickest route.",
-       "Higher incomes and employment cut tax revenue and raise welfare spending, cutting the deficit without policy changes; it is the longer-term route.",
-       "Higher incomes and employment cut tax revenue and raise welfare spending, cutting the deficit without policy changes; it is the quickest route."]},
-"econ12-s1.5.6": {"q": "What name is given to a deficit caused by a recession, and to one that persists in good times?",
- "a": "A deficit caused by a recession is a cyclical deficit, and one that persists in good times is a structural deficit.",
- "d": ["A deficit caused by a recession is a cyclical deficit, and one that persists in good times is a primary deficit.",
-       "A deficit caused by a recession is a structural deficit, and one that persists in good times is a structural deficit too.",
-       "A deficit caused by a recession is a structural deficit, and one that persists in good times is a primary deficit."]},
-"econ12-s1.5.b": {"q": "What does a deficit mean, and what decides the best way to close the gap?",
- "a": "Spending exceeds revenue; every way of closing the gap has a cost, so the best choice depends on why the deficit exists.",
- "d": ["Spending exceeds revenue; every way of closing the gap has a cost, so the best choice depends on the size of the national debt.",
-       "Revenue exceeds spending; every way of closing the gap has a cost, so the best choice depends on why the deficit exists.",
-       "Revenue exceeds spending; every way of closing the gap has a cost, so the best choice depends on the size of the national debt."]},
-"econ12-s1.6.0": {"q": "What are the benefits of using a surplus to repay national debt?",
- "a": "It cuts future interest payments and the debt ratio, and gives room to borrow in a crisis.",
- "d": ["It cuts future capital spending and the deficit ratio, and gives room to borrow in a crisis.",
-       "It cuts future capital spending and the debt ratio, and gives room to cut taxes in a crisis.",
-       "It cuts future interest payments and the deficit ratio, and gives room to cut taxes in a crisis."]},
-"econ12-s1.6.1": {"q": "What is the purpose of saving a surplus in a rainy day or reserve fund?",
- "a": "It keeps money for a future downturn or for future costs such as an ageing population.",
- "d": ["It keeps money for a future downturn or for future costs such as a falling population.",
-       "It keeps money for a future boom or for future costs such as an ageing population.",
-       "It keeps money for a future boom or for future costs such as a falling population."]},
-"econ12-s1.6.2": {"q": "What does capital spending on infrastructure and public services raise when funded from a surplus?",
- "a": "It raises productive capacity, housing and competitiveness.",
- "d": ["It raises unemployment, welfare payments and competitiveness.",
-       "It raises unemployment, housing and import prices.",
-       "It raises productive capacity, welfare payments and import prices."]},
-"econ12-s1.6.3": {"q": "What does using a surplus to cut taxes raise, and what risk does it carry if the surplus is temporary?",
- "a": "It raises disposable income and work incentives, but risks a structural deficit if the surplus is temporary.",
- "d": ["It raises disposable income and work incentives, but risks higher unemployment if the surplus is temporary.",
-       "It raises government revenue and public services, but risks a structural deficit if the surplus is temporary.",
-       "It raises government revenue and public services, but risks higher unemployment if the surplus is temporary."]},
-"econ12-s1.6.4": {"q": "What is the benefit of using a surplus to raise spending on services, and what is the risk?",
- "a": "It meets needs, but permanent spending increases may not be affordable if the surplus ends.",
- "d": ["It meets needs, but permanent spending increases may crowd out private investment if the surplus ends.",
-       "It builds a reserve, but permanent spending increases may not be affordable if the surplus ends.",
-       "It builds a reserve, but permanent spending increases may crowd out private investment if the surplus ends."]},
-"econ12-s1.6.5": {"q": "What are the benefits of running a budget surplus?",
- "a": "Prudent management, lower interest payments, a stronger position in a downturn, and it may dampen inflation by taking demand out of the economy.",
- "d": ["Prudent management, lower tax rates, a stronger position in a boom, and it may dampen inflation by taking demand out of the economy.",
-       "Prudent management, lower tax rates, a stronger position in a downturn, and it may raise output by putting demand into the economy.",
-       "Prudent management, lower interest payments, a stronger position in a boom, and it may raise output by putting demand into the economy."]},
-"econ12-s1.6.7": {"q": "What explains Ireland's recent surpluses, and what advice follows given their uncertainty?",
- "a": "Strong corporation tax receipts, much from a few multinationals, so they are uncertain; use them to reduce debt and save, and broaden the tax base.",
- "d": ["Strong corporation tax receipts, much from a few multinationals, so they are uncertain; use them to cut taxes and raise permanent spending.",
-       "Strong income tax receipts, much from a few high earners, so they are uncertain; use them to reduce debt and save, and broaden the tax base.",
-       "Strong income tax receipts, much from a few high earners, so they are uncertain; use them to cut taxes and raise permanent spending."]},
-"econ12-s1.6.b": {"q": "What does a budget surplus mean, and what decides whether it is good news?",
- "a": "Revenue exceeds spending; it is not automatically good news, as what matters is what the money is used for.",
- "d": ["Revenue exceeds spending; it is not automatically good news, as what matters is how large the surplus is.",
-       "Spending exceeds revenue; it is not automatically good news, as what matters is what the money is used for.",
-       "Spending exceeds revenue; it is not automatically good news, as what matters is how large the surplus is."]},
-"econ12-s1.7.0": {"q": "What does a balanced budget mean for the deficit, the surplus and the debt?",
- "a": "Revenue equals expenditure, so there is no deficit and no surplus, and the debt does not change.",
- "d": ["Revenue equals current spending, so there is no deficit and no surplus, and the debt does not change.",
-       "Revenue equals expenditure, so there is no deficit and no surplus, and the debt falls each year.",
-       "Revenue equals current spending, so there is no deficit and no surplus, and the debt falls each year."]},
-"econ12-s1.7.1": {"q": "What are the effects of a balanced budget, and over what period may it be a good aim?",
- "a": "A stable debt and no new borrowing costs, and a neutral stance; it may be a good aim over the whole business cycle.",
- "d": ["A stable debt and no new borrowing costs, and a neutral stance; it may be a good aim in every single year.",
-       "A stable debt and no new borrowing costs, and an expansionary stance; it may be a good aim over the whole business cycle.",
-       "A stable debt and no new borrowing costs, and an expansionary stance; it may be a good aim in every single year."]},
-"econ12-s1.7.3": {"q": "What is the lasting effect of years of deficits and surpluses?",
- "a": "The national debt, its ratio to national income and its interest cost.",
- "d": ["The budget deficit, its ratio to exports and its interest cost.",
-       "The budget deficit, its ratio to national income and its inflation cost.",
-       "The national debt, its ratio to exports and its inflation cost."]},
-"econ12-s1.7.b": {"q": "How is a balanced budget described, and what is the problem with trying to balance it every year?",
- "a": "It is the middle case and sounds ideal, but trying to balance every year can make a recession worse.",
- "d": ["It is the middle case and sounds ideal, but trying to balance every year can make inflation rise.",
-       "It is the usual case and sounds ideal, but trying to balance every year can make a recession worse.",
-       "It is the usual case and sounds ideal, but trying to balance every year can make inflation rise."]}
+ "econ12-s1.4.0": {
+  "q": "How is the overall budget balance calculated, and what does a negative result mean?",
+  "a": "Total revenue excluding borrowing minus total expenditure, current plus capital; a negative balance is a budget deficit.",
+  "d": [
+   "Total revenue excluding borrowing minus total expenditure, current plus capital; a negative balance is a budget surplus.",
+   "Total revenue including borrowing minus total expenditure, current plus capital; a negative balance is a budget deficit.",
+   "Total revenue including borrowing minus total expenditure, current plus capital; a negative balance is a budget surplus."
+  ]
+ },
+ "econ12-s1.4.3": {
+  "q": "Which of a deficit and the national debt is a flow and which a stock, and how does a deficit affect the debt?",
+  "a": "A deficit is a flow for one year, the debt is a stock of total borrowing owed; a deficit is paid for by borrowing, so it adds to the debt.",
+  "d": [
+   "A deficit is a flow for one year, the debt is a stock of total borrowing owed; a deficit is paid for by saving, so it reduces the debt.",
+   "A deficit is a stock at one date, the debt is a flow of borrowing each year; a deficit is paid for by borrowing, so it adds to the debt.",
+   "A deficit is a stock at one date, the debt is a flow of borrowing each year; a deficit is paid for by saving, so it reduces the debt."
+  ]
+ },
+ "econ12-s1.4.4": {
+  "q": "How is the debt ratio calculated, and in what two ways can it fall?",
+  "a": "National debt divided by national income, times 100; it falls if the debt falls or if national income grows.",
+  "d": [
+   "National debt divided by national income, times 100; it falls if the debt rises or if national income shrinks.",
+   "National debt divided by the budget deficit, times 100; it falls if the debt falls or if national income grows.",
+   "National debt divided by the budget deficit, times 100; it falls if the debt rises or if national income shrinks."
+  ]
+ },
+ "econ12-s1.4.5": {
+  "q": "What steps make up the answer shape for a budget balance calculation?",
+  "a": "Write the relationship, substitute the figures, state the answer with its sign and label, then say what it means.",
+  "d": [
+   "Substitute the figures, write the relationship, state the answer with its units and label, then say what it means.",
+   "Substitute the figures, write the relationship, state the answer with its sign and label, then recommend a policy response.",
+   "Write the relationship, substitute the figures, state the answer with its units and label, then recommend a policy response."
+  ]
+ },
+ "econ12-s1.4.6": {
+  "q": "When reading a budget graph, how is a surplus year found, and what stance does a deficit with higher spending suggest?",
+  "a": "A surplus year is one where revenue is above expenditure; a deficit with higher spending points to an expansionary stance.",
+  "d": [
+   "A surplus year is one where revenue is above expenditure; a deficit with higher spending points to a contractionary stance.",
+   "A surplus year is one where expenditure is above revenue; a deficit with higher spending points to an expansionary stance.",
+   "A surplus year is one where expenditure is above revenue; a deficit with higher spending points to a contractionary stance."
+  ]
+ },
+ "econ12-s1.4.b": {
+  "q": "How is the budget balance calculated, and what must a calculation answer state?",
+  "a": "Revenue minus expenditure; the answer must state whether it is a deficit or a surplus.",
+  "d": [
+   "Revenue minus expenditure; the answer must state whether it is measured against GDP or GNI*.",
+   "Expenditure minus revenue; the answer must state whether it is a deficit or a surplus.",
+   "Expenditure minus revenue; the answer must state whether it is measured against GDP or GNI*."
+  ]
+ },
+ "econ12-s1.5.0": {
+  "q": "What does raising taxes do to close a deficit, and what are its costs?",
+  "a": "It raises revenue, but it reduces disposable income and demand, and may harm incentives and competitiveness.",
+  "d": [
+   "It raises revenue, but it reduces disposable income and demand, and may add to the national debt and interest payments.",
+   "It raises revenue, but it cuts public services and demand, and may harm incentives and competitiveness.",
+   "It raises revenue, but it cuts public services and demand, and may add to the national debt and interest payments."
+  ]
+ },
+ "econ12-s1.5.1": {
+  "q": "What does cutting spending do to a deficit, what are its costs, and what is this approach called?",
+  "a": "It reduces the deficit, but it cuts services and demand and can raise unemployment; this is austerity.",
+  "d": [
+   "It reduces the deficit, but it cuts services and demand and can raise unemployment; this is fiscal stimulus.",
+   "It reduces the deficit, but it cuts services and demand and can raise inflation; this is austerity.",
+   "It reduces the deficit, but it cuts services and demand and can raise inflation; this is fiscal stimulus."
+  ]
+ },
+ "econ12-s1.5.2": {
+  "q": "How does borrowing to cover a deficit affect demand, the national debt and the deficit itself?",
+  "a": "It keeps spending and demand up but adds to the national debt and interest payments; it pays for the deficit rather than reducing it.",
+  "d": [
+   "It cuts spending and demand but adds to the national debt and interest payments; it reduces the deficit rather than paying for it.",
+   "It cuts spending and demand but lowers the national debt and interest payments; it pays for the deficit rather than reducing it.",
+   "It keeps spending and demand up but lowers the national debt and interest payments; it reduces the deficit rather than paying for it."
+  ]
+ },
+ "econ12-s1.5.3": {
+  "q": "What kind of receipt does selling state assets give, and what does the government lose?",
+  "a": "It is a one-off receipt that does not recur, and it loses the future income from the asset.",
+  "d": [
+   "It is a one-off receipt that does not recur, and it adds to future interest payments on the debt.",
+   "It is a regular receipt that recurs each year, and it loses the future income from the asset.",
+   "It is a regular receipt that recurs each year, and it adds to future interest payments on the debt."
+  ]
+ },
+ "econ12-s1.5.4": {
+  "q": "How does growing the economy cut a deficit, and is it the short-term or longer-term route?",
+  "a": "Higher incomes and employment raise tax revenue and cut welfare spending, cutting the deficit without policy changes; it is the longer-term route.",
+  "d": [
+   "Higher incomes and employment raise tax revenue and cut welfare spending, cutting the deficit without policy changes; it is the quickest route.",
+   "Higher incomes and employment raise tax revenue and cut welfare spending, cutting the deficit only through new tax rises; it is the longer-term route.",
+   "Higher incomes and employment raise tax revenue and cut welfare spending, cutting the deficit only through new tax rises; it is the quickest route."
+  ]
+ },
+ "econ12-s1.5.6": {
+  "q": "What name is given to a deficit caused by a recession, and to one that persists in good times?",
+  "a": "A deficit caused by a recession is a cyclical deficit, and one that persists in good times is a structural deficit.",
+  "d": [
+   "A deficit caused by a recession is a cyclical deficit, and one that persists in good times is a primary deficit.",
+   "A deficit caused by a recession is a structural deficit, and one that persists in good times is a structural deficit too.",
+   "A deficit caused by a recession is a structural deficit, and one that persists in good times is a primary deficit."
+  ]
+ },
+ "econ12-s1.5.b": {
+  "q": "What does a deficit mean, and what decides the best way to close the gap?",
+  "a": "Spending exceeds revenue; every way of closing the gap has a cost, so the best choice depends on why the deficit exists.",
+  "d": [
+   "Spending exceeds revenue; every way of closing the gap has a cost, so the best choice depends on the size of the national debt.",
+   "Revenue exceeds spending; every way of closing the gap has a cost, so the best choice depends on why the deficit exists.",
+   "Revenue exceeds spending; every way of closing the gap has a cost, so the best choice depends on the size of the national debt."
+  ]
+ },
+ "econ12-s1.6.0": {
+  "q": "What are the benefits of using a surplus to repay national debt?",
+  "a": "It cuts future interest payments and the debt ratio, and gives room to borrow in a crisis.",
+  "d": [
+   "It cuts future capital spending and the deficit ratio, and gives room to borrow in a crisis.",
+   "It cuts future capital spending and the debt ratio, and gives room to cut taxes in a crisis.",
+   "It cuts future interest payments and the deficit ratio, and gives room to cut taxes in a crisis."
+  ]
+ },
+ "econ12-s1.6.1": {
+  "q": "What is the purpose of saving a surplus in a rainy day or reserve fund?",
+  "a": "It keeps money for a future downturn or for future costs such as an ageing population.",
+  "d": [
+   "It keeps money for a future downturn or for future costs such as a falling population.",
+   "It keeps money for a future boom or for future costs such as an ageing population.",
+   "It keeps money for a future boom or for future costs such as a falling population."
+  ]
+ },
+ "econ12-s1.6.2": {
+  "q": "What does capital spending on infrastructure and public services raise when funded from a surplus?",
+  "a": "It raises productive capacity, housing and competitiveness.",
+  "d": [
+   "It raises unemployment, welfare payments and competitiveness.",
+   "It raises unemployment, housing and import prices.",
+   "It raises productive capacity, welfare payments and import prices."
+  ]
+ },
+ "econ12-s1.6.3": {
+  "q": "What does using a surplus to cut taxes raise, and what risk does it carry if the surplus is temporary?",
+  "a": "It raises disposable income and work incentives, but risks a structural deficit if the surplus is temporary.",
+  "d": [
+   "It raises disposable income and work incentives, but risks higher unemployment if the surplus is temporary.",
+   "It raises government revenue and public services, but risks a structural deficit if the surplus is temporary.",
+   "It raises government revenue and public services, but risks higher unemployment if the surplus is temporary."
+  ]
+ },
+ "econ12-s1.6.4": {
+  "q": "What is the benefit of using a surplus to raise spending on services, and what is the risk?",
+  "a": "It meets needs, but permanent spending increases may not be affordable if the surplus ends.",
+  "d": [
+   "It meets needs, but permanent spending increases may crowd out private investment if the surplus ends.",
+   "It builds a reserve, but permanent spending increases may not be affordable if the surplus ends.",
+   "It builds a reserve, but permanent spending increases may crowd out private investment if the surplus ends."
+  ]
+ },
+ "econ12-s1.6.5": {
+  "q": "What are the benefits of running a budget surplus?",
+  "a": "Prudent management, lower interest payments, a stronger position in a downturn, and it may dampen inflation by taking demand out of the economy.",
+  "d": [
+   "Prudent management, lower tax rates, a stronger position in a boom, and it may dampen inflation by taking demand out of the economy.",
+   "Prudent management, lower tax rates, a stronger position in a downturn, and it may raise output by putting demand into the economy.",
+   "Prudent management, lower interest payments, a stronger position in a boom, and it may raise output by putting demand into the economy."
+  ]
+ },
+ "econ12-s1.6.7": {
+  "q": "What explains Ireland's recent surpluses, and what advice follows given their uncertainty?",
+  "a": "Strong corporation tax receipts, much from a few multinationals, so they are uncertain; use them to reduce debt and save, and broaden the tax base.",
+  "d": [
+   "Strong corporation tax receipts, much from a few multinationals, so they are uncertain; use them to cut taxes and raise permanent spending.",
+   "Strong income tax receipts, much from a few high earners, so they are uncertain; use them to reduce debt and save, and broaden the tax base.",
+   "Strong income tax receipts, much from a few high earners, so they are uncertain; use them to cut taxes and raise permanent spending."
+  ]
+ },
+ "econ12-s1.6.b": {
+  "q": "What does a budget surplus mean, and what decides whether it is good news?",
+  "a": "Revenue exceeds spending; it is not automatically good news, as what matters is what the money is used for.",
+  "d": [
+   "Revenue exceeds spending; it is not automatically good news, as what matters is how large the surplus is.",
+   "Spending exceeds revenue; it is not automatically good news, as what matters is what the money is used for.",
+   "Spending exceeds revenue; it is not automatically good news, as what matters is how large the surplus is."
+  ]
+ },
+ "econ12-s1.7.0": {
+  "q": "What does a balanced budget mean for the deficit, the surplus and the debt?",
+  "a": "Revenue equals expenditure, so there is no deficit and no surplus, and the debt does not change.",
+  "d": [
+   "Revenue equals current spending, so there is no deficit and no surplus, and the debt does not change.",
+   "Revenue equals expenditure, so there is no deficit and no surplus, and the debt falls each year.",
+   "Revenue equals current spending, so there is no deficit and no surplus, and the debt falls each year."
+  ]
+ },
+ "econ12-s1.7.1": {
+  "q": "What are the effects of a balanced budget, and over what period may it be a good aim?",
+  "a": "A stable debt and no new borrowing costs, and a neutral stance; it may be a good aim over the whole business cycle.",
+  "d": [
+   "A stable debt and no new borrowing costs, and a neutral stance; it may be a good aim in every single year.",
+   "A stable debt and no new borrowing costs, and an expansionary stance; it may be a good aim over the whole business cycle.",
+   "A stable debt and no new borrowing costs, and an expansionary stance; it may be a good aim in every single year."
+  ]
+ },
+ "econ12-s1.7.3": {
+  "q": "What is the lasting effect of years of deficits and surpluses?",
+  "a": "The national debt, its ratio to national income and its interest cost.",
+  "d": [
+   "The budget deficit, its ratio to exports and its interest cost.",
+   "The budget deficit, its ratio to national income and its inflation cost.",
+   "The national debt, its ratio to exports and its inflation cost."
+  ]
+ },
+ "econ12-s1.7.b": {
+  "q": "How is a balanced budget described, and what is the problem with trying to balance it every year?",
+  "a": "It is the middle case and sounds ideal, but trying to balance every year can make a recession worse.",
+  "d": [
+   "It is the middle case and sounds ideal, but trying to balance every year can make inflation rise.",
+   "It is the usual case and sounds ideal, but trying to balance every year can make a recession worse.",
+   "It is the usual case and sounds ideal, but trying to balance every year can make inflation rise."
+  ]
+ }
 }

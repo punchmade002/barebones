@@ -1,127 +1,227 @@
 {
-"geo-plate-tectonics-s1.0.0": {"q": "What are the earth's concentric layers, in order from the outside in?",
- "a": "The crust, the mantle, the outer core and the inner core, like the rings of an onion.",
- "d": ["The crust, the outer core, the mantle and the inner core, like the rings of an onion.",
-       "The mantle, the crust, the outer core and the inner core, like the rings of an onion.",
-       "The crust, the mantle, the inner core and the outer core, like the rings of an onion."]},
-"geo-plate-tectonics-s1.1.0": {"q": "How thick is continental crust, and where is it thickest?",
- "a": "About 30–70 km thick, and thickest under high mountain ranges.",
- "d": ["About 5–10 km thick, and thickest under high mountain ranges.",
-       "About 30–70 km thick, and thickest under the deep ocean trenches.",
-       "About 5–10 km thick, and thickest under the deep ocean trenches."]},
-"geo-plate-tectonics-s1.1.1": {"q": "What is the average density of continental crust?",
- "a": "About 2.7 g/cm³ (grams per cubic centimetre).",
- "d": ["About 3.0 g/cm³ (grams per cubic centimetre).",
-       "About 2.0 g/cm³ (grams per cubic centimetre).",
-       "About 7.2 g/cm³ (grams per cubic centimetre)."]},
-"geo-plate-tectonics-s1.1.3": {"q": "How thick is oceanic crust, and what is its average density?",
- "a": "About 5–10 km thick, with an average density of about 3.0 g/cm³.",
- "d": ["About 30–70 km thick, with an average density of about 3.0 g/cm³.",
-       "About 5–10 km thick, with an average density of about 2.7 g/cm³.",
-       "About 30–70 km thick, with an average density of about 2.7 g/cm³."]},
-"geo-plate-tectonics-s1.1.5": {"q": "How do continental and oceanic crust compare in thickness and density?",
- "a": "Continental crust is thicker but less dense (2.7 g/cm³) than oceanic crust (3.0 g/cm³).",
- "d": ["Continental crust is thicker but denser (3.0 g/cm³) than oceanic crust (2.7 g/cm³).",
-       "Continental crust is thinner but less dense (2.7 g/cm³) than oceanic crust (3.0 g/cm³).",
-       "Continental crust is thinner but denser (3.0 g/cm³) than oceanic crust (2.7 g/cm³)."]},
-"geo-plate-tectonics-s1.2.0": {"q": "What is a discontinuity in the structure of the earth?",
- "a": "A sharp boundary between two layers of the earth, where the material changes.",
- "d": ["A gradual transition between two layers of the earth, where the material changes slowly.",
-       "A sharp boundary between two plates of the crust, where the material changes.",
-       "A sharp boundary inside one layer of the earth, where the temperature changes."]},
-"geo-plate-tectonics-s1.2.1": {"q": "Which boundary is the Moho, and what happens to earthquake waves there?",
- "a": "The boundary between the crust and the mantle, where earthquake waves speed up suddenly.",
- "d": ["The boundary between the mantle and the core, where earthquake waves speed up suddenly.",
-       "The boundary between the crust and the mantle, where earthquake waves slow down suddenly.",
-       "The boundary between the mantle and the core, where earthquake waves slow down suddenly."]},
-"geo-plate-tectonics-s1.3.4": {"q": "What is the lithosphere, how thick is it on average, and where is it thinner?",
- "a": "The rigid outer shell of the crust plus the solid top of the upper mantle, about 100 km thick on average, thinner under the oceans.",
- "d": ["The rigid outer shell of the crust plus the solid top of the upper mantle, about 100 km thick on average, thinner under the continents.",
-       "The rigid outer shell of the crust plus the solid top of the upper mantle, about 300 km thick on average, thinner under the oceans.",
-       "The rigid outer shell of the crust plus the solid top of the upper mantle, about 300 km thick on average, thinner under the continents."]},
-"geo-plate-tectonics-s2.5.1": {"q": "Name the seven major plates and say which one is the largest.",
- "a": "Pacific, North American, South American, Eurasian, African, Indo-Australian and Antarctic; the Pacific plate is the largest.",
- "d": ["Pacific, North American, South American, Eurasian, African, Indo-Australian and Antarctic; the Eurasian plate is the largest.",
-       "Pacific, North American, South American, Eurasian, African, Indo-Australian and Nazca; the Pacific plate is the largest.",
-       "Pacific, North American, South American, Eurasian, African, Indo-Australian and Nazca; the Eurasian plate is the largest."]},
-"geo-plate-tectonics-s2.5.2": {"q": "Which list gives the smaller plates named in the notes, as opposed to the seven major plates?",
- "a": "Nazca, Cocos, Caribbean, Juan de Fuca, Philippine, Arabian and Scotia.",
- "d": ["Nazca, Eurasian, Caribbean, Juan de Fuca, Philippine, Arabian and African.",
-       "Nazca, Eurasian, Caribbean, Antarctic, Philippine, Arabian and Scotia.",
-       "Nazca, Cocos, Caribbean, Antarctic, Philippine, Arabian and African."]},
-"geo-plate-tectonics-s3.0.0": {"q": "At a constructive (divergent) boundary, how do the plates move, what happens to the crust, and why?",
- "a": "Plates move apart and crust is created, because magma fills the gap.",
- "d": ["Plates move apart and crust is destroyed, because one plate sinks into the mantle.",
-       "Plates move together and crust is created, because magma fills the gap.",
-       "Plates move together and crust is destroyed, because one plate sinks into the mantle."]},
-"geo-plate-tectonics-s3.0.1": {"q": "At a destructive (convergent) boundary, how do the plates move, and what happens to the crust?",
- "a": "Plates move together and crust is destroyed, because one plate sinks into the mantle, or modified where two continental plates collide.",
- "d": ["Plates move apart and crust is destroyed, because one plate sinks into the mantle, or modified where two continental plates collide.",
-       "Plates move together and crust is created, because magma fills the gap, or modified where two continental plates collide.",
-       "Plates move apart and crust is created, because magma fills the gap, or modified where two continental plates collide."]},
-"geo-plate-tectonics-s3.0.2": {"q": "At a passive (conservative or transform) boundary, how do the plates move, and what happens to crust and magma?",
- "a": "Plates slide past each other and crust is conserved, meaning it is neither created nor destroyed, so no magma is involved.",
- "d": ["Plates slide past each other and crust is recycled, meaning it is both created and destroyed, so magma is involved.",
-       "Plates move together and crust is conserved, meaning it is neither created nor destroyed, so no magma is involved.",
-       "Plates move together and crust is recycled, meaning it is both created and destroyed, so magma is involved."]},
-"geo-plate-tectonics-s3.0.b": {"q": "In what three ways can plates meet at a boundary?",
- "a": "They move apart, move together or slide past each other.",
- "d": ["They rise upward, move together or rotate around each other.",
-       "They move apart, sink downward or rotate around each other.",
-       "They rise upward, sink downward or slide past each other."]},
-"geo-plate-tectonics-s3.1.0": {"q": "In the first step at a constructive boundary, what moves the plates, and in which direction?",
- "a": "Convection currents (slow circulating flows in the hot mantle) carry the plates apart.",
- "d": ["Convection currents (slow circulating flows in the hot mantle) push the plates together.",
-       "Convection currents (slow circulating flows in the hot outer core) carry the plates apart.",
-       "Convection currents (slow circulating flows in the hot outer core) push the plates together."]},
-"geo-plate-tectonics-s3.1.1": {"q": "In the second step at a constructive boundary, what happens to pressure as the plates separate, and what is the result?",
- "a": "Pressure drops as the plates separate, so the mantle partly melts, producing magma (molten rock).",
- "d": ["Pressure rises as the plates separate, so the mantle partly melts, producing magma (molten rock).",
-       "Pressure drops as the plates separate, so the mantle cools and hardens, producing solid rock.",
-       "Pressure rises as the plates separate, so the mantle cools and hardens, producing solid rock."]},
-"geo-plate-tectonics-s3.1.2": {"q": "In the third step at a constructive boundary, what does the magma do, and what new crust does it form?",
- "a": "Magma rises into the gap and cools to form new basaltic oceanic crust, basalt being a dark, runny volcanic rock.",
- "d": ["Magma rises into the gap and cools to form new basaltic oceanic crust, basalt being a pale, sticky volcanic rock.",
-       "Magma rises into the gap and cools to form new granitic continental crust, granite being a dark, runny volcanic rock.",
-       "Magma rises into the gap and cools to form new granitic continental crust, granite being a pale, sticky volcanic rock."]},
-"geo-plate-tectonics-s3.1.b": {"q": "What are the three steps at a constructive boundary, in order, ending in new crust?",
- "a": "Convection currents carry plates apart, pressure drops so the mantle partly melts, and magma rises and cools into new basaltic crust.",
- "d": ["Convection currents carry plates apart, pressure rises so the mantle fully melts, and magma sinks and cools into new granitic crust.",
-       "Convection currents push plates together, pressure drops so the mantle partly melts, and magma sinks and cools into new granitic crust.",
-       "Convection currents push plates together, pressure rises so the mantle fully melts, and magma rises and cools into new basaltic crust."]},
-"geo-plate-tectonics-s3.2.0": {"q": "Where does the rift valley of a mid-ocean ridge lie, and what activity goes with it?",
- "a": "A rift valley runs along the crest of the ridge, with frequent shallow earthquakes and volcanic activity.",
- "d": ["A rift valley runs along the crest of the ridge, with rare deep earthquakes and volcanic activity.",
-       "A rift valley runs along the base of the ridge, with frequent shallow earthquakes and volcanic activity.",
-       "A rift valley runs along the base of the ridge, with rare deep earthquakes and volcanic activity."]},
-"geo-plate-tectonics-s3.2.1": {"q": "How do transform faults relate to a mid-ocean ridge, and what is the result?",
- "a": "Transform faults cut across the ridge, so it is offset in sections.",
- "d": ["Transform faults run along the ridge, so it is offset in sections.",
-       "Transform faults cut across the ridge, so it is lifted into separate islands.",
-       "Transform faults run along the ridge, so it is lifted into separate islands."]},
-"geo-plate-tectonics-s3.2.2": {"q": "What does a mid-ocean ridge form where it rises above sea level, and what is the example?",
- "a": "Where a ridge rises above sea level it forms volcanic islands, such as Iceland.",
- "d": ["Where a ridge rises above sea level it forms volcanic islands, such as Japan.",
-       "Where a ridge rises above sea level it forms fold mountains, such as Iceland.",
-       "Where a ridge rises above sea level it forms fold mountains, such as Japan."]},
-"geo-plate-tectonics-s3.2.4": {"q": "On which ridge does Iceland lie, and where is the rift visible on land?",
- "a": "Iceland is a volcanic island on the Mid-Atlantic Ridge, and the rift is visible on land at Þingvellir (Thingvellir).",
- "d": ["Iceland is a volcanic island on the East Pacific Rise, and the rift is visible on land at Þingvellir (Thingvellir).",
-       "Iceland is a volcanic island on the Mid-Atlantic Ridge, and the rift is visible on land at Vatnajökull.",
-       "Iceland is a volcanic island on the East Pacific Rise, and the rift is visible on land at Vatnajökull."]},
-"geo-plate-tectonics-s3.2.6": {"q": "Where and when did Surtsey, a new volcanic island, begin to form?",
- "a": "Off the south coast of Iceland, in an eruption that began in 1963.",
- "d": ["Off the south coast of Iceland, in an eruption that began in 1983.",
-       "Off the north coast of Iceland, in an eruption that began in 1963.",
-       "Off the north coast of Iceland, in an eruption that began in 1983."]},
-"geo-plate-tectonics-s3.2.b": {"q": "What is a mid-ocean ridge, how does it form, and what type of boundary is it the main oceanic example of?",
- "a": "A long underwater mountain chain built from new crust where plates separate under the ocean; the main oceanic example of a constructive boundary.",
- "d": ["A long underwater mountain chain built from new crust where plates separate under the ocean; the main oceanic example of a destructive boundary.",
-       "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a constructive boundary.",
-       "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a destructive boundary."]},
-"geo-plate-tectonics-s3.3.0": {"q": "What happens to the crust where a continent starts to split, and what forms?",
- "a": "The crust stretches and a block drops between parallel faults to form a rift valley, with volcanoes nearby.",
- "d": ["The crust stretches and the layers fold upward between parallel faults to form a mountain range, with volcanoes nearby.",
-       "The crust is compressed and a block drops between parallel faults to form a rift valley, with volcanoes nearby.",
-       "The crust is compressed and the layers fold upward between parallel faults to form a mountain range, with volcanoes nearby."]}
+ "geo-plate-tectonics-s1.0.0": {
+  "q": "What are the earth's concentric layers, in order from the outside in?",
+  "a": "The crust, the mantle, the outer core and the inner core, like the rings of an onion.",
+  "d": [
+   "The crust, the outer core, the mantle and the inner core, like the rings of an onion.",
+   "The mantle, the crust, the outer core and the inner core, like the rings of an onion.",
+   "The mantle, the outer core, the crust and the inner core, like the rings of an onion."
+  ]
+ },
+ "geo-plate-tectonics-s1.1.0": {
+  "q": "How thick is continental crust, and where is it thickest?",
+  "a": "About 30–70 km thick, and thickest under high mountain ranges.",
+  "d": [
+   "About 5–10 km thick, and thickest under high mountain ranges.",
+   "About 30–70 km thick, and thickest under the deep ocean trenches.",
+   "About 5–10 km thick, and thickest under the deep ocean trenches."
+  ]
+ },
+ "geo-plate-tectonics-s1.1.1": {
+  "q": "What is the average density of continental crust?",
+  "a": "About 2.7 g/cm³ (grams per cubic centimetre).",
+  "d": [
+   "About 3.0 g/cm³ (grams per cubic centimetre).",
+   "About 2.0 g/cm³ (grams per cubic centimetre).",
+   "About 7.2 g/cm³ (grams per cubic centimetre)."
+  ]
+ },
+ "geo-plate-tectonics-s1.1.3": {
+  "q": "How thick is oceanic crust, and what is its average density?",
+  "a": "About 5–10 km thick, with an average density of about 3.0 g/cm³.",
+  "d": [
+   "About 30–70 km thick, with an average density of about 3.0 g/cm³.",
+   "About 5–10 km thick, with an average density of about 2.7 g/cm³.",
+   "About 30–70 km thick, with an average density of about 2.7 g/cm³."
+  ]
+ },
+ "geo-plate-tectonics-s1.1.5": {
+  "q": "How do continental and oceanic crust compare in thickness and density?",
+  "a": "Continental crust is thicker but less dense (2.7 g/cm³) than oceanic crust (3.0 g/cm³).",
+  "d": [
+   "Continental crust is thicker but denser (3.0 g/cm³) than oceanic crust (2.7 g/cm³).",
+   "Continental crust is thinner but less dense (2.7 g/cm³) than oceanic crust (3.0 g/cm³).",
+   "Continental crust is thinner but denser (3.0 g/cm³) than oceanic crust (2.7 g/cm³)."
+  ]
+ },
+ "geo-plate-tectonics-s1.2.0": {
+  "q": "What is a discontinuity in the structure of the earth?",
+  "a": "A sharp boundary between two layers of the earth, where the material changes.",
+  "d": [
+   "A gradual transition between two layers of the earth, where the material changes.",
+   "A sharp boundary between two plates of the crust, where the material changes.",
+   "A gradual transition between two plates of the crust, where the material changes."
+  ]
+ },
+ "geo-plate-tectonics-s1.2.1": {
+  "q": "Which boundary is the Moho, and what happens to earthquake waves there?",
+  "a": "The boundary between the crust and the mantle, where earthquake waves speed up suddenly.",
+  "d": [
+   "The boundary between the mantle and the core, where earthquake waves speed up suddenly.",
+   "The boundary between the crust and the mantle, where earthquake waves slow down suddenly.",
+   "The boundary between the mantle and the core, where earthquake waves slow down suddenly."
+  ]
+ },
+ "geo-plate-tectonics-s1.3.4": {
+  "q": "What is the lithosphere, how thick is it on average, and where is it thinner?",
+  "a": "The rigid outer shell of the crust plus the solid top of the upper mantle, about 100 km thick on average, thinner under the oceans.",
+  "d": [
+   "The rigid outer shell of the crust plus the solid top of the upper mantle, about 100 km thick on average, thinner under the continents.",
+   "The rigid outer shell of the crust plus the solid top of the upper mantle, about 300 km thick on average, thinner under the oceans.",
+   "The rigid outer shell of the crust plus the solid top of the upper mantle, about 300 km thick on average, thinner under the continents."
+  ]
+ },
+ "geo-plate-tectonics-s2.5.1": {
+  "q": "Name the seven major plates and say which one is the largest.",
+  "a": "Pacific, North American, South American, Eurasian, African, Indo-Australian and Antarctic; the Pacific plate is the largest.",
+  "d": [
+   "Pacific, North American, South American, Eurasian, African, Indo-Australian and Antarctic; the Eurasian plate is the largest.",
+   "Pacific, North American, South American, Eurasian, African, Indo-Australian and Nazca; the Pacific plate is the largest.",
+   "Pacific, North American, South American, Eurasian, African, Indo-Australian and Nazca; the Eurasian plate is the largest."
+  ]
+ },
+ "geo-plate-tectonics-s2.5.2": {
+  "q": "Which list gives the smaller plates named in the notes, as opposed to the seven major plates?",
+  "a": "Nazca, Cocos, Caribbean, Juan de Fuca, Philippine, Arabian and Scotia.",
+  "d": [
+   "Nazca, Eurasian, Caribbean, Juan de Fuca, Philippine, Arabian and African.",
+   "Nazca, Eurasian, Caribbean, Antarctic, Philippine, Arabian and Scotia.",
+   "Nazca, Cocos, Caribbean, Antarctic, Philippine, Arabian and African."
+  ]
+ },
+ "geo-plate-tectonics-s3.0.0": {
+  "q": "At a constructive (divergent) boundary, how do the plates move, what happens to the crust, and why?",
+  "a": "Plates move apart and crust is created, because magma fills the gap.",
+  "d": [
+   "Plates move apart and crust is destroyed, because one plate sinks into the mantle.",
+   "Plates move together and crust is created, because magma fills the gap.",
+   "Plates move together and crust is destroyed, because one plate sinks into the mantle."
+  ]
+ },
+ "geo-plate-tectonics-s3.0.1": {
+  "q": "At a destructive (convergent) boundary, how do the plates move, and what happens to the crust?",
+  "a": "Plates move together and crust is destroyed, because one plate sinks into the mantle, or modified where two continental plates collide.",
+  "d": [
+   "Plates move apart and crust is destroyed, because one plate sinks into the mantle, or modified where two continental plates collide.",
+   "Plates move together and crust is created, because magma fills the gap, or modified where two continental plates collide.",
+   "Plates move apart and crust is created, because magma fills the gap, or modified where two continental plates collide."
+  ]
+ },
+ "geo-plate-tectonics-s3.0.2": {
+  "q": "At a passive (conservative or transform) boundary, how do the plates move, and what happens to crust and magma?",
+  "a": "Plates slide past each other and crust is conserved, meaning it is neither created nor destroyed, so no magma is involved.",
+  "d": [
+   "Plates slide past each other and crust is recycled, meaning it is both created and destroyed, so magma is involved.",
+   "Plates move together and crust is conserved, meaning it is neither created nor destroyed, so no magma is involved.",
+   "Plates move together and crust is recycled, meaning it is both created and destroyed, so magma is involved."
+  ]
+ },
+ "geo-plate-tectonics-s3.0.b": {
+  "q": "In what three ways can plates meet at a boundary?",
+  "a": "They move apart, move together or slide past each other.",
+  "d": [
+   "They rise upward, move together or rotate around each other.",
+   "They move apart, sink downward or rotate around each other.",
+   "They rise upward, sink downward or slide past each other."
+  ]
+ },
+ "geo-plate-tectonics-s3.1.0": {
+  "q": "In the first step at a constructive boundary, what moves the plates, and in which direction?",
+  "a": "Convection currents (slow circulating flows in the hot mantle) carry the plates apart.",
+  "d": [
+   "Convection currents (slow circulating flows in the hot mantle) push the plates together.",
+   "Convection currents (slow circulating flows in the hot outer core) carry the plates apart.",
+   "Convection currents (slow circulating flows in the hot outer core) push the plates together."
+  ]
+ },
+ "geo-plate-tectonics-s3.1.1": {
+  "q": "In the second step at a constructive boundary, what happens to pressure as the plates separate, and what is the result?",
+  "a": "Pressure drops as the plates separate, so the mantle partly melts, producing magma (molten rock).",
+  "d": [
+   "Pressure rises as the plates separate, so the mantle partly melts, producing magma (molten rock).",
+   "Pressure drops as the plates separate, so the mantle cools and hardens, producing solid rock.",
+   "Pressure rises as the plates separate, so the mantle cools and hardens, producing solid rock."
+  ]
+ },
+ "geo-plate-tectonics-s3.1.2": {
+  "q": "In the third step at a constructive boundary, what does the magma do, and what new crust does it form?",
+  "a": "Magma rises into the gap and cools to form new basaltic oceanic crust, basalt being a dark, runny volcanic rock.",
+  "d": [
+   "Magma rises into the gap and cools to form new basaltic oceanic crust, basalt being a pale, sticky volcanic rock.",
+   "Magma rises into the gap and cools to form new granitic continental crust, granite being a dark, runny volcanic rock.",
+   "Magma rises into the gap and cools to form new granitic continental crust, granite being a pale, sticky volcanic rock."
+  ]
+ },
+ "geo-plate-tectonics-s3.1.b": {
+  "q": "What are the three steps at a constructive boundary, in order, ending in new crust?",
+  "a": "Convection currents carry plates apart, pressure drops so the mantle partly melts, and magma rises and cools into new basaltic crust.",
+  "d": [
+   "Convection currents carry plates apart, pressure rises so the mantle fully melts, and magma sinks and cools into new granitic crust.",
+   "Convection currents push plates together, pressure drops so the mantle partly melts, and magma sinks and cools into new granitic crust.",
+   "Convection currents push plates together, pressure rises so the mantle fully melts, and magma rises and cools into new basaltic crust."
+  ]
+ },
+ "geo-plate-tectonics-s3.2.0": {
+  "q": "Where does the rift valley of a mid-ocean ridge lie, and what activity goes with it?",
+  "a": "A rift valley runs along the crest of the ridge, with frequent shallow earthquakes and volcanic activity.",
+  "d": [
+   "A rift valley runs along the crest of the ridge, with rare deep earthquakes and volcanic activity.",
+   "A rift valley runs along the base of the ridge, with frequent shallow earthquakes and volcanic activity.",
+   "A rift valley runs along the base of the ridge, with rare deep earthquakes and volcanic activity."
+  ]
+ },
+ "geo-plate-tectonics-s3.2.1": {
+  "q": "How do transform faults relate to a mid-ocean ridge, and what is the result?",
+  "a": "Transform faults cut across the ridge, so it is offset in sections.",
+  "d": [
+   "Transform faults run along the ridge, so it is offset in sections.",
+   "Transform faults cut across the ridge, so it is lifted into separate islands.",
+   "Transform faults run along the ridge, so it is lifted into separate islands."
+  ]
+ },
+ "geo-plate-tectonics-s3.2.2": {
+  "q": "What does a mid-ocean ridge form where it rises above sea level, and what is the example?",
+  "a": "Where a ridge rises above sea level it forms volcanic islands, such as Iceland.",
+  "d": [
+   "Where a ridge rises above sea level it forms volcanic islands, such as Greenland.",
+   "Where a ridge rises above sea level it forms fold mountains, such as Iceland.",
+   "Where a ridge rises above sea level it forms fold mountains, such as Greenland."
+  ]
+ },
+ "geo-plate-tectonics-s3.2.4": {
+  "q": "On which ridge does Iceland lie, and where is the rift visible on land?",
+  "a": "Iceland is a volcanic island on the Mid-Atlantic Ridge, and the rift is visible on land at Þingvellir (Thingvellir).",
+  "d": [
+   "Iceland is a volcanic island on the East Pacific Rise, and the rift is visible on land at Þingvellir (Thingvellir).",
+   "Iceland is a volcanic island on the Mid-Atlantic Ridge, and the rift is visible on land at Vatnajökull.",
+   "Iceland is a volcanic island on the East Pacific Rise, and the rift is visible on land at Vatnajökull."
+  ]
+ },
+ "geo-plate-tectonics-s3.2.6": {
+  "q": "Where and when did Surtsey, a new volcanic island, begin to form?",
+  "a": "Off the south coast of Iceland, in an eruption that began in 1963.",
+  "d": [
+   "Off the south coast of Iceland, in an eruption that began in 1983.",
+   "Off the north coast of Iceland, in an eruption that began in 1963.",
+   "Off the north coast of Iceland, in an eruption that began in 1983."
+  ]
+ },
+ "geo-plate-tectonics-s3.2.b": {
+  "q": "What is a mid-ocean ridge, how does it form, and what type of boundary is it the main oceanic example of?",
+  "a": "A long underwater mountain chain built from new crust where plates separate under the ocean; the main oceanic example of a constructive boundary.",
+  "d": [
+   "A long underwater mountain chain built from new crust where plates separate under the ocean; the main oceanic example of a destructive boundary.",
+   "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a constructive boundary.",
+   "A long underwater mountain chain built from crushed crust where plates collide under the ocean; the main oceanic example of a destructive boundary."
+  ]
+ },
+ "geo-plate-tectonics-s3.3.0": {
+  "q": "What happens to the crust where a continent starts to split, and what forms?",
+  "a": "The crust stretches and a block drops between parallel faults to form a rift valley, with volcanoes nearby.",
+  "d": [
+   "The crust stretches and the layers fold upward between parallel faults to form a mountain range, with volcanoes nearby.",
+   "The crust is compressed and a block drops between parallel faults to form a rift valley, with volcanoes nearby.",
+   "The crust is compressed and the layers fold upward between parallel faults to form a mountain range, with volcanoes nearby."
+  ]
+ }
 }

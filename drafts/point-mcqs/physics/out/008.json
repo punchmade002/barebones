@@ -1,0 +1,215 @@
+{
+ "phy12-s3.2.1": {
+  "q": "In reflection, what are the incident ray and the reflected ray, and how is the normal defined?",
+  "a": "The incident ray is the ray arriving, the reflected ray is the ray leaving, and the normal is the line at 90° to the surface at the point of incidence.",
+  "d": [
+   "The incident ray is the ray leaving, the reflected ray is the ray arriving, and the normal is the line at 90° to the surface at the point of incidence.",
+   "The incident ray is the ray arriving, the reflected ray is the ray leaving, and the normal is the line along the surface at the point of incidence.",
+   "The incident ray is the ray leaving, the reflected ray is the ray arriving, and the normal is the line along the surface at the point of incidence."
+  ]
+ },
+ "phy12-s3.2.2": {
+  "q": "Between which two lines are the angle of incidence i and the angle of reflection r measured?",
+  "a": "Both are measured between the ray and the normal.",
+  "d": [
+   "Both are measured between the ray and the surface.",
+   "Both are measured between the incident ray and the reflected ray.",
+   "Incidence is measured from the normal and reflection from the surface."
+  ]
+ },
+ "phy12-s3.2.3": {
+  "q": "State the two laws of reflection.",
+  "a": "The incident ray, the reflected ray and the normal are in the same plane, and the angle of incidence equals the angle of reflection, i = r.",
+  "d": [
+   "The incident ray, the reflected ray and the normal are in the same plane, and the angles of incidence and reflection add to 90°, i + r = 90°.",
+   "The incident ray, the reflected ray and the normal are in perpendicular planes, and the angle of incidence equals the angle of reflection, i = r.",
+   "The incident ray, the reflected ray and the normal are in perpendicular planes, and the angles of incidence and reflection add to 90°, i + r = 90°."
+  ]
+ },
+ "phy13-s1.0.0": {
+  "q": "What is refraction of light, and why does it happen?",
+  "a": "The change in direction of a ray of light passing from one transparent medium into another, because the speed of the light changes at the boundary.",
+  "d": [
+   "The change in direction of a ray of light passing from one transparent medium into another, because the frequency of the light changes at the boundary.",
+   "The bouncing back of a ray of light as it meets the boundary between two transparent media, because the speed of the light changes at the boundary.",
+   "The bouncing back of a ray of light as it meets the boundary between two transparent media, because the frequency of the light changes at the boundary."
+  ]
+ },
+ "phy13-s1.0.1": {
+  "q": "Which line are the angles of incidence and refraction measured from at a boundary, and how is that line drawn?",
+  "a": "From the normal, the line drawn at 90° to the boundary at the point where the ray meets it.",
+  "d": [
+   "From the normal, the line drawn parallel to the boundary at the point where the ray meets it.",
+   "From the surface, the line drawn at 90° to the boundary at the point where the ray meets it.",
+   "From the surface, the line drawn parallel to the boundary at the point where the ray meets it."
+  ]
+ },
+ "phy13-s1.0.2": {
+  "q": "When light enters a more optically dense medium such as glass from air, what happens to its speed and path?",
+  "a": "It slows down and bends towards the normal, so r < i.",
+  "d": [
+   "It speeds up and bends towards the normal, so r < i.",
+   "It slows down and bends away from the normal, so r > i.",
+   "It speeds up and bends away from the normal, so r > i."
+  ]
+ },
+ "phy13-s1.0.3": {
+  "q": "When light goes from glass or water into air, what happens to its speed and path, and what is true of the ray?",
+  "a": "It speeds up and bends away from the normal, so r > i. The ray is reversible and follows the same path in the opposite direction.",
+  "d": [
+   "It slows down and bends towards the normal, so r < i. The ray is reversible and follows the same path in the opposite direction.",
+   "It speeds up and bends away from the normal, so r > i. The ray is not reversible; it follows a different path in the opposite direction.",
+   "It slows down and bends towards the normal, so r < i. The ray is not reversible; it follows a different path in the opposite direction."
+  ]
+ },
+ "phy13-s1.0.4": {
+  "q": "What happens to a ray travelling along the normal (i = 0°) as it crosses into another transparent medium?",
+  "a": "It is not bent and goes straight on, with only its speed changing.",
+  "d": [
+   "It is not bent and goes straight on, with only its frequency changing.",
+   "It is bent sharply and turns sideways, with only its speed changing.",
+   "It is bent sharply and turns sideways, with only its frequency changing."
+  ]
+ },
+ "phy13-s1.0.5": {
+  "q": "At a boundary, what law does the weak reflected ray obey, and what happens to most of the light?",
+  "a": "Angle of reflection = angle of incidence, and most of the light is transmitted unless total internal reflection occurs.",
+  "d": [
+   "Angle of reflection = angle of refraction, and most of the light is transmitted unless total internal reflection occurs.",
+   "Angle of reflection = angle of incidence, and most of the light is absorbed unless total internal reflection occurs.",
+   "Angle of reflection = angle of refraction, and most of the light is absorbed unless total internal reflection occurs."
+  ]
+ },
+ "phy13-s1.0.6": {
+  "q": "In a diagram of a ray passing from air into glass, how is the refracted ray drawn, and what is the reflected ray like?",
+  "a": "The refracted ray is bent towards the normal with angle r, and a weak reflected ray is also drawn.",
+  "d": [
+   "The refracted ray is bent away from the normal with angle r, and a weak reflected ray is also drawn.",
+   "The refracted ray is bent towards the normal with angle r, and a strong reflected ray is also drawn.",
+   "The refracted ray is bent away from the normal with angle r, and a strong reflected ray is also drawn."
+  ]
+ },
+ "phy13-s1.0.b": {
+  "q": "What is the bending of light called when it crosses the boundary between two transparent materials?",
+  "a": "Refraction, because light can change direction when it crosses the boundary between two transparent materials.",
+  "d": [
+   "Reflection, because light can change direction when it crosses the boundary between two transparent materials.",
+   "Diffraction, because light can change direction when it crosses the boundary between two transparent materials.",
+   "Dispersion, because light can change direction when it crosses the boundary between two transparent materials."
+  ]
+ },
+ "phy13-s1.1.0": {
+  "q": "What happens to the frequency of light at a boundary between media, why, and what changes instead?",
+  "a": "The frequency does not change, because the source sets it. Only the speed and the wavelength change.",
+  "d": [
+   "The frequency does not change, because the medium sets it. Only the speed and the wavelength change.",
+   "The frequency does not change, because the source sets it. Only the speed changes and the wavelength stays the same.",
+   "The frequency does not change, because the medium sets it. Only the speed changes and the wavelength stays the same."
+  ]
+ },
+ "phy13-s1.1.1": {
+  "q": "Using v = fλ with f constant, how does the wavelength in the denser medium compare with air, and why?",
+  "a": "A drop in speed gives a shorter wavelength in the denser medium, so the wavelength in air is longer than in glass.",
+  "d": [
+   "A rise in speed gives a shorter wavelength in the denser medium, so the wavelength in air is longer than in glass.",
+   "A drop in speed gives a shorter wavelength in the denser medium, so the wavelength in air is shorter than in glass.",
+   "A rise in speed gives a shorter wavelength in the denser medium, so the wavelength in air is shorter than in glass."
+  ]
+ },
+ "phy13-s1.1.2": {
+  "q": "How are wavefronts spaced in the slower medium, and why?",
+  "a": "Closer together, because each wavelength is shorter there.",
+  "d": [
+   "Closer together, because each wavelength is longer there.",
+   "Further apart, because each wavelength is shorter there.",
+   "Further apart, because each wavelength is longer there."
+  ]
+ },
+ "phy13-s1.1.b": {
+  "q": "Why does light bend when it crosses the boundary between two media?",
+  "a": "Because its speed changes at the boundary.",
+  "d": [
+   "Because its frequency changes at the boundary.",
+   "Because its energy is absorbed at the boundary.",
+   "Because its colour changes at the boundary."
+  ]
+ },
+ "phy13-s1.2.0": {
+  "q": "Why does a straw or pencil look bent where it enters water?",
+  "a": "The light from the part under water bends as it leaves the water.",
+  "d": [
+   "The light from the part above water bends as it leaves the water.",
+   "The light from the part under water bends as it enters the water.",
+   "The light from the part above water bends as it enters the water."
+  ]
+ },
+ "phy13-s1.2.1": {
+  "q": "Why does a pool look shallower than it really is?",
+  "a": "Rays from the bottom bend away from the normal as they leave the water.",
+  "d": [
+   "Rays from the bottom bend towards the normal as they leave the water.",
+   "Rays from the bottom bend away from the normal as they enter the water.",
+   "Rays from the bottom bend towards the normal as they enter the water."
+  ]
+ },
+ "phy13-s1.2.2": {
+  "q": "Why do objects seen through a glass block look shifted sideways?",
+  "a": "The ray is bent when it enters the block and bent back when it leaves.",
+  "d": [
+   "The ray is bent when it enters the block and reflected back when it leaves.",
+   "The ray is reflected when it enters the block and bent back when it leaves.",
+   "The ray is reflected when it enters the block and reflected back when it leaves."
+  ]
+ },
+ "phy13-s1.2.b": {
+  "skip": true
+ },
+ "phy13-s1.3.b": {
+  "skip": true
+ },
+ "phy13-s1.3.1": {
+  "q": "How are sin i and sin r related, and when is sin i / sin r constant?",
+  "a": "sin i ∝ sin r, so sin i / sin r is a constant for a given pair of media and a given colour of light.",
+  "d": [
+   "i ∝ r, so i / r is a constant for a given pair of media and a given colour of light.",
+   "sin i ∝ sin r, so sin i / sin r is a constant for a given angle of incidence and any colour of light.",
+   "i ∝ r, so i / r is a constant for a given angle of incidence and any colour of light."
+  ]
+ },
+ "phy13-s1.3.2": {
+  "q": "How is the refractive index n defined for light going from air into a medium, and what unit does it have?",
+  "a": "n = sin i / sin r. It has no unit because it is a ratio of two sines.",
+  "d": [
+   "n = sin r / sin i. It has no unit because it is a ratio of two sines.",
+   "n = sin i / sin r. It is measured in degrees because it is built from two angles.",
+   "n = sin r / sin i. It is measured in degrees because it is built from two angles."
+  ]
+ },
+ "phy13-s1.3.3": {
+  "q": "What does a larger refractive index n mean for the bending of light, and how does n compare with 1 for everyday materials?",
+  "a": "Light is bent more towards the normal, and n is greater than 1 because air is taken as 1.",
+  "d": [
+   "Light is bent more away from the normal, and n is greater than 1 because air is taken as 1.",
+   "Light is bent more towards the normal, and n is less than 1 because air is taken as 1.",
+   "Light is bent more away from the normal, and n is less than 1 because air is taken as 1."
+  ]
+ },
+ "phy13-s1.3.4": {
+  "q": "What are the typical refractive index values for air, water, acrylic, glass and diamond?",
+  "a": "Air 1.00, water 1.33, acrylic 1.49, glass about 1.5, diamond 2.42.",
+  "d": [
+   "Air 1.00, water 1.49, acrylic 1.33, glass about 1.5, diamond 2.42.",
+   "Air 1.00, water 1.33, acrylic 1.49, glass about 1.5, diamond 1.92.",
+   "Air 1.00, water 1.49, acrylic 1.33, glass about 1.5, diamond 1.92."
+  ]
+ },
+ "phy13-s1.4.2": {
+  "q": "For i = 40° and r = 25°, how is n found and what is its value?",
+  "a": "n = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 = 1.52.",
+  "d": [
+   "n = sin 25° ÷ sin 40° = 0.423 ÷ 0.643 = 0.66.",
+   "n = angle i ÷ angle r = 40° ÷ 25° = 1.6.",
+   "n = sin 40° × sin 25° = 0.643 × 0.423 = 0.27."
+  ]
+ }
+}

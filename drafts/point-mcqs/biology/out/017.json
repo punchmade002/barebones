@@ -1,127 +1,227 @@
 {
-"bio15-s2.8.5": {"q": "What does the fermentation set-up diagram show, from the flask contents to where the gas goes?",
- "a": "A conical flask in a water bath with a thermometer, holding glucose solution and yeast under a layer of oil, fitted with a delivery tube into limewater.",
- "d": ["A conical flask in a water bath with a thermometer, holding glucose solution and yeast under a layer of oil, fitted with a delivery tube into iodine solution.",
-       "A conical flask in a water bath with a thermometer, holding glucose solution and yeast with air bubbled through, fitted with a delivery tube into limewater.",
-       "A conical flask in a water bath with a thermometer, holding glucose solution and yeast with air bubbled through, fitted with a delivery tube into iodine solution."]},
-"bio15-s2.8.6": {"q": "What should you do with the fermentation diagram, and which optional control flask can be drawn beside it?",
- "a": "Label each part, and optionally draw beside it the control flask containing boiled yeast.",
- "d": ["Label each part, and optionally draw beside it the control flask containing no sugar.",
-       "Label only the flask, and optionally draw beside it the control flask containing boiled yeast.",
-       "Label only the flask, and optionally draw beside it the control flask containing no sugar."]},
-"bio15-s3.0.0": {"q": "What does glycolysis mean, where does it occur, how many enzymes control it, and does it need oxygen?",
- "a": "Sugar splitting; it takes place in the cytoplasm, is controlled by about ten enzymes in sequence, and needs no oxygen.",
- "d": ["Sugar splitting; it takes place in the cytoplasm, is controlled by about five enzymes in sequence, and needs oxygen.",
-       "Sugar splitting; it takes place in the mitochondrial matrix, is controlled by about ten enzymes in sequence, and needs oxygen.",
-       "Sugar splitting; it takes place in the mitochondrial matrix, is controlled by about five enzymes in sequence, and needs no oxygen."]},
-"bio15-s3.0.4": {"q": "In the ATP generation stage of glycolysis, how many ATP are made, and what is the net gain per glucose?",
- "a": "Four ATP are made as phosphate groups are transferred to ADP, giving a net gain of 2 ATP per glucose.",
- "d": ["Four ATP are made as phosphate groups are transferred to ADP, giving a net gain of 4 ATP per glucose.",
-       "Six ATP are made as phosphate groups are transferred to ADP, giving a net gain of 2 ATP per glucose.",
-       "Six ATP are made as phosphate groups are transferred to ADP, giving a net gain of 4 ATP per glucose."]},
-"bio15-s3.0.5": {"q": "What is the product of glycolysis per glucose, and why can much more energy be released from it later?",
- "a": "Two molecules of pyruvate per glucose, which still holds most of the glucose energy, so much more can be released later.",
- "d": ["Two molecules of pyruvate per glucose, which has lost most of the glucose energy, so little more can be released later.",
-       "Four molecules of pyruvate per glucose, which still holds most of the glucose energy, so much more can be released later.",
-       "Four molecules of pyruvate per glucose, which has lost most of the glucose energy, so little more can be released later."]},
-"bio15-s4.0.0": {"q": "Under what condition does pyruvate move from the cytoplasm into a mitochondrion, and which region does it enter?",
- "a": "When oxygen is present, into the matrix, the fluid-filled space inside the inner membrane.",
- "d": ["When oxygen is present, into the intermembrane space, the narrow space between the two membranes.",
-       "When oxygen is absent, into the matrix, the fluid-filled space inside the inner membrane.",
-       "When oxygen is absent, into the intermembrane space, the narrow space between the two membranes."]},
-"bio15-s4.0.1": {"q": "In the link step in the matrix, what is removed from pyruvate as carbon dioxide, and which carrier picks up the hydrogen?",
- "a": "One carbon atom is removed as one molecule of carbon dioxide, and the hydrogen is picked up by NAD⁺, forming NADH.",
- "d": ["One carbon atom is removed as one molecule of carbon dioxide, and the hydrogen is picked up by FAD, forming FADH₂.",
-       "Two carbon atoms are removed as two molecules of carbon dioxide, and the hydrogen is picked up by NAD⁺, forming NADH.",
-       "Two carbon atoms are removed as two molecules of carbon dioxide, and the hydrogen is picked up by FAD, forming FADH₂."]},
-"bio15-s4.0.2": {"q": "In the link step, what happens to the remaining acetyl group after pyruvate loses a carbon, and what is formed?",
- "a": "The remaining two-carbon acetyl group joins coenzyme A, a carrier molecule, forming acetyl CoA.",
- "d": ["The remaining three-carbon acetyl group joins coenzyme A, a carrier molecule, forming acetyl CoA.",
-       "The remaining two-carbon acetyl group joins a four-carbon compound, the cycle's starting molecule, forming citric acid.",
-       "The remaining three-carbon acetyl group joins a four-carbon compound, the cycle's starting molecule, forming citric acid."]},
-"bio15-s4.0.3": {"q": "How many times does the link step happen per glucose, and what does it produce in total?",
- "a": "It happens twice per glucose, producing 2 CO₂ and 2 NADH.",
- "d": ["It happens twice per glucose, producing 2 CO₂ and 2 ATP.",
-       "It happens once per glucose, producing 2 CO₂ and 2 NADH.",
-       "It happens once per glucose, producing 2 CO₂ and 2 ATP."]},
-"bio15-s4.1.0": {"q": "What is another name for the citric acid cycle, and where in the mitochondrion do its reactions occur?",
- "a": "It is also called the Krebs cycle, a cycle of enzyme-controlled reactions in the matrix of the mitochondrion.",
- "d": ["It is also called the Calvin cycle, a cycle of enzyme-controlled reactions in the matrix of the mitochondrion.",
-       "It is also called the Krebs cycle, a cycle of enzyme-controlled reactions on the cristae of the mitochondrion.",
-       "It is also called the Calvin cycle, a cycle of enzyme-controlled reactions on the cristae of the mitochondrion."]},
-"bio15-s4.1.3": {"q": "How many carbon atoms leave the citric acid cycle per turn, in what form, and what happens to the acetyl carbon?",
- "a": "Two carbon atoms are removed as two molecules of CO₂ per turn, so the carbon of the acetyl group leaves as CO₂.",
- "d": ["One carbon atom is removed as one molecule of CO₂ per turn, so the carbon of the acetyl group leaves as CO₂.",
-       "Two carbon atoms are removed as two molecules of CO₂ per turn, so the carbon of the acetyl group is carried away on NADH.",
-       "One carbon atom is removed as one molecule of CO₂ per turn, so the carbon of the acetyl group is carried away on NADH."]},
-"bio15-s4.1.4": {"q": "In the citric acid cycle, where does the hydrogen removed at several steps end up, and how much ATP is made directly per turn?",
- "a": "The hydrogen is loaded onto NAD⁺, forming NADH, and a small amount of ATP, one per turn, is also made directly.",
- "d": ["The hydrogen is loaded onto NAD⁺, forming NADH, and a small amount of ATP, two per turn, is also made directly.",
-       "The hydrogen is loaded onto FAD, forming FADH₂, and a small amount of ATP, one per turn, is also made directly.",
-       "The hydrogen is loaded onto FAD, forming FADH₂, and a small amount of ATP, two per turn, is also made directly."]},
-"bio15-s4.1.b": {"q": "What does acetyl CoA feed into the citric acid cycle, what happens to its carbon, and why can the cycle keep running?",
- "a": "Its carbon is stripped off as CO₂ and hydrogen is loaded onto carriers; the cycle rebuilds its starting compound every turn, so it keeps running while acetyl CoA arrives.",
- "d": ["Its carbon is stripped off as CO₂ and hydrogen is loaded onto carriers; the cycle uses up its starting compound every turn, so it stops once that compound runs out.",
-       "Its carbon is stripped off as lactic acid and hydrogen is loaded onto carriers; the cycle rebuilds its starting compound every turn, so it keeps running while acetyl CoA arrives.",
-       "Its carbon is stripped off as lactic acid and hydrogen is loaded onto carriers; the cycle uses up its starting compound every turn, so it stops once that compound runs out."]},
-"bio15-s4.2.0": {"q": "What is the electron transport chain made of, and where in the mitochondrion is it found?",
- "a": "A series of electron carriers, protein complexes and mobile carriers, in the inner mitochondrial membrane, especially on the cristae.",
- "d": ["A series of hydrogen carriers, NAD⁺ and coenzyme A, in the inner mitochondrial membrane, especially on the cristae.",
-       "A series of electron carriers, protein complexes and mobile carriers, in the mitochondrial matrix, especially between the cristae.",
-       "A series of hydrogen carriers, NAD⁺ and coenzyme A, in the mitochondrial matrix, especially between the cristae."]},
-"bio15-s4.2.1": {"q": "Which NADH feeds the electron transport chain, and where does it deliver its electrons and protons?",
- "a": "NADH from glycolysis, the link step and the citric acid cycle delivers its high-energy electrons and protons to the start of the chain, releasing NAD⁺.",
- "d": ["NADH from glycolysis alone delivers its high-energy electrons and protons to the start of the chain, releasing NAD⁺.",
-       "NADH from glycolysis, the link step and the citric acid cycle delivers its high-energy electrons and protons to the end of the chain, releasing NAD⁺.",
-       "NADH from the citric acid cycle alone delivers its high-energy electrons and protons to the end of the chain, releasing NAD⁺."]},
-"bio15-s4.2.2": {"q": "As electrons pass along the electron transport chain, what happens to their energy level, and what is the released energy used for?",
- "a": "Electrons pass from carrier to carrier, each at a lower energy level, and the energy released is used to make ATP from ADP and Pi.",
- "d": ["Electrons pass from carrier to carrier, each at a lower energy level, and the energy released is lost entirely as heat.",
-       "Electrons pass from carrier to carrier, each at a higher energy level, and the energy released is used to make ATP from ADP and Pi.",
-       "Electrons pass from carrier to carrier, each at a higher energy level, and the energy released is lost entirely as heat."]},
-"bio15-s4.2.3": {"q": "What role does oxygen play at the end of the electron transport chain, and what does it form?",
- "a": "Oxygen is the final electron acceptor, combining with electrons and protons to form water, the source of the 6H₂O in the equation.",
- "d": ["Oxygen is the final electron acceptor, combining with electrons and protons to form carbon dioxide, the source of the 6CO₂ in the equation.",
-       "Oxygen is the first electron acceptor, combining with electrons and protons to form water, the source of the 6H₂O in the equation.",
-       "Oxygen is the first electron acceptor, combining with electrons and protons to form carbon dioxide, the source of the 6CO₂ in the equation."]},
-"bio15-s5.0.1": {"q": "Describe the inner mitochondrial membrane: how it is folded, what it holds, and how permeable it is to protons.",
- "a": "Folded into cristae that increase surface area; it holds the electron transport chains and ATP synthase, and is impermeable to protons except through ATP synthase.",
- "d": ["Folded into cristae that increase surface area; it holds the enzymes of the citric acid cycle, and is freely permeable to protons.",
-       "Smooth and unfolded, which keeps its surface area small; it holds the electron transport chains and ATP synthase, and is freely permeable to protons.",
-       "Smooth and unfolded, which keeps its surface area small; it holds the enzymes of the citric acid cycle, and is impermeable to protons except through ATP synthase."]},
-"bio16-s1.0.0": {"q": "What is a chromosome made of, and how many genes does it carry?",
- "a": "One long DNA molecule wound around proteins, carrying many genes, the units of inheritance.",
- "d": ["One long protein molecule wound around DNA, carrying many genes, the units of inheritance.",
-       "One long DNA molecule wound around proteins, carrying a single gene, the unit of inheritance.",
-       "One long RNA molecule wound around proteins, carrying a single gene, the unit of inheritance."]},
-"bio16-s1.0.1": {"q": "How do chromosomes look between divisions and before division, and what lets them be seen with a microscope?",
- "a": "Between divisions chromosomes are long, thin chromatin; before division they coil up, becoming short and thick and visible with a light microscope when stained.",
- "d": ["Between divisions chromosomes are long, thin chromatin; before division they coil up, becoming short and thick and visible only with an electron microscope.",
-       "Between divisions chromosomes are short, thick bodies; before division they spread out, becoming long and thin and visible with a light microscope when stained.",
-       "Between divisions chromosomes are short, thick bodies; before division they spread out, becoming long and thin and visible only with an electron microscope."]},
-"bio16-s1.0.2": {"q": "What are homologous chromosomes, and how many such pairs do human body cells contain?",
- "a": "A pair of chromosomes of the same size and shape with the same genes at the same positions, one from each parent, though their alleles may differ; humans have 23 pairs.",
- "d": ["A pair of chromosomes of the same size and shape with the same genes at the same positions, both from the same parent, though their alleles may differ; humans have 46 pairs.",
-       "A pair of chromosomes of the same size and shape with the same genes at the same positions, one from each parent, so their alleles are identical; humans have 46 pairs.",
-       "A pair of chromosomes of the same size and shape with the same genes at the same positions, both from the same parent, so their alleles are identical; humans have 23 pairs."]},
-"bio16-s1.0.3": {"q": "What does diploid mean, and what is the diploid number for human body cells?",
- "a": "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 46 chromosomes.",
- "d": ["One set of chromosomes with no homologous pairs, so human body cells are 2n = 46 chromosomes.",
-       "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 23 pairs.",
-       "One set of chromosomes with no homologous pairs, so human body cells are 2n = 23 pairs."]},
-"bio16-s1.0.4": {"q": "What does haploid mean, and which human cells are haploid, with what number?",
- "a": "One complete set of chromosomes, one from each homologous pair, found in human sperm and egg cells, n = 23.",
- "d": ["One complete set of chromosomes, one from each homologous pair, found in human body cells, n = 46.",
-       "Half of every chromosome, taken from each homologous pair, found in human sperm and egg cells, n = 23.",
-       "Half of every chromosome, taken from each homologous pair, found in human body cells, n = 46."]},
-"bio16-s1.0.5": {"q": "What is the zygote's chromosome number when two gametes fuse, and what does this do to the number between generations?",
- "a": "The zygote is diploid again, 23 + 23 = 46, so the chromosome number stays the same from generation to generation.",
- "d": ["The zygote is diploid again, 23 + 23 = 46, so the chromosome number doubles from generation to generation.",
-       "The zygote is tetraploid, 46 + 46 = 92, so the chromosome number stays the same from generation to generation.",
-       "The zygote is tetraploid, 46 + 46 = 92, so the chromosome number doubles from generation to generation."]},
-"bio16-s1.1.0": {"q": "What is the cell cycle, from when does it start, and when does it end?",
- "a": "The sequence of events in a cell's life, from when it is formed by division until it divides into two daughter cells.",
- "d": ["The sequence of events in a cell's life, from when it is formed by division until it dies.",
-       "The sequence of events in a cell's life, from when it copies its DNA until it divides into two daughter cells.",
-       "The sequence of events in a cell's life, from when it copies its DNA until it dies."]}
+ "bio15-s2.8.5": {
+  "q": "What does the fermentation set-up diagram show, from the flask contents to where the gas goes?",
+  "a": "A conical flask in a water bath with a thermometer, holding glucose solution and yeast under a layer of oil, fitted with a delivery tube into limewater.",
+  "d": [
+   "A conical flask in a water bath with a thermometer, holding glucose solution and yeast under a layer of oil, fitted with a delivery tube into iodine solution.",
+   "A conical flask in a water bath with a thermometer, holding glucose solution and yeast with air bubbled through, fitted with a delivery tube into limewater.",
+   "A conical flask in a water bath with a thermometer, holding glucose solution and yeast with air bubbled through, fitted with a delivery tube into iodine solution."
+  ]
+ },
+ "bio15-s2.8.6": {
+  "q": "What should you do with the fermentation diagram, and which optional control flask can be drawn beside it?",
+  "a": "Label each part, and optionally draw beside it the control flask containing boiled yeast.",
+  "d": [
+   "Label each part, and optionally draw beside it the control flask containing extra oil.",
+   "Label only the flask, and optionally draw beside it the control flask containing boiled yeast.",
+   "Label only the flask, and optionally draw beside it the control flask containing extra oil."
+  ]
+ },
+ "bio15-s3.0.0": {
+  "q": "What does glycolysis mean, where does it occur, how many enzymes control it, and does it need oxygen?",
+  "a": "Sugar splitting; it takes place in the cytoplasm, is controlled by about ten enzymes in sequence, and needs no oxygen.",
+  "d": [
+   "Sugar splitting; it takes place in the cytoplasm, is controlled by about five enzymes in sequence, and needs oxygen.",
+   "Sugar splitting; it takes place in the mitochondrial matrix, is controlled by about ten enzymes in sequence, and needs oxygen.",
+   "Sugar splitting; it takes place in the mitochondrial matrix, is controlled by about five enzymes in sequence, and needs no oxygen."
+  ]
+ },
+ "bio15-s3.0.4": {
+  "q": "In the ATP generation stage of glycolysis, how many ATP are made, and what is the net gain per glucose?",
+  "a": "Four ATP are made as phosphate groups are transferred to ADP, giving a net gain of 2 ATP per glucose.",
+  "d": [
+   "Four ATP are made as phosphate groups are transferred to ADP, giving a net gain of 4 ATP per glucose.",
+   "Six ATP are made as phosphate groups are transferred to ADP, giving a net gain of 2 ATP per glucose.",
+   "Six ATP are made as phosphate groups are transferred to ADP, giving a net gain of 4 ATP per glucose."
+  ]
+ },
+ "bio15-s3.0.5": {
+  "q": "What is the product of glycolysis per glucose, and why can much more energy be released from it later?",
+  "a": "Two molecules of pyruvate per glucose, which still holds most of the glucose energy, so much more can be released later.",
+  "d": [
+   "Two molecules of pyruvate per glucose, which has lost most of the glucose energy, so little more can be released later.",
+   "Four molecules of pyruvate per glucose, which still holds most of the glucose energy, so much more can be released later.",
+   "Four molecules of pyruvate per glucose, which has lost most of the glucose energy, so little more can be released later."
+  ]
+ },
+ "bio15-s4.0.0": {
+  "q": "Under what condition does pyruvate move from the cytoplasm into a mitochondrion, and which region does it enter?",
+  "a": "When oxygen is present, into the matrix, the fluid-filled space inside the inner membrane.",
+  "d": [
+   "When oxygen is present, into the intermembrane space, the narrow space between the two membranes.",
+   "When oxygen is absent, into the matrix, the fluid-filled space inside the inner membrane.",
+   "When oxygen is absent, into the intermembrane space, the narrow space between the two membranes."
+  ]
+ },
+ "bio15-s4.0.1": {
+  "q": "In the link step in the matrix, what is removed from pyruvate as carbon dioxide, and which carrier picks up the hydrogen?",
+  "a": "One carbon atom is removed as one molecule of carbon dioxide, and the hydrogen is picked up by NAD⁺, forming NADH.",
+  "d": [
+   "One carbon atom is removed as one molecule of carbon dioxide, and the hydrogen is picked up by FAD, forming FADH₂.",
+   "Two carbon atoms are removed as two molecules of carbon dioxide, and the hydrogen is picked up by NAD⁺, forming NADH.",
+   "Two carbon atoms are removed as two molecules of carbon dioxide, and the hydrogen is picked up by FAD, forming FADH₂."
+  ]
+ },
+ "bio15-s4.0.2": {
+  "q": "In the link step, what happens to the remaining acetyl group after pyruvate loses a carbon, and what is formed?",
+  "a": "The remaining two-carbon acetyl group joins coenzyme A, a carrier molecule, forming acetyl CoA.",
+  "d": [
+   "The remaining three-carbon acetyl group joins coenzyme A, a carrier molecule, forming acetyl CoA.",
+   "The remaining two-carbon acetyl group joins NAD⁺, a hydrogen carrier molecule, forming NADH.",
+   "The remaining three-carbon acetyl group joins NAD⁺, a hydrogen carrier molecule, forming NADH."
+  ]
+ },
+ "bio15-s4.0.3": {
+  "q": "How many times does the link step happen per glucose, and what does it produce in total?",
+  "a": "It happens twice per glucose, producing 2 CO₂ and 2 NADH.",
+  "d": [
+   "It happens once per glucose, producing 1 CO₂ and 1 NADH.",
+   "It happens twice per glucose, producing 2 CO₂ and 2 ATP.",
+   "It happens once per glucose, producing 1 CO₂ and 1 ATP."
+  ]
+ },
+ "bio15-s4.1.0": {
+  "q": "What is another name for the citric acid cycle, and where in the mitochondrion do its reactions occur?",
+  "a": "It is also called the Krebs cycle, a cycle of enzyme-controlled reactions in the matrix of the mitochondrion.",
+  "d": [
+   "It is also called the Calvin cycle, a cycle of enzyme-controlled reactions in the matrix of the mitochondrion.",
+   "It is also called the Krebs cycle, a cycle of enzyme-controlled reactions on the cristae of the mitochondrion.",
+   "It is also called the Calvin cycle, a cycle of enzyme-controlled reactions on the cristae of the mitochondrion."
+  ]
+ },
+ "bio15-s4.1.3": {
+  "q": "How many carbon atoms leave the citric acid cycle per turn, in what form, and what happens to the acetyl carbon?",
+  "a": "Two carbon atoms are removed as two molecules of CO₂ per turn, so the carbon of the acetyl group leaves as CO₂.",
+  "d": [
+   "One carbon atom is removed as one molecule of CO₂ per turn, so the carbon of the acetyl group leaves as CO₂.",
+   "Two carbon atoms are removed as two molecules of CO₂ per turn, so the carbon of the acetyl group is carried away on NADH.",
+   "One carbon atom is removed as one molecule of CO₂ per turn, so the carbon of the acetyl group is carried away on NADH."
+  ]
+ },
+ "bio15-s4.1.4": {
+  "q": "In the citric acid cycle, where does the hydrogen removed at several steps end up, and how much ATP is made directly per turn?",
+  "a": "The hydrogen is loaded onto NAD⁺, forming NADH, and a small amount of ATP, one per turn, is also made directly.",
+  "d": [
+   "The hydrogen is loaded onto NAD⁺, forming NADH, and a small amount of ATP, two per turn, is also made directly.",
+   "The hydrogen is loaded onto FAD, forming FADH₂, and a small amount of ATP, one per turn, is also made directly.",
+   "The hydrogen is loaded onto FAD, forming FADH₂, and a small amount of ATP, two per turn, is also made directly."
+  ]
+ },
+ "bio15-s4.1.b": {
+  "q": "Why is acetyl CoA the fuel for the citric acid cycle, what happens to its carbon, and why can the cycle keep running?",
+  "a": "Its carbon is stripped off as CO₂ and hydrogen is loaded onto carriers; the cycle rebuilds its starting compound every turn, so it keeps running while acetyl CoA arrives.",
+  "d": [
+   "Its carbon is stripped off as CO₂ and hydrogen is loaded onto carriers; the cycle uses up its starting compound every turn, so it stops once that compound runs out.",
+   "Its carbon is stripped off as lactic acid and hydrogen is loaded onto carriers; the cycle rebuilds its starting compound every turn, so it keeps running while acetyl CoA arrives.",
+   "Its carbon is stripped off as lactic acid and hydrogen is loaded onto carriers; the cycle uses up its starting compound every turn, so it stops once that compound runs out."
+  ]
+ },
+ "bio15-s4.2.0": {
+  "q": "What is the electron transport chain made of, and where in the mitochondrion is it found?",
+  "a": "A series of electron carriers, protein complexes and mobile carriers, in the inner mitochondrial membrane, especially on the cristae.",
+  "d": [
+   "A series of hydrogen carriers, NAD⁺ and coenzyme A, in the inner mitochondrial membrane, especially on the cristae.",
+   "A series of electron carriers, protein complexes and mobile carriers, in the mitochondrial matrix, especially between the cristae.",
+   "A series of hydrogen carriers, NAD⁺ and coenzyme A, in the mitochondrial matrix, especially between the cristae."
+  ]
+ },
+ "bio15-s4.2.1": {
+  "q": "Which NADH feeds the electron transport chain, and where does it deliver its electrons and protons?",
+  "a": "NADH from glycolysis, the link step and the citric acid cycle delivers its high-energy electrons and protons to the start of the chain, releasing NAD⁺.",
+  "d": [
+   "NADH from glycolysis, the link step and the citric acid cycle delivers its high-energy electrons and protons to the end of the chain, releasing NAD⁺.",
+   "NADH from fermentation, the light reactions and the Calvin cycle delivers its high-energy electrons and protons to the start of the chain, releasing NAD⁺.",
+   "NADH from fermentation, the light reactions and the Calvin cycle delivers its high-energy electrons and protons to the end of the chain, releasing NAD⁺."
+  ]
+ },
+ "bio15-s4.2.2": {
+  "q": "As electrons pass along the electron transport chain, what happens to their energy level, and what is the released energy used for?",
+  "a": "Electrons pass from carrier to carrier, each at a lower energy level, and the energy released is used to make ATP from ADP and Pi.",
+  "d": [
+   "Electrons pass from carrier to carrier, each at a lower energy level, and the energy released is used to split water into hydrogen and oxygen.",
+   "Electrons pass from carrier to carrier, each at a higher energy level, and the energy released is used to make ATP from ADP and Pi.",
+   "Electrons pass from carrier to carrier, each at a higher energy level, and the energy released is used to split water into hydrogen and oxygen."
+  ]
+ },
+ "bio15-s4.2.3": {
+  "q": "What role does oxygen play at the end of the electron transport chain, and what does it form?",
+  "a": "Oxygen is the final electron acceptor, combining with electrons and protons to form water, the source of the 6H₂O in the equation.",
+  "d": [
+   "Oxygen is the final electron acceptor, combining with electrons and protons to form carbon dioxide, the source of the 6CO₂ in the equation.",
+   "Oxygen is the first electron acceptor, combining with electrons and protons to form water, the source of the 6H₂O in the equation.",
+   "Oxygen is the first electron acceptor, combining with electrons and protons to form carbon dioxide, the source of the 6CO₂ in the equation."
+  ]
+ },
+ "bio15-s5.0.1": {
+  "q": "Describe the inner mitochondrial membrane: how it is folded, what it holds, and how permeable it is to protons.",
+  "a": "Folded into cristae that increase surface area; it holds the electron transport chains and ATP synthase, and is impermeable to protons except through ATP synthase.",
+  "d": [
+   "Folded into cristae that increase surface area; it holds the enzymes of the citric acid cycle, and is freely permeable to protons.",
+   "Smooth and unfolded, which keeps its surface area small; it holds the electron transport chains and ATP synthase, and is freely permeable to protons.",
+   "Smooth and unfolded, which keeps its surface area small; it holds the enzymes of the citric acid cycle, and is impermeable to protons except through ATP synthase."
+  ]
+ },
+ "bio16-s1.0.0": {
+  "q": "What is a chromosome made of, and how many genes does it carry?",
+  "a": "One long DNA molecule wound around proteins, carrying many genes, the units of inheritance.",
+  "d": [
+   "One long protein molecule wound around DNA, carrying many genes, the units of inheritance.",
+   "One long DNA molecule wound around proteins, carrying a single gene, the unit of inheritance.",
+   "One long protein molecule wound around DNA, carrying a single gene, the unit of inheritance."
+  ]
+ },
+ "bio16-s1.0.1": {
+  "q": "How do chromosomes look between divisions and before division, and what lets them be seen with a microscope?",
+  "a": "Between divisions chromosomes are long, thin chromatin; before division they coil up, becoming short and thick and visible with a light microscope when stained.",
+  "d": [
+   "Between divisions chromosomes are long, thin chromatin; before division they coil up, becoming short and thick and visible only with an electron microscope.",
+   "Between divisions chromosomes are short, thick bodies; before division they spread out, becoming long and thin and visible with a light microscope when stained.",
+   "Between divisions chromosomes are short, thick bodies; before division they spread out, becoming long and thin and visible only with an electron microscope."
+  ]
+ },
+ "bio16-s1.0.2": {
+  "q": "What are homologous chromosomes, and how many such pairs do human body cells contain?",
+  "a": "A pair of chromosomes of the same size and shape with the same genes at the same positions, one from each parent, though their alleles may differ; humans have 23 pairs.",
+  "d": [
+   "A pair of chromosomes of the same size and shape with the same genes at the same positions, both from the same parent, though their alleles may differ; humans have 46 pairs.",
+   "A pair of chromosomes of the same size and shape with the same genes at the same positions, one from each parent, so their alleles are identical; humans have 46 pairs.",
+   "A pair of chromosomes of the same size and shape with the same genes at the same positions, both from the same parent, so their alleles are identical; humans have 23 pairs."
+  ]
+ },
+ "bio16-s1.0.3": {
+  "q": "What does diploid mean, and what is the diploid number for human body cells?",
+  "a": "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 46 chromosomes.",
+  "d": [
+   "One set of chromosomes with no homologous pairs, so human body cells are 2n = 46 chromosomes.",
+   "Two sets of chromosomes lying in homologous pairs, so human body cells are 2n = 23 pairs.",
+   "One set of chromosomes with no homologous pairs, so human body cells are 2n = 23 pairs."
+  ]
+ },
+ "bio16-s1.0.4": {
+  "q": "What does haploid mean, and which human cells are haploid, with what number?",
+  "a": "One complete set of chromosomes, one from each homologous pair, found in human sperm and egg cells, n = 23.",
+  "d": [
+   "One complete set of chromosomes, one from each homologous pair, found in human body cells, n = 46.",
+   "Half of every chromosome, taken from each homologous pair, found in human sperm and egg cells, n = 23.",
+   "Half of every chromosome, taken from each homologous pair, found in human body cells, n = 46."
+  ]
+ },
+ "bio16-s1.0.5": {
+  "q": "What is the zygote's chromosome number when two gametes fuse, and what does this do to the number between generations?",
+  "a": "The zygote is diploid again, 23 + 23 = 46, so the chromosome number stays the same from generation to generation.",
+  "d": [
+   "The zygote is diploid again, 23 + 23 = 46, so the chromosome number doubles from generation to generation.",
+   "The zygote is tetraploid, 46 + 46 = 92, so the chromosome number stays the same from generation to generation.",
+   "The zygote is tetraploid, 46 + 46 = 92, so the chromosome number doubles from generation to generation."
+  ]
+ },
+ "bio16-s1.1.0": {
+  "q": "What is the cell cycle, from when does it start, and when does it end?",
+  "a": "The sequence of events in a cell's life, from when it is formed by division until it divides into two daughter cells.",
+  "d": [
+   "The sequence of events in a cell's life, from when it is formed by division until it dies.",
+   "The sequence of events in a cell's life, from when it copies its DNA until it divides into two daughter cells.",
+   "The sequence of events in a cell's life, from when it copies its DNA until it dies."
+  ]
+ }
 }

@@ -1,127 +1,227 @@
 {
-"econ7-s2.10.0": {"q": "What is legislation as a way to change behaviour, and which workplace ban has been in force in Ireland since 2004?",
- "a": "Laws that ban, limit or require, such as the smoking ban in workplaces, in force in Ireland since 2004.",
- "d": ["Laws that ban, limit or require, such as the smoking ban in workplaces, in force in Ireland since 2014.",
-       "Laws that tax, limit or subsidise, such as the smoking ban in workplaces, in force in Ireland since 2004.",
-       "Laws that tax, limit or subsidise, such as the smoking ban in workplaces, in force in Ireland since 2014."]},
-"econ7-s2.10.1": {"q": "Which laws restrict advertising near schools, and which product carries the example of a required health warning?",
- "a": "They prohibit fast food advertising near schools and require labelling and warnings, such as health warnings on alcohol.",
- "d": ["They prohibit fast food advertising near schools and require labelling and warnings, such as health warnings on fast food.",
-       "They prohibit tobacco advertising near schools and require labelling and warnings, such as health warnings on alcohol.",
-       "They prohibit tobacco advertising near schools and require labelling and warnings, such as health warnings on fast food."]},
-"econ7-s2.10.2": {"q": "What problem do advertising campaigns and school programmes overcome, and how do they change behaviour?",
- "a": "They overcome information failure, where consumers do not know the full facts, by giving them information through campaigns and school programmes.",
- "d": ["They overcome information failure, where consumers do not know the full facts, by rewarding them through grants and tax reliefs.",
-       "They overcome negative externalities, where costs fall on third parties, by giving consumers information through campaigns and school programmes.",
-       "They overcome negative externalities, where costs fall on third parties, by rewarding consumers through grants and tax reliefs."]},
-"econ7-s2.10.3": {"q": "Which incentive tool punishes offences such as motoring offences, while grants, tax reliefs and schemes reward good behaviour?",
- "a": "Fines, which punish offences such as motoring offences.",
- "d": ["Licensing, which punishes offences such as motoring offences.",
-       "Product standards, which punish offences such as motoring offences.",
-       "Age limits, which punish offences such as motoring offences."]},
-"econ7-s2.10.b": {"q": "How do laws and information campaigns change behaviour, and which tool does the specification name beside them as a minimum?",
- "a": "They change behaviour without directly setting a price, and are named as a minimum tool alongside taxation.",
- "d": ["They change behaviour by directly setting a price, and are named as a minimum tool alongside taxation.",
-       "They change behaviour without directly setting a price, and are named as a minimum tool alongside subsidies.",
-       "They change behaviour by directly setting a price, and are named as a minimum tool alongside subsidies."]},
-"econ7-s2.11.1": {"q": "In evaluating an intervention, what does the efficiency test ask, and what new distortions might appear?",
- "a": "Whether it fixes the market failure or creates a new distortion, such as a shortage, a surplus or a black market.",
- "d": ["Whether it fixes the market failure or creates a new cost, such as lost revenue, enforcement costs or opportunity cost.",
-       "Whether it protects low-income households or creates a new distortion, such as a shortage, a surplus or a black market.",
-       "Whether it protects low-income households or creates a new cost, such as lost revenue, enforcement costs or opportunity cost."]},
-"econ7-s2.11.3": {"q": "In evaluating an intervention, what does the cost test count, and what is added to it?",
- "a": "The revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the opportunity cost.",
- "d": ["The revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the long-run elasticity.",
-       "The revenue gained or saved, such as a tax's yield or lower enforcement costs, plus the opportunity cost.",
-       "The revenue gained or saved, such as a tax's yield or lower enforcement costs, plus the long-run elasticity."]},
-"econ7-s2.11.5": {"q": "What does the alternatives test ask when evaluating an intervention, and how might a measure work best?",
- "a": "Whether another tool may do better, such as a tax versus a subsidy, and a measure may work best in combination.",
- "d": ["Whether another tool may do better, such as a tax versus a subsidy, and a measure may work best on its own.",
-       "Whether the same tool may do better with stronger enforcement, such as a tax with tougher penalties, and a measure may work best in combination.",
-       "Whether the same tool may do better with stronger enforcement, such as a tax with tougher penalties, and a measure may work best on its own."]},
-"econ7-s2.11.6": {"q": "What is the recommended answer shape for evaluating an intervention, in order?",
- "a": "Name the tool, show its effect on price and quantity, give a benefit and a cost, then judge with reasons.",
- "d": ["Define the market failure, give a benefit and a cost, show its effect on price and quantity, then judge with reasons.",
-       "Define the market failure, show its effect on price and quantity, give a benefit and a cost, then restate the facts.",
-       "Name the tool, give a benefit and a cost, show its effect on price and quantity, then restate the facts."]},
-"econ7-s2.11.b": {"q": "What does evaluating an intervention mean, and how many checklists does it use across the tools a question names?",
- "a": "Judging whether it works and what it costs, using the same checklist for any tool the question names.",
- "d": ["Judging whether it works and what it costs, using a different checklist for each tool the question names.",
-       "Judging who pays and what it earns, using the same checklist for any tool the question names.",
-       "Judging who pays and what it earns, using a different checklist for each tool the question names."]},
-"econ8-s1.5.0": {"q": "What two features define oligopoly: who holds the output (concentration ratio), and how each firm's decisions relate to rivals?",
- "a": "A few large firms hold most of the output, giving a high concentration ratio, and each firm's decision depends on the likely reaction of its rivals.",
- "d": ["A few large firms hold most of the output, giving a high concentration ratio, and each firm's decision is independent of its rivals' reactions.",
-       "Many small firms share the output, giving a low concentration ratio, and each firm's decision depends on the likely reaction of its rivals.",
-       "Many small firms share the output, giving a low concentration ratio, and each firm's decision is independent of its rivals' reactions."]},
-"econ8-s2.6.0": {"q": "What is productive efficiency in perfect competition, and when is it achieved?",
- "a": "Producing at the lowest possible average cost, the minimum of AC, which is achieved in the long run.",
- "d": ["Producing at the lowest possible average cost, the minimum of AC, which is achieved in the short run.",
-       "Producing at the output where price equals the marginal cost, P = MC, which is achieved in the long run.",
-       "Producing at the output where price equals the marginal cost, P = MC, which is achieved in the short run."]},
-"econ8-s2.6.1": {"q": "What does allocative efficiency mean, and what does it ensure about the goods made?",
- "a": "Price equals marginal cost, so resources make goods that consumers value at least as much as the cost of the extra unit.",
- "d": ["Price equals marginal cost, so resources make every good at the lowest possible average cost for each unit of output.",
-       "Price equals the minimum of average cost, so resources make goods that consumers value at least as much as the cost of the extra unit.",
-       "Price equals the minimum of average cost, so resources make every good at the lowest possible average cost for each unit of output."]},
-"econ8-s3.0.0": {"q": "When does a monopoly exist, and how does the firm relate to the industry?",
- "a": "When there is only one firm in the industry, so the firm is the industry and the sole supplier of the good.",
- "d": ["When there is only one firm in the industry, so the firm has the largest share while small rivals still supply the good.",
-       "When a firm is a price maker in the industry, so the firm is the industry and the sole supplier of the good.",
-       "When a firm is a price maker in the industry, so the firm has the largest share while small rivals still supply the good."]},
-"econ8-s4.0.4": {"q": "Which businesses are given as examples of monopolistic competition?",
- "a": "Restaurants, takeaway outlets, hair and beauty businesses, coffee shops and gyms.",
- "d": ["Banks, electricity suppliers, supermarkets, mobile phone companies, broadband providers and insurers.",
-       "Wheat farms, potato growers, egg producers, dairy farms and fish markets.",
-       "Water supply, the national electricity grid, rail infrastructure, postal delivery and lighthouses."]},
-"econ8-s4.0.b": {"q": "What is the structure of monopolistic competition, and why does each firm have some power over its own price?",
- "a": "Many firms, each selling a slightly different product, which gives each firm a small amount of power over its own price.",
- "d": ["Many firms, each selling an identical product, which gives each firm no power over its own price.",
-       "A few large firms, each selling a slightly different product, which gives each firm a small amount of power over its own price.",
-       "A few large firms, each selling an identical product, which gives each firm no power over its own price."]},
-"econ8-s4.2.0": {"q": "When supernormal profit attracts new firms in monopolistic competition, what happens to each existing firm's demand curve (AR)?",
- "a": "New firms take some of its customers, so its demand curve (AR) shifts left and becomes more elastic.",
- "d": ["New firms take some of its customers, so its demand curve (AR) shifts left and becomes less elastic.",
-       "New firms take some of its customers, so its demand curve (AR) shifts right and becomes more elastic.",
-       "New firms take some of its customers, so its demand curve (AR) shifts right and becomes less elastic."]},
-"econ8-s4.2.1": {"q": "In long-run equilibrium in monopolistic competition, how does AR relate to AC at the profit-maximising output, and what profit results?",
- "a": "AR is tangent to AC at the output where MC = MR, so AR = AC and the firm earns only normal profit.",
- "d": ["AR is tangent to AC at the output where AR = MC, so AR = AC and the firm earns only normal profit.",
-       "AR lies above AC at the output where MC = MR, so AR exceeds AC and the firm earns supernormal profit.",
-       "AR lies above AC at the output where AR = MC, so AR exceeds AC and the firm earns supernormal profit."]},
-"econ8-s4.2.2": {"q": "Where does the long-run tangency point T lie on AC in monopolistic competition, and what does that mean for the firm?",
- "a": "T lies on the falling part of AC, left of its lowest point, so the firm has excess capacity.",
- "d": ["T lies on the falling part of AC, left of its lowest point, so the firm is productively efficient.",
-       "T lies on the rising part of AC, right of its lowest point, so the firm has excess capacity.",
-       "T lies on the rising part of AC, right of its lowest point, so the firm is productively efficient."]},
-"econ8-s4.2.b": {"q": "Why does supernormal profit not last in monopolistic competition, and how long do new firms keep arriving?",
- "a": "There are no barriers to entry, so new firms arrive until the profit is gone.",
- "d": ["There are no barriers to entry, so new firms arrive until price equals the minimum of AC.",
-       "Firms cut prices to deter rivals, so new firms arrive until the profit is gone.",
-       "Firms cut prices to deter rivals, so new firms arrive until price equals the minimum of AC."]},
-"econ8-s4.3.0": {"q": "What is the case that monopolistic competition wastes resources: what raises costs, and how does output compare with the minimum of AC?",
- "a": "Costs are higher than necessary because of advertising, and output is below the output at the minimum of AC.",
- "d": ["Costs are higher than necessary because of advertising, and output is above the output at the minimum of AC.",
-       "Costs are higher than necessary because of innovation, and output is below the output at the minimum of AC.",
-       "Costs are higher than necessary because of innovation, and output is above the output at the minimum of AC."]},
-"econ8-s4.3.1": {"q": "What is the argument against saying monopolistic competition wastes resources, and what does it say about innovation spending?",
- "a": "There is variety and innovation, so a firm's investment in innovation that increases sales may not be wasteful.",
- "d": ["There is variety and innovation, so a firm's investment in innovation that increases sales is still wasteful because it raises costs.",
-       "There are lower prices and economies of scale, so a firm's investment in innovation that increases sales may not be wasteful.",
-       "There are lower prices and economies of scale, so a firm's investment in innovation that increases sales is still wasteful because it raises costs."]},
-"econ8-s4.3.4": {"q": "What do monopolistic competition and perfect competition share in long-run profit and in entry?",
- "a": "Both earn normal profit in the long run and have free entry.",
- "d": ["Both earn supernormal profit in the long run and have free entry.",
-       "Both earn normal profit in the long run and have barriers to entry.",
-       "Both earn supernormal profit in the long run and have barriers to entry."]},
-"econ8-s4.3.5": {"q": "In the long run, how does a monopolistically competitive firm's price compare with MC and its output with the minimum-AC output, and what efficiency results?",
- "a": "Price is above MC and output is below the minimum-AC output, so it is neither allocatively nor productively efficient.",
- "d": ["Price is above MC and output is at the minimum-AC output, so it is productively but not allocatively efficient.",
-       "Price equals MC and output is below the minimum-AC output, so it is allocatively but not productively efficient.",
-       "Price equals MC and output is at the minimum-AC output, so it is both allocatively and productively efficient."]},
-"econ8-s4.3.b": {"q": "What does monopolistic competition give consumers, and what two questions does its evaluation ask?",
- "a": "Variety, but at a cost; evaluation asks whether firms waste resources and how it compares with perfect competition.",
- "d": ["Variety, but at a cost; evaluation asks whether firms earn supernormal profit and how it compares with monopoly.",
-       "Lower prices and higher output; evaluation asks whether firms waste resources and how it compares with perfect competition.",
-       "Lower prices and higher output; evaluation asks whether firms earn supernormal profit and how it compares with monopoly."]}
+ "econ7-s2.10.0": {
+  "q": "What is legislation as a way to change behaviour, and which workplace ban has been in force in Ireland since 2004?",
+  "a": "Laws that ban, limit or require, such as the smoking ban in workplaces, in force in Ireland since 2004.",
+  "d": [
+   "Laws that ban, limit or require, such as the smoking ban in workplaces, in force in Ireland since 2014.",
+   "Laws that tax, limit or subsidise, such as the smoking ban in workplaces, in force in Ireland since 2004.",
+   "Laws that tax, limit or subsidise, such as the smoking ban in workplaces, in force in Ireland since 2014."
+  ]
+ },
+ "econ7-s2.10.1": {
+  "q": "What advertising do other laws prohibit near schools, and which product carries the example of a required health warning?",
+  "a": "They prohibit fast food advertising near schools and require labelling and warnings, such as health warnings on alcohol.",
+  "d": [
+   "They prohibit fast food advertising near schools and require labelling and warnings, such as health warnings on fast food.",
+   "They prohibit alcohol advertising near schools and require labelling and warnings, such as health warnings on alcohol.",
+   "They prohibit alcohol advertising near schools and require labelling and warnings, such as health warnings on fast food."
+  ]
+ },
+ "econ7-s2.10.2": {
+  "q": "What problem do advertising campaigns and school programmes overcome, and how do they change behaviour?",
+  "a": "They overcome information failure, where consumers do not know the full facts, by giving them information through campaigns and school programmes.",
+  "d": [
+   "They overcome information failure, where consumers do not know the full facts, by rewarding them through grants and tax reliefs.",
+   "They overcome negative externalities, where costs fall on third parties, by giving consumers information through campaigns and school programmes.",
+   "They overcome negative externalities, where costs fall on third parties, by rewarding consumers through grants and tax reliefs."
+  ]
+ },
+ "econ7-s2.10.3": {
+  "q": "Which incentive tool punishes offences such as motoring offences, while grants, tax reliefs and schemes reward good behaviour?",
+  "a": "Fines, which punish offences such as motoring offences.",
+  "d": [
+   "Licensing, which punishes offences such as motoring offences.",
+   "Product standards, which punish offences such as motoring offences.",
+   "Age limits, which punish offences such as motoring offences."
+  ]
+ },
+ "econ7-s2.10.b": {
+  "q": "How do laws and information campaigns change behaviour, and which tool does the specification name beside them as a minimum?",
+  "a": "They change behaviour without directly setting a price, and are named as a minimum tool alongside taxation.",
+  "d": [
+   "They change behaviour by directly setting a price, and are named as a minimum tool alongside taxation.",
+   "They change behaviour without directly setting a price, and are named as a minimum tool alongside subsidies.",
+   "They change behaviour by directly setting a price, and are named as a minimum tool alongside subsidies."
+  ]
+ },
+ "econ7-s2.11.1": {
+  "q": "In evaluating an intervention, what does the efficiency test ask, and what new distortions might appear?",
+  "a": "Whether it fixes the market failure or creates a new distortion, such as a shortage, a surplus or a black market.",
+  "d": [
+   "Whether it fixes the market failure or creates a new cost, such as lost revenue, enforcement costs or opportunity cost.",
+   "Whether it protects low-income households or creates a new distortion, such as a shortage, a surplus or a black market.",
+   "Whether it protects low-income households or creates a new cost, such as lost revenue, enforcement costs or opportunity cost."
+  ]
+ },
+ "econ7-s2.11.3": {
+  "q": "In evaluating an intervention, what does the cost test count, and what is added to it?",
+  "a": "The revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the opportunity cost.",
+  "d": [
+   "The revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the long-run elasticity.",
+   "The revenue gained or saved, such as a tax's yield or lower enforcement costs, plus the opportunity cost.",
+   "The revenue gained or saved, such as a tax's yield or lower enforcement costs, plus the long-run elasticity."
+  ]
+ },
+ "econ7-s2.11.5": {
+  "q": "What does the alternatives test ask when evaluating an intervention, and how might a measure work best?",
+  "a": "Whether another tool may do better, such as a tax versus a subsidy, and a measure may work best in combination.",
+  "d": [
+   "Whether another tool may do better, such as a tax versus a subsidy, and a measure may work best on its own.",
+   "Whether the same tool may do better with tougher penalties, such as a higher tax, and a measure may work best in combination.",
+   "Whether the same tool may do better with tougher penalties, such as a higher tax, and a measure may work best on its own."
+  ]
+ },
+ "econ7-s2.11.6": {
+  "q": "What is the recommended answer shape for evaluating an intervention, in order?",
+  "a": "Name the tool, show its effect on price and quantity, give a benefit and a cost, then judge with reasons.",
+  "d": [
+   "Define the market failure, give a benefit and a cost, show its effect on price and quantity, then judge with reasons.",
+   "Define the market failure, show its effect on price and quantity, give a benefit and a cost, then restate the facts.",
+   "Name the tool, give a benefit and a cost, show its effect on price and quantity, then restate the facts."
+  ]
+ },
+ "econ7-s2.11.b": {
+  "q": "What does evaluating an intervention mean, and how many checklists does it use across the tools a question names?",
+  "a": "Judging whether it works and what it costs, using the same checklist for any tool the question names.",
+  "d": [
+   "Judging whether it works and what it costs, using a different checklist for each tool the question names.",
+   "Judging who pays and what it earns, using the same checklist for any tool the question names.",
+   "Judging who pays and what it earns, using a different checklist for each tool the question names."
+  ]
+ },
+ "econ8-s1.5.0": {
+  "q": "What two features define oligopoly: who holds the output (concentration ratio), and how each firm's decisions relate to rivals?",
+  "a": "A few large firms hold most of the output, giving a high concentration ratio, and each firm's decision depends on the likely reaction of its rivals.",
+  "d": [
+   "A few large firms hold most of the output, giving a high concentration ratio, and each firm's decision is independent of its rivals' reactions.",
+   "Many small firms share the output, giving a low concentration ratio, and each firm's decision depends on the likely reaction of its rivals.",
+   "Many small firms share the output, giving a low concentration ratio, and each firm's decision is independent of its rivals' reactions."
+  ]
+ },
+ "econ8-s2.6.0": {
+  "q": "What is productive efficiency in perfect competition, and when is it achieved?",
+  "a": "Producing at the lowest possible average cost, the minimum of AC, which is achieved in the long run.",
+  "d": [
+   "Producing at the lowest possible average cost, the minimum of AC, which is achieved in the short run.",
+   "Producing at the output where price equals the marginal cost, P = MC, which is achieved in the long run.",
+   "Producing at the output where price equals the marginal cost, P = MC, which is achieved in the short run."
+  ]
+ },
+ "econ8-s2.6.1": {
+  "q": "What does allocative efficiency mean, and what does it ensure about the goods made?",
+  "a": "Price equals marginal cost, so resources make goods that consumers value at least as much as the cost of the extra unit.",
+  "d": [
+   "Price equals marginal cost, so resources make every good at the lowest possible average cost for each unit of output.",
+   "Price equals the minimum of average cost, so resources make goods that consumers value at least as much as the cost of the extra unit.",
+   "Price equals the minimum of average cost, so resources make every good at the lowest possible average cost for each unit of output."
+  ]
+ },
+ "econ8-s3.0.0": {
+  "q": "When does a monopoly exist, and how does the firm relate to the industry?",
+  "a": "When there is only one firm in the industry, so the firm is the industry and the sole supplier of the good.",
+  "d": [
+   "When there are two firms in the industry, so the two firms are the industry and the joint suppliers of the good.",
+   "When a few large firms dominate the industry, so the firms are the industry and the main suppliers of the good.",
+   "When many small firms sell in the industry, so the firms are the industry and the suppliers of the good."
+  ]
+ },
+ "econ8-s4.0.4": {
+  "q": "Which businesses are given as examples of monopolistic competition?",
+  "a": "Restaurants, takeaway outlets, hair and beauty businesses, coffee shops and gyms.",
+  "d": [
+   "Banks, electricity suppliers, supermarkets, mobile phone companies, broadband providers and insurers.",
+   "Wheat farms, potato growers, egg producers, dairy farms and fish markets.",
+   "Water supply, the national electricity grid, rail infrastructure, postal delivery and lighthouses."
+  ]
+ },
+ "econ8-s4.0.b": {
+  "q": "What is the structure of monopolistic competition, and why does each firm have some power over its own price?",
+  "a": "Many firms, each selling a slightly different product, which gives each firm a small amount of power over its own price.",
+  "d": [
+   "Many firms, each selling an identical product, which gives each firm no power over its own price.",
+   "A few large firms, each selling a slightly different product, which gives each firm a small amount of power over its own price.",
+   "A few large firms, each selling an identical product, which gives each firm no power over its own price."
+  ]
+ },
+ "econ8-s4.2.0": {
+  "q": "When supernormal profit attracts new firms in monopolistic competition, what happens to each existing firm's demand curve (AR)?",
+  "a": "New firms take some of its customers, so its demand curve (AR) shifts left and becomes more elastic.",
+  "d": [
+   "New firms take some of its customers, so its demand curve (AR) shifts left and becomes less elastic.",
+   "New firms take some of its customers, so its demand curve (AR) shifts right and becomes more elastic.",
+   "New firms take some of its customers, so its demand curve (AR) shifts right and becomes less elastic."
+  ]
+ },
+ "econ8-s4.2.1": {
+  "q": "In long-run equilibrium in monopolistic competition, how does AR relate to AC at the profit-maximising output, and what profit results?",
+  "a": "AR is tangent to AC at the output where MC = MR, so AR = AC and the firm earns only normal profit.",
+  "d": [
+   "AR is tangent to AC at the output where AR = MC, so AR = AC and the firm earns only normal profit.",
+   "AR lies above AC at the output where MC = MR, so AR exceeds AC and the firm earns supernormal profit.",
+   "AR lies above AC at the output where AR = MC, so AR exceeds AC and the firm earns supernormal profit."
+  ]
+ },
+ "econ8-s4.2.2": {
+  "q": "Where does the long-run tangency point T lie on AC in monopolistic competition, and what does that mean for the firm?",
+  "a": "T lies on the falling part of AC, left of its lowest point, so the firm has excess capacity.",
+  "d": [
+   "T lies on the falling part of AC, left of its lowest point, so the firm is productively efficient.",
+   "T lies on the rising part of AC, right of its lowest point, so the firm has excess capacity.",
+   "T lies on the rising part of AC, right of its lowest point, so the firm is productively efficient."
+  ]
+ },
+ "econ8-s4.2.b": {
+  "q": "Why does supernormal profit not last in monopolistic competition, and how long do new firms keep arriving?",
+  "a": "There are no barriers to entry, so new firms arrive until the profit is gone.",
+  "d": [
+   "There are no barriers to entry, so new firms arrive until price equals the minimum of AC.",
+   "Firms cut prices to deter rivals, so new firms arrive until the profit is gone.",
+   "Firms cut prices to deter rivals, so new firms arrive until price equals the minimum of AC."
+  ]
+ },
+ "econ8-s4.3.0": {
+  "q": "What is the case that monopolistic competition wastes resources: what raises costs, and how does output compare with the minimum of AC?",
+  "a": "Costs are higher than necessary because of advertising, and output is below the output at the minimum of AC.",
+  "d": [
+   "Costs are higher than necessary because of advertising, and output is above the output at the minimum of AC.",
+   "Costs are higher than necessary because of innovation, and output is below the output at the minimum of AC.",
+   "Costs are higher than necessary because of innovation, and output is above the output at the minimum of AC."
+  ]
+ },
+ "econ8-s4.3.1": {
+  "q": "What is the argument against saying monopolistic competition wastes resources, and what does it say about innovation spending?",
+  "a": "There is variety and innovation, so a firm's investment in innovation that increases sales may not be wasteful.",
+  "d": [
+   "There is variety and innovation, so a firm's investment in innovation that increases sales is still wasteful because it raises costs.",
+   "There are lower prices and economies of scale, so a firm's investment in innovation that increases sales may not be wasteful.",
+   "There are lower prices and economies of scale, so a firm's investment in innovation that increases sales is still wasteful because it raises costs."
+  ]
+ },
+ "econ8-s4.3.4": {
+  "q": "What do monopolistic competition and perfect competition share in long-run profit and in entry?",
+  "a": "Both earn normal profit in the long run and have free entry.",
+  "d": [
+   "Both earn supernormal profit in the long run and have free entry.",
+   "Both earn normal profit in the long run and have barriers to entry.",
+   "Both earn supernormal profit in the long run and have barriers to entry."
+  ]
+ },
+ "econ8-s4.3.5": {
+  "q": "In the long run, how does a monopolistically competitive firm's price compare with MC and its output with the minimum-AC output, and what efficiency results?",
+  "a": "Price is above MC and output is below the minimum-AC output, so it is neither allocatively nor productively efficient.",
+  "d": [
+   "Price is above MC and output is at the minimum-AC output, so it is productively but not allocatively efficient.",
+   "Price equals MC and output is below the minimum-AC output, so it is allocatively but not productively efficient.",
+   "Price equals MC and output is at the minimum-AC output, so it is both allocatively and productively efficient."
+  ]
+ },
+ "econ8-s4.3.b": {
+  "q": "What does monopolistic competition give consumers, and what two questions does its evaluation ask?",
+  "a": "Variety, but at a cost; evaluation asks whether firms waste resources and how it compares with perfect competition.",
+  "d": [
+   "Variety, but at a cost; evaluation asks whether firms earn supernormal profit and how it compares with monopoly.",
+   "Lower prices and higher output; evaluation asks whether firms waste resources and how it compares with perfect competition.",
+   "Lower prices and higher output; evaluation asks whether firms earn supernormal profit and how it compares with monopoly."
+  ]
+ }
 }

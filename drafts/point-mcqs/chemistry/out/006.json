@@ -1,119 +1,227 @@
 {
-"chem3-s1.10.2": {"q": "What hazard do barium salts pose in the flame test, and what precaution is taken?",
- "a": "Barium salts are toxic, so wash hands after handling them and do not ingest them.",
- "d": ["Barium salts are toxic, so wear gloves and use only a small volume of them.",
-       "Barium salts are corrosive, so wash hands after handling them and do not ingest them.",
-       "Barium salts are corrosive, so wear gloves and use only a small volume of them."]},
-"chem3-s1.10.3": {"q": "What safety precaution applies to the hot wire in the flame test, and why?",
- "a": "Keep the hot wire away from the skin, because it can burn.",
- "d": ["Keep the hot wire away from the skin, because it can release toxic fumes.",
-       "Keep the hot wire away from the eyes, because it can burn.",
-       "Keep the hot wire away from the eyes, because it can release toxic fumes."]},
-"chem3-s1.10.4": {"q": "What conclusion is drawn when the observed flame colour is compared with the reference flame colours?",
- "a": "A flame colour that matches a reference colour in the list identifies the metal in the salt.",
- "d": ["A flame colour that matches a reference colour in the list identifies the anion in the salt.",
-       "A flame colour that is brighter than any reference colour in the list identifies the metal in the salt.",
-       "A flame colour that is brighter than any reference colour in the list identifies the anion in the salt."]},
-"chem3-s1.10.6": {"q": "In the flame-test diagram, what holds the salt, where is it held in the flame, and what is labelled?",
- "a": "A wooden splint loaded with salt, held at the edge of the flame; label the splint and the salt.",
- "d": ["A wooden splint loaded with salt, held in the centre of the flame; label the splint and the salt.",
-       "A glass rod loaded with salt, held at the edge of the flame; label the rod and the salt.",
-       "A glass rod loaded with salt, held in the centre of the flame; label the rod and the salt."]},
-"chem3-s1.10.7": {"q": "In the flame-test diagram, which glass is shown, where is it held, and what is labelled?",
- "a": "Cobalt-blue glass held between the eye and the flame; label the cobalt-blue glass.",
- "d": ["Cobalt-blue glass held behind the flame, away from the eye; label the cobalt-blue glass.",
-       "Green glass held between the eye and the flame; label the green glass.",
-       "Green glass held behind the flame, away from the eye; label the green glass."]},
-"chem3-s1.10.b": {"q": "In the flame test, what must the observed colour be compared with, and what must each piece of apparatus have?",
- "a": "Known flame colours, and a labelled diagram for each piece of apparatus.",
- "d": ["Known flame colours, and a risk assessment for each piece of apparatus.",
-       "The unheated salt's colour, and a labelled diagram for each piece of apparatus.",
-       "The unheated salt's colour, and a risk assessment for each piece of apparatus."]},
-"chem3-s1.11.0": {"q": "What flame colour does lithium give, and which metal is it easily confused with?",
- "a": "Crimson red, so it is easily confused with strontium.",
- "d": ["Crimson red, so it is easily confused with barium.",
-       "Pale green, so it is easily confused with strontium.",
-       "Pale green, so it is easily confused with barium."]},
-"chem3-s1.11.1": {"q": "What flame colour does sodium give, and how does that colour behave?",
- "a": "Bright yellow-orange; the colour is persistent, so it lasts and is strong.",
- "d": ["Bright yellow-orange; the colour is fleeting, so it fades quickly and is faint.",
-       "Crimson red; the colour is persistent, so it lasts and is strong.",
-       "Crimson red; the colour is fleeting, so it fades quickly and is faint."]},
-"chem3-s1.11.2": {"q": "What flame colour does potassium give?",
- "a": "Lilac (pale purple).",
- "d": ["Red (scarlet).", "Blue-green (turquoise).", "Pale (apple) green."]},
-"chem3-s1.11.3": {"q": "What flame colour does copper give?",
- "a": "Blue-green (turquoise).",
- "d": ["Pale (apple) green.", "Crimson red (deep).", "Lilac (pale purple)."]},
-"chem3-s1.11.4": {"q": "What flame colour does barium give?",
- "a": "Pale (apple) green.",
- "d": ["Blue-green (turquoise).", "Lilac (pale purple).", "Bright yellow-orange."]},
-"chem3-s1.11.5": {"q": "What flame colour does strontium give?",
- "a": "Red (scarlet).",
- "d": ["Lilac (pale purple).", "Pale (apple) green.", "Bright yellow-orange."]},
-"chem3-s1.11.6": {"q": "Which pair of metals look alike in a flame, and how are they told apart?",
- "a": "Lithium and strontium are both red, so their line spectra are used to tell them apart.",
- "d": ["Lithium and strontium are both red, so their flame brightness is used to tell them apart.",
-       "Sodium and potassium are both yellow, so their line spectra are used to tell them apart.",
-       "Sodium and potassium are both yellow, so their flame brightness is used to tell them apart."]},
-"chem3-s1.11.b": {"q": "How many metals have their own flame colour to learn, and which one pair look alike?",
- "a": "Six metals, each with its own colour; lithium and strontium are the one pair that look alike.",
- "d": ["Six metals, each with its own colour; copper and barium are the one pair that look alike.",
-       "Eight metals, each with its own colour; lithium and strontium are the one pair that look alike.",
-       "Eight metals, each with its own colour; copper and barium are the one pair that look alike."]},
-"chem3-s1.12.0": {"q": "What does a spectroscope do to the light from a flame or electric discharge?",
- "a": "It splits the light into its separate colours.",
- "d": ["It combines the separate colours into a single average colour.",
-       "It filters the light so that only the brightest colour passes.",
-       "It focuses the light into a single beam of one wavelength."]},
-"chem3-s1.12.1": {"q": "What is a line emission spectrum, and what makes it useful for identifying an element?",
- "a": "A pattern of bright lines at specific wavelengths on a dark background, unique to that element like a fingerprint.",
- "d": ["A pattern of bright lines at specific wavelengths on a dark background, shared by all elements in the same group.",
-       "A pattern of dark lines at specific wavelengths on a bright background, unique to that element like a fingerprint.",
-       "A pattern of dark lines at specific wavelengths on a bright background, shared by all elements in the same group."]},
-"chem3-s1.12.b": {"q": "Why is a spectroscope a more precise way to identify an element than the flame colour alone?",
- "a": "The flame colour is a mix of several wavelengths, which the spectroscope separates into individual lines.",
- "d": ["The flame colour is a mix of several wavelengths, which the spectroscope makes brighter and easier to see.",
-       "The flame colour is one single wavelength, which the spectroscope separates into individual lines.",
-       "The flame colour is one single wavelength, which the spectroscope makes brighter and easier to see."]},
-"chem3-s1.13.0": {"q": "What does the sodium line spectrum show, and what flame colour does it explain?",
- "a": "Two very close bright yellow lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its yellow flame.",
- "d": ["Several very close bright red lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its red flame.",
-       "Two very close bright red lines at 656.0 nm and 656.6 nm (the sodium D lines), which give its red flame.",
-       "Several very close bright yellow lines at 656.0 nm and 656.6 nm (the sodium D lines), which give its yellow flame."]},
-"chem3-s1.13.1": {"q": "What does the strontium line spectrum look like, and what flame colour does it explain?",
- "a": "Several lines, strongest in the red, so its flame looks red.",
- "d": ["Several lines, strongest in the green, so its flame looks green.",
-       "Two lines, strongest in the red, so its flame looks red.",
-       "Two lines, strongest in the green, so its flame looks green."]},
-"chem3-s1.13.2": {"q": "Where are the lines of the copper line spectrum mainly found, and what flame colour do they give?",
- "a": "Lines mainly in the green, giving its blue-green flame.",
- "d": ["Lines mainly in the red, giving its red flame.",
-       "Lines mainly in the yellow, giving its yellow-orange flame.",
-       "Lines mainly in the violet, giving its lilac flame."]},
-"chem3-s1.13.3": {"q": "What are line spectra used for, and where?",
- "a": "To identify elements in samples and in stars.",
- "d": ["To measure the mass of atoms in samples and in stars.",
-       "To count the electrons in atoms in samples and in stars.",
-       "To find the age of elements in samples and in stars."]},
-"chem3-s1.13.4": {"q": "In fireworks, which metal salts give the red, green, yellow and blue-green colours?",
- "a": "Strontium for red, barium for green, sodium for yellow and copper for blue-green.",
- "d": ["Barium for red, strontium for green, sodium for yellow and copper for blue-green.",
-       "Strontium for red, barium for green, copper for yellow and sodium for blue-green.",
-       "Barium for red, strontium for green, copper for yellow and sodium for blue-green."]},
-"chem3-s1.13.b": {"q": "Which three elements' line spectra does the syllabus name, and what do their lines explain?",
- "a": "Sodium, strontium and copper; their lines explain the flame colours seen.",
- "d": ["Sodium, strontium and copper; their lines explain the reactivity of each metal.",
-       "Lithium, potassium and barium; their lines explain the flame colours seen.",
-       "Lithium, potassium and barium; their lines explain the reactivity of each metal."]},
-"chem3-s1.14.0": {"q": "In what order do electrons fill energy levels, and why?",
- "a": "Lowest energy levels first, because that is the most stable arrangement.",
- "d": ["Lowest energy levels first, because that spreads the electrons out most evenly.",
-       "Highest energy levels first, because that is the most stable arrangement.",
-       "Highest energy levels first, because that spreads the electrons out most evenly."]},
-"chem3-s1.14.1": {"q": "For elements 1 to 20, how many electrons do the first three levels hold, and where does the fourth start filling?",
- "a": "The first level holds up to 2 electrons, the second up to 8 and the third up to 8; the fourth starts to fill at potassium.",
- "d": ["The first level holds up to 2 electrons, the second up to 8 and the third up to 8; the fourth starts to fill at argon.",
-       "The first level holds up to 2 electrons, the second up to 8 and the third up to 18; the fourth starts to fill at potassium.",
-       "The first level holds up to 2 electrons, the second up to 8 and the third up to 18; the fourth starts to fill at argon."]}
+ "chem3-s1.10.2": {
+  "q": "What hazard do barium salts pose in the flame test, and what precaution is taken?",
+  "a": "Barium salts are toxic, so wash hands after handling them and do not ingest them.",
+  "d": [
+   "Barium salts are corrosive, so wash hands after handling them and do not ingest them.",
+   "Barium salts are flammable, so wash hands after handling them and do not ingest them.",
+   "Barium salts are radioactive, so wash hands after handling them and do not ingest them."
+  ]
+ },
+ "chem3-s1.10.3": {
+  "q": "What safety precaution applies to the hot wire in the flame test, and why?",
+  "a": "Keep the hot wire away from the skin, because it can burn.",
+  "d": [
+   "Keep the hot wire away from the skin, because it can corrode it.",
+   "Keep the hot wire away from the skin, because it can release toxic fumes.",
+   "Keep the hot wire away from the skin, because it can give an electric shock."
+  ]
+ },
+ "chem3-s1.10.4": {
+  "q": "What does a flame colour that matches a reference colour in the list of flame colours identify?",
+  "a": "A flame colour that matches a reference colour in the list identifies the metal in the salt.",
+  "d": [
+   "A flame colour that matches a reference colour in the list identifies the anion in the salt.",
+   "A flame colour that matches a reference colour in the list identifies the concentration of the salt.",
+   "A flame colour that matches a reference colour in the list identifies the purity of the salt."
+  ]
+ },
+ "chem3-s1.10.6": {
+  "q": "In the flame-test diagram, what holds the salt, where is it held in the flame, and what is labelled?",
+  "a": "A wooden splint loaded with salt, held at the edge of the flame; label the splint and the salt.",
+  "d": [
+   "A wooden splint loaded with salt, held in the centre of the flame; label the splint and the salt.",
+   "A glass rod loaded with salt, held at the edge of the flame; label the rod and the salt.",
+   "A glass rod loaded with salt, held in the centre of the flame; label the rod and the salt."
+  ]
+ },
+ "chem3-s1.10.7": {
+  "q": "In the flame-test diagram, which glass is shown, where is it held, and what is labelled?",
+  "a": "Cobalt-blue glass held between the eye and the flame; label the cobalt-blue glass.",
+  "d": [
+   "Cobalt-blue glass held behind the flame, away from the eye; label the cobalt-blue glass.",
+   "Green glass held between the eye and the flame; label the green glass.",
+   "Green glass held behind the flame, away from the eye; label the green glass."
+  ]
+ },
+ "chem3-s1.10.b": {
+  "q": "In the flame test, what must the observed colour be compared with, and what must each piece of apparatus have?",
+  "a": "Known flame colours, and a labelled diagram for each piece of apparatus.",
+  "d": [
+   "Known flame colours, and a risk assessment for each piece of apparatus.",
+   "The unheated salt's colour, and a labelled diagram for each piece of apparatus.",
+   "The unheated salt's colour, and a risk assessment for each piece of apparatus."
+  ]
+ },
+ "chem3-s1.11.0": {
+  "q": "What flame colour does lithium give, and which metal is it easily confused with?",
+  "a": "Crimson red, so it is easily confused with strontium.",
+  "d": [
+   "Crimson red, so it is easily confused with barium.",
+   "Pale green, so it is easily confused with strontium.",
+   "Pale green, so it is easily confused with barium."
+  ]
+ },
+ "chem3-s1.11.1": {
+  "q": "What flame colour does sodium give, and how does that colour behave?",
+  "a": "Bright yellow-orange; the colour is persistent, so it lasts and is strong.",
+  "d": [
+   "Bright yellow-orange; the colour is fleeting, so it fades quickly and is faint.",
+   "Crimson red; the colour is persistent, so it lasts and is strong.",
+   "Crimson red; the colour is fleeting, so it fades quickly and is faint."
+  ]
+ },
+ "chem3-s1.11.2": {
+  "q": "What flame colour does potassium give?",
+  "a": "A lilac (pale purple) flame.",
+  "d": [
+   "A red (scarlet) flame.",
+   "A blue-green flame.",
+   "A pale (apple) green flame."
+  ]
+ },
+ "chem3-s1.11.3": {
+  "q": "What flame colour does copper give?",
+  "a": "A blue-green flame.",
+  "d": [
+   "A pale green flame.",
+   "A crimson red flame.",
+   "A lilac flame."
+  ]
+ },
+ "chem3-s1.11.4": {
+  "q": "What flame colour does barium give?",
+  "a": "A pale (apple) green flame.",
+  "d": [
+   "A blue-green flame.",
+   "A lilac (pale purple) flame.",
+   "A bright yellow-orange flame."
+  ]
+ },
+ "chem3-s1.11.5": {
+  "q": "What flame colour does strontium give?",
+  "a": "Red (scarlet).",
+  "d": [
+   "Lilac (pale purple).",
+   "Pale (apple) green.",
+   "Bright yellow-orange."
+  ]
+ },
+ "chem3-s1.11.6": {
+  "q": "Which pair of metals look alike in a flame, and how are they told apart?",
+  "a": "Lithium and strontium are both red, so their line spectra are used to tell them apart.",
+  "d": [
+   "Lithium and strontium are both red, so their flame brightness is used to tell them apart.",
+   "Sodium and potassium are both yellow, so their line spectra are used to tell them apart.",
+   "Sodium and potassium are both yellow, so their flame brightness is used to tell them apart."
+  ]
+ },
+ "chem3-s1.11.b": {
+  "q": "How many metals have their own flame colour to learn, and which one pair look alike?",
+  "a": "Six metals, each with its own colour; lithium and strontium are the one pair that look alike.",
+  "d": [
+   "Six metals, each with its own colour; copper and barium are the one pair that look alike.",
+   "Eight metals, each with its own colour; lithium and strontium are the one pair that look alike.",
+   "Eight metals, each with its own colour; copper and barium are the one pair that look alike."
+  ]
+ },
+ "chem3-s1.12.0": {
+  "q": "What does a spectroscope do to the light from a flame or electric discharge?",
+  "a": "It splits the light from the flame into its separate colours.",
+  "d": [
+   "It combines the light from the flame into one average colour.",
+   "It filters the light from the flame so only one colour passes.",
+   "It focuses the light from the flame into one narrow beam."
+  ]
+ },
+ "chem3-s1.12.1": {
+  "q": "What is a line emission spectrum, and what makes it useful for identifying an element?",
+  "a": "A pattern of bright lines at specific wavelengths on a dark background, unique to that element like a fingerprint.",
+  "d": [
+   "A pattern of bright lines at specific wavelengths on a dark background, shared by all elements in the same group.",
+   "A pattern of dark lines at specific wavelengths on a bright background, unique to that element like a fingerprint.",
+   "A pattern of dark lines at specific wavelengths on a bright background, shared by all elements in the same group."
+  ]
+ },
+ "chem3-s1.12.b": {
+  "q": "Why is a spectroscope a more precise way to identify an element than the flame colour alone?",
+  "a": "The flame colour is a mix of several wavelengths, which the spectroscope separates into individual lines.",
+  "d": [
+   "The flame colour is a mix of several wavelengths, which the spectroscope makes brighter and easier to see.",
+   "The flame colour is one single wavelength, which the spectroscope separates into individual lines.",
+   "The flame colour is one single wavelength, which the spectroscope makes brighter and easier to see."
+  ]
+ },
+ "chem3-s1.13.0": {
+  "q": "What does the sodium line spectrum show, and what flame colour does it explain?",
+  "a": "Two very close bright yellow lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its yellow flame.",
+  "d": [
+   "Several very close bright red lines at 589.0 nm and 589.6 nm (the sodium D lines), which give its red flame.",
+   "Two very close bright red lines at 656.0 nm and 656.6 nm (the sodium D lines), which give its red flame.",
+   "Several very close bright yellow lines at 656.0 nm and 656.6 nm (the sodium D lines), which give its yellow flame."
+  ]
+ },
+ "chem3-s1.13.1": {
+  "q": "What does the strontium line spectrum look like, and what flame colour does it explain?",
+  "a": "Several lines, strongest in the red, so its flame looks red.",
+  "d": [
+   "Several lines, strongest in the green, so its flame looks green.",
+   "Two lines, strongest in the red, so its flame looks red.",
+   "Two lines, strongest in the green, so its flame looks green."
+  ]
+ },
+ "chem3-s1.13.2": {
+  "q": "Where are the lines of the copper line spectrum mainly found, and what flame colour do they give?",
+  "a": "Lines mainly in the green, giving its blue-green flame.",
+  "d": [
+   "Lines mainly in the red, giving its red flame.",
+   "Lines mainly in the yellow, giving its yellow-orange flame.",
+   "Lines mainly in the violet, giving its lilac flame."
+  ]
+ },
+ "chem3-s1.13.3": {
+  "q": "What are line spectra used for, and where?",
+  "a": "To identify elements in samples and in stars.",
+  "d": [
+   "To measure the mass of atoms in samples and in stars.",
+   "To count the electrons in atoms in samples and in stars.",
+   "To find the age of elements in samples and in stars."
+  ]
+ },
+ "chem3-s1.13.4": {
+  "q": "In fireworks, which metal salts give the red, green, yellow and blue-green colours?",
+  "a": "Strontium for red, barium for green, sodium for yellow and copper for blue-green.",
+  "d": [
+   "Barium for red, strontium for green, sodium for yellow and copper for blue-green.",
+   "Strontium for red, barium for green, copper for yellow and sodium for blue-green.",
+   "Barium for red, strontium for green, copper for yellow and sodium for blue-green."
+  ]
+ },
+ "chem3-s1.13.b": {
+  "q": "Which three elements' line spectra does the syllabus name, and what do their lines explain?",
+  "a": "Sodium, strontium and copper; their lines explain the flame colours seen.",
+  "d": [
+   "Sodium, strontium and copper; their lines explain the reactivity of each metal.",
+   "Lithium, potassium and barium; their lines explain the flame colours seen.",
+   "Lithium, potassium and barium; their lines explain the reactivity of each metal."
+  ]
+ },
+ "chem3-s1.14.0": {
+  "q": "In what order do electrons fill energy levels, and why?",
+  "a": "Lowest energy levels first, because that is the most stable arrangement.",
+  "d": [
+   "Lowest energy levels first, because that spreads the electrons out most evenly.",
+   "Highest energy levels first, because that is the most stable arrangement.",
+   "Highest energy levels first, because that spreads the electrons out most evenly."
+  ]
+ },
+ "chem3-s1.14.1": {
+  "q": "For elements 1 to 20, how many electrons do the first three levels hold, and where does the fourth start filling?",
+  "a": "The first level holds up to 2 electrons, the second up to 8 and the third up to 8; the fourth starts to fill at potassium.",
+  "d": [
+   "The first level holds up to 2 electrons, the second up to 8 and the third up to 8; the fourth starts to fill at argon.",
+   "The first level holds up to 2 electrons, the second up to 8 and the third up to 18; the fourth starts to fill at potassium.",
+   "The first level holds up to 2 electrons, the second up to 8 and the third up to 18; the fourth starts to fill at argon."
+  ]
+ }
 }

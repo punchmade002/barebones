@@ -1,0 +1,227 @@
+{
+ "phy19-s3.11.1": {
+  "q": "In the sample data (9.9 Ω and 22.1 Ω measured separately), what are the predicted and measured series totals, and how far apart are they?",
+  "a": "Predicted 32.0 Ω, measured 31.8 Ω, a difference of 0.6%.",
+  "d": [
+   "Predicted 32.0 Ω, measured 31.8 Ω, a difference of 6%.",
+   "Predicted 31.0 Ω, measured 31.8 Ω, a difference of 0.6%.",
+   "Predicted 31.0 Ω, measured 31.8 Ω, a difference of 6%."
+  ]
+ },
+ "phy19-s3.11.2": {
+  "q": "For the 10 Ω and 22 Ω resistors in parallel, what are the predicted and measured totals, and how far apart are they?",
+  "a": "Predicted 6.9 Ω (10 × 22/32), measured 6.8 Ω, a difference of 1.1%.",
+  "d": [
+   "Predicted 6.9 Ω (10 × 22/32), measured 6.8 Ω, a difference of 11%.",
+   "Predicted 32.0 Ω (10 + 22), measured 6.8 Ω, a difference of 1.1%.",
+   "Predicted 32.0 Ω (10 + 22), measured 6.8 Ω, a difference of 11%."
+  ]
+ },
+ "phy19-s3.11.3": {
+  "q": "What do differences within the quoted tolerance show about the formulae, and what does a systematic difference suggest?",
+  "a": "The data support the formulae; a systematic difference suggests contact resistance or meter error.",
+  "d": [
+   "The data support the formulae; a systematic difference suggests random scatter in the readings.",
+   "The data contradict the formulae; a systematic difference suggests contact resistance or meter error.",
+   "The data contradict the formulae; a systematic difference suggests random scatter in the readings."
+  ]
+ },
+ "phy19-s3.11.b": {
+  "q": "With secondary data for resistors in series and parallel, what do you calculate from the formula, and what do you compare it with?",
+  "a": "Work out the totals the formula predicts, then see how far the measured totals are from them.",
+  "d": [
+   "Work out the totals the formula predicts, then see how far the labelled resistor values are from them.",
+   "Work out the totals the formula predicts, then see how far the measured currents are from them.",
+   "Work out the totals the formula predicts, then see how far the measured individual resistances are from them."
+  ]
+ },
+ "phy26-s1.0.0": {
+  "q": "In E = mc², what units do E and m have, and what is the value of c?",
+  "a": "E is in joules, m is in kilograms, and c is the speed of light in a vacuum, 3.00 × 10⁸ m s⁻¹.",
+  "d": [
+   "E is in joules, m is in kilograms, and c is the speed of light in a vacuum, 3.00 × 10⁶ m s⁻¹.",
+   "E is in joules, m is in grams, and c is the speed of light in a vacuum, 3.00 × 10⁸ m s⁻¹.",
+   "E is in joules, m is in grams, and c is the speed of light in a vacuum, 3.00 × 10⁶ m s⁻¹."
+  ]
+ },
+ "phy26-s2.0.0": {
+  "q": "What is a fundamental particle, and which particles in an atom are fundamental?",
+  "a": "A particle with no known smaller parts; electrons and quarks are fundamental, but protons and neutrons are not.",
+  "d": [
+   "A particle with no known smaller parts; protons and neutrons are fundamental, but electrons and quarks are not.",
+   "A particle with no electric charge; electrons and quarks are fundamental, but protons and neutrons are not.",
+   "A particle with no electric charge; protons and neutrons are fundamental, but electrons and quarks are not."
+  ]
+ },
+ "phy26-s2.0.1": {
+  "q": "What does the standard model describe, which force does it leave out, and how has it mostly been tested?",
+  "a": "The fundamental particles of matter and the forces between them, except gravity; it has been tested mostly with particle accelerators.",
+  "d": [
+   "The fundamental particles of matter and the forces between them, except gravity; it has been tested mostly with astronomical telescopes.",
+   "The fundamental particles of matter and the forces between them, except the strong force; it has been tested mostly with particle accelerators.",
+   "The fundamental particles of matter and the forces between them, except the strong force; it has been tested mostly with astronomical telescopes."
+  ]
+ },
+ "phy26-s2.0.2": {
+  "q": "What are the two families of particles in the standard model, and what does each family do?",
+  "a": "Fermions make up matter (quarks and leptons); bosons carry forces.",
+  "d": [
+   "Bosons make up matter (quarks and leptons); fermions carry forces.",
+   "Fermions make up matter (quarks and nucleons); bosons carry forces.",
+   "Bosons make up matter (quarks and nucleons); fermions carry forces."
+  ]
+ },
+ "phy26-s2.0.3": {
+  "q": "In the standard model summary chart, which particles sit in the fermions (matter) block and which in the bosons (forces) block?",
+  "a": "Six quarks and six leptons are in the fermions block; the force carriers are in the bosons block.",
+  "d": [
+   "Six quarks and six leptons are in the bosons block; the force carriers are in the fermions block.",
+   "Six quarks and three leptons are in the fermions block; the force carriers are in the bosons block.",
+   "Six quarks and three leptons are in the bosons block; the force carriers are in the fermions block."
+  ]
+ },
+ "phy26-s2.0.b": {
+  "q": "What are the smallest parts of matter called, and what is the standard model the current best theory of?",
+  "a": "They are called fundamental particles, and the model is the best theory of them and of the forces between them.",
+  "d": [
+   "They are called nucleons, and the model is the best theory of them and of the forces between them.",
+   "They are called fundamental particles, and the model is the best theory of them and of the energy levels inside atoms.",
+   "They are called nucleons, and the model is the best theory of them and of the energy levels inside atoms."
+  ]
+ },
+ "phy26-s2.1.0": {
+  "q": "What steps show how a model works in particle physics?",
+  "a": "Predict a particle or effect, test it in an experiment, and revise the model if the evidence disagrees.",
+  "d": [
+   "Test a particle or effect in an experiment, predict it from the model, and revise the model if the evidence disagrees.",
+   "Predict a particle or effect, test it in an experiment, and keep the model unchanged if the evidence disagrees.",
+   "Test a particle or effect in an experiment, predict it from the model, and keep the model unchanged if the evidence disagrees."
+  ]
+ },
+ "phy26-s2.1.1": {
+  "q": "When was the neutrino proposed, the positron found, the top quark found and the Higgs boson found?",
+  "a": "Neutrino proposed in 1930, positron found in 1932, top quark found in 1995, Higgs boson found in 2012.",
+  "d": [
+   "Neutrino proposed in 1932, positron found in 1930, top quark found in 1995, Higgs boson found in 2012.",
+   "Neutrino proposed in 1930, positron found in 1932, top quark found in 2012, Higgs boson found in 1995.",
+   "Neutrino proposed in 1932, positron found in 1930, top quark found in 2012, Higgs boson found in 1995."
+  ]
+ },
+ "phy26-s2.1.2": {
+  "q": "Which fundamental force is not part of the standard model, showing that the model is incomplete?",
+  "a": "Gravity is not included, so the model is incomplete.",
+  "d": [
+   "The strong force is not included, so the model is incomplete.",
+   "The weak force is not included, so the model is incomplete.",
+   "The electromagnetic force is not included, so the model is incomplete."
+  ]
+ },
+ "phy26-s2.1.3": {
+  "q": "Which open question about the universe does the standard model leave unanswered?",
+  "a": "Why the universe is made of matter and not equal amounts of matter and antimatter.",
+  "d": [
+   "Why the universe is made of matter and not equal amounts of matter and radiation.",
+   "Why the universe is made of fermions and not equal amounts of fermions and bosons.",
+   "Why the universe is made of quarks and not equal amounts of quarks and leptons."
+  ]
+ },
+ "phy26-s2.1.b": {
+  "q": "Is the standard model finished, and what does the way it has changed show?",
+  "a": "It is not finished: it has changed as new evidence appeared, showing how scientists build and test models.",
+  "d": [
+   "It is now finished: it has changed as new evidence appeared, showing how scientists build and test models.",
+   "It is not finished: it has changed as new evidence appeared, showing how scientists keep models fixed once built.",
+   "It is now finished: it has changed as new evidence appeared, showing how scientists keep models fixed once built."
+  ]
+ },
+ "phy26-s2.2.0": {
+  "q": "What are the six quarks, and how do they pair up?",
+  "a": "Up and down, charm and strange, top and bottom.",
+  "d": [
+   "Up and charm, down and strange, top and bottom.",
+   "Up and top, down and bottom, charm and strange.",
+   "Up and strange, down and top, charm and bottom."
+  ]
+ },
+ "phy26-s2.2.1": {
+  "q": "Which quarks have charge +2/3 and which have charge −1/3, in units of the proton charge e?",
+  "a": "Up, charm and top have charge +2/3; down, strange and bottom have charge −1/3.",
+  "d": [
+   "Up, strange and top have charge +2/3; down, charm and bottom have charge −1/3.",
+   "Up, charm and top have charge −1/3; down, strange and bottom have charge +2/3.",
+   "Up, strange and top have charge −1/3; down, charm and bottom have charge +2/3."
+  ]
+ },
+ "phy26-s2.2.2": {
+  "q": "Which quarks does ordinary matter contain, and how do the other four quarks compare with them?",
+  "a": "Only up and down quarks; the other four are heavier, appear only in high-energy collisions, and decay quickly.",
+  "d": [
+   "Only up and down quarks; the other four are lighter, appear only in high-energy collisions, and decay quickly.",
+   "Only up and charm quarks; the other four are heavier, appear only in high-energy collisions, and decay quickly.",
+   "Only up and charm quarks; the other four are lighter, appear only in high-energy collisions, and decay quickly."
+  ]
+ },
+ "phy26-s2.2.3": {
+  "q": "Can quarks be found on their own, and which fundamental forces act on them?",
+  "a": "No, they exist only in groups, and they feel all four fundamental forces, including the strong force.",
+  "d": [
+   "No, they exist only in groups, and they feel three fundamental forces, but not the strong force.",
+   "Yes, they can exist alone, and they feel all four fundamental forces, including the strong force.",
+   "Yes, they can exist alone, and they feel three fundamental forces, but not the strong force."
+  ]
+ },
+ "phy26-s2.2.4": {
+  "q": "Which quark combinations make a proton and a neutron, and what is each total charge?",
+  "a": "Proton: up, up, down, charge +1; neutron: up, down, down, charge 0.",
+  "d": [
+   "Proton: up, up, down, charge +1; neutron: down, down, down, charge −1.",
+   "Proton: up, up, up, charge +2; neutron: up, down, down, charge 0.",
+   "Proton: up, up, up, charge +2; neutron: down, down, down, charge −1."
+  ]
+ },
+ "phy26-s2.2.5": {
+  "q": "What did accelerator scattering experiments show about protons, and where and when was the top quark, the heaviest, found?",
+  "a": "Protons have internal structure; the top quark was found in 1995 at Fermilab in the USA.",
+  "d": [
+   "Protons have internal structure; the top quark was found in 1995 at CERN in Europe.",
+   "Protons are fundamental with no structure; the top quark was found in 1995 at Fermilab in the USA.",
+   "Protons are fundamental with no structure; the top quark was found in 1995 at CERN in Europe."
+  ]
+ },
+ "phy26-s2.2.b": {
+  "q": "What do quarks make up, how many types are there, and how many are found in everyday matter?",
+  "a": "They make up protons and neutrons; there are six types, and only two are found in everyday matter.",
+  "d": [
+   "They make up protons and neutrons; there are six types, and only four are found in everyday matter.",
+   "They make up protons and neutrons; there are twelve types, and only two are found in everyday matter.",
+   "They make up protons and neutrons; there are twelve types, and only four are found in everyday matter."
+  ]
+ },
+ "phy26-s2.3.0": {
+  "q": "Name the six leptons and say how they pair up.",
+  "a": "The electron and the electron neutrino, the muon and the muon neutrino, and the tau and the tau neutrino.",
+  "d": [
+   "The electron and the muon neutrino, the muon and the tau neutrino, and the tau and the electron neutrino.",
+   "The electron and the muon, the electron neutrino and the muon neutrino, and the tau and the tau neutrino.",
+   "The electron and the tau neutrino, the muon and the electron neutrino, and the tau and the muon neutrino."
+  ]
+ },
+ "phy26-s2.3.1": {
+  "q": "What charge do the charged leptons have, how massive is the muon compared with the electron, and what are neutrinos like?",
+  "a": "Electron, muon and tau each have charge −1; the muon is about 207 times as massive as the electron; neutrinos have no charge and a very small mass.",
+  "d": [
+   "Electron, muon and tau each have charge −1; the muon is about 1836 times as massive as the electron; neutrinos have no charge and a very small mass.",
+   "Electron, muon and tau each have charge −1; the muon is about 207 times as massive as the electron; neutrinos have no charge and a mass about equal to the electron's.",
+   "Electron, muon and tau each have charge −1; the muon is about 1836 times as massive as the electron; neutrinos have no charge and a mass about equal to the electron's."
+  ]
+ },
+ "phy26-s2.3.4": {
+  "q": "Which particles does everyday matter need, and how are the other particles related to them?",
+  "a": "Only the up quark, the down quark and the electron (plus the electron neutrino in beta decay); the others are heavier copies.",
+  "d": [
+   "Only the up quark, the down quark and the electron (plus the electron neutrino in beta decay); the others are lighter copies.",
+   "Only the up quark, the down quark and the muon (plus the muon neutrino in beta decay); the others are heavier copies.",
+   "Only the up quark, the down quark and the muon (plus the muon neutrino in beta decay); the others are lighter copies."
+  ]
+ }
+}

@@ -108,7 +108,7 @@
  "a": "Which species are present, as a species list, without measuring how many of each, so it gives the 'what' but not the 'how much'.",
  "d": ["How many of each species there are, as a density, without a species list, so it gives the 'how much' but not the 'what'.",
        "Which species are present, as a species list, together with exact counts of how many of each, so it gives both the 'what' and the 'how much'.",
-       "Which species are present, as a species list, without recording where in the habitat each is found, so it gives the 'what' but not the 'where'."]},
+       "How many of each species there are, as percentages, without recording where in the habitat each is found, so it gives the 'how much' but not the 'where'."]},
 "bio32-s2.0.4": {"q": "What does a quantitative survey measure, and in what forms?",
  "a": "How many of each species there are, as numbers, percentages or densities: percentage frequency, percentage cover or density per m2.",
  "d": ["How many of each species there are, as subjective grades judged by eye: Dominant, Abundant, Frequent, Occasional or Rare.",
@@ -120,8 +120,8 @@
        "Distribution means where in the habitat a species is found; abundance means how many there are. Surveys measure only abundance.",
        "Distribution means how many there are; abundance means where in the habitat a species is found. Surveys measure only abundance."]},
 "bio32-s2.1.0": {"q": "What must a sample be, what does that mean, and how must it be chosen?",
- "a": "Representative, meaning it reflects the whole habitat: it must be large enough and chosen without bias.",
- "d": ["Representative, meaning it reflects the whole habitat: it must be small enough to count quickly and chosen from the most species-rich spots.",
-       "Representative, meaning it contains every species in the habitat: it must be large enough and chosen without bias.",
-       "Representative, meaning it contains every species in the habitat: it must be small enough to count quickly and chosen from the most species-rich spots."]}
+ "a": "Representative, meaning it reflects the whole habitat: it must be large enough and chosen without bias, without favouring particular spots.",
+ "d": ["Representative, meaning it reflects the whole habitat: it must be small enough to count quickly and chosen from the most species-rich spots, to capture more species.",
+       "Representative, meaning it contains every species in the habitat: it must be large enough and chosen without bias, without favouring particular spots.",
+       "Representative, meaning it contains every species in the habitat: it must be small enough to count quickly and chosen from the most species-rich spots, to capture more species."]}
 }

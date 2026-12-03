@@ -1,115 +1,215 @@
 {
-"geo-option-culture-identity-s2.27.1": {"q": "Which areas have the highest shares of Welsh speakers, and where is that heartland?",
- "a": "Gwynedd (about 64%) and the Isle of Anglesey (over half), in the north-west heartland.",
- "d": ["Gwynedd (about 64%) and the Isle of Anglesey (over half), in the south-west heartland.",
-       "Gwynedd (about 46%) and the Isle of Anglesey (over half), in the north-west heartland.",
-       "Gwynedd (about 46%) and the Isle of Anglesey (over half), in the south-west heartland."]},
-"geo-option-culture-identity-s2.27.2": {"q": "How do second homes and English in-migration affect local Welsh speakers in rural areas?",
- "a": "They push up house prices in Welsh-speaking rural areas, so local Welsh speakers struggle to afford homes.",
- "d": ["They push up house prices in Welsh-speaking rural areas, so local Welsh speakers struggle to find work.",
-       "They push up council tax in Welsh-speaking rural areas, so local Welsh speakers struggle to afford homes.",
-       "They push up council tax in Welsh-speaking rural areas, so local Welsh speakers struggle to find work."]},
-"geo-option-culture-identity-s2.27.3": {"q": "When could Welsh councils begin charging a council-tax premium on second homes, and up to how much?",
- "a": "From April 2023 Welsh councils may charge up to a 300% council-tax premium on second homes, as a response to this pressure.",
- "d": ["From April 2023 Welsh councils may charge up to a 100% council-tax premium on second homes, as a response to this pressure.",
-       "From April 2020 Welsh councils may charge up to a 300% council-tax premium on second homes, as a response to this pressure.",
-       "From April 2020 Welsh councils may charge up to a 100% council-tax premium on second homes, as a response to this pressure."]},
-"geo-option-culture-identity-s2.27.5": {"skip": true},
-"geo-option-culture-identity-s2.27.b": {"q": "What do the Census 2021 figures show about Welsh speakers, and what pressure does the heartland face?",
- "a": "The Census 2021 figures show a decline in Welsh speakers, and the heartland faces pressures such as second homes.",
- "d": ["The Census 2021 figures show a decline in Welsh speakers, and the heartland faces pressures such as falling birth rates.",
-       "The Census 2021 figures show a rise in Welsh speakers, and the heartland faces pressures such as second homes.",
-       "The Census 2021 figures show a rise in Welsh speakers, and the heartland faces pressures such as falling birth rates."]},
-"geo-option-culture-identity-s2.28.0": {"q": "What did the Statute of Gernika create, in which year, and what status does Basque have there?",
- "a": "The Statute of Gernika (1979) created the Basque Autonomous Community, a self-governing region of Spain, where Basque is co-official with Spanish.",
- "d": ["The Statute of Gernika (1979) created the Basque Autonomous Community, a self-governing region of Spain, where Basque is taught in schools but has no official status.",
-       "The Statute of Gernika (1978) created the Basque Autonomous Community, a self-governing region of Spain, where Basque is co-official with Spanish.",
-       "The Statute of Gernika (1978) created the Basque Autonomous Community, a self-governing region of Spain, where Basque is taught in schools but has no official status."]},
-"geo-option-culture-identity-s2.28.1": {"q": "What are the Basque school models A, B and D, and which is now chosen for most pupils?",
- "a": "A is Spanish-medium with Basque as a subject, B uses both languages, and D is all through Basque with Spanish as a subject. D is now chosen for most pupils.",
- "d": ["A is Spanish-medium with Basque as a subject, B uses both languages, and D is all through Basque with Spanish as a subject. B is now chosen for most pupils.",
-       "A is all through Basque with Spanish as a subject, B uses both languages, and D is Spanish-medium with Basque as a subject. D is now chosen for most pupils.",
-       "A is all through Basque with Spanish as a subject, B uses both languages, and D is Spanish-medium with Basque as a subject. B is now chosen for most pupils."]},
-"geo-option-culture-identity-s2.28.2": {"q": "What are ikastolak, and how did the movement begin?",
- "a": "Ikastolak are Basque-medium schools that began as a clandestine (secret) movement under Franco.",
- "d": ["Ikastolak are Basque-medium schools that began as a state-funded project after the Statute of Gernika.",
-       "Ikastolak are Basque-language night classes for adults that began as a clandestine (secret) movement under Franco.",
-       "Ikastolak are Basque-language night classes for adults that began as a state-funded project after the Statute of Gernika."]},
-"geo-option-culture-identity-s2.28.3": {"q": "Which body created standard Basque, Batua, when was it founded, when did it start, and why?",
- "a": "Euskaltzaindia, the Royal Academy of the Basque Language, founded in 1919, created standard Basque, Batua, from 1968, so that speakers of different dialects share one written form.",
- "d": ["Euskaltzaindia, the Royal Academy of the Basque Language, founded in 1919, created standard Basque, Batua, from 1978, so that Basque could be taught in every school.",
-       "Euskaltzaindia, the Royal Academy of the Basque Language, founded in 1949, created standard Basque, Batua, from 1968, so that Basque could be taught in every school.",
-       "Euskaltzaindia, the Royal Academy of the Basque Language, founded in 1949, created standard Basque, Batua, from 1978, so that speakers of different dialects share one written form."]},
-"geo-option-culture-identity-s2.28.4": {"skip": true},
-"geo-option-culture-identity-s2.28.5": {"q": "What does rising Basque use suggest, and among which group is it rising?",
- "a": "Evaluation: use of Basque is rising among the young, which suggests the school models are working.",
- "d": ["Evaluation: use of Basque is rising among adults, which suggests the school models are working.",
-       "Evaluation: use of Basque is rising among the young, which suggests the television service is working.",
-       "Evaluation: use of Basque is rising among adults, which suggests the television service is working."]},
-"geo-option-culture-identity-s2.28.b": {"q": "Where is Basque spoken, what happened to it under Franco, and which languages is it mainly compared with?",
- "a": "Basque is spoken in northern Spain and south-west France, was suppressed under Franco and has been strongly supported since. It is the main comparison with Irish and Welsh.",
- "d": ["Basque is spoken in northern Spain and south-west France, was suppressed under Napoleon and has been strongly supported since. It is the main comparison with Irish and Breton.",
-       "Basque is spoken in northern Spain and south-east France, was suppressed under Franco and has been strongly supported since. It is the main comparison with Irish and Breton.",
-       "Basque is spoken in northern Spain and south-east France, was suppressed under Napoleon and has been strongly supported since. It is the main comparison with Irish and Welsh."]},
-"geo-option-culture-identity-s2.29.0": {"q": "When was Brittany united with France, and what has that meant for the state it belongs to?",
- "a": "Brittany was united with France in 1532, so it has long been part of a state where French dominates.",
- "d": ["Brittany was united with France in 1532, so it has long been part of a state that protects regional languages.",
-       "Brittany was united with France in 1789, so it has long been part of a state where French dominates.",
-       "Brittany was united with France in 1789, so it has long been part of a state that protects regional languages."]},
-"geo-option-culture-identity-s2.29.1": {"q": "What does Article 2 of the French Constitution state, and when was it added?",
- "a": "Article 2, added in 1992, states that the language of the Republic is French.",
- "d": ["Article 2, added in 2008, states that the language of the Republic is French.",
-       "Article 2, added in 1992, states that regional languages belong to France's heritage.",
-       "Article 2, added in 2008, states that regional languages belong to France's heritage."]},
-"geo-option-culture-identity-s2.29.2": {"q": "What has Article 75-1 of the French Constitution said about regional languages, and since when?",
- "a": "Since 2008 Article 75-1 states that regional languages belong to France's heritage.",
- "d": ["Since 1992 Article 75-1 states that regional languages belong to France's heritage.",
-       "Since 2008 Article 75-1 states that the language of the Republic is French.",
-       "Since 1992 Article 75-1 states that the language of the Republic is French."]},
-"geo-option-culture-identity-s2.29.3": {"q": "What did France do about the European Charter for Regional or Minority Languages, and when?",
- "a": "France signed the European Charter for Regional or Minority Languages in 1999 but has not ratified it, so it is not binding.",
- "d": ["France signed the European Charter for Regional or Minority Languages in 1992 but has not ratified it, so it is not binding.",
-       "France signed the European Charter for Regional or Minority Languages in 1999 and ratified it, so it is now binding.",
-       "France signed the European Charter for Regional or Minority Languages in 1992 and ratified it, so it is now binding."]},
-"geo-option-culture-identity-s2.29.4": {"q": "What is Diwan in Brittany, when did its first school open, and how is it run?",
- "a": "Breton-medium immersion schools, the first opened in 1977, run as a voluntary association, so they depend on volunteers rather than the state.",
- "d": ["Breton-medium immersion schools, the first opened in 1987, run as a public network, so they depend on the state rather than volunteers.",
-       "French-medium bilingual schools, the first opened in 1977, run as a public network, so they depend on the state rather than volunteers.",
-       "French-medium bilingual schools, the first opened in 1987, run as a voluntary association, so they depend on volunteers rather than the state."]},
-"geo-option-culture-identity-s2.29.5": {"q": "What happened in 2021 to the Molac Law, and which body acted on it?",
- "a": "In 2021 France's Constitutional Council struck down parts of the Molac Law, which allowed immersion teaching in public schools.",
- "d": ["In 2021 France's Constitutional Council approved all of the Molac Law, which allowed immersion teaching in public schools.",
-       "In 2021 France's Council of State struck down parts of the Molac Law, which allowed immersion teaching in public schools.",
-       "In 2021 France's Council of State approved all of the Molac Law, which allowed immersion teaching in public schools."]},
-"geo-option-culture-identity-s2.29.6": {"q": "How far has Breton declined, who mostly speaks it, and what does this mean for young learners?",
- "a": "Breton has declined sharply, and most of its speakers are elderly, so few young people are learning it.",
- "d": ["Breton has declined slightly, and most of its speakers are elderly, so few young people are learning it.",
-       "Breton has declined sharply, and most of its speakers are middle-aged, so few young people are learning it.",
-       "Breton has declined slightly, and most of its speakers are middle-aged, so few young people are learning it."]},
-"geo-option-culture-identity-s2.29.b": {"q": "What language family is Breton, what does it show about state support, and what does it contrast with?",
- "a": "Breton, the Celtic language of Brittany in France, shows what happens when the state gives little support. It contrasts with Wales and the Basque Country.",
- "d": ["Breton, the Celtic language of Brittany in France, shows what happens when the state gives strong support. It contrasts with Ireland and the Basque Country.",
-       "Breton, the Romance language of Brittany in France, shows what happens when the state gives little support. It contrasts with Ireland and the Basque Country.",
-       "Breton, the Romance language of Brittany in France, shows what happens when the state gives strong support. It contrasts with Wales and the Basque Country."]},
-"geo-option-culture-identity-s2.30.0": {"q": "When did Te reo Māori become an official language of New Zealand, and under which law?",
- "a": "Te reo Māori became an official language of New Zealand in 1987 under the Māori Language Act.",
- "d": ["Te reo Māori became an official language of New Zealand in 1987 under the Treaty of Waitangi Act.",
-       "Te reo Māori became an official language of New Zealand in 1982 under the Māori Language Act.",
-       "Te reo Māori became an official language of New Zealand in 1982 under the Treaty of Waitangi Act."]},
-"geo-option-culture-identity-s2.30.1": {"q": "What are kōhanga reo (language nests), when did they begin, and what do they achieve?",
- "a": "Preschools run entirely in Māori, begun in 1982, so children learn the language from the earliest age.",
- "d": ["Preschools run entirely in Māori, begun in 1987, so children learn the language from the earliest age.",
-       "Primary schools run entirely in Māori, begun in 1982, so children learn the language from the age of five.",
-       "Primary schools run entirely in Māori, begun in 1987, so children learn the language from the age of five."]},
-"geo-option-culture-identity-s2.30.b": {"q": "What two supports show a language can be revived in the Māori case, and what kind of example is it?",
- "a": "Māori shows that a language can be revived with state backing and early-years schooling. It is a brief non-European example.",
- "d": ["Māori shows that a language can be revived with state backing and adult night classes. It is a brief non-European example.",
-       "Māori shows that a language can be revived with tourism income and early-years schooling. It is a brief non-European example.",
-       "Māori shows that a language can be revived with tourism income and adult night classes. It is a brief non-European example."]},
-"geo-option-culture-identity-s2.31.0": {"q": "Which body adopted the European Charter for Regional or Minority Languages, and in which year?",
- "a": "The Council of Europe adopted the European Charter for Regional or Minority Languages in 1992, which gives minority languages recognition across Europe.",
- "d": ["The European Union adopted the European Charter for Regional or Minority Languages in 1992, which gives minority languages recognition across Europe.",
-       "The Council of Europe adopted the European Charter for Regional or Minority Languages in 1999, which gives minority languages recognition across Europe.",
-       "The European Union adopted the European Charter for Regional or Minority Languages in 1999, which gives minority languages recognition across Europe."]},
-"geo-option-culture-identity-s2.31.1": {"skip": true}
+ "geo-option-culture-identity-s2.27.1": {
+  "q": "Which areas have the highest shares of Welsh speakers, and where is that heartland?",
+  "a": "Gwynedd (about 64%) and the Isle of Anglesey (over half), in the north-west heartland.",
+  "d": [
+   "Gwynedd (about 64%) and the Isle of Anglesey (over half), in the south-west heartland.",
+   "Gwynedd (about 46%) and the Isle of Anglesey (over half), in the north-west heartland.",
+   "Gwynedd (about 46%) and the Isle of Anglesey (over half), in the south-west heartland."
+  ]
+ },
+ "geo-option-culture-identity-s2.27.2": {
+  "q": "How do second homes and English in-migration affect local Welsh speakers in rural areas?",
+  "a": "They push up house prices in Welsh-speaking rural areas, so local Welsh speakers struggle to afford homes.",
+  "d": [
+   "They push up house prices in Welsh-speaking rural areas, so local Welsh speakers struggle to find work.",
+   "They push up council tax in Welsh-speaking rural areas, so local Welsh speakers struggle to afford homes.",
+   "They push up council tax in Welsh-speaking rural areas, so local Welsh speakers struggle to find work."
+  ]
+ },
+ "geo-option-culture-identity-s2.27.3": {
+  "q": "When could Welsh councils begin charging a council-tax premium on second homes, and up to how much?",
+  "a": "From April 2023 Welsh councils may charge up to a 300% council-tax premium on second homes, as a response to this pressure.",
+  "d": [
+   "From April 2023 Welsh councils may charge up to a 100% council-tax premium on second homes, as a response to this pressure.",
+   "From April 2020 Welsh councils may charge up to a 300% council-tax premium on second homes, as a response to this pressure.",
+   "From April 2020 Welsh councils may charge up to a 100% council-tax premium on second homes, as a response to this pressure."
+  ]
+ },
+ "geo-option-culture-identity-s2.27.5": {
+  "skip": true
+ },
+ "geo-option-culture-identity-s2.27.b": {
+  "q": "What do the Census 2021 figures show about Welsh speakers, and what pressure does the heartland face?",
+  "a": "The Census 2021 figures show a decline in Welsh speakers, and the heartland faces pressures such as second homes.",
+  "d": [
+   "The Census 2021 figures show a decline in Welsh speakers, and the heartland faces pressures such as falling birth rates.",
+   "The Census 2021 figures show a rise in Welsh speakers, and the heartland faces pressures such as second homes.",
+   "The Census 2021 figures show a rise in Welsh speakers, and the heartland faces pressures such as falling birth rates."
+  ]
+ },
+ "geo-option-culture-identity-s2.28.0": {
+  "q": "What did the Statute of Gernika create, in which year, and what status does Basque have there?",
+  "a": "The Statute of Gernika (1979) created the Basque Autonomous Community, a self-governing region of Spain, where Basque is co-official with Spanish.",
+  "d": [
+   "The Statute of Gernika (1979) created the Basque Autonomous Community, a self-governing region of Spain, where Basque is taught in schools but has no official status.",
+   "The Statute of Gernika (1978) created the Basque Autonomous Community, a self-governing region of Spain, where Basque is co-official with Spanish.",
+   "The Statute of Gernika (1978) created the Basque Autonomous Community, a self-governing region of Spain, where Basque is taught in schools but has no official status."
+  ]
+ },
+ "geo-option-culture-identity-s2.28.1": {
+  "q": "What are the Basque school models A, B and D, and which is now chosen for most pupils?",
+  "a": "A is Spanish-medium with Basque as a subject, B uses both languages, and D is all through Basque with Spanish as a subject. D is now chosen for most pupils.",
+  "d": [
+   "A is Spanish-medium with Basque as a subject, B uses both languages, and D is all through Basque with Spanish as a subject. B is now chosen for most pupils.",
+   "A is all through Basque with Spanish as a subject, B uses both languages, and D is Spanish-medium with Basque as a subject. D is now chosen for most pupils.",
+   "A is all through Basque with Spanish as a subject, B uses both languages, and D is Spanish-medium with Basque as a subject. B is now chosen for most pupils."
+  ]
+ },
+ "geo-option-culture-identity-s2.28.2": {
+  "q": "What are ikastolak, and how did the movement begin?",
+  "a": "Ikastolak are Basque-medium schools that began as a clandestine (secret) movement under Franco.",
+  "d": [
+   "Ikastolak are Basque-medium schools that began as a state-funded project after the Statute of Gernika.",
+   "Ikastolak are Basque-language night classes for adults that began as a clandestine (secret) movement under Franco.",
+   "Ikastolak are Basque-language night classes for adults that began as a state-funded project after the Statute of Gernika."
+  ]
+ },
+ "geo-option-culture-identity-s2.28.3": {
+  "q": "Which body created standard Basque, Batua, when was it founded, when did it start, and why?",
+  "a": "Euskaltzaindia, the Royal Academy of the Basque Language, founded in 1919, created standard Basque, Batua, from 1968, so that speakers of different dialects share one written form.",
+  "d": [
+   "Euskaltzaindia, the Royal Academy of the Basque Language, founded in 1919, created standard Basque, Batua, from 1978, so that Basque could be taught in every school.",
+   "Euskaltzaindia, the Royal Academy of the Basque Language, founded in 1949, created standard Basque, Batua, from 1968, so that Basque could be taught in every school.",
+   "Euskaltzaindia, the Royal Academy of the Basque Language, founded in 1949, created standard Basque, Batua, from 1978, so that speakers of different dialects share one written form."
+  ]
+ },
+ "geo-option-culture-identity-s2.28.4": {
+  "q": "Which organisation provides Basque-language television?",
+  "a": "Basque television is provided by EITB.",
+  "d": [
+   "Basque television is provided by TG4.",
+   "Basque television is provided by S4C.",
+   "Basque television is provided by RTVE."
+  ]
+ },
+ "geo-option-culture-identity-s2.28.5": {
+  "q": "What does rising Basque use suggest, and among which group is it rising?",
+  "a": "Evaluation: use of Basque is rising among the young, which suggests the school models are working.",
+  "d": [
+   "Evaluation: use of Basque is rising among adults, which suggests the school models are working.",
+   "Evaluation: use of Basque is rising among the young, which suggests the television service is working.",
+   "Evaluation: use of Basque is rising among adults, which suggests the television service is working."
+  ]
+ },
+ "geo-option-culture-identity-s2.28.b": {
+  "q": "Where is Basque spoken, what happened to it under Franco, and which languages is it mainly compared with?",
+  "a": "Basque is spoken in northern Spain and south-west France, was suppressed under Franco and has been strongly supported since. It is the main comparison with Irish and Welsh.",
+  "d": [
+   "Basque is spoken in northern Spain and south-west France, was suppressed under Napoleon and has been strongly supported since. It is the main comparison with Irish and Breton.",
+   "Basque is spoken in northern Spain and south-east France, was suppressed under Franco and has been strongly supported since. It is the main comparison with Irish and Breton.",
+   "Basque is spoken in northern Spain and south-east France, was suppressed under Napoleon and has been strongly supported since. It is the main comparison with Irish and Welsh."
+  ]
+ },
+ "geo-option-culture-identity-s2.29.0": {
+  "q": "When was Brittany united with France, and what has that meant for the state it belongs to?",
+  "a": "Brittany was united with France in 1532, so it has long been part of a state where French dominates.",
+  "d": [
+   "Brittany was united with France in 1532, so it has long been part of a state that protects regional languages.",
+   "Brittany was united with France in 1789, so it has long been part of a state where French dominates.",
+   "Brittany was united with France in 1789, so it has long been part of a state that protects regional languages."
+  ]
+ },
+ "geo-option-culture-identity-s2.29.1": {
+  "q": "What does Article 2 of the French Constitution state, and when was it added?",
+  "a": "Article 2, added in 1992, states that the language of the Republic is French.",
+  "d": [
+   "Article 2, added in 2008, states that the language of the Republic is French.",
+   "Article 2, added in 1992, states that regional languages belong to France's heritage.",
+   "Article 2, added in 2008, states that regional languages belong to France's heritage."
+  ]
+ },
+ "geo-option-culture-identity-s2.29.2": {
+  "q": "What has Article 75-1 of the French Constitution said about regional languages, and since when?",
+  "a": "Since 2008 Article 75-1 states that regional languages belong to France's heritage.",
+  "d": [
+   "Since 1992 Article 75-1 states that regional languages belong to France's heritage.",
+   "Since 2008 Article 75-1 states that the language of the Republic is French.",
+   "Since 1992 Article 75-1 states that the language of the Republic is French."
+  ]
+ },
+ "geo-option-culture-identity-s2.29.3": {
+  "q": "What did France do about the European Charter for Regional or Minority Languages, and when?",
+  "a": "France signed the European Charter for Regional or Minority Languages in 1999 but has not ratified it, so it is not binding.",
+  "d": [
+   "France signed the European Charter for Regional or Minority Languages in 1992 but has not ratified it, so it is not binding.",
+   "France signed the European Charter for Regional or Minority Languages in 1999 and ratified it, so it is now binding.",
+   "France signed the European Charter for Regional or Minority Languages in 1992 and ratified it, so it is now binding."
+  ]
+ },
+ "geo-option-culture-identity-s2.29.4": {
+  "q": "What is Diwan in Brittany, when did its first school open, and how is it run?",
+  "a": "Breton-medium immersion schools, the first opened in 1977, run as a voluntary association, so they depend on volunteers rather than the state.",
+  "d": [
+   "Breton-medium immersion schools, the first opened in 1987, run as a public network, so they depend on the state rather than volunteers.",
+   "French-medium bilingual schools, the first opened in 1977, run as a public network, so they depend on the state rather than volunteers.",
+   "French-medium bilingual schools, the first opened in 1987, run as a voluntary association, so they depend on volunteers rather than the state."
+  ]
+ },
+ "geo-option-culture-identity-s2.29.5": {
+  "q": "What happened in 2021 to the Molac Law, and which body acted on it?",
+  "a": "In 2021 France's Constitutional Council struck down parts of the Molac Law, which allowed immersion teaching in public schools.",
+  "d": [
+   "In 2021 France's Constitutional Council approved all of the Molac Law, which allowed immersion teaching in public schools.",
+   "In 2021 France's Council of State struck down parts of the Molac Law, which allowed immersion teaching in public schools.",
+   "In 2021 France's Council of State approved all of the Molac Law, which allowed immersion teaching in public schools."
+  ]
+ },
+ "geo-option-culture-identity-s2.29.6": {
+  "q": "How far has Breton declined, who mostly speaks it, and what does this mean for young learners?",
+  "a": "Breton has declined sharply, and most of its speakers are elderly, so few young people are learning it.",
+  "d": [
+   "Breton has declined slightly, and most of its speakers are elderly, so few young people are learning it.",
+   "Breton has declined sharply, and most of its speakers are middle-aged, so few young people are learning it.",
+   "Breton has declined slightly, and most of its speakers are middle-aged, so few young people are learning it."
+  ]
+ },
+ "geo-option-culture-identity-s2.29.b": {
+  "q": "What language family is Breton, what does it show about state support, and what does it contrast with?",
+  "a": "Breton, the Celtic language of Brittany in France, shows what happens when the state gives little support. It contrasts with Wales and the Basque Country.",
+  "d": [
+   "Breton, the Celtic language of Brittany in France, shows what happens when the state gives strong support. It contrasts with Ireland and the Basque Country.",
+   "Breton, the Romance language of Brittany in France, shows what happens when the state gives little support. It contrasts with Ireland and the Basque Country.",
+   "Breton, the Romance language of Brittany in France, shows what happens when the state gives strong support. It contrasts with Wales and the Basque Country."
+  ]
+ },
+ "geo-option-culture-identity-s2.30.0": {
+  "q": "When did Te reo Māori become an official language of New Zealand, and under which law?",
+  "a": "Te reo Māori became an official language of New Zealand in 1987 under the Māori Language Act.",
+  "d": [
+   "Te reo Māori became an official language of New Zealand in 1987 under the Treaty of Waitangi Act.",
+   "Te reo Māori became an official language of New Zealand in 1982 under the Māori Language Act.",
+   "Te reo Māori became an official language of New Zealand in 1982 under the Treaty of Waitangi Act."
+  ]
+ },
+ "geo-option-culture-identity-s2.30.1": {
+  "q": "What are kōhanga reo (language nests), when did they begin, and what do they achieve?",
+  "a": "Preschools run entirely in Māori, begun in 1982, so children learn the language from the earliest age.",
+  "d": [
+   "Preschools run entirely in Māori, begun in 1987, so children learn the language from the earliest age.",
+   "Primary schools run entirely in Māori, begun in 1982, so children learn the language from the age of five.",
+   "Primary schools run entirely in Māori, begun in 1987, so children learn the language from the age of five."
+  ]
+ },
+ "geo-option-culture-identity-s2.30.b": {
+  "q": "What two supports show in the Māori case that a language can be revived?",
+  "a": "Māori shows that a language can be revived with state backing and early-years schooling. It is a brief non-European example.",
+  "d": [
+   "Māori shows that a language can be revived with state backing and adult night classes. It is a brief non-European example.",
+   "Māori shows that a language can be revived with tourism income and early-years schooling. It is a brief non-European example.",
+   "Māori shows that a language can be revived with tourism income and adult night classes. It is a brief non-European example."
+  ]
+ },
+ "geo-option-culture-identity-s2.31.0": {
+  "q": "Which body adopted the European Charter for Regional or Minority Languages, and in which year?",
+  "a": "The Council of Europe adopted the European Charter for Regional or Minority Languages in 1992, which gives minority languages recognition across Europe.",
+  "d": [
+   "The European Union adopted the European Charter for Regional or Minority Languages in 1992, which gives minority languages recognition across Europe.",
+   "The Council of Europe adopted the European Charter for Regional or Minority Languages in 1999, which gives minority languages recognition across Europe.",
+   "The European Union adopted the European Charter for Regional or Minority Languages in 1999, which gives minority languages recognition across Europe."
+  ]
+ },
+ "geo-option-culture-identity-s2.31.1": {
+  "skip": true
+ }
 }

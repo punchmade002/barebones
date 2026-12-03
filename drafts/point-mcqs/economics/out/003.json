@@ -1,127 +1,227 @@
 {
-"econ4-s2.0.b": {"q": "What is held constant when a demand or supply curve is drawn, and what two kinds of market change does that allow?",
- "a": "Everything except the good's own price is held constant, so the market can change by a movement along the curve or by a shift of the curve.",
- "d": ["Everything except the good's own price is held constant, so the market can change by a shift to the left or by a shift to the right.",
-       "Everything except consumer income is held constant, so the market can change by a movement along the curve or by a shift of the curve.",
-       "Everything except consumer income is held constant, so the market can change by a shift to the left or by a shift to the right."]},
-"econ4-s2.1.0": {"q": "How does a rise in income shift demand for a normal good and for an inferior good?",
- "a": "Demand for a normal good shifts right, and demand for an inferior good shifts left.",
- "d": ["Demand for a normal good shifts left, and demand for an inferior good shifts right.",
-       "Demand for a normal good shifts right, and demand for an inferior good also shifts right.",
-       "Demand for a normal good shifts left, and demand for an inferior good also shifts left."]},
-"econ4-s2.1.1": {"q": "When the price of tea rises, what happens to demand for coffee, and why?",
- "a": "Demand for coffee rises, because buyers switch to it from tea.",
- "d": ["Demand for coffee falls, because buyers switch from it to tea.",
-       "Demand for coffee rises, because the pair becomes dearer to use.",
-       "Demand for coffee falls, because the pair becomes dearer to use."]},
-"econ4-s2.1.2": {"q": "When the price of petrol rises, what happens to demand for cars, and why?",
- "a": "Demand for cars falls, because the pair becomes dearer to use.",
- "d": ["Demand for cars rises, because the pair becomes dearer to use.",
-       "Demand for cars falls, because buyers switch to them from petrol.",
-       "Demand for cars rises, because buyers switch to them from petrol."]},
-"econ4-s2.1.3": {"q": "How do a favourable and an unfavourable change in tastes, such as advertising or health information, shift demand?",
- "a": "A favourable change shifts demand right, and an unfavourable change shifts it left.",
- "d": ["A favourable change shifts demand left, and an unfavourable change shifts it right.",
-       "A favourable change shifts demand right, and an unfavourable change also shifts it right.",
-       "A favourable change shifts demand left, and an unfavourable change also shifts it left."]},
-"econ4-s2.1.4": {"q": "If buyers expect a higher price later, what do they do now, and how does demand shift now?",
- "a": "They buy more now, so demand shifts right now.",
- "d": ["They buy more now, so demand shifts left now.",
-       "They delay buying, so demand shifts right now.",
-       "They delay buying, so demand shifts left now."]},
-"econ4-s2.1.5": {"q": "How does a change in the number of buyers, or in the number in a particular age group, shift demand?",
- "a": "More buyers shift demand right, and fewer buyers shift it left.",
- "d": ["More buyers shift demand left, and fewer buyers shift it right.",
-       "More buyers shift demand right, and fewer buyers also shift it right.",
-       "More buyers shift demand left, and fewer buyers also shift it left."]},
-"econ4-s2.1.6": {"q": "How does easier or cheaper borrowing affect demand, for which goods, and why?",
- "a": "It raises demand for goods bought on credit, such as housing and cars, because more people can afford them.",
- "d": ["It lowers demand for goods bought on credit, such as housing and cars, because repayments take more income.",
-       "It raises demand for goods bought for cash, such as food and clothing, because more people can afford them.",
-       "It lowers demand for goods bought for cash, such as food and clothing, because repayments take more income."]},
-"econ4-s2.1.b": {"q": "When a determinant of demand other than the good's own price changes, what happens to the demand curve, and what should you state?",
- "a": "The whole demand curve shifts, and you should state the direction of the shift every time.",
- "d": ["The whole demand curve shifts, and you should state the size of the shift every time.",
-       "The market moves along the demand curve, and you should state the direction of the movement every time.",
-       "The market moves along the demand curve, and you should state the size of the movement every time."]},
-"econ4-s2.2.0": {"q": "How do lower and higher costs of production, such as wages, raw materials, energy or rent, shift supply?",
- "a": "Lower costs shift supply right, and higher costs shift it left.",
- "d": ["Lower costs shift supply left, and higher costs shift it right.",
-       "Lower costs shift supply right, and higher costs also shift it right.",
-       "Lower costs shift supply left, and higher costs also shift it left."]},
-"econ4-s2.2.1": {"q": "When the price of another good a firm could make rises, what happens to supply of the original good, and what type of substitutes are these?",
- "a": "Supply of the original good falls, because output of the alternative rises; these are substitutes in production.",
- "d": ["Supply of the original good rises, because output of the alternative falls; these are substitutes in production.",
-       "Supply of the original good falls, because output of the alternative rises; these are substitutes in consumption.",
-       "Supply of the original good rises, because output of the alternative falls; these are substitutes in consumption."]},
-"econ4-s2.2.2": {"q": "How does an improvement in technology affect unit costs and the supply curve?",
- "a": "It lowers unit costs and shifts supply right.",
- "d": ["It lowers unit costs and shifts supply left.",
-       "It raises unit costs and shifts supply right.",
-       "It raises unit costs and shifts supply left."]},
-"econ4-s2.2.3": {"q": "How do new firms entering the market and existing firms leaving it shift supply?",
- "a": "Entry of new firms shifts supply right, and exit shifts it left.",
- "d": ["Entry of new firms shifts supply left, and exit shifts it right.",
-       "Entry of new firms shifts supply right, and exit also shifts it right.",
-       "Entry of new firms shifts supply left, and exit also shifts it left."]},
-"econ4-s2.2.4": {"q": "Which sector do weather and natural events matter most for, and how does crop-damaging weather shift supply?",
- "a": "Weather matters most for agriculture, and weather that damages a crop shifts its supply left.",
- "d": ["Weather matters most for agriculture, and weather that damages a crop shifts its supply right.",
-       "Weather matters most for manufacturing, and weather that damages a crop shifts its supply left.",
-       "Weather matters most for manufacturing, and weather that damages a crop shifts its supply right."]},
-"econ4-s2.2.5": {"q": "How do taxes and subsidies on production shift supply, and what is a subsidy?",
- "a": "A tax raises costs and shifts supply left; a subsidy, a payment from the government to producers, lowers costs and shifts supply right.",
- "d": ["A tax lowers costs and shifts supply right; a subsidy, a payment from the government to producers, raises costs and shifts supply left.",
-       "A tax raises costs and shifts supply left; a subsidy, a payment from producers to the government, lowers costs and shifts supply right.",
-       "A tax lowers costs and shifts supply right; a subsidy, a payment from producers to the government, raises costs and shifts supply left."]},
-"econ4-s2.2.6": {"q": "If producers expect a higher price later, what may they do with output now, and how does supply shift now?",
- "a": "They may hold back output now, so supply shifts left now.",
- "d": ["They may hold back output now, so supply shifts right now.",
-       "They may increase output now, so supply shifts left now.",
-       "They may increase output now, so supply shifts right now."]},
-"econ4-s2.2.b": {"q": "Besides the good's own price, what shifts producers' willingness to supply, and what does it do to the supply curve?",
- "a": "Anything that changes their costs or their alternatives, which shifts the supply curve.",
- "d": ["Anything that changes their costs or their alternatives, which moves the market along the supply curve.",
-       "Anything that changes consumers' incomes or tastes, which shifts the supply curve.",
-       "Anything that changes consumers' incomes or tastes, which moves the market along the supply curve."]},
-"econ4-s2.3.0": {"q": "What happens to equilibrium price and quantity when demand increases (D1 to D2, right)?",
- "a": "Price rises and quantity rises.",
- "d": ["Price rises and quantity falls.",
-       "Price falls and quantity rises.",
-       "Price falls and quantity falls."]},
-"econ4-s2.3.1": {"q": "What happens to equilibrium price and quantity when demand decreases (shifts left)?",
- "a": "Price falls and quantity falls.",
- "d": ["Price falls and quantity rises.",
-       "Price rises and quantity falls.",
-       "Price rises and quantity rises."]},
-"econ4-s2.3.2": {"q": "What happens to equilibrium price and quantity when supply increases (S1 to S2, right)?",
- "a": "Price falls and quantity rises.",
- "d": ["Price falls and quantity falls.",
-       "Price rises and quantity rises.",
-       "Price rises and quantity falls."]},
-"econ4-s2.3.3": {"q": "What happens to equilibrium price and quantity when supply decreases (shifts left)?",
- "a": "Price rises and quantity falls.",
- "d": ["Price rises and quantity rises.",
-       "Price falls and quantity falls.",
-       "Price falls and quantity rises."]},
-"econ4-s2.3.4": {"q": "After an increase in demand, what is the chain of cause and effect from the old price to the new equilibrium?",
- "a": "The shift creates a shortage at the old price, so price rises; quantity supplied rises along the supply curve, and quantity demanded falls along the new demand curve.",
- "d": ["The shift creates a surplus at the old price, so price falls; quantity supplied falls along the supply curve, and quantity demanded falls along the new demand curve.",
-       "The shift creates a shortage at the old price, so price rises; quantity supplied falls along the supply curve, and quantity demanded rises along the new demand curve.",
-       "The shift creates a surplus at the old price, so price falls; quantity supplied rises along the supply curve, and quantity demanded rises along the new demand curve."]},
-"econ4-s2.3.6": {"q": "Which changes start the chain with a surplus at the old price, and what happens to price?",
- "a": "A rise in supply or a fall in demand, and price falls.",
- "d": ["A rise in supply or a fall in demand, and price rises.",
-       "A rise in demand or a fall in supply, and price falls.",
-       "A rise in demand or a fall in supply, and price rises."]},
-"econ4-s2.3.7": {"q": "In case 1 of the single-shift diagram on Price and Quantity axes, which curve shifts which way, and where do the new price and quantity sit?",
- "a": "Demand shifts right to D2, and P2 is above P1 with Q2 above Q1.",
- "d": ["Demand shifts right to D2, and P2 is below P1 with Q2 above Q1.",
-       "Supply shifts right to S2, and P2 is above P1 with Q2 above Q1.",
-       "Supply shifts right to S2, and P2 is below P1 with Q2 above Q1."]},
-"econ4-s2.3.b": {"q": "When one curve shifts, where does the market move, how many cases are there, and how is each explained?",
- "a": "The market moves to a new equilibrium; there are four cases, each explained as a chain of cause and effect.",
- "d": ["The market moves to a new equilibrium; there are four cases, each explained as a simple list of the new price and quantity.",
-       "The market moves to a new equilibrium; there are two cases, each explained as a chain of cause and effect.",
-       "The market moves to a new equilibrium; there are two cases, each explained as a simple list of the new price and quantity."]}
+ "econ4-s2.0.b": {
+  "q": "What is held constant when a demand or supply curve is drawn, and what two kinds of market change does that allow?",
+  "a": "Everything except the good's own price is held constant, so the market can change by a movement along the curve or by a shift of the curve.",
+  "d": [
+   "Everything except the good's own price is held constant, so the market can change by a shift to the left or by a shift to the right.",
+   "Everything except consumer income is held constant, so the market can change by a movement along the curve or by a shift of the curve.",
+   "Everything except consumer income is held constant, so the market can change by a shift to the left or by a shift to the right."
+  ]
+ },
+ "econ4-s2.1.0": {
+  "q": "How does a rise in income shift demand for a normal good and for an inferior good?",
+  "a": "Demand for a normal good shifts right, and demand for an inferior good shifts left.",
+  "d": [
+   "Demand for a normal good shifts left, and demand for an inferior good shifts right.",
+   "Demand for a normal good shifts right, and demand for an inferior good also shifts right.",
+   "Demand for a normal good shifts left, and demand for an inferior good also shifts left."
+  ]
+ },
+ "econ4-s2.1.1": {
+  "q": "When the price of tea rises, what happens to demand for coffee, and why?",
+  "a": "Demand for coffee rises, because buyers switch to it from tea.",
+  "d": [
+   "Demand for coffee falls, because buyers switch from it to tea.",
+   "Demand for coffee rises, because the pair becomes dearer to use.",
+   "Demand for coffee falls, because the pair becomes dearer to use."
+  ]
+ },
+ "econ4-s2.1.2": {
+  "q": "When the price of petrol rises, what happens to demand for cars, and why?",
+  "a": "Demand for cars falls, because the pair becomes dearer to use.",
+  "d": [
+   "Demand for cars rises, because the pair becomes dearer to use.",
+   "Demand for cars falls, because buyers switch to them from petrol.",
+   "Demand for cars rises, because buyers switch to them from petrol."
+  ]
+ },
+ "econ4-s2.1.3": {
+  "q": "How do a favourable and an unfavourable change in tastes, such as advertising or health information, shift demand?",
+  "a": "A favourable change shifts demand right, and an unfavourable change shifts it left.",
+  "d": [
+   "A favourable change shifts demand left, and an unfavourable change shifts it right.",
+   "A favourable change shifts demand right, and an unfavourable change also shifts it right.",
+   "A favourable change shifts demand left, and an unfavourable change also shifts it left."
+  ]
+ },
+ "econ4-s2.1.4": {
+  "q": "If buyers expect a higher price later, what do they do now, and how does demand shift now?",
+  "a": "They buy more now, so demand shifts right now.",
+  "d": [
+   "They buy more now, so demand shifts left now.",
+   "They delay buying, so demand shifts right now.",
+   "They delay buying, so demand shifts left now."
+  ]
+ },
+ "econ4-s2.1.5": {
+  "q": "How does a change in the number of buyers, or in the number in a particular age group, shift demand?",
+  "a": "More buyers shift demand right, and fewer buyers shift it left.",
+  "d": [
+   "More buyers shift demand left, and fewer buyers shift it right.",
+   "More buyers shift demand right, and fewer buyers also shift it right.",
+   "More buyers shift demand left, and fewer buyers also shift it left."
+  ]
+ },
+ "econ4-s2.1.6": {
+  "q": "What effect does easier or cheaper borrowing have on demand for goods bought on credit, and which goods are the examples?",
+  "a": "It raises demand for goods bought on credit, such as housing and cars, because more people can afford them.",
+  "d": [
+   "It raises demand for goods bought on credit, such as food and clothing, because more people can afford them.",
+   "It lowers demand for goods bought on credit, such as housing and cars, because fewer people can afford them.",
+   "It lowers demand for goods bought on credit, such as food and clothing, because fewer people can afford them."
+  ]
+ },
+ "econ4-s2.1.b": {
+  "q": "When a determinant of demand other than the good's own price changes, what happens to the demand curve, and what should you state?",
+  "a": "The whole demand curve shifts, and you should state the direction of the shift every time.",
+  "d": [
+   "The whole demand curve shifts, and you should state the size of the shift every time.",
+   "The market moves along the demand curve, and you should state the direction of the movement every time.",
+   "The market moves along the demand curve, and you should state the size of the movement every time."
+  ]
+ },
+ "econ4-s2.2.0": {
+  "q": "How do lower and higher costs of production, such as wages, raw materials, energy or rent, shift supply?",
+  "a": "Lower costs shift supply right, and higher costs shift it left.",
+  "d": [
+   "Lower costs shift supply left, and higher costs shift it right.",
+   "Lower costs shift supply right, and higher costs also shift it right.",
+   "Lower costs shift supply left, and higher costs also shift it left."
+  ]
+ },
+ "econ4-s2.2.1": {
+  "q": "When the price of another good a firm could make rises, what happens to supply of the original good, and what type of substitutes are these?",
+  "a": "Supply of the original good falls, because output of the alternative rises; these are substitutes in production.",
+  "d": [
+   "Supply of the original good rises, because output of the alternative falls; these are substitutes in production.",
+   "Supply of the original good falls, because output of the alternative rises; these are substitutes in consumption.",
+   "Supply of the original good rises, because output of the alternative falls; these are substitutes in consumption."
+  ]
+ },
+ "econ4-s2.2.2": {
+  "q": "How does an improvement in technology affect unit costs and the supply curve?",
+  "a": "It lowers unit costs and shifts supply right.",
+  "d": [
+   "It lowers unit costs and shifts supply left.",
+   "It raises unit costs and shifts supply right.",
+   "It raises unit costs and shifts supply left."
+  ]
+ },
+ "econ4-s2.2.3": {
+  "q": "How do new firms entering the market and existing firms leaving it shift supply?",
+  "a": "Entry of new firms shifts supply right, and exit shifts it left.",
+  "d": [
+   "Entry of new firms shifts supply left, and exit shifts it right.",
+   "Entry of new firms shifts supply right, and exit also shifts it right.",
+   "Entry of new firms shifts supply left, and exit also shifts it left."
+  ]
+ },
+ "econ4-s2.2.4": {
+  "q": "Which sector do weather and natural events matter most for, and how does crop-damaging weather shift supply?",
+  "a": "Weather matters most for agriculture, and weather that damages a crop shifts its supply left.",
+  "d": [
+   "Weather matters most for agriculture, and weather that damages a crop shifts its supply right.",
+   "Weather matters most for manufacturing, and weather that damages a crop shifts its supply left.",
+   "Weather matters most for manufacturing, and weather that damages a crop shifts its supply right."
+  ]
+ },
+ "econ4-s2.2.5": {
+  "q": "How do taxes and subsidies on production shift supply, and what is a subsidy?",
+  "a": "A tax raises costs and shifts supply left; a subsidy, a payment from the government to producers, lowers costs and shifts supply right.",
+  "d": [
+   "A tax lowers costs and shifts supply right; a subsidy, a payment from the government to producers, raises costs and shifts supply left.",
+   "A tax raises costs and shifts supply left; a subsidy, a payment from producers to the government, lowers costs and shifts supply right.",
+   "A tax lowers costs and shifts supply right; a subsidy, a payment from producers to the government, raises costs and shifts supply left."
+  ]
+ },
+ "econ4-s2.2.6": {
+  "q": "If producers expect a higher price later, what may they do with output now, and how does supply shift now?",
+  "a": "They may hold back output now, so supply shifts left now.",
+  "d": [
+   "They may hold back output now, so supply shifts right now.",
+   "They may increase output now, so supply shifts left now.",
+   "They may increase output now, so supply shifts right now."
+  ]
+ },
+ "econ4-s2.2.b": {
+  "q": "Besides the good's own price, what shifts producers' willingness to supply, and what does it do to the supply curve?",
+  "a": "Anything that changes their costs or their alternatives, which shifts the supply curve.",
+  "d": [
+   "Anything that changes their costs or their alternatives, which moves the market along the supply curve.",
+   "Anything that changes consumers' incomes or tastes, which shifts the supply curve.",
+   "Anything that changes consumers' incomes or tastes, which moves the market along the supply curve."
+  ]
+ },
+ "econ4-s2.3.0": {
+  "q": "What happens to equilibrium price and quantity when demand increases (D1 to D2, right)?",
+  "a": "Price rises and quantity rises.",
+  "d": [
+   "Price rises and quantity falls.",
+   "Price falls and quantity rises.",
+   "Price falls and quantity falls."
+  ]
+ },
+ "econ4-s2.3.1": {
+  "q": "What happens to equilibrium price and quantity when demand decreases (shifts left)?",
+  "a": "Price falls and quantity falls.",
+  "d": [
+   "Price falls and quantity rises.",
+   "Price rises and quantity falls.",
+   "Price rises and quantity rises."
+  ]
+ },
+ "econ4-s2.3.2": {
+  "q": "What happens to equilibrium price and quantity when supply increases (S1 to S2, right)?",
+  "a": "Price falls and quantity rises.",
+  "d": [
+   "Price falls and quantity falls.",
+   "Price rises and quantity rises.",
+   "Price rises and quantity falls."
+  ]
+ },
+ "econ4-s2.3.3": {
+  "q": "What happens to equilibrium price and quantity when supply decreases (shifts left)?",
+  "a": "Price rises and quantity falls.",
+  "d": [
+   "Price rises and quantity rises.",
+   "Price falls and quantity falls.",
+   "Price falls and quantity rises."
+  ]
+ },
+ "econ4-s2.3.4": {
+  "q": "After an increase in demand, what is the chain of cause and effect from the old price to the new equilibrium?",
+  "a": "The shift creates a shortage at the old price, so price rises; quantity supplied rises along the supply curve, and quantity demanded falls along the new demand curve.",
+  "d": [
+   "The shift creates a surplus at the old price, so price falls; quantity supplied falls along the supply curve, and quantity demanded falls along the new demand curve.",
+   "The shift creates a shortage at the old price, so price rises; quantity supplied falls along the supply curve, and quantity demanded rises along the new demand curve.",
+   "The shift creates a surplus at the old price, so price falls; quantity supplied rises along the supply curve, and quantity demanded rises along the new demand curve."
+  ]
+ },
+ "econ4-s2.3.6": {
+  "q": "Which changes start the chain with a surplus at the old price, and what happens to price?",
+  "a": "A rise in supply or a fall in demand, and price falls.",
+  "d": [
+   "A rise in supply or a fall in demand, and price rises.",
+   "A rise in demand or a fall in supply, and price falls.",
+   "A rise in demand or a fall in supply, and price rises."
+  ]
+ },
+ "econ4-s2.3.7": {
+  "q": "In case 1 of the single-shift diagram on Price and Quantity axes, which curve shifts which way, and where do the new price and quantity sit?",
+  "a": "Demand shifts right to D2, and P2 is above P1 with Q2 above Q1.",
+  "d": [
+   "Demand shifts right to D2, and P2 is below P1 with Q2 above Q1.",
+   "Supply shifts right to S2, and P2 is above P1 with Q2 above Q1.",
+   "Supply shifts right to S2, and P2 is below P1 with Q2 above Q1."
+  ]
+ },
+ "econ4-s2.3.b": {
+  "q": "When one curve shifts, how many cases are there, and how is each explained?",
+  "a": "There are four cases, each explained as a chain of cause and effect.",
+  "d": [
+   "There are four cases, each explained as a list of price and quantity changes.",
+   "There are two cases, each explained as a chain of cause and effect.",
+   "There are two cases, each explained as a list of price and quantity changes."
+  ]
+ }
 }

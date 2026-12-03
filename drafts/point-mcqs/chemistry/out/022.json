@@ -5,7 +5,7 @@
 "d": [
 "Kc increases: the concentrations change, and the new equilibrium mixture gives a larger value of Kc.",
 "Kc is unchanged: the concentrations stay fixed, because the new equilibrium mixture is identical to the old one.",
-"Kc decreases: the concentrations stay fixed, but the new equilibrium mixture gives a smaller value of Kc."
+"Kc increases: the concentrations stay fixed, but the new equilibrium mixture gives a larger value of Kc."
 ]
 },
 "chem18-s1.6.3": {
@@ -40,8 +40,8 @@
 "a": "If Kc rises with temperature the forward reaction is endothermic; if Kc falls with temperature it is exothermic.",
 "d": [
 "If Kc rises with temperature the forward reaction is exothermic; if Kc falls with temperature it is endothermic.",
-"If Kc rises with temperature the forward reaction is endothermic; if Kc falls with temperature it is also endothermic.",
-"If Kc rises with temperature the forward reaction is exothermic; if Kc falls with temperature it is also exothermic."
+"If Kc rises with temperature the forward reaction is endothermic; if Kc falls with temperature it is endothermic.",
+"If Kc rises with temperature the forward reaction is exothermic; if Kc falls with temperature it is exothermic."
 ]
 },
 "chem18-s1.6.b": {
@@ -57,8 +57,8 @@
 "q": "What does a large Kc mean for the equilibrium mixture, and what does a small Kc mean?",
 "a": "A large Kc means mainly products, with the equilibrium to the right; a small Kc means mainly reactants, with the equilibrium to the left.",
 "d": [
-"A large Kc means mainly reactants, with the equilibrium to the left; a small Kc means mainly reactants, with the equilibrium to the left.",
-"A large Kc means mainly products, with the equilibrium to the right; a small Kc means mainly products, with the equilibrium to the right.",
+"A large Kc means mainly products, with the equilibrium to the left; a small Kc means mainly reactants, with the equilibrium to the right.",
+"A large Kc means mainly reactants, with the equilibrium to the right; a small Kc means mainly products, with the equilibrium to the left.",
 "A large Kc means mainly reactants, with the equilibrium to the left; a small Kc means mainly products, with the equilibrium to the right."
 ]
 },
@@ -72,12 +72,12 @@
 ]
 },
 "chem18-s1.7.2": {
-"q": "What does Kc tell you about a reaction, and can a reaction with a large Kc be slow?",
-"a": "Kc tells how far a reaction goes, not how fast; a reaction with a large Kc may be very slow without a catalyst.",
+"q": "What does Kc tell you about a reaction, and what does it not tell you?",
+"a": "Kc tells how far a reaction goes, not how fast it goes.",
 "d": [
-"Kc tells how fast a reaction goes, not how far; a reaction with a large Kc may be very slow without a catalyst.",
-"Kc tells how far a reaction goes, not how fast; a reaction with a large Kc is fast even without a catalyst.",
-"Kc tells how fast a reaction goes, not how far; a reaction with a large Kc is fast even without a catalyst."
+"Kc tells how fast a reaction goes, not how far it goes.",
+"Kc tells how much heat a reaction gives out, not how fast it goes.",
+"Kc tells how long a reaction takes to finish, not how far it goes."
 ]
 },
 "chem18-s1.7.3": {
@@ -139,7 +139,7 @@
 "a": "Write the balanced equation and the Kc expression.",
 "d": [
 "Convert any masses to moles using n = mass ÷ M.",
-"Set up a table of Initial, Change and Equilibrium amounts.",
+"Set up a table of Initial, Change and Equilibrium.",
 "Divide each equilibrium amount by the container volume."
 ]
 },

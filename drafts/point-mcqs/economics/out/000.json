@@ -1,127 +1,227 @@
 {
-"econ2-s1.0.0": {"q": "What are wants in economics, why are they unlimited, and how do they relate to needs?",
- "a": "Goods and services people would like to have; unlimited because as one want is met another appears, going beyond needs such as food and shelter.",
- "d": ["Goods and services people would like to have; unlimited because firms can never produce enough of them, going beyond needs such as food and shelter.",
-       "Goods and services people would like to have; unlimited because as one want is met another appears, but covering only needs such as food and shelter.",
-       "Goods and services people would like to have; unlimited because firms can never produce enough of them, but covering only needs such as food and shelter."]},
-"econ2-s1.0.1": {"q": "What are economic resources, and how plentiful are they?",
- "a": "The inputs used to make goods and services, which are limited in supply.",
- "d": ["The inputs used to make goods and services, which are plentiful in supply.",
-       "The finished goods and services sold to consumers, which are limited in supply.",
-       "The finished goods and services sold to consumers, which are plentiful in supply."]},
-"econ2-s1.0.2": {"q": "What does scarcity mean in economics, and who faces it?",
- "a": "Resources are limited relative to wants, so not everything wanted can be produced; every individual, firm, government and nation faces it.",
- "d": ["Resources are limited relative to wants, so not everything wanted can be produced; only low-income households and developing nations face it.",
-       "Goods are rare and hard to find, so not everything wanted can be produced; every individual, firm, government and nation faces it.",
-       "Goods are rare and hard to find, so not everything wanted can be produced; only low-income households and developing nations face it."]},
-"econ2-s1.1.1": {"q": "What is choosing in economics, and what does every choice involve?",
- "a": "Deciding between competing uses of limited resources, and every choice involves giving up something.",
- "d": ["Deciding between competing uses of limited resources, and every choice involves gaining something at no cost.",
-       "Deciding how to share out unlimited resources, and every choice involves giving up something.",
-       "Deciding how to share out unlimited resources, and every choice involves gaining something at no cost."]},
-"econ2-s2.0.0": {"q": "Which groups are the economic agents, the decision makers in an economy?",
- "a": "Individuals and households, firms and businesses, NGOs and the government.",
- "d": ["Individuals and households, banks and lenders, trade unions and the government.",
-       "Individuals and households, banks and lenders, NGOs and the central bank.",
-       "Individuals and households, firms and businesses, trade unions and the central bank."]},
-"econ2-s2.0.1": {"q": "What roles do individuals and households play in the economy?",
- "a": "They consume as final consumers, supply mainly labour to firms for wages, and also save, pay taxes and receive transfers.",
- "d": ["They buy goods as intermediate producers, supply mainly capital to firms for profit, and also save, pay taxes and receive transfers.",
-       "They buy goods as intermediate producers, supply mainly labour to firms for wages, and also borrow, pay corporation tax and receive subsidies.",
-       "They consume as final consumers, supply mainly capital to firms for profit, and also borrow, pay corporation tax and receive subsidies."]},
-"econ2-s2.0.2": {"q": "How do firms and businesses produce, what do they pay for the factors, and who do they sell to?",
- "a": "They combine land, labour, capital and enterprise, pay wages, rent, interest and profit, and sell to households, other firms, the government and foreign buyers.",
- "d": ["They combine land, labour, capital and government grants, pay wages, rent, tariffs and subsidies, and sell to households, other firms, the government and foreign buyers.",
-       "They combine land, labour, capital and government grants, pay wages, rent, interest and profit, and sell to households, other firms, NGOs and banks.",
-       "They combine land, labour, capital and enterprise, pay wages, rent, tariffs and subsidies, and sell to households, other firms, NGOs and banks."]},
-"econ2-s2.0.3": {"q": "What are NGOs, and which organisations are examples of them?",
- "a": "Organisations outside government and not run for profit, such as Concern Worldwide, Trócaire and the Society of St Vincent de Paul.",
- "d": ["Organisations outside government and not run for profit, such as the HSE, the Revenue Commissioners and the IDA.",
-       "Organisations owned by government and not run for profit, such as Concern Worldwide, Trócaire and the Society of St Vincent de Paul.",
-       "Organisations owned by government and not run for profit, such as the HSE, the Revenue Commissioners and the IDA."]},
-"econ2-s2.0.4": {"q": "What do NGOs provide, how are they funded, and what else do they do?",
- "a": "They provide what markets or the state miss, such as help for homeless people; rely on donations, volunteers and often government grants; and campaign on issues.",
- "d": ["They provide what only markets supply, such as consumer electronics; rely on donations, volunteers and often government grants; and regulate markets.",
-       "They provide what only markets supply, such as consumer electronics; rely on taxes, bank loans and share issues; and campaign on issues.",
-       "They provide what markets or the state miss, such as help for homeless people; rely on taxes, bank loans and share issues; and regulate markets."]},
-"econ2-s2.0.5": {"q": "What does the government provide, how does it collect and pay out money, and what else does it do?",
- "a": "It provides health, education and roads, collects taxes and pays pensions as transfers, and regulates markets, employs workers and buys from firms.",
- "d": ["It provides retail, banking and insurance, collects taxes and pays pensions as transfers, and leaves markets alone, employs workers and sells to firms.",
-       "It provides retail, banking and insurance, collects donations and pays wages as transfers, and regulates markets, employs workers and buys from firms.",
-       "It provides health, education and roads, collects donations and pays wages as transfers, and leaves markets alone, employs workers and sells to firms."]},
-"econ2-s2.0.6": {"q": "Which roles can each economic agent play, and how do households act as producers?",
- "a": "Each agent can be producer, consumer and distributor; households produce through their labour.",
- "d": ["Each agent can be producer, consumer and regulator; households produce through their labour.",
-       "Each agent can be producer, consumer and distributor; households produce through their savings.",
-       "Each agent can be producer, consumer and regulator; households produce through their savings."]},
-"econ2-s2.0.b": {"q": "What is an economy made up of, and can one agent play more than one role?",
- "a": "Decision makers who produce, consume and share out resources; each has a distinct role, and the same agent can play more than one.",
- "d": ["Decision makers who produce, save and trade resources; each has a distinct role, and the same agent can play more than one.",
-       "Decision makers who produce, consume and share out resources; each has a distinct role, and no agent can play more than one.",
-       "Decision makers who produce, save and trade resources; each has a distinct role, and no agent can play more than one."]},
-"econ2-s2.1.0": {"q": "What do households supply, what income do they receive, and how does their spending affect firms?",
- "a": "They supply labour to firms and the government, receive wages, rent, interest and profit, and spend that income on firms' goods, giving firms revenue to pay for production and wages.",
- "d": ["They supply goods to firms and the government, receive wages, rent, interest and profit, and save that income with banks, giving banks revenue to pay for loans and interest.",
-       "They supply goods to firms and the government, receive wages, rent, tariffs and subsidies, and spend that income on firms' goods, giving firms revenue to pay for production and wages.",
-       "They supply labour to firms and the government, receive wages, rent, tariffs and subsidies, and save that income with banks, giving banks revenue to pay for loans and interest."]},
-"econ2-s2.1.1": {"q": "Who pays taxes such as income tax, VAT and corporation tax, and how does the government spend?",
- "a": "Households and firms pay these taxes; the government spends on public services, pays grants to households, firms and NGOs, and buys from firms.",
- "d": ["Households and NGOs pay these taxes; the government spends on public services, pays grants to households, banks and foreign governments, and buys from firms.",
-       "Households and NGOs pay these taxes; the government spends on public services, pays grants to households, firms and NGOs, and sells to firms.",
-       "Households and firms pay these taxes; the government spends on public services, pays grants to households, banks and foreign governments, and sells to firms."]},
-"econ2-s2.1.2": {"q": "How do NGOs get their money, who do they serve, and who do they employ?",
- "a": "They receive donations from households and firms and grants from government, serve households often in need, and employ paid staff and volunteers.",
- "d": ["They receive taxes from households and firms and loans from banks, serve firms seeking new markets, and employ paid staff and volunteers.",
-       "They receive taxes from households and firms and loans from banks, serve households often in need, and employ paid staff but no volunteers.",
-       "They receive donations from households and firms and grants from government, serve firms seeking new markets, and employ paid staff but no volunteers."]},
-"econ2-s2.1.3": {"q": "In which direction do real flows and money flows move, and which model do they underlie?",
- "a": "Real flows and money flows go in opposite directions, forming the basis of the circular flow of income.",
- "d": ["Real flows and money flows go in the same direction, forming the basis of the circular flow of income.",
-       "Real flows and money flows go in opposite directions, forming the basis of the demand and supply model.",
-       "Real flows and money flows go in the same direction, forming the basis of the demand and supply model."]},
-"econ2-s2.1.4": {"q": "How do markets, government and NGOs each affect the distribution of goods and income?",
- "a": "Markets share goods by ability to pay, government redistributes through taxes, transfers and public services, and NGOs help those both miss.",
- "d": ["Markets share goods by need and merit, government redistributes through tariffs, quotas and interest rates, and NGOs help those both miss.",
-       "Markets share goods by need and merit, government redistributes through taxes, transfers and public services, and NGOs lobby for firms.",
-       "Markets share goods by ability to pay, government redistributes through tariffs, quotas and interest rates, and NGOs lobby for firms."]},
-"econ2-s2.1.5": {"q": "Why is how income is shared also a normative question?",
- "a": "Because it depends on what people think is fair, which is a matter of opinion.",
- "d": ["Because it depends on how much output the economy makes, which is a matter of measurement.",
-       "Because it depends on what the market pays factors, which is a matter of price.",
-       "Because it depends on how much tax the state collects, which is a matter of law."]},
-"econ2-s2.1.6": {"q": "How do a minimum wage rise and a government grant to a firm show that agents are interdependent?",
- "a": "A minimum wage rise raises workers' incomes and firms' costs, and a grant to a firm may keep jobs for households.",
- "d": ["A minimum wage rise raises workers' incomes and lowers firms' costs, and a grant to a firm may keep jobs for households.",
-       "A minimum wage rise raises workers' incomes and firms' costs, and a grant to a firm may lower incomes for households.",
-       "A minimum wage rise raises workers' incomes and lowers firms' costs, and a grant to a firm may lower incomes for households."]},
-"econ2-s2.1.7": {"q": "What does the economic system (market, command or mixed) decide?",
- "a": "How much the government directs and how much markets decide.",
- "d": ["How many goods firms export and how many households import.",
-       "How much tax households pay and how much firms pay.",
-       "How much NGOs fundraise and how much volunteers give."]},
-"econ2-s2.1.b": {"q": "How do economic agents depend on each other, and how far does a change in one agent's decisions reach?",
- "a": "Through flows of goods, services and money, so a change in one agent's decisions spreads to the others.",
- "d": ["Through flows of land, labour and capital, so a change in one agent's decisions spreads to the others.",
-       "Through flows of goods, services and money, so a change in one agent's decisions stays with that agent alone.",
-       "Through flows of land, labour and capital, so a change in one agent's decisions stays with that agent alone."]},
-"econ2-s2.2.0": {"q": "What is an incentive, and how does it change behaviour?",
- "a": "Something that motivates people, firms or governments to act in a particular way by changing the costs or benefits of a choice.",
- "d": ["Something that compels people, firms or governments to act in a particular way by changing the costs or benefits of a choice.",
-       "Something that motivates people, firms or governments to act in a particular way by changing the supply or quality of a good.",
-       "Something that compels people, firms or governments to act in a particular way by changing the supply or quality of a good."]},
-"econ2-s2.2.1": {"q": "What do positive and negative incentives do, and what is an example of each?",
- "a": "A positive incentive rewards an action, such as a grant or discount; a negative incentive penalises it, such as a tax or fine.",
- "d": ["A positive incentive rewards an action, such as a tax or fine; a negative incentive penalises it, such as a grant or discount.",
-       "A positive incentive penalises an action, such as a grant or discount; a negative incentive rewards it, such as a tax or fine.",
-       "A positive incentive penalises an action, such as a tax or fine; a negative incentive rewards it, such as a grant or discount."]},
-"econ2-s2.2.2": {"q": "What are financial, social and moral incentives?",
- "a": "Financial means money rewards and costs, social means approval and disapproval from others, and moral means a sense of right and wrong.",
- "d": ["Financial means legal fines and penalties, social means the price and quality of goods, and moral means a sense of right and wrong.",
-       "Financial means legal fines and penalties, social means approval and disapproval from others, and moral means a wish to maximise profit.",
-       "Financial means money rewards and costs, social means the price and quality of goods, and moral means a wish to maximise profit."]},
-"econ2-s2.2.3": {"q": "How do people respond when a price rises or a reward falls, and which law does this link to?",
- "a": "People tend to do less of it, and the reverse, which links to the law of demand.",
- "d": ["People tend to do more of it, and the reverse, which links to the law of demand.",
-       "People tend to do less of it, and the reverse, which links to the law of supply.",
-       "People tend to do more of it, and the reverse, which links to the law of supply."]}
+ "econ2-s1.0.0": {
+  "q": "What are wants in economics, why are they unlimited, and how do they relate to needs?",
+  "a": "Goods and services people would like to have; unlimited because as one want is met another appears, and going beyond needs such as food and shelter.",
+  "d": [
+   "Goods and services people would like to have; limited because once one want is met no other appears, and going beyond needs such as food and shelter.",
+   "Goods and services people would like to have; unlimited because as one want is met another appears, and covering only needs such as food and shelter.",
+   "Goods and services people would like to have; limited because once one want is met no other appears, and covering only needs such as food and shelter."
+  ]
+ },
+ "econ2-s1.0.1": {
+  "q": "What are economic resources, and how plentiful are they?",
+  "a": "The inputs used to make goods and services, which are limited in supply.",
+  "d": [
+   "The inputs used to make goods and services, which are plentiful in supply.",
+   "The finished goods and services sold to consumers, which are limited in supply.",
+   "The finished goods and services sold to consumers, which are plentiful in supply."
+  ]
+ },
+ "econ2-s1.0.2": {
+  "q": "What does scarcity mean in economics, and who faces it?",
+  "a": "Resources are limited relative to wants, so not everything wanted can be produced; every individual, firm, government and nation faces it.",
+  "d": [
+   "Resources are limited relative to wants, so not everything wanted can be produced; only low-income households and developing nations face it.",
+   "Goods are rare and hard to find, so not everything wanted can be produced; every individual, firm, government and nation faces it.",
+   "Goods are rare and hard to find, so not everything wanted can be produced; only low-income households and developing nations face it."
+  ]
+ },
+ "econ2-s1.1.1": {
+  "q": "What is choosing in economics, and what does every choice involve?",
+  "a": "Deciding between competing uses of limited resources, and every choice involves giving up something.",
+  "d": [
+   "Deciding between competing uses of limited resources, and every choice involves gaining something at no cost.",
+   "Deciding how to share out unlimited resources, and every choice involves giving up something.",
+   "Deciding how to share out unlimited resources, and every choice involves gaining something at no cost."
+  ]
+ },
+ "econ2-s2.0.0": {
+  "q": "Which groups are the economic agents, the decision makers in an economy?",
+  "a": "Individuals and households, firms and businesses, NGOs and the government.",
+  "d": [
+   "Individuals and households, banks and lenders, trade unions and the government.",
+   "Individuals and households, banks and lenders, NGOs and the central bank.",
+   "Individuals and households, firms and businesses, trade unions and the central bank."
+  ]
+ },
+ "econ2-s2.0.1": {
+  "q": "What roles do individuals and households play in the economy?",
+  "a": "They consume as final consumers, supply mainly labour to firms for wages, and also save, pay taxes and receive transfers.",
+  "d": [
+   "They buy goods as intermediate producers, supply mainly capital to firms for profit, and also save, pay taxes and receive transfers.",
+   "They buy goods as intermediate producers, supply mainly labour to firms for wages, and also borrow, pay corporation tax and receive subsidies.",
+   "They consume as final consumers, supply mainly capital to firms for profit, and also borrow, pay corporation tax and receive subsidies."
+  ]
+ },
+ "econ2-s2.0.2": {
+  "q": "How do firms and businesses produce, what do they pay for the factors, and who do they sell to?",
+  "a": "They combine land, labour, capital and enterprise, pay wages, rent, interest and profit, and sell to households, other firms, the government and foreign buyers.",
+  "d": [
+   "They combine land, labour, capital and government grants, pay wages, rent, tariffs and subsidies, and sell to households, other firms, the government and foreign buyers.",
+   "They combine land, labour, capital and government grants, pay wages, rent, interest and profit, and sell to households, banks, trade unions and tax authorities.",
+   "They combine land, labour, capital and enterprise, pay wages, rent, tariffs and subsidies, and sell to households, banks, trade unions and tax authorities."
+  ]
+ },
+ "econ2-s2.0.3": {
+  "q": "What are NGOs, and which organisations are examples of them?",
+  "a": "Organisations outside government and not run for profit, such as Concern Worldwide, Trócaire and the Society of St Vincent de Paul.",
+  "d": [
+   "Organisations outside government and not run for profit, such as the HSE, the Revenue Commissioners and the IDA.",
+   "Organisations owned by government and not run for profit, such as Concern Worldwide, Trócaire and the Society of St Vincent de Paul.",
+   "Organisations owned by government and not run for profit, such as the HSE, the Revenue Commissioners and the IDA."
+  ]
+ },
+ "econ2-s2.0.4": {
+  "q": "What do NGOs provide, how are they funded, and what else do they do?",
+  "a": "They provide what markets or the state miss, such as help for homeless people; rely on donations, volunteers and often government grants; and campaign on issues.",
+  "d": [
+   "They provide what only markets supply, such as consumer electronics; rely on donations, volunteers and often government grants; and regulate markets.",
+   "They provide what only markets supply, such as consumer electronics; rely on taxes, bank loans and share issues; and campaign on issues.",
+   "They provide what markets or the state miss, such as help for homeless people; rely on taxes, bank loans and share issues; and regulate markets."
+  ]
+ },
+ "econ2-s2.0.5": {
+  "q": "What does the government provide, how does it collect and pay out money, and what else does it do?",
+  "a": "It provides health, education and roads, collects taxes and pays pensions as transfers, and regulates markets, employs workers and buys from firms.",
+  "d": [
+   "It provides retail, banking and insurance, collects taxes and pays pensions as transfers, and leaves markets alone, employs workers and sells to firms.",
+   "It provides retail, banking and insurance, collects donations and pays wages as transfers, and regulates markets, employs workers and buys from firms.",
+   "It provides health, education and roads, collects donations and pays wages as transfers, and leaves markets alone, employs workers and sells to firms."
+  ]
+ },
+ "econ2-s2.0.6": {
+  "q": "Which roles can each economic agent play, and how do households act as producers?",
+  "a": "Each agent can be producer, consumer and distributor; households produce through their labour.",
+  "d": [
+   "Each agent can be producer, consumer and regulator; households produce through their labour.",
+   "Each agent can be producer, consumer and distributor; households produce through their savings.",
+   "Each agent can be producer, consumer and regulator; households produce through their savings."
+  ]
+ },
+ "econ2-s2.0.b": {
+  "q": "What is an economy made up of, and can one agent play more than one role?",
+  "a": "Decision makers who produce, consume and share out resources; each has a distinct role, and the same agent can play more than one.",
+  "d": [
+   "Decision makers who produce, save and trade resources; each has a distinct role, and the same agent can play more than one.",
+   "Decision makers who produce, consume and share out resources; each has a distinct role, and no agent can play more than one.",
+   "Decision makers who produce, save and trade resources; each has a distinct role, and no agent can play more than one."
+  ]
+ },
+ "econ2-s2.1.0": {
+  "q": "What do households supply, what income do they receive, and how does their spending affect firms?",
+  "a": "They supply labour to firms and the government, receive wages, rent, interest and profit, and spend that income on firms' goods, giving firms revenue to pay for production and wages.",
+  "d": [
+   "They supply goods to firms and the government, receive wages, rent, interest and profit, and save that income with banks, giving banks revenue to pay for loans and interest.",
+   "They supply goods to firms and the government, receive wages, rent, tariffs and subsidies, and spend that income on firms' goods, giving firms revenue to pay for production and wages.",
+   "They supply labour to firms and the government, receive wages, rent, tariffs and subsidies, and save that income with banks, giving banks revenue to pay for loans and interest."
+  ]
+ },
+ "econ2-s2.1.1": {
+  "q": "Who pays taxes such as income tax, VAT and corporation tax, and how does the government spend?",
+  "a": "Households and firms pay these taxes; the government spends on public services, pays grants to households, firms and NGOs, and buys from firms.",
+  "d": [
+   "Households and foreign governments pay these taxes; the government spends on public services, pays grants to households, banks and trade unions, and buys from firms.",
+   "Households and foreign governments pay these taxes; the government spends on public services, pays grants to households, firms and NGOs, and sells to firms.",
+   "Households and firms pay these taxes; the government spends on public services, pays grants to households, banks and trade unions, and sells to firms."
+  ]
+ },
+ "econ2-s2.1.2": {
+  "q": "How do NGOs get their money, who do they serve, and who do they employ?",
+  "a": "They receive donations from households and firms and grants from government, serve households often in need, and employ paid staff and volunteers.",
+  "d": [
+   "They receive taxes from households and firms and loans from banks, serve firms seeking new markets, and employ paid staff and volunteers.",
+   "They receive taxes from households and firms and loans from banks, serve households often in need, and employ paid staff but no volunteers.",
+   "They receive donations from households and firms and grants from government, serve firms seeking new markets, and employ paid staff but no volunteers."
+  ]
+ },
+ "econ2-s2.1.3": {
+  "q": "In which direction do real flows and money flows move, and which model do they underlie?",
+  "a": "Real flows and money flows go in opposite directions, forming the basis of the circular flow of income.",
+  "d": [
+   "Real flows and money flows go in the same direction, forming the basis of the circular flow of income.",
+   "Real flows and money flows go in opposite directions, forming the basis of the demand and supply model.",
+   "Real flows and money flows go in the same direction, forming the basis of the demand and supply model."
+  ]
+ },
+ "econ2-s2.1.4": {
+  "q": "How do markets, government and NGOs each affect the distribution of goods and income?",
+  "a": "Markets share goods by ability to pay, government redistributes through taxes, transfers and public services, and NGOs help those both miss.",
+  "d": [
+   "Markets share goods by need and merit, government redistributes through tariffs, quotas and interest rates, and NGOs help those both miss.",
+   "Markets share goods by need and merit, government redistributes through taxes, transfers and public services, and NGOs lobby for firms.",
+   "Markets share goods by ability to pay, government redistributes through tariffs, quotas and interest rates, and NGOs lobby for firms."
+  ]
+ },
+ "econ2-s2.1.5": {
+  "q": "Why is how income is shared also a normative question?",
+  "a": "Because it depends on what people think is fair, which is a matter of opinion.",
+  "d": [
+   "Because it depends on how much output the economy makes, which is a matter of measurement.",
+   "Because it depends on how fast prices are rising, which is a matter of statistics.",
+   "Because it depends on how much tax the state collects, which is a matter of law."
+  ]
+ },
+ "econ2-s2.1.6": {
+  "q": "How do a minimum wage rise and a government grant to a firm show that agents are interdependent?",
+  "a": "A minimum wage rise raises workers' incomes and firms' costs, and a grant to a firm may keep jobs for households.",
+  "d": [
+   "A minimum wage rise raises workers' incomes and lowers firms' costs, and a grant to a firm may keep jobs for households.",
+   "A minimum wage rise raises workers' incomes and firms' costs, and a grant to a firm may lower incomes for households.",
+   "A minimum wage rise raises workers' incomes and lowers firms' costs, and a grant to a firm may lower incomes for households."
+  ]
+ },
+ "econ2-s2.1.7": {
+  "q": "What does the economic system (market, command or mixed) decide?",
+  "a": "How much the government directs and how much markets decide.",
+  "d": [
+   "How much the government taxes and how much households save.",
+   "How much NGOs fundraise and how much firms donate.",
+   "How much the central bank lends and how much banks borrow."
+  ]
+ },
+ "econ2-s2.1.b": {
+  "q": "How do economic agents depend on each other, and how far does a change in one agent's decisions reach?",
+  "a": "Through flows of goods, services and money, so a change in one agent's decisions spreads to the others.",
+  "d": [
+   "Through common ownership of land and capital, so a change in one agent's decisions spreads to the others.",
+   "Through flows of goods, services and money, so a change in one agent's decisions stays with that agent alone.",
+   "Through common ownership of land and capital, so a change in one agent's decisions stays with that agent alone."
+  ]
+ },
+ "econ2-s2.2.0": {
+  "q": "What is an incentive, and how does it change behaviour?",
+  "a": "Something that motivates people, firms or governments to act in a particular way by changing the costs or benefits of a choice.",
+  "d": [
+   "Something that compels people, firms or governments to act in a particular way by changing the costs or benefits of a choice.",
+   "Something that motivates people, firms or governments to act in a particular way by changing the supply or quality of a good.",
+   "Something that compels people, firms or governments to act in a particular way by changing the supply or quality of a good."
+  ]
+ },
+ "econ2-s2.2.1": {
+  "q": "What do positive and negative incentives do, and what is an example of each?",
+  "a": "A positive incentive rewards an action, such as a grant or discount; a negative incentive penalises it, such as a tax or fine.",
+  "d": [
+   "A positive incentive rewards an action, such as a tax or fine; a negative incentive penalises it, such as a grant or discount.",
+   "A positive incentive penalises an action, such as a grant or discount; a negative incentive rewards it, such as a tax or fine.",
+   "A positive incentive penalises an action, such as a tax or fine; a negative incentive rewards it, such as a grant or discount."
+  ]
+ },
+ "econ2-s2.2.2": {
+  "q": "What are financial, social and moral incentives?",
+  "a": "Financial means money rewards and costs, social means approval and disapproval from others, and moral means a sense of right and wrong.",
+  "d": [
+   "Financial means gifts and favours from friends, social means the price and quality of goods, and moral means a sense of right and wrong.",
+   "Financial means gifts and favours from friends, social means approval and disapproval from others, and moral means a wish to maximise profit.",
+   "Financial means money rewards and costs, social means the price and quality of goods, and moral means a wish to maximise profit."
+  ]
+ },
+ "econ2-s2.2.3": {
+  "q": "How do people respond when a price rises or a reward falls, and which law does this link to?",
+  "a": "People tend to do less of it, and the reverse, which links to the law of demand.",
+  "d": [
+   "People tend to do more of it, and the reverse, which links to the law of demand.",
+   "People tend to do less of it, and the reverse, which links to the law of diminishing returns.",
+   "People tend to do more of it, and the reverse, which links to the law of diminishing returns."
+  ]
+ }
 }

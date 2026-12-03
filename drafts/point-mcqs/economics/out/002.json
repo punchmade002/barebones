@@ -1,123 +1,221 @@
 {
-"econ2-s2.6.3": {"q": "What do aggregate demand and aggregate supply measure, and at what price level?",
- "a": "Total demand for all goods and services and the total output firms supply, at the general price level.",
- "d": ["Total demand for one industry's goods and the total output its firms supply, at the general price level.",
-       "Total demand for all goods and services and the total output firms supply, at the price of the best-selling good.",
-       "Total demand for one industry's goods and the total output its firms supply, at the price of the best-selling good."]},
-"econ2-s2.6.4": {"q": "How do macro results relate to micro decisions, and what are rising prices in many markets together called?",
- "a": "Macro results are made up of many micro decisions, and rising prices in many markets together are inflation.",
- "d": ["Macro results are made up of many micro decisions, and rising prices in many markets together are economic growth.",
-       "Micro results are made up of many macro decisions, and rising prices in many markets together are inflation.",
-       "Micro results are made up of many macro decisions, and rising prices in many markets together are economic growth."]},
-"econ2-s2.6.5": {"q": "Which pairing correctly gives a sample micro question and a sample macro question?",
- "a": "Micro: why the price of strawberries has risen. Macro: what causes inflation across the economy.",
- "d": ["Micro: why the price of strawberries has risen. Macro: how many workers a bakery should employ.",
-       "Micro: what causes inflation across the economy. Macro: how a government deficit affects national debt.",
-       "Micro: what causes inflation across the economy. Macro: how many workers a bakery should employ."]},
-"econ2-s2.6.b": {"q": "At what two levels does economics look at the economy, and why does knowing the level help?",
- "a": "At the level of the parts and the level of the whole; knowing which one a question is on helps you pick the right concepts.",
- "d": ["At the level of households and firms; knowing which one a question is on helps you pick the right concepts.",
-       "At the level of the short run and the long run; knowing which one a question is on helps you pick the right concepts.",
-       "At the level of the home economy and the world economy; knowing which one a question is on helps you pick the right concepts."]},
-"econ2-s2.7.0": {"q": "Which list gives the macro aims?",
- "a": "Economic growth, high employment, stable prices, sustainable public finances, a fairer distribution of income and a healthy balance of trade.",
- "d": ["Economic growth, high employment, stable prices, a permanent budget surplus, an equal distribution of income and a healthy balance of trade.",
-       "Economic growth, high employment, falling prices, sustainable public finances, an equal distribution of income and a healthy balance of trade.",
-       "Economic growth, high employment, falling prices, a permanent budget surplus, a fairer distribution of income and a healthy balance of trade."]},
-"econ2-s2.7.1": {"q": "Which list gives the micro topics on the course map?",
- "a": "The market economy, consumers, firms, government intervention, market structures, the labour market and market failure.",
- "d": ["The market economy, consumers, firms, fiscal policy, market structures, the labour market and market failure.",
-       "The market economy, consumers, firms, government intervention, market structures, the labour market and national income.",
-       "The market economy, consumers, firms, fiscal policy, market structures, the labour market and national income."]},
-"econ2-s2.7.2": {"q": "Which list gives the macro topics on the course map?",
- "a": "National income, fiscal policy, employment and unemployment, monetary policy, the financial sector, growth and development, globalisation and international trade.",
- "d": ["National income, market structures, employment and unemployment, monetary policy, the financial sector, growth and development, globalisation and international trade.",
-       "National income, fiscal policy, employment and unemployment, monetary policy, market failure, growth and development, globalisation and international trade.",
-       "National income, market structures, employment and unemployment, monetary policy, market failure, growth and development, globalisation and international trade."]},
-"econ2-s2.7.b": {"skip": true},
-"econ4-s1.0.2": {"q": "How is demand defined, and what does ceteris paribus hold constant in it?",
- "a": "The quantity consumers are willing and able to buy at each price in a given period, with every other influence held constant.",
- "d": ["The quantity consumers are willing and able to buy at each price in a given period, with only income allowed to change.",
-       "The quantity consumers would like to buy at each price in a given period, with every other influence held constant.",
-       "The quantity consumers would like to buy at each price in a given period, with only income allowed to change."]},
-"econ4-s1.0.4": {"q": "How is supply defined?",
- "a": "The quantity producers are willing and able to offer for sale at each price, in a given period, ceteris paribus.",
- "d": ["The quantity producers are willing and able to offer for sale at one fixed price, in a given period, ceteris paribus.",
-       "The quantity producers are able to offer for sale at each price, in a given period, ceteris paribus.",
-       "The quantity producers are able to offer for sale at one fixed price, in a given period, ceteris paribus."]},
-"econ4-s1.1.4": {"q": "What is a demand schedule, and how does it relate to the demand curve?",
- "a": "A table of prices and the quantity demanded at each; the demand curve is the graph of that schedule.",
- "d": ["A table of prices and the quantity supplied at each; the demand curve is the graph of that schedule.",
-       "A table of prices and the quantity demanded at each; the demand curve is the equation behind that schedule.",
-       "A table of prices and the quantity supplied at each; the demand curve is the equation behind that schedule."]},
-"econ4-s1.2.0": {"q": "State the law of supply: how does quantity supplied respond to price, and what slope does the supply curve have?",
- "a": "Quantity supplied rises as price rises and falls as price falls, ceteris paribus, so the supply curve slopes upward.",
- "d": ["Quantity supplied falls as price rises and rises as price falls, ceteris paribus, so the supply curve slopes downward.",
-       "Quantity supplied stays fixed as price rises and falls, ceteris paribus, so the supply curve is vertical.",
-       "Quantity supplied rises as price rises and falls as price falls, ceteris paribus, so the supply curve shifts outward."]},
-"econ4-s1.3.0": {"q": "What is equilibrium price, and where does it appear on a demand and supply graph?",
- "a": "The price where quantity demanded equals quantity supplied, shown where the demand and supply curves cross.",
- "d": ["The price where quantity demanded equals quantity supplied, shown where the demand curve meets the price axis.",
-       "The highest price consumers are willing to pay, shown where the demand and supply curves cross.",
-       "The highest price consumers are willing to pay, shown where the demand curve meets the price axis."]},
-"econ4-s1.3.2": {"q": "In a surplus, where is price relative to equilibrium, which quantity is bigger, and how do sellers react?",
- "a": "At a price above equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers cut prices.",
- "d": ["At a price above equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers raise prices.",
-       "At a price below equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers raise prices.",
-       "At a price below equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers cut prices."]},
-"econ4-s1.3.3": {"q": "In a shortage, where is price relative to equilibrium, which quantity is bigger, and how do sellers react?",
- "a": "At a price below equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers raise prices.",
- "d": ["At a price below equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers cut prices.",
-       "At a price above equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers cut prices.",
-       "At a price above equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers raise prices."]},
-"econ4-s1.4.0": {"q": "In the sample schedule, how do quantity demanded and quantity supplied change as price rises from €2 to €10?",
- "a": "Quantity demanded falls from 100 to 20, while quantity supplied rises from 20 to 100.",
- "d": ["Quantity demanded rises from 20 to 100, while quantity supplied rises from 20 to 100.",
-       "Quantity demanded falls from 100 to 20, while quantity supplied falls from 100 to 20.",
-       "Quantity demanded rises from 20 to 100, while quantity supplied falls from 100 to 20."]},
-"econ4-s1.4.1": {"q": "In the sample schedule, what are the equilibrium price and quantity, and why?",
- "a": "€6 and 60, because that is the only price where quantity demanded equals quantity supplied.",
- "d": ["€6 and 60, because that is the price where quantity demanded is at its highest.",
-       "€4 and 80, because that is the only price where quantity demanded equals quantity supplied.",
-       "€4 and 80, because that is the price where quantity demanded is at its highest."]},
-"econ4-s1.4.4": {"q": "Which equations lie behind the sample figures, and what price results from setting them equal?",
- "a": "Qd = 120 − 10P and Qs = 10P. Setting them equal gives 120 − 10P = 10P, so P = 6.",
- "d": ["Qd = 120 − 10P and Qs = 10P. Setting them equal gives 120 − 10P = 10P, so P = 12.",
-       "Qd = 120 − 10P and Qs = 20P. Setting them equal gives 120 − 10P = 20P, so P = 4.",
-       "Qd = 100 − 10P and Qs = 10P. Setting them equal gives 100 − 10P = 10P, so P = 5."]},
-"econ4-s1.7.1": {"q": "Why does the market get goods with externalities wrong, and what happens to goods with harmful and with beneficial side effects?",
- "a": "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced and goods with beneficial side effects are under-produced.",
- "d": ["Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced and goods with beneficial side effects are over-produced.",
-       "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are under-produced and goods with beneficial side effects are under-produced.",
-       "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are under-produced and goods with beneficial side effects are over-produced."]},
-"econ4-s1.7.3": {"q": "Why are merit goods such as education and vaccination under-consumed, and how are demerit goods consumed?",
- "a": "People undervalue the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are over-consumed.",
- "d": ["People undervalue the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are under-consumed.",
-       "People cannot exclude others from the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are over-consumed.",
-       "People cannot exclude others from the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are under-consumed."]},
-"econ4-s1.7.4": {"q": "What does the price mechanism model assume about buyers and sellers, and who may exploit the information problem in practice?",
- "a": "It assumes buyers and sellers know prices and quality; in practice they may not, and sellers may exploit this.",
- "d": ["It assumes buyers and sellers know prices and quality; in practice they may not, and buyers may exploit this.",
-       "It assumes buyers and sellers have equal bargaining power; in practice they may not, and sellers may exploit this.",
-       "It assumes buyers and sellers have equal bargaining power; in practice they may not, and buyers may exploit this."]},
-"econ4-s2.0.0": {"q": "What does a change in the good's own price cause on a demand or supply curve, and what is it called?",
- "a": "A movement along the curve: a change in quantity demanded or a change in quantity supplied.",
- "d": ["A movement along the curve: a change in demand or a change in supply.",
-       "A shift of the whole curve: a change in quantity demanded or a change in quantity supplied.",
-       "A shift of the whole curve: a change in demand or a change in supply."]},
-"econ4-s2.0.1": {"q": "What does a change in any determinant other than own price do to the curve, and which direction is an increase?",
- "a": "It shifts the whole curve, giving a change in demand or supply; a shift to the right, or outward, is an increase.",
- "d": ["It shifts the whole curve, giving a change in demand or supply; a shift to the left, or inward, is an increase.",
-       "It moves along the curve, giving a change in quantity demanded or supplied; a move to the right, or outward, is an increase.",
-       "It moves along the curve, giving a change in quantity demanded or supplied; a move to the left, or inward, is an increase."]},
-"econ4-s2.0.2": {"q": "In the wording rule, what do 'change in demand or supply' and 'change in quantity demanded or supplied' each mean for the curve?",
- "a": "'Change in demand' or 'change in supply' means a shift; 'change in quantity demanded' or 'change in quantity supplied' means a movement.",
- "d": ["'Change in demand' or 'change in supply' means a shift; 'change in quantity demanded' or 'change in quantity supplied' means a shift too.",
-       "'Change in demand' or 'change in supply' means a movement; 'change in quantity demanded' or 'change in quantity supplied' means a movement too.",
-       "'Change in demand' or 'change in supply' means a movement; 'change in quantity demanded' or 'change in quantity supplied' means a shift."]},
-"econ4-s2.0.3": {"q": "After one curve shifts, how does the market reach its new equilibrium?",
- "a": "It moves along the curve that did not shift, to a new price where quantity demanded equals quantity supplied.",
- "d": ["It moves along the curve that did not shift, back to the original price where quantity demanded equals quantity supplied.",
-       "It moves along the curve that shifted, to a new price where quantity demanded equals quantity supplied.",
-       "It moves along the curve that shifted, back to the original price where quantity demanded equals quantity supplied."]}
+ "econ2-s2.6.3": {
+  "q": "What do aggregate demand and aggregate supply measure, and at what price level?",
+  "a": "Total demand for all goods and services and the total output firms supply, at the general price level.",
+  "d": [
+   "Total demand for one industry's goods and the total output its firms supply, at the general price level.",
+   "Total demand for all goods and services and the total output firms supply, at the price of the best-selling good.",
+   "Total demand for one industry's goods and the total output its firms supply, at the price of the best-selling good."
+  ]
+ },
+ "econ2-s2.6.4": {
+  "q": "How do macro results relate to micro decisions, and what are rising prices in many markets together called?",
+  "a": "Macro results are made up of many micro decisions, and rising prices in many markets together are inflation.",
+  "d": [
+   "Macro results are made up of many micro decisions, and rising prices in many markets together are economic growth.",
+   "Micro results are made up of many macro decisions, and rising prices in many markets together are inflation.",
+   "Micro results are made up of many macro decisions, and rising prices in many markets together are economic growth."
+  ]
+ },
+ "econ2-s2.6.5": {
+  "q": "Which pairing correctly gives a sample micro question and a sample macro question?",
+  "a": "Micro: why the price of strawberries has risen. Macro: what causes inflation across the economy.",
+  "d": [
+   "Micro: why the price of strawberries has risen. Macro: how many workers a bakery should employ.",
+   "Micro: what causes inflation across the economy. Macro: how a government deficit affects national debt.",
+   "Micro: what causes inflation across the economy. Macro: how many workers a bakery should employ."
+  ]
+ },
+ "econ2-s2.6.b": {
+  "q": "At what two levels does economics look at the economy, and why does knowing the level help?",
+  "a": "At the level of the parts and the level of the whole; knowing which one a question is on helps you pick the right concepts.",
+  "d": [
+   "At the level of goods markets and the level of money markets; knowing which one a question is on helps you pick the right concepts.",
+   "At the level of the short run and the long run; knowing which one a question is on helps you pick the right concepts.",
+   "At the level of the home economy and the world economy; knowing which one a question is on helps you pick the right concepts."
+  ]
+ },
+ "econ2-s2.7.0": {
+  "q": "Which list gives the macro aims?",
+  "a": "Economic growth, high employment, stable prices, sustainable public finances, a fairer distribution of income and a healthy balance of trade.",
+  "d": [
+   "Economic growth, high employment, stable prices, a permanent budget surplus, an equal distribution of income and a healthy balance of trade.",
+   "Economic growth, high employment, falling prices, sustainable public finances, an equal distribution of income and a healthy balance of trade.",
+   "Economic growth, high employment, falling prices, a permanent budget surplus, a fairer distribution of income and a healthy balance of trade."
+  ]
+ },
+ "econ2-s2.7.1": {
+  "q": "Which list gives the micro topics on the course map?",
+  "a": "The market economy, consumers, firms, government intervention, market structures, the labour market and market failure.",
+  "d": [
+   "The market economy, consumers, firms, fiscal policy, market structures, the labour market and market failure.",
+   "The market economy, consumers, firms, government intervention, market structures, the labour market and national income.",
+   "The market economy, consumers, firms, fiscal policy, market structures, the labour market and national income."
+  ]
+ },
+ "econ2-s2.7.2": {
+  "q": "Which list gives the macro topics on the course map?",
+  "a": "National income, fiscal policy, employment and unemployment, monetary policy, the financial sector, growth and development, globalisation and international trade.",
+  "d": [
+   "National income, market structures, employment and unemployment, monetary policy, the financial sector, growth and development, globalisation and international trade.",
+   "National income, fiscal policy, employment and unemployment, monetary policy, market failure, growth and development, globalisation and international trade.",
+   "National income, market structures, employment and unemployment, monetary policy, market failure, growth and development, globalisation and international trade."
+  ]
+ },
+ "econ2-s2.7.b": {
+  "skip": true
+ },
+ "econ4-s1.0.2": {
+  "q": "How is demand defined, and what does ceteris paribus hold constant in it?",
+  "a": "The quantity consumers are willing and able to buy at each price in a given period, with every other influence held constant.",
+  "d": [
+   "The quantity consumers are willing and able to buy at each price in a given period, with only income allowed to change.",
+   "The quantity consumers would like to buy at each price in a given period, with every other influence held constant.",
+   "The quantity consumers would like to buy at each price in a given period, with only income allowed to change."
+  ]
+ },
+ "econ4-s1.0.4": {
+  "q": "How is supply defined?",
+  "a": "The quantity producers are willing and able to offer for sale at each price, in a given period, ceteris paribus.",
+  "d": [
+   "The quantity producers are willing and able to offer for sale at one fixed price, in a given period, ceteris paribus.",
+   "The quantity producers are able to offer for sale at each price, in a given period, ceteris paribus.",
+   "The quantity producers are able to offer for sale at one fixed price, in a given period, ceteris paribus."
+  ]
+ },
+ "econ4-s1.1.4": {
+  "q": "What is a demand schedule, and how does it relate to the demand curve?",
+  "a": "A table of prices and the quantity demanded at each; the demand curve is the graph of that schedule.",
+  "d": [
+   "A table of prices and the quantity supplied at each; the demand curve is the graph of that schedule.",
+   "A table of prices and the quantity demanded at each; the demand curve is a second table of that schedule.",
+   "A table of prices and the quantity supplied at each; the demand curve is a second table of that schedule."
+  ]
+ },
+ "econ4-s1.2.0": {
+  "q": "State the law of supply: how does quantity supplied respond to price, and what slope does the supply curve have?",
+  "a": "Quantity supplied rises as price rises and falls as price falls, ceteris paribus, so the supply curve slopes upward.",
+  "d": [
+   "Quantity supplied rises as price rises and falls as price falls, ceteris paribus, so the supply curve slopes downward.",
+   "Quantity supplied falls as price rises and rises as price falls, ceteris paribus, so the supply curve slopes upward.",
+   "Quantity supplied falls as price rises and rises as price falls, ceteris paribus, so the supply curve slopes downward."
+  ]
+ },
+ "econ4-s1.3.0": {
+  "q": "What is equilibrium price, and where does it appear on a demand and supply graph?",
+  "a": "The price where quantity demanded equals quantity supplied, shown where the demand and supply curves cross.",
+  "d": [
+   "The price where quantity demanded equals quantity supplied, shown where the demand curve meets the price axis.",
+   "The highest price consumers are willing to pay, shown where the demand and supply curves cross.",
+   "The highest price consumers are willing to pay, shown where the demand curve meets the price axis."
+  ]
+ },
+ "econ4-s1.3.2": {
+  "q": "In a surplus, where is price relative to equilibrium, which quantity is bigger, and how do sellers react?",
+  "a": "At a price above equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers cut prices.",
+  "d": [
+   "At a price above equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers raise prices.",
+   "At a price below equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers raise prices.",
+   "At a price below equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers cut prices."
+  ]
+ },
+ "econ4-s1.3.3": {
+  "q": "In a shortage, where is price relative to equilibrium, which quantity is bigger, and how do sellers react?",
+  "a": "At a price below equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers raise prices.",
+  "d": [
+   "At a price below equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers cut prices.",
+   "At a price above equilibrium, quantity demanded exceeds quantity supplied; buyers compete for limited stock and sellers cut prices.",
+   "At a price above equilibrium, quantity supplied exceeds quantity demanded; unsold stock builds up and sellers raise prices."
+  ]
+ },
+ "econ4-s1.4.0": {
+  "q": "In the sample schedule, how do quantity demanded and quantity supplied change as price rises from €2 to €10?",
+  "a": "Quantity demanded falls from 100 to 20, while quantity supplied rises from 20 to 100.",
+  "d": [
+   "Quantity demanded rises from 20 to 100, while quantity supplied rises from 20 to 100.",
+   "Quantity demanded falls from 100 to 20, while quantity supplied falls from 100 to 20.",
+   "Quantity demanded rises from 20 to 100, while quantity supplied falls from 100 to 20."
+  ]
+ },
+ "econ4-s1.4.1": {
+  "q": "In the sample schedule, what are the equilibrium price and quantity, and why?",
+  "a": "€6 and 60, because that is the only price where quantity demanded equals quantity supplied.",
+  "d": [
+   "€6 and 60, because that is the price where quantity demanded is at its highest.",
+   "€4 and 80, because that is the only price where quantity demanded equals quantity supplied.",
+   "€4 and 80, because that is the price where quantity demanded is at its highest."
+  ]
+ },
+ "econ4-s1.4.4": {
+  "q": "Which equations lie behind the sample figures, and what price results from setting them equal?",
+  "a": "Qd = 120 − 10P and Qs = 10P. Setting them equal gives 120 − 10P = 10P, so P = 6.",
+  "d": [
+   "Qd = 120 − 20P and Qs = 10P. Setting them equal gives 120 − 20P = 10P, so P = 4.",
+   "Qd = 120 − 10P and Qs = 20P. Setting them equal gives 120 − 10P = 20P, so P = 4.",
+   "Qd = 120 − 20P and Qs = 20P. Setting them equal gives 120 − 20P = 20P, so P = 3."
+  ]
+ },
+ "econ4-s1.7.1": {
+  "q": "Why does the market get goods with externalities wrong, and what happens to goods with harmful and with beneficial side effects?",
+  "a": "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced and goods with beneficial side effects are under-produced.",
+  "d": [
+   "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced and goods with beneficial side effects are over-produced.",
+   "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are under-produced and goods with beneficial side effects are under-produced.",
+   "Price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are under-produced and goods with beneficial side effects are over-produced."
+  ]
+ },
+ "econ4-s1.7.3": {
+  "q": "Why are merit goods such as education and vaccination under-consumed, and how are demerit goods consumed?",
+  "a": "People undervalue the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are over-consumed.",
+  "d": [
+   "People undervalue the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are under-consumed.",
+   "People cannot exclude others from the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are over-consumed.",
+   "People cannot exclude others from the benefit, so merit goods such as education and vaccination are under-consumed, while demerit goods are under-consumed."
+  ]
+ },
+ "econ4-s1.7.4": {
+  "q": "What does the price mechanism model assume buyers and sellers know, and who may exploit the information problem in practice?",
+  "a": "It assumes buyers and sellers know prices and quality; in practice they may not, and sellers may exploit this.",
+  "d": [
+   "It assumes buyers and sellers know prices and quality; in practice they may not, and buyers may exploit this.",
+   "It assumes buyers and sellers know only prices; in practice they may not, and sellers may exploit this.",
+   "It assumes buyers and sellers know only prices; in practice they may not, and buyers may exploit this."
+  ]
+ },
+ "econ4-s2.0.0": {
+  "q": "What does a change in the good's own price cause on a demand or supply curve, and what is it called?",
+  "a": "A movement along the curve: a change in quantity demanded or a change in quantity supplied.",
+  "d": [
+   "A movement along the curve: a change in demand or a change in supply.",
+   "A shift of the whole curve: a change in quantity demanded or a change in quantity supplied.",
+   "A shift of the whole curve: a change in demand or a change in supply."
+  ]
+ },
+ "econ4-s2.0.1": {
+  "q": "What does a change in any determinant other than own price do to the curve, and which direction is an increase?",
+  "a": "It shifts the whole curve, giving a change in demand or supply; a shift to the right, or outward, is an increase.",
+  "d": [
+   "It shifts the whole curve, giving a change in demand or supply; a shift to the left, or inward, is an increase.",
+   "It moves along the curve, giving a change in quantity demanded or supplied; a move to the right, or outward, is an increase.",
+   "It moves along the curve, giving a change in quantity demanded or supplied; a move to the left, or inward, is an increase."
+  ]
+ },
+ "econ4-s2.0.2": {
+  "q": "In the wording rule, what do 'change in demand or supply' and 'change in quantity demanded or supplied' each mean for the curve?",
+  "a": "'Change in demand' or 'change in supply' means a shift; 'change in quantity demanded' or 'change in quantity supplied' means a movement.",
+  "d": [
+   "'Change in demand' or 'change in supply' means a shift; 'change in quantity demanded' or 'change in quantity supplied' means a shift.",
+   "'Change in demand' or 'change in supply' means a movement; 'change in quantity demanded' or 'change in quantity supplied' means a movement.",
+   "'Change in demand' or 'change in supply' means a movement; 'change in quantity demanded' or 'change in quantity supplied' means a shift."
+  ]
+ },
+ "econ4-s2.0.3": {
+  "q": "After one curve shifts, how does the market reach its new equilibrium?",
+  "a": "It moves along the curve that did not shift, to a new price where quantity demanded equals quantity supplied.",
+  "d": [
+   "It moves along the curve that did not shift, back to the original price where quantity demanded equals quantity supplied.",
+   "It moves along the curve that shifted, to a new price where quantity demanded equals quantity supplied.",
+   "It moves along the curve that shifted, back to the original price where quantity demanded equals quantity supplied."
+  ]
+ }
 }

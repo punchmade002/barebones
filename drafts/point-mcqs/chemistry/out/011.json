@@ -1,115 +1,215 @@
 {
-"chem9-s2.1.2": {"q": "Which surface particles escape during evaporation, and what happens to the temperature of the remaining liquid?",
- "a": "The fastest-moving surface particles escape, so the remaining liquid cools.",
- "d": ["The fastest-moving surface particles escape, so the remaining liquid warms.",
-       "The slowest-moving surface particles escape, so the remaining liquid cools.",
-       "The slowest-moving surface particles escape, so the remaining liquid warms."]},
-"chem9-s2.1.3": {"q": "In boiling, which particles can overcome the forces between them, and where does the vapour form?",
- "a": "Particles throughout the liquid can overcome the forces between them, so bubbles of vapour form within the liquid.",
- "d": ["Particles throughout the liquid can overcome the forces between them, so a film of vapour forms only at the surface.",
-       "Only particles at the surface can overcome the forces between them, so bubbles of vapour form within the liquid.",
-       "Only particles at the surface can overcome the forces between them, so a film of vapour forms only at the surface."]},
-"chem9-s2.1.4": {"q": "What does cooling do to the particles during condensation, and what happens as a result?",
- "a": "Cooling slows the particles so that the attractive forces pull them close together.",
- "d": ["Cooling slows the particles so that the attractive forces pull them into fixed positions.",
-       "Cooling removes the attractive forces so that the particles drift close together.",
-       "Cooling removes the attractive forces so that the particles drift into fixed positions."]},
-"chem9-s2.1.5": {"q": "What is sublimation, and at what temperature does solid carbon dioxide sublime at atmospheric pressure?",
- "a": "Solid to gas directly, without melting; dry ice sublimes at −78 °C.",
- "d": ["Solid to gas directly, without melting; dry ice sublimes at −18 °C.",
-       "Gas to solid directly, without condensing; dry ice sublimes at −78 °C.",
-       "Gas to solid directly, without condensing; dry ice sublimes at −18 °C."]},
-"chem9-s2.1.6": {"q": "What is deposition, which change is it the reverse of, and what is an example?",
- "a": "Gas to solid directly, the reverse of sublimation, e.g. iodine vapour forming crystals on a cold surface.",
- "d": ["Gas to solid directly, the reverse of melting, e.g. iodine vapour forming crystals on a cold surface.",
-       "Gas to solid directly, the reverse of sublimation, e.g. water vapour forming dew on a cold surface.",
-       "Gas to solid directly, the reverse of melting, e.g. water vapour forming dew on a cold surface."]},
-"chem9-s2.1.7": {"skip": true},
-"chem9-s2.1.b": {"q": "In terms of particle energy and forces, how do heating and cooling cause a change of state?",
- "a": "Heating gives particles energy to break free of the forces between them, and cooling takes energy away so the forces win again.",
- "d": ["Heating gives particles energy to break free of the forces between them, and cooling adds energy so the forces win again.",
-       "Heating weakens the forces between particles until they break free, and cooling takes energy away so the forces win again.",
-       "Heating weakens the forces between particles until they break free, and cooling adds energy so the forces win again."]},
-"chem9-s2.2.0": {"q": "What happens to the temperature as a pure solid is heated steadily up to its melting point and while it melts?",
- "a": "It rises until the melting point, then stays constant until all the solid has melted.",
- "d": ["It rises until the melting point, then rises more slowly until all the solid has melted.",
-       "It rises until the melting point, then stays constant until half the solid has melted.",
-       "It rises until the melting point, then falls slightly until half the solid has melted."]},
-"chem9-s2.2.1": {"q": "During a change of state, where does the heat supplied go, and what does that do to the temperature?",
- "a": "It overcomes the forces between particles rather than raising their kinetic energy, so the temperature does not rise.",
- "d": ["It breaks the bonds inside the particles rather than raising their kinetic energy, so the temperature rises more slowly.",
-       "It raises the kinetic energy of the particles rather than overcoming the forces between them, so the temperature rises.",
-       "It raises the kinetic energy of the particles but is lost to the surroundings, so the temperature does not rise."]},
-"chem9-s2.2.2": {"q": "After melting, what does the temperature do on a heating curve as the liquid is heated through its boiling point?",
- "a": "It rises until the boiling point, then stays constant until all the liquid has boiled.",
- "d": ["It rises until the boiling point, then rises more slowly until all the liquid has boiled.",
-       "It rises until the boiling point, then stays constant until half the liquid has boiled.",
-       "It rises until the boiling point, then falls slightly until half the liquid has boiled."]},
-"chem9-s2.2.3": {"q": "How does the boiling plateau compare in length with the melting plateau on a heating curve, and why?",
- "a": "It is longer, because far more energy is needed to separate the particles completely than to loosen them.",
- "d": ["It is shorter, because far more energy is needed to loosen the particles than to separate them completely.",
-       "It is longer, because the particles gain kinetic energy far faster when separated completely than when loosened.",
-       "It is shorter, because the particles gain kinetic energy far faster when separated completely than when loosened."]},
-"chem9-s2.2.4": {"q": "At what temperatures are the two flat sections on the heating curve for water, at standard pressure?",
- "a": "Melting at 0 °C and boiling at 100 °C, at standard pressure.",
- "d": ["Melting at 0 °C and boiling at 212 °C, at standard pressure.",
-       "Melting at 32 °C and boiling at 100 °C, at standard pressure.",
-       "Melting at 32 °C and boiling at 212 °C, at standard pressure."]},
-"chem9-s2.2.b": {"q": "What does a heating curve plot for a pure substance, and what do its flat sections show?",
- "a": "Temperature against time as the substance is heated at a steady rate; the flat sections show the changes of state.",
- "d": ["Energy against time as the substance is heated at a steady rate; the flat sections show the changes of state.",
-       "Temperature against time as the substance is heated at a steady rate; the flat sections show each state being heated.",
-       "Energy against time as the substance is heated at a steady rate; the flat sections show each state being heated."]},
-"chem9-s2.3.0": {"q": "What does the kinetic theory assume about the shape and motion of particles?",
- "a": "The particles are tiny spheres in constant, random motion.",
- "d": ["The particles are tiny spheres in constant, ordered motion.",
-       "The particles are tiny discs in constant, random motion.",
-       "The particles are tiny discs in constant, ordered motion."]},
-"chem9-s2.3.1": {"q": "What does the kinetic theory assume about how temperature affects the particles?",
- "a": "The higher the temperature, the greater the average kinetic energy of the particles.",
- "d": ["The higher the temperature, the smaller the average kinetic energy of the particles.",
-       "The higher the temperature, the greater the average size of the particles.",
-       "The higher the temperature, the greater the average attraction between the particles."]},
-"chem9-s2.3.2": {"q": "What does the kinetic theory assume about collisions between particles, and what does that mean for kinetic energy?",
- "a": "They are perfectly elastic, so no kinetic energy is lost when particles collide.",
- "d": ["They are perfectly inelastic, so all the kinetic energy is lost when particles collide.",
-       "They are partly elastic, so a small fraction of kinetic energy is lost when particles collide.",
-       "They are perfectly elastic, so the particles stick together when they collide."]},
-"chem9-s2.3.3": {"q": "What does the kinetic theory assume about particle volume and forces between particles in a gas?",
- "a": "The volume of the particles is negligible, and there are no forces between them except during collisions.",
- "d": ["The volume of the particles is negligible, and there are weak attractive forces between them at all times.",
-       "The volume of the particles is a significant fraction of the gas volume, and there are no forces between them except during collisions.",
-       "The volume of the particles is a significant fraction of the gas volume, and there are weak attractive forces between them at all times."]},
-"chem9-s2.3.b": {"skip": true},
-"chem9-s2.4.0": {"q": "What does the simple model get wrong about real particles, and what do the forces between them decide?",
- "a": "Real particles attract one another, and these intermolecular forces make liquids and solids exist and decide melting and boiling points.",
- "d": ["Real particles attract one another, and these intermolecular forces make gases exist and decide the pressure and volume of a gas.",
-       "Real particles repel one another, and these intermolecular forces make liquids and solids exist and decide melting and boiling points.",
-       "Real particles repel one another, and these intermolecular forces make gases exist and decide the pressure and volume of a gas."]},
-"chem9-s2.4.1": {"q": "Treating all particles as identical stops the model explaining what, and what is needed to explain it?",
- "a": "Why different substances have different melting and boiling points, which needs the types of bonding and intermolecular forces.",
- "d": ["Why different substances have different melting and boiling points, which needs the masses and speeds of the particles.",
-       "Why different gases exert different pressures, which needs the types of bonding and intermolecular forces.",
-       "Why different gases exert different pressures, which needs the masses and speeds of the particles."]},
-"chem9-s2.4.b": {"skip": true},
-"chem9-s2.5.0": {"q": "What does the kinetic model not describe about particles, and is its description qualitative or quantitative?",
- "a": "It does not describe the structure inside particles or what happens to bonds, and it is qualitative, giving no values.",
- "d": ["It does not describe the structure inside particles or what happens to bonds, and it is quantitative, giving exact values.",
-       "It does not describe the motion of particles or what happens in collisions, and it is qualitative, giving no values.",
-       "It does not describe the motion of particles or what happens in collisions, and it is quantitative, giving exact values."]},
-"chem9-s2.5.b": {"q": "What does the model say about the inside of particles, and under what conditions does it work best for gases?",
- "a": "Nothing about what is inside particles; it works best for gases at low pressure and high temperature.",
- "d": ["Nothing about what is inside particles; it works best for gases at high pressure and low temperature.",
-       "That particles are solid throughout; it works best for gases at low pressure and high temperature.",
-       "That particles are solid throughout; it works best for gases at high pressure and low temperature."]},
-"chem9-s2.6.1": {"q": "Which property differences let chromatography separate a mixture, and which let a separating funnel do so?",
- "a": "Chromatography uses solubility in a solvent and attraction to paper; a separating funnel uses immiscibility and density.",
- "d": ["Chromatography uses boiling point and volatility; a separating funnel uses immiscibility and density.",
-       "Chromatography uses solubility in a solvent and attraction to paper; a separating funnel uses particle size and solubility.",
-       "Chromatography uses boiling point and volatility; a separating funnel uses particle size and solubility."]},
-"chem9-s2.6.2": {"q": "What are heterogeneous mixtures, and which techniques separate them?",
- "a": "Mixtures whose components can be seen as separate parts, separated by filtration, decanting or a separating funnel.",
- "d": ["Mixtures that are uniform throughout, separated by filtration, decanting or a separating funnel.",
-       "Mixtures whose components can be seen as separate parts, separated by evaporation, crystallisation or distillation.",
-       "Mixtures that are uniform throughout, separated by evaporation, crystallisation or distillation."]}
+ "chem9-s2.1.2": {
+  "q": "Which surface particles escape during evaporation, and what happens to the temperature of the remaining liquid?",
+  "a": "The fastest-moving surface particles escape, so the remaining liquid cools.",
+  "d": [
+   "The fastest-moving surface particles escape, so the remaining liquid warms.",
+   "The slowest-moving surface particles escape, so the remaining liquid cools.",
+   "The slowest-moving surface particles escape, so the remaining liquid warms."
+  ]
+ },
+ "chem9-s2.1.3": {
+  "q": "In boiling, which particles can overcome the forces between them, and where does the vapour form?",
+  "a": "Particles throughout the liquid can overcome the forces between them, so bubbles of vapour form within the liquid.",
+  "d": [
+   "Particles throughout the liquid can overcome the forces between them, so a film of vapour forms only at the surface.",
+   "Only particles at the surface can overcome the forces between them, so bubbles of vapour form within the liquid.",
+   "Only particles at the surface can overcome the forces between them, so a film of vapour forms only at the surface."
+  ]
+ },
+ "chem9-s2.1.4": {
+  "q": "What does cooling do to the particles during condensation, and what happens as a result?",
+  "a": "Cooling slows the particles so that the attractive forces pull them close together.",
+  "d": [
+   "Cooling slows the particles so that the attractive forces pull them into fixed positions.",
+   "Cooling removes the attractive forces so that the particles drift close together.",
+   "Cooling removes the attractive forces so that the particles drift into fixed positions."
+  ]
+ },
+ "chem9-s2.1.5": {
+  "q": "What is sublimation, and at what temperature does solid carbon dioxide sublime at atmospheric pressure?",
+  "a": "Solid to gas directly, without melting; dry ice sublimes at −78 °C.",
+  "d": [
+   "Solid to gas directly, without melting; dry ice sublimes at −18 °C.",
+   "Gas to solid directly, without condensing; dry ice sublimes at −78 °C.",
+   "Gas to solid directly, without condensing; dry ice sublimes at −18 °C."
+  ]
+ },
+ "chem9-s2.1.6": {
+  "q": "What is deposition, which change is it the reverse of, and what is an example?",
+  "a": "Gas to solid directly, the reverse of sublimation, e.g. iodine vapour forming crystals on a cold surface.",
+  "d": [
+   "Gas to solid directly, the reverse of melting, e.g. iodine vapour forming crystals on a cold surface.",
+   "Gas to solid directly, the reverse of sublimation, e.g. water vapour forming dew on a cold surface.",
+   "Gas to solid directly, the reverse of melting, e.g. water vapour forming dew on a cold surface."
+  ]
+ },
+ "chem9-s2.1.7": {
+  "skip": true
+ },
+ "chem9-s2.1.b": {
+  "q": "In terms of particle energy and forces, how do heating and cooling cause a change of state?",
+  "a": "Heating gives particles energy to break free of the forces between them, and cooling takes energy away so the forces win again.",
+  "d": [
+   "Heating gives particles energy to break free of the forces between them, and cooling adds energy so the forces win again.",
+   "Heating weakens the forces between particles until they break free, and cooling takes energy away so the forces win again.",
+   "Heating weakens the forces between particles until they break free, and cooling adds energy so the forces win again."
+  ]
+ },
+ "chem9-s2.2.0": {
+  "q": "What happens to the temperature as a pure solid is heated steadily up to its melting point and while it melts?",
+  "a": "It rises until the melting point, then stays constant until all the solid has melted.",
+  "d": [
+   "It rises until the melting point, then keeps rising more slowly until all the solid has melted.",
+   "It rises until the melting point, then stays constant until half the solid has melted.",
+   "It rises until the melting point, then keeps rising more slowly until half the solid has melted."
+  ]
+ },
+ "chem9-s2.2.1": {
+  "q": "During a change of state, where does the heat supplied go, and what does that do to the temperature?",
+  "a": "It overcomes the forces between particles rather than raising their kinetic energy, so the temperature does not rise.",
+  "d": [
+   "It breaks the bonds inside the particles rather than raising their kinetic energy, so the temperature rises more slowly.",
+   "It raises the kinetic energy of the particles rather than overcoming the forces between them, so the temperature rises.",
+   "It raises the kinetic energy of the particles but is lost to the surroundings, so the temperature does not rise."
+  ]
+ },
+ "chem9-s2.2.2": {
+  "q": "After melting, what does the temperature do on a heating curve as the liquid is heated through its boiling point?",
+  "a": "It rises until the boiling point, then stays constant until all the liquid has boiled.",
+  "d": [
+   "It rises until the boiling point, then keeps rising more slowly until all the liquid has boiled.",
+   "It rises until the boiling point, then stays constant until half the liquid has boiled.",
+   "It rises until the boiling point, then keeps rising more slowly until half the liquid has boiled."
+  ]
+ },
+ "chem9-s2.2.3": {
+  "q": "How does the boiling plateau compare in length with the melting plateau on a heating curve, and why?",
+  "a": "It is longer, because far more energy is needed to separate the particles completely than to loosen them.",
+  "d": [
+   "It is shorter, because far more energy is needed to loosen the particles than to separate them completely.",
+   "It is longer, because the particles gain kinetic energy far faster when separated completely than when loosened.",
+   "It is shorter, because the particles gain kinetic energy far faster when separated completely than when loosened."
+  ]
+ },
+ "chem9-s2.2.4": {
+  "q": "At what temperatures are the two flat sections on the heating curve for water, at standard pressure?",
+  "a": "Melting at 0 °C and boiling at 100 °C, at standard pressure.",
+  "d": [
+   "Melting at 0 °C and boiling at 212 °C, at standard pressure.",
+   "Melting at 32 °C and boiling at 100 °C, at standard pressure.",
+   "Melting at 32 °C and boiling at 212 °C, at standard pressure."
+  ]
+ },
+ "chem9-s2.2.b": {
+  "q": "What does a heating curve plot for a pure substance, and what do its flat sections show?",
+  "a": "Temperature against time as the substance is heated at a steady rate; the flat sections show the changes of state.",
+  "d": [
+   "Energy against time as the substance is heated at a steady rate; the flat sections show the changes of state.",
+   "Temperature against time as the substance is heated at a steady rate; the flat sections show each state being heated.",
+   "Energy against time as the substance is heated at a steady rate; the flat sections show each state being heated."
+  ]
+ },
+ "chem9-s2.3.0": {
+  "q": "What does the kinetic theory assume about the shape and motion of particles?",
+  "a": "The particles are tiny spheres in constant, random motion.",
+  "d": [
+   "The particles are tiny spheres in constant, ordered motion.",
+   "The particles are tiny discs in constant, random motion.",
+   "The particles are tiny discs in constant, ordered motion."
+  ]
+ },
+ "chem9-s2.3.1": {
+  "q": "What does the kinetic theory assume about how temperature affects the particles?",
+  "a": "The higher the temperature, the greater the average kinetic energy of the particles.",
+  "d": [
+   "The higher the temperature, the smaller the average kinetic energy of the particles.",
+   "The higher the temperature, the greater the average size of the particles.",
+   "The higher the temperature, the greater the average attraction between the particles."
+  ]
+ },
+ "chem9-s2.3.2": {
+  "q": "What does the kinetic theory assume about collisions between particles, and what does that mean for kinetic energy?",
+  "a": "They are perfectly elastic, so no kinetic energy is lost when particles collide.",
+  "d": [
+   "They are perfectly inelastic, so all the kinetic energy is lost when particles collide.",
+   "They are partly elastic, so a little kinetic energy is lost when particles collide.",
+   "They are perfectly elastic, so the particles stick together when they collide."
+  ]
+ },
+ "chem9-s2.3.3": {
+  "q": "What does the kinetic theory assume about particle volume and forces between particles in a gas?",
+  "a": "The volume of the particles is negligible, and there are no forces between them except during collisions.",
+  "d": [
+   "The volume of the particles is negligible, and there are weak attractive forces between them at all times.",
+   "The volume of the particles is significant, and there are no forces between them except during collisions.",
+   "The volume of the particles is significant, and there are weak attractive forces between them at all times."
+  ]
+ },
+ "chem9-s2.3.b": {
+  "skip": true
+ },
+ "chem9-s2.4.0": {
+  "q": "What does the simple model get wrong about real particles, and what do the forces between them decide?",
+  "a": "Real particles attract one another, and these intermolecular forces make liquids and solids exist and decide melting and boiling points.",
+  "d": [
+   "Real particles attract one another, and these intermolecular forces make gases exist and decide the pressure and volume of a gas.",
+   "Real particles repel one another, and these intermolecular forces make liquids and solids exist and decide melting and boiling points.",
+   "Real particles repel one another, and these intermolecular forces make gases exist and decide the pressure and volume of a gas."
+  ]
+ },
+ "chem9-s2.4.1": {
+  "q": "Treating all particles as identical stops the model explaining what, and what is needed to explain it?",
+  "a": "Why different substances have different melting and boiling points, which needs the types of bonding and intermolecular forces.",
+  "d": [
+   "Why different substances have different melting and boiling points, which needs the masses and speeds of the particles.",
+   "Why different gases exert different pressures, which needs the types of bonding and intermolecular forces.",
+   "Why different gases exert different pressures, which needs the masses and speeds of the particles."
+  ]
+ },
+ "chem9-s2.4.b": {
+  "q": "What do the first two limitations of the simple kinetic model come from?",
+  "a": "What the simple model leaves out about the forces between particles.",
+  "d": [
+   "What the simple model leaves out about the structure inside particles.",
+   "What the simple model assumes about how fast the particles move.",
+   "What the simple model leaves out about the temperature of the gas."
+  ]
+ },
+ "chem9-s2.5.0": {
+  "q": "What does the kinetic model not describe about particles, and is its description qualitative or quantitative?",
+  "a": "It does not describe the structure inside particles or what happens to bonds, and it is qualitative, giving no values.",
+  "d": [
+   "It does not describe the structure inside particles or what happens to bonds, and it is quantitative, giving exact values.",
+   "It does not describe the motion of particles or what happens in collisions, and it is qualitative, giving no values.",
+   "It does not describe the motion of particles or what happens in collisions, and it is quantitative, giving exact values."
+  ]
+ },
+ "chem9-s2.5.b": {
+  "q": "What does the model say about the inside of particles, and under what conditions does it work best for gases?",
+  "a": "Nothing about what is inside particles; it works best for gases at low pressure and high temperature.",
+  "d": [
+   "Nothing about what is inside particles; it works best for gases at high pressure and low temperature.",
+   "That particles are solid throughout; it works best for gases at low pressure and high temperature.",
+   "That particles are solid throughout; it works best for gases at high pressure and low temperature."
+  ]
+ },
+ "chem9-s2.6.1": {
+  "q": "Which property differences let chromatography separate a mixture, and which let a separating funnel do so?",
+  "a": "Chromatography uses solubility in a solvent and attraction to paper; a separating funnel uses immiscibility and density.",
+  "d": [
+   "Chromatography uses boiling point and volatility; a separating funnel uses immiscibility and density.",
+   "Chromatography uses solubility in a solvent and attraction to paper; a separating funnel uses particle size and solubility.",
+   "Chromatography uses boiling point and volatility; a separating funnel uses particle size and solubility."
+  ]
+ },
+ "chem9-s2.6.2": {
+  "q": "What are heterogeneous mixtures, and which techniques separate them?",
+  "a": "Mixtures whose components can be seen as separate parts, separated by filtration, decanting or a separating funnel.",
+  "d": [
+   "Mixtures that are uniform throughout, separated by filtration, decanting or a separating funnel.",
+   "Mixtures whose components can be seen as separate parts, separated by evaporation, crystallisation or distillation.",
+   "Mixtures that are uniform throughout, separated by evaporation, crystallisation or distillation."
+  ]
+ }
 }

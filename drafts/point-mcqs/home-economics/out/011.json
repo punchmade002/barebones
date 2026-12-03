@@ -38,9 +38,9 @@
 "hom-cooking-methods-s5.1.3": {
  "q": "Which tools should be used to measure ingredients accurately, and what goes wrong if amounts are off?",
  "a": "Scales, jugs and spoons; too much or too little of an ingredient can change how a dish turns out.",
- "d": ["Scales, timers and thermometers; too much or too little of an ingredient can change how a dish turns out.",
+ "d": ["Scales, sieves and whisks; too much or too little of an ingredient can change how a dish turns out.",
        "Scales, jugs and spoons; too much or too little of an ingredient can make a dish spoil faster in the fridge.",
-       "Scales, timers and thermometers; too much or too little of an ingredient can make a dish spoil faster in the fridge."]},
+       "Scales, sieves and whisks; too much or too little of an ingredient can make a dish spoil faster in the fridge."]},
 "hom-cooking-methods-s5.1.4": {
  "q": "What system are ingredients measured in, and how should spoon measures be filled?",
  "a": "In metric, with spoon measures level, not heaped, so that every cook gets the same amount.",
@@ -48,7 +48,7 @@
        "In metric, with spoon measures heaped, not level, so that every cook gets the same amount.",
        "In imperial, with spoon measures heaped, not level, so that every cook gets the same amount."]},
 "hom-cooking-methods-s5.1.b": {
- "q": "What does a practical kitchen need, and what must be accurate for recipes to work?",
+ "q": "What does a practical kitchen need, and what do recipes depend on?",
  "a": "A core set of tools, and recipes only work if ingredients are measured accurately.",
  "d": ["A core set of tools, and recipes only work if ingredients are bought fresh daily.",
        "A large set of gadgets, and recipes only work if ingredients are measured accurately.",
@@ -86,15 +86,15 @@
 "hom-cooking-methods-s5.2.6": {
  "q": "How should a knife be carried, and where should it never be left?",
  "a": "By the handle with the blade pointing down and away from the body; never leave it in a sink of washing-up water.",
- "d": ["By the handle with the blade pointing down and away from the body; never leave it on the worktop edge.",
+ "d": ["By the handle with the blade pointing down and away from the body; never leave it in a hot oven.",
        "By the handle with the blade pointing up and across the body; never leave it in a sink of washing-up water.",
-       "By the handle with the blade pointing up and across the body; never leave it on the worktop edge."]},
+       "By the handle with the blade pointing up and across the body; never leave it in a hot oven."]},
 "hom-cooking-methods-s5.2.7": {
  "q": "How should knives be stored so that the edges are protected?",
  "a": "In a block, on a rack or on a magnetic strip, not loose in a drawer.",
- "d": ["In a drawer, on a rack or on a windowsill, not loose in a block.",
+ "d": ["In a drawer, on a rack or on a windowsill, not hung on a wall.",
        "In a block, on an open shelf or on a windowsill, not loose in a drawer.",
-       "In a drawer, on an open shelf or on a magnetic strip, not loose in a block."]},
+       "In a drawer, on an open shelf or on a magnetic strip, not hung on a wall."]},
 "hom-cooking-methods-s5.2.b": {
  "q": "Which kitchen tool is the most dangerous everyday one, and what can chopping boards pass between foods?",
  "a": "Knives are the most dangerous, and chopping boards can pass germs between foods.",
@@ -112,7 +112,7 @@
  "a": "Tea towels and flexes, which can catch fire or melt.",
  "d": ["Tea towels and flexes, which can spread germs or rust.",
        "Tea towels and flexes, which can trap steam or scald.",
-       "Tea towels and flexes, which can get tangled or trip someone."]},
+       "Tea towels and flexes, which can get greasy or shrink."]},
 "hom-cooking-methods-s5.3.2": {
  "q": "In which direction should a lid be lifted from a hot pan, and why?",
  "a": "Away from the face, so that escaping steam does not scald.",
@@ -133,10 +133,10 @@
        "Rubber gloves or a folded paper towel; a damp cloth tears easily and drops the dish."]},
 "hom-cooking-methods-s5.3.5": {
  "q": "What three electrical safety habits cover the flex, wet hands and sockets?",
- "a": "Keep the flex away from hot surfaces and water, never handle an appliance with wet hands, and don't overload sockets.",
+ "a": "Keep the flex away from hot surfaces and water, never handle an appliance with wet hands, and don't overload sockets with too many plugs.",
  "d": ["Rest the flex on warm surfaces to keep it straight, never handle an appliance with wet hands, and plug extra appliances into one socket.",
-       "Keep the flex away from hot surfaces and water, handle an appliance with wet hands if it is off, and plug extra appliances into one socket.",
-       "Rest the flex on warm surfaces to keep it straight, handle an appliance with wet hands if it is off, and don't overload sockets."]},
+       "Keep the flex away from hot surfaces and water, handle an appliance with wet hands if off, and plug extra appliances into one socket.",
+       "Rest the flex on warm surfaces to keep it straight, handle an appliance with wet hands if off, and don't overload sockets with too many plugs."]},
 "hom-cooking-methods-s5.3.6": {
  "q": "What should be done before cleaning an appliance's blades, and what about a damaged flex or plug?",
  "a": "Switch off and unplug it; do not use an appliance with a damaged flex or plug until it is repaired or replaced.",

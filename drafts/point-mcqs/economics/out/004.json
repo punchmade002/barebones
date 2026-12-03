@@ -1,119 +1,227 @@
 {
-"econ4-s2.4.0": {"q": "From Qd = 120 − 10P and Qs = 10P, demand rises by 20 at every price to Qd = 140 − 10P. What is the new equilibrium and the effect?",
- "a": "Equilibrium is €7 and a quantity of 70; price and quantity both rise.",
- "d": ["Equilibrium is €7 and a quantity of 70; price rises and quantity falls.",
-       "Equilibrium is €6 and a quantity of 70; price and quantity both rise.",
-       "Equilibrium is €6 and a quantity of 70; price rises and quantity falls."]},
-"econ4-s2.4.1": {"q": "From Qd = 120 − 10P and Qs = 10P, demand falls by 20 at every price to Qd = 100 − 10P. What is the new equilibrium and the effect?",
- "a": "Equilibrium is €5 and a quantity of 50; price and quantity both fall.",
- "d": ["Equilibrium is €5 and a quantity of 50; price falls and quantity rises.",
-       "Equilibrium is €4 and a quantity of 40; price and quantity both fall.",
-       "Equilibrium is €4 and a quantity of 40; price falls and quantity rises."]},
-"econ4-s2.4.2": {"q": "From Qd = 120 − 10P and Qs = 10P, supply rises by 20 to Qs = 10P + 20. What is the new equilibrium and the effect?",
- "a": "Equilibrium is €5 and a quantity of 70; price falls and quantity rises.",
- "d": ["Equilibrium is €5 and a quantity of 70; price rises and quantity falls.",
-       "Equilibrium is €6 and a quantity of 80; price falls and quantity rises.",
-       "Equilibrium is €6 and a quantity of 80; price rises and quantity falls."]},
-"econ4-s2.4.3": {"q": "From Qd = 120 − 10P and Qs = 10P, supply falls by 20 to Qs = 10P − 20. What is the new equilibrium and the effect?",
- "a": "Equilibrium is €7 and a quantity of 50; price rises and quantity falls.",
- "d": ["Equilibrium is €7 and a quantity of 50; price and quantity both rise.",
-       "Equilibrium is €5 and a quantity of 70; price rises and quantity falls.",
-       "Equilibrium is €5 and a quantity of 70; price and quantity both rise."]},
-"econ4-s2.4.4": {"q": "With demand and supply written as equations, how do you find the equilibrium price and quantity in each case?",
- "a": "Set Qd equal to Qs and solve for P, then put P back in either equation to find Q.",
- "d": ["Set Qd equal to Qs and solve for Q, then put Q back in either equation to find P.",
-       "Add Qd and Qs together and solve for P, then put P back in either equation to find Q.",
-       "Add Qd and Qs together and solve for Q, then put Q back in either equation to find P."]},
-"econ4-s2.4.b": {"q": "In the sample market with Qd = 120 − 10P and Qs = 10P, what are the equilibrium price and quantity?",
- "a": "The equilibrium price is €6 and the quantity is 60.",
- "d": ["The equilibrium price is €12 and the quantity is 60.",
-       "The equilibrium price is €6 and the quantity is 120.",
-       "The equilibrium price is €12 and the quantity is 120."]},
-"econ4-s2.5.b": {"q": "When demand and supply both shift at the same time, what can be predicted for certain about price and quantity?",
- "a": "One of price and quantity can be predicted for certain, but the other depends on which shift is bigger.",
- "d": ["One of price and quantity can be predicted for certain, but the other depends on which shift comes first.",
-       "Both price and quantity can be predicted for certain, but their size depends on which shift is bigger.",
-       "Both price and quantity can be predicted for certain, but their size depends on which shift comes first."]},
-"econ4-s2.6.0": {"q": "In the housing market, population growth and easier credit move which curve and in which direction, and what happens to price when supply is slow to respond?",
- "a": "They shift demand for housing right, which pushes price up.",
- "d": ["They shift demand for housing right, which pushes price down.",
-       "They shift demand for housing left, which pushes price up.",
-       "They shift demand for housing left, which pushes price down."]},
-"econ4-s2.6.1": {"q": "In energy and food markets, a rise in input or energy costs moves which curve, and what happens to price and quantity?",
- "a": "Supply shifts left, so price rises and quantity falls.",
- "d": ["Supply shifts right, so price falls and quantity rises.",
-       "Demand shifts left, so price and quantity both fall.",
-       "Demand shifts right, so price and quantity both rise."]},
-"econ4-s2.6.2": {"q": "Which bodies publish Irish data on prices and consumers, on credit and housing finance, and on energy?",
- "a": "The CSO for prices and consumers, the Central Bank of Ireland for credit and housing finance, and SEAI for energy.",
- "d": ["The Central Bank of Ireland for prices and consumers, SEAI for credit and housing finance, and the ESRI for energy.",
-       "SEAI for prices and consumers, the CSO for credit and housing finance, and the Central Bank of Ireland for energy.",
-       "The ESRI for prices and consumers, the CSO for credit and housing finance, and the Central Bank of Ireland for energy."]},
-"econ4-s2.6.3": {"q": "When applying a shift to a real market, what steps should you follow to reach the effect on price and quantity?",
- "a": "Describe the cause and the direction of the shift, then use the four-case chain to reach the effect on price and quantity.",
- "d": ["Describe the cause and the direction of the shift, then use CSO data to reach the effect on price and quantity.",
-       "Calculate the exact figures for the shift, then use the four-case chain to reach the effect on price and quantity.",
-       "Calculate the exact figures for the shift, then use CSO data to reach the effect on price and quantity."]},
-"econ4-s2.7.0": {"q": "How do automation and better production methods affect cost per unit, and what happens in the market?",
- "a": "They lower the cost per unit and shift supply right, so price falls and quantity rises.",
- "d": ["They lower the cost per unit and shift demand right, so price and quantity both rise.",
-       "They raise the cost per unit and shift supply left, so price rises and quantity falls.",
-       "They raise the cost per unit and shift demand left, so price and quantity both fall."]},
-"econ4-s2.7.1": {"q": "What does technology do to demand for new products and for older goods that it makes obsolete?",
- "a": "New goods create new demand, and older goods become obsolete, so their demand shifts left.",
- "d": ["New goods create new demand, and older goods become obsolete, so their demand shifts right.",
-       "New goods create no new demand, and older goods become obsolete, so their demand shifts left.",
-       "New goods create no new demand, and older goods become obsolete, so their demand shifts right."]},
-"econ4-s2.7.2": {"q": "How does price transparency in e-commerce affect competition and prices, and what do consumers gain?",
- "a": "Markets become more competitive and prices closer together, and consumers gain wider choice and lower search costs.",
- "d": ["Markets become more competitive and prices closer together, but consumers face wider choice and higher search costs.",
-       "Markets become less competitive and prices further apart, and consumers gain wider choice and lower search costs.",
-       "Markets become less competitive and prices further apart, but consumers face wider choice and higher search costs."]},
-"econ4-s2.7.3": {"q": "What are network effects in platform markets, and what can they lead to?",
- "a": "The platform is more valuable as more people use it, which can lead to a few dominant firms.",
- "d": ["The platform is more valuable as more people use it, which can lead to many small competing firms.",
-       "The platform is more valuable as its fees fall, which can lead to a few dominant firms.",
-       "The platform is more valuable as its fees fall, which can lead to many small competing firms."]},
-"econ4-s2.8.0": {"q": "How do automation and artificial intelligence affect jobs, and which workers does demand shift towards?",
- "a": "They replace some jobs and create others, and demand shifts towards workers with higher or different skills, so retraining matters.",
- "d": ["They replace some jobs and create others, and demand shifts towards workers with lower skills, so retraining matters less.",
-       "They replace most jobs and create few others, and demand shifts towards workers with higher or different skills, so retraining matters.",
-       "They replace most jobs and create few others, and demand shifts towards workers with lower skills, so retraining matters less."]},
-"econ4-s2.8.1": {"q": "What do consumers gain from new technology, and what do firms that adopt it gain?",
- "a": "Consumers gain from lower prices and choice, and firms that adopt the technology gain from lower costs.",
- "d": ["Consumers gain from lower prices and choice, and firms that adopt the technology gain from fewer competitors.",
-       "Consumers gain from higher wages and choice, and firms that adopt the technology gain from lower costs.",
-       "Consumers gain from higher wages and choice, and firms that adopt the technology gain from fewer competitors."]},
-"econ4-s2.8.2": {"q": "Which groups can lose out when a new technology spreads through a market?",
- "a": "Workers whose skills are replaced, and small firms without the capital to adopt, can lose.",
- "d": ["Workers whose skills are replaced, and large firms that adopt it early, can lose.",
-       "Workers whose skills are in demand, and small firms without the capital to adopt, can lose.",
-       "Workers whose skills are in demand, and large firms that adopt it early, can lose."]},
-"econ4-s2.8.3": {"q": "What concerns do digital markets raise, and which Irish body enforces competition and consumer law?",
- "a": "Concerns about competition, data and consumer protection, and in Ireland the CCPC enforces competition and consumer law.",
- "d": ["Concerns about competition, data and consumer protection, and in Ireland the Central Bank enforces competition and consumer law.",
-       "Concerns about competition, tax and consumer protection, and in Ireland the CCPC enforces competition and consumer law.",
-       "Concerns about competition, tax and consumer protection, and in Ireland the Central Bank enforces competition and consumer law."]},
-"econ4-s2.8.b": {"q": "Technology does not help everyone equally, so how should you examine its effect on a market?",
- "a": "Weigh the gains against the losses, then say what the outcome depends on.",
- "d": ["Weigh the gains against the losses, then state one definite outcome for everyone.",
-       "List only the gains for consumers, then say what the outcome depends on.",
-       "List only the gains for consumers, then state one definite outcome for everyone."]},
-"econ5-s2.0.0": {"q": "In general terms, what does elasticity measure?",
- "a": "How responsive one variable is to a change in another.",
- "d": ["How steeply one variable falls as another variable rises.",
-       "How much one variable changes in total over a period of time.",
-       "How closely the price of one good matches the price of another."]},
-"econ5-s2.0.1": {"q": "What responds to what when price elasticity of demand (PED) is measured?",
- "a": "PED measures how responsive the quantity demanded of a good is to a change in its price.",
- "d": ["PED measures how responsive the quantity supplied of a good is to a change in its price.",
-       "PED measures how responsive the quantity demanded of a good is to a change in consumers' income.",
-       "PED measures how responsive the quantity supplied of a good is to a change in consumers' income."]},
-"econ5-s2.0.2": {"q": "Across different goods, how does quantity demanded change in percentage terms, and what measures which case applies?",
- "a": "For some goods it changes by a larger percentage than price does, for others a smaller one, and PED measures which.",
- "d": ["For some goods it changes by a larger percentage than price does, for others a smaller one, and the slope of the demand curve measures which.",
-       "For some goods it changes by a larger percentage than income does, for others a smaller one, and PED measures which.",
-       "For some goods it changes by a larger percentage than income does, for others a smaller one, and the slope of the demand curve measures which."]},
-"econ4-s2.6.b": {"skip": true},
-"econ4-s2.7.b": {"skip": true}
+ "econ4-s2.4.0": {
+  "q": "From Qd = 120 − 10P and Qs = 10P, demand rises by 20 at every price to Qd = 140 − 10P. What is the new equilibrium and the effect?",
+  "a": "Equilibrium is €7 and a quantity of 70; price and quantity both rise.",
+  "d": [
+   "Equilibrium is €7 and a quantity of 70; price rises and quantity falls.",
+   "Equilibrium is €6 and a quantity of 70; price and quantity both rise.",
+   "Equilibrium is €6 and a quantity of 70; price rises and quantity falls."
+  ]
+ },
+ "econ4-s2.4.1": {
+  "q": "From Qd = 120 − 10P and Qs = 10P, demand falls by 20 at every price to Qd = 100 − 10P. What is the new equilibrium and the effect?",
+  "a": "Equilibrium is €5 and a quantity of 50; price and quantity both fall.",
+  "d": [
+   "Equilibrium is €5 and a quantity of 50; price falls and quantity rises.",
+   "Equilibrium is €4 and a quantity of 40; price and quantity both fall.",
+   "Equilibrium is €4 and a quantity of 40; price falls and quantity rises."
+  ]
+ },
+ "econ4-s2.4.2": {
+  "q": "From Qd = 120 − 10P and Qs = 10P, supply rises by 20 to Qs = 10P + 20. What is the new equilibrium and the effect?",
+  "a": "Equilibrium is €5 and a quantity of 70; price falls and quantity rises.",
+  "d": [
+   "Equilibrium is €5 and a quantity of 70; price rises and quantity falls.",
+   "Equilibrium is €6 and a quantity of 80; price falls and quantity rises.",
+   "Equilibrium is €6 and a quantity of 80; price rises and quantity falls."
+  ]
+ },
+ "econ4-s2.4.3": {
+  "q": "From Qd = 120 − 10P and Qs = 10P, supply falls by 20 to Qs = 10P − 20. What is the new equilibrium and the effect?",
+  "a": "Equilibrium is €7 and a quantity of 50; price rises and quantity falls.",
+  "d": [
+   "Equilibrium is €7 and a quantity of 50; price and quantity both rise.",
+   "Equilibrium is €5 and a quantity of 70; price rises and quantity falls.",
+   "Equilibrium is €5 and a quantity of 70; price and quantity both rise."
+  ]
+ },
+ "econ4-s2.4.4": {
+  "q": "With demand and supply written as equations, how do you find the equilibrium price and quantity in each case?",
+  "a": "Set Qd equal to Qs and solve for P, then put P back in either equation to find Q.",
+  "d": [
+   "Set Qd equal to Qs and solve for P, then divide P by Qd to find Q.",
+   "Add Qd and Qs together and solve for P, then put P back in either equation to find Q.",
+   "Add Qd and Qs together and solve for P, then divide P by Qd to find Q."
+  ]
+ },
+ "econ4-s2.4.b": {
+  "q": "In the sample market with Qd = 120 − 10P and Qs = 10P, what are the equilibrium price and quantity?",
+  "a": "The equilibrium price is €6 and the quantity is 60.",
+  "d": [
+   "The equilibrium price is €12 and the quantity is 60.",
+   "The equilibrium price is €6 and the quantity is 120.",
+   "The equilibrium price is €12 and the quantity is 120."
+  ]
+ },
+ "econ4-s2.5.b": {
+  "q": "When demand and supply both shift at the same time, what can be predicted for certain about price and quantity?",
+  "a": "One of price and quantity can be predicted for certain, but the other depends on which shift is bigger.",
+  "d": [
+   "One of price and quantity can be predicted for certain, but the other depends on which shift comes first.",
+   "Both price and quantity can be predicted for certain, but their size depends on which shift is bigger.",
+   "Both price and quantity can be predicted for certain, but their size depends on which shift comes first."
+  ]
+ },
+ "econ4-s2.6.0": {
+  "q": "In the housing market, population growth and easier credit move which curve and in which direction, and what happens to price when supply is slow to respond?",
+  "a": "They shift demand for housing right, which pushes price up.",
+  "d": [
+   "They shift demand for housing right, which pushes price down.",
+   "They shift demand for housing left, which pushes price up.",
+   "They shift demand for housing left, which pushes price down."
+  ]
+ },
+ "econ4-s2.6.1": {
+  "q": "In energy and food markets, a rise in input or energy costs moves which curve, and what happens to price and quantity?",
+  "a": "Supply shifts left, so price rises and quantity falls.",
+  "d": [
+   "Supply shifts right, so price falls and quantity rises.",
+   "Demand shifts left, so price and quantity both fall.",
+   "Demand shifts right, so price and quantity both rise."
+  ]
+ },
+ "econ4-s2.6.2": {
+  "q": "Which bodies publish Irish data on prices and consumers, on credit and housing finance, and on energy?",
+  "a": "The CSO for prices and consumers, the Central Bank of Ireland for credit and housing finance, and SEAI for energy.",
+  "d": [
+   "The Central Bank of Ireland for prices and consumers, SEAI for credit and housing finance, and the ESRI for energy.",
+   "SEAI for prices and consumers, the CSO for credit and housing finance, and the Central Bank of Ireland for energy.",
+   "The ESRI for prices and consumers, the CSO for credit and housing finance, and the Central Bank of Ireland for energy."
+  ]
+ },
+ "econ4-s2.6.3": {
+  "q": "When applying a shift to a real market, what steps should you follow to reach the effect on price and quantity?",
+  "a": "Describe the cause and the direction of the shift, then use the four-case chain to reach the effect on price and quantity.",
+  "d": [
+   "Describe the cause and the direction of the shift, then use CSO data to reach the effect on price and quantity.",
+   "Calculate the exact figures for the shift, then use the four-case chain to reach the effect on price and quantity.",
+   "Calculate the exact figures for the shift, then use CSO data to reach the effect on price and quantity."
+  ]
+ },
+ "econ4-s2.7.0": {
+  "q": "How do automation and better production methods affect cost per unit, and what happens in the market?",
+  "a": "They lower the cost per unit and shift supply right, so price falls and quantity rises.",
+  "d": [
+   "They lower the cost per unit and shift demand right, so price and quantity both rise.",
+   "They raise the cost per unit and shift supply left, so price rises and quantity falls.",
+   "They raise the cost per unit and shift demand left, so price and quantity both fall."
+  ]
+ },
+ "econ4-s2.7.1": {
+  "q": "What does technology do to demand for new products and for older goods that it makes obsolete?",
+  "a": "New goods create new demand, and older goods become obsolete, so their demand shifts left.",
+  "d": [
+   "New goods create new demand, and older goods become obsolete, so their demand shifts right.",
+   "New goods create no new demand, and older goods become obsolete, so their demand shifts left.",
+   "New goods create no new demand, and older goods become obsolete, so their demand shifts right."
+  ]
+ },
+ "econ4-s2.7.2": {
+  "q": "How does price transparency in e-commerce affect competition and prices, and what do consumers gain?",
+  "a": "Markets become more competitive and prices closer together, and consumers gain wider choice and lower search costs.",
+  "d": [
+   "Markets become more competitive and prices closer together, but consumers face wider choice and higher search costs.",
+   "Markets become less competitive and prices further apart, and consumers gain wider choice and lower search costs.",
+   "Markets become less competitive and prices further apart, but consumers face wider choice and higher search costs."
+  ]
+ },
+ "econ4-s2.7.3": {
+  "q": "What are network effects in platform markets, and what can they lead to?",
+  "a": "The platform is more valuable as more people use it, which can lead to a few dominant firms.",
+  "d": [
+   "The platform is more valuable as more people use it, which can lead to many small competing firms.",
+   "The platform is more valuable as its fees fall, which can lead to a few dominant firms.",
+   "The platform is more valuable as its fees fall, which can lead to many small competing firms."
+  ]
+ },
+ "econ4-s2.8.0": {
+  "q": "How do automation and artificial intelligence affect jobs, and which workers does demand shift towards?",
+  "a": "They replace some jobs and create others, and demand shifts towards workers with higher or different skills, so retraining matters.",
+  "d": [
+   "They replace some jobs and create others, and demand shifts towards workers with lower skills, so retraining matters less.",
+   "They replace most jobs and create few others, and demand shifts towards workers with higher or different skills, so retraining matters.",
+   "They replace most jobs and create few others, and demand shifts towards workers with lower skills, so retraining matters less."
+  ]
+ },
+ "econ4-s2.8.1": {
+  "q": "What do consumers gain from new technology, and what do firms that adopt it gain?",
+  "a": "Consumers gain from lower prices and choice, and firms that adopt the technology gain from lower costs.",
+  "d": [
+   "Consumers gain from lower prices and choice, and firms that adopt the technology gain from fewer competitors.",
+   "Consumers gain from higher wages and choice, and firms that adopt the technology gain from lower costs.",
+   "Consumers gain from higher wages and choice, and firms that adopt the technology gain from fewer competitors."
+  ]
+ },
+ "econ4-s2.8.2": {
+  "q": "Which groups can lose out when a new technology spreads through a market?",
+  "a": "Workers whose skills are replaced, and small firms without the capital to adopt, can lose.",
+  "d": [
+   "Workers whose skills are replaced, and large firms that adopt it early, can lose.",
+   "Workers whose skills are in demand, and small firms without the capital to adopt, can lose.",
+   "Workers whose skills are in demand, and large firms that adopt it early, can lose."
+  ]
+ },
+ "econ4-s2.8.3": {
+  "q": "What concerns do digital markets raise, and which Irish body enforces competition and consumer law?",
+  "a": "Concerns about competition, data and consumer protection, and in Ireland the CCPC enforces competition and consumer law.",
+  "d": [
+   "Concerns about competition, data and consumer protection, and in Ireland the Central Bank enforces competition and consumer law.",
+   "Concerns about competition, interest rates and consumer protection, and in Ireland the CCPC enforces competition and consumer law.",
+   "Concerns about competition, interest rates and consumer protection, and in Ireland the Central Bank enforces competition and consumer law."
+  ]
+ },
+ "econ4-s2.8.b": {
+  "q": "Technology does not help everyone equally, so how should you examine its effect on a market?",
+  "a": "Weigh the gains against the losses, then say what the outcome depends on.",
+  "d": [
+   "Weigh the gains against the losses, then state one definite outcome for everyone.",
+   "List only the gains for consumers, then say what the outcome depends on.",
+   "List only the gains for consumers, then state one definite outcome for everyone."
+  ]
+ },
+ "econ5-s2.0.0": {
+  "q": "In general terms, what does elasticity measure?",
+  "a": "How responsive one variable is to a change in another.",
+  "d": [
+   "How steeply one variable falls as another variable rises.",
+   "How much one variable changes in total over a period of time.",
+   "How closely one good's price matches another good's price."
+  ]
+ },
+ "econ5-s2.0.1": {
+  "q": "What responds to what when price elasticity of demand (PED) is measured?",
+  "a": "PED measures how responsive the quantity demanded of a good is to a change in its price.",
+  "d": [
+   "PED measures how responsive the quantity supplied of a good is to a change in its price.",
+   "PED measures how responsive the quantity demanded of a good is to a change in consumers' income.",
+   "PED measures how responsive the quantity supplied of a good is to a change in consumers' income."
+  ]
+ },
+ "econ5-s2.0.2": {
+  "q": "Across different goods, how does quantity demanded change in percentage terms, and what measures which case applies?",
+  "a": "For some goods it changes by a larger percentage than price does, for others a smaller one, and PED measures which.",
+  "d": [
+   "For some goods it changes by a larger percentage than price does, for others a smaller one, and the slope of the demand curve measures which.",
+   "For some goods it changes by a larger percentage than income does, for others a smaller one, and PED measures which.",
+   "For some goods it changes by a larger percentage than income does, for others a smaller one, and the slope of the demand curve measures which."
+  ]
+ },
+ "econ4-s2.6.b": {
+  "q": "When applying shifts to housing, energy and food, what should you stick to and what should you leave out?",
+  "a": "Stick to causes and directions rather than figures.",
+  "d": [
+   "Stick to exact figures rather than causes and directions.",
+   "Stick to causes and figures rather than directions.",
+   "Stick to directions and figures rather than causes."
+  ]
+ },
+ "econ4-s2.7.b": {
+  "q": "What three things does technology change in a market, and how can many of these effects be shown?",
+  "a": "What is produced, how cheaply, and how buyers and sellers meet, shown as shifts of the curves.",
+  "d": [
+   "What is produced, how cheaply, and how buyers and sellers meet, shown as movements along the curves.",
+   "What is taxed, how heavily, and how buyers and sellers are regulated, shown as shifts of the curves.",
+   "What is taxed, how heavily, and how buyers and sellers are regulated, shown as movements along the curves."
+  ]
+ }
 }

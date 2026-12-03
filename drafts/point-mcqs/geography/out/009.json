@@ -1,152 +1,227 @@
 {
-"geo-option-atmosphere-ocean-s2.1.1": {
- "q": "What happens to the energy used to evaporate water, and what does it later power?",
- "a": "It is stored as latent heat (hidden heat) in water vapour, which later powers storms when the vapour condenses.",
- "d": ["It is stored as latent heat (hidden heat) in water vapour, which later powers storms when the vapour evaporates.",
-       "It is stored as sensible heat (felt heat) in water vapour, which later powers storms when the vapour condenses.",
-       "It is stored as sensible heat (felt heat) in water vapour, which later powers storms when the vapour evaporates."]},
-"geo-option-atmosphere-ocean-s2.9.0": {
- "q": "How big is the earth's axial tilt, and what does it make the overhead sun do through the year?",
- "a": "About 23.5°, so the overhead sun migrates between the Tropic of Cancer and the Tropic of Capricorn, giving seasons and changing day length.",
- "d": ["About 23.5°, so the overhead sun migrates between the Arctic Circle and the Antarctic Circle, giving seasons and changing day length.",
-       "About 66.5°, so the overhead sun migrates between the Tropic of Cancer and the Tropic of Capricorn, giving seasons and changing day length.",
-       "About 66.5°, so the overhead sun migrates between the Arctic Circle and the Antarctic Circle, giving seasons and changing day length."]},
-"geo-option-atmosphere-ocean-s2.9.1": {
- "q": "Where is the sun overhead at the equinoxes and at the June solstice, and on roughly what dates?",
- "a": "Overhead at the equator at the equinoxes (about 21 March and 23 September) and at the Tropic of Cancer at the June solstice (about 21 June).",
- "d": ["Overhead at the equator at the equinoxes (about 21 June and 21 December) and at the Tropic of Cancer at the June solstice (about 21 June).",
-       "Overhead at the equator at the equinoxes (about 21 March and 23 September) and at the Tropic of Capricorn at the June solstice (about 21 June).",
-       "Overhead at the equator at the equinoxes (about 21 June and 21 December) and at the Tropic of Capricorn at the June solstice (about 21 June)."]},
-"geo-option-atmosphere-ocean-s2.13.0": {
- "q": "Which warm current keeps Ireland and Britain mild, and what does it do to January isotherms?",
- "a": "The North Atlantic Drift, the extension of the Gulf Stream, bends January isotherms sharply northward over the north-east Atlantic.",
- "d": ["The North Atlantic Drift, the extension of the Gulf Stream, bends January isotherms sharply southward over the north-east Atlantic.",
-       "The Labrador Current, the extension of the Gulf Stream, bends January isotherms sharply northward over the north-east Atlantic.",
-       "The Labrador Current, the extension of the Gulf Stream, bends January isotherms sharply southward over the north-east Atlantic."]},
-"geo-option-atmosphere-ocean-s2.20.0": {
- "q": "In the Hadley cell, what does intense equatorial heating cause, and what does the rising air release as it cools?",
- "a": "Air rises, creating low pressure and the ITCZ, and as it cools it releases latent heat as convectional rain.",
- "d": ["Air rises, creating low pressure and the ITCZ, and as it cools it releases latent heat as frontal rain.",
-       "Air sinks, creating high pressure and the ITCZ, and as it cools it releases latent heat as convectional rain.",
-       "Air sinks, creating high pressure and the ITCZ, and as it cools it releases latent heat as frontal rain."]},
-"geo-option-atmosphere-ocean-s2.20.1": {
- "q": "After rising at the equator, where does Hadley cell air sink, and how does it return to the equator?",
- "a": "It sinks at about 30°, forming subtropical high pressure and deserts, and returns to the equator as the trade winds.",
- "d": ["It sinks at about 30°, forming subtropical high pressure and deserts, and returns to the equator as the westerlies.",
-       "It sinks at about 60°, forming subtropical high pressure and deserts, and returns to the equator as the trade winds.",
-       "It sinks at about 60°, forming subtropical high pressure and deserts, and returns to the equator as the westerlies."]},
-"geo-option-atmosphere-ocean-s2.21.0": {
- "q": "In the Ferrel cell (30-60°), which surface winds carry warm air poleward, and where do they meet cold polar air?",
- "a": "Surface westerlies carry warm air poleward to meet cold polar air at the polar front, at about 60°.",
- "d": ["Surface westerlies carry warm air poleward to meet cold polar air at the polar front, at about 30°.",
-       "Surface easterlies carry warm air poleward to meet cold polar air at the polar front, at about 60°.",
-       "Surface easterlies carry warm air poleward to meet cold polar air at the polar front, at about 30°."]},
-"geo-option-atmosphere-ocean-s2.21.1": {
- "q": "In the polar cell (60-90°), what does the sinking polar air form, and which winds does it flow out as?",
- "a": "It forms the polar high and flows out as polar easterlies.",
- "d": ["It forms the polar high and flows out as polar westerlies.",
-       "It forms the polar low and flows out as polar easterlies.",
-       "It forms the polar low and flows out as polar westerlies."]},
-"geo-option-atmosphere-ocean-s2.23.0": {
- "q": "Which side of ocean basins do warm currents follow when carrying heat poleward, and which currents are examples?",
- "a": "The western sides of ocean basins: the Gulf Stream, Kuroshio, Brazil Current, East Australian Current and Agulhas Current.",
- "d": ["The eastern sides of ocean basins: the Gulf Stream, Kuroshio, Brazil Current, East Australian Current and Agulhas Current.",
-       "The western sides of ocean basins: the Canary, Benguela, Humboldt, California and Labrador Currents.",
-       "The eastern sides of ocean basins: the Canary, Benguela, Humboldt, California and Labrador Currents."]},
-"geo-option-atmosphere-ocean-s2.23.1": {
- "q": "Which side of ocean basins do cold currents follow when returning cooled water to the equator, and which are examples?",
- "a": "The eastern sides of ocean basins: the Canary, Benguela, Humboldt (Peru) and California currents, and the Labrador Current.",
- "d": ["The western sides of ocean basins: the Canary, Benguela, Humboldt (Peru) and California currents, and the Labrador Current.",
-       "The eastern sides of ocean basins: the Kuroshio, Brazil, East Australian and Agulhas currents, and the Gulf Stream.",
-       "The western sides of ocean basins: the Kuroshio, Brazil, East Australian and Agulhas currents, and the Gulf Stream."]},
-"geo-option-atmosphere-ocean-s2.23.2": {
- "q": "Where does the Gulf Stream start and flow, and how does its volume compare with the world's rivers?",
- "a": "It flows from the Gulf of Mexico north-east along the US east coast and across the Atlantic, carrying more water than all the world's rivers combined.",
- "d": ["It flows from the Gulf of Mexico north-east along the US east coast and across the Atlantic, carrying about as much water as the Amazon alone.",
-       "It flows from the Gulf of Alaska south-east along the US west coast and across the Pacific, carrying more water than all the world's rivers combined.",
-       "It flows from the Gulf of Alaska south-east along the US west coast and across the Pacific, carrying about as much water as the Amazon alone."]},
-"geo-option-atmosphere-ocean-s3.0.0": {
- "q": "Why is the hydrological cycle called a closed system, and what happens to the total water on earth?",
- "a": "Nothing enters or leaves, so the total amount of water stays the same and water only moves between stores.",
- "d": ["Nothing enters or leaves, so the total amount of water slowly falls and water only moves between stores.",
-       "Water enters from space but never leaves, so the total amount of water stays the same and water only moves between stores.",
-       "Water enters from space but never leaves, so the total amount of water slowly rises and water only moves between stores."]},
-"geo-option-atmosphere-ocean-s3.0.1": {
- "q": "Which two forces drive water movement in the hydrological cycle, and what does each do?",
- "a": "Solar energy powers evaporation, and gravity pulls water down as precipitation and runoff.",
- "d": ["Solar energy powers precipitation, and gravity pulls water down as evaporation and runoff.",
-       "Gravity powers evaporation, and solar energy pulls water down as precipitation and runoff.",
-       "Wind powers evaporation, and solar energy pulls water down as precipitation and runoff."]},
-"geo-option-atmosphere-ocean-s3.0.b": {
- "q": "What is the hydrological cycle, and why does it matter for the oceans and atmosphere?",
- "a": "The continuous circulation of water between oceans, air and land, and the starting point for understanding ocean-atmosphere water exchange.",
- "d": ["The continuous circulation of water between oceans, air and land, and the end point for understanding ocean-atmosphere water exchange.",
-       "The occasional circulation of water between oceans, air and land, and the starting point for understanding ocean-atmosphere water exchange.",
-       "The continuous circulation of water between oceans and rivers only, and the starting point for understanding ocean-atmosphere water exchange."]},
-"geo-option-atmosphere-ocean-s3.1.0": {
- "q": "What share of the earth's water do the oceans, ice sheets and glaciers, and groundwater each hold?",
- "a": "Oceans hold about 97%, ice sheets and glaciers about 2% (most in Antarctica), and groundwater under 1%.",
- "d": ["Oceans hold about 97%, ice sheets and glaciers about 2% (most in Greenland), and groundwater under 1%.",
-       "Oceans hold about 87%, ice sheets and glaciers about 10% (most in Antarctica), and groundwater under 3%.",
-       "Oceans hold about 97%, ice sheets and glaciers under 1% (most in Antarctica), and groundwater about 2%."]},
-"geo-option-atmosphere-ocean-s3.1.1": {
- "q": "What share of the earth's water does the atmosphere hold, and how does it compare with other small stores?",
- "a": "About 0.001%, a tiny fraction like lakes, rivers, soil moisture and living things combined.",
- "d": ["About 0.1%, a tiny fraction like lakes, rivers, soil moisture and living things combined.",
-       "About 0.001%, a larger share than lakes, rivers, soil moisture and living things combined.",
-       "About 0.1%, a larger share than lakes, rivers, soil moisture and living things combined."]},
-"geo-option-atmosphere-ocean-s3.2.0": {
- "q": "What is evaporation, and where does most of it come from?",
- "a": "Liquid water turns to vapour, mainly from the ocean because the oceans are by far the biggest store.",
- "d": ["Liquid water turns to vapour, mainly from plant leaves because forests give the largest surface area.",
-       "Ice turns directly to vapour, mainly from the ocean because the oceans are by far the biggest store.",
-       "Ice turns directly to vapour, mainly from plant leaves because forests give the largest surface area."]},
-"geo-option-atmosphere-ocean-s3.2.3": {
- "q": "What is advection, and why can rain fall far from where the water evaporated?",
- "a": "Wind carries water vapour horizontally from sea to land, so rain can fall far from where the water evaporated.",
- "d": ["Wind carries water vapour vertically from sea to land, so rain can fall far from where the water evaporated.",
-       "Wind carries liquid water horizontally from sea to land, so rain can fall far from where the water evaporated.",
-       "Wind carries liquid water vertically from sea to land, so rain can fall far from where the water evaporated."]},
-"geo-option-atmosphere-ocean-s3.3.0": {
- "q": "What share of global evaporation comes from the oceans, and what share of global precipitation falls on them?",
- "a": "Roughly 85-90% of evaporation comes from the oceans, and roughly three-quarters of precipitation falls on them.",
- "d": ["Roughly 85-90% of evaporation comes from the oceans, and roughly one-quarter of precipitation falls on them.",
-       "Roughly 50-55% of evaporation comes from the oceans, and roughly three-quarters of precipitation falls on them.",
-       "Roughly 50-55% of evaporation comes from the oceans, and roughly one-quarter of precipitation falls on them."]},
-"geo-option-atmosphere-ocean-s3.3.1": {
- "q": "Over the oceans, how do evaporation and rainfall compare, and how does the surplus water get back to the sea?",
- "a": "Evaporation exceeds rainfall, so the surplus is carried over land by wind and returns to the sea through rivers and groundwater.",
- "d": ["Evaporation exceeds rainfall, so the surplus is carried over land by currents and returns to the sea through rivers and groundwater.",
-       "Rainfall exceeds evaporation, so the surplus is carried over land by wind and returns to the sea through rivers and groundwater.",
-       "Rainfall exceeds evaporation, so the deficit is carried over land by currents and returns to the sea through rivers and groundwater."]},
-"geo-option-atmosphere-ocean-s3.4.0": {
- "q": "How long does water stay in the atmosphere on average, and how does that compare with the ocean and Antarctic ice sheet?",
- "a": "About 9 days in the atmosphere, but thousands of years in the ocean and far longer in the Antarctic ice sheet.",
- "d": ["About 9 days in the atmosphere, but thousands of years in the ocean and far less in the Antarctic ice sheet.",
-       "About 9 years in the atmosphere, but thousands of years in the ocean and far longer in the Antarctic ice sheet.",
-       "About 9 years in the atmosphere, but thousands of years in the ocean and far less in the Antarctic ice sheet."]},
-"geo-option-atmosphere-ocean-s3.4.1": {
- "q": "Because of their residence times, how quickly is atmospheric water recycled compared with ocean water?",
- "a": "The atmosphere's water is recycled quickly, while ocean water changes slowly.",
- "d": ["The atmosphere's water is recycled slowly, while ocean water changes quickly.",
-       "The atmosphere's water and ocean water are both recycled quickly.",
-       "The atmosphere's water and ocean water are both recycled slowly."]},
-"geo-option-atmosphere-ocean-s3.4.b": {
- "q": "What does residence time measure, and how does it vary between stores?",
- "a": "How long a water molecule stays in a store before moving on, and it differs enormously between stores.",
- "d": ["How long a water molecule stays in a store before moving on, and it is much the same between stores.",
-       "How fast a water molecule moves between stores, and it differs enormously between stores.",
-       "How fast a water molecule moves between stores, and it is much the same between stores."]},
-"geo-option-atmosphere-ocean-s3.5.0": {
- "q": "Over the subtropical oceans, how do evaporation and precipitation compare, and what does this help explain?",
- "a": "Evaporation exceeds precipitation, helping explain high salinity, because water leaves but the salt stays.",
- "d": ["Evaporation exceeds precipitation, helping explain low salinity, because water leaves but the salt stays.",
-       "Precipitation exceeds evaporation, helping explain high salinity, because water arrives and the salt stays.",
-       "Precipitation exceeds evaporation, helping explain low salinity, because water arrives and the salt stays."]},
-"geo-option-atmosphere-ocean-s3.5.1": {
- "q": "In which two belts does precipitation exceed evaporation?",
- "a": "The equatorial belt and the mid-latitude westerly belt.",
- "d": ["The equatorial belt and the subtropical high-pressure belt.",
-       "The subtropical high-pressure belt and the mid-latitude westerly belt.",
-       "The polar belt and the subtropical high-pressure belt."]}
+ "geo-option-atmosphere-ocean-s2.1.1": {
+  "q": "What happens to the energy used to evaporate water, and what does it later power?",
+  "a": "It is stored as latent heat (hidden heat) in water vapour, which later powers storms when the vapour condenses.",
+  "d": [
+   "It is stored as latent heat (hidden heat) in water vapour, which later powers storms when the vapour evaporates.",
+   "It is stored as sensible heat (felt heat) in water vapour, which later powers storms when the vapour condenses.",
+   "It is stored as sensible heat (felt heat) in water vapour, which later powers storms when the vapour evaporates."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.9.0": {
+  "q": "How big is the earth's axial tilt, and what does it make the overhead sun do through the year?",
+  "a": "About 23.5°, so the overhead sun migrates between the Tropic of Cancer and the Tropic of Capricorn, giving seasons and changing day length.",
+  "d": [
+   "About 23.5°, so the overhead sun migrates between the Arctic Circle and the Antarctic Circle, giving seasons and changing day length.",
+   "About 66.5°, so the overhead sun migrates between the Tropic of Cancer and the Tropic of Capricorn, giving seasons and changing day length.",
+   "About 66.5°, so the overhead sun migrates between the Arctic Circle and the Antarctic Circle, giving seasons and changing day length."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.9.1": {
+  "q": "Where is the sun overhead at the equinoxes and at the June solstice, and on roughly what dates?",
+  "a": "Overhead at the equator at the equinoxes (about 21 March and 23 September) and at the Tropic of Cancer at the June solstice (about 21 June).",
+  "d": [
+   "Overhead at the equator at the equinoxes (about 21 June and 21 December) and at the Tropic of Cancer at the June solstice (about 21 June).",
+   "Overhead at the equator at the equinoxes (about 21 March and 23 September) and at the Tropic of Capricorn at the June solstice (about 21 June).",
+   "Overhead at the equator at the equinoxes (about 21 June and 21 December) and at the Tropic of Capricorn at the June solstice (about 21 June)."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.13.0": {
+  "q": "Which warm current keeps Ireland and Britain mild, and what does it do to January isotherms?",
+  "a": "The North Atlantic Drift, a warm current, bends January isotherms sharply northward over the north-east Atlantic.",
+  "d": [
+   "The North Atlantic Drift, a warm current, bends January isotherms sharply southward over the north-east Atlantic.",
+   "The Kuroshio, a warm current, bends January isotherms sharply northward over the north-east Atlantic.",
+   "The Kuroshio, a warm current, bends January isotherms sharply southward over the north-east Atlantic."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.20.0": {
+  "q": "In the Hadley cell, what does intense equatorial heating cause, and what does the rising air release as it cools?",
+  "a": "Air rises, creating low pressure and the ITCZ, and as it cools it releases latent heat as convectional rain.",
+  "d": [
+   "Air rises, creating low pressure and the ITCZ, and as it cools it releases latent heat as frontal rain.",
+   "Air sinks, creating high pressure and the ITCZ, and as it cools it releases latent heat as convectional rain.",
+   "Air sinks, creating high pressure and the ITCZ, and as it cools it releases latent heat as frontal rain."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.20.1": {
+  "q": "After rising at the equator, where does Hadley cell air sink, and how does it return to the equator?",
+  "a": "It sinks at about 30°, forming subtropical high pressure and deserts, and returns to the equator as the trade winds.",
+  "d": [
+   "It sinks at about 30°, forming subtropical high pressure and deserts, and returns to the equator as the westerlies.",
+   "It sinks at about 60°, forming subtropical high pressure and deserts, and returns to the equator as the trade winds.",
+   "It sinks at about 60°, forming subtropical high pressure and deserts, and returns to the equator as the westerlies."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.21.0": {
+  "q": "In the Ferrel cell (30-60°), which surface winds carry warm air poleward, and where do they meet cold polar air?",
+  "a": "Surface westerlies carry warm air poleward to meet cold polar air at the polar front, at about 60°.",
+  "d": [
+   "Surface westerlies carry warm air poleward to meet cold polar air at the polar front, at about 30°.",
+   "Surface easterlies carry warm air poleward to meet cold polar air at the polar front, at about 60°.",
+   "Surface easterlies carry warm air poleward to meet cold polar air at the polar front, at about 30°."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.21.1": {
+  "q": "In the polar cell (60-90°), what does the sinking polar air form, and which winds does it flow out as?",
+  "a": "It forms the polar high and flows out as polar easterlies.",
+  "d": [
+   "It forms the polar high and flows out as polar westerlies.",
+   "It forms the polar low and flows out as polar easterlies.",
+   "It forms the polar low and flows out as polar westerlies."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.23.0": {
+  "q": "Which side of ocean basins do warm currents follow when carrying heat poleward, and which currents are examples?",
+  "a": "The western sides of ocean basins: the Gulf Stream, Kuroshio, Brazil Current, East Australian Current and Agulhas Current.",
+  "d": [
+   "The eastern sides of ocean basins: the Gulf Stream, Kuroshio, Brazil Current, East Australian Current and Agulhas Current.",
+   "The western sides of ocean basins: the Canary, Benguela, Humboldt, California and Labrador Currents.",
+   "The eastern sides of ocean basins: the Canary, Benguela, Humboldt, California and Labrador Currents."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.23.1": {
+  "q": "Which side of ocean basins do cold currents follow when returning cooled water to the equator, and which are examples?",
+  "a": "The eastern sides of ocean basins: the Canary, Benguela, Humboldt (Peru) and California currents, and the Labrador Current.",
+  "d": [
+   "The western sides of ocean basins: the Canary, Benguela, Humboldt (Peru) and California currents, and the Labrador Current.",
+   "The eastern sides of ocean basins: the Kuroshio, Brazil, East Australian and Agulhas currents, and the Gulf Stream.",
+   "The western sides of ocean basins: the Kuroshio, Brazil, East Australian and Agulhas currents, and the Gulf Stream."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s2.23.2": {
+  "q": "Where does the Gulf Stream start and flow, and how does its volume compare with the world's rivers?",
+  "a": "It flows from the Gulf of Mexico north-east along the US east coast and across the Atlantic, carrying more water than all the world's rivers combined.",
+  "d": [
+   "It flows from the Gulf of Mexico north-east along the US east coast and across the Atlantic, carrying about as much water as the Amazon alone.",
+   "It flows from the Gulf of Alaska south-east along the US west coast and across the Pacific, carrying more water than all the world's rivers combined.",
+   "It flows from the Gulf of Alaska south-east along the US west coast and across the Pacific, carrying about as much water as the Amazon alone."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.0.0": {
+  "q": "Why is the hydrological cycle called a closed system, and what happens to the total water on earth?",
+  "a": "Nothing enters or leaves, so the total amount of water stays the same and water only moves between stores.",
+  "d": [
+   "Nothing enters or leaves, so the total amount of water slowly falls and water only moves between stores.",
+   "Water enters from space but never leaves, so the total amount of water stays the same and water only moves between stores.",
+   "Water enters from space but never leaves, so the total amount of water slowly rises and water only moves between stores."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.0.1": {
+  "q": "Which force powers evaporation in the hydrological cycle, and which pulls water down as precipitation and runoff?",
+  "a": "Solar energy powers evaporation, and gravity pulls water down as precipitation and runoff.",
+  "d": [
+   "Solar energy powers evaporation, and air pressure pulls water down as precipitation and runoff.",
+   "Wind powers evaporation, and gravity pulls water down as precipitation and runoff.",
+   "Wind powers evaporation, and air pressure pulls water down as precipitation and runoff."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.0.b": {
+  "q": "What is the hydrological cycle, and why does it matter for the oceans and atmosphere?",
+  "a": "The continuous circulation of water between oceans, air and land, and the starting point for understanding ocean-atmosphere water exchange.",
+  "d": [
+   "The seasonal circulation of water between oceans, air and land, and the end point for understanding ocean-atmosphere water exchange.",
+   "The continuous circulation of water between oceans and rivers only, and the end point for understanding ocean-atmosphere water exchange.",
+   "The seasonal circulation of water between oceans and rivers only, and the starting point for understanding ocean-atmosphere water exchange."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.1.0": {
+  "q": "What share of the earth's water do the oceans and the ice sheets and glaciers hold, and where is most of the ice?",
+  "a": "Oceans hold about 97%, ice sheets and glaciers about 2%, and most of the ice is in Antarctica.",
+  "d": [
+   "Oceans hold about 97%, ice sheets and glaciers about 10%, and most of the ice is in Greenland.",
+   "Oceans hold about 87%, ice sheets and glaciers about 2%, and most of the ice is in Greenland.",
+   "Oceans hold about 87%, ice sheets and glaciers about 10%, and most of the ice is in Antarctica."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.1.1": {
+  "q": "What share of the earth's water does the atmosphere hold, and how large is that store together with lakes, rivers, soil moisture and living things?",
+  "a": "About 0.001%, and together with lakes, rivers, soil moisture and living things it is only a tiny fraction.",
+  "d": [
+   "About 0.001%, and together with lakes, rivers, soil moisture and living things it is roughly a tenth of the total.",
+   "About 0.1%, and together with lakes, rivers, soil moisture and living things it is only a tiny fraction.",
+   "About 0.1%, and together with lakes, rivers, soil moisture and living things it is roughly a tenth of the total."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.2.0": {
+  "q": "What is evaporation, and where does most of it come from?",
+  "a": "Liquid water turns to vapour, mainly from the ocean because the oceans are by far the biggest store.",
+  "d": [
+   "Liquid water turns to vapour, mainly from plant leaves because forests give the largest surface area.",
+   "Ice turns directly to vapour, mainly from the ocean because the oceans are by far the biggest store.",
+   "Ice turns directly to vapour, mainly from plant leaves because forests give the largest surface area."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.2.3": {
+  "q": "What is advection, and why can rain fall far from where the water evaporated?",
+  "a": "Wind carries water vapour horizontally from sea to land, so rain can fall far from where the water evaporated.",
+  "d": [
+   "Wind carries water vapour vertically from sea to land, so rain can fall far from where the water evaporated.",
+   "Wind carries liquid water horizontally from sea to land, so rain can fall far from where the water evaporated.",
+   "Wind carries liquid water vertically from sea to land, so rain can fall far from where the water evaporated."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.3.0": {
+  "q": "What share of global evaporation comes from the oceans, and what share of global precipitation falls on them?",
+  "a": "Roughly 85-90% of evaporation comes from the oceans, and roughly three-quarters of precipitation falls on them.",
+  "d": [
+   "Roughly 85-90% of evaporation comes from the oceans, and roughly one-quarter of precipitation falls on them.",
+   "Roughly 50-55% of evaporation comes from the oceans, and roughly three-quarters of precipitation falls on them.",
+   "Roughly 50-55% of evaporation comes from the oceans, and roughly one-quarter of precipitation falls on them."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.3.1": {
+  "q": "Over the oceans, how do evaporation and rainfall compare, and how does the surplus get carried over land and back to the sea?",
+  "a": "Evaporation exceeds rainfall, so the surplus is carried over land by wind and returns to the sea through rivers and groundwater.",
+  "d": [
+   "Evaporation exceeds rainfall, so the surplus is carried over land by ocean currents and returns to the sea through tides and waves.",
+   "Rainfall exceeds evaporation, so the surplus is carried over land by wind and returns to the sea through tides and waves.",
+   "Rainfall exceeds evaporation, so the surplus is carried over land by ocean currents and returns to the sea through rivers and groundwater."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.4.0": {
+  "q": "How long does water stay in the atmosphere on average, and how does that compare with the ocean and Antarctic ice sheet?",
+  "a": "About 9 days in the atmosphere, but thousands of years in the ocean and far longer in the Antarctic ice sheet.",
+  "d": [
+   "About 9 days in the atmosphere, but thousands of years in the ocean and far less in the Antarctic ice sheet.",
+   "About 9 years in the atmosphere, but thousands of years in the ocean and far longer in the Antarctic ice sheet.",
+   "About 9 years in the atmosphere, but thousands of years in the ocean and far less in the Antarctic ice sheet."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.4.1": {
+  "q": "Because of their residence times, how quickly is atmospheric water recycled compared with ocean water?",
+  "a": "The atmosphere's water is recycled quickly, while ocean water changes slowly.",
+  "d": [
+   "The atmosphere's water is recycled slowly, while ocean water changes quickly.",
+   "The atmosphere's water is recycled quickly, while ocean water changes quickly.",
+   "The atmosphere's water is recycled slowly, while ocean water changes slowly."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.4.b": {
+  "q": "What does residence time measure, and how does it vary between stores?",
+  "a": "How long a water molecule stays in a store before moving on, and it differs enormously between stores.",
+  "d": [
+   "How long a water molecule stays in a store before moving on, and it is much the same between stores.",
+   "How fast a water molecule moves between stores, and it differs enormously between stores.",
+   "How fast a water molecule moves between stores, and it is much the same between stores."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.5.0": {
+  "q": "Over the subtropical oceans, how do evaporation and precipitation compare, and what does this help explain?",
+  "a": "Evaporation exceeds precipitation, helping explain high salinity, because water leaves but the salt stays.",
+  "d": [
+   "Evaporation exceeds precipitation, helping explain low salinity, because water leaves but the salt stays.",
+   "Precipitation exceeds evaporation, helping explain high salinity, because water arrives and the salt stays.",
+   "Precipitation exceeds evaporation, helping explain low salinity, because water arrives and the salt stays."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.5.1": {
+  "q": "In which two belts does precipitation exceed evaporation?",
+  "a": "The equatorial belt and the mid-latitude westerly belt.",
+  "d": [
+   "The equatorial belt and the subtropical high-pressure belt.",
+   "The subtropical high-pressure belt and the mid-latitude westerly belt.",
+   "The polar belt and the subtropical high-pressure belt."
+  ]
+ }
 }

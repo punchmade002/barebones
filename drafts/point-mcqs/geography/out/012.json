@@ -1,123 +1,221 @@
 {
-"geo-option-atmosphere-ocean-s3.31.4": {"q": "What rain do the mid-latitudes (about 40-60°) get, from what source, where is it wettest, and how does it change inland?",
- "a": "Moderate to heavy rain from depressions in the westerlies, wettest on west coasts facing onshore winds such as Ireland, decreasing into continental interiors.",
- "d": ["Moderate to heavy rain from depressions in the westerlies, wettest on east coasts sheltered from onshore winds such as Ireland, increasing into continental interiors.",
-       "Moderate to heavy rain from convection under the trade winds, wettest on west coasts facing onshore winds such as Ireland, increasing into continental interiors.",
-       "Moderate to heavy rain from convection under the trade winds, wettest on east coasts sheltered from onshore winds such as Ireland, decreasing into continental interiors."]},
-"geo-option-atmosphere-ocean-s3.31.5": {"q": "Why is polar precipitation very low, and which continent is the driest?",
- "a": "Very low, since cold air holds little vapour and sinking air lies under the polar high pressure; Antarctica is the driest continent, a cold desert.",
- "d": ["Very low, since cold air holds little vapour and rising air lies under the polar low pressure; Australia is the driest continent, a hot desert.",
-       "Very low, since warm air holds little vapour and sinking air lies under the polar high pressure; Australia is the driest continent, a hot desert.",
-       "Very low, since warm air holds little vapour and rising air lies under the polar low pressure; Antarctica is the driest continent, a cold desert."]},
-"geo-option-atmosphere-ocean-s3.31.b": {"q": "What pattern does world rainfall follow, and what do rising air and sinking air bring?",
- "a": "The pressure belts, bands of rising or sinking air arranged by latitude; rising air gives rain and sinking air gives dry conditions.",
- "d": ["The pressure belts, bands of rising or sinking air arranged by latitude; rising air gives dry conditions and sinking air gives rain.",
-       "The temperature belts, bands of warm or cool air arranged by latitude; rising air gives rain and sinking air gives dry conditions.",
-       "The temperature belts, bands of warm or cool air arranged by latitude; rising air gives dry conditions and sinking air gives rain."]},
-"geo-option-atmosphere-ocean-s3.32.0": {"q": "Which side of a mountain barrier lies in the rain shadow, and how much rain does it receive?",
- "a": "The leeward side, which receives much less rain than the windward side.",
- "d": ["The windward side, which receives much less rain than the leeward side.",
-       "The leeward side, which receives much more rain than the windward side.",
-       "The windward side, which receives much more rain than the leeward side."]},
-"geo-option-atmosphere-ocean-s3.32.1": {"q": "Why are continental interiors dry, according to the distance-from-the-sea factor?",
- "a": "They lie far from the moisture of the oceans, so little water vapour reaches them.",
- "d": ["They lie far from the mountains that force air to rise, so little relief rain reaches them.",
-       "They lie far from the warm currents that add instability, so little convection reaches them.",
-       "They lie far from the equatorial belt where the ITCZ brings rain, so little rain reaches them."]},
-"geo-option-atmosphere-ocean-s3.32.3": {"q": "How do warm and cold ocean currents affect the coasts they wash, in terms of moisture, stability, rain and fog?",
- "a": "Warm currents add moisture and instability; cold currents chill the air and make it stable, so rain is rare though fog is common.",
- "d": ["Warm currents add moisture and instability; cold currents chill the air and make it stable, so rain is common though fog is rare.",
-       "Cold currents add moisture and instability; warm currents chill the air and make it stable, so rain is rare though fog is common.",
-       "Cold currents add moisture and instability; warm currents chill the air and make it stable, so rain is common though fog is rare."]},
-"geo-option-atmosphere-ocean-s3.32.4": {"q": "What causes the seasonal migration of the world's rain belts, and in which directions do the belts shift?",
- "a": "The pressure belts move north and south with the overhead sun, shifting the rain belts with them.",
- "d": ["The pressure belts move east and west with the prevailing winds, shifting the rain belts with them.",
-       "The ocean currents move north and south with the prevailing winds, shifting the rain belts with them.",
-       "The ocean currents move east and west with the overhead sun, shifting the rain belts with them."]},
-"geo-option-atmosphere-ocean-s3.33.1": {"q": "What is the monsoon rainfall regime, and in which country is it shown?",
- "a": "A very wet summer and a dry winter, as in India.",
- "d": ["A very wet winter and a dry summer, as in India.",
-       "A very wet summer and a dry winter, as in Spain.",
-       "A very wet winter and a dry summer, as in Spain."]},
-"geo-option-atmosphere-ocean-s3.33.2": {"q": "What pattern of rain through the year defines the Mediterranean regime?",
- "a": "A wet winter and a dry summer.",
- "d": ["A wet summer and a dry winter.",
-       "Rain all year, with an autumn maximum.",
-       "Rain all year, often peaking after equinoxes."]},
-"geo-option-atmosphere-ocean-s3.33.4": {"q": "What pattern of rain through the year defines the Irish (oceanic) regime?",
- "a": "Rain all year, with a maximum in autumn and winter.",
- "d": ["Rain all year, with a maximum in spring and summer.",
-       "Rain all year, with a maximum after the equinoxes.",
-       "Rain mainly in the winter months, with a dry summer."]},
-"geo-option-atmosphere-ocean-s3.34.0": {"q": "How does rainfall and number of wet days differ between west and east Ireland, and why?",
- "a": "The west is wetter than the east, with more wet days, because moist Atlantic air arrives there first.",
- "d": ["The west is wetter than the east, with more wet days, because moist air from the Irish Sea arrives there first.",
-       "The east is wetter than the west, with more wet days, because moist Atlantic air arrives there first.",
-       "The east is wetter than the west, with more wet days, because moist air from the Irish Sea arrives there first."]},
-"geo-option-atmosphere-ocean-s3.34.1": {"q": "What annual rainfall does Ireland get around Dublin in the east, across much of the west, and on many western mountains?",
- "a": "About 750 mm around Dublin, about 1,000-1,250 mm across much of the west, and over 2,000 mm on many western mountains.",
- "d": ["About 750 mm around Dublin, about 1,500-1,750 mm across much of the west, and over 3,000 mm on many western mountains.",
-       "About 500 mm around Dublin, about 1,000-1,250 mm across much of the west, and over 3,000 mm on many western mountains.",
-       "About 500 mm around Dublin, about 1,500-1,750 mm across much of the west, and over 2,000 mm on many western mountains."]},
-"geo-option-atmosphere-ocean-s3.34.2": {"q": "How many wet days a year does Ireland have on the east and south-east coasts, and in parts of the west?",
- "a": "About 150 a year on the east and south-east coasts, and up to about 225 a year in parts of the west.",
- "d": ["About 150 a year on the east and south-east coasts, and up to about 300 a year in parts of the west.",
-       "About 100 a year on the east and south-east coasts, and up to about 225 a year in parts of the west.",
-       "About 100 a year on the east and south-east coasts, and up to about 300 a year in parts of the west."]},
-"geo-option-atmosphere-ocean-s3.34.3": {"q": "What are the four causes of Ireland's wet west and drier east: winds, depressions, relief and rain shadow?",
- "a": "Prevailing south-westerly winds, Atlantic depressions reaching the west first, relief uplift on the western mountains, and the rain shadow in the east.",
- "d": ["Prevailing south-westerly winds, Atlantic depressions reaching the east first, relief uplift on the eastern hills, and the rain shadow in the east.",
-       "Prevailing north-easterly winds, Atlantic depressions reaching the west first, relief uplift on the eastern hills, and the rain shadow in the west.",
-       "Prevailing north-easterly winds, Atlantic depressions reaching the east first, relief uplift on the western mountains, and the rain shadow in the west."]},
-"geo-option-atmosphere-ocean-s3.35.0": {"q": "Where is rainfall least reliable, and what are the Sahel's annual rainfall and wet-season timing?",
- "a": "Where totals are lowest; the Sahel gets roughly 200-600 mm a year, in one short summer wet season when the ITCZ moves north.",
- "d": ["Where totals are lowest; the Sahel gets roughly 800-1,200 mm a year, in one short winter wet season when the ITCZ moves south.",
-       "Where totals are highest; the Sahel gets roughly 200-600 mm a year, in one short winter wet season when the ITCZ moves south.",
-       "Where totals are highest; the Sahel gets roughly 800-1,200 mm a year, in one short summer wet season when the ITCZ moves north."]},
-"geo-option-atmosphere-ocean-s3.35.1": {"q": "In low-rainfall areas such as the Sahel, how much does rainfall vary from year to year, and which risk is greatest?",
- "a": "It varies greatly from year to year, so drought risk is greatest there.",
- "d": ["It varies greatly from year to year, so flood risk is greatest there.",
-       "It varies little from year to year, so drought risk is greatest there.",
-       "It varies little from year to year, so flood risk is greatest there."]},
-"geo-option-atmosphere-ocean-s3.36.0": {"q": "What daily weather sequence, and how often, defines the equatorial regime?",
- "a": "Morning heating gives way to afternoon storms every day.",
- "d": ["Morning heating gives way to afternoon storms only after equinoxes.",
-       "Morning storms give way to afternoon sun every day.",
-       "Morning storms give way to afternoon sun only after equinoxes."]},
-"geo-option-atmosphere-ocean-s3.36.1": {"q": "How does the monsoon regime bring India's seasons, and what kind of wind is the monsoon?",
- "a": "Moist sea air brings a wet summer and dry land air a dry winter, as the monsoon, a seasonal wind, reverses.",
- "d": ["Moist sea air brings a wet summer and dry land air a dry winter, as the monsoon, a daily sea breeze, reverses.",
-       "Moist sea air brings a wet winter and dry land air a dry summer, as the monsoon, a seasonal wind, reverses.",
-       "Moist sea air brings a wet winter and dry land air a dry summer, as the monsoon, a daily sea breeze, reverses."]},
-"geo-option-atmosphere-ocean-s3.36.3": {"q": "What are the character, moisture source and warming influence of the Irish maritime regime?",
- "a": "A cool, cloudy, wet climate fed by moisture from the Atlantic and warmed by the North Atlantic Drift.",
- "d": ["A cool, cloudy, wet climate fed by moisture from the North Sea and warmed by the Canary Current.",
-       "A warm, sunny, wet climate fed by moisture from the Atlantic and warmed by the Canary Current.",
-       "A warm, sunny, wet climate fed by moisture from the North Sea and warmed by the North Atlantic Drift."]},
-"geo-option-atmosphere-ocean-s3.36.b": {"skip": true},
-"geo-option-atmosphere-ocean-s4.1.2": {"q": "In the northern hemisphere, how does surface air spiral round a depression and an anticyclone, and what happens in the southern hemisphere?",
- "a": "Anticlockwise into a depression and clockwise out of an anticyclone; the directions reverse in the southern hemisphere.",
- "d": ["Anticlockwise into a depression and clockwise out of an anticyclone; the directions stay the same in the southern hemisphere.",
-       "Clockwise into a depression and anticlockwise out of an anticyclone; the directions reverse in the southern hemisphere.",
-       "Clockwise into a depression and anticlockwise out of an anticyclone; the directions stay the same in the southern hemisphere."]},
-"geo-option-atmosphere-ocean-s4.4.1": {"q": "Between which pressure belts do the westerlies blow, and from which direction in each hemisphere?",
- "a": "From the subtropical highs towards the subpolar lows: south-westerly in the northern hemisphere and north-westerly in the southern hemisphere.",
- "d": ["From the subtropical highs towards the subpolar lows: north-westerly in the northern hemisphere and south-westerly in the southern hemisphere.",
-       "From the polar highs towards the subpolar lows: south-westerly in the northern hemisphere and north-westerly in the southern hemisphere.",
-       "From the polar highs towards the subpolar lows: north-westerly in the northern hemisphere and south-westerly in the southern hemisphere."]},
-"geo-option-atmosphere-ocean-s4.17.0": {"q": "What are the size, isobar pattern, wind direction and fronts of a mid-latitude depression?",
- "a": "Roughly 1,000–3,000 km across, with closed isobars, winds blowing anticlockwise inwards in the northern hemisphere, and warm and cold fronts.",
- "d": ["Roughly 1,000–3,000 km across, with parallel isobars, winds blowing clockwise outwards in the northern hemisphere, and warm and cold fronts.",
-       "Roughly 100–300 km across, with parallel isobars, winds blowing anticlockwise inwards in the northern hemisphere, and warm and cold fronts.",
-       "Roughly 100–300 km across, with closed isobars, winds blowing clockwise outwards in the northern hemisphere, and warm and cold fronts."]},
-"geo-option-atmosphere-ocean-s5.1.4": {"q": "How long is pressure low in the equatorial trough, where do the trade winds meet there, and what winds result?",
- "a": "Permanently low in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are light and variable.",
- "d": ["Permanently low in the equatorial trough (the ITCZ or doldrums, where the westerlies meet), so winds are strong and steady.",
-       "Low only in summer in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are strong and steady.",
-       "Low only in summer in the equatorial trough (the ITCZ or doldrums, where the westerlies meet), so winds are light and variable."]},
-"geo-option-atmosphere-ocean-s5.8.1": {"q": "What are Ireland's mean January and July temperatures, and its annual range?",
- "a": "Mean January about 4–7 °C and mean July about 14–16 °C, an annual range of about 10 °C.",
- "d": ["Mean January about 4–7 °C and mean July about 18–20 °C, an annual range of about 14 °C.",
-       "Mean January about 0–2 °C and mean July about 14–16 °C, an annual range of about 14 °C.",
-       "Mean January about 0–2 °C and mean July about 18–20 °C, an annual range of about 18 °C."]}
+ "geo-option-atmosphere-ocean-s3.31.4": {
+  "q": "What rain do the mid-latitudes (about 40-60°) get, from what source, where is it wettest, and how does it change inland?",
+  "a": "Moderate to heavy rain from depressions in the westerlies, wettest on west coasts facing onshore winds such as Ireland, decreasing into continental interiors.",
+  "d": [
+   "Moderate to heavy rain from depressions in the westerlies, wettest on east coasts sheltered from onshore winds such as Ireland, increasing into continental interiors.",
+   "Moderate to heavy rain from convection under the trade winds, wettest on west coasts facing onshore winds such as Ireland, increasing into continental interiors.",
+   "Moderate to heavy rain from convection under the trade winds, wettest on east coasts sheltered from onshore winds such as Ireland, decreasing into continental interiors."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.31.5": {
+  "q": "Why is polar precipitation very low, and which continent is the driest?",
+  "a": "Very low, since cold air holds little vapour and sinking air lies under the polar high pressure; Antarctica is the driest continent, a cold desert.",
+  "d": [
+   "Very low, since cold air holds little vapour and rising air lies under the polar low pressure; Australia is the driest continent, a hot desert.",
+   "Very low, since warm air holds little vapour and sinking air lies under the polar high pressure; Australia is the driest continent, a hot desert.",
+   "Very low, since warm air holds little vapour and rising air lies under the polar low pressure; Antarctica is the driest continent, a cold desert."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.31.b": {
+  "q": "What pattern does world rainfall follow, and what do rising air and sinking air bring?",
+  "a": "The pressure belts, bands of rising or sinking air arranged by latitude; rising air gives rain and sinking air gives dry conditions.",
+  "d": [
+   "The pressure belts, bands of rising or sinking air arranged by latitude; rising air gives dry conditions and sinking air gives rain.",
+   "The temperature belts, bands of warm or cool air arranged by latitude; rising air gives rain and sinking air gives dry conditions.",
+   "The temperature belts, bands of warm or cool air arranged by latitude; rising air gives dry conditions and sinking air gives rain."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.32.0": {
+  "q": "Which side of a mountain barrier lies in the rain shadow, and how much rain does it receive?",
+  "a": "The leeward side, which receives much less rain.",
+  "d": [
+   "The windward side, which receives much less rain.",
+   "The leeward side, which receives slightly less rain.",
+   "The windward side, which receives slightly less rain."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.32.1": {
+  "q": "Why are continental interiors dry, according to the distance-from-the-sea factor?",
+  "a": "They lie far from the moisture of the oceans, so little water vapour reaches them.",
+  "d": [
+   "They lie too close to mountains that force air to rise, so little water vapour reaches them.",
+   "They lie close to cold ocean currents that chill the air, so little water vapour reaches them.",
+   "They lie in the path of onshore winds that dry the air, so little water vapour reaches them."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.32.3": {
+  "q": "How do warm and cold ocean currents affect the coasts they wash, in terms of moisture, stability, rain and fog?",
+  "a": "Warm currents add moisture and instability; cold currents chill the air and make it stable, so rain is rare though fog is common.",
+  "d": [
+   "Warm currents add moisture and instability; cold currents chill the air and make it stable, so rain is common though fog is rare.",
+   "Cold currents add moisture and instability; warm currents chill the air and make it stable, so rain is rare though fog is common.",
+   "Cold currents add moisture and instability; warm currents chill the air and make it stable, so rain is common though fog is rare."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.32.4": {
+  "q": "What causes the seasonal migration of the world's rain belts, and in which directions do the belts shift?",
+  "a": "The pressure belts move north and south with the overhead sun, shifting the rain belts with them.",
+  "d": [
+   "The pressure belts move east and west with the prevailing winds, shifting the rain belts with them.",
+   "The ocean currents move north and south with the prevailing winds, shifting the rain belts with them.",
+   "The ocean currents move east and west with the overhead sun, shifting the rain belts with them."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.33.1": {
+  "q": "What is the monsoon rainfall regime, and in which country is it shown?",
+  "a": "A very wet summer and a dry winter, as in India.",
+  "d": [
+   "A very wet winter and a dry summer, as in India.",
+   "A very wet summer and a dry winter, as in Spain.",
+   "A very wet winter and a dry summer, as in Spain."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.33.2": {
+  "q": "What pattern of rain through the year defines the Mediterranean regime?",
+  "a": "A wet winter and a dry summer.",
+  "d": [
+   "A wet summer and a dry winter.",
+   "Rain all year, with an autumn maximum.",
+   "Rain all year, often peaking after equinoxes."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.33.4": {
+  "q": "What pattern of rain through the year defines the Irish (oceanic) regime?",
+  "a": "Rain all year, with a maximum in autumn and winter.",
+  "d": [
+   "Rain all year, with a maximum in spring and summer.",
+   "Rain mainly in the summer months, with a dry winter.",
+   "Rain mainly in the winter months, with a dry summer."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.34.0": {
+  "q": "How does rainfall and number of wet days differ between west and east Ireland, and why?",
+  "a": "The west is wetter than the east, with more wet days, because moist Atlantic air arrives there first.",
+  "d": [
+   "The west is wetter than the east, with more wet days, because moist air from the Irish Sea arrives there first.",
+   "The east is wetter than the west, with more wet days, because moist Atlantic air arrives there first.",
+   "The east is wetter than the west, with more wet days, because moist air from the Irish Sea arrives there first."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.34.1": {
+  "q": "What annual rainfall does Ireland get around Dublin in the east, across much of the west, and on many western mountains?",
+  "a": "About 750 mm around Dublin, about 1,000-1,250 mm across much of the west, and over 2,000 mm on many western mountains.",
+  "d": [
+   "About 750 mm around Dublin, about 1,500-1,750 mm across much of the west, and over 3,000 mm on many western mountains.",
+   "About 500 mm around Dublin, about 1,000-1,250 mm across much of the west, and over 3,000 mm on many western mountains.",
+   "About 500 mm around Dublin, about 1,500-1,750 mm across much of the west, and over 2,000 mm on many western mountains."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.34.2": {
+  "q": "How many wet days a year does Ireland have on the east and south-east coasts, and in parts of the west?",
+  "a": "About 150 a year on the east and south-east coasts, and up to about 225 a year in parts of the west.",
+  "d": [
+   "About 150 a year on the east and south-east coasts, and up to about 300 a year in parts of the west.",
+   "About 100 a year on the east and south-east coasts, and up to about 225 a year in parts of the west.",
+   "About 100 a year on the east and south-east coasts, and up to about 300 a year in parts of the west."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.34.3": {
+  "q": "What are the four causes of Ireland's wet west and drier east: winds, depressions, relief and rain shadow?",
+  "a": "Prevailing south-westerly winds, Atlantic depressions reaching the west first, relief uplift on the western mountains, and the rain shadow in the east.",
+  "d": [
+   "Prevailing south-westerly winds, Atlantic depressions reaching the east first, relief uplift on the eastern hills, and the rain shadow in the east.",
+   "Prevailing north-easterly winds, Atlantic depressions reaching the west first, relief uplift on the eastern hills, and the rain shadow in the west.",
+   "Prevailing north-easterly winds, Atlantic depressions reaching the east first, relief uplift on the western mountains, and the rain shadow in the west."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.35.0": {
+  "q": "Where is rainfall least reliable, and what are the Sahel's annual rainfall and wet-season timing?",
+  "a": "Where totals are lowest; the Sahel gets roughly 200-600 mm a year, in one short summer wet season when the ITCZ moves north.",
+  "d": [
+   "Where totals are lowest; the Sahel gets roughly 800-1,200 mm a year, in one short winter wet season when the ITCZ moves south.",
+   "Where totals are highest; the Sahel gets roughly 200-600 mm a year, in one short winter wet season when the ITCZ moves south.",
+   "Where totals are highest; the Sahel gets roughly 800-1,200 mm a year, in one short summer wet season when the ITCZ moves north."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.35.1": {
+  "q": "In low-rainfall areas such as the Sahel, how much does rainfall vary from year to year, and which risk is greatest?",
+  "a": "It varies greatly from year to year, so drought risk is greatest there.",
+  "d": [
+   "It varies greatly from year to year, so flood risk is greatest there.",
+   "It varies little from year to year, so drought risk is greatest there.",
+   "It varies little from year to year, so flood risk is greatest there."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.36.0": {
+  "q": "What daily weather sequence, and how often, defines the equatorial regime?",
+  "a": "Morning heating gives way to afternoon storms every day.",
+  "d": [
+   "Morning heating gives way to afternoon storms only after equinoxes.",
+   "Morning storms give way to afternoon sun every day.",
+   "Morning storms give way to afternoon sun only after equinoxes."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.36.1": {
+  "q": "How does the monsoon regime bring India's seasons, and what kind of wind is the monsoon?",
+  "a": "Moist sea air brings a wet summer and dry land air a dry winter, as the monsoon, a seasonal wind, reverses.",
+  "d": [
+   "Moist sea air brings a wet summer and dry land air a dry winter, as the monsoon, a daily sea breeze, reverses.",
+   "Moist sea air brings a wet winter and dry land air a dry summer, as the monsoon, a seasonal wind, reverses.",
+   "Moist sea air brings a wet winter and dry land air a dry summer, as the monsoon, a daily sea breeze, reverses."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.36.3": {
+  "q": "What are the character, moisture source and warming influence of the Irish maritime regime?",
+  "a": "A cool, cloudy, wet climate fed by moisture from the Atlantic and warmed by the North Atlantic Drift.",
+  "d": [
+   "A cool, cloudy, wet climate fed by moisture from the North Sea and warmed by the Canary Current.",
+   "A warm, sunny, wet climate fed by moisture from the Atlantic and warmed by the Canary Current.",
+   "A warm, sunny, wet climate fed by moisture from the North Sea and warmed by the North Atlantic Drift."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s3.36.b": {
+  "skip": true
+ },
+ "geo-option-atmosphere-ocean-s4.1.2": {
+  "q": "In the northern hemisphere, how does surface air spiral round a depression and an anticyclone, and what happens in the southern hemisphere?",
+  "a": "Anticlockwise into a depression and clockwise out of an anticyclone; the directions reverse in the southern hemisphere.",
+  "d": [
+   "Anticlockwise into a depression and clockwise out of an anticyclone; the directions stay the same in the southern hemisphere.",
+   "Clockwise into a depression and anticlockwise out of an anticyclone; the directions reverse in the southern hemisphere.",
+   "Clockwise into a depression and anticlockwise out of an anticyclone; the directions stay the same in the southern hemisphere."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s4.4.1": {
+  "q": "Between which pressure belts do the westerlies blow, and from which direction in each hemisphere?",
+  "a": "From the subtropical highs towards the subpolar lows: south-westerly in the northern hemisphere and north-westerly in the southern hemisphere.",
+  "d": [
+   "From the subtropical highs towards the subpolar lows: north-westerly in the northern hemisphere and south-westerly in the southern hemisphere.",
+   "From the polar highs towards the subpolar lows: south-westerly in the northern hemisphere and north-westerly in the southern hemisphere.",
+   "From the polar highs towards the subpolar lows: north-westerly in the northern hemisphere and south-westerly in the southern hemisphere."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s4.17.0": {
+  "q": "What are the size, isobar pattern, wind direction and fronts of a mid-latitude depression?",
+  "a": "Roughly 1,000–3,000 km across, with closed isobars, winds blowing anticlockwise inwards in the northern hemisphere, and warm and cold fronts.",
+  "d": [
+   "Roughly 1,000–3,000 km across, with parallel isobars, winds blowing clockwise outwards in the northern hemisphere, and warm and cold fronts.",
+   "Roughly 100–300 km across, with parallel isobars, winds blowing anticlockwise inwards in the northern hemisphere, and warm and cold fronts.",
+   "Roughly 100–300 km across, with closed isobars, winds blowing clockwise outwards in the northern hemisphere, and warm and cold fronts."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s5.1.4": {
+  "q": "How long is pressure low in the equatorial trough, which winds meet there, and what winds result?",
+  "a": "Permanently low in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are light and variable.",
+  "d": [
+   "Permanently low in the equatorial trough (the ITCZ or doldrums, where the westerlies meet), so winds are strong and steady.",
+   "Low only in summer in the equatorial trough (the ITCZ or doldrums, where the trade winds meet), so winds are strong and steady.",
+   "Low only in summer in the equatorial trough (the ITCZ or doldrums, where the westerlies meet), so winds are light and variable."
+  ]
+ },
+ "geo-option-atmosphere-ocean-s5.8.1": {
+  "q": "What are Ireland's mean January and July temperatures, and its annual range?",
+  "a": "Mean January about 4–7 °C and mean July about 14–16 °C, an annual range of about 10 °C.",
+  "d": [
+   "Mean January about 4–7 °C and mean July about 18–20 °C, an annual range of about 14 °C.",
+   "Mean January about 0–2 °C and mean July about 14–16 °C, an annual range of about 14 °C.",
+   "Mean January about 0–2 °C and mean July about 18–20 °C, an annual range of about 18 °C."
+  ]
+ }
 }

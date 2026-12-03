@@ -75,9 +75,9 @@
   "q": "Is equilibrium reached instantly, and how do the forward and reverse rates behave on the way there?",
   "a": "No: the two rates start far apart and move towards each other until they meet.",
   "d": [
-   "No: the two rates start equal and then drift apart until the reactants are used up.",
-   "No: the two rates start far apart and both fall until they reach zero.",
-   "Yes: the two rates are equal as soon as the reactants are mixed."
+   "No: the two rates start far apart and move away from each other until the reactants run out.",
+   "No: the two rates start equal and move away from each other until the reactants run out.",
+   "No: the two rates start equal and stay equal while the reactants are used up."
   ]
  },
  "chem18-s1.4.0": {
@@ -201,9 +201,9 @@
   "q": "Why does whether Kc has units depend on the reaction?",
   "a": "Kc is a ratio of concentrations, so it depends on how many concentrations are on top and on the bottom.",
   "d": [
-   "Kc is a ratio of concentrations, so it depends on the temperature at which the equilibrium is measured.",
-   "Kc is a ratio of rates, so it depends on how fast the forward and reverse reactions are.",
-   "Kc is a ratio of masses, so it depends on the molar masses of the substances on top and on the bottom."
+   "Kc is a ratio of concentrations, so it depends on the volume of the container in which the equilibrium forms.",
+   "Kc is a ratio of rates, so it depends on how many rates are on top and on the bottom.",
+   "Kc is a ratio of rates, so it depends on the volume of the container in which the equilibrium forms."
   ]
  },
  "chem18-s1.6.0": {

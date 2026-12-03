@@ -1,127 +1,227 @@
 {
-"chem2-s1.8.1": {"q": "What are the relative mass, relative charge and location of a neutron?",
- "a": "Relative mass 1, relative charge 0 (no charge), found in the nucleus.",
- "d": ["Relative mass 1, relative charge +1, found outside the nucleus.",
-       "Relative mass about 1/1840, relative charge 0 (no charge), found outside the nucleus.",
-       "Relative mass about 1/1840, relative charge +1, found in the nucleus."]},
-"chem2-s1.8.2": {"q": "What are the relative mass, relative charge and location of an electron?",
- "a": "Relative mass about 1/1840 of a proton, relative charge −1, found outside the nucleus in energy levels.",
- "d": ["Relative mass about 1/1840 of a proton, relative charge +1, found in the nucleus in energy levels.",
-       "Relative mass about the same as a proton, relative charge −1, found in the nucleus in energy levels.",
-       "Relative mass about the same as a proton, relative charge +1, found outside the nucleus in energy levels."]},
-"chem2-s1.8.b": {"q": "What is an atom made of, and why are the masses and charges of its particles given as relative values?",
- "a": "Protons, neutrons and electrons; values are given relative to the proton because the real values are very small numbers.",
- "d": ["Protons, neutrons and electrons; values are given relative to the proton because the real values vary from atom to atom.",
-       "Protons, neutrons and electrons; values are given relative to the neutron because the real values are very small numbers.",
-       "Protons, neutrons and electrons; values are given relative to the neutron because the real values vary from atom to atom."]},
-"chem2-s1.9.0": {"q": "What are the actual masses of the proton, neutron and electron?",
- "a": "Proton 1.6726 × 10⁻²⁷ kg; neutron 1.6749 × 10⁻²⁷ kg; electron 9.109 × 10⁻³¹ kg.",
- "d": ["Proton 1.6749 × 10⁻²⁷ kg; neutron 1.6726 × 10⁻²⁷ kg; electron 9.109 × 10⁻³¹ kg.",
-       "Proton 1.6726 × 10⁻²⁷ kg; neutron 1.6749 × 10⁻²⁷ kg; electron 9.109 × 10⁻²⁸ kg.",
-       "Proton 1.6749 × 10⁻²⁷ kg; neutron 1.6726 × 10⁻²⁷ kg; electron 9.109 × 10⁻²⁸ kg."]},
-"chem2-s1.9.1": {"q": "How do the actual masses of the proton and neutron compare, and what relative mass does that give each?",
- "a": "They are almost equal, so each is given a relative mass of 1.",
- "d": ["They are almost equal, so the proton is given 1 and the neutron 2.",
-       "The neutron is about twice as heavy, so each is given a relative mass of 1.",
-       "The neutron is about twice as heavy, so the proton is given 1 and the neutron 2."]},
-"chem2-s1.9.2": {"q": "How does the charge on a proton compare with the charge on an electron, and what happens with equal numbers of each?",
- "a": "Equal in size and opposite in sign, so equal numbers of each cancel each other out.",
- "d": ["Equal in size and opposite in sign, so equal numbers of each leave a net positive charge.",
-       "Larger on the proton and opposite in sign, so equal numbers of each cancel each other out.",
-       "Larger on the proton and opposite in sign, so equal numbers of each leave a net positive charge."]},
-"chem2-s1.9.b": {"q": "What do the relative values hide, and what do the actual masses of the particles show?",
- "a": "They hide the real sizes; the actual masses show how tiny the particles are and how much lighter the electron is.",
- "d": ["They hide the real sizes; the actual masses show how tiny the particles are and how much heavier the electron is.",
-       "They hide the real charges; the actual masses show how tiny the particles are and how much lighter the electron is.",
-       "They hide the real charges; the actual masses show how tiny the particles are and how much heavier the electron is."]},
-"chem2-s1.10.0": {"q": "What are protons and neutrons collectively called, and why does the nucleus hold almost all of the atom's mass?",
- "a": "Nucleons; the nucleus holds almost all the atom's mass because electrons are so light.",
- "d": ["Nucleons; the nucleus holds almost all the atom's mass because neutrons are much heavier than protons.",
-       "Nuclides; the nucleus holds almost all the atom's mass because electrons are so light.",
-       "Nuclides; the nucleus holds almost all the atom's mass because neutrons are much heavier than protons."]},
-"chem2-s1.10.1": {"q": "How does the diameter of an atom compare with the diameter of its nucleus, and what does this mean for the atom?",
- "a": "An atom is about 10⁵ (100 000) times the diameter of its nucleus, so most of the atom is empty space.",
- "d": ["An atom is about 10³ (1000) times the diameter of its nucleus, so most of the atom is empty space.",
-       "An atom is about 10⁸ (100 000 000) times the diameter of its nucleus, so most of the atom is empty space.",
-       "An atom is about 10² (100) times the diameter of its nucleus, so most of the atom is empty space."]},
-"chem2-s1.10.2": {"q": "Which two particles are equal in number in a neutral atom, and why is the atom neutral?",
- "a": "Equal numbers of protons and electrons, so the positive and negative charges cancel.",
- "d": ["Equal numbers of protons and neutrons, so the positive and negative charges cancel.",
-       "Equal numbers of protons and electrons, so the masses of the particles balance.",
-       "Equal numbers of protons and neutrons, so the masses of the particles balance."]},
-"chem2-s1.10.3": {"q": "What identifies the element an atom belongs to, and which element has 6 of those particles?",
- "a": "The number of protons; every atom with 6 protons, for example, is carbon.",
- "d": ["The number of neutrons; every atom with 6 neutrons, for example, is nitrogen.",
-       "The number of protons; every atom with 6 protons, for example, is oxygen.",
-       "The number of neutrons; every atom with 6 neutrons, for example, is boron."]},
-"chem2-s1.10.b": {"q": "How big is the nucleus compared with the atom, how much of the mass does it hold, and what is the rest of the atom like?",
- "a": "A tiny nucleus holding almost all the mass, with the rest of the atom mostly empty.",
- "d": ["A tiny nucleus holding almost all the mass, with the rest of the atom evenly filled with matter.",
-       "A tiny nucleus holding very little of the mass, with the rest of the atom mostly empty.",
-       "A tiny nucleus holding very little of the mass, with the rest of the atom evenly filled with matter."]},
-"chem2-s1.11.0": {"q": "In an atom, which count is equal to the atomic number?",
- "a": "The number of protons present in the nucleus of the atom.",
- "d": ["The number of neutrons present in the nucleus of the atom.",
-       "The number of protons and neutrons in the nucleus of the atom.",
-       "The number of electrons in the outermost energy level of the atom."]},
-"chem2-s1.11.2": {"q": "In a neutral atom, how does the number of electrons compare with the other particle counts?",
- "a": "The number of electrons equals the number of protons.",
- "d": ["The number of electrons equals the number of neutrons.",
-       "The number of electrons equals the mass number.",
-       "The number of electrons is one fewer than the number of protons."]},
-"chem2-s1.11.b": {"q": "What is an ion, and what happens to its number of protons?",
- "a": "An atom that has lost or gained electrons, so it carries a charge; its number of protons never changes.",
- "d": ["An atom that has lost or gained electrons, so it carries a charge; its number of protons changes to match.",
-       "An atom that has lost or gained neutrons, so it carries a charge; its number of protons never changes.",
-       "An atom that has lost or gained neutrons, so it carries a charge; its number of protons changes to match."]},
-"chem2-s1.12.0": {"q": "Who discovered the electron, and in which year?",
- "a": "J. J. Thomson, in 1897.",
- "d": ["J. J. Thomson, in 1919.",
-       "Rutherford, in 1897.",
-       "Rutherford, in 1919."]},
-"chem2-s1.12.1": {"q": "Who identified the proton, and in which years?",
- "a": "Rutherford, about 1917–1919.",
- "d": ["Rutherford, in 1932.",
-       "Chadwick, about 1917–1919.",
-       "Chadwick, in 1932."]},
-"chem2-s1.12.2": {"q": "Who discovered the neutron, and in which year?",
- "a": "Chadwick, in 1932.",
- "d": ["Chadwick, in 1897.",
-       "Rutherford, in 1932.",
-       "Rutherford, in 1897."]},
-"chem2-s1.12.3": {"q": "Which particle was discovered last, and why was it hard to detect?",
- "a": "The neutron, because it has no charge.",
- "d": ["The neutron, because it has negligible mass.",
-       "The electron, because it has no charge.",
-       "The electron, because it has negligible mass."]},
-"chem2-s1.12.b": {"q": "In what order were the three particles discovered, and what did that order follow?",
- "a": "Electron, then proton, then neutron, following how easy each is to detect.",
- "d": ["Electron, then proton, then neutron, following how heavy each one is.",
-       "Neutron, then proton, then electron, following how easy each is to detect.",
-       "Neutron, then proton, then electron, following how heavy each one is."]},
-"chem2-s1.13.0": {"q": "What does the atomic number (Z) of an element represent?",
- "a": "The number of protons in the nucleus of an atom of the element.",
- "d": ["The number of neutrons in the nucleus of an atom of the element.",
-       "The total of protons and neutrons in the nucleus of an atom.",
-       "The number of electrons in the outer energy level of an atom."]},
-"chem2-s1.13.1": {"q": "How does atomic number relate to elements, and what is the periodic table arranged in order of?",
- "a": "Each element has its own atomic number, and the table is arranged in order of atomic number.",
- "d": ["Each element has its own atomic number, and the table is arranged in order of mass number.",
-       "Elements in one group share an atomic number, and the table is arranged in order of atomic number.",
-       "Elements in one group share an atomic number, and the table is arranged in order of mass number."]},
-"chem2-s1.13.2": {"q": "What does the mass number (A) of an atom represent?",
- "a": "The total number of protons and neutrons in the nucleus of an atom.",
- "d": ["The total number of neutrons and electrons in an atom of the element.",
-       "The total number of protons and electrons in an atom of the element.",
-       "The total number of protons, neutrons and electrons in an atom of the element."]},
-"chem2-s1.13.3": {"q": "How is the number of neutrons calculated from the mass number and atomic number?",
- "a": "Number of neutrons = mass number − atomic number.",
- "d": ["Number of neutrons = mass number plus the number of electrons.",
-       "Number of neutrons = twice the atomic number minus one.",
-       "Number of neutrons = the atomic number plus one."]},
-"chem2-s1.13.4": {"q": "In nuclear notation, where are the mass and atomic numbers written, and what particles does ²³₁₁Na contain as an atom?",
- "a": "Mass number top left, atomic number bottom left; 11 protons, 12 neutrons and 11 electrons.",
- "d": ["Mass number top left, atomic number bottom left; 11 protons, 23 neutrons and 11 electrons.",
-       "Atomic number top left, mass number bottom left; 11 protons, 12 neutrons and 11 electrons.",
-       "Atomic number top left, mass number bottom left; 23 protons, 11 neutrons and 23 electrons."]}
+ "chem2-s1.8.1": {
+  "q": "What are the relative mass, relative charge and location of a neutron?",
+  "a": "Relative mass 1, relative charge 0 (no charge), found in the nucleus.",
+  "d": [
+   "Relative mass 1, relative charge +1, found outside the nucleus.",
+   "Relative mass about 1/1840, relative charge 0 (no charge), found outside the nucleus.",
+   "Relative mass about 1/1840, relative charge +1, found in the nucleus."
+  ]
+ },
+ "chem2-s1.8.2": {
+  "q": "What are the relative mass, relative charge and location of an electron?",
+  "a": "Relative mass about 1/1840 of a proton, relative charge −1, found outside the nucleus in energy levels.",
+  "d": [
+   "Relative mass about 1/1840 of a proton, relative charge +1, found in the nucleus in energy levels.",
+   "Relative mass about the same as a proton, relative charge −1, found in the nucleus in energy levels.",
+   "Relative mass about the same as a proton, relative charge +1, found outside the nucleus in energy levels."
+  ]
+ },
+ "chem2-s1.8.b": {
+  "q": "What is an atom made of, and why are the masses and charges of its particles given as relative values?",
+  "a": "Protons, neutrons and electrons; values are given relative to the proton because the real values are very small numbers.",
+  "d": [
+   "Protons, neutrons and electrons; values are given relative to the proton because the real values vary from atom to atom.",
+   "Protons, neutrons and electrons; values are given relative to the neutron because the real values are very small numbers.",
+   "Protons, neutrons and electrons; values are given relative to the neutron because the real values vary from atom to atom."
+  ]
+ },
+ "chem2-s1.9.0": {
+  "q": "What are the actual masses of the proton, neutron and electron?",
+  "a": "Proton 1.6726 × 10⁻²⁷ kg; neutron 1.6749 × 10⁻²⁷ kg; electron 9.109 × 10⁻³¹ kg.",
+  "d": [
+   "Proton 1.6749 × 10⁻²⁷ kg; neutron 1.6726 × 10⁻²⁷ kg; electron 9.109 × 10⁻³¹ kg.",
+   "Proton 1.6726 × 10⁻²⁷ kg; neutron 1.6749 × 10⁻²⁷ kg; electron 9.109 × 10⁻²⁸ kg.",
+   "Proton 1.6749 × 10⁻²⁷ kg; neutron 1.6726 × 10⁻²⁷ kg; electron 9.109 × 10⁻²⁸ kg."
+  ]
+ },
+ "chem2-s1.9.1": {
+  "q": "How do the actual masses of the proton and neutron compare, and what relative mass does that give each?",
+  "a": "They are almost equal, so each is given a relative mass of 1.",
+  "d": [
+   "They are almost equal, so each is given a relative mass of 2.",
+   "The neutron is much heavier, so each is given a relative mass of 1.",
+   "The neutron is much heavier, so each is given a relative mass of 2."
+  ]
+ },
+ "chem2-s1.9.2": {
+  "q": "How does the charge on a proton compare with the charge on an electron, and what happens with equal numbers of each?",
+  "a": "Equal in size and opposite in sign, so equal numbers of each cancel each other out.",
+  "d": [
+   "Equal in size and opposite in sign, so equal numbers of each leave a net positive charge.",
+   "Larger on the proton and opposite in sign, so equal numbers of each cancel each other out.",
+   "Larger on the proton and opposite in sign, so equal numbers of each leave a net positive charge."
+  ]
+ },
+ "chem2-s1.9.b": {
+  "q": "What do the relative values hide, and what do the actual masses of the particles show?",
+  "a": "They hide the real sizes; the actual masses show how tiny the particles are and how much lighter the electron is.",
+  "d": [
+   "They hide the real sizes; the actual masses show how tiny the particles are and how much heavier the electron is.",
+   "They hide the real charges; the actual masses show how tiny the particles are and how much lighter the electron is.",
+   "They hide the real charges; the actual masses show how tiny the particles are and how much heavier the electron is."
+  ]
+ },
+ "chem2-s1.10.0": {
+  "q": "What are protons and neutrons collectively called, and why does the nucleus hold almost all of the atom's mass?",
+  "a": "Nucleons; the nucleus holds almost all the atom's mass because electrons are so light.",
+  "d": [
+   "Nucleons; the nucleus holds almost all the atom's mass because neutrons are much heavier than protons.",
+   "Nuclides; the nucleus holds almost all the atom's mass because electrons are so light.",
+   "Nuclides; the nucleus holds almost all the atom's mass because neutrons are much heavier than protons."
+  ]
+ },
+ "chem2-s1.10.1": {
+  "q": "How does the diameter of an atom compare with the diameter of its nucleus, and what does this mean for the atom?",
+  "a": "An atom is about 10⁵ (100 000) times the diameter of its nucleus, so most of the atom is empty space.",
+  "d": [
+   "An atom is about 10³ (1000) times the diameter of its nucleus, so most of the atom is empty space.",
+   "An atom is about 10⁸ (100 000 000) times the diameter of its nucleus, so most of the atom is empty space.",
+   "An atom is about 10² (100) times the diameter of its nucleus, so most of the atom is empty space."
+  ]
+ },
+ "chem2-s1.10.2": {
+  "q": "Which two particles are equal in number in a neutral atom, and why is the atom neutral?",
+  "a": "Equal numbers of protons and electrons, so the positive and negative charges cancel.",
+  "d": [
+   "Equal numbers of protons and neutrons, so the positive and negative charges cancel.",
+   "Equal numbers of protons and electrons, so the masses of the particles balance.",
+   "Equal numbers of protons and neutrons, so the masses of the particles balance."
+  ]
+ },
+ "chem2-s1.10.3": {
+  "q": "What identifies the element an atom belongs to, and which element has 6 of those particles?",
+  "a": "The number of protons; every atom with 6 protons, for example, is carbon.",
+  "d": [
+   "The number of neutrons; every atom with 6 neutrons, for example, is nitrogen.",
+   "The number of protons; every atom with 6 protons, for example, is oxygen.",
+   "The number of neutrons; every atom with 6 neutrons, for example, is oxygen."
+  ]
+ },
+ "chem2-s1.10.b": {
+  "q": "How big is the nucleus compared with the atom, how much of the mass does it hold, and what is the rest of the atom like?",
+  "a": "A tiny nucleus holding almost all the mass, with the rest of the atom mostly empty.",
+  "d": [
+   "A tiny nucleus holding almost all the mass, with the rest of the atom evenly filled with matter.",
+   "A tiny nucleus holding very little of the mass, with the rest of the atom mostly empty.",
+   "A tiny nucleus holding very little of the mass, with the rest of the atom evenly filled with matter."
+  ]
+ },
+ "chem2-s1.11.0": {
+  "q": "In an atom, which count is equal to the atomic number?",
+  "a": "The number of protons present in the nucleus of the atom.",
+  "d": [
+   "The number of neutrons present in the nucleus of the atom.",
+   "The number of protons and neutrons in the nucleus of the atom.",
+   "The number of electrons in the outermost energy level of the atom."
+  ]
+ },
+ "chem2-s1.11.2": {
+  "q": "In a neutral atom, how does the number of electrons compare with the other particle counts?",
+  "a": "The number of electrons equals the number of protons.",
+  "d": [
+   "The number of electrons equals the number of neutrons.",
+   "The number of electrons equals the mass number.",
+   "The number of electrons is one fewer than the number of protons."
+  ]
+ },
+ "chem2-s1.11.b": {
+  "q": "What is an ion, and what happens to its number of protons?",
+  "a": "An atom that has lost or gained electrons, so it carries a charge; its number of protons never changes.",
+  "d": [
+   "An atom that has lost or gained electrons, so it carries a charge; its number of protons changes to match.",
+   "An atom that has lost or gained neutrons, so it carries a charge; its number of protons never changes.",
+   "An atom that has lost or gained neutrons, so it carries a charge; its number of protons changes to match."
+  ]
+ },
+ "chem2-s1.12.0": {
+  "q": "Who discovered the electron, and in which year?",
+  "a": "J. J. Thomson, in 1897.",
+  "d": [
+   "J. J. Thomson, in 1919.",
+   "Rutherford, in 1897.",
+   "Rutherford, in 1919."
+  ]
+ },
+ "chem2-s1.12.1": {
+  "q": "Who identified the proton, and in which years?",
+  "a": "Rutherford, about 1917–1919.",
+  "d": [
+   "Rutherford, in 1932.",
+   "Chadwick, about 1917–1919.",
+   "Chadwick, in 1932."
+  ]
+ },
+ "chem2-s1.12.2": {
+  "q": "Who discovered the neutron, and in which year?",
+  "a": "Chadwick, in 1932.",
+  "d": [
+   "Chadwick, in 1897.",
+   "Rutherford, in 1932.",
+   "Rutherford, in 1897."
+  ]
+ },
+ "chem2-s1.12.3": {
+  "q": "Which particle was discovered last, and why was it hard to detect?",
+  "a": "The neutron, because it has no charge.",
+  "d": [
+   "The neutron, because it has negligible mass.",
+   "The electron, because it has no charge.",
+   "The electron, because it has negligible mass."
+  ]
+ },
+ "chem2-s1.12.b": {
+  "q": "In what order were the three particles discovered, and what did that order follow?",
+  "a": "Electron, then proton, then neutron, following how easy each is to detect.",
+  "d": [
+   "Electron, then proton, then neutron, following how heavy each one is.",
+   "Neutron, then proton, then electron, following how easy each is to detect.",
+   "Neutron, then proton, then electron, following how heavy each one is."
+  ]
+ },
+ "chem2-s1.13.0": {
+  "q": "What does the atomic number (Z) of an element represent?",
+  "a": "The number of protons in the nucleus of an atom of the element.",
+  "d": [
+   "The number of neutrons in the nucleus of an atom of the element.",
+   "The total of protons and neutrons in the nucleus of an atom.",
+   "The number of electrons in the outer energy level of an atom."
+  ]
+ },
+ "chem2-s1.13.1": {
+  "q": "How does atomic number relate to elements, and what is the periodic table arranged in order of?",
+  "a": "Each element has its own atomic number, and the table is arranged in order of atomic number.",
+  "d": [
+   "Each element has its own atomic number, and the table is arranged in order of mass number.",
+   "Elements in one group share an atomic number, and the table is arranged in order of atomic number.",
+   "Elements in one group share an atomic number, and the table is arranged in order of mass number."
+  ]
+ },
+ "chem2-s1.13.2": {
+  "q": "What does the mass number (A) of an atom represent?",
+  "a": "The total number of protons and neutrons in an atom.",
+  "d": [
+   "The difference between the numbers of protons and neutrons in an atom.",
+   "The total number of protons and electrons in an atom.",
+   "The difference between the numbers of protons and electrons in an atom."
+  ]
+ },
+ "chem2-s1.13.3": {
+  "q": "How is the number of neutrons calculated from the mass number (A) and atomic number (Z)?",
+  "a": "Number of neutrons = mass number minus atomic number (A − Z).",
+  "d": [
+   "Number of neutrons = mass number plus atomic number (A + Z).",
+   "Number of neutrons = mass number minus twice the atomic number (A − 2Z).",
+   "Number of neutrons = mass number plus twice the atomic number (A + 2Z)."
+  ]
+ },
+ "chem2-s1.13.4": {
+  "q": "In nuclear notation, where are the mass and atomic numbers written, and what particles does ²³₁₁Na contain as an atom?",
+  "a": "Mass number top left, atomic number bottom left; 11 protons, 12 neutrons and 11 electrons.",
+  "d": [
+   "Mass number top left, atomic number bottom left; 11 protons, 23 neutrons and 11 electrons.",
+   "Atomic number top left, mass number bottom left; 11 protons, 12 neutrons and 11 electrons.",
+   "Atomic number top left, mass number bottom left; 11 protons, 23 neutrons and 11 electrons."
+  ]
+ }
 }
