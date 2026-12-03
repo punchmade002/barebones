@@ -633,7 +633,7 @@ body:not([data-subject]) .auth-close { display: none; }
 .eng-group { margin: 0.9rem 0 0.45rem; color: var(--ink-2); font-size: 0.8rem; font-weight: 650; }
 .eng-warn { margin: 0 0 0.6rem; padding: 0.6rem 0.8rem; border-radius: var(--r-md); background: var(--highlight-orange-soft); color: var(--ink); font-size: 0.88rem; }
 .eng-next { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.5rem 0 0; }
-.eng-next a { width: auto; padding-inline: 1.25rem; text-decoration: none; }
+.eng-next a { width: auto; padding-inline: 1.25rem; border-radius: var(--r-full); text-decoration: none; }
 /* Many sources (single text + up to 8 poets + 3 texts): scroll sideways rather than wrap */
 .eng-tabs { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
 
