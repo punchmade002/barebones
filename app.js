@@ -365,6 +365,7 @@ const TEST_KIND_LABELS = {
 };
 const TEST_CHOICE_KINDS = new Set(["pick-term", "pick-definition", "mcq", "tf"]);
 const testPoolCache = new Map();
+const POINT_MCQ_SUBJECTS = new Set(["biology", "business", "chemistry", "economics", "geography", "history", "home-economics", "pe", "physics"]);
 const openedSubjects = new Set(); // subjects whose full data the student has asked for
 let activeTest = null;
 
@@ -1841,7 +1842,7 @@ function loadTestKit() {
   return Promise.all([
     loadAsset("./flashcard-test-prompts.js?v=2"),
     loadAsset("./answer-marker.js?v=2"),
-  ]).then(() => loadAsset("./test-builder.js?v=4"));
+  ]).then(() => loadAsset("./test-builder.js?v=5"));
 }
 
 // Typeset $…$ maths inside node, fetching KaTeX first only if there is any
@@ -2863,6 +2864,7 @@ function getTestPool(subject, chapters) {
       examGroupsFor: getExamQuestionsForChapter,
       authoredFor: authoredQuestionsForChapter,
       prompts: window.FLASHCARD_TEST_PROMPTS || {},
+      pointMcqs: window.POINT_MCQS?.[subject.id],
     }));
   }
   return testPoolCache.get(key);
@@ -2941,6 +2943,15 @@ function renderTestOverview() {
   }
   const subject = SUBJECTS.find((s) => s.id === selectedSubjectId);
   if (!subject) return;
+  // Near-miss questions on the top Crunch points come first in a test; load this subject's bank once.
+  if (POINT_MCQ_SUBJECTS.has(subject.id) && !window.POINT_MCQS?.[subject.id]) {
+    els.testContainer.innerHTML = skeletonHtml("rows");
+    loadAsset(`./${subject.id}-point-mcqs.js?v=1`).catch((error) => {
+      console.error(error);
+      (window.POINT_MCQS ||= {})[subject.id] = {}; // the old questions still make a full test
+    }).then(renderTestOverview);
+    return;
+  }
   const settings = getTestSettings();
   const scope = getTestScope(settings);
   const covered = new Set(scope.chapters.map((c) => c.id));

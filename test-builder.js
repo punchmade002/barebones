@@ -647,7 +647,7 @@
     return items;
   }
 
-  // Point questions go first; old flashcards and exam questions only fill the time left.
+  // Point questions fill the quick-question share before any old flashcard format.
   // No outcomeId: these are not flashcards, so they must not tick cards off as learned.
   function pickPointQuestions(pool, budget, random) {
     const items = [];
@@ -769,14 +769,8 @@
    */
   function assembleTest(pool, options = {}) {
     const random = options.random || Math.random;
-    const fullBudget = Math.max(1, Number(options.minutes) || 10) * 60;
-    // "All exam questions" means past-paper style only, so it skips the point questions.
-    const points = options.mix === "all-exam" ? [] : pickPointQuestions(pool, fullBudget, random);
-    const budget = fullBudget - points.reduce((s, i) => s + i.seconds, 0);
-    if (budget < POINT_MCQ_SECONDS) {
-      return { items: points, budgetSeconds: fullBudget, plannedSeconds: fullBudget - budget, chapterIds: Array.from(new Set(points.map((i) => i.chapterId))) };
-    }
-    const hasCards = pool.cards.length > 0;
+    const budget = Math.max(1, Number(options.minutes) || 10) * 60;
+    const hasCards = pool.cards.length > 0 || pool.pointQuestions?.length > 0;
     const hasExam = pool.examGroups.length > 0 || pool.authored.length > 0;
     const share = !hasExam ? 1 : !hasCards ? 0 : MIX_FLASHCARD_SHARE[options.mix] ?? 0.5;
 
@@ -784,7 +778,10 @@
     const usedExam = new Set();
     const exam = pickExam(pool, budget * (1 - share), random, usedExam);
     const examSeconds = exam.reduce((s, i) => s + i.seconds, 0);
-    const flashcards = share === 0 ? [] : pickFlashcards(pool, budget - examSeconds, random, usedCards);
+    // The quick-question share goes to point questions first; old flashcards are the backup.
+    const points = share === 0 ? [] : pickPointQuestions(pool, budget - examSeconds, random);
+    const pointSeconds = points.reduce((s, i) => s + i.seconds, 0);
+    const flashcards = share === 0 ? [] : points.concat(pickFlashcards(pool, budget - examSeconds - pointSeconds, random, usedCards));
     const flashSeconds = flashcards.reduce((s, i) => s + i.seconds, 0);
     // Not enough flashcards to use their share? Give the time back to exam questions.
     const topUp = share === 1 && hasExam && hasCards ? [] : pickExam(pool, budget - examSeconds - flashSeconds, random, usedExam);
@@ -805,11 +802,11 @@
       item.continuation = Boolean(item.groupId) && examItems[i - 1]?.groupId === item.groupId;
     });
 
-    const items = points.concat(flashcards, examItems);
+    const items = flashcards.concat(examItems);
     const plannedSeconds = items.reduce((s, i) => s + i.seconds, 0);
     return {
       items,
-      budgetSeconds: fullBudget,
+      budgetSeconds: budget,
       plannedSeconds,
       chapterIds: Array.from(new Set(items.map((i) => i.chapterId))),
     };
