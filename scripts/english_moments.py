@@ -44,7 +44,12 @@ def sections(src):
     for i, m in heads:
         if i < body: continue
         if play and m.group(1): act = roman(m.group(1)); continue
-        marks.append((starts[i], f"Act {act}, Scene {roman(m.group(2))}" if play else f"Chapter {roman(m.group(1))}"))
+        if play: marks.append((starts[i], f"Act {act}, Scene {roman(m.group(2))}")); continue
+        n = roman(m.group(1))
+        nxt = next((roman(h.group(1)) for j, h in heads if j > i), 0)
+        if n == 1 and nxt == 2: marks = []  # a fresh run from I, II...: the real chapters after any contents list
+        # chapters come in order; a stray "I." inside a chapter (Tenant, ch 28) is skipped
+        if n == len(marks) + 1: marks.append((starts[i], f"Chapter {n}"))
     return text, marks
 
 
