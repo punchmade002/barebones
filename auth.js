@@ -204,17 +204,6 @@
     return data;
   }
 
-  // Leaves the page for Google; Supabase brings the student back to app.html signed in.
-  async function signInWithGoogle() {
-    const authClient = requireClient();
-    const { error } = await authClient.auth.signInWithOAuth({
-      provider: "google",
-      // select_account: on a shared family or school computer, don't silently reuse whoever is signed in to Google
-      options: { redirectTo: redirectUrl(), queryParams: { prompt: "select_account" } },
-    });
-    if (error) throw error;
-  }
-
   // Google's own button (Google Identity Services) signs in on barebones.ie itself, so Google's
   // popup names barebones.ie instead of the Supabase project address the redirect flow shows.
   const googleClientId = String(config.googleClientId || "").trim();
@@ -547,8 +536,8 @@
     resendConfirmation,
     urlAuthError,
     signIn,
-    signInWithGoogle,
     renderGoogleButton,
+    loadGoogleIdentity,
     needsUsername,
     chooseUsername,
     signOut,

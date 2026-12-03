@@ -4,7 +4,7 @@ const pendingAuthEmailKey = "bb_pending_auth_email";
 // Kept in memory only (never stored), so "Verified" can sign in a student who confirmed on another
 // device. Confirming in another tab of this browser signs this tab in by itself (SIGNED_IN event).
 let pendingSignUpPassword = "";
-let googleButtonMounted = false; // top of file: showAuthMode can run before later lets initialise
+let googleButtonState = ""; // "", "loading", "ready", "failed". Top of file: showAuthMode can run before later lets initialise
 const legacyBackupKeyPrefix = "bb-legacy-account-backup-v1:";
 const legacyAccountPriority = ["gabriel"];
 const isLocalMathsPreview = ["localhost", "127.0.0.1"].includes(window.location.hostname)
@@ -186,7 +186,6 @@ const els = {
   authIntro: document.getElementById("authIntro"),
   authTabs: document.getElementById("authTabs"),
   oauthOptions: document.getElementById("oauthOptions"),
-  googleSignIn: document.getElementById("googleSignIn"),
   googleButtonSlot: document.getElementById("googleButtonSlot"),
   chooseUsernameForm: document.getElementById("chooseUsernameForm"),
   chooseUsername: document.getElementById("chooseUsername"),
@@ -450,7 +449,6 @@ function bindEvents() {
   els.resendConfirmation.addEventListener("click", handleResendConfirmation);
   els.checkEmailPanel.addEventListener("submit", handleCheckEmailVerified);
   els.checkEmailRestart.addEventListener("click", () => showAuthMode("signup"));
-  els.googleSignIn.addEventListener("click", handleGoogleSignIn);
   els.chooseUsernameForm.addEventListener("submit", handleChooseUsername);
   els.chooseUsernameSignOut.addEventListener("click", () => accountAuth.signOut().catch(console.error));
   els.legacySetupForm.addEventListener("submit", handleLegacySetup);
@@ -1186,33 +1184,31 @@ async function handleSignUp(event) {
   });
 }
 
-// Swaps in Google's own button once its script loads; the redirect button stays if it can't.
+// Google's own button only: the redirect sign-in made Google show the Supabase project address.
+// Google blocks sign-in inside app browsers (Instagram, TikTok, Facebook), so the option isn't offered there.
+const isInAppBrowser = /Instagram|FBAN|FBAV|musical_ly|BytedanceWebview|TikTok/i.test(navigator.userAgent);
 function mountGoogleButton() {
-  if (googleButtonMounted || !accountAuth?.configured) return;
-  googleButtonMounted = true;
-  const slot = els.googleButtonSlot;
+  if (googleButtonState || !accountAuth?.configured || isInAppBrowser) return;
+  googleButtonState = "loading";
   accountAuth
-    .renderGoogleButton(slot, {
-      width: Math.min(400, Math.round(els.oauthOptions.offsetWidth) || 320), // the slot is hidden while empty, so measure its parent
-      onError: (error) => {
-        console.error(error);
-        setAuthStatus(friendlyAuthError(error), "error");
-      },
+    .loadGoogleIdentity()
+    .then(() => {
+      // Show the row before Google draws into it: drawn while hidden, the button comes out narrow
+      googleButtonState = "ready";
+      els.oauthOptions.classList.toggle("hidden", els.authTabs.classList.contains("hidden"));
+      return accountAuth.renderGoogleButton(els.googleButtonSlot, {
+        width: Math.min(400, Math.round(els.authTabs.offsetWidth) || 320),
+        onError: (error) => {
+          console.error(error);
+          setAuthStatus(friendlyAuthError(error), "error");
+        },
+      });
     })
-    .then(() => els.googleSignIn.classList.add("hidden"))
-    .catch((error) => console.warn("Google button unavailable; using the redirect sign-in", error));
-}
-
-async function handleGoogleSignIn() {
-  if (!accountAuth?.configured) return setAuthStatus("Account services are not configured yet.", "error");
-  els.googleSignIn.disabled = true;
-  try {
-    await accountAuth.signInWithGoogle(); // the page leaves for Google from here
-  } catch (error) {
-    console.error(error);
-    setAuthStatus(friendlyAuthError(error), "error");
-    els.googleSignIn.disabled = false;
-  }
+    .catch((error) => {
+      googleButtonState = "failed";
+      els.oauthOptions.classList.add("hidden");
+      console.warn("Google sign-in unavailable; email only", error);
+    });
 }
 
 async function handleChooseUsername(event) {
@@ -1371,7 +1367,7 @@ function showAuthMode(mode) {
   document.body.classList.add("auth-open");
   setAuthBackgroundInert(true);
   els.authTabs.classList.toggle("hidden", !["signin", "signup"].includes(mode));
-  els.oauthOptions.classList.toggle("hidden", !["signin", "signup"].includes(mode));
+  els.oauthOptions.classList.toggle("hidden", !["signin", "signup"].includes(mode) || googleButtonState !== "ready");
   if (["signin", "signup"].includes(mode)) mountGoogleButton();
   els.showSignIn.classList.toggle("active", mode === "signin");
   els.showSignIn.setAttribute("aria-selected", String(mode === "signin"));
