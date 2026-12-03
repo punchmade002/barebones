@@ -1,0 +1,316 @@
+TARGET phy25-s3: 3. Radioactive decay and half-life
+[phy25-s3.0.b] A single unstable nucleus gives no warning of when it will decay, yet a large sample decays in a very regular way. Both facts follow from decay being spontaneous and random.
+[phy25-s3.0.0] Decay is spontaneous: nothing outside the nucleus starts it, and it cannot be sped up or slowed down by heating, cooling, pressure or chemical change.
+[phy25-s3.0.1] Decay is random: it cannot be predicted when any one nucleus will decay. Each nucleus has the same fixed chance of decaying in any given time interval, however long it has already existed, so it does not 'age'.
+[phy25-s3.0.2] Although each decay is unpredictable, a large sample behaves predictably: in equal time intervals the same fraction of the nuclei still present decays.
+[phy25-s3.0.3] The number of decays per second, the rate of decay, is proportional to the number of undecayed nuclei: the more nuclei present, the more decays per second.
+[phy25-s3.1.b] Because the rate of decay depends on how many undecayed nuclei are left, the number of nuclei falls fast at first and then more and more slowly.
+[phy25-s3.1.0] The number of undecayed nuclei, and the rate of decay, fall quickly at first and then more slowly. They approach zero but never exactly reach it.
+[phy25-s3.1.1] The measured count rate from a small sample fluctuates randomly from one reading to the next. The larger the number of counts, the smaller the fluctuation compared with the count, so repeat the readings and average them.
+[phy25-s3.1.2] Diagram: draw the number of undecayed nuclei N (or the activity) on the y-axis against time on the x-axis. The curve starts at its highest value, falls steeply, then falls more and more gently, approaching the time axis without touching it.
+[phy25-s3.2.b] A large number of dice can model a large number of identical nuclei. Each throw gives every die the same fixed chance of 'decaying', just as every nucleus has a fixed chance in each interval of time.
+[phy25-s3.2.0] Aim: to model the spontaneous random decay of a large number of identical nuclei, and to show that the number remaining follows the decay curve.
+[phy25-s3.2.1] Apparatus: about 100 dice (or 100 coins) and a tray with a raised edge, so that dice do not roll away. Each die represents a nucleus, and one throw of all the dice represents one equal interval of time.
+[phy25-s3.2.2] Rule for dice: a die showing a six has 'decayed' and is removed, a chance of 1 in 6 per throw. Rule for coins: a coin showing heads has decayed, a chance of 1 in 2 per throw.
+[phy25-s3.2.3] 1. Count the dice and record N = 100 at throw 0. 2. Throw all the dice. 3. Remove and count those that decayed, and record the number remaining.
+[phy25-s3.2.4] 4. Throw the remaining dice again, and repeat until almost none remain.
+[phy25-s3.2.5] Plot the number remaining (y-axis) against the number of throws (x-axis) and draw a smooth curve. Repeat the whole experiment and add the results, to reduce the random scatter.
+[phy25-s3.2.6] Diagram: a tray with dice, some set aside as 'decayed', and a graph of number remaining against number of throws, with the points and the smooth curve.
+[phy25-s3.3.b] Any one run scatters about a smooth curve, but the pattern of the curve matches a real radioactive sample.
+[phy25-s3.3.0] Expected results for dice: each throw leaves on average 5/6 of the dice, so 100 dice give about 83, 69, 58, 48, 40 and 33 after throws 1 to 6.
+[phy25-s3.3.1] Expected results for coins: each throw leaves on average half the coins, so 64 coins give about 32, 16, 8, 4, 2 and 1.
+[phy25-s3.3.2] Sample data for 100 dice, throws 0 to 6: 100, 84, 71, 58, 49, 41, 35. The expected values are 100, 83, 69, 58, 48, 40, 33, and the small differences are the random scatter.
+[phy25-s3.3.3] Observations: any one run scatters about the smooth curve because the results are random. The more dice are used, or the more runs are averaged, the closer the points lie to the curve.
+[phy25-s3.3.4] Conclusion: a constant chance of decay per interval gives a decay curve whose shape matches that of a radioactive sample. Individual decays cannot be predicted.
+[phy25-s3.4.b] A model is only as good as its match to the real thing, so say where the dice model falls short and where its results could be wrong.
+[phy25-s3.4.0] Time passes in steps of one throw, whereas real decay is continuous.
+[phy25-s3.4.1] Real samples contain a vastly larger number of nuclei, so the real curve is much smoother.
+[phy25-s3.4.2] The chance of decay per second is fixed for a given nuclide and cannot be chosen.
+[phy25-s3.4.3] Errors: too few dice gives a lot of random scatter, so use more dice and repeat the experiment. Others are a die that does not land flat or is not counted correctly, and a biased die.
+[phy25-s3.5.b] The dice and coin results can also be used to find a half-life, the time for half of the nuclei to decay. This uses the idea of half-life that Higher Level students meet in this chapter.
+[phy25-s3.5.0] For dice, about half remain after 4 throws, so the 'half-life' of this model is about 4 throws. The exact figure is about 3.8 throws.
+[phy25-s3.5.1] For coins, each throw leaves half, so the half-life is exactly one throw.
+[phy25-s3.5.2] The conclusion at Higher Level: half of the nuclei decay in each half-life, and individual decays cannot be predicted.
+[phy25-s3.6.b] Higher Level measures how fast a sample is decaying with a quantity called activity. It counts decays in the sample itself, not what a detector happens to register.
+[phy25-s3.6.0] The activity A of a radioactive sample is the number of nuclei that decay per second: A = −dN/dt. Here N is the number of undecayed nuclei and dN/dt is the rate at which N changes with time t.
+[phy25-s3.6.1] The minus sign is there because N decreases, so −dN/dt is positive. Activity is never negative.
+[phy25-s3.6.2] The unit is the becquerel (Bq), one disintegration per second, so 1 Bq = 1 s⁻¹. Prefixes are kBq, MBq and GBq.
+[phy25-s3.6.3] Activity is not the same as the count rate of a detector. The detector registers only some of the decays.
+[phy25-s3.6.4] On a graph of N against time, the gradient at any point equals −A at that time. On a graph of activity against time, the area under the curve between two times is the number of decays in that time.
+[phy25-s3.6.5] The activity falls as the sample decays, and halves in each half-life, in step with the number of undecayed nuclei.
+[phy25-s3.7.b] Each nuclide has its own chance of decaying per second. The decay constant measures that chance, and it links the activity to the number of nuclei.
+[phy25-s3.7.0] The decay constant λ is the chance per unit time that a nucleus decays, which is the fraction of the undecayed nuclei that decays per second. Its unit is s⁻¹. A large λ means rapid decay and a small λ slow decay.
+[phy25-s3.7.1] A = λN: the activity equals the decay constant times the number of undecayed nuclei. A is in Bq, λ in s⁻¹ and N is a pure number.
+[phy25-s3.7.2] Together with A = −dN/dt, this says that the rate of decay is proportional to the number of undecayed nuclei.
+[phy25-s3.7.3] To find N from a mass, number of nuclei = (mass ÷ molar mass) × 6.0 × 10²³. A sample whose mass in grams equals the mass number contains 6.0 × 10²³ nuclei.
+[phy25-s3.7.4] Use the value the question gives, and convert mass to grams first (1 mg = 10⁻³ g, 1 µg = 10⁻⁶ g).
+[phy25-s3.7.5] To find N from a measured activity, N = A ÷ λ, with λ found from the half-life.
+[phy25-s3.8.b] Half-life is the standard way to describe how fast a nuclide decays. It stays the same however large or small the sample is.
+[phy25-s3.8.0] Half-life T½ is the time taken for half the nuclei of a radioactive sample to decay. Equivalently, it is the time for the activity to fall to half its value.
+[phy25-s3.8.1] Every half-life halves the number of undecayed nuclei, and the activity. After n half-lives the fraction remaining is (½)ⁿ, so N = N₀ × (½)ⁿ and A = A₀ × (½)ⁿ, where N₀ and A₀ are the starting values.
+[phy25-s3.8.2] Fractions remaining: after 1 half-life ½; after 2, ¼; after 3, ⅛; after 4, 1/16; after 5, 1/32 (3.125%).
+[phy25-s3.8.3] n = t ÷ T½, with t and T½ in the same unit. When n is not a whole number use a calculator: N = N₀ × (½)^(t/T½).
+[phy25-s3.8.4] The fraction that has decayed after n half-lives is 1 − (½)ⁿ. After 3 half-lives ⅞ has decayed and ⅛ remains.
+[phy25-s3.8.5] 'Falls by a factor of 8' means 3 half-lives, and 'one quarter remains' means 2 half-lives. To find n from a fraction f remaining, count how many times f must be doubled to reach 1.
+[phy25-s3.9.b] Half-life depends only on the nuclide, so it can be read from a decay curve and then used for calculations.
+[phy25-s3.9.0] Half-life is a fixed property of the nuclide. It does not depend on the amount of the sample or on temperature or pressure. Half-lives range from a fraction of a second to billions of years.
+[phy25-s3.9.1] Mass: it is the amount of the radioactive nuclide that halves, not the total mass of the sample, because the daughter nuclei remain in the sample.
+[phy25-s3.9.2] Reading it from a decay curve: choose a value on the vertical axis, find half of it, and read off the time interval between them with construction lines.
+[phy25-s3.9.3] Repeat from two or three different starting values. The answers should agree, which checks that the curve is a decay curve.
+[phy25-s3.9.4] Diagram: a decay curve with the starting value N₀, then N₀/2, N₀/4 and N₀/8 marked on the vertical axis and T½, 2T½ and 3T½ on the time axis, with dashed construction lines.
+[phy25-s3.10.b] Half-life and the decay constant describe the same thing in two ways. A fast-decaying nuclide has a large λ and a short half-life.
+[phy25-s3.10.0] T½ = ln2/λ = 0.693/λ, using ln 2 = 0.693.
+[phy25-s3.10.1] To find λ from T½, or the reverse, convert the half-life to seconds first so that λ is in s⁻¹: 1 hour = 3600 s; 1 day = 86 400 s; 1 year (365 days) = 3.15 × 10⁷ s.
+[phy25-s3.10.2] Use whole numbers of half-lives for problems. N = N₀e^(−λt) is not printed in the specification and gives the same answers as N = N₀(½)^(t/T½), so use the half-life form.
+[phy25-s3.11.b] This derivation is not required by the specification. It shows where the relation comes from, using calculus.
+[phy25-s3.11.0] 1. A = −dN/dt and A = λN give dN/dt = −λN.
+[phy25-s3.11.1] 2. Separate the variables: dN/N = −λ dt.
+[phy25-s3.11.2] 3. Integrate: ln N = −λt + constant. With N = N₀ at t = 0, ln(N/N₀) = −λt, so N = N₀e^(−λt).
+[phy25-s3.11.3] 4. At t = T½, N = N₀/2, so ½ = e^(−λT½).
+[phy25-s3.11.4] 5. Take natural logarithms: −ln 2 = −λT½, so T½ = ln2/λ.
+[phy25-s3.12.b] Every problem follows the same method: write the formula, convert the half-life to seconds when the answer is in Bq or s⁻¹, substitute with units, and give the answer with a unit.
+[phy25-s3.12.0] Decay constant (sample data): a nuclide has T½ = 6.0 h = 6.0 × 3600 = 2.16 × 10⁴ s. λ = ln2 ÷ T½ = 0.693 ÷ (2.16 × 10⁴) = 3.2 × 10⁻⁵ s⁻¹.
+[phy25-s3.12.1] Activity of the same nuclide: a sample contains 4.0 × 10¹⁵ nuclei. A = λN = 3.2 × 10⁻⁵ × 4.0 × 10¹⁵ = 1.3 × 10¹¹ Bq.
+[phy25-s3.12.2] After 18 h: n = 18 ÷ 6.0 = 3 half-lives. N = 4.0 × 10¹⁵ ÷ 8 = 5.0 × 10¹⁴ nuclei, and the activity is 1.3 × 10¹¹ ÷ 8 = 1.6 × 10¹⁰ Bq.
+[phy25-s3.12.3] Time for a stated number to decay (sample data): a sample of 2.0 × 10¹² nuclei of a nuclide of half-life 8.0 days. How long until 1.5 × 10¹² have decayed? Remaining = 0.5 × 10¹² = ¼ of the start = 2 half-lives = 16 days.
+[phy25-s3.13.b] Two more problem types: finding the number of nuclei from an activity, and finding the activity of a sample given as a mass.
+[phy25-s3.13.0] Number of nuclei from the activity (sample data): radium-224 has T½ = 3.6 days = 3.6 × 86 400 = 3.11 × 10⁵ s, so λ = 0.693 ÷ (3.11 × 10⁵) = 2.23 × 10⁻⁶ s⁻¹.
+[phy25-s3.13.1] A sample of activity 2.0 × 10⁶ Bq contains N = A ÷ λ = 2.0 × 10⁶ ÷ 2.23 × 10⁻⁶ = 9.0 × 10¹¹ nuclei.
+[phy25-s3.13.2] Activity from a mass (sample data): 2.0 µg of polonium-210, T½ = 138 days. Number of nuclei = (2.0 × 10⁻⁶ ÷ 210) × 6.0 × 10²³ = 5.7 × 10¹⁵.
+[phy25-s3.13.3] λ = 0.693 ÷ (138 × 86 400) = 5.8 × 10⁻⁸ s⁻¹. Then A = λN = 5.8 × 10⁻⁸ × 5.7 × 10¹⁵ = 3.3 × 10⁸ Bq.
+[phy25-s3.14.b] A question may give count rates at regular times and ask you to plot the graph and find the half-life. The answer comes from the graph, so the plot has to be careful.
+[phy25-s3.14.0] Sample data: the count rate, after subtracting background, in counts per minute at 0, 1, 2, 3, 4, 5 and 6 days is 800, 566, 400, 283, 200, 141 and 100.
+[phy25-s3.14.1] Plot the points and draw a smooth curve, with time on the x-axis and count rate on the y-axis.
+[phy25-s3.14.2] From 800 to 400 takes 2.0 days, from 400 to 200 takes 2.0 days, and from 200 to 100 takes 2.0 days, so T½ = 2.0 days.
+[phy25-s3.14.3] Then λ = 0.693 ÷ (2.0 × 86 400) = 4.0 × 10⁻⁶ s⁻¹.
+[phy25-s3.15.b] Carbon-14 is a radioactive form of carbon that living things take in. Once an organism dies the supply stops, and the carbon-14 left acts as a clock.
+[phy25-s3.15.0] Carbon-14 is radioactive, a beta-minus emitter with a half-life of 5730 years: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄.
+[phy25-s3.15.1] It forms continually in the upper atmosphere when neutrons from cosmic rays strike nitrogen-14: ¹⁴₇N + ¹₀n → ¹⁴₆C + ¹₁H.
+[phy25-s3.15.2] Living plants take in carbon dioxide containing carbon-14, and animals eat plants. So the ratio of carbon-14 to carbon-12 in a living organism is about the same as in the atmosphere.
+[phy25-s3.15.3] When the organism dies, no more carbon-14 is taken in and the carbon-14 decays. Its ratio to the stable carbon-12 therefore halves every 5730 years.
+[phy25-s3.16.b] To date a sample, compare its carbon-14 ratio with that of living material and count how many half-lives have passed.
+[phy25-s3.16.0] Compare the carbon-14 to carbon-12 ratio of the sample with that of living material. The fraction f = (½)ⁿ gives n half-lives, and age = n × 5730 years.
+[phy25-s3.16.1] Sample data: a ratio one eighth of the living value means 3 half-lives, an age of 3 × 5730 = 17 190 years. A ratio of 3.125% means 5 half-lives.
+[phy25-s3.16.2] Limit 1: it only dates material that was once alive, such as wood, charcoal, bone and cloth.
+[phy25-s3.16.3] Limit 2: beyond about 50 000 years (roughly nine half-lives of 5730 years) too little carbon-14 is left to measure.
+[phy25-s3.16.4] Limit 3: it assumes that the atmospheric ratio was the same in the past.
+[phy25-s3.16.5] Limit 4: contamination with newer or older carbon gives errors.
+[phy25-s3.17.b] The half-life of a nuclide decides what it is useful for, so the nuclide used for a job is chosen to match.
+[phy25-s3.17.0] A short half-life suits a medical tracer, because it is gone from the body soon.
+[phy25-s3.17.1] A long half-life suits a source that has to last, such as the americium-241 in a smoke detector, with a half-life of 432 years.
+[phy25-s3.17.2] Long-lived nuclei in radioactive waste mean the waste needs long-term storage.
+
+CANDIDATES phy25-s2: 2. Radioactivity: detection and the three emissions
+[phy25-s2.0.b] Some nuclei are unstable and break up without being pushed. That break-up, and the radiation it gives out, is radioactivity.
+[phy25-s2.0.0] Radioactivity is the spontaneous disintegration (decay) of an unstable nucleus, with the emission of radiation: alpha particles, beta particles and/or gamma rays.
+[phy25-s2.0.1] Spontaneous means the decay needs no outside cause. It cannot be started, stopped or sped up by heating, pressure or chemical change, because it is a property of the nucleus and not of the atom's chemistry.
+[phy25-s2.0.2] A nucleus is unstable when it has too many or too few neutrons for its protons, when it is too large, or when it is in an excited state (a state with extra energy). It decays to a more stable nucleus.
+[phy25-s2.0.3] The original nucleus is called the parent and the nucleus formed is the daughter.
+[phy25-s2.0.4] Ionising radiation is radiation with enough energy to ionise the atoms it passes through. Alpha, beta and gamma radiation are ionising, and so are X-rays.
+[phy25-s2.1.b] Radioactivity was found by accident, and then a husband and wife turned it into a new field of research.
+[phy25-s2.1.0] Becquerel discovered radioactivity in 1896 when a uranium salt darkened a photographic plate even though the plate had not been exposed to sunlight. He concluded that the uranium emitted an unknown radiation.
+[phy25-s2.1.1] Marie Curie pioneered research on radioactivity. She and Pierre Curie discovered polonium and radium in 1898.
+[phy25-s2.1.2] Marie Curie won the Nobel Prize in Physics in 1903, shared with Becquerel and Pierre Curie, and the Nobel Prize in Chemistry in 1911.
+[phy25-s2.2.b] Radiation is dangerous and detectable because it ionises the matter it passes through. Ionisation is also why different radiations stop at different thicknesses.
+[phy25-s2.2.0] Ionisation is the removal of an electron (or electrons) from an atom, which then becomes a positive ion. An ion pair is the positive ion and the free electron produced.
+[phy25-s2.2.1] Radiation ionises matter by collisions with the atoms or molecules it passes through. Each ionisation takes energy from the radiation, so it slows down and is eventually stopped.
+[phy25-s2.2.2] The more strongly a radiation ionises, the more quickly it loses energy and the shorter its range. So the most ionising radiation (alpha) is the least penetrating, and the least ionising (gamma) is the most penetrating.
+[phy25-s2.2.3] Ionising the molecules in living cells, such as DNA, is why ionising radiation is hazardous.
+[phy25-s2.2.4] Demonstrating ionisation: a detector such as the Geiger–Müller tube works only because the radiation ionises the gas in the tube. Counts from a source placed near the tube therefore show that ionisation is happening.
+[phy25-s2.3.b] A particle that stops in a gas uses up all its kinetic energy making ion pairs, so the number of ion pairs follows from its energy.
+[phy25-s2.3.0] Number of ion pairs = the particle's kinetic energy ÷ the energy needed per ion pair. This gives the maximum number, assuming all the energy goes into ionisation.
+[phy25-s2.3.1] About 5.6 × 10⁻¹⁸ J is needed per ion pair in air.
+[phy25-s2.3.2] Worked example (sample data): an alpha particle of kinetic energy 8.0 × 10⁻¹³ J stops in air. Number of ion pairs = 8.0 × 10⁻¹³ ÷ 5.6 × 10⁻¹⁸ = 1.4 × 10⁵ ion pairs (maximum).
+[phy25-s2.4.b] We can't see or feel radiation, so detectors turn the ionisation it causes into an electrical pulse that can be counted. The Geiger–Müller (GM) tube is the standard example.
+[phy25-s2.4.0] All common detectors rely on the ionisation, or the freed electrons, that radiation produces. Each detected particle or photon gives a short pulse of current that a counter or ratemeter registers.
+[phy25-s2.4.1] Parts of a GM tube: a sealed tube whose wall (or an inner metal sleeve) is the cathode (negative), and a thin central wire, the anode (positive). It contains a low-pressure inert gas, with a high potential difference between anode and cathode.
+[phy25-s2.4.2] A very thin window at one end lets alpha particles enter. The tube is connected to a counter, ratemeter or loudspeaker.
+[phy25-s2.4.3] 1. Radiation enters through the window and ionises the gas, producing ions and free electrons.
+[phy25-s2.4.4] 2. The electrons are accelerated towards the anode by the high potential difference and ionise more gas atoms on the way, an avalanche.
+[phy25-s2.4.5] 3. A pulse of current flows in the circuit, and the counter records one count per pulse.
+[phy25-s2.4.6] Diagram: a GM tube labelled cathode, wire anode, gas, window and case, connected to a high-voltage supply and a counter.
+[phy25-s2.5.b] A detector's count is not a perfect measure of the source, and counts vary from reading to reading. There is also a second type of detector, made from a semiconductor.
+[phy25-s2.5.0] The count rate is quoted in counts per second or per minute. It is less than the number of decays per second in the source, because the source emits in all directions and some radiation is absorbed before it reaches the tube.
+[phy25-s2.5.1] Gamma rays often pass through the gas without ionising it, so they are under-counted.
+[phy25-s2.5.2] Count for a fixed time, for example one minute, and repeat, because the count varies randomly from one reading to the next.
+[phy25-s2.5.3] A solid-state detector is a semiconductor, a reverse-biased p–n junction (diode), in a housing with contacts and a potential difference across it.
+[phy25-s2.5.4] Radiation produces free electrons and holes (electron–hole pairs) in the semiconductor. The charge gives a pulse of current that is counted.
+[phy25-s2.5.5] Diagram: a solid-state detector labelled semiconductor, contacts, housing, supply and counter.
+[phy25-s2.6.b] Even with no source nearby, a detector keeps counting. That low level of ionising radiation, always present in the environment, is background radiation.
+[phy25-s2.6.0] Most background radiation is natural, and a smaller part comes from artificial sources.
+[phy25-s2.6.1] Evidence: a detector placed with no source nearby still records counts. Record the count over a fixed time, for example one minute, several times. The readings differ a little because decay is random, but they average to a steady value, the background count rate in counts per minute.
+[phy25-s2.6.2] Using the evidence: subtract the background count rate from a reading taken with a source. Corrected count rate = measured count rate − background count rate.
+[phy25-s2.6.3] The background changes with place, for example in a basement, in a stone building or at altitude. This supports the idea that it comes from natural surroundings and not from the equipment.
+[phy25-s2.6.4] Analysing data: given a table or graph of counts, find the average, comment on the variation, subtract the background, and say whether the data support a natural source.
+[phy25-s2.7.b] Background radiation comes from the rocks beneath us, the air we breathe, space and even our food, plus a smaller artificial part.
+[phy25-s2.7.0] Radon gas is produced by the decay of uranium in rocks, soil and building materials, and seeps into buildings. It is usually the largest single natural source of the average person's radiation dose.
+[phy25-s2.7.1] Cosmic rays are high-energy particles from space and the Sun, and they are stronger at high altitude.
+[phy25-s2.7.2] Rocks and soil contain radioactive isotopes such as uranium, thorium and potassium-40, and building materials such as stone, brick and concrete contain traces of them.
+[phy25-s2.7.3] Food, drink and the human body contain radioactive isotopes, for example potassium-40, which is in bananas, and carbon-14.
+[phy25-s2.7.4] Artificial sources are medical X-rays and nuclear medicine, fallout from past weapons tests and the nuclear industry. For most people they are a smaller part of the total than natural sources.
+[phy25-s2.8.b] Radon is a gas that you cannot see, smell or taste, so you can only know it is there by measuring it. It is dangerous because of where its radiation ends up.
+[phy25-s2.8.0] Radon is a radioactive noble gas with no colour, smell or taste. Radon-222 is an alpha emitter formed by the decay of radium-226 in the uranium series, and its half-life is 3.8 days.
+[phy25-s2.8.1] It decays to polonium-218: ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He. The polonium daughter is a solid and is radioactive too.
+[phy25-s2.8.2] It is inhaled, so the alpha particles that it and its daughters emit inside the lungs are absorbed in a very small volume of lung tissue. They ionise and damage cells, which increases the risk of lung cancer.
+[phy25-s2.8.3] It builds up in buildings because it seeps up through the ground and through cracks and gaps in floors, then collects in poorly ventilated rooms, especially ground floors and basements.
+[phy25-s2.9.b] Because radon can't be sensed, houses are tested, and if the level is high it can be reduced by stopping the gas getting in or by clearing it out.
+[phy25-s2.9.0] Radon in a house is measured with a detector left in place for a long time, typically a few months, because levels change from day to day.
+[phy25-s2.9.1] A sump is a small pit under the floor with a pipe that carries radon from under the house to the outside, sometimes with a fan.
+[phy25-s2.9.2] A radon barrier or membrane under the floor stops the gas rising into the house.
+[phy25-s2.9.3] Sealing cracks reduces the ways in, and improving ventilation clears the gas that has got in.
+[phy25-s2.10.b] The three emissions are different in what they are made of. That difference decides how they behave in matter and in fields.
+[phy25-s2.10.0] Alpha particle (α): a helium nucleus, ⁴₂He, made of two protons and two neutrons. Its charge is +2e (+3.2 × 10⁻¹⁹ C) and its mass about 4 u (6.64 × 10⁻²⁷ kg), about 7300 times the mass of an electron. It is emitted by large nuclei.
+[phy25-s2.10.1] Beta particle (β⁻): a fast-moving electron, ⁰₋₁e, with charge −e and mass about 1/1800 of a proton's. It is created in the nucleus when a neutron changes into a proton. It is not an electron from the electron cloud of the atom.
+[phy25-s2.10.2] Beta-plus (β⁺): a positron, ⁰₊₁e, the antiparticle of the electron, with the same mass and charge +e. It is emitted when a proton changes into a neutron.
+[phy25-s2.10.3] Gamma ray (γ): high-frequency electromagnetic radiation, photons of very high energy and very short wavelength, with no charge and no mass. It travels at the speed of light and is emitted when a nucleus falls from an excited state, usually just after an alpha or beta decay.
+[phy25-s2.11.b] The more strongly a radiation ionises, the sooner it is stopped. So the order for ionising is the reverse of the order for penetrating.
+[phy25-s2.11.0] Ionising ability: alpha is strong, because its large charge and mass and slow speed make many ion pairs along a short path. Beta is moderate and gamma is weak.
+[phy25-s2.11.1] Penetrating power, in the reverse order: alpha is stopped by a sheet of paper, the outer layer of skin, or a few centimetres of air.
+[phy25-s2.11.2] Beta is stopped by a few millimetres of aluminium, and it passes through paper.
+[phy25-s2.11.3] Gamma is not completely stopped by any thickness, but its intensity is reduced greatly by thick lead or concrete.
+[phy25-s2.11.4] Summary: alpha is a helium nucleus, charge +2e, relatively heavy, strongly ionising, weakly penetrating and deflected. Beta is an electron, charge −e, light, moderately ionising and penetrating, and deflected. Gamma is an electromagnetic wave, no charge, weakly ionising, very penetrating and not deflected.
+[phy25-s2.12.b] Charged particles bend in electric and magnetic fields and uncharged radiation does not. The bending shows the sign of the charge and tells the three emissions apart.
+[phy25-s2.12.0] Alpha and beta are charged and are deflected by magnetic and electric fields. Gamma has no charge and is not deflected.
+[phy25-s2.12.1] Alpha and beta are deflected in opposite directions because their charges have opposite signs. Alpha is deflected less than beta because its mass is so much greater.
+[phy25-s2.12.2] In a magnetic field use the left-hand rule. Beta⁻ is a negative charge, so take the current direction as opposite to its motion.
+[phy25-s2.12.3] Worked direction: with the field into the page and particles moving up the page, alpha bends to the left and beta⁻ bends to the right.
+[phy25-s2.12.4] In an electric field between two plates, alpha is attracted to the negative plate and beta⁻ to the positive plate.
+[phy25-s2.12.5] Diagram: a source in a lead box with a narrow opening and a magnetic field into the page (crosses). Draw three paths from the opening: one bending slightly left (alpha), one bending strongly right (beta) and one straight (gamma). Draw a second diagram with two charged plates instead.
+[phy25-s2.13.b] A nuclear equation shows what a nucleus turns into when it decays. It uses a notation that records protons and neutrons, and it follows two simple conservation rules.
+[phy25-s2.13.0] In the notation ᴬ_Z X, Z is the atomic number (the number of protons) and A is the mass number (the number of protons plus neutrons). The number of neutrons = A − Z.
+[phy25-s2.13.1] Examples: radon-222 has 86 protons and 136 neutrons; gold-197 has 79 protons and 118 neutrons; iodine-131 has 53 protons and 78 neutrons.
+[phy25-s2.13.2] In every nuclear equation the total mass number and the total atomic number (charge) are the same on the two sides.
+[phy25-s2.13.3] In alpha and beta decay the element changes, which is called transmutation. In gamma decay it does not.
+[phy25-s2.14.b] Alpha decay shrinks the nucleus, while beta decay changes a neutron into a proton or a proton into a neutron. Each type changes A and Z in a fixed way.
+[phy25-s2.14.0] Alpha decay: ᴬ_Z X → ᴬ⁻⁴_(Z−2) Y + ⁴₂He. The mass number falls by 4 and the atomic number falls by 2. Example: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He. Others: ²²⁴₈₈Ra → ²²⁰₈₆Rn + ⁴₂He; ²³⁸₉₄Pu → ²³⁴₉₂U + ⁴₂He; ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He.
+[phy25-s2.14.1] Beta-minus decay: ᴬ_Z X → ᴬ_(Z+1) Y + ⁰₋₁e + ν̄. The mass number is unchanged and the atomic number rises by 1, because a neutron becomes a proton: n → p + e⁻ + ν̄.
+[phy25-s2.14.2] Beta-minus examples: ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e + ν̄; ⁴⁰₁₉K → ⁴⁰₂₀Ca + ⁰₋₁e + ν̄; ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + ν̄; ²⁴¹₉₄Pu → ²⁴¹₉₅Am + ⁰₋₁e + ν̄.
+[phy25-s2.14.3] Beta-plus decay: ᴬ_Z X → ᴬ_(Z−1) Y + ⁰₊₁e + ν, where a proton becomes a neutron. Example: ¹⁸₉F → ¹⁸₈O + ⁰₊₁e + ν. Fluorine-18 is the positron emitter used in PET scanners.
+[phy25-s2.14.4] The ν̄ is an antineutrino, and ν is a neutrino. Each is a neutral particle of very small mass that interacts very weakly with matter. It is emitted with the beta particle and carries off part of the energy, so beta particles are emitted with a range of energies.
+[phy25-s2.14.5] Pauli proposed the neutrino to save the conservation of energy and momentum.
+[phy25-s2.15.b] Gamma decay changes the energy of a nucleus but not its make-up. A long chain of alpha and beta decays can be worked out from only its start and end.
+[phy25-s2.15.0] Gamma decay: the mass number and atomic number do not change. The nucleus goes from an excited state, written with *, to a lower state and emits a gamma photon.
+[phy25-s2.15.1] Example: cobalt-60 decays by beta emission to an excited nickel-60 nucleus, which emits gamma rays of average energy 1.25 MeV: ⁶⁰₂₈Ni* → ⁶⁰₂₈Ni + γ.
+[phy25-s2.15.2] Counting particles in a decay series: alpha particles = (A start − A end) ÷ 4. Do the alphas first, because beta decay does not change the mass number.
+[phy25-s2.15.3] Then find the atomic number after those alphas = Z start − 2 × (number of alphas). Beta particles = Z end − that value.
+[phy25-s2.15.4] Examples: thorium-232 to thorium-228 is 1 alpha and 2 beta. Radium-224 to lead-208 is 4 alpha and 2 beta. Uranium-238 to lead-206 is 8 alpha and 6 beta.
+[phy25-s2.16.b] Whether a nucleus is stable depends on the balance between two forces. That balance explains which isotopes are radioactive and how they decay.
+[phy25-s2.16.0] Isotopes are nuclei (atoms) of the same element with the same number of protons, the same atomic number, but different numbers of neutrons and so different mass numbers.
+[phy25-s2.16.1] Isotopes of an element have the same chemical properties but different nuclear properties, so one may be stable and another radioactive. Carbon-12 has 6 protons and 6 neutrons and is stable. Carbon-14 has 6 protons and 8 neutrons and is a radioactive beta emitter.
+[phy25-s2.16.2] Stability is a balance. The strong nuclear force attracts all nucleons (protons and neutrons) to each other, while the electrostatic force repels the protons from each other.
+[phy25-s2.16.3] Light stable nuclei have about equal numbers of protons and neutrons. Heavier stable nuclei need more neutrons than protons, because extra neutrons add attraction without adding repulsion.
+[phy25-s2.16.4] Too many neutrons for the protons: the nucleus decays by beta-minus, as a neutron changes to a proton. Too few neutrons: it decays by beta-plus, as a proton changes to a neutron.
+[phy25-s2.16.5] Very large nuclei, beyond lead in the periodic table, are unstable and tend to decay by alpha emission, which reduces their size.
+[phy25-s2.16.6] Stability is explained more fully by binding energy: a nucleus with more binding energy per nucleon is more stable. This is taught in the subsection on mass–energy, binding energy and accelerators.
+[phy25-s2.16.7] Graph: plot neutrons N (y-axis) against protons Z (x-axis). Stable nuclei lie on a narrow band that follows N = Z for small Z and curves above it for large Z. Label the regions 'too many neutrons: beta-minus', 'too few neutrons: beta-plus' and 'too big: alpha'.
+[phy25-s2.17.b] Two of nature's four fundamental forces act only inside the nucleus. One holds the nucleus together, and the other makes certain nuclei decay.
+[phy25-s2.17.0] The four fundamental forces of nature are gravity, the electromagnetic force, the strong nuclear force and the weak nuclear force.
+[phy25-s2.17.1] The strong nuclear force acts between nucleons. It attracts them and holds the nucleus together against the repulsion between protons. Its range is very short, about the size of a nucleus (10⁻¹⁵ m), where it is stronger than the electromagnetic repulsion. It has no effect at larger distances.
+[phy25-s2.17.2] The weak nuclear force is responsible for beta decay, because it changes a neutron into a proton or a proton into a neutron. It is the force that makes certain nuclei decay, and it also has a very short range.
+[phy25-s2.17.3] From strongest to weakest the forces are the strong, electromagnetic, weak and gravitational forces. The strong and weak forces act only at nuclear distances, but the electromagnetic and gravitational forces have unlimited range.
+[phy25-s2.18.b] Radiation damages living cells, so how dangerous a source is depends on its type, where it is and how it is handled. Simple precautions cut the risk a great deal.
+[phy25-s2.18.0] Ionising radiation damages living cells by ionising molecules such as DNA. At high doses it can kill cells and cause burns and radiation sickness. It can also cause mutations that may lead to cancer. The harm depends on the dose (the amount absorbed), the type of radiation and the tissue.
+[phy25-s2.18.1] Alpha outside the body is stopped by skin and air, so it is a small hazard. Alpha inside the body, for example radon in the lungs, is very harmful because all its energy goes into a small volume of tissue.
+[phy25-s2.18.2] Beta penetrates skin and is a hazard outside and inside the body. Gamma passes through the body, so it is a hazard from outside.
+[phy25-s2.18.3] Precautions with a source: keep the time of exposure short, and stay as far away as possible by handling it with tongs and never with the hands, because the intensity falls as the distance increases.
+[phy25-s2.18.4] Use the right shielding, for example a lead-lined container, and wear protective clothing and gloves.
+[phy25-s2.18.5] Do not eat or drink, and wash hands afterwards. Store the source in a labelled, locked, shielded store, and wear a film badge or dosimeter where exposure is monitored.
+[phy25-s2.19.b] Radioactive materials are useful in medicine, industry and power generation. The type of radiation and the half-life are chosen to suit the job.
+[phy25-s2.19.0] Smoke detector: it contains americium-241, an alpha emitter in a small sealed chamber. Alpha particles ionise the air between two electrodes, giving a small current, and smoke reduces the current and sets off the alarm. Americium-241 has a half-life of 432 years.
+[phy25-s2.19.1] The alpha particles in a smoke detector are not a health hazard, because they are stopped by a few centimetres of air and the casing and cannot penetrate skin.
+[phy25-s2.19.2] Cobalt-60, made artificially in a nuclear reactor, is a source of gamma rays used to irradiate food and food packaging to kill microorganisms and delay spoilage.
+[phy25-s2.19.3] Fluorine-18, a positron emitter, is used in PET scanners to see how a patient with cancer responds to treatment.
+[phy25-s2.19.4] Benefit against risk: because the materials are useful, the aim is to keep exposure as low as is reasonably possible. Long-lived radioactive waste needs safe storage for a very long time.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.

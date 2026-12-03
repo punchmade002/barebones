@@ -4,16 +4,30 @@
   "needs": []
  },
  "hist-ire2-s6.0.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire2-s6.0.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.1.2",
+    "strength": "helpful",
+    "why": "Tod's campaign for 1882 Act",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.0.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.1.1",
+    "strength": "helpful",
+    "why": "Tod's Ulster suffrage society",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.0.3": {
   "cost": 1,
@@ -24,31 +38,31 @@
   "needs": []
  },
  "hist-ire2-s6.0.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire2-s6.0.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire2-s5.0.b",
-    "strength": "helpful",
-    "why": "unionism as a political camp",
-    "confidence": "low"
-   }
-  ]
+  "cost": 2,
+  "needs": []
  },
  "hist-ire2-s6.0.7": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.0.6",
+    "strength": "essential",
+    "why": "uses the 1898 local government Act",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.0.8": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire2-s6.0.2",
+    "id": "hist-ire2-s6.1.6",
     "strength": "helpful",
-    "why": "Dublin society she led",
+    "why": "Tod as unionist opposing Home Rule",
     "confidence": "high"
    }
   ]
@@ -59,62 +73,84 @@
  },
  "hist-ire2-s6.1.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.4.b",
+    "strength": "helpful",
+    "why": "Hanna Sheehy-Skeffington as contrast",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.1.1": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire2-s6.0.0",
-    "strength": "helpful",
-    "why": "Married Women’s Property Acts",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire2-s6.6.0",
-    "strength": "helpful",
-    "why": "Intermediate Education Act",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire2-s6.1.2": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire2-s6.1.3": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire2-s6.1.4": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire2-s5.0.3",
-    "strength": "helpful",
-    "why": "Gladstone’s Home Rule conversion, Liberal Unionists",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-ire2-s6.1.5": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire2-s5.0.b",
-    "strength": "helpful",
-    "why": "unionism",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-ire2-s6.1.6": {
   "cost": 1,
   "needs": [
    {
     "id": "hist-ire2-s6.0.1",
     "strength": "helpful",
-    "why": "first Ulster suffrage society",
+    "why": "the 1882 Married Women's Property Act",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire2-s6.1.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire2-s6.6.7",
+    "strength": "helpful",
+    "why": "Margaret Byers, Ladies' Collegiate School",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire2-s6.1.4": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire2-s6.6.0",
+    "strength": "helpful",
+    "why": "Intermediate Education Act 1878",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire2-s6.7.2",
+    "strength": "helpful",
+    "why": "Royal University degrees for women",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire2-s6.1.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire2-s6.1.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire2-s5.3.3",
+    "strength": "helpful",
+    "why": "Liberal Unionists opposed 1886 Bill",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire2-s6.1.7": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire2-s6.1.8": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire2-s6.1.1",
+    "strength": "helpful",
+    "why": "first sustained Ulster suffrage organisation",
     "confidence": "high"
    }
   ]
@@ -125,8 +161,8 @@
    {
     "id": "hist-ire2-s4.5.b",
     "strength": "helpful",
-    "why": "the Irish Party under Redmond",
-    "confidence": "low"
+    "why": "Redmond and the Irish Party",
+    "confidence": "high"
    }
   ]
  },
@@ -138,9 +174,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire2-s6.3.0",
+    "id": "hist-ire2-s6.3.b",
     "strength": "helpful",
-    "why": "League’s founding and aims",
+    "why": "Franchise League's direct action",
     "confidence": "high"
    }
   ]
@@ -149,31 +185,31 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire2-s4.5.b",
+    "id": "hist-ire2-s6.2.b",
     "strength": "helpful",
-    "why": "Irish Party",
-    "confidence": "low"
+    "why": "Irish Party refusing to back votes",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire2-s6.2.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire2-s4.4.4",
+    "id": "hist-ire2-s4.6.b",
     "strength": "helpful",
-    "why": "Third Home Rule Bill",
+    "why": "Redmond and Dillon, Irish Party leaders",
     "confidence": "high"
    }
   ]
  },
  "hist-ire2-s6.2.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire2-s4.4.4",
+    "id": "hist-ire2-s5.7.3",
     "strength": "essential",
-    "why": "Third Home Rule Bill",
+    "why": "uses the Third Home Rule Bill",
     "confidence": "high"
    }
   ]
@@ -184,17 +220,24 @@
    {
     "id": "hist-ire2-s6.4.b",
     "strength": "helpful",
-    "why": "Sheehy-Skeffington as militant",
+    "why": "Hanna Sheehy-Skeffington's views",
     "confidence": "high"
    }
   ]
  },
  "hist-ire2-s6.3.b": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.2.1",
+    "strength": "helpful",
+    "why": "Irish Women's Franchise League",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.3.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire2-s6.3.1": {
@@ -203,7 +246,7 @@
    {
     "id": "hist-ire2-s6.3.0",
     "strength": "helpful",
-    "why": "the Irish Women’s Franchise League",
+    "why": "the Franchise League",
     "confidence": "high"
    }
   ]
@@ -214,7 +257,7 @@
    {
     "id": "hist-ire2-s6.3.0",
     "strength": "helpful",
-    "why": "League members",
+    "why": "the Franchise League members",
     "confidence": "high"
    }
   ]
@@ -223,16 +266,23 @@
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire2-s4.4.4",
+    "id": "hist-ire2-s4.6.b",
     "strength": "helpful",
-    "why": "Asquith and Home Rule Bill",
+    "why": "Redmond as Irish Party leader",
     "confidence": "low"
    }
   ]
  },
  "hist-ire2-s6.3.4": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.3.2",
+    "strength": "helpful",
+    "why": "imprisoned suffragettes",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.3.5": {
   "cost": 1,
@@ -240,14 +290,21 @@
    {
     "id": "hist-ire2-s6.3.4",
     "strength": "helpful",
-    "why": "hunger strikes by suffragettes",
+    "why": "hunger strike by suffragettes",
     "confidence": "high"
    }
   ]
  },
  "hist-ire2-s6.3.6": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.3.b",
+    "strength": "helpful",
+    "why": "militant suffragette tactics",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.4.b": {
   "cost": 1,
@@ -267,25 +324,19 @@
    {
     "id": "hist-ire2-s6.3.0",
     "strength": "helpful",
-    "why": "founding the Franchise League",
+    "why": "founding of Franchise League",
     "confidence": "high"
    }
   ]
  },
  "hist-ire2-s6.4.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire2-s4.7.4",
+    "id": "hist-ire2-s6.5.1",
     "strength": "helpful",
-    "why": "Cumann na mBan",
+    "why": "Cumann na mBan's auxiliary status",
     "confidence": "high"
-   },
-   {
-    "id": "hist-ire2-s4.5.b",
-    "strength": "helpful",
-    "why": "the Irish Party",
-    "confidence": "low"
    }
   ]
  },
@@ -309,9 +360,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire2-s5.4.5",
+    "id": "hist-ire2-s5.8.1",
     "strength": "essential",
-    "why": "Ulster Day and the Covenant",
+    "why": "women's Ulster Day declaration",
     "confidence": "high"
    }
   ]
@@ -320,15 +371,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire2-s4.7.4",
-    "strength": "essential",
-    "why": "Cumann na mBan",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire2-s4.7.3",
+    "id": "hist-ire2-s4.8.4",
     "strength": "helpful",
-    "why": "the Volunteers",
+    "why": "founding of Cumann na mBan",
     "confidence": "high"
    }
   ]
@@ -342,8 +387,8 @@
   "needs": [
    {
     "id": "hist-ire2-s6.3.1",
-    "strength": "helpful",
-    "why": "the Irish Citizen",
+    "strength": "essential",
+    "why": "the Irish Citizen newspaper",
     "confidence": "high"
    }
   ]
@@ -352,32 +397,67 @@
   "cost": 1,
   "needs": []
  },
+ "hist-ire2-s6.5.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire2-s6.5.4",
+    "strength": "helpful",
+    "why": "women's vote in 1918",
+    "confidence": "high"
+   }
+  ]
+ },
  "hist-ire2-s6.6.b": {
   "cost": 1,
   "needs": []
  },
  "hist-ire2-s6.6.0": {
-  "cost": 2,
-  "needs": []
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire2-s6.6.b",
+    "strength": "helpful",
+    "why": "Intermediate Education Act 1878",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.6.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.6.0",
+    "strength": "essential",
+    "why": "Intermediate Board examinations",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.6.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.6.1",
+    "strength": "essential",
+    "why": "results fees system",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.6.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.6.0",
+    "strength": "essential",
+    "why": "Intermediate examinations open to girls",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.6.4": {
-  "cost": 2,
-  "needs": []
- },
- "hist-ire2-s6.6.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
     "id": "hist-ire2-s6.6.1",
@@ -387,20 +467,31 @@
    }
   ]
  },
- "hist-ire2-s6.6.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire2-s6.6.7": {
-  "cost": 1,
+ "hist-ire2-s6.6.5": {
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire2-s6.1.2",
+    "id": "hist-ire2-s6.6.1",
     "strength": "helpful",
-    "why": "Margaret Byers and the Ladies’ Collegiate School",
+    "why": "payment by results principle",
     "confidence": "high"
    }
   ]
+ },
+ "hist-ire2-s6.6.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire2-s6.6.5",
+    "strength": "helpful",
+    "why": "1900 programme and Irish in schools",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire2-s6.6.7": {
+  "cost": 1,
+  "needs": []
  },
  "hist-ire2-s6.7.b": {
   "cost": 1,
@@ -415,29 +506,30 @@
   "needs": [
    {
     "id": "hist-ire2-s6.7.0",
-    "strength": "essential",
-    "why": "the Royal University",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire2-s6.4.0",
     "strength": "helpful",
-    "why": "Sheehy-Skeffington",
+    "why": "Catholic grievance over universities",
     "confidence": "high"
    }
   ]
  },
  "hist-ire2-s6.7.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire2-s6.7.1",
+    "strength": "essential",
+    "why": "the Royal University",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire2-s6.7.3": {
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire2-s6.7.0",
-    "strength": "essential",
-    "why": "the Royal University",
+    "id": "hist-ire2-s6.7.1",
+    "strength": "helpful",
+    "why": "the Royal University being dissolved",
     "confidence": "high"
    }
   ]
@@ -448,7 +540,7 @@
    {
     "id": "hist-ire2-s6.7.3",
     "strength": "essential",
-    "why": "the National University of Ireland",
+    "why": "the NUI",
     "confidence": "high"
    }
   ]
@@ -457,9 +549,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire2-s6.7.4",
+    "id": "hist-ire2-s6.7.3",
     "strength": "helpful",
-    "why": "the NUI Senate",
+    "why": "the NUI and matriculation",
     "confidence": "high"
    }
   ]
@@ -472,10 +564,16 @@
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire2-s6.0.4",
+    "id": "hist-ire2-s6.0.6",
     "strength": "helpful",
-    "why": "local government votes",
-    "confidence": "low"
+    "why": "women's local government votes",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire2-s6.7.2",
+    "strength": "helpful",
+    "why": "degree access for women",
+    "confidence": "high"
    }
   ]
  },
@@ -485,8 +583,14 @@
    {
     "id": "hist-ire2-s6.2.4",
     "strength": "helpful",
-    "why": "Home Rule Bills and suffrage",
-    "confidence": "low"
+    "why": "Home Rule Bills offering women nothing",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire2-s6.3.6",
+    "strength": "helpful",
+    "why": "militancy dividing opinion",
+    "confidence": "high"
    }
   ]
  },
@@ -502,7 +606,7 @@
    {
     "id": "hist-ire2-s6.7.3",
     "strength": "helpful",
-    "why": "1908 Act",
+    "why": "1908 Universities Act",
     "confidence": "high"
    }
   ]
@@ -511,15 +615,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire2-s6.6.1",
+    "id": "hist-ire2-s6.6.4",
     "strength": "essential",
-    "why": "payment by results",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire2-s6.7.3",
-    "strength": "helpful",
-    "why": "1908 Act",
+    "why": "payment by results criticism",
     "confidence": "high"
    }
   ]
@@ -529,8 +627,8 @@
   "needs": [
    {
     "id": "hist-ire2-s6.2.3",
-    "strength": "helpful",
-    "why": "Irish Party view of suffrage",
+    "strength": "essential",
+    "why": "Irish Party opposing suffrage for Home Rule",
     "confidence": "high"
    }
   ]
@@ -541,7 +639,7 @@
    {
     "id": "hist-ire2-s6.5.b",
     "strength": "helpful",
-    "why": "nationalism and unionism entanglement",
+    "why": "national question dividing suffragists",
     "confidence": "high"
    }
   ]

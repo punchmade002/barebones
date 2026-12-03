@@ -1,0 +1,386 @@
+TARGET phy15-s3: 3. The Doppler effect
+[phy15-s3.0.b] A siren sounds higher as it comes towards you and lower as it goes away, even though the siren itself never changes its note. This is the Doppler effect, and it comes from the motion, not from the source.
+[phy15-s3.0.0] The Doppler effect is the apparent change in the frequency (and wavelength) of a wave, as received by an observer, caused by relative motion between the source of the wave and the observer.
+[phy15-s3.0.1] It is called 'apparent' because the source still emits the same frequency. Only the frequency detected changes.
+[phy15-s3.0.2] It happens with all waves, including sound, light and other electromagnetic waves (such as microwaves and radio waves) and water waves.
+[phy15-s3.0.3] Everyday example: the pitch of a siren or horn is higher as the vehicle approaches and lower as it moves away, and it drops as the vehicle passes. The siren's own frequency has not changed, and the driver hears the same note throughout.
+[phy15-s3.0.4] Direction rule: if the source and the observer are moving closer together, the observed frequency is higher than the emitted frequency. If they are moving apart, it is lower.
+[phy15-s3.0.5] Where the source and the observer move together, for example the driver sitting in the moving car, there is no relative motion between them and no change in frequency.
+[phy15-s3.1.b] The explanation comes from how the waves are spaced. A wavefront is a crest of the wave, drawn as a circle spreading out from where it was emitted.
+[phy15-s3.1.0] A source of sound emits waves at a steady frequency, so successive wavefronts are sent out at equal time intervals.
+[phy15-s3.1.1] The speed of the wave depends only on the medium, so each wavefront spreads out from the point where it was emitted at the same speed, whatever the source is doing.
+[phy15-s3.1.2] If the source is stationary, the wavefronts are concentric circles (circles with the same centre), so an observer anywhere receives the emitted frequency.
+[phy15-s3.1.3] If the source moves, each wavefront starts from a new point further along its path, so the circles are not concentric. In front of the source the wavefronts are bunched together (a shorter wavelength). Behind the source they are spread apart (a longer wavelength).
+[phy15-s3.1.4] The speed of the wave in the air is unchanged, so a shorter wavelength reaches the observer in front at a higher frequency, from c = fλ. The observer ahead of the source hears a higher pitch.
+[phy15-s3.1.5] Behind the source, the longer wavelength means a lower frequency and a lower pitch.
+[phy15-s3.2.b] A moving observer also detects a changed frequency, and a labelled diagram shows the wavefront pattern.
+[phy15-s3.2.0] A moving observer, in words only: an observer moving towards a stationary source meets the wavefronts more often, so detects a higher frequency. Moving away, the observer detects a lower one.
+[phy15-s3.2.1] Diagram: a source with a dot marking its position at four successive moments, and circular wavefronts, each centred on a different point along the line of motion, closest together in the direction of travel and furthest apart behind.
+[phy15-s3.2.2] Label 'source moving this way', an observer in front 'higher frequency, shorter wavelength', and an observer behind 'lower frequency, longer wavelength'.
+[phy15-s3.3.b] The size of the change can be calculated for a source moving in a straight line towards or away from a stationary observer. The formula has one sign to choose, and the direction rule tells you which.
+[phy15-s3.3.0] f′ = fc/(c ± u), where f′ is the observed frequency, f is the frequency emitted by the source, c is the speed of the wave and u is the speed of the source. For sound in air, use c = 340 m s⁻¹ or the value the question gives.
+[phy15-s3.3.1] Use the minus sign, c − u, when the source is approaching. The denominator is smaller, so f′ is larger than f.
+[phy15-s3.3.2] Use the plus sign, c + u, when the source is receding, so f′ is smaller than f.
+[phy15-s3.3.3] Units: f and f′ are in hertz (Hz), and c and u are in m s⁻¹. Convert km h⁻¹ to m s⁻¹ by dividing by 3.6 first.
+[phy15-s3.3.4] The formula applies only if u is smaller than c, so for sound the source moves slower than sound. Here u is the component of the source's velocity along the line to the observer.
+[phy15-s3.3.5] The specification prints the speed of the source as μ. These notes use u, as the past marking schemes do, so always define u at the point of use: it is the speed of the source, not the initial velocity in v = u + at.
+[phy15-s3.4.b] The formula follows from the wavefront picture. In one period of the source, the wave and the source both move, and the gap between them is the new wavelength.
+[phy15-s3.4.0] 1. The source emits one wave in the period T = 1/f. In that time the wave front moves a distance cT, and the source moves a distance uT in the direction of the observer.
+[phy15-s3.4.1] 2. The distance between two successive wavefronts ahead of the source is the new wavelength, λ′ = cT − uT = (c − u)/f.
+[phy15-s3.4.2] 3. The observer's frequency is f′ = c/λ′ = fc/(c − u), since the speed of the wave is still c.
+[phy15-s3.4.3] 4. Behind the source the wavefronts are stretched, so λ′ = (c + u)/f and f′ = fc/(c + u).
+[phy15-s3.4.4] Worked example (sample data): f = 400 Hz, u = 25 m s⁻¹, c = 340 m s⁻¹. At rest, λ = 340/400 = 0.85 m. In front, λ′ = (340 − 25)/400 = 0.79 m (0.7875 m). Behind, λ′ = (340 + 25)/400 = 0.91 m (0.9125 m).
+[phy15-s3.4.5] Check: f′ = c/λ′ = 340/0.7875 = 432 Hz in front, matching the formula.
+[phy15-s3.5.b] Higher Level questions put the formula to work on real situations, such as a siren, a whirled buzzer or a falling whistle. The same five-step method works every time.
+[phy15-s3.5.0] Method: 1. Decide whether the source is approaching (minus) or receding (plus). 2. Write f′ = fc/(c ± u) with the sign chosen. 3. Convert units. 4. Substitute and solve. 5. Check against the direction rule.
+[phy15-s3.5.1] Observed frequency (sample data): a siren of 400 Hz on a vehicle moving at 25 m s⁻¹. Approaching: f′ = 400 × 340/(340 − 25) = 136 000/315 = 432 Hz. Receding: f′ = 136 000/(340 + 25) = 136 000/365 = 373 Hz. The driver hears 400 Hz.
+[phy15-s3.5.2] Speed from a percentage change (sample data): a source approaching is detected 10% higher, so f′ = 1.10 f. Then 1.10 f = fc/(c − u), so c − u = c/1.10 = 340/1.10 = 309.1 m s⁻¹, and u = 340 − 309.1 = 30.9 m s⁻¹.
+[phy15-s3.5.3] Rearranged for an approaching source: u = c(1 − f/f′), since c − u = cf/f′.
+[phy15-s3.5.4] Speed and true frequency from two observed frequencies (sample data): a stationary observer measures 440 Hz as a car approaches and 400 Hz as it recedes. Dividing the two equations removes f: (c + u)/(c − u) = 440/400 = 1.10.
+[phy15-s3.5.5] Then 1.10 × (340 − u) = 340 + u, so 374 − 1.10u = 340 + u, 34 = 2.10u and u = 16.2 m s⁻¹. The true frequency is f = 440 × (340 − 16.2)/340 = 419 Hz, which the driver of the moving vehicle hears.
+[phy15-s3.6.b] A buzzer whirled in a circle gives a greatest and a least frequency.
+[phy15-s3.6.0] A source moving in a circle, such as a buzzer whirled on a string: the greatest frequency is when the buzzer moves directly towards the observer (use c − u, with u the speed in the circle).
+[phy15-s3.6.1] The least is when it moves directly away (c + u). Where the velocity is across the line of sight, the observed frequency is about f.
+[phy15-s3.6.2] Sample data: a 1100 Hz buzzer whirled at 12 m s⁻¹ gives a greatest frequency of 1100 × 340/(340 − 12) = 1140 Hz and a least of 1100 × 340/(340 + 12) = 1060 Hz.
+[phy15-s3.7.b] Two further kinds of question reuse the same formula. One needs a speed from the kinematics equations first, and one applies the formula to light.
+[phy15-s3.7.0] A source accelerating, such as a falling object that emits a note: find its speed at the stated time from v = u + at.
+[phy15-s3.7.1] Here u in the kinematic equation means the initial speed, and the speed of the source in the Doppler formula is the speed v at that time.
+[phy15-s3.7.2] The travel time of the sound to the observer is ignored unless the question says otherwise.
+[phy15-s3.7.3] Sample data: a whistle emitting 800 Hz is dropped from rest by someone at the top of a high platform; an observer standing beside them at the top hears it move away.
+[phy15-s3.7.4] After 2.0 s its speed is v = 0 + (9.8)(2.0) = 19.6 m s⁻¹. Then f′ = 800 × 340/(340 + 19.6) = 272 000/359.6 = 756 Hz.
+[phy15-s3.8.b] The same formula, used as an approximation, gives the observed frequency of light from a receding galaxy.
+[phy15-s3.8.0] Light from a receding galaxy: when the speed u is much smaller than the speed of light, c = 3.0 × 10⁸ m s⁻¹, the same formula gives an approximate observed frequency. Use the plus sign for a receding galaxy.
+[phy15-s3.8.1] This is an approximation, so use it only where a question uses it.
+[phy15-s3.8.2] Sample data: emitted frequency 6.00 × 10¹⁴ Hz and galaxy speed 3.0 × 10⁷ m s⁻¹ (one tenth of c).
+[phy15-s3.8.3] f′ = 6.00 × 10¹⁴ × 3.0 × 10⁸/(3.0 × 10⁸ + 3.0 × 10⁷) = 6.00 × 10¹⁴/1.1 = 5.45 × 10¹⁴ Hz, lower than the emitted frequency, so it is red-shifted.
+[phy15-s3.9.b] Light shows the Doppler effect too. Astronomers use it to find how stars and galaxies are moving, and it led to a major discovery about the universe.
+[phy15-s3.9.0] For light, the Doppler effect is a change in the observed wavelength and frequency of the light.
+[phy15-s3.9.1] Light from a source moving away is shifted towards longer wavelengths, towards the red end of the spectrum, and is red-shifted.
+[phy15-s3.9.2] Light from a source moving towards us is shifted towards shorter wavelengths, towards the blue end, and is blue-shifted.
+[phy15-s3.9.3] Astronomers identify the shift by comparing the pattern of spectral lines from the star or galaxy, for example the lines of hydrogen, with the same lines measured in a laboratory. The whole pattern is displaced, and the size of the displacement gives the speed along the line of sight.
+[phy15-s3.9.4] In the 1920s Edwin Hubble found that most galaxies show a red shift, so they are moving away from us. The more distant the galaxy, the larger the red shift and the faster it is moving away. The conclusion is that the universe is expanding.
+[phy15-s3.9.5] A named example: the Andromeda galaxy shows a blue shift, so it is moving towards our own galaxy.
+[phy15-s3.10.b] A buzzer whirled on a string is a safe, simple way to make a source move towards and then away from a listener. You can hear the pitch rise and fall.
+[phy15-s3.10.0] Aim: to show that the frequency of sound detected changes when the source moves relative to the observer.
+[phy15-s3.10.1] Apparatus: a small battery-powered buzzer (or a signal generator with a small loudspeaker) emitting a steady note, a string about 1 m long, firmly knotted because the buzzer is light, and a stationary observer or a microphone connected to an oscilloscope or a frequency-analysis app.
+[phy15-s3.10.2] Method: 1. Tie the buzzer securely to the end of the string and switch it on. 2. From a clear space, whirl the buzzer in a horizontal circle above your head at a steady speed. The observer stands several metres away, and nobody stands inside the circle.
+[phy15-s3.10.3] 3. Listen, or record, from a fixed position at the side of the circle. 4. Repeat at a slower and a faster speed.
+[phy15-s3.10.4] Observation: the note rises in pitch as the buzzer moves towards the observer and falls as it moves away, so the pitch rises and falls once every revolution. The buzzer's pitch is steady when it is held still or heard by the swinger. A faster speed gives a bigger change.
+[phy15-s3.10.5] Conclusion: the observed frequency depends on the motion of the source.
+[phy15-s3.11.b] An alternative set-up, the safety points and the diagram complete the demonstration.
+[phy15-s3.11.0] Alternative: a battery-operated sounding source on a trolley, car or moving bicycle, passing the observer or a microphone. The same observation applies.
+[phy15-s3.11.1] Safety: tie the knot securely, use a light buzzer, whirl only in a clear space, and keep other people back.
+[phy15-s3.11.2] Diagram: the buzzer on a string whirled in a circle, viewed from above, with the direction of motion marked at two positions and a stationary observer (or microphone and oscilloscope) to one side. Label 'higher pitch' where the buzzer moves towards the observer and 'lower pitch' where it moves away.
+[phy15-s3.12.b] Two applications use the Doppler effect of waves reflected from moving objects. In both, the change in frequency tells you how fast something is moving along the line of sight.
+[phy15-s3.12.0] Speed guns: a radar gun sends out microwaves of a fixed frequency at a moving vehicle. The microwaves reflect from the vehicle and come back with a different frequency, because the vehicle is a moving reflector.
+[phy15-s3.12.1] The gun compares the frequency sent with the frequency received. The size of the change gives the speed, and a vehicle moving towards the gun gives a higher frequency.
+[phy15-s3.12.2] The gun measures the speed along its line of sight, so an angled gun under-reads.
+[phy15-s3.12.3] Some speed guns use a laser (lidar) that times pulses between the gun and the vehicle. That is not the Doppler effect, so say 'radar speed gun'.
+[phy15-s3.12.4] Weather radar: radar waves reflect from raindrops, hail and snow. The Doppler shift gives the speed at which they move towards or away from the radar, which shows wind speed and rotation inside storms. This is used in forecasting and warnings.
+[phy15-s3.13.b] The Doppler effect also reaches inside the body and out to the stars. Each use depends on what moves and what is measured.
+[phy15-s3.13.0] Doppler ultrasound: ultrasound is sent into the body and reflects from moving red blood cells. The echo has a changed frequency, which shows how fast the blood is flowing and in which direction.
+[phy15-s3.13.1] It is used to find narrowed or blocked blood vessels, because blood flows faster through a narrowing, and to listen to a baby's heartbeat before birth. Echoes from stationary tissue have no change in frequency.
+[phy15-s3.13.2] Astronomy: red shift shows the motion of stars and galaxies, and shows that the universe is expanding.
+[phy15-s3.13.3] Sirens: the changing pitch tells a listener that an ambulance or police vehicle is approaching or leaving.
+[phy15-s3.13.4] Radar and sonar measure the speeds of ships and aircraft.
+[phy15-s3.13.5] Detecting planets orbiting other stars: the planet pulls its star to and fro, so the star's light shows a small, repeating Doppler shift.
+[phy15-s3.14.b] This outcome asks you to research a real-life application and judge how useful it is. The answer has a fixed shape, and it is the shape that gets the credit.
+[phy15-s3.14.0] How to write the research answer: 1. Choose an application. 2. Say what source you used and how you judged it: the author, the date, the evidence, the independence of the source and its agreement with others.
+[phy15-s3.14.1] 3. Explain the physics: what moves, what is measured, and how the frequency change gives the speed. 4. Give the benefits and the limits. 5. Reach a conclusion with a reason.
+[phy15-s3.14.2] Cross-cutting themes: Technology (speed guns, radar), Health (blood flow imaging), and Sustainability and safety (speed enforcement can reduce road deaths, and weather warnings protect people).
+
+CANDIDATES phy15-s1: 1. Sound: wave nature, pitch and loudness
+[phy15-s1.0.b] Every sound starts with something vibrating. The vibration is passed through the surrounding material as a wave, and that wave carries energy to your ear.
+[phy15-s1.0.0] Every sound has a source that vibrates, such as a loudspeaker cone, a guitar string, the prongs of a tuning fork or vocal cords. The vibrating source pushes and pulls on the nearby particles of the medium (the material the sound travels through: air, water or a solid).
+[phy15-s1.0.1] Those particles pass the vibration on to their neighbours, so a disturbance travels outward as a wave. The particles only vibrate about their rest positions and do not travel with the wave.
+[phy15-s1.0.2] The wave carries energy from the source to the listener's ear, where it makes the ear drum vibrate.
+[phy15-s1.0.3] The frequency of the sound equals the frequency of the source's vibration, because the source sets the pace. Frequency is the number of complete vibrations per second, measured in hertz (Hz).
+[phy15-s1.0.4] In air, sound travels as alternating regions of higher pressure (compressions, where the particles are squeezed together) and lower pressure (rarefactions, where they are spread apart).
+[phy15-s1.0.5] A microphone responds to these pressure changes and changes them into a varying voltage, which is why it can feed a sound wave to an oscilloscope.
+[phy15-s1.0.6] Human hearing covers about 20 Hz to 20 kHz, and this range narrows with age. Frequencies below it are infrasound, and frequencies above it are ultrasound.
+[phy15-s1.1.b] A mechanical wave is a wave that needs material to travel through. Sound is one, and this is the main difference between sound and light.
+[phy15-s1.1.0] A mechanical wave can only travel through a material medium, because it is passed on from particle to particle. Sound is a mechanical wave, so it cannot travel through a vacuum (empty space).
+[phy15-s1.1.1] Electromagnetic waves, such as light, do not need a medium, so they travel through a vacuum. This is why sunlight reaches the Earth but no sound from the Sun does.
+[phy15-s1.1.2] It is also why you can still see an object in a vacuum that you cannot hear.
+[phy15-s1.2.b] The bell jar experiment tests the idea directly. A ringing bell is placed in a sealed jar, and the air is pumped out while you listen.
+[phy15-s1.2.0] Aim: to show that sound needs air (a medium) to travel through.
+[phy15-s1.2.1] Apparatus: an electric bell and a battery, a bell jar on a base plate with a seal, and a vacuum pump.
+[phy15-s1.2.2] Method: 1. Hang the ringing bell inside the jar on thin wires or a thread, or rest it on a foam pad, so the vibration cannot travel to the outside through a solid support.
+[phy15-s1.2.3] 2. Switch the bell on and listen to it through the jar. 3. Switch on the pump and slowly remove the air, listening as the air is removed. 4. Let the air back in and listen again.
+[phy15-s1.2.4] Observation: the sound gets fainter and then cannot be heard, although the bell can still be seen ringing. When air is let back in, the sound returns.
+[phy15-s1.3.b] The results show that sound needs a medium. Read the sources of error and the safety point before you write the experiment up.
+[phy15-s1.3.0] Conclusion: sound needs a medium (the air), so it is a mechanical wave. The bell still being visible shows that light does not need a medium.
+[phy15-s1.3.1] Sources of error: the bell cannot be silenced completely if its vibration travels through its mounting or the jar base to the outside. A good seal and a soft mounting reduce this. A pump never removes all the air, so the sound becomes very faint rather than totally absent.
+[phy15-s1.3.2] Safety: the glass jar is under the pressure of the outside air once it is evacuated, so use a jar designed for it and never one that is chipped or cracked.
+[phy15-s1.3.3] Diagram: bell jar on a base plate with the seal, an electric bell hanging inside on a thread, and a tube to the vacuum pump. Labels: bell jar, electric bell, thread, base plate, seal, 'to vacuum pump'.
+[phy15-s1.4.b] Waves are either longitudinal or transverse, depending on how the particles move compared with the way the wave travels. Sound is longitudinal, and this has a useful consequence for what sound can and cannot do.
+[phy15-s1.4.0] In a longitudinal wave the particles vibrate parallel to (back and forth along) the direction in which the wave travels. This is why a sound wave in air is a series of compressions and rarefactions.
+[phy15-s1.4.1] In a transverse wave the vibration is at right angles to the direction of travel. Sound cannot be a transverse wave in air or in any fluid.
+[phy15-s1.4.2] Polarisation is the restriction of a transverse wave to vibrate in a single plane. Sound waves cannot be polarised because their vibrations are along the direction of travel, so there is no sideways direction to select.
+[phy15-s1.4.3] Light can be polarised, which shows that light is transverse.
+[phy15-s1.4.4] Sound can show reflection (bouncing off a surface), refraction (changing direction at a boundary), diffraction (spreading through a gap) and interference (waves combining), but not polarisation.
+[phy15-s1.4.5] Diagram: a spring (slinky) or a row of dots showing a sound wave in air, with a compression and a rarefaction labelled, an arrow for the direction of travel, and the direction of particle vibration marked parallel to it.
+[phy15-s1.5.b] How fast sound travels depends on what it is travelling through. It does not depend on how high or how loud the note is.
+[phy15-s1.5.0] The speed of a sound wave depends on the medium, not on its frequency or loudness. In the same medium at the same temperature, a high note and a low note travel at the same speed, which is why a band's notes arrive together.
+[phy15-s1.5.1] Sound generally travels faster in solids than in liquids, and faster in liquids than in gases. The particles are closer together and more strongly bound in a solid, so vibrations pass between them more quickly.
+[phy15-s1.5.2] Speed of sound in air: 340 m s⁻¹ is the value used in most SEC questions, and 330 and 343 m s⁻¹ also appear. The question gives the value to use.
+[phy15-s1.5.3] Speed of sound in water: 1480 m s⁻¹. Speed of sound in soft tissue: 1540 m s⁻¹, the average value used in medical ultrasound.
+[phy15-s1.5.4] For a sound wave, c = fλ, where c is the speed of sound in m s⁻¹, f is the frequency in Hz and λ is the wavelength in m.
+[phy15-s1.5.5] When sound moves from one medium into another, its frequency stays the same, because the source sets it. Its speed and wavelength both change.
+[phy15-s1.6.b] A wave can bounce off a surface. Sound does this too, and you hear the result as an echo.
+[phy15-s1.6.0] Sound reflects from hard, smooth surfaces. An echo is a sound reflected from a surface and heard after the original sound. The angle of incidence equals the angle of reflection, as with any wave.
+[phy15-s1.6.1] Echoes are heard in a large hall or from a cliff or wall.
+[phy15-s1.6.2] Timing the return of a pulse of sound gives the distance to the surface, d = ct/2. The 2 is there because the sound travels to the surface and back.
+[phy15-s1.6.3] Sample data: a clap's echo from a wall returns after 0.20 s, so d = 340 × 0.20/2 = 34 m.
+[phy15-s1.6.4] Soft, rough materials absorb sound instead of reflecting it, which is why curtains and carpets deaden a room.
+[phy15-s1.6.5] Reflection on its own does not prove that sound is a wave, because a bouncing ball reflects too. The interference result below is the real test.
+[phy15-s1.7.b] Diffraction is the spreading out of a wave as it passes through a gap or around an obstacle. How much a wave spreads depends on its wavelength compared with the size of the gap.
+[phy15-s1.7.0] Diffraction is greatest when the gap or obstacle is about the same size as the wavelength, or smaller.
+[phy15-s1.7.1] Sound has wavelengths of about 17 mm (at 20 kHz) to 17 m (at 20 Hz) in air, from λ = c/f with c = 340 m s⁻¹. For 20 kHz, 340/20 000 = 0.017 m, and for 20 Hz, 340/20 = 17 m.
+[phy15-s1.7.2] These wavelengths are the same size as doorways and windows, so sound spreads out strongly when it passes through a doorway. This is why you can hear a person speaking round a corner or in the next room even when you cannot see them.
+[phy15-s1.7.3] Light has a wavelength of about 400 to 700 nm, thousands of times smaller than a doorway, so light shows no noticeable diffraction there and travels in straight lines. This is why you cannot see round a corner.
+[phy15-s1.7.4] Sample data: a 340 Hz sound has λ = 340/340 = 1.0 m, about the width of a doorway.
+[phy15-s1.8.b] Interference is the best evidence that sound is a wave. When two waves meet, they combine, and the result depends on whether they arrive in step.
+[phy15-s1.8.0] Interference is the effect when two waves meet and combine at a point. Where the waves arrive in step, the sound is louder (constructive interference). Where they arrive out of step, the sound is quieter (destructive interference).
+[phy15-s1.8.1] Interference is the test of a wave, because particles do not cancel each other out like this.
+[phy15-s1.8.2] In one line: constructive where the two waves arrive in step, with a path difference (the difference in the distances they travelled) of a whole number of wavelengths. Destructive where they are out of step, with a path difference of a half wavelength or an odd number of half wavelengths.
+[phy15-s1.9.b] Two experiments show interference of sound. One uses two loudspeakers and the other uses a single tuning fork.
+[phy15-s1.9.0] Two loudspeakers. Aim: to show that sound waves undergo interference. Apparatus: a signal generator, two loudspeakers connected to the same generator, and a metre rule or tape. Connected this way, the speakers emit the same frequency in step, so they are two coherent sources (sources with a fixed phase relationship).
+[phy15-s1.9.1] Method: 1. Place the loudspeakers about 1 m apart facing the same direction. 2. Set a steady note on the generator, around 1 kHz.
+[phy15-s1.9.2] 3. Walk slowly along a line parallel to the speakers, a few metres in front of them, or move a microphone connected to an oscilloscope along the line. 4. Note the positions where the sound is loud and where it is quiet.
+[phy15-s1.9.3] Observation: the loudness alternates between loud and nearly silent positions as you move along the line. Conclusion: sound waves from the two speakers interfere, so sound is a wave.
+[phy15-s1.9.4] Precautions: reflections from walls cause extra interference, so use a large room or an open space. Keep the volume comfortable and keep your head height the same.
+[phy15-s1.9.5] Tuning fork. Apparatus: a tuning fork struck gently on a rubber pad, never on a hard bench. Method: hold the vibrating fork close to your ear and slowly rotate it about its stem through a full turn.
+[phy15-s1.9.6] Observation: the loudness rises and falls as the fork turns. Explanation: the two prongs vibrate in opposite directions and act like two sources, so their waves interfere constructively in some directions and destructively in others.
+[phy15-s1.9.7] Diagram: top view of two loudspeakers side by side with arcs of wavefronts overlapping, 'loud' positions on a line in front where the arcs meet crest to crest, and 'quiet' positions between them. Label the generator joined to both speakers.
+[phy15-s1.10.b] Waves change direction when they cross from one medium into another. For sound, the cause is a change of speed.
+[phy15-s1.10.0] Refraction is the change in direction of a wave when it passes from one medium to another, caused by the change in the wave's speed. For sound, the speed changes when it passes between media, for example from water to air or from cool air to warm air.
+[phy15-s1.10.1] A sound wave refracts towards the normal (the line at right angles to the boundary) when it passes into a medium where it travels slower. It refracts away from the normal when it passes into a medium where it travels faster.
+[phy15-s1.10.2] So sound going from water (1480 m s⁻¹) into air (340 m s⁻¹) bends towards the normal, because its speed is lower in air.
+[phy15-s1.10.3] The frequency does not change on refraction. The wavelength changes in proportion to the speed, from λ = c/f.
+[phy15-s1.10.4] Diagram: a ray or wavefront diagram of a sound wave going from water into air. Draw the normal, the boundary labelled 'water' and 'air', the incident ray making a larger angle with the normal than the refracted ray, and label the angles i and r.
+[phy15-s1.11.b] Pitch is how high or low a note sounds. It is linked to a single property of the wave: its frequency.
+[phy15-s1.11.0] Pitch is how high or low a note sounds to the ear. A higher frequency gives a higher pitch and a lower frequency a lower pitch. Pitch is a sensation, while frequency is the physical quantity measured in Hz.
+[phy15-s1.11.1] Pitch depends on frequency alone, not on the amplitude and not on the speed of the wave. A change of frequency in one medium changes the wavelength (λ = c/f) but not the speed.
+[phy15-s1.11.2] Music example: pressing a guitar string against a fret shortens the vibrating part, which raises its frequency and so the pitch. Concert pitch A is 440 Hz. There is more on this in the notes on stationary waves on strings.
+[phy15-s1.11.3] To read the frequency from an oscilloscope trace, find the period T, the time for one complete wave. Read it along the time axis using the time-base setting (time per division). Then f = 1/T.
+[phy15-s1.11.4] More waves across the screen at the same time-base setting means a higher frequency and a higher pitch.
+[phy15-s1.11.5] Worked example (sample data): one complete wave takes 4.0 divisions with the time-base at 2.0 ms per division. T = 4.0 × 2.0 ms = 8.0 ms = 0.0080 s, f = 1/0.0080 = 125 Hz, and λ = c/f = 340/125 = 2.7 m.
+[phy15-s1.11.6] Doubling the frequency to 250 Hz halves T to 4.0 ms and halves λ to 1.4 m.
+[phy15-s1.12.b] Loudness is how strong a sound seems to the ear. On this course it is linked to a single property of the wave: its amplitude.
+[phy15-s1.12.0] Loudness is how loud a sound seems to the ear. It depends on the amplitude of the sound wave (the maximum pressure change from the rest value, shown as the height of the trace on an oscilloscope). A larger amplitude gives a louder sound.
+[phy15-s1.12.1] A larger amplitude means the wave carries more energy each second to the ear, which is why a very loud sound can hurt the ear.
+[phy15-s1.12.2] Loudness depends on the amplitude only if the listener or microphone stays at the same distance from the source. The amplitude falls as the sound spreads out, so a sound is quieter far from the source even though the source's amplitude is the same.
+[phy15-s1.12.3] A change in amplitude changes the loudness but not the pitch. A change in frequency changes the pitch but, for the same amplitude, not the amplitude. They can be changed independently.
+[phy15-s1.12.4] This specification uses no unit for loudness. The only measure used here is the amplitude of the wave.
+[phy15-s1.13.b] A signal generator, loudspeaker, microphone and oscilloscope let you change one property of a sound at a time and watch the trace. This shows which wave property goes with which sensation.
+[phy15-s1.13.0] Aim: to relate the pitch of a sound to its frequency and the loudness to its amplitude. Apparatus: a signal generator with a frequency control and an amplitude (volume) control, a loudspeaker, a microphone, an oscilloscope (or a computer or phone app that shows the waveform) and connecting leads.
+[phy15-s1.13.1] Method: 1. Connect the generator to the loudspeaker. 2. Connect the microphone to the oscilloscope and keep it at a fixed distance from the loudspeaker. 3. Set a sine wave and listen.
+[phy15-s1.13.2] 4. Raise the frequency in steps, for example 250 Hz, 500 Hz and 1000 Hz, at the same amplitude. Listen to the pitch and read the period from the trace each time.
+[phy15-s1.13.3] 5. Set a fixed frequency and raise the amplitude in steps, listening to the loudness and reading the height of the trace each time.
+[phy15-s1.14.b] The readings link pitch to frequency and loudness to amplitude. Errors, precautions and secondary data complete the write-up.
+[phy15-s1.14.0] Observations: a higher frequency gives a higher pitch, with the waves on the screen closer together (smaller period). A higher amplitude gives a louder sound and a taller trace, with the same pitch (the same number of waves across the screen).
+[phy15-s1.14.1] Conclusion: pitch is related to frequency and loudness to amplitude. Variables: independent (frequency, then amplitude), dependent (pitch, then loudness, read from the trace), controlled (microphone distance, the setting of the other control, the room).
+[phy15-s1.14.2] Errors and precautions: judging loudness by ear is subjective, so use the trace height as the measure. A loudspeaker and a room do not respond equally at every frequency, so check the trace height rather than assume it.
+[phy15-s1.14.3] Background noise and wall reflections change the reading. Keep the volume safe for hearing.
+[phy15-s1.14.4] Secondary data (data collected by someone else) are analysed the same way. Find the period, then f = 1/T, and compare amplitudes by comparing heights. State a conclusion linking pitch to frequency and loudness to amplitude, and say the data are secondary.
+[phy15-s1.14.5] Diagram: signal generator connected by leads to a loudspeaker, and a microphone a fixed distance from the loudspeaker connected to an oscilloscope. Label each part and 'fixed distance'.
+[phy15-s1.14.6] Also draw two traces, with axes 'time' and 'microphone voltage' and the period T marked: one pair with different frequency and the same height, one pair with the same frequency and different heights.
+
+CANDIDATES phy12-s1: 1. Travelling waves and their characteristics
+[phy12-s1.0.b] Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A wave is a way of thinking about a disturbance that moves from place to place while the material it moves through stays where it is.
+[phy12-s1.0.0] A wave is a model for a disturbance (a vibration or oscillation) that travels from one place to another. Each particle of the medium (the material the wave moves through) only vibrates about its rest position, while the disturbance moves on.
+[phy12-s1.0.1] A travelling wave transfers energy from the source to other places without transferring matter. This is the key idea of the whole chapter.
+[phy12-s1.0.2] Evidence: a floating cork or duck on water bobs up and down and stays in about the same place as the ripples pass. In a Mexican wave in a stadium, people move up and down but nobody travels round the stadium.
+[phy12-s1.0.3] A wave is started by a vibrating source, such as a hand shaking a rope, a vibrating tuning fork or a vibrating charge (an electric charge that is shaken back and forth).
+[phy12-s1.0.4] Waves model many things: sound, light, water ripples, waves on a rope or spring, seismic waves (waves from earthquakes) and radio waves. The model lets us make predictions about speed, wavelength and behaviour, in words, diagrams and equations.
+[phy12-s1.1.b] Waves fall into two families depending on whether they need something to travel through. Knowing which family a wave belongs to tells you whether it can cross empty space.
+[phy12-s1.1.0] A mechanical wave needs a material medium (a solid, liquid or gas) to travel through, because the disturbance is passed on from particle to particle. Examples are sound, waves on a rope or spring, water ripples and seismic waves.
+[phy12-s1.1.1] An electromagnetic wave needs no medium and can travel through a vacuum (empty space). It is a disturbance of electric and magnetic fields. Examples are light, radio waves, microwaves and X-rays.
+[phy12-s1.1.2] All electromagnetic waves travel at the same speed in a vacuum. This speed is called c.
+[phy12-s1.1.3] Evidence for the difference: sound cannot cross a vacuum, but light from the Sun and stars reaches us across the vacuum of space.
+[phy12-s1.1.4] Radiation is energy transferred by electromagnetic waves, which need no medium. Sunlight is the example: it reaches the Earth through space.
+[phy12-s1.2.b] Waves also differ in the direction the vibration takes compared with the direction the wave travels. This one comparison sorts every wave into a transverse or a longitudinal type.
+[phy12-s1.2.0] In a transverse wave, the vibration of the particles or fields is at right angles (perpendicular) to the direction in which the wave travels. Examples are waves on a stretched rope, and light and all other electromagnetic waves.
+[phy12-s1.2.1] In a longitudinal wave, the vibration of the particles is parallel to the direction in which the wave travels. Examples are sound and a pushed-and-pulled spring (a slinky).
+[phy12-s1.2.2] A transverse wave is a series of crests (the high points) and troughs (the low points). A longitudinal wave is a series of compressions (particles close together, high pressure) and rarefactions (particles spread apart, low pressure).
+[phy12-s1.2.3] A longitudinal wave always needs a medium. A transverse wave may be mechanical, like a wave on a rope, or electromagnetic, like light.
+[phy12-s1.2.4] Only transverse waves can be polarised (have their vibrations restricted to one plane). This is why the difference matters when you study wave behaviour.
+[phy12-s1.2.5] Optional example: earthquake waves include P waves, which are longitudinal, and S waves, which are transverse.
+[phy12-s1.2.6] Diagram: draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vibration at 90° to direction of travel. In the other, a push-pull gives compressions and rarefactions, with both directions parallel.
+[phy12-s1.3.b] To compare waves, physicists use a small set of measurable quantities. Each has a precise definition and an SI unit, and the definitions are often asked for in exams.
+[phy12-s1.3.0] Rest position (equilibrium position) is where a particle sits when no wave passes. Displacement (s or y) is how far a particle is from its rest position at an instant, in a stated direction: positive above, negative below. Unit m.
+[phy12-s1.3.1] A crest is the point of maximum positive displacement and a trough is the point of maximum negative displacement. These apply to transverse waves.
+[phy12-s1.3.2] Amplitude (A) is the maximum displacement from the rest position. Unit m. It is measured from the rest line to a crest or to a trough, not from crest to trough.
+[phy12-s1.3.3] Wavelength (λ) is the distance between two consecutive crests or two consecutive troughs, or between any two successive points in phase (moving the same way together). Unit m. For a longitudinal wave, it is the distance between two consecutive compressions.
+[phy12-s1.3.4] Time period (T) is the time for one complete wave, one full vibration, to pass a point. Unit s.
+[phy12-s1.3.5] Frequency (f) is the number of complete waves (vibrations) passing a point per second. Unit hertz (Hz), where 1 Hz is 1 wave per second, which is 1 s⁻¹.
+[phy12-s1.3.6] Velocity or speed (v) of the wave is the distance the wave travels per second. Unit m s⁻¹. This is not the speed of a vibrating particle, because each particle only vibrates about its rest position.
+[phy12-s1.3.7] Diagram: a smooth sine curve on a rest line, labelled with crest, trough, rest position, amplitude (rest line to crest), wavelength (crest to next crest) and the direction of travel.
+[phy12-s1.4.b] One wave can be drawn in two different ways, and the two graphs look alike but tell you different things. Knowing which axis is which is how you read the right quantity.
+[phy12-s1.4.0] A displacement–distance graph is a snapshot of the whole wave at one instant. The horizontal axis is distance along the wave (m), so the wavelength is read off it.
+[phy12-s1.4.1] A displacement–time graph follows one particle over time. The horizontal axis is time (s), so the time period is read off it.
+[phy12-s1.4.2] Both graphs have displacement (m) on the vertical axis and both show the same amplitude.
+[phy12-s1.4.3] Reading a wavelength from a time axis is wrong, because a time axis measures seconds, not metres. Always check the label on the horizontal axis first.
+[phy12-s1.4.4] Diagram: the two graphs side by side, with axes labelled Distance (m) or Time (s) and Displacement (m). Mark λ on the first graph and T on the second.
+[phy12-s1.5.b] Frequency, period, wavelength and speed are linked by short equations.
+[phy12-s1.5.0] Frequency and period are inverses: T = 1/f, and f = 1/T. T is in s and f in Hz, so a higher frequency means a shorter time period.
+[phy12-s1.5.1] Sample data: f = 50 Hz gives T = 1/50 = 0.020 s, and T = 0.25 s gives f = 1/0.25 = 4.0 Hz.
+[phy12-s1.5.2] The wave equation is v = fλ, with v in m s⁻¹, f in Hz and λ in m. It holds because in one period T the wave moves forward one wavelength, so v = λ/T = fλ.
+[phy12-s1.5.3] For electromagnetic waves in a vacuum the same equation is written c = fλ, where c is the speed of light.
+[phy12-s1.5.4] Rearrangements are λ = v/f and f = v/λ. Use SI units: convert MHz (× 10⁶), GHz (× 10⁹), km, cm and nm (× 10⁻⁹) to Hz and m before substituting.
+[phy12-s1.6.b] With the equations you can find any one of these quantities from the others, and the speed depends on the medium.
+[phy12-s1.6.0] Sample data, rope wave: f = 2.0 Hz and λ = 0.60 m give v = 2.0 × 0.60 = 1.2 m s⁻¹.
+[phy12-s1.6.1] Sample data, sound: take the speed of sound in air as 340 m s⁻¹. A note of 512 Hz has λ = 340/512 = 0.66 m, and a note of 340 Hz has λ = 1.0 m.
+[phy12-s1.6.2] Speed of light in a vacuum: c = 2.998 × 10⁸ m s⁻¹ in the Formulae and Tables booklet, though calculations often use 3.0 × 10⁸ m s⁻¹. Sample data: a 100 MHz radio wave has λ = 3.0 × 10⁸ / 1.0 × 10⁸ = 3.0 m.
+[phy12-s1.6.3] When the source fixes the frequency and the medium changes, the speed and wavelength change together but the frequency does not. Sample data: a 10 Hz wave at 5.0 m s⁻¹ has λ = 0.50 m, and at 3.0 m s⁻¹ has λ = 0.30 m.
+[phy12-s1.7.b] A wave is mainly a way of moving energy, so it matters how much it carries. The amount depends on how large the vibration is.
+[phy12-s1.7.0] The larger the amplitude, the more energy the wave carries, because a bigger vibration at the source puts in more energy.
+[phy12-s1.7.1] Everyday links: a sound wave of larger amplitude is heard as louder, a light wave of larger amplitude is brighter, and a bigger ocean wave carries more energy. Pitch is linked to frequency, not amplitude.
+[phy12-s1.7.2] At a fixed frequency, the energy carried is proportional to the square of the amplitude, E ∝ A². Doubling the amplitude gives four times the energy and tripling it gives nine times. This result is not printed in the Formulae and Tables booklet.
+[phy12-s1.7.3] Sample data: amplitude 2.0 cm to 4.0 cm gives energy × 4, and amplitude 1.0 cm to 3.0 cm gives energy × 9.
+[phy12-s1.7.4] Changing the amplitude does not change the frequency or the wavelength of the wave.
+[phy12-s1.7.5] As a wave spreads out or is absorbed by the medium, its amplitude falls, and so does the energy it carries per unit area. The frequency stays the same.
+[phy12-s1.8.b] The wave model is useful because it turns a picture into numbers. You can read a graph, calculate, and predict what a wave will do.
+[phy12-s1.8.0] Given a wave graph, read off the amplitude, the wavelength or the period, then calculate the frequency and the speed. This lets you describe and compare waves.
+[phy12-s1.8.1] To model means to make justified predictions, describe phenomena and solve problems using words, diagrams, numbers, graphs and equations. A wave graph with its equation does all of these.
+[phy12-s1.8.2] Radio, television and mobile signals are electromagnetic waves, so the wave model supports technology.
+[phy12-s1.8.3] Ultrasound scanning in medicine uses mechanical waves, so the wave model also supports health.
+[phy12-s1.8.4] Ocean waves carry energy that can be used for power, which links the model to sustainability.
+
+CANDIDATES phy14-s1: 1. The electromagnetic spectrum and dispersion
+[phy14-s1.0.b] Light, radio waves and X-rays look very different, but they are all the same kind of wave. Together they make up the electromagnetic (EM) spectrum, and the only real differences between them are wavelength and frequency.
+[phy14-s1.0.0] An electromagnetic wave is a transverse wave (the oscillation is at right angles to the direction of travel) made of oscillating electric and magnetic fields. It carries energy and needs no medium, so it can cross empty space.
+[phy14-s1.0.1] In a vacuum every EM wave travels at the same speed, c = 3.0 × 10⁸ m s⁻¹. In air the speed is almost the same.
+[phy14-s1.0.2] The electromagnetic spectrum is the whole family of EM waves arranged in order of wavelength or frequency. It is continuous, so the bands have no sharp edges and neighbouring bands overlap.
+[phy14-s1.0.3] The specification describes the spectrum as a family of radiation travelling at the speed of light as a stream of photons with wave-like properties. A photon is a packet of EM energy.
+[phy14-s1.0.4] The energy of one photon depends on frequency: E = hf, where h = 6.63 × 10⁻³⁴ J s. Higher frequency means more energy per photon, which is why X-rays are far more damaging than radio waves.
+[phy14-s1.0.5] Because c is fixed, c = fλ holds for every EM wave in a vacuum, so higher frequency means shorter wavelength. Use λ in m, f in Hz and c in m s⁻¹.
+[phy14-s1.1.b] The spectrum is divided into seven named bands. You need to put them in order and know that increasing frequency means decreasing wavelength.
+[phy14-s1.1.0] In order of increasing frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Radio has the lowest frequency and gamma rays the highest.
+[phy14-s1.1.1] In order of decreasing wavelength the list is the same, because a longer wavelength means a lower frequency. The two orders are not opposite lists of names; they are the same list read with the other quantity.
+[phy14-s1.1.2] Typical wavelengths (textbook values; the edges are not sharp): radio, longer than about 1 m up to kilometres; microwaves, about 1 mm to 1 m; infrared, about 700 nm to 1 mm.
+[phy14-s1.1.3] Visible light is about 400 nm to 700 nm. Ultraviolet is about 10 nm to 400 nm, X-rays about 0.01 nm to 10 nm, and gamma rays are shorter than about 0.01 nm.
+[phy14-s1.1.4] Prefixes: kHz is 10³ Hz, MHz is 10⁶ Hz, GHz is 10⁹ Hz and THz is 10¹² Hz. A nanometre (nm) is 10⁻⁹ m.
+[phy14-s1.2.b] Visible light is a very narrow slice of the spectrum, the only part the human eye detects. Inside it, each colour has its own wavelength and frequency.
+[phy14-s1.2.0] Visible light runs from about 400 nm (violet) to about 700 nm (red). Using f = c/λ, 700 nm gives a frequency of about 4.3 × 10¹⁴ Hz and 400 nm gives about 7.5 × 10¹⁴ Hz.
+[phy14-s1.2.1] From the longest wavelength to the shortest, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.2.2] Red has the longest wavelength and the lowest frequency. Violet has the shortest wavelength and the highest frequency, so a violet photon carries more energy than a red one.
+[phy14-s1.3.b] The bands are the same kind of wave, so they obey the same wave laws. What changes from band to band is how each is made, detected, absorbed and used.
+[phy14-s1.3.0] All EM waves travel at c in a vacuum, carry energy, and can be reflected, refracted, diffracted (spread out round an edge or through a gap), made to interfere and polarised.
+[phy14-s1.3.1] They differ in how they are produced, how they are detected, how materials absorb them, and what they are used for.
+[phy14-s1.3.2] Diffraction is noticeable only when the wavelength is comparable to the size of the gap or obstacle. This is why long radio waves bend round hills and buildings, while light, with a far smaller wavelength, shows no such bending at everyday scales.
+[phy14-s1.4.b] The parts of the spectrum beyond visible light were found one at a time, by people who looked for effects just past the ends of the visible spectrum.
+[phy14-s1.4.0] In 1800 William Herschel found infrared: a thermometer placed beyond the red end of a prism's spectrum warmed up even though no light was visible there.
+[phy14-s1.4.1] In 1801 Johann Ritter found ultraviolet: silver chloride darkened beyond the violet end of the spectrum.
+[phy14-s1.4.2] In the 1860s James Clerk Maxwell showed that light is an electromagnetic wave and predicted that other EM waves should exist.
+[phy14-s1.4.3] In the late 1880s Heinrich Hertz made and detected radio waves, confirming Maxwell's prediction.
+[phy14-s1.5.b] EM waves are made whenever electric charges accelerate or change energy. Different ways of doing this produce different bands.
+[phy14-s1.5.0] Charges oscillating in a conductor, such as alternating current in a radio aerial or transmitter, produce radio waves and microwaves.
+[phy14-s1.5.1] Hot objects emit a spread of wavelengths, and the hotter the object, the shorter the typical wavelength. Warm everyday objects emit infrared, a hot filament glows, and the Sun is hot enough to emit mostly visible light with infrared and ultraviolet.
+[phy14-s1.5.2] Every object above absolute zero emits infrared radiation. The hotter it is, the more it emits and the shorter the typical wavelength.
+[phy14-s1.5.3] Electrons changing energy level inside atoms emit visible and ultraviolet light, and X-rays when the electrons involved are the inner ones.
+[phy14-s1.5.4] Fast electrons suddenly stopped by a metal target produce X-rays.
+[phy14-s1.5.5] Changes in the nucleus (the tiny central part of an atom) produce gamma rays.
+[phy14-s1.6.b] These two bands have the longest wavelengths, and they carry most of our communications. Their sources are mainly electrical circuits.
+[phy14-s1.6.0] Radio waves are made by transmitter aerials, where charges oscillate, and by natural sources such as stars and galaxies, which radio telescopes study. They are detected by an aerial connected to a receiver.
+[phy14-s1.6.1] Uses of radio waves: radio and television broadcasting, radar, communicating with satellites and spacecraft, and mobile and wireless systems at the short-wavelength end. FM radio broadcasts are at about 88 to 108 MHz.
+[phy14-s1.6.2] Radio waves have wavelengths from metres to kilometres, so they diffract round hills and buildings. At everyday levels they are not a hazard.
+[phy14-s1.6.3] Microwaves are made by a magnetron (the device inside a microwave oven) and by transmitter circuits for phones, Wi-Fi, satellites and radar. They are detected by an aerial and receiver. Wi-Fi uses microwaves at about 2.4 GHz.
+[phy14-s1.6.4] Uses of microwaves: microwave ovens, mobile-phone and Wi-Fi signals, satellite communication and radar. In an oven, water molecules in the food absorb the energy and the food heats.
+[phy14-s1.6.5] The hazard of microwaves is that absorption heats body tissue, which is why the oven door is shielded.
+[phy14-s1.7.b] Infrared is the heat radiation given out by anything warm. Visible light is the narrow band our eyes use, and it is also the basis of much technology.
+[phy14-s1.7.0] Infrared sources are all warm objects: people, fires, radiators, the Sun and filament lamps.
+[phy14-s1.7.1] Uses of infrared: heating and cooking (grills, radiant heaters), TV and other remote controls (an infrared remote typically uses a wavelength of about 940 nm), thermal imaging and night vision, forehead thermometers, and weather-satellite images of cloud and temperature.
+[phy14-s1.7.2] Infrared is detected by a thermometer with a blackened bulb (black absorbs radiation well, so the bulb warms), a thermopile, an infrared camera, a digital camera, or heat-sensitive skin. A phone camera shows a remote control's infrared as a white or purple glow.
+[phy14-s1.7.3] The hazard of infrared is its heating effect, which can cause burns.
+[phy14-s1.7.4] Visible light comes from the Sun, flames, filament lamps, LEDs and other hot or luminous objects. Uses include seeing, photography, optical fibres and lasers.
+[phy14-s1.7.5] Visible light is detected by the retina (the light-sensitive layer at the back of the eye), photographic film, light-dependent resistors, photocells and camera sensors.
+[phy14-s1.7.6] The hazard of visible light is that very bright sources, such as the Sun or lasers, can damage the retina.
+[phy14-s1.8.b] Ultraviolet (UV) lies just beyond violet, with a shorter wavelength and a higher frequency. Each UV photon carries more energy than a visible photon, which makes UV both useful and harmful.
+[phy14-s1.8.0] UV sources are the Sun, UV lamps and tubes, electric arcs such as those in welding, and very hot objects.
+[phy14-s1.8.1] Uses: sterilising water and surfaces (UV kills microbes), fluorescent effects such as security marks on notes that detect forgeries, curing dental fillings and glues, sunbeds, and causing the skin to make vitamin D.
+[phy14-s1.8.2] UV is detected by fluorescent materials (which glow when UV falls on them), photographic film, UV-sensitive paper and sensors.
+[phy14-s1.8.3] Hazards: sunburn, skin ageing, skin cancer and eye damage, because UV photons carry enough energy to damage cells.
+[phy14-s1.8.4] UV is partly ionising: the highest-frequency UV can knock electrons out of atoms.
+[phy14-s1.9.b] These two bands have the shortest wavelengths and the highest frequencies, so their photons carry the most energy. They overlap in wavelength, and the difference between them is where they come from.
+[phy14-s1.9.0] X-rays are made when a beam of fast electrons strikes a metal target, and by some hot cosmic objects. They are detected by photographic film, fluorescent screens, digital detectors and a Geiger–Müller tube.
+[phy14-s1.9.1] Uses of X-rays: imaging bones, airport baggage scanners, checking welds and castings for cracks, and treating cancer. They pass through soft tissue but are absorbed more by bone and denser material, which is why bones show up on an X-ray image.
+[phy14-s1.9.2] Gamma rays come from the nucleus of a radioactive atom, from nuclear reactions and from some cosmic events. They are detected by a Geiger–Müller tube or a scintillation detector.
+[phy14-s1.9.3] Uses of gamma rays: sterilising medical equipment, food irradiation, killing cancer cells (radiotherapy), tracing and imaging in medicine, and finding flaws in metal. Cobalt-60 is a gamma-ray source used for sterilising and food irradiation.
+[phy14-s1.9.4] Both X-rays and gamma rays are ionising, so they damage cells. Gamma rays are also highly penetrating, so they are shielded with thick lead or concrete.
+[phy14-s1.9.5] X-rays and gamma rays overlap in wavelength and frequency. The difference is origin: X-rays come from electrons in atoms or electrons being stopped, gamma rays from the nucleus. Penetration and energy depend on the individual ray, not on its name.
+[phy14-s1.10.b] Some radiation carries enough energy per photon to wreck atoms. This is the dividing line between harmless-at-low-levels and dangerous radiation, and it depends on frequency, not brightness.
+[phy14-s1.10.0] Ionising radiation is radiation whose photons carry enough energy to knock electrons out of atoms and molecules, forming ions (charged particles). This can damage living cells and DNA, and can cause cancer.
+[phy14-s1.10.1] Ionising: X-rays, gamma rays and the highest-frequency ultraviolet. Non-ionising: radio waves, microwaves, infrared and visible light. Ionising ability increases with frequency.
+[phy14-s1.10.2] The reason is photon energy, E = hf. One photon must carry enough energy to free an electron, and many weak photons do not add up to one strong one.
+[phy14-s1.10.3] A very powerful beam of low-frequency radiation, such as a powerful microwave source, does not ionise, though it can still heat tissue. A faint X-ray beam does ionise.
+[phy14-s1.10.4] Safety: limit the time exposed, keep your distance and use shielding (lead for X-rays and gamma rays). For UV, use sunscreen, clothing and sunglasses. Medical X-rays are used only when the benefit outweighs the risk.
+[phy14-s1.10.5] Alpha and beta radiation are particles, not EM waves. Only gamma radiation is part of the EM spectrum.
+[phy14-s1.11.b] These are sample data calculations. Each uses c = fλ, with c = 3.0 × 10⁸ m s⁻¹ and everything converted to hertz and metres first.
+[phy14-s1.11.0] Radio at 100 MHz: convert 100 MHz to 1.0 × 10⁸ Hz. Then λ = c/f = 3.0 × 10⁸ ÷ 1.0 × 10⁸ = 3.0 m.
+[phy14-s1.11.1] Wi-Fi at 2.4 GHz: convert to 2.4 × 10⁹ Hz. Then λ = 3.0 × 10⁸ ÷ 2.4 × 10⁹ = 0.125 m, which is about 0.13 m.
+[phy14-s1.11.2] Visible light of wavelength 500 nm: convert to 5.0 × 10⁻⁷ m. Then f = c/λ = 3.0 × 10⁸ ÷ 5.0 × 10⁻⁷ = 6.0 × 10¹⁴ Hz.
+[phy14-s1.11.3] An X-ray of wavelength 0.10 nm: convert to 1.0 × 10⁻¹⁰ m. Then f = 3.0 × 10⁸ ÷ 1.0 × 10⁻¹⁰ = 3.0 × 10¹⁸ Hz.
+[phy14-s1.12.b] Comparing the energy of one visible and one ultraviolet photon shows why higher frequency means more energy per photon. This is sample data, with h = 6.63 × 10⁻³⁴ J s.
+[phy14-s1.12.0] Visible photon, 500 nm: f = 6.0 × 10¹⁴ Hz from the previous block. E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = 4.0 × 10⁻¹⁹ J.
+[phy14-s1.12.1] Ultraviolet photon, 300 nm = 3.0 × 10⁻⁷ m: f = 3.0 × 10⁸ ÷ 3.0 × 10⁻⁷ = 1.0 × 10¹⁵ Hz.
+[phy14-s1.12.2] Then E = hf = 6.63 × 10⁻³⁴ × 1.0 × 10¹⁵ = 6.6 × 10⁻¹⁹ J.
+[phy14-s1.12.3] The UV photon carries about 1.7 times as much energy as the visible photon, because its frequency is higher. This is why UV can ionise atoms and damage cells, while ordinary visible light cannot ionise.
+[phy14-s1.13.b] Exams often ask you to categorise: put wavelengths or frequencies in order and name the band for each. A short set of comparisons settles most of them.
+[phy14-s1.13.0] Radio waves have longer wavelengths and lower frequencies than visible light.
+[phy14-s1.13.1] Infrared has a longer wavelength than visible light, and ultraviolet has a shorter wavelength than infrared.
+[phy14-s1.13.2] To order a list, convert everything to the same unit and powers of ten, then match each value to its band using the typical ranges. Name the band beside each value.
+[phy14-s1.14.b] Dispersion is what a prism does to white light. It shows that white light is not a plain colourless beam but a mixture of colours.
+[phy14-s1.14.0] Dispersion is the splitting of white light into its constituent colours (a spectrum) because the different colours (wavelengths) are bent by different amounts when they are refracted.
+[phy14-s1.14.1] It shows that white light is a mixture of all the colours of the spectrum. The prism does not add colour.
+[phy14-s1.14.2] The cause is that the refractive index of a transparent material is slightly different for each wavelength. In glass, violet travels slowest and has the largest refractive index, while red travels fastest and has the smallest.
+[phy14-s1.14.3] So violet is bent most and red least when the light is refracted.
+[phy14-s1.14.4] The frequency of each colour does not change in the glass; its speed and wavelength do.
+[phy14-s1.14.5] In a vacuum all colours travel at c, so there is no dispersion in a vacuum.
+[phy14-s1.15.b] A triangular prism spreads white light into a clear spectrum, but a rectangular glass block does not. The difference comes from whether the two faces are parallel.
+[phy14-s1.15.0] In a triangular prism, white light is refracted towards the base on entering the first face and refracted again on leaving the second face, in the same direction. The spread of colours adds up.
+[phy14-s1.15.1] From least to most deviated, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.15.2] A rectangular glass block has parallel faces, so the second refraction undoes the angular spread of the first. All colours leave parallel to each other and to the incident ray, and only a thin coloured edge appears.
+[phy14-s1.15.3] Diagram: a white ray entering a triangular prism, the two refractions marked at the faces, and a spectrum on a screen with the colours named, red nearest the apex side and violet nearest the base.
+[phy14-s1.16.b] Isaac Newton's work in the 1660s settled an argument about where colour comes from: the glass, or the light itself.
+[phy14-s1.16.0] Newton passed sunlight through a small hole and then a prism, making a spectrum on a screen.
+[phy14-s1.16.1] He passed one colour from that spectrum through a second prism and it was not split further. The prism therefore does not create the colours; they are already in the white light.
+[phy14-s1.16.2] A second, inverted prism can recombine the colours into white light.
+[phy14-s1.16.3] Significance: white light is made up of colours, so it is a mixture.
+[phy14-s1.17.b] A rainbow is dispersion by millions of water droplets. Each droplet acts like a tiny prism that also reflects the light back towards you.
+[phy14-s1.17.0] Sunlight enters a raindrop and is refracted and dispersed. It is internally reflected at the back of the drop and refracted again as it leaves.
+[phy14-s1.17.1] Red is bent least and violet most, so the colours leave at slightly different angles and reach the eye from different parts of the sky.
+[phy14-s1.17.2] To see a rainbow, the Sun must be behind the observer (low in the sky) and the rain, or water droplets, must be in front.
+[phy14-s1.17.3] In the primary bow, red is on the outside and violet on the inside. The light returning to the observer makes an angle of about 42° (red) and 40° (violet) with the line through the observer's shadow (the antisolar point, directly opposite the Sun).
+[phy14-s1.17.4] A fainter secondary bow lies outside the main one, and its colours are reversed.
+[phy14-s1.18.b] A prism and raindrops are not the only things that separate colours. Some use refraction and some use diffraction, and the exam accepts a second technique to cause dispersion.
+[phy14-s1.18.0] Dispersion by refraction occurs in a prism, in water droplets (a rainbow, or a garden hose or spray in sunshine) and in cut glass, crystal chandeliers and diamonds, where it gives coloured flashes. A glass ball lens shows coloured edges because different colours have different refractive indices.
+[phy14-s1.18.1] A diffraction grating or a CD separates colours by diffraction (spreading at narrow gaps or lines), which is a different process from refraction. Do not call it refraction.
+[phy14-s1.18.2] Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction.
+[phy14-s1.19.b] The refractive index tells you how much slower light travels in a material than in a vacuum. Because red and violet have slightly different indices, they travel at slightly different speeds in the same glass. This is sample data.
+[phy14-s1.19.0] n = c₁/c₂, where c₁ is the speed of light in a vacuum and c₂ is the speed in the material. Rearranged, c₂ = c₁/n.
+[phy14-s1.19.1] Take n = 1.50 for red and n = 1.53 for violet, with c₁ = 3.0 × 10⁸ m s⁻¹.
+[phy14-s1.19.2] Red: c₂ = 3.0 × 10⁸ ÷ 1.50 = 2.00 × 10⁸ m s⁻¹.
+[phy14-s1.19.3] Violet: c₂ = 3.0 × 10⁸ ÷ 1.53 = 1.96 × 10⁸ m s⁻¹.
+[phy14-s1.19.4] Difference = 3.0 × 10⁸ ÷ 1.50 − 3.0 × 10⁸ ÷ 1.53 = 3.92 × 10⁶ m s⁻¹, which is 3.9 × 10⁶ m s⁻¹ to two significant figures. Red is faster.
+[phy14-s1.19.5] Use the unrounded working for the difference: subtracting the rounded speeds 2.00 × 10⁸ and 1.96 × 10⁸ would give 4.0 × 10⁶ m s⁻¹.
+[phy14-s1.20.b] This demonstration splits a narrow white beam with a prism to find which colour is bent most. These are its aim, apparatus, variables and diagram.
+[phy14-s1.20.0] Aim: to demonstrate that white light is dispersed by a prism and to find which colour is bent most.
+[phy14-s1.20.1] Apparatus: a white-light source (a ray box with a single slit, or a torch with a card with a thin slit), a glass or perspex 60° prism, a white screen (plain paper on card), a darkened room and a ruler.
+[phy14-s1.20.2] Optional apparatus: a protractor, a second identical prism, and a diffraction grating or CD.
+[phy14-s1.20.3] Variables: independent, the colour (wavelength) of the light; dependent, the angle of deviation or position on the screen; controlled, the angle of incidence, the same prism, the same slit width and the same distance to the screen.
+[phy14-s1.20.4] Diagram: the lamp and slit, the narrow white beam, the prism, the spectrum on the screen with the colours in order and the colour bent most and least marked, and the normal and angle of incidence at the first face.
+[phy14-s1.21.b] You observe and measure the spectrum yourself (primary data). Follow the steps in order.
+[phy14-s1.21.0] 1. Darken the room. 2. Direct a narrow white beam onto one face of the prism at a moderate angle (about 40° to the normal).
+[phy14-s1.21.1] 3. Turn the prism slowly until a spectrum appears clearly on the screen. 4. Move the screen back to widen the spectrum and note the colour order.
+[phy14-s1.21.2] 5. Optionally mark and measure the angle of deviation of the red and violet beams from the original direction. 6. Repeat with a different angle of incidence. 7. Optionally place an inverted second prism to recombine the colours.
+[phy14-s1.21.3] 8. As a second technique, repeat with a diffraction grating or CD and compare the spectrum.
+[phy14-s1.22.b] The results show a band of colours, and the conclusion links them to the refractive index. Safety and error points show you can run the demonstration well.
+[phy14-s1.22.0] Observation: a band of colours from red to violet. Violet is nearest the base of the prism and is deviated most, and red is deviated least.
+[phy14-s1.22.1] If you measure angles, a table of deviation for each colour is enough; there is no required graph. Sample data at about 40° incidence: n = 1.50 (red) gives a deviation of 38.5° and n = 1.53 (violet) gives 41.8°, a spread of 3.3°, with violet deviated more.
+[phy14-s1.22.2] Conclusion: white light is a mixture of colours. The prism bends the colours by different amounts because the refractive index depends on wavelength. Violet is bent most and red least.
+[phy14-s1.22.3] Safety: do not look into the beam or the lamp. The lamp and ray box are hot. Keep stray reflected beams away from eye level and take care with mains safety for the ray box. A glass prism can chip, so handle it by the ends.
+[phy14-s1.22.4] Precautions: a narrow slit gives sharper colours, a dark room improves contrast, keep the screen perpendicular to the beam, and keep the prism fixed once it is set.
+[phy14-s1.22.5] Random errors: judging where each colour begins and ends (the colours merge gradually) and reading the protractor. Systematic errors: a protractor misaligned with the incident beam, or an incident beam not along the marked line.
+[phy14-s1.22.6] Improvements: a longer path to the screen, a narrower slit, marking the spectrum edges with pencil, or a camera against a scale.

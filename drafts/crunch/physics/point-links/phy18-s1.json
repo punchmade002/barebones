@@ -1,0 +1,87 @@
+{
+"phy18-s1.0.b": {"cost": 1, "needs": []},
+"phy18-s1.0.0": {"cost": 1, "needs": []},
+"phy18-s1.0.1": {"cost": 1, "needs": []},
+"phy18-s1.0.2": {"cost": 1, "needs": []},
+"phy18-s1.0.3": {"cost": 1, "needs": [
+  {"id": "phy18-s1.0.2", "strength": "essential", "why": "point charge model", "confidence": "high"}]},
+"phy18-s1.0.4": {"cost": 1, "needs": [
+  {"id": "phy18-s1.0.1", "strength": "essential", "why": "the coulomb as unit of charge", "confidence": "high"}]},
+"phy18-s1.1.b": {"cost": 1, "needs": []},
+"phy18-s1.1.0": {"cost": 1, "needs": [
+  {"id": "phy18-s1.0.2", "strength": "essential", "why": "law applies to point charges", "confidence": "high"}]},
+"phy18-s1.1.1": {"cost": 1, "needs": [
+  {"id": "phy18-s1.1.0", "strength": "essential", "why": "Coulomb's law force", "confidence": "high"}]},
+"phy18-s1.1.2": {"cost": 1, "needs": [
+  {"id": "phy4-s1.7.0", "strength": "essential", "why": "Newton's third law pair", "confidence": "high"},
+  {"id": "phy18-s1.1.0", "strength": "helpful", "why": "force between two charges", "confidence": "high"}]},
+"phy18-s1.1.3": {"cost": 1, "needs": [
+  {"id": "phy18-s1.0.0", "strength": "essential", "why": "like repel, unlike attract", "confidence": "high"}]},
+"phy18-s1.1.4": {"cost": 1, "needs": [
+  {"id": "phy18-s1.1.3", "strength": "essential", "why": "force directions for like and unlike", "confidence": "high"},
+  {"id": "phy18-s1.1.2", "strength": "essential", "why": "equal and opposite forces", "confidence": "high"}]},
+"phy18-s1.2.b": {"cost": 1, "needs": []},
+"phy18-s1.2.0": {"cost": 1, "needs": [
+  {"id": "phy18-s1.1.0", "strength": "essential", "why": "force inversely proportional to d squared", "confidence": "high"}]},
+"phy18-s1.2.1": {"cost": 1, "needs": [
+  {"id": "phy18-s1.1.0", "strength": "essential", "why": "force proportional to charge product", "confidence": "high"}]},
+"phy18-s1.2.2": {"cost": 1, "needs": [
+  {"id": "phy18-s1.2.0", "strength": "essential", "why": "distance scaling factors", "confidence": "high"},
+  {"id": "phy18-s1.2.1", "strength": "essential", "why": "charge scaling factors", "confidence": "high"}]},
+"phy18-s1.2.3": {"cost": 1, "needs": [
+  {"id": "phy18-s1.2.0", "strength": "helpful", "why": "1/d squared behaviour", "confidence": "high"}]},
+"phy18-s1.2.4": {"cost": 1, "needs": [
+  {"id": "phy18-s1.2.0", "strength": "essential", "why": "inverse square shape", "confidence": "high"}]},
+"phy18-s1.2.5": {"cost": 1, "needs": [
+  {"id": "phy8-s1.0.1", "strength": "helpful", "why": "gravitation law formula", "confidence": "high"},
+  {"id": "phy18-s1.2.0", "strength": "helpful", "why": "inverse square law", "confidence": "high"}]},
+"phy18-s1.2.6": {"cost": 1, "needs": [
+  {"id": "phy18-s1.2.0", "strength": "essential", "why": "F falls to F/4, F/9", "confidence": "high"},
+  {"id": "phy18-s1.2.4", "strength": "helpful", "why": "shape of F against d graph", "confidence": "high"}]},
+"phy18-s1.3.b": {"cost": 1, "needs": []},
+"phy18-s1.3.0": {"cost": 2, "needs": [
+  {"id": "phy8-s1.0.1", "strength": "essential", "why": "gravitation law form", "confidence": "high"},
+  {"id": "phy18-s1.1.0", "strength": "essential", "why": "Coulomb's law form", "confidence": "high"}]},
+"phy18-s1.3.1": {"cost": 1, "needs": [
+  {"id": "phy18-s1.0.0", "strength": "essential", "why": "electric force attracts or repels", "confidence": "high"},
+  {"id": "phy8-s1.0.3", "strength": "helpful", "why": "gravity always attractive", "confidence": "high"}]},
+"phy18-s1.3.2": {"cost": 1, "needs": [
+  {"id": "phy18-s1.3.0", "strength": "helpful", "why": "the two laws compared", "confidence": "low"}]},
+"phy18-s1.3.3": {"cost": 1, "needs": [
+  {"id": "phy18-s1.3.0", "strength": "helpful", "why": "comparing the two forces", "confidence": "low"}]},
+"phy18-s1.3.4": {"cost": 1, "needs": [
+  {"id": "phy17-s1.0.3", "strength": "essential", "why": "neutral atoms have cancelling charges", "confidence": "high"}]},
+"phy18-s1.3.5": {"cost": 1, "needs": [
+  {"id": "phy8-s1.0.2", "strength": "helpful", "why": "value of G", "confidence": "high"},
+  {"id": "phy18-s1.4.1", "strength": "helpful", "why": "Coulomb constant value", "confidence": "high"}]},
+"phy18-s1.4.b": {"cost": 1, "needs": []},
+"phy18-s1.4.0": {"cost": 1, "needs": [
+  {"id": "phy18-s1.1.0", "strength": "essential", "why": "proportionality becomes equation", "confidence": "high"},
+  {"id": "phy18-s1.0.1", "strength": "helpful", "why": "charge in coulombs", "confidence": "high"}]},
+"phy18-s1.4.1": {"cost": 1, "needs": [
+  {"id": "phy18-s1.4.0", "strength": "essential", "why": "constant 1/(4πε₀) in the formula", "confidence": "high"}]},
+"phy18-s1.4.2": {"cost": 1, "needs": [
+  {"id": "phy18-s1.4.0", "strength": "essential", "why": "uses the force formula", "confidence": "high"},
+  {"id": "phy18-s1.1.3", "strength": "helpful", "why": "direction from signs of charges", "confidence": "high"}]},
+"phy18-s1.4.3": {"cost": 2, "needs": [
+  {"id": "phy18-s1.4.0", "strength": "essential", "why": "uses Coulomb's law formula", "confidence": "high"},
+  {"id": "phy18-s1.0.4", "strength": "helpful", "why": "converting micro, nano, pico to coulombs", "confidence": "high"}]},
+"phy18-s1.4.4": {"cost": 1, "needs": [
+  {"id": "phy18-s1.4.3", "strength": "essential", "why": "follows the force method", "confidence": "high"},
+  {"id": "phy18-s1.4.1", "strength": "essential", "why": "uses 8.99 × 10⁹ constant", "confidence": "high"}]},
+"phy18-s1.4.5": {"cost": 1, "needs": [
+  {"id": "phy18-s1.4.3", "strength": "essential", "why": "follows the force method", "confidence": "high"},
+  {"id": "phy18-s1.0.1", "strength": "helpful", "why": "charge of proton and electron", "confidence": "high"}]},
+"phy18-s1.4.6": {"cost": 2, "needs": [
+  {"id": "phy18-s1.2.0", "strength": "essential", "why": "inverse square scaling of force", "confidence": "high"},
+  {"id": "phy18-s1.4.4", "strength": "helpful", "why": "first example is the base case", "confidence": "high"}]},
+"phy18-s1.5.b": {"cost": 1, "needs": []},
+"phy18-s1.5.0": {"cost": 2, "needs": [
+  {"id": "phy18-s1.4.0", "strength": "essential", "why": "rearranges Coulomb's law formula", "confidence": "high"},
+  {"id": "phy18-s1.4.3", "strength": "helpful", "why": "same unit-conversion method", "confidence": "high"}]},
+"phy18-s1.5.1": {"cost": 1, "needs": [
+  {"id": "phy18-s1.5.0", "strength": "essential", "why": "rearrange then substitute", "confidence": "high"},
+  {"id": "phy18-s1.4.1", "strength": "essential", "why": "uses 8.99 × 10⁹ constant", "confidence": "high"}]},
+"phy18-s1.5.2": {"cost": 1, "needs": [
+  {"id": "phy18-s1.5.0", "strength": "helpful", "why": "solving for an unknown charge", "confidence": "high"}]}
+}

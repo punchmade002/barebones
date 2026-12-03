@@ -1,0 +1,258 @@
+{
+  "loId": "phy20-s2",
+  "chapterId": "phy20",
+  "subsection": "2. Transistors and semiconductors in the real world",
+  "syllabusRef": "3.3 LA, 3.3.2",
+  "notes": [
+    {
+      "h": "The thermistor and its resistance–temperature graph",
+      "b": "A thermistor is a resistor whose resistance changes a lot with temperature, which makes it a natural temperature sensor. Its behaviour is the opposite of a metal wire's.",
+      "points": [
+        "A thermistor is a resistor made of semiconductor material whose resistance changes significantly with temperature. Draw its circuit symbol as it appears in the SEC Formulae and Tables booklet.",
+        "The usual type, called an NTC thermistor, has a resistance that falls as the temperature rises.",
+        "A thermistor whose resistance rises with temperature also exists (a PTC thermistor). The NTC type is the one the course examines, so a PTC is a one-line mention.",
+        "Sample data, thermistor resistance R (Ω) at temperature θ (°C): 0 → 3200, 20 → 1500, 40 → 760, 60 → 410, 80 → 240. The resistance falls as the temperature rises, and falls more slowly at high temperature.",
+        "To read a resistance at a given temperature, go up from the temperature to the curve and across to the resistance axis. To find the temperature for a given resistance, go the other way. For example, 760 Ω corresponds to 40 °C.",
+        "An ohmmeter is an instrument that measures resistance, so a thermistor's resistance can be measured directly with one.",
+        "Uses: a thermometer (the property that changes is resistance, and the thermometer is most sensitive where the graph is steep), thermostats, temperature alarms, and electronic circuits that switch a heater or fan on or off at a set temperature.",
+        "Diagram: resistance R (vertical) against temperature θ (horizontal). Draw a curve that falls steeply at low temperature and flattens at high temperature, never a straight line."
+      ],
+      "tip": "The graph is a curve, so its steepness changes along it. A thermistor's resistance falls as it warms, the opposite of a metal, so don't say all resistors behave alike."
+    },
+    {
+      "h": "Why a thermistor's resistance falls as it warms",
+      "b": "In a semiconductor, heat does something useful: it creates charge carriers. In a metal, heat only gets in the way of carriers that are already there. This explains why the two behave in opposite ways.",
+      "points": [
+        "A rise in temperature gives more bound electrons enough energy to break free, so the number of electron–hole pairs (charge carriers) increases.",
+        "More carriers means a larger current for the same voltage, so the resistance falls.",
+        "The lattice vibrations (the vibrations of the fixed atoms) also increase, but in a semiconductor the rise in the number of carriers is the bigger effect.",
+        "In a metal wire or filament the number of free electrons hardly changes. The greater lattice vibration causes more collisions, so the resistance rises with temperature."
+      ],
+      "tip": "For a question on why the resistance falls, give the chain: more heat, more electron–hole pairs, more carriers, lower resistance. Then contrast it with a metal."
+    },
+    {
+      "h": "The LDR (light-dependent resistor)",
+      "b": "An LDR does for light what a thermistor does for heat. It is a sensor whose resistance depends on how bright the light on it is.",
+      "points": [
+        "An LDR is a resistor made of semiconductor material whose resistance depends on the intensity of light falling on it.",
+        "Its resistance is high in the dark and falls as the light gets brighter.",
+        "Light gives bound electrons energy to break free, which creates more electron–hole pairs. More carriers means a lower resistance. This is the same idea as the thermistor, with light rather than heat supplying the energy.",
+        "Uses: automatic lights (street lights and security lights that switch on at dusk), light meters, and light-sensing circuits in alarms.",
+        "Diagram: the LDR symbol, a resistor rectangle with two arrows pointing at it."
+      ],
+      "tip": "Dark means high resistance and light means low resistance. Students often reverse this, so check your answer against it."
+    },
+    {
+      "h": "The LED (light-emitting diode)",
+      "b": "An LED is a diode that turns electrical energy into light. It follows all the diode rules you have met, with one extra: it glows when current flows.",
+      "points": [
+        "LED stands for light-emitting diode. It emits light when current flows through it in forward bias.",
+        "Principle: the LED is a forward-biased p-n junction. Electrons from the n side cross the junction and recombine with holes from the p side, and each recombination releases energy as a photon (a packet of light). The colour of the light depends on the semiconductor material.",
+        "An LED conducts only when forward biased, so it must be connected the right way round, with the anode to the positive side. Connected the other way round it does nothing, and a series resistor does not change that.",
+        "Uses: indicator lights, displays, torches and lamps, and LED lighting in homes.",
+        "A photodiode is different: it absorbs light and is used in reverse bias, whereas an LED emits light when forward biased.",
+        "Diagram: the LED symbol, the diode symbol with two arrows pointing away from it."
+      ],
+      "tip": "Be ready to give the meaning of the letters LED, how it works (forward bias, electron and hole recombine, photon emitted) and one use."
+    },
+    {
+      "h": "Protecting an LED with a series resistor",
+      "b": "An LED has almost no resistance once it conducts, so too much current flows and destroys it. A resistor in series with it prevents this.",
+      "points": [
+        "An LED is damaged by too large a current, so a resistor is always connected in series with it to limit the current. Never connect an LED directly across a supply.",
+        "Size the resistor with R = (supply voltage − voltage across the LED) ÷ current wanted. The voltage across the LED depends on its colour, so use the value the question gives.",
+        "Sample data: 9.0 V supply; the LED has 2.0 V across it and the current wanted is 10 mA (the transistor's own voltage drop is ignored).",
+        "R = (9.0 − 2.0) ÷ 0.010 = 7.0 ÷ 0.010 = 700 Ω."
+      ],
+      "tip": "Show the subtraction first: the resistor takes the supply voltage minus the LED's voltage. Convert mA to A before dividing."
+    },
+    {
+      "h": "LED compared with a filament bulb",
+      "b": "LED lamps are the lower-energy choice for home lighting. For the same amount of light, an LED needs far less power.",
+      "points": [
+        "An LED converts a larger share of its electrical energy into light and wastes much less as heat. So for the same light it needs much less power, and LEDs also last longer.",
+        "Sample data: an LED lamp of power 8 W gives the same light as a filament lamp of power 50 W.",
+        "In one hour, energy = power × time. LED: 8 × 3600 = 28 800 J. Filament lamp: 50 × 3600 = 180 000 J.",
+        "The saving is 180 000 − 28 800 = 151 200 J in one hour, which is about 6 times less power.",
+        "Sustainability: lower energy use puts less demand on generating stations. Technology: white LED lamps became possible after the blue LED, which won the 2014 Nobel Prize in Physics for Akasaki, Amano and Nakamura.",
+        "Health: an LED lamp has a much cooler surface than a filament bulb."
+      ],
+      "tip": "For an energy-saving question, give the energy used by each lamp in joules for the same time, then subtract."
+    },
+    {
+      "h": "The transistor: structure and symbol",
+      "b": "Transistors are the switches that digital circuits are built from. It is built from three layers of semiconductor, joined in the same way as the p-n junction but with a second junction added.",
+      "points": [
+        "A transistor is a semiconductor device with three terminals. The type on the course is the bipolar transistor, with three layers n–p–n (n-type, p-type, n-type).",
+        "The three terminals are the collector, the base and the emitter. The circuit symbol has an arrow on the emitter.",
+        "The first transistor was demonstrated in 1947 at Bell Laboratories in the USA by Bardeen, Brattain and Shockley, who shared the 1956 Nobel Prize in Physics.",
+        "Diagram: three layers in a row: n-type (collector), a thin p-type middle layer (base), n-type (emitter). Give each layer a labelled connection."
+      ],
+      "tip": "A transistor needs three connections. Show the base, collector and emitter, and put the arrow on the emitter."
+    },
+    {
+      "h": "The transistor as a switch",
+      "b": "A transistor lets a tiny signal control a much larger current, much as a finger on a light switch controls a whole lamp circuit. This makes it an electronic switch with no moving parts.",
+      "points": [
+        "A small voltage and current applied at the base controls whether a much larger current flows from the collector to the emitter.",
+        "When the voltage between the base and the emitter is below about 0.6 V (silicon) the transistor is off: practically no current flows from collector to emitter, like an open switch.",
+        "When the base voltage rises to about 0.6 V or more the transistor is on: current flows from collector to emitter, like a closed switch. If a question gives a different value, such as 0.7 V, use that one.",
+        "So a small, changing input from a sensor can switch on a separate output circuit, for example an LED or a lamp, that carries a larger current than the sensor circuit.",
+        "A transistor does not make energy. The energy for the output comes from the supply in the collector circuit.",
+        "Advantages over a mechanical switch: no moving parts, it switches very fast, it is small, and it works automatically from a signal."
+      ],
+      "tip": "Say that the base voltage controls the switch and the extra energy comes from the supply, not from the transistor."
+    },
+    {
+      "h": "Voltage sharing between two resistors in series",
+      "b": "A sensor circuit is just two resistors in series, with the transistor's base wired to the point between them. To use it you need to know how the supply voltage is shared between the two resistors.",
+      "points": [
+        "In a series circuit the same current flows through both resistors, so the supply voltage is shared in proportion to their resistances. The component with the larger resistance has the larger share of the voltage.",
+        "Derivation, step 1: the same current I flows through both resistors R₁ and R₂, so V₁ = IR₁ and V₂ = IR₂.",
+        "Step 2: dividing, V₂ ÷ V₁ = IR₂ ÷ IR₁ = R₂ ÷ R₁.",
+        "Step 3: the supply voltage is V = I(R₁ + R₂), so I = V ÷ (R₁ + R₂).",
+        "Step 4: substitute into V₂ = IR₂ to get V₂ = V × R₂ ÷ (R₁ + R₂). The 2025 sample-paper guide calls this the voltage-divider formula.",
+        "The transistor switches on when the voltage across the lower resistor (between the base and the 0 V line) reaches about 0.6 V. The base current is very small, so it is ignored in the calculation."
+      ],
+      "tip": "In the exam, quote the ratio V₂ ÷ V₁ = R₂ ÷ R₁ or the formula V₂ = V × R₂ ÷ (R₁ + R₂), then substitute."
+    },
+    {
+      "h": "Where to put the sensor in a switching circuit",
+      "b": "The transistor turns on when the voltage across the lower resistor is high enough. So the position of the sensor, upper or lower, decides whether the circuit reacts to light or dark, hot or cold.",
+      "points": [
+        "The base voltage rises when the lower resistor's resistance increases or the upper resistor's resistance decreases.",
+        "To switch on when it is dark, put the LDR in the lower position: dark gives high resistance, so a high base voltage. To switch on when it is light, put the LDR in the upper position.",
+        "To switch on when it is hot, put an NTC thermistor in the upper position: hot gives low resistance, so the lower resistor's share rises. To switch on when it is cold, put it in the lower position.",
+        "A common wrong answer swaps the sensor and the fixed resistor. Work it through with this rule and check with a calculation.",
+        "To adjust the switching point, replace the fixed resistor with a variable resistor. A larger upper resistor lowers the base voltage for the same sensor resistance, so the sensor must have a higher resistance to switch the transistor on.",
+        "For a thermistor in the lower position (switching on when cold), reducing the upper resistor makes it switch on at a higher temperature, where its resistance is lower."
+      ],
+      "tip": "Check your sensor position with the rule: the base voltage must rise when the condition happens. Then confirm with one calculation."
+    },
+    {
+      "h": "Circuit diagrams for sensor switches",
+      "b": "Sample papers ask you to complete or draw a switching circuit. The layout is always the same, and only the sensor and its position change.",
+      "points": [
+        "Light-activated switch: supply positive goes to a fixed resistor above and an LDR below, with the base connected to the junction between them. The collector connects to supply positive through the LED and its series resistor, and the emitter goes to 0 V.",
+        "Temperature-activated switch: the same circuit with the thermistor in the upper position (switches on when hot, for example a fire or overheating alarm) or in the lower position (switches on when cold).",
+        "Basic switching circuit: supply positive to the LED and protective resistor in series, to the collector. The emitter goes to the supply negative (0 V) and the input voltage is connected to the base.",
+        "Diagram: label the base, collector and emitter, with the arrow on the emitter, the sensor and fixed resistor in series with the base wired to the junction between them, and the LED with its series resistor in the collector circuit."
+      ],
+      "tip": "In the sample papers students drew the sensor in the wrong position and left out the formula. Label the base junction and state the formula you use."
+    },
+    {
+      "h": "Worked calculations: sensor circuits",
+      "b": "Sensor-circuit questions use the series rule from the earlier block. Work through them in the same order each time: write the formula, substitute, solve, then say what it means.",
+      "points": [
+        "Sample data: a 9.0 V supply; a fixed 10 kΩ resistor in the upper position and the thermistor in the lower position; the transistor switches on when the voltage across the thermistor reaches 0.6 V.",
+        "Switch-on resistance: 0.6 = 9.0 × R ÷ (10 000 + R), so 6000 + 0.6R = 9.0R, and R = 6000 ÷ 8.4 = 714 Ω.",
+        "Using the thermistor data in this subsection (760 Ω at 40 °C, 410 Ω at 60 °C), the resistance is at least 714 Ω when the thermistor is cooler than a little above 40 °C. So the LED lights when it cools to just above 40 °C.",
+        "Check: at 40 °C, V = 9.0 × 760 ÷ 10 760 = 0.64 V (on). At 60 °C, V = 9.0 × 410 ÷ 10 410 = 0.35 V (off).",
+        "Finding an LDR resistance, sample data: a 12 V supply; a 4.0 kΩ fixed resistor in series with an LDR; the voltage across the fixed resistor is 3.0 V, so across the LDR it is 9.0 V.",
+        "R_LDR = 4.0 kΩ × 9.0 ÷ 3.0 = 12 kΩ, using V₂ ÷ V₁ = R₂ ÷ R₁."
+      ],
+      "tip": "Do a check at the end: put your answer back into the formula and see whether the voltage matches the switch-on voltage."
+    },
+    {
+      "h": "Research brief: the question and judging sources",
+      "b": "The specification asks you to investigate real-world uses of semiconductors using secondary sources, which are sources written by other people. A research brief has a question, a way of judging sources, the key physics, evidence for and against, and a justified conclusion.",
+      "points": [
+        "The question: how have semiconductors changed everyday life, and what are the costs and benefits?",
+        "Judge a source by who wrote it (a manufacturer, a university, a standards body, a news site, an encyclopedia) and its date, and whether it is recent.",
+        "Check what evidence or numbers it gives, and whether it names a primary source (the original data).",
+        "Ask whether the author sells something, and whether two independent sources agree.",
+        "Name kinds of source, such as a university page or a manufacturer's page, rather than websites.",
+        "The key physics: a semiconductor's conductivity can be controlled precisely by doping, by voltage (diode, transistor), by light (LDR, solar cell, LED) and by heat (thermistor)."
+      ],
+      "tip": "State how you judged each source, using the checks above, and name the kind of source."
+    },
+    {
+      "h": "Research brief: benefits of semiconductors",
+      "b": "Each application below uses one of the controls from the key physics, and each is a ready-made piece of evidence for a conclusion.",
+      "points": [
+        "Computers and integrated circuits: a transistor is a switch, and switches are the building blocks of digital circuits. An integrated circuit (a chip) puts a very large number of transistors on one small piece of silicon, which made computers, phones and the internet small, cheap and fast.",
+        "LED lighting: an LED lamp uses much less power than a filament bulb for the same light, lasts longer, and gives off far less heat, so it runs much cooler than a filament bulb. It reduces electricity use and allows displays and screens.",
+        "Solar cells: a solar cell is a large p-n junction. Light frees electron–hole pairs near the junction, and the field across the depletion layer pushes electrons to the n side and holes to the p side, so a voltage appears and the cell can drive a current.",
+        "A solar cell converts light directly to electrical energy, with no moving parts and no emissions in use.",
+        "Sensors: thermistors (temperature) and LDRs (light) are used in thermostats, fire and frost alarms, automatic lights, and digital cameras and medical equipment.",
+        "Phone chargers and power supplies contain diodes that let current pass one way."
+      ],
+      "tip": "Pick one or two applications and link each to its physics: a transistor as a switch, an LED's recombination, a solar cell's junction."
+    },
+    {
+      "h": "Research brief: costs, Ireland and the conclusion",
+      "b": "A fair brief looks at both sides, then reaches a judgement. Evidence on the cost side is just as important as the benefits.",
+      "points": [
+        "Making chips needs very large amounts of energy and very pure materials. Say this as a point to check in a named kind of source, without giving figures.",
+        "Electronic devices become waste (e-waste) containing materials that need careful recycling. Mining the materials has environmental costs, and devices can be replaced too often.",
+        "Ireland connection: a large semiconductor (microchip) manufacturing plant (Intel) operates in Leixlip, Co. Kildare.",
+        "Cross-cutting themes: Technology (computing, communications, medical devices), Health (medical sensors and monitors), and Sustainability (energy saving by LEDs and solar generation, against the costs of manufacture and waste).",
+        "Conclusion pattern: state a judgement, for example that semiconductors bring large energy and convenience benefits but their manufacture and waste must be managed.",
+        "Support the judgement with two pieces of evidence from named kinds of source, and say what you could not check."
+      ],
+      "tip": "Include one benefit and one cost, and end with a clear judgement. Don't quote figures you can't source."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Thermistor", "definition": "A resistor made of semiconductor material whose resistance changes significantly with temperature." },
+    { "term": "NTC thermistor", "definition": "The usual type of thermistor, whose resistance falls as its temperature rises." },
+    { "term": "LDR (light-dependent resistor)", "definition": "A semiconductor resistor whose resistance is high in the dark and falls as the light falling on it gets brighter." },
+    { "term": "LED (light-emitting diode)", "definition": "A diode that emits light when current flows through it in forward bias, as electrons and holes recombine at the junction." },
+    { "term": "Photon", "definition": "A packet of light energy, released when an electron and a hole recombine in an LED." },
+    { "term": "Transistor", "definition": "A three-terminal semiconductor device (collector, base, emitter) in which a small base voltage controls a larger current from collector to emitter." },
+    { "term": "Collector, base and emitter", "definition": "The three terminals of a bipolar n–p–n transistor, where the base is the thin p-type middle layer." },
+    { "term": "Electronic switch", "definition": "A transistor used so that a small base voltage turns a larger current on or off, with no moving parts." },
+    { "term": "Integrated circuit", "definition": "A chip that puts a very large number of transistors on one small piece of silicon." },
+    { "term": "Voltage-divider formula", "definition": "For two resistors R₁ and R₂ in series across a supply V, the voltage across R₂ is V₂ = V × R₂ ÷ (R₁ + R₂)." },
+    { "term": "E-waste", "definition": "Discarded electronic devices, which contain materials that need careful recycling." },
+    { "term": "Secondary source", "definition": "A source written by someone else, such as a university page or an encyclopedia, as opposed to data you collected yourself." }
+  ],
+  "factCards": [
+    { "term": "Thermistor: how resistance varies with temperature (NTC)", "definition": "Resistance falls as temperature rises, steeply at low temperature and more slowly at high temperature." },
+    { "term": "Why a thermistor's resistance falls when warmed", "definition": "More bound electrons break free, so there are more electron–hole pairs; more carriers means a larger current for the same voltage, so the resistance falls." },
+    { "term": "Thermistor versus metal wire", "definition": "A metal's resistance rises with temperature (more collisions, same number of electrons); a thermistor's falls (more carriers)." },
+    { "term": "Uses of a thermistor", "definition": "A thermometer, a thermostat, a temperature alarm, and circuits that switch a heater or fan on or off at a set temperature." },
+    { "term": "LDR: resistance in dark and light", "definition": "High in the dark and low in bright light, because light frees electron–hole pairs." },
+    { "term": "Uses of an LDR", "definition": "Automatic street and security lights, light meters, and light-sensing alarms." },
+    { "term": "How an LED produces light", "definition": "In forward bias, electrons from the n side cross the junction and recombine with holes; each recombination releases a photon." },
+    { "term": "Series resistor for an LED: formula", "definition": "R = (supply voltage − voltage across the LED) ÷ current wanted; the resistor limits the current and prevents damage." },
+    { "term": "Sample data: 9.0 V supply, LED 2.0 V, 10 mA", "definition": "R = (9.0 − 2.0) ÷ 0.010 = 700 Ω." },
+    { "term": "LED versus filament bulb", "definition": "An LED wastes much less energy as heat and lasts longer; sample data: an 8 W LED gives the light of a 50 W filament lamp, saving 151 200 J in one hour." },
+    { "term": "Structure of a bipolar transistor", "definition": "Three layers n–p–n: collector (n), a thin base (p) and emitter (n); the symbol has an arrow on the emitter." },
+    { "term": "Transistor off and on", "definition": "Off when the base–emitter voltage is below about 0.6 V (silicon), like an open switch; on at about 0.6 V or more, like a closed switch." },
+    { "term": "Voltage across two resistors in series: ratio", "definition": "V₂ ÷ V₁ = R₂ ÷ R₁, and V₂ = V × R₂ ÷ (R₁ + R₂)." },
+    { "term": "Where to place an LDR to switch on in the dark", "definition": "In the lower position: dark gives high resistance, so a high voltage across it and at the base." },
+    { "term": "Where to place an NTC thermistor to switch on when hot", "definition": "In the upper position; to switch on when cold, put it in the lower position." },
+    { "term": "Sample data: thermistor switch-on resistance", "definition": "9.0 V supply, 10 kΩ above, thermistor below, switch-on at 0.6 V: R = 6000 ÷ 8.4 = 714 Ω." },
+    { "term": "First transistor", "definition": "Demonstrated in 1947 at Bell Laboratories in the USA by Bardeen, Brattain and Shockley, who shared the 1956 Nobel Prize in Physics." },
+    { "term": "How a solar cell works", "definition": "Light frees electron–hole pairs near a large p-n junction; the field across the depletion layer pushes electrons to the n side and holes to the p side, producing a voltage." },
+    { "term": "Costs of semiconductor technology", "definition": "Chip making needs a lot of energy and very pure materials; e-waste needs careful recycling; mining has environmental costs; devices may be replaced too often." }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Explain why the resistance of a thermistor decreases when its temperature rises and why a metal wire behaves differently. Sketch the graph of resistance against temperature for the thermistor.",
+      "model": "A thermistor is made of semiconductor material. When its temperature rises, more bound electrons gain enough energy to break free, so the number of electron–hole pairs, the charge carriers, increases. More carriers means a larger current for the same voltage, so the resistance falls. The lattice vibrations also increase, but the rise in the number of carriers is the bigger effect. In a metal wire the number of free electrons hardly changes. The greater lattice vibration causes more collisions, so the resistance rises with temperature. Graph: resistance on the vertical axis against temperature on the horizontal axis, a curve that falls steeply at low temperature and flattens at high temperature."
+    },
+    {
+      "marks": 10,
+      "prompt": "A student wants an LED that comes on when it is dark. Draw a circuit using a transistor, an LDR, a fixed resistor, an LED with a series resistor and a 9 V supply, and explain how it works.",
+      "model": "Circuit: the 9 V supply positive goes to a fixed resistor above and the LDR below, in series to 0 V, with the base of the transistor connected to the junction between them. The collector is connected to the supply positive through the LED and its series resistor, with the LED the right way round, and the emitter is connected to 0 V. In the dark the LDR has a high resistance. The two resistors are in series, so the voltage is shared in proportion to their resistances, and the LDR in the lower position takes a larger share. When the voltage across the LDR, which is the base voltage, reaches about 0.6 V the transistor switches on. Current then flows from collector to emitter through the LED, which lights. In the light the LDR's resistance is low, the base voltage is below 0.6 V and the transistor is off. The series resistor limits the current to protect the LED, R = (supply voltage − voltage across the LED) ÷ current wanted."
+    },
+    {
+      "marks": 9,
+      "prompt": "A 9.0 V supply is connected across a 5.0 kΩ fixed resistor in series with a thermistor. The voltage across the fixed resistor is 3.0 V. Calculate the resistance of the thermistor. A transistor connected across the thermistor switches on when the voltage across the thermistor is 6.0 V or more. Is the transistor on? The thermistor is then warmed. Say, with a reason, whether the transistor stays on.",
+      "model": "The voltage across the thermistor is 9.0 − 3.0 = 6.0 V. The resistors are in series, so V₂ ÷ V₁ = R₂ ÷ R₁, which gives R = 5.0 × 6.0 ÷ 3.0 = 10 kΩ. The voltage across the thermistor is exactly 6.0 V, so the transistor is just on. Warming the thermistor lowers its resistance, because more electron–hole pairs form. In the series circuit its share of the supply voltage therefore falls below 6.0 V, so the transistor switches off."
+    },
+    {
+      "marks": 8,
+      "prompt": "Compare an LED lamp with a filament bulb for home lighting. Use the data: the LED lamp has a power of 8 W and gives the same light as a 50 W filament bulb. Calculate the energy saved in one hour and describe how an LED produces light.",
+      "model": "An LED converts a larger share of its electrical energy into light and wastes much less as heat, so for the same light it needs much less power, and it lasts longer. In one hour the energy used is 8 × 3600 = 28 800 J for the LED and 50 × 3600 = 180 000 J for the filament lamp. The saving is 151 200 J, about 6 times less power. This helps sustainability by lowering the demand on generating stations, and an LED lamp has a much cooler surface. An LED is a forward-biased p-n junction. Electrons from the n side cross the junction and recombine with holes from the p side, and each recombination releases energy as a photon of light. The colour depends on the semiconductor material."
+    },
+    {
+      "marks": 12,
+      "prompt": "Use two kinds of source to evaluate the claim that semiconductors have revolutionised daily life. Include one benefit and one cost, and state how you judged the sources.",
+      "model": "Question: how have semiconductors changed everyday life, and what are the costs and benefits? Sources: I used a university page and a manufacturer's page. I judged them by who wrote them, how recent they were, whether they gave evidence and named a primary source, whether the author was selling something, and whether the two independent sources agreed. Key physics: a semiconductor's conductivity can be controlled precisely by doping, by voltage, by light and by heat. Benefit: a transistor is a switch, and an integrated circuit puts a very large number of transistors on one small piece of silicon, which made computers, phones and the internet small, cheap and fast. An LED lamp also uses much less power than a filament bulb for the same light, which reduces electricity use. Cost: making chips needs very large amounts of energy and very pure materials, and devices become e-waste that needs careful recycling. Conclusion: semiconductors bring large energy and convenience benefits, but their manufacture and waste must be managed. I could not check figures for energy use or waste quantities."
+    }
+  ]
+}

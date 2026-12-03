@@ -1,0 +1,382 @@
+TARGET phy7-s3: 3. Conservation of energy
+[phy7-s3.0.b] Energy changes form constantly, but the total never changes. This one principle lets you predict speeds and heights without working out forces.
+[phy7-s3.0.0] The principle of conservation of energy: energy cannot be created or destroyed. It can only be changed from one form to another, or transferred from one object to another.
+[phy7-s3.0.1] The total amount of energy of an isolated system (one that exchanges nothing with its surroundings) stays constant.
+[phy7-s3.0.2] Energy forms are transformed in everyday devices. The forms are kinetic, gravitational potential, elastic potential, heat, sound, light, electrical, chemical and nuclear. Examples are a falling object, a battery and a bulb, and a wind turbine.
+[phy7-s3.0.3] Work done is the energy transferred. So the work done by the resultant force equals the change in kinetic energy, and the work done in lifting equals the increase in gravitational potential energy.
+[phy7-s3.1.b] When only gravity and elastic forces do work, kinetic and potential energy trade places and their sum stays fixed. This is the case most calculations use.
+[phy7-s3.1.0] Mechanical energy = E_k + E_P (gravitational and elastic). When only gravity and elastic forces do work, with no friction or air resistance, the mechanical energy stays constant.
+[phy7-s3.1.1] So the loss in E_P equals the gain in E_k. In symbols, ½mu² + mgh₁ = ½mv² + mgh₂, where u is the starting speed, v is the final speed, and h₁ and h₂ are the starting and final heights.
+[phy7-s3.1.2] The mass cancels in the frictionless case: mgh = ½mv² gives v = √(2gh).
+[phy7-s3.1.3] This is the same as for free fall from rest through a height h (v² = u² + 2as). The speed depends only on the vertical drop h, not on the mass or the shape of the path.
+[phy7-s3.1.4] A heavier ball therefore does not reach the bottom faster, ignoring air resistance. The speed at a given height is the same whatever the path, though the direction of motion and the time taken do depend on the path.
+[phy7-s3.2.b] In real situations, some mechanical energy always escapes. The energy is not destroyed, though: it changes into a less useful form.
+[phy7-s3.2.0] When friction or air resistance acts, mechanical energy is not conserved. Some of it is transferred to the surroundings as heat (and sound), so the final kinetic energy is less than the potential energy lost.
+[phy7-s3.2.1] The total energy, including the heat, is still conserved. Energy is never lost; it becomes less useful.
+[phy7-s3.2.2] The loss in mechanical energy equals the work done against the friction force: friction force × distance along the surface.
+[phy7-s3.2.3] Don't apply conservation of mechanical energy when friction or air resistance matters unless you include the energy converted to heat.
+[phy7-s3.3.b] Two simple cases show the exchange between kinetic and potential energy clearly. In both, the energy at the top is all potential and at the bottom all kinetic.
+[phy7-s3.3.0] A falling or thrown object: on the way up E_k becomes E_P, and on the way down E_P becomes E_k.
+[phy7-s3.3.1] At the highest point v = 0, so all the energy is E_P. Just before landing all the energy is E_k, if the zero of E_P is the ground.
+[phy7-s3.3.2] A pendulum: at the top of the swing all the energy is E_P, because the speed is zero. At the bottom all of it is E_k and the speed is a maximum.
+[phy7-s3.3.3] The bob rises to the same height on the other side if nothing is lost. It eventually stops because of air resistance and friction at the pivot, which turn the energy into heat.
+[phy7-s3.3.4] Diagram: energy bars for a pendulum at the top, middle and bottom. Show E_P, E_k and their sum, which is a horizontal line (conserved). Draw a second version with friction, where the sum falls and an extra bar is labelled heat.
+[phy7-s3.4.b] Because only heights matter, the shape of a track or the path of an athlete does not change the energy accounting.
+[phy7-s3.4.0] A roller coaster or a slide: the car or person speeds up as it drops and slows as it rises. With no friction, its speed at any point depends on the vertical height lost or gained, not on the track's shape.
+[phy7-s3.4.1] The first hill must be the highest, because energy is lost to friction and air resistance as the car goes round.
+[phy7-s3.4.2] Pole vault and high jump: the kinetic energy of the run-up is changed to elastic potential energy in the pole, then to gravitational potential energy as the athlete rises.
+[phy7-s3.4.3] Some kinetic energy remains at the top, because the athlete is still moving horizontally.
+[phy7-s3.4.4] A mass on a spring or an elastic cord, in words only: gravitational potential energy changes to kinetic energy and then to elastic potential energy when a bungee cord stretches.
+[phy7-s3.4.5] At the lowest point the speed is zero and the elastic energy is a maximum. The total of the three forms stays constant when no energy is lost.
+[phy7-s3.5.b] The same principle explains how machines produce useful energy and why some of the input is always wasted.
+[phy7-s3.5.0] A hydroelectric station: the gravitational potential energy of the water in the reservoir changes to kinetic energy as it falls. It then drives a turbine and generator, which give electrical energy. Some energy is lost as heat and sound.
+[phy7-s3.5.1] Worked example (sample data): 1.0 × 10⁶ kg of water falls through 50 m. The gravitational energy released is 1.0 × 10⁶ × 9.8 × 50 = 4.9 × 10⁸ J.
+[phy7-s3.5.2] A wind turbine: the kinetic energy of the wind is partly transferred to the turbine, so the air leaving has less kinetic energy (the wind is slower after it). The rest becomes electrical energy and heat.
+[phy7-s3.5.3] Braking: the kinetic energy of a moving vehicle is changed to heat in the brakes and tyres.
+[phy7-s3.6.b] The investigation tests whether the gravitational potential energy a trolley loses rolling down a ramp equals the kinetic energy it gains.
+[phy7-s3.6.0] Aim: to investigate whether the gravitational potential energy lost by a trolley rolling down a ramp equals the kinetic energy it gains, which tests conservation of energy.
+[phy7-s3.6.1] The independent variable (the one you change) is the vertical height h from which the trolley is released from rest, changed by moving the top of the ramp.
+[phy7-s3.6.2] The dependent variable (the one you measure) is the speed v at the bottom, found from a light gate.
+[phy7-s3.6.3] Control variables: the mass of the trolley, the ramp surface, the width of the card, the position of the light gate at the bottom of the ramp, and the release from rest with no push.
+[phy7-s3.7.b] A light gate and timer measure the speed of the trolley at the bottom, using a card of known width.
+[phy7-s3.7.0] Apparatus: a runway or ramp with an adjustable slope (books or a stand hold the top end); a low-friction trolley; a card of known width d fixed on top of the trolley so it passes through the light gate.
+[phy7-s3.7.1] Apparatus, continued: a light gate connected to a timer (or data logger) at the bottom; a metre stick; a balance to find the mass m of the trolley and card; and a buffer or sandbox at the end.
+[phy7-s3.7.2] Safety: keep fingers and feet out of the trolley's path, because it can hit them. Use a buffer or a box to stop the trolley and keep the runway secure.
+[phy7-s3.7.3] Keep the floor free of masses and cables, so no one trips.
+[phy7-s3.7.4] Diagram: the inclined ramp with the trolley at the top. Mark the vertical height h of the release point above the bottom with a vertical dashed line, not the distance along the slope.
+[phy7-s3.7.5] Diagram, continued: show the light gate at the bottom with the card passing through, the timer, and the stop buffer. Label m, h, d and the light gate.
+[phy7-s3.8.b] The method releases the trolley from several heights and compares the energy lost with the energy gained at each one.
+[phy7-s3.8.0] 1. Measure the mass m of the trolley with a balance and the width d of the card with a ruler.
+[phy7-s3.8.1] 2. Set up the ramp with a gentle slope and put the light gate at the bottom.
+[phy7-s3.8.2] 3. Measure the vertical height h of the release point above the level of the card at the light gate.
+[phy7-s3.8.3] 4. Release the trolley from rest at the marked point, without a push. Read the time t for which the card blocks the light gate.
+[phy7-s3.8.4] 5. Calculate the speed at the bottom, v = d/t. This is the average speed over the card width, close to the speed at the gate.
+[phy7-s3.8.5] 6. Repeat for the same h at least three times and take the mean t.
+[phy7-s3.8.6] 7. Raise the ramp to a new h, keeping the same distance of the gate from the bottom, and repeat for about five heights.
+[phy7-s3.8.7] 8. For each h calculate the loss in potential energy mgh and the gain in kinetic energy ½mv².
+[phy7-s3.9.b] The results table and a graph of v² against h show how closely the trolley's energy is conserved and how much is lost to friction.
+[phy7-s3.9.0] Table columns: height h (m); time t (s); speed v = d/t (m s⁻¹); v² (m² s⁻²); loss in E_P = mgh (J); gain in E_k = ½mv² (J); (E_k gain ÷ E_P loss) × 100 (%).
+[phy7-s3.9.1] Sample data: m = 0.50 kg and d = 0.050 m. At h = 0.05, 0.10, 0.15, 0.20 and 0.25 m the loss in E_P = mgh is 0.245, 0.490, 0.735, 0.980 and 1.225 J.
+[phy7-s3.9.2] Measured speeds (sample data) are 0.96, 1.36, 1.67, 1.93 and 2.15 m s⁻¹, so v² = 0.92, 1.85, 2.79, 3.72 and 4.62 m² s⁻². The gain in E_k = ½mv² is 0.230, 0.462, 0.697, 0.931 and 1.156 J, which is 94%, 94%, 95%, 95% and 94% of the E_P lost.
+[phy7-s3.9.3] Compare the two energy columns for each h. They would be equal if energy were conserved, and E_k is slightly smaller because of friction and air resistance.
+[phy7-s3.9.4] Plot v² against h. The points lie on a straight line through the origin, since v² = 2gh. If energy is exactly conserved the gradient is 2g = 19.6 m s⁻².
+[phy7-s3.9.5] The sample gradient is (4.62 − 0.92)/(0.25 − 0.05) = 3.70/0.20 = 18.5 m s⁻², which is 94% of 19.6. A gradient slightly smaller than 19.6 shows some mechanical energy goes to heat.
+[phy7-s3.9.6] At h = 0.25 m the energy converted to heat and sound is 1.225 − 1.156 = 0.069 J, about 5.7% of the potential energy lost.
+[phy7-s3.9.7] Diagram: a graph of v² (m² s⁻²) vertical against h (m) horizontal. Show the points, the best-fit line through the origin, and a dashed line of gradient 2g for comparison.
+[phy7-s3.10.b] Every source of error in the ramp experiment either removes energy from the trolley or makes the speed or height reading inaccurate. Each has a matching improvement.
+[phy7-s3.10.0] Friction takes some energy, so use a low-friction trolley or an air track. The trolley's wheels also turn, which takes a small amount of the energy, so a small part of the energy is in the rotation of the wheels.
+[phy7-s3.10.1] Air resistance also takes energy, so the kinetic energy gained is always slightly less than the potential energy lost.
+[phy7-s3.10.2] The average speed over the card is not the exact speed at the gate. Use a narrower card to get closer to it.
+[phy7-s3.10.3] Measuring h to the wrong point gives errors. Measure vertically from the same reference point to the centre of the card at the gate. Read the metre stick straight on to avoid parallax.
+[phy7-s3.10.4] Timer resolution and reading the mass on the balance also limit accuracy. Improve with more heights, repeated timings and a good best-fit line.
+[phy7-s3.10.5] Other set-ups give the same result. A pendulum bob swinging through a light gate at the bottom (h is the vertical rise of the bob from the lowest point), and a freely falling object timed through a light gate (v² = 2gh, the same relation).
+[phy7-s3.11.b] Secondary data are data collected by someone else. You test the same claim, that no energy is lost, using their numbers.
+[phy7-s3.11.0] Check the units and convert them to SI. For each row, calculate mgh and ½mv², or plot v² against h, and compare the numbers. Show the working in a table.
+[phy7-s3.11.1] Calculate the percentage of the energy accounted for. Find the gradient and compare it with 2g = 19.6 m s⁻². Comment on what the difference tells you about friction.
+[phy7-s3.11.2] Judge the quality of the data by the number of readings, the instrument resolution, repeats and the source.
+[phy7-s3.11.3] The claim to test is ΔE_k = −ΔE_P, which says no energy is lost. The data support it if the two columns agree within the uncertainty.
+[phy7-s3.11.4] The data show energy loss if E_k is systematically less than the E_P lost. A shortfall of a similar percentage at each h is a sign of friction or air resistance.
+[phy7-s3.12.b] A fixed method turns any energy question into one equation. Choose the start and end positions, then equate the energies.
+[phy7-s3.12.0] 1. Pick two positions, the start and the end. 2. List the energy forms at each. 3. Write the energy equation: E at the start = E at the end, plus the heat if there is friction.
+[phy7-s3.12.1] 4. Cancel the mass where possible. 5. Solve and give the answer with the unit.
+[phy7-s3.12.2] Speed at the bottom of a drop or slope with no friction: ½mv² = mgh, so v = √(2gh). Sample data: a drop of 2.0 m gives v = √(2 × 9.8 × 2.0) = √39.2 = 6.3 m s⁻¹.
+[phy7-s3.12.3] Greatest height of an object thrown upwards at u: ½mu² = mgh, so h = u²/2g. Sample data: u = 12 m s⁻¹ gives h = 12²/(2 × 9.8) = 144/19.6 = 7.3 m. This matches v² = u² + 2as with v = 0 and a = −g.
+[phy7-s3.12.4] Speed of a pendulum bob at the bottom: ½mv² = mgh. Sample data: raised 0.20 m, v = √(2 × 9.8 × 0.20) = √3.92 = 2.0 m s⁻¹.
+[phy7-s3.12.5] With a starting speed: ½mu² + mgh₁ = ½mv² + mgh₂. Sample data: a 0.50 kg stone is thrown horizontally at 6.0 m s⁻¹ from a height of 10 m.
+[phy7-s3.12.6] In the same example, v² = 6.0² + 2 × 9.8 × 10 = 36 + 196 = 232, so v = 15 m s⁻¹ on landing. The speed is the same whatever the angle of throw.
+[phy7-s3.12.7] A past-paper style question found the speed of a slider at the bottom from the height of the platform, using mgh = ½mv².
+[phy7-s3.13.b] When friction acts, the energy equation needs an extra term for the energy converted to heat, which is the work done against friction.
+[phy7-s3.13.0] Initial energy = final energy + work against friction. For example, mgh = ½mv² + F_f × (distance travelled along the slope). So the friction force F_f = (mgh − ½mv²)/distance.
+[phy7-s3.13.1] Worked example (sample data): a block of mass 2.0 kg slides from rest down a rough slope 3.0 m long, with a vertical drop of 1.5 m, and reaches the bottom at 4.0 m s⁻¹.
+[phy7-s3.13.2] E_P lost = 2.0 × 9.8 × 1.5 = 29.4 J. E_k gained = ½ × 2.0 × 4.0² = 16 J.
+[phy7-s3.13.3] Energy converted to heat = 29.4 − 16 = 13.4 J, which is the work done against friction.
+[phy7-s3.13.4] The friction force = 13.4/3.0 = 4.5 N (to 2 s.f.). Here the distance is the length along the slope, 3.0 m, not the height.
+[phy7-s3.14.b] When a spring is part of the problem, its stored energy ½ks² joins the equation. This is Higher Level only.
+[phy7-s3.14.0] A spring-loaded launcher: the elastic potential energy ½ks² of a compressed spring becomes the kinetic energy ½mv² of the object on a smooth horizontal surface, so v = s√(k/m).
+[phy7-s3.14.1] Worked example (sample data): a spring with k = 200 N m⁻¹ compressed 0.10 m launches a 0.050 kg ball. ½ks² = ½ × 200 × 0.10² = 1.0 J = ½mv², so v² = 2 × 1.0/0.050 = 40 and v = 6.3 m s⁻¹ (to 2 s.f.).
+[phy7-s3.14.2] A mass dropped onto a spring, or a bungee jump: all the energy at the lowest point is elastic and gravitational, so mgh + ½mu² = ½ks². Solve for the compression or the speed.
+[phy7-s3.14.3] Worked example (sample data): a 0.50 kg ball is dropped from rest 0.80 m above a vertical spring (k = 98 N m⁻¹) and compresses it by s before it stops. Taking the lowest point as the zero, mg(0.80 + s) = ½ks².
+[phy7-s3.14.4] This gives 4.9(0.80 + s) = 49s², so 10s² − s − 0.80 = 0. Then s = (1 + √(1 + 32))/20 = (1 + 5.745)/20 = 0.337 m (3 s.f.).
+[phy7-s3.15.b] Examiners also ask why things happen. The answer is usually that energy changes form, and that some becomes heat and sound.
+[phy7-s3.15.0] The second hill on a roller coaster is lower because some mechanical energy has been turned into heat by friction and air resistance, so the car cannot rise as high as the start.
+[phy7-s3.15.1] A bouncing ball rises to less than its starting height each time, because some energy goes to heat and sound in each impact.
+[phy7-s3.15.2] A car's stopping distance quadruples if its speed doubles, because the kinetic energy to be removed, ½mv², quadruples.
+[phy7-s3.15.3] A perpetual-motion machine cannot work, because it would have to create energy. Some energy is always converted to heat.
+[phy7-s3.15.4] The energy method is simpler than Newton's laws. It uses scalars and only the start and end heights, so the shape of the track and the direction of motion need not be worked out.
+[phy7-s3.15.5] Devices waste energy as heat, so the useful output is less than the input, but the total is conserved. This is the link to sustainability: wasted heat energy is spread into the surroundings.
+
+CANDIDATES phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy7-s1: 1. Stretching, compressing and Hooke's law
+[phy7-s1.0.b] A force can change the shape or size of an object. Springs are the standard example because their change in length is easy to see and measure.
+[phy7-s1.0.0] To stretch an object, forces pull on its ends. To compress it, forces push on its ends. A stretched object is said to have an extension, and a compressed one a compression.
+[phy7-s1.0.1] The natural length is the length of a spring (or other object) when no stretching or compressing force acts on it. It is the reference every measurement starts from.
+[phy7-s1.0.2] The extension (or compression) s is the change in length, in metres. For a stretch, s = (new length) − (natural length). For a compression, s = (natural length) − (new length).
+[phy7-s1.0.3] Always subtract: s is a change in length, not the whole length. A spring of natural length 0.250 m stretched to 0.310 m has s = 0.060 m, not 0.310 m.
+[phy7-s1.0.4] Everyday objects that stretch or compress include the spring in a newton balance (its scale is read from the stretch), a pen spring, car suspension springs, a trampoline, a mattress and a bungee cord.
+[phy7-s1.1.b] When the stretching force is removed, some objects go back to their original shape and some do not. The difference decides whether a spring can be used again and again.
+[phy7-s1.1.0] An elastic object returns to its original shape and size when the force is removed, for example a steel spring or a rubber band within its limit.
+[phy7-s1.1.1] A plastic change stays after the force is removed, for example modelling clay, or a spring pulled so far that it stays longer.
+[phy7-s1.1.2] A stretched or compressed object pulls or pushes back on whatever is deforming it, towards its natural length. This is the restoring force.
+[phy7-s1.1.3] A spring hung with a mass is stretched until the upward pull of the spring equals the weight of the mass, and then the mass hangs at rest. This is why mg = ks is used in problems.
+[phy7-s1.2.b] Hooke's law links the force on a spring to how far the spring stretches or compresses. It is the simplest rule for how elastic objects behave.
+[phy7-s1.2.0] Hooke's law: the restoring force exerted by an elastic object is directly proportional to its displacement (its extension or compression) from its natural length, as long as the limit of proportionality is not exceeded.
+[phy7-s1.2.1] An equivalent statement is that the extension is directly proportional to the applied force. Doubling the force doubles the extension, and the same holds for compression of a coil spring.
+[phy7-s1.2.2] In symbols, F = −ks. F is the restoring force the object exerts, s is the displacement from the natural length and k is the spring constant.
+[phy7-s1.2.3] The minus sign is about direction: the force opposes the displacement. A stretched spring pulls back and a compressed spring pushes back out.
+[phy7-s1.2.4] In calculations use the size, F = ks, and state the direction in words, for example directed towards the natural length. Do not use the minus sign to give a negative size.
+[phy7-s1.3.b] The constant in Hooke's law tells you how stiff a particular spring is. Two springs of the same length can have very different values.
+[phy7-s1.3.0] The spring constant k (also called the force constant or elastic constant) is k = F/s. It is the force needed per metre of extension.
+[phy7-s1.3.1] Its unit is the newton per metre, N m⁻¹. It is not N and not m. A value in N cm⁻¹ must be converted, because 1 N cm⁻¹ = 100 N m⁻¹.
+[phy7-s1.3.2] A large k means a stiff spring, which needs a big force for each metre of stretch. A small k means an easily stretched spring.
+[phy7-s1.3.3] The value of k depends on the spring itself (its material and shape), not on how far it is stretched, so it stays the same for any extension below the limit.
+[phy7-s1.3.4] Worked example (sample data): a force of 8.0 N extends a spring by 0.020 m. k = F/s = 8.0/0.020 = 400 N m⁻¹.
+[phy7-s1.4.b] Plotting force against extension shows at a glance whether an object obeys Hooke's law and where the law stops working.
+[phy7-s1.4.0] Plot force F in N on the vertical axis and extension s in m on the horizontal axis. For a spring obeying Hooke's law the graph is a straight line through the origin, and its gradient is k.
+[phy7-s1.4.1] A graph of extension against force has gradient 1/k. A graph of force against length is also a straight line, but it does not pass through the origin, because force is proportional to the extension, not the length.
+[phy7-s1.4.2] The limit of proportionality is the point beyond which the line bends. After it, F is no longer proportional to s and Hooke's law no longer applies.
+[phy7-s1.4.3] The elastic limit is the point beyond which the object does not return to its original length when the force is removed, because it has been permanently deformed. For a metal spring the two limits are close together.
+[phy7-s1.4.4] A graph that curves does not disprove Hooke's law. It shows the limit of proportionality has been passed, so the law applies only to the part below it.
+[phy7-s1.4.5] Not all stretchable objects obey Hooke's law. A rubber band gives a curved force–extension graph, so its extension is not proportional to the force.
+[phy7-s1.4.6] Diagram: force–extension graph, F (N) vertical, s (m) horizontal. Straight line from the origin labelled Hooke's law region, gradient = k. Line bending away at a point labelled limit of proportionality. Second, curved line labelled rubber band.
+[phy7-s1.5.b] This investigation tests whether the extension of a spring is directly proportional to the force applied. A clear aim and a fair test are the first things to describe.
+[phy7-s1.5.0] Aim: to investigate how the extension (or compression) of a spring depends on the force applied, and so to verify Hooke's law and find the spring constant k. The question tested is whether extension is directly proportional to force.
+[phy7-s1.5.1] The independent variable (the one you change) is the force F, which is the weight of the masses hung on the spring, F = mg.
+[phy7-s1.5.2] The dependent variable (the one you measure) is the extension s.
+[phy7-s1.5.3] Control variables (kept the same): the same spring, the same ruler and zero position, the same starting point for the length, and the same temperature, because heating a spring could change its stiffness.
+[phy7-s1.6.b] The set-up hangs a spring from a clamp and measures its length with a vertical ruler as masses are added.
+[phy7-s1.6.0] Apparatus: a retort stand with boss and clamp, fixed to the bench with a G-clamp so it cannot topple; a steel coil spring; a mass hanger; slotted masses (for example 50 g each); and a metre stick or 30 cm ruler with a millimetre scale, held vertically beside the spring.
+[phy7-s1.6.1] Also use a small marker, such as a pin or a strip of card, fixed to the bottom of the spring as a pointer; a set square to read straight across; and a box or cushion on the bench below to catch falling masses.
+[phy7-s1.6.2] Slotted masses of 50 g are a typical choice, not a requirement. Any set that gives about six increments in the straight region works.
+[phy7-s1.6.3] Safety: wear safety glasses, because a spring or mass can fly off or snap back. Keep feet away from under the masses and handle the masses carefully.
+[phy7-s1.6.4] Do not overload the spring. Stop at the largest load recommended for it, so the spring is not permanently stretched.
+[phy7-s1.6.5] Diagram: stand and clamp holding the spring at the top; mass hanger with masses at the bottom; vertical ruler beside the spring; pointer on the bottom coil level with the scale; box beneath. Label each item and mark the length L from the clamp to the pointer.
+[phy7-s1.7.b] The method adds one mass at a time and records the length each time. Reading the ruler carefully at each step is what makes the results reliable.
+[phy7-s1.7.0] 1. Hang the spring from the clamp with the hanger attached and read the ruler at the pointer. This reading is L₀. The hanger's own weight takes the slack out of the coils, so L₀ is the starting reading and only differences in length matter.
+[phy7-s1.7.1] 2. Add a 50 g mass and wait for the spring to stop oscillating. Read the ruler at the pointer with your eye level with the pointer, and record the length L.
+[phy7-s1.7.2] 3. Add 50 g at a time, up to about six masses (about 0.3 kg), recording L each time.
+[phy7-s1.7.3] 4. Remove the masses one at a time and read L again each time. This checks that the spring returns to the same reading, which shows it is elastic, and gives two readings to average.
+[phy7-s1.7.4] 5. Calculate F = mg for the added masses (g = 9.8 m s⁻²) and s = L − L₀ for each.
+[phy7-s1.7.5] 6. Plot F against s, draw the line of best fit and find its gradient.
+[phy7-s1.7.6] 7. Optional: with a spare spring or the teacher's permission, keep adding masses until the graph begins to curve, to find the limit of proportionality.
+[phy7-s1.8.b] Compression is investigated in the same way, but the spring stands upright and the masses push it down.
+[phy7-s1.8.0] Stand an open-coil compression spring upright on the bench with a light flat platform, such as a card or lid, on top. Measure its natural height with a ruler.
+[phy7-s1.8.1] Add one mass at a time to the platform and measure the compressed height each time. The compression s = natural height − compressed height, and F = mg.
+[phy7-s1.8.2] Plot F against s exactly as for stretching. A spring made to be stretched, with its coils touching, cannot be compressed, so choose an open-coil spring.
+[phy7-s1.9.b] The results table and graph turn the readings into a spring constant, and the shape of the graph is the evidence for or against Hooke's law.
+[phy7-s1.9.0] Table columns: mass m (kg); force F = mg (N); length L (m); extension s = L − L₀ (m); F/s (N m⁻¹). Convert grams to kilograms and centimetres or millimetres to metres before calculating.
+[phy7-s1.9.1] Sample data for a steel spring with L₀ = 0.100 m: masses 0.050 to 0.250 kg give F = 0.49, 0.98, 1.47, 1.96, 2.45 N, and L = 0.110 to 0.150 m gives s = 0.010, 0.020, 0.030, 0.040, 0.050 m. F/s = 49.0 N m⁻¹ in every row.
+[phy7-s1.9.2] Gradient of the F–s graph = (2.45 − 0.49)/(0.050 − 0.010) = 1.96/0.040 = 49 N m⁻¹, so k = 49 N m⁻¹.
+[phy7-s1.9.3] A straight line through the origin shows F ∝ s, so the spring obeys Hooke's law over the range tested. F/s is nearly constant and close to the gradient.
+[phy7-s1.9.4] A line that is straight but misses the origin points to a zero error, for example in the ruler or the starting reading, not a failure of Hooke's law. A line that bends shows the limit of proportionality has been passed.
+[phy7-s1.9.5] Conclusion: within the range tested the extension was directly proportional to the applied force, so the spring obeys Hooke's law. The spring constant is 49 N m⁻¹. Mention the range and, if seen, the limit of proportionality.
+[phy7-s1.9.6] Other objects: repeat with a rubber band or an elastic cord and plot the same graph. Its graph is curved, so it does not obey Hooke's law, unlike the straight line for the spring.
+[phy7-s1.9.7] Diagram: graph of F (N) vertical against s (m) horizontal. Mark the points, the line of best fit through the origin and a gradient triangle with its rise and run labelled.
+[phy7-s1.10.b] Every measurement has some uncertainty. Good practice reduces it, and you should be able to name each precaution and say why it helps.
+[phy7-s1.10.0] Parallax (reading from the wrong angle) gives a false reading. Read the pointer straight across at eye level, using a set square or a mirror strip behind the scale.
+[phy7-s1.10.1] A reading uncertainty of about ±0.5 mm on a millimetre scale is a larger percentage of a small extension. Use extensions of several centimetres to make this percentage small.
+[phy7-s1.10.2] Wait for the spring to stop oscillating before you read, because a moving pointer cannot be read accurately.
+[phy7-s1.10.3] Check the slotted masses on a balance, because the stated values may be off.
+[phy7-s1.10.4] Do not exceed the limit, or the spring is permanently stretched and later readings are wrong.
+[phy7-s1.10.5] Repeat and average the loading and unloading readings, which reduces random error. Plot a best-fit line rather than joining the points.
+[phy7-s1.10.6] A systematic error, such as a wrongly marked ruler, moves the whole line. A random error scatters the points about it.
+[phy7-s1.11.b] Secondary data are data collected by someone else, such as a textbook, an online data set or another group. You analyse them in the same way as your own readings, and you also judge how good they are.
+[phy7-s1.11.0] 1. Check the units and convert them to SI. 2. Work out F (if masses are given) and s. 3. Calculate F/s for each row. 4. Plot F against s and draw the line of best fit. 5. Find the gradient k.
+[phy7-s1.11.1] Then note the range of forces and whether any point lies off the line, as an outlier or a point past the limit. State the conclusion and its limits.
+[phy7-s1.11.2] To judge the data, look at the number of readings, whether the spring was loaded and unloaded, the size of the smallest division of the instrument compared with the extension, whether the range included the limit, and where the data came from.
+[phy7-s1.11.3] To test a claim such as the spring obeys Hooke's law up to 3.4 N, compare each F/s with the k from the straight part of the graph and work out the percentage difference.
+[phy7-s1.11.4] A difference larger than the agreed tolerance marks the limit of proportionality, so a claim that holds for all points below it is supported and a claim beyond it is not. State any assumption, for example that the spring was within its elastic limit.
+[phy7-s1.11.5] Sample data, same spring as above: 0.350 kg gives F = 3.43 N, s = 0.072 m, F/s = 47.6 N m⁻¹, which is 2.8% below 49. With a 3% tolerance (chosen for this example) that point is just inside it.
+[phy7-s1.11.6] 0.400 kg gives F = 3.92 N, s = 0.088 m, F/s = 44.5 N m⁻¹, which is 9.1% below 49 and outside the tolerance. So the limit of proportionality lies between about 3.4 N and 3.9 N.
+[phy7-s1.12.b] Every problem in this topic uses F = ks, sometimes with F = mg. A fixed method keeps the units and the extension right.
+[phy7-s1.12.0] 1. Write the data in SI units. 2. Find the extension s = (new length) − (natural length). 3. The force is F = ks.
+[phy7-s1.12.1] 4. If a mass hangs at rest from the spring, the force is its weight, so mg = ks. 5. Give the answer with units and, for a force, a direction.
+[phy7-s1.12.2] Do not give a force in kg: a mass of 0.300 kg weighs 0.300 × 9.8 = 2.94 N. Use g = 9.8 m s⁻².
+[phy7-s1.12.3] The force the spring exerts and the force applied to the spring are equal in size and opposite in direction, and the problems use that size.
+[phy7-s1.12.4] Find k from one force and extension, k = F/s. Sample data: natural length 0.250 m and a 0.300 kg mass hanging at rest at 0.310 m. s = 0.060 m, F = 0.300 × 9.8 = 2.94 N, k = 2.94/0.060 = 49 N m⁻¹.
+[phy7-s1.12.5] Find the extension or new length from s = F/k. Same spring with a 0.500 kg mass: F = 4.90 N, s = 4.90/49 = 0.100 m, so the length is 0.250 + 0.100 = 0.350 m. For a compression, subtract s instead.
+[phy7-s1.12.6] Find the force from F = ks. Sample data: a compression spring with k = 2.0 × 10³ N m⁻¹ compressed by 3.0 cm, so s = 0.030 m. F = 2.0 × 10³ × 0.030 = 60 N, pushing back out.
+[phy7-s1.13.b] Some problems compare two loads, find an unknown mass or read k from a graph. Each is the same law used in a slightly different way.
+[phy7-s1.13.0] Two loads on the same spring: F₁/s₁ = F₂/s₂, both equal to k, so s₂ = s₁ × F₂/F₁. This works only if both loads are below the limit.
+[phy7-s1.13.1] Sample data: 8.0 N extends a spring by 0.020 m. A force of 20 N gives s = 0.020 × (20/8.0) = 0.050 m, as long as 20 N is within the limit.
+[phy7-s1.13.2] Find an unknown mass from the stretch it causes: m = ks/g. Sample data: k = 120 N m⁻¹ and s = 0.040 m give m = 120 × 0.040/9.8 = 0.49 kg (to 2 s.f.).
+[phy7-s1.13.3] Read k from the gradient of a force–extension graph. Sample data: a straight line through (0, 0) and (0.080 m, 6.0 N) gives k = 6.0/0.080 = 75 N m⁻¹. For a force of 4.5 N, s = 4.5/75 = 0.060 m.
+[phy7-s1.13.4] Watch the axes of a graph, because the extension may be in cm or mm, and the gradient must be converted to N m⁻¹.
+[phy7-s1.13.5] A newton balance has an evenly spaced scale because extension is proportional to force. The same spring cannot be used beyond its limit, because the reading would be wrong and the spring damaged.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.

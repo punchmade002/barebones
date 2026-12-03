@@ -1,0 +1,347 @@
+{
+  "loId": "phy1-s3",
+  "chapterId": "phy1",
+  "subsection": "3. Error and analysing data",
+  "syllabusRef": "U2 LA, U2.4",
+  "notes": [
+    {
+      "h": "Measurement and uncertainty",
+      "b": "No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.",
+      "points": [
+        "Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.",
+        "Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.",
+        "Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.",
+        "Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.",
+        "The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.",
+        "To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.",
+        "Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.",
+        "For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2."
+      ],
+      "tip": "Exams ask why a larger measured quantity gives a more accurate result: the same uncertainty is a smaller percentage of it. Say it that way."
+    },
+    {
+      "h": "Worked example: mean, half-range and percentage uncertainty",
+      "b": "Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.",
+      "points": [
+        "Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.",
+        "1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.",
+        "2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.",
+        "3. The result is 2.31 ± 0.04 s.",
+        "4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.",
+        "The mean has the units of the readings, so write 2.31 s, not just 'average'."
+      ]
+    },
+    {
+      "h": "Percentage error: two meanings",
+      "b": "The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.",
+      "points": [
+        "Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.",
+        "Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.",
+        "Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.",
+        "Use the meaning the question asks for. If it is unclear, state which one you are calculating."
+      ]
+    },
+    {
+      "h": "Random and systematic error",
+      "b": "Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.",
+      "points": [
+        "Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.",
+        "Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.",
+        "Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.",
+        "Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method."
+      ],
+      "tip": "Random error is not 'human error' or 'mistakes'. A blunder, such as misreading or using the wrong value, should be repeated or removed. Random error is the small unpredictable variation that remains."
+    },
+    {
+      "h": "Spotting and describing errors",
+      "b": "Common sources of error, and how to find and describe them in an answer.",
+      "points": [
+        "Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.",
+        "A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.",
+        "Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.",
+        "To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.",
+        "Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.",
+        "A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it."
+      ]
+    },
+    {
+      "h": "Quality of data: accuracy, precision, repeatability and reproducibility",
+      "b": "These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.",
+      "points": [
+        "Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.",
+        "Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.",
+        "A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.",
+        "Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.",
+        "Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.",
+        "Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.",
+        "To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several."
+      ],
+      "tip": "Reproducibility needs different people or equipment. If a question asks whether a result is accurate, precise or both, compare it with the accepted value first and then look at the spread."
+    },
+    {
+      "h": "Recording and selecting data",
+      "b": "Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.",
+      "points": [
+        "A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).",
+        "Give readings to the same number of decimal places as the instrument's resolution.",
+        "Put repeats in separate columns with the mean, and put the independent variable in the first column.",
+        "Use all valid data. Don't discard a reading only because it does not fit.",
+        "An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.",
+        "Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.",
+        "Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s)."
+      ],
+      "tip": "Don't discard an anomalous point only to make the graph look better."
+    },
+    {
+      "h": "Setting up a graph",
+      "b": "A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.",
+      "points": [
+        "Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.",
+        "Label each axis with the quantity and unit.",
+        "Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.",
+        "Start at zero if the line is to pass through the origin or the intercept is needed.",
+        "Give the graph a title that says what it shows."
+      ],
+      "tip": "In graph questions, label the axes with quantity and unit, plot the points accurately, draw the line of best fit, and choose a scale that fills the paper. Marks are lost for an inappropriate scale."
+    },
+    {
+      "h": "Line of best fit and error bars",
+      "b": "The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.",
+      "points": [
+        "Plot each point accurately as a small cross or dot. Don't join the dots.",
+        "The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.",
+        "It need not pass through any point or the origin unless the model says it should.",
+        "An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit."
+      ]
+    },
+    {
+      "h": "Reading shape, gradient, intercept and area",
+      "b": "The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.",
+      "points": [
+        "A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.",
+        "A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.",
+        "The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.",
+        "A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.",
+        "Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.",
+        "What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.",
+        "Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.",
+        "Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles."
+      ],
+      "tip": "Write the slope formula, take two points far apart on the line, divide, and give the unit. Take the gradient from the line, not from data points that may lie off it, and always include the unit."
+    },
+    {
+      "h": "Interpolation and a worked gradient",
+      "b": "Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.",
+      "points": [
+        "Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.",
+        "Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².",
+        "For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.",
+        "The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻²."
+      ]
+    },
+    {
+      "h": "Rearranging a model to a straight line",
+      "b": "A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.",
+      "points": [
+        "Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.",
+        "y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.",
+        "s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.",
+        "v² = u² + 2as: plot v² against s. The gradient is 2a.",
+        "T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.",
+        "For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.",
+        "A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted."
+      ],
+      "tip": "Forgetting the factor is the commonest numerical error. On s against t² the gradient is ½a, and on v² against s it is 2a."
+    },
+    {
+      "h": "Drawing and justifying conclusions",
+      "b": "A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.",
+      "points": [
+        "State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.",
+        "Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.",
+        "To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.",
+        "Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.",
+        "Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.",
+        "Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.",
+        "To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.",
+        "To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty."
+      ],
+      "tip": "Quote numbers from the table or graph in every answer. For 'verify', show a ratio or product stays constant. For 'evaluate a claim', test two data points and state the difference."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Uncertainty",
+      "definition": "The range within which the true value of a measurement is expected to lie, written as value ± uncertainty with a unit."
+    },
+    {
+      "term": "Resolution",
+      "definition": "The smallest division an instrument can read."
+    },
+    {
+      "term": "Absolute uncertainty",
+      "definition": "The uncertainty expressed in the unit of the measurement, such as ±0.5 mm."
+    },
+    {
+      "term": "Percentage uncertainty",
+      "definition": "The absolute uncertainty divided by the measured value, multiplied by 100."
+    },
+    {
+      "term": "Percentage difference",
+      "definition": "|measured − accepted| ÷ accepted × 100, comparing a measured value with an accepted or predicted one."
+    },
+    {
+      "term": "Error",
+      "definition": "The difference between a measurement and the true value."
+    },
+    {
+      "term": "Random error",
+      "definition": "Unpredictable variation from reading to reading, scattered above and below the true value, reduced by repeating and averaging."
+    },
+    {
+      "term": "Systematic error",
+      "definition": "A consistent shift of all readings in the same direction, not reduced by repeating or averaging."
+    },
+    {
+      "term": "Parallax error",
+      "definition": "An error from reading a scale at an angle, so the pointer seems to be in a different position."
+    },
+    {
+      "term": "Zero error",
+      "definition": "An error from an instrument that does not read zero when it should."
+    },
+    {
+      "term": "Accuracy",
+      "definition": "How close a measured value is to the true (accepted) value."
+    },
+    {
+      "term": "Precision",
+      "definition": "How close repeated measurements are to each other."
+    },
+    {
+      "term": "Repeatability",
+      "definition": "The same person with the same equipment and method getting the same results in repeated trials in a short time."
+    },
+    {
+      "term": "Reproducibility",
+      "definition": "Different people, using different equipment or a different laboratory, getting the same results by following the same method."
+    },
+    {
+      "term": "Anomalous observation",
+      "definition": "A reading that does not fit the pattern, also called an outlier."
+    },
+    {
+      "term": "Line of best fit",
+      "definition": "A smooth line drawn through the middle of the scatter, with roughly equal numbers of points on either side."
+    },
+    {
+      "term": "Error bar",
+      "definition": "A bar through a plotted point showing its uncertainty."
+    },
+    {
+      "term": "Gradient",
+      "definition": "The slope of the line, (y₂ − y₁) ÷ (x₂ − x₁), with unit of y per unit of x."
+    },
+    {
+      "term": "Intercept",
+      "definition": "The value of y where the line crosses the y-axis, when x = 0."
+    },
+    {
+      "term": "Interpolation",
+      "definition": "Reading a value between measured points, which is safer than extrapolation beyond them."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Reading uncertainty of an instrument",
+      "definition": "Analogue scale: ± half the smallest division. Digital reading: ± one in the last digit."
+    },
+    {
+      "term": "Percentage uncertainty: formula and example",
+      "definition": "(absolute uncertainty ÷ measured value) × 100. Sample data: 5.0 cm ± 0.1 cm is 2%; 50.0 cm ± 0.1 cm is 0.2%."
+    },
+    {
+      "term": "Three ways to reduce percentage uncertainty",
+      "definition": "Measure a larger quantity, time many repeats and divide, or use an instrument with finer resolution."
+    },
+    {
+      "term": "Uncertainty from repeats",
+      "definition": "Take the mean and use half the range, (largest − smallest) ÷ 2, when the repeats vary more than the reading uncertainty."
+    },
+    {
+      "term": "Percentage difference from an accepted value",
+      "definition": "|measured − accepted| ÷ accepted × 100. Sample data: 9.6 against 9.8 m s⁻² gives 2.0%."
+    },
+    {
+      "term": "Random versus systematic error",
+      "definition": "Random: scatter, reduced by repeating and averaging. Systematic: a consistent shift, not reduced by repeating; fixed by calibration and zero checks."
+    },
+    {
+      "term": "How a graph shows a systematic error",
+      "definition": "The line of best fit does not pass through the origin when the model says it should, or the points lie consistently on one side of the expected line."
+    },
+    {
+      "term": "Accuracy and precision: the difference",
+      "definition": "Accuracy is closeness to the true value. Precision is closeness of repeats to each other. Results can be precise but not accurate."
+    },
+    {
+      "term": "Repeatability versus reproducibility",
+      "definition": "Repeatability: same person, equipment and method. Reproducibility: different people, equipment or laboratory."
+    },
+    {
+      "term": "Handling an anomalous reading",
+      "definition": "Identify it, check for a cause, repeat if possible, then exclude it with a stated reason or keep it and say it is an outlier. Never remove it silently."
+    },
+    {
+      "term": "Rules for a good graph",
+      "definition": "Independent variable on x, labelled axes with units, a scale that fills the paper, points as crosses or dots, no joining of dots, a smooth line of best fit and a title."
+    },
+    {
+      "term": "How to find a gradient",
+      "definition": "Take two points far apart on the line of best fit (not data points), then (y₂ − y₁) ÷ (x₂ − x₁), and give the unit of y per unit of x."
+    },
+    {
+      "term": "Meaning of a straight line through the origin",
+      "definition": "y is directly proportional to x, y = mx, so doubling x doubles y."
+    },
+    {
+      "term": "Straight-line plots for common models",
+      "definition": "s = ½at²: s against t², gradient ½a. v² = u² + 2as: v² against s, gradient 2a. T² = (4π²/g) l: T² against l, gradient 4π²/g."
+    },
+    {
+      "term": "Area under a graph: units and examples",
+      "definition": "The unit of y times the unit of x. Displacement from a velocity–time graph; work from a force–displacement graph."
+    },
+    {
+      "term": "How to evaluate a claim from data",
+      "definition": "Test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 10,
+      "prompt": "A student measures the time for a trolley to travel 1.00 m, four times, and obtains 2.31, 2.28, 2.35 and 2.30 s. (i) Calculate the mean. (ii) Estimate the uncertainty. (iii) Calculate the percentage uncertainty.",
+      "model": "(i) Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s. (ii) The repeats vary more than the reading uncertainty, so use half the range: (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s. The result is 2.31 ± 0.04 s. (iii) Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%."
+    },
+    {
+      "marks": 10,
+      "prompt": "Sample data: l = 0.40, 0.60, 0.80, 1.00 m and T = 1.27, 1.55, 1.79, 2.00 s. (i) Calculate T². (ii) Draw a graph of T² against l. (iii) Find the gradient and state its unit. (iv) Explain how the graph supports the model that T² is directly proportional to l.",
+      "model": "(i) T² = 1.61, 2.40, 3.20 and 4.00 s². (ii) Plot T² (s²) on the vertical axis against l (m) on the horizontal axis, mark each point with a cross, and draw a ruled line of best fit. (iii) Choose two points on the line far apart, for example (0.40, 1.61) and (1.00, 4.00). Gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹. The unit is the unit of T² divided by the unit of l. (iv) A straight line through the origin shows T² is directly proportional to l, which is what the model predicts. The gradient also agrees with 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻²."
+    },
+    {
+      "marks": 8,
+      "prompt": "Distinguish between random and systematic error, with an example of each, and say how each is reduced.",
+      "model": "Random error is unpredictable variation from reading to reading, with scatter above and below the true value. An example is reaction time when timing by hand. It is reduced by repeating the measurement and taking a mean, and by timing for longer. Systematic error is a consistent shift of all readings in the same direction. An example is a zero error on a balance, which makes every reading too high by the same amount. Repeating does not reduce it. It is reduced by checking the zero, correcting every reading, calibrating the instrument and improving the method."
+    },
+    {
+      "marks": 8,
+      "prompt": "A student's results for a quantity are 4.8, 4.9, 4.8 and 4.9 units. The accepted value is 5.6 units. Comment on the accuracy and precision of the results, and suggest a cause and a remedy.",
+      "model": "The results are precise, because the repeats are close together (a spread of only 0.1). They are not accurate. The mean is 4.85, which is about 13% below the accepted value of 5.6 ((5.6 − 4.85) ÷ 5.6 × 100). Precise results that are all too low suggest a systematic error, such as a zero error or a miscalibrated instrument. Repeating would not remove it. The remedy is to check the zero reading, calibrate the instrument and correct all the readings."
+    },
+    {
+      "marks": 6,
+      "prompt": "A student plots s against t² and the line of best fit passes close to the origin with gradient 0.30 m s⁻². What does the graph show about the motion, and what is the acceleration?",
+      "model": "A straight line through the origin shows that s is directly proportional to t², which is the pattern for constant acceleration from rest. This supports the model s = ½at². The gradient is ½a, so a = 2 × 0.30 = 0.60 m s⁻²."
+    }
+  ]
+}

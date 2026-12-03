@@ -1,0 +1,386 @@
+TARGET phy2-s3: 3. Investigation: constant and varying motion
+[phy2-s3.0.b] This investigation asks how the displacement of a trolley changes with time when it moves in different ways. Each way of moving has a model, an equation that predicts what a graph should look like, and the data are used to test it.
+[phy2-s3.0.0] The question: how does the displacement of a trolley change with time when it moves (a) at constant velocity and (b) with constant acceleration? What does its motion look like when the velocity or acceleration varies (varying motion)?
+[phy2-s3.0.1] Model 1 is constant velocity: s = vt. A graph of s against t is a straight line through the origin, and its gradient is v. The v–t graph is horizontal.
+[phy2-s3.0.2] Model 2 is constant acceleration from rest: v = at and s = ½at². A graph of v against t is a straight line through the origin with gradient a, and a graph of s against t² is a straight line through the origin with gradient ½a.
+[phy2-s3.0.3] To verify a model means to give evidence that it holds: the points lie close to the predicted straight line within the uncertainty, and the gradient gives the quantity (v or a) that can be checked against a second method.
+[phy2-s3.0.4] Varying motion happens when the acceleration changes, for example a trolley pushed by a hand whose force changes, or a student walking in front of a motion sensor, speeding up and slowing down. The s–t and v–t graphs are then curves.
+[phy2-s3.0.5] A trolley slowing under steady friction has a constant deceleration, so it is not varying motion.
+[phy2-s3.0.6] No single equation applies to varying motion, so velocity and acceleration are found graphically from tangent gradients, and displacement from areas.
+[phy2-s3.0.7] Primary data are measured by the student. Secondary data are measured by someone else, such as a table or graph you are given.
+[phy2-s3.1.b] Every method needs a straight runway and a trolley, and then a way of recording position and time. The methods differ in how the time is measured, which decides how accurate the results can be.
+[phy2-s3.1.0] Apparatus common to all methods: a long straight runway (a board or an air track), a trolley (or an air-track rider, which has almost no friction), a metre stick or measuring tape, a way of giving a steady push or pull, and a stop block or sandbag at the end.
+[phy2-s3.1.1] A steady push or pull can come from a push by hand, a falling mass on a string over a pulley, or a runway tilted slightly.
+[phy2-s3.1.2] Ticker-tape timer: a paper tape attached to the trolley passes through a vibrating timer on the mains supply. The mains frequency is 50 Hz, so the timer marks a dot every 0.02 s (1/50 s), and the distance between dots is the displacement in 0.02 s.
+[phy2-s3.2.b] The remaining methods differ in how the time is measured, which decides how accurate the results can be.
+[phy2-s3.2.0] Light gate and data logger: a card of known length d fixed to the trolley breaks the beam as it passes, and the logger records the time Δt the beam is blocked.
+[phy2-s3.2.1] The velocity at the gate is v = d/Δt, the average velocity over the card, close to the instantaneous value.
+[phy2-s3.2.2] Two light gates (or one gate with a double card) give the velocity at each gate, u and v, and the time t between them. Then a = (v − u)/t, and the data logger can compute this directly.
+[phy2-s3.2.3] Motion sensor (ultrasonic) and data logger: the sensor sends a pulse and times the echo from the trolley, so distance = (speed of sound × echo time) ÷ 2. The software draws displacement–time, velocity–time and acceleration–time graphs live.
+[phy2-s3.2.4] Video analysis: record the motion against a measured scale with a camera at a known frame rate. The time between frames is 1 ÷ frame rate, and reading the trolley's position frame by frame builds a table of s and t.
+[phy2-s3.2.5] Stopwatch and metre stick: time the trolley over measured distances. This is cheap but limited by human reaction time (a few tenths of a second), so use long distances and repeat.
+[phy2-s3.3.b] A ticker tape is a record of the motion that you can read by eye. Evenly spaced dots, spreading dots and bunching dots each tell their own story.
+[phy2-s3.3.0] Evenly spaced dots mean constant velocity. Dots getting further apart mean acceleration, and dots getting closer together mean deceleration.
+[phy2-s3.3.1] Count the spaces between dots, not the dots. Ten spaces is 0.20 s (11 dots), and five spaces is 0.10 s.
+[phy2-s3.3.2] Cut the tape into strips of 10 spaces (0.20 s) or 5 spaces (0.10 s) and stand them side by side on a sheet. This makes a bar chart of velocity against time, because each strip's length ÷ its time is the average velocity for that interval.
+[phy2-s3.3.3] Diagram: the trolley on a runway with the ticker timer at the high end and the tape attached to the trolley. Add two light gates a measured distance apart with a card on the trolley and a data logger connected, plus a pulley and hanging mass if used.
+[phy2-s3.3.4] Diagram labels: runway, trolley, tape, ticker timer, light gate 1 and 2, card, data logger and stop block.
+[phy2-s3.4.b] To test the constant velocity model you need a trolley that really does move at a steady speed. Friction slows an ordinary trolley, so that has to be dealt with first.
+[phy2-s3.4.0] Aim: to show that s is proportional to t for a trolley moving at constant velocity, and to find the velocity.
+[phy2-s3.4.1] Compensate for friction: tilt the runway very slightly until a gentle push sends the trolley down it at constant velocity, so that the ticker-tape dots are evenly spaced. Without this, friction slows the trolley and the motion is not constant.
+[phy2-s3.4.2] Ticker-tape method: 1. Attach the tape and switch on the timer. 2. Give the trolley a gentle push and stop it with the block.
+[phy2-s3.4.3] Ticker-tape method, continued: 3. Choose a clear start dot. 4. Count and measure the distance for successive equal numbers of spaces. The time for n spaces is n × 0.02 s.
+[phy2-s3.4.4] Light-gate method: place the gates a measured distance apart and release or push the trolley through both. Record the time between them, or the time to pass each, and repeat for several gate separations.
+[phy2-s3.5.b] With the readings taken, the graph and the checks show whether the velocity really is constant.
+[phy2-s3.5.0] Measure displacement s and time t (or velocities from the card). Repeat each at least three times and take the mean time.
+[phy2-s3.5.1] Graph: s (m) on the vertical axis against t (s) on the horizontal axis gives a straight line through the origin, and the gradient is the velocity. A v–t graph is a horizontal line, with the area under it equal to s.
+[phy2-s3.5.2] Conclusion: the points lie on a straight line through the origin, so s/t is constant and the velocity is constant. State the value from the gradient with its unit.
+[phy2-s3.5.3] Check the model: s/t is the same for each pair of readings within the uncertainty, and the gradient from the graph agrees with the velocity from a single-gate reading d/Δt.
+[phy2-s3.6.b] For constant acceleration the trolley needs a steady net force, and it starts from rest at a marked point. Three different methods can then give the acceleration, and each can check the others.
+[phy2-s3.6.0] Aim: to show that the acceleration is constant and to measure it.
+[phy2-s3.6.1] Give the trolley a constant net force by raising one end of the runway to a small angle (after friction is dealt with, or use an air track tilted slightly), or by pulling it with a small constant weight over a pulley.
+[phy2-s3.6.2] The trolley starts from rest at a marked point.
+[phy2-s3.6.3] Ticker-tape method: the dots get steadily further apart. Make a velocity–time bar chart from equal strips, whose tops lie along a straight line. The gradient of that line is the acceleration.
+[phy2-s3.6.4] Two-gate method: measure u at the first gate, v at the second gate and the time t between gates. Calculate a = (v − u)/t, and repeat with the gates moved apart and the same start point.
+[phy2-s3.6.5] Distance-and-time method: release the trolley from rest at distance s from the finish and time the run with a stopwatch or gate. Repeat for five values of s with the same angle or force, and calculate t² for each.
+[phy2-s3.7.b] The measurements are checked with a graph and compared with the equations of motion.
+[phy2-s3.7.0] Graph: s against t² is a straight line through the origin with gradient ½a, so a = 2 × gradient. The alternative is v against t, whose gradient is a.
+[phy2-s3.7.1] Conclusion: a straight line through the origin shows s ∝ t², so the acceleration is constant. Give a with its unit, and check it with the two-gate value of a.
+[phy2-s3.7.2] Compare with the equations: using v = u + at and s = ut + ½at², show that the measured distance between the gates agrees with ½(u + v)t.
+[phy2-s3.8.b] Real motion is rarely perfectly steady. Here the motion is allowed to vary, and the graph methods from the earlier notes do the work that the equations cannot.
+[phy2-s3.8.0] Let the trolley move in a way that makes the motion vary, for example pulled by a force that changes, or use a motion sensor following a student who walks, speeding up and slowing down.
+[phy2-s3.8.1] Record with a motion sensor, ticker tape or video. The s–t graph is curved and the v–t graph is not a single straight line.
+[phy2-s3.8.2] Instantaneous velocity at a time: draw a tangent to the s–t curve at that time and find its gradient with a large triangle. Instantaneous acceleration is the gradient of a tangent to the v–t curve.
+[phy2-s3.8.3] Displacement between two times is the area under the v–t graph, by counting squares or splitting into trapezia. Check it against the difference in s from the s–t graph.
+[phy2-s3.8.4] Say where the motion is constant velocity (horizontal v–t, straight s–t), where it has constant acceleration (straight sloping v–t) and where it varies (curved v–t).
+[phy2-s3.8.5] Conclusion: motion in the real world is often varying. The equations of motion apply only to the parts where the acceleration is constant, but the graph methods work in every case.
+[phy2-s3.9.b] Sometimes the measurements are given to you rather than made by you. The analysis uses the same graphs and calculations, but you must judge the data instead of describing how they were collected.
+[phy2-s3.9.0] Secondary data are measurements made by someone else, such as a table, a graph or a published data set of distance, speed and time.
+[phy2-s3.9.1] You can't check how the data were collected, so you must judge their quality: the source, the instrument, the precision and the units.
+[phy2-s3.9.2] Method: tabulate the data, convert to SI units, plot s–t or v–t, find gradients and areas, and compare with the model. Give a conclusion and a reason for doubt about reliability.
+[phy2-s3.9.3] For large data sets from digital sources, use a spreadsheet or graphing software to plot and fit a line. The same checks apply: is it a straight line, what is the gradient, and how large is the scatter?
+[phy2-s3.10.b] A good investigation is safe, and it controls what it can and estimates what it can't. Errors come in two kinds, and the kind decides how you reduce them.
+[phy2-s3.10.0] Safety: place a stop block or sandbag at the end of the runway so the trolley can't fall off the bench. Keep feet and fingers away from the falling mass and the pulley, and keep the mains lead of the ticker timer and the loggers out of the trolley's path.
+[phy2-s3.10.1] Precautions: compensate for friction (Investigation 1), keep the tape and string straight and in line with the trolley, start from rest at a marked point, keep the card square to the light beam, keep the track level across, and repeat and average.
+[phy2-s3.10.2] Random error comes from reading a metre stick, timing by hand (reaction time) and small variations between repeats. It is reduced by repeating and averaging, using longer distances and using electronic timing.
+[phy2-s3.10.3] Systematic error comes from friction not compensated, a card length measured wrongly, a runway that is not straight, a timer with a zero offset, or a card so long that its average velocity differs from the velocity at the gate.
+[phy2-s3.10.4] Systematic errors do not average out. They shift the graph, for example a line that doesn't pass through the origin.
+[phy2-s3.10.5] Percentage uncertainty = uncertainty in a reading ÷ the reading × 100%. For example, ±0.002 s on a 0.100 s gate time is 2%. Doubling the length or time used makes the percentage uncertainty smaller.
+[phy2-s3.10.6] Improvements: use light gates instead of a stopwatch, a longer track, more repeats, an air track to reduce friction and a shorter card. A data logger or video gives many points.
+[phy2-s3.11.b] These sample data sets show how to test measurements against a model. In each, quote the numbers and say how close the measured result is to the model.
+[phy2-s3.11.0] Constant velocity (sample data): s = 0.20, 0.40, 0.60, 0.80, 1.00 m at t = 0.41, 0.80, 1.22, 1.59, 2.01 s. Then s/t = 0.49, 0.50, 0.49, 0.50, 0.50 m s⁻¹, so the ratio is constant. The gradient is about 1.00/2.01 = 0.50 m s⁻¹.
+[phy2-s3.11.1] Constant acceleration from rest (sample data): s = 0.20, 0.40, 0.60, 0.80, 1.00 m at t = 0.82, 1.16, 1.41, 1.63, 1.83 s. The t² values are 0.672, 1.346, 1.988, 2.657 and 3.349 s².
+[phy2-s3.11.2] In the same sample data, s/t² = 0.297, 0.297, 0.302, 0.301, 0.299 m s⁻². The gradient is about 1.00/3.349 = 0.299 m s⁻², so a = 2 × 0.299 ≈ 0.60 m s⁻².
+[phy2-s3.12.b] More sample data sets show the same approach for two-gate readings, a ticker tape and motion with changing acceleration.
+[phy2-s3.12.0] Two light gates (sample data): the card is 0.050 m long. Gate 1 time 0.100 s, so u = 0.50 m s⁻¹. Gate 2 time 0.040 s, so v = 1.25 m s⁻¹. The time between gates is 1.25 s, so a = (1.25 − 0.50)/1.25 = 0.60 m s⁻².
+[phy2-s3.12.1] The predicted distance between the gates is ½(0.50 + 1.25)(1.25) = 1.09 m.
+[phy2-s3.12.2] Ticker tape (sample data): successive strips of 10 spaces (0.20 s) measure 12.0, 17.0, 22.0, 27.0, 32.0 mm. The average velocities are 0.060, 0.085, 0.110, 0.135, 0.160 m s⁻¹, each 0.025 m s⁻¹ more than the one before, so a = 0.025/0.20 = 0.125 m s⁻².
+[phy2-s3.12.3] Varying motion (sample data): v = 0, 2.0, 3.5, 4.5, 5.0 m s⁻¹ at t = 0, 1, 2, 3, 4 s. The gradients between rows are 2.0, 1.5, 1.0, 0.5 m s⁻², which are decreasing.
+[phy2-s3.12.4] In the same sample data, the area by trapezia is 1.0 + 2.75 + 4.0 + 4.75 = 12.5 m.
+[phy2-s3.12.5] A "verify" answer states the model, shows the data support it, quotes the numbers and says how big the difference is between measured and predicted values.
+
+CANDIDATES phy2-s1: 1. Describing motion and motion graphs
+[phy2-s1.0.b] Physics begins by simplifying. To describe how something moves, we picture it as a single point travelling along one straight line, and then ask only where it is and how that changes with time.
+[phy2-s1.0.0] In the particle model the object is treated as a single point, so its size and spin are ignored. Only its position, and how that position changes with time, matter. This is the "model" the specification asks you to use.
+[phy2-s1.0.1] Motion in a straight line is motion in one dimension. Choose a fixed starting point, called the origin, and choose which way along the line is positive.
+[phy2-s1.0.2] Positions on one side of the origin are then positive and positions on the other side are negative. Direction is shown by a plus or minus sign, so no arrows are needed.
+[phy2-s1.0.3] Four quantities are enough to describe this motion: displacement, velocity, acceleration and time. Each is defined from the one before it, as the next blocks show.
+[phy2-s1.1.b] Displacement and distance both measure "how far", but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.
+[phy2-s1.1.0] Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).
+[phy2-s1.1.1] In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.
+[phy2-s1.1.2] Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.
+[phy2-s1.1.3] This is why a round trip can have zero displacement but a large distance: you end up where you began, yet you have still travelled.
+[phy2-s1.1.4] Time interval (Δt) is the time taken for a change. Its SI unit is the second (s). The symbol Δ means "change in", which is the final value minus the initial value.
+[phy2-s1.1.5] Change in displacement is Δs = s_final − s_initial. A negative Δs means the object moved in the negative direction.
+[phy2-s1.2.b] Velocity tells you how fast an object's position is changing and in which direction. Speed is the same idea with the direction thrown away, so the two must be kept apart.
+[phy2-s1.2.0] Velocity is the rate of change of displacement: v = Δs/Δt. Its SI unit is m s⁻¹ (metres per second).
+[phy2-s1.2.1] Velocity has a direction, shown by a sign in one dimension. A negative velocity means motion in the negative direction.
+[phy2-s1.2.2] Speed is distance travelled per unit time. It has no direction and is never negative. Average speed = total distance ÷ total time.
+[phy2-s1.2.3] Average velocity = total displacement ÷ total time. For a return trip it is zero, even though the average speed is not.
+[phy2-s1.2.4] Worked example (sample data): a runner goes 400 m along a straight track and back to the start in 100 s. Average speed = 800 m ÷ 100 s = 8 m s⁻¹. Average velocity = 0 ÷ 100 s = 0 m s⁻¹.
+[phy2-s1.2.5] Instantaneous speed is the size (magnitude) of the instantaneous velocity. Average speed is not the magnitude of the average velocity, as the runner shows: zero average velocity, non-zero average speed.
+[phy2-s1.2.6] Constant (uniform) velocity means displacement changes by equal amounts in equal times, in a straight line. The object keeps the same speed and the same direction throughout. For this case v = Δs/Δt rearranges to s = vt.
+[phy2-s1.3.b] In real motion the velocity usually changes. The formula v = Δs/Δt still works, but it then gives an average, and the size of the time interval decides how well it describes one moment.
+[phy2-s1.3.0] When velocity varies, v = Δs/Δt gives the average velocity over the interval Δt.
+[phy2-s1.3.1] The smaller the interval, the closer this average gets to the velocity at one instant, called the instantaneous velocity. A speedometer reading is (close to) an instantaneous speed.
+[phy2-s1.3.2] Speeds are often given in km h⁻¹, but formulas need SI units (m and s). Since 1 km h⁻¹ = 1000 m ÷ 3600 s = (1/3.6) m s⁻¹, divide by 3.6 to go from km h⁻¹ to m s⁻¹ and multiply by 3.6 to go back.
+[phy2-s1.3.3] Sample data: 36 km h⁻¹ = 10 m s⁻¹; 72 km h⁻¹ = 20 m s⁻¹; 90 km h⁻¹ = 25 m s⁻¹.
+[phy2-s1.3.4] Convert km, minutes and hours to metres and seconds before substituting in a formula, because Δt in the denominator must be a time in seconds.
+[phy2-s1.4.b] Acceleration measures how quickly velocity changes. Because velocity has a direction, acceleration has one too, and the signs of velocity and acceleration together tell you whether an object is speeding up or slowing down.
+[phy2-s1.4.0] Acceleration is the rate of change of velocity: a = Δv/Δt, where Δv = v_final − v_initial. Its SI unit is m s⁻², which means the velocity changes by that many m s⁻¹ every second.
+[phy2-s1.4.1] Acceleration needs a direction, shown by a sign in one dimension. It is positive if the velocity is increasing in the positive direction.
+[phy2-s1.4.2] Velocity and acceleration in the same direction (the same sign) mean the object is speeding up. In opposite directions (opposite signs) it is slowing down.
+[phy2-s1.4.3] Deceleration is the everyday word for slowing down: an acceleration opposite to the velocity. When the motion is in the positive direction, that is a negative acceleration.
+[phy2-s1.4.4] A negative acceleration does not always mean slowing down. An object moving in the negative direction with a negative acceleration speeds up, because the two signs agree.
+[phy2-s1.4.5] Constant (uniform) acceleration means the velocity changes by equal amounts in equal times: a = 2 m s⁻² means the velocity goes up by 2 m s⁻¹ every second. Zero acceleration means constant velocity, including zero velocity (at rest).
+[phy2-s1.4.6] An object at rest for an instant can still be accelerating. A ball at the top of its flight has v = 0 for an instant, but its velocity is still changing.
+[phy2-s1.4.7] Worked example (sample data): a car moving east at 20 m s⁻¹ brakes to rest in 8 s. Taking east as positive, a = (0 − 20)/8 = −2.5 m s⁻², which is 2.5 m s⁻² west, a deceleration.
+[phy2-s1.5.b] Displacement, velocity, acceleration and time form a chain: each quantity is the rate of change of the one before it. A short table keeps them straight.
+[phy2-s1.5.0] Displacement is measured in metres (m), and time in seconds (s).
+[phy2-s1.5.1] Velocity is measured in m s⁻¹ and is defined from displacement: v = Δs/Δt.
+[phy2-s1.5.2] Acceleration is measured in m s⁻² and is defined from velocity: a = Δv/Δt.
+[phy2-s1.5.3] Worked example (sample data): a car speeds up from 4 m s⁻¹ to 16 m s⁻¹ in 6 s, heading east. a = (16 − 4)/6 = 2 m s⁻² east.
+[phy2-s1.6.b] A graph turns motion into a picture. On a displacement–time graph the steepness of the line tells you the velocity, so you can read a whole journey from its shape.
+[phy2-s1.6.0] Time (s) goes on the horizontal axis and displacement (m) on the vertical axis.
+[phy2-s1.6.1] The gradient (slope) of the graph is the velocity: gradient = Δs/Δt = v.
+[phy2-s1.6.2] A horizontal line means at rest (zero velocity). A straight sloping line means constant velocity, and a steeper line means a higher speed.
+[phy2-s1.6.3] A line sloping downwards has a negative gradient, so the object is moving in the negative direction.
+[phy2-s1.6.4] A curve means the gradient, and so the velocity, is changing, which is acceleration. A curve getting steeper means speeding up; one getting flatter means slowing down (for motion in the positive direction).
+[phy2-s1.6.5] Uniform acceleration from rest gives a curve that bends upwards, a parabola.
+[phy2-s1.6.6] The velocity at one instant is the gradient of the tangent to the curve at that point. Draw a straight line touching the curve there and find its Δs/Δt using a large triangle.
+[phy2-s1.6.7] Worked example (sample data): a straight line from (0 s, 0 m) to (8 s, 20 m) has gradient 20/8 = 2.5 m s⁻¹.
+[phy2-s1.7.b] A few more features of s–t graphs are easy to misread, so it pays to know what the line cannot show as well as what it can.
+[phy2-s1.7.0] The graph returns to s = 0 when the object is back at its starting point. Where it crosses the time axis the displacement is zero, which is not the same as being at rest.
+[phy2-s1.7.1] A displacement–time graph can never have two values of s at the same time, because an object cannot be in two places at once.
+[phy2-s1.7.2] It shows motion along one line only, so it cannot show direction of travel in two dimensions.
+[phy2-s1.7.3] The area under a displacement–time graph has no use in this course.
+[phy2-s1.7.4] Diagram: three small s–t graphs side by side. (a) horizontal line, "at rest"; (b) straight rising line, "constant velocity"; (c) curve steepening, "accelerating". Label the axes "Time (s)" and "Displacement (m)".
+[phy2-s1.8.b] A velocity–time graph gives two things at once. Its gradient is the acceleration, and the area between the line and the time axis is the displacement.
+[phy2-s1.8.0] Time (s) goes on the horizontal axis and velocity (m s⁻¹) on the vertical axis.
+[phy2-s1.8.1] The gradient is the acceleration: gradient = Δv/Δt = a.
+[phy2-s1.8.2] A horizontal line means constant velocity (zero acceleration). A straight sloping line means constant acceleration, and a line along the time axis means at rest.
+[phy2-s1.8.3] A line sloping up in the positive region means speeding up. A line sloping down towards the time axis means slowing down (deceleration). A curve means the acceleration is changing.
+[phy2-s1.8.4] The area between the graph and the time axis is the displacement: area = Σ v Δt, where velocity × time has the unit m.
+[phy2-s1.8.5] Area above the time axis is displacement in the positive direction, and area below it is displacement in the negative direction. So displacement = (area above) − (area below), while total distance is the sum of all the areas counted as positive.
+[phy2-s1.9.b] To use the area under a velocity–time graph you break it into simple shapes. A line that crosses the time axis shows the object turning round.
+[phy2-s1.9.0] Rectangle: base × height, for constant velocity.
+[phy2-s1.9.1] Triangle: ½ × base × height, for uniform acceleration from rest or to rest.
+[phy2-s1.9.2] Trapezium: ½ × (sum of the parallel sides) × width, when the graph slopes between two non-zero values.
+[phy2-s1.9.3] For a curve, count the squares on the graph paper and multiply by the value of one square.
+[phy2-s1.9.4] A graph that crosses the time axis shows the velocity changing direction, so the object turns round. The gradient can keep the same sign on both sides: a ball thrown up has constant gradient −g while its velocity goes from positive through zero to negative.
+[phy2-s1.9.5] Worked example (sample data): a straight line from (0 s, +10 m s⁻¹) to (4 s, −10 m s⁻¹) has gradient (−10 − 10)/4 = −5 m s⁻². It crosses the axis at 2 s.
+[phy2-s1.9.6] In the same example (sample data), displacement = area above (½ × 2 × 10 = 10 m) minus area below (½ × 2 × 10 = 10 m) = 0 m, but the distance is 20 m.
+[phy2-s1.10.b] Most graph questions describe a journey and ask for a sketch, then for a displacement or average speed. The method is the same each time: build the graph stage by stage, then use gradients and areas.
+[phy2-s1.10.0] To sketch a v–t graph, label both axes with quantity and unit. Draw a sloping straight line for each stage of constant acceleration, a horizontal line for each stage of constant velocity, and a line back down to the axis for braking to rest.
+[phy2-s1.10.1] Mark the key values on the axes of a v–t sketch.
+[phy2-s1.10.2] Worked journey (sample data): a car starts from rest and accelerates uniformly at 0.5 m s⁻² to 20 m s⁻¹, travels at that speed for 100 s, then brakes uniformly to rest in 25 s.
+[phy2-s1.10.3] Stage 1: time = 20/0.5 = 40 s, and displacement = ½ × 40 × 20 = 400 m. Stage 2: 20 × 100 = 2000 m.
+[phy2-s1.10.4] Stage 3: a = (0 − 20)/25 = −0.8 m s⁻², and displacement = ½ × 25 × 20 = 250 m.
+[phy2-s1.10.5] Total time is 165 s and total displacement is 400 + 2000 + 250 = 2650 m. Average speed = 2650/165 = 16.1 m s⁻¹ (3 s.f.).
+[phy2-s1.10.6] The same total comes from one trapezium: ½ × (165 + 100) × 20 = 2650 m.
+[phy2-s1.10.7] Diagram: a velocity–time graph with three stages (speeding up uniformly from rest, constant velocity, braking uniformly to rest). Shade the area under it and label it "displacement". Label the stages "a > 0", "a = 0" and "a < 0".
+[phy2-s1.11.b] The two graphs describe the same motion, so they fit together. Knowing what each gradient and area means lets you move from one to the other.
+[phy2-s1.11.0] On an s–t graph, the gradient is the velocity. On a v–t graph, the gradient is the acceleration and the area is the displacement.
+[phy2-s1.11.1] So the velocity at an instant comes from the gradient of the s–t graph, the displacement over an interval comes from the area under the v–t graph, and the acceleration comes from the gradient of the v–t graph.
+[phy2-s1.11.2] Worked example (sample data), from a table: v = 0, 2.0, 3.5, 4.5, 5.0 m s⁻¹ at t = 0, 1, 2, 3, 4 s. Each 1 s strip is a trapezium, giving 1.0, 2.75, 4.0 and 4.75 m, a total of 12.5 m.
+[phy2-s1.11.3] In the same table the acceleration falls from 2.0 to 0.5 m s⁻², which is a curve flattening out.
+[phy2-s1.11.4] A graph of motion is a model. It uses a smooth line through measured points, but real motion has small irregularities and the measurements have uncertainty.
+[phy2-s1.11.5] Graph questions often give a described journey and ask for a sketch, or give a graph and ask for the acceleration, distance or average speed. The routes are the gradient (for v or a) and the area (for displacement or distance).
+
+CANDIDATES phy2-s2: 2. The equations of motion
+[phy2-s2.0.b] The three equations of motion are a shortcut for one particular kind of motion: a straight line with an acceleration that never changes. Knowing when they apply, and what each symbol means, comes before using them.
+[phy2-s2.0.0] The three kinematic equations are a model of straight-line motion under constant (uniform) acceleration. The acceleration does not change in size or direction during the motion.
+[phy2-s2.0.1] The symbols are u = initial velocity, v = final velocity, a = acceleration, s = displacement and t = time. All are measured in the same chosen positive direction, so u, v, a and s can each be negative.
+[phy2-s2.0.2] Units are u and v in m s⁻¹, a in m s⁻², s in m and t in s. Convert km h⁻¹, cm and minutes to SI units first.
+[phy2-s2.0.3] The equations do not apply when the acceleration varies, for example a car with a changing engine force, or a falling object once air resistance becomes large. In that case use a graph, with its gradient and area.
+[phy2-s2.0.4] On a velocity–time graph the gradient is the acceleration and the area under the line is the displacement, so for constant acceleration the equations can be read straight from the graph.
+[phy2-s2.0.5] Constant velocity is the special case a = 0. Then v = u and s = ut, which is the same as s = vt.
+[phy2-s2.1.b] There are three equations, and each one leaves out one of the five quantities. The skill is picking the one that matches the data you have.
+[phy2-s2.1.0] v = u + at gives the final velocity from the initial velocity, acceleration and time. It has no s.
+[phy2-s2.1.1] s = ut + ½at² gives the displacement from the initial velocity, acceleration and time. It has no v.
+[phy2-s2.1.2] v² = u² + 2as gives the final velocity from the initial velocity, acceleration and displacement. It has no t.
+[phy2-s2.2.b] To pick the right equation, ask which quantity is neither given nor wanted, then check that the units balance.
+[phy2-s2.2.0] Choose the equation by asking which quantity is neither given nor wanted. If it is s, use v = u + at. If it is v, use s = ut + ½at². If it is t, use v² = u² + 2as.
+[phy2-s2.2.1] Starting from rest means u = 0, so the equations become v = at, s = ½at² and v² = 2as. Coming to rest means v = 0.
+[phy2-s2.2.2] A fourth form for constant acceleration is s = ½(u + v)t. It says displacement = average velocity × time, where the average velocity is (u + v)/2 only when the acceleration is constant. It is used in the derivations.
+[phy2-s2.2.3] A units check catches mistakes, because every term in an equation has the same unit. In v = u + at: m s⁻¹ = m s⁻¹ + (m s⁻²)(s).
+[phy2-s2.2.4] Units check for the other two equations. In s = ut + ½at²: m = (m s⁻¹)(s) + (m s⁻²)(s²). In v² = u² + 2as: m² s⁻² = m² s⁻² + (m s⁻²)(m).
+[phy2-s2.2.5] The number ½ and the 2 have no units. A formula whose terms have different units is wrong.
+[phy2-s2.3.b] Most equation questions can be solved with the same six steps. Following them in order stops the sign and unit mistakes that cost the most marks.
+[phy2-s2.3.0] 1. Draw a sketch and choose the positive direction.
+[phy2-s2.3.1] 2. List u, v, a, s and t. Mark the one you want, and write 0 for "from rest" (u = 0) or "to rest" (v = 0).
+[phy2-s2.3.2] 3. Choose the equation that contains the three known quantities and the wanted one.
+[phy2-s2.3.3] 4. Rearrange, substitute with units and calculate.
+[phy2-s2.3.4] 5. State the answer with its unit, sign and direction.
+[phy2-s2.3.5] 6. Check that it is sensible.
+[phy2-s2.3.6] Wording gives known values: "from rest" means u = 0, "comes to rest" means v = 0, and "uniformly" or "constant" means the acceleration is constant.
+[phy2-s2.4.b] These worked examples show the two most common jobs for the equations: finding an acceleration from a change in velocity, and finding how far something goes while it accelerates.
+[phy2-s2.4.0] To find acceleration from a change in velocity and a time, use v = u + at.
+[phy2-s2.4.1] Worked example (sample data): a plane accelerates uniformly from rest and reaches 250 km h⁻¹ in 30 s. v = 250/3.6 = 69.4 m s⁻¹, so a = (69.4 − 0)/30 = 2.31 m s⁻². As a multiple of g this is 2.31/9.8 = 0.236 g.
+[phy2-s2.4.2] To find displacement while accelerating, use s = ut + ½at² when t is known, and v² = u² + 2as when t is not.
+[phy2-s2.4.3] Worked example (sample data): a trolley with u = 0.50 m s⁻¹ accelerates at 0.80 m s⁻² for 3.0 s. s = 0.50 × 3.0 + ½ × 0.80 × 3.0² = 1.5 + 3.6 = 5.1 m, and v = 0.50 + 0.80 × 3.0 = 2.9 m s⁻¹.
+[phy2-s2.4.4] Check with s = ½(u + v)t = ½ × 3.4 × 3.0 = 5.1 m, which agrees.
+[phy2-s2.4.5] Using v = Δs/Δt here would be wrong when velocity is changing, because Δs/Δt gives only the average velocity.
+[phy2-s2.5.b] Some problems need a little more care: braking has a negative acceleration, motion in two stages passes a velocity from one stage to the next, and a quadratic equation gives two answers of which only one is real.
+[phy2-s2.5.0] For stopping distance or braking acceleration, v = 0, so use v² = u² + 2as. The acceleration comes out negative because it is opposite to the motion.
+[phy2-s2.5.1] Worked example (sample data): a car at 25 m s⁻¹ stops in 50 m with constant braking. 0 = 625 + 2a(50), so a = −6.25 m s⁻², which is 6.25 m s⁻² opposite to the motion. Time: t = (0 − 25)/(−6.25) = 4.0 s.
+[phy2-s2.5.2] In two-stage problems the final velocity of stage 1 is the initial velocity of stage 2. Add the displacements and the times, and draw a velocity–time graph to check.
+[phy2-s2.5.3] Worked example (sample data): a car goes from rest at 2.0 m s⁻² for 5.0 s, then at constant velocity for 8.0 s. Stage 1: v = 2.0 × 5.0 = 10 m s⁻¹ and s₁ = ½ × 2.0 × 25 = 25 m.
+[phy2-s2.5.4] In the same example, stage 2 is at constant velocity: s₂ = 10 × 8.0 = 80 m.
+[phy2-s2.5.5] The total is 105 m in 13 s, so the average speed is 105/13 = 8.1 m s⁻¹.
+[phy2-s2.5.6] When a quadratic in t arises (s = ut + ½at² with s, u and a known), take the positive root that makes physical sense. The other root is a time before the motion began or after the object has returned.
+[phy2-s2.5.7] Worked example (sample data): from rest at 4.0 m s⁻², how long to cover 50 m? 50 = ½ × 4.0 × t², so t² = 25 and t = 5.0 s.
+[phy2-s2.6.b] An object moving freely under gravity has a constant acceleration, so the same three equations solve falling and thrown-up problems. Here g is simply a known acceleration.
+[phy2-s2.6.0] Free-fall problems use a = g = 9.8 m s⁻². Use the value the question gives, because one sample paper also uses 9.81.
+[phy2-s2.6.1] Take down as positive for a falling object, so a = +9.8 m s⁻². Or take up as positive, so a = −9.8 m s⁻². The answer must be consistent with your choice.
+[phy2-s2.6.2] For an object thrown up, v = 0 at the highest point. At that point the acceleration is still 9.8 m s⁻² downwards, so it is not zero.
+[phy2-s2.6.3] Worked example (sample data): a ball is thrown up at 14 m s⁻¹, with up as positive and a = −9.8 m s⁻². At the top v = 0, so 0 = 14² + 2(−9.8)s and s = 196/19.6 = 10 m.
+[phy2-s2.6.4] Time up: 0 = 14 − 9.8t, so t = 1.43 s. The time to return to the thrower's hand is 2 × 1.43 = 2.86 s, and it returns with a speed of 14 m s⁻¹ downward.
+[phy2-s2.6.5] Worked example (sample data): an object is dropped from rest from a height of 20 m, with down as positive. v² = 0 + 2(9.8)(20) = 392, so v = 19.8 m s⁻¹ (3 s.f.), and t = 19.8/9.8 = 2.02 s.
+[phy2-s2.6.6] In free fall with air resistance ignored, all objects have the same acceleration, so the equations do not depend on mass. Air resistance makes this model less accurate for light objects or high speeds, where the model breaks down.
+[phy2-s2.7.b] At Higher Level you must be able to derive the equations, starting from the definition of acceleration or from a velocity–time graph. Every derivation assumes motion in a straight line with constant acceleration.
+[phy2-s2.7.0] To derive v = u + at, start from the definition of acceleration as the rate of change of velocity: a = Δv/Δt = (v − u)/t.
+[phy2-s2.7.1] 1. Multiply both sides by t: at = v − u. 2. Add u to both sides: v = u + at.
+[phy2-s2.7.2] To derive s = ut + ½at² from a velocity–time graph, note that for uniform acceleration the graph is a straight line from u at t = 0 to v at time t. The displacement is the area under the line.
+[phy2-s2.7.3] That area is a rectangle (height u, width t) plus a triangle (base t, height v − u), so s = ut + ½t(v − u). Substituting v − u = at gives s = ut + ½at².
+[phy2-s2.7.4] The same result comes from the average velocity. For uniform acceleration it is (u + v)/2, so s = ½(u + v)t. Substituting v = u + at gives s = ½(2u + at)t = ut + ½at².
+[phy2-s2.8.b] Two routes give the third equation: one squares v = u + at, and the other removes the time.
+[phy2-s2.8.0] Route 1 for v² = u² + 2as: 1. Start with v = u + at. 2. Square both sides: v² = u² + 2uat + a²t².
+[phy2-s2.8.1] Route 1, continued: 3. Take 2a out of the last two terms: v² = u² + 2a(ut + ½at²). 4. The bracket is s, so v² = u² + 2as.
+[phy2-s2.8.2] Route 2 for v² = u² + 2as: from v = u + at write t = (v − u)/a. Substitute in s = ½(u + v)t to get s = (v + u)(v − u)/2a = (v² − u²)/2a, so v² = u² + 2as.
+[phy2-s2.8.3] State the starting definitions (a = (v − u)/t, or the graph), show every algebraic step and end with the required formula. State the assumption of straight-line motion with constant acceleration.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.
+
+CANDIDATES phy1-s2: 2. Questions, hypotheses and designing investigations
+[phy1-s2.0.b] Every investigation starts with a question that evidence can answer. Turning that question into a hypothesis and then a prediction gives you something definite to test.
+[phy1-s2.0.0] A scientific question can be answered by observing or measuring something. 'How does the release height of a trolley affect its speed at the bottom of a ramp?' is scientific. 'Is physics the best subject?' is not, because it is a matter of opinion.
+[phy1-s2.0.1] A good investigable question names two quantities that can be measured and the relationship between them: how does changing X affect Y?
+[phy1-s2.0.2] The order is observation, then question, then prediction. A prediction is a statement of what you expect to happen in a specific test, and it comes from the hypothesis.
+[phy1-s2.0.3] A hypothesis is a testable explanation or proposed relationship, built from scientific theory (it contains a 'because'). It is not a guess, and it must be possible to show it false (falsifiable).
+[phy1-s2.0.4] Write a hypothesis as: 'If [independent variable changes in this way], then [dependent variable changes in this way], because [physics reason].' A hypothesis with a physics reason is stronger than one without.
+[phy1-s2.0.5] Sample hypothesis: if the height of a ball on a ramp is increased, then its speed at the bottom increases, because more gravitational potential energy is converted to kinetic energy.
+[phy1-s2.0.6] A null result or an unexpected result is still a valid result. You do not need the result you predicted.
+[phy1-s2.1.b] An investigation is only worth anything if the data are honest. Objectivity means letting the measurements speak, even when they disagree with you.
+[phy1-s2.1.0] Read and record what the instrument shows, not what you hoped it would show.
+[phy1-s2.1.1] Record every result, including anomalies (readings that do not fit the pattern), because leaving them out changes the picture.
+[phy1-s2.1.2] Do not select data to fit the prediction. Accept that the data may contradict your hypothesis.
+[phy1-s2.1.3] Don't say a result 'proves' the hypothesis. One supportive investigation supports it, and one result that cannot be explained otherwise can refute it.
+[phy1-s2.2.b] To show that one quantity affects another, everything else must stay the same. Naming the variables is how you plan that.
+[phy1-s2.2.0] The independent variable is the quantity you deliberately change. The dependent variable is the quantity you measure as a result.
+[phy1-s2.2.1] Controlled variables are the quantities kept the same, so that only the independent variable can affect the result.
+[phy1-s2.2.2] A fair test changes one variable at a time and controls all the others. Say how each controlled variable will be kept constant, and at what value.
+[phy1-s2.2.3] In the ramp example the independent variable is the height (m) and the dependent variable is the speed (m s⁻¹), found from a card of known length passing a light gate. The ball, the ramp surface, the ramp length and the gate position are controlled.
+[phy1-s2.2.4] A control is a trial in which the independent variable is not changed. It shows that the effect really comes from the variable you changed. It is not the same as a controlled variable.
+[phy1-s2.2.5] Choose a range wide enough to show a pattern, and use at least five or six values of the independent variable, spread evenly across the range, so a graph can be drawn and a trend recognised.
+[phy1-s2.2.6] Qualitative data are descriptions (the bulb glowed brighter). Quantitative data are measurements with units. Prefer quantitative data, because they can be graphed and compared with a model.
+[phy1-s2.3.b] A design is a plan another student could follow. It joins the question, the hypothesis, the variables and the equipment into a method with its data handling and its safety.
+[phy1-s2.3.0] The steps in a design are: question, hypothesis, variables, equipment, a method as numbered steps another student could repeat, how the data will be recorded and analysed, and hazards with precautions.
+[phy1-s2.3.1] Write the method in the order done and, when reporting, in the past tense. Give measured values with units and include a labelled diagram of the set-up.
+[phy1-s2.3.2] Choose an instrument whose range covers the quantity and whose resolution (smallest division) is small compared with the quantity measured, and say why. A more precise instrument reduces the percentage uncertainty, and so does a larger measured value.
+[phy1-s2.3.3] Sample data: a metre stick reads to 1 mm, and a stopwatch usually reads to 0.01 s, but human reaction time (about 0.2 s as sample data) is the real limit.
+[phy1-s2.3.4] Diagram: the set-up, showing each piece of apparatus, the quantity measured and its instrument, and the measured distances, all labelled.
+[phy1-s2.4.b] A good plan expects things to go wrong and builds in a remedy before the experiment starts. The precise definitions of these terms are in the notes on error and analysing data.
+[phy1-s2.4.0] Reliability: repeat each measurement at least three times and take a mean. Repeating shows how much the readings spread and reduces the effect of random error. A result is reliable if repeating gives consistent values.
+[phy1-s2.4.1] Sample data: readings of 2.31, 2.28 and 2.35 s have a mean of (2.31 + 2.28 + 2.35) ÷ 3 = 2.31 s.
+[phy1-s2.4.2] Accuracy: choose instruments and methods that give values close to the true value, by checking zero errors, calibrating and avoiding parallax (reading a scale from an angle).
+[phy1-s2.4.3] Precision: choose a fine resolution and repeat, so repeated values are consistent.
+[phy1-s2.4.4] Identify likely sources of random and systematic error before the experiment and reduce them. For example, time many swings and divide, check zero errors, and read the scale at eye level.
+[phy1-s2.4.5] Sample data: a reaction-time uncertainty of 0.2 s on a 2.0 s period is 10%. Timing 20 swings (40 s) with the same 0.2 s uncertainty gives 0.5%, a twentyfold reduction.
+[phy1-s2.4.6] Repeating readings reduces random error but cannot remove a systematic error. A zero error stays however many times you repeat.
+[phy1-s2.5.b] A good investigation is safe for the people doing it and honest in what it reports. Both are planned, not left to chance.
+[phy1-s2.5.0] Carry out a risk assessment before starting. For each hazard, say what could go wrong and what precaution prevents it, and follow teacher and lab rules.
+[phy1-s2.5.1] Hot water or steam: wear goggles, handle with tongs or cloth, and keep away from the edge.
+[phy1-s2.5.2] Mains equipment: dry hands, no liquids near sockets, and use a residual current device if provided.
+[phy1-s2.5.3] Falling masses: use a sandbox or tray below. Laser: never look into the beam and do not point it at people.
+[phy1-s2.5.4] Integrity: record readings honestly as you take them, in a log. Do not change, invent or omit results, give credit for ideas and data from others, and report problems with the method.
+[phy1-s2.5.5] Keep an investigative log: dated notes of ideas, decisions, readings, sources and changes of plan.
+[phy1-s2.6.b] Data can come from your own measurements or from somewhere else, and either can be collected by hand or by a sensor. Each source has its own uses and limits.
+[phy1-s2.6.0] Primary data are collected by you in your experiment. Secondary data are collected by someone else, such as a data table in a textbook, a data set or a published graph.
+[phy1-s2.6.1] Use secondary data to compare with your own result or to test a model when you cannot measure it yourself.
+[phy1-s2.6.2] When you use secondary data, say its source, check its units and range, and check its reliability as you would any source. Don't describe it as if you had measured it.
+[phy1-s2.6.3] A data logger or sensor can sample quickly and display a graph live. This reduces human reaction-time error, but it has its own resolution and calibration limits.
+[phy1-s2.7.b] There is usually more than one way to test the same hypothesis. Comparing the ways against fixed criteria lets you choose one and defend the choice.
+[phy1-s2.7.0] Compare strategies using criteria: accuracy and precision of the result, the number of readings possible, safety, cost and availability, time, and how well each controls other variables.
+[phy1-s2.7.1] Example, timing a ball over 1.00 m. With a stopwatch it is cheap and quick, but reaction time of about 0.2 s on a time of about 1 s is 20%, it is hard to repeat exactly, and each run gives one result.
+[phy1-s2.7.2] With two light gates and a data logger, time is recorded to a thousandth of a second, the percentage uncertainty is far smaller, and many repeats are quick. It costs more and needs setting up.
+[phy1-s2.7.3] Choose a strategy and justify it using the criteria. Then say what you gave up by choosing it, for example cost or set-up time.
+[phy1-s2.8.b] The last stage is to look back, to use the same skills on a new problem and to present the work in a form that suits the reader.
+[phy1-s2.8.0] Review the investigation: what worked and what did not, which skills you used (measuring, controlling variables, plotting, analysing, reasoning), and where the plan changed and why.
+[phy1-s2.8.1] Suggest specific improvements, each linked to a weakness found, such as using a longer time interval to reduce the percentage uncertainty in the time. Suggest extensions too, such as a further variable to test.
+[phy1-s2.8.2] Apply the same skills to an unfamiliar context: identify the variables, suggest a testable hypothesis, outline a fair design, and say what data would support or refute it.
+[phy1-s2.8.3] A technical report for a physics reader has these sections: aim or question, hypothesis, method, results, analysis, conclusion, evaluation and references. Use scientific terms and units.
+[phy1-s2.8.4] A short summary or poster for a general reader gives a clear claim, one key graph and plain language.
+[phy1-s2.8.5] Use the representation that fits the purpose: tables for data, labelled diagrams for apparatus, graphs for relationships, equations for models and words for reasoning. Title, label and refer to each in the text.
+[phy1-s2.8.6] Use scientific terminology exactly: accuracy, precision, uncertainty, hypothesis, variable, valid and reliable. Do not use 'proved'.

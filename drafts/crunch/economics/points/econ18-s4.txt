@@ -1,0 +1,224 @@
+TARGET econ18-s4: 4. Exchange rates
+[econ18-s4.0.b] An exchange rate is a price, and like any price it can rise or fall. The key skill is reading which way it has moved.
+[econ18-s4.0.0] An exchange rate is the price of one currency in terms of another, for example how many US dollars one euro buys.
+[econ18-s4.0.1] It is quoted as units of the foreign currency per euro. If €1 = £0.90, one euro buys 90 pence, and the number is the price of €1 in the foreign currency.
+[econ18-s4.0.2] Reading a graph or table: if the number of foreign units per euro rises, the euro has appreciated. If it falls, the euro has depreciated. For example, €1 = £0.90 falling to €1 = £0.86 is a depreciation of the euro against sterling.
+[econ18-s4.0.3] Appreciation and depreciation are market-driven changes in a currency's value under a floating system. Revaluation and devaluation are deliberate changes by a government or central bank under a fixed system.
+[econ18-s4.0.4] To compare two currencies the other way round, use the reciprocal. If €1 = £0.90, then £1 = 1 ÷ 0.90 = €1.11.
+[econ18-s4.0.5] The foreign exchange market is where currencies are bought and sold. The spot rate is the rate for immediate exchange.
+[econ18-s4.1.b] Countries manage their currencies in different ways. Ireland has no choice of its own, because it uses the euro.
+[econ18-s4.1.0] Floating exchange rate: the rate is set by the demand for and supply of the currency in the foreign exchange market, with no government target.
+[econ18-s4.1.1] Fixed exchange rate: the government or central bank sets the rate against another currency (or a basket) and defends it by buying or selling currency and by changing interest rates.
+[econ18-s4.1.2] Managed float: mainly market-driven but with occasional central-bank intervention.
+[econ18-s4.1.3] Floating: it adjusts automatically to trade flows and shocks and needs no large reserves. The drawback is uncertainty and risk for traders and investors.
+[econ18-s4.1.4] Fixed: it gives certainty for trade and investment and discipline on inflation. The drawbacks are that it needs reserves and interest-rate policy aimed at the rate, and the rate can come under speculative attack.
+[econ18-s4.1.5] Ireland uses the euro, which floats against the US dollar, sterling and most other currencies. Within the euro area there are no exchange rates between members. Ireland cannot set its own exchange rate, and the ECB sets monetary policy for the whole area.
+[econ18-s4.2.b] The price of the euro is set where demand for euro meets supply of euro. Knowing who wants euro and who sells it explains every shift.
+[econ18-s4.2.0] Demand for euro comes from foreign buyers who need euro to buy Irish exports, visit Ireland or invest in Ireland (FDI, shares, deposits), and from speculators expecting the euro to rise.
+[econ18-s4.2.1] Supply of euro comes from Irish residents and firms selling euro to buy foreign currency to pay for imports, holidays abroad and investment abroad, and from speculators expecting the euro to fall.
+[econ18-s4.2.2] The demand curve slopes downward. At a lower price of the euro in dollars, Irish goods are cheaper for US buyers, so more are bought and more euro is demanded.
+[econ18-s4.2.3] The supply curve slopes upward. At a higher price of the euro in dollars, foreign goods are cheaper in euro, so more are imported and more euro is supplied.
+[econ18-s4.2.4] The equilibrium exchange rate is where demand and supply for euro are equal.
+[econ18-s4.2.5] An increase in demand for euro (D₁ to D₂, a shift right) raises the equilibrium price of the euro, so the euro appreciates. A fall in demand (shift left) causes a depreciation.
+[econ18-s4.2.6] An increase in the supply of euro (S₁ to S₂, a shift right) lowers the price of the euro, so it depreciates. A fall in supply (shift left) causes an appreciation.
+[econ18-s4.2.7] Diagram: vertical axis 'Price of the euro (US dollars per €1)', horizontal axis 'Quantity of euro (€ per period)'. Downward D and upward S meet at E, rate e₁. Shift D₁ to D₂ right to a higher rate e₂, labelled 'appreciation'.
+[econ18-s4.3.b] Anything that changes the demand for or supply of euro changes its price.
+[econ18-s4.3.0] Trade flows: if foreign demand for Irish exports rises (or Irish demand for imports falls), demand for euro rises and the euro appreciates. The opposite causes depreciation.
+[econ18-s4.3.1] Interest rates: higher rates in the euro area than elsewhere attract foreign savings and raise demand for the euro, so it appreciates. Lower rates have the opposite effect. The ECB sets them for the euro area.
+[econ18-s4.3.2] Inflation: if prices rise faster in the euro area than in other countries, exports become less competitive and imports more attractive. Demand for the euro falls and supply rises, so it depreciates over time.
+[econ18-s4.3.3] Foreign direct investment and other capital flows: net inflows of investment raise demand for the euro; outflows raise supply.
+[econ18-s4.3.4] Speculation: if traders expect the euro to fall they sell it, which can make it fall. Expectations can be self-fulfilling.
+[econ18-s4.3.5] Confidence in the economy and government: a strong growth record, low public debt and political stability attract funds, while weakness or uncertainty drives them away.
+[econ18-s4.3.6] Central bank intervention: buying or selling a currency in the market, mainly under fixed or managed systems. Tourism, other services trade, remittances and aid flows also matter.
+[econ18-s4.3.7] For Ireland, the euro's value against the dollar and sterling depends mainly on euro-area-wide conditions and ECB decisions as well as Irish demand, because Ireland is one of many members.
+[econ18-s4.4.b] Conversions need the right operation. Multiply to go from euro to foreign currency, and divide to come back.
+[econ18-s4.4.0] Euro to foreign currency: foreign amount = euro amount × exchange rate (units of foreign currency per €). For example €50 at €1 = $1.10 gives 50 × 1.10 = 55 US dollars.
+[econ18-s4.4.1] Foreign currency to euro: euro amount = foreign amount ÷ exchange rate. For example 100 US dollars at €1 = $1.10 gives 100 ÷ 1.10 = €90.91.
+[econ18-s4.4.2] Price of an export abroad = euro price × the rate. If the euro appreciates from 1.10 to 1.25, a €50 export rises from 55 to 62.50 US dollars for US buyers, with the euro price unchanged.
+[econ18-s4.4.3] Price of an import at home = foreign price ÷ the rate. If the euro appreciates from 1.10 to 1.25, a 100 US dollar import falls from €90.91 to €80.
+[econ18-s4.4.4] Percentage change in the exchange rate = (new − old) ÷ old × 100. From 1.10 to 1.25 is (1.25 − 1.10) ÷ 1.10 × 100 = +13.6%, an appreciation. From 1.10 to 1.00 is −9.1%, a depreciation.
+[econ18-s4.4.5] Depreciation example (sample data): at €1 = $1.00, a €50 export is 50 US dollars (cheaper for buyers) and a 100 US dollar import is €100 (dearer at home).
+[econ18-s4.4.6] Interpretation rule: appreciation makes exports dearer and imports cheaper. Depreciation makes exports cheaper and imports dearer. Say what the answer means.
+[econ18-s4.5.b] A stronger euro helps some groups and hurts others. Trace each effect from the price change to the result.
+[econ18-s4.5.0] Exports: priced higher in foreign currency, so demand for Irish exports falls and exporters lose competitiveness. The effect on revenue depends on how responsive demand is (PED, price elasticity of demand).
+[econ18-s4.5.1] Imports: cheaper in euro, so imports of raw materials and consumer goods rise. Irish consumers and firms gain purchasing power, but imports are a leakage from the circular flow.
+[econ18-s4.5.2] Inflation: cheaper imports lower costs and prices (less imported inflation). Weaker demand for exports also eases price pressure.
+[econ18-s4.5.3] Tourism: Ireland becomes dearer for visitors from outside the euro area, so fewer visit. Holidays abroad become cheaper for Irish residents, so more go.
+[econ18-s4.5.4] Employment and growth: a fall in exports and tourism reduces output and jobs in those sectors and slows growth.
+[econ18-s4.5.5] Foreign investment: investment in Ireland by foreign firms becomes more costly in their own currency, while Irish firms find it cheaper to invest abroad.
+[econ18-s4.5.6] MNCs: firms with costs in euro and revenue in other currencies see their margins squeezed when the euro rises.
+[econ18-s4.5.7] Balance of payments: the net effect depends on whether the change in export and import volumes outweighs the price change.
+[econ18-s4.6.b] A weaker euro reverses the effects above. It helps exporters but raises the cost of living.
+[econ18-s4.6.0] Exports become cheaper in foreign currency, so demand rises and exporters gain competitiveness. Output and jobs in export sectors rise.
+[econ18-s4.6.1] Imports become dearer in euro, so imported inflation rises and living costs increase, especially for oil, energy and other imported inputs. Fewer imports are bought.
+[econ18-s4.6.2] Tourism: Ireland becomes cheaper for visitors from outside the euro area, so more come. Foreign holidays cost Irish residents more.
+[econ18-s4.6.3] For example, when the dollar depreciated against the euro, one dollar bought less euro, so Ireland became dearer for US tourists and fewer came. Costs rose, visitors switched to cheaper destinations and discretionary spending fell.
+[econ18-s4.6.4] Evaluation: depreciation helps exporters and tourism but raises the cost of living. The gain to exports depends on PED, on other countries' reactions and on how much of the inputs are imported.
+[econ18-s4.7.b] Because the UK is a major trading partner, the euro-sterling rate matters a lot for Irish firms, especially in agri-food.
+[econ18-s4.7.0] The UK is a major market for Irish exports, especially agri-food, and a major source of imports, so the euro-sterling rate matters.
+[econ18-s4.7.1] Sterling fell after the UK voted to leave the EU in June 2016. Irish exports to the UK became dearer in sterling and imports from the UK cheaper in euro.
+[econ18-s4.7.2] Exporters face exchange-rate risk because the rate can move between a sale and payment. Ways to cope: invoice in euro, hedge (fix a future rate through a forward contract), cut costs or find other markets.
+[econ18-s4.7.3] Reading a euro-sterling graph: identify a period where the number of pence per euro falls (depreciation) or rises (appreciation) and quote the figures.
+[econ18-s4.8.b] A judgement needs both sides and a view on what the size of the effect depends on.
+[econ18-s4.8.0] Should Ireland worry about an appreciation? Yes, because exports and tourism lose competitiveness and jobs are at risk. No, because imports are cheaper, living standards improve and inflation eases.
+[econ18-s4.8.1] The size of the effect depends on PED for exports and imports, the share of trade outside the euro area and how large and lasting the change is. It also depends on how much firms already hedge and whether exporters sell at prices set in euro or in foreign currency.
+[econ18-s4.8.2] Because Ireland is in the euro, the government cannot depreciate to regain competitiveness. It must work on costs, productivity and quality.
+
+CANDIDATES econ4-s2: 2. Changes in demand and supply, and technology
+[econ4-s2.0.b] A demand or supply curve is drawn with everything except the good's own price held constant. So there are two quite different ways the market can change, and you need the right words for each.
+[econ4-s2.0.0] A change in the good's own price causes a movement along the curve: a change in quantity demanded or a change in quantity supplied.
+[econ4-s2.0.1] A change in any other determinant (a factor that influences demand or supply) shifts the whole curve. This is a change in demand or a change in supply. A shift to the right, or outward, is an increase, and a shift to the left, or inward, is a decrease.
+[econ4-s2.0.2] Wording rule: 'change in demand' or 'change in supply' means a shift, and 'change in quantity demanded' or 'change in quantity supplied' means a movement.
+[econ4-s2.0.3] After a shift, the market moves along the curve that did not shift, to a new equilibrium (the new price at which quantity demanded equals quantity supplied).
+[econ4-s2.1.b] Many things other than price decide how much of a good people want to buy. Each one shifts the whole demand curve, and you should state the direction of the shift every time.
+[econ4-s2.1.0] Income: for a normal good, a rise in income raises demand (shift right). For an inferior good, a rise in income lowers demand (shift left). These two types are measured in the income elasticity notes.
+[econ4-s2.1.1] Prices of substitutes (goods that meet the same need, such as tea and coffee): a rise in the price of one raises demand for the other, because buyers switch.
+[econ4-s2.1.2] Prices of complements (goods used together, such as cars and petrol): a rise in the price of one lowers demand for the other, because the pair becomes dearer to use.
+[econ4-s2.1.3] Tastes and fashion, including advertising and health information: a favourable change shifts demand right and an unfavourable one shifts it left.
+[econ4-s2.1.4] Expectations of future prices or income: if buyers expect a higher price later, they buy more now, so demand shifts right now.
+[econ4-s2.1.5] Population: more buyers, or more buyers of a particular age group, shifts demand right, and fewer shifts it left.
+[econ4-s2.1.6] Credit: easier or cheaper borrowing raises demand for goods bought on credit, such as housing and cars, because more people can afford them.
+[econ4-s2.2.b] Producers' willingness to supply also depends on more than the good's own price. Anything that changes their costs or their alternatives shifts the supply curve.
+[econ4-s2.2.0] Costs of production (wages, raw materials, energy, rent): lower costs shift supply right, and higher costs shift it left.
+[econ4-s2.2.1] Prices of other goods the firm could make: a higher price for an alternative raises its output and lowers supply of the original good. These are substitutes in production, not in consumption.
+[econ4-s2.2.2] Technology: improvements lower unit costs (the cost of each item) and shift supply right.
+[econ4-s2.2.3] Number of firms in the market: entry of new firms shifts supply right, and exit shifts it left.
+[econ4-s2.2.4] Weather and natural events shift supply, which matters most for agriculture. Weather that damages a crop shifts its supply left.
+[econ4-s2.2.5] Taxes and subsidies on production: a tax raises costs and shifts supply left, and a subsidy (a payment from the government to producers) lowers costs and shifts supply right. Their use as policy is in the Government intervention notes.
+[econ4-s2.2.6] Expectations of future prices: if producers expect a higher price later, they may hold back output now, so supply shifts left now.
+[econ4-s2.3.b] When one curve shifts, the market moves to a new equilibrium. There are only four cases, and in each you can explain the result as a chain of cause and effect.
+[econ4-s2.3.0] Increase in demand (D₁ to D₂, right): price rises and quantity rises.
+[econ4-s2.3.1] Decrease in demand (shift left): price falls and quantity falls.
+[econ4-s2.3.2] Increase in supply (S₁ to S₂, right): price falls and quantity rises.
+[econ4-s2.3.3] Decrease in supply (shift left): price rises and quantity falls.
+[econ4-s2.3.4] Chain for an increase in demand: the shift creates a shortage at the old price, so price rises. Quantity supplied rises along the supply curve, quantity demanded falls along the new demand curve, and a new equilibrium is reached.
+[econ4-s2.3.5] Chain for a fall in supply: the shift creates a shortage at the old price, so price rises, quantity demanded falls along the demand curve and a new equilibrium is reached at a lower quantity.
+[econ4-s2.3.6] For a rise in supply or a fall in demand, the chain starts with a surplus at the old price, and price falls.
+[econ4-s2.3.7] Diagram: axes Price (€) and Quantity. Case 1: S with D₁ and D₂ (D₂ right), E₁ to E₂, P₂ above P₁, Q₂ above Q₁. Case 2: D₂ left. Case 3: S₁ and S₂ (S₂ right) with D. Case 4: S₂ left. Dotted lines to the axes; arrow shows shift.
+[econ4-s2.4.b] Numbers make the four cases concrete. Start from a market where Qd = 120 − 10P and Qs = 10P, so equilibrium is €6 and a quantity of 60.
+[econ4-s2.4.0] Sample data (own figures, not real). Demand up by 20 at every price: Qd = 140 − 10P gives equilibrium at €7 and a quantity of 70. Price and quantity both rise.
+[econ4-s2.4.1] Demand down by 20: Qd = 100 − 10P gives €5 and 50. Price and quantity both fall.
+[econ4-s2.4.2] Supply up by 20: Qs = 10P + 20 gives €5 and 70. Price falls and quantity rises.
+[econ4-s2.4.3] Supply down by 20: Qs = 10P − 20 gives €7 and 50. Price rises and quantity falls.
+[econ4-s2.4.4] To find each answer, set Qd equal to Qs and solve for P, then put P back in either equation to find Q.
+[econ4-s2.5.b] In real markets demand and supply often move together. When they do, one of price and quantity can be predicted for certain, but the other depends on which shift is bigger.
+[econ4-s2.5.0] Demand up and supply down: price rises (certain), but quantity is uncertain, because the rise in demand pushes it up and the fall in supply pushes it down.
+[econ4-s2.5.1] Demand down and supply up: price falls (certain), but quantity is uncertain.
+[econ4-s2.5.2] Demand up and supply up: quantity rises (certain), but price is uncertain, because more demand pushes price up and more supply pushes it down.
+[econ4-s2.5.3] Demand down and supply down: quantity falls (certain), but price is uncertain.
+[econ4-s2.5.4] Sample data: from €6 and 60, demand up 20 and supply down 20 gives €8 and 60. Price rises and quantity is unchanged in this case.
+[econ4-s2.5.5] Sample data: demand up 20 and supply up 20 gives €6 and 80. Price is unchanged and quantity rises. Changing the sizes of the shifts changes the uncertain variable, which is the point.
+[econ4-s2.6.b] Apply the shifts to a real market. Housing, energy and food are good contexts, as long as you stick to causes and directions rather than figures.
+[econ4-s2.6.0] Housing: population growth and easier credit shift demand for housing right, which pushes price up when supply is slow to respond.
+[econ4-s2.6.1] Energy and food: a rise in input or energy costs shifts supply left, so price rises and quantity falls.
+[econ4-s2.6.2] Data on Irish prices and consumers is published by the CSO, on credit and housing finance by the Central Bank of Ireland, and on energy by SEAI.
+[econ4-s2.6.3] Describe the cause and the direction of the shift, and then use the four-case chain to reach the effect on price and quantity.
+[econ4-s2.7.b] Advances in technology change what is produced, how cheaply, and how buyers and sellers meet. Many of these effects can be shown as shifts of the curves.
+[econ4-s2.7.0] Technology shifting supply: automation (machines doing work people did) and better methods lower the cost per unit and shift supply right, so price falls and quantity rises.
+[econ4-s2.7.1] New products and markets: technology creates goods and services that did not exist, which means new demand. It can also make older goods obsolete, so their demand shifts left.
+[econ4-s2.7.2] E-commerce (buying and selling online) and price transparency: easy comparison of prices makes markets more competitive and prices closer together. Consumers gain wider choice and lower search costs.
+[econ4-s2.7.3] Platform markets (online services that connect buyers and sellers) have network effects: the platform is more valuable as more people use it. This can lead to a few dominant firms.
+[econ4-s2.7.4] Diagram: axes Price (€) and Quantity. S₁ shifts right to S₂ with D unchanged. E₁ moves to E₂, P₂ below P₁, Q₂ above Q₁. Dotted lines to the axes, and an arrow shows the shift.
+[econ4-s2.8.b] Technology does not help everyone equally. To examine its effect you must weigh gains against losses and say what the outcome depends on.
+[econ4-s2.8.0] Jobs and skills: automation and artificial intelligence replace some jobs and create others. Demand shifts towards workers with higher or different skills, so retraining matters.
+[econ4-s2.8.1] Consumers gain from lower prices and choice, and firms that adopt the technology gain from lower costs.
+[econ4-s2.8.2] Workers whose skills are replaced, and small firms without the capital to adopt, can lose.
+[econ4-s2.8.3] Regulation: digital markets raise concerns about competition, data and consumer protection. In Ireland the CCPC enforces competition and consumer law.
+[econ4-s2.8.4] Evaluation: the effect depends on how fast technology spreads, whether workers can retrain, whether the gains are shared and how competitive the market stays.
+
+CANDIDATES econ18-s1: 1. Irish trade and the balance of payments
+[econ18-s1.0.b] Every trade question uses the same few terms. Get these straight first, because the balance of trade, the current account and the balance of payments are three different things.
+[econ18-s1.0.0] Exports are goods and services sold to residents of other countries. Imports are goods and services bought from other countries.
+[econ18-s1.0.1] Visible trade is trade in goods (things you can touch). Invisible trade is trade in services such as tourism, finance, software and other business services.
+[econ18-s1.0.2] Balance of trade = value of exports − value of imports, over the same period. A positive result is a trade surplus; a negative result is a trade deficit.
+[econ18-s1.0.3] The balance of trade can be given for goods only or for goods and services together, so read which the question asks. It is not the same as the current account balance, which also includes income and transfers.
+[econ18-s1.0.4] Exports are an injection (money added) into the circular flow of income. Imports are a leakage (money leaving it), because the spending goes to foreign producers.
+[econ18-s1.0.5] Ireland is a small open economy: trade is very large compared with national income. No ratio is given here because none could be checked.
+[econ18-s1.1.b] Data questions ask you to describe a trend, calculate a change and give a reason. A fixed method gets you through every one.
+[econ18-s1.1.0] 1. Identify what is measured (goods or services, exports, imports or the balance), the unit (€ million or € billion), the period and the source.
+[econ18-s1.1.1] 2. Describe the overall trend with figures: start value, end value, highest and lowest points.
+[econ18-s1.1.2] 3. Share of total = part ÷ total × 100, for example the percentage of goods exports going to the United States.
+[econ18-s1.1.3] 4. Percentage change = (new − old) ÷ old × 100, for example the change in goods exports between two Mays. Balance of trade = total exports − total imports, summed over the years asked.
+[econ18-s1.1.4] 5. Give a reason for the trend and add a limitation.
+[econ18-s1.1.5] Limitations: value is not volume, so price changes and the exchange rate affect the figures. A month or a single year can be unusual, for example firms front-loading exports (sending them early) before expected tariffs, which lifted the value of exports.
+[econ18-s1.1.6] A few large firms and sectors can dominate the totals, so the data move in jumps. Goods and services are also published separately.
+[econ18-s1.1.7] Sources that can be named: the CSO (monthly goods exports and imports, international trade in services and the quarterly Balance of International Payments), the Central Bank of Ireland and Eurostat.
+[econ18-s1.2.b] This example uses sample data, not Irish figures. It applies the method for shares, percentage change and the trade balance.
+[econ18-s1.2.0] Share: exports to the US €40bn, total goods exports €120bn. Share = 40 ÷ 120 × 100 = 33.3%.
+[econ18-s1.2.1] Percentage change in exports: €20bn in Year 1 to €24bn in Year 2. (24 − 20) ÷ 20 × 100 = +20%.
+[econ18-s1.2.2] Percentage change in imports: €14bn then €13bn. (13 − 14) ÷ 14 × 100 = −7.1%, a fall.
+[econ18-s1.2.3] Balance of goods trade in Year 2: 24 − 13 = +€11bn. Exports exceed imports, so this is a surplus.
+[econ18-s1.3.b] Irish exports are concentrated in a few sectors and a few markets. Knowing the pattern lets you explain data and judge the risks.
+[econ18-s1.3.0] Goods exports are dominated by pharmaceuticals and other chemicals, plus medical devices and other high-technology goods, mostly made by foreign-owned firms.
+[econ18-s1.3.1] Agri-food, for example dairy and beef, is the main sector made up largely of Irish-owned firms. It is important for exports and for regional jobs.
+[econ18-s1.3.2] Services exports are dominated by ICT and other business services. Software, computer services, finance and tourism are examples of invisible trade.
+[econ18-s1.3.3] Main export markets: the United States and other EU member states are the largest destinations for goods. Great Britain is also important, especially for agri-food. No percentages are given.
+[econ18-s1.3.4] Imports include raw materials, machinery and equipment, energy, consumer goods, and inputs for foreign-owned firms (supply chains). The main sources are the EU, Great Britain and the United States.
+[econ18-s1.3.5] Reading rule: where exports to a country exceed imports from it, there is a trade surplus with that country. Where imports exceed exports, there is a deficit.
+[econ18-s1.4.b] These are the latest CSO trade figures. Goods come from the CSO goods trade series and services from the CSO balance of international payments.
+[econ18-s1.4.0] Goods exports rose from €165.7bn in 2021 to €257.1bn in 2025, and goods imports from €103.8bn to €144.7bn. The goods trade surplus was €112.3bn in 2025 (CSO).
+[econ18-s1.4.1] Medicinal and pharmaceutical products are the largest goods export: €62.7bn in 2021 and €137.6bn in 2025, more than half of goods exports. Food and live animals were €16.6bn in 2025 (CSO).
+[econ18-s1.4.2] Machinery and transport equipment was the largest import group, €60.3bn in 2025 (CSO).
+[econ18-s1.4.3] In 2024 the US was the largest goods export market (€73.5bn, of which pharmaceuticals and organic chemicals €53.6bn), then the Netherlands (€23bn), the UK (€20.7bn) and Germany (€20bn) (CSO).
+[econ18-s1.4.4] The largest sources of goods imports in 2024 were the US (€23bn), the UK (€21.6bn) and France (€14.2bn) (CSO).
+[econ18-s1.4.5] Services exports were €483.0bn in 2024, with computer services €278.7bn (58%). Services imports were €423.3bn, with royalties and licences €164.2bn (CSO).
+[econ18-s1.4.6] Ireland has had a goods trade surplus every year since 1985 (CSO).
+[econ18-s1.5.b] Irish trade today looks very different from the 1950s. Comparing the two is a standard question.
+[econ18-s1.5.0] In the early 1950s, exports were mostly agricultural, such as live cattle and farm produce. Ireland depended heavily on the UK as a market and followed a protectionist trade policy outside any European free-trade bloc. Trade was small relative to the economy, deficits were persistent and MNCs had little role.
+[econ18-s1.5.1] Today exports are dominated by high-value goods and services such as pharmaceuticals, ICT and medical devices. Markets are spread across the world, with the US and EU the largest for goods.
+[econ18-s1.5.2] Today trade takes place within the EU single market, MNCs are central and most large exporters are foreign-owned. Trade is very large relative to national income, and there has been a consistent trade surplus since the 1980s.
+[econ18-s1.5.3] Why it changed: the move from protection to free trade (T. K. Whitaker's 1958 study urged Ireland to stop 'sheltering behind a protectionist blockade'), EU membership from 1973, the strategy of attracting FDI, investment in education, and growth in global trade.
+[econ18-s1.5.4] Ireland's comparative advantage has shifted from agriculture to pharmaceuticals and technology.
+[econ18-s1.6.b] A small home market limits what Irish firms can sell. Trade solves that and brings other gains.
+[econ18-s1.6.0] A bigger market than the small home market lets firms reach economies of scale (lower cost per unit as output rises) and cut unit costs.
+[econ18-s1.6.1] Wider choice and lower prices for consumers through imports and competition.
+[econ18-s1.6.2] Jobs in export industries and in their suppliers.
+[econ18-s1.6.3] Economic growth: exports are an injection into national income with a multiplier effect.
+[econ18-s1.6.4] Access to raw materials, energy and inputs that Ireland cannot produce or can produce only at high cost.
+[econ18-s1.6.5] More competition and innovation, and knowledge and technology from abroad.
+[econ18-s1.6.6] A trade surplus adds to national income and tax revenue, and success in export markets helps attract more FDI.
+[econ18-s1.7.b] The same openness that brings gains also exposes Ireland to events it cannot control.
+[econ18-s1.7.0] Dependence on a few sectors (pharmaceuticals, ICT, agri-food) and a few markets, so a downturn, a patent change or a policy change in one place hits the whole economy.
+[econ18-s1.7.1] Exposure to external shocks: wars, trade wars, falls in demand in key markets and global recessions.
+[econ18-s1.7.2] Exposure to other countries' trade policy. For example, a US tariff of 15% on most EU goods under the EU–US trade agreement lowers the demand for Irish exports and profits.
+[econ18-s1.7.3] Import competition can hurt domestic firms and jobs, and dependence on imports such as energy and food inputs leaves Ireland vulnerable to supply disruptions.
+[econ18-s1.7.4] Imports are a leakage: spending that leaves the circular flow and raises foreign income.
+[econ18-s1.8.b] Some costs are less obvious because they hide inside the statistics or leave the country as income.
+[econ18-s1.8.0] Profits of foreign-owned exporters leave Ireland as primary income paid abroad, so not all export earnings stay in the economy.
+[econ18-s1.8.1] Exchange-rate exposure: a stronger euro makes exports dearer abroad.
+[econ18-s1.8.2] Environmental costs of transport and increased output, which creates tension with climate targets.
+[econ18-s1.8.3] Volatile and sometimes distorted export figures can make performance look stronger or weaker than it is, and make tax revenue unpredictable.
+[econ18-s1.9.b] The UK is a close neighbour and a major trading partner, so its exit from the EU changed the cost of trading with it.
+[econ18-s1.9.0] The UK voted to leave the EU in June 2016 and left on 31 January 2020. The EU–UK Trade and Cooperation Agreement has applied since 1 January 2021: goods meeting the rules of origin trade without tariffs or quotas, but customs checks, paperwork and regulatory differences remain.
+[econ18-s1.9.1] Effects on Irish exports: higher costs and possibly lower demand in the UK market, especially for agri-food and fishing, which lose some of their cost advantage over non-EU suppliers.
+[econ18-s1.9.2] The UK land bridge: Irish exporters who used UK ports and roads to reach continental Europe face delays and costs.
+[econ18-s1.9.3] Imports from the UK can cost more and supply chains can be disrupted, so prices may rise and firms may switch to EU suppliers.
+[econ18-s1.9.4] Some export sectors lose jobs. Some firms may move from the UK to Ireland to keep EU access.
+[econ18-s1.9.5] Instability in Northern Ireland and uncertainty for cross-border trade are also effects.
+[econ18-s1.9.6] Brexit and the fall in sterling are linked. The exchange-rate effects are in the notes on exchange rates.
+[econ18-s1.10.b] The balance of payments records every economic transaction between Irish residents and the rest of the world. It has three accounts, and the current account is the one exam questions usually mean.
+[econ18-s1.10.0] The balance of payments (BoP) is a record of all the economic transactions between residents of Ireland and the rest of the world in a period, such as a year or a quarter.
+[econ18-s1.10.1] It has three main parts: the current account, the capital account and the financial account.
+[econ18-s1.10.2] The current account records goods (visible trade), services (invisible trade), primary income and secondary income.
+[econ18-s1.10.3] Primary income is pay of workers abroad and income from investment: profits, dividends and interest paid to and received from abroad.
+[econ18-s1.10.4] Secondary income is current transfers with no goods or services in exchange, for example EU budget contributions paid, EU payments received, and foreign aid.
+[econ18-s1.10.5] The capital account records capital transfers and transfers of non-produced assets, for example EU capital grants and transfers of patents and copyrights. These are non-recurring (one-off) items.
+[econ18-s1.10.6] The financial account records transactions in financial assets and liabilities: direct investment, portfolio investment, other investment and reserve assets (money lent, borrowed, invested and held by the central bank).
+[econ18-s1.10.7] The balance of trade is only part of the current account. The current account adds primary and secondary income.
+[econ18-s1.11.b] Credits are money flowing in; debits are money flowing out. The current account balance is the difference between them.
+[econ18-s1.11.0] Current account balance = (exports of goods + exports of services + primary income received + secondary income received) − (imports of goods + imports of services + primary income paid + secondary income paid).
+[econ18-s1.11.1] Credits are inflows and debits are outflows. A positive result is a surplus; a negative result is a deficit.
+[econ18-s1.11.2] Why Ireland's primary income outflows are large: foreign-owned firms earn large profits here, and these belong to their foreign owners, so they are recorded as primary income paid abroad.
+[econ18-s1.11.3] In principle the whole account balances. A current account surplus means the country is a net lender to the rest of the world, matched by net lending abroad in the capital and financial accounts.
+[econ18-s1.12.b] This example uses sample data in € billion. It shows the calculation and a check by account.
+[econ18-s1.12.0] Credits: goods exports 120 + services exports 150 + primary income received 40 + secondary income received 5 = 315.
+[econ18-s1.12.1] Debits: goods imports 60 + services imports 160 + primary income paid 70 + secondary income paid 15 = 305.
+[econ18-s1.12.2] Current account balance = 315 − 305 = +10, so it is a surplus of €10bn.
+[econ18-s1.12.3] Check by account: goods +60, services −10, primary income −30, secondary income −10. The total is +10, which matches.
+[econ18-s1.13.b] A surplus sounds good and a deficit sounds bad, but each has advantages and problems, and the answer depends on the cause.
+[econ18-s1.13.0] A surplus means credits are greater than debits: more is earned from abroad than is paid abroad.
+[econ18-s1.13.1] Advantages of a surplus: higher national income and growth (exports are an injection), more jobs, more tax revenue, and it helps attract FDI.
+[econ18-s1.13.2] Possible problems of a surplus: it may reflect weak domestic demand or too much reliance on exports, and it means lending abroad. Large surpluses can provoke protectionist reactions from deficit countries and add to inflation near full employment.
+[econ18-s1.13.3] A deficit means debits exceed credits. It has to be financed by borrowing, selling assets or using reserves, and can lower national income through the leakage and raise debt.
+[econ18-s1.13.4] Expansionary or contractionary: if exports (an injection) grow by more than imports (a leakage), the effect on the economy is expansionary. If imports grow faster, it is contractionary.
+[econ18-s1.13.5] Ireland's current account surplus was €95.8bn in 2024 and €48.3bn in 2025 (CSO national accounts). In 2025 exports exceeded imports by €226.0bn, but net factor income of −€173.0bn took most of it.

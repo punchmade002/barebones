@@ -1,0 +1,257 @@
+{
+  "loId": "econ6-s2",
+  "chapterId": "econ6",
+  "subsection": "2. Costs and revenue",
+  "syllabusRef": "2.3.2",
+  "notes": [
+    {
+      "h": "Cost concepts: fixed, variable, normal profit",
+      "b": "A firm's costs are what it must pay to use factors of production. The first step in every cost question is to sort costs into those that change with output and those that do not.",
+      "points": [
+        "The cost of production is the payment a firm must make to use factors of production, for example wages, rent, raw materials and interest, plus the return the owner could have earned elsewhere.",
+        "Fixed costs do not change as output changes and must be paid even if nothing is produced, for example rent, insurance, loan repayments, rates, depreciation of equipment and a marketing budget.",
+        "Variable costs change directly with output, so the more is produced, the more they cost. Examples are raw materials, packaging, wages paid by output, fuel and payment processing fees.",
+        "Classification depends on the firm and the time. Wages of salaried staff are fixed in the short run, wages by the lesson or the hour are variable, and electricity is mostly variable. State your assumption when you classify.",
+        "A surf school's fixed costs are premises rent, insurance and equipment loan repayments, and its variable costs are instructor pay per lesson and fuel. On an Irish farm, land rent or loan repayments are fixed, and feed, fertiliser, fuel and contractor charges are variable.",
+        "Explicit costs are payments made to others. Implicit costs are the value of the owner's own resources (time and money) used in the business.",
+        "Normal profit is the minimum profit needed to keep the firm in the industry. It counts as an implicit cost, so it is included in total cost. Supernormal (abnormal) profit is profit above normal, and a loss is below normal."
+      ],
+      "tip": "Fixed cost does not mean 'never changes': it does not change with output in the short run. A firm earning normal profit is not making a loss, because normal profit is already in cost. Rent and insurance are accepted fixed costs; raw materials are an accepted variable cost."
+    },
+    {
+      "h": "Total costs and the total cost diagram",
+      "b": "Total costs add up all the money a firm spends at a given output. There are three totals, and they fit together through one equation.",
+      "points": [
+        "Total fixed cost (TFC) is the sum of fixed costs. It is constant at every output, including zero.",
+        "Total variable cost (TVC) is the sum of variable costs. It is zero at zero output and rises with output.",
+        "Total cost: TC = TFC + TVC. At zero output, TC = TFC.",
+        "Shape: TFC is a horizontal line. TVC starts at the origin and rises, first more slowly and then faster, because of diminishing marginal returns (each extra worker adds less). TC runs parallel to TVC, starting at the TFC level, so the gap between TC and TVC is always TFC.",
+        "Sample data, TFC = €60. TVC for 1 to 6 units: 40, 70, 90, 116, 150, 200. TC = 60 + TVC: 100, 130, 150, 176, 210, 260.",
+        "Diagram: x-axis 'Output (units)', y-axis 'Costs (€)'. Plot each point from the table. Draw TFC horizontal at 60, TVC from the origin to 200 at Q = 6, and TC from 60 to 260, parallel to TVC. Label all three curves and put a scale on both axes."
+      ],
+      "tip": "When drawing from a table, label both axes with units, fill in the scale, plot each point, join with a smooth curve and label each curve."
+    },
+    {
+      "h": "Average costs",
+      "b": "Average costs divide totals by output. They tell you the cost of each unit on average, which is what the firm compares with the price.",
+      "points": [
+        "Average fixed cost AFC = TFC ÷ Q. It falls as output rises, because the same fixed cost is spread over more units, and it never reaches zero.",
+        "Average variable cost AVC = TVC ÷ Q. It usually falls and then rises.",
+        "Average (total) cost AC = TC ÷ Q = AFC + AVC. The SEC writes AC = total cost ÷ output.",
+        "The gap between the AC and AVC curves equals AFC and gets smaller as output rises, so AVC reaches its lowest point at a smaller output than AC.",
+        "AC and AVC are U-shaped in the short run, falling at first (spreading fixed costs, specialisation) and then rising (diminishing marginal returns).",
+        "Sample data: AFC for 1 to 6 units: 60, 30, 20, 15, 12, 10. AVC: 40, 35, 30, 29, 30, 33.33. AC: 100, 65, 50, 44, 42, 43.33. AVC is lowest (€29) at Q = 4 and AC is lowest (€42) at Q = 5."
+      ],
+      "tip": "AC is total cost divided by output. Do not divide TVC (that is AVC) or divide by the number of rows. One scheme labelled average total cost 'average variable cost' once; always use AVC = TVC ÷ Q and AC = TC ÷ Q."
+    },
+    {
+      "h": "Marginal cost",
+      "b": "Marginal cost is the cost of the next unit, which is the figure a firm compares with the extra revenue from selling it. It is different from average cost.",
+      "points": [
+        "Marginal cost MC is the addition to total cost from producing one more unit: MC = ΔTC ÷ ΔQ, where ΔQ = 1 in a one-unit table. Work it as the new TC minus the old TC.",
+        "MC is the same whether worked from TC or TVC: ΔTC = ΔTVC, because fixed costs do not change. MC is not affected by fixed costs.",
+        "If output rises by more than one unit between rows, divide the change in TC by the change in output to get the cost per unit.",
+        "Marginal cost is usually U-shaped (or shaped like a tick). It falls at first and then rises because of diminishing marginal returns.",
+        "Sample data: MC for 1 to 6 units: 40, 30, 20, 26, 34, 50. For example, at Q = 4, MC = 176 − 150 = €26.",
+        "Very low marginal cost: a digital service, such as streaming, has high fixed costs but almost zero marginal cost for each extra user, because the service is delivered automatically and needs no extra product or labour per user."
+      ],
+      "tip": "Marginal cost is the cost of the next unit, not the average, so AC and MC are different columns. Work MC as the new total cost minus the old."
+    },
+    {
+      "h": "The relationship between MC and AC",
+      "b": "The marginal curve and the average curve are linked by simple arithmetic, the same as your average mark in a series of tests. Be ready to explain this relationship with a diagram.",
+      "points": [
+        "When MC is less than AC, AC is falling. When MC is greater than AC, AC is rising. When MC equals AC, AC is at its minimum.",
+        "Why: the marginal unit is added to the average. A new unit costing less than the average pulls it down, one costing more pulls it up, and one at equal cost leaves it unchanged. A test score below or above your average mark does the same.",
+        "The same holds for MC and AVC: MC cuts AVC at the lowest point of AVC. MC does not cut AFC, because AFC has no minimum.",
+        "So the MC curve cuts the AC curve from below at AC's lowest point, and rises above AC after that.",
+        "Sample table: MC (€26) is below AVC (€29) at Q = 4 and above it (€34 against €30) at Q = 5, so MC cuts AVC between Q = 4 and Q = 5.",
+        "Sample table: MC (€34) is below AC (€42) at Q = 5 and above it (€50 against €43.33) at Q = 6, so MC cuts AC between Q = 5 and Q = 6.",
+        "The lowest point of AC is the lowest cost per unit for this plant. The 2022 HL scheme calls it the most efficient level of production.",
+        "Diagram: axes 'Costs (€)' and 'Output (Q)'. Draw AFC falling, AVC and AC U-shaped, and MC U-shaped, cutting AVC and AC from below just after their lowest points. Label each curve and mark the minimum of AC."
+      ],
+      "tip": "Give the three cases: MC below AC, above AC and equal to AC. In a table with whole-unit steps the crossing falls between two outputs, just after the lowest value. Label both axes and every curve."
+    },
+    {
+      "h": "Revenue",
+      "b": "Revenue is the money a firm receives from selling its output. Total, average and marginal revenue mirror total, average and marginal cost.",
+      "points": [
+        "Total revenue TR = price × quantity sold (P × Q).",
+        "Average revenue AR = TR ÷ Q = price, so the AR curve is the firm's demand curve.",
+        "Marginal revenue MR = ΔTR ÷ ΔQ, the addition to total revenue from selling one more unit. Work out the change in total revenue; where output rises by more than one unit, divide by the change in output.",
+        "Profit = TR − TC. Per unit, profit per unit = AR − AC, and total profit = (AR − AC) × Q.",
+        "Required price for a target profit: required TR = TC + target profit, then price = required TR ÷ Q.",
+        "Sample data: a firm has total cost €480 at 30 units and wants €60 profit. Required TR = 480 + 60 = €540, so P = 540 ÷ 30 = €18."
+      ],
+      "tip": "MR is not TR divided by Q (that is AR). MR is the change in TR. AR is price, not the average of MR."
+    },
+    {
+      "h": "Revenue curves",
+      "b": "The shape of the revenue curves depends on whether the firm can set its price. A firm that takes the market price and a firm with market power face different curves.",
+      "points": [
+        "A price-taker (a firm in perfect competition) sells any quantity at the market price, so P = AR = MR = demand, a horizontal line. TR rises in a straight line from the origin.",
+        "Sample data, price-taker at €45: TR for 1 to 6 units is 45, 90, 135, 180, 225, 270, and AR = MR = €45 at every output.",
+        "A price-maker (a firm with market power) must lower its price to sell more, so AR slopes downward. MR lies below AR, because the lower price applies to all units, so the extra revenue from one more unit is less than its price.",
+        "For a straight-line demand curve, MR starts at the same point on the price axis and falls twice as steeply.",
+        "Sample data, price-maker, 1 to 7 units: price (AR) 100, 90, 80, 70, 60, 50, 40; TR 100, 180, 240, 280, 300, 300, 280; MR 100, 80, 60, 40, 20, 0, −20.",
+        "For example, at Q = 3, TR = 80 × 3 = 240 and MR = 240 − 180 = €60.",
+        "TR for a price-maker rises, reaches a maximum where MR = 0 (€300 here), and then falls when MR is negative. A horizontal curve belongs to perfect competition, and a downward curve to monopoly, monopolistic competition and oligopoly.",
+        "Diagram: two panels, axes 'Price/Revenue (€)' and 'Quantity'. Panel 1: horizontal AR = MR = D at €45. Panel 2: downward AR (= D) and MR below it, twice as steep, reaching zero at Q = 6. Label every curve."
+      ],
+      "tip": "For a price-taker MR equals price, but for a price-maker MR is less than price. Do not omit the scale on the axes."
+    },
+    {
+      "h": "Worked calculations from a table",
+      "b": "Calculation questions give a partly filled table and ask you to complete it or use it. The method is the same each time, and showing it is part of the answer.",
+      "points": [
+        "Work every column from the table. Show each formula, then the substitution, then the answer with the € sign; leaving the € sign off loses a mark.",
+        "Cost table method: TC = TFC + TVC; AFC = TFC ÷ Q; AVC = TVC ÷ Q; AC = TC ÷ Q (or AFC + AVC as a check); MC = change in TC.",
+        "Revenue table method: TR = AR × Q; MR = change in TR, divided by the change in Q if Q rises by more than one. Profit: TR − TC at each output, then choose the highest.",
+        "Check numbers: AC must equal AFC + AVC, and the MC figures must add up to the final TVC.",
+        "Worked example, Q = 4 (sample data): TC = 60 + 116 = €176; AFC = 60 ÷ 4 = €15; AVC = 116 ÷ 4 = €29; AC = 176 ÷ 4 = €44 = 15 + 29; MC = 176 − 150 = €26.",
+        "Worked profit, price-taker at €45 (sample data), Q = 5: TR = 45 × 5 = €225; TC = €210; profit = €15.",
+        "Check per unit: AR − AC = 45 − 42 = €3, and 3 × 5 = €15. At Q = 6, TR is €270 and TC €260, so profit is €10.",
+        "Drawing from a table: label both axes with units and fill in the scale, plot each point, join with a smooth curve and label each curve."
+      ],
+      "tip": "Write the formula or words first, then the numbers with units, then the answer with the € sign. Leaving a scale off the axes also loses marks."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Fixed cost",
+      "definition": "A cost that does not change with output and must be paid even if nothing is produced."
+    },
+    {
+      "term": "Variable cost",
+      "definition": "A cost that changes directly with output."
+    },
+    {
+      "term": "Total cost (TC)",
+      "definition": "TFC + TVC, the whole cost of producing a given output."
+    },
+    {
+      "term": "Average fixed cost (AFC)",
+      "definition": "TFC ÷ Q; it falls as output rises."
+    },
+    {
+      "term": "Average variable cost (AVC)",
+      "definition": "TVC ÷ Q."
+    },
+    {
+      "term": "Average cost (AC)",
+      "definition": "TC ÷ Q = AFC + AVC, the total cost per unit."
+    },
+    {
+      "term": "Marginal cost (MC)",
+      "definition": "The addition to total cost from producing one more unit; the new TC minus the old TC."
+    },
+    {
+      "term": "Normal profit",
+      "definition": "The minimum profit needed to keep the firm in the industry; it is included in cost."
+    },
+    {
+      "term": "Supernormal profit",
+      "definition": "Profit above normal profit."
+    },
+    {
+      "term": "Total revenue (TR)",
+      "definition": "Price × quantity sold."
+    },
+    {
+      "term": "Average revenue (AR)",
+      "definition": "TR ÷ Q, which equals price; the AR curve is the firm's demand curve."
+    },
+    {
+      "term": "Marginal revenue (MR)",
+      "definition": "The addition to total revenue from selling one more unit."
+    },
+    {
+      "term": "Price-taker",
+      "definition": "A firm that sells any quantity at the market price, so P = AR = MR."
+    },
+    {
+      "term": "Price-maker",
+      "definition": "A firm with market power that must lower its price to sell more, so MR is below AR."
+    },
+    {
+      "term": "Implicit cost",
+      "definition": "The value of the owner's own resources used in the business."
+    },
+    {
+      "term": "Diminishing marginal returns",
+      "definition": "Beyond some point each extra worker adds less to output, so marginal cost rises."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Cost formulas",
+      "definition": "TC = TFC + TVC; AFC = TFC ÷ Q; AVC = TVC ÷ Q; AC = TC ÷ Q = AFC + AVC; MC = new TC − old TC."
+    },
+    {
+      "term": "MC and AC: the three cases",
+      "definition": "MC below AC: AC falls. MC above AC: AC rises. MC equals AC: AC is at its minimum."
+    },
+    {
+      "term": "Why MC pulls AC",
+      "definition": "The marginal unit is added to the average. A cheaper unit pulls it down, a dearer unit pulls it up, and an equal one leaves it unchanged."
+    },
+    {
+      "term": "Where MC cuts the other curves",
+      "definition": "MC cuts AVC at AVC's lowest point and AC at AC's lowest point, from below. It does not cut AFC."
+    },
+    {
+      "term": "Shape of the total cost curves",
+      "definition": "TFC horizontal; TVC from the origin, rising slowly then faster; TC parallel to TVC, starting at TFC."
+    },
+    {
+      "term": "Revenue formulas",
+      "definition": "TR = P × Q; AR = TR ÷ Q = price; MR = change in TR (÷ change in Q if more than one unit); profit = TR − TC."
+    },
+    {
+      "term": "Price-taker revenue curves",
+      "definition": "P = AR = MR = demand, a horizontal line; TR is a straight line from the origin."
+    },
+    {
+      "term": "Price-maker revenue curves",
+      "definition": "AR slopes down and MR lies below it, twice as steep for a straight-line demand curve; TR peaks where MR = 0."
+    },
+    {
+      "term": "Price for a target profit",
+      "definition": "Required TR = TC + target profit; price = required TR ÷ Q."
+    },
+    {
+      "term": "Sample MC cutting points",
+      "definition": "MC cuts AVC between Q = 4 and Q = 5, and AC between Q = 5 and Q = 6 (sample data)."
+    },
+    {
+      "term": "Why digital services have almost zero marginal cost",
+      "definition": "High fixed costs but delivery is automatic, so each extra user needs no extra product or labour."
+    },
+    {
+      "term": "Marks in cost calculations",
+      "definition": "Show the formula, the substitution and the answer with the € sign; label axes and scales."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "In sample data, fixed costs are €100 and total variable costs are €50, €90, €120 and €170 for 1 to 4 units. Calculate total cost, average cost and marginal cost for each output.",
+      "model": "TC = TFC + TVC. Q = 1: 100 + 50 = €150; Q = 2: 100 + 90 = €190; Q = 3: 100 + 120 = €220; Q = 4: 100 + 170 = €270. AC = TC ÷ Q: €150 ÷ 1 = €150; €190 ÷ 2 = €95; €220 ÷ 3 = €73.33; €270 ÷ 4 = €67.50. MC = new TC − old TC, where TC at Q = 0 is €100: €150 − €100 = €50; €190 − €150 = €40; €220 − €190 = €30; €270 − €220 = €50. MC falls to the 3rd unit and rises at the 4th unit, which is diminishing marginal returns."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain the relationship between marginal cost and average cost, using a labelled diagram.",
+      "model": "Diagram: axes 'Costs (€)' and 'Output (Q)'. Draw a U-shaped AC curve and a U-shaped MC curve cutting AC from below at AC's lowest point. When MC is less than AC, AC is falling. When MC is greater than AC, AC is rising. When MC equals AC, AC is at its minimum. The reason is that the marginal unit is added to the average: if the new unit costs less than the average it pulls the average down, if it costs more it pulls it up, and at equal cost the average does not change. So MC cuts AC from below at the lowest point of AC, and rises above AC after that."
+    },
+    {
+      "marks": 8,
+      "prompt": "A firm can sell 1 unit at €50, 2 units at €45, 3 at €40 and 4 at €35. Calculate total revenue and marginal revenue at each output, and explain why marginal revenue is below price.",
+      "model": "TR = price × quantity: Q = 1: €50; Q = 2: 45 × 2 = €90; Q = 3: 40 × 3 = €120; Q = 4: 35 × 4 = €140. MR = change in TR: €50; 90 − 50 = €40; 120 − 90 = €30; 140 − 120 = €20. Marginal revenue is below price because, to sell more, the firm must lower the price on all units, not just the extra one. The extra revenue from one more unit is the new price minus what is lost on the earlier units, so it is less than the price."
+    },
+    {
+      "marks": 6,
+      "prompt": "A firm's total cost is €720 for 40 units. It needs a profit of €80. Calculate the price it must charge and its average cost.",
+      "model": "Required TR = TC + target profit = €720 + €80 = €800. Price = required TR ÷ Q = €800 ÷ 40 = €20. Average cost = TC ÷ Q = €720 ÷ 40 = €18."
+    }
+  ]
+}

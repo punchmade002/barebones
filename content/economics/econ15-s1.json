@@ -1,0 +1,286 @@
+{
+  "loId": "econ15-s1",
+  "chapterId": "econ15",
+  "subsection": "1. The money market and interest rates",
+  "syllabusRef": "4.5.1, 4.5.3",
+  "notes": [
+    {
+      "h": "Money and the money market",
+      "b": "Before looking at what sets interest rates, you need to know what money does and what the money market is. In this course the money market is simply the place where funds are borrowed and lent, and the interest rate is its price.",
+      "points": [
+        "Money has four functions: a medium of exchange (accepted in payment), a unit of account (a common way of stating prices), a store of value (it keeps its worth until spent) and a standard of deferred payment (the way debts are measured and repaid later).",
+        "The money market, as the course uses the term, is the market in which funds are borrowed and lent. The price of those funds is the interest rate. Strictly, finance textbooks use 'money market' for short-term lending between institutions only.",
+        "Cash funds are money that people, firms and institutions hold or have available to lend, such as savings and deposits. Credit funds are loans: the funds borrowers demand and lenders supply.",
+        "The interest rate is the cost of borrowing and the reward for saving or lending, stated as a percentage of the sum per year. Borrowers pay a higher rate than savers receive, and the gap is the bank's margin (its profit on the difference)."
+      ],
+      "tip": "If a question asks you to define the money market, give the course meaning first: the market for borrowing and lending funds, with the interest rate as the price."
+    },
+    {
+      "h": "Demand for cash",
+      "b": "People hold cash rather than lending it out or buying assets. Economists call this wish to hold money liquidity preference (an idea of J. M. Keynes), and it has three motives.",
+      "points": [
+        "Transactions motive: people hold cash for everyday spending. This demand rises with income and prices, because bigger incomes and dearer goods mean more payments to make.",
+        "Precautionary motive: people hold cash for unexpected needs, such as losing a job or a repair bill. It is stronger when the future looks uncertain, because the chance of a sudden need seems greater.",
+        "Speculative motive: people hold cash to buy assets later, when the price of bonds, shares or property is expected to fall. They wait in cash for the cheaper price rather than buying now.",
+        "The opportunity cost of holding cash (the next best use given up) is the interest that could have been earned by saving or investing it. So a higher interest rate reduces the demand for cash, and a lower rate raises it."
+      ],
+      "tip": "Speculative demand is a reason to hold cash, not a reason to borrow. When asked how the interest rate affects holding cash, use the opportunity cost point."
+    },
+    {
+      "h": "Demand for credit",
+      "b": "Credit is demanded by anyone who wants to spend more than they have now. The lower the interest rate, the more credit people want, and other changes shift the whole demand curve.",
+      "points": [
+        "Three groups demand credit. Households borrow for mortgages, car and personal loans, credit cards and buy now pay later. Firms borrow for investment and working capital (the day-to-day running costs). The government borrows by selling bonds to fund a deficit.",
+        "As the interest rate rises, the quantity of credit demanded falls, because borrowing becomes dearer. This is a movement up the demand curve for credit, caused by a change in the rate itself.",
+        "Demand shifts right (more credit wanted at every rate) with economic growth, which raises incomes and profits, and with higher consumer and business confidence. A growing population raises demand for housing and goods, so more people borrow.",
+        "Demand also shifts right with inflation and cost-of-living pressure (households and firms borrow to cover higher costs), rising asset prices or expected rises (speculative borrowing to buy assets), and easier access to credit such as online applications and faster approval.",
+        "Government incentives, such as tax reliefs or loan schemes for home energy upgrades, and higher government borrowing also shift demand right.",
+        "Demand shifts left in a recession, when uncertainty is high, when households already carry heavy debt, or when asset prices are falling. People then borrow less at every rate, because they expect to repay with difficulty or to gain little."
+      ],
+      "tip": "Say whether you mean a movement along the demand curve (the rate changed) or a shift (something else changed). Mixing the two loses the point."
+    },
+    {
+      "h": "Supply of credit funds",
+      "b": "Lenders supply credit because they earn interest on it. A higher rate makes lending more profitable, so more credit is supplied, and other changes shift the whole supply curve.",
+      "points": [
+        "Credit funds come from the savings and deposits of households and firms, and from funds banks raise from the ECB (the European Central Bank) and on international markets.",
+        "As the interest rate rises, the quantity of credit supplied rises, because lending is more profitable. This is why the supply curve slopes upward.",
+        "Supply shifts right (more credit at every rate) with a higher savings rate, more customer deposits, and ECB policy that makes funds cheaper for banks (a lower base rate). Bank optimism about the economy, easier conditions for raising funds abroad and more competition between lenders also shift it right.",
+        "Supply shifts left when savings fall and when the ECB raises its rate, because funds cost banks more. It also shifts left when banks fear defaults (borrowers failing to repay) and lend less.",
+        "Rules can restrict lending too, such as reserve, liquidity and capital requirements and Central Bank limits on mortgage lending. These set how much a bank may lend from its funds, so they move supply left."
+      ],
+      "tip": "The 2026 Higher paper asked for factors, other than interest rates, that increase demand for credit. Give each as a cause and a result: 'growth raises incomes, so more people borrow'."
+    },
+    {
+      "h": "The market for credit funds: diagram",
+      "b": "Demand and supply of credit can be drawn like any other market. Where the two curves cross, the interest rate balances the amount people want to borrow with the amount lenders will supply.",
+      "points": [
+        "D, the demand for credit, slopes downward and S, the supply of credit, slopes upward. They cross at the equilibrium point E, which gives the equilibrium interest rate r* and the quantity of credit lent, Q*.",
+        "An increase in demand (D₁ to D₂, to the right) raises the equilibrium rate and the quantity lent. An increase in supply (S₁ to S₂, to the right) lowers the rate and raises the quantity lent.",
+        "Worked example in sample data, credit funds in €m. At 4% demand is 500 and supply is 500, so the equilibrium is 4% and €500m. At 2% demand is 700 and supply 300; at 6% demand is 300 and supply 700.",
+        "Demand then rises by €200m at every rate (D₂). At 4% demand is now 700 against supply of 500, an excess demand of €200m, so lenders can charge more and the rate rises. At 5% demand 600 equals supply 600: new equilibrium 5% and €600m.",
+        "The diagram has limits. Real rates differ by loan, borrower and length of loan. The ECB sets its own policy rate by decision, not through this market. Lenders may also ration credit at a given rate rather than lend to everyone who asks.",
+        "Diagram: vertical axis 'Interest rate (%)', horizontal axis 'Quantity of credit funds (€)'. Draw downward-sloping D and upward-sloping S crossing at E, with r* and Q* marked. Show D₁ to D₂ to the right and the new equilibrium."
+      ],
+      "tip": "No past question has asked for this diagram, but the specification verbs make it a likely type. Label both axes and both curves, and say which curve shifted and why."
+    },
+    {
+      "h": "What sets the level of interest rates: the ECB, inflation, risk and term",
+      "b": "There is no single interest rate. Rates differ by loan, but several factors push them up or down across the whole economy, starting with the ECB.",
+      "points": [
+        "The ECB main refinancing rate (also called the base rate) is the rate at which banks borrow from the ECB, so banks' own lending and saving rates move with it. A tracker mortgage follows this rate plus a fixed margin, while each bank sets its own variable rate.",
+        "ECB history: it cut rates in steps from 2008. Its deposit rate first went negative in 2014 and the main refinancing rate reached 0% in March 2016. It raised rates four times in late 2022 to fight inflation, then cut from 2024 as inflation fell.",
+        "Expected inflation: lenders need a rate above inflation to keep the real value of their money, so higher inflation puts upward pressure on rates. The ECB also raises its own rate to bring inflation down.",
+        "Risk of default: riskier borrowers pay a risk premium (extra interest to cover the chance of non-repayment). Lenders charge more when the economy is weak and defaults are likely.",
+        "Term of the loan: a longer loan normally carries a higher rate, because the lender is exposed to uncertainty for longer. A fixed rate is set for an agreed period, while a variable rate can change during it.",
+        "Latest (ECB): two rises in 2026 took the main refinancing rate to 2.65% and the deposit rate to 2.50%, from 16 September 2026."
+      ],
+      "tip": "The ECB's rate is set by its Governing Council, not by the credit market. Use the diagram for the market rate, and treat the ECB rate as a cost of funds that shifts supply. Ireland cannot set its own rate."
+    },
+    {
+      "h": "What sets the level of interest rates: market forces",
+      "b": "Beyond the ECB, the rate also reflects supply and demand, how many lenders compete and how much the government borrows.",
+      "points": [
+        "Demand for and supply of credit set the market rate where the two curves meet. A rise in demand pushes rates up and a rise in supply pushes them down.",
+        "Competition between lenders: more lenders compete for customers and push rates down. When lenders leave the market, there is less competition and rates and charges can rise.",
+        "Government borrowing: heavy borrowing competes with others for funds and, if lenders see risk, raises the rate the State must pay. Lenders demanded much higher rates from the Irish State during the 2008 to 2010 crisis.",
+        "Savings rates are lower than borrowing rates, and changes in the ECB rate reach savers and borrowers at different speeds. A borrower on a tracker feels a change at once, but a saver's deposit rate may follow slowly."
+      ],
+      "tip": "For a 'three factors' question, pick three from the ECB rate, expected inflation, risk, term, supply and demand, competition and government borrowing, and add a reason to each."
+    },
+    {
+      "h": "The real interest rate",
+      "b": "A quoted interest rate says nothing about what the money will buy. The real interest rate takes inflation off, to show the true reward to savers and the true cost to borrowers.",
+      "points": [
+        "Real interest rate = nominal interest rate − inflation rate. The nominal rate is the rate as quoted, not adjusted for inflation.",
+        "Worked example in sample data: nominal rate 4%, inflation 2.5%. Real rate = 4% − 2.5% = 1.5%. Savers gain 1.5% in buying power.",
+        "A negative case in sample data: nominal rate 1.5%, inflation 4%. Real rate = 1.5% − 4% = −2.5%. A negative answer is acceptable and means savers lose buying power.",
+        "A positive real rate rewards savers and costs borrowers more. A negative real rate means savers lose purchasing power and borrowers gain, because the debt is worth less in real terms.",
+        "A nominal rate of 3% with inflation of 5% is a negative real rate, so you should not call the nominal rate the real cost. Always show the % sign in the working."
+      ],
+      "tip": "Subtract inflation from the nominal rate, show the working, and write the % sign. A negative answer is correct when inflation is higher."
+    },
+    {
+      "h": "Effects of a change in interest rates: spending, saving, investment and housing",
+      "b": "A change in interest rates works through the choices of households and firms. Here are the main effects of a rise; a fall has the opposite effect.",
+      "points": [
+        "Consumption: a rise makes loans and mortgages dearer and raises repayments on variable-rate and tracker mortgages, so disposable income and spending fall. It also rewards saving, which makes spending less attractive. A fall has the opposite effect.",
+        "Saving: higher deposit rates encourage saving, and a cut reduces the reward and so the incentive to save. If rates stay below inflation, saving may not rise even when rates go up.",
+        "Investment: higher borrowing costs mean fewer projects earn the return firms need, so firms invest less. A cut makes borrowing and investment cheaper. Business expectations also matter.",
+        "House prices: higher mortgage rates cut the amount people can afford, which reduces demand and can slow or lower house prices and make it harder to get on the property ladder. Lower rates raise affordability and demand.",
+        "Confidence: consumer and business confidence also move with the rate, because people react to the cost of living and the outlook for the economy."
+      ],
+      "tip": "For consumer spending, link the rate rise to higher repayments, then less disposable income, then less spending. State the mechanism, not just 'people spend less'."
+    },
+    {
+      "h": "Effects of a change in interest rates: the wider economy",
+      "b": "Interest rates also affect the exchange rate, the government's debt and the economy as a whole, and a good answer judges how big the effect is.",
+      "points": [
+        "Exchange rate: a higher rate in the euro area, other things equal, attracts funds into the euro and raises its value. This makes exports dearer and imports cheaper. Ireland cannot set its own rate, so it takes the ECB's decision.",
+        "Government debt: a higher rate raises the cost of servicing national debt that is refinanced or on variable terms, which uses scarce resources that could go to other spending. It has no effect on debt already fixed at an agreed rate.",
+        "Whole economy: a rise cools demand and so inflation, at the cost of slower growth and possibly higher unemployment. A cut stimulates demand and growth, but can raise inflation and asset prices.",
+        "Evaluation: the effect depends on how many households have variable or tracker mortgages (and feel the change quickly), how indebted households and firms are, confidence, and the time lag before the effect is felt. Energy prices and wage growth may matter more.",
+        "Borrowers lose and savers gain from a rise. The same ECB rate also applies across the whole euro area, whatever each country needs."
+      ],
+      "tip": "For 'evaluate', give two or three effects with a mechanism, then a judgement saying what it depends on. Do not say a rise always cuts spending: savers gain, and the effect depends on the borrower's debts."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Money market",
+      "definition": "The market in which funds are borrowed and lent, where the price of the funds is the interest rate."
+    },
+    {
+      "term": "Interest rate",
+      "definition": "The cost of borrowing and the reward for saving or lending, stated as a percentage of the sum per year."
+    },
+    {
+      "term": "Cash funds",
+      "definition": "Money that people, firms and institutions hold or have available to lend, such as savings and deposits."
+    },
+    {
+      "term": "Credit funds",
+      "definition": "Loans: the funds borrowers demand and lenders supply."
+    },
+    {
+      "term": "Liquidity preference",
+      "definition": "The wish to hold money rather than other assets, an idea of J. M. Keynes with transactions, precautionary and speculative motives."
+    },
+    {
+      "term": "Transactions motive",
+      "definition": "Holding cash for everyday spending, which rises with income and prices."
+    },
+    {
+      "term": "Precautionary motive",
+      "definition": "Holding cash for unexpected needs, stronger when the future looks uncertain."
+    },
+    {
+      "term": "Speculative motive",
+      "definition": "Holding cash to buy assets later, when their price is expected to fall."
+    },
+    {
+      "term": "Opportunity cost of holding cash",
+      "definition": "The interest given up by not saving or investing the money."
+    },
+    {
+      "term": "Demand for credit",
+      "definition": "The amount of borrowing wanted at each interest rate by households, firms and the government."
+    },
+    {
+      "term": "Supply of credit",
+      "definition": "The amount lenders are willing to lend at each interest rate, from savings, deposits and funds raised from the ECB and abroad."
+    },
+    {
+      "term": "Equilibrium interest rate",
+      "definition": "The rate at which the quantity of credit demanded equals the quantity supplied."
+    },
+    {
+      "term": "Excess demand for credit",
+      "definition": "A shortage of credit at a rate below equilibrium, which pushes the rate up."
+    },
+    {
+      "term": "Main refinancing rate (base rate)",
+      "definition": "The ECB rate at which banks borrow from the ECB; banks' own lending and saving rates move with it."
+    },
+    {
+      "term": "Tracker mortgage",
+      "definition": "A mortgage whose interest rate follows the ECB main refinancing rate plus a fixed margin."
+    },
+    {
+      "term": "Risk premium",
+      "definition": "Extra interest charged to riskier borrowers to cover the chance they will not repay."
+    },
+    {
+      "term": "Nominal interest rate",
+      "definition": "The interest rate as quoted, not adjusted for inflation."
+    },
+    {
+      "term": "Real interest rate",
+      "definition": "The nominal interest rate minus the inflation rate, showing the true reward to savers and cost to borrowers."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Four functions of money",
+      "definition": "Medium of exchange, unit of account, store of value and standard of deferred payment."
+    },
+    {
+      "term": "Three motives for holding cash",
+      "definition": "Transactions (everyday spending), precautionary (unexpected needs) and speculative (waiting to buy assets when prices are expected to fall)."
+    },
+    {
+      "term": "Who demands credit?",
+      "definition": "Households (mortgages, loans, credit cards, buy now pay later), firms (investment and working capital) and the government (borrowing to fund a deficit)."
+    },
+    {
+      "term": "Four causes of a rightward shift in demand for credit",
+      "definition": "Economic growth, higher confidence, population growth, and inflation or cost-of-living pressure. Rising asset prices and easier access to credit also raise demand."
+    },
+    {
+      "term": "Three causes of a leftward shift in demand for credit",
+      "definition": "A recession, high uncertainty or heavy existing household debt, and falling asset prices."
+    },
+    {
+      "term": "Four causes of a rightward shift in supply of credit",
+      "definition": "A higher savings rate, more deposits, a lower ECB base rate, and bank optimism or more competition between lenders."
+    },
+    {
+      "term": "Causes of a leftward shift in supply of credit",
+      "definition": "Falling savings, a higher ECB rate, banks fearing defaults, and lending rules such as reserve, liquidity and capital requirements."
+    },
+    {
+      "term": "Credit market diagram: what to draw",
+      "definition": "Axes 'Interest rate (%)' and 'Quantity of credit funds (€)'. D slopes down, S slopes up, equilibrium E gives r* and Q*. Rightward D shift raises rate and quantity."
+    },
+    {
+      "term": "Sample data: demand for credit rises by €200m",
+      "definition": "Equilibrium moves from 4% and €500m to 5% and €600m. At 4% there is excess demand of €200m (700 against 500)."
+    },
+    {
+      "term": "ECB rate history in order",
+      "definition": "Cut in steps from 2008; deposit rate negative from 2014; main refinancing rate 0% in March 2016; four rises in the last six months of 2022; cuts from 2024."
+    },
+    {
+      "term": "Real interest rate formula",
+      "definition": "Real rate = nominal rate − inflation rate. Show the % sign. Sample data: 4% − 2.5% = 1.5%; 1.5% − 4% = −2.5%."
+    },
+    {
+      "term": "Real rate meaning",
+      "definition": "Positive: rewards savers, costs borrowers more. Negative: savers lose purchasing power and borrowers gain because debt is worth less in real terms."
+    },
+    {
+      "term": "Factors that set interest rates",
+      "definition": "The ECB rate, expected inflation, risk of default, term of the loan, demand and supply of credit, competition between lenders and government borrowing."
+    },
+    {
+      "term": "Effects of a rise in interest rates",
+      "definition": "Less consumption and investment, more saving, lower house demand, a stronger euro, dearer debt servicing, and slower growth and inflation."
+    },
+    {
+      "term": "Evaluating a rate change: what it depends on",
+      "definition": "Share of variable and tracker mortgages, how indebted people are, confidence, the time lag, and whether energy prices or wages dominate."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 9,
+      "prompt": "Draw and label a diagram of the market for credit funds. Show and explain the effect on the interest rate of an increase in the demand for credit.",
+      "model": "Diagram: vertical axis 'Interest rate (%)', horizontal axis 'Quantity of credit funds (€)'. Draw a downward-sloping demand curve D₁ and an upward-sloping supply curve S. They cross at the equilibrium E, giving the equilibrium rate r* and quantity Q*. An increase in demand shifts D₁ to D₂, to the right. At the old rate there is now excess demand for credit, because borrowers want more than lenders supply, so lenders can charge more and the rate rises. As the rate rises, the quantity supplied also rises (a movement up S) until a new equilibrium is reached at a higher rate and a higher quantity of credit. One cause of the increase in demand is economic growth: higher incomes and profits mean households and firms want to borrow more at every rate. In sample data, demand rises by €200m at every rate and the equilibrium rate moves from 4% to 5%, with credit lent rising from €500m to €600m."
+    },
+    {
+      "marks": 5,
+      "prompt": "In sample data, a bank's nominal savings rate is 2.5% and inflation is 4%. Calculate the real rate of interest and explain what it means for savers.",
+      "model": "Real interest rate = nominal interest rate − inflation rate. Real rate = 2.5% − 4% = −1.5%. The real rate is negative, so the interest earned is less than the rise in prices. Savers lose purchasing power: €100 saved grows in value more slowly than prices rise, so it buys less at the end of the year than at the start. Borrowers gain, because the debt is worth less in real terms."
+    },
+    {
+      "marks": 10,
+      "prompt": "Evaluate the effect of a rise in interest rates on economic activity in Ireland.",
+      "model": "A rise in interest rates makes loans and mortgages dearer. Repayments on variable-rate and tracker mortgages rise, so households have less disposable income and consumption falls. Higher borrowing costs mean fewer projects reach the return firms need, so firms invest less. Higher mortgage rates cut what buyers can afford, which reduces housing demand and can slow house prices. A rise also raises the cost of servicing national debt that is refinanced or on variable terms, so more public money goes on interest and less on other spending. Overall, demand cools, which lowers inflation but slows growth and may raise unemployment. Evaluation: the effect depends on how many households have variable or tracker mortgages and so feel the change quickly, how indebted households and firms are, and the time lag before the effect appears. Savers gain from a rise while borrowers lose. Ireland also cannot set its own rate, because the ECB sets one rate for the whole euro area, whatever Ireland needs. Judgement: a rise will cool activity, but how much depends on household debt and confidence."
+    },
+    {
+      "marks": 6,
+      "prompt": "Outline three factors that influence the level of interest rates.",
+      "model": "First, the ECB's main refinancing rate (the base rate): it is the rate at which banks borrow from the ECB, so banks' lending and saving rates move with it, and tracker mortgages follow it directly. Second, expected inflation: lenders need a rate above inflation to keep the real value of their money, so higher inflation puts upward pressure on rates. Third, risk of default: riskier borrowers pay a risk premium, so rates are higher when the economy is weak and defaults are likely."
+    }
+  ]
+}

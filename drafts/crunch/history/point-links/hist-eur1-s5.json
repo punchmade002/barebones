@@ -9,33 +9,66 @@
 },
 "hist-eur1-s5.0.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur1-s5.0.0",
+"strength": "helpful",
+"why": "uses the Sultan and Orthodox Christians",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s5.0.2": {
 "cost": 1,
-"needs": []
-},
-"hist-eur1-s5.0.3": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.1.2",
+"id": "hist-eur1-s5.0.1",
+"strength": "essential",
+"why": "uses the millet system",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.0.3": {
+"cost": 2,
+"needs": []
+},
+"hist-eur1-s5.0.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.0.0",
 "strength": "helpful",
-"why": "Serbian autonomy",
+"why": "Moldavia and Wallachia introduced",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.0.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.0.4",
+"strength": "helpful",
+"why": "Russian expansion fears",
 "confidence": "low"
 }
 ]
 },
-"hist-eur1-s5.0.4": {
+"hist-eur1-s5.0.6": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.4.1",
+"id": "hist-eur1-s5.0.5",
 "strength": "helpful",
-"why": "Crimean War",
-"confidence": "high"
+"why": "Powers wanting different outcomes",
+"confidence": "low"
 }
 ]
+},
+"hist-eur1-s5.1.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur1-s5.1.0": {
 "cost": 1,
@@ -45,9 +78,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.1.0",
+"id": "hist-eur1-s5.0.3",
 "strength": "helpful",
-"why": "first Serbian uprising",
+"why": "uses the Janissaries",
 "confidence": "high"
 }
 ]
@@ -56,20 +89,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.1.1",
+"id": "hist-eur1-s5.4.0",
 "strength": "helpful",
-"why": "Milos Obrenovic second rising",
+"why": "Philiki Etaireia explained there",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.1.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.1.2",
+"id": "hist-eur1-s1.0.0",
 "strength": "helpful",
-"why": "Milos as hereditary prince",
+"why": "French Revolution spreading national ideas",
 "confidence": "high"
 }
 ]
@@ -78,72 +111,62 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.1.2",
+"id": "hist-eur1-s5.0.4",
 "strength": "helpful",
-"why": "Serbian autonomy under Sultan",
+"why": "Russia as Orthodox protector",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.1.5": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.1.2",
-"strength": "helpful",
-"why": "Milos as prince",
-"confidence": "high"
-}
-]
+"needs": []
 },
-"hist-eur1-s5.1.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.1.4",
-"strength": "helpful",
-"why": "Ottoman suzerainty and tribute",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s5.1.7": {
+"hist-eur1-s5.2.b": {
 "cost": 1,
 "needs": []
 },
 "hist-eur1-s5.2.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur1-s5.0.3",
+"strength": "helpful",
+"why": "uses the Janissaries",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s5.2.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-eur1-s5.2.0",
-"strength": "helpful",
-"why": "Philiki Etaireia planned rising",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s5.0.1",
-"strength": "helpful",
-"why": "Danubian principalities",
+"strength": "essential",
+"why": "the First Serbian Uprising",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.2.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur1-s5.2.1",
+"strength": "helpful",
+"why": "follows the crushed first rising",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s5.2.3": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-eur1-s5.2.2",
 "strength": "helpful",
-"why": "Greek rising massacres followed",
-"confidence": "high"
+"why": "Serbian risings behind the agreements",
+"confidence": "low"
 }
 ]
 },
@@ -151,9 +174,15 @@
 "cost": 1,
 "needs": [
 {
+"id": "hist-eur1-s5.2.2",
+"strength": "essential",
+"why": "uses Miloš Obrenović",
+"confidence": "high"
+},
+{
 "id": "hist-eur1-s5.2.3",
 "strength": "helpful",
-"why": "sympathy for Greek cause",
+"why": "agreements granting autonomy",
 "confidence": "high"
 }
 ]
@@ -162,54 +191,30 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.2.2",
-"strength": "helpful",
-"why": "Greek rising in Peloponnese",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s5.2.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur1-s5.3.0",
-"strength": "essential",
-"why": "Treaty of London 1827",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s5.2.5",
-"strength": "helpful",
-"why": "Ibrahim Pasha and Egyptian fleet",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s5.2.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.2.3",
-"strength": "helpful",
-"why": "Chios massacre",
-"confidence": "high"
-},
-{
 "id": "hist-eur1-s5.2.4",
-"strength": "helpful",
-"why": "philhellenism",
+"strength": "essential",
+"why": "uses Serbian autonomy",
 "confidence": "high"
 }
 ]
+},
+"hist-eur1-s5.3.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur1-s5.3.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.2.6",
-"strength": "helpful",
-"why": "Navarino",
+"id": "hist-eur1-s5.2.2",
+"strength": "essential",
+"why": "uses Miloš Obrenović",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.2.0",
+"strength": "essential",
+"why": "uses Karadjordje",
 "confidence": "high"
 }
 ]
@@ -218,59 +223,59 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.2.6",
+"id": "hist-eur1-s5.3.0",
 "strength": "helpful",
-"why": "Navarino made independence possible",
+"why": "uses Miloš's rule",
 "confidence": "high"
+},
+{
+"id": "hist-eur1-s1.1.0",
+"strength": "helpful",
+"why": "liberal constitution idea",
+"confidence": "low"
 }
 ]
 },
 "hist-eur1-s5.3.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.3.1",
-"strength": "helpful",
-"why": "Greek independence recognised",
+"id": "hist-eur1-s5.3.0",
+"strength": "essential",
+"why": "uses Miloš as prince",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.3.3": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.3.1",
-"strength": "helpful",
-"why": "first head of Greek state",
-"confidence": "low"
-}
-]
-},
-"hist-eur1-s5.3.4": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.3.2",
-"strength": "helpful",
-"why": "Otto, king from 1833",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s5.3.5": {
 "cost": 2,
 "needs": [
 {
 "id": "hist-eur1-s5.3.2",
 "strength": "essential",
-"why": "Otto as king of Greece",
+"why": "follows Miloš and Mihailo",
 "confidence": "high"
+}
+]
 },
+"hist-eur1-s5.3.4": {
+"cost": 2,
+"needs": [
 {
-"id": "hist-eur1-s5.3.7",
+"id": "hist-eur1-s5.2.5",
 "strength": "helpful",
-"why": "Greek state smaller than Greeks wanted",
+"why": "Ottoman garrisons and suzerainty",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.3.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.1.5",
+"strength": "helpful",
+"why": "nationalism defined",
 "confidence": "low"
 }
 ]
@@ -279,36 +284,35 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.3.5",
+"id": "hist-eur1-s5.2.4",
 "strength": "essential",
-"why": "Otto and his rule",
+"why": "uses Serbian autonomy under a prince",
 "confidence": "high"
 }
 ]
 },
-"hist-eur1-s5.3.7": {
+"hist-eur1-s5.4.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.3.1",
-"strength": "helpful",
-"why": "Greek independent state",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s5.4.0": {
 "cost": 1,
 "needs": []
 },
 "hist-eur1-s5.4.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.0.1",
-"strength": "helpful",
-"why": "Russia protecting Orthodox Christians",
+"id": "hist-eur1-s5.4.0",
+"strength": "essential",
+"why": "uses the Philiki Etaireia",
 "confidence": "high"
+},
+{
+"id": "hist-eur1-s5.0.0",
+"strength": "helpful",
+"why": "Moldavia and the principalities",
+"confidence": "low"
 }
 ]
 },
@@ -316,31 +320,24 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.0.1",
-"strength": "helpful",
-"why": "Moldavia and Wallachia",
+"id": "hist-eur1-s5.4.1",
+"strength": "essential",
+"why": "uses Ypsilantis rising",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.4.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.4.1",
-"strength": "essential",
-"why": "Crimean War",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s5.4.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.0.b",
+"id": "hist-eur1-s5.4.3",
 "strength": "helpful",
-"why": "the Eastern Question",
+"why": "the Peloponnese rising",
 "confidence": "high"
 }
 ]
@@ -351,14 +348,8 @@
 {
 "id": "hist-eur1-s5.0.1",
 "strength": "helpful",
-"why": "Russian claim to protect Orthodox",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s5.4.1",
-"strength": "helpful",
-"why": "Crimean War",
-"confidence": "high"
+"why": "uses the Patriarch",
+"confidence": "low"
 }
 ]
 },
@@ -366,9 +357,24 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.3.5",
+"id": "hist-eur1-s5.4.3",
 "strength": "helpful",
-"why": "Greek wish for larger state",
+"why": "rising now claiming statehood",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.4.7": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.5.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.4.5",
+"strength": "helpful",
+"why": "uses the Chios massacre",
 "confidence": "high"
 }
 ]
@@ -383,14 +389,8 @@
 {
 "id": "hist-eur1-s5.5.0",
 "strength": "helpful",
-"why": "autocracy and serfdom",
+"why": "uses philhellenism",
 "confidence": "high"
-},
-{
-"id": "hist-eur1-s5.6.0",
-"strength": "helpful",
-"why": "serfdom",
-"confidence": "low"
 }
 ]
 },
@@ -398,16 +398,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.5.1",
-"strength": "helpful",
-"why": "Alexander I and serfdom",
+"id": "hist-eur1-s5.4.5",
+"strength": "essential",
+"why": "uses the Chios massacre",
 "confidence": "high"
 },
 {
-"id": "hist-eur1-s5.6.0",
-"strength": "essential",
-"why": "serfs buying freedom",
-"confidence": "high"
+"id": "hist-eur1-s5.5.5",
+"strength": "helpful",
+"why": "uses Missolonghi's fall",
+"confidence": "low"
 }
 ]
 },
@@ -415,9 +415,15 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.5.0",
+"id": "hist-eur1-s1.19.b",
 "strength": "helpful",
-"why": "autocracy and political police",
+"why": "uses Metternich",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s1.8.3",
+"strength": "helpful",
+"why": "uses the Congress of Verona",
 "confidence": "high"
 }
 ]
@@ -426,9 +432,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.5.3",
+"id": "hist-eur1-s5.4.3",
 "strength": "helpful",
-"why": "Nicholas I rule",
+"why": "the Peloponnese rising",
 "confidence": "low"
 }
 ]
@@ -439,61 +445,61 @@
 {
 "id": "hist-eur1-s5.5.0",
 "strength": "helpful",
-"why": "autocracy controlling society",
-"confidence": "high"
+"why": "European sympathy for Greeks",
+"confidence": "low"
 }
 ]
 },
-"hist-eur1-s5.5.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.6.0",
-"strength": "helpful",
-"why": "private serfdom",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s5.5.3",
-"strength": "helpful",
-"why": "Nicholas I",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s5.6.0": {
+"hist-eur1-s5.6.b": {
 "cost": 1,
 "needs": []
+},
+"hist-eur1-s5.6.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.0.4",
+"strength": "helpful",
+"why": "Russia protecting Orthodox Christians",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s5.6.1": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-eur1-s5.6.0",
-"strength": "essential",
-"why": "serfs",
+"strength": "helpful",
+"why": "begins joint approach",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.6.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.6.0",
+"id": "hist-eur1-s5.6.1",
 "strength": "essential",
-"why": "serfs",
+"why": "Navarino fought as a result",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.6.3": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.6.0",
+"id": "hist-eur1-s5.6.2",
+"strength": "essential",
+"why": "uses the battle of Navarino",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.5.4",
 "strength": "helpful",
-"why": "serfs and their lords",
+"why": "uses Ibrahim",
 "confidence": "high"
 }
 ]
@@ -502,10 +508,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.6.2",
+"id": "hist-eur1-s5.6.3",
 "strength": "helpful",
-"why": "serf obligations",
-"confidence": "high"
+"why": "Greek settlement context",
+"confidence": "low"
 }
 ]
 },
@@ -513,23 +519,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.6.0",
-"strength": "helpful",
-"why": "serfs",
+"id": "hist-eur1-s5.6.4",
+"strength": "essential",
+"why": "uses the Treaty of Adrianople",
 "confidence": "high"
 }
 ]
 },
+"hist-eur1-s5.7.b": {
+"cost": 1,
+"needs": []
+},
 "hist-eur1-s5.7.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.6.0",
-"strength": "helpful",
-"why": "serfdom",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s5.7.1": {
 "cost": 1,
@@ -537,19 +540,19 @@
 {
 "id": "hist-eur1-s5.7.0",
 "strength": "essential",
-"why": "Decembrist revolt",
+"why": "uses Kapodistrias",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.7.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.7.0",
-"strength": "essential",
-"why": "Decembrist revolt",
-"confidence": "high"
+"id": "hist-eur1-s5.6.4",
+"strength": "helpful",
+"why": "the Powers' settlement on Greece",
+"confidence": "low"
 }
 ]
 },
@@ -557,94 +560,124 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.6.0",
+"id": "hist-eur1-s5.7.2",
 "strength": "helpful",
-"why": "serfdom",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s5.8.0",
-"strength": "helpful",
-"why": "Crimean War exposure",
+"why": "follows Greek independence status",
 "confidence": "low"
 }
 ]
 },
 "hist-eur1-s5.7.4": {
-"cost": 2,
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.7.5": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.7.0",
+"id": "hist-eur1-s5.7.3",
 "strength": "essential",
-"why": "the Decembrist rising",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s5.5.1",
-"strength": "helpful",
-"why": "Alexander I death",
+"why": "uses King Otto",
 "confidence": "high"
 }
 ]
 },
-"hist-eur1-s5.8.0": {
+"hist-eur1-s5.7.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.7.5",
+"strength": "essential",
+"why": "uses Otto's rule",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.7.7": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.4.1",
+"id": "hist-eur1-s5.7.3",
 "strength": "essential",
-"why": "Crimean War",
+"why": "uses King Otto",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.8.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.8.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.0.6",
+"strength": "helpful",
+"why": "France protector of Catholics",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.0.4",
+"strength": "helpful",
+"why": "Russia protecting Orthodox",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.8.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.4.1",
-"strength": "helpful",
-"why": "Crimean War peace",
+"id": "hist-eur1-s5.8.0",
+"strength": "essential",
+"why": "follows the Menshikov mission",
 "confidence": "high"
 },
 {
-"id": "hist-eur1-s5.6.0",
+"id": "hist-eur1-s5.0.0",
 "strength": "helpful",
-"why": "serfdom",
-"confidence": "high"
+"why": "Moldavia and Wallachia",
+"confidence": "low"
 }
 ]
 },
 "hist-eur1-s5.8.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.6.0",
-"strength": "essential",
-"why": "serfs",
+"id": "hist-eur1-s5.8.1",
+"strength": "helpful",
+"why": "continues the war narrative",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.8.3": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-eur1-s5.8.2",
-"strength": "essential",
-"why": "emancipation edict",
+"strength": "helpful",
+"why": "ends the Crimean War",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.8.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur1-s5.8.3",
 "strength": "essential",
-"why": "emancipation settlement",
+"why": "uses the Treaty of Paris",
 "confidence": "high"
+},
+{
+"id": "hist-eur1-s5.0.4",
+"strength": "helpful",
+"why": "Russia's protectorate",
+"confidence": "low"
 }
 ]
 },
@@ -652,10 +685,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.8.4",
-"strength": "helpful",
-"why": "redemption payments",
+"id": "hist-eur1-s5.8.3",
+"strength": "essential",
+"why": "uses the Black Sea clauses",
 "confidence": "high"
+},
+{
+"id": "hist-eur1-s5.16.0",
+"strength": "helpful",
+"why": "emancipation after defeat",
+"confidence": "low"
 }
 ]
 },
@@ -665,8 +704,8 @@
 {
 "id": "hist-eur1-s5.8.4",
 "strength": "helpful",
-"why": "redemption payments",
-"confidence": "high"
+"why": "principalities under collective guarantee",
+"confidence": "low"
 }
 ]
 },
@@ -674,82 +713,58 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.8.5",
+"id": "hist-eur1-s5.8.6",
 "strength": "essential",
-"why": "the mir",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s5.8.4",
-"strength": "helpful",
-"why": "redemption payments",
+"why": "uses Cuza and union",
 "confidence": "high"
 }
 ]
 },
-"hist-eur1-s5.8.8": {
+"hist-eur1-s5.9.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.8.4",
-"strength": "essential",
-"why": "redemption payments",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s5.8.9": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s5.8.2",
-"strength": "helpful",
-"why": "Alexander II emancipation",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s5.9.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.1.6",
+"id": "hist-eur1-s5.0.5",
 "strength": "helpful",
-"why": "Serbian autonomy",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s5.3.1",
-"strength": "helpful",
-"why": "Greek independence",
-"confidence": "high"
+"why": "Austrian and British interests",
+"confidence": "low"
 }
 ]
 },
 "hist-eur1-s5.9.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s5.3.1",
+"id": "hist-eur1-s1.7.3",
 "strength": "essential",
-"why": "Great Power settlement of Greece",
+"why": "uses the Congress System",
 "confidence": "high"
 },
 {
-"id": "hist-eur1-s5.2.6",
+"id": "hist-eur1-s1.14.3",
 "strength": "helpful",
-"why": "Navarino intervention",
-"confidence": "high"
+"why": "Metternich against Greek support",
+"confidence": "low"
 }
 ]
 },
 "hist-eur1-s5.9.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.8.3",
-"strength": "essential",
-"why": "1861 emancipation terms",
+"id": "hist-eur1-s5.8.2",
+"strength": "helpful",
+"why": "uses the Crimean War",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.6.4",
+"strength": "helpful",
+"why": "uses the 1828-29 war",
 "confidence": "high"
 }
 ]
@@ -758,32 +773,769 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.8.4",
-"strength": "essential",
-"why": "redemption payments",
+"id": "hist-eur1-s5.6.1",
+"strength": "helpful",
+"why": "uses the Treaty of London",
 "confidence": "high"
 },
 {
-"id": "hist-eur1-s5.8.5",
-"strength": "essential",
-"why": "the mir",
+"id": "hist-eur1-s5.7.2",
+"strength": "helpful",
+"why": "uses the London Protocol",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.8.3",
+"strength": "helpful",
+"why": "uses the Treaty of Paris",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s5.9.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s5.4.0",
+"id": "hist-eur1-s5.2.5",
 "strength": "helpful",
-"why": "Great Power rivalry",
+"why": "Serbia autonomous but tributary",
 "confidence": "high"
 },
 {
 "id": "hist-eur1-s5.8.7",
 "strength": "helpful",
-"why": "peasant grievances",
+"why": "Romania status",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.9.5": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.10.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.10.0",
+"strength": "helpful",
+"why": "uses autocracy and Tsar",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "essential",
+"why": "uses serfs",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.10.1",
+"strength": "helpful",
+"why": "uses Alexander I",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.10.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s1.4.3",
+"strength": "helpful",
+"why": "Kingdom of Poland",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s1.7.0",
+"strength": "helpful",
+"why": "Holy Alliance",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s1.7.3",
+"strength": "helpful",
+"why": "Congress System",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.11.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.11.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.10.1",
+"strength": "helpful",
+"why": "uses Alexander I",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.11.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.11.0",
+"strength": "essential",
+"why": "uses the Decembrists",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.11.1",
+"strength": "helpful",
+"why": "succession confusion",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.11.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.11.2",
+"strength": "essential",
+"why": "uses the Senate Square revolt",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.11.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.11.3",
+"strength": "helpful",
+"why": "uses the crushed revolt",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.12.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.12.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.12.2": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.12.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.10.1",
+"strength": "helpful",
+"why": "uses Speransky",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.12.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.2",
+"strength": "helpful",
+"why": "uses state peasants",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.12.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s1.15.3",
+"strength": "helpful",
+"why": "Polish rising of 1830-31",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.12.6": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.13.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.13.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.13.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "helpful",
+"why": "uses serfs",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.13.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "essential",
+"why": "uses serfs",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.13.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "helpful",
+"why": "uses serfdom",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.14.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "helpful",
+"why": "uses serfs and owners",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.14.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "essential",
+"why": "uses serfs and landlords",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.14.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.14.0",
+"strength": "helpful",
+"why": "contrast with barshchina",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.14.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "helpful",
+"why": "uses serfdom",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.14.3": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.14.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "helpful",
+"why": "uses serfs",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.14.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.2",
+"strength": "helpful",
+"why": "uses privately owned serfs",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.14.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.0",
+"strength": "helpful",
+"why": "uses serf unrest",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.15.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.8.5",
+"strength": "helpful",
+"why": "Crimean defeat triggering emancipation",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.15.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.13.1",
+"strength": "helpful",
+"why": "cruelty of serf life",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.15.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.14.5",
+"strength": "helpful",
+"why": "mortgaged noble estates",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.15.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.8.2",
+"strength": "helpful",
+"why": "uses the Crimean War",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.15.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.8.2",
+"strength": "helpful",
+"why": "uses the Crimean War",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.15.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.14.6",
+"strength": "helpful",
+"why": "landlords fearing Pugachev",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.16.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.16.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.8.2",
+"strength": "essential",
+"why": "uses the Crimean War and Sevastopol",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.16.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.0",
+"strength": "helpful",
+"why": "Alexander II's motive",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.16.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.1",
+"strength": "helpful",
+"why": "preparation for abolition",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.16.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.2",
+"strength": "helpful",
+"why": "follows the drafting commissions",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.16.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.3",
+"strength": "essential",
+"why": "uses the 1861 edict",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.16.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.4",
+"strength": "helpful",
+"why": "uses the emancipation terms",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.16.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.14.1",
+"strength": "essential",
+"why": "uses household serfs",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.17.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.5",
+"strength": "helpful",
+"why": "uses allotments of land",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.17.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.4",
+"strength": "helpful",
+"why": "uses emancipated peasants",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.14.1",
+"strength": "helpful",
+"why": "uses obrok",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.17.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.17.0",
+"strength": "essential",
+"why": "uses redemption and obligation",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.17.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.17.0",
+"strength": "essential",
+"why": "uses redemption",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.17.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.17.2",
+"strength": "essential",
+"why": "uses redemption payments",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.17.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.5",
+"strength": "helpful",
+"why": "uses land allotments",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.17.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.17.4",
+"strength": "essential",
+"why": "uses the mir",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.17.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.17.2",
+"strength": "essential",
+"why": "uses redemption payments",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.18.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.4",
+"strength": "helpful",
+"why": "uses emancipation",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.18.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.5",
+"strength": "helpful",
+"why": "uses land allotments",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.18.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.17.5",
+"strength": "helpful",
+"why": "uses the mir tying peasants",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.18.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.17.2",
+"strength": "helpful",
+"why": "uses compensation to landlords",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.18.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.1",
+"strength": "helpful",
+"why": "emancipation from above",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.18.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.18.3",
+"strength": "helpful",
+"why": "reforms following emancipation",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.18.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.18.4",
+"strength": "helpful",
+"why": "follows the zemstva reforms",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.19.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s5.19.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.2.4",
+"strength": "essential",
+"why": "uses Serbian autonomy",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.7.2",
+"strength": "essential",
+"why": "uses Greek independence",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.8.6",
+"strength": "essential",
+"why": "uses Romanian union",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.19.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.9.4",
+"strength": "helpful",
+"why": "uses limits of Balkan achievement",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.19.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s5.6.2",
+"strength": "helpful",
+"why": "uses Navarino",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.9.2",
+"strength": "helpful",
+"why": "uses the wars as threat",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.9.3",
+"strength": "helpful",
+"why": "uses Power co-operation",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.19.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.16.4",
+"strength": "essential",
+"why": "uses emancipation",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.19.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.17.3",
+"strength": "essential",
+"why": "uses redemption debt",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.17.4",
+"strength": "helpful",
+"why": "uses the mir",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s5.19.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.17.3",
+"strength": "helpful",
+"why": "peasant grievance over land",
+"confidence": "low"
+}
+]
+},
+"hist-eur1-s5.19.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s5.19.0",
+"strength": "helpful",
+"why": "Balkan summary",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s5.19.3",
+"strength": "helpful",
+"why": "emancipation as major reform",
 "confidence": "high"
 }
 ]

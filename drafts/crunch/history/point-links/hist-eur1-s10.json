@@ -3,9 +3,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s7.7.0",
+"id": "hist-eur1-s7.16.b",
 "strength": "helpful",
-"why": "overcrowding and disease in towns",
+"why": "uses urban growth",
 "confidence": "high"
 }
 ]
@@ -14,24 +14,31 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s7.6.2",
+"id": "hist-eur1-s7.16.2",
 "strength": "helpful",
-"why": "migration into cities",
+"why": "uses rural migration causes",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.0.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur1-s7.17.3",
+"strength": "helpful",
+"why": "uses cholera epidemics",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s10.0.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s7.7.0",
+"id": "hist-eur1-s7.18.0",
 "strength": "helpful",
-"why": "poor sanitation and disease",
+"why": "uses dirt-and-disease link",
 "confidence": "high"
 }
 ]
@@ -44,14 +51,41 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.1.4",
+"id": "hist-eur1-s7.9.4",
 "strength": "helpful",
-"why": "barricade revolutions in Paris",
+"why": "uses railways",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.0.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s6.5.2",
+"strength": "helpful",
+"why": "uses 1830 barricades rising",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s6.10.0",
+"strength": "helpful",
+"why": "uses February 1848 revolution",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s6.12.1",
+"strength": "helpful",
+"why": "uses the June Days",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.0.6": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.1.b": {
 "cost": 1,
 "needs": []
 },
@@ -59,9 +93,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s7.6.4",
+"id": "hist-eur1-s7.16.4",
 "strength": "helpful",
-"why": "Paris population growth",
+"why": "uses Paris growth by migration",
 "confidence": "high"
 }
 ]
@@ -76,26 +110,71 @@
 },
 "hist-eur1-s10.1.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur1-s7.17.0",
+"strength": "helpful",
+"why": "uses slum water pollution",
+"confidence": "low"
+}
+]
 },
 "hist-eur1-s10.1.4": {
 "cost": 1,
+"needs": []
+},
+"hist-eur1-s10.1.5": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s6.2.4",
+"id": "hist-eur1-s6.6.0",
 "strength": "helpful",
-"why": "the June Days",
+"why": "uses Louis-Philippe and his regime",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.1.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s6.5.2",
+"strength": "helpful",
+"why": "uses 1830 barricade revolution",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s6.10.0",
+"strength": "helpful",
+"why": "uses 1848 revolution",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.2.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s6.16.b",
+"strength": "helpful",
+"why": "uses Napoleon III",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.2.0": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s6.4.2",
+"id": "hist-eur1-s6.15.0",
+"strength": "essential",
+"why": "uses the coup of 1851",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s6.17.b",
 "strength": "helpful",
-"why": "Napoleon III",
+"why": "uses authoritarian Second Empire",
 "confidence": "high"
 }
 ]
@@ -104,10 +183,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.2.0",
-"strength": "helpful",
-"why": "Napoleon III's modernising aims",
+"id": "hist-eur1-s10.0.2",
+"strength": "essential",
+"why": "uses miasma theory",
 "confidence": "high"
+},
+{
+"id": "hist-eur1-s7.18.0",
+"strength": "helpful",
+"why": "uses dirt-and-disease belief",
+"confidence": "low"
 }
 ]
 },
@@ -115,9 +200,15 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.2.1",
-"strength": "essential",
-"why": "Haussmann as Prefect",
+"id": "hist-eur1-s10.0.5",
+"strength": "helpful",
+"why": "uses barricades and revolution",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s7.9.4",
+"strength": "helpful",
+"why": "uses railways",
 "confidence": "high"
 }
 ]
@@ -126,9 +217,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.2.1",
+"id": "hist-eur1-s6.18.2",
 "strength": "helpful",
-"why": "Haussmann's powers",
+"why": "uses the Paris Exhibitions",
 "confidence": "high"
 }
 ]
@@ -137,9 +228,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.2.1",
+"id": "hist-eur1-s6.16.1",
 "strength": "helpful",
-"why": "Haussmann's Prefecture",
+"why": "uses his exile in London",
 "confidence": "high"
 }
 ]
@@ -148,151 +239,116 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s6.4.5",
+"id": "hist-eur1-s10.3.1",
 "strength": "helpful",
-"why": "1855 Paris Exposition",
+"why": "uses Haussmann as Prefect",
 "confidence": "high"
 }
 ]
 },
-"hist-eur1-s10.2.6": {
+"hist-eur1-s10.3.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.2.0",
-"strength": "helpful",
-"why": "public works to cut unemployment",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s10.2.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.2.0",
-"strength": "helpful",
-"why": "Napoleon III's plans for Paris",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.3.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.2.1",
-"strength": "helpful",
-"why": "Haussmann directed the works",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.3.1": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur1-s10.3.0",
-"strength": "helpful",
-"why": "the grands travaux",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-eur1-s10.3.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.3.0",
-"strength": "helpful",
-"why": "the grands travaux",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.3.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.3.0",
-"strength": "helpful",
-"why": "the new avenues",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.3.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s10.0.4",
+"id": "hist-eur1-s10.3.1",
 "strength": "helpful",
-"why": "fear of barricade revolution",
+"why": "uses the Prefect of the Seine",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s10.5.b",
+"strength": "helpful",
+"why": "introduces Belgrand",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s10.6.b",
+"strength": "helpful",
+"why": "introduces Alphand",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s10.9.1",
+"strength": "helpful",
+"why": "borrowing outside parliament",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.3.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur1-s10.3.0",
-"strength": "helpful",
-"why": "the new avenues",
-"confidence": "high"
+"cost": 1,
+"needs": []
 },
-{
-"id": "hist-eur1-s10.5.0",
-"strength": "helpful",
-"why": "the Opera building",
-"confidence": "low"
-}
-]
-},
-"hist-eur1-s10.3.6": {
+"hist-eur1-s10.4.b": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.3.3",
+"id": "hist-eur1-s10.3.1",
 "strength": "helpful",
-"why": "uniform facades",
+"why": "uses Haussmann as Prefect",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.4.0": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.0.2",
-"strength": "helpful",
-"why": "need for clean water",
-"confidence": "high"
-}
-]
+"cost": 2,
+"needs": []
 },
 "hist-eur1-s10.4.1": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-eur1-s10.4.0",
-"strength": "helpful",
-"why": "Belgrand",
+"strength": "essential",
+"why": "uses the grande croisée",
 "confidence": "high"
+},
+{
+"id": "hist-eur1-s7.9.b",
+"strength": "helpful",
+"why": "uses railways",
+"confidence": "low"
 }
 ]
 },
 "hist-eur1-s10.4.2": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s6.25.0",
+"strength": "helpful",
+"why": "uses the Third Republic",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s10.4.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.4.2",
+"id": "hist-eur1-s10.7.0",
 "strength": "helpful",
-"why": "Bois de Boulogne counterpart",
+"why": "uses the new Opéra",
 "confidence": "high"
 }
 ]
@@ -303,56 +359,80 @@
 },
 "hist-eur1-s10.4.5": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur1-s10.1.2",
+"strength": "helpful",
+"why": "uses Île de la Cité and Hôtel-Dieu",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s10.4.6": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur1-s10.0.5",
+"strength": "helpful",
+"why": "uses barricades and troops",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s10.4.7": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.4.0",
-"strength": "helpful",
-"why": "Belgrand's aqueducts",
+"id": "hist-eur1-s10.4.6",
+"strength": "essential",
+"why": "uses the military motive",
 "confidence": "high"
 }
 ]
 },
-"hist-eur1-s10.5.0": {
+"hist-eur1-s10.5.b": {
 "cost": 1,
 "needs": []
+},
+"hist-eur1-s10.5.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.5.b",
+"strength": "helpful",
+"why": "uses Belgrand",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s10.5.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.1.1",
+"id": "hist-eur1-s10.1.3",
 "strength": "helpful",
-"why": "Les Halles district",
-"confidence": "low"
+"why": "uses the polluted Seine",
+"confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.5.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.3.1",
-"strength": "helpful",
-"why": "boulevards linking stations",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.5.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.3.3",
+"id": "hist-eur1-s10.1.3",
 "strength": "helpful",
-"why": "uniform street look",
+"why": "uses the polluted Seine",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s7.17.3",
+"strength": "helpful",
+"why": "uses cholera and polluted water",
 "confidence": "high"
 }
 ]
@@ -361,9 +441,37 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.3.3",
+"id": "hist-eur1-s10.5.2",
 "strength": "helpful",
-"why": "boulevard vistas",
+"why": "uses the sewer network",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.5.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.12.5",
+"strength": "helpful",
+"why": "uses Bazalgette in London",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s7.18.4",
+"strength": "helpful",
+"why": "uses Bazalgette's London drainage",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.6.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.2.4",
+"strength": "helpful",
+"why": "uses London as model",
 "confidence": "high"
 }
 ]
@@ -377,84 +485,35 @@
 "needs": [
 {
 "id": "hist-eur1-s10.6.0",
-"strength": "essential",
-"why": "the 1860 annexation",
+"strength": "helpful",
+"why": "uses the Bois de Boulogne",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.6.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.6.0",
-"strength": "helpful",
-"why": "the 1860 annexation",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.6.3": {
 "cost": 1,
 "needs": []
 },
-"hist-eur1-s10.6.4": {
+"hist-eur1-s10.7.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.6.3",
-"strength": "essential",
-"why": "cost and borrowing",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s10.6.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s6.5.5",
-"strength": "helpful",
-"why": "Ollivier's liberal ministry",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s10.6.4",
-"strength": "helpful",
-"why": "criticism of Haussmann",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s10.6.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.2.1",
-"strength": "helpful",
-"why": "Haussmann as Prefect",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.7.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.3.0",
-"strength": "helpful",
-"why": "demolition for new avenues",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.7.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.7.0",
+"id": "hist-eur1-s10.1.1",
 "strength": "helpful",
-"why": "displacement of the poor",
+"why": "uses Les Halles",
 "confidence": "high"
 }
 ]
@@ -463,51 +522,30 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.1.0",
+"id": "hist-eur1-s10.4.1",
 "strength": "helpful",
-"why": "wealthy west, poor east",
+"why": "uses the boulevards linking stations",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s7.9.b",
+"strength": "helpful",
+"why": "uses railways",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.7.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.7.0",
-"strength": "helpful",
-"why": "displaced workers",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur1-s10.7.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.3.0",
-"strength": "helpful",
-"why": "the new boulevards",
-"confidence": "high"
-}
-]
+"needs": []
 },
-"hist-eur1-s10.7.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur1-s10.3.4",
-"strength": "helpful",
-"why": "military value of boulevards",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s6.8.3",
-"strength": "essential",
-"why": "the Paris Commune",
-"confidence": "high"
-}
-]
+"hist-eur1-s10.8.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur1-s10.8.0": {
 "cost": 1,
@@ -518,98 +556,87 @@
 "needs": [
 {
 "id": "hist-eur1-s10.8.0",
-"strength": "essential",
-"why": "the Ringstrasse",
+"strength": "helpful",
+"why": "uses the annexed communes",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.8.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur1-s7.16.4",
+"strength": "helpful",
+"why": "uses Paris population growth",
+"confidence": "high"
+}
+]
 },
 "hist-eur1-s10.8.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s7.7.2",
-"strength": "helpful",
-"why": "Chadwick's sanitary report",
-"confidence": "high"
-}
-]
+"needs": []
 },
-"hist-eur1-s10.8.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur1-s10.3.0",
-"strength": "helpful",
-"why": "Haussmann's works",
-"confidence": "high"
-},
-{
-"id": "hist-eur1-s10.2.3",
-"strength": "helpful",
-"why": "expropriation powers",
-"confidence": "high"
-}
-]
-},
-"hist-eur1-s10.8.5": {
-"cost": 2,
+"hist-eur1-s10.9.b": {
+"cost": 1,
 "needs": []
 },
 "hist-eur1-s10.9.0": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur1-s10.4.1",
-"strength": "helpful",
-"why": "Belgrand's sewers",
-"confidence": "high"
-}
-]
+"cost": 2,
+"needs": []
 },
 "hist-eur1-s10.9.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s10.3.0",
+"id": "hist-eur1-s10.9.0",
 "strength": "helpful",
-"why": "boulevards, parks, buildings",
+"why": "uses the financing system",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s6.17.0",
+"strength": "helpful",
+"why": "uses the Corps législatif",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.9.2": {
 "cost": 1,
-"needs": []
-},
-"hist-eur1-s10.9.3": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-eur1-s10.7.0",
+"id": "hist-eur1-s10.3.3",
 "strength": "helpful",
-"why": "displacement of the poor",
+"why": "uses expropriation",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.9.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.9.1",
+"strength": "helpful",
+"why": "uses the irregular borrowing",
 "confidence": "high"
 }
 ]
 },
 "hist-eur1-s10.9.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s10.6.3",
-"strength": "helpful",
-"why": "financing and debt",
+"id": "hist-eur1-s6.19.5",
+"strength": "essential",
+"why": "uses Ollivier's ministry",
 "confidence": "high"
 },
 {
-"id": "hist-eur1-s10.6.5",
+"id": "hist-eur1-s6.19.4",
 "strength": "helpful",
-"why": "Haussmann's dismissal",
+"why": "uses opposition in 1869 elections",
 "confidence": "high"
 }
 ]
@@ -618,16 +645,372 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur1-s10.9.1",
+"id": "hist-eur1-s10.4.2",
 "strength": "helpful",
-"why": "success as planning model",
+"why": "uses Avenue de l'Opéra and Saint-Germain",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.9.6": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.10.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.8.0",
+"strength": "helpful",
+"why": "uses the annexed suburbs",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.10.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.6.0",
+"strength": "helpful",
+"why": "uses the Bois de Boulogne",
 "confidence": "high"
 },
 {
+"id": "hist-eur1-s10.8.1",
+"strength": "helpful",
+"why": "uses Belleville and annexed districts",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.10.3": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.10.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s7.16.2",
+"strength": "helpful",
+"why": "uses migration from provinces",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.10.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s6.19.4",
+"strength": "helpful",
+"why": "uses the Belleville programme",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s6.26.2",
+"strength": "helpful",
+"why": "uses the Paris Commune",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s6.26.5",
+"strength": "helpful",
+"why": "uses the Bloody Week",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.11.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.11.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s6.23.3",
+"strength": "helpful",
+"why": "uses his exile after the coup",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.11.2": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.11.3": {
+"cost": 1,
+"needs": [
+{
 "id": "hist-eur1-s10.9.3",
 "strength": "helpful",
-"why": "displacement of the poor",
+"why": "uses Ferry attacking the costs",
 "confidence": "high"
+}
+]
+},
+"hist-eur1-s10.11.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.4.6",
+"strength": "helpful",
+"why": "uses boulevards built for troops",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.11.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.2.3",
+"strength": "helpful",
+"why": "uses the 1867 Exhibition",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.12.0": {
+"cost": 2,
+"needs": []
+},
+"hist-eur1-s10.12.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.12.0",
+"strength": "essential",
+"why": "uses the Ringstrasse",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.12.2": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.12.3": {
+"cost": 2,
+"needs": []
+},
+"hist-eur1-s10.12.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s7.18.0",
+"strength": "helpful",
+"why": "uses Chadwick's sanitary report",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s7.18.1",
+"strength": "helpful",
+"why": "uses Public Health Act 1848",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.12.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s7.18.4",
+"strength": "helpful",
+"why": "uses Bazalgette and the Great Stink",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.12.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.3.4",
+"strength": "helpful",
+"why": "uses centralised authoritarian planning",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s7.18.2",
+"strength": "helpful",
+"why": "uses permissive public health law",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s7.15.0",
+"strength": "helpful",
+"why": "uses laissez-faire",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.13.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.13.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.13.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur1-s10.13.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.10.3",
+"strength": "helpful",
+"why": "uses speculation",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.13.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.7.1",
+"strength": "helpful",
+"why": "uses Baltard's Les Halles",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.14.b": {
+"cost": 2,
+"needs": []
+},
+"hist-eur1-s10.14.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.5.4",
+"strength": "essential",
+"why": "uses unconnected houses limit",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s10.5.0",
+"strength": "helpful",
+"why": "uses the aqueducts",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.14.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.4.1",
+"strength": "helpful",
+"why": "uses the stations link",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.14.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur1-s10.10.5",
+"strength": "helpful",
+"why": "uses the Commune barricades",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.14.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.7.0",
+"strength": "helpful",
+"why": "uses the Opéra",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.14.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.10.0",
+"strength": "helpful",
+"why": "uses displacement",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.14.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.9.1",
+"strength": "essential",
+"why": "uses irregular borrowing",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s10.9.4",
+"strength": "helpful",
+"why": "uses the dismissal",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.14.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.9.3",
+"strength": "helpful",
+"why": "uses Ferry",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s10.11.1",
+"strength": "helpful",
+"why": "uses Hugo",
+"confidence": "high"
+},
+{
+"id": "hist-eur1-s10.11.2",
+"strength": "helpful",
+"why": "uses Baudelaire",
+"confidence": "high"
+}
+]
+},
+"hist-eur1-s10.14.7": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur1-s10.5.2",
+"strength": "helpful",
+"why": "uses the sewers",
+"confidence": "low"
 }
 ]
 }

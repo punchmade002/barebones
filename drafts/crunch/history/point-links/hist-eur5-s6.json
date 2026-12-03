@@ -1,41 +1,48 @@
 {
 "hist-eur5-s6.0.b": {
 "cost": 1,
+"needs": []
+},
+"hist-eur5-s6.0.0": {
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s5.2.2",
+"id": "hist-eur5-s5.6.1",
 "strength": "helpful",
-"why": "Union Minière in Katanga",
+"why": "paternalistic Belgian administration",
 "confidence": "high"
 }
 ]
 },
-"hist-eur5-s6.0.0": {
-"cost": 1,
-"needs": []
-},
 "hist-eur5-s6.0.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s5.2.2",
+"id": "hist-eur5-s5.7.0",
 "strength": "helpful",
-"why": "Union Minière du Haut-Katanga",
-"confidence": "high"
+"why": "Kasa-Vubu and Lumumba in power",
+"confidence": "low"
 }
 ]
 },
 "hist-eur5-s6.0.2": {
 "cost": 1,
-"needs": []
-},
-"hist-eur5-s6.0.3": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.0.1",
+"id": "hist-eur5-s5.0.4",
 "strength": "helpful",
-"why": "Katanga revenue base",
+"why": "Cold War superpower rivalry",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s6.0.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.6.2",
+"strength": "helpful",
+"why": "Congo mineral wealth",
 "confidence": "high"
 }
 ]
@@ -44,9 +51,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.0.3",
-"strength": "essential",
-"why": "Conakat as the rival party",
+"id": "hist-eur5-s5.6.2",
+"strength": "helpful",
+"why": "Union Minière in Katanga",
 "confidence": "high"
 }
 ]
@@ -55,15 +62,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.0.3",
+"id": "hist-eur5-s6.0.6",
 "strength": "essential",
-"why": "Conakat autonomy campaign",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.0.1",
-"strength": "helpful",
-"why": "Belgian mining interests",
+"why": "uses Conakat",
 "confidence": "high"
 }
 ]
@@ -73,36 +74,51 @@
 "needs": [
 {
 "id": "hist-eur5-s6.0.3",
-"strength": "essential",
-"why": "Conakat and Tshombe",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.2.4",
 "strength": "helpful",
-"why": "Lumumba's MNC allies",
+"why": "Katanga revenue",
 "confidence": "high"
 }
 ]
+},
+"hist-eur5-s6.0.7": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s6.0.6",
+"strength": "essential",
+"why": "rivalry with Conakat",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s6.1.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s6.1.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.0.3",
+"id": "hist-eur5-s6.0.1",
 "strength": "helpful",
-"why": "Tshombe and Conakat",
+"why": "Congo independence 30 June",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.1.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.1.4",
+"id": "hist-eur5-s6.0.6",
+"strength": "essential",
+"why": "uses Conakat and Tshombe",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.6.4",
 "strength": "helpful",
-"why": "Belgian support",
+"why": "Lumumba's MNC strong nationally",
 "confidence": "high"
 }
 ]
@@ -111,88 +127,91 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.3.0",
-"strength": "helpful",
-"why": "Lumumba as prime minister",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.3.0",
-"strength": "helpful",
-"why": "ONUC / UN help",
+"id": "hist-eur5-s6.0.3",
+"strength": "essential",
+"why": "Katanga's revenue",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.1.3": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-eur5-s6.1.0",
 "strength": "helpful",
-"why": "Katangan State proclaimed",
-"confidence": "low"
+"why": "the proclamation of secession",
+"confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.1.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s6.1.0",
 "strength": "helpful",
 "why": "the secession",
 "confidence": "high"
-},
-{
-"id": "hist-eur5-s5.3.2",
-"strength": "helpful",
-"why": "Belgian troops returned",
-"confidence": "low"
 }
 ]
 },
 "hist-eur5-s6.1.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s6.3.0",
 "strength": "helpful",
-"why": "UN operation (ONUC)",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.1.4",
-"strength": "helpful",
-"why": "Belgian troops in Katanga",
+"why": "ONUC introduced",
 "confidence": "high"
 }
 ]
+},
+"hist-eur5-s6.1.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s6.1.5",
+"strength": "essential",
+"why": "uses the UN force ONUC",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s6.1.3",
+"strength": "helpful",
+"why": "Belgian officers in Katanga",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s6.2.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s6.2.0": {
 "cost": 2,
 "needs": [
 {
 "id": "hist-eur5-s6.3.0",
-"strength": "helpful",
+"strength": "essential",
 "why": "ONUC would not use force",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.3.0",
-"strength": "helpful",
-"why": "Lumumba as prime minister",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.2.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s5.3.5",
+"id": "hist-eur5-s6.2.0",
 "strength": "helpful",
-"why": "dismissal and Mobutu intervention",
+"why": "Soviet aid to Lumumba",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.7.5",
+"strength": "helpful",
+"why": "Mobutu's September 1960 coup",
 "confidence": "high"
 }
 ]
@@ -203,24 +222,18 @@
 {
 "id": "hist-eur5-s6.2.1",
 "strength": "essential",
-"why": "Mobutu's intervention against Lumumba",
+"why": "Lumumba dismissed and Mobutu coup",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.2.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s6.2.2",
-"strength": "essential",
-"why": "Lumumba's arrest by Mobutu",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.1.4",
 "strength": "helpful",
-"why": "Belgian officers in Katanga",
+"why": "Lumumba's capture",
 "confidence": "high"
 }
 ]
@@ -231,13 +244,13 @@
 {
 "id": "hist-eur5-s6.2.3",
 "strength": "essential",
-"why": "Lumumba's murder",
+"why": "uses Lumumba's murder",
 "confidence": "high"
 },
 {
-"id": "hist-eur5-s6.3.1",
+"id": "hist-eur5-s6.3.2",
 "strength": "helpful",
-"why": "Resolution 161 explained",
+"why": "Resolution 161",
 "confidence": "high"
 }
 ]
@@ -247,23 +260,34 @@
 "needs": [
 {
 "id": "hist-eur5-s6.2.3",
-"strength": "essential",
-"why": "Lumumba's murder",
+"strength": "helpful",
+"why": "Lumumba's death",
 "confidence": "high"
 }
 ]
 },
-"hist-eur5-s6.3.0": {
+"hist-eur5-s6.3.b": {
 "cost": 1,
 "needs": []
 },
-"hist-eur5-s6.3.1": {
+"hist-eur5-s6.3.0": {
 "cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s6.1.5",
+"strength": "helpful",
+"why": "creation of ONUC",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s6.3.1": {
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s6.3.0",
 "strength": "helpful",
-"why": "ONUC mandate",
+"why": "ONUC soldiers",
 "confidence": "high"
 }
 ]
@@ -272,15 +296,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.3.0",
+"id": "hist-eur5-s6.2.4",
 "strength": "helpful",
-"why": "UN force in the Congo",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.0.4",
-"strength": "helpful",
-"why": "Baluba",
+"why": "Resolution 161 first mentioned",
 "confidence": "high"
 }
 ]
@@ -291,13 +309,7 @@
 {
 "id": "hist-eur5-s6.3.2",
 "strength": "helpful",
-"why": "Irish troops in the UN force",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.1.1",
-"strength": "helpful",
-"why": "Katangan gendarmes and mercenaries",
+"why": "firmer UN policy",
 "confidence": "high"
 }
 ]
@@ -307,14 +319,8 @@
 "needs": [
 {
 "id": "hist-eur5-s6.3.3",
-"strength": "helpful",
-"why": "Jadotville context",
-"confidence": "low"
-},
-{
-"id": "hist-eur5-s6.1.1",
-"strength": "helpful",
-"why": "foreign officers in Katanga",
+"strength": "essential",
+"why": "uses Operation Morthor",
 "confidence": "high"
 }
 ]
@@ -323,9 +329,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.2.0",
+"id": "hist-eur5-s6.3.4",
 "strength": "essential",
-"why": "Lumumba turning to Soviets",
+"why": "uses the Jadotville siege",
 "confidence": "high"
 }
 ]
@@ -334,26 +340,24 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.3.4",
+"id": "hist-eur5-s6.3.3",
 "strength": "helpful",
-"why": "O'Brien in Katanga",
+"why": "Conor Cruise O'Brien",
 "confidence": "high"
-},
-{
-"id": "hist-eur5-s6.3.2",
-"strength": "helpful",
-"why": "Irish casualties",
-"confidence": "low"
 }
 ]
 },
+"hist-eur5-s6.4.b": {
+"cost": 1,
+"needs": []
+},
 "hist-eur5-s6.4.0": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s6.3.0",
 "strength": "helpful",
-"why": "UN Congo operation",
+"why": "Hammarskjöld and the Congo operation",
 "confidence": "high"
 }
 ]
@@ -362,15 +366,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.3.4",
+"id": "hist-eur5-s6.3.0",
 "strength": "helpful",
-"why": "ceasefire context",
-"confidence": "low"
-},
-{
-"id": "hist-eur5-s6.1.0",
-"strength": "helpful",
-"why": "Tshombe's secession",
+"why": "Hammarskjöld and ONUC",
 "confidence": "high"
 }
 ]
@@ -379,37 +377,31 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.4.1",
-"strength": "essential",
-"why": "Hammarskjöld's death",
+"id": "hist-eur5-s6.3.3",
+"strength": "helpful",
+"why": "fighting after Morthor",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.4.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.3.4",
+"id": "hist-eur5-s6.4.1",
 "strength": "helpful",
-"why": "UN fighting in Élisabethville",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.1.0",
-"strength": "helpful",
-"why": "Tshombe's secession",
+"why": "Hammarskjöld's death",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.4.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-eur5-s6.4.3",
-"strength": "helpful",
-"why": "earlier UN action in Katanga",
+"strength": "essential",
+"why": "uses Operation Grand Slam",
 "confidence": "high"
 }
 ]
@@ -420,21 +412,14 @@
 {
 "id": "hist-eur5-s6.4.4",
 "strength": "helpful",
-"why": "UN operations against Katanga",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s6.4.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s6.4.5",
-"strength": "helpful",
 "why": "end of the secession",
 "confidence": "high"
 }
 ]
+},
+"hist-eur5-s6.5.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s6.5.0": {
 "cost": 1,
@@ -453,13 +438,7 @@
 {
 "id": "hist-eur5-s6.2.3",
 "strength": "helpful",
-"why": "Lumumba's supporters",
-"confidence": "low"
-},
-{
-"id": "hist-eur5-s6.5.0",
-"strength": "helpful",
-"why": "Tshombe as prime minister",
+"why": "Lumumba supporters",
 "confidence": "high"
 }
 ]
@@ -468,15 +447,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.6.1",
-"strength": "helpful",
-"why": "Mobutu's earlier coup",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.5.0",
-"strength": "helpful",
-"why": "Tshombe dismissed",
+"id": "hist-eur5-s6.2.1",
+"strength": "essential",
+"why": "first Mobutu coup of 1960",
 "confidence": "high"
 }
 ]
@@ -485,9 +458,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.4.6",
+"id": "hist-eur5-s6.5.0",
 "strength": "helpful",
-"why": "secession's end",
+"why": "Tshombe as prime minister",
 "confidence": "high"
 }
 ]
@@ -496,67 +469,86 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.4.5",
-"strength": "helpful",
-"why": "former Katangan forces",
-"confidence": "high"
-},
-{
 "id": "hist-eur5-s6.5.2",
 "strength": "helpful",
-"why": "Mobutu regime",
+"why": "Mobutu's coup",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.5.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s6.1.3",
+"strength": "helpful",
+"why": "Katanga Gendarmerie origins",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s6.5.6": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s6.5.2",
-"strength": "essential",
+"strength": "helpful",
 "why": "Mobutu's regime",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.6.b": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s5.1.5",
+"strength": "helpful",
+"why": "Force Publique",
+"confidence": "low"
+}
+]
 },
 "hist-eur5-s6.6.0": {
-"cost": 1,
-"needs": []
-},
-"hist-eur5-s6.6.1": {
 "cost": 2,
 "needs": [
 {
 "id": "hist-eur5-s6.2.1",
 "strength": "essential",
-"why": "1960 coup and dismissal",
+"why": "the 1960 coup",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s6.6.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s6.6.0",
+"strength": "helpful",
+"why": "Mobutu in 1960",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.6.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.6.1",
+"id": "hist-eur5-s6.5.2",
 "strength": "helpful",
-"why": "Mobutu's role in the crisis",
+"why": "1965 coup",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.6.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s6.5.2",
 "strength": "helpful",
-"why": "Mobutu's coup of 1965",
+"why": "1965 coup",
 "confidence": "high"
 }
 ]
@@ -565,59 +557,43 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.6.3",
-"strength": "helpful",
-"why": "Mobutu's dictatorship",
+"id": "hist-eur5-s6.0.4",
+"strength": "essential",
+"why": "Union Minière",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.6.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.6.3",
+"id": "hist-eur5-s6.6.1",
 "strength": "helpful",
-"why": "Mobutu's rule",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s6.6.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s6.6.3",
-"strength": "helpful",
-"why": "Mobutu's one-party rule",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.6.7",
-"strength": "helpful",
-"why": "1990 end of one-party state",
+"why": "US view of Mobutu",
 "confidence": "low"
 }
 ]
 },
+"hist-eur5-s6.6.6": {
+"cost": 1,
+"needs": []
+},
 "hist-eur5-s6.6.7": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s6.6.6",
-"strength": "helpful",
-"why": "one-party state",
-"confidence": "high"
-}
-]
+"needs": []
+},
+"hist-eur5-s6.7.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s6.7.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.4.6",
+"id": "hist-eur5-s6.5.0",
 "strength": "helpful",
-"why": "end of secession",
+"why": "Tshombe and the secession ending",
 "confidence": "high"
 }
 ]
@@ -626,15 +602,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.3.5",
+"id": "hist-eur5-s6.2.0",
 "strength": "helpful",
-"why": "Soviet involvement",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.1.4",
-"strength": "helpful",
-"why": "Belgian support",
+"why": "Soviet aid and Cold War",
 "confidence": "high"
 }
 ]
@@ -643,9 +613,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.3.1",
+"id": "hist-eur5-s6.3.0",
 "strength": "helpful",
-"why": "UN Congo mandate",
+"why": "UN force ONUC",
 "confidence": "high"
 }
 ]
@@ -654,54 +624,57 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.6.6",
+"id": "hist-eur5-s6.3.0",
 "strength": "helpful",
-"why": "Mobutu nationalising assets",
-"confidence": "high"
+"why": "UN used force in the Congo",
+"confidence": "low"
+}
+]
 },
+"hist-eur5-s6.7.4": {
+"cost": 1,
+"needs": [
 {
-"id": "hist-eur5-s6.0.1",
-"strength": "helpful",
+"id": "hist-eur5-s6.0.4",
+"strength": "essential",
 "why": "Union Minière",
 "confidence": "high"
 }
 ]
 },
-"hist-eur5-s6.7.4": {
+"hist-eur5-s6.7.5": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s5.3.0",
+"id": "hist-eur5-s6.2.3",
 "strength": "helpful",
-"why": "Lumumba and the central government",
+"why": "Lumumba backed by these states",
 "confidence": "high"
-},
-{
-"id": "hist-eur5-s6.1.0",
-"strength": "helpful",
-"why": "Tshombe's secession",
-"confidence": "low"
 }
 ]
 },
-"hist-eur5-s6.7.5": {
+"hist-eur5-s6.7.6": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.3.0",
+"id": "hist-eur5-s6.4.1",
 "strength": "helpful",
-"why": "UN operation cost",
+"why": "Hammarskjöld's death",
 "confidence": "high"
 }
 ]
+},
+"hist-eur5-s6.8.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s6.8.0": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.0.1",
-"strength": "helpful",
-"why": "mineral revenues and Belgian companies",
+"id": "hist-eur5-s6.0.4",
+"strength": "essential",
+"why": "Union Minière",
 "confidence": "high"
 }
 ]
@@ -710,27 +683,27 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.0.3",
+"id": "hist-eur5-s6.0.6",
 "strength": "essential",
-"why": "Conakat claim of identity",
+"why": "uses Conakat",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.8.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.4.5",
+"id": "hist-eur5-s6.2.0",
 "strength": "helpful",
-"why": "defeat of the secession",
+"why": "Soviet aid to Lumumba",
 "confidence": "high"
 },
 {
-"id": "hist-eur5-s6.5.1",
+"id": "hist-eur5-s6.6.1",
 "strength": "helpful",
-"why": "Simba rebellion",
-"confidence": "low"
+"why": "CIA role",
+"confidence": "high"
 }
 ]
 },
@@ -738,27 +711,21 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.1.4",
+"id": "hist-eur5-s5.0.1",
 "strength": "helpful",
-"why": "Belgian involvement",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s6.3.0",
-"strength": "helpful",
-"why": "UN role",
+"why": "colonial borders from partition",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.8.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.1.1",
-"strength": "helpful",
-"why": "Belgian-backed secession",
-"confidence": "low"
+"id": "hist-eur5-s6.5.1",
+"strength": "essential",
+"why": "uses the Simba rebellion",
+"confidence": "high"
 }
 ]
 },
@@ -766,9 +733,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.2.3",
-"strength": "essential",
-"why": "Lumumba's murder",
+"id": "hist-eur5-s6.1.2",
+"strength": "helpful",
+"why": "Tshombe's case for secession",
 "confidence": "high"
 }
 ]
@@ -777,37 +744,26 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s6.4.6",
+"id": "hist-eur5-s6.3.0",
 "strength": "helpful",
-"why": "defeat of the secession",
+"why": "the UN's role",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s6.8.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s6.5.1",
-"strength": "essential",
-"why": "Simba rebellion of 1964",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s6.8.8": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s6.3.1",
+"id": "hist-eur5-s6.2.3",
 "strength": "helpful",
-"why": "UN action against Katanga",
+"why": "Lumumba's murder",
 "confidence": "high"
 },
 {
-"id": "hist-eur5-s6.2.3",
+"id": "hist-eur5-s6.0.4",
 "strength": "helpful",
-"why": "Lumumba's fate",
+"why": "Union Minière",
 "confidence": "high"
 }
 ]

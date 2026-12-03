@@ -11,24 +11,37 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.0.0",
+"id": "hist-ire2-s1.3.4",
 "strength": "helpful",
-"why": "uses the 1884 Reform Act",
+"why": "Home Rule League founded 1873",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.0.2": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s1.8.1",
+"strength": "helpful",
+"why": "Kilmainham imprisonment and No Rent",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.10.1",
+"strength": "helpful",
+"why": "Irish National League",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s3.0.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.5.5",
-"strength": "essential",
-"why": "uses the Irish National League",
+"id": "hist-ire2-s2.2.b",
+"strength": "helpful",
+"why": "Land War and coercion",
 "confidence": "high"
 }
 ]
@@ -37,25 +50,22 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.5.6",
-"strength": "essential",
-"why": "uses pledge and conventions",
+"id": "hist-ire2-s1.9.0",
+"strength": "helpful",
+"why": "Phoenix Park murders",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.0.5": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.1.5",
-"strength": "essential",
-"why": "uses the Ballot Act 1872",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s3.0.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s3.0.7": {
 "cost": 1,
 "needs": []
 },
@@ -68,70 +78,53 @@
 "needs": []
 },
 "hist-ire2-s3.1.1": {
-"cost": 2,
-"needs": []
-},
-"hist-ire2-s3.1.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.1.1",
-"strength": "essential",
-"why": "refers to the Maamtrasna attack",
+"id": "hist-ire2-s3.1.0",
+"strength": "helpful",
+"why": "Third Reform Act widened vote",
 "confidence": "high"
 }
 ]
 },
-"hist-ire2-s3.1.3": {
-"cost": 2,
+"hist-ire2-s3.1.2": {
+"cost": 1,
 "needs": []
 },
-"hist-ire2-s3.1.4": {
-"cost": 2,
+"hist-ire2-s3.1.3": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.1.3",
-"strength": "helpful",
-"why": "Salisbury's minority ministry",
+"id": "hist-ire2-s3.1.2",
+"strength": "essential",
+"why": "single-member constituencies",
 "confidence": "high"
 },
 {
-"id": "hist-ire2-s2.5.0",
+"id": "hist-ire2-s1.10.1",
 "strength": "helpful",
-"why": "Ashbourne Act purchase loans",
+"why": "Irish National League",
 "confidence": "high"
-},
-{
-"id": "hist-ire2-s1.6.6",
-"strength": "helpful",
-"why": "Crimes Act coercion",
-"confidence": "low"
 }
 ]
+},
+"hist-ire2-s3.1.4": {
+"cost": 1,
+"needs": []
 },
 "hist-ire2-s3.1.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.6.0",
+"id": "hist-ire2-s1.3.2",
 "strength": "helpful",
-"why": "Liberal coercion 1881-82",
+"why": "secret ballot",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.1.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s1.6.2",
-"strength": "helpful",
-"why": "Captain O'Shea as go-between",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.1.7": {
 "cost": 1,
 "needs": []
 },
@@ -145,71 +138,44 @@
 },
 "hist-ire2-s3.2.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.2.0",
-"strength": "helpful",
-"why": "uses Irish Party seat total",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s3.2.2": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s3.2.1",
+"strength": "essential",
+"why": "Maamtrasna murders",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s3.0.3",
 "strength": "helpful",
-"why": "uses seats won outside Ulster",
+"why": "Liberal coercion",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.2.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.2.0",
-"strength": "helpful",
-"why": "uses Irish Party seat total",
+"id": "hist-ire2-s3.2.1",
+"strength": "essential",
+"why": "Maamtrasna case",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.2.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s3.2.3",
-"strength": "essential",
-"why": "uses the British seat counts",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.2.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s3.2.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.2.0",
 "strength": "helpful",
-"why": "uses the 1885 Irish result",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.2.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.2.2",
-"strength": "helpful",
-"why": "uses the Ulster result",
-"confidence": "high"
+"why": "Irish-Conservative co-operation",
+"confidence": "low"
 }
 ]
 },
@@ -219,27 +185,27 @@
 },
 "hist-ire2-s3.3.0": {
 "cost": 1,
-"needs": []
-},
-"hist-ire2-s3.3.1": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s3.1.3",
+"id": "hist-ire2-s3.0.3",
 "strength": "helpful",
-"why": "Salisbury's minority ministry",
+"why": "Crimes Act of 1882",
 "confidence": "high"
 }
 ]
+},
+"hist-ire2-s3.3.1": {
+"cost": 1,
+"needs": []
 },
 "hist-ire2-s3.3.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.1.6",
+"id": "hist-ire2-s1.8.2",
 "strength": "helpful",
-"why": "Chamberlain's earlier Ireland plan",
-"confidence": "low"
+"why": "O'Shea as go-between",
+"confidence": "high"
 }
 ]
 },
@@ -251,53 +217,15 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.3.3",
-"strength": "essential",
-"why": "uses the Government of Ireland Bill",
+"id": "hist-ire2-s3.0.3",
+"strength": "helpful",
+"why": "Liberal coercion 1881-82",
 "confidence": "high"
-}
-]
 },
-"hist-ire2-s3.3.5": {
-"cost": 1,
-"needs": [
 {
-"id": "hist-ire2-s3.3.3",
-"strength": "essential",
-"why": "uses the Government of Ireland Bill",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.3.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.3.3",
-"strength": "essential",
-"why": "uses the Government of Ireland Bill",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.3.7": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s3.3.3",
-"strength": "essential",
-"why": "companion to the Government of Ireland Bill",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.3.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.3.3",
-"strength": "essential",
-"why": "uses the Government of Ireland Bill",
+"id": "hist-ire2-s3.5.0",
+"strength": "helpful",
+"why": "Hawarden Kite reversal",
 "confidence": "high"
 }
 ]
@@ -308,33 +236,26 @@
 },
 "hist-ire2-s3.4.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.3.3",
-"strength": "essential",
-"why": "uses the First Home Rule Bill",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s3.4.1": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s3.4.0",
-"strength": "helpful",
-"why": "the second reading vote",
+"strength": "essential",
+"why": "the 85 seats won",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.4.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.3.2",
+"id": "hist-ire2-s3.0.7",
 "strength": "helpful",
-"why": "uses Chamberlain and Hartington's stance",
+"why": "Ulster religious geography",
 "confidence": "high"
 }
 ]
@@ -343,9 +264,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s3.4.2",
+"id": "hist-ire2-s3.4.0",
 "strength": "helpful",
-"why": "uses the Liberal Unionists",
+"why": "Irish Party 86 MPs",
 "confidence": "high"
 }
 ]
@@ -354,10 +275,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.1.1",
+"id": "hist-ire2-s3.4.3",
+"strength": "essential",
+"why": "seat totals of the parties",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s3.2.b",
 "strength": "helpful",
-"why": "Lord Randolph Churchill earlier role",
-"confidence": "low"
+"why": "balance of power",
+"confidence": "high"
 }
 ]
 },
@@ -365,10 +292,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.2.5",
-"strength": "helpful",
-"why": "coercion under Forster",
-"confidence": "low"
+"id": "hist-ire2-s3.3.4",
+"strength": "essential",
+"why": "Parnell manifesto",
+"confidence": "high"
 }
 ]
 },
@@ -376,9 +303,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.4.1",
-"strength": "essential",
-"why": "uses the bill's defeat",
+"id": "hist-ire2-s3.4.0",
+"strength": "helpful",
+"why": "85 Irish seats",
 "confidence": "high"
 }
 ]
@@ -392,54 +319,47 @@
 "needs": []
 },
 "hist-ire2-s3.5.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
+{
+"id": "hist-ire2-s3.2.4",
+"strength": "helpful",
+"why": "Salisbury minority ministry",
+"confidence": "high"
+},
 {
 "id": "hist-ire2-s3.5.0",
 "strength": "helpful",
-"why": "follows Churchill's Orange card",
-"confidence": "high"
+"why": "Gladstone move to Home Rule",
+"confidence": "low"
 }
 ]
 },
 "hist-ire2-s3.5.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s3.0.6",
+"strength": "helpful",
+"why": "Hartington, Whig wing",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s3.3.2",
+"strength": "helpful",
+"why": "Chamberlain radical",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s3.5.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s3.5.4": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.4.1",
-"strength": "helpful",
-"why": "uses the bill's defeat",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.5.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.5.4",
-"strength": "essential",
-"why": "uses the Belfast riots",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.5.6": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s3.5.4",
-"strength": "essential",
-"why": "uses the Belfast riots",
-"confidence": "high"
+"id": "hist-ire2-s3.5.0",
+"strength": "helpful",
+"why": "Hawarden Kite",
+"confidence": "low"
 }
 ]
 },
@@ -449,83 +369,51 @@
 },
 "hist-ire2-s3.6.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.4.2",
-"strength": "essential",
-"why": "uses the Liberal Unionists",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s3.6.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s3.4.2",
-"strength": "essential",
-"why": "uses the Liberal Unionists",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s3.6.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.2.0",
+"id": "hist-ire2-s3.6.0",
 "strength": "helpful",
-"why": "compares with the 1885 result",
+"why": "Government of Ireland Bill",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.6.3": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s3.3.0",
-"strength": "helpful",
-"why": "Gladstone's conversion to Home Rule",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire2-s3.6.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.6.2",
+"id": "hist-ire2-s3.3.1",
 "strength": "helpful",
-"why": "uses Captain O'Shea",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s3.7.4",
-"strength": "helpful",
-"why": "uses The Times forged letters",
+"why": "tenant purchase loans",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.6.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s3.4.2",
-"strength": "essential",
-"why": "uses the Liberal split",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s3.6.6": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.5.3",
+"id": "hist-ire2-s3.6.0",
+"strength": "essential",
+"why": "the bill",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s3.6.2",
 "strength": "helpful",
-"why": "uses organised unionism",
+"why": "financial terms",
 "confidence": "high"
 }
 ]
@@ -538,15 +426,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.5.5",
+"id": "hist-ire2-s3.6.0",
 "strength": "essential",
-"why": "uses the National League",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s1.5.6",
-"strength": "essential",
-"why": "uses the pledge",
+"why": "the Government of Ireland Bill",
 "confidence": "high"
 }
 ]
@@ -555,20 +437,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.1.4",
-"strength": "essential",
-"why": "uses Carnarvon bargaining",
+"id": "hist-ire2-s3.5.2",
+"strength": "helpful",
+"why": "Chamberlain and Hartington opposing",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.7.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.6.2",
+"id": "hist-ire2-s3.6.0",
 "strength": "helpful",
-"why": "uses Captain O'Shea",
+"why": "the bill",
 "confidence": "high"
 }
 ]
@@ -577,9 +459,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.2.0",
+"id": "hist-ire2-s3.6.0",
 "strength": "helpful",
-"why": "uses the 85 seats",
+"why": "the bill",
 "confidence": "high"
 }
 ]
@@ -588,24 +470,31 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
+"id": "hist-ire2-s3.0.3",
 "strength": "helpful",
-"why": "uses the Land League and Land War",
+"why": "coercion",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.7.5": {
-"cost": 2,
-"needs": []
-},
-"hist-ire2-s3.7.6": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.4.2",
+"id": "hist-ire2-s3.6.0",
 "strength": "helpful",
-"why": "uses the Liberal split",
+"why": "the bill",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.7.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.7.0",
+"strength": "essential",
+"why": "the defeat of the bill",
 "confidence": "high"
 }
 ]
@@ -618,9 +507,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.3.3",
+"id": "hist-ire2-s3.0.7",
 "strength": "helpful",
-"why": "uses the First Home Rule Bill",
+"why": "Ulster Protestants",
 "confidence": "high"
 }
 ]
@@ -629,50 +518,46 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.5.2",
+"id": "hist-ire2-s3.8.0",
 "strength": "helpful",
-"why": "uses the Loyal and Patriotic Union",
+"why": "Churchill in Belfast 1886",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.8.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.6.0",
-"strength": "helpful",
-"why": "uses failure of coercion",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire2-s3.8.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.4.2",
-"strength": "essential",
-"why": "uses the Liberal Unionists",
-"confidence": "high"
+"id": "hist-ire2-s3.0.0",
+"strength": "helpful",
+"why": "Union and repeal",
+"confidence": "low"
 }
 ]
 },
 "hist-ire2-s3.8.4": {
-"cost": 2,
-"needs": []
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.7.0",
+"strength": "helpful",
+"why": "defeat of the bill",
+"confidence": "low"
+}
+]
 },
 "hist-ire2-s3.8.5": {
 "cost": 1,
-"needs": []
-},
-"hist-ire2-s3.8.6": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s3.3.0",
-"strength": "helpful",
-"why": "uses Gladstone's Home Rule conversion",
+"id": "hist-ire2-s3.8.4",
+"strength": "essential",
+"why": "the Belfast riots",
 "confidence": "high"
 }
 ]
@@ -685,20 +570,26 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.2.0",
+"id": "hist-ire2-s3.7.1",
+"strength": "essential",
+"why": "Liberal Unionists",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s3.7.6",
 "strength": "helpful",
-"why": "uses the 1885 result",
+"why": "1886 dissolution",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.9.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.4.2",
+"id": "hist-ire2-s3.7.1",
 "strength": "essential",
-"why": "uses the Liberal split",
+"why": "Liberal Unionist support",
 "confidence": "high"
 }
 ]
@@ -707,9 +598,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.4.1",
-"strength": "essential",
-"why": "uses the bill's narrow defeat",
+"id": "hist-ire2-s3.4.0",
+"strength": "helpful",
+"why": "85 seats in 1885",
 "confidence": "high"
 }
 ]
@@ -718,9 +609,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.2.2",
+"id": "hist-ire2-s3.5.1",
 "strength": "helpful",
-"why": "uses the Ulster result",
+"why": "Gladstone adopting Home Rule",
 "confidence": "high"
 }
 ]
@@ -729,15 +620,266 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s3.4.2",
+"id": "hist-ire2-s3.0.5",
+"strength": "essential",
+"why": "Lords could reject a bill",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s3.7.1",
 "strength": "helpful",
-"why": "uses the Liberal Unionists",
+"why": "Liberal split",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s3.9.5": {
-"cost": 2,
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.8.0",
+"strength": "helpful",
+"why": "Ulster unionist resistance",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.9.6": {
+"cost": 1,
 "needs": []
+},
+"hist-ire2-s3.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s3.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s3.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.1.4",
+"strength": "essential",
+"why": "pledge and conventions",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.3.0",
+"strength": "essential",
+"why": "bargain with Carnarvon",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s3.3.4",
+"strength": "essential",
+"why": "the manifesto",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.8.2",
+"strength": "helpful",
+"why": "Captain O'Shea",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.10.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.7.1",
+"strength": "helpful",
+"why": "Liberal split",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.10.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.4.6",
+"strength": "helpful",
+"why": "national mandate",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.10.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s3.1.4",
+"strength": "helpful",
+"why": "pledge",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s3.10.3",
+"strength": "helpful",
+"why": "imposing O'Shea",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.10.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.5.2",
+"strength": "helpful",
+"why": "Liberal split",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s3.11.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.4.6",
+"strength": "helpful",
+"why": "1885 result as mandate",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.11.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.8.2",
+"strength": "helpful",
+"why": "Irish Loyal and Patriotic Union",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.11.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.7.4",
+"strength": "helpful",
+"why": "Gladstone's arguments",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.11.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.7.1",
+"strength": "essential",
+"why": "Liberal Unionists",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.11.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s3.11.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s3.11.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s3.5.3",
+"strength": "helpful",
+"why": "same historians' debate",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s3.12.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.4.6",
+"strength": "helpful",
+"why": "national mandate",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.12.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.7.1",
+"strength": "helpful",
+"why": "Liberal split",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.12.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.7.0",
+"strength": "helpful",
+"why": "narrow defeat",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.12.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.4.2",
+"strength": "helpful",
+"why": "Ulster unionist seats",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.12.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.7.1",
+"strength": "helpful",
+"why": "Liberal Unionists",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s3.12.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s3.9.5",
+"strength": "helpful",
+"why": "Ulster question origin",
+"confidence": "high"
+}
+]
 }
 }

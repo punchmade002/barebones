@@ -4,125 +4,50 @@
   "needs": []
  },
  "hist-eur3-s4.0.0": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.0.5",
-    "strength": "helpful",
-    "why": "terror expanded after attempt on Lenin",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-eur3-s4.0.1": {
   "cost": 2,
   "needs": []
  },
  "hist-eur3-s4.0.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-eur3-s4.0.3": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.0.2",
-    "strength": "essential",
-    "why": "uses War Communism grain requisitioning",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur3-s4.0.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.0.1",
-    "strength": "helpful",
-    "why": "banned parties during civil war",
-    "confidence": "low"
+    "id": "hist-eur3-s4.0.3",
+    "strength": "essential",
+    "why": "party bodies and General Secretary",
+    "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.0.5": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.0.0",
-    "strength": "helpful",
-    "why": "Cheka terror expanded afterwards",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur3-s4.0.6": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
-   {
-    "id": "hist-eur3-s4.0.4",
-    "strength": "helpful",
-    "why": "demanded end to one-party monopoly",
-    "confidence": "low"
-   },
    {
     "id": "hist-eur3-s4.0.1",
     "strength": "helpful",
-    "why": "Red Army crushed revolt",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-eur3-s4.0.7": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.0.2",
-    "strength": "essential",
-    "why": "NEP replaced War Communism",
+    "why": "Marxist theory",
     "confidence": "high"
    }
   ]
- },
- "hist-eur3-s4.0.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.0.7",
-    "strength": "essential",
-    "why": "uses the NEP",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.0.9": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.0.7",
-    "strength": "essential",
-    "why": "uses the NEP",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.0.10": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.0.11": {
-  "cost": 1,
-  "needs": []
  },
  "hist-eur3-s4.1.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.1.0",
-    "strength": "helpful",
-    "why": "uses General Secretary post",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur3-s4.1.0": {
   "cost": 1,
@@ -133,64 +58,38 @@
   "needs": [
    {
     "id": "hist-eur3-s4.1.0",
-    "strength": "essential",
-    "why": "uses the General Secretary post",
+    "strength": "helpful",
+    "why": "the Cheka",
     "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.1.2": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.1.0",
-    "strength": "helpful",
-    "why": "Stalin allied against Trotsky",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-eur3-s4.1.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.1.2",
-    "strength": "essential",
-    "why": "uses the Left Opposition defeat",
+    "id": "hist-eur3-s4.1.4",
+    "strength": "helpful",
+    "why": "the civil war",
     "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.1.4": {
   "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.0.7",
-    "strength": "essential",
-    "why": "uses the NEP",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur3-s4.1.2",
-    "strength": "essential",
-    "why": "uses the Left Opposition policy",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur3-s4.1.5": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-eur3-s4.1.4",
     "strength": "essential",
-    "why": "uses defeat of Bukharin faction",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur3-s4.1.3",
-    "strength": "helpful",
-    "why": "uses defeat of Trotsky",
+    "why": "Red and White armies",
     "confidence": "high"
    }
   ]
@@ -200,8 +99,15 @@
   "needs": []
  },
  "hist-eur3-s4.2.0": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.1.4",
+    "strength": "helpful",
+    "why": "the civil war",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.2.1": {
   "cost": 1,
@@ -209,7 +115,7 @@
    {
     "id": "hist-eur3-s4.2.0",
     "strength": "essential",
-    "why": "uses the First Five-Year Plan",
+    "why": "requisitioning under War Communism",
     "confidence": "high"
    }
   ]
@@ -220,7 +126,7 @@
    {
     "id": "hist-eur3-s4.2.0",
     "strength": "helpful",
-    "why": "uses the drive for industrialisation",
+    "why": "War Communism failing",
     "confidence": "high"
    }
   ]
@@ -229,31 +135,20 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.2.0",
+    "id": "hist-eur3-s4.2.1",
     "strength": "helpful",
-    "why": "uses the industrialisation drive",
+    "why": "revolts and economic collapse",
     "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.2.4": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.2.0",
+    "id": "hist-eur3-s4.2.3",
     "strength": "essential",
-    "why": "uses the First Five-Year Plan",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.2.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.2.0",
-    "strength": "essential",
-    "why": "continues the First Five-Year Plan",
+    "why": "the Kronstadt rising",
     "confidence": "high"
    }
   ]
@@ -266,10 +161,10 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.1.4",
+    "id": "hist-eur3-s4.2.0",
     "strength": "helpful",
-    "why": "rapid industrialisation and grain collection",
-    "confidence": "low"
+    "why": "requisitioning under War Communism",
+    "confidence": "high"
    }
   ]
  },
@@ -279,7 +174,7 @@
    {
     "id": "hist-eur3-s4.3.0",
     "strength": "essential",
-    "why": "uses dekulakisation under collectivisation",
+    "why": "the NEP",
     "confidence": "high"
    }
   ]
@@ -289,8 +184,8 @@
   "needs": [
    {
     "id": "hist-eur3-s4.3.0",
-    "strength": "essential",
-    "why": "uses collectivisation",
+    "strength": "helpful",
+    "why": "the Tenth Congress",
     "confidence": "high"
    }
   ]
@@ -301,29 +196,36 @@
    {
     "id": "hist-eur3-s4.3.0",
     "strength": "essential",
-    "why": "uses collectivisation requisitions",
+    "why": "the NEP",
     "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.3.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.3.3",
-    "strength": "essential",
-    "why": "uses the famine",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur3-s4.3.5": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.3.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.3.7": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.3.0",
-    "strength": "essential",
-    "why": "uses collectivisation",
+    "id": "hist-eur3-s4.1.0",
+    "strength": "helpful",
+    "why": "the Cheka",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.11.0",
+    "strength": "helpful",
+    "why": "OGPU and NKVD",
     "confidence": "high"
    }
   ]
@@ -334,100 +236,66 @@
  },
  "hist-eur3-s4.4.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur3-s4.0.3",
+    "strength": "essential",
+    "why": "General Secretary and party appointments",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.4.1": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.4.0",
+    "strength": "helpful",
+    "why": "Stalin as General Secretary",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.4.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur3-s4.1.4",
+    "strength": "helpful",
+    "why": "Trotsky and the Red Army",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.4.3": {
   "cost": 1,
   "needs": []
  },
  "hist-eur3-s4.4.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-eur3-s4.4.3",
-    "strength": "essential",
-    "why": "uses official socialist realism line",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.4.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.4.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.2.0",
+    "id": "hist-eur3-s4.4.2",
     "strength": "helpful",
-    "why": "visited Soviet industrial growth",
+    "why": "Trotsky as a rival",
     "confidence": "low"
    }
   ]
- },
- "hist-eur3-s4.4.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.4.6",
-    "strength": "helpful",
-    "why": "uses Western visitors favourable reports",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.4.8": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.4.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.3.3",
-    "strength": "helpful",
-    "why": "cites the famine",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.4.10": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.4.7",
-    "strength": "helpful",
-    "why": "uses supporters of the Soviet model",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur3-s4.4.9",
-    "strength": "helpful",
-    "why": "uses critics of the Soviet system",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.4.11": {
-  "cost": 1,
-  "needs": []
  },
  "hist-eur3-s4.5.b": {
   "cost": 1,
   "needs": []
  },
  "hist-eur3-s4.5.0": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.4.2",
+    "strength": "helpful",
+    "why": "Trotsky as a rival",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.5.1": {
   "cost": 1,
@@ -435,7 +303,7 @@
    {
     "id": "hist-eur3-s4.5.0",
     "strength": "essential",
-    "why": "uses the German invasion",
+    "why": "Trotsky's defeat",
     "confidence": "high"
    }
   ]
@@ -444,9 +312,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.5.0",
+    "id": "hist-eur3-s4.3.0",
     "strength": "helpful",
-    "why": "moved factories after the invasion",
+    "why": "the NEP",
     "confidence": "high"
    }
   ]
@@ -455,97 +323,35 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.5.0",
+    "id": "hist-eur3-s4.5.2",
+    "strength": "essential",
+    "why": "the Right Opposition",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.8.0",
     "strength": "helpful",
-    "why": "Eastern Front after Barbarossa",
+    "why": "the grain procurement crisis",
     "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.5.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-eur3-s4.5.0",
+    "id": "hist-eur3-s4.3.2",
     "strength": "helpful",
-    "why": "uses wartime discipline",
+    "why": "the ban on factions",
     "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.5.5": {
-  "cost": 1,
-  "needs": [
+   },
    {
     "id": "hist-eur3-s4.5.3",
     "strength": "helpful",
-    "why": "uses the victory",
+    "why": "defeat of the Right",
     "confidence": "high"
    }
   ]
- },
- "hist-eur3-s4.5.6": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.5.4",
-    "strength": "helpful",
-    "why": "harsh discipline of retreating troops",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.5.7": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.5.2",
-    "strength": "essential",
-    "why": "uses relocation of factories",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.5.8": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.5.3",
-    "strength": "essential",
-    "why": "uses Stalingrad",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.5.9": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.5.10": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.5.4",
-    "strength": "helpful",
-    "why": "punishment of captured soldiers",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur3-s4.5.11": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.4.4",
-    "strength": "helpful",
-    "why": "uses the religious policy",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-eur3-s4.5.12": {
-  "cost": 1,
-  "needs": []
  },
  "hist-eur3-s4.6.b": {
   "cost": 1,
@@ -561,55 +367,63 @@
  },
  "hist-eur3-s4.6.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur3-s4.6.1",
-    "strength": "helpful",
-    "why": "uses the 1917 revolutions",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur3-s4.6.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.0.0",
+    "id": "hist-eur3-s4.6.2",
     "strength": "helpful",
-    "why": "uses terror in civil war",
-    "confidence": "low"
-   },
-   {
-    "id": "hist-eur3-s4.0.2",
-    "strength": "essential",
-    "why": "uses War Communism requisitioning",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur3-s4.0.6",
-    "strength": "essential",
-    "why": "uses Kronstadt revolt",
+    "why": "the First Five-Year Plan",
     "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.6.4": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.6.5": {
   "cost": 2,
   "needs": [
    {
-    "id": "hist-eur3-s4.6.3",
+    "id": "hist-eur3-s4.6.2",
     "strength": "helpful",
-    "why": "uses Lenin's methods",
+    "why": "the First Five-Year Plan",
     "confidence": "high"
-   },
+   }
+  ]
+ },
+ "hist-eur3-s4.6.5": {
+  "cost": 1,
+  "needs": [
    {
-    "id": "hist-eur3-s4.0.7",
+    "id": "hist-eur3-s4.6.4",
     "strength": "essential",
-    "why": "uses the NEP",
+    "why": "the Magnitogorsk project",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.6.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.6.7": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.6.6",
+    "strength": "helpful",
+    "why": "shock workers and norms",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.6.8": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.6.2",
+    "strength": "helpful",
+    "why": "plan difficulties",
     "confidence": "high"
    }
   ]
@@ -619,16 +433,23 @@
   "needs": []
  },
  "hist-eur3-s4.7.0": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.6.2",
+    "strength": "essential",
+    "why": "the First Five-Year Plan",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.7.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.1.0",
-    "strength": "essential",
-    "why": "uses the General Secretary post",
+    "id": "hist-eur3-s4.6.3",
+    "strength": "helpful",
+    "why": "heavy industry targets",
     "confidence": "high"
    }
   ]
@@ -637,15 +458,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.2.0",
-    "strength": "essential",
-    "why": "uses the Five-Year Plans",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur3-s4.3.0",
-    "strength": "essential",
-    "why": "uses collectivisation",
+    "id": "hist-eur3-s4.7.1",
+    "strength": "helpful",
+    "why": "industrial output figures",
     "confidence": "high"
    }
   ]
@@ -655,108 +470,110 @@
   "needs": []
  },
  "hist-eur3-s4.7.4": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.4.7",
-    "strength": "essential",
-    "why": "uses the Webbs and Western admirers",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur3-s4.3.3",
+    "id": "hist-eur3-s4.11.0",
     "strength": "helpful",
-    "why": "cites the famine",
+    "why": "the Gulag camps",
     "confidence": "high"
    }
   ]
- },
- "hist-eur3-s4.7.5": {
-  "cost": 2,
-  "needs": []
  },
  "hist-eur3-s4.8.b": {
   "cost": 1,
   "needs": []
  },
  "hist-eur3-s4.8.0": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.8.1": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-eur3-s4.1.3",
+    "id": "hist-eur3-s4.5.3",
     "strength": "helpful",
-    "why": "Trotsky removed from history",
+    "why": "the grain procurement crisis",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.3.3",
+    "strength": "helpful",
+    "why": "kulaks",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.8.1": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.8.0",
+    "strength": "helpful",
+    "why": "reasons for collectivisation",
     "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.8.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur3-s4.8.1",
+    "strength": "essential",
+    "why": "collective farms",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.8.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur3-s4.3.3",
+    "strength": "helpful",
+    "why": "kulaks",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.8.4": {
-  "cost": 2,
-  "needs": []
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.8.1",
+    "strength": "helpful",
+    "why": "forced collectivisation",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur3-s4.8.5": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.3.0",
-    "strength": "helpful",
-    "why": "tying peasants after collectivisation",
-    "confidence": "low"
+    "id": "hist-eur3-s4.8.1",
+    "strength": "essential",
+    "why": "forced collectivisation",
+    "confidence": "high"
    }
   ]
  },
  "hist-eur3-s4.8.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.8.7": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.8.8": {
   "cost": 2,
   "needs": [
    {
-    "id": "hist-eur3-s4.8.7",
+    "id": "hist-eur3-s4.8.1",
     "strength": "helpful",
-    "why": "uses Popular Front shift from Comintern line",
-    "confidence": "low"
+    "why": "collectivisation requisitions",
+    "confidence": "high"
    }
   ]
  },
- "hist-eur3-s4.8.9": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur3-s4.8.10": {
-  "cost": 2,
-  "needs": []
- },
- "hist-eur3-s4.8.11": {
+ "hist-eur3-s4.8.7": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.8.10",
-    "strength": "essential",
-    "why": "uses the Nazi-Soviet Pact",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur3-s4.5.0",
+    "id": "hist-eur3-s4.8.6",
     "strength": "helpful",
-    "why": "uses the German invasion",
+    "why": "the famine",
     "confidence": "high"
    }
   ]
@@ -769,16 +586,10 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.2.0",
-    "strength": "helpful",
-    "why": "uses heavy industry from the Plans",
+    "id": "hist-eur3-s4.8.1",
+    "strength": "essential",
+    "why": "collectivisation",
     "confidence": "high"
-   },
-   {
-    "id": "hist-eur3-s4.5.7",
-    "strength": "helpful",
-    "why": "war production",
-    "confidence": "low"
    }
   ]
  },
@@ -786,9 +597,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.3.3",
-    "strength": "essential",
-    "why": "uses the famine",
+    "id": "hist-eur3-s4.8.4",
+    "strength": "helpful",
+    "why": "slaughter of livestock",
     "confidence": "high"
    }
   ]
@@ -797,37 +608,767 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.4.0",
+    "id": "hist-eur3-s4.8.1",
     "strength": "helpful",
-    "why": "uses literacy campaigns",
+    "why": "collective farms",
     "confidence": "high"
    }
   ]
  },
- "hist-eur3-s4.9.3": {
+ "hist-eur3-s4.10.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.10.0": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.8.0",
+    "id": "hist-eur3-s4.10.b",
     "strength": "helpful",
-    "why": "uses the cult of personality",
+    "why": "personality cult",
     "confidence": "high"
    }
   ]
  },
- "hist-eur3-s4.9.4": {
+ "hist-eur3-s4.10.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur3-s4.4.7",
+    "id": "hist-eur3-s4.5.1",
     "strength": "helpful",
-    "why": "uses Western admirers of the Soviet Union",
+    "why": "Trotsky's fall",
     "confidence": "high"
    }
   ]
  },
- "hist-eur3-s4.9.5": {
+ "hist-eur3-s4.10.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.10.b",
+    "strength": "helpful",
+    "why": "personality cult",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.10.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.10.0",
+    "strength": "helpful",
+    "why": "Stalin as Lenin's heir",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.10.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.11.0",
+    "strength": "helpful",
+    "why": "the NKVD",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.11.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.11.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.3.7",
+    "strength": "helpful",
+    "why": "secret police names",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.11.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.11.0",
+    "strength": "essential",
+    "why": "the Gulag system",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.11.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.11.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.12.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.12.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.12.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.12.2": {
   "cost": 2,
   "needs": []
+ },
+ "hist-eur3-s4.12.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.12.2",
+    "strength": "helpful",
+    "why": "women's legal equality",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.12.4": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-eur3-s4.12.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.12.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.12.5",
+    "strength": "helpful",
+    "why": "single writers' union",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.12.7": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.12.6",
+    "strength": "helpful",
+    "why": "socialist realism",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.13.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.13.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.13.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.13.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.13.1",
+    "strength": "helpful",
+    "why": "appeal of the Soviet alternative",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.13.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.13.1",
+    "strength": "helpful",
+    "why": "appeal of the Soviet alternative",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.13.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.8.6",
+    "strength": "essential",
+    "why": "the 1932-33 famine",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.13.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.8.6",
+    "strength": "helpful",
+    "why": "the famine",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.13.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.14.2",
+    "strength": "helpful",
+    "why": "the USSR joining the League",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.14.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.14.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.14.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.14.2": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-eur3-s4.14.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.14.2",
+    "strength": "essential",
+    "why": "Litvinov and collective security",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.14.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.14.3",
+    "strength": "helpful",
+    "why": "Molotov as Foreign Commissar",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-eur3-s4.14.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.14.4",
+    "strength": "essential",
+    "why": "the secret protocol",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.14.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.14.7": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.11.3",
+    "strength": "helpful",
+    "why": "the army purge",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-eur3-s4.15.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.15.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.14.7",
+    "strength": "helpful",
+    "why": "USSR unready for attack",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.15.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.15.0",
+    "strength": "essential",
+    "why": "the German invasion",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.15.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.15.1",
+    "strength": "helpful",
+    "why": "Stalin taking charge",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.15.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.15.0",
+    "strength": "helpful",
+    "why": "the German invasion",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.15.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.15.3",
+    "strength": "helpful",
+    "why": "industry moved east",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.16.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.16.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.16.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.16.0",
+    "strength": "helpful",
+    "why": "Stalingrad turning point",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.16.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.11.0",
+    "strength": "helpful",
+    "why": "the NKVD",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.16.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.16.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.14.1",
+    "strength": "helpful",
+    "why": "the Comintern",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.16.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.16.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.16.7": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.15.0",
+    "strength": "helpful",
+    "why": "early disasters of 1941",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.17.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.17.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.16.1",
+    "strength": "helpful",
+    "why": "the advance to Berlin",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.17.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.17.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.18.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.18.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.18.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.0.0",
+    "strength": "helpful",
+    "why": "the Bolshevik seizure of power",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.18.2": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.1.0",
+    "strength": "helpful",
+    "why": "the Cheka",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.2.0",
+    "strength": "helpful",
+    "why": "War Communism",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.3.0",
+    "strength": "helpful",
+    "why": "the NEP",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.3.5",
+    "strength": "helpful",
+    "why": "the USSR's creation",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.18.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.3.0",
+    "strength": "helpful",
+    "why": "the NEP",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.3.2",
+    "strength": "helpful",
+    "why": "the ban on factions",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.4.1",
+    "strength": "helpful",
+    "why": "Lenin's Testament",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.18.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.18.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.2.3",
+    "strength": "helpful",
+    "why": "Kronstadt sailors",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.3.6",
+    "strength": "helpful",
+    "why": "Lenin cult after his death",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-eur3-s4.18.6": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.3.0",
+    "strength": "helpful",
+    "why": "the NEP",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.4.1",
+    "strength": "helpful",
+    "why": "the Testament",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.19.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.19.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.19.1": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.4.0",
+    "strength": "helpful",
+    "why": "General Secretary",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.6.2",
+    "strength": "helpful",
+    "why": "Five-Year Plans",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.8.1",
+    "strength": "helpful",
+    "why": "collectivisation",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.14.4",
+    "strength": "helpful",
+    "why": "Nazi-Soviet Pact",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.19.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.5.3",
+    "strength": "helpful",
+    "why": "the grain crisis",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.19.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.4.1",
+    "strength": "helpful",
+    "why": "Lenin's Testament",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.10.2",
+    "strength": "helpful",
+    "why": "the cult",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.19.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.10.b",
+    "strength": "helpful",
+    "why": "the cult",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.19.5": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-eur3-s4.20.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur3-s4.20.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.1.4",
+    "strength": "helpful",
+    "why": "the civil war",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.3.0",
+    "strength": "helpful",
+    "why": "the NEP",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.20.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.2.2",
+    "strength": "helpful",
+    "why": "famine of 1921-22",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.2.3",
+    "strength": "helpful",
+    "why": "Kronstadt",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.20.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.7.1",
+    "strength": "helpful",
+    "why": "industrial output",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.20.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.7.3",
+    "strength": "helpful",
+    "why": "costs of industrialisation",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.7.4",
+    "strength": "helpful",
+    "why": "forced labour",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.20.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.9.0",
+    "strength": "helpful",
+    "why": "state control of grain",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.8.2",
+    "strength": "helpful",
+    "why": "the MTS",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.20.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.8.6",
+    "strength": "helpful",
+    "why": "the famine",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.8.3",
+    "strength": "helpful",
+    "why": "dekulakisation",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.9.1",
+    "strength": "helpful",
+    "why": "output below 1928",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.20.6": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.12.0",
+    "strength": "helpful",
+    "why": "literacy campaigns",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.12.3",
+    "strength": "helpful",
+    "why": "1936 family reversal",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur3-s4.20.7": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur3-s4.14.4",
+    "strength": "helpful",
+    "why": "the Nazi-Soviet Pact",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur3-s4.16.6",
+    "strength": "helpful",
+    "why": "27 million dead",
+    "confidence": "high"
+   }
+  ]
  }
 }

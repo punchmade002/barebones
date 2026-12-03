@@ -53,6 +53,15 @@ SUBJECTS = {
             "The splits inside Stages 3 and 4 (two methods plus coherence; results, conclusions, evaluation plus coherence) come from a teacher source. Use them to reason, but report marks per stage.",
         ],
     },
+    "economics": {
+        "ask": ["which topic (1: the LDC government's policy, or 2: Irish aid), which challenge and which of the ten listed LDCs they chose"],
+        "marking": None,
+        "no_marks_reason": "The SEC gives the Research Study 100 marks but has not published how they split across the sections, so a number would be guesswork.",
+        "notes": [
+            "Count the words: 1,500 at most, not counting references, diagrams and graphs.",
+            "Check every figure has a source and a date, and that the conclusion answers the line of inquiry using only that evidence.",
+        ],
+    },
     "history": {
         "ask": ["their level (Higher or Ordinary), because the extended essay length differs (Higher 1,200 to 1,500 words, Ordinary 600 to 800)"],
         "marking": "Mark out of 100: outline plan 15, evaluation of sources 25, extended essay 50, review of the research process 10.",

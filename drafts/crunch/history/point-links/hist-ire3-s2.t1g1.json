@@ -5,84 +5,54 @@
  },
  "hist-ire3-s2.0.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire3-s1.7.b",
+    "strength": "helpful",
+    "why": "the 1916 Rising",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire3-s2.0.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s1.6.3",
+    "id": "hist-ire3-s1.12.1",
     "strength": "helpful",
-    "why": "Joseph Plunkett executed in 1916",
+    "why": "British called it Sinn Fein rebellion",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.0.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s1.6.1",
-    "strength": "helpful",
-    "why": "internment of 1916 prisoners",
-    "confidence": "low"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.0.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s1.5.2",
+    "id": "hist-ire3-s1.3.5",
     "strength": "helpful",
-    "why": "de Valera in 1916",
-    "confidence": "low"
+    "why": "Irish Volunteers founded 1913",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s1.0.4",
+    "strength": "helpful",
+    "why": "the IRB",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.0.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s1.5.7",
-    "strength": "helpful",
-    "why": "Ashe’s role in 1916",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.0.5": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.0.0",
-    "strength": "helpful",
-    "why": "Griffith’s Sinn Féin",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.0.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.0.5",
-    "strength": "helpful",
-    "why": "de Valera elected president",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-ire3-s2.0.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s1.1.5",
-    "strength": "helpful",
-    "why": "the Irish Volunteers",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.1.b": {
   "cost": 1,
@@ -93,62 +63,26 @@
   "needs": []
  },
  "hist-ire3-s2.1.1": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.1.0",
-    "strength": "essential",
-    "why": "the Military Service Act",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire3-s2.1.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.1.1",
-    "strength": "helpful",
-    "why": "the anti-conscription campaign",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.1.3": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.1.0",
-    "strength": "helpful",
-    "why": "Britain’s conscription crisis",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.1.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.1.3",
-    "strength": "essential",
-    "why": "the German Plot arrests",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.1.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.1.3",
-    "strength": "essential",
-    "why": "the German Plot arrests",
+    "id": "hist-ire3-s1.0.4",
+    "strength": "helpful",
+    "why": "the IRB",
     "confidence": "high"
    },
    {
-    "id": "hist-ire3-s1.3.8",
+    "id": "hist-ire3-s1.3.5",
     "strength": "helpful",
-    "why": "Redmond’s party losing influence",
+    "why": "the Volunteers",
     "confidence": "high"
    }
   ]
@@ -163,73 +97,26 @@
  },
  "hist-ire3-s2.2.1": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire3-s2.2.2": {
-  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s1.0.0",
+    "id": "hist-ire3-s1.9.3",
     "strength": "helpful",
-    "why": "the Irish Parliamentary Party",
-    "confidence": "high"
+    "why": "Joseph Plunkett executed 1916",
+    "confidence": "low"
    }
   ]
+ },
+ "hist-ire3-s2.2.2": {
+  "cost": 1,
+  "needs": []
  },
  "hist-ire3-s2.2.3": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.2.2",
-    "strength": "helpful",
-    "why": "the 1918 result",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.2.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.2.2",
-    "strength": "helpful",
-    "why": "the 1918 result",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.2.5": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s1.2.0",
-    "strength": "helpful",
-    "why": "Ulster exclusion and partition",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-ire3-s2.2.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.8.1",
-    "strength": "helpful",
-    "why": "Markievicz held in Holloway",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.2.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.0.3",
-    "strength": "helpful",
-    "why": "de Valera winning East Clare",
-    "confidence": "low"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.3.b": {
   "cost": 1,
@@ -239,31 +126,24 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.2.2",
-    "strength": "essential",
-    "why": "the 1918 election of deputies",
-    "confidence": "high"
+    "id": "hist-ire3-s1.7.7",
+    "strength": "helpful",
+    "why": "Ashe fought in 1916",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire3-s2.3.1": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.3.0",
-    "strength": "essential",
-    "why": "the First Dáil",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire3-s2.3.2": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.3.0",
+    "id": "hist-ire3-s1.3.5",
     "strength": "helpful",
-    "why": "the Dáil electing a head",
+    "why": "the Volunteers",
     "confidence": "high"
    }
   ]
@@ -272,174 +152,85 @@
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s2.3.2",
-    "strength": "essential",
-    "why": "the Dáil ministry",
+    "id": "hist-ire3-s2.2.0",
+    "strength": "helpful",
+    "why": "Griffith favoured dual monarchy",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.3.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.3.3",
-    "strength": "helpful",
-    "why": "Collins as Finance minister",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.3.5": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.3.0",
-    "strength": "helpful",
-    "why": "loyalty to the Dáil",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.3.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.3.0",
-    "strength": "helpful",
-    "why": "the Dáil",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.3.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s1.1.5",
-    "strength": "helpful",
-    "why": "the Volunteers",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.3.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.3.0",
-    "strength": "essential",
-    "why": "the First Dáil",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.4.b": {
   "cost": 1,
   "needs": []
  },
  "hist-ire3-s2.4.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.3.0",
+    "id": "hist-ire3-s2.0.5",
     "strength": "helpful",
-    "why": "the Dáil",
+    "why": "World War I context",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.4.1": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-ire3-s2.4.0",
     "strength": "helpful",
-    "why": "start of the IRA campaign",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-ire3-s2.4.2": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.4.1",
-    "strength": "helpful",
-    "why": "attacks on RIC barracks",
+    "why": "the Military Service Act",
     "confidence": "high"
    }
   ]
  },
- "hist-ire3-s2.4.3": {
+ "hist-ire3-s2.4.2": {
   "cost": 1,
   "needs": []
+ },
+ "hist-ire3-s2.4.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.4.0",
+    "strength": "helpful",
+    "why": "conscription crisis",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s2.0.4",
+    "strength": "helpful",
+    "why": "the Viceroy",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire3-s2.4.4": {
   "cost": 1,
   "needs": [
    {
     "id": "hist-ire3-s2.4.3",
-    "strength": "helpful",
-    "why": "Collins’s intelligence network",
+    "strength": "essential",
+    "why": "the German Plot arrests",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.4.5": {
   "cost": 2,
-  "needs": []
- },
- "hist-ire3-s2.4.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire3-s2.4.7": {
-  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s2.4.4",
+    "id": "hist-ire3-s2.4.3",
     "strength": "essential",
-    "why": "the Squad",
+    "why": "arrests of Sinn Fein leaders",
     "confidence": "high"
    }
   ]
- },
- "hist-ire3-s2.4.8": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.4.7",
-    "strength": "essential",
-    "why": "Bloody Sunday killings",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s2.5.1",
-    "strength": "helpful",
-    "why": "the Auxiliaries",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.4.9": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.5.1",
-    "strength": "essential",
-    "why": "the Auxiliaries",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.4.10": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire3-s2.4.11": {
-  "cost": 1,
-  "needs": []
  },
  "hist-ire3-s2.5.b": {
   "cost": 1,
@@ -447,23 +238,16 @@
  },
  "hist-ire3-s2.5.0": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.4.1",
-    "strength": "helpful",
-    "why": "RIC withdrawal and attacks",
-    "confidence": "low"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.5.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.5.0",
+    "id": "hist-ire3-s2.0.2",
     "strength": "helpful",
-    "why": "the Black and Tans",
-    "confidence": "low"
+    "why": "the IPP",
+    "confidence": "high"
    }
   ]
  },
@@ -472,78 +256,42 @@
   "needs": []
  },
  "hist-ire3-s2.5.3": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.5.0",
-    "strength": "helpful",
-    "why": "the Black and Tans",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire3-s2.5.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.5.3",
+    "id": "hist-ire3-s1.0.2",
     "strength": "helpful",
-    "why": "the reprisals",
+    "why": "unionist strength in Ulster",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.5.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s1.9.5",
+    "id": "hist-ire3-s2.1.2",
     "strength": "helpful",
-    "why": "partition in 1920",
-    "confidence": "low"
+    "why": "abstention from Westminster",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.5.6": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.5.5",
-    "strength": "essential",
-    "why": "the Northern parliament",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire3-s2.5.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.5.6",
-    "strength": "helpful",
-    "why": "talks following the invitation",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.5.8": {
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s2.5.3",
-    "strength": "helpful",
-    "why": "reprisals damaging Britain",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.5.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.7.4",
-    "strength": "helpful",
-    "why": "de Valera in America",
+    "id": "hist-ire3-s2.5.2",
+    "strength": "essential",
+    "why": "47 per cent of votes",
     "confidence": "high"
    }
   ]
@@ -554,92 +302,41 @@
  },
  "hist-ire3-s2.6.0": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire3-s2.6.1": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s1.5.0",
+    "id": "hist-ire3-s2.5.6",
     "strength": "helpful",
-    "why": "the GPO in 1916",
+    "why": "elected deputies in jail",
     "confidence": "high"
-   },
+   }
+  ]
+ },
+ "hist-ire3-s2.6.1": {
+  "cost": 2,
+  "needs": [
    {
-    "id": "hist-ire3-s1.6.1",
+    "id": "hist-ire3-s2.1.1",
     "strength": "helpful",
-    "why": "Frongoch internment",
+    "why": "sovereignty and independence claim",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.6.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.0.4",
-    "strength": "essential",
-    "why": "Ashe’s funeral",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.6.3": {
   "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.3.4",
-    "strength": "essential",
-    "why": "the Dáil Loan",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s2.4.4",
-    "strength": "essential",
-    "why": "the Squad",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s2.4.3",
-    "strength": "helpful",
-    "why": "Director of Intelligence",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.6.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.6.3",
+    "id": "hist-ire3-s2.8.0",
     "strength": "helpful",
-    "why": "Collins’s wartime role",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.6.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire3-s2.6.6": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.6.3",
-    "strength": "helpful",
-    "why": "Collins’s wartime role",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-ire3-s2.6.7": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.6.3",
-    "strength": "helpful",
-    "why": "Collins’s wartime role",
+    "why": "Soloheadbeg attack",
     "confidence": "high"
    }
   ]
@@ -654,39 +351,19 @@
  },
  "hist-ire3-s2.7.1": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s1.5.2",
-    "strength": "helpful",
-    "why": "Boland’s Mill garrison",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.7.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.0.3",
-    "strength": "essential",
-    "why": "winning East Clare",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s2.7.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.1.3",
-    "strength": "essential",
-    "why": "the German Plot arrest",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s2.3.2",
-    "strength": "essential",
-    "why": "the Lincoln escape and Dáil head",
+    "id": "hist-ire3-s2.0.4",
+    "strength": "helpful",
+    "why": "Dublin Castle government",
     "confidence": "high"
    }
   ]
@@ -695,31 +372,12 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.5.9",
-    "strength": "essential",
-    "why": "the American mission",
+    "id": "hist-ire3-s2.1.3",
+    "strength": "helpful",
+    "why": "IRA and the Volunteers",
     "confidence": "high"
    }
   ]
- },
- "hist-ire3-s2.7.5": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.5.6",
-    "strength": "essential",
-    "why": "Lloyd George’s invitation",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.7.6": {
-  "cost": 2,
-  "needs": []
- },
- "hist-ire3-s2.7.7": {
-  "cost": 1,
-  "needs": []
  },
  "hist-ire3-s2.8.b": {
   "cost": 1,
@@ -729,9 +387,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s1.8.4",
+    "id": "hist-ire3-s2.0.4",
     "strength": "helpful",
-    "why": "her release at the 1917 amnesty",
+    "why": "the RIC",
     "confidence": "high"
    }
   ]
@@ -740,61 +398,14 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.1.3",
-    "strength": "essential",
-    "why": "the German Plot",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s2.2.6",
+    "id": "hist-ire3-s2.0.4",
     "strength": "helpful",
-    "why": "her 1918 election",
+    "why": "the RIC",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.8.2": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.3.3",
-    "strength": "helpful",
-    "why": "the Dáil ministry",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.8.3": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.5.7",
-    "strength": "essential",
-    "why": "the Truce",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.8.4": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.8.2",
-    "strength": "helpful",
-    "why": "her ministerial role",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s2.8.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire3-s2.8.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire3-s2.8.7": {
   "cost": 1,
   "needs": []
  },
@@ -806,20 +417,20 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.2.2",
-    "strength": "essential",
-    "why": "the 1918 result",
+    "id": "hist-ire3-s2.0.4",
+    "strength": "helpful",
+    "why": "Dublin Castle and police",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s2.9.1": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.5.8",
+    "id": "hist-ire3-s2.0.4",
     "strength": "helpful",
-    "why": "why Britain went to talks",
+    "why": "the DMP",
     "confidence": "high"
    }
   ]
@@ -829,46 +440,393 @@
   "needs": []
  },
  "hist-ire3-s2.9.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.2.2",
+    "id": "hist-ire3-s2.9.2",
     "strength": "helpful",
-    "why": "the 1918 result",
+    "why": "MacSwiney and Mac Curtain deaths",
     "confidence": "high"
    }
   ]
  },
- "hist-ire3-s2.9.4": {
-  "cost": 2,
+ "hist-ire3-s2.10.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.10.0": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.3.0",
+    "id": "hist-ire3-s2.9.1",
     "strength": "helpful",
-    "why": "the Dáil",
-    "confidence": "low"
+    "why": "the Squad",
+    "confidence": "high"
    }
   ]
  },
- "hist-ire3-s2.9.5": {
-  "cost": 2,
+ "hist-ire3-s2.10.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.11.1",
+    "strength": "helpful",
+    "why": "the Auxiliaries",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.10.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.11.1",
+    "strength": "helpful",
+    "why": "the Auxiliaries",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.10.3": {
+  "cost": 1,
   "needs": []
  },
- "hist-ire3-s2.9.6": {
+ "hist-ire3-s2.10.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.11.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.11.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.0.4",
+    "strength": "helpful",
+    "why": "the RIC",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.11.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.11.0",
+    "strength": "helpful",
+    "why": "the Black and Tans",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.11.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.11.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.11.0",
+    "strength": "helpful",
+    "why": "Black and Tans",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s2.11.1",
+    "strength": "helpful",
+    "why": "the Auxiliaries",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.11.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.11.3",
+    "strength": "helpful",
+    "why": "the reprisals",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.12.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.12.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s1.12.4",
+    "strength": "helpful",
+    "why": "partition through 1920 Act",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.12.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.12.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.12.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.11.3",
+    "strength": "helpful",
+    "why": "reprisals damaged reputation",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.12.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.13.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.13.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.13.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.13.2": {
   "cost": 1,
   "needs": [
    {
     "id": "hist-ire3-s2.3.0",
-    "strength": "essential",
-    "why": "the Dáil",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s2.3.7",
     "strength": "helpful",
-    "why": "the IRA",
+    "why": "Ashe's funeral",
     "confidence": "high"
    }
   ]
+ },
+ "hist-ire3-s2.13.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.7.0",
+    "strength": "helpful",
+    "why": "the Dail Loan",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s2.9.0",
+    "strength": "helpful",
+    "why": "intelligence network",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.13.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.13.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.13.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.13.7": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.14.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.14.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.14.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s1.7.2",
+    "strength": "helpful",
+    "why": "Boland's Mill garrison",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s1.9.2",
+    "strength": "helpful",
+    "why": "sentences commuted",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.14.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.2.3",
+    "strength": "helpful",
+    "why": "East Clare by-election",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.14.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.4.3",
+    "strength": "helpful",
+    "why": "the German Plot",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s2.6.2",
+    "strength": "helpful",
+    "why": "Lincoln escape and Priomh Aire",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.14.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.14.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.12.1",
+    "strength": "helpful",
+    "why": "Lloyd George invitation",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.14.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.14.7": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire3-s2.15.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.15.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.15.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.4.3",
+    "strength": "helpful",
+    "why": "the German Plot",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s2.5.5",
+    "strength": "helpful",
+    "why": "her 1918 election win",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.15.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.6.3",
+    "strength": "helpful",
+    "why": "the Dail ministry",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.15.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.15.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.15.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.15.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.15.7": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.16.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.16.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.5.7",
+    "strength": "helpful",
+    "why": "the 1918 mandate",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.16.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.16.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.16.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire3-s2.5.2",
+    "strength": "helpful",
+    "why": "47 per cent, uncontested seats",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s2.16.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.16.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.16.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s2.16.7": {
+  "cost": 2,
+  "needs": []
  }
 }

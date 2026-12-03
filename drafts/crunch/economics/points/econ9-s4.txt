@@ -1,0 +1,347 @@
+TARGET econ9-s4: 4. Labour market equilibrium, intervention and wage differentials
+[econ9-s4.0.b] Put the demand for labour and the supply of labour on one diagram and the wage settles where they meet. Surpluses and shortages push the wage back towards that point.
+[econ9-s4.0.0] Equilibrium in the labour market is where the demand for labour equals the supply of labour. This gives the equilibrium wage W_E and the equilibrium quantity of labour (employment) Q_E.
+[econ9-s4.0.1] Above W_E the quantity of labour supplied exceeds the quantity demanded. This is a surplus of labour, or unemployment, and it tends to push wages down.
+[econ9-s4.0.2] Below W_E the quantity demanded exceeds the quantity supplied. This is a shortage of labour, and it tends to push wages up.
+[econ9-s4.0.3] A rise in demand for labour, for example higher demand for the product, shifts D_L right and raises both W_E and Q_E. A fall in demand cuts both.
+[econ9-s4.0.4] A rise in supply, for example immigration, shifts S_L right, lowers W_E and raises Q_E.
+[econ9-s4.0.5] Real labour markets are many markets, by occupation and region. The diagram is a model for one of them, and wages are also influenced by pay agreements, unions and government rules.
+[econ9-s4.0.6] Diagram: wage rate (€ per hour) on the vertical axis, quantity of workers on the horizontal axis. Draw a downward-sloping D_L and an upward-sloping S_L meeting at E. Mark W_E on the vertical axis and Q_E on the horizontal axis.
+[econ9-s4.1.b] Equations let you find equilibrium exactly. Set demand equal to supply and solve, then test a wage above and below to see the surplus and shortage. All figures are sample data.
+[econ9-s4.1.0] Sample data: D_L is W = 40 − 0.2Q and S_L is W = 0.2Q, with W in € per hour and Q the number of workers.
+[econ9-s4.1.1] Set demand equal to supply: 40 − 0.2Q = 0.2Q, so 40 = 0.4Q, giving Q_E = 100.
+[econ9-s4.1.2] Substitute back: W_E = 0.2 × 100 = €20.
+[econ9-s4.1.3] At €30 supply is 150 workers but demand is only 50. There is a surplus of 100, which is unemployment.
+[econ9-s4.1.4] At €10 demand is 150 workers but supply is only 50. There is a shortage of 100.
+[econ9-s4.2.b] A minimum wage is a price floor in the labour market. It only matters if it is set above the equilibrium wage.
+[econ9-s4.2.0] The national minimum wage is the lowest hourly rate an employer may legally pay a worker. It is a legal minimum price, a price floor, in the labour market.
+[econ9-s4.2.1] In Ireland the minimum wage is set in law, in the National Minimum Wage Act 2000, and the Low Pay Commission advises on it. The government decides the rate, normally in the annual budget cycle.
+[econ9-s4.2.2] A minimum wage set below W_E has no effect, because it is not binding. To have an effect it must be set above W_E.
+[econ9-s4.2.3] Employers hire fewer workers (Q_D is below Q_E) because labour costs more. More people want to work at the higher wage (Q_S is above Q_E).
+[econ9-s4.2.4] The surplus of labour between Q_D and Q_S is unemployment. Workers who keep their jobs earn more, and some may have hours cut.
+[econ9-s4.2.5] Diagram: the labour market diagram with D_L, S_L, W_E and Q_E. Add a horizontal line 'minimum wage' above W_E. Mark Q_D (below Q_E) and Q_S (above Q_E). Label the gap between them 'excess supply of labour / unemployment'.
+[econ9-s4.3.b] Using the equations from the equilibrium example, a minimum wage of €26 is above the €20 equilibrium, so it is binding. All figures are sample data.
+[econ9-s4.3.0] Quantity demanded at €26: 26 = 40 − 0.2Q gives Q_D = 70.
+[econ9-s4.3.1] Quantity supplied at €26: 26 = 0.2Q gives Q_S = 130.
+[econ9-s4.3.2] Unemployment = Q_S − Q_D = 130 − 70 = 60 workers.
+[econ9-s4.3.3] Employment falls from 100 to 70, but the wage for those employed rises from €20 to €26.
+[econ9-s4.3.4] Wage bill: €26 × 70 = €1,820, against €20 × 100 = €2,000 before. So the total paid to workers falls here, which happens when the demand for labour is elastic.
+[econ9-s4.3.5] A minimum wage of €15, below W_E, changes nothing.
+[econ9-s4.4.b] A minimum wage helps some workers and costs others, so evaluation needs paired, developed points and a judgement.
+[econ9-s4.4.0] For: a fairer distribution of income and less poverty, and protection of vulnerable workers from exploitation.
+[econ9-s4.4.1] For: higher living standards and disposable income, which also means more spending in the economy, more PAYE (income tax deducted from pay) and VAT, and less social welfare.
+[econ9-s4.4.2] For: it increases the incentive to work, because the reward from work rises relative to welfare. It may also raise productivity, reduce staff turnover and help fill labour shortages.
+[econ9-s4.4.3] Against: it raises costs, especially for small firms, and may cut profits.
+[econ9-s4.4.4] Against: it may reduce employment or hours, or encourage automation (using machines instead of workers). It helps those in work at the expense of those who lose their jobs.
+[econ9-s4.4.5] Against: it may push up prices (cost-push inflation), reduce competitiveness and deter foreign direct investment.
+[econ9-s4.4.6] Evaluation: the effect depends on how far the minimum wage is above W_E and on how elastic the demand for labour is. A more elastic demand means a larger fall in employment, and a small increase may have little effect. The government may offset costs with supports for small firms.
+[econ9-s4.5.b] The living wage is often confused with the minimum wage, but they are set in different ways and have different legal status.
+[econ9-s4.5.0] The living wage is an hourly rate estimated as the pay needed for an acceptable standard of living. It is calculated independently of government; in Ireland it is estimated by the Living Wage Technical Group.
+[econ9-s4.5.1] It is higher than the national minimum wage.
+[econ9-s4.5.2] It is a voluntary benchmark unless the government adopts it as the minimum.
+[econ9-s4.5.3] One argument for adopting it as the minimum is that workers could afford a decent standard of living. One argument against is higher costs for firms and possible job losses.
+[econ9-s4.6.b] Taxes on labour drive a wedge between what an employer pays and what a worker receives. Employment falls, and the government collects revenue.
+[econ9-s4.6.0] Taxes on labour include employer PRSI (a cost on top of the wage paid by the employer) and income tax and PRSI paid by employees out of their wages.
+[econ9-s4.6.1] Either widens the gap between what the employer pays and what the worker receives, the tax wedge.
+[econ9-s4.6.2] A per-hour tax shifts the supply curve up, or the demand curve down, by the amount of the tax. This creates a gap between the wage the employer pays and the wage the worker keeps.
+[econ9-s4.6.3] Effects: employment falls from Q_E to Q_T, the wage the employer pays rises, the wage the worker takes home falls, and the government earns tax revenue (tax per worker × workers employed).
+[econ9-s4.6.4] Who bears the tax: the less responsive supply is to the wage (a steeper S_L), the more falls on workers. The less responsive demand is (a steeper D_L), the more falls on employers.
+[econ9-s4.6.5] The opposite also works. A cut in employer PRSI, or a payment that lowers the cost of employing workers, shifts demand for labour right and raises employment.
+[econ9-s4.6.6] High taxes on labour may reduce hours worked and the incentive to work, and may encourage hidden-economy work. They also pay for public services.
+[econ9-s4.6.7] Diagram: wage rate (€ per hour) on the vertical axis, quantity of workers on the horizontal axis. Draw D_L and S_L. Shift S_L up by the tax, mark the wedge between the employer's wage and the worker's wage, and mark Q_T below Q_E.
+[econ9-s4.7.b] Using the same equations, add a tax of €4 per hour per worker, paid by workers. All figures are sample data.
+[econ9-s4.7.0] The supply curve moves up by €4: W = 0.2Q + 4.
+[econ9-s4.7.1] Set demand equal to the new supply: 40 − 0.2Q = 0.2Q + 4, so 36 = 0.4Q, giving Q = 90.
+[econ9-s4.7.2] The employer pays W = 40 − 0.2 × 90 = €22. The worker keeps 22 − 4 = €18.
+[econ9-s4.7.3] Employment falls from 100 to 90. The employer pays €2 more and the worker receives €2 less than the original €20.
+[econ9-s4.7.4] Tax revenue is €4 × 90 = €360.
+[econ9-s4.8.b] A wage differential is a difference in pay between workers, occupations, regions or sectors. Most have an economic explanation, so give that first.
+[econ9-s4.8.0] Productivity and MRP: workers who add more to output and revenue have a higher marginal revenue product and can negotiate higher pay.
+[econ9-s4.8.1] Skills, specialisation and training: jobs needing scarce skills or long training are better paid. For example, a surgeon is paid more than a nurse, and qualifications raise pay.
+[econ9-s4.8.2] Supply and demand for the job: where demand for the product or occupation is high and few suitably skilled workers exist, wages are high. Where many workers can do the job, wages are low. Each occupation has its own labour market, with its own W_E.
+[econ9-s4.8.3] Nature, conditions and risk of the job: unsociable hours (night shifts), temporary or insecure work, danger and unpleasantness attract higher pay as compensation. Jobs with attractive non-monetary rewards can pay less.
+[econ9-s4.8.4] Innate talent and a limited supply of unique skills mean sports stars and entertainers can earn very high incomes.
+[econ9-s4.8.5] Mobility and information: where workers cannot easily move between jobs or areas, or do not know about better-paid jobs, differentials persist. The cost of living in an area, such as rents, also affects pay levels.
+[econ9-s4.9.b] Not every pay gap is explained by productivity. Power, rules and bias also matter, and a good answer weighs them.
+[econ9-s4.9.0] Trade union strength: strong unions can negotiate higher wages for their members.
+[econ9-s4.9.1] Regulation, barriers to entry and tradition: professions that restrict entry by qualifications or licences, such as the legal profession, can keep pay high. So can the tradition attached to some occupations, such as hospital consultants.
+[econ9-s4.9.2] Discrimination and bias: unequal treatment by gender or other characteristics can cause pay gaps for similar work.
+[econ9-s4.9.3] Public and private sector pay: public-sector pay is influenced by pay agreements rather than by market forces alone.
+[econ9-s4.9.4] Evaluation: no single factor explains pay. MRP is the main economic explanation but only works where output can be measured, and non-market factors such as unions, discrimination and regulation matter. Some differentials are fair compensation, but others, such as discrimination, are not.
+[econ9-s4.10.b] The gender pay gap compares men's and women's average pay. Be ready both to calculate it and to explain why it persists.
+[econ9-s4.10.0] The gender pay gap is the difference between the average hourly earnings of men and women, usually expressed as a percentage of men's average hourly earnings.
+[econ9-s4.10.1] Sample data: the gap in five countries is 20%, 18%, 15%, 10% and 2%. Average gap = (20 + 18 + 15 + 10 + 2) ÷ 5 = 65 ÷ 5 = 13%. Show each step.
+[econ9-s4.10.2] Reasons for the gap: discrimination in the workplace, and weak enforcement of equal pay laws.
+[econ9-s4.10.3] Reasons for the gap: balancing work and family, because women are more likely to work part-time or take career breaks, including maternity leave.
+[econ9-s4.10.4] Reasons for the gap: a glass ceiling (fewer women in senior and leadership roles), and men and women working in different jobs and sectors, with women's work often paid less. Women's skills may be undervalued, and traditional gender roles play a part.
+[econ9-s4.10.5] In Ireland, equal-pay and anti-discrimination law is in the Employment Equality Acts. The Gender Pay Gap Information Act 2021 requires employers above a certain size to publish their gender pay gap.
+[econ9-s4.10.6] Measures to narrow the gap include pay transparency and reporting, affordable childcare, flexible working, promotion of women into senior roles and enforcement of equal pay law.
+[econ9-s4.11.b] The diagram helps explain real problems. A shortage is a wage below W_E and a surplus is a wage above W_E.
+[econ9-s4.11.0] A shortage (excess demand for labour) is shown on the diagram by a wage below W_E. Firms may raise wages, recruit abroad or use technology.
+[econ9-s4.11.1] A surplus (excess supply of labour) is a wage above W_E, giving unemployment.
+[econ9-s4.11.2] Excess supply of labour includes youth unemployment and long-term unemployment. Policy responses include retraining, help with job search and matching, and subsidised employment.
+[econ9-s4.11.3] Excess demand arises in sectors with skills shortages. Responses include a more efficient work-visa system, encouraging emigrants to return, and better pay and conditions.
+[econ9-s4.11.4] Rising property prices reduce geographic mobility, raise wage demands and may worsen skills shortages through emigration.
+[econ9-s4.11.5] Gig-economy work (short-term contracts or freelance work): arguments for more regulation are a lack of job security, employment rights, social protection and fair pay. Arguments against are added costs and reduced flexibility.
+
+CANDIDATES econ9-s2: 2. Marginal productivity: MPP and MRP
+[econ9-s2.0.b] A firm decides how many workers to hire by asking what each extra worker adds. There are two answers: what each adds to output, and what each adds to revenue.
+[econ9-s2.0.0] Marginal physical product (MPP) of labour is the additional output produced by employing one more worker, with other inputs unchanged.
+[econ9-s2.0.1] Marginal revenue product (MRP) of labour is the additional revenue a firm earns from employing one more worker.
+[econ9-s2.0.2] Total product is the total output produced by a given number of workers. MPP is the change in total product when one worker is added.
+[econ9-s2.0.3] Marginal revenue (MR) is the extra revenue from selling one more unit of output. In perfect competition the firm sells at the market price, so MR equals the price.
+[econ9-s2.0.4] MPP is measured in units of output, and MRP is measured in money. This is the difference to remember.
+[econ9-s2.1.b] MPP does not fall straight away. It usually rises with the first few workers and then falls, so be ready to find the point where it turns.
+[econ9-s2.1.0] Law of diminishing marginal returns: as extra workers are added to a fixed amount of capital and land, beyond a certain point each extra worker adds less to output than the one before, so MPP falls.
+[econ9-s2.1.1] Diminishing returns sets in after the worker whose MPP is the highest. Find it by spotting the first worker whose MPP is lower than the previous worker's.
+[econ9-s2.1.2] MPP may rise at first because, with very few workers, extra workers allow specialisation and better use of equipment. Then diminishing returns takes over.
+[econ9-s2.2.b] The calculation always follows two steps: subtract to get MPP, then multiply to get MRP. Show every working line.
+[econ9-s2.2.0] MPP = change in total output ÷ change in labour. With one worker added at a time, MPP of the nth worker = total product with n workers − total product with n − 1 workers.
+[econ9-s2.2.1] The first worker's MPP equals total product with one worker.
+[econ9-s2.2.2] MRP = MPP × MR. In perfect competition, where MR = price, MRP = MPP × price of the product.
+[econ9-s2.2.3] Show your workings: write each subtraction for MPP (for example, 25 − 10 = 15) and each multiplication for MRP (for example, 15 × 20 = 300), in a labelled table.
+[econ9-s2.2.4] The MRP figure is the most the worker adds to the firm's revenue, so it is the most the firm would pay for that worker.
+[econ9-s2.3.b] Here is a full table so you can see the method. All figures are sample data, with the product price at €10.
+[econ9-s2.3.0] Sample data: workers 1 to 7 give total product 12, 28, 46, 60, 70, 76 and 80 units.
+[econ9-s2.3.1] MPP, by subtracting each total from the next: 12, 16, 18, 14, 10, 6 and 4. For example, MPP₂ = 28 − 12 = 16.
+[econ9-s2.3.2] MRP = MPP × €10: €120, €160, €180, €140, €100, €60 and €40. For example, MRP₃ = 18 × 10 = 180.
+[econ9-s2.3.3] Diminishing returns sets in after the third worker, because the fourth adds 14, which is less than the third's 18. MPP and MRP fall from then on.
+[econ9-s2.4.b] When a firm has market power, it must cut its price to sell more. So marginal revenue falls, and MRP uses MR instead of the price.
+[econ9-s2.4.0] Sample data: workers 1 to 5 have MPP 10, 12, 10, 8 and 6.
+[econ9-s2.4.1] Marginal revenue (€ per unit) falls as the firm cuts its price to sell more: 9, 8, 7, 6 and 5.
+[econ9-s2.4.2] MRP = MPP × MR: €90, €96, €70, €48 and €30. For example, 12 × 8 = 96.
+[econ9-s2.4.3] MRP falls faster than MPP × price would, because MR itself falls as the firm sells more at a lower price.
+[econ9-s2.5.b] A firm hires as long as an extra worker brings in at least as much as that worker costs. The wage is the marginal cost of employing a worker, so the rule compares MRP with the wage.
+[econ9-s2.5.0] A profit-maximising firm hires workers up to the point where the MRP of the last worker equals the wage (the marginal cost of employing that worker).
+[econ9-s2.5.1] If MRP is greater than the wage, the extra worker adds more to revenue than to cost, so profit rises and the firm hires more.
+[econ9-s2.5.2] If MRP is less than the wage, that worker adds more to cost than to revenue, so the firm cuts back.
+[econ9-s2.5.3] Sample data from the perfect competition table: at a wage of €100 an hour the fifth worker's MRP is €100, equal to the wage, so the firm hires five. A sixth would add only €60 of revenue for a €100 cost.
+[econ9-s2.5.4] At a wage of €120 the firm hires four, because the fourth worker's MRP is €140 and the fifth's is only €100. In the imperfect competition example, at a wage of €70 the firm hires three.
+[econ9-s2.5.5] This is the same marginal reasoning as MC = MR for output: keep going while the extra benefit is at least the extra cost.
+[econ9-s2.6.b] Because the firm hires until MRP equals the wage, the MRP curve tells us how many workers it hires at each wage. That makes it the firm's demand curve for labour.
+[econ9-s2.6.0] For a competitive, profit-maximising firm, the MRP curve is the firm's demand curve for labour. It shows the number of workers hired at each wage, because at each wage the firm hires until MRP equals that wage.
+[econ9-s2.6.1] It slopes downward for two reasons. First, diminishing returns: MPP falls as more workers are hired, so each extra worker adds less revenue than the last.
+[econ9-s2.6.2] Second, the law of demand: the firm has to cut its price to sell more output, which lowers marginal revenue. In perfect competition, where the price is constant, only the first reason applies.
+[econ9-s2.6.3] A change in the wage moves the firm along its MRP curve: a fall in the wage means more workers hired, and a rise means fewer.
+[econ9-s2.6.4] Productivity, the price of the product, technology and capital per worker shift the curve. A higher product price raises MRP in perfect competition. Diminishing returns is a movement down the curve, not a shift.
+[econ9-s2.6.5] Diagram: MRP / wage rate (€) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Draw a downward-sloping curve MRP_L = D_L. Mark wage W on the vertical axis, a horizontal line to the curve, then down to Q_L. Label the intersection 'wage = MRP'.
+[econ9-s2.7.b] For an employer, MRP is a decision tool. It answers how many workers to hire, how much to pay and where training pays off.
+[econ9-s2.7.0] Hiring decisions: comparing MRP with the wage tells the employer how many workers to take on and when to stop.
+[econ9-s2.7.1] Pay: it shows the most the firm can afford to pay a worker without making a loss on that worker, which guides the wage offered and pay negotiations.
+[econ9-s2.7.2] Training and productivity: a rise in MPP raises MRP, so it shows the payoff from training or better equipment, and which jobs or skills add most revenue.
+[econ9-s2.7.3] Comparing labour with capital: the employer can compare a worker's MRP with the extra revenue from another machine.
+[econ9-s2.7.4] Forecasting: it helps predict the effect on hiring of a change in the product price or in productivity.
+[econ9-s2.8.b] Employees can use the same idea to understand and argue for their pay. It also warns them when their pay is out of line with what they add.
+[econ9-s2.8.0] Pay bargaining: an employee who knows the MRP of their job can argue that higher productivity, or a higher product price, justifies a higher wage.
+[econ9-s2.8.1] Job security: a worker whose wage rises above their MRP is at risk of losing the job, because the firm loses money employing them.
+[econ9-s2.8.2] Training: raising skills raises MRP, and so the pay the worker can bargain for and the chance of being hired.
+[econ9-s2.8.3] Wage differences: wages are influenced by MRP, so firms in less developed countries with little capital and low-value output have a lower MRP of labour and can pay less.
+[econ9-s2.9.b] A critical answer weighs the uses against the limits and then reaches a judgement. MRP is a good guide in some jobs and a poor one in others.
+[econ9-s2.9.0] Physical output is not always produced. In services such as teaching, nursing and public administration there is no tangible end product, so MPP is hard to measure and so is MRP.
+[econ9-s2.9.1] Many public-sector goods and services are not sold at market prices, so marginal revenue is hard to estimate. This makes MRP unsuitable for setting public-sector pay.
+[econ9-s2.9.2] Joint production: when labour and capital are used together, or workers work in teams, one worker's contribution is hard to separate from the others'.
+[econ9-s2.9.3] Pay is not set by MRP alone. Bargaining power, trade unions, the minimum wage, discrimination and imperfect competition all influence wages, and the theory assumes the firm can hire at the going wage and sell at a known price.
+[econ9-s2.9.4] Short run and long run: MRP assumes other inputs are fixed, but in the long run firms change capital too.
+[econ9-s2.9.5] Fairness: workers whose output is socially valuable but hard to sell at a market price, such as carers and teachers, may be low paid if MRP alone decides pay.
+[econ9-s2.9.6] Verdict: MRP is a useful guide for private firms whose output and prices can be measured, and a good starting point in pay bargaining. It is unreliable for services and the public sector, and is only one of several influences on pay.
+
+CANDIDATES econ9-s3: 3. The supply of labour
+[econ9-s3.0.b] Supply of labour is about people's willingness to work, not about how many jobs exist. Each worker is making a choice between earning income and having free time.
+[econ9-s3.0.0] Supply of labour is the number of workers, or hours of work, that people are willing and able to offer at each wage rate, other things equal.
+[econ9-s3.0.1] A worker chooses between work, which earns income, and leisure, which is time not working. The opportunity cost of an hour of leisure is the wage forgone.
+[econ9-s3.0.2] Individual supply is the hours one person offers. Market supply is the total offered by all workers in an occupation, industry or the economy, so it also depends on how many people are willing to work at all.
+[econ9-s3.0.3] The labour force is the people in work or actively seeking work. The participation rate is the share of the working-age population in the labour force.
+[econ9-s3.1.b] A change in the wage moves us along the supply curve. Everything else on this list shifts the curve.
+[econ9-s3.1.0] The wage rate: a higher wage attracts more workers and more hours. A higher wage in one occupation also draws workers from other jobs, and a higher wage abroad may draw workers away.
+[econ9-s3.1.1] Size and age structure of the population: more people of working age raises supply, and an ageing population lowers it.
+[econ9-s3.1.2] Migration: immigration raises the supply of labour, and emigration lowers it. The return of emigrants raises it.
+[econ9-s3.1.3] Participation rate: attitudes to work (for example to women working), the availability and cost of childcare, the retirement age and the level of pensions all influence how many people join the labour force.
+[econ9-s3.1.4] Taxes: high marginal tax rates on extra income reduce the reward from extra work, so workers may reduce the hours they offer.
+[econ9-s3.1.5] Social welfare: if welfare payments are generous relative to wages, fewer people may be encouraged to seek work. A generous system also supports those who cannot work.
+[econ9-s3.2.b] Skills, mobility, rules and job quality also change who is available to work in a job. The test for each is whether it moves us along the curve or shifts it.
+[econ9-s3.2.0] Education and training: more education and training raises the supply of skilled labour to an occupation, but it takes time.
+[econ9-s3.2.1] Mobility of labour: the greater the occupational and geographic mobility, the larger the supply of labour in a given occupation or area. Better information on vacancies helps.
+[econ9-s3.2.2] Government regulation: a higher minimum wage may encourage more people to seek work, work-visa rules affect the supply from abroad, and rules on working hours and retirement age affect hours supplied.
+[econ9-s3.2.3] Non-monetary rewards: working conditions, hours and flexibility, job security and job satisfaction affect how many people want a particular job at a given wage.
+[econ9-s3.2.4] A change in the wage rate moves us along the supply curve.
+[econ9-s3.2.5] A change in any other factor shifts the curve to the right (more labour supplied at each wage) or to the left (less).
+[econ9-s3.3.b] The market supply curve adds up everyone willing to work in an occupation or the economy. It slopes upward because a higher wage attracts more people.
+[econ9-s3.3.0] The market supply curve of labour shows the relationship between the wage rate and the quantity of labour supplied. It slopes upward from left to right.
+[econ9-s3.3.1] A higher wage attracts workers from other jobs and areas, and brings people from outside the labour force into work, so the participation rate rises.
+[econ9-s3.3.2] It also draws in migrants and encourages existing workers to offer longer hours.
+[econ9-s3.3.3] A higher wage compensates workers for the opportunity cost of leisure and for the cost of training or moving.
+[econ9-s3.3.4] Sample data: wage (€ per hour) 8, 12, 16, 20, 24 with workers willing to work 100, 160, 220, 280, 340. Each €4 rise brings 60 more workers, a movement along S_L.
+[econ9-s3.3.5] If immigration raises supply by 40 at each wage, the schedule becomes 140, 200, 260, 320, 380, a shift right from S₁ to S₂.
+[econ9-s3.3.6] Diagram: wage rate (€ per hour) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Draw an upward-sloping curve S_L. Show a wage rise from W₁ to W₂ moving up the curve from L₁ to L₂. Add S₂ to the right for a shift.
+[econ9-s3.4.b] For one person, a higher wage has two opposite effects on the hours they want to work. Which effect wins decides whether the curve rises or bends back.
+[econ9-s3.4.0] For one person, supply is the number of hours they are willing to work per week at each wage rate.
+[econ9-s3.4.1] Substitution effect: a higher wage raises the opportunity cost of leisure, because each hour not worked costs more income. So the worker substitutes work for leisure and offers more hours.
+[econ9-s3.4.2] Income effect: a higher wage means the worker earns more for the same hours. Leisure is something people want more of as income rises, so the worker may choose to work fewer hours and enjoy more leisure.
+[econ9-s3.4.3] At low wages the substitution effect is stronger, so the curve slopes upward. Beyond a certain wage, when the worker already earns enough, the income effect is stronger, so hours supplied fall and the curve bends backwards.
+[econ9-s3.4.4] Sample data: wage (€) 10, 15, 20, 25, 30 with hours per week 30, 38, 42, 40, 36. Up to €20 each rise increases hours, so substitution dominates. Above €20 hours fall, so income dominates and the curve bends back after €20.
+[econ9-s3.4.5] Diagram: wage rate (€ per hour) on the vertical axis, hours of work supplied per week on the horizontal axis. Draw a curve that rises, reaches maximum hours at wage W*, then bends back to the left. Mark W* and the maximum hours.
+[econ9-s3.5.b] The backward bend belongs to one person's hours. The market curve counts workers, and it still normally rises.
+[econ9-s3.5.0] The bend happens at different wages for different people, so it does not line up across the market.
+[econ9-s3.5.1] A higher wage still attracts new workers to the occupation, so the number of workers supplied to the market keeps rising.
+[econ9-s3.5.2] The backward bend is a feature of an individual's hours, mainly at high wage levels. People who can choose their hours, such as self-employed professionals, may supply fewer hours at a high wage.
+
+CANDIDATES econ7-s2: 2. Taxes, subsidies, price controls and legislation in markets
+[econ7-s2.0.b] A free market settles price and quantity where demand equals supply. The government may judge that outcome to be wrong, and it has a set of tools to change it.
+[econ7-s2.0.0] The government may think the market price is too high or too low, that too much or too little is produced or consumed, or that the result is unfair to some groups.
+[econ7-s2.0.1] Reasons to intervene: correct a market failure (a negative externality such as pollution, a demerit good such as tobacco, under-provision of a merit good, or information failure), protect low-income consumers or producers, raise revenue, or support an industry, jobs or an environmental aim.
+[econ7-s2.0.2] The main tools are taxes, subsidies and grants, price controls (maximum and minimum prices), quotas, legislation and regulation, and information and education. Each changes the price, the quantity, or both.
+[econ7-s2.0.3] Incentives work by changing costs and rewards. A positive incentive (a subsidy, grant or tax relief) makes an activity cheaper or more rewarding. A negative incentive (a tax or fine) makes it dearer.
+[econ7-s2.1.b] Taxes fall into two groups depending on what they are charged on. The difference matters because indirect taxes change prices in a market, which is what this section is about.
+[econ7-s2.1.0] A direct tax is placed on income and wealth and is paid directly by the person or firm to Revenue. PAYE (tax deducted from pay) and capital gains tax are examples.
+[econ7-s2.1.1] An indirect tax is placed on spending on goods and services. It is collected by the seller and passed to the State. VAT, excise duty and customs duties are examples.
+[econ7-s2.1.2] A specific (unit) tax is a fixed amount per unit sold. Excise duty is charged this way on products such as alcohol, tobacco and petrol.
+[econ7-s2.1.3] An ad valorem tax is a percentage of the price. VAT is an example. Sample data: a 10% tax on a €50 item adds €5, so the price becomes €55.
+[econ7-s2.2.b] A tax charged on sellers is an extra cost of production for every unit they sell. This block shows how that moves the market and who ends up paying.
+[econ7-s2.2.0] Because the tax is an extra cost at each quantity, it shifts the supply curve upwards (to the left) by the amount of the tax per unit. Demand does not shift.
+[econ7-s2.2.1] At the new equilibrium the price is higher and the quantity is lower. The price rises by less than the tax, because some buyers drop out as the price rises.
+[econ7-s2.2.2] Impact is who the tax is first charged on, the seller. Incidence is who finally bears it. Incidence is the extent to which consumer and producer each end up paying.
+[econ7-s2.2.3] The consumer pays the price rise. The producer keeps the new price minus the tax, so the producer's revenue per unit falls. Together they pay the whole tax.
+[econ7-s2.2.4] Sample data: a €3 tax per unit raises the price from €6 to €8 and cuts quantity from 60 to 40. Consumers pay €2 more and producers receive €5, which is €1 less than before, so consumers bear €2 of the €3 and producers €1.
+[econ7-s2.2.5] Diagram: Price (€) and Quantity axes. Draw D, S₁, and S₂ parallel above S₁ by the tax. Mark E₁ (P₁, Q₁), E₂ (P₂, Q₂), the tax as the vertical gap at Q₂, the revenue rectangle, and the producer's price (P₂ minus tax) on S₁.
+[econ7-s2.3.b] The split of the tax between buyer and seller is not fixed. It depends on how responsive buyers and sellers are to a price change.
+[econ7-s2.3.0] Price elasticity of demand (PED) measures how much quantity demanded falls when price rises. The less elastic demand is compared with supply, the more of the tax falls on the consumer, because buyers keep buying even at the higher price.
+[econ7-s2.3.1] Where supply is relatively inelastic, more of the tax falls on the producer. For example, for cigarettes and alcohol demand is inelastic, so the consumer bears most of the burden.
+[econ7-s2.3.2] Tax revenue = tax per unit × quantity sold after the tax. It is the rectangle between the two prices on the diagram.
+[econ7-s2.3.3] Revenue is greater when demand is inelastic, because quantity falls by less. Sample data: €3 × 40 units = €120.
+[econ7-s2.3.4] A tax on a good with inelastic demand raises revenue but changes behaviour little. A tax on a good with elastic demand changes behaviour more but raises less revenue. The government's main aim decides which tax is chosen.
+[econ7-s2.4.b] Governments rely heavily on indirect taxes, but they have costs as well as benefits. Questions ask for one of each, with the reason.
+[econ7-s2.4.0] Advantage: low collection cost, because sellers collect the tax. They are hard to avoid, because they are built into the price.
+[econ7-s2.4.1] Advantage: they are less of a disincentive to work than income tax, and may be more acceptable than other tax rises.
+[econ7-s2.4.2] Advantage: they can change consumption by making the private cost of a good match its social cost, as the sugar tax and carbon tax aim to do. They also act as a built-in stabiliser.
+[econ7-s2.4.3] Disadvantage: they raise prices, so they add to inflation and may lead to wage demands.
+[econ7-s2.4.4] Disadvantage: they are regressive (they take a larger share of a low income), because low-income households spend more of their income on necessities.
+[econ7-s2.4.5] Disadvantage: revenue is less certain than from direct taxes, because it depends on what people buy. Retailers also carry the burden of collection.
+[econ7-s2.5.b] Some taxes are meant to change what people do, not just to raise money. Excise duty on alcohol, tobacco and petrol is the standard example.
+[econ7-s2.5.0] Reasons for excise duty: to discourage goods that cause negative externalities (costs to others), to raise revenue, and to fund public services. Because demand for these goods is inelastic, revenue stays high, but consumption falls only a little.
+[econ7-s2.5.1] Negative effects of higher tax on alcohol and tobacco: it is regressive, adds to inflation, and encourages cross-border shopping, where consumers buy cheaper goods in Northern Ireland, so sales and revenue fall.
+[econ7-s2.5.2] A higher tax can also cause growth of the hidden economy (smuggling and illegal sales), job losses in pubs and retail, and a fall in revenue in the long run if sales fall.
+[econ7-s2.5.3] The plastic bag levy, introduced in 2002, discouraged use of plastic bags. The carbon tax is charged on fossil fuels. A tax on sugar-sweetened drinks was announced in Budget 2018 and is still in force.
+[econ7-s2.5.4] A tax on firms using plastic packaging makes polluters pay, discourages use and raises revenue that can fund recycling.
+[econ7-s2.5.5] A windfall tax on excess profits has two sides. For: it reduces consumer exploitation and raises revenue. Against: it may deter future investment.
+[econ7-s2.6.b] A subsidy works like a tax in reverse. It lowers costs, so firms supply more and the price to buyers falls.
+[econ7-s2.6.0] A subsidy is a payment from the government to producers (or consumers) to encourage production or consumption of a good or service. For public transport, the government pays part of the cost to the provider.
+[econ7-s2.6.1] A grant is a payment, usually one-off and for a stated purpose, such as buying equipment or improving buildings. Examples are grants for milking machines, electric vehicles, retrofitting and solar panels.
+[econ7-s2.6.2] A subsidy lowers the cost of production, so supply increases and S shifts to the right (or down). The new equilibrium price is lower and the quantity higher.
+[econ7-s2.6.3] Consumers pay less. Producers receive more per unit than the new market price (the market price plus the subsidy). The total cost to the government is subsidy per unit × quantity sold after the subsidy.
+[econ7-s2.6.4] Sample data: a €3 subsidy per unit lowers the price from €6 to €4 and raises quantity from 60 to 80. Consumers gain €2 of each €3 and producers €1, and the cost to the government is €3 × 80 = €240.
+[econ7-s2.6.5] Diagram: Price (€) and Quantity axes. Draw D and S₁, then S₂ to the right (below S₁ by the subsidy). Mark E₁ (P₁, Q₁) and E₂ (P₂, Q₂), the subsidy as the vertical gap, and the government cost rectangle (subsidy × Q₂).
+[econ7-s2.7.b] Subsidies are popular because they reward the behaviour the government wants. But they cost money, and a tax may be a better tool for the same aim.
+[econ7-s2.7.0] Reasons for subsidies: cut household costs (public transport to sports finals), encourage positive externalities such as less congestion and pollution, make green products affordable (heat pumps, home insulation, biodegradable packaging), encourage innovation and jobs, protect farm incomes, and support social inclusion.
+[econ7-s2.7.1] Evaluation: there is an opportunity cost, because the money could fund health, housing or education. The cost also rises if the quantity rises.
+[econ7-s2.7.2] A subsidy may mainly help those who could afford the product anyway. It may also encourage over-reliance, and it does not make polluters pay.
+[econ7-s2.7.3] Tax versus subsidy for the same aim: a tax discourages the harmful activity and raises revenue (the polluter pays), while a subsidy encourages the better alternative and costs the government money.
+[econ7-s2.7.4] Either can be argued. Give reasons and say what the answer depends on, such as elasticity and the cost to the government.
+[econ7-s2.8.b] A maximum price is a legal limit above which a good cannot be sold. The aim is to protect consumers, but it creates a shortage if it is set too low.
+[econ7-s2.8.0] A maximum price is meant to stop consumers being charged what the government judges excessive prices. To have any effect it must be set below the equilibrium price. A ceiling above equilibrium does nothing.
+[econ7-s2.8.1] At the controlled price, quantity demanded is greater than quantity supplied. This is a shortage (excess demand). The quantity actually traded is the lower quantity supplied.
+[econ7-s2.8.2] Consequences: rationing (queues or favours), a black market where goods change hands above the legal price, and a fall in quality and in new supply because producers earn less. Consumers who find the good gain, while others go without.
+[econ7-s2.8.3] Rent controls are an example, aimed at keeping rents affordable. Landlords say rent control, taxation and changing laws led some to leave the market, which reduces supply of rental homes, shifts supply left and raises the market rent.
+[econ7-s2.8.4] Irish rent controls are called Rent Pressure Zones, introduced in 2016 to limit rent increases in designated areas. A proposed EU limit on electricity prices during the 2022 energy crisis is another example of a ceiling set below the market price.
+[econ7-s2.8.5] Sample data: at a maximum price of €4, demand is 80 and supply is 20, so the shortage is 60.
+[econ7-s2.8.6] Diagram: Price (€) and Quantity axes, with S, D and equilibrium E (Pₑ, Qₑ). Draw a horizontal line at P_max below Pₑ. Mark Q_S and Q_D at that price and label the gap as the shortage (excess demand).
+[econ7-s2.9.b] A minimum price is a legal floor below which a good cannot be sold. The aim is to protect producers or deter consumption, but it creates a surplus if it is set above equilibrium.
+[econ7-s2.9.0] Purposes: protect incomes, stabilise markets, encourage production, prevent unfair competition, or enforce public health measures. To have any effect it must be set above the equilibrium price.
+[econ7-s2.9.1] At the controlled price, quantity supplied is greater than quantity demanded. This is a surplus (excess supply). The quantity actually traded is the lower quantity demanded.
+[econ7-s2.9.2] Consequences: unsold goods, and the government may buy the surplus, costing taxpayers. Producers may be encouraged to over-produce, and consumers pay more and buy less.
+[econ7-s2.9.3] Minimum unit pricing on alcohol sets a minimum price per unit of alcohol to deter consumption of products that are harmful. It is set under the Public Health (Alcohol) Act 2018.
+[econ7-s2.9.4] The national minimum wage is a price floor in the labour market. Its effect on employment is covered in the Labour market chapter.
+[econ7-s2.9.5] A quota is a maximum limit on the quantity that may be produced, with penalties if it is exceeded. Irish milk quotas were removed in 2015.
+[econ7-s2.9.6] Sample data: at a minimum price of €8, demand is 40 and supply is 100, so the surplus is 60. If the government bought the surplus, the cost would be €8 × 60 = €480.
+[econ7-s2.9.7] Diagram: Price (€) and Quantity axes, with S, D and equilibrium E. Draw a horizontal line at P_min above Pₑ. Mark Q_D and Q_S at that price and label the gap as the surplus (excess supply).
+[econ7-s2.10.b] Laws and information campaigns change behaviour without directly setting a price. They are the specification's named minimum tool, alongside taxation.
+[econ7-s2.10.0] Legislation means laws that ban, limit or require. Types: bans (smoking in workplaces, in force in Ireland since 2004), age limits on alcohol and tobacco sales, product standards and safety rules, and licensing.
+[econ7-s2.10.1] Other laws restrict advertising, such as prohibiting fast food advertising near schools, and require labelling and warnings, such as health warnings on alcohol.
+[econ7-s2.10.2] Information and education, such as advertising campaigns and school programmes, overcome information failure (consumers not knowing the full facts) and change behaviour.
+[econ7-s2.10.3] Grants, tax reliefs and schemes reward good behaviour. Examples are grants for electric vehicles, retrofitting and solar panels, and the cycle-to-work scheme. Fines punish offences such as motoring offences.
+[econ7-s2.10.4] A vacant property tax is charged on empty property. It raises revenue, reduces a waste of scarce resources (empty homes while others cannot find one) and is more equitable, with a larger burden on owners of more than one property.
+[econ7-s2.10.5] Legislation works best where compliance is easy to monitor and the harm is serious. But it costs money to enforce, may be avoided or lead to a black market, can reduce choice and freedom, and may be slow to adapt.
+[econ7-s2.11.b] Evaluation means judging whether an intervention works and what it costs. Use the same checklist for any tool the question names.
+[econ7-s2.11.0] Effectiveness: does it achieve its aim? This depends on elasticity (a tax on a good with inelastic demand barely changes quantity), enforcement and the time period, because demand is more elastic in the long run.
+[econ7-s2.11.1] Efficiency: does it fix the market failure, or create a new distortion such as a shortage, a surplus or a black market?
+[econ7-s2.11.2] Equity: who gains and loses. Indirect taxes are regressive for low-income households, and rent controls favour sitting tenants over people looking for a home.
+[econ7-s2.11.3] Cost: the revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the opportunity cost.
+[econ7-s2.11.4] Unintended consequences: cross-border shopping, a hidden economy, inflation, reduced supply, loss of competitiveness and wage demands.
+[econ7-s2.11.5] Alternatives: another tool may do better, such as a tax versus a subsidy or regulation versus a price control, and a measure may work best in combination.
+[econ7-s2.11.6] Answer shape: name the tool, show its effect on price and quantity with a diagram where asked, give a benefit and a cost, and judge with reasons.
+
+CANDIDATES econ9-s1: 1. Factor markets and the demand for labour
+[econ9-s1.0.b] Every economy has two kinds of market, and the buyers and sellers swap roles between them. Telling them apart is the starting point for everything in this chapter.
+[econ9-s1.0.0] A goods and services (product) market is where finished goods and services are bought and sold. Households (consumers) are the buyers, so they create the demand, and firms are the sellers, so they create the supply. The price is the price of the good.
+[econ9-s1.0.1] A factor market is where the factors of production (the resources used to make goods) are bought or hired. Firms are the buyers, because they demand factors to produce output. Households are the sellers, because they own land, labour, capital and enterprise.
+[econ9-s1.0.2] The price in a factor market is the reward for the factor: rent, wages, interest or profit.
+[econ9-s1.0.3] The roles are reversed. In the product market households demand and firms supply. In the factor market firms demand and households supply.
+[econ9-s1.0.4] The two markets are linked in the circular flow (the flow of money and resources between households and firms). Income that households earn selling factors is what they spend buying goods and services.
+[econ9-s1.0.5] The demand for a factor depends on the demand for the goods it helps to make. This is called derived demand and is explained in a later block.
+[econ9-s1.0.6] The labour market is the factor market for labour. Employers demand workers, workers supply their labour, and the price is the wage rate.
+[econ9-s1.1.b] Factors of production are the resources used to produce goods and services. There are four, and each earns a different reward that becomes a household's income.
+[econ9-s1.1.0] Land means all natural resources, the gifts of nature, such as the ground a factory stands on, minerals, forests, fisheries, water and raw materials. Its reward is rent.
+[econ9-s1.1.1] Labour means all human effort, physical and mental, used in producing goods, services and wealth. Its reward is wages (and salaries).
+[econ9-s1.1.2] Capital means man-made goods used to produce other goods and services, such as machinery, equipment, vehicles and factory buildings. Its reward is interest.
+[econ9-s1.1.3] In economics capital means these real assets. Money used to buy them is financial capital, not the factor of production.
+[econ9-s1.1.4] Enterprise is the factor that organises land, labour and capital, makes the business decisions and bears the risk of production, in the hope of profit. Its reward is profit, which can be a loss.
+[econ9-s1.1.5] In summary: land earns rent, labour earns wages, capital earns interest and enterprise earns profit. These rewards are the incomes households receive for supplying the factors.
+[econ9-s1.1.6] Example from a yogurt maker: milk, sugar and the factory site are land, and the owner or family who takes the risk is enterprise.
+[econ9-s1.2.b] Each factor behaves differently, and these differences explain how it is used and why it is priced as it is. Exam questions often ask for characteristics other than the obvious one.
+[econ9-s1.2.0] Land is fixed in total supply, because nature supplies a set amount.
+[econ9-s1.2.1] Land has no cost of production to society as a whole, because nature provides it.
+[econ9-s1.2.2] Land is non-specific, which means it can be used for many purposes, such as farming, building or recreation.
+[econ9-s1.2.3] Land is completely immobile geographically, because it cannot be moved from place to place. Its ownership and use can change, though.
+[econ9-s1.2.4] Labour is supplied by people who choose whether, where and how long to work. Labour cannot be separated from the worker, so conditions of work matter.
+[econ9-s1.2.5] Labour is only partly mobile, and its productivity can be raised by education and training.
+[econ9-s1.2.6] Capital is produced, so creating it means giving up current consumption, which is an opportunity cost (the next best alternative given up). Capital also wears out (depreciation) and must be replaced.
+[econ9-s1.3.b] The amount of capital each worker uses affects how productive labour is. Economists name the two ways the capital stock can grow, and add human capital as the labour-side equivalent.
+[econ9-s1.3.0] Capital deepening means the amount of capital per worker rises, a higher capital-labour ratio. For example, two machines per worker instead of one.
+[econ9-s1.3.1] Capital widening means the capital stock grows in line with the workforce, so capital per worker stays the same. New workers get the same equipment as existing ones.
+[econ9-s1.3.2] To tell them apart, work out capital divided by workers before and after. If the ratio rises it is deepening, and if it stays the same it is widening.
+[econ9-s1.3.3] Human capital is the knowledge, skills and health of the workforce, built up by education and training. It raises the productivity of labour and so the demand for it.
+[econ9-s1.4.b] Mobility is how easily a factor can move between uses or places. When factors cannot move, the market cannot reallocate them quickly, so this idea underpins unemployment and shortages.
+[econ9-s1.4.0] Land is geographically immobile. Capital goods vary: a machine can be moved but a building cannot. Labour is only partly mobile.
+[econ9-s1.4.1] Occupational mobility of labour is how easily workers can move from one job or occupation to another.
+[econ9-s1.4.2] Geographic mobility of labour is how easily workers can move from one area, or country, to another for work.
+[econ9-s1.4.3] Housing is a key limit on geographic mobility, because high rents and prices, or a shortage of homes, in the area where the jobs are make it hard to move.
+[econ9-s1.4.4] Other limits are poor transport and communications (including broadband), the financial cost of moving (selling a home, removal costs), and family and social ties, including children's schooling.
+[econ9-s1.4.5] Further limits are migration controls and work visas, cultural and language barriers, whether schools, childcare and amenities exist in the new area, and the availability of well-paid jobs elsewhere.
+[econ9-s1.5.b] Mobility can be limited by skills as well as by place. Governments can act to improve it, and low mobility has costs for the whole economy.
+[econ9-s1.5.0] Limits on occupational mobility are a lack of the skills or qualifications the new job needs, the time and cost of retraining, legal or professional entry requirements, lack of information about vacancies, and age.
+[econ9-s1.5.1] Ways to improve mobility are retraining and education, and information and matching services for job vacancies.
+[econ9-s1.5.2] Housing and transport measures also help: more affordable housing where jobs are, better transport, broadband and local remote-working hubs, and financial help with relocation.
+[econ9-s1.5.3] A more efficient work-visa system makes it easier for workers from abroad to fill vacancies.
+[econ9-s1.5.4] Low mobility means unemployment in some places or occupations alongside vacancies in others, and labour shortages in key sectors.
+[econ9-s1.5.5] Low mobility also pushes wages and costs up in areas short of workers and slows economic growth, because resources are not where they are needed.
+[econ9-s1.6.b] Nobody wants a pilot, a hectare or a machine for its own sake. Firms hire factors only because of what they help to produce, which makes demand for factors a derived demand.
+[econ9-s1.6.0] Derived demand means a factor of production is demanded not for its own sake but for its contribution to producing goods and services that are in demand.
+[econ9-s1.6.1] For labour, the demand depends on the demand for the product. For example, when demand for flights falls, demand falls for pilots, airport security staff, airport shop and catering staff and taxi drivers.
+[econ9-s1.6.2] For land, people buy or rent land to farm it or build on it, not for its own sake. So the demand for land is derived from the demand for the farm produce or the buildings.
+[econ9-s1.6.3] A recession, which cuts demand for goods, therefore cuts the demand for labour and raises unemployment. An expansion raises the demand for labour.
+[econ9-s1.6.4] Derived demand is the demand of firms for factors. It is not consumers' demand for goods.
+[econ9-s1.7.b] The demand for labour is the number of workers, or hours, that employers are willing and able to hire at each wage rate, other things equal. The wage itself moves you along the curve, and every other factor shifts the whole curve.
+[econ9-s1.7.0] The wage rate: the lower the wage, the more workers a firm demands, because labour costs less. A change in the wage causes a movement along the demand curve.
+[econ9-s1.7.1] Demand for the firm's output: higher demand for the product raises the demand for labour at every wage, and lower demand cuts it. This is derived demand, and it shifts the curve.
+[econ9-s1.7.2] Productivity of labour: more productive workers add more output and revenue, so the firm demands more of them. Training and better skills raise productivity.
+[econ9-s1.7.3] Price of other factors: if capital becomes cheaper relative to labour, firms may replace workers with machines, lowering the demand for labour. If labour becomes relatively cheaper, firms use more of it.
+[econ9-s1.7.4] Technology: self-service checkouts and online check-in replace workers and lower the demand for some labour. Technology can also raise productivity and create demand for new skills, so the net effect depends on the case.
+[econ9-s1.7.5] Entrepreneurs' expectations: optimistic owners invest and hire, and pessimistic owners cut back.
+[econ9-s1.8.b] Costs and policy also change what firms are willing to pay for workers. The key skill is to say whether an event moves the firm along its demand curve or shifts it.
+[econ9-s1.8.0] Other costs of employing labour: employer PRSI (Pay Related Social Insurance, paid by employers and employees) and other costs on top of the wage raise the cost of a worker and reduce demand. Cutting them raises demand.
+[econ9-s1.8.1] Government grants or incentives that help firms employ more workers raise the demand for labour. Examples are a cut in employers' PRSI or Local Enterprise Office employment grants for small firms.
+[econ9-s1.8.2] Higher taxes on a firm's profits reduce the profit available for expansion, and so the demand for extra workers.
+[econ9-s1.8.3] A minimum wage raises the cost of low-paid labour.
+[econ9-s1.8.4] A change in the wage rate moves us along the demand curve. A rise in the wage lowers the quantity of labour demanded, and a fall raises it.
+[econ9-s1.8.5] A change in any other factor shifts the whole curve to the right (more labour demanded at every wage) or to the left (less).
+[econ9-s1.9.b] The demand curve for labour shows how many workers a firm wants at each wage. It slopes downward, and the reasons come from how output and revenue change as a firm hires more.
+[econ9-s1.9.0] The demand curve for labour shows the relationship between the wage rate and the quantity of labour demanded, other things equal. It slopes downward: the lower the wage rate, the greater the quantity of labour demanded.
+[econ9-s1.9.1] Reason 1, diminishing marginal returns: a firm adds workers to a fixed amount of capital and land, so each extra worker adds less to output than the one before.
+[econ9-s1.9.2] A worker is worth hiring only if the extra revenue they bring is at least the wage. So the firm will take on more workers only if the wage is lower.
+[econ9-s1.9.3] Reason 2, falling marginal revenue: a firm with some market power must lower its price to sell the larger output, so the extra revenue from each further worker falls. Together with reason 1, this is why marginal revenue product (MRP, developed in the next subsection) slopes downward.
+[econ9-s1.9.4] Reason 3, substitution: when labour becomes cheaper relative to capital, firms switch towards more labour-intensive methods.
+[econ9-s1.9.5] Diagram: wage rate (€ per hour) on the vertical axis, quantity of labour on the horizontal axis. Draw a downward-sloping D_L. Show a wage fall from W₁ to W₂ as a movement down the curve from L₁ to L₂. Add D₂ to the right to show a shift.
+[econ9-s1.10.b] A schedule shows the difference between a movement along the curve and a shift of the whole curve. All numbers here are sample data.
+[econ9-s1.10.0] Sample data: wage rate (€ per hour) 24, 20, 16, 12, 8 with workers demanded 10, 20, 30, 40, 50.
+[econ9-s1.10.1] Each €4 fall in the wage raises the quantity demanded by 10 workers. This is a movement along D_L.
+[econ9-s1.10.2] Now demand for the firm's product rises. The firm might demand 20, 30, 40, 50, 60 workers at the same wages, so the whole curve shifts right from D₁ to D₂.
+[econ9-s1.10.3] At €16 the firm now demands 40 workers rather than 30, so a shift means more labour at the same wage.

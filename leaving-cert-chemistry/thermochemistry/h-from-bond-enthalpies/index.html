@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Chemistry: ΔH from bond enthalpies Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: ΔH from bond enthalpies. These are the only values to use in this subsection. Bond enthalpy itself is defined in “Bond…" />
+<meta name="description" content="Leaving Cert Chemistry notes: ΔH from bond enthalpies. Bond enthalpy is the energy needed to break a particular covalent bond (a bond where atoms share…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/thermochemistry/h-from-bond-enthalpies/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/thermochemistry/h-from-bond-enthalpies/" />
 <meta property="og:title" content="Leaving Cert Chemistry: ΔH from bond enthalpies Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: ΔH from bond enthalpies. These are the only values to use in this subsection. Bond enthalpy itself is defined in “Bond…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: ΔH from bond enthalpies. Bond enthalpy is the energy needed to break a particular covalent bond (a bond where atoms share…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/thermochemistry/h-from-bond-enthalpies/#notes",
    "name": "ΔH from bond enthalpies: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: ΔH from bond enthalpies. These are the only values to use in this subsection. Bond enthalpy itself is defined in “Bond…",
+   "description": "Leaving Cert Chemistry notes: ΔH from bond enthalpies. Bond enthalpy is the energy needed to break a particular covalent bond (a bond where atoms share…",
    "url": "https://barebones.ie/leaving-cert-chemistry/thermochemistry/h-from-bond-enthalpies/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -96,7 +96,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/thermochemistry/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -140,47 +140,51 @@
       <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#average-bond-enthalpies-used-higher-level-only">Average bond enthalpies used (Higher Level only)</a></li><li><a href="#method-higher-level-only">Method (Higher Level only)</a></li><li><a href="#worked-example-1-combustion-of-methane-higher">Worked example 1: combustion of methane (Higher Level only)</a></li><li><a href="#worked-example-2-hydrogenation-of-ethene-higher">Worked example 2: hydrogenation of ethene (Higher Level only)</a></li><li><a href="#worked-example-3-hydrogen-and-chlorine-higher">Worked example 3: hydrogen and chlorine (Higher Level only)</a></li><li><a href="#worked-example-4-chlorination-of-methane-higher">Worked example 4: chlorination of methane (Higher Level only)</a></li><li><a href="#why-the-answers-are-estimates-higher-level-only">Why the answers are estimates (Higher Level only)</a></li><li><a href="#trends-in-bond-enthalpies-higher-level-only">Trends in bond enthalpies (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="average-bond-enthalpies-used-higher-level-only">
       <h2>Average bond enthalpies used (Higher Level only)</h2>
-      <p class="np-lead">These are the only values to use in this subsection. Bond enthalpy itself is defined in “Bond enthalpy and energy change”.</p>
+      <p class="np-lead">Bond enthalpy is the energy needed to break a particular covalent bond (a bond where atoms share electrons). Because the same type of bond varies slightly from molecule to molecule, tables give an average value for each, and these are the only values to use in this subsection. There is more on this in “Bond enthalpy and energy change”.</p>
       <ul>
-        <li>Single bonds (kJ mol⁻¹): C–H 412, C–C 348, O–H 463, H–H 436, Cl–Cl 242, H–Cl 431, C–Cl 338, C–Br 276, C–I 238.</li>
-        <li>Multiple bonds (kJ mol⁻¹): C=C 614, C≡C 839, O=O 498.</li>
+        <li>Single bonds (kJ mol⁻¹, kilojoules per mole of bonds broken): C–H 412, C–C 348, O–H 463, H–H 436, Cl–Cl 242, H–Cl 431, C–Cl 338, C–Br 276, C–I 238.</li>
+        <li>Multiple bonds (double and triple bonds, where atoms share two or three pairs of electrons), in kJ mol⁻¹: C=C 614, C≡C 839, O=O 498.</li>
         <li>Bonds in carbon dioxide and nitrogen (kJ mol⁻¹): C=O 799 (in CO₂), N≡N 945.</li>
       </ul>
     </section>
     <section class="np-block" id="method-higher-level-only">
       <h2>Method (Higher Level only)</h2>
+      <p class="np-lead">To predict ΔH (the enthalpy change, the heat energy change of a reaction at constant pressure), picture the reaction as breaking every old bond and then making every new bond. Breaking bonds takes energy in; making bonds gives energy out. The method turns that picture into five steps and a shortcut.</p>
       <ul>
-        <li>Step 1: write the balanced equation and draw the full structural formula of every reactant and product, so that every bond can be seen.</li>
-        <li>Step 2: list the bonds broken in the reactants, multiplying by the coefficients in the equation, and add up their bond enthalpies (energy taken in).</li>
+        <li>Step 1: write the balanced equation and draw the full structural formula of every reactant and product (a diagram showing every atom and every bond), so that every bond can be seen.</li>
+        <li>Step 2: list the bonds broken in the reactants, multiplying by the coefficients (the numbers in front of formulae) in the equation, and add up their bond enthalpies (energy taken in).</li>
         <li>Step 3: list the bonds formed in the products in the same way and add up their bond enthalpies (energy released).</li>
-        <li>Step 4: ΔH = Σ(bond enthalpies of bonds broken) − Σ(bond enthalpies of bonds formed).</li>
-        <li>Step 5: a negative answer predicts an exothermic reaction, and a positive answer an endothermic one.</li>
-        <li>Shortcut: bonds that are unchanged, present in both reactants and products, can be left out of both sums; the answer is the same.</li>
+        <li>Step 4: ΔH = Σ(bond enthalpies of bonds broken) − Σ(bond enthalpies of bonds formed), where Σ means “the sum of”. Broken comes first because energy taken in counts as positive.</li>
+        <li>Step 5: a negative answer predicts an exothermic reaction (one that gives out heat), and a positive answer an endothermic one (one that takes in heat).</li>
+        <li>Shortcut: bonds that are unchanged, present in both reactants and products, can be left out of both sums; the answer is the same because they cancel.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-1-combustion-of-methane-higher">
       <h2>Worked example 1: combustion of methane (Higher Level only)</h2>
+      <p class="np-lead">Combustion (burning in oxygen) of methane, the main gas in natural gas, is a good first example because it breaks and forms several different bond types. Here the water is gaseous (steam).</p>
       <ul>
         <li>Equation: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g); CH₄ has four C–H bonds, each O₂ has one O=O, each CO₂ has two C=O, and each H₂O has two O–H.</li>
         <li>Bonds broken: 4 × C–H = 4 × 412 = 1648 kJ; 2 × O=O = 2 × 498 = 996 kJ; total 2644 kJ.</li>
         <li>Bonds formed: 2 × C=O = 2 × 799 = 1598 kJ; 4 × O–H = 4 × 463 = 1852 kJ; total 3450 kJ.</li>
-        <li>ΔH = 2644 − 3450 = −806 kJ mol⁻¹: exothermic.</li>
-        <li>Comparison: the measured value for gaseous water is −802 kJ mol⁻¹, and the standard value (liquid water) is −890 kJ mol⁻¹.</li>
-        <li>The extra 88 kJ is released when 2 mol of steam condense (2 × 44 kJ), which is why the standard value is more negative.</li>
+        <li>ΔH = 2644 − 3450 = −806 kJ mol⁻¹: exothermic, because more energy is released making bonds than is taken in breaking them.</li>
+        <li>Comparison: the measured value for gaseous water is −802 kJ mol⁻¹, so the estimate is close. The standard value (measured with water as a liquid, the usual state at 25 °C) is −890 kJ mol⁻¹.</li>
+        <li>The extra 88 kJ is released when 2 mol of steam condense (2 × 44 kJ), which is why the standard value is more negative. The bond enthalpy estimate is for gaseous water.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-2-hydrogenation-of-ethene-higher">
       <h2>Worked example 2: hydrogenation of ethene (Higher Level only)</h2>
+      <p class="np-lead">Hydrogenation means adding hydrogen across a double bond. In ethene (a hydrocarbon with a C=C double bond) most bonds don't change, so this example shows the shortcut in use.</p>
       <ul>
         <li>Equation: CH₂=CH₂(g) + H₂(g) → CH₃–CH₃(g).</li>
         <li>Bonds broken: C=C 614 + H–H 436 = 1050 kJ; the four C–H bonds of ethene are unchanged and are left out.</li>
-        <li>Bonds formed: C–C 348 + 2 × C–H 412 = 348 + 824 = 1172 kJ.</li>
-        <li>ΔH = 1050 − 1172 = −122 kJ mol⁻¹; the value from heats of formation is −137 kJ mol⁻¹ (see “<a href="/leaving-cert-chemistry/thermochemistry/hesss-law/">Hess's law</a>”).</li>
+        <li>Bonds formed: C–C 348 + 2 × C–H 412 = 348 + 824 = 1172 kJ. The two new C–H bonds are the ones formed when hydrogen adds on, and the C=C becomes a single C–C.</li>
+        <li>ΔH = 1050 − 1172 = −122 kJ mol⁻¹; the value from heats of formation (calculated from the enthalpy changes of forming each substance from its elements) is −137 kJ mol⁻¹. There is more on this in “<a href="/leaving-cert-chemistry/thermochemistry/hesss-law/">Hess's law</a>”.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 7 flashcards on ΔH from bond enthalpies are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="worked-example-3-hydrogen-and-chlorine-higher">
       <h2>Worked example 3: hydrogen and chlorine (Higher Level only)</h2>
+      <p class="np-lead">This reaction involves only diatomic molecules (molecules made of two atoms of the same element), so the calculation is short and the answer can be checked against a measured value.</p>
       <ul>
         <li>Equation: H₂(g) + Cl₂(g) → 2HCl(g).</li>
         <li>Bonds broken: H–H 436 + Cl–Cl 242 = 678 kJ.</li>
@@ -191,15 +195,17 @@
     </section>
     <section class="np-block" id="worked-example-4-chlorination-of-methane-higher">
       <h2>Worked example 4: chlorination of methane (Higher Level only)</h2>
+      <p class="np-lead">Chlorination means replacing a hydrogen atom in a compound with a chlorine atom. Only one C–H bond is swapped, so only the bonds that change need to be counted.</p>
       <ul>
         <li>Equation: CH₄(g) + Cl₂(g) → CH₃Cl(g) + HCl(g).</li>
-        <li>Bonds broken (only those that change): C–H 412 + Cl–Cl 242 = 654 kJ.</li>
+        <li>Bonds broken (only those that change): C–H 412 + Cl–Cl 242 = 654 kJ. The other three C–H bonds in methane are unchanged, so they are left out.</li>
         <li>Bonds formed: C–Cl 338 + H–Cl 431 = 769 kJ.</li>
-        <li>ΔH = 654 − 769 = −115 kJ mol⁻¹.</li>
+        <li>ΔH = 654 − 769 = −115 kJ mol⁻¹, which is negative, so the reaction is predicted to be exothermic.</li>
       </ul>
     </section>
     <section class="np-block" id="why-the-answers-are-estimates-higher-level-only">
       <h2>Why the answers are estimates (Higher Level only)</h2>
+      <p class="np-lead">A bond enthalpy calculation gives a prediction of ΔH, not an exact value. Knowing why it is approximate also lets you explain whether a reaction releases or absorbs energy.</p>
       <ul>
         <li>Average bond enthalpies are averages over many different molecules; the actual strength of a bond in a particular molecule is a little different, so the calculated ΔH is only an estimate.</li>
         <li>Bond enthalpies apply to substances in the gaseous state; if a reactant or product is a liquid or solid (e.g. liquid water), the enthalpy change of the change of state is not included, so the estimate differs from the standard value.</li>
@@ -209,13 +215,14 @@
     </section>
     <section class="np-block" id="trends-in-bond-enthalpies-higher-level-only">
       <h2>Trends in bond enthalpies (Higher Level only)</h2>
+      <p class="np-lead">The table values follow patterns that can be explained by bond type and atom size. These patterns are used to explain why one bond is stronger than another.</p>
       <ul>
         <li>Multiple bonds are stronger and shorter than single bonds between the same atoms: C–C 348 &lt; C=C 614 &lt; C≡C 839 kJ mol⁻¹.</li>
-        <li>A C=C bond is less than twice as strong as C–C, and C≡C less than three times as strong, because the second and third bonds are pi bonds.</li>
-        <li>Pi bonds are weaker than the sigma bond because sideways overlap of p orbitals is less effective than head-on overlap; see “Shapes: sigma and pi bonds”.</li>
-        <li>For bonds from carbon to the halogens, bond enthalpy falls down the group: C–Cl 338 &gt; C–Br 276 &gt; C–I 238 kJ mol⁻¹.</li>
-        <li>The halogen atom is larger for each step down the group, so the bond is longer and the shared electrons are further from the nuclei.</li>
-        <li>The N≡N bond (945 kJ mol⁻¹) is one of the strongest, explaining why N₂ is very unreactive.</li>
+        <li>A C=C bond is less than twice as strong as C–C, and C≡C less than three times as strong, because the second and third bonds are pi bonds, which are weaker than the first bond.</li>
+        <li>The first bond between two atoms is a sigma bond, formed by head-on overlap of orbitals (regions where electrons are found). Pi bonds are weaker because sideways overlap of p orbitals is less effective than head-on overlap.</li>
+        <li>For bonds from carbon to the halogens (the Group 17 elements), bond enthalpy falls down the group: C–Cl 338 &gt; C–Br 276 &gt; C–I 238 kJ mol⁻¹.</li>
+        <li>The halogen atom is larger for each step down the group, so the bond is longer and the shared electrons are further from the nuclei, which hold them less tightly.</li>
+        <li>The N≡N bond (945 kJ mol⁻¹) is one of the strongest, explaining why N₂ is very unreactive: a great deal of energy is needed to break it. There is more on this in “<a href="/leaving-cert-chemistry/allotropes-of-carbon-hydrocarbons/shapes-bonding-and-isomerism/">Shapes, bonding and isomerism</a>”.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Current, potential difference and emf Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Current, potential difference and emf. Every electrical idea starts with charge moving. Current tells you how fast charge is…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/current-potential-difference-and-emf/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/current-potential-difference-and-emf/" />
+<meta property="og:title" content="Leaving Cert Physics: Current, potential difference and emf Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Current, potential difference and emf. Every electrical idea starts with charge moving. Current tells you how fast charge is…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electric Current, Potential Difference and Resistance",
+     "item": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Current, potential difference and emf",
+     "item": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/current-potential-difference-and-emf/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/current-potential-difference-and-emf/#notes",
+   "name": "Current, potential difference and emf: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Current, potential difference and emf. Every electrical idea starts with charge moving. Current tells you how fast charge is…",
+   "url": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/current-potential-difference-and-emf/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Current, potential difference and emf"
+   },
+   "teaches": [
+    "Charge and electric current",
+    "Modelling current with graphs and an analogy",
+    "Conventional current",
+    "Potential difference",
+    "Electromotive force (emf)",
+    "Calculations with I = q/t and V = W/q",
+    "Circuit symbols",
+    "What each component does",
+    "Meters and how they are connected"
+   ],
+   "keywords": "Charge, Electric current, Ampere, Coulomb, Conventional current, Free electrons, Potential difference, Volt, Voltage, Emf, Voltmeter, Ammeter, Ohmmeter, Variable resistor, Diode, LDR, Thermistor",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electric-current-potential-difference-and-resistance/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/">Electric Current, Potential Difference and Resistance</a></li><li aria-current="page">Current, potential difference and emf</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electric Current, Potential Difference and Resistance</span>Current, potential difference and emf</h1>
+        <p class="np-meta">9 sections · 17 key terms · Syllabus 3.3.1, 3.3 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#charge-and-electric-current">Charge and electric current</a></li><li><a href="#modelling-current-with-graphs-and-an-analogy">Modelling current with graphs and an analogy</a></li><li><a href="#conventional-current">Conventional current</a></li><li><a href="#potential-difference">Potential difference</a></li><li><a href="#electromotive-force-emf">Electromotive force (emf)</a></li><li><a href="#calculations-with-i-q-t-and-v-w-q">Calculations with I = q/t and V = W/q</a></li><li><a href="#circuit-symbols">Circuit symbols</a></li><li><a href="#what-each-component-does">What each component does</a></li><li><a href="#meters-and-how-they-are-connected">Meters and how they are connected</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="charge-and-electric-current">
+      <h2>Charge and electric current</h2>
+      <p class="np-lead">Every electrical idea starts with charge moving. Current tells you how fast charge is flowing past a point, and it is a rate, like speed, not an amount.</p>
+      <ul>
+        <li>Charge is measured in coulombs (C). A metal contains free electrons (electrons not tied to one atom, so they can move through the metal), and each carries charge −e, where e = 1.60 × 10⁻¹⁹ C.</li>
+        <li>Electric current is the rate of flow of charge: I = q/t. I is the current in amperes (A), q the charge in coulombs (C) and t the time in seconds (s).</li>
+        <li>One ampere is one coulomb per second (1 A = 1 C s⁻¹). Rearranged, the formula gives q = It and t = q/I.</li>
+        <li>Convert before substituting, because the formula needs seconds and amperes: 1 mA = 10⁻³ A, 1 µA = 10⁻⁶ A, and minutes are multiplied by 60.</li>
+        <li>Charge comes in whole numbers of electrons: q = ne. So the number of electrons passing a point is n = q/e.</li>
+        <li>In a metal wire the charge carriers (the particles that move and carry the current) are the free electrons.</li>
+        <li>Current is not used up. The same charge that leaves the source returns to it, so an ammeter reads the same on either side of a lamp. What the components use up is the energy the charge carries.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="modelling-current-with-graphs-and-an-analogy">
+      <h2>Modelling current with graphs and an analogy</h2>
+      <p class="np-lead">A graph shows how charge and current are linked, and a water analogy gives a picture of a circuit. The analogy helps you think, but it has limits.</p>
+      <ul>
+        <li>On a graph of charge q (C, y-axis) against time t (s, x-axis), a steady current gives a straight line through the origin. The gradient is the current, because gradient = Δq/Δt = I.</li>
+        <li>On a graph of current I (A, y-axis) against time t (s, x-axis), the area under the line is the charge that has passed, because current × time = charge.</li>
+        <li>Analogy: a circuit is like a closed loop of pipe full of water driven round by a pump. The water flowing past a point is like the current, the pump is like the source and the pressure difference between two points is like the potential difference.</li>
+        <li>The analogy has a limit: water is not electrical, and the pressure picture says nothing about how the energy is carried by the charge.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two graphs side by side. Left: q (C) against t (s), a straight line through the origin labelled gradient = I. Right: I (A) against t (s), a horizontal line with the area under it shaded and labelled charge q.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="conventional-current">
+      <h2>Conventional current</h2>
+      <p class="np-lead">Current has a direction, and the convention is to draw it from positive to negative. In a metal the electrons actually move the other way.</p>
+      <ul>
+        <li>Conventional current is the direction in which positive charge would flow: out of the positive terminal of the source, round the external circuit and back to the negative terminal.</li>
+        <li>In a metal the moving charges are electrons, which are negative, so they move the opposite way: from the negative terminal round to the positive terminal.</li>
+        <li>Current arrows on circuit diagrams use conventional current, and so do the rules for the direction of forces in magnetic fields later in the course.</li>
+        <li>Both descriptions give the same sizes for I = q/t and V = IR, so the choice of direction does not change any calculation.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a loop of a cell, a lamp and a switch. Label the cell's + and − terminals, draw an arrow for conventional current leaving + and a second arrow for electron flow in the opposite direction, and label both arrows.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="potential-difference">
+      <h2>Potential difference</h2>
+      <p class="np-lead">Charge only moves round a circuit because it is given energy, and it hands that energy over as it passes through each component. Potential difference measures how much energy each coulomb hands over.</p>
+      <ul>
+        <li>Potential difference (p.d.) between two points in a circuit is the work done (energy transferred) per unit charge moving from one point to the other: V = W/q.</li>
+        <li>V is the p.d. in volts (V), W the work done or energy transferred in joules (J) and q the charge in coulombs (C). One volt is one joule per coulomb (1 V = 1 J C⁻¹).</li>
+        <li>Rearranged: W = qV and q = W/V.</li>
+        <li>The p.d. across a component is the electrical energy that each coulomb passing through it converts into other forms. For a lamp, that means light and heat, and a larger p.d. means more energy per coulomb.</li>
+        <li>Voltage is the everyday word for potential difference, and both are measured in volts.</li>
+        <li>A p.d. exists between two points, so a voltmeter is always connected across a component, never through it. In circuits, only differences between points are used.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="electromotive-force-emf">
+      <h2>Electromotive force (emf)</h2>
+      <p class="np-lead">Something has to give the charge its energy in the first place. The emf of a source measures how much energy it gives to each coulomb.</p>
+      <ul>
+        <li>The emf of a source is the electrical energy it supplies per unit charge it moves round the whole circuit. In other words, it is the energy converted from another form (chemical, light, heat, kinetic) into electrical energy per coulomb. Its unit is the volt.</li>
+        <li>Sources of emf include a cell or battery (from chemical energy), a solar cell (from light), a thermocouple (from heat), a generator or dynamo (from kinetic energy) and the mains supply. A battery is two or more cells connected together.</li>
+        <li>Emf and p.d. are both energy per unit charge and both in volts, but they are opposite ends of the energy transfer. Emf is energy given to each coulomb by the source; p.d. is energy taken from each coulomb by a component.</li>
+        <li>Energy is conserved. In a complete circuit whose source has no resistance of its own, the p.d.s across the components add up to the emf, and the p.d. across the terminals of the source equals its emf.</li>
+        <li>Emf is not a force. It is measured in volts, not newtons, so write it as emf in words.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 31 flashcards on Current, potential difference and emf are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="calculations-with-i-q-t-and-v-w-q">
+      <h2>Calculations with I = q/t and V = W/q</h2>
+      <p class="np-lead">Current questions and energy questions are often linked through the charge. Find q first, then use it in whichever formula you need.</p>
+      <ul>
+        <li>Method: write the formula, convert prefixes and minutes, substitute, and give the answer with its unit and a sensible number of significant figures.</li>
+        <li>Worked example (sample data): 450 C passes a point in 3.0 min. t = 3.0 × 60 = 180 s. I = q/t = 450/180 = 2.5 A.</li>
+        <li>Number of electrons (sample data): a current of 3.2 A flows for 25 s. q = It = 3.2 × 25 = 80 C. n = q/e = 80/(1.60 × 10⁻¹⁹) = 5.0 × 10²⁰ electrons.</li>
+        <li>Work from charge and p.d. (sample data): 8.0 C passes through a lamp with 12 V across it. W = qV = 8.0 × 12 = 96 J, so 96 J of electrical energy is converted.</li>
+        <li>In reverse: 480 J converted by 40 C gives V = W/q = 480/40 = 12 V.</li>
+        <li>Combined (sample data): a 6.0 V battery drives 0.50 A for 2.0 min. q = 0.50 × 120 = 60 C. Energy supplied W = qV = 60 × 6.0 = 360 J.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="circuit-symbols">
+      <h2>Circuit symbols</h2>
+      <p class="np-lead">A circuit diagram is a map drawn in symbols, and you are expected to draw and recognise them. These are the ones to learn, with what each looks like.</p>
+      <ul>
+        <li>Cell: a long thin line and a short thick line. The long line is the positive terminal. A battery is two or more cells drawn in a row.</li>
+        <li>Switch: a gap in the wire with a hinged contact. Filament lamp: a circle with a curved filament inside. A circle with a cross inside is a signal lamp.</li>
+        <li>Fixed resistor: a rectangle. Variable resistor: a rectangle with an arrow through it.</li>
+        <li>Ammeter: a circle with A. Voltmeter: a circle with V. Ohmmeter: a circle with Ω.</li>
+        <li>Diode: a triangle pointing at a bar, drawn inside a circle. LED: a diode with two small arrows pointing away from it. LDR: a resistor rectangle inside a circle, with two arrows pointing in towards it.</li>
+        <li>Thermistor: a resistor rectangle crossed by a slanted line with a short flat foot at its lower end. npn transistor: a circle with a bar for the base, two angled lines for collector and emitter, and an arrow on the emitter pointing out.</li>
+        <li>Circuit diagrams use straight lines for connecting wires, which are taken to have no resistance.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a series circuit of a cell, a switch, a variable resistor and a lamp, with an ammeter in series and a voltmeter across the lamp. Label every part.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="what-each-component-does">
+      <h2>What each component does</h2>
+      <p class="np-lead">Each symbol stands for a part with a job. Knowing the job lets you explain why the part is in a circuit.</p>
+      <ul>
+        <li>Voltage source (cell, battery, power supply): provides the emf that pushes charge round the circuit.</li>
+        <li>Switch: opens or closes the circuit. An open switch breaks the circuit, so no current flows.</li>
+        <li>Light bulb (lamp): converts electrical energy to light and heat.</li>
+        <li>Resistor: a component with a known resistance, used to limit the current or to convert electrical energy to heat.</li>
+        <li>Variable resistor (rheostat): its resistance can be changed, so it changes the current in a circuit. Use it in series with the component to adjust the current.</li>
+        <li>Diode: lets current pass in one direction only. LED (light-emitting diode): a diode that gives out light when current passes through it in the forward direction.</li>
+        <li>LDR (light-dependent resistor): its resistance changes with the light falling on it, and it falls when the light gets brighter. Thermistor: its resistance changes with temperature, and for the type on this course it falls when the temperature rises.</li>
+        <li>Transistor: used as an electronic switch, controlled by a small current or voltage at one connection.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="meters-and-how-they-are-connected">
+      <h2>Meters and how they are connected</h2>
+      <p class="np-lead">A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.</p>
+      <ul>
+        <li>An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.</li>
+        <li>A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.</li>
+        <li>An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.</li>
+        <li>A multimeter can be set to read current, voltage or resistance.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a lamp with a cell and switch in series, an ammeter drawn in the same loop and a voltmeter drawn on a branch across the lamp's two terminals.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Charge</dt><dd>The quantity carried by particles such as electrons, measured in coulombs (C); an electron has charge −e, where e = 1.60 × 10⁻¹⁹ C.</dd></div>
+        <div><dt>Electric current</dt><dd>The rate of flow of charge, I = q/t, measured in amperes (A).</dd></div>
+        <div><dt>Ampere</dt><dd>The unit of current; one ampere is one coulomb per second (1 A = 1 C s⁻¹).</dd></div>
+        <div><dt>Coulomb</dt><dd>The unit of electric charge; the charge passing a point in one second when the current is one ampere.</dd></div>
+        <div><dt>Conventional current</dt><dd>The direction in which positive charge would flow, from the positive terminal of the source round the circuit to the negative terminal.</dd></div>
+        <div><dt>Free electrons</dt><dd>Electrons in a metal that are not tied to one atom and can move through it, so they carry the current.</dd></div>
+        <div><dt>Potential difference</dt><dd>The work done (energy transferred) per unit charge moving between two points in a circuit, V = W/q, measured in volts.</dd></div>
+        <div><dt>Volt</dt><dd>The unit of potential difference and emf; one volt is one joule per coulomb (1 V = 1 J C⁻¹).</dd></div>
+        <div><dt>Voltage</dt><dd>The everyday word for potential difference, measured in volts.</dd></div>
+        <div><dt>Emf</dt><dd>The electrical energy a source supplies per unit charge it moves round the whole circuit; measured in volts and not a force.</dd></div>
+        <div><dt>Voltmeter</dt><dd>An instrument that measures potential difference, connected in parallel across a component; an ideal one has a very large resistance.</dd></div>
+        <div><dt>Ammeter</dt><dd>An instrument that measures current, connected in series with the component; an ideal one has no resistance.</dd></div>
+        <div><dt>Ohmmeter</dt><dd>An instrument that measures resistance; the component must be out of any powered circuit.</dd></div>
+        <div><dt>Variable resistor</dt><dd>A resistor whose resistance can be changed (a rheostat), used in series to change the current.</dd></div>
+        <div><dt>Diode</dt><dd>A component that lets current pass in one direction only.</dd></div>
+        <div><dt>LDR</dt><dd>A light-dependent resistor, whose resistance falls when the light falling on it gets brighter.</dd></div>
+        <div><dt>Thermistor</dt><dd>A resistor whose resistance changes with temperature; for the type on this course it falls when the temperature rises.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A charge of 40 C passes through a lamp in 8.0 s and the lamp converts 480 J of electrical energy into light and heat. Calculate (a) the current in the lamp, (b) the potential difference across the lamp.</p><span class="np-marks">8 marks</span></li>
+        <li><p>Define potential difference and name its unit. State one difference between potential difference and emf.</p><span class="np-marks">6 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/"><span>Chapter</span>Electric Current, Potential Difference and Resistance</a>
+      <a class="next" href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/ohms-law-resistivity-and-temperature/"><span>Next</span>Ohm's law, resistivity and temperature</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/">Electric Current, Potential Difference and Resistance</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Current, potential difference and emf</span></li>
+          <li><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/ohms-law-resistivity-and-temperature/">Ohm's law, resistivity and temperature</a></li>
+          <li><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/series-and-parallel-circuits/">Series and parallel circuits</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>31 flashcards</strong> for this section and <strong>39 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electric Current, Potential Difference and Resistance.</h2>
+        <p>Reading is step one. In the app, Electric Current, Potential Difference and Resistance becomes 90 flashcards and 39 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

@@ -9,23 +9,30 @@
  },
  "hist-ire5-s3.0.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s1.7.2",
+    "strength": "helpful",
+    "why": "1936 ward boundaries gerrymandering",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s3.0.2": {
   "cost": 1,
   "needs": []
  },
  "hist-ire5-s3.0.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s3.0.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.0.3",
+    "id": "hist-ire5-s3.1.0",
     "strength": "helpful",
-    "why": "Derry nationalists claim for university",
+    "why": "Lockwood Committee appointed 1963",
     "confidence": "high"
    }
   ]
@@ -34,35 +41,53 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.5.3",
+    "id": "hist-ire5-s2.1.0",
     "strength": "helpful",
-    "why": "west of the Bann grievance",
+    "why": "O'Neill becoming Prime Minister",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.0.6": {
   "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s3.0.3",
+    "strength": "helpful",
+    "why": "Magee College as existing college",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s3.0.7": {
+  "cost": 1,
   "needs": []
  },
  "hist-ire5-s3.1.b": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire5-s3.1.0": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.0.1",
+    "id": "hist-ire5-s3.1.0",
     "strength": "helpful",
-    "why": "Robbins expansion, second university",
-    "confidence": "low"
+    "why": "the Lockwood Committee",
+    "confidence": "high"
    }
   ]
  },
- "hist-ire5-s3.1.1": {
+ "hist-ire5-s3.1.0": {
   "cost": 1,
   "needs": []
+ },
+ "hist-ire5-s3.1.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s3.1.0",
+    "strength": "essential",
+    "why": "the Lockwood Committee",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s3.1.2": {
   "cost": 1,
@@ -72,9 +97,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.0.0",
-    "strength": "helpful",
-    "why": "Magee College as existing college",
+    "id": "hist-ire5-s3.1.2",
+    "strength": "essential",
+    "why": "the University for Derry campaign",
     "confidence": "high"
    }
   ]
@@ -83,9 +108,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.1.0",
-    "strength": "essential",
-    "why": "uses the Lockwood Committee",
+    "id": "hist-ire5-s3.0.3",
+    "strength": "helpful",
+    "why": "Magee College buildings",
     "confidence": "high"
    }
   ]
@@ -94,42 +119,24 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.1.4",
-    "strength": "essential",
-    "why": "protest against Lockwood decision",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s3.1.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.1.0",
+    "id": "hist-ire5-s3.1.2",
     "strength": "helpful",
-    "why": "evidence heard by Lockwood Committee",
+    "why": "the Derry campaign",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.2.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.1.4",
-    "strength": "helpful",
-    "why": "Lockwood recommendation",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s3.2.0": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.1.4",
+    "id": "hist-ire5-s3.1.0",
     "strength": "essential",
-    "why": "Lockwood recommended Coleraine",
+    "why": "the Lockwood Committee report",
     "confidence": "high"
    }
   ]
@@ -139,8 +146,8 @@
   "needs": [
    {
     "id": "hist-ire5-s3.2.0",
-    "strength": "helpful",
-    "why": "choice of Coleraine",
+    "strength": "essential",
+    "why": "the Lockwood report",
     "confidence": "high"
    }
   ]
@@ -151,7 +158,7 @@
    {
     "id": "hist-ire5-s3.2.0",
     "strength": "helpful",
-    "why": "vote on Coleraine decision",
+    "why": "the report choosing Coleraine",
     "confidence": "high"
    }
   ]
@@ -161,8 +168,8 @@
   "needs": [
    {
     "id": "hist-ire5-s3.2.0",
-    "strength": "helpful",
-    "why": "government choice of Coleraine",
+    "strength": "essential",
+    "why": "the Lockwood report",
     "confidence": "high"
    }
   ]
@@ -172,8 +179,8 @@
   "needs": [
    {
     "id": "hist-ire5-s3.2.0",
-    "strength": "essential",
-    "why": "Coleraine decision",
+    "strength": "helpful",
+    "why": "the report recommending Coleraine",
     "confidence": "high"
    }
   ]
@@ -182,9 +189,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.2.0",
+    "id": "hist-ire5-s3.2.3",
     "strength": "helpful",
-    "why": "Coleraine decision",
+    "why": "the Stormont vote on the report",
     "confidence": "high"
    }
   ]
@@ -193,9 +200,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.1.1",
+    "id": "hist-ire5-s3.1.2",
     "strength": "helpful",
-    "why": "University for Derry Committee",
+    "why": "the University for Derry Committee",
     "confidence": "high"
    }
   ]
@@ -208,9 +215,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.1.1",
-    "strength": "helpful",
-    "why": "University for Derry Committee",
+    "id": "hist-ire5-s3.1.2",
+    "strength": "essential",
+    "why": "the University for Derry Committee",
     "confidence": "high"
    }
   ]
@@ -219,9 +226,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.1.5",
+    "id": "hist-ire5-s3.2.3",
     "strength": "helpful",
-    "why": "1965 protests",
+    "why": "the defeat at Stormont",
     "confidence": "low"
    }
   ]
@@ -232,47 +239,48 @@
  },
  "hist-ire5-s3.3.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.3.1",
-    "strength": "helpful",
-    "why": "Hume chaired the campaign",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s3.3.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire5-s3.3.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire5-s3.3.7": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s2.5.5",
+    "id": "hist-ire5-s2.8.5",
     "strength": "helpful",
-    "why": "Derry Citizens Action Committee",
+    "why": "Derry Citizens' Action Committee",
     "confidence": "high"
    }
   ]
  },
- "hist-ire5-s3.4.0": {
+ "hist-ire5-s3.4.b": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s3.4.0": {
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s3.0.1",
-    "strength": "essential",
-    "why": "Robbins Report",
+    "id": "hist-ire5-s3.6.0",
+    "strength": "helpful",
+    "why": "the Benson Report",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s3.6.2",
+    "strength": "helpful",
+    "why": "the Matthew Report",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s3.0.4",
+    "strength": "helpful",
+    "why": "the Robbins Report",
     "confidence": "high"
    },
    {
     "id": "hist-ire5-s3.1.0",
     "strength": "helpful",
-    "why": "Lockwood Committee",
+    "why": "the Lockwood Committee",
     "confidence": "high"
    }
   ]
@@ -283,13 +291,13 @@
    {
     "id": "hist-ire5-s3.1.0",
     "strength": "helpful",
-    "why": "Lockwood Committee",
+    "why": "the Lockwood Committee",
     "confidence": "high"
    },
    {
-    "id": "hist-ire5-s3.1.1",
+    "id": "hist-ire5-s3.1.2",
     "strength": "helpful",
-    "why": "University for Derry Committee",
+    "why": "the Derry campaign",
     "confidence": "high"
    }
   ]
@@ -298,15 +306,15 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.1.4",
+    "id": "hist-ire5-s3.2.0",
     "strength": "essential",
-    "why": "Lockwood report",
+    "why": "the Lockwood report",
     "confidence": "high"
    },
    {
-    "id": "hist-ire5-s3.1.5",
+    "id": "hist-ire5-s3.2.1",
     "strength": "helpful",
-    "why": "motorcade to Stormont",
+    "why": "the Stormont motorcade",
     "confidence": "high"
    }
   ]
@@ -315,81 +323,47 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.2.0",
+    "id": "hist-ire5-s3.2.3",
     "strength": "helpful",
-    "why": "Stormont accepted Coleraine",
+    "why": "the vote at Stormont",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.4.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.2.0",
-    "strength": "helpful",
-    "why": "Coleraine university decision",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s3.4.5": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.2.0",
-    "strength": "helpful",
-    "why": "Coleraine university",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s3.4.6": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s2.5.0",
-    "strength": "essential",
-    "why": "uses the Derry march 5 October",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire5-s2.5.5",
+    "id": "hist-ire5-s3.0.3",
     "strength": "helpful",
-    "why": "Derry Citizens Action Committee",
+    "why": "Magee College",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.5.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.2.0",
-    "strength": "helpful",
-    "why": "Coleraine decision",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s3.5.0": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.1.1",
-    "strength": "helpful",
-    "why": "Derry campaign",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s3.5.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.2.3",
+    "id": "hist-ire5-s3.2.1",
     "strength": "helpful",
-    "why": "government case for Coleraine",
+    "why": "the motorcade",
     "confidence": "high"
    }
   ]
@@ -398,36 +372,49 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.6.2",
+    "id": "hist-ire5-s3.2.4",
     "strength": "helpful",
-    "why": "Craigavon drawing investment east",
+    "why": "the government's case for Coleraine",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.5.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s1.8.4",
+    "strength": "helpful",
+    "why": "investment going east of the Bann",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s3.5.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.5.3",
-    "strength": "helpful",
-    "why": "west of the Bann grievance",
+    "id": "hist-ire5-s3.6.3",
+    "strength": "essential",
+    "why": "Craigavon designated 1965",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.5.5": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s2.4.0",
+    "id": "hist-ire5-s3.5.0",
     "strength": "helpful",
-    "why": "civil rights movement",
-    "confidence": "low"
+    "why": "discrimination",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s2.6.2",
+    "strength": "helpful",
+    "why": "the civil rights movement (NICRA)",
+    "confidence": "high"
    }
   ]
  },
@@ -436,7 +423,7 @@
   "needs": []
  },
  "hist-ire5-s3.6.0": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s3.6.1": {
@@ -445,33 +432,33 @@
    {
     "id": "hist-ire5-s3.6.0",
     "strength": "essential",
-    "why": "Derry Road closure",
+    "why": "the Derry Road line closure",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.6.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s2.0.1",
-    "strength": "helpful",
-    "why": "Matthew Report and Craigavon",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s3.6.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s3.6.2",
+    "strength": "helpful",
+    "why": "the Matthew Report proposing a new city",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s3.6.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s1.3.3",
-    "strength": "essential",
-    "why": "Londonderry Corporation 1936 boundaries",
+    "id": "hist-ire5-s3.0.2",
+    "strength": "helpful",
+    "why": "Derry unemployment and emigration",
     "confidence": "high"
    }
   ]
@@ -480,31 +467,28 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s1.3.2",
-    "strength": "helpful",
-    "why": "council housing allocation",
-    "confidence": "low"
+    "id": "hist-ire5-s3.0.1",
+    "strength": "essential",
+    "why": "unionist control of Londonderry Corporation",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.6.6": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.2.0",
-    "strength": "helpful",
-    "why": "university decision",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
+ },
+ "hist-ire5-s3.7.b": {
+  "cost": 1,
+  "needs": []
  },
  "hist-ire5-s3.7.0": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.2.0",
+    "id": "hist-ire5-s3.5.0",
     "strength": "helpful",
-    "why": "Coleraine decision",
+    "why": "the discrimination grievance",
     "confidence": "high"
    }
   ]
@@ -515,7 +499,7 @@
    {
     "id": "hist-ire5-s3.3.1",
     "strength": "helpful",
-    "why": "Hume chaired the campaign",
+    "why": "Hume's chairing of the campaign",
     "confidence": "high"
    }
   ]
@@ -524,108 +508,90 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s2.4.0",
+    "id": "hist-ire5-s2.6.2",
     "strength": "helpful",
-    "why": "civil rights movement in Derry",
-    "confidence": "low"
+    "why": "the civil rights movement",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.7.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s3.0.5",
+    "strength": "helpful",
+    "why": "O'Neill's modernising programme",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s3.7.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s2.0.5",
-    "strength": "helpful",
-    "why": "modernising programme",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
- "hist-ire5-s3.7.5": {
+ "hist-ire5-s3.8.b": {
   "cost": 1,
   "needs": []
  },
- "hist-ire5-s3.7.6": {
+ "hist-ire5-s3.8.0": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.0.0",
+    "id": "hist-ire5-s3.0.3",
     "strength": "helpful",
-    "why": "Magee College",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s3.8.0": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.1.3",
-    "strength": "helpful",
-    "why": "Derry campaign arguments",
+    "why": "Magee College buildings",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.8.1": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.2.3",
+    "id": "hist-ire5-s3.1.0",
     "strength": "helpful",
-    "why": "government case for Coleraine",
+    "why": "the Lockwood Committee",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.8.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.2.1",
+    "id": "hist-ire5-s3.2.2",
     "strength": "essential",
-    "why": "faceless men allegation",
+    "why": "the faceless men allegation",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.8.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.2.0",
+    "id": "hist-ire5-s3.5.3",
     "strength": "helpful",
-    "why": "choice of Coleraine",
+    "why": "the pattern of investment in the east",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.8.4": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s3.2.1",
+    "id": "hist-ire5-s3.5.0",
     "strength": "helpful",
-    "why": "nationalist view of decision",
+    "why": "discrimination",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s3.8.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s3.5.4",
-    "strength": "helpful",
-    "why": "wider public investment inequality",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire5-s3.8.6": {
   "cost": 1,

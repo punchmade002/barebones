@@ -1,0 +1,179 @@
+{
+  "loId": "phy1-s2",
+  "chapterId": "phy1",
+  "subsection": "2. Questions, hypotheses and designing investigations",
+  "syllabusRef": "U2.1–U2.2, U2 LA, U2.3, U2.5–U2.6",
+  "notes": [
+    {
+      "h": "Scientific questions and predictions",
+      "b": "Every investigation starts with a question that evidence can answer. Turning that question into a hypothesis and then a prediction gives you something definite to test.",
+      "points": [
+        "A scientific question can be answered by observing or measuring something. 'How does the release height of a trolley affect its speed at the bottom of a ramp?' is scientific. 'Is physics the best subject?' is not, because it is a matter of opinion.",
+        "A good investigable question names two quantities that can be measured and the relationship between them: how does changing X affect Y?",
+        "The order is observation, then question, then prediction. A prediction is a statement of what you expect to happen in a specific test, and it comes from the hypothesis.",
+        "A hypothesis is a testable explanation or proposed relationship, built from scientific theory (it contains a 'because'). It is not a guess, and it must be possible to show it false (falsifiable).",
+        "Write a hypothesis as: 'If [independent variable changes in this way], then [dependent variable changes in this way], because [physics reason].' A hypothesis with a physics reason is stronger than one without.",
+        "Sample hypothesis: if the height of a ball on a ramp is increased, then its speed at the bottom increases, because more gravitational potential energy is converted to kinetic energy.",
+        "A null result or an unexpected result is still a valid result. You do not need the result you predicted."
+      ],
+      "tip": "A hypothesis is not a question and not a prediction of a number. It is a proposed relationship with a reason. A prediction is a single expected outcome."
+    },
+    {
+      "h": "Objectivity",
+      "b": "An investigation is only worth anything if the data are honest. Objectivity means letting the measurements speak, even when they disagree with you.",
+      "points": [
+        "Read and record what the instrument shows, not what you hoped it would show.",
+        "Record every result, including anomalies (readings that do not fit the pattern), because leaving them out changes the picture.",
+        "Do not select data to fit the prediction. Accept that the data may contradict your hypothesis.",
+        "Don't say a result 'proves' the hypothesis. One supportive investigation supports it, and one result that cannot be explained otherwise can refute it."
+      ]
+    },
+    {
+      "h": "Variables, fairness and controls",
+      "b": "To show that one quantity affects another, everything else must stay the same. Naming the variables is how you plan that.",
+      "points": [
+        "The independent variable is the quantity you deliberately change. The dependent variable is the quantity you measure as a result.",
+        "Controlled variables are the quantities kept the same, so that only the independent variable can affect the result.",
+        "A fair test changes one variable at a time and controls all the others. Say how each controlled variable will be kept constant, and at what value.",
+        "In the ramp example the independent variable is the height (m) and the dependent variable is the speed (m s⁻¹), found from a card of known length passing a light gate. The ball, the ramp surface, the ramp length and the gate position are controlled.",
+        "A control is a trial in which the independent variable is not changed. It shows that the effect really comes from the variable you changed. It is not the same as a controlled variable.",
+        "Choose a range wide enough to show a pattern, and use at least five or six values of the independent variable, spread evenly across the range, so a graph can be drawn and a trend recognised.",
+        "Qualitative data are descriptions (the bulb glowed brighter). Quantitative data are measurements with units. Prefer quantitative data, because they can be graphed and compared with a model."
+      ],
+      "tip": "Don't call the control a 'controlled variable'. And 'fair' does not mean 'repeated': repeating improves reliability, while fairness comes from controlling variables."
+    },
+    {
+      "h": "Designing the investigation",
+      "b": "A design is a plan another student could follow. It joins the question, the hypothesis, the variables and the equipment into a method with its data handling and its safety.",
+      "points": [
+        "The steps in a design are: question, hypothesis, variables, equipment, a method as numbered steps another student could repeat, how the data will be recorded and analysed, and hazards with precautions.",
+        "Write the method in the order done and, when reporting, in the past tense. Give measured values with units and include a labelled diagram of the set-up.",
+        "Choose an instrument whose range covers the quantity and whose resolution (smallest division) is small compared with the quantity measured, and say why. A more precise instrument reduces the percentage uncertainty, and so does a larger measured value.",
+        "Sample data: a metre stick reads to 1 mm, and a stopwatch usually reads to 0.01 s, but human reaction time (about 0.2 s as sample data) is the real limit.",
+        "Diagram: the set-up, showing each piece of apparatus, the quantity measured and its instrument, and the measured distances, all labelled."
+      ],
+      "tip": "Exams often ask why a step was done in a method. Link the step to its purpose in the plan, for example why a thermometer with a small heat capacity helps."
+    },
+    {
+      "h": "Reliability, accuracy, precision and error in a plan",
+      "b": "A good plan expects things to go wrong and builds in a remedy before the experiment starts. The precise definitions of these terms are in the notes on error and analysing data.",
+      "points": [
+        "Reliability: repeat each measurement at least three times and take a mean. Repeating shows how much the readings spread and reduces the effect of random error. A result is reliable if repeating gives consistent values.",
+        "Sample data: readings of 2.31, 2.28 and 2.35 s have a mean of (2.31 + 2.28 + 2.35) ÷ 3 = 2.31 s.",
+        "Accuracy: choose instruments and methods that give values close to the true value, by checking zero errors, calibrating and avoiding parallax (reading a scale from an angle).",
+        "Precision: choose a fine resolution and repeat, so repeated values are consistent.",
+        "Identify likely sources of random and systematic error before the experiment and reduce them. For example, time many swings and divide, check zero errors, and read the scale at eye level.",
+        "Sample data: a reaction-time uncertainty of 0.2 s on a 2.0 s period is 10%. Timing 20 swings (40 s) with the same 0.2 s uncertainty gives 0.5%, a twentyfold reduction.",
+        "Repeating readings reduces random error but cannot remove a systematic error. A zero error stays however many times you repeat."
+      ],
+      "tip": "If asked why many oscillations were timed, say the timing error is averaged over many swings, so its percentage effect is smaller. A very large or small quantity can give a less accurate result because the percentage uncertainty becomes large."
+    },
+    {
+      "h": "Safety and integrity",
+      "b": "A good investigation is safe for the people doing it and honest in what it reports. Both are planned, not left to chance.",
+      "points": [
+        "Carry out a risk assessment before starting. For each hazard, say what could go wrong and what precaution prevents it, and follow teacher and lab rules.",
+        "Hot water or steam: wear goggles, handle with tongs or cloth, and keep away from the edge.",
+        "Mains equipment: dry hands, no liquids near sockets, and use a residual current device if provided.",
+        "Falling masses: use a sandbox or tray below. Laser: never look into the beam and do not point it at people.",
+        "Integrity: record readings honestly as you take them, in a log. Do not change, invent or omit results, give credit for ideas and data from others, and report problems with the method.",
+        "Keep an investigative log: dated notes of ideas, decisions, readings, sources and changes of plan."
+      ]
+    },
+    {
+      "h": "Primary data, secondary data and data loggers",
+      "b": "Data can come from your own measurements or from somewhere else, and either can be collected by hand or by a sensor. Each source has its own uses and limits.",
+      "points": [
+        "Primary data are collected by you in your experiment. Secondary data are collected by someone else, such as a data table in a textbook, a data set or a published graph.",
+        "Use secondary data to compare with your own result or to test a model when you cannot measure it yourself.",
+        "When you use secondary data, say its source, check its units and range, and check its reliability as you would any source. Don't describe it as if you had measured it.",
+        "A data logger or sensor can sample quickly and display a graph live. This reduces human reaction-time error, but it has its own resolution and calibration limits."
+      ],
+      "tip": "A secondary-data answer must not describe how you collected the data, because you didn't."
+    },
+    {
+      "h": "Comparing and choosing strategies",
+      "b": "There is usually more than one way to test the same hypothesis. Comparing the ways against fixed criteria lets you choose one and defend the choice.",
+      "points": [
+        "Compare strategies using criteria: accuracy and precision of the result, the number of readings possible, safety, cost and availability, time, and how well each controls other variables.",
+        "Example, timing a ball over 1.00 m. With a stopwatch it is cheap and quick, but reaction time of about 0.2 s on a time of about 1 s is 20%, it is hard to repeat exactly, and each run gives one result.",
+        "With two light gates and a data logger, time is recorded to a thousandth of a second, the percentage uncertainty is far smaller, and many repeats are quick. It costs more and needs setting up.",
+        "Choose a strategy and justify it using the criteria. Then say what you gave up by choosing it, for example cost or set-up time."
+      ],
+      "tip": "In a 'compare and recommend' question, give a recommendation and a reason from the criteria, and name one thing the choice costs you."
+    },
+    {
+      "h": "Reflecting, applying and communicating",
+      "b": "The last stage is to look back, to use the same skills on a new problem and to present the work in a form that suits the reader.",
+      "points": [
+        "Review the investigation: what worked and what did not, which skills you used (measuring, controlling variables, plotting, analysing, reasoning), and where the plan changed and why.",
+        "Suggest specific improvements, each linked to a weakness found, such as using a longer time interval to reduce the percentage uncertainty in the time. Suggest extensions too, such as a further variable to test.",
+        "Apply the same skills to an unfamiliar context: identify the variables, suggest a testable hypothesis, outline a fair design, and say what data would support or refute it.",
+        "A technical report for a physics reader has these sections: aim or question, hypothesis, method, results, analysis, conclusion, evaluation and references. Use scientific terms and units.",
+        "A short summary or poster for a general reader gives a clear claim, one key graph and plain language.",
+        "Use the representation that fits the purpose: tables for data, labelled diagrams for apparatus, graphs for relationships, equations for models and words for reasoning. Title, label and refer to each in the text.",
+        "Use scientific terminology exactly: accuracy, precision, uncertainty, hypothesis, variable, valid and reliable. Do not use 'proved'."
+      ],
+      "tip": "On a data question, quote numbers from the data in every answer. To evaluate a claim, test at least two data points and state the size of the difference."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Hypothesis", "definition": "A testable explanation or proposed relationship, built from scientific theory and including a reason, that could be shown to be false." },
+    { "term": "Prediction", "definition": "A statement of what you expect to happen in a specific test, which comes from the hypothesis." },
+    { "term": "Falsifiable", "definition": "Able to be shown false by some possible observation or result." },
+    { "term": "Independent variable", "definition": "The quantity you deliberately change in an investigation." },
+    { "term": "Dependent variable", "definition": "The quantity you measure as a result of changing the independent variable." },
+    { "term": "Controlled variable", "definition": "A quantity kept the same so that only the independent variable can affect the result." },
+    { "term": "Control", "definition": "A trial in which the independent variable is not changed, used to show the effect comes from the variable you changed." },
+    { "term": "Fair test", "definition": "A test that changes one variable at a time and controls all the others." },
+    { "term": "Objectivity", "definition": "Recording what the instrument shows, including anomalies, without selecting data to fit the prediction." },
+    { "term": "Qualitative data", "definition": "Data in the form of descriptions, such as 'the bulb glowed brighter'." },
+    { "term": "Quantitative data", "definition": "Data in the form of measurements with units." },
+    { "term": "Resolution", "definition": "The smallest division an instrument can read." },
+    { "term": "Reliable result", "definition": "A result where repeating the measurement gives consistent values." },
+    { "term": "Parallax", "definition": "The apparent shift of a pointer against a scale when it is read from an angle, avoided by reading at eye level." },
+    { "term": "Risk assessment", "definition": "A check done before starting that says, for each hazard, what could go wrong and what precaution prevents it." },
+    { "term": "Primary data", "definition": "Data you collect yourself in your own experiment." },
+    { "term": "Secondary data", "definition": "Data collected by someone else, such as a published table or graph." },
+    { "term": "Data logger", "definition": "A device that records readings from a sensor quickly and can display a graph live." },
+    { "term": "Investigative log", "definition": "Dated notes of ideas, decisions, readings, sources and changes of plan." }
+  ],
+  "factCards": [
+    { "term": "How to write a hypothesis", "definition": "If [independent variable changes in this way], then [dependent variable changes in this way], because [physics reason]." },
+    { "term": "Scientific question: what makes it investigable", "definition": "It names two measurable quantities and asks how changing one affects the other. Questions of opinion are not scientific." },
+    { "term": "Hypothesis versus prediction", "definition": "A hypothesis is a proposed relationship with a reason. A prediction is a single expected outcome in a specific test." },
+    { "term": "Independent, dependent and controlled variables", "definition": "Independent: the quantity you change. Dependent: the quantity you measure. Controlled: quantities kept the same." },
+    { "term": "How many values to take", "definition": "At least five or six values of the independent variable, spread evenly across a range wide enough to show a pattern." },
+    { "term": "Steps in a design", "definition": "Question, hypothesis, variables, equipment, a repeatable numbered method, how data are recorded and analysed, and hazards with precautions." },
+    { "term": "Why time 20 swings, not one", "definition": "Sample data: a 0.2 s reaction-time error on a 2.0 s period is 10%, but on 40 s it is 0.5%, a twentyfold reduction." },
+    { "term": "What repeating can and cannot fix", "definition": "Repeating and averaging reduces random error. It cannot remove a systematic error such as a zero error." },
+    { "term": "Hazard and precaution pairs", "definition": "Hot water or steam: goggles and tongs. Mains: dry hands, no liquids near sockets. Falling masses: sandbox or tray. Laser: never look into the beam." },
+    { "term": "Criteria for comparing strategies", "definition": "Accuracy and precision, the number of readings, safety, cost and availability, time, and control of other variables." },
+    { "term": "Stopwatch versus light gates and data logger", "definition": "Stopwatch: cheap and quick but about 20% uncertainty on a 1 s time (sample data). Light gates: far smaller uncertainty and quick repeats, but costlier and slower to set up." },
+    { "term": "Sections of a technical report", "definition": "Aim or question, hypothesis, method, results, analysis, conclusion, evaluation and references." },
+    { "term": "Choosing a representation", "definition": "Tables for data, labelled diagrams for apparatus, graphs for relationships, equations for models and words for reasoning." },
+    { "term": "Ways to keep an investigation honest", "definition": "Record readings as you take them in a log, never change, invent or omit results, credit others and report problems." }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "A student wants to find out whether the length of a pendulum affects the time of one swing. Write a testable hypothesis, and name the independent, dependent and two controlled variables.",
+      "model": "Hypothesis: if the length of the pendulum is increased, then the time of one swing increases, because the bob has further to travel along the longer arc. The independent variable is the length of the pendulum. The dependent variable is the time of one swing (the period). Two controlled variables are the mass of the bob and the angle of release. The same string could also be used. Only the length is changed, so the test is fair."
+    },
+    {
+      "marks": 6,
+      "prompt": "A student times one swing with a stopwatch and gets 2.1 s. Explain how she could reduce the error caused by her reaction time, and show why this helps.",
+      "model": "She should time 20 swings and divide the total by 20. Her reaction time adds a fixed uncertainty of about 0.2 s (sample data) to the start and stop of the timing, whatever the length of the time. On one swing of 2.1 s this is about 10%. On 20 swings, about 42 s, the same 0.2 s is only about 0.5%. The percentage uncertainty is much smaller, and dividing by 20 gives the time of one swing. She should also repeat and take a mean."
+    },
+    {
+      "marks": 8,
+      "prompt": "Two methods are proposed for measuring the speed of a trolley: a stopwatch and metre stick, or a light gate with a data logger. Compare the methods and recommend one.",
+      "model": "With a stopwatch, the measurement is cheap and quick, but reaction time of about 0.2 s (sample data) is a large percentage of a short time. It is hard to repeat exactly, and each run gives one result. With a light gate and a data logger, the time is recorded to a thousandth of a second, so the percentage uncertainty is far smaller, and many repeats are quick. It costs more and takes longer to set up. I recommend the light gate with a data logger, because it gives a more accurate and precise result and allows many repeats. What is given up is cost and set-up time."
+    },
+    {
+      "marks": 6,
+      "prompt": "Give three precautions that make an investigation fair, safe and honest, and say why each matters.",
+      "model": "Fair: change only the independent variable and control all the other variables, because then any change in the dependent variable can be put down to the independent variable. Safe: carry out a risk assessment and, for each hazard, use a precaution, for example goggles and tongs for hot water, because this prevents injury. Honest: record all readings in a log as they are taken and never change, invent or omit results, because the conclusion is only reliable if it is based on the real data."
+    }
+  ]
+}

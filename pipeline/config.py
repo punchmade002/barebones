@@ -163,6 +163,15 @@ SYLLABUS_CUTOFF = {
     # Ireland (c) 1996, introduced 1997), examined from 1999 to June 2026 (curriculumonline.ie:
     # "for examination to June 2026"); they are pulled as LEGACY practice, not on-course papers.
     "business":  (1999, True),    # confirmed: previous syllabus first examined 1999, last examined June 2026
+    # physics: the 2025 specification is first examined June 2027 (bundle firstExamYear 2027 takes
+    # over from 2027). Until then the only papers are from the previous syllabus (curriculumonline.ie:
+    # "LC Physics Syllabus (for examination to June 2026)"), examined from 2002; they are pulled as
+    # LEGACY practice, not on-course papers. Same treatment as chemistry.
+    "physics":   (2002, True),    # confirmed 2026-11-26: previous syllabus examined 2002 to June 2026
+    # economics: the 2019 specification (NCCA LCEconomics_0219) was first examined 2021 and is the
+    # only document on curriculumonline.ie (checked 2026-11-26), so it is examined in June 2027.
+    # Pre-2021 papers are the previous syllabus and are not on-course.
+    "economics": (2021, True),    # confirmed 2026-11-26: 2019 specification, first examined 2021
     "english":   (2001, False),   # estimate; verify
     "home-economics": (2004, True),   # confirmed: S&S syllabus introduced Sept 2002, first examined 2004, examined June 2027
 }
@@ -185,6 +194,8 @@ SUBJECTS = {
     "geography": {"code": "005", "label": "Geography"},
     "maths":     {"code": "003", "label": "Mathematics", "display": "Mathematics"},
     "pe":        {"code": "225", "label": "Physical Education"},
+    "physics":   {"code": "???", "label": "Physics"},     # code unverified; form-discovery matches on label
+    "economics": {"code": "???", "label": "Economics"},   # code unverified; form-discovery matches on label
     "home-economics": {"code": "180", "label": "Home Economics S & S",  # exact SEC dropdown text
                        "display": "Home Economics"},
 }

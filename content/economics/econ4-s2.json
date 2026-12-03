@@ -1,0 +1,292 @@
+{
+  "loId": "econ4-s2",
+  "chapterId": "econ4",
+  "subsection": "2. Changes in demand and supply, and technology",
+  "syllabusRef": "2.1.2, 2.1.3",
+  "notes": [
+    {
+      "h": "Movement along a curve versus a shift of the curve",
+      "b": "A demand or supply curve is drawn with everything except the good's own price held constant. So there are two quite different ways the market can change, and you need the right words for each.",
+      "points": [
+        "A change in the good's own price causes a movement along the curve: a change in quantity demanded or a change in quantity supplied.",
+        "A change in any other determinant (a factor that influences demand or supply) shifts the whole curve. This is a change in demand or a change in supply. A shift to the right, or outward, is an increase, and a shift to the left, or inward, is a decrease.",
+        "Wording rule: 'change in demand' or 'change in supply' means a shift, and 'change in quantity demanded' or 'change in quantity supplied' means a movement.",
+        "After a shift, the market moves along the curve that did not shift, to a new equilibrium (the new price at which quantity demanded equals quantity supplied)."
+      ],
+      "tip": "The most common error is moving the curve when the good's own price changes. A change in price is never a shift of its own curve, and you should not write 'demand falls because price rises': that is a fall in quantity demanded."
+    },
+    {
+      "h": "Determinants of demand",
+      "b": "Many things other than price decide how much of a good people want to buy. Each one shifts the whole demand curve, and you should state the direction of the shift every time.",
+      "points": [
+        "Income: for a normal good, a rise in income raises demand (shift right). For an inferior good, a rise in income lowers demand (shift left). These two types are measured in the income elasticity notes.",
+        "Prices of substitutes (goods that meet the same need, such as tea and coffee): a rise in the price of one raises demand for the other, because buyers switch.",
+        "Prices of complements (goods used together, such as cars and petrol): a rise in the price of one lowers demand for the other, because the pair becomes dearer to use.",
+        "Tastes and fashion, including advertising and health information: a favourable change shifts demand right and an unfavourable one shifts it left.",
+        "Expectations of future prices or income: if buyers expect a higher price later, they buy more now, so demand shifts right now.",
+        "Population: more buyers, or more buyers of a particular age group, shifts demand right, and fewer shifts it left.",
+        "Credit: easier or cheaper borrowing raises demand for goods bought on credit, such as housing and cars, because more people can afford them."
+      ],
+      "tip": "A change in the price of a related good shifts demand; it does not move along the curve. Substitutes and complements give opposite signs, so check each one."
+    },
+    {
+      "h": "Determinants of supply",
+      "b": "Producers' willingness to supply also depends on more than the good's own price. Anything that changes their costs or their alternatives shifts the supply curve.",
+      "points": [
+        "Costs of production (wages, raw materials, energy, rent): lower costs shift supply right, and higher costs shift it left.",
+        "Prices of other goods the firm could make: a higher price for an alternative raises its output and lowers supply of the original good. These are substitutes in production, not in consumption.",
+        "Technology: improvements lower unit costs (the cost of each item) and shift supply right.",
+        "Number of firms in the market: entry of new firms shifts supply right, and exit shifts it left.",
+        "Weather and natural events shift supply, which matters most for agriculture. Weather that damages a crop shifts its supply left.",
+        "Taxes and subsidies on production: a tax raises costs and shifts supply left, and a subsidy (a payment from the government to producers) lowers costs and shifts supply right. Their use as policy is in the Government intervention notes.",
+        "Expectations of future prices: if producers expect a higher price later, they may hold back output now, so supply shifts left now."
+      ],
+      "tip": "Expecting a higher price raises demand now but lowers supply now. Students confuse the signs, so write the direction for each. A tax is not a rise in the good's own price: it shifts supply left."
+    },
+    {
+      "h": "The four single-shift cases",
+      "b": "When one curve shifts, the market moves to a new equilibrium. There are only four cases, and in each you can explain the result as a chain of cause and effect.",
+      "points": [
+        "Increase in demand (D₁ to D₂, right): price rises and quantity rises.",
+        "Decrease in demand (shift left): price falls and quantity falls.",
+        "Increase in supply (S₁ to S₂, right): price falls and quantity rises.",
+        "Decrease in supply (shift left): price rises and quantity falls.",
+        "Chain for an increase in demand: the shift creates a shortage at the old price, so price rises. Quantity supplied rises along the supply curve, quantity demanded falls along the new demand curve, and a new equilibrium is reached.",
+        "Chain for a fall in supply: the shift creates a shortage at the old price, so price rises, quantity demanded falls along the demand curve and a new equilibrium is reached at a lower quantity.",
+        "For a rise in supply or a fall in demand, the chain starts with a surplus at the old price, and price falls.",
+        "Diagram: axes Price (€) and Quantity. Case 1: S with D₁ and D₂ (D₂ right), E₁ to E₂, P₂ above P₁, Q₂ above Q₁. Case 2: D₂ left. Case 3: S₁ and S₂ (S₂ right) with D. Case 4: S₂ left. Dotted lines to the axes; arrow shows shift."
+      ],
+      "tip": "Draw the shifted curve and label both equilibria, then read the price and quantity from the axes. When you illustrate a named change, name the determinant and the direction."
+    },
+    {
+      "h": "Worked numbers for single shifts (sample data)",
+      "b": "Numbers make the four cases concrete. Start from a market where Qd = 120 − 10P and Qs = 10P, so equilibrium is €6 and a quantity of 60.",
+      "points": [
+        "Sample data (own figures, not real). Demand up by 20 at every price: Qd = 140 − 10P gives equilibrium at €7 and a quantity of 70. Price and quantity both rise.",
+        "Demand down by 20: Qd = 100 − 10P gives €5 and 50. Price and quantity both fall.",
+        "Supply up by 20: Qs = 10P + 20 gives €5 and 70. Price falls and quantity rises.",
+        "Supply down by 20: Qs = 10P − 20 gives €7 and 50. Price rises and quantity falls.",
+        "To find each answer, set Qd equal to Qs and solve for P, then put P back in either equation to find Q."
+      ],
+      "tip": "If asked to use sample figures, make clear they are your own and show the working: the new equation, the new price and the new quantity."
+    },
+    {
+      "h": "Simultaneous shifts of demand and supply",
+      "b": "In real markets demand and supply often move together. When they do, one of price and quantity can be predicted for certain, but the other depends on which shift is bigger.",
+      "points": [
+        "Demand up and supply down: price rises (certain), but quantity is uncertain, because the rise in demand pushes it up and the fall in supply pushes it down.",
+        "Demand down and supply up: price falls (certain), but quantity is uncertain.",
+        "Demand up and supply up: quantity rises (certain), but price is uncertain, because more demand pushes price up and more supply pushes it down.",
+        "Demand down and supply down: quantity falls (certain), but price is uncertain.",
+        "Sample data: from €6 and 60, demand up 20 and supply down 20 gives €8 and 60. Price rises and quantity is unchanged in this case.",
+        "Sample data: demand up 20 and supply up 20 gives €6 and 80. Price is unchanged and quantity rises. Changing the sizes of the shifts changes the uncertain variable, which is the point."
+      ],
+      "tip": "Do not state both price and quantity direction as certain when both curves shift. Say which is certain, which is uncertain, and that it depends on the relative size of the shifts."
+    },
+    {
+      "h": "Applying shifts to Irish markets",
+      "b": "Apply the shifts to a real market. Housing, energy and food are good contexts, as long as you stick to causes and directions rather than figures.",
+      "points": [
+        "Housing: population growth and easier credit shift demand for housing right, which pushes price up when supply is slow to respond.",
+        "Energy and food: a rise in input or energy costs shifts supply left, so price rises and quantity falls.",
+        "Data on Irish prices and consumers is published by the CSO, on credit and housing finance by the Central Bank of Ireland, and on energy by SEAI.",
+        "Describe the cause and the direction of the shift, and then use the four-case chain to reach the effect on price and quantity."
+      ],
+      "tip": "Do not quote a price, rent, house-completion or energy-price figure. Describe the cause and direction of the shift in words."
+    },
+    {
+      "h": "Technology and the market economy: costs, products and prices",
+      "b": "Advances in technology change what is produced, how cheaply, and how buyers and sellers meet. Many of these effects can be shown as shifts of the curves.",
+      "points": [
+        "Technology shifting supply: automation (machines doing work people did) and better methods lower the cost per unit and shift supply right, so price falls and quantity rises.",
+        "New products and markets: technology creates goods and services that did not exist, which means new demand. It can also make older goods obsolete, so their demand shifts left.",
+        "E-commerce (buying and selling online) and price transparency: easy comparison of prices makes markets more competitive and prices closer together. Consumers gain wider choice and lower search costs.",
+        "Platform markets (online services that connect buyers and sellers) have network effects: the platform is more valuable as more people use it. This can lead to a few dominant firms.",
+        "Diagram: axes Price (€) and Quantity. S₁ shifts right to S₂ with D unchanged. E₁ moves to E₂, P₂ below P₁, Q₂ above Q₁. Dotted lines to the axes, and an arrow shows the shift."
+      ],
+      "tip": "Use only generic categories: automation, online retail, platform marketplaces and artificial intelligence. Do not name a company or product."
+    },
+    {
+      "h": "Technology: jobs, winners and losers, and evaluation",
+      "b": "Technology does not help everyone equally. To examine its effect you must weigh gains against losses and say what the outcome depends on.",
+      "points": [
+        "Jobs and skills: automation and artificial intelligence replace some jobs and create others. Demand shifts towards workers with higher or different skills, so retraining matters.",
+        "Consumers gain from lower prices and choice, and firms that adopt the technology gain from lower costs.",
+        "Workers whose skills are replaced, and small firms without the capital to adopt, can lose.",
+        "Regulation: digital markets raise concerns about competition, data and consumer protection. In Ireland the CCPC enforces competition and consumer law.",
+        "Evaluation: the effect depends on how fast technology spreads, whether workers can retrain, whether the gains are shared and how competitive the market stays."
+      ],
+      "tip": "Do not claim technology always creates more jobs than it destroys, or the reverse. Present both sides and then give a reasoned judgement."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Movement along a curve",
+      "definition": "A change in quantity demanded or quantity supplied, caused only by a change in the good's own price."
+    },
+    {
+      "term": "Shift of a curve",
+      "definition": "A change in demand or supply caused by any determinant other than the good's own price."
+    },
+    {
+      "term": "Change in quantity demanded",
+      "definition": "A movement along the demand curve caused by a change in the good's own price."
+    },
+    {
+      "term": "Determinant of demand",
+      "definition": "A factor other than the good's own price that shifts the demand curve, such as income, related goods' prices, tastes, expectations, population or credit."
+    },
+    {
+      "term": "Determinant of supply",
+      "definition": "A factor other than the good's own price that shifts the supply curve, such as costs, technology, number of firms, weather, taxes and subsidies or expectations."
+    },
+    {
+      "term": "Normal good",
+      "definition": "A good for which demand rises when income rises."
+    },
+    {
+      "term": "Inferior good",
+      "definition": "A good for which demand falls when income rises."
+    },
+    {
+      "term": "Substitutes",
+      "definition": "Goods that meet the same need, so a rise in the price of one raises demand for the other."
+    },
+    {
+      "term": "Complements",
+      "definition": "Goods used together, so a rise in the price of one lowers demand for the other."
+    },
+    {
+      "term": "Substitutes in production",
+      "definition": "Goods a firm could make instead of the original good, so a higher price for one lowers supply of the other."
+    },
+    {
+      "term": "Subsidy",
+      "definition": "A payment from the government to producers that lowers costs and shifts supply right."
+    },
+    {
+      "term": "Increase in demand",
+      "definition": "A shift of the demand curve to the right, which raises price and quantity."
+    },
+    {
+      "term": "Increase in supply",
+      "definition": "A shift of the supply curve to the right, which lowers price and raises quantity."
+    },
+    {
+      "term": "Simultaneous shift",
+      "definition": "A change in both demand and supply at once; one of price and quantity is certain and the other depends on the relative size of the shifts."
+    },
+    {
+      "term": "Automation",
+      "definition": "The use of machines and systems to do work previously done by people, which lowers unit costs."
+    },
+    {
+      "term": "E-commerce",
+      "definition": "Buying and selling over the internet, which makes prices easier to compare and widens choice."
+    },
+    {
+      "term": "Network effect",
+      "definition": "The way a platform becomes more valuable to each user as more people use it."
+    },
+    {
+      "term": "CCPC",
+      "definition": "The Irish body that enforces competition and consumer law."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Increase in demand: effect on price and quantity",
+      "definition": "D shifts right (D₁ to D₂): price rises and quantity rises."
+    },
+    {
+      "term": "Decrease in demand: effect on price and quantity",
+      "definition": "D shifts left: price falls and quantity falls."
+    },
+    {
+      "term": "Increase in supply: effect on price and quantity",
+      "definition": "S shifts right (S₁ to S₂): price falls and quantity rises."
+    },
+    {
+      "term": "Decrease in supply: effect on price and quantity",
+      "definition": "S shifts left: price rises and quantity falls."
+    },
+    {
+      "term": "Six determinants of demand",
+      "definition": "Income, prices of related goods, tastes and fashion, expectations, population, and credit."
+    },
+    {
+      "term": "Seven determinants of supply",
+      "definition": "Costs of production, prices of other goods, technology, number of firms, weather, taxes and subsidies, and expectations."
+    },
+    {
+      "term": "Substitutes versus complements",
+      "definition": "A rise in the price of a substitute raises demand for the other good; a rise in the price of a complement lowers demand for the other good."
+    },
+    {
+      "term": "Effect of expecting a higher price later",
+      "definition": "Demand rises now (buy before the price goes up) and supply falls now (hold stock back)."
+    },
+    {
+      "term": "Effect of a tax and a subsidy on supply",
+      "definition": "A tax raises costs and shifts supply left; a subsidy lowers costs and shifts supply right."
+    },
+    {
+      "term": "Sample data: demand up 20",
+      "definition": "Qd = 140 − 10P with Qs = 10P gives €7 and 70."
+    },
+    {
+      "term": "Sample data: supply up 20",
+      "definition": "Qs = 10P + 20 with Qd = 120 − 10P gives €5 and 70."
+    },
+    {
+      "term": "Sample data: demand up 20 and supply down 20",
+      "definition": "Gives €8 and 60: price rises and quantity is unchanged in this case."
+    },
+    {
+      "term": "Sample data: demand up 20 and supply up 20",
+      "definition": "Gives €6 and 80: price is unchanged and quantity rises."
+    },
+    {
+      "term": "Simultaneous shifts: which result is certain?",
+      "definition": "Demand up and supply down, or the reverse: price direction is certain. Both up or both down: quantity direction is certain."
+    },
+    {
+      "term": "Wording rule for shifts and movements",
+      "definition": "'Change in demand or supply' means a shift of the curve; 'change in quantity demanded or supplied' means a movement along it."
+    },
+    {
+      "term": "How technology affects a market",
+      "definition": "It lowers costs (supply shifts right), creates new products and markets, makes prices easier to compare, and can create dominant platforms."
+    },
+    {
+      "term": "Winners and losers from technology",
+      "definition": "Consumers and adopting firms gain; workers whose skills are replaced and small firms without capital can lose."
+    },
+    {
+      "term": "Irish bodies and the data they publish",
+      "definition": "CSO (prices and consumer data), Central Bank of Ireland (credit and housing finance), SEAI (energy)."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Using a diagram, show and explain the effect of a rise in consumers' incomes on the market for a normal good.",
+      "model": "A normal good is one for which demand rises when income rises, so a rise in incomes is a change in a determinant of demand other than the good's own price, and it shifts the whole demand curve to the right. Diagram: label the vertical axis Price (€) and the horizontal axis Quantity. Draw an upward-sloping supply curve S and a demand curve D₁ crossing it at equilibrium E₁, with price P₁ and quantity Q₁. Draw D₂ to the right of D₁, crossing S at E₂, with P₂ above P₁ and Q₂ above Q₁, using dotted lines to the axes and an arrow for the shift. Explanation: at the old price P₁ there is now a shortage, because quantity demanded exceeds quantity supplied. Buyers compete, so price rises. Quantity supplied rises along the supply curve, which is a movement along S, and the market reaches a new equilibrium at the higher price P₂ and higher quantity Q₂. So a rise in income raises both price and quantity."
+    },
+    {
+      "marks": 6,
+      "prompt": "Distinguish between a change in demand and a change in quantity demanded, with a diagram.",
+      "model": "A change in quantity demanded is a movement along the demand curve, caused only by a change in the good's own price. A fall in price causes an extension (more quantity demanded) and a rise in price causes a contraction. A change in demand is a shift of the whole demand curve, caused by a change in another determinant such as income, the price of a substitute or complement, tastes, expectations, population or credit. A shift to the right is an increase and a shift to the left is a decrease. Diagram: label the axes Price (€) and Quantity. Draw a demand curve D₁ and show a movement along it between two prices. Draw D₂ to the right of D₁ with an arrow showing the shift. The wording matters: a change in price never shifts the demand curve."
+    },
+    {
+      "marks": 8,
+      "prompt": "The cost of a key input in a market rises while consumers' incomes also rise. Using sample figures, explain the effect on price and quantity.",
+      "model": "Sample data (my own figures, not real): start with Qd = 120 − 10P and Qs = 10P, so equilibrium is €6 and a quantity of 60. A rise in input costs shifts supply left, a decrease in supply. A rise in incomes raises demand for a normal good, so demand shifts right. Suppose demand rises by 20 at every price, so Qd = 140 − 10P, and supply falls by 20, so Qs = 10P − 20. Setting them equal gives 140 − 10P = 10P − 20, which gives P = 8, and Q = 60. Price rises from €6 to €8, while quantity is unchanged at 60. Demand up and supply down always raises price (certain), because both shifts push price up. The effect on quantity is uncertain: the rise in demand pushes quantity up and the fall in supply pushes it down. If demand rose by more than supply fell, quantity would rise, and if supply fell by more, quantity would fall. The result depends on the relative size of the two shifts."
+    },
+    {
+      "marks": 10,
+      "prompt": "Examine how advances in technology can affect the market economy.",
+      "model": "Technology can shift supply: automation and better methods lower the cost per unit, so supply shifts right (S₁ to S₂). Diagram: axes Price (€) and Quantity, with D unchanged, S₁ moving to S₂, price falling from P₁ to P₂ and quantity rising from Q₁ to Q₂. Technology also creates new products and markets, so there is new demand, while older goods can become obsolete and their demand shifts left. E-commerce makes prices easy to compare, so markets become more competitive, prices move closer together, and consumers gain wider choice and lower search costs. Platform markets have network effects, because a platform becomes more valuable as more people use it, which can lead to a few dominant firms and raise concerns about competition, data and consumer protection. In Ireland the CCPC enforces competition and consumer law. For jobs, automation and artificial intelligence replace some jobs and create others, so demand shifts towards workers with higher or different skills and retraining matters. Winners include consumers, who gain lower prices and choice, and firms that adopt the technology. Losers can include workers whose skills are replaced and small firms without the capital to adopt. Evaluation: the overall effect depends on how fast technology spreads, whether workers can retrain, whether the gains are shared, and how competitive the market stays. So technology is likely to benefit the economy overall if these conditions hold, but the gains and losses are unevenly shared."
+    }
+  ]
+}

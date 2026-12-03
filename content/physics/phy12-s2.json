@@ -1,0 +1,162 @@
+{
+  "loId": "phy12-s2",
+  "chapterId": "phy12",
+  "subsection": "2. Resonance",
+  "syllabusRef": "2.2.2, 2.2 LA",
+  "notes": [
+    {
+      "h": "The physics of resonance",
+      "b": "A small push can make a large vibration if it is timed right. Resonance is the name for this effect, and it depends on matching two frequencies.",
+      "points": [
+        "Every object that can vibrate has one or more natural frequencies: the frequencies at which it vibrates freely when disturbed once and left alone. Examples are a plucked string, a struck tuning fork, a pendulum and a glass tapped with a spoon.",
+        "Driving frequency is the frequency of a repeated push or vibrating force applied to an object from outside. The thing applying the force is called the driver.",
+        "Resonance is the observed phenomenon in which an object vibrates with a large amplitude when the driving frequency equals its natural frequency. An older wording is a transfer of energy between two bodies of the same natural frequency.",
+        "The amplitude grows because each push arrives in step with the vibration, so each push adds more energy. If the driving frequency is different, the pushes sometimes help and sometimes oppose, and the amplitude stays small.",
+        "Everyday model: pushing a child on a swing. Pushing at the swing's natural frequency, once each swing and in time, makes it go higher. Pushing at other frequencies does not.",
+        "Graph: amplitude on the vertical axis against driving frequency on the horizontal axis gives a low line with a sharp peak at the natural frequency. Diagram: label both axes and mark the natural frequency at the peak."
+      ],
+      "tip": "Resonance is not just vibration. It is a large amplitude when the driving frequency matches the natural frequency. Do not say resonance creates energy: the driver supplies the energy, and at resonance the transfer from driver to object is most efficient."
+    },
+    {
+      "h": "Damping, and resonance that helps or harms",
+      "b": "Real systems lose energy as they vibrate, and that changes how strong resonance is. Whether resonance is welcome or dangerous depends on what the vibration does.",
+      "points": [
+        "Damping is the removal of energy from a vibrating system by friction and air resistance. More damping gives a smaller, broader peak; less damping gives a taller, sharper peak.",
+        "This is why resonance is sharp in a tuning fork, which loses little energy, and weak in a car body, which loses a lot.",
+        "Resonance can be useful, when the vibration is wanted and amplified, or harmful, when the vibration damages structures.",
+        "Engineers deal with harmful resonance either by avoiding the matching frequency or by adding damping."
+      ],
+      "tip": "Natural frequency is the object's own frequency and driving frequency is the frequency of the external push. The two must be equal, or very close, for resonance. A mismatched push gives forced vibration without resonance."
+    },
+    {
+      "h": "A laboratory demonstration of resonance",
+      "b": "An experiment can show resonance directly. Describe it in three parts: the apparatus, the method and what you observe.",
+      "points": [
+        "Tuning forks: two tuning forks of the same frequency are each mounted on a hollow wooden box (a resonance box) with the open ends facing each other. Strike one fork, then stop it by touching it.",
+        "Observation: the second fork is heard sounding, because it has been driven at its natural frequency. If a small mass is clipped onto one fork to change its natural frequency, the effect disappears.",
+        "Barton's pendulums: several light pendulums of different lengths hang from one string, with one heavier driver pendulum. Swing the driver.",
+        "Observation: the light pendulum with the same length as the driver, so the same natural frequency, swings with the largest amplitude. The others swing little.",
+        "Write any demonstration as apparatus, method, observation: what is set up, what is done and what is seen.",
+        "Diagram: for the forks, draw two tuning forks on boxes facing each other, labelled driver fork, second fork and resonance box. For the pendulums, draw a horizontal string with the driver and light pendulums of different lengths, the one of equal length marked."
+      ],
+      "tip": "Marks in past papers for this experiment were for apparatus, method and observation, and accepted examples included two tuning forks on a box with the second one starting to vibrate. Say what you see at the end."
+    },
+    {
+      "h": "Researching real-life resonance",
+      "b": "The specification asks you to investigate resonance from secondary sources, which means using information others have published. The skill is to judge how far each source can be trusted.",
+      "points": [
+        "The research question: how does resonance appear in real life, when is it useful, when is it a hazard, and how reliable are the stories about it?",
+        "Kinds of source include textbooks and encyclopaedias, university and engineering sites, reports by engineering bodies and museums, news reports, video clips and social-media posts.",
+        "Judge each source by the author's expertise, the date, the evidence given, whether it can be checked against another source, and bias, such as a company selling a product or a sensational headline.",
+        "The specification asks for an evaluation of relevance, accuracy and bias.",
+        "A research write-up has this format: question, sources used and how each was judged, the key physics, the evidence for and against each example, a conclusion, and any limits, for example that a source was not independent."
+      ],
+      "tip": "Research items are judged on the quality of evidence, not on the number of examples. Two well-explained examples with evaluated sources beat a long list."
+    },
+    {
+      "h": "Resonance that is useful",
+      "b": "Many everyday and medical technologies rely on resonance on purpose. In each, a match of frequencies is what makes the effect strong.",
+      "points": [
+        "Musical instruments: the strings of a guitar or violin vibrate and drive the air inside the hollow body and the wooden body, which resonate and make the sound louder and richer. The body has its own natural frequencies.",
+        "The human ear canal acts as a tube that resonates for sounds in the middle of the range of hearing, so those sounds are heard most easily. The sensitive range is about 2 kHz to 4 kHz.",
+        "Magnetic resonance imaging (MRI): the body is placed in a strong magnetic field and pulses of radio waves are applied. Hydrogen nuclei absorb energy only at the frequency set by the field strength, which is a resonance, and the signals they give out are used to build an image.",
+        "Radio and television tuning: a receiver circuit has an adjustable natural frequency. Tuning makes it equal to the frequency of one station, so that station is picked up strongly and others are not.",
+        "These examples link to the cross-cutting themes of Technology (instruments, tuning circuits, MRI) and Health (MRI in medicine, the ear canal)."
+      ],
+      "tip": "Resonance in the ear canal is a resonance of the air in the canal, not of the ear drum alone, so do not overstate it."
+    },
+    {
+      "h": "Resonance that is a hazard, and how it is reduced",
+      "b": "When a vibration builds up where it is not wanted, it can break things. Spectacular examples are well known, but some of the stories told about them are wrong, so each needs checking.",
+      "points": [
+        "Breaking a glass with sound: a loud sound at the natural frequency of a wine glass makes it vibrate with a growing amplitude until it shatters. It needs a very loud sound close to the glass and a thin glass, and a person's voice rarely does it unaided.",
+        "Buildings and earthquakes: ground shaking has a range of frequencies, so a building with a natural frequency in that range can sway strongly. Defences are stiffer or flexible structures, base isolation and dampers, which change the natural frequency or take energy out.",
+        "Avoiding or damping resonance: shock absorbers and suspension in vehicles, soldiers breaking step on small bridges, dampers fitted to bridges and tall buildings, and rotating machines run away from their resonant speeds.",
+        "Sustainability link: engineering to protect buildings and bridges from damage is an example of the cross-cutting theme of Sustainability."
+      ],
+      "tip": "Breaking a wine glass needs a loud sound at the exact frequency of the glass. Shouting at any glass will not do it."
+    },
+    {
+      "h": "Bridge case studies: comparing sources",
+      "b": "Two bridges show why sources must be compared. One is a famous story that experts correct, and the other is a clear case where walkers drove the sway.",
+      "points": [
+        "Tacoma Narrows Bridge, a suspension bridge in Washington state, USA, opened in July 1940 and collapsed in November 1940 in a wind. Older textbooks and videos say wind resonance caused it.",
+        "The more accepted engineering explanation is aeroelastic flutter: the wind and the deck's movement feed each other, giving a self-sustaining oscillation, not a simple push at the natural frequency.",
+        "This is a popular story that experts correct, and it shows why sources must be compared.",
+        "Millennium Bridge, London, a steel pedestrian suspension bridge over the Thames, opened in June 2000 and was closed after two days because it swayed sideways.",
+        "Walkers began to step in time with the sway, which increased it. Engineers describe it as a resonance-type response driven by the walkers, who adjusted their steps. It reopened in 2002 after dampers were fitted.",
+        "The fix for the Millennium Bridge was damping rather than avoiding crowds."
+      ],
+      "tip": "Tacoma Narrows is often taught as simple wind resonance, but this is disputed, so do not state it as plain fact without the correction."
+    },
+    {
+      "h": "A claim to check: microwave ovens",
+      "b": "A widely repeated claim says microwave ovens work by resonance of water molecules. It makes a good test of how to evaluate a source.",
+      "points": [
+        "The claim is not the accepted explanation. Domestic microwave ovens use a frequency of about 2.45 GHz.",
+        "The microwaves heat food because the oscillating electric field makes water molecules rotate and transfer energy to the food as heat.",
+        "Checking the claim against a second, expert source, and noting where the two disagree, is the kind of evaluation the research task asks for."
+      ],
+      "tip": "Microwave ovens do not work because water molecules resonate at 2.45 GHz, so do not repeat this claim."
+    },
+    {
+      "h": "Writing a conclusion",
+      "b": "A research brief ends with a justified conclusion that pulls the evidence together. It should be short and based on what the sources showed.",
+      "points": [
+        "Resonance is one phenomenon: the driving frequency equals the natural frequency and the amplitude grows. It has both useful and harmful uses.",
+        "Some famous examples are retold with the wrong explanation, which is why sources are compared.",
+        "Give the cross-cutting themes: Technology (instruments, tuning circuits, MRI), Health (MRI in medicine, the ear canal) and Sustainability (engineering to protect buildings and bridges)."
+      ],
+      "tip": "For a stimulus about a bridge, building or instrument, expect parts asking what resonance is, what the data show and an evaluation. Say how you would check the source as well as what the physics says."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Natural frequency", "definition": "A frequency at which an object vibrates freely when it is disturbed once and left alone." },
+    { "term": "Driving frequency", "definition": "The frequency of a repeated push or vibrating force applied to an object from outside." },
+    { "term": "Driver", "definition": "The source of the repeated push or vibration that is applied to an object from outside." },
+    { "term": "Resonance", "definition": "The large-amplitude vibration observed when the driving frequency equals the natural frequency of vibration of an object." },
+    { "term": "Damping", "definition": "The removal of energy from a vibrating system by friction and air resistance, which makes the resonance peak smaller and broader." },
+    { "term": "Resonance box", "definition": "A hollow wooden box on which a tuning fork is mounted so that its sound is louder." },
+    { "term": "Barton's pendulums", "definition": "A set of light pendulums of different lengths hanging from one string with a heavier driver pendulum, used to show resonance." },
+    { "term": "Secondary source", "definition": "Information that others have published, such as a textbook, report or news article, which must be judged for expertise, date, evidence and bias." },
+    { "term": "Aeroelastic flutter", "definition": "A self-sustaining oscillation in which the wind and the movement of a structure feed each other, the accepted explanation for the Tacoma Narrows collapse." },
+    { "term": "Magnetic resonance imaging (MRI)", "definition": "A medical imaging method in which hydrogen nuclei in a strong magnetic field absorb radio-wave energy at one frequency, and the signals they give out build an image." },
+    { "term": "Tuning", "definition": "Adjusting the natural frequency of a receiver circuit until it equals the frequency of one station, so that station is picked up strongly." }
+  ],
+  "factCards": [
+    { "term": "Definition of resonance", "definition": "The large-amplitude vibration seen when the driving frequency equals the natural frequency. An older wording is a transfer of energy between two bodies of the same natural frequency." },
+    { "term": "Why the amplitude grows at resonance", "definition": "Each push arrives in step with the vibration, so each push adds energy and the amplitude builds up. At other driving frequencies the pushes sometimes oppose the motion." },
+    { "term": "Swing model of resonance", "definition": "Pushing a child once each swing, in time with the swing's natural frequency, makes the swing go higher. Pushing at other frequencies does not." },
+    { "term": "Resonance graph: shape", "definition": "Amplitude on the vertical axis against driving frequency on the horizontal axis: a low line with a sharp peak at the natural frequency." },
+    { "term": "Effect of damping on the resonance peak", "definition": "More damping gives a smaller, broader peak and less damping gives a taller, sharper peak, because friction and air resistance take energy out." },
+    { "term": "Demonstration: two tuning forks", "definition": "Apparatus: two identical forks on resonance boxes facing each other. Method: strike one, then stop it. Observation: the second fork sounds. Clipping a mass on one fork stops the effect." },
+    { "term": "Demonstration: Barton's pendulums", "definition": "Swing the heavier driver pendulum. The light pendulum of the same length, with the same natural frequency, swings with the largest amplitude." },
+    { "term": "How to judge a source", "definition": "Check the author's expertise, the date, the evidence, whether it can be checked against another source, and bias such as a sensational headline or a company selling a product." },
+    { "term": "Useful resonance: examples", "definition": "Musical instruments, the ear canal (about 2 kHz to 4 kHz), MRI, and radio and television tuning." },
+    { "term": "Tacoma Narrows Bridge", "definition": "Opened in July 1940 and collapsed in November 1940. Popular sources blame wind resonance, but engineering literature prefers aeroelastic flutter." },
+    { "term": "Millennium Bridge, London", "definition": "Opened in June 2000 and closed after two days because it swayed. Walkers stepped in time with the sway. It reopened in 2002 after dampers were fitted." },
+    { "term": "Ways to reduce harmful resonance", "definition": "Shock absorbers, soldiers breaking step on small bridges, dampers on bridges and tall buildings, and running rotating machines away from their resonant speeds." }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "What is meant by resonance? A child is pushed on a swing. Explain how the child can be made to swing higher with small pushes.",
+      "model": "Every object that can vibrate has a natural frequency, the frequency at which it vibrates freely when disturbed once. Resonance is the large-amplitude vibration seen when the driving frequency (the frequency of the repeated push from outside) equals the natural frequency. A swing has a natural frequency. If the pushes are given at that frequency, once each swing and in time with it, each push arrives in step with the motion and adds energy, so the amplitude builds up and the child goes higher. Pushes at other frequencies sometimes help and sometimes oppose the motion, so the swing stays low."
+    },
+    {
+      "marks": 9,
+      "prompt": "Describe an experiment you could carry out in a laboratory to demonstrate resonance. State what you would see.",
+      "model": "Apparatus: two tuning forks of the same frequency, each mounted on a hollow wooden resonance box, with the open ends of the boxes facing each other. Method: strike the first fork (the driver fork) so that it sounds, then stop it by touching it. Observation: the second fork is heard sounding, because it has been driven at its natural frequency. If a small mass is clipped onto one fork to change its natural frequency, the second fork no longer sounds. Diagram: two forks on boxes facing each other, labelled driver fork, second fork and resonance box. Alternatively, in Barton's pendulums, swing the heavier driver pendulum and the light pendulum of the same length swings with the largest amplitude."
+    },
+    {
+      "marks": 10,
+      "prompt": "A news website says a footbridge was closed because wind resonance made it sway. Describe how you would check whether this is correct, and what the physics of resonance says about why a bridge could sway.",
+      "model": "Resonance is a large-amplitude vibration that occurs when the driving frequency equals the natural frequency. Each push arrives in step with the vibration, so energy builds up and the bridge could sway. To check the claim I would compare it with other sources. I would judge each by the author's expertise, the date, the evidence given and whether it can be checked against another source, and look for bias such as a sensational headline. Sources can disagree. Older sources say wind resonance caused the Tacoma Narrows Bridge collapse, but engineering literature prefers aeroelastic flutter. For the Millennium Bridge in London, walkers stepped in time with the sway, which is a resonance-type response, and dampers fixed it. Conclusion: resonance has useful and harmful uses, and famous examples are sometimes retold with the wrong explanation, which is why sources are compared."
+    },
+    {
+      "marks": 6,
+      "prompt": "Give two uses of resonance and one place where it must be avoided or reduced, and say how it is reduced.",
+      "model": "Use 1: musical instruments. The strings of a guitar or violin drive the air inside the hollow body and the wooden body, which resonate and make the sound louder and richer. Use 2: radio and television tuning. A receiver circuit has an adjustable natural frequency, so tuning makes it equal to the frequency of one station and that station is picked up strongly. (MRI or the ear canal are alternatives.) Hazard: a building in an earthquake. Ground shaking has a range of frequencies, so a building with a natural frequency in that range can sway strongly. It is reduced by adding dampers or base isolation, which take energy out or change the natural frequency, because damping makes the resonance peak smaller and broader."
+    }
+  ]
+}

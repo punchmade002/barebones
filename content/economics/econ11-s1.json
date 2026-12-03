@@ -1,0 +1,269 @@
+{
+  "loId": "econ11-s1",
+  "chapterId": "econ11",
+  "subsection": "1. The circular flow of income",
+  "syllabusRef": "4.1.1",
+  "notes": [
+    {
+      "h": "The circular flow of income as a model",
+      "b": "The circular flow of income is a picture of how money, goods and resources move round an economy. Economists use it because it shows, in one diagram, why spending in one place becomes income in another.",
+      "points": [
+        "A model is a simplification of the real economy. It leaves out detail so that the main relationships stand out, which is why the circular flow shows sectors as single boxes rather than millions of people and firms.",
+        "There are two kinds of flow. Real flows are factors of production (labour, land, capital, enterprise) going to firms and goods and services going to households. Money flows are incomes going to households and spending going to firms.",
+        "The notes and diagram draw the money flows and name the real flows. The two kinds run in opposite directions, so each real flow is paid for by a money flow.",
+        "The flow is circular because one person's spending is another person's income. What households spend, firms receive, and what firms pay out as wages, rent, interest and profit, households receive.",
+        "National income is the total flow of income in the economy over a period, usually a year. In equilibrium (a stable position) it stays the same from one period to the next."
+      ],
+      "tip": "Do not teach GDP, GNP or GNI inside a circular flow answer. Use the term national income, and keep the national income measures for the question that asks for them."
+    },
+    {
+      "h": "The two-sector model: households and firms",
+      "b": "The simplest version has only two sectors, households and firms. It is useful because it shows the basic loop before any leakages or injections are added.",
+      "points": [
+        "Households supply factors of production (labour, land, capital, enterprise) to firms. In return firms pay factor incomes: wages for labour, rent for land, interest for capital and profit for enterprise.",
+        "Households spend that income on goods and services produced by firms. This is consumption expenditure (C). Firms' receipts from these sales are what pay the factor incomes, which completes the circle.",
+        "In this simplest model all income is spent, so nothing leaks out and nothing is added. The flow is therefore constant, with income equal to output and equal to expenditure.",
+        "Income, output and expenditure are the same flow measured at three points: income when it reaches households, output when firms produce, and expenditure when households buy."
+      ]
+    },
+    {
+      "h": "Adding the financial sector, government and the foreign sector",
+      "b": "Real households do not spend all their income, and real firms do not sell only to Irish households. Three more sectors are added one at a time, so that each new flow is clear.",
+      "points": [
+        "Financial sector (banks and other financial institutions): households do not spend all their income. The part they save goes into the financial sector, which lends it to firms for investment.",
+        "Government collects taxes from households and firms. It spends on public services, salaries, social welfare and capital projects.",
+        "Foreign sector (the rest of the world): Irish residents buy imports from abroad, and foreign residents and firms buy Irish exports.",
+        "An economy with a foreign sector is an open economy, and one without is a closed economy. Ireland is a small open economy: trade is large relative to the size of the economy, so what happens abroad strongly affects Irish national income.",
+        "Draw the model in stages: two sectors, then the financial sector, then government, then the foreign sector. Adding one sector at a time makes each new flow easy to label."
+      ]
+    },
+    {
+      "h": "Leakages",
+      "b": "A leakage takes income out of the circular flow, so less is spent on Irish goods and services in the next round. There are three leakages, and they are written as S, T and M.",
+      "points": [
+        "A leakage (also called a withdrawal) is income taken out of the circular flow because it is not spent on domestically produced goods and services in the next round. Use the word leakage, as the SEC papers do.",
+        "Savings (S) is income not spent. It goes into the financial sector, so it does not return to firms as spending in that round.",
+        "Taxes (T) is income paid to government, such as income tax and VAT. Households and firms cannot spend money they have paid in tax.",
+        "Imports (M) is spending on goods and services produced abroad. The money flows to the foreign sector instead of to Irish firms, even though the goods arrive in Ireland.",
+        "The leakages are S + T + M."
+      ],
+      "tip": "Imports are a leakage even though goods arrive in the country, because the money leaves the flow. Say this when you justify imports as a leakage."
+    },
+    {
+      "h": "Injections",
+      "b": "An injection adds money to the circular flow from outside the household-to-firm spending loop. There are three injections, set out as I, G and X.",
+      "points": [
+        "An injection is money added to the circular flow from outside the household-to-firm spending loop. Consumption is not an injection, because it is the household spending already inside the loop.",
+        "Investment (I) is spending by firms on capital goods such as machinery and buildings. It includes foreign direct investment into Ireland and spending on new housing, and it is financed by savings and borrowing.",
+        "Government spending (G) covers public sector pay, social welfare, public services and capital spending. A rise in G, such as a one-off payment to welfare recipients, is an increase in an injection.",
+        "Exports (X) is foreign residents' spending on goods and services produced in Ireland. They are an injection even though the goods leave the country, because the money enters the flow.",
+        "The injections are I + G + X.",
+        "Classify with care. Saving is a leakage and investment is an injection. Saving is not an injection when banks lend it on: it becomes investment only when a firm spends it."
+      ],
+      "tip": "Do not call saving an injection because banks lend it on. Do not call both a rise in taxes and a rise in government spending government money: taxes are a leakage and government spending is an injection."
+    },
+    {
+      "h": "Equilibrium and imbalance",
+      "b": "National income is stable only when the money leaving the flow equals the money entering it. When the two totals differ, national income moves until they match again.",
+      "points": [
+        "National income is in equilibrium (stable) when leakages equal injections: S + T + M = I + G + X.",
+        "Sample data: leakages are savings €20bn + taxes €30bn + imports €40bn = €90bn. Injections are investment €25bn + government spending €30bn + exports €35bn = €90bn. Equilibrium.",
+        "If injections are greater than leakages, more money enters the flow than leaves it, aggregate demand (total spending) rises and national income rises. Example causes are a rise in exports, government spending or FDI.",
+        "Sample data: exports rise by €10bn, so injections are €100bn against leakages of €90bn. National income rises until leakages again equal injections.",
+        "If leakages are greater than injections, more money leaves the flow than enters it, so aggregate demand falls and national income falls. Example causes are a rise in imports, savings or taxes.",
+        "Sample data: savings rise by €5bn with injections unchanged. Leakages are €95bn against injections of €90bn, so national income falls.",
+        "National income settles at a new equilibrium when leakages and injections are equal again. Individual items need not match one by one: saving may exceed investment, or imports may exceed exports. Only the totals must match.",
+        "Because of the multiplier, the change in national income is larger than the change in the injection or leakage. There is more on this in The multiplier."
+      ],
+      "tip": "Do not say leakages must equal injections in every period: equality is the condition for equilibrium, and an imbalance moves national income. Name the item as an injection or leakage, say which total is bigger, then say whether national income rises or falls."
+    },
+    {
+      "h": "Why Ireland is sensitive to trade",
+      "b": "Ireland's exports and imports are both large relative to its national income. This makes the open-economy parts of the model especially important for Irish answers.",
+      "points": [
+        "Exports and imports are large relative to national income, so changes in them have a large effect. A fall in demand in an export market cuts an injection sharply.",
+        "Some injections add leakages as well. For example, imports rise when national income rises, so part of any gain leaks abroad.",
+        "Ireland is a small open economy, so a rise in exports larger than a rise in imports is expansionary, while imports are a leakage with a negative multiplier effect on income.",
+        "Factors influencing the level of imports in Ireland are the level of national income and consumer preferences."
+      ],
+      "tip": "Use exports as an injection that raises national income through the multiplier, and imports as a leakage. Link every explanation to aggregate demand."
+    },
+    {
+      "h": "Drawing the circular flow diagram",
+      "b": "Questions give the diagram with numbered gaps and ask for the missing labels, or ask for a fully labelled diagram of an open economy. A clear layout makes every label easy to place.",
+      "points": [
+        "Draw boxes for Households and Firms in the middle, with the Financial sector, Government and the Foreign sector (Rest of the world) around them. Mark each flow with an arrow and a label.",
+        "Inside the loop, factor incomes (wages, rent, interest, profit) flow from firms to households, and consumption expenditure flows from households to firms.",
+        "Leakage arrows leave the loop: Savings (S) from households to the financial sector, Taxes (T) from households and firms to government, and Imports (M) from households and firms to the foreign sector.",
+        "Injection arrows enter the loop: Investment (I) from the financial sector to firms, Government spending (G) from government to households and firms, and Exports (X) from the foreign sector to firms.",
+        "Label the box Foreign sector / Rest of the world, and give the totals: Leakages S + T + M and Injections I + G + X.",
+        "Diagram: boxes for Households, Firms, Financial sector, Government, Foreign sector. Inside the loop: factor incomes, consumption expenditure. Out: S, T, M. In: I, G, X. Totals: S + T + M, I + G + X."
+      ],
+      "tip": "Typical gaps to fill are expenditure on goods and services, savings, the foreign sector and exports. Label every arrow, and show leakages leaving and injections entering."
+    },
+    {
+      "h": "Limits of the model",
+      "b": "A model is useful because it is simple, and that same simplicity is its weakness. Knowing what the circular flow leaves out lets you judge how far to trust it.",
+      "points": [
+        "It is a simplification. It does not show the size of the flows or the time they take, and it treats each sector as one unit.",
+        "It does not show prices, so it cannot show inflation. It also does not show how income is shared between rich and poor.",
+        "Government transfers such as social welfare flow from government to households but are not production. The model counts government spending as an injection and taxes as a leakage without netting them off.",
+        "It shows balance on paper, but real economies are rarely exactly in equilibrium. The model explains the direction of change, not its exact size."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Circular flow of income",
+      "definition": "A model of how money, goods, services and factors of production move between the sectors of an economy."
+    },
+    {
+      "term": "Model",
+      "definition": "A simplification of the real economy that leaves out detail so the main relationships stand out."
+    },
+    {
+      "term": "Real flow",
+      "definition": "The movement of factors of production to firms and of goods and services to households."
+    },
+    {
+      "term": "Money flow",
+      "definition": "The movement of incomes to households and of spending to firms."
+    },
+    {
+      "term": "National income",
+      "definition": "The total flow of income in the economy over a period, usually a year."
+    },
+    {
+      "term": "Consumption expenditure (C)",
+      "definition": "Household spending on goods and services produced by firms."
+    },
+    {
+      "term": "Factor incomes",
+      "definition": "The payments firms make for factors of production: wages, rent, interest and profit."
+    },
+    {
+      "term": "Financial sector",
+      "definition": "Banks and other financial institutions that take in savings and lend them to firms for investment."
+    },
+    {
+      "term": "Open economy",
+      "definition": "An economy with a foreign sector, one that trades with the rest of the world."
+    },
+    {
+      "term": "Closed economy",
+      "definition": "An economy with no foreign sector."
+    },
+    {
+      "term": "Small open economy",
+      "definition": "An economy, such as Ireland's, where trade is large relative to its size, so events abroad strongly affect national income."
+    },
+    {
+      "term": "Leakage (withdrawal)",
+      "definition": "Income taken out of the circular flow because it is not spent on domestically produced goods and services in the next round."
+    },
+    {
+      "term": "Savings (S)",
+      "definition": "Income not spent, which goes into the financial sector."
+    },
+    {
+      "term": "Taxes (T)",
+      "definition": "Income paid to government, which households and firms cannot then spend."
+    },
+    {
+      "term": "Imports (M)",
+      "definition": "Spending on goods and services produced abroad, which flows to the foreign sector."
+    },
+    {
+      "term": "Injection",
+      "definition": "Money added to the circular flow from outside the household-to-firm spending loop."
+    },
+    {
+      "term": "Investment (I)",
+      "definition": "Spending by firms on capital goods such as machinery and buildings, including foreign direct investment into Ireland."
+    },
+    {
+      "term": "Government spending (G)",
+      "definition": "Public sector pay, social welfare, public services and capital spending."
+    },
+    {
+      "term": "Exports (X)",
+      "definition": "Foreign residents' spending on goods and services produced in Ireland."
+    },
+    {
+      "term": "Equilibrium",
+      "definition": "A stable position in which leakages equal injections and national income does not change."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Equilibrium condition for national income",
+      "definition": "S + T + M = I + G + X: leakages equal injections."
+    },
+    {
+      "term": "The three leakages",
+      "definition": "Savings (S), taxes (T) and imports (M): S + T + M."
+    },
+    {
+      "term": "The three injections",
+      "definition": "Investment (I), government spending (G) and exports (X): I + G + X."
+    },
+    {
+      "term": "What happens if injections exceed leakages?",
+      "definition": "More money enters than leaves, so aggregate demand and national income rise until leakages again equal injections. The rise is a multiple of the extra injection."
+    },
+    {
+      "term": "What happens if leakages exceed injections?",
+      "definition": "More money leaves than enters, so aggregate demand and national income fall until the totals match again."
+    },
+    {
+      "term": "Why is saving a leakage but investment an injection?",
+      "definition": "Saving takes income out of spending. Investment adds firms' spending on capital goods. Bank lending becomes investment only when a firm spends it."
+    },
+    {
+      "term": "Why are exports an injection and imports a leakage?",
+      "definition": "Exports bring foreign spending into the Irish flow. Imports send Irish spending abroad, even though the goods arrive here."
+    },
+    {
+      "term": "Labels on the inside of the loop",
+      "definition": "Factor incomes (wages, rent, interest, profit) from firms to households, and consumption expenditure from households to firms."
+    },
+    {
+      "term": "Four limits of the circular flow model",
+      "definition": "It does not show the size or timing of flows, prices or inflation, or the distribution of income. It also shows balance on paper that real economies rarely reach."
+    },
+    {
+      "term": "Two factors influencing the level of imports in Ireland",
+      "definition": "The level of national income and consumer preferences."
+    },
+    {
+      "term": "Why is Ireland's national income sensitive to trade?",
+      "definition": "Exports and imports are large relative to national income, so changes abroad have a large effect on Irish injections and leakages."
+    },
+    {
+      "term": "Order for drawing the full model",
+      "definition": "Two sectors, then the financial sector, then government, then the foreign sector."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Sketch the circular flow for an economy with a government sector and a foreign sector, and label the three leakages and the three injections.",
+      "model": "Draw boxes for Households and Firms in the middle, with the Financial sector, Government and the Foreign sector (Rest of the world) around them. Inside the loop, show factor incomes (wages, rent, interest, profit) flowing from firms to households and consumption expenditure flowing from households to firms. Show leakages leaving the loop: savings (S) from households to the financial sector, taxes (T) from households and firms to government, and imports (M) from households and firms to the foreign sector. Show injections entering the loop: investment (I) from the financial sector to firms, government spending (G) from government to households and firms, and exports (X) from the foreign sector to firms. Label the totals: leakages S + T + M and injections I + G + X."
+    },
+    {
+      "marks": 6,
+      "prompt": "State whether each of the following is an injection or a leakage and give a reason: (i) the government builds a new school; (ii) households pay more income tax; (iii) Irish people buy more foreign holidays.",
+      "model": "(i) An injection. It is government spending (G), which adds money to the flow from outside the household-to-firm loop. (ii) A leakage. Taxes (T) are income paid to government, so households cannot spend it on Irish goods and services. (iii) A leakage. Foreign holidays are imports (M), so the spending flows to the foreign sector instead of to Irish firms."
+    },
+    {
+      "marks": 8,
+      "prompt": "Sample data: leakages are €90bn and injections are €100bn. Explain what happens to national income and why.",
+      "model": "National income is in equilibrium only when leakages equal injections. Here injections exceed leakages by €10bn, so more money enters the circular flow than leaves it. Aggregate demand rises, so national income rises. National income keeps rising until leakages have risen to equal injections, and it settles at the new equilibrium when the two totals are equal again. Because of the multiplier, the final rise in national income is a multiple of the €10bn, so it is larger than the €10bn gap."
+    },
+    {
+      "marks": 4,
+      "prompt": "Explain why Ireland's national income is sensitive to changes in international trade.",
+      "model": "Ireland is a small open economy: trade is large relative to the size of the economy, so what happens abroad strongly affects Irish national income. Exports are an injection and imports are a leakage, and both are large relative to national income. A fall in demand in an export market therefore cuts an injection sharply and lowers national income, while a rise in imports as incomes grow adds to leakages."
+    }
+  ]
+}

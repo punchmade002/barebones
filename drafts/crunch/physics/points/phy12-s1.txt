@@ -1,0 +1,148 @@
+TARGET phy12-s1: 1. Travelling waves and their characteristics
+[phy12-s1.0.b] Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A wave is a way of thinking about a disturbance that moves from place to place while the material it moves through stays where it is.
+[phy12-s1.0.0] A wave is a model for a disturbance (a vibration or oscillation) that travels from one place to another. Each particle of the medium (the material the wave moves through) only vibrates about its rest position, while the disturbance moves on.
+[phy12-s1.0.1] A travelling wave transfers energy from the source to other places without transferring matter. This is the key idea of the whole chapter.
+[phy12-s1.0.2] Evidence: a floating cork or duck on water bobs up and down and stays in about the same place as the ripples pass. In a Mexican wave in a stadium, people move up and down but nobody travels round the stadium.
+[phy12-s1.0.3] A wave is started by a vibrating source, such as a hand shaking a rope, a vibrating tuning fork or a vibrating charge (an electric charge that is shaken back and forth).
+[phy12-s1.0.4] Waves model many things: sound, light, water ripples, waves on a rope or spring, seismic waves (waves from earthquakes) and radio waves. The model lets us make predictions about speed, wavelength and behaviour, in words, diagrams and equations.
+[phy12-s1.1.b] Waves fall into two families depending on whether they need something to travel through. Knowing which family a wave belongs to tells you whether it can cross empty space.
+[phy12-s1.1.0] A mechanical wave needs a material medium (a solid, liquid or gas) to travel through, because the disturbance is passed on from particle to particle. Examples are sound, waves on a rope or spring, water ripples and seismic waves.
+[phy12-s1.1.1] An electromagnetic wave needs no medium and can travel through a vacuum (empty space). It is a disturbance of electric and magnetic fields. Examples are light, radio waves, microwaves and X-rays.
+[phy12-s1.1.2] All electromagnetic waves travel at the same speed in a vacuum. This speed is called c.
+[phy12-s1.1.3] Evidence for the difference: sound cannot cross a vacuum, but light from the Sun and stars reaches us across the vacuum of space.
+[phy12-s1.1.4] Radiation is energy transferred by electromagnetic waves, which need no medium. Sunlight is the example: it reaches the Earth through space.
+[phy12-s1.2.b] Waves also differ in the direction the vibration takes compared with the direction the wave travels. This one comparison sorts every wave into a transverse or a longitudinal type.
+[phy12-s1.2.0] In a transverse wave, the vibration of the particles or fields is at right angles (perpendicular) to the direction in which the wave travels. Examples are waves on a stretched rope, and light and all other electromagnetic waves.
+[phy12-s1.2.1] In a longitudinal wave, the vibration of the particles is parallel to the direction in which the wave travels. Examples are sound and a pushed-and-pulled spring (a slinky).
+[phy12-s1.2.2] A transverse wave is a series of crests (the high points) and troughs (the low points). A longitudinal wave is a series of compressions (particles close together, high pressure) and rarefactions (particles spread apart, low pressure).
+[phy12-s1.2.3] A longitudinal wave always needs a medium. A transverse wave may be mechanical, like a wave on a rope, or electromagnetic, like light.
+[phy12-s1.2.4] Only transverse waves can be polarised (have their vibrations restricted to one plane). This is why the difference matters when you study wave behaviour.
+[phy12-s1.2.5] Optional example: earthquake waves include P waves, which are longitudinal, and S waves, which are transverse.
+[phy12-s1.2.6] Diagram: draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vibration at 90° to direction of travel. In the other, a push-pull gives compressions and rarefactions, with both directions parallel.
+[phy12-s1.3.b] To compare waves, physicists use a small set of measurable quantities. Each has a precise definition and an SI unit, and the definitions are often asked for in exams.
+[phy12-s1.3.0] Rest position (equilibrium position) is where a particle sits when no wave passes. Displacement (s or y) is how far a particle is from its rest position at an instant, in a stated direction: positive above, negative below. Unit m.
+[phy12-s1.3.1] A crest is the point of maximum positive displacement and a trough is the point of maximum negative displacement. These apply to transverse waves.
+[phy12-s1.3.2] Amplitude (A) is the maximum displacement from the rest position. Unit m. It is measured from the rest line to a crest or to a trough, not from crest to trough.
+[phy12-s1.3.3] Wavelength (λ) is the distance between two consecutive crests or two consecutive troughs, or between any two successive points in phase (moving the same way together). Unit m. For a longitudinal wave, it is the distance between two consecutive compressions.
+[phy12-s1.3.4] Time period (T) is the time for one complete wave, one full vibration, to pass a point. Unit s.
+[phy12-s1.3.5] Frequency (f) is the number of complete waves (vibrations) passing a point per second. Unit hertz (Hz), where 1 Hz is 1 wave per second, which is 1 s⁻¹.
+[phy12-s1.3.6] Velocity or speed (v) of the wave is the distance the wave travels per second. Unit m s⁻¹. This is not the speed of a vibrating particle, because each particle only vibrates about its rest position.
+[phy12-s1.3.7] Diagram: a smooth sine curve on a rest line, labelled with crest, trough, rest position, amplitude (rest line to crest), wavelength (crest to next crest) and the direction of travel.
+[phy12-s1.4.b] One wave can be drawn in two different ways, and the two graphs look alike but tell you different things. Knowing which axis is which is how you read the right quantity.
+[phy12-s1.4.0] A displacement–distance graph is a snapshot of the whole wave at one instant. The horizontal axis is distance along the wave (m), so the wavelength is read off it.
+[phy12-s1.4.1] A displacement–time graph follows one particle over time. The horizontal axis is time (s), so the time period is read off it.
+[phy12-s1.4.2] Both graphs have displacement (m) on the vertical axis and both show the same amplitude.
+[phy12-s1.4.3] Reading a wavelength from a time axis is wrong, because a time axis measures seconds, not metres. Always check the label on the horizontal axis first.
+[phy12-s1.4.4] Diagram: the two graphs side by side, with axes labelled Distance (m) or Time (s) and Displacement (m). Mark λ on the first graph and T on the second.
+[phy12-s1.5.b] Frequency, period, wavelength and speed are linked by short equations.
+[phy12-s1.5.0] Frequency and period are inverses: T = 1/f, and f = 1/T. T is in s and f in Hz, so a higher frequency means a shorter time period.
+[phy12-s1.5.1] Sample data: f = 50 Hz gives T = 1/50 = 0.020 s, and T = 0.25 s gives f = 1/0.25 = 4.0 Hz.
+[phy12-s1.5.2] The wave equation is v = fλ, with v in m s⁻¹, f in Hz and λ in m. It holds because in one period T the wave moves forward one wavelength, so v = λ/T = fλ.
+[phy12-s1.5.3] For electromagnetic waves in a vacuum the same equation is written c = fλ, where c is the speed of light.
+[phy12-s1.5.4] Rearrangements are λ = v/f and f = v/λ. Use SI units: convert MHz (× 10⁶), GHz (× 10⁹), km, cm and nm (× 10⁻⁹) to Hz and m before substituting.
+[phy12-s1.6.b] With the equations you can find any one of these quantities from the others, and the speed depends on the medium.
+[phy12-s1.6.0] Sample data, rope wave: f = 2.0 Hz and λ = 0.60 m give v = 2.0 × 0.60 = 1.2 m s⁻¹.
+[phy12-s1.6.1] Sample data, sound: take the speed of sound in air as 340 m s⁻¹. A note of 512 Hz has λ = 340/512 = 0.66 m, and a note of 340 Hz has λ = 1.0 m.
+[phy12-s1.6.2] Speed of light in a vacuum: c = 2.998 × 10⁸ m s⁻¹ in the Formulae and Tables booklet, though calculations often use 3.0 × 10⁸ m s⁻¹. Sample data: a 100 MHz radio wave has λ = 3.0 × 10⁸ / 1.0 × 10⁸ = 3.0 m.
+[phy12-s1.6.3] When the source fixes the frequency and the medium changes, the speed and wavelength change together but the frequency does not. Sample data: a 10 Hz wave at 5.0 m s⁻¹ has λ = 0.50 m, and at 3.0 m s⁻¹ has λ = 0.30 m.
+[phy12-s1.7.b] A wave is mainly a way of moving energy, so it matters how much it carries. The amount depends on how large the vibration is.
+[phy12-s1.7.0] The larger the amplitude, the more energy the wave carries, because a bigger vibration at the source puts in more energy.
+[phy12-s1.7.1] Everyday links: a sound wave of larger amplitude is heard as louder, a light wave of larger amplitude is brighter, and a bigger ocean wave carries more energy. Pitch is linked to frequency, not amplitude.
+[phy12-s1.7.2] At a fixed frequency, the energy carried is proportional to the square of the amplitude, E ∝ A². Doubling the amplitude gives four times the energy and tripling it gives nine times. This result is not printed in the Formulae and Tables booklet.
+[phy12-s1.7.3] Sample data: amplitude 2.0 cm to 4.0 cm gives energy × 4, and amplitude 1.0 cm to 3.0 cm gives energy × 9.
+[phy12-s1.7.4] Changing the amplitude does not change the frequency or the wavelength of the wave.
+[phy12-s1.7.5] As a wave spreads out or is absorbed by the medium, its amplitude falls, and so does the energy it carries per unit area. The frequency stays the same.
+[phy12-s1.8.b] The wave model is useful because it turns a picture into numbers. You can read a graph, calculate, and predict what a wave will do.
+[phy12-s1.8.0] Given a wave graph, read off the amplitude, the wavelength or the period, then calculate the frequency and the speed. This lets you describe and compare waves.
+[phy12-s1.8.1] To model means to make justified predictions, describe phenomena and solve problems using words, diagrams, numbers, graphs and equations. A wave graph with its equation does all of these.
+[phy12-s1.8.2] Radio, television and mobile signals are electromagnetic waves, so the wave model supports technology.
+[phy12-s1.8.3] Ultrasound scanning in medicine uses mechanical waves, so the wave model also supports health.
+[phy12-s1.8.4] Ocean waves carry energy that can be used for power, which links the model to sustainability.
+
+CANDIDATES phy2-s1: 1. Describing motion and motion graphs
+[phy2-s1.0.b] Physics begins by simplifying. To describe how something moves, we picture it as a single point travelling along one straight line, and then ask only where it is and how that changes with time.
+[phy2-s1.0.0] In the particle model the object is treated as a single point, so its size and spin are ignored. Only its position, and how that position changes with time, matter. This is the "model" the specification asks you to use.
+[phy2-s1.0.1] Motion in a straight line is motion in one dimension. Choose a fixed starting point, called the origin, and choose which way along the line is positive.
+[phy2-s1.0.2] Positions on one side of the origin are then positive and positions on the other side are negative. Direction is shown by a plus or minus sign, so no arrows are needed.
+[phy2-s1.0.3] Four quantities are enough to describe this motion: displacement, velocity, acceleration and time. Each is defined from the one before it, as the next blocks show.
+[phy2-s1.1.b] Displacement and distance both measure "how far", but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.
+[phy2-s1.1.0] Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).
+[phy2-s1.1.1] In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.
+[phy2-s1.1.2] Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.
+[phy2-s1.1.3] This is why a round trip can have zero displacement but a large distance: you end up where you began, yet you have still travelled.
+[phy2-s1.1.4] Time interval (Δt) is the time taken for a change. Its SI unit is the second (s). The symbol Δ means "change in", which is the final value minus the initial value.
+[phy2-s1.1.5] Change in displacement is Δs = s_final − s_initial. A negative Δs means the object moved in the negative direction.
+[phy2-s1.2.b] Velocity tells you how fast an object's position is changing and in which direction. Speed is the same idea with the direction thrown away, so the two must be kept apart.
+[phy2-s1.2.0] Velocity is the rate of change of displacement: v = Δs/Δt. Its SI unit is m s⁻¹ (metres per second).
+[phy2-s1.2.1] Velocity has a direction, shown by a sign in one dimension. A negative velocity means motion in the negative direction.
+[phy2-s1.2.2] Speed is distance travelled per unit time. It has no direction and is never negative. Average speed = total distance ÷ total time.
+[phy2-s1.2.3] Average velocity = total displacement ÷ total time. For a return trip it is zero, even though the average speed is not.
+[phy2-s1.2.4] Worked example (sample data): a runner goes 400 m along a straight track and back to the start in 100 s. Average speed = 800 m ÷ 100 s = 8 m s⁻¹. Average velocity = 0 ÷ 100 s = 0 m s⁻¹.
+[phy2-s1.2.5] Instantaneous speed is the size (magnitude) of the instantaneous velocity. Average speed is not the magnitude of the average velocity, as the runner shows: zero average velocity, non-zero average speed.
+[phy2-s1.2.6] Constant (uniform) velocity means displacement changes by equal amounts in equal times, in a straight line. The object keeps the same speed and the same direction throughout. For this case v = Δs/Δt rearranges to s = vt.
+[phy2-s1.3.b] In real motion the velocity usually changes. The formula v = Δs/Δt still works, but it then gives an average, and the size of the time interval decides how well it describes one moment.
+[phy2-s1.3.0] When velocity varies, v = Δs/Δt gives the average velocity over the interval Δt.
+[phy2-s1.3.1] The smaller the interval, the closer this average gets to the velocity at one instant, called the instantaneous velocity. A speedometer reading is (close to) an instantaneous speed.
+[phy2-s1.3.2] Speeds are often given in km h⁻¹, but formulas need SI units (m and s). Since 1 km h⁻¹ = 1000 m ÷ 3600 s = (1/3.6) m s⁻¹, divide by 3.6 to go from km h⁻¹ to m s⁻¹ and multiply by 3.6 to go back.
+[phy2-s1.3.3] Sample data: 36 km h⁻¹ = 10 m s⁻¹; 72 km h⁻¹ = 20 m s⁻¹; 90 km h⁻¹ = 25 m s⁻¹.
+[phy2-s1.3.4] Convert km, minutes and hours to metres and seconds before substituting in a formula, because Δt in the denominator must be a time in seconds.
+[phy2-s1.4.b] Acceleration measures how quickly velocity changes. Because velocity has a direction, acceleration has one too, and the signs of velocity and acceleration together tell you whether an object is speeding up or slowing down.
+[phy2-s1.4.0] Acceleration is the rate of change of velocity: a = Δv/Δt, where Δv = v_final − v_initial. Its SI unit is m s⁻², which means the velocity changes by that many m s⁻¹ every second.
+[phy2-s1.4.1] Acceleration needs a direction, shown by a sign in one dimension. It is positive if the velocity is increasing in the positive direction.
+[phy2-s1.4.2] Velocity and acceleration in the same direction (the same sign) mean the object is speeding up. In opposite directions (opposite signs) it is slowing down.
+[phy2-s1.4.3] Deceleration is the everyday word for slowing down: an acceleration opposite to the velocity. When the motion is in the positive direction, that is a negative acceleration.
+[phy2-s1.4.4] A negative acceleration does not always mean slowing down. An object moving in the negative direction with a negative acceleration speeds up, because the two signs agree.
+[phy2-s1.4.5] Constant (uniform) acceleration means the velocity changes by equal amounts in equal times: a = 2 m s⁻² means the velocity goes up by 2 m s⁻¹ every second. Zero acceleration means constant velocity, including zero velocity (at rest).
+[phy2-s1.4.6] An object at rest for an instant can still be accelerating. A ball at the top of its flight has v = 0 for an instant, but its velocity is still changing.
+[phy2-s1.4.7] Worked example (sample data): a car moving east at 20 m s⁻¹ brakes to rest in 8 s. Taking east as positive, a = (0 − 20)/8 = −2.5 m s⁻², which is 2.5 m s⁻² west, a deceleration.
+[phy2-s1.5.b] Displacement, velocity, acceleration and time form a chain: each quantity is the rate of change of the one before it. A short table keeps them straight.
+[phy2-s1.5.0] Displacement is measured in metres (m), and time in seconds (s).
+[phy2-s1.5.1] Velocity is measured in m s⁻¹ and is defined from displacement: v = Δs/Δt.
+[phy2-s1.5.2] Acceleration is measured in m s⁻² and is defined from velocity: a = Δv/Δt.
+[phy2-s1.5.3] Worked example (sample data): a car speeds up from 4 m s⁻¹ to 16 m s⁻¹ in 6 s, heading east. a = (16 − 4)/6 = 2 m s⁻² east.
+[phy2-s1.6.b] A graph turns motion into a picture. On a displacement–time graph the steepness of the line tells you the velocity, so you can read a whole journey from its shape.
+[phy2-s1.6.0] Time (s) goes on the horizontal axis and displacement (m) on the vertical axis.
+[phy2-s1.6.1] The gradient (slope) of the graph is the velocity: gradient = Δs/Δt = v.
+[phy2-s1.6.2] A horizontal line means at rest (zero velocity). A straight sloping line means constant velocity, and a steeper line means a higher speed.
+[phy2-s1.6.3] A line sloping downwards has a negative gradient, so the object is moving in the negative direction.
+[phy2-s1.6.4] A curve means the gradient, and so the velocity, is changing, which is acceleration. A curve getting steeper means speeding up; one getting flatter means slowing down (for motion in the positive direction).
+[phy2-s1.6.5] Uniform acceleration from rest gives a curve that bends upwards, a parabola.
+[phy2-s1.6.6] The velocity at one instant is the gradient of the tangent to the curve at that point. Draw a straight line touching the curve there and find its Δs/Δt using a large triangle.
+[phy2-s1.6.7] Worked example (sample data): a straight line from (0 s, 0 m) to (8 s, 20 m) has gradient 20/8 = 2.5 m s⁻¹.
+[phy2-s1.7.b] A few more features of s–t graphs are easy to misread, so it pays to know what the line cannot show as well as what it can.
+[phy2-s1.7.0] The graph returns to s = 0 when the object is back at its starting point. Where it crosses the time axis the displacement is zero, which is not the same as being at rest.
+[phy2-s1.7.1] A displacement–time graph can never have two values of s at the same time, because an object cannot be in two places at once.
+[phy2-s1.7.2] It shows motion along one line only, so it cannot show direction of travel in two dimensions.
+[phy2-s1.7.3] The area under a displacement–time graph has no use in this course.
+[phy2-s1.7.4] Diagram: three small s–t graphs side by side. (a) horizontal line, "at rest"; (b) straight rising line, "constant velocity"; (c) curve steepening, "accelerating". Label the axes "Time (s)" and "Displacement (m)".
+[phy2-s1.8.b] A velocity–time graph gives two things at once. Its gradient is the acceleration, and the area between the line and the time axis is the displacement.
+[phy2-s1.8.0] Time (s) goes on the horizontal axis and velocity (m s⁻¹) on the vertical axis.
+[phy2-s1.8.1] The gradient is the acceleration: gradient = Δv/Δt = a.
+[phy2-s1.8.2] A horizontal line means constant velocity (zero acceleration). A straight sloping line means constant acceleration, and a line along the time axis means at rest.
+[phy2-s1.8.3] A line sloping up in the positive region means speeding up. A line sloping down towards the time axis means slowing down (deceleration). A curve means the acceleration is changing.
+[phy2-s1.8.4] The area between the graph and the time axis is the displacement: area = Σ v Δt, where velocity × time has the unit m.
+[phy2-s1.8.5] Area above the time axis is displacement in the positive direction, and area below it is displacement in the negative direction. So displacement = (area above) − (area below), while total distance is the sum of all the areas counted as positive.
+[phy2-s1.9.b] To use the area under a velocity–time graph you break it into simple shapes. A line that crosses the time axis shows the object turning round.
+[phy2-s1.9.0] Rectangle: base × height, for constant velocity.
+[phy2-s1.9.1] Triangle: ½ × base × height, for uniform acceleration from rest or to rest.
+[phy2-s1.9.2] Trapezium: ½ × (sum of the parallel sides) × width, when the graph slopes between two non-zero values.
+[phy2-s1.9.3] For a curve, count the squares on the graph paper and multiply by the value of one square.
+[phy2-s1.9.4] A graph that crosses the time axis shows the velocity changing direction, so the object turns round. The gradient can keep the same sign on both sides: a ball thrown up has constant gradient −g while its velocity goes from positive through zero to negative.
+[phy2-s1.9.5] Worked example (sample data): a straight line from (0 s, +10 m s⁻¹) to (4 s, −10 m s⁻¹) has gradient (−10 − 10)/4 = −5 m s⁻². It crosses the axis at 2 s.
+[phy2-s1.9.6] In the same example (sample data), displacement = area above (½ × 2 × 10 = 10 m) minus area below (½ × 2 × 10 = 10 m) = 0 m, but the distance is 20 m.
+[phy2-s1.10.b] Most graph questions describe a journey and ask for a sketch, then for a displacement or average speed. The method is the same each time: build the graph stage by stage, then use gradients and areas.
+[phy2-s1.10.0] To sketch a v–t graph, label both axes with quantity and unit. Draw a sloping straight line for each stage of constant acceleration, a horizontal line for each stage of constant velocity, and a line back down to the axis for braking to rest.
+[phy2-s1.10.1] Mark the key values on the axes of a v–t sketch.
+[phy2-s1.10.2] Worked journey (sample data): a car starts from rest and accelerates uniformly at 0.5 m s⁻² to 20 m s⁻¹, travels at that speed for 100 s, then brakes uniformly to rest in 25 s.
+[phy2-s1.10.3] Stage 1: time = 20/0.5 = 40 s, and displacement = ½ × 40 × 20 = 400 m. Stage 2: 20 × 100 = 2000 m.
+[phy2-s1.10.4] Stage 3: a = (0 − 20)/25 = −0.8 m s⁻², and displacement = ½ × 25 × 20 = 250 m.
+[phy2-s1.10.5] Total time is 165 s and total displacement is 400 + 2000 + 250 = 2650 m. Average speed = 2650/165 = 16.1 m s⁻¹ (3 s.f.).
+[phy2-s1.10.6] The same total comes from one trapezium: ½ × (165 + 100) × 20 = 2650 m.
+[phy2-s1.10.7] Diagram: a velocity–time graph with three stages (speeding up uniformly from rest, constant velocity, braking uniformly to rest). Shade the area under it and label it "displacement". Label the stages "a > 0", "a = 0" and "a < 0".
+[phy2-s1.11.b] The two graphs describe the same motion, so they fit together. Knowing what each gradient and area means lets you move from one to the other.
+[phy2-s1.11.0] On an s–t graph, the gradient is the velocity. On a v–t graph, the gradient is the acceleration and the area is the displacement.
+[phy2-s1.11.1] So the velocity at an instant comes from the gradient of the s–t graph, the displacement over an interval comes from the area under the v–t graph, and the acceleration comes from the gradient of the v–t graph.
+[phy2-s1.11.2] Worked example (sample data), from a table: v = 0, 2.0, 3.5, 4.5, 5.0 m s⁻¹ at t = 0, 1, 2, 3, 4 s. Each 1 s strip is a trapezium, giving 1.0, 2.75, 4.0 and 4.75 m, a total of 12.5 m.
+[phy2-s1.11.3] In the same table the acceleration falls from 2.0 to 0.5 m s⁻², which is a curve flattening out.
+[phy2-s1.11.4] A graph of motion is a model. It uses a smooth line through measured points, but real motion has small irregularities and the measurements have uncertainty.
+[phy2-s1.11.5] Graph questions often give a described journey and ask for a sketch, or give a graph and ask for the acceleration, distance or average speed. The routes are the gradient (for v or a) and the area (for displacement or distance).

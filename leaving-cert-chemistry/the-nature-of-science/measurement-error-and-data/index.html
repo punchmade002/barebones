@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Chemistry: Measurement, error and data Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Measurement, error and data. The SI base units used in chemistry are the metre (m), kilogram (kg), second (s), kelvin (K) and…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Measurement, error and data. Chemistry measurements only make sense when everyone uses the same units. SI (the international…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/the-nature-of-science/measurement-error-and-data/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/the-nature-of-science/measurement-error-and-data/" />
 <meta property="og:title" content="Leaving Cert Chemistry: Measurement, error and data Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Measurement, error and data. The SI base units used in chemistry are the metre (m), kilogram (kg), second (s), kelvin (K) and…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Measurement, error and data. Chemistry measurements only make sense when everyone uses the same units. SI (the international…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/the-nature-of-science/measurement-error-and-data/#notes",
    "name": "Measurement, error and data: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Measurement, error and data. The SI base units used in chemistry are the metre (m), kilogram (kg), second (s), kelvin (K) and…",
+   "description": "Leaving Cert Chemistry notes: Measurement, error and data. Chemistry measurements only make sense when everyone uses the same units. SI (the international…",
    "url": "https://barebones.ie/leaving-cert-chemistry/the-nature-of-science/measurement-error-and-data/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -97,7 +97,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/the-nature-of-science/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -141,96 +141,108 @@
       <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#si-units-and-conversions">SI units and conversions</a></li><li><a href="#accuracy-and-precision">Accuracy and precision</a></li><li><a href="#errors">Errors</a></li><li><a href="#qualitative-and-quantitative-data">Qualitative and quantitative data</a></li><li><a href="#results-tables">Results tables</a></li><li><a href="#drawing-graphs">Drawing graphs</a></li><li><a href="#analysing-data">Analysing data</a></li><li><a href="#scientific-notation-assumed-knowledge">Scientific notation (assumed knowledge)</a></li><li><a href="#anomalous-results-and-conclusions">Anomalous results and conclusions</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="si-units-and-conversions">
       <h2>SI units and conversions</h2>
+      <p class="np-lead">Chemistry measurements only make sense when everyone uses the same units. SI (the international system of units) gives one agreed set, and you often have to convert between it and the smaller units used in the lab.</p>
       <ul>
-        <li>The SI base units used in chemistry are the metre (m), kilogram (kg), second (s), kelvin (K) and mole (mol); derived units include m³ for volume and the pascal (Pa) for pressure.</li>
-        <li>Volume: 1 dm³ = 1 L = 1000 cm³ = 1000 mL, and 1 m³ = 1000 dm³ = 1 000 000 cm³.</li>
-        <li>Mass: 1 kg = 1000 g, and 1 g = 1000 mg.</li>
-        <li>Temperature: T (K) = θ (°C) + 273.15, often rounded to 273; for example 25 °C = 298 K.</li>
-        <li>Pressure: 1 kPa = 1000 Pa; the IUPAC standard pressure is 100 kPa (1 × 10⁵ Pa), and 1 atm = 101 325 Pa.</li>
-        <li>Convert by multiplying or dividing by the conversion factor and writing the unit at each step, e.g. 250 cm³ = 250 ÷ 1000 = 0.250 L.</li>
+        <li>The SI base units used in chemistry are the metre (m) for length, kilogram (kg) for mass, second (s) for time, kelvin (K) for temperature and mole (mol) for amount of substance. Derived units are built from these, such as m³ for volume and the pascal (Pa) for pressure.</li>
+        <li>Volume: 1 dm³ (a cubic decimetre, a cube 10 cm along each edge) = 1 L = 1000 cm³ = 1000 mL. Also 1 m³ = 1000 dm³ = 1 000 000 cm³.</li>
+        <li>Mass: 1 kg = 1000 g, and 1 g = 1000 mg (milligrams), so a quantity in grams is turned into milligrams by multiplying by 1000.</li>
+        <li>Temperature: T (K) = θ (°C) + 273.15, often rounded to 273, where θ is the Celsius temperature. For example 25 °C = 298 K. Use kelvin in gas calculations because the kelvin scale starts at 0 K, with no negative values.</li>
+        <li>Pressure: 1 kPa = 1000 Pa. The IUPAC (the international chemistry organisation) standard pressure is 100 kPa (1 × 10⁵ Pa), and 1 atm (one atmosphere, the average air pressure at sea level) = 101 325 Pa.</li>
+        <li>Convert by multiplying or dividing by the conversion factor (the number linking the two units) and writing the unit at each step, so mistakes show up. For example 250 cm³ = 250 ÷ 1000 = 0.250 L.</li>
       </ul>
     </section>
     <section class="np-block" id="accuracy-and-precision">
       <h2>Accuracy and precision</h2>
+      <p class="np-lead">Two words that sound alike describe how good a measurement is: accuracy and precision. They mean different things, and every instrument also has limits on how well it can measure.</p>
       <ul>
-        <li>Accuracy is how close a measurement, or a mean, is to the true or accepted value.</li>
+        <li>Accuracy is how close a measurement, or a mean (the average of repeated readings), is to the true or accepted value.</li>
         <li>Precision is how close repeated measurements are to each other, meaning their spread.</li>
-        <li>Precision is also used for the smallest division an instrument can read, which is its resolution.</li>
-        <li>Results can be precise but not accurate, e.g. closely grouped readings that are all off the true value because a balance has not been zeroed.</li>
-        <li>Results can be accurate on average but not precise, with readings scattered on either side of the true value.</li>
-        <li>Every instrument has an uncertainty; typical school values are ±0.06 cm³ for a 25 cm³ pipette, ±0.05 cm³ per reading for a 50 cm³ burette, ±0.3 cm³ for a 250 cm³ volumetric flask and about ±1 cm³ for a 100 cm³ measuring cylinder.</li>
-        <li>Volumetric glassware is far more accurate than a measuring cylinder, which is why a pipette is used for accurate volumes.</li>
-        <li>Significant figures (assumed knowledge): answers are reported to the same number of significant figures as the least precise measurement used, usually three in titration calculations.</li>
+        <li>Precision is also used for the smallest division an instrument can read, which is its resolution. A scale marked in 0.1 cm³ steps has a finer resolution than one marked in 1 cm³ steps.</li>
+        <li>Results can be precise but not accurate, such as closely grouped readings that are all off the true value because a balance has not been zeroed (set to read 0 g with nothing on it).</li>
+        <li>Results can be accurate on average but not precise, with readings scattered on either side of the true value so that the mean lands close to it.</li>
+        <li>Every instrument has an uncertainty, the amount by which a reading could be out.</li>
+        <li>Typical school values are ±0.06 cm³ for a 25 cm³ pipette, ±0.05 cm³ per reading for a 50 cm³ burette, ±0.3 cm³ for a 250 cm³ volumetric flask and about ±1 cm³ for a 100 cm³ measuring cylinder.</li>
+        <li>Volumetric glassware (pipettes, burettes and volumetric flasks, made to deliver or hold one exact volume) is far more accurate than a measuring cylinder, which is why a pipette is used for accurate volumes.</li>
+        <li>Significant figures (assumed knowledge): answers are reported to the same number of significant figures (the meaningful digits in a number) as the least precise measurement used, so the answer does not look more exact than the data. This is usually three in titration calculations.</li>
       </ul>
     </section>
     <section class="np-block" id="errors">
       <h2>Errors</h2>
+      <p class="np-lead">No measurement is perfect. Errors fall into two types that behave differently, and knowing which type you have tells you how to reduce it.</p>
       <ul>
-        <li>Random error is unpredictable variation that scatters readings above and below the true value, e.g. misjudging the end point of a titration or reading a meniscus; it is reduced by repeating and averaging.</li>
-        <li>Systematic error is a consistent error that shifts all readings in the same direction, e.g. a balance that has not been zeroed, a thermometer that reads 1 °C high, or heat lost to the surroundings in a calorimetry experiment.</li>
-        <li>Repeating does not reduce systematic error; it is reduced by calibrating the equipment or improving the method.</li>
-        <li>Parallax error occurs when a scale is read from an angle; the bottom of the meniscus should be read at eye level.</li>
-        <li>Anomalous results caused by mistakes are identified and either repeated or excluded with a reason (see “Producing and analysing data”).</li>
+        <li>Random error is unpredictable variation that scatters readings above and below the true value. It is reduced by repeating and averaging, because the highs and lows cancel out.</li>
+        <li>Examples of random error are misjudging the end point of a titration (the moment the indicator changes colour), reading a meniscus (the curved surface of a liquid in glassware) and temperature fluctuations.</li>
+        <li>Systematic error is a consistent error that shifts all readings in the same direction.</li>
+        <li>Examples of systematic error are a balance that has not been zeroed, a thermometer that reads 1 °C high, heat lost to the surroundings in a calorimetry experiment (one that measures heat changes), and parallax always from the same angle.</li>
+        <li>Repeating does not reduce systematic error, because every repeat is wrong in the same way. It is reduced by calibrating the equipment (checking it against a known standard and adjusting it) or by improving the method.</li>
+        <li>Parallax error occurs when a scale is read from an angle, which makes the liquid level appear to sit at a different mark. Read the bottom of the meniscus at eye level.</li>
+        <li>Anomalous results (outliers, readings that do not fit the rest) caused by mistakes are identified and either repeated or excluded with a reason.</li>
         <li>Percentage error = (experimental value − accepted value) ÷ accepted value × 100.</li>
       </ul>
     </section>
     <section class="np-block" id="qualitative-and-quantitative-data">
       <h2>Qualitative and quantitative data</h2>
+      <p class="np-lead">Data are the observations and measurements collected in an experiment. They come in two kinds, and you choose which to record according to what the question asks.</p>
       <ul>
-        <li>Qualitative data are descriptions without numbers, such as a colour change, effervescence or a precipitate forming.</li>
-        <li>Quantitative data are measurements with numbers and units.</li>
-        <li>Select the data that answer the question; record the raw data first, then the processed data, such as means and rates.</li>
+        <li>Qualitative data are descriptions without numbers, such as a colour change, effervescence (fizzing as a gas is given off) or a precipitate (an insoluble solid) forming.</li>
+        <li>Quantitative data are measurements with numbers and units, such as a mass in g or a volume in cm³.</li>
+        <li>Select the data that answer the question. Record the raw data (the readings exactly as measured) first, then the processed data, such as means and rates, which are worked out from the raw data.</li>
       </ul>
     </section>
     <section class="np-block" id="results-tables">
       <h2>Results tables</h2>
+      <p class="np-lead">A results table organises raw data so it can be read and graphed. A set layout means a reader can see at once what was changed and what was measured.</p>
       <ul>
-        <li>The independent variable goes in the first column, and the dependent variable and its repeats go in the following columns, with a mean column.</li>
+        <li>The independent variable (the quantity you change) goes in the first column. The dependent variable (the quantity you measure in response) and its repeats go in the following columns, with a mean column.</li>
         <li>Each column heading gives the quantity and its unit, e.g. “Time / s”, so units are not written in the body of the table.</li>
-        <li>All readings are recorded to the same number of decimal places, matching the resolution of the instrument.</li>
+        <li>All readings are recorded to the same number of decimal places, matching the resolution of the instrument (the smallest division it can read).</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 19 flashcards on Measurement, error and data are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="drawing-graphs">
       <h2>Drawing graphs</h2>
+      <p class="np-lead">A graph turns a table of results into a picture of the pattern, and it lets you read off values or find a rate.</p>
       <ul>
-        <li>The independent variable is plotted on the x-axis and the dependent variable on the y-axis, and both axes are labelled with the quantity and its unit.</li>
+        <li>The independent variable is plotted on the x-axis (horizontal) and the dependent variable on the y-axis (vertical). Both axes are labelled with the quantity and its unit.</li>
         <li>Scales are chosen so that the points fill more than half of the grid, with even and sensible intervals.</li>
-        <li>Points are plotted accurately as small crosses.</li>
-        <li>A line or smooth curve of best fit is drawn through the general trend; the points are not joined dot to dot.</li>
+        <li>Points are plotted accurately as small crosses, which show the exact position of each reading.</li>
+        <li>A line or smooth curve of best fit is drawn through the general trend, because the line shows the underlying pattern. The points are not joined dot to dot.</li>
         <li>The line is not forced through the origin unless the origin is a real data point.</li>
-        <li>A line graph is used when both variables are continuous; a bar chart is used for categories.</li>
+        <li>A line graph is used when both variables are continuous (can take any value in a range, such as time and volume); a bar chart is used for categories.</li>
       </ul>
     </section>
     <section class="np-block" id="analysing-data">
       <h2>Analysing data</h2>
+      <p class="np-lead">Once the data are plotted, you describe the pattern, measure it and use it to predict. These skills are used to read off values, find rates and draw conclusions.</p>
       <ul>
-        <li>Describe the pattern: the values increase, decrease, level off, are directly proportional (a straight line through the origin) or are inversely proportional.</li>
-        <li>The gradient of a straight line is the change in y divided by the change in x.</li>
-        <li>For a curve, the gradient at a point is found from a tangent drawn at that point; this gives a rate.</li>
-        <li>Interpolation reads a value within the range of the data; extrapolation extends the line beyond it and is less reliable.</li>
+        <li>Describe the pattern: the values increase, decrease, level off, are directly proportional (a straight line through the origin, so doubling one variable doubles the other) or are inversely proportional (one variable goes up as the other goes down).</li>
+        <li>The gradient (steepness) of a straight line is the change in y divided by the change in x.</li>
+        <li>For a curve, the gradient at a point is found from a tangent (a straight line touching the curve at that point only) drawn at that point; this gives a rate.</li>
+        <li>Interpolation reads a value within the range of the data; extrapolation extends the line beyond it and is less reliable, because the pattern may not continue outside the range measured.</li>
         <li>Both interpolation and extrapolation are predictions.</li>
-        <li>Trends in a table or a series of compounds allow predictions, e.g. the boiling point of the next alkane can be predicted from the trend in the series.</li>
-        <li>Mathematical representations are rearranged and used, e.g. PV = nRT, and means, percentages and rates are calculated.</li>
+        <li>Trends in a table or a series of compounds allow predictions, e.g. the boiling point of the next alkane (the next hydrocarbon in the series) can be predicted from the trend in the series.</li>
+        <li>Mathematical representations (equations linking quantities) are rearranged and used, e.g. PV = nRT, the gas equation linking pressure, volume, amount in moles and temperature. Means, percentages and rates are calculated.</li>
       </ul>
     </section>
     <section class="np-block" id="scientific-notation-assumed-knowledge">
       <h2>Scientific notation (assumed knowledge)</h2>
+      <p class="np-lead">Chemistry uses very large and very small numbers, such as the number of particles in a mole. Scientific notation writes them compactly.</p>
       <ul>
-        <li>Scientific notation (standard form) writes a number as A × 10ⁿ, where A is between 1 and 10.</li>
-        <li>The Avogadro constant is 6.02 × 10²³ mol⁻¹.</li>
+        <li>Scientific notation (standard form) writes a number as A × 10ⁿ, where A is between 1 and 10 and n is a whole number (the power of ten).</li>
+        <li>The Avogadro constant (the number of particles in one mole) is 6.02 × 10²³ mol⁻¹.</li>
         <li>0.00050 = 5.0 × 10⁻⁴: the decimal point moves four places to the right, so the power of ten is −4.</li>
       </ul>
     </section>
     <section class="np-block" id="anomalous-results-and-conclusions">
       <h2>Anomalous results and conclusions</h2>
+      <p class="np-lead">The last steps of analysis are to deal with any result that does not fit and then to state what the data show. A good conclusion is tied to the data and to the hypothesis (the prediction being tested).</p>
       <ul>
-        <li>An anomalous result does not fit the pattern of the other results; it is identified on the graph or in the table and a reason is suggested, such as a misreading.</li>
-        <li>An anomalous result is left out of the mean and of the line of best fit, and this is stated.</li>
+        <li>An anomalous result does not fit the pattern of the other results. It is identified on the graph or in the table, and a reason is suggested, such as a misreading.</li>
+        <li>An anomalous result is left out of the mean and of the line of best fit, and this is stated, so the reader knows the data were treated openly.</li>
         <li>A conclusion states the relationship shown by the data and says whether it supports the hypothesis.</li>
-        <li>A conclusion explains the relationship using scientific theory or a model, e.g. collision theory.</li>
+        <li>A conclusion explains the relationship using scientific theory or a model, e.g. collision theory (the model that reactions happen when particles collide).</li>
         <li>The conclusion is justified by reference to the data and states its limits: the range tested, the amount of data and the size of the errors.</li>
-        <li>Correlation does not prove causation: a link between two variables may be due to a third factor.</li>
+        <li>Correlation (a link between two variables) does not prove causation (that one causes the other): the link may be due to a third factor.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

@@ -1,0 +1,195 @@
+TARGET econ10-s1: 1. Causes of market failure
+[econ10-s1.0.b] Markets usually work well, but not always. Market failure is the name for the cases where the price mechanism gets the answer wrong.
+[econ10-s1.0.0] In a free market the price mechanism (prices set by demand and supply) normally allocates scarce resources efficiently. Firms produce what consumers will pay for, at a price that covers their costs.
+[econ10-s1.0.1] Market failure occurs when the price mechanism in a free market leads to an inefficient or inequitable allocation of resources. The quantity produced or consumed then differs from what is best for society.
+[econ10-s1.0.2] Complete market failure is where a market does not exist at all, for example national defence. Partial market failure is where the market exists but produces the wrong price or quantity, for example too much of a harmful good, or too little housing or healthcare.
+[econ10-s1.0.3] Social cost = private cost + external cost, and social benefit = private benefit + external benefit. The market looks only at private costs and benefits, so it gets output wrong when the two differ.
+[econ10-s1.0.4] The efficient output is where social benefit equals social cost, and the free market does not reach it.
+[econ10-s1.0.5] The main causes are externalities, demerit and merit goods, public goods, imperfect information, monopoly power, immobility of factors and inequality. Market failure is the reason governments may intervene.
+[econ10-s1.1.b] An externality is a cost or benefit that lands on someone outside the deal. Because nobody pays for it or is paid for it, the market price ignores it.
+[econ10-s1.1.0] An externality is a cost or benefit that falls on someone who is not part of the transaction (a third party), as a result of production or consumption, and is not reflected in the market price.
+[econ10-s1.1.1] A negative externality is an external cost imposed on third parties. Examples are pollution from a factory or from burning fossil fuels, noise such as loud audio on a train, and the burden on taxpayers and health services from over-consumption of alcohol or tobacco.
+[econ10-s1.1.2] With a negative externality, private cost is below social cost, because the producer or consumer ignores the external cost.
+[econ10-s1.1.3] A positive externality is an external benefit to third parties. Examples are a vaccination (protects others and reduces pressure on hospitals), education (a more skilled workforce), a new regional university benefiting a region, and exercise (better public health).
+[econ10-s1.1.4] With a positive externality, private benefit is below social benefit.
+[econ10-s1.1.5] Externalities can arise in production (a factory's pollution) or in consumption (cigarette smoke, vaccination).
+[econ10-s1.1.6] A free market over-produces goods with negative externalities, because the price is too low. It under-produces goods with positive externalities, because the price is too high.
+[econ10-s1.2.b] The diagram shows how the market ignores an external cost and so over-produces. The social cost curve sits above the private cost curve.
+[econ10-s1.2.0] Demand D is the marginal private benefit. Supply is the marginal private cost (MPC). The marginal social cost curve (MSC) is above MPC by the external cost per unit.
+[econ10-s1.2.1] The market settles where D meets MPC, at Q_m and P_m. The socially efficient quantity is Q*, where D meets MSC, which lies to the left of Q_m.
+[econ10-s1.2.2] The distance from Q* to Q_m is over-production, and the market price is too low.
+[econ10-s1.2.3] Sample data: D: P = 50 − Q, MPC: P = 10 + Q, external cost €10 per unit so MSC: P = 20 + Q.
+[econ10-s1.2.4] Market: 50 − Q = 10 + Q gives Q_m = 20 and P_m = €30.
+[econ10-s1.2.5] Social optimum: 50 − Q = 20 + Q gives Q* = 15 and P* = €35.
+[econ10-s1.2.6] The market over-produces by 5 units, and the price is €5 too low.
+[econ10-s1.2.7] Diagram: price / cost (€) on the vertical axis, quantity on the horizontal axis. Draw D, MPC and a higher MSC. Mark Q_m and P_m where D meets MPC, and Q* where D meets MSC, left of Q_m. Shade the gap as over-production.
+[econ10-s1.3.b] With a positive externality the market ignores an external benefit, so it under-produces. Here the social benefit curve sits above the private benefit curve.
+[econ10-s1.3.0] Demand D is the marginal private benefit (MPB). The marginal social benefit curve (MSB) is above D by the external benefit per unit. Supply is the marginal cost.
+[econ10-s1.3.1] The market settles where D meets supply, at Q_m. The efficient quantity Q* is where MSB meets supply, to the right of Q_m.
+[econ10-s1.3.2] The distance from Q_m to Q* is under-consumption.
+[econ10-s1.3.3] Sample data: D (MPB): P = 40 − Q, supply: P = 10 + Q, external benefit €6 per unit so MSB: P = 46 − Q.
+[econ10-s1.3.4] Market: 40 − Q = 10 + Q gives Q_m = 15 and P_m = €25.
+[econ10-s1.3.5] Social optimum: 46 − Q = 10 + Q gives Q* = 18 and P* = €28. The market under-provides by 3 units.
+[econ10-s1.3.6] Diagram: price / cost (€) on the vertical axis, quantity on the horizontal axis. Draw D (= MPB), a higher MSB, and supply. Mark Q_m where D meets supply and Q* where MSB meets supply, right of Q_m. Shade the gap as under-consumption.
+[econ10-s1.4.b] Some goods are a market failure because people misjudge them, not only because of what they do to others. These are demerit goods.
+[econ10-s1.4.0] A demerit good is a good whose benefits consumers tend to overestimate and whose harms they underestimate or do not know. Usually it also has negative externalities. Examples are cigarettes, alcohol and vaping products.
+[econ10-s1.4.1] Why this is a market failure: in a free market demerit goods are over-produced and over-consumed. The price does not reflect the true private and social cost, and a price that did would be much higher.
+[econ10-s1.4.2] Effects: over-consumption, and negative externalities on third parties such as healthcare costs paid by taxpayers, crime, and debt for families of users.
+[econ10-s1.4.3] There is also the cost of government programmes to treat addiction. This is set against the employment and tax revenue the industry provides.
+[econ10-s1.4.4] A demerit good is not 'bad' in a moral sense. The term refers to consumers misjudging benefits and harms.
+[econ10-s1.5.b] Merit goods are the opposite case: consumers undervalue them, so the market provides too little. They often come with positive externalities.
+[econ10-s1.5.0] A merit good is a good whose benefits consumers tend to underestimate, so it is under-consumed in a free market. Usually it also has positive externalities. Examples are education, healthcare, vaccination and measures that improve learning in school.
+[econ10-s1.5.1] Why this is a market failure: the free-market price and quantity are too low compared with the social benefit.
+[econ10-s1.5.2] Merit goods are under-consumed because benefits are underestimated, not only because they are expensive, although low income also matters.
+[econ10-s1.5.3] A demerit good is not the same as a negative externality, nor a merit good the same as a positive externality, but they usually go together.
+[econ10-s1.5.4] Demerit goods cause consumers to misjudge benefits, and they impose external costs on others.
+[econ10-s1.6.b] Some goods can never be sold at a profit, however much people want them. These are public goods, and the market either under-provides them or does not provide them at all.
+[econ10-s1.6.0] A public good is non-excludable, which means once it is provided no one can be stopped from using it. It is also non-rival, which means one person's use does not reduce what is available to others.
+[econ10-s1.6.1] Examples are national defence and street lighting. Roads, schools and hospitals are provided by the State but are not pure public goods, because people can be excluded or they are used up.
+[econ10-s1.6.2] The free-rider problem: because people can benefit without paying, many will refuse to pay, so a private firm cannot make a profit by providing the good.
+[econ10-s1.6.3] So a free market under-provides public goods or does not provide them at all, which is a complete market failure. They are normally provided by the government and paid for out of taxation.
+[econ10-s1.6.4] The provider cannot charge by use, so the price mechanism cannot work. With no price there is no signal about how much people want.
+[econ10-s1.7.b] Markets work well only if buyers and sellers know what they are buying. When they do not, resources flow to the wrong places.
+[econ10-s1.7.0] Imperfect information means buyers and sellers lack full or accurate information about quality, price, risk or consequences.
+[econ10-s1.7.1] Asymmetric information means one party knows more than the other, usually the seller. The consumer is at a disadvantage and may be exploited.
+[econ10-s1.7.2] Examples: retailers advertising a price as discounted when it was never lower, so consumers pay more than they need. Greenwashing, where firms exaggerate how environmentally friendly a product is. Consumers underestimating the harm of smoking or vaping. Poor knowledge of financial products.
+[econ10-s1.7.3] Consequences: consumers buy the wrong goods and pay too much. Resources are misallocated, because money flows to misleading products and away from genuine ones.
+[econ10-s1.7.4] Trust falls, which can reduce demand for genuine products and even make a market fail to exist (a missing market).
+[econ10-s1.7.5] Adverse selection is when hidden information attracts the wrong customers. For example, people who know they are at high risk are the ones keenest to buy insurance, so premiums rise.
+[econ10-s1.7.6] Moral hazard is when a person takes more risk because someone else bears the cost. For example, an insured person takes less care, or an owner expects the State to bear the cost of neglect.
+[econ10-s1.8.b] Three further causes complete the list. Each breaks a different assumption of the free market: competition, mobile resources, and fairness.
+[econ10-s1.8.0] Monopoly power is when a firm or group of firms has enough market power to set price above the competitive level without losing all its sales.
+[econ10-s1.8.1] It is a market failure because output is lower and price higher than in a competitive market, so consumers pay more and get less. The firm can earn supernormal profit at consumers' expense.
+[econ10-s1.8.2] With no competitive pressure the firm may lack the incentive to cut costs or innovate, and choice is limited. Cartels, where firms agree to fix prices or restrict supply, are another form of market power.
+[econ10-s1.8.3] Market power therefore leads to an inefficient allocation of resources. It also leads to an inequitable allocation, as consumers' incomes are transferred to the firm.
+[econ10-s1.8.4] Immobility of factors: if workers cannot easily move to where jobs are, unemployment and vacancies exist at the same time and resources are wasted. The price mechanism cannot reallocate them quickly.
+[econ10-s1.8.5] Inequity: the market distributes goods according to ability to pay, not need. Those with little income may not afford healthcare, housing or education, so the outcome may be inequitable even if it is efficient.
+[econ10-s1.8.6] Housing is an Irish example of a partial failure: a shortage of housing in the market, with rents and prices rising and affordability problems.
+[econ10-s1.9.b] A discuss answer ranks the causes and does not treat all of them as equally serious. Irish examples make an answer concrete.
+[econ10-s1.9.0] Irish examples to use: the housing shortage, alcohol, tobacco and vape products as demerit goods, emissions from fossil fuels, vaccination (a positive externality), a regional university, noise on trains, misleading discount claims by retailers, greenwashing and derelict properties.
+[econ10-s1.9.1] Which cause is most serious? Judge by the size of the harm, how widespread it is and how easily the government can correct it.
+[econ10-s1.9.2] Externalities such as climate change are large and hard to correct. Information failure is often easier to correct by labelling and regulation. Public goods will never be provided privately.
+[econ10-s1.9.3] Market failure does not mean markets are bad. Markets work well for most goods, failures are specific, and the right response depends on the cause.
+
+CANDIDATES econ4-s1: 1. Demand, supply and the price mechanism
+[econ4-s1.0.b] Every economy has to decide what to produce, how to produce it and who gets it. In a market economy those decisions are made mainly by buyers and sellers meeting in markets, and two ideas, demand and supply, describe what each side wants.
+[econ4-s1.0.0] A market is any arrangement that brings buyers and sellers of a good, a service or a factor of production (a resource such as labour) together to trade. It need not be a place, because online markets count.
+[econ4-s1.0.1] In a market economy, most decisions on what, how and for whom to produce are made by households and firms responding to prices, with limited government direction. Scarcity (not enough resources to meet every want) forces these choices.
+[econ4-s1.0.2] Demand is the quantity of a good that consumers are willing and able to buy at each price, in a given period, ceteris paribus ('other things being equal', meaning every other influence is held constant).
+[econ4-s1.0.3] 'Able' matters because a want without purchasing power is not demand. A student who wants a car but cannot pay for one is not part of the demand for cars.
+[econ4-s1.0.4] Supply is the quantity of a good that producers are willing and able to offer for sale at each price, in a given period, ceteris paribus.
+[econ4-s1.1.b] Buyers react to price. The law of demand says that the cheaper a good is, the more of it people buy, and the demand curve is the picture of that rule.
+[econ4-s1.1.0] Law of demand: as price falls, quantity demanded rises, and as price rises, quantity demanded falls, ceteris paribus. This is why the demand curve slopes downward.
+[econ4-s1.1.1] Substitution effect: when a good gets cheaper relative to its substitutes (alternative goods that meet the same need), buyers switch towards it, so quantity demanded rises.
+[econ4-s1.1.2] Income effect: a lower price raises real purchasing power (what a given income can buy), so buyers can afford more of the good.
+[econ4-s1.1.3] Diminishing marginal utility: each extra unit of a good gives less extra satisfaction than the one before, so buyers will only take more units if the price is lower.
+[econ4-s1.1.4] A demand schedule is a table of prices and the quantity demanded at each. A demand curve is the graph of that schedule.
+[econ4-s1.1.5] Market demand is the sum of all the individual demands at each price, so it is found by adding every buyer's quantity at that price.
+[econ4-s1.2.b] Sellers react to price in the opposite direction to buyers. The higher the price, the more producers are willing to offer, which gives an upward-sloping supply curve.
+[econ4-s1.2.0] Law of supply: as price rises, quantity supplied rises, and as price falls, quantity supplied falls, ceteris paribus. This is why the supply curve slopes upward.
+[econ4-s1.2.1] A higher price raises the profit on each unit, so existing firms produce more and new firms are attracted into the market.
+[econ4-s1.2.2] Producing more usually raises the cost of each extra unit (rising marginal cost, the cost of one more unit of output), so a higher price is needed to cover it.
+[econ4-s1.2.3] Market supply is the sum of the supplies of all firms at each price.
+[econ4-s1.3.b] Demand and supply only meet at one price. At any other price one side wants more than the other, and the gap pushes the price back towards the point where they agree.
+[econ4-s1.3.0] Equilibrium price is the price at which quantity demanded equals quantity supplied, and the quantity traded there is the equilibrium quantity. On the graph it is where the demand and supply curves cross.
+[econ4-s1.3.1] At equilibrium the market clears (every buyer who wants to buy finds a seller), so there is no tendency for the price to change.
+[econ4-s1.3.2] Surplus (excess supply): at a price above equilibrium, quantity supplied exceeds quantity demanded. Unsold stock builds up, so sellers cut prices. Quantity demanded rises and quantity supplied falls until equilibrium is reached.
+[econ4-s1.3.3] Shortage (excess demand): at a price below equilibrium, quantity demanded exceeds quantity supplied. Buyers compete for the limited stock, so sellers raise prices. Quantity supplied rises and quantity demanded falls until equilibrium is reached.
+[econ4-s1.3.4] The size of a surplus or shortage is the horizontal distance between the supply and demand curves at that price, read as a difference in quantity.
+[econ4-s1.3.5] Only a change in the good's own price causes a movement along a curve. Other factors, such as incomes or costs, shift the whole curve, and that is taught in the notes on changes in demand and supply.
+[econ4-s1.3.6] Diagram: axes Price (€) and Quantity. Downward-sloping D, upward-sloping S, crossing at E with P₀ and Q₀ on the axes (dotted lines). Above P₀ mark P₁ with Qd, Qs and the gap 'Surplus'. Below P₀ mark P₂ with the gap 'Shortage'. Arrows to P₀.
+[econ4-s1.4.b] Exam questions often give a schedule of prices and quantities instead of a graph. You find equilibrium by looking for the price where the two quantities match, then compare the others.
+[econ4-s1.4.0] Sample data (own figures, not real). Price (€): 2, 4, 6, 8, 10. Quantity demanded: 100, 80, 60, 40, 20. Quantity supplied: 20, 40, 60, 80, 100.
+[econ4-s1.4.1] Equilibrium is €6 and a quantity of 60, because that is the only price where quantity demanded equals quantity supplied.
+[econ4-s1.4.2] At €10, quantity supplied is 100 and quantity demanded is 20, so there is a surplus of 80 (100 − 20). Sellers must cut price to clear their stock.
+[econ4-s1.4.3] At €2, quantity demanded is 100 and quantity supplied is 20, so there is a shortage of 80 (100 − 20). Buyers compete, so the price is pushed up.
+[econ4-s1.4.4] The equations behind these figures are Qd = 120 − 10P and Qs = 10P. Setting them equal gives 120 − 10P = 10P, so P = 6.
+[econ4-s1.5.b] Nobody tells firms and households what to do in a market economy. Instead, changing prices pass information and give reasons to act. This process is the price mechanism.
+[econ4-s1.5.0] The price mechanism is the way changes in prices, driven by demand and supply, coordinate the decisions of buyers and sellers without a central planner. Adam Smith called this the 'invisible hand' (Wealth of Nations, 1776).
+[econ4-s1.5.1] Signalling: a rising price tells producers that a good is scarce or in demand, and a falling price tells them demand has weakened.
+[econ4-s1.5.2] Rationing: price shares out a limited supply to those willing and able to pay, so the good is not given out at random or by queue.
+[econ4-s1.5.3] Incentive: higher prices and profits reward firms for supplying more and encourage consumers to economise, while lower prices discourage production and encourage consumption.
+[econ4-s1.5.4] Allocation of resources: through these three functions, resources move towards the goods consumers want most (what to produce), firms choose the cheapest method (how), and goods go to those whose demand is backed by purchasing power (for whom).
+[econ4-s1.5.5] Worked chain: demand rises, so a shortage appears and price rises. The price signals scarcity, higher profit attracts more output, quantity rises, and the shortage closes.
+[econ4-s1.6.b] To analyse the price mechanism critically you must weigh what it does well against where it fails. The strengths come first.
+[econ4-s1.6.0] It responds quickly and automatically to change, because prices move as soon as demand or supply moves.
+[econ4-s1.6.1] It needs no central planner to hold all the information, because prices carry the information about scarcity to everyone.
+[econ4-s1.6.2] It rewards efficiency and innovation, because firms that cut costs or produce what people want earn more profit.
+[econ4-s1.6.3] It gives consumers choice, and resources move to where they are most valued.
+[econ4-s1.7.b] Markets do not always give results that are efficient or fair. These weaknesses are called market failure when the market misallocates resources, and they are the reason governments step in.
+[econ4-s1.7.0] Inequality: the market gives goods to those with money, not those with need, because the price mechanism takes the existing distribution of income as given.
+[econ4-s1.7.1] Externalities (costs or benefits that fall on third parties): the market price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced. Goods with beneficial side effects are under-produced.
+[econ4-s1.7.2] Public goods are non-excludable (you cannot stop people using them) and non-rival (one person's use does not leave less for others), such as street lighting and national defence. They cannot be sold for a price, so the market does not supply them.
+[econ4-s1.7.3] Merit goods, such as education and vaccination, are under-consumed because people undervalue the benefit. Demerit goods are over-consumed.
+[econ4-s1.7.4] Information problems: the model assumes buyers and sellers know prices and quality. In practice they may not, and sellers may exploit this.
+[econ4-s1.7.5] Instability and market power: prices of goods with unpredictable supply can swing, and a firm with market power (the ability to set prices) can restrict output and raise price.
+[econ4-s1.7.6] Governments respond with taxes, subsidies, regulation, public provision and price controls. There is more on these in the Government intervention notes.
+[econ4-s1.8.b] A critical analysis ends with a verdict that the answer has justified. The verdict depends on the conditions in the market.
+[econ4-s1.8.0] The price mechanism works best where markets are competitive, information is good and there are no externalities, because then prices reflect true costs and benefits.
+[econ4-s1.8.1] Where those conditions fail, the market misallocates resources, and outcomes may be judged unfair even when the market clears.
+[econ4-s1.8.2] A well-supported verdict is that the price mechanism is efficient at allocating many goods, but needs government support where markets fail or outcomes are judged unfair.
+[econ4-s1.8.3] Justify the verdict, because stating it without reasons earns little. Name the strength or weakness that decides it, for example externalities for pollution or inequality for housing.
+
+CANDIDATES econ8-s3: 3. Monopoly
+[econ8-s3.0.b] A monopoly is a market with one seller. Having no rivals gives the firm power over price, but demand still limits what it can charge.
+[econ8-s3.0.0] A monopoly exists when there is only one firm in the industry: the firm is the industry and the sole supplier of a good or service in the market.
+[econ8-s3.0.1] The firm has monopoly power and is a price maker. It can control price or quantity supplied, but not both. If it sets the price, the demand curve decides how much is bought. If it sets the quantity, the demand curve decides the price.
+[econ8-s3.0.2] It faces the whole market demand curve, which slopes downwards, so to sell more it must lower its price. AR (= demand) is downward-sloping and MR lies below AR, because the lower price applies to every unit sold.
+[econ8-s3.0.3] Barriers to entry stop new firms entering, so a monopoly can earn supernormal profit (profit above normal) in both the short run and the long run. The firm aims to maximise profit where MC = MR, with MC rising.
+[econ8-s3.0.4] A pure monopoly is rare. Irish examples are Irish Rail (Iarnród Éireann), Irish Water (now Uisce Éireann), An Post and ESB Networks' control of electricity lines. A firm in a small market, such as the only shop in a village, may also be a monopoly.
+[econ8-s3.1.b] A monopoly keeps its profit only if rivals cannot enter. Barriers to entry are the obstacles that stop them, and several are examined.
+[econ8-s3.1.0] Legal or statutory monopoly: the government gives one firm the sole right to produce a good or supply a service, a legal restriction on competition.
+[econ8-s3.1.1] Patents and copyright give the sole right to a product or process for a period, such as a new drug. Without this protection, inventors might not invent.
+[econ8-s3.1.2] Ownership or control of raw materials or an essential resource: a firm with the sole right to the available raw materials, such as an oil exploration company, can stop others producing.
+[econ8-s3.1.3] Economies of scale and high capital cost: the capital needed is so large that only one firm can raise it, and a new entrant would face higher unit costs. This leads to a natural monopoly.
+[econ8-s3.1.4] Mergers and takeovers: a firm merges with or buys rivals until it is the only supplier.
+[econ8-s3.1.5] Collusion, trade agreements and cartels: firms agree to stop others supplying a segment of the market. This is illegal in Ireland and the EU.
+[econ8-s3.1.6] Limit pricing and unfair practices: selling at exceptionally low prices to drive out or deter entrants, or intimidation and threats, such as in the supply of illegal drugs.
+[econ8-s3.1.7] Network effects: the value of a product rises as more people use it, so new entrants struggle to attract users. A social platform is an example.
+[econ8-s3.2.b] A monopoly picks the output where MC = MR, but it charges the price buyers will pay at that output. That gap between price and cost is its profit.
+[econ8-s3.2.0] Equilibrium output is where MC = MR, with MC rising. The price is read off the demand (AR) curve at that output, not off the MR or MC curve. This is why the monopoly price is above MC.
+[econ8-s3.2.1] Supernormal profit = (AR − AC) × Q, shown as the rectangle between the price and AC at that output. Because of barriers, supernormal profit lasts in the long run, so the long-run diagram is the same as the short-run one.
+[econ8-s3.2.2] A monopoly can make a loss in the short run if AC is above AR at every output. In the long run it leaves the market unless its position improves.
+[econ8-s3.2.3] Diagram: Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it (twice as steep for a straight-line demand), rising MC and U-shaped AC. Mark E, Q₁, P₁ on AR and C₁ on AC, and shade supernormal profit (SNP).
+[econ8-s3.2.4] The 11 labels to include: price axis, quantity axis, P₁, Q₁, C₁, E, D/AR, MR, MC, AC and SNP.
+[econ8-s3.2.5] Explanation points: equilibrium at E where MC = MR; produces Q₁; sells at P₁; costs at level C₁; supernormal profit as AR > AC; inefficient as costs are not at the minimum point of the AC curve.
+[econ8-s3.2.6] The monopolist is productively inefficient (not at the minimum of AC) and allocatively inefficient (price is above MC), so it wastes scarce resources.
+[econ8-s3.3.b] These sample numbers show why the monopoly produces 3 units at €14. All figures are sample data.
+[econ8-s3.3.0] Sample data: demand is P = €20 − €2 × Q and fixed costs are €10. At outputs 1 to 6 the price (AR) is €18, 16, 14, 12, 10 and 8, and TR is €18, 32, 42, 48, 50 and 48.
+[econ8-s3.3.1] MR is the change in TR for each extra unit: €18, 14, 10, 6, 2 and −2. MC is €8, 6, 8, 10, 12 and 14, and TC is €18, 24, 32, 42, 54 and 68.
+[econ8-s3.3.2] The third unit adds MR of €10 and MC of €8, so it adds to profit. The fourth adds MR of €6 and MC of €10, so it reduces profit. The best output is 3 units.
+[econ8-s3.3.3] Price is read from demand at 3 units: €14. AC is €32 ÷ 3 = €10.67. Supernormal profit = (€14 − €10.67) × 3 = €10, which equals TR €42 minus TC €32.
+[econ8-s3.3.4] Profit is lower at 2 units (€8), 4 units (€6), 5 units (a loss of €4) and 6 units (a loss of €20).
+[econ8-s3.4.b] The same diagram can be used to show what happens when demand or costs change. Because rivals cannot enter, a monopoly's profit is not competed away.
+[econ8-s3.4.0] A rise in demand shifts D = AR and MR to the right. MC = MR at a higher output, so output rises and the price usually rises, and supernormal profit rises.
+[econ8-s3.4.1] A fall in demand does the reverse. Output and price fall, and supernormal profit shrinks or becomes a loss.
+[econ8-s3.4.2] A rise in costs, for example a per-unit tax or higher wages, shifts MC (and AC) up. MC meets MR at a lower output, so price rises, output falls and supernormal profit falls. A fall in costs has the opposite effect.
+[econ8-s3.4.3] Because there is no entry, a rise in profit is not competed away. This differs from perfect competition.
+[econ8-s3.4.4] Diagram: draw the same monopoly diagram with a second demand (D₂, MR₂) or second cost curves (MC₂, AC₂), the new equilibrium E₂, and the old and new price and quantity labelled.
+[econ8-s3.5.b] Putting the two extremes side by side shows what monopoly costs consumers. The comparison assumes both face the same costs.
+[econ8-s3.5.0] A monopoly produces less and charges a higher price than a firm in perfect competition. Perfect competition produces where price equals MC. The monopolist produces where MC = MR, which is at a lower output, then charges the higher price on the demand curve.
+[econ8-s3.5.1] In the sample data, the monopolist produces 3 units at €14. Perfect competition under the same costs would produce 4 units at €12.
+[econ8-s3.5.2] Profit: perfect competition earns normal profit in the long run, while monopoly earns supernormal profit.
+[econ8-s3.5.3] Efficiency: perfect competition is productively and allocatively efficient in the long run. Monopoly is neither.
+[econ8-s3.5.4] Qualification: the comparison assumes the same costs. A monopoly may have lower costs because of economies of scale, so the outcome for price may differ.
+[econ8-s3.6.b] Monopoly is not always bad for consumers. A good evaluation gives one benefit and one cost, each explained.
+[econ8-s3.6.0] Advantages: economies of scale, with cost savings that may be passed on as lower prices. Supply of an essential service is guaranteed where profit is low, such as bus services in areas of low population.
+[econ8-s3.6.1] Further advantages: secure employment and better pay, and less use of scarce resources because there is less duplication and no wasteful advertising, as with train tracks and the electricity grid.
+[econ8-s3.6.2] Supernormal profit funds research and development, and patents protect inventors. Quality and safety can be standardised where the monopoly is heavily regulated.
+[econ8-s3.6.3] Disadvantages: higher prices and exploitation of consumers, and fewer goods produced than under perfect competition. Choice is limited.
+[econ8-s3.6.4] Further disadvantages: inefficient use of scarce resources (not at the minimum of AC), less incentive to innovate and improve, and risk of supply problems if one firm has production difficulties. A monopoly may also lobby against rivals.
+[econ8-s3.6.5] Judgement: the balance depends on whether the monopoly is regulated, whether it is natural, and how much it invests.
+[econ8-s3.7.b] In some industries, one firm really is the cheapest way to serve everyone. Splitting the market would only raise costs.
+[econ8-s3.7.0] A natural monopoly arises where fixed costs, such as building a network, are so high that one firm can supply the whole market at a lower average cost than two or more firms could. Average cost keeps falling as output rises over the whole range of demand.
+[econ8-s3.7.1] Examples are railway track and the electricity grid, where duplication would be wasteful.
+[econ8-s3.7.2] Because competition cannot work, the usual response is regulation of price and quality, or public ownership.
+[econ8-s3.7.3] Technology and policy can change this. A plan is to end ESB Networks' monopoly on electricity lines between renewable generators and large business users.
+[econ8-s3.8.b] A monopoly with market power can sometimes charge different customers different prices for the same product. This is price discrimination, and the SEC asks it in the monopoly context.
+[econ8-s3.8.0] Price discrimination is when a firm charges a different price for the same product to different consumers and the difference is not due to a difference in the cost of production.
+[econ8-s3.8.1] Examples: reduced-price cinema or sporting tickets for teenagers and pensioners, Netflix or Spotify charging different subscription prices in different countries, airlines charging more for a seat nearer the departure date, and banks offering lower mortgage rates to new customers.
+[econ8-s3.8.2] Condition 1: the firm must have some monopoly power, otherwise rivals would undercut the higher price.
+[econ8-s3.8.3] Condition 2: it must be able to separate the market into groups with different price elasticities of demand. The group with more inelastic demand is charged more, and pensioners and students are more elastic.
+[econ8-s3.8.4] Condition 3: the groups must be kept apart so that resale (buying cheap and selling dear) is not possible.
+[econ8-s3.8.5] Consumer characteristics that allow it: ignorance (unaware the product is cheaper elsewhere), indifference (the difference is too small to mind) and attitude (believing it is worth paying more, or preferring to pay than do without).
+[econ8-s3.8.6] Effect: the firm earns more revenue and supernormal profit. Consumers in the elastic group pay less and may get access they would not otherwise have, while consumers in the inelastic group pay more.
+[econ8-s3.8.7] This is third-degree price discrimination, charging different groups of consumers different prices.

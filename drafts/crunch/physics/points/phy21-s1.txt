@@ -1,0 +1,549 @@
+TARGET phy21-s1: 1. Electrical energy, power and the heating effect
+[phy21-s1.0.b] A circuit takes energy from its supply and converts it into other forms in its components. Power measures how fast that conversion happens, and P = VI is the starting point for everything else in this subsection.
+[phy21-s1.0.0] Current is the rate of flow of charge, I = Q/t, in amperes (A = C s⁻¹), where the coulomb (C) is the unit of charge. Potential difference is the energy converted per coulomb moving between two points, V = W/q, in volts (V = J C⁻¹).
+[phy21-s1.0.1] Conventional current is drawn flowing from the positive terminal of the supply to the negative terminal, the way positive charge would move. Electrons in a metal move the opposite way. The power formulae use only the size of I, so direction does not matter.
+[phy21-s1.0.2] When charge q moves through a potential difference V, the energy converted is W = qV. Since q = It, this becomes W = VIt. The energy comes from the supply (a battery or generator) and is converted into other forms in the components.
+[phy21-s1.0.3] Power is the rate of conversion of energy, P = W/t, measured in watts (1 W = 1 J s⁻¹). Putting W = VIt into this gives P = VI, so the rate at which a component converts electrical energy is its potential difference times its current.
+[phy21-s1.0.4] Check the unit: volt × ampere = (J C⁻¹)(C s⁻¹) = J s⁻¹ = watt. Larger units are 1 kW = 1000 W and 1 MW = 10⁶ W.
+[phy21-s1.0.5] P = VI applies to every component, whether it is a resistor, a lamp, a motor, a heater or a diode. V must be the potential difference across that component and I the current through it.
+[phy21-s1.0.6] Energy is conserved, so the power supplied by the source equals the sum of the powers converted in all the components. In other words, the supply's V × total current equals the sum of the VI values of the components.
+[phy21-s1.0.7] Diagram: a circuit with a supply, a resistor (or heater), an ammeter in series with it and a voltmeter in parallel with it. Label V across the component and I through it, and write P = VI beside it.
+[phy21-s1.1.b] When a current passes through a conductor, the conductor gets hotter. This is called the heating effect, and it is sometimes the whole point of an appliance and sometimes an unwanted loss.
+[phy21-s1.1.0] Electrical energy is converted into thermal energy (heat) in the conductor whenever a current flows through it.
+[phy21-s1.1.1] The model: a potential difference makes the free electrons (electrons not tied to one atom) in a metal drift along it. They collide repeatedly with the vibrating positive ions of the lattice (the regular arrangement of ions) and give them energy. The ions vibrate more, which means a higher temperature.
+[phy21-s1.1.2] Electric heaters, kettles, toasters, immersion heaters, hair dryers and electric cookers are designed so that this conversion is the useful effect. Their heating element is made of an alloy such as nichrome, which has a high resistance and a high melting point.
+[phy21-s1.1.3] The same effect heats the cables, the wires inside appliances and the coils of motors. There the heat is waste, because the energy is released as heat and not as the useful effect. It is also the reason a fuse works.
+[phy21-s1.1.4] A filament lamp is a heating effect meant to glow: the current heats its filament until it gives out light. Most of the energy becomes heat and only a little becomes light. An LED has no filament to heat, so it gives more light for the same power.
+[phy21-s1.2.b] Joule's heating formulae come from the energy formula W = VIt and Ohm's law. Following the algebra once shows why three different-looking power formulae all describe the same thing for a resistor.
+[phy21-s1.2.0] 1. Start from the electrical energy converted, W = VIt, which comes from W = qV with q = It.
+[phy21-s1.2.1] 2. For a resistor of resistance R, Ohm's law gives V = IR. Replace V with IR.
+[phy21-s1.2.2] 3. So W = (IR) × I × t = I²Rt. This is the electrical energy converted into heat in a resistor of resistance R carrying a current I for a time t, in joules (J).
+[phy21-s1.2.3] 4. Power is energy per second, so P = W/t = I²Rt/t = I²R, in watts (W). The specification prints both W = I²Rt and P = I²R.
+[phy21-s1.2.4] 5. Since I = V/R, P = VI becomes P = V²/R. This form is not printed in the specification, but it follows from P = VI and V = IR, and it saves time when V and R are known.
+[phy21-s1.2.5] For a resistor the three forms P = VI, P = I²R and P = V²/R are equal, so you can choose whichever uses the quantities you are given.
+[phy21-s1.2.6] The State Examinations Commission (SEC) used the name Joule's law for the result that, for a constant resistance, the heat produced per second is proportional to the square of the current, P ∝ I². For a given current it is also proportional to the resistance.
+[phy21-s1.3.b] Each of the three power formulae is easiest when you already know a particular pair of quantities. Picking the right one saves a step, and knowing where each one is valid avoids a common mistake.
+[phy21-s1.3.0] Use P = VI when V and I are both known, and for any component. It is the only form that works for a component that is not just a resistor.
+[phy21-s1.3.1] Use P = I²R when the current and resistance are known. This is the natural choice for resistors in series, because the same current flows through each.
+[phy21-s1.3.2] Use P = V²/R when the potential difference across a resistor and its resistance are known. This is the natural choice for resistors in parallel, because the same potential difference is across each.
+[phy21-s1.3.3] P = I²R and P = V²/R apply to a resistor, where all the energy becomes heat. A motor is different: P = VI is its input power, and I²R (with R the resistance of its coil) is only the part wasted as heat in the coil.
+[phy21-s1.3.4] Doubling the voltage across a fixed resistance quadruples the power, because P = V²/R. So "double the voltage, double the power" is wrong for a fixed resistor.
+[phy21-s1.4.b] These two short calculations show P = VI when the current is known and P = V²/R when the resistance is known. Both use sample data.
+[phy21-s1.4.0] Sample data: an electric heater draws 6.5 A from a 230 V supply. Use P = VI.
+[phy21-s1.4.1] P = VI = 230 × 6.5 = 1495 W, which is about 1.5 kW.
+[phy21-s1.4.2] Sample data: a 24 Ω resistor is connected to a 12 V supply. Use P = V²/R because V and R are known.
+[phy21-s1.4.3] P = V²/R = 12² / 24 = 144 / 24 = 6.0 W.
+[phy21-s1.4.4] Check with the other forms: I = V/R = 12 / 24 = 0.50 A, so P = I²R = 0.50² × 24 = 6.0 W and P = VI = 12 × 0.50 = 6.0 W. All three agree, as they must for a resistor.
+[phy21-s1.5.b] A power rating on an appliance gives you the current it draws and, for a resistive appliance, its resistance. This sample-data example uses all three power formulae as a check.
+[phy21-s1.5.0] Sample data: a kettle is rated 1840 W at 230 V. The rating means it converts 1840 W when connected to 230 V.
+[phy21-s1.5.1] Current: I = P/V = 1840 / 230 = 8.0 A.
+[phy21-s1.5.2] Resistance: R = V/I = 230 / 8.0 = 28.75 Ω, which is about 29 Ω.
+[phy21-s1.5.3] Check with P = I²R: 8.0² × 28.75 = 1840 W.
+[phy21-s1.5.4] Check with P = V²/R: 230² / 28.75 = 1840 W. Both forms give the rating, so the answers are consistent.
+[phy21-s1.6.b] This sample-data calculation uses W = I²Rt and then shows how strongly the power depends on the current. Notice that the time must be in seconds.
+[phy21-s1.6.0] Sample data: a heating coil of resistance 20 Ω carries 3.0 A for 2.0 minutes. First convert the time: t = 2.0 × 60 = 120 s.
+[phy21-s1.6.1] Energy converted to heat: W = I²Rt = 3.0² × 20 × 120 = 2.16 × 10⁴ J.
+[phy21-s1.6.2] Power: P = I²R = 3.0² × 20 = 180 W.
+[phy21-s1.6.3] Double the current to 6.0 A: P = 6.0² × 20 = 720 W.
+[phy21-s1.6.4] 720 W is 4 × 180 W. Doubling the current makes the power four times as great, because P is proportional to I².
+[phy21-s1.7.b] Because P depends on I², a small rise in current gives a much larger rise in heating. Which of two resistors gets hotter then depends on whether the current or the voltage is the same through both.
+[phy21-s1.7.0] For a fixed resistance, doubling the current makes the power four times as great (P ∝ I²), and trebling it makes the power nine times as great.
+[phy21-s1.7.1] The graph of power (y-axis, W) against current (x-axis, A) for a fixed resistor is a parabola through the origin. The graph of power against I² (x-axis, A²) is a straight line through the origin, with gradient R.
+[phy21-s1.7.2] Resistors in series carry the same current, so P = I²R means the resistor with the larger resistance gets hotter (P ∝ R).
+[phy21-s1.7.3] Resistors in parallel have the same potential difference across each, so P = V²/R means the resistor with the smaller resistance converts more power (P ∝ 1/R).
+[phy21-s1.7.4] Diagram: two graphs. (a) Power (W) against current (A): a parabola from the origin. (b) Power (W) against I² (A²): a straight line through the origin, labelled "gradient = R".
+[phy21-s1.8.b] The same two resistors behave in opposite ways depending on how they are connected. This sample-data example works out both cases.
+[phy21-s1.8.0] Sample data: a 4.0 Ω and a 12 Ω resistor.
+[phy21-s1.8.1] In series with 2.0 A, the same current flows through both. P₄ = 2.0² × 4.0 = 16 W and P₁₂ = 2.0² × 12 = 48 W.
+[phy21-s1.8.2] The 12 Ω resistor converts three times as much power, because its resistance is three times as big. The total is 64 W.
+[phy21-s1.8.3] In parallel across 12 V, the same potential difference is across both. P₄ = 12² / 4.0 = 36 W and P₁₂ = 12² / 12 = 12 W.
+[phy21-s1.8.4] Now the 4.0 Ω resistor converts three times as much power, because P ∝ 1/R. The total is 48 W.
+[phy21-s1.9.b] Every component converts electrical energy into other forms, and P = VI gives the rate at which it does so. What differs from one component to the next is the form of the output.
+[phy21-s1.9.0] A resistor or heater converts electrical energy into heat. A filament lamp converts it into heat and light, mostly heat. An LED converts it into light and a little heat.
+[phy21-s1.9.1] A motor converts electrical energy into kinetic energy of its rotor and heat. A loudspeaker converts it into sound and heat. A battery being charged converts it into chemical energy and heat. An electric fan converts it into kinetic energy of the moving air and heat.
+[phy21-s1.9.2] The useful part of the energy is the part in the form wanted, and the rest is wasted, usually as heat. Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ = VI is the electrical input power.
+[phy21-s1.9.3] The power rating on an appliance (for example 1840 W, 230 V) states the power it converts when connected to that voltage. From P = VI, the current it draws is I = P/V, and for a resistive appliance its resistance is R = V²/P.
+[phy21-s1.9.4] A filament lamp or a diode is non-ohmic, so its resistance is not constant. Use P = VI with the V and I at that moment. A formula that uses R applies only for the value of R at that moment.
+[phy21-s1.10.b] A motor is the case where P = V²/R must not be used. This sample-data example separates the input power from the heat wasted in the coil.
+[phy21-s1.10.0] Sample data: a motor on 230 V draws 4.0 A, and its coil has a resistance of 15 Ω.
+[phy21-s1.10.1] Input power: P = VI = 230 × 4.0 = 920 W.
+[phy21-s1.10.2] Heat wasted in the coil: P = I²R = 4.0² × 15 = 240 W.
+[phy21-s1.10.3] At most 920 − 240 = 680 W is available as useful output, so the efficiency is at most 680 × 100 / 920 = 73.9%, which is about 74%. Other losses, such as friction, lower it further.
+[phy21-s1.10.4] Do not use P = V²/R = 230² / 15 here, because that would treat the whole motor as a resistor and most of its input is not converted to heat.
+[phy21-s1.11.b] A heating coil in water lets you use data to check that the heat produced per second is proportional to I². Past papers set this as an experiment, but the specification does not require it, so treat it as a model of the relationship.
+[phy21-s1.11.0] A heating coil of resistance R carries a current I for a time t in a mass m of water. If all the heat goes into the water, I²Rt = mcΔθ, where c is the specific heat capacity and Δθ the temperature rise. So Δθ = (Rt/mc) I².
+[phy21-s1.11.1] Prediction: a graph of Δθ against I² (not against I) is a straight line through the origin, with gradient Rt/(mc). A graph of Δθ against I would be a curve (a parabola). The straight line is how P ∝ I² is checked.
+[phy21-s1.11.2] To find R from the gradient, rearrange: R = gradient × mc / t.
+[phy21-s1.11.3] Keep constant the mass of water, the time for which the current flows, the initial temperature and the same coil (so that R is constant). Use a lid and lagging (insulation), and stir, to reduce heat loss.
+[phy21-s1.11.4] Heat lost to the surroundings and absorbed by the container and thermometer makes the measured Δθ smaller than predicted. The gradient is then smaller, so R calculated from it is less than the true R.
+[phy21-s1.11.5] The coil's resistance rises slightly as it heats, so the line may curve slightly upward at high current.
+[phy21-s1.11.6] Diagram: a power supply with a variable resistor, an ammeter in series with the heating coil, the coil in a lagged beaker of water with a lid, a thermometer, a stirrer and a stopwatch.
+[phy21-s1.11.7] Diagram: a graph of temperature rise Δθ (y-axis, K or °C) against I² (x-axis, A²): a straight line through the origin, labelled "gradient = Rt/mc".
+[phy21-s1.12.b] This sample-data calculation combines W = I²Rt with Q = mcΔθ, taking the heat from the coil as all going into the water.
+[phy21-s1.12.0] Sample data: a 5.0 Ω coil carries 2.0 A for 150 s in 0.200 kg of water, with no heat lost. Use c = 4180 J kg⁻¹ K⁻¹ (or the value a question gives).
+[phy21-s1.12.1] Energy from the coil: W = I²Rt = 2.0² × 5.0 × 150 = 3000 J.
+[phy21-s1.12.2] This heat goes into the water, so W = mcΔθ and Δθ = W / mc.
+[phy21-s1.12.3] Δθ = 3000 / (0.200 × 4180) = 3000 / 836 = 3.6 K.
+[phy21-s1.13.b] This sample-data example shows how a table of current and temperature rise gives the coil's resistance. The key step is squaring the current before plotting.
+[phy21-s1.13.0] Sample data: coil of resistance 2.5 Ω, t = 120 s, m = 0.100 kg of water. Currents I = 1.0, 1.5, 2.0, 2.5, 3.0, 3.5 A gave Δθ = 0.7, 1.6, 2.9, 4.5, 6.5, 8.8 K.
+[phy21-s1.13.1] Square each current: I² = 1.00, 2.25, 4.00, 6.25, 9.00, 12.25 A². Plot Δθ against I²; the points lie on a straight line through the origin.
+[phy21-s1.13.2] Gradient = (8.8 − 0.7) / (12.25 − 1.00) = 8.1 / 11.25 = 0.72 K A⁻².
+[phy21-s1.13.3] R = gradient × mc / t = 0.72 × (0.100 × 4180) / 120 = 0.72 × 418 / 120 = 2.5 Ω.
+[phy21-s1.13.4] The result matches the coil's resistance, which shows the model works.
+[phy21-s1.14.b] Every cable has some resistance, so every cable heats when it carries current. If a cable gets too hot, its insulation can fail, so supply cables are chosen to suit the current they carry.
+[phy21-s1.14.0] A cable heats at the rate P = I²R_cable. Some of this heat is lost to the surroundings, but if the current is large enough that the cable gets too hot, the plastic insulation can melt or burn and cause a short circuit or fire.
+[phy21-s1.14.1] Every cable therefore has a current rating, the largest current it can carry safely. A large current needs a cable with a low resistance.
+[phy21-s1.14.2] A thicker cable (a larger cross-sectional area A) has a smaller resistance, because R = ρl/A, so less heat is produced at the same current. This is why a cooker or an electric shower, which draws a large current, needs a thicker cable than a lamp.
+[phy21-s1.14.3] Plugging several high-power appliances into one socket through adaptors draws a large total current. A long cable coiled up on a reel cannot lose its heat easily. Both can make a cable overheat. There is more on this in Fuses, circuit breakers and mains safety.
+[phy21-s1.14.4] Power wasted as heat in the supply cables is not available to the appliance, which is why cables should have a low resistance.
+[phy21-s1.14.5] Sample data: a cable section of resistance 0.10 Ω gives P = 10² × 0.10 = 10 W at 10 A and P = 20² × 0.10 = 40 W at 20 A. Double the current gives four times the heating.
+[phy21-s1.15.b] Power stations are far from homes, so electrical energy travels along long lines of wire. The heating effect in those lines wastes energy, and a high transmission voltage cuts that waste.
+[phy21-s1.15.0] The lines have a resistance R_line, so the power wasted as heat in them is P_loss = I²R_line, where I is the current in the line.
+[phy21-s1.15.1] The power delivered is P = VI. For the same power P, a higher transmission voltage V means a smaller current, I = P/V.
+[phy21-s1.15.2] The loss depends on I², so reducing the current by a factor of 10 reduces the power loss by a factor of 100. Raising the voltage by a factor of 10 for the same power therefore cuts the loss by a factor of 100.
+[phy21-s1.15.3] So electrical energy is transmitted at a high voltage and a small current to reduce the heating loss in the lines. A transformer (a device that changes the voltage) at the power station steps the voltage up, and transformers near homes step it down to the safe mains voltage.
+[phy21-s1.15.4] It is the smaller current that reduces the loss, not the high voltage itself.
+[phy21-s1.16.b] Comparing the same power sent at three different voltages shows how fast the loss falls. All the numbers here are invented sample data, not figures for the real grid.
+[phy21-s1.16.0] Sample data: 2.0 MW (2.0 × 10⁶ W) is sent through a line of resistance 5.0 Ω.
+[phy21-s1.16.1] At 230 V: I = P/V = 2.0 × 10⁶ / 230 = 8.7 × 10³ A. P_loss = I²R = (8.7 × 10³)² × 5.0 = 3.8 × 10⁸ W. This is far more than the 2.0 × 10⁶ W sent, so it is impossible.
+[phy21-s1.16.2] At 20 kV (2.0 × 10⁴ V): I = 100 A. P_loss = 100² × 5.0 = 5.0 × 10⁴ W (50 kW), which is 2.5% of 2.0 MW.
+[phy21-s1.16.3] At 200 kV (2.0 × 10⁵ V): I = 10 A. P_loss = 10² × 5.0 = 500 W, which is 0.025% of 2.0 MW.
+[phy21-s1.16.4] A tenfold rise in voltage gave a hundredfold fall in loss.
+[phy21-s1.17.b] Joules are far too small for household bills, so electrical energy is sold in kilowatt-hours. The calculation is a multiplication, but the units must be right.
+[phy21-s1.17.0] The energy used is E = Pt, in joules when P is in W and t is in s.
+[phy21-s1.17.1] For household use the unit is the kilowatt-hour (kWh), the energy used by a 1 kW device running for 1 hour: 1 kWh = 3.6 × 10⁶ J.
+[phy21-s1.17.2] Energy in kWh = power in kW × time in hours. Convert W to kW by dividing by 1000, and minutes to hours by dividing by 60. One "unit" on an electricity bill is one kWh.
+[phy21-s1.17.3] The electricity meter in a home measures the energy used in kWh. It is an energy meter, not a power meter.
+[phy21-s1.17.4] Cost = (number of kWh) × (price per kWh). A question gives the price, or you use a price labelled sample data.
+[phy21-s1.17.5] A kilowatt-hour is a unit of energy, not of power, so "kW per hour" is wrong.
+[phy21-s1.18.b] These two sample-data calculations turn a power and a time into kWh, a cost and joules.
+[phy21-s1.18.0] Sample data: a 2.0 kW heater runs for 2.5 h at 25 cent per unit (an invented price, not a real tariff).
+[phy21-s1.18.1] Energy = 2.0 × 2.5 = 5.0 kWh. Cost = 5.0 × 25 = 125 cent = €1.25.
+[phy21-s1.18.2] Sample data: the 1840 W kettle runs for 6.0 minutes. First t = 6.0 / 60 = 0.10 h, and P = 1.84 kW.
+[phy21-s1.18.3] Energy = 1.84 kW × 0.10 h = 0.184 kWh.
+[phy21-s1.18.4] In joules: 0.184 × 3.6 × 10⁶ = 6.6 × 10⁵ J. Check: 1840 W × 360 s = 6.62 × 10⁵ J.
+
+CANDIDATES phy19-s2: 2. Ohm's law, resistivity and temperature
+[phy19-s2.0.b] Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+[phy19-s2.0.0] Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+[phy19-s2.0.1] The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+[phy19-s2.0.2] In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+[phy19-s2.0.3] A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.
+[phy19-s2.0.4] A variable resistor (rheostat) changes the current by changing the length of wire the current passes through, because a longer length gives a larger resistance.
+[phy19-s2.0.5] The resistance of connecting wires is ignored in circuit diagrams.
+[phy19-s2.0.6] R = V/I is the definition of resistance and applies to any component. It does not mean R is constant. Whether R is constant is what Ohm's law is about.
+[phy19-s2.1.b] For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+[phy19-s2.1.0] Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+[phy19-s2.1.1] Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+[phy19-s2.1.2] An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+[phy19-s2.1.3] A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+[phy19-s2.1.4] Temperature must be constant because a conductor heats up as current passes, and a metal's resistance rises when it is hotter. A large current can make a metal look non-ohmic, so keep the current small and switch off between readings.
+[phy19-s2.2.b] A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+[phy19-s2.2.0] On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+[phy19-s2.2.1] A graph of V against I has gradient R instead, so say which axes you are using.
+[phy19-s2.2.2] Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+[phy19-s2.2.3] Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+[phy19-s2.2.4] Worked example (sample data): a lamp has 6.0 V across it and a current of 0.30 A. R = V/I = 6.0/0.30 = 20 Ω.
+[phy19-s2.2.5] Diagram: a graph of I (A) against V (V) with a straight line through the origin labelled ohmic, gradient = 1/R, and a second, steeper line labelled smaller R.
+[phy19-s2.3.b] The aim is to test whether the current through a resistor is directly proportional to the p.d. across it at constant temperature. Set up the circuit first and decide what you will change and what you will keep the same.
+[phy19-s2.3.0] Question: is the current through a resistor directly proportional to the p.d. across it, at constant temperature?
+[phy19-s2.3.1] Apparatus: a variable d.c. power supply (or a battery with a variable resistor in series), a fixed resistor of known approximate size, an ammeter, a voltmeter, a switch and connecting leads.
+[phy19-s2.3.2] Circuit: the resistor, ammeter, switch and supply in series, with the voltmeter across the resistor only. The voltmeter goes across so that it reads the p.d. between the resistor's two ends.
+[phy19-s2.3.3] Independent variable: the p.d. V across the resistor, changed with the supply or the variable resistor. Dependent variable: the current I.
+[phy19-s2.3.4] Controlled variables: the resistor itself and its temperature.
+[phy19-s2.3.5] Diagram: supply, switch, ammeter and resistor in series, with a voltmeter across the resistor and a variable resistor (rheostat) in series. Label every part and mark the + terminal.
+[phy19-s2.4.b] The readings are taken in equal steps and plotted. The shape of the graph is the evidence for the conclusion.
+[phy19-s2.4.0] 1. Switch on and set a small p.d. 2. Read V and I. 3. Increase V in equal steps, for example 1.0 V to 6.0 V, and record at least six pairs. 4. Switch off between readings so the resistor stays cool.
+[phy19-s2.4.1] Repeat the readings with the p.d. decreasing and average them if time allows.
+[phy19-s2.4.2] Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line. A straight line through the origin shows I ∝ V, which verifies Ohm's law for this resistor.
+[phy19-s2.4.3] The gradient is 1/R, so R = 1/gradient. Compare this with the value on the resistor or with an ohmmeter reading.
+[phy19-s2.4.4] Safety: use a low voltage, don't exceed the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm.
+[phy19-s2.4.5] Errors: the resistor heats and its resistance changes; meter zero errors (check with the circuit off); parallax (reading the meter at an angle); poor connections; and the resistor's stated value is only approximate (a few per cent tolerance).
+[phy19-s2.4.6] The voltmeter takes a very small current, so the ammeter reading is very slightly more than the current in the resistor.
+[phy19-s2.5.b] Secondary data are readings collected by someone else. You judge them by working out whether V/I stays constant.
+[phy19-s2.5.0] Check the units and the claimed temperature before using the data, because Ohm's law only holds at constant temperature.
+[phy19-s2.5.1] For each row work out V/I. If it is constant, within the scatter, the conductor is ohmic. Alternatively plot I against V and see whether the points lie on a straight line through the origin, then find the gradient.
+[phy19-s2.5.2] Worked example (sample data): V = 1.0, 2.0, 3.0, 4.0, 5.0, 6.0 V and I = 21, 43, 64, 85, 107, 128 mA give V/I = 47.6, 46.5, 46.9, 47.1, 46.7, 46.9 Ω. All are about 47 Ω, so the resistor is ohmic.
+[phy19-s2.5.3] From the graph, the gradient is 128 mA/6.0 V = 0.0213 A V⁻¹, so R = 1/0.0213 = 47 Ω.
+[phy19-s2.5.4] Conclusion: state R with its unit and say the data support I ∝ V at constant temperature. If V/I changes steadily with V, the conductor is not ohmic.
+[phy19-s2.5.5] Evaluate the data: how many points there are, how much scatter, whether the temperature is stated, and the precision of the meters.
+[phy19-s2.6.b] Two wires of the same metal can have very different resistances. Resistance depends on the size and shape of the piece, and resistivity is the property of the material itself.
+[phy19-s2.6.0] The resistance of a conductor depends on its material, its length and its cross-sectional area (and its temperature).
+[phy19-s2.6.1] For a given material and temperature, R is directly proportional to the length l (R ∝ l) and inversely proportional to the cross-sectional area A (R ∝ 1/A).
+[phy19-s2.6.2] Resistivity ρ is the constant of proportionality that depends only on the material at a given temperature: R = ρl/A, so ρ = RA/l. R is in ohms (Ω), l in metres (m), A in square metres (m²) and ρ in ohm metres (Ω m).
+[phy19-s2.6.3] Resistance describes a particular piece of wire, and it changes with length and area. Resistivity describes the material and does not change with size or shape. A short thick copper wire and a long thin copper wire have the same resistivity but different resistances.
+[phy19-s2.6.4] A good conductor has a low resistivity, and an insulator has a very high resistivity.
+[phy19-s2.6.5] A rheostat works on R ∝ l: sliding the contact changes the length of wire in the circuit.
+[phy19-s2.7.b] Because area depends on the radius squared, a small change in the diameter makes a big change in resistance. Take care with the area and its units.
+[phy19-s2.7.0] Area of a round wire: A = πr² = πd²/4, with the radius r or diameter d in metres. 1 mm² = 10⁻⁶ m² and 1 mm = 10⁻³ m.
+[phy19-s2.7.1] A thin wire's diameter is measured with a micrometer screw gauge or digital callipers, and its length with a metre stick, with the wire taut and no kinks.
+[phy19-s2.7.2] Doubling the length doubles R. Doubling the diameter makes the area four times as big, so R falls to one quarter. Tripling the diameter makes R one ninth. For combined changes, multiply the factors.
+[phy19-s2.7.3] Method: find A in m², write R = ρl/A, substitute, calculate and give the unit. To find ρ, l or A, rearrange the formula.
+[phy19-s2.7.4] Worked example (sample data): nichrome wire of length 3.0 m and diameter 0.50 mm, ρ = 1.1 × 10⁻⁶ Ω m. r = 0.25 × 10⁻³ m, so A = π(0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m².
+[phy19-s2.7.5] Then R = ρl/A = 1.1 × 10⁻⁶ × 3.0/1.96 × 10⁻⁷ = 17 Ω (2 s.f.).
+[phy19-s2.7.6] Worked example (sample data): copper wire of length 10 m and area 1.5 mm² (1.5 × 10⁻⁶ m²), ρ = 1.7 × 10⁻⁸ Ω m. R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 0.11 Ω.
+[phy19-s2.8.b] Different materials have very different resistivities, and engineers choose a material and shape to suit the job.
+[phy19-s2.8.0] At about room temperature, copper has a resistivity of about 1.7 × 10⁻⁸ Ω m and nichrome about 1.1 × 10⁻⁶ Ω m.
+[phy19-s2.8.1] Nichrome is used for heating elements because its resistivity is high, so a wire of reasonable length has a large resistance.
+[phy19-s2.8.2] To make a large resistance from a metal, use a long, thin wire of high-resistivity material.
+[phy19-s2.8.3] To carry current with little loss, use a short, thick wire of low-resistivity material.
+[phy19-s2.9.b] A metal wire's resistance is not fixed: it changes as the wire warms. This is why Ohm's law needs a constant temperature.
+[phy19-s2.9.0] The resistance of a metallic conductor increases as its temperature increases.
+[phy19-s2.9.1] Reason: at a higher temperature the positive ions vibrate with larger amplitude, so the free electrons collide with them more often. The flow of electrons is hindered more, and the resistance rises. The number of free electrons does not change much with temperature.
+[phy19-s2.9.2] Graph of R (y-axis, Ω) against temperature θ (x-axis, °C): a straight line, over a modest range, with a positive gradient. It does not pass through the origin, and the intercept on the R axis is the resistance at 0 °C.
+[phy19-s2.9.3] R increases linearly with θ but is not directly proportional to θ in °C.
+[phy19-s2.9.4] The gradient is the rate of change of resistance with temperature, in Ω °C⁻¹ (equal to Ω K⁻¹, because a change of 1 °C equals a change of 1 K).
+[phy19-s2.9.5] Using the graph: read R for a chosen temperature, or the temperature for a chosen R. Read R at 0 °C from the intercept. Extend the line only a little beyond the data and say it is an estimate.
+[phy19-s2.9.6] For a thermistor (a semiconductor) the resistance falls as the temperature rises, the opposite of a metal.
+[phy19-s2.9.7] Diagram: a graph of R (Ω) against θ (°C), a straight line sloping up from a positive intercept on the R axis, with a triangle on the line marking the gradient ΔR/Δθ.
+[phy19-s2.10.b] The aim is to find how the resistance of a metal conductor changes with temperature. A water bath lets you change the temperature slowly and measure it with a thermometer.
+[phy19-s2.10.0] Question: how does the resistance of a metallic conductor change as its temperature changes?
+[phy19-s2.10.1] Apparatus: a coil of insulated metal wire (for example copper) that can be put in a liquid, a beaker of water (or oil above 100 °C), a thermometer, a heat source with a heatproof mat, a stirrer, an ohmmeter (or multimeter on resistance) and ice for a 0 °C reading.
+[phy19-s2.10.2] Independent variable: the temperature θ, set by the bath. Dependent variable: the resistance R.
+[phy19-s2.10.3] Controlled variables: the wire (its length, area and material) and the same ohmmeter and range.
+[phy19-s2.10.4] An alternative way to measure R is an ammeter and voltmeter with R = V/I, using a small current to avoid heating the coil. The ohmmeter is simpler.
+[phy19-s2.10.5] Diagram: a beaker of water on a heat source, with a wire coil and a thermometer both in the water, a stirrer, and the coil's two ends connected by leads to an ohmmeter outside. Label wire coil, ohmmeter, thermometer, water and heat source.
+[phy19-s2.11.b] The readings run from 0 °C upwards, and each one needs the coil and the water at the same temperature.
+[phy19-s2.11.0] 1. Connect the coil to the ohmmeter and put the coil and thermometer in the water. 2. Read the resistance and the temperature starting at 0 °C, using ice and water.
+[phy19-s2.11.1] 3. Heat the bath slowly, stirring, and read R at intervals of about 10 °C up to 80 °C or so. Wait a minute at each reading so the coil and water are at the same temperature. 4. Record θ (°C) and R (Ω) in a table.
+[phy19-s2.11.2] Plot R (y-axis, Ω) against θ (x-axis, °C) and draw a straight line of best fit. Conclusion: the resistance of a metallic conductor increases, linearly over this range, with temperature. The gradient is the rate of change of resistance with temperature.
+[phy19-s2.11.3] Safety: hot water and a hot plate can burn, so use tongs or a clamp, wear goggles and keep leads clear of the heat source. Insulate the coil so no current passes through the water, use a low voltage, and stir gently.
+[phy19-s2.11.4] Errors: coil and thermometer not at the same temperature (so stir and wait); heat from the current; poor contact in leads and clips; parallax on the thermometer; the resistance of the leads, a systematic error that adds a constant; and the ohmmeter's zero error.
+[phy19-s2.12.b] With a table of readings you plot the graph, find the gradient and read values from the line.
+[phy19-s2.12.0] Given a table of θ and R, plot R against θ, draw the best-fit line and decide whether the relationship is a straight line.
+[phy19-s2.12.1] Find the gradient from two points far apart on the line, not from table points that are off the line. Give it in Ω °C⁻¹.
+[phy19-s2.12.2] Worked example (sample data): θ = 0, 20, 40, 60, 80 °C and R = 10.0, 10.8, 11.6, 12.4, 13.2 Ω. Gradient = (13.2 − 10.0)/(80 − 0) = 0.040 Ω °C⁻¹, and the intercept is 10.0 Ω.
+[phy19-s2.12.3] From that line, R at 50 °C is 12.0 Ω, and R = 11.2 Ω at 30 °C.
+[phy19-s2.12.4] Second example (sample data): θ = 10, 30, 50, 70, 90 °C and R = 4.40, 4.72, 5.04, 5.36, 5.68 Ω. Gradient = (5.68 − 4.40)/80 = 0.016 Ω °C⁻¹.
+[phy19-s2.12.5] Then R at 0 °C = 4.40 − 10 × 0.016 = 4.24 Ω, by the intercept, and R at 40 °C = 4.88 Ω, by interpolation.
+[phy19-s2.12.6] Evaluate: the range of temperatures, the number of readings, the scatter about the line and the units. If the data show a curve, say that the straight-line description holds only over a limited range.
+
+CANDIDATES phy19-s1: 1. Current, potential difference and emf
+[phy19-s1.0.b] Every electrical idea starts with charge moving. Current tells you how fast charge is flowing past a point, and it is a rate, like speed, not an amount.
+[phy19-s1.0.0] Charge is measured in coulombs (C). A metal contains free electrons (electrons not tied to one atom, so they can move through the metal), and each carries charge −e, where e = 1.60 × 10⁻¹⁹ C.
+[phy19-s1.0.1] Electric current is the rate of flow of charge: I = q/t. I is the current in amperes (A), q the charge in coulombs (C) and t the time in seconds (s).
+[phy19-s1.0.2] One ampere is one coulomb per second (1 A = 1 C s⁻¹). Rearranged, the formula gives q = It and t = q/I.
+[phy19-s1.0.3] Convert before substituting, because the formula needs seconds and amperes: 1 mA = 10⁻³ A, 1 µA = 10⁻⁶ A, and minutes are multiplied by 60.
+[phy19-s1.0.4] Charge comes in whole numbers of electrons: q = ne. So the number of electrons passing a point is n = q/e.
+[phy19-s1.0.5] In a metal wire the charge carriers (the particles that move and carry the current) are the free electrons.
+[phy19-s1.0.6] Current is not used up. The same charge that leaves the source returns to it, so an ammeter reads the same on either side of a lamp. What the components use up is the energy the charge carries.
+[phy19-s1.1.b] A graph shows how charge and current are linked, and a water analogy gives a picture of a circuit. The analogy helps you think, but it has limits.
+[phy19-s1.1.0] On a graph of charge q (C, y-axis) against time t (s, x-axis), a steady current gives a straight line through the origin. The gradient is the current, because gradient = Δq/Δt = I.
+[phy19-s1.1.1] On a graph of current I (A, y-axis) against time t (s, x-axis), the area under the line is the charge that has passed, because current × time = charge.
+[phy19-s1.1.2] Analogy: a circuit is like a closed loop of pipe full of water driven round by a pump. The water flowing past a point is like the current, the pump is like the source and the pressure difference between two points is like the potential difference.
+[phy19-s1.1.3] The analogy has a limit: water is not electrical, and the pressure picture says nothing about how the energy is carried by the charge.
+[phy19-s1.1.4] Diagram: two graphs side by side. Left: q (C) against t (s), a straight line through the origin labelled gradient = I. Right: I (A) against t (s), a horizontal line with the area under it shaded and labelled charge q.
+[phy19-s1.2.b] Current has a direction, and the convention is to draw it from positive to negative. In a metal the electrons actually move the other way.
+[phy19-s1.2.0] Conventional current is the direction in which positive charge would flow: out of the positive terminal of the source, round the external circuit and back to the negative terminal.
+[phy19-s1.2.1] In a metal the moving charges are electrons, which are negative, so they move the opposite way: from the negative terminal round to the positive terminal.
+[phy19-s1.2.2] Current arrows on circuit diagrams use conventional current, and so do the rules for the direction of forces in magnetic fields later in the course.
+[phy19-s1.2.3] Both descriptions give the same sizes for I = q/t and V = IR, so the choice of direction does not change any calculation.
+[phy19-s1.2.4] Diagram: a loop of a cell, a lamp and a switch. Label the cell's + and − terminals, draw an arrow for conventional current leaving + and a second arrow for electron flow in the opposite direction, and label both arrows.
+[phy19-s1.3.b] Charge only moves round a circuit because it is given energy, and it hands that energy over as it passes through each component. Potential difference measures how much energy each coulomb hands over.
+[phy19-s1.3.0] Potential difference (p.d.) between two points in a circuit is the work done (energy transferred) per unit charge moving from one point to the other: V = W/q.
+[phy19-s1.3.1] V is the p.d. in volts (V), W the work done or energy transferred in joules (J) and q the charge in coulombs (C). One volt is one joule per coulomb (1 V = 1 J C⁻¹).
+[phy19-s1.3.2] Rearranged: W = qV and q = W/V.
+[phy19-s1.3.3] The p.d. across a component is the electrical energy that each coulomb passing through it converts into other forms. For a lamp, that means light and heat, and a larger p.d. means more energy per coulomb.
+[phy19-s1.3.4] Voltage is the everyday word for potential difference, and both are measured in volts.
+[phy19-s1.3.5] A p.d. exists between two points, so a voltmeter is always connected across a component, never through it. In circuits, only differences between points are used.
+[phy19-s1.4.b] Something has to give the charge its energy in the first place. The emf of a source measures how much energy it gives to each coulomb.
+[phy19-s1.4.0] The emf of a source is the electrical energy it supplies per unit charge it moves round the whole circuit. In other words, it is the energy converted from another form (chemical, light, heat, kinetic) into electrical energy per coulomb. Its unit is the volt.
+[phy19-s1.4.1] Sources of emf include a cell or battery (from chemical energy), a solar cell (from light), a thermocouple (from heat), a generator or dynamo (from kinetic energy) and the mains supply. A battery is two or more cells connected together.
+[phy19-s1.4.2] Emf and p.d. are both energy per unit charge and both in volts, but they are opposite ends of the energy transfer. Emf is energy given to each coulomb by the source; p.d. is energy taken from each coulomb by a component.
+[phy19-s1.4.3] Energy is conserved. In a complete circuit whose source has no resistance of its own, the p.d.s across the components add up to the emf, and the p.d. across the terminals of the source equals its emf.
+[phy19-s1.4.4] Emf is not a force. It is measured in volts, not newtons, so write it as emf in words.
+[phy19-s1.5.b] Current questions and energy questions are often linked through the charge. Find q first, then use it in whichever formula you need.
+[phy19-s1.5.0] Method: write the formula, convert prefixes and minutes, substitute, and give the answer with its unit and a sensible number of significant figures.
+[phy19-s1.5.1] Worked example (sample data): 450 C passes a point in 3.0 min. t = 3.0 × 60 = 180 s. I = q/t = 450/180 = 2.5 A.
+[phy19-s1.5.2] Number of electrons (sample data): a current of 3.2 A flows for 25 s. q = It = 3.2 × 25 = 80 C. n = q/e = 80/(1.60 × 10⁻¹⁹) = 5.0 × 10²⁰ electrons.
+[phy19-s1.5.3] Work from charge and p.d. (sample data): 8.0 C passes through a lamp with 12 V across it. W = qV = 8.0 × 12 = 96 J, so 96 J of electrical energy is converted.
+[phy19-s1.5.4] In reverse: 480 J converted by 40 C gives V = W/q = 480/40 = 12 V.
+[phy19-s1.5.5] Combined (sample data): a 6.0 V battery drives 0.50 A for 2.0 min. q = 0.50 × 120 = 60 C. Energy supplied W = qV = 60 × 6.0 = 360 J.
+[phy19-s1.6.b] A circuit diagram is a map drawn in symbols, and you are expected to draw and recognise them. These are the ones to learn, with what each looks like.
+[phy19-s1.6.0] Cell: a long thin line and a short thick line. The long line is the positive terminal. A battery is two or more cells drawn in a row.
+[phy19-s1.6.1] Switch: a gap in the wire with a hinged contact. Filament lamp: a circle with a curved filament inside. A circle with a cross inside is a signal lamp.
+[phy19-s1.6.2] Fixed resistor: a rectangle. Variable resistor: a rectangle with an arrow through it.
+[phy19-s1.6.3] Ammeter: a circle with A. Voltmeter: a circle with V. Ohmmeter: a circle with Ω.
+[phy19-s1.6.4] Diode: a triangle pointing at a bar, drawn inside a circle. LED: a diode with two small arrows pointing away from it. LDR: a resistor rectangle inside a circle, with two arrows pointing in towards it.
+[phy19-s1.6.5] Thermistor: a resistor rectangle crossed by a slanted line with a short flat foot at its lower end. npn transistor: a circle with a bar for the base, two angled lines for collector and emitter, and an arrow on the emitter pointing out.
+[phy19-s1.6.6] Circuit diagrams use straight lines for connecting wires, which are taken to have no resistance.
+[phy19-s1.6.7] Diagram: a series circuit of a cell, a switch, a variable resistor and a lamp, with an ammeter in series and a voltmeter across the lamp. Label every part.
+[phy19-s1.7.b] Each symbol stands for a part with a job. Knowing the job lets you explain why the part is in a circuit.
+[phy19-s1.7.0] Voltage source (cell, battery, power supply): provides the emf that pushes charge round the circuit.
+[phy19-s1.7.1] Switch: opens or closes the circuit. An open switch breaks the circuit, so no current flows.
+[phy19-s1.7.2] Light bulb (lamp): converts electrical energy to light and heat.
+[phy19-s1.7.3] Resistor: a component with a known resistance, used to limit the current or to convert electrical energy to heat.
+[phy19-s1.7.4] Variable resistor (rheostat): its resistance can be changed, so it changes the current in a circuit. Use it in series with the component to adjust the current.
+[phy19-s1.7.5] Diode: lets current pass in one direction only. LED (light-emitting diode): a diode that gives out light when current passes through it in the forward direction.
+[phy19-s1.7.6] LDR (light-dependent resistor): its resistance changes with the light falling on it, and it falls when the light gets brighter. Thermistor: its resistance changes with temperature, and for the type on this course it falls when the temperature rises.
+[phy19-s1.7.7] Transistor: used as an electronic switch, controlled by a small current or voltage at one connection.
+[phy19-s1.8.b] A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.
+[phy19-s1.8.0] An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.
+[phy19-s1.8.1] A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.
+[phy19-s1.8.2] An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.
+[phy19-s1.8.3] A multimeter can be set to read current, voltage or resistance.
+[phy19-s1.8.4] Diagram: a lamp with a cell and switch in series, an ammeter drawn in the same loop and a voltmeter drawn on a branch across the lamp's two terminals.
+
+CANDIDATES phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy19-s3: 3. Series and parallel circuits
+[phy19-s3.0.b] In a series circuit the components are lined up one after another, so the charge has only one route to follow. That single route fixes how current and p.d. behave.
+[phy19-s3.0.0] In a series circuit the components are connected one after another in a single path, so there is only one route for the charge.
+[phy19-s3.0.1] The current is the same at every point: I = I₁ = I₂ = I₃.
+[phy19-s3.0.2] The p.d. across the source is shared among the components: V = V₁ + V₂ + V₃. A larger resistance gets a larger share of the p.d., because V = IR with the same I.
+[phy19-s3.0.3] The total (effective) resistance is the sum: R = R₁ + R₂ + R₃ + … It is bigger than the biggest single resistance. For n equal resistors of R each, it is nR.
+[phy19-s3.0.4] If one component fails or the switch opens, the single path is broken and the current is zero everywhere.
+[phy19-s3.0.5] Diagram: a cell with three resistors R₁, R₂, R₃ in a single loop, an ammeter in the loop and a voltmeter across each resistor and across the cell.
+[phy19-s3.1.b] In a parallel circuit the charge has a choice of routes. Each route sees the same push from the source, and the current divides between them.
+[phy19-s3.1.0] In a parallel circuit the components are connected on separate branches between the same two points, so charge has more than one route.
+[phy19-s3.1.1] The p.d. across each branch is the same, and equal to the p.d. across the source: V = V₁ = V₂ = V₃.
+[phy19-s3.1.2] The current from the source divides between the branches, and the branch currents add up: I = I₁ + I₂ + I₃. The branch with the smaller resistance carries the larger current, because I = V/R with the same V.
+[phy19-s3.1.3] The total (effective) resistance is given by 1/R = 1/R₁ + 1/R₂ + 1/R₃ + … It is smaller than the smallest single resistance. For n equal resistors of R each, it is R/n.
+[phy19-s3.1.4] Adding another resistor in parallel lowers the total resistance, because the charge has one more route, and so raises the total current.
+[phy19-s3.1.5] For two resistors only: R = R₁R₂/(R₁ + R₂), or product over sum. This does not work for three or more resistors.
+[phy19-s3.1.6] If one branch is broken, the other branches still work, because each has the full p.d. across it.
+[phy19-s3.1.7] Diagram: a cell with three resistors on three branches between the same two junctions, an ammeter in the main wire, an ammeter in each branch and one voltmeter across a branch.
+[phy19-s3.2.b] The rules for series and parallel circuits are not extra facts to memorise. They follow from two ideas: charge is not created or destroyed, and energy is conserved.
+[phy19-s3.2.0] Conservation of charge: charge is not made or destroyed. At a junction the total current flowing in equals the total current flowing out, so I = I₁ + I₂ in a parallel circuit.
+[phy19-s3.2.1] Conservation of energy: each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s) as it goes round a complete loop. Around a series circuit the p.d.s add up to the emf: V = V₁ + V₂ + V₃.
+[phy19-s3.2.2] Together these give the rules: charge gives the same current in series and currents that add in parallel. Energy gives p.d.s that add in series and the same p.d. across parallel branches.
+[phy19-s3.2.3] Each coulomb passes through only one branch, so it gives up the same energy whichever branch it takes. This is why the p.d. across every branch is the same.
+[phy19-s3.3.b] To derive the formula, start from the two conservation ideas and the definition V = IR. The steps give R = R₁ + R₂.
+[phy19-s3.3.0] 1. Draw two resistors R₁ and R₂ in series across a supply. Label the p.d.s V₁ and V₂ and the total p.d. V.
+[phy19-s3.3.1] 2. The same current I passes through both, because charge is conserved. The total p.d. is the sum of the p.d.s across the resistors, because energy is conserved: V = V₁ + V₂.
+[phy19-s3.3.2] 3. Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination of effective resistance R, V = IR.
+[phy19-s3.3.3] 4. Substitute: IR = IR₁ + IR₂.
+[phy19-s3.3.4] 5. Divide by I: R = R₁ + R₂. For three resistors, R = R₁ + R₂ + R₃.
+[phy19-s3.3.5] Layout of a derivation answer: a labelled diagram, the current or p.d. relationship, the substitution with V = IR, then the final formula.
+[phy19-s3.4.b] The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+[phy19-s3.4.0] 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+[phy19-s3.4.1] 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+[phy19-s3.4.2] 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+[phy19-s3.4.3] 4. Substitute: V/R = V/R₁ + V/R₂.
+[phy19-s3.4.4] 5. Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.
+[phy19-s3.5.b] Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+[phy19-s3.5.0] Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+[phy19-s3.5.1] Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+[phy19-s3.5.2] Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+[phy19-s3.5.3] Convert kΩ to Ω before adding.
+[phy19-s3.5.4] Worked example (sample data), 5 Ω and 20 Ω. Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω (or 5 × 20/25 = 4.0 Ω).
+[phy19-s3.5.5] With 10 V across the parallel pair, I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 10/2.5 = 4.0 Ω agrees.
+[phy19-s3.5.6] Three in parallel: 4 Ω, 6 Ω and 12 Ω give 1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω, smaller than 4 Ω.
+[phy19-s3.5.7] A very large resistance in parallel with a small one has almost no effect: a 20 000 Ω voltmeter in parallel with a 2.5 Ω coil gives 2.5 Ω (2 s.f.).
+[phy19-s3.6.b] Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.
+[phy19-s3.6.0] Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.
+[phy19-s3.6.1] Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.
+[phy19-s3.6.2] Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.
+[phy19-s3.6.3] Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.
+[phy19-s3.7.b] A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+[phy19-s3.7.0] 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+[phy19-s3.7.1] 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+[phy19-s3.7.2] The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+[phy19-s3.7.3] Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.
+[phy19-s3.7.4] Total R = 5 + 4.0 = 9.0 Ω, so I = 18/9.0 = 2.0 A. P.d. across the series 5 Ω: 2.0 × 5 = 10 V. P.d. across the pair: 2.0 × 4.0 = 8.0 V. Check: 10 + 8 = 18 V.
+[phy19-s3.7.5] Branch currents: 8.0/20 = 0.40 A and 8.0/5 = 1.6 A. Check: 0.40 + 1.6 = 2.0 A.
+[phy19-s3.7.6] Diagram: a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the total current I, the branch currents and the p.d. across the pair.
+[phy19-s3.8.b] Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+[phy19-s3.8.0] Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+[phy19-s3.8.1] Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+[phy19-s3.8.2] The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+[phy19-s3.8.3] Opening a switch in a series path stops the current in every component.
+[phy19-s3.8.4] For identical bulbs, the bulb carrying more current is brighter. In one bulb in series with two identical bulbs in parallel, the single bulb carries the full current and the other two carry half each. The single bulb is brightest, and the pair are equal and dimmer.
+[phy19-s3.8.5] Removing one identical bulb from a series string puts them all out. Removing one from a parallel arrangement leaves the others at the same brightness.
+[phy19-s3.8.6] Household appliances are wired in parallel because each gets the full supply p.d. and can be switched on and off independently.
+[phy19-s3.8.7] Adding more appliances in parallel increases the total current from the supply, because the total resistance falls.
+[phy19-s3.9.b] The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+[phy19-s3.9.0] Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+[phy19-s3.9.1] Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+[phy19-s3.9.2] Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+[phy19-s3.9.3] Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.
+[phy19-s3.9.4] Diagram: two circuits side by side, (a) two resistors in series and (b) two resistors in parallel, each connected to an ohmmeter (or a supply with an ammeter in series and a voltmeter across the combination). Label every part.
+[phy19-s3.10.b] There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.
+[phy19-s3.10.0] Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.
+[phy19-s3.10.1] Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.
+[phy19-s3.10.2] In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.
+[phy19-s3.10.3] Analysis: calculate the predicted R from the formula and compare it with the measured value. Agreement within the resistors' tolerance (a few per cent) verifies the formulae.
+[phy19-s3.10.4] A graph of measured R against predicted R is a straight line of gradient 1 through the origin.
+[phy19-s3.10.5] Safety: use a low voltage and don't exceed the resistors' current rating, because the resistors may become warm.
+[phy19-s3.10.6] Errors: resistor tolerance (so measure each one first); contact resistance at clips and joints; the ohmmeter's zero error and range; heating of resistors if the current is large; and parallax when reading meters.
+[phy19-s3.11.b] With secondary data you work out what the formula predicts and see how far the measured totals are from it.
+[phy19-s3.11.0] Given a table of individual resistances and measured totals for series and parallel arrangements, calculate each predicted total. Then find the difference between measured and predicted values as a percentage.
+[phy19-s3.11.1] Worked example (sample data): resistors of 10 Ω and 22 Ω, measured separately as 9.9 Ω and 22.1 Ω. Predicted series: 32.0 Ω. Measured: 31.8 Ω, a difference of 0.6%.
+[phy19-s3.11.2] Predicted parallel: 10 × 22/32 = 6.9 Ω (6.875). Measured: 6.8 Ω, a difference of 1.1%. Both are inside a few per cent. Using the separately measured values the predictions are 32.0 Ω and 6.84 Ω.
+[phy19-s3.11.3] Conclusion: if the differences lie within the quoted tolerance, the data support the formulae. A systematic difference (always bigger or always smaller) suggests contact resistance or meter error.
+[phy19-s3.11.4] Evaluate: how many arrangements there were, how the resistors were measured, whether the tolerance is stated, and the precision of the meter.
+
+CANDIDATES phy10-s2: 2. Specific heat capacity
+[phy10-s2.0.b] Heat and temperature are different things, and you need to keep them apart before you can talk about heat capacity. One is an amount of energy; the other is a measure of hotness.
+[phy10-s2.0.0] Heat (heat energy, Q or ΔE) is energy transferred between objects because of a temperature difference. It is measured in joules (J).
+[phy10-s2.0.1] Temperature is a measure of hotness, in °C or K. It does not depend on how much material there is, but heat does.
+[phy10-s2.0.2] A bath and a cup of water at the same temperature are at the same temperature, but the bath holds far more energy because it has far more mass. A large cool object can hold or give out more heat than a small hot one.
+[phy10-s2.0.3] For one material, the energy needed to raise the temperature is proportional to the temperature change Δθ and to the mass m. Different materials need different energies for the same m and Δθ.
+[phy10-s2.0.4] Δθ = final temperature − initial temperature. A change in °C equals the same change in K, so use either.
+[phy10-s2.1.b] To compare how much energy different objects and materials need, we define two quantities. One belongs to a whole object; the other belongs to the material.
+[phy10-s2.1.0] Heat capacity C of an object is the energy needed to raise its temperature by 1 K (1 °C). C = Q/Δθ, with unit J K⁻¹ (or J °C⁻¹). It depends on the object, because a bigger object or a different material needs a different energy.
+[phy10-s2.1.1] Specific heat capacity c of a material is the energy needed to raise the temperature of 1 kg of the material by 1 K. c = Q/(mΔθ), with unit J kg⁻¹ K⁻¹. It depends only on the material.
+[phy10-s2.1.2] The two are linked by C = mc, so Q = CΔθ = mcΔθ. Q is in J, C in J K⁻¹, c in J kg⁻¹ K⁻¹ and Δθ in °C or K.
+[phy10-s2.1.3] The same equation works for heating (Δθ positive, energy gained) and cooling (Δθ negative, energy lost).
+[phy10-s2.1.4] A material with a high specific heat capacity needs a lot of energy per kg per degree, so it heats up and cools down slowly. Water has a high specific heat capacity.
+[phy10-s2.2.b] A high specific heat capacity is useful when you want to store energy or carry it away without a large temperature change. Water and storage-heater bricks are the standard examples.
+[phy10-s2.2.0] Values: water 4180 J kg⁻¹ K⁻¹, copper 390 J kg⁻¹ K⁻¹, ice 2100 J kg⁻¹ K⁻¹. Past papers give slightly different values (4200 for water, 385 for copper, 2200 for ice), so always use the value the question gives and do not change it halfway through a calculation.
+[phy10-s2.2.1] Water is used as a coolant and a heat store because a given mass can absorb or store a large amount of energy for a small rise in temperature. Examples are radiator and engine cooling, hot water bottles, central heating and cooking.
+[phy10-s2.2.2] A storage heater has bricks (or other material) with a high specific heat capacity. They store energy when heated overnight and release it slowly during the day.
+[phy10-s2.2.3] A fulacht fiadh is a hot stone heating a trough of water: hot stones were put into water, and the energy they lost raised the water's temperature. The heat lost by the stones equals the heat gained by the water.
+[phy10-s2.3.b] Most problems use Q = mcΔθ in one of three ways: find the energy, find the heat capacity or find c. Write the formula, the numbers with units, the substitution and the answer.
+[phy10-s2.3.0] Energy to heat a mass (sample data): 2.0 kg of water from 15 °C to 65 °C. Δθ = 50 K, so Q = 2.0 × 4180 × 50 = 4.18 × 10⁵ J.
+[phy10-s2.3.1] Heat capacity (sample data): a block needs 3600 J to rise by 6.0 °C, so C = Q/Δθ = 3600/6.0 = 600 J K⁻¹.
+[phy10-s2.3.2] If that block has mass 0.50 kg, c = C/m = 600/0.50 = 1200 J kg⁻¹ K⁻¹.
+[phy10-s2.3.3] Electrical energy: E = VIt, so with 12.0 V and 2.5 A the power is 30 W. Electrical power is covered in the electricity notes.
+[phy10-s2.4.b] When a hot body is dropped into cooler water, energy passes from one to the other. If nothing escapes, the energy the hot body loses is exactly what the cold body gains, and that lets you find an unknown c.
+[phy10-s2.4.0] In a mixture of a hot and a cold body in an insulated container, heat lost by the hot body = heat gained by the cold body and its container. This is conservation of energy, and holds provided no heat escapes to the surroundings.
+[phy10-s2.4.1] With a calorimeter (a small metal container for the liquid): m₁c₁(θ₁ − θf) = m₂c₂(θf − θ₂) + m_cal c_cal (θf − θ₂), where the calorimeter and the liquid start at θ₂ and finish at θf.
+[phy10-s2.4.2] Assumptions: no energy is lost to or gained from the surroundings; the calorimeter's heat capacity is included (or is negligible, which a polystyrene cup is near enough); the thermometer's heat capacity is negligible; and the water and the metal are each at one temperature at the start and end.
+[phy10-s2.4.3] The final temperature lies between the two starting temperatures, and nearer to that of the body with the larger heat capacity. A final temperature outside the starting range is a mistake.
+[phy10-s2.5.b] These two worked examples run the mixture equation both ways: first finding c, then finding the final temperature.
+[phy10-s2.5.0] Finding c (sample data): metal m_m = 0.200 kg heated to 100 °C; water m_w = 0.250 kg and copper calorimeter m_cal = 0.080 kg both at 18.0 °C; final temperature 23.5 °C. Δθ for the water side is 5.5 K.
+[phy10-s2.5.1] Heat gained by the water = 0.250 × 4180 × 5.5 = 5748 J; by the calorimeter = 0.080 × 390 × 5.5 = 172 J; total 5919 J.
+[phy10-s2.5.2] Heat lost by the metal = 0.200 × c × 76.5 = 15.3 c, so c = 5919/15.3 = 387 J kg⁻¹ K⁻¹.
+[phy10-s2.5.3] Finding θ (sample data): a 0.25 kg copper piece at 100 °C is dropped into 0.30 kg of water at 15.0 °C in a copper calorimeter of mass 0.10 kg at 15.0 °C. Heat lost = 0.25 × 390 × (100 − θ) = 97.5(100 − θ).
+[phy10-s2.5.4] Heat gained = (0.30 × 4180 + 0.10 × 390)(θ − 15) = 1293(θ − 15).
+[phy10-s2.5.5] Set them equal: 9750 − 97.5θ = 1293θ − 19 395, so 29 145 = 1390.5θ and θ = 21.0 °C. This lies between 15.0 °C and 100 °C and is close to the water's starting temperature, which is sensible because the water and calorimeter have the larger heat capacity.
+[phy10-s2.6.b] In this investigation you heat a known mass of metal, drop it into cooler water and use the energy exchange to find the metal's specific heat capacity. It uses your own measurements (primary data).
+[phy10-s2.6.0] Aim: to find the specific heat capacity of a metal by heating a known mass to a known temperature and transferring it to cooler water.
+[phy10-s2.6.1] Apparatus: a metal block or lumps of metal on a thread; a beaker and heat source for boiling water (or a kettle); a copper calorimeter with a lid (or a polystyrene cup), lagged in a larger beaker; a balance; a thermometer reading to 0.1 °C or finer; a stirrer; tongs.
+[phy10-s2.6.2] 1. Weigh the dry calorimeter (m_cal). 2. Half-fill it with cool water and weigh again; the difference is the mass of water m_w. 3. Weigh the metal, m_m.
+[phy10-s2.6.3] 4. Heat the metal in boiling water for several minutes so it is at the temperature of the boiling water, θ₁ (read from the thermometer). 5. Read the temperature θ₂ of the water and stir.
+[phy10-s2.6.4] 6. Move the metal quickly into the calorimeter and stir. 7. Record the highest steady temperature θf.
+[phy10-s2.6.5] Calculation: m_m c_m (θ₁ − θf) = (m_w c_w + m_cal c_cal)(θf − θ₂), so c_m = (m_w c_w + m_cal c_cal)(θf − θ₂) / [m_m (θ₁ − θf)].
+[phy10-s2.6.6] Diagram: the metal hanging on a thread in a boiling-water beaker over a heat source, and the lagged calorimeter with water, thermometer, stirrer and lid. Label the balance, thermometer, calorimeter, stirrer, lagging, lid, thread and heat source.
+[phy10-s2.7.b] The mixtures method loses energy at several points. Good precautions reduce the losses, and knowing which way each error pushes the result lets you explain a value that is not exact.
+[phy10-s2.7.0] Leave the metal in boiling water long enough to be at 100 °C. Transfer it quickly and without splashing hot water in, and put the lid and lagging on.
+[phy10-s2.7.1] Stir before every reading. Cool the water a few degrees below room temperature so that the final temperature is a similar amount above it, which means gains and losses to the surroundings roughly cancel.
+[phy10-s2.7.2] Use a fine thermometer with a small heat capacity.
+[phy10-s2.7.3] Safety: boiling water and steam burn, so use tongs or a thread, wear eye protection and never lift a beaker of boiling water by hand. Keep the kettle lead dry.
+[phy10-s2.7.4] Random errors come from reading the thermometer and timing the transfer. Energy lost to the air during the transfer (the metal is below 100 °C when it enters), or lost from the calorimeter, makes the measured c too low.
+[phy10-s2.7.5] Water carried over with the metal is hot water that adds energy to the calorimeter which the metal did not lose, so it makes c too high. A thermometer that reads wrongly can push the result either way.
+[phy10-s2.7.6] The effect of these errors is smaller if the temperature rise is large and the transfer is quick.
+[phy10-s2.8.b] An electric heater lets you measure the energy supplied directly, so no hot transfer is needed. You find c by dividing the energy by the mass and the temperature rise.
+[phy10-s2.8.0] Apparatus: a block of the metal with two drilled holes, an immersion heater in one and a thermometer in the other (a few drops of oil in the thermometer hole make thermal contact).
+[phy10-s2.8.1] Further apparatus: a joulemeter (or a power supply with ammeter, voltmeter and stopwatch); a balance; and lagging (insulation) around the block.
+[phy10-s2.8.2] 1. Weigh the block (m) and note its starting temperature. 2. Switch on and run the heater for a measured time.
+[phy10-s2.8.3] 3. Record the joulemeter reading ΔE (or use E = VIt) and the highest temperature reached after switching off, because it keeps rising a little after the heater is off. 4. Calculate Δθ and repeat for several times.
+[phy10-s2.8.4] Calculation: c = ΔE/(mΔθ). Graph option: plot E (vertical) against Δθ; a straight line through the origin has gradient mc, so c = gradient ÷ m.
+[phy10-s2.8.5] Precautions: lag the block, make sure the heater fits tightly and is fully in the block, and allow the temperature to peak.
+[phy10-s2.8.6] Energy lost to the surroundings makes the measured c too high, because more energy was needed than the block gained.
+[phy10-s2.8.7] Diagram: the lagged block with the immersion heater and thermometer in drilled holes, connected to a joulemeter or to a supply with ammeter and voltmeter. Label the block, heater, thermometer, lagging and meters.
+[phy10-s2.9.b] To find c of a liquid, supply a known amount of energy to a known mass of it and measure the temperature rise. The calorimeter takes up some of the energy, so you may have to allow for it.
+[phy10-s2.9.0] Aim: to find the specific heat capacity of water (or another liquid such as oil) by supplying a known amount of energy to a known mass.
+[phy10-s2.9.1] Apparatus: a copper calorimeter with a lid, lagging and a stirrer; an immersion heater (fully submerged) with a joulemeter or ammeter, voltmeter and stopwatch; a thermometer; a balance.
+[phy10-s2.9.2] 1. Weigh the empty calorimeter, then weigh it with liquid, so m_cal and m_liquid come from the difference. 2. Record the starting temperature θ₁.
+[phy10-s2.9.3] 3. Switch on the heater for a measured time while stirring. 4. Record the energy ΔE (from the joulemeter, or E = VIt) and the highest final temperature θ₂. 5. Repeat with different energies, with the starting temperature the same each time.
+[phy10-s2.9.4] Calculation: ΔE = m c Δθ + m_cal c_cal Δθ, so c = [ΔE/Δθ − m_cal c_cal] / m_liquid. If the calorimeter's heat capacity is negligible, c = ΔE/(mΔθ).
+[phy10-s2.9.5] Graph option: plot E against Δθ. A straight line through the origin shows Q ∝ Δθ (the heat model). Its gradient = mc (+ m_cal c_cal), so c = (gradient − m_cal c_cal)/m.
+[phy10-s2.9.6] Another variant uses Joule heating of a coil of known resistance, E = I²Rt. Plot Δθ against I² (same t, same mass); the gradient = Rt/(mc), so c = Rt/(m × gradient).
+[phy10-s2.9.7] Diagram: the calorimeter inside lagging with the heater, thermometer, stirrer and lid, and the balance. Label the power supply and meters.
+[phy10-s2.10.b] Electrical heating of a liquid has its own hazards and its own sources of error. Each precaution is there to make the energy go into the liquid and the temperature reading be true.
+[phy10-s2.10.0] The heater must be fully submerged. Otherwise it overheats and the heating is not transferred to the liquid.
+[phy10-s2.10.1] Stir all the time and read the highest steady temperature. Use the lid, lagging and a polished calorimeter to reduce losses. The thermometer must not touch the heater or the walls.
+[phy10-s2.10.2] Start a few degrees below room temperature so that gains and losses roughly cancel.
+[phy10-s2.10.3] Safety: keep the heater in the liquid when it is on. Mains and water are a hazard, so keep electrical leads and connections away from spills. Hot water, steam and oil burn, and hot oil is flammable.
+[phy10-s2.10.4] Random errors come from reading the thermometer and the joulemeter. Systematic errors: heat lost through the lid or sides makes the measured c too high; heat lost to the thermometer; stirring adds a little energy; and not allowing for the calorimeter's heat capacity.
+[phy10-s2.10.5] To improve: more lagging, a lid, repeating and averaging, and a larger temperature rise, which gives a smaller percentage uncertainty in Δθ.
+[phy10-s2.11.b] With secondary data, someone else has already taken the measurements. Your job is to judge the data, find c from it and compare it with the accepted value.
+[phy10-s2.11.0] Secondary data are results measured by someone else, such as a table or graph of energy, mass, temperature or time. Judge the quality (units, precision, number of points, source) and do not describe how they were collected.
+[phy10-s2.11.1] For a solid, you may get temperature against time for a heated block of known mass and a known power P. Then E = Pt and c = P/(m × gradient of the θ–t graph).
+[phy10-s2.11.2] Worked example (sample data): a block of mass 0.80 kg heated at 50 W; temperature 20.0, 26.9, 33.9, 40.8, 47.8 °C at times 0, 100, 200, 300, 400 s. The gradient ≈ 0.0695 K s⁻¹, so c = 50/(0.80 × 0.0695) ≈ 900 J kg⁻¹ K⁻¹.
+[phy10-s2.11.3] For a liquid, you may get energy against temperature rise for a known mass. Plot E against Δθ; the gradient = mc, so c = gradient/m.
+[phy10-s2.11.4] Worked example (sample data): water in a calorimeter of negligible heat capacity, m = 0.250 kg. Δθ (K) = 5, 10, 15, 20, 25 and E (J) = 5300, 10 400, 15 800, 20 800, 26 200. The gradient of the line through the origin ≈ 1046 J K⁻¹.
+[phy10-s2.11.5] So c = 1046/0.250 ≈ 4184 J kg⁻¹ K⁻¹, i.e. 4.18 × 10³ J kg⁻¹ K⁻¹ to 3 s.f.
+[phy10-s2.11.6] Conclusion: state c with a unit and compare it with the accepted value. Percentage difference = difference ÷ accepted value × 100. Give one reason for any difference, such as heat lost to the surroundings or the calorimeter being ignored.
+[phy10-s2.11.7] For large data sets from digital sources, use a spreadsheet or graphing software to plot and fit the line. The same checks apply: is it straight, does it go through the origin, what is the gradient and how large is the scatter?
+[phy10-s2.12.b] The fulacht fiadh problem is a mixture problem on a large scale. The stones lose the energy that the water gains.
+[phy10-s2.12.0] Setup (sample data): 600 kg of water at 5 °C, with 40 stones at 250 °C, each of heat capacity 9.0 kJ K⁻¹, so the total is 360 kJ K⁻¹. A litre of water has a mass of 1 kg.
+[phy10-s2.12.1] Heat lost by the stones = 3.6 × 10⁵ × (250 − θ). Heat gained by the water = 600 × 4180 × (θ − 5) = 2.508 × 10⁶ (θ − 5).
+[phy10-s2.12.2] Set them equal: 9.0 × 10⁷ − 3.6 × 10⁵θ = 2.508 × 10⁶θ − 1.254 × 10⁷, so 1.0254 × 10⁸ = 2.868 × 10⁶θ and θ ≈ 35.8 °C.
+[phy10-s2.12.3] The water warms only a little because it has a far larger heat capacity than the stones, so the final temperature is much nearer to the water's starting temperature.

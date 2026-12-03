@@ -1,0 +1,274 @@
+{
+  "loId": "phy19-s1",
+  "chapterId": "phy19",
+  "subsection": "1. Current, potential difference and emf",
+  "syllabusRef": "3.3.1, 3.3 LA",
+  "notes": [
+    {
+      "h": "Charge and electric current",
+      "b": "Every electrical idea starts with charge moving. Current tells you how fast charge is flowing past a point, and it is a rate, like speed, not an amount.",
+      "points": [
+        "Charge is measured in coulombs (C). A metal contains free electrons (electrons not tied to one atom, so they can move through the metal), and each carries charge −e, where e = 1.60 × 10⁻¹⁹ C.",
+        "Electric current is the rate of flow of charge: I = q/t. I is the current in amperes (A), q the charge in coulombs (C) and t the time in seconds (s).",
+        "One ampere is one coulomb per second (1 A = 1 C s⁻¹). Rearranged, the formula gives q = It and t = q/I.",
+        "Convert before substituting, because the formula needs seconds and amperes: 1 mA = 10⁻³ A, 1 µA = 10⁻⁶ A, and minutes are multiplied by 60.",
+        "Charge comes in whole numbers of electrons: q = ne. So the number of electrons passing a point is n = q/e.",
+        "In a metal wire the charge carriers (the particles that move and carry the current) are the free electrons.",
+        "Current is not used up. The same charge that leaves the source returns to it, so an ammeter reads the same on either side of a lamp. What the components use up is the energy the charge carries."
+      ],
+      "tip": "Current is a rate (charge per second), so never write a current of 5 C: coulombs measure charge and amperes measure current. Convert mA, µA and minutes before you substitute."
+    },
+    {
+      "h": "Modelling current with graphs and an analogy",
+      "b": "A graph shows how charge and current are linked, and a water analogy gives a picture of a circuit. The analogy helps you think, but it has limits.",
+      "points": [
+        "On a graph of charge q (C, y-axis) against time t (s, x-axis), a steady current gives a straight line through the origin. The gradient is the current, because gradient = Δq/Δt = I.",
+        "On a graph of current I (A, y-axis) against time t (s, x-axis), the area under the line is the charge that has passed, because current × time = charge.",
+        "Analogy: a circuit is like a closed loop of pipe full of water driven round by a pump. The water flowing past a point is like the current, the pump is like the source and the pressure difference between two points is like the potential difference.",
+        "The analogy has a limit: water is not electrical, and the pressure picture says nothing about how the energy is carried by the charge.",
+        "Diagram: two graphs side by side. Left: q (C) against t (s), a straight line through the origin labelled gradient = I. Right: I (A) against t (s), a horizontal line with the area under it shaded and labelled charge q."
+      ]
+    },
+    {
+      "h": "Conventional current",
+      "b": "Current has a direction, and the convention is to draw it from positive to negative. In a metal the electrons actually move the other way.",
+      "points": [
+        "Conventional current is the direction in which positive charge would flow: out of the positive terminal of the source, round the external circuit and back to the negative terminal.",
+        "In a metal the moving charges are electrons, which are negative, so they move the opposite way: from the negative terminal round to the positive terminal.",
+        "Current arrows on circuit diagrams use conventional current, and so do the rules for the direction of forces in magnetic fields later in the course.",
+        "Both descriptions give the same sizes for I = q/t and V = IR, so the choice of direction does not change any calculation.",
+        "Diagram: a loop of a cell, a lamp and a switch. Label the cell's + and − terminals, draw an arrow for conventional current leaving + and a second arrow for electron flow in the opposite direction, and label both arrows."
+      ],
+      "tip": "Conventional current goes from + to −, and electrons go from − to +. Don't draw electron flow on a circuit diagram without saying so."
+    },
+    {
+      "h": "Potential difference",
+      "b": "Charge only moves round a circuit because it is given energy, and it hands that energy over as it passes through each component. Potential difference measures how much energy each coulomb hands over.",
+      "points": [
+        "Potential difference (p.d.) between two points in a circuit is the work done (energy transferred) per unit charge moving from one point to the other: V = W/q.",
+        "V is the p.d. in volts (V), W the work done or energy transferred in joules (J) and q the charge in coulombs (C). One volt is one joule per coulomb (1 V = 1 J C⁻¹).",
+        "Rearranged: W = qV and q = W/V.",
+        "The p.d. across a component is the electrical energy that each coulomb passing through it converts into other forms. For a lamp, that means light and heat, and a larger p.d. means more energy per coulomb.",
+        "Voltage is the everyday word for potential difference, and both are measured in volts.",
+        "A p.d. exists between two points, so a voltmeter is always connected across a component, never through it. In circuits, only differences between points are used."
+      ],
+      "tip": "Define p.d. as work done per unit charge. Give the unit as the volt, and name the voltmeter as the instrument that measures it."
+    },
+    {
+      "h": "Electromotive force (emf)",
+      "b": "Something has to give the charge its energy in the first place. The emf of a source measures how much energy it gives to each coulomb.",
+      "points": [
+        "The emf of a source is the electrical energy it supplies per unit charge it moves round the whole circuit. In other words, it is the energy converted from another form (chemical, light, heat, kinetic) into electrical energy per coulomb. Its unit is the volt.",
+        "Sources of emf include a cell or battery (from chemical energy), a solar cell (from light), a thermocouple (from heat), a generator or dynamo (from kinetic energy) and the mains supply. A battery is two or more cells connected together.",
+        "Emf and p.d. are both energy per unit charge and both in volts, but they are opposite ends of the energy transfer. Emf is energy given to each coulomb by the source; p.d. is energy taken from each coulomb by a component.",
+        "Energy is conserved. In a complete circuit whose source has no resistance of its own, the p.d.s across the components add up to the emf, and the p.d. across the terminals of the source equals its emf.",
+        "Emf is not a force. It is measured in volts, not newtons, so write it as emf in words."
+      ],
+      "tip": "When asked for a source of voltage or emf, name a real device, such as a solar cell, a thermocouple or a generator. To tell emf from p.d., say that the source gives energy to each coulomb and the component takes it."
+    },
+    {
+      "h": "Calculations with I = q/t and V = W/q",
+      "b": "Current questions and energy questions are often linked through the charge. Find q first, then use it in whichever formula you need.",
+      "points": [
+        "Method: write the formula, convert prefixes and minutes, substitute, and give the answer with its unit and a sensible number of significant figures.",
+        "Worked example (sample data): 450 C passes a point in 3.0 min. t = 3.0 × 60 = 180 s. I = q/t = 450/180 = 2.5 A.",
+        "Number of electrons (sample data): a current of 3.2 A flows for 25 s. q = It = 3.2 × 25 = 80 C. n = q/e = 80/(1.60 × 10⁻¹⁹) = 5.0 × 10²⁰ electrons.",
+        "Work from charge and p.d. (sample data): 8.0 C passes through a lamp with 12 V across it. W = qV = 8.0 × 12 = 96 J, so 96 J of electrical energy is converted.",
+        "In reverse: 480 J converted by 40 C gives V = W/q = 480/40 = 12 V.",
+        "Combined (sample data): a 6.0 V battery drives 0.50 A for 2.0 min. q = 0.50 × 120 = 60 C. Energy supplied W = qV = 60 × 6.0 = 360 J."
+      ],
+      "tip": "For the number of electrons passing a point in a given time, first find the charge with q = It, then divide by e. Write each step in turn."
+    },
+    {
+      "h": "Circuit symbols",
+      "b": "A circuit diagram is a map drawn in symbols, and you are expected to draw and recognise them. These are the ones to learn, with what each looks like.",
+      "points": [
+        "Cell: a long thin line and a short thick line. The long line is the positive terminal. A battery is two or more cells drawn in a row.",
+        "Switch: a gap in the wire with a hinged contact. Filament lamp: a circle with a curved filament inside. A circle with a cross inside is a signal lamp.",
+        "Fixed resistor: a rectangle. Variable resistor: a rectangle with an arrow through it.",
+        "Ammeter: a circle with A. Voltmeter: a circle with V. Ohmmeter: a circle with Ω.",
+        "Diode: a triangle pointing at a bar, drawn inside a circle. LED: a diode with two small arrows pointing away from it. LDR: a resistor rectangle inside a circle, with two arrows pointing in towards it.",
+        "Thermistor: a resistor rectangle crossed by a slanted line with a short flat foot at its lower end. npn transistor: a circle with a bar for the base, two angled lines for collector and emitter, and an arrow on the emitter pointing out.",
+        "Circuit diagrams use straight lines for connecting wires, which are taken to have no resistance.",
+        "Diagram: a series circuit of a cell, a switch, a variable resistor and a lamp, with an ammeter in series and a voltmeter across the lamp. Label every part."
+      ],
+      "tip": "Use the symbols from the Formulae and Tables booklet when you are asked to complete or draw a circuit, and label each part."
+    },
+    {
+      "h": "What each component does",
+      "b": "Each symbol stands for a part with a job. Knowing the job lets you explain why the part is in a circuit.",
+      "points": [
+        "Voltage source (cell, battery, power supply): provides the emf that pushes charge round the circuit.",
+        "Switch: opens or closes the circuit. An open switch breaks the circuit, so no current flows.",
+        "Light bulb (lamp): converts electrical energy to light and heat.",
+        "Resistor: a component with a known resistance, used to limit the current or to convert electrical energy to heat.",
+        "Variable resistor (rheostat): its resistance can be changed, so it changes the current in a circuit. Use it in series with the component to adjust the current.",
+        "Diode: lets current pass in one direction only. LED (light-emitting diode): a diode that gives out light when current passes through it in the forward direction.",
+        "LDR (light-dependent resistor): its resistance changes with the light falling on it, and it falls when the light gets brighter. Thermistor: its resistance changes with temperature, and for the type on this course it falls when the temperature rises.",
+        "Transistor: used as an electronic switch, controlled by a small current or voltage at one connection."
+      ]
+    },
+    {
+      "h": "Meters and how they are connected",
+      "b": "A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.",
+      "points": [
+        "An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.",
+        "A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.",
+        "An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.",
+        "A multimeter can be set to read current, voltage or resistance.",
+        "Diagram: a lamp with a cell and switch in series, an ammeter drawn in the same loop and a voltmeter drawn on a branch across the lamp's two terminals."
+      ],
+      "tip": "An ammeter in parallel or a voltmeter in series is wrong in a diagram. To explain why the voltmeter is placed across the lamp, say it measures the p.d. between two points."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Charge",
+      "definition": "The quantity carried by particles such as electrons, measured in coulombs (C); an electron has charge −e, where e = 1.60 × 10⁻¹⁹ C."
+    },
+    {
+      "term": "Electric current",
+      "definition": "The rate of flow of charge, I = q/t, measured in amperes (A)."
+    },
+    {
+      "term": "Ampere",
+      "definition": "The unit of current; one ampere is one coulomb per second (1 A = 1 C s⁻¹)."
+    },
+    {
+      "term": "Coulomb",
+      "definition": "The unit of electric charge; the charge passing a point in one second when the current is one ampere."
+    },
+    {
+      "term": "Conventional current",
+      "definition": "The direction in which positive charge would flow, from the positive terminal of the source round the circuit to the negative terminal."
+    },
+    {
+      "term": "Free electrons",
+      "definition": "Electrons in a metal that are not tied to one atom and can move through it, so they carry the current."
+    },
+    {
+      "term": "Potential difference",
+      "definition": "The work done (energy transferred) per unit charge moving between two points in a circuit, V = W/q, measured in volts."
+    },
+    {
+      "term": "Volt",
+      "definition": "The unit of potential difference and emf; one volt is one joule per coulomb (1 V = 1 J C⁻¹)."
+    },
+    {
+      "term": "Voltage",
+      "definition": "The everyday word for potential difference, measured in volts."
+    },
+    {
+      "term": "Emf",
+      "definition": "The electrical energy a source supplies per unit charge it moves round the whole circuit; measured in volts and not a force."
+    },
+    {
+      "term": "Voltmeter",
+      "definition": "An instrument that measures potential difference, connected in parallel across a component; an ideal one has a very large resistance."
+    },
+    {
+      "term": "Ammeter",
+      "definition": "An instrument that measures current, connected in series with the component; an ideal one has no resistance."
+    },
+    {
+      "term": "Ohmmeter",
+      "definition": "An instrument that measures resistance; the component must be out of any powered circuit."
+    },
+    {
+      "term": "Variable resistor",
+      "definition": "A resistor whose resistance can be changed (a rheostat), used in series to change the current."
+    },
+    {
+      "term": "Diode",
+      "definition": "A component that lets current pass in one direction only."
+    },
+    {
+      "term": "LDR",
+      "definition": "A light-dependent resistor, whose resistance falls when the light falling on it gets brighter."
+    },
+    {
+      "term": "Thermistor",
+      "definition": "A resistor whose resistance changes with temperature; for the type on this course it falls when the temperature rises."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Current: definition, formula and unit",
+      "definition": "Current is the rate of flow of charge, I = q/t, where I is the current in amperes (A), q the charge in coulombs (C) and t the time in seconds (s)."
+    },
+    {
+      "term": "Potential difference: definition, formula and unit",
+      "definition": "P.d. is the work done per unit charge, V = W/q, where V is in volts (V), W the work or energy in joules (J) and q the charge in coulombs (C)."
+    },
+    {
+      "term": "Number of electrons passing a point",
+      "definition": "Find the charge with q = It, then n = q/e, where e = 1.60 × 10⁻¹⁹ C and n is the number of electrons."
+    },
+    {
+      "term": "Unit conversions before substituting",
+      "definition": "1 mA = 10⁻³ A, 1 µA = 10⁻⁶ A, and minutes are multiplied by 60 to give seconds."
+    },
+    {
+      "term": "Direction of conventional current and of electron flow",
+      "definition": "Conventional current goes from the positive terminal round the circuit to the negative terminal; electrons move the opposite way."
+    },
+    {
+      "term": "Emf compared with p.d.",
+      "definition": "Both are energy per unit charge, in volts. Emf is energy given to each coulomb by the source; p.d. is energy taken from each coulomb by a component."
+    },
+    {
+      "term": "Four sources of emf and the energy each converts",
+      "definition": "Cell or battery: chemical. Solar cell: light. Thermocouple: heat. Generator: kinetic energy."
+    },
+    {
+      "term": "How an ammeter and a voltmeter are connected",
+      "definition": "The ammeter goes in series with the component; the voltmeter goes in parallel across it."
+    },
+    {
+      "term": "Graph of q against t for a steady current",
+      "definition": "A straight line through the origin, with q (C) on the y-axis and t (s) on the x-axis; the gradient is the current."
+    },
+    {
+      "term": "Graph of I against t",
+      "definition": "With I (A) on the y-axis and t (s) on the x-axis, the area under the line is the charge that has passed."
+    },
+    {
+      "term": "Worked example: 450 C in 3.0 min",
+      "definition": "t = 3.0 × 60 = 180 s, so I = 450/180 = 2.5 A (sample data)."
+    },
+    {
+      "term": "Worked example: 8.0 C through a lamp with 12 V across it",
+      "definition": "W = qV = 8.0 × 12 = 96 J of electrical energy converted (sample data)."
+    },
+    {
+      "term": "Cell symbol: which line is positive",
+      "definition": "A cell is drawn as a long thin line and a short thick line, and the long line is the positive terminal."
+    },
+    {
+      "term": "Jobs of the diode, LED, LDR, thermistor and transistor",
+      "definition": "Diode: current one way only. LED: a diode that gives out light. LDR: resistance falls in brighter light. Thermistor: resistance falls as temperature rises. Transistor: an electronic switch."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "A charge of 40 C passes through a lamp in 8.0 s and the lamp converts 480 J of electrical energy into light and heat. Calculate (a) the current in the lamp, (b) the potential difference across the lamp.",
+      "model": "(a) Current is the rate of flow of charge, I = q/t = 40/8.0 = 5.0 A. (b) Potential difference is the work done per unit charge, V = W/q = 480/40 = 12 V."
+    },
+    {
+      "marks": 6,
+      "prompt": "Define potential difference and name its unit. State one difference between potential difference and emf.",
+      "model": "Potential difference between two points is the work done (energy transferred) per unit charge moving from one point to the other, V = W/q. Its unit is the volt, which is one joule per coulomb. Emf is the energy given to each coulomb by the source, whereas p.d. is the energy taken from each coulomb by a component and converted to other forms."
+    },
+    {
+      "marks": 6,
+      "prompt": "A current of 2.5 mA flows in a wire for 4.0 minutes. (a) Calculate the charge that passes. (b) How many electrons is this? (e = 1.60 × 10⁻¹⁹ C)",
+      "model": "(a) Convert first: 2.5 mA = 2.5 × 10⁻³ A and 4.0 minutes = 240 s. q = It = 2.5 × 10⁻³ × 240 = 0.60 C. (b) The number of electrons is n = q/e = 0.60/(1.60 × 10⁻¹⁹) = 3.8 × 10¹⁸ electrons."
+    },
+    {
+      "marks": 8,
+      "prompt": "Draw a circuit diagram of a cell, switch, variable resistor and lamp in series, with meters that measure the current in the lamp and the p.d. across it. Mark the direction of conventional current and explain why the voltmeter is connected as you show.",
+      "model": "Draw a single loop containing the cell (long thin line marked +, short thick line marked −), the switch, the variable resistor and the lamp. Put the ammeter in the same loop, in series with the lamp, so that the lamp's current passes through it. Draw the voltmeter on a branch across the two terminals of the lamp. Mark an arrow for conventional current leaving the + terminal of the cell and going round the circuit to the − terminal. The voltmeter is connected in parallel across the lamp because p.d. is measured between two points, and an ideal voltmeter has a very large resistance, so it draws almost no current and does not change the circuit."
+    }
+  ]
+}

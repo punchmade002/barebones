@@ -12,23 +12,23 @@
 "needs": []
 },
 "hist-ire2-s2.0.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s2.0.3",
+"id": "hist-ire2-s2.0.0",
 "strength": "helpful",
-"why": "the 1870 Act",
+"why": "landlords, tenants and rents",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.0.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.0.1",
+"id": "hist-ire2-s1.0.4",
 "strength": "helpful",
-"why": "the Three Fs, rents",
+"why": "Gladstone and the 1870 Land Act",
 "confidence": "high"
 }
 ]
@@ -37,31 +37,31 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.0.3",
-"strength": "essential",
-"why": "the 1870 Act provisions",
+"id": "hist-ire2-s2.0.2",
+"strength": "helpful",
+"why": "tenants' grievances over improvements and rent",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.0.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s2.0.3",
-"strength": "helpful",
-"why": "the 1870 Act",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s2.0.6": {
 "cost": 2,
 "needs": [
 {
 "id": "hist-ire2-s2.0.4",
 "strength": "essential",
-"why": "rent rises and eviction loophole",
+"why": "the 1870 Act's lack of rent control",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.0.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.0.4",
+"strength": "helpful",
+"why": "the 1870 Act",
 "confidence": "high"
 }
 ]
@@ -72,7 +72,14 @@
 },
 "hist-ire2-s2.1.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s1.6.0",
+"strength": "helpful",
+"why": "the agricultural depression",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s2.1.1": {
 "cost": 1,
@@ -80,18 +87,18 @@
 {
 "id": "hist-ire2-s2.1.0",
 "strength": "helpful",
-"why": "the farming crisis",
+"why": "the farm crisis causing arrears",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.1.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.4.1",
-"strength": "essential",
-"why": "Davitt, Devoy and New Departure",
+"id": "hist-ire2-s1.6.1",
+"strength": "helpful",
+"why": "Davitt meeting Devoy",
 "confidence": "high"
 }
 ]
@@ -100,21 +107,21 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.3.2",
+"id": "hist-ire2-s1.7.0",
 "strength": "helpful",
-"why": "Parnell introduced as MP",
-"confidence": "low"
+"why": "the Irishtown meeting",
+"confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.1.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.2",
-"strength": "essential",
-"why": "Irishtown meeting leading to the League",
-"confidence": "high"
+"id": "hist-ire2-s1.5.2",
+"strength": "helpful",
+"why": "Parnell",
+"confidence": "low"
 }
 ]
 },
@@ -122,16 +129,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
+"id": "hist-ire2-s1.7.0",
 "strength": "helpful",
-"why": "the Land League",
+"why": "founding of the Land League",
 "confidence": "high"
-},
-{
-"id": "hist-ire2-s2.0.1",
-"strength": "helpful",
-"why": "tenant demands",
-"confidence": "low"
 }
 ]
 },
@@ -139,66 +140,77 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
-"strength": "essential",
-"why": "the Land League",
+"id": "hist-ire2-s1.6.6",
+"strength": "helpful",
+"why": "Davitt versus Parnell on land ownership",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.1.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.7.1",
+"strength": "helpful",
+"why": "Parnell and Dillon in the USA",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.2.b": {
 "cost": 1,
+"needs": []
+},
+"hist-ire2-s2.2.0": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
+"id": "hist-ire2-s2.1.5",
 "strength": "helpful",
 "why": "the Land League",
 "confidence": "high"
 }
 ]
 },
-"hist-ire2-s2.2.0": {
+"hist-ire2-s2.2.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
+"id": "hist-ire2-s1.11.5",
 "strength": "helpful",
-"why": "Parnell and the Land League",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s2.2.1": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s2.2.0",
-"strength": "essential",
-"why": "Parnell urging shunning at Ennis",
+"why": "Parnell's Ennis speech",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.2.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s2.2.1",
-"strength": "helpful",
-"why": "Boycott as first victim",
+"strength": "essential",
+"why": "the boycott policy",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.2.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s2.2.2",
+"strength": "essential",
+"why": "Captain Boycott",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s2.2.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
+"id": "hist-ire2-s2.1.5",
 "strength": "helpful",
 "why": "the Land League",
 "confidence": "high"
@@ -206,13 +218,13 @@
 ]
 },
 "hist-ire2-s2.2.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
+"id": "hist-ire2-s2.1.5",
 "strength": "helpful",
-"why": "the Land League campaign",
-"confidence": "low"
+"why": "the Land League",
+"confidence": "high"
 }
 ]
 },
@@ -220,29 +232,33 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.2.5",
+"id": "hist-ire2-s1.8.0",
+"strength": "helpful",
+"why": "Forster and coercion",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.2.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.5.5",
 "strength": "essential",
-"why": "the coercion bill",
+"why": "obstruction and closure",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.3.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s2.1.5",
-"strength": "helpful",
-"why": "the League's demands",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire2-s2.3.0": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.0.1",
+"id": "hist-ire2-s2.0.2",
 "strength": "essential",
 "why": "the Three Fs",
 "confidence": "high"
@@ -250,12 +266,12 @@
 ]
 },
 "hist-ire2-s2.3.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s2.3.0",
 "strength": "essential",
-"why": "fair rents under the 1881 Act",
+"why": "fair rents set by land courts",
 "confidence": "high"
 }
 ]
@@ -265,7 +281,7 @@
 "needs": [
 {
 "id": "hist-ire2-s2.3.0",
-"strength": "essential",
+"strength": "helpful",
 "why": "the 1881 Act",
 "confidence": "high"
 }
@@ -282,65 +298,28 @@
 }
 ]
 },
-"hist-ire2-s2.3.4": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s2.3.0",
-"strength": "essential",
-"why": "the 1881 Act",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s2.3.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s2.3.4",
-"strength": "essential",
-"why": "Parnell's test-case policy",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s2.3.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s2.3.5",
-"strength": "essential",
-"why": "the No Rent Manifesto",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s2.3.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.6.2",
-"strength": "essential",
-"why": "the Kilmainham settlement",
-"confidence": "high"
-}
-]
-},
 "hist-ire2-s2.4.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire2-s2.4.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s2.3.0",
+"strength": "essential",
+"why": "the 1881 Land Act",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s2.4.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s2.4.0",
-"strength": "essential",
-"why": "the Plan of Campaign",
+"strength": "helpful",
+"why": "Parnell's test cases",
 "confidence": "high"
 }
 ]
@@ -351,18 +330,18 @@
 {
 "id": "hist-ire2-s2.4.1",
 "strength": "essential",
-"why": "estates where Plan was applied",
+"why": "Parnell's arrest",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.4.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.4.0",
+"id": "hist-ire2-s2.4.2",
 "strength": "essential",
-"why": "answer to the Plan of Campaign",
+"why": "the No Rent Manifesto",
 "confidence": "high"
 }
 ]
@@ -371,9 +350,15 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.4.3",
+"id": "hist-ire2-s2.4.1",
+"strength": "essential",
+"why": "Parnell's Kilmainham imprisonment",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.8.2",
 "strength": "helpful",
-"why": "Balfour's coercion policy",
+"why": "the Kilmainham treaty",
 "confidence": "high"
 }
 ]
@@ -382,9 +367,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.4.0",
+"id": "hist-ire2-s2.3.3",
 "strength": "essential",
-"why": "the Plan of Campaign",
+"why": "tenants left out in 1881",
 "confidence": "high"
 }
 ]
@@ -393,9 +378,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.4.0",
-"strength": "essential",
-"why": "the Plan of Campaign",
+"id": "hist-ire2-s2.4.3",
+"strength": "helpful",
+"why": "the suppressed Land League",
 "confidence": "high"
 }
 ]
@@ -405,12 +390,12 @@
 "needs": []
 },
 "hist-ire2-s2.5.0": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.0.5",
+"id": "hist-ire2-s1.10.0",
 "strength": "helpful",
-"why": "purchase loans to tenants",
+"why": "the paper United Ireland",
 "confidence": "high"
 }
 ]
@@ -420,23 +405,30 @@
 "needs": [
 {
 "id": "hist-ire2-s2.5.0",
-"strength": "helpful",
-"why": "earlier purchase loans",
+"strength": "essential",
+"why": "the Plan of Campaign",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.5.2": {
-"cost": 2,
-"needs": []
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.5.1",
+"strength": "essential",
+"why": "the Plan of Campaign",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s2.5.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.5.b",
+"id": "hist-ire2-s2.5.1",
 "strength": "helpful",
-"why": "constructive unionism",
+"why": "the Plan of Campaign",
 "confidence": "high"
 }
 ]
@@ -445,9 +437,31 @@
 "cost": 1,
 "needs": [
 {
+"id": "hist-ire2-s2.5.3",
+"strength": "helpful",
+"why": "Balfour's Crimes Act",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.5.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.5.1",
+"strength": "essential",
+"why": "the Plan of Campaign",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.5.6": {
+"cost": 1,
+"needs": [
+{
 "id": "hist-ire2-s2.5.1",
 "strength": "helpful",
-"why": "purchase terms",
+"why": "the Plan of Campaign",
 "confidence": "high"
 }
 ]
@@ -457,45 +471,38 @@
 "needs": []
 },
 "hist-ire2-s2.6.0": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.4.0",
+"id": "hist-ire2-s2.0.6",
 "strength": "helpful",
-"why": "William O'Brien",
-"confidence": "low"
+"why": "tenant purchase loans",
+"confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.6.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s2.6.0",
 "strength": "helpful",
-"why": "the Land Conference scheme",
+"why": "purchase funding",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.6.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s2.6.1",
-"strength": "essential",
-"why": "the Wyndham Act",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s2.6.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.6.2",
-"strength": "essential",
-"why": "the landlord bonus",
+"id": "hist-ire2-s2.6.1",
+"strength": "helpful",
+"why": "Land Acts of 1885 and 1891",
 "confidence": "high"
 }
 ]
@@ -504,35 +511,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.2.b",
-"strength": "helpful",
-"why": "the Land War",
-"confidence": "low"
+"id": "hist-ire2-s2.6.b",
+"strength": "essential",
+"why": "constructive unionism",
+"confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.6.5": {
 "cost": 1,
-"needs": []
-},
-"hist-ire2-s2.6.6": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.6.1",
-"strength": "helpful",
-"why": "voluntary purchase under Wyndham",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s2.6.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s2.6.1",
-"strength": "helpful",
-"why": "mass tenant purchase",
+"id": "hist-ire2-s2.6.b",
+"strength": "essential",
+"why": "constructive unionism",
 "confidence": "high"
 }
 ]
@@ -542,21 +534,35 @@
 "needs": []
 },
 "hist-ire2-s2.7.0": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s2.7.1": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s2.7.2": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s1.4.4",
+"id": "hist-ire2-s2.6.0",
 "strength": "helpful",
-"why": "the IRB",
+"why": "the purchase scheme",
 "confidence": "low"
+}
+]
+},
+"hist-ire2-s2.7.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.7.0",
+"strength": "helpful",
+"why": "the Land Conference proposals",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.7.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.7.1",
+"strength": "essential",
+"why": "the Wyndham Act",
+"confidence": "high"
 }
 ]
 },
@@ -564,9 +570,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
+"id": "hist-ire2-s2.7.2",
 "strength": "helpful",
-"why": "the Land League",
+"why": "the landlord bonus",
 "confidence": "high"
 }
 ]
@@ -575,10 +581,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.2.5",
+"id": "hist-ire2-s2.2.b",
 "strength": "helpful",
-"why": "coercion in 1881",
-"confidence": "high"
+"why": "tenants evicted in the Land War",
+"confidence": "low"
 }
 ]
 },
@@ -586,9 +592,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.5",
-"strength": "essential",
-"why": "peasant proprietorship vs nationalisation",
+"id": "hist-ire2-s2.7.1",
+"strength": "helpful",
+"why": "the Wyndham Act",
 "confidence": "high"
 }
 ]
@@ -597,24 +603,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.4.6",
-"strength": "helpful",
-"why": "the Parnell split",
-"confidence": "low"
-}
-]
-},
-"hist-ire2-s2.7.7": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s2.7.8": {
-"cost": 2,
-"needs": [
-{
 "id": "hist-ire2-s2.7.3",
 "strength": "helpful",
-"why": "his Land League role",
+"why": "tenant purchase",
 "confidence": "high"
 }
 ]
@@ -624,29 +615,16 @@
 "needs": []
 },
 "hist-ire2-s2.8.0": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s2.3.0",
-"strength": "essential",
-"why": "the 1881 Three Fs",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s2.6.7",
-"strength": "helpful",
-"why": "tenant purchase by 1914",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire2-s2.8.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.6.7",
+"id": "hist-ire2-s1.0.2",
 "strength": "helpful",
-"why": "the purchase settlement",
+"why": "the Fenians and IRB",
 "confidence": "high"
 }
 ]
@@ -655,53 +633,137 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.1.4",
+"id": "hist-ire2-s2.1.2",
 "strength": "helpful",
-"why": "the Land League",
+"why": "the New Departure",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.8.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.4.5",
+"id": "hist-ire2-s2.8.2",
 "strength": "helpful",
-"why": "papal condemnation",
-"confidence": "high"
+"why": "Davitt's Land League work",
+"confidence": "low"
 }
 ]
 },
 "hist-ire2-s2.8.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.2.2",
-"strength": "helpful",
-"why": "boycotting intimidation",
+"id": "hist-ire2-s2.1.6",
+"strength": "essential",
+"why": "peasant proprietorship and nationalisation",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s2.8.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.5.3",
+"id": "hist-ire2-s1.8.2",
+"strength": "helpful",
+"why": "Captain O'Shea",
+"confidence": "low"
+}
+]
+},
+"hist-ire2-s2.8.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s2.8.7": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s2.9.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s2.9.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.3.0",
+"strength": "helpful",
+"why": "the Three Fs",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s2.7.6",
+"strength": "helpful",
+"why": "tenant purchase by 1914",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.9.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.7.6",
+"strength": "helpful",
+"why": "the land settlement",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.9.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.1.5",
+"strength": "essential",
+"why": "the Land League",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.9.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.5.5",
+"strength": "helpful",
+"why": "the papal condemnation",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.9.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.2.4",
+"strength": "helpful",
+"why": "agrarian crime",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s2.9.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.6.b",
 "strength": "essential",
 "why": "constructive unionism",
 "confidence": "high"
 }
 ]
 },
-"hist-ire2-s2.8.6": {
-"cost": 2,
+"hist-ire2-s2.9.6": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.7.5",
-"strength": "helpful",
-"why": "Davitt's land nationalisation",
+"id": "hist-ire2-s2.1.6",
+"strength": "essential",
+"why": "peasant proprietorship and nationalisation",
 "confidence": "high"
 }
 ]

@@ -12,60 +12,45 @@
 "needs": []
 },
 "hist-ire4-s5.0.2": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-ire4-s5.0.3": {
 "cost": 1,
-"needs": []
-},
-"hist-ire4-s5.0.4": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.0.3",
+"id": "hist-ire4-s5.0.2",
 "strength": "essential",
-"why": "uses Lincoln Gaol imprisonment",
+"why": "uses Sinn F\u00e9in and the D\u00e1il",
 "confidence": "high"
 }
 ]
+},
+"hist-ire4-s5.0.4": {
+"cost": 1,
+"needs": []
 },
 "hist-ire4-s5.0.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.0.2",
+"id": "hist-ire4-s5.0.4",
 "strength": "helpful",
-"why": "uses the Dáil",
+"why": "escape from Lincoln Gaol",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s5.0.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire4-s4.4.4",
-"strength": "helpful",
-"why": "Philadelphia Race Convention 1919",
-"confidence": "high"
-}
-]
-},
-"hist-ire4-s5.0.7": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.0.2",
+"id": "hist-ire4-s5.0.3",
 "strength": "helpful",
-"why": "uses the Dáil",
+"why": "the first D\u00e1il and Republic",
 "confidence": "high"
 }
 ]
-},
-"hist-ire4-s5.0.8": {
-"cost": 2,
-"needs": []
 },
 "hist-ire4-s5.1.b": {
 "cost": 1,
@@ -73,45 +58,65 @@
 },
 "hist-ire4-s5.1.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s5.0.4",
-"strength": "helpful",
-"why": "introduces Harry Boland",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire4-s5.1.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire4-s5.1.0",
-"strength": "helpful",
-"why": "arrival in New York",
+"strength": "essential",
+"why": "uses self-determination",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s5.1.2": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire4-s5.1.1",
+"strength": "helpful",
+"why": "Irish appeal to Wilson",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s4.6.4",
+"strength": "helpful",
+"why": "Philadelphia Race Convention appeal",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s5.1.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s4.6.1",
+"strength": "essential",
+"why": "Friends of Irish Freedom founding",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s5.1.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s5.0.3",
+"strength": "helpful",
+"why": "the Irish Republic declared",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s5.1.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.0.2",
+"id": "hist-ire4-s5.0.3",
 "strength": "helpful",
-"why": "uses the Dáil",
+"why": "the D\u00e1il government",
 "confidence": "high"
 }
 ]
@@ -124,10 +129,6 @@
 "cost": 1,
 "needs": []
 },
-"hist-ire4-s5.1.8": {
-"cost": 1,
-"needs": []
-},
 "hist-ire4-s5.2.b": {
 "cost": 1,
 "needs": []
@@ -136,9 +137,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.0.2",
+"id": "hist-ire4-s5.0.4",
 "strength": "helpful",
-"why": "uses the Dáil",
+"why": "escaped prisoner",
 "confidence": "high"
 }
 ]
@@ -147,74 +148,39 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.2.0",
+"id": "hist-ire4-s5.0.5",
 "strength": "helpful",
-"why": "the bond drive",
+"why": "Boland helped the escape",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s5.2.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s5.1.1",
+"strength": "helpful",
+"why": "Peace Conference and Irish case",
+"confidence": "low"
+}
+]
 },
 "hist-ire4-s5.2.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s5.3.1",
-"strength": "helpful",
-"why": "quarrel over control of funds",
-"confidence": "low"
-}
-]
-},
-"hist-ire4-s5.2.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire4-s5.2.0",
-"strength": "essential",
-"why": "the bond drive",
-"confidence": "high"
-},
-{
-"id": "hist-ire4-s5.7.2",
-"strength": "helpful",
-"why": "Collins as Minister for Finance",
-"confidence": "low"
-}
-]
-},
-"hist-ire4-s5.2.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s5.2.1",
-"strength": "helpful",
-"why": "money raised by the drive",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire4-s5.3.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s5.3.0",
-"strength": "helpful",
-"why": "Devoy and Cohalan",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire4-s5.3.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s4.4.1",
-"strength": "essential",
-"why": "founding of Friends of Irish Freedom",
+"id": "hist-ire4-s5.2.3",
+"strength": "helpful",
+"why": "follows New York arrival",
 "confidence": "high"
 }
 ]
@@ -224,36 +190,23 @@
 "needs": [
 {
 "id": "hist-ire4-s5.3.0",
-"strength": "essential",
-"why": "Devoy, Cohalan, Friends of Irish Freedom",
+"strength": "helpful",
+"why": "the tour continues",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s5.3.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s5.3.0",
-"strength": "essential",
-"why": "Devoy and Cohalan organisation",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire4-s5.3.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.3.0",
+"id": "hist-ire4-s5.1.4",
 "strength": "helpful",
-"why": "Devoy and Cohalan camp",
-"confidence": "high"
-},
-{
-"id": "hist-ire4-s5.1.0",
-"strength": "helpful",
-"why": "Boland organised American side",
+"why": "recognition aim",
 "confidence": "high"
 }
 ]
@@ -262,15 +215,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.3.1",
+"id": "hist-ire4-s5.3.3",
 "strength": "helpful",
-"why": "the split over control",
-"confidence": "high"
-},
-{
-"id": "hist-ire4-s5.6.0",
-"strength": "helpful",
-"why": "de Valera's new organisation",
+"why": "enthusiasm for his message",
 "confidence": "high"
 }
 ]
@@ -284,16 +231,23 @@
 "needs": []
 },
 "hist-ire4-s5.4.0": {
-"cost": 2,
-"needs": []
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.1.5",
+"strength": "helpful",
+"why": "fundraising aim",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s5.4.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire4-s5.4.0",
 "strength": "essential",
-"why": "the Westminster Gazette interview",
+"why": "the bond drive",
 "confidence": "high"
 }
 ]
@@ -303,14 +257,8 @@
 "needs": [
 {
 "id": "hist-ire4-s5.4.0",
-"strength": "essential",
-"why": "the interview",
-"confidence": "high"
-},
-{
-"id": "hist-ire4-s5.3.0",
 "strength": "helpful",
-"why": "Cohalan and Devoy",
+"why": "the bond drive",
 "confidence": "high"
 }
 ]
@@ -319,9 +267,37 @@
 "cost": 1,
 "needs": [
 {
+"id": "hist-ire4-s5.5.1",
+"strength": "helpful",
+"why": "quarrel with Irish-American leaders",
+"confidence": "low"
+}
+]
+},
+"hist-ire4-s5.4.4": {
+"cost": 2,
+"needs": [
+{
 "id": "hist-ire4-s5.4.0",
 "strength": "essential",
-"why": "the interview",
+"why": "the American bond drive",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s5.9.2",
+"strength": "helpful",
+"why": "Collins as Minister for Finance",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.4.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.4.1",
+"strength": "helpful",
+"why": "the money raised",
 "confidence": "high"
 }
 ]
@@ -332,7 +308,14 @@
 },
 "hist-ire4-s5.5.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s4.6.1",
+"strength": "helpful",
+"why": "Friends of Irish Freedom",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s5.5.1": {
 "cost": 1,
@@ -340,18 +323,24 @@
 {
 "id": "hist-ire4-s5.5.0",
 "strength": "essential",
-"why": "the two conventions",
+"why": "Devoy and Cohalan",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s5.4.3",
+"strength": "helpful",
+"why": "dispute over funds",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s5.5.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire4-s5.5.1",
-"strength": "helpful",
-"why": "platform request at conventions",
+"id": "hist-ire4-s5.5.0",
+"strength": "essential",
+"why": "Devoy and Cohalan",
 "confidence": "high"
 }
 ]
@@ -360,10 +349,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.5.2",
+"id": "hist-ire4-s5.5.0",
 "strength": "helpful",
-"why": "failure at the conventions",
-"confidence": "low"
+"why": "Devoy and Cohalan camp",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s5.2.1",
+"strength": "helpful",
+"why": "Boland prepared the mission",
+"confidence": "high"
 }
 ]
 },
@@ -371,9 +366,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.0.7",
+"id": "hist-ire4-s5.5.0",
 "strength": "essential",
-"why": "Wilson refused Irish self-determination",
+"why": "Friends of Irish Freedom",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.5.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.5.2",
+"strength": "helpful",
+"why": "the quarrel",
 "confidence": "high"
 }
 ]
@@ -383,15 +389,8 @@
 "needs": []
 },
 "hist-ire4-s5.6.0": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s4.4.1",
-"strength": "helpful",
-"why": "Friends of Irish Freedom",
-"confidence": "high"
-}
-]
+"cost": 2,
+"needs": []
 },
 "hist-ire4-s5.6.1": {
 "cost": 1,
@@ -399,7 +398,7 @@
 {
 "id": "hist-ire4-s5.6.0",
 "strength": "essential",
-"why": "the AARIR",
+"why": "the Cuba analogy",
 "confidence": "high"
 }
 ]
@@ -408,16 +407,40 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.7.3",
-"strength": "helpful",
-"why": "British reprisals in Ireland",
+"id": "hist-ire4-s5.6.1",
+"strength": "essential",
+"why": "the Cuba comparison",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s5.6.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s5.6.0",
+"strength": "essential",
+"why": "the interview",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s5.5.0",
+"strength": "helpful",
+"why": "Cohalan and Devoy",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.6.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.6.1",
+"strength": "helpful",
+"why": "the Cuba suggestion",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s5.7.b": {
 "cost": 1,
@@ -431,82 +454,49 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.0.2",
+"id": "hist-ire4-s5.7.0",
 "strength": "helpful",
-"why": "the Dáil",
+"why": "the two party conventions",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s5.7.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.7.0",
-"strength": "helpful",
-"why": "the Anglo-Irish War",
+"id": "hist-ire4-s5.7.1",
+"strength": "essential",
+"why": "the plank request",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s5.7.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire4-s5.7.0",
 "strength": "helpful",
-"why": "the Anglo-Irish War",
-"confidence": "high"
+"why": "the 1920 election",
+"confidence": "low"
 }
 ]
 },
 "hist-ire4-s5.7.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire4-s5.7.0",
-"strength": "helpful",
-"why": "the Anglo-Irish War",
-"confidence": "high"
-}
-]
-},
-"hist-ire4-s5.7.5": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire4-s5.7.3",
 "strength": "helpful",
-"why": "uses the Auxiliaries",
+"why": "1920 election result",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s5.1.1",
+"strength": "helpful",
+"why": "Wilson refused self-determination",
 "confidence": "low"
-}
-]
-},
-"hist-ire4-s5.7.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s4.5.0",
-"strength": "helpful",
-"why": "Government of Ireland Act and partition",
-"confidence": "high"
-}
-]
-},
-"hist-ire4-s5.7.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s5.7.6",
-"strength": "essential",
-"why": "the Government of Ireland Act",
-"confidence": "high"
-},
-{
-"id": "hist-ire4-s5.1.0",
-"strength": "helpful",
-"why": "Boland in America",
-"confidence": "high"
 }
 ]
 },
@@ -516,15 +506,22 @@
 },
 "hist-ire4-s5.8.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s5.5.4",
+"strength": "helpful",
+"why": "rival to Friends of Irish Freedom",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s5.8.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.2.b",
-"strength": "helpful",
-"why": "the bond drive",
+"id": "hist-ire4-s5.8.0",
+"strength": "essential",
+"why": "the AARIR",
 "confidence": "high"
 }
 ]
@@ -537,76 +534,28 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.3.4",
+"id": "hist-ire4-s5.9.3",
 "strength": "helpful",
-"why": "the split",
-"confidence": "high"
-},
-{
-"id": "hist-ire4-s5.6.0",
-"strength": "essential",
-"why": "the AARIR",
+"why": "British reprisals",
 "confidence": "high"
 }
 ]
 },
-"hist-ire4-s5.8.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire4-s5.7.2",
-"strength": "essential",
-"why": "Collins running the war",
-"confidence": "high"
-}
-]
-},
-"hist-ire4-s5.8.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire4-s5.8.0",
-"strength": "helpful",
-"why": "no recognition won",
-"confidence": "high"
-}
-]
-},
-"hist-ire4-s5.8.6": {
+"hist-ire4-s5.9.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s5.6.0",
-"strength": "essential",
-"why": "the AARIR",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire4-s5.9.0": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire4-s5.2.1",
-"strength": "helpful",
-"why": "five million dollars raised",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire4-s5.9.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s5.8.0",
+"id": "hist-ire4-s5.0.3",
 "strength": "helpful",
-"why": "no recognition",
-"confidence": "high"
-},
-{
-"id": "hist-ire4-s5.3.b",
-"strength": "helpful",
-"why": "the split in Irish America",
+"why": "the D\u00e1il",
 "confidence": "high"
 }
 ]
@@ -620,13 +569,185 @@
 "needs": []
 },
 "hist-ire4-s5.9.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire4-s5.9.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire4-s5.9.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.9.3",
+"strength": "helpful",
+"why": "reprisals by Auxiliaries",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.9.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.0.5",
+"strength": "helpful",
+"why": "Boland stayed in America",
+"confidence": "low"
+}
+]
+},
+"hist-ire4-s5.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire4-s5.10.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.1.4",
+"strength": "essential",
+"why": "recognition was the main aim",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.4.1",
+"strength": "helpful",
+"why": "money raised by bond drive",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.10.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire4-s5.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.5.4",
+"strength": "helpful",
+"why": "the split",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s5.8.0",
+"strength": "helpful",
+"why": "the AARIR",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.10.4": {
 "cost": 2,
+"needs": [
+{
+"id": "hist-ire4-s5.9.2",
+"strength": "helpful",
+"why": "Collins ran the war",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.10.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire4-s5.10.6": {
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire4-s5.8.0",
 "strength": "helpful",
+"why": "the AARIR",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire4-s5.11.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire4-s5.4.1",
+"strength": "helpful",
+"why": "about five million dollars",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.11.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.10.0",
+"strength": "helpful",
+"why": "no recognition",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.11.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.1.4",
+"strength": "helpful",
+"why": "recognition aim",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s5.1.6",
+"strength": "helpful",
+"why": "election aim",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.11.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire4-s5.10.4",
+"strength": "helpful",
+"why": "absence and Collins relations",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.11.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire4-s5.5.1",
+"strength": "helpful",
+"why": "Devoy and Cohalan resentment",
+"confidence": "high"
+}
+]
+},
+"hist-ire4-s5.11.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire4-s5.11.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire4-s5.10.0",
+"strength": "helpful",
 "why": "recognition never granted",
-"confidence": "low"
+"confidence": "high"
 }
 ]
 }

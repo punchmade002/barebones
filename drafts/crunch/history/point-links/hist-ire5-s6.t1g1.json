@@ -7,41 +7,28 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s4.7.2",
+    "id": "hist-ire5-s4.9.2",
     "strength": "helpful",
-    "why": "uses Direct Rule",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire5-s5.4.5",
-    "strength": "helpful",
-    "why": "executive collapse of 1974",
+    "why": "Direct Rule begun, Stormont suspended",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.0.1": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire5-s6.0.2": {
   "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s5.8.0",
-    "strength": "helpful",
-    "why": "Constitutional Convention",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s6.0.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s4.0.8",
+    "id": "hist-ire5-s5.1.0",
     "strength": "helpful",
-    "why": "Ulster Defence Regiment",
+    "why": "defines power sharing",
     "confidence": "high"
    }
   ]
@@ -50,75 +37,24 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s4.2.0",
+    "id": "hist-ire5-s4.4.0",
     "strength": "helpful",
-    "why": "Provisional IRA",
+    "why": "uses the Provisional IRA",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.0.5": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.0.4",
-    "strength": "essential",
-    "why": "the Maguire children crash",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s6.0.6": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.0.5",
-    "strength": "essential",
-    "why": "the Peace People founders",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.0.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.0.5",
+    "id": "hist-ire5-s5.7.2",
     "strength": "helpful",
-    "why": "the Peace People movement",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.0.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.0.5",
-    "strength": "essential",
-    "why": "Williams and Corrigan",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.0.9": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.0.6",
-    "strength": "helpful",
-    "why": "the peace rallies",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.0.10": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s4.7.6",
-    "strength": "helpful",
-    "why": "special category status granted 1972",
+    "why": "consent guarantee stated in 1973",
     "confidence": "high"
    }
   ]
@@ -131,9 +67,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.0.10",
-    "strength": "essential",
-    "why": "end of special category status",
+    "id": "hist-ire5-s5.10.0",
+    "strength": "helpful",
+    "why": "uses the UUUC",
     "confidence": "high"
    }
   ]
@@ -143,8 +79,8 @@
   "needs": [
    {
     "id": "hist-ire5-s6.1.0",
-    "strength": "helpful",
-    "why": "the prison protests",
+    "strength": "essential",
+    "why": "the Constitutional Convention",
     "confidence": "high"
    }
   ]
@@ -153,21 +89,27 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.1.1",
-    "strength": "essential",
-    "why": "Sands on hunger strike",
+    "id": "hist-ire5-s4.2.7",
+    "strength": "helpful",
+    "why": "uses the UDR",
     "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s4.0.4",
+    "strength": "helpful",
+    "why": "uses the RUC",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire5-s6.1.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.1.1",
-    "strength": "essential",
-    "why": "the 1981 hunger strike",
-    "confidence": "high"
+    "id": "hist-ire5-s4.9.4",
+    "strength": "helpful",
+    "why": "special category status for paramilitaries",
+    "confidence": "low"
    }
   ]
  },
@@ -175,95 +117,16 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.1.1",
-    "strength": "helpful",
-    "why": "the 1981 hunger strike",
+    "id": "hist-ire5-s4.9.4",
+    "strength": "essential",
+    "why": "special category status introduced 1972",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.1.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.2",
-    "strength": "helpful",
-    "why": "Sands election boosted political route",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.1.6": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.2",
-    "strength": "essential",
-    "why": "Sands and the Fermanagh seat",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.1.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.5",
-    "strength": "helpful",
-    "why": "Sinn F\u00e9in electoral strategy",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.1.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s4.2.4",
-    "strength": "helpful",
-    "why": "Gerry Fitt and the SDLP",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire5-s6.1.7",
-    "strength": "helpful",
-    "why": "abstentionism after 1982",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-ire5-s6.1.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.5",
-    "strength": "essential",
-    "why": "Sinn F\u00e9in electoral strategy",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.1.10": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.1",
-    "strength": "helpful",
-    "why": "the hunger strikers demand",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.1.11": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.3",
-    "strength": "helpful",
-    "why": "Kieran Doherty",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s6.2.b": {
   "cost": 1,
@@ -274,72 +137,39 @@
   "needs": []
  },
  "hist-ire5-s6.2.1": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s4.7.6",
-    "strength": "essential",
-    "why": "Whitelaw talks with the IRA",
+    "id": "hist-ire5-s6.2.0",
+    "strength": "helpful",
+    "why": "the tragedy that caused the movement",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.2.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.5",
-    "strength": "helpful",
-    "why": "Sinn F\u00e9in electoral politics",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s6.2.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.3.7",
-    "strength": "helpful",
-    "why": "Hume-Adams dialogue",
+    "id": "hist-ire5-s6.2.1",
+    "strength": "essential",
+    "why": "Williams and Corrigan founded the movement",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.2.4": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.0.1",
-    "strength": "helpful",
-    "why": "Douglas Hurd as Secretary of State",
-    "confidence": "low"
-   }
-  ]
- },
- "hist-ire5-s6.2.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.5",
-    "strength": "helpful",
-    "why": "Sinn F\u00e9in electoral strategy",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.2.6": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire5-s6.2.7": {
-  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.1.8",
+    "id": "hist-ire5-s6.2.2",
     "strength": "helpful",
-    "why": "Adams and the West Belfast seat",
-    "confidence": "high"
+    "why": "the movement and its rallies",
+    "confidence": "low"
    }
   ]
  },
@@ -351,9 +181,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s4.2.4",
+    "id": "hist-ire5-s6.1.4",
     "strength": "helpful",
-    "why": "the SDLP",
+    "why": "special category status ended",
     "confidence": "high"
    }
   ]
@@ -363,95 +193,63 @@
   "needs": [
    {
     "id": "hist-ire5-s6.3.0",
-    "strength": "essential",
-    "why": "the New Ireland Forum",
+    "strength": "helpful",
+    "why": "political status and the H-Blocks",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.3.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
     "id": "hist-ire5-s6.3.0",
-    "strength": "essential",
-    "why": "the New Ireland Forum",
+    "strength": "helpful",
+    "why": "political status and the H-Blocks",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.3.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.3.2",
+    "id": "hist-ire5-s6.3.0",
     "strength": "essential",
-    "why": "the Forum options",
+    "why": "political status demand",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.3.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-ire5-s6.3.3",
     "strength": "essential",
-    "why": "Thatcher rejection of options",
+    "why": "Sands and the second hunger strike",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.3.5": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s6.3.3",
+    "strength": "helpful",
+    "why": "the hunger strikers and status",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s6.3.6": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.3.5",
-    "strength": "essential",
-    "why": "the Brighton bombing",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.3.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.2.2",
+    "id": "hist-ire5-s6.3.4",
     "strength": "helpful",
-    "why": "Adams as Sinn F\u00e9in president",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire5-s6.6.0",
-    "strength": "helpful",
-    "why": "Hume as SDLP leader",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.3.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.3.7",
-    "strength": "essential",
-    "why": "the Hume-Adams dialogue",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.3.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.3.7",
-    "strength": "essential",
-    "why": "the Hume-Adams dialogue",
+    "why": "the hunger strike deaths",
     "confidence": "high"
    }
   ]
@@ -462,31 +260,45 @@
  },
  "hist-ire5-s6.4.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s6.3.4",
+    "strength": "essential",
+    "why": "the hunger strike deaths",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s6.4.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.1.1",
+    "id": "hist-ire5-s6.3.4",
     "strength": "helpful",
-    "why": "the 1981 hunger strike",
+    "why": "Doherty as hunger striker",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.4.2": {
-  "cost": 2,
-  "needs": []
- },
- "hist-ire5-s6.4.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.4.2",
-    "strength": "helpful",
-    "why": "the Anglo-Irish Agreement",
+    "id": "hist-ire5-s6.3.3",
+    "strength": "essential",
+    "why": "Sands's seat won in April 1981",
     "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.4.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.4.1",
+    "strength": "helpful",
+    "why": "republican vote shown by 1981 elections",
+    "confidence": "low"
    }
   ]
  },
@@ -494,31 +306,31 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.4.2",
-    "strength": "essential",
-    "why": "the Anglo-Irish Agreement",
+    "id": "hist-ire5-s6.4.3",
+    "strength": "helpful",
+    "why": "Sinn F\u00e9in electoral strategy",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.4.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.4.2",
+    "id": "hist-ire5-s6.4.4",
     "strength": "helpful",
-    "why": "the Anglo-Irish Agreement",
+    "why": "abstentionism from assemblies",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.4.6": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.3.5",
-    "strength": "helpful",
-    "why": "the Brighton bombing",
+    "id": "hist-ire5-s6.4.3",
+    "strength": "essential",
+    "why": "the electoral strategy",
     "confidence": "high"
    }
   ]
@@ -535,20 +347,26 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.7.0",
+    "id": "hist-ire5-s4.9.4",
     "strength": "helpful",
-    "why": "the Anglo-Irish Agreement",
+    "why": "Whitelaw met IRA leaders July 1972",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s4.7.0",
+    "strength": "helpful",
+    "why": "internment",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.5.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.7.3",
+    "id": "hist-ire5-s6.4.3",
     "strength": "helpful",
-    "why": "Ulster says No campaign",
+    "why": "move into electoral politics",
     "confidence": "high"
    }
   ]
@@ -557,9 +375,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.5.1",
+    "id": "hist-ire5-s6.12.2",
     "strength": "helpful",
-    "why": "Molyneaux opposition to the Agreement",
+    "why": "Hume-Adams dialogue",
     "confidence": "high"
    }
   ]
@@ -568,18 +386,53 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.7.0",
+    "id": "hist-ire5-s6.12.0",
     "strength": "helpful",
-    "why": "the Anglo-Irish Agreement",
+    "why": "the broadcasting ban",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.5.5": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s6.4.5",
+    "strength": "helpful",
+    "why": "his Westminster seat from 1983",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s6.5.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.4.6",
+    "strength": "helpful",
+    "why": "critics say cover for IRA violence",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.5.7": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.4.6",
+    "strength": "helpful",
+    "why": "electoral strategy alongside IRA",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.5.3",
+    "strength": "helpful",
+    "why": "talks and negotiation",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.5.8": {
   "cost": 1,
   "needs": []
  },
@@ -588,27 +441,27 @@
   "needs": []
  },
  "hist-ire5-s6.6.0": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s6.6.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.7.0",
-    "strength": "helpful",
-    "why": "the Anglo-Irish Agreement",
+    "id": "hist-ire5-s6.6.0",
+    "strength": "essential",
+    "why": "the New Ireland Forum",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.6.2": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.3.7",
-    "strength": "helpful",
-    "why": "Hume-Adams dialogue",
+    "id": "hist-ire5-s6.6.0",
+    "strength": "essential",
+    "why": "the New Ireland Forum",
     "confidence": "high"
    }
   ]
@@ -617,9 +470,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.9.1",
-    "strength": "helpful",
-    "why": "Brooke-Mayhew talks",
+    "id": "hist-ire5-s6.6.2",
+    "strength": "essential",
+    "why": "the three options",
     "confidence": "high"
    }
   ]
@@ -628,44 +481,22 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.3.8",
-    "strength": "helpful",
-    "why": "talks with Sinn F\u00e9in",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.6.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.9.2",
-    "strength": "helpful",
-    "why": "Downing Street Declaration",
+    "id": "hist-ire5-s6.6.3",
+    "strength": "essential",
+    "why": "rejection of the Forum options",
     "confidence": "high"
    },
    {
-    "id": "hist-ire5-s6.3.9",
+    "id": "hist-ire5-s6.9.0",
     "strength": "helpful",
-    "why": "Hume-Adams joint statements",
+    "why": "1985 agreement signed",
     "confidence": "high"
    }
   ]
- },
- "hist-ire5-s6.6.6": {
-  "cost": 1,
-  "needs": []
  },
  "hist-ire5-s6.7.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s5.2.b",
-    "strength": "helpful",
-    "why": "Sunningdale agreement",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s6.7.0": {
   "cost": 1,
@@ -676,8 +507,8 @@
   "needs": [
    {
     "id": "hist-ire5-s6.7.0",
-    "strength": "helpful",
-    "why": "the Anglo-Irish Agreement",
+    "strength": "essential",
+    "why": "the Brighton bombing",
     "confidence": "high"
    }
   ]
@@ -686,54 +517,10 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.7.1",
-    "strength": "helpful",
-    "why": "Irish government consultative role",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.7.3": {
-  "cost": 1,
-  "needs": [
-   {
     "id": "hist-ire5-s6.7.0",
-    "strength": "helpful",
-    "why": "the Anglo-Irish Agreement",
+    "strength": "essential",
+    "why": "the Brighton bombing",
     "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.7.4": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.7.3",
-    "strength": "helpful",
-    "why": "unionist protest against Agreement",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.7.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.7.1",
-    "strength": "helpful",
-    "why": "the Irish consultative role",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s6.7.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.1.5",
-    "strength": "helpful",
-    "why": "Sinn F\u00e9in challenge to SDLP",
-    "confidence": "low"
    }
   ]
  },
@@ -746,13 +533,19 @@
   "needs": []
  },
  "hist-ire5-s6.8.1": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.8.0",
-    "strength": "essential",
-    "why": "the Enniskillen bomb",
+    "id": "hist-ire5-s6.7.0",
+    "strength": "helpful",
+    "why": "the Brighton bombing",
     "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.3.3",
+    "strength": "helpful",
+    "why": "the hunger strikes",
+    "confidence": "low"
    }
   ]
  },
@@ -760,20 +553,26 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.8.0",
-    "strength": "essential",
-    "why": "the Enniskillen bomb",
+    "id": "hist-ire5-s6.3.5",
+    "strength": "helpful",
+    "why": "her quote on political status",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.8.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.8.0",
-    "strength": "essential",
-    "why": "the Enniskillen bomb",
+    "id": "hist-ire5-s6.6.3",
+    "strength": "helpful",
+    "why": "rejected Forum options",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.9.0",
+    "strength": "helpful",
+    "why": "the Anglo-Irish Agreement",
     "confidence": "high"
    }
   ]
@@ -782,9 +581,43 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.8.0",
+    "id": "hist-ire5-s6.9.0",
     "strength": "helpful",
-    "why": "the Enniskillen bomb",
+    "why": "the Agreement she signed",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.8.5": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.9.4",
+    "strength": "helpful",
+    "why": "unionist opposition to Agreement",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.9.5",
+    "strength": "helpful",
+    "why": "nationalist and republican reactions",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.3.5",
+    "strength": "helpful",
+    "why": "hunger strike intransigence",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire5-s6.8.6": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.9.1",
+    "strength": "helpful",
+    "why": "motives for the Agreement",
     "confidence": "high"
    }
   ]
@@ -795,30 +628,37 @@
  },
  "hist-ire5-s6.9.0": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.9.1": {
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.0.1",
+    "id": "hist-ire5-s6.6.0",
     "strength": "helpful",
-    "why": "Brooke as Secretary of State",
+    "why": "Forum showed Dublin wanted a role",
     "confidence": "high"
    }
   ]
  },
- "hist-ire5-s6.9.1": {
-  "cost": 1,
-  "needs": []
- },
  "hist-ire5-s6.9.2": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire5-s6.9.3": {
-  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.9.2",
-    "strength": "essential",
-    "why": "the Downing Street Declaration",
+    "id": "hist-ire5-s6.9.0",
+    "strength": "helpful",
+    "why": "the Agreement",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.9.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s5.7.2",
+    "strength": "helpful",
+    "why": "consent guarantee from Sunningdale",
     "confidence": "high"
    }
   ]
@@ -827,15 +667,9 @@
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.9.2",
-    "strength": "essential",
-    "why": "the Downing Street Declaration",
-    "confidence": "high"
-   },
-   {
     "id": "hist-ire5-s6.9.0",
-    "strength": "helpful",
-    "why": "no selfish interest statement",
+    "strength": "essential",
+    "why": "the Agreement opposed",
     "confidence": "high"
    }
   ]
@@ -844,99 +678,514 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.9.2",
+    "id": "hist-ire5-s6.9.0",
     "strength": "essential",
-    "why": "the Downing Street Declaration",
+    "why": "the Agreement reacted to",
     "confidence": "high"
    }
   ]
  },
- "hist-ire5-s6.10.0": {
+ "hist-ire5-s6.9.6": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.7.1",
-    "strength": "essential",
-    "why": "Irish consultative role",
+    "id": "hist-ire5-s5.7.b",
+    "strength": "helpful",
+    "why": "the Sunningdale Agreement",
     "confidence": "high"
    },
    {
-    "id": "hist-ire5-s5.2.2",
+    "id": "hist-ire5-s6.9.4",
     "strength": "helpful",
-    "why": "Sunningdale Council of Ireland",
+    "why": "unionist campaign",
     "confidence": "high"
    }
   ]
+ },
+ "hist-ire5-s6.10.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.10.0": {
+  "cost": 2,
+  "needs": []
  },
  "hist-ire5-s6.10.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.9.3",
+    "id": "hist-ire5-s6.9.4",
     "strength": "essential",
-    "why": "consent and self-determination",
+    "why": "'Ulster says No' campaign",
     "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s5.10.1",
+    "strength": "helpful",
+    "why": "Paisley as unionist leader",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire5-s6.10.2": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s6.0.0",
+    "id": "hist-ire5-s6.9.4",
     "strength": "essential",
-    "why": "Direct Rule",
+    "why": "'Ulster says No' rally and resignations",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.10.3": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.3.9",
-    "strength": "helpful",
-    "why": "Hume-Adams dialogue",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire5-s6.9.1",
-    "strength": "helpful",
-    "why": "Brooke and Mayhew talks",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s6.10.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s6.7.5",
-    "strength": "helpful",
-    "why": "nationalist view of Agreement",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire5-s6.9.2",
-    "strength": "helpful",
-    "why": "the Declaration",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s6.10.5": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s6.7.3",
-    "strength": "essential",
-    "why": "unionist reaction to Agreement",
+    "id": "hist-ire5-s6.10.1",
+    "strength": "helpful",
+    "why": "his opposition to the Agreement",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s6.10.6": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.10.1",
+    "strength": "helpful",
+    "why": "his opposition to the Agreement",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.11.b": {
   "cost": 1,
   "needs": []
+ },
+ "hist-ire5-s6.11.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.11.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.9.0",
+    "strength": "essential",
+    "why": "the Anglo-Irish Agreement",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.11.2": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire5-s6.11.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.5.2",
+    "strength": "helpful",
+    "why": "Adams as Sinn F\u00e9in president",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire5-s6.11.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.14.1",
+    "strength": "essential",
+    "why": "the Brooke-Mayhew talks",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.11.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.11.3",
+    "strength": "helpful",
+    "why": "talks with Sinn F\u00e9in",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.11.6": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.15.0",
+    "strength": "helpful",
+    "why": "the Downing Street Declaration",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.11.3",
+    "strength": "helpful",
+    "why": "dialogue with Adams",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.12.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.12.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.12.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.12.0",
+    "strength": "essential",
+    "why": "the broadcast ban",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.12.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.5.2",
+    "strength": "helpful",
+    "why": "Adams as Sinn F\u00e9in president",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.11.0",
+    "strength": "helpful",
+    "why": "Hume as SDLP leader",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.12.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.12.2",
+    "strength": "essential",
+    "why": "the Hume-Adams dialogue",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.12.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.12.2",
+    "strength": "essential",
+    "why": "the Hume-Adams dialogue",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.13.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.13.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.13.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.13.0",
+    "strength": "essential",
+    "why": "the Enniskillen bombing",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.13.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.13.0",
+    "strength": "essential",
+    "why": "the Enniskillen bombing",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.13.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.13.0",
+    "strength": "essential",
+    "why": "the Enniskillen bombing",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.13.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.13.0",
+    "strength": "essential",
+    "why": "the Enniskillen bombing",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.14.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.14.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.0.2",
+    "strength": "helpful",
+    "why": "Brooke as Secretary of State",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.14.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.14.0",
+    "strength": "helpful",
+    "why": "Brooke initiative background",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.14.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.14.1",
+    "strength": "essential",
+    "why": "the Brooke and Mayhew talks",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.15.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.15.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s6.15.1": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.15.0",
+    "strength": "essential",
+    "why": "the Declaration",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.9.3",
+    "strength": "helpful",
+    "why": "consent principle",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.15.2": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.15.0",
+    "strength": "essential",
+    "why": "the Declaration",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.14.0",
+    "strength": "helpful",
+    "why": "no selfish interest statement",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.15.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.15.0",
+    "strength": "essential",
+    "why": "the Declaration",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s5.8.1",
+    "strength": "helpful",
+    "why": "Articles 2 and 3",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.15.4": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.15.0",
+    "strength": "essential",
+    "why": "the Declaration",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.16.b": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.9.0",
+    "strength": "helpful",
+    "why": "the Agreement compared",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.15.0",
+    "strength": "helpful",
+    "why": "the Declaration compared",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.16.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.9.2",
+    "strength": "essential",
+    "why": "consultative role via Conference",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s5.7.0",
+    "strength": "helpful",
+    "why": "role Sunningdale gave Dublin",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.16.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.15.1",
+    "strength": "essential",
+    "why": "consent and self-determination principles",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.16.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.0.3",
+    "strength": "helpful",
+    "why": "power sharing and Direct Rule",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.16.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.12.2",
+    "strength": "helpful",
+    "why": "Hume-Adams dialogue",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.14.1",
+    "strength": "helpful",
+    "why": "Brooke and Mayhew talks",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.7.0",
+    "strength": "helpful",
+    "why": "Brighton bombing",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.13.0",
+    "strength": "helpful",
+    "why": "Enniskillen bombing",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.16.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.9.5",
+    "strength": "helpful",
+    "why": "nationalist welcome of Agreement",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.15.4",
+    "strength": "helpful",
+    "why": "nationalist welcome of Declaration",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.16.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.9.4",
+    "strength": "essential",
+    "why": "unionist opposition to Agreement",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s6.15.4",
+    "strength": "helpful",
+    "why": "unionist denunciation of Declaration",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s6.16.6": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s6.16.1",
+    "strength": "helpful",
+    "why": "consent as a principle",
+    "confidence": "low"
+   }
+  ]
  }
 }

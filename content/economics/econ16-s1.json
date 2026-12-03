@@ -1,0 +1,383 @@
+{
+  "loId": "econ16-s1",
+  "chapterId": "econ16",
+  "subsection": "1. Profiling countries and the sources of growth",
+  "syllabusRef": "5.1.1, 5.1.2",
+  "notes": [
+    {
+      "h": "Income and wealth",
+      "b": "To profile a country or a household you need two different measures. Income is what is earned over a period, while wealth is what is owned at a moment in time.",
+      "points": [
+        "Income is a flow: what a person, household or country earns over a period, such as wages, profit, rent, interest and transfers. Wealth is a stock: the value of assets owned (property, savings, pensions, shares, business assets) minus debts, at a point in time.",
+        "Wealth matters because it gives security, the ability to borrow and a chance to pass assets on. It is generally more unequally shared than income.",
+        "Some households are asset-rich but income-poor, such as a retired owner of a valuable house with a small pension. So a profile needs both income and wealth.",
+        "Sources that publish this data include the CSO (the Survey on Income and Living Conditions and household finance data), Eurostat, the World Bank, the OECD and the United Nations Development Programme (UNDP)."
+      ],
+      "tip": "Income is a flow and wealth is a stock, so do not use them interchangeably. Name the source of the data, but give no figures."
+    },
+    {
+      "h": "Income per head, PPP and which measure to use",
+      "b": "A country's total income says little about how well off its people are. To compare countries you need income per person, adjusted for what money buys.",
+      "points": [
+        "A country's income is measured by national income (GNI or GDP). Income per head (per capita) = national income ÷ population. GNI per capita is used for comparison, because totals ignore population size: a big country with a small income per head can look richer.",
+        "Worked example in sample data: GNI €300bn and population 5.0 million give GNI per capita = €300bn ÷ 5m = €60,000.",
+        "If GNI rises to €330bn (up 10%) and population to 5.5 million (up 10%), GNI per capita is €330bn ÷ 5.5m = €60,000 again. The economy is bigger, but income per head has not risen.",
+        "Purchasing power parity (PPP) adjusts income for price differences between countries, so that a unit of income buys the same basket of goods. It is shown in 'international dollars'. Without it, converting at exchange rates understates living standards where prices are low.",
+        "For Ireland, GNI per capita is used rather than GDP per capita. GDP includes profits sent abroad by multinationals, while GNI is nearer the income that stays with residents.",
+        "GNI per capita is not the same as average wages or disposable income, and a higher total GNI does not mean higher income per head until you check the population."
+      ],
+      "tip": "To show why per capita measures are used, work an example with the sum shown: equal GNI and different populations, or both rising by the same percentage. Do not use Irish GDP growth as a measure of living standards."
+    },
+    {
+      "h": "Income groups of countries",
+      "b": "Countries are grouped by income so that they can be compared and so that policy and aid can be aimed where they are needed. Groups are useful but rough.",
+      "points": [
+        "The World Bank classifies countries into four income groups by GNI per capita: low, lower-middle, upper-middle and high income. The thresholds are revised each year, so none is given here.",
+        "The United Nations also lists least developed countries (LDCs), identified by low income, weak human assets (health and education) and economic vulnerability. The SEC uses 'less developed' and 'least developed' to mean poorer countries with low living standards.",
+        "Developed countries have high income per head, a large services and industrial base, high life expectancy and schooling. Less-developed countries have low income, a large primary sector (farming and mining) and poor infrastructure, health and education.",
+        "Limits of income groups: one average hides inequality, and a single cut-off puts countries close to the line in different groups."
+      ],
+      "tip": "Use the SEC's wording when a question says 'less developed' or 'least developed': a poorer country with low living standards. Give no thresholds."
+    },
+    {
+      "h": "Equality and inequality: the Lorenz curve and Gini coefficient",
+      "b": "Income per head is an average, so it cannot show whether income is shared evenly. The Lorenz curve and the Gini coefficient measure how equally income is distributed.",
+      "points": [
+        "Three measures profile equality: the Lorenz curve, the Gini coefficient and the quintile share ratio (the income share of the top 20% divided by the share of the bottom 20%).",
+        "On the Lorenz diagram a 45° line shows perfect equality and the Lorenz curve lies below it. The further the curve bows away from the line, the more unequal the country.",
+        "Gini = A ÷ (A + B), where A is the area between the 45° line and the curve and B is the area below the curve. This is the standard textbook form.",
+        "A more bowed curve (lower and further from the 45° line) belongs to the more unequal country and has the higher Gini. Gini is written from 0 (perfect equality) to 1 (one person has everything).",
+        "A lower Gini means more equal. A high Gini means high inequality, not high average income, so a rich country can have a high or a low Gini.",
+        "Comparing the Gini before and after taxes and transfers shows what the tax and welfare system does to inequality.",
+        "Diagram: vertical axis 'Cumulative % of income', horizontal axis 'Cumulative % of households (poorest to richest)'. Draw the 45° line of perfect equality and two Lorenz curves below it, labelling the more bowed one as the more unequal country."
+      ],
+      "tip": "A 2024 Ordinary question asked students to read a bar chart of Gini coefficients and name the lowest and highest inequality. The lowest Gini means the lowest inequality."
+    },
+    {
+      "h": "A worked comparison of two countries",
+      "b": "A Gini can be estimated from income shares. This example in sample data compares two countries, P and Q, using five equal groups of households from poorest to richest.",
+      "points": [
+        "Country P: income shares of 8%, 12%, 17%, 23% and 40%. Cumulative shares are 8, 20, 37, 60 and 100.",
+        "Country Q: income shares of 4%, 9%, 14%, 23% and 50%. Cumulative shares are 4, 13, 27, 50 and 100.",
+        "Adding the trapezoid areas under each Lorenz curve gives about 0.35 for P and about 0.288 for Q. Then Gini ≈ 1 − 2 × area, so P ≈ 1 − 2 × 0.35 = 0.30 and Q ≈ 1 − 2 × 0.288 = 0.42.",
+        "This is an approximate (five-group) Gini. Q has the higher Gini, so Q is the more unequal country.",
+        "Quintile share ratios agree: P is 40 ÷ 8 = 5 and Q is 50 ÷ 4 = 12.5. The top 20% of Q have 12.5 times the income share of the bottom 20%, against 5 times in P."
+      ],
+      "tip": "To compare two countries, say which Gini is higher, which curve is more bowed, and what that means. Write the Gini from 0 to 1."
+    },
+    {
+      "h": "Poverty, wealth inequality and a full profile",
+      "b": "Inequality of income is only part of the picture. A full profile of a country adds poverty, wealth and wider measures.",
+      "points": [
+        "The at-risk-of-poverty rate is the share of people below 60% of the median income (the middle income). The CSO publishes it.",
+        "Wealth inequality is usually measured by the share of total wealth held by the top 10% or the top 1%. It is generally greater than income inequality.",
+        "A full profile uses all three: income per head (the level), wealth (the stock) and equality (the distribution). For a wider picture, add the Human Development Index (HDI), which includes health and education."
+      ]
+    },
+    {
+      "h": "Regional profiles within Ireland",
+      "b": "Countries are not uniform. A region (part of a country or the EU) can be profiled by the same measures: income per head, disposable income, unemployment, deprivation and equality.",
+      "points": [
+        "Within Ireland, income per head is highest in the Dublin and Eastern region. Regions in the north-west, border, midlands and west generally have lower incomes and fewer jobs.",
+        "Ireland's three NUTS 2 regions (the EU's statistical regions) are Northern and Western, Southern, and Eastern and Midland. The CSO publishes regional income data (County Incomes and Regional GDP).",
+        "Regional GDP per head in Ireland is distorted where multinational activity is concentrated, so regional disposable income is a safer guide to what households have.",
+        "Regions differ because of the concentration of jobs, higher-skill sectors and infrastructure, access to markets, the population and age profile, investment and FDI (foreign direct investment), and rural or urban location.",
+        "Regional policy in Ireland aims at balanced growth. The National Planning Framework (Project Ireland 2040) and investment in infrastructure in the west and border regions are part of it. No figures are given.",
+        "Evaluation: regional averages mask inequality within a region, and commuting and online work blur regional borders."
+      ],
+      "tip": "Explain a regional gap with a cause (jobs, skills, infrastructure, markets), not just by naming the richer region. Give no regional figures."
+    },
+    {
+      "h": "Regional profiles within the EU",
+      "b": "The EU profiles its regions so that it can direct money to the poorer ones. The method is to compare each region's income with the EU average.",
+      "points": [
+        "Eurostat compares regional GDP per head, adjusted for prices, with the EU average.",
+        "EU cohesion policy puts regions into three groups: 'less developed' (below 75% of the EU average), 'transition' (75% to 100%) and 'more developed' (above 100%).",
+        "It directs structural funds, such as the European Regional Development Fund and the Cohesion Fund, to the poorer regions, so that they can catch up with richer ones."
+      ]
+    },
+    {
+      "h": "Economic growth and economic development",
+      "b": "Growth and development are related but different. Growth is about more output, while development is about better lives and a changing society.",
+      "points": [
+        "Economic growth is an increase in a country's real output or income over time (real GDP or real GNI, per head when comparing living standards). It means an expansion of the economy's productive capacity.",
+        "Economic development is growth together with improvements in people's lives and in the structure of society, such as better education, healthcare, infrastructure and living standards. Growth can happen without a fundamental change in how society is organised, but development involves such change.",
+        "Growth is measured by the percentage change in real GDP or GNI (per capita). Development is measured by wider indicators, such as the HDI.",
+        "Growth does not guarantee development. The gains may be unequal or go to a few, the benefits may be spent on imports, or they may be lost to environmental damage."
+      ],
+      "tip": "Keep growth and development apart in your definitions. An answer on growth needs output or income per head rising over time, or productive capacity expanding."
+    },
+    {
+      "h": "Labour as a source of growth",
+      "b": "Labour is the human effort used in production. A bigger workforce raises output, but only more productive workers raise output per person.",
+      "points": [
+        "Labour supply can grow through higher participation (more women and older people in work), immigration and a young population. Ireland's labour force has grown on all of these.",
+        "More labour raises total output, but growth of output per person needs labour to become more productive.",
+        "Labour productivity is output per worker, or per hour worked. Higher productivity raises output, wages and living standards, makes firms more competitive and helps growth when labour is scarce.",
+        "In less-developed countries low labour productivity, caused by little capital, technology, education and training, keeps wages low. A surplus of labour and weak protections also push wages down."
+      ],
+      "tip": "The 2026 Higher paper asked why labour productivity matters for Ireland and why workers in less-developed countries earn less. Link productivity to output, wages and competitiveness, and give a reason for the low wages."
+    },
+    {
+      "h": "Capital as a source of growth",
+      "b": "Capital means the machines, buildings and infrastructure used to make goods. More capital lets each worker produce more.",
+      "points": [
+        "Physical capital is the machinery, equipment, buildings and infrastructure (roads, ports, broadband and electricity) used in production. It is not money.",
+        "Investment adds to the capital stock. This raises the economy's productive capacity (the production possibility frontier shifts outward) and each worker's output, which is called capital deepening.",
+        "Capital is financed from domestic saving, borrowing, government investment and foreign direct investment. A country with low savings and little FDI struggles to build capital.",
+        "Infrastructure lowers costs and draws in further investment. Poor infrastructure does the opposite.",
+        "Capital wears out (depreciation), so some investment only replaces worn-out capital and does not add to the stock."
+      ],
+      "tip": "Do not call investment 'capital' in the sense of money. Capital here means machines, buildings and infrastructure."
+    },
+    {
+      "h": "Human capital as a source of growth",
+      "b": "Machines are only as useful as the people who use them. Human capital is the skills, knowledge and health of the workforce, and it drives growth by raising what each worker can produce.",
+      "points": [
+        "Human capital is the knowledge, skills, training and health of the workforce. It does not simply mean 'people'.",
+        "Education, training and health care raise productivity, innovation and the ability to use technology, so output per worker rises.",
+        "In Ireland, free post-primary education from 1967 and the expansion of higher education built a skilled workforce that attracted FDI.",
+        "Costs and limits: education takes years to pay back, there is a 'brain drain' if skilled workers emigrate, and education must match the skills the economy needs."
+      ],
+      "tip": "A 2022 Higher deferred question asked about human capital as a benefit of FDI. Explain the mechanism: skills raise productivity, which raises output per worker."
+    },
+    {
+      "h": "Technology as a source of growth",
+      "b": "Technology is the knowledge and methods used to turn inputs into output. Better technology means more can be made from the same labour and capital.",
+      "points": [
+        "Technology covers machines, software and processes. It produces more with the same inputs, which is higher productivity, and it creates new goods and industries.",
+        "Sources include domestic research and development (R&D), education, and technology brought by multinational firms (technology transfer) and by trade.",
+        "Risks: technology can replace some jobs and widen income gaps between skilled and unskilled workers. Its benefits depend on workers having the skills to use it."
+      ]
+    },
+    {
+      "h": "Institutions and other drivers of growth",
+      "b": "Beyond the factors of production, growth also depends on how the economy is run and on whether it can be sustained.",
+      "points": [
+        "Good institutions, meaning stable and honest government, rule of law and secure property rights, encourage investment. Corruption and instability deter it.",
+        "Trade and openness give access to larger markets, specialisation and imported technology. Ireland is a small, open economy.",
+        "Foreign direct investment brings capital, technology and skills and creates jobs.",
+        "Natural resources and enterprise also matter, as does a stable macroeconomic environment (low inflation and sound public finances).",
+        "Sustainable growth does not use up resources or damage the environment to the cost of future generations.",
+        "The Environmental Kuznets Curve is the idea that environmental damage first rises as income per head rises, then falls after a turning point. It is not automatic: some damage, such as carbon emissions, keeps rising, and it depends on policy."
+      ],
+      "tip": "The 2026 Higher paper asked whether the Environmental Kuznets Curve is still relevant. Give the idea, then judge it, saying it depends on policy and that some damage keeps rising."
+    },
+    {
+      "h": "Ireland's growth path",
+      "b": "Ireland shows how policy and the factors of production combine. A protected, slow economy became a fast-growing, open one.",
+      "points": [
+        "Until the late 1950s the economy was protected and growth was slow, with high emigration.",
+        "1958: Economic Development and the First Programme for Economic Expansion changed policy towards openness, exports and attracting FDI.",
+        "1967: free post-primary education was introduced, which raised human capital.",
+        "1973: Ireland joined the European Economic Community (now the EU), giving access to a larger market and EU funds.",
+        "From the mid-1990s to 2007, the 'Celtic Tiger' period brought fast growth, driven by FDI, a young and growing educated workforce, EU membership and exports.",
+        "2008: the credit and property boom ended in the financial crisis and a recession.",
+        "Since the recovery, growth has been led by exports and multinational activity. Irish GDP overstates growth in living standards, so GNI* and other measures are used.",
+        "Ireland has a productivity gap between the multinational sector and the domestic sector. Closing it is a goal for policy."
+      ],
+      "tip": "Use Ireland as an example by linking a date to a factor: 1967 education to human capital, 1958 openness to FDI, 1973 EEC entry to markets."
+    },
+    {
+      "h": "Benefits and costs of growth",
+      "b": "Growth is usually seen as good, but it has costs. A judgement weighs the two.",
+      "points": [
+        "Benefits: more jobs and incomes, higher living standards, more tax revenue to fund services, lower poverty, a better balance of payments if growth is export-led, and more investment.",
+        "Costs: inflationary pressure, use of scarce resources and environmental damage, and labour shortages.",
+        "Further costs are an uneven distribution of gains (higher inequality), pressure on infrastructure and housing, regional and urban-rural gaps, and changing expectations of the State.",
+        "Judgement: the net effect depends on whether growth is shared and sustainable."
+      ],
+      "tip": "A 2015 Higher question asked for a definition and a discussion of the costs and benefits of growth. Define growth, give both sides with reasons, then end with a judgement."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Income",
+      "definition": "A flow: what a person, household or country earns over a period, such as wages, profit, rent, interest and transfers."
+    },
+    {
+      "term": "Wealth",
+      "definition": "A stock: the value of assets owned minus debts, at a point in time."
+    },
+    {
+      "term": "GNI per capita",
+      "definition": "National income divided by the population, used to compare income per head between countries."
+    },
+    {
+      "term": "Purchasing power parity (PPP)",
+      "definition": "Income adjusted for price differences between countries so that a unit buys the same basket of goods, shown in international dollars."
+    },
+    {
+      "term": "World Bank income groups",
+      "definition": "Four groups by GNI per capita: low, lower-middle, upper-middle and high income."
+    },
+    {
+      "term": "Least developed country",
+      "definition": "A UN category for a country with low income, weak health and education, and economic vulnerability."
+    },
+    {
+      "term": "Lorenz curve",
+      "definition": "A curve showing the cumulative share of income held by the cumulative share of households from poorest to richest."
+    },
+    {
+      "term": "Gini coefficient",
+      "definition": "A measure of inequality from 0 (perfect equality) to 1, equal to A ÷ (A + B) on the Lorenz diagram."
+    },
+    {
+      "term": "Quintile share ratio",
+      "definition": "The income share of the top 20% divided by the income share of the bottom 20%."
+    },
+    {
+      "term": "At-risk-of-poverty rate",
+      "definition": "The share of people with income below 60% of the median income."
+    },
+    {
+      "term": "NUTS 2 regions",
+      "definition": "The EU's statistical regions; Ireland's are Northern and Western, Southern, and Eastern and Midland."
+    },
+    {
+      "term": "Economic growth",
+      "definition": "An increase in a country's real output or income over time, meaning an expansion of its productive capacity."
+    },
+    {
+      "term": "Economic development",
+      "definition": "Growth together with improvements in people's lives and the structure of society, such as better education, healthcare and infrastructure."
+    },
+    {
+      "term": "Labour productivity",
+      "definition": "Output per worker, or per hour worked."
+    },
+    {
+      "term": "Physical capital",
+      "definition": "Machinery, equipment, buildings and infrastructure used in production."
+    },
+    {
+      "term": "Capital deepening",
+      "definition": "More capital for each worker, which raises each worker's output."
+    },
+    {
+      "term": "Depreciation",
+      "definition": "The wearing out of capital, so that some investment only replaces worn-out capital."
+    },
+    {
+      "term": "Human capital",
+      "definition": "The knowledge, skills, training and health of the workforce."
+    },
+    {
+      "term": "Technology",
+      "definition": "The knowledge and methods used to turn inputs into output."
+    },
+    {
+      "term": "Environmental Kuznets Curve",
+      "definition": "The idea that environmental damage first rises as income per head rises and then falls after a turning point."
+    },
+    {
+      "term": "Sustainable growth",
+      "definition": "Growth that does not use up resources or damage the environment to the cost of future generations."
+    },
+    {
+      "term": "Celtic Tiger",
+      "definition": "The period of fast Irish growth from the mid-1990s to 2007."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Income against wealth",
+      "definition": "Income is a flow earned over a period; wealth is a stock of assets minus debts at a point in time."
+    },
+    {
+      "term": "GNI per capita formula",
+      "definition": "GNI per capita = national income ÷ population. Sample data: €300bn ÷ 5m = €60,000."
+    },
+    {
+      "term": "Why GNI per capita beats total GNI",
+      "definition": "Totals ignore population. In sample data GNI and population both rise 10%, so GNI per head stays €60,000."
+    },
+    {
+      "term": "Why Ireland uses GNI, not GDP",
+      "definition": "GDP includes profits sent abroad by multinationals; GNI is nearer the income that stays with residents."
+    },
+    {
+      "term": "Why PPP is used",
+      "definition": "It adjusts for price differences between countries, so income buys the same basket of goods; exchange rates understate living standards in low-price countries."
+    },
+    {
+      "term": "Gini formula and scale",
+      "definition": "Gini = A ÷ (A + B), where A is between the 45° line and the Lorenz curve. Scale 0 to 1; higher means more unequal."
+    },
+    {
+      "term": "Lorenz diagram: what to draw",
+      "definition": "Axes 'Cumulative % of income' and 'Cumulative % of households (poorest to richest)'. The 45° line of perfect equality and a curve below it; more bowed means more unequal."
+    },
+    {
+      "term": "Sample data: Country P and Country Q",
+      "definition": "P: shares 8, 12, 17, 23, 40; Gini about 0.30; ratio 5. Q: shares 4, 9, 14, 23, 50; Gini about 0.42; ratio 12.5. Q is more unequal."
+    },
+    {
+      "term": "Three measures of equality",
+      "definition": "The Lorenz curve, the Gini coefficient and the quintile share ratio."
+    },
+    {
+      "term": "EU cohesion groups",
+      "definition": "Less developed (below 75% of the EU average GDP per head), transition (75% to 100%) and more developed (above 100%)."
+    },
+    {
+      "term": "Five reasons Irish regions differ",
+      "definition": "Jobs and infrastructure, higher-skill sectors, access to markets, population and age profile, and investment and FDI."
+    },
+    {
+      "term": "Growth against development",
+      "definition": "Growth is a rise in real output or income; development is growth plus better education, healthcare and living standards and structural change."
+    },
+    {
+      "term": "Why growth may not bring development",
+      "definition": "The gains may be unequal or go to a few, be spent on imports, or be lost to environmental damage."
+    },
+    {
+      "term": "Four factors that drive growth",
+      "definition": "Labour, capital, human capital and technology; also good institutions, trade, FDI and natural resources."
+    },
+    {
+      "term": "Why labour productivity matters",
+      "definition": "It raises output, wages and living standards, makes firms more competitive, and helps growth when labour is scarce."
+    },
+    {
+      "term": "Why workers in less-developed countries earn less",
+      "definition": "Low labour productivity, a surplus of labour and weaker protection, caused by little capital, technology and education."
+    },
+    {
+      "term": "Ireland's growth path: five dates",
+      "definition": "1958 First Programme for Economic Expansion; 1967 free post-primary education; 1973 EEC entry; mid-1990s to 2007 Celtic Tiger; 2008 financial crisis."
+    },
+    {
+      "term": "Costs of economic growth",
+      "definition": "Inflation pressure, resource use and environmental damage, labour shortages, inequality, strain on infrastructure and housing, and regional gaps."
+    },
+    {
+      "term": "Benefits of economic growth",
+      "definition": "Jobs and incomes, higher living standards, more tax revenue, lower poverty, a better balance of payments and more investment."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Explain why GNI per capita is a better measure than total GNI for comparing living standards in two countries. Use an example in sample data.",
+      "model": "GNI per capita is national income divided by the population, so it shows the income for each person. Total GNI ignores population size, so a big country with a small income per head can look richer than a small one. Example in sample data: Country A has GNI of €300bn and a population of 5.0 million, so GNI per capita = €300bn ÷ 5m = €60,000. Country B has GNI of €330bn and a population of 5.5 million, so GNI per capita = €330bn ÷ 5.5m = €60,000. B's total GNI is 10% higher, but the people of the two countries have the same income per head, so their living standards are the same. Total GNI alone would wrongly suggest that B is better off."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain, with a labelled Lorenz diagram, how two countries can be compared for equality.",
+      "model": "Diagram: vertical axis 'Cumulative % of income', horizontal axis 'Cumulative % of households (poorest to richest)'. Draw the 45° line of perfect equality and two Lorenz curves below it, P and Q, with Q lower and more bowed. The further a curve bows away from the 45° line, the more unequal the country, so Q is more unequal than P. The Gini coefficient is A ÷ (A + B), where A is the area between the line and the curve, so the more bowed curve has the higher Gini. In sample data, P's income shares of 8%, 12%, 17%, 23% and 40% give a Gini of about 0.30. Q's shares of 4%, 9%, 14%, 23% and 50% give about 0.42. The quintile share ratios agree: P is 40 ÷ 8 = 5 and Q is 50 ÷ 4 = 12.5. A lower Gini means more equal, but it does not tell us the average income of either country."
+    },
+    {
+      "marks": 10,
+      "prompt": "Explain how human capital and technology lead to economic growth. Use Ireland as an example.",
+      "model": "Human capital is the knowledge, skills, training and health of the workforce. Education, training and health care raise productivity, innovation and the ability to use technology, so output per worker rises. Technology is the knowledge and methods used to turn inputs into output. Better technology produces more with the same inputs, which is higher productivity, and it creates new goods and industries. It comes from domestic research and development, education, and technology brought by multinational firms and by trade. In Ireland, free post-primary education from 1967 and the expansion of higher education built a skilled workforce that attracted FDI. During the Celtic Tiger period, from the mid-1990s to 2007, FDI, a young and growing educated workforce, EU membership and exports drove fast growth. The benefits depend on workers having the skills to use technology, and education takes years to pay back."
+    },
+    {
+      "marks": 6,
+      "prompt": "Distinguish between economic growth and economic development and give one reason why growth may not bring development.",
+      "model": "Economic growth is an increase in a country's real output or income over time, meaning an expansion of its productive capacity. It is measured by the percentage change in real GDP or GNI per capita. Economic development is growth together with improvements in people's lives and the structure of society, such as better education, healthcare and infrastructure. Growth may not bring development because the gains can be unequal and go to a few, so most people see no improvement in living standards."
+    }
+  ]
+}

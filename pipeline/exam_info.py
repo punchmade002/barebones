@@ -67,8 +67,9 @@ def validate(data, subject: str | None = None) -> list[str]:
                     errors.append(f"{at}.questionTypes[{j}].{field} is required")
         for b in section.get("bank") or []:
             if not (isinstance(b, dict) and isinstance(b.get("sectionId"), str)
-                    and all(isinstance(n, int) for n in b.get("numbers", []))):
-                errors.append(f"{at}.bank entries need a sectionId and optional integer numbers")
+                    and all(isinstance(n, int) for n in b.get("numbers", []))
+                    and b.get("level", "higher") in ("higher", "ordinary")):
+                errors.append(f"{at}.bank entries need a sectionId, optional integer numbers and an optional level")
     day = data.get("examDay")
     if day is not None and not (isinstance(day, dict) and str(day.get("task") or "").strip()
                                 and all(isinstance(f, list) and len(f) == 2 for f in day.get("facts", []))):

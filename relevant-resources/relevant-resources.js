@@ -50,6 +50,22 @@
       effectiveFrom: "September 2025",
       status: "Current; first examined June 2027",
     },
+    physics: {
+      title: "Leaving Certificate Physics Curriculum Specification",
+      path: "./relevant-resources/syllabi/physics.pdf",
+      sourceUrl: "https://www.curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf",
+      documentType: "Curriculum specification",
+      effectiveFrom: "September 2025",
+      status: "Current; first examined June 2027",
+    },
+    economics: {
+      title: "Leaving Certificate Economics Specification",
+      path: "./relevant-resources/syllabi/economics.pdf",
+      sourceUrl: "https://www.curriculumonline.ie/getmedia/3342d8a2-1e22-4f17-b82b-a8134fe16eb3/LCEconomics_0219_EN.pdf",
+      documentType: "Curriculum specification",
+      effectiveFrom: "September 2019; first examined 2021",
+      status: "Current; examined in June 2027",
+    },
     "home-economics": {
       title: "Leaving Certificate Home Economics Scientific and Social Syllabus",
       path: "./relevant-resources/syllabi/home-economics.pdf",

@@ -1,0 +1,312 @@
+{
+  "loId": "econ10-s1",
+  "chapterId": "econ10",
+  "subsection": "1. Causes of market failure",
+  "syllabusRef": "3.3.1",
+  "notes": [
+    {
+      "h": "What market failure is",
+      "b": "Markets usually work well, but not always. Market failure is the name for the cases where the price mechanism gets the answer wrong.",
+      "points": [
+        "In a free market the price mechanism (prices set by demand and supply) normally allocates scarce resources efficiently. Firms produce what consumers will pay for, at a price that covers their costs.",
+        "Market failure occurs when the price mechanism in a free market leads to an inefficient or inequitable allocation of resources. The quantity produced or consumed then differs from what is best for society.",
+        "Complete market failure is where a market does not exist at all, for example national defence. Partial market failure is where the market exists but produces the wrong price or quantity, for example too much of a harmful good, or too little housing or healthcare.",
+        "Social cost = private cost + external cost, and social benefit = private benefit + external benefit. The market looks only at private costs and benefits, so it gets output wrong when the two differ.",
+        "The efficient output is where social benefit equals social cost, and the free market does not reach it.",
+        "The main causes are externalities, demerit and merit goods, public goods, imperfect information, monopoly power, immobility of factors and inequality. Market failure is the reason governments may intervene."
+      ],
+      "tip": "Define market failure as an inefficient or inequitable allocation of resources, then give a concrete example. Market failure is not the same as a firm failing or a recession."
+    },
+    {
+      "h": "Externalities",
+      "b": "An externality is a cost or benefit that lands on someone outside the deal. Because nobody pays for it or is paid for it, the market price ignores it.",
+      "points": [
+        "An externality is a cost or benefit that falls on someone who is not part of the transaction (a third party), as a result of production or consumption, and is not reflected in the market price.",
+        "A negative externality is an external cost imposed on third parties. Examples are pollution from a factory or from burning fossil fuels, noise such as loud audio on a train, and the burden on taxpayers and health services from over-consumption of alcohol or tobacco.",
+        "With a negative externality, private cost is below social cost, because the producer or consumer ignores the external cost.",
+        "A positive externality is an external benefit to third parties. Examples are a vaccination (protects others and reduces pressure on hospitals), education (a more skilled workforce), a new regional university benefiting a region, and exercise (better public health).",
+        "With a positive externality, private benefit is below social benefit.",
+        "Externalities can arise in production (a factory's pollution) or in consumption (cigarette smoke, vaccination).",
+        "A free market over-produces goods with negative externalities, because the price is too low. It under-produces goods with positive externalities, because the price is too high."
+      ],
+      "tip": "Externalities affect third parties. A cost the buyer or seller bears themselves is a private cost. Name the third party who bears a cost or benefit."
+    },
+    {
+      "h": "Negative externality diagram",
+      "b": "The diagram shows how the market ignores an external cost and so over-produces. The social cost curve sits above the private cost curve.",
+      "points": [
+        "Demand D is the marginal private benefit. Supply is the marginal private cost (MPC). The marginal social cost curve (MSC) is above MPC by the external cost per unit.",
+        "The market settles where D meets MPC, at Q_m and P_m. The socially efficient quantity is Q*, where D meets MSC, which lies to the left of Q_m.",
+        "The distance from Q* to Q_m is over-production, and the market price is too low.",
+        "Sample data: D: P = 50 − Q, MPC: P = 10 + Q, external cost €10 per unit so MSC: P = 20 + Q.",
+        "Market: 50 − Q = 10 + Q gives Q_m = 20 and P_m = €30.",
+        "Social optimum: 50 − Q = 20 + Q gives Q* = 15 and P* = €35.",
+        "The market over-produces by 5 units, and the price is €5 too low.",
+        "Diagram: price / cost (€) on the vertical axis, quantity on the horizontal axis. Draw D, MPC and a higher MSC. Mark Q_m and P_m where D meets MPC, and Q* where D meets MSC, left of Q_m. Shade the gap as over-production."
+      ],
+      "tip": "Do not draw MSC below MPC. For a negative externality MSC is above MPC."
+    },
+    {
+      "h": "Positive externality diagram",
+      "b": "With a positive externality the market ignores an external benefit, so it under-produces. Here the social benefit curve sits above the private benefit curve.",
+      "points": [
+        "Demand D is the marginal private benefit (MPB). The marginal social benefit curve (MSB) is above D by the external benefit per unit. Supply is the marginal cost.",
+        "The market settles where D meets supply, at Q_m. The efficient quantity Q* is where MSB meets supply, to the right of Q_m.",
+        "The distance from Q_m to Q* is under-consumption.",
+        "Sample data: D (MPB): P = 40 − Q, supply: P = 10 + Q, external benefit €6 per unit so MSB: P = 46 − Q.",
+        "Market: 40 − Q = 10 + Q gives Q_m = 15 and P_m = €25.",
+        "Social optimum: 46 − Q = 10 + Q gives Q* = 18 and P* = €28. The market under-provides by 3 units.",
+        "Diagram: price / cost (€) on the vertical axis, quantity on the horizontal axis. Draw D (= MPB), a higher MSB, and supply. Mark Q_m where D meets supply and Q* where MSB meets supply, right of Q_m. Shade the gap as under-consumption."
+      ],
+      "tip": "For a positive externality MSB is above MPB. Give a direction: the free market produces too little."
+    },
+    {
+      "h": "Demerit goods",
+      "b": "Some goods are a market failure because people misjudge them, not only because of what they do to others. These are demerit goods.",
+      "points": [
+        "A demerit good is a good whose benefits consumers tend to overestimate and whose harms they underestimate or do not know. Usually it also has negative externalities. Examples are cigarettes, alcohol and vaping products.",
+        "Why this is a market failure: in a free market demerit goods are over-produced and over-consumed. The price does not reflect the true private and social cost, and a price that did would be much higher.",
+        "Effects: over-consumption, and negative externalities on third parties such as healthcare costs paid by taxpayers, crime, and debt for families of users.",
+        "There is also the cost of government programmes to treat addiction. This is set against the employment and tax revenue the industry provides.",
+        "A demerit good is not 'bad' in a moral sense. The term refers to consumers misjudging benefits and harms."
+      ],
+      "tip": "Explain demerit goods with the misjudgement of benefits and harms, and give the over-consumption result. Cigarettes, alcohol and vapes are the usual examples."
+    },
+    {
+      "h": "Merit goods, and how they link to externalities",
+      "b": "Merit goods are the opposite case: consumers undervalue them, so the market provides too little. They often come with positive externalities.",
+      "points": [
+        "A merit good is a good whose benefits consumers tend to underestimate, so it is under-consumed in a free market. Usually it also has positive externalities. Examples are education, healthcare, vaccination and measures that improve learning in school.",
+        "Why this is a market failure: the free-market price and quantity are too low compared with the social benefit.",
+        "Merit goods are under-consumed because benefits are underestimated, not only because they are expensive, although low income also matters.",
+        "A demerit good is not the same as a negative externality, nor a merit good the same as a positive externality, but they usually go together.",
+        "Demerit goods cause consumers to misjudge benefits, and they impose external costs on others."
+      ],
+      "tip": "A merit good is under-consumed because consumers underestimate its benefits and it creates positive externalities. Use this wording for a school phone pouch or gym example."
+    },
+    {
+      "h": "Public goods and the free-rider problem",
+      "b": "Some goods can never be sold at a profit, however much people want them. These are public goods, and the market either under-provides them or does not provide them at all.",
+      "points": [
+        "A public good is non-excludable, which means once it is provided no one can be stopped from using it. It is also non-rival, which means one person's use does not reduce what is available to others.",
+        "Examples are national defence and street lighting. Roads, schools and hospitals are provided by the State but are not pure public goods, because people can be excluded or they are used up.",
+        "The free-rider problem: because people can benefit without paying, many will refuse to pay, so a private firm cannot make a profit by providing the good.",
+        "So a free market under-provides public goods or does not provide them at all, which is a complete market failure. They are normally provided by the government and paid for out of taxation.",
+        "The provider cannot charge by use, so the price mechanism cannot work. With no price there is no signal about how much people want."
+      ],
+      "tip": "Public goods are non-excludable and non-rival. A good provided by the State, such as a hospital, is not necessarily a public good."
+    },
+    {
+      "h": "Imperfect and asymmetric information",
+      "b": "Markets work well only if buyers and sellers know what they are buying. When they do not, resources flow to the wrong places.",
+      "points": [
+        "Imperfect information means buyers and sellers lack full or accurate information about quality, price, risk or consequences.",
+        "Asymmetric information means one party knows more than the other, usually the seller. The consumer is at a disadvantage and may be exploited.",
+        "Examples: retailers advertising a price as discounted when it was never lower, so consumers pay more than they need. Greenwashing, where firms exaggerate how environmentally friendly a product is. Consumers underestimating the harm of smoking or vaping. Poor knowledge of financial products.",
+        "Consequences: consumers buy the wrong goods and pay too much. Resources are misallocated, because money flows to misleading products and away from genuine ones.",
+        "Trust falls, which can reduce demand for genuine products and even make a market fail to exist (a missing market).",
+        "Adverse selection is when hidden information attracts the wrong customers. For example, people who know they are at high risk are the ones keenest to buy insurance, so premiums rise.",
+        "Moral hazard is when a person takes more risk because someone else bears the cost. For example, an insured person takes less care, or an owner expects the State to bear the cost of neglect."
+      ],
+      "tip": "Information failure is not only 'not knowing'. Asymmetric information means one party knows more. Retail discount claims and greenwashing are good examples."
+    },
+    {
+      "h": "Monopoly power, immobility of factors and inequity",
+      "b": "Three further causes complete the list. Each breaks a different assumption of the free market: competition, mobile resources, and fairness.",
+      "points": [
+        "Monopoly power is when a firm or group of firms has enough market power to set price above the competitive level without losing all its sales.",
+        "It is a market failure because output is lower and price higher than in a competitive market, so consumers pay more and get less. The firm can earn supernormal profit at consumers' expense.",
+        "With no competitive pressure the firm may lack the incentive to cut costs or innovate, and choice is limited. Cartels, where firms agree to fix prices or restrict supply, are another form of market power.",
+        "Market power therefore leads to an inefficient allocation of resources. It also leads to an inequitable allocation, as consumers' incomes are transferred to the firm.",
+        "Immobility of factors: if workers cannot easily move to where jobs are, unemployment and vacancies exist at the same time and resources are wasted. The price mechanism cannot reallocate them quickly.",
+        "Inequity: the market distributes goods according to ability to pay, not need. Those with little income may not afford healthcare, housing or education, so the outcome may be inequitable even if it is efficient.",
+        "Housing is an Irish example of a partial failure: a shortage of housing in the market, with rents and prices rising and affordability problems."
+      ]
+    },
+    {
+      "h": "Evaluation and Irish examples",
+      "b": "A discuss answer ranks the causes and does not treat all of them as equally serious. Irish examples make an answer concrete.",
+      "points": [
+        "Irish examples to use: the housing shortage, alcohol, tobacco and vape products as demerit goods, emissions from fossil fuels, vaccination (a positive externality), a regional university, noise on trains, misleading discount claims by retailers, greenwashing and derelict properties.",
+        "Which cause is most serious? Judge by the size of the harm, how widespread it is and how easily the government can correct it.",
+        "Externalities such as climate change are large and hard to correct. Information failure is often easier to correct by labelling and regulation. Public goods will never be provided privately.",
+        "Market failure does not mean markets are bad. Markets work well for most goods, failures are specific, and the right response depends on the cause."
+      ],
+      "tip": "A strong answer shape: define market failure, say what the market gets wrong (price too low or too high, over- or under-consumption), name the third party and give one concrete example."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Market failure",
+      "definition": "When the price mechanism in a free market leads to an inefficient or inequitable allocation of resources."
+    },
+    {
+      "term": "Complete market failure",
+      "definition": "A market that does not exist at all, such as national defence."
+    },
+    {
+      "term": "Partial market failure",
+      "definition": "A market that exists but produces the wrong price or quantity."
+    },
+    {
+      "term": "Private cost",
+      "definition": "A cost borne by the buyer or seller in a transaction."
+    },
+    {
+      "term": "External cost",
+      "definition": "A cost imposed on a third party that is not reflected in the market price."
+    },
+    {
+      "term": "Social cost",
+      "definition": "Private cost plus external cost."
+    },
+    {
+      "term": "Social benefit",
+      "definition": "Private benefit plus external benefit."
+    },
+    {
+      "term": "Externality",
+      "definition": "A cost or benefit that falls on a third party as a result of production or consumption and is not in the market price."
+    },
+    {
+      "term": "Negative externality",
+      "definition": "An external cost imposed on third parties, which causes over-production."
+    },
+    {
+      "term": "Positive externality",
+      "definition": "An external benefit to third parties, which causes under-production."
+    },
+    {
+      "term": "Demerit good",
+      "definition": "A good whose benefits consumers overestimate and whose harms they underestimate, so it is over-consumed."
+    },
+    {
+      "term": "Merit good",
+      "definition": "A good whose benefits consumers underestimate, so it is under-consumed in a free market."
+    },
+    {
+      "term": "Public good",
+      "definition": "A good that is non-excludable and non-rival."
+    },
+    {
+      "term": "Non-excludable",
+      "definition": "Once a good is provided, no one can be stopped from using it."
+    },
+    {
+      "term": "Non-rival",
+      "definition": "One person's use of a good does not reduce what is available to others."
+    },
+    {
+      "term": "Free rider",
+      "definition": "A person who benefits from a good without paying for it."
+    },
+    {
+      "term": "Imperfect information",
+      "definition": "Buyers or sellers lack full or accurate information about quality, price or risk."
+    },
+    {
+      "term": "Asymmetric information",
+      "definition": "One party, usually the seller, knows more than the other."
+    },
+    {
+      "term": "Adverse selection",
+      "definition": "Hidden information attracts the wrong customers, such as high-risk people buying insurance."
+    },
+    {
+      "term": "Moral hazard",
+      "definition": "A person takes more risk because someone else bears the cost."
+    },
+    {
+      "term": "Monopoly power",
+      "definition": "Enough market power to set price above the competitive level without losing all sales."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Market failure: definition and two types",
+      "definition": "An inefficient or inequitable allocation of resources by the price mechanism. Complete: no market exists. Partial: wrong price or quantity."
+    },
+    {
+      "term": "Social cost and social benefit formulas",
+      "definition": "Social cost = private cost + external cost. Social benefit = private benefit + external benefit."
+    },
+    {
+      "term": "Negative externality: three examples",
+      "definition": "Pollution from a factory or fossil fuels, loud audio on a train, and the healthcare burden on taxpayers from over-consumption of alcohol or tobacco."
+    },
+    {
+      "term": "Positive externality: three examples",
+      "definition": "Vaccination, education, and a regional university benefiting its region."
+    },
+    {
+      "term": "Effect on output of externalities",
+      "definition": "Negative externality: market over-produces, price too low. Positive externality: market under-produces, price too high."
+    },
+    {
+      "term": "Diagram: negative externality",
+      "definition": "Price / cost (€) against quantity: D, MPC and a higher MSC. Market at Q_m, efficient Q* left of Q_m. The gap is over-production."
+    },
+    {
+      "term": "Diagram: positive externality",
+      "definition": "Price / cost (€) against quantity: D (= MPB), a higher MSB and supply. Market at Q_m, efficient Q* right of Q_m. The gap is under-consumption."
+    },
+    {
+      "term": "Sample data: negative externality",
+      "definition": "D: P = 50 − Q, MPC: P = 10 + Q, MSC: P = 20 + Q. Q_m = 20 at €30; Q* = 15 at €35; over-production of 5 units."
+    },
+    {
+      "term": "Sample data: positive externality",
+      "definition": "D: P = 40 − Q, supply: P = 10 + Q, MSB: P = 46 − Q. Q_m = 15 at €25; Q* = 18 at €28; under-provision of 3 units."
+    },
+    {
+      "term": "Demerit good: definition and three examples",
+      "definition": "Consumers overestimate benefits and underestimate harms; over-consumed. Cigarettes, alcohol, vaping products."
+    },
+    {
+      "term": "Merit good: definition and examples",
+      "definition": "Consumers underestimate benefits, so under-consumed, with positive externalities. Education, healthcare, vaccination."
+    },
+    {
+      "term": "Public good: two features and the problem",
+      "definition": "Non-excludable and non-rival. The free-rider problem means private firms cannot profit, so the government provides them from taxation."
+    },
+    {
+      "term": "Imperfect information: examples",
+      "definition": "Misleading discount claims, greenwashing, underestimating the harm of smoking or vaping, and poor knowledge of financial products."
+    },
+    {
+      "term": "Consequences of information failure",
+      "definition": "Consumers buy the wrong goods and overpay, resources are misallocated, and lost trust can mean a missing market."
+    },
+    {
+      "term": "Why monopoly power is a market failure",
+      "definition": "Output is lower and price higher, supernormal profit at consumers' expense, less incentive to cut costs or innovate, and limited choice."
+    },
+    {
+      "term": "Irish examples of market failure",
+      "definition": "Housing shortage, alcohol and tobacco and vapes, fossil fuel emissions, vaccination, a regional university, noise on trains, greenwashing."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Explain what is meant by market failure and why the consumption of cigarettes is a market failure.",
+      "model": "Market failure occurs when the price mechanism in a free market leads to an inefficient or inequitable allocation of resources, so the quantity produced or consumed differs from what is best for society. Cigarettes are a demerit good: consumers overestimate the benefits and underestimate or do not know the harms, so they are over-consumed, and the price does not reflect the true private and social cost. Cigarettes also create a negative externality, because smoke harms third parties and taxpayers bear healthcare costs. Private cost is below social cost, so the free market over-produces and over-consumes cigarettes. This is a market failure because output is higher than the socially efficient quantity."
+    },
+    {
+      "marks": 10,
+      "prompt": "With the aid of a labelled diagram, explain how a negative externality leads to over-production.",
+      "model": "An externality is a cost or benefit falling on a third party, not reflected in the price. A negative externality is an external cost, such as pollution from a factory. Diagram: price / cost (€) on the vertical axis and quantity on the horizontal axis. D is the marginal private benefit and the supply curve is the marginal private cost (MPC). The marginal social cost curve (MSC) is above MPC by the external cost per unit. The market equilibrium is where D meets MPC, at Q_m and P_m. The efficient output is Q*, where D meets MSC, to the left of Q_m. The producer ignores the external cost, so private cost is below social cost, the price is too low and the market produces Q_m, which is more than Q*. The distance from Q* to Q_m is over-production. Sample data: D: P = 50 − Q, MPC: P = 10 + Q, MSC: P = 20 + Q. The market gives Q_m = 20 at €30. The social optimum is Q* = 15 at €35, so the market over-produces by 5 units."
+    },
+    {
+      "marks": 6,
+      "prompt": "Distinguish between a public good and a merit good, giving one example of each.",
+      "model": "A public good is non-excludable (no one can be stopped from using it once provided) and non-rival (one person's use does not reduce what is available to others). An example is national defence or street lighting. Because people can benefit without paying, many become free riders, so private firms cannot make a profit and the market under-provides or does not provide the good. The government provides it from taxation. A merit good is a good whose benefits consumers underestimate, so it is under-consumed in a free market, and it usually has positive externalities. An example is education or vaccination. The free-market price and quantity are too low compared with the social benefit."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain two ways in which imperfect information can cause market failure.",
+      "model": "Imperfect information means buyers or sellers lack full or accurate information. First, asymmetric information: the seller knows more than the consumer, so the consumer may be exploited. For example, a retailer advertising a price as discounted when it was never lower makes consumers pay more than they need. Second, misallocation and loss of trust: with greenwashing, firms exaggerate how environmentally friendly a product is, so money flows to misleading products and away from genuine ones. Trust then falls, which can reduce demand for genuine products and may even make a market fail to exist."
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "loId": "econ16-s2",
+  "chapterId": "econ16",
+  "subsection": "2. Ireland and a less-developed country: the IHDI",
+  "syllabusRef": "5.1.3",
+  "notes": [
+    {
+      "h": "The Human Development Index: what it measures",
+      "b": "Income per head says little about whether people live long, healthy, educated lives. The Human Development Index (HDI) combines three dimensions into one number to give a fuller profile of welfare.",
+      "points": [
+        "The HDI is a composite index (one number built from several measures) published by the United Nations Development Programme (UNDP) in its annual Human Development Report. It measures average achievement in three dimensions of human development.",
+        "Health, meaning a long and healthy life, is measured by life expectancy at birth.",
+        "Education (knowledge) is measured by two figures: mean years of schooling (the average years completed by adults) and expected years of schooling (the years a child entering school can expect to receive).",
+        "Standard of living is measured by gross national income (GNI) per capita, in purchasing power parity (PPP) terms and constant international dollars of a stated base year. The HDI uses the logarithm of income, so extra income counts for less at higher levels.",
+        "The HDI gives a better profile of welfare than GDP because it includes health and education, which GDP leaves out. GDP only measures the value of output."
+      ],
+      "tip": "To explain why the HDI is a better profile than GDP, name the three parts (income, education and life expectancy) and say that GDP reflects only output. A 2021 Higher question asked for this."
+    },
+    {
+      "h": "How the HDI is calculated and grouped",
+      "b": "Each dimension is first turned into a score between 0 and 1, and the three scores are then combined. The result places a country in a group.",
+      "points": [
+        "Each dimension index = (actual − minimum) ÷ (maximum − minimum). Source: UNDP HDR Technical Notes.",
+        "UNDP's minimum and maximum values are life expectancy 20 to 85 years, expected years of schooling 0 to 18, mean years of schooling 0 to 15 and GNI per capita 100 to 75,000 US dollars (PPP).",
+        "The HDI is the geometric mean of the three dimension indices. A weakness in one dimension cannot be fully covered by strength in another. This is the standard UNDP form.",
+        "HDI values run from 0 to 1, and closer to 1 is higher. UNDP groups countries as very high (0.800 and above), high (0.700 to 0.799), medium (0.550 to 0.699) and low (below 0.550) human development.",
+        "Example in sample data, life expectancy index: for Country H with life expectancy 82 years, (82 − 20) ÷ (85 − 20) = 62 ÷ 65 = 0.954. For Country L with 62 years, (62 − 20) ÷ 65 = 42 ÷ 65 = 0.646."
+      ],
+      "tip": "You do not need the full HDI calculation to answer a table question. Know the three parts, the 0 to 1 scale and that closer to 1 is better."
+    },
+    {
+      "h": "Reading UNDP data tables",
+      "b": "Exam questions give a table of HDI data and ask you to read it. A fixed method keeps the answer clear.",
+      "points": [
+        "UNDP tables list rank, HDI value, life expectancy at birth, mean years of schooling, expected years of schooling and GNI per capita (PPP). Read the column heading, because the two education measures are different. They may also carry the UN's Sustainable Development Goal (SDG) numbers.",
+        "Rank 1 is the best, so a smaller rank number is a better position. A move from rank 3 to rank 2 is an improvement of 1 place. Value and rank are different: the HDI value can rise while the rank stays the same.",
+        "Method: (1) state what is measured and the year; (2) compare HDI values and ranks; (3) compare each component; (4) say which gap is biggest; (5) give a reason.",
+        "Changes over time: difference = later value − earlier value, and percentage change = (later − earlier) ÷ earlier × 100. For ranks, say how many places the country moved.",
+        "To improve its HDI a country must raise at least one of life expectancy, schooling or income. A fall in life expectancy lowers the HDI, because the health dimension falls.",
+        "Worked example in sample data: Country L's HDI rises from 0.500 to 0.550, a rise of 0.050 or 10% (0.050 ÷ 0.500 × 100). Its rank moves from 150 to 140, an improvement of 10 places."
+      ],
+      "tip": "Quote the figures from the table, state the difference, and name the reason. A smaller rank number is better, so an improvement is a fall in the rank number. Use only the figures in the question."
+    },
+    {
+      "h": "The inequality-adjusted HDI (IHDI)",
+      "b": "The HDI is an average, so it hides how achievements are shared. The IHDI corrects for this by marking each dimension down when it is spread unequally.",
+      "points": [
+        "The IHDI adjusts each dimension's average downward according to how unequally it is spread among people, for life expectancy, schooling and income.",
+        "If there were no inequality, the IHDI would equal the HDI. The more unequal the distribution, the lower the IHDI is below the HDI. So the IHDI is always lower than or equal to the HDI.",
+        "The adjustment uses an inequality measure called the Atkinson index, calculated for each dimension from household survey and life-table data, and the three are combined.",
+        "UNDP describes the HDI as the potential human development a country could reach with no inequality, and the IHDI as the actual level once inequality is allowed for.",
+        "Loss due to inequality (%) = (HDI − IHDI) ÷ HDI × 100. A bigger loss means more inequality in health, education and income. This is the standard UNDP form.",
+        "Example in sample data: Country H, HDI 0.940 and IHDI 0.890, loses 0.050 ÷ 0.940 × 100 = 5.3%. Country L, HDI 0.520 and IHDI 0.380, loses 0.140 ÷ 0.520 × 100 = 26.9%.",
+        "The Gini coefficient measures only income inequality. The IHDI also captures inequality in health and education."
+      ],
+      "tip": "A big gap between IHDI and HDI means high inequality, not low human development. Do not confuse the Gini (income only) with the IHDI (three dimensions)."
+    },
+    {
+      "h": "Comparing Ireland with a less-developed country: HDI, IHDI and loss",
+      "b": "The syllabus asks you to compare Ireland with a less-developed country. This block gives the method and a worked comparison using sample data, so that you can use the figures an exam gives you.",
+      "points": [
+        "Ireland is in the very high human development group, with high life expectancy, many years of schooling and a high GNI per capita. This block gives no real figure for Ireland.",
+        "A typical less-developed country has a low or medium HDI, shorter life expectancy, fewer years of schooling and much lower GNI per capita.",
+        "Choose any low or medium HDI country the question gives, and use only the figures in the question.",
+        "Method: set out the HDI and IHDI for each country side by side, calculate the gap, then the loss from inequality, and explain what drives the difference.",
+        "Sample comparison 1: Country H (HDI 0.940, IHDI 0.890) against Country L (HDI 0.520, IHDI 0.380). The gap in HDI is 0.940 − 0.520 = 0.420, and the gap in IHDI is 0.890 − 0.380 = 0.510, so the gap widens when inequality is counted.",
+        "Loss due to inequality is 5.3% for H and 26.9% for L. Country L is poorer and less equal, so inequality removes a much larger share of its human development.",
+        "Analysis: the gaps exist because of the features of less-developed countries and their causes, covered below."
+      ],
+      "tip": "Choose any low or medium HDI country the question gives, and use only the figures in the question. Do not bring in figures from memory, and give no real HDI or rank for Ireland."
+    },
+    {
+      "h": "Comparing Ireland with a less-developed country: components",
+      "b": "A second comparison looks inside the HDI at each component. It shows where the gap between the two countries is largest and where policy would matter most.",
+      "points": [
+        "Compare each component: life expectancy, schooling and GNI per capita.",
+        "Sample comparison 2: Country H has life expectancy 82 years, mean schooling 12 years and GNI per capita 60,000 US dollars (PPP). Country L has 62 years, 5 years and 2,500 US dollars.",
+        "The gaps are 20 years of life expectancy, 7 years of schooling and 57,500 US dollars of income, which is 24 times (60,000 ÷ 2,500).",
+        "Because the HDI uses log income, a very large income gap (24 times in the sample data) becomes a much smaller gap in the income index.",
+        "In index terms, the life expectancy index is 0.954 for H and 0.646 for L. The largest gap in index terms shows where policy matters most.",
+        "Analysis: policies that would lift Country L's weakest dimension, and what Ireland's high scores rest on, namely high income per head, universal schooling, a developed health system, trade and FDI."
+      ],
+      "tip": "Say which component has the biggest gap, then give one reason for it. Use the figures in the question."
+    },
+    {
+      "h": "Features of less-developed countries: income, people and production",
+      "b": "Less-developed countries share a set of features, and each one helps explain a low HDI. These features appear in several past papers.",
+      "points": [
+        "Low income per head and widespread poverty, so there is low demand for goods and services.",
+        "Poor health: low life expectancy, famine and disease, high child mortality, and poor water and sanitation.",
+        "Low education and literacy, which leave an unskilled workforce.",
+        "High population growth rates.",
+        "A large primary sector (farming and mining) and dependence on a few export crops or minerals, which exposes the country to price swings."
+      ],
+      "tip": "A 2022 Ordinary question asked for two features of a less-developed nation. Name each feature and add a short reason, such as low education leaving an unskilled workforce."
+    },
+    {
+      "h": "Features of less-developed countries: capital, debt and institutions",
+      "b": "Other features concern the economy's structure, its debts and the way it is governed. Together with income and health, they keep human development low.",
+      "points": [
+        "Poor infrastructure and lack of capital, which keep productivity low.",
+        "High foreign debt, with repayments using up government revenue. The debt is often owed in foreign currency.",
+        "Weak institutions: corruption, political instability, a large informal sector (work outside official records) and weak labour protection.",
+        "Exploitation by multinationals or by elites: low wages, damage to the environment and control over key exports.",
+        "Gender inequality: girls and women have less access to education and paid work."
+      ]
+    },
+    {
+      "h": "Causes and policies to raise human development",
+      "b": "The causes of low human development link back to the factors of production. Governments can act on them, but each policy needs a mechanism and has limits.",
+      "points": [
+        "Causes include little capital, low human capital and technology, and low productivity and wages. Debt, conflict, climate shocks and weak governance add to them.",
+        "Policies a government can use: invest in education (primary, secondary and tertiary, and keep girls in school), and invest in healthcare and clean water, which raises life expectancy.",
+        "Promote growth through infrastructure, support for small firms and entrepreneurship, and attracting investment.",
+        "Reduce inequality (progressive taxes, social protection, a fairer distribution of income), tackle corruption and improve governance, and promote gender equality.",
+        "Each policy needs a mechanism. For example, more schooling raises mean years of schooling and productivity, so incomes rise too.",
+        "Limits: money and capacity are scarce, results take years, and donors may be needed."
+      ],
+      "tip": "When asked for one policy to improve a country's HDI, name it and give the mechanism: for example, education spending raises schooling and productivity, so income rises as well."
+    },
+    {
+      "h": "Limitations of the HDI and IHDI",
+      "b": "The HDI is a useful summary, but it leaves things out. A good evaluation names what is missing and says what to use alongside it.",
+      "points": [
+        "It has only three dimensions, so it leaves out the environment and sustainability, political freedom and human rights, safety, and the quality of education and health.",
+        "It is an average for a country, so it hides regional and gender gaps. The IHDI deals only with inequality between individuals in the three dimensions.",
+        "Income is shown by GNI per capita, which hides the hidden economy and unpaid work.",
+        "Equal weights and a fixed choice of maximum and minimum values are a judgement.",
+        "Data quality: poorer countries may have less reliable data, and survey data for the IHDI is not available for every country.",
+        "The HDI and income are closely linked, so the HDI may add less to GNI per capita than it seems.",
+        "Evaluation: the IHDI is a better guide to the lives of ordinary people than the HDI, but both leave out the environment, so they should be used with other measures."
+      ],
+      "tip": "A 2023 Ordinary question asked whether Ireland's high rank means a good standard of living. Name a limitation, such as averages hiding inequality, and then give a judgement."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Human Development Index (HDI)",
+      "definition": "A composite index published by the UNDP measuring average achievement in health, education and standard of living."
+    },
+    {
+      "term": "UNDP",
+      "definition": "The United Nations Development Programme, which publishes the Human Development Report each year."
+    },
+    {
+      "term": "Life expectancy at birth",
+      "definition": "The number of years a newborn is expected to live; the HDI's measure of health."
+    },
+    {
+      "term": "Mean years of schooling",
+      "definition": "The average number of years of education completed by adults."
+    },
+    {
+      "term": "Expected years of schooling",
+      "definition": "The number of years of education a child entering school can expect to receive."
+    },
+    {
+      "term": "Geometric mean",
+      "definition": "The way the three HDI dimension indices are combined, so that a weakness in one cannot be fully covered by strength in another."
+    },
+    {
+      "term": "Dimension index",
+      "definition": "A score between 0 and 1 for one dimension: (actual − minimum) ÷ (maximum − minimum)."
+    },
+    {
+      "term": "Very high human development",
+      "definition": "The UNDP group with an HDI of 0.800 and above."
+    },
+    {
+      "term": "Rank",
+      "definition": "A country's position in the HDI table; rank 1 is the best, so a smaller number is better."
+    },
+    {
+      "term": "Inequality-adjusted HDI (IHDI)",
+      "definition": "The HDI adjusted downward for how unequally health, education and income are spread; it is never above the HDI."
+    },
+    {
+      "term": "Atkinson index",
+      "definition": "The inequality measure used to calculate the IHDI for each dimension."
+    },
+    {
+      "term": "Loss due to inequality",
+      "definition": "(HDI − IHDI) ÷ HDI × 100: the percentage of human development lost to inequality."
+    },
+    {
+      "term": "Primary sector",
+      "definition": "Farming, mining and other extraction of natural resources."
+    },
+    {
+      "term": "Informal sector",
+      "definition": "Work and business outside official records, with weak labour protection."
+    },
+    {
+      "term": "Foreign debt",
+      "definition": "Money a country owes to lenders abroad, often owed in foreign currency, with repayments that use up government revenue."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Three dimensions of the HDI",
+      "definition": "Health (life expectancy at birth), education (mean and expected years of schooling) and standard of living (GNI per capita, PPP)."
+    },
+    {
+      "term": "Dimension index formula",
+      "definition": "Index = (actual − minimum) ÷ (maximum − minimum), giving a value from 0 to 1. The HDI is the geometric mean of the three."
+    },
+    {
+      "term": "UNDP minimum and maximum values",
+      "definition": "Life expectancy 20 to 85; expected schooling 0 to 18; mean schooling 0 to 15; GNI per capita 100 to 75,000 US dollars (PPP). Source: UNDP HDR Technical Notes."
+    },
+    {
+      "term": "HDI groups",
+      "definition": "Very high 0.800 and above; high 0.700 to 0.799; medium 0.550 to 0.699; low below 0.550."
+    },
+    {
+      "term": "Why the HDI beats GDP as a welfare profile",
+      "definition": "It combines income, education and life expectancy, while GDP reflects only the value of output."
+    },
+    {
+      "term": "Five steps to read a UNDP table",
+      "definition": "State what is measured and the year; compare HDI values and ranks; compare each component; say which gap is biggest; give a reason."
+    },
+    {
+      "term": "Percentage change formula",
+      "definition": "(later − earlier) ÷ earlier × 100. Sample data: HDI 0.500 to 0.550 is +0.050, or +10%."
+    },
+    {
+      "term": "Rank rule",
+      "definition": "A smaller rank number is better. Sample data: rank 150 to 140 is an improvement of 10 places."
+    },
+    {
+      "term": "Loss due to inequality formula",
+      "definition": "(HDI − IHDI) ÷ HDI × 100. Sample data: 0.940 and 0.890 give 5.3%; 0.520 and 0.380 give 26.9%."
+    },
+    {
+      "term": "Sample data: gaps between H and L",
+      "definition": "HDI gap 0.420, IHDI gap 0.510 (the gap widens with inequality); life expectancy 20 years, schooling 7 years, income 57,500 US dollars (24 times)."
+    },
+    {
+      "term": "Life expectancy index in sample data",
+      "definition": "(82 − 20) ÷ (85 − 20) = 0.954 for H; (62 − 20) ÷ 65 = 0.646 for L."
+    },
+    {
+      "term": "Features of less-developed countries: list to learn",
+      "definition": "Low income and poverty, poor health, low education, high population growth, a large primary sector, poor infrastructure, high foreign debt, weak institutions, exploitation, gender inequality."
+    },
+    {
+      "term": "Policies to raise a country's HDI",
+      "definition": "Invest in education, healthcare and clean water; promote growth; reduce inequality; tackle corruption; promote gender equality."
+    },
+    {
+      "term": "Limitations of the HDI",
+      "definition": "Only three dimensions, an average that hides gaps, GNI per head hides unpaid work, equal weights are a judgement, and data quality varies."
+    },
+    {
+      "term": "IHDI against Gini",
+      "definition": "The Gini measures only income inequality; the IHDI captures inequality in health, education and income."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "In sample data, Country X has an HDI of 0.700 and an IHDI of 0.560. Calculate the loss due to inequality and explain what it shows.",
+      "model": "Loss due to inequality (%) = (HDI − IHDI) ÷ HDI × 100 = (0.700 − 0.560) ÷ 0.700 × 100 = 0.140 ÷ 0.700 × 100 = 20%. The IHDI adjusts each dimension of the HDI (health, education and income) downward for how unequally it is spread among people. If there were no inequality, the IHDI would equal the HDI. A loss of 20% means that inequality removes a fifth of Country X's human development. The bigger the loss, the more unequal health, education and income are."
+    },
+    {
+      "marks": 10,
+      "prompt": "Compare the human development of a high-income country and a less-developed country using the sample figures in the question. Analyse two causes of the gap. Sample data: Country H has HDI 0.940, IHDI 0.890, life expectancy 82 years, mean schooling 12 years and GNI per capita 60,000 US dollars. Country L has HDI 0.520, IHDI 0.380, 62 years, 5 years and 2,500 US dollars.",
+      "model": "Country H's HDI is 0.940 and Country L's is 0.520, a gap of 0.420. Their IHDI values are 0.890 and 0.380, a gap of 0.510, so the gap widens when inequality is counted. The loss due to inequality is (0.940 − 0.890) ÷ 0.940 × 100 = 5.3% for H and (0.520 − 0.380) ÷ 0.520 × 100 = 26.9% for L, so L is poorer and less equal. Component gaps: life expectancy differs by 20 years, mean schooling by 7 years, and income by 57,500 US dollars, or 24 times. Cause 1: low income and little capital. Less-developed countries often have poor infrastructure and a lack of capital, so productivity and incomes are low. Cause 2: low education. Low education and literacy leave an unskilled workforce, so productivity and wages stay low. Other features such as poor health, high foreign debt and weak institutions also hold L back. Ireland's higher scores rest on high income per head, universal schooling, a developed health system, trade and FDI."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain why the HDI gives a fuller profile of welfare than GDP per head and give one limitation of the HDI.",
+      "model": "The HDI is a composite index published by the UNDP. It combines health (life expectancy at birth), education (mean and expected years of schooling) and standard of living (GNI per capita in PPP terms). GDP per head measures only the value of output, so it leaves out health and education. A country with high income but short lives or poor schooling would score well on GDP but not on the HDI. One limitation is that the HDI has only three dimensions, so it leaves out the environment, political freedom and human rights. It is also an average, so it hides regional and gender gaps."
+    },
+    {
+      "marks": 6,
+      "prompt": "A less-developed country's life expectancy is 54 years, mean years of schooling are 3 and GNI per capita is 1,500 US dollars. Advise its government on one policy to improve its HDI. Justify your answer.",
+      "model": "The government should invest in education, and in particular keep girls in school. Mean years of schooling are only 3, so the education dimension is very low. More schooling raises mean years of schooling, which raises the education index directly. It also raises skills and productivity, so incomes rise too, and this lifts the income dimension of the HDI as well. A limit is that it needs money and capacity, and results take years, so donors may be needed."
+    }
+  ]
+}

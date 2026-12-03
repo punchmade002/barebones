@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Work, energy and power Notes | barebones</title>
+<meta name="description" content="Leaving Cert Physics notes: Work, energy and power. In physics, work has a precise meaning. It is what a force does when it moves something, and it is the…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/" />
+<meta property="og:title" content="Leaving Cert Physics: Work, energy and power Notes | barebones" />
+<meta property="og:description" content="Leaving Cert Physics notes: Work, energy and power. In physics, work has a precise meaning. It is what a force does when it moves something, and it is the…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Hooke's Law, Work and Energy",
+     "item": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Work, energy and power",
+     "item": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/#notes",
+   "name": "Work, energy and power: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Work, energy and power. In physics, work has a precise meaning. It is what a force does when it moves something, and it is the…",
+   "url": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Work, energy and power"
+   },
+   "teaches": [
+    "Work done by a constant force",
+    "Special cases: no work, lifting and friction",
+    "Energy and its forms",
+    "Kinetic energy",
+    "The work–energy relation and its derivation",
+    "Why stopping distance grows quickly with speed",
+    "Gravitational potential energy",
+    "Power",
+    "Modelling real situations with work and energy",
+    "Elastic potential energy (Higher Level only)",
+    "Deriving E_P = ½ks² (Higher Level only)",
+    "Using E_P = ½ks² (Higher Level only)"
+   ],
+   "keywords": "Work done, Joule, Energy, Mechanical energy, Kinetic energy, Gravitational potential energy, Work–energy relation, Power, Watt, Scalar, Resultant force, Elastic potential energy (Higher Level only), Spring constant",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/hookes-law-work-and-energy/">Hooke's Law, Work and Energy</a></li><li aria-current="page">Work, energy and power</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Hooke's Law, Work and Energy</span>Work, energy and power</h1>
+        <p class="np-meta">12 sections · 13 key terms · Syllabus 1.4.1, 1.4 LA, 1.4.2, 1.4.3</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#work-done-by-a-constant-force">Work done by a constant force</a></li><li><a href="#special-cases-no-work-lifting-and-friction">Special cases: no work, lifting and friction</a></li><li><a href="#energy-and-its-forms">Energy and its forms</a></li><li><a href="#kinetic-energy">Kinetic energy</a></li><li><a href="#the-work-energy-relation-and-its-derivation">The work–energy relation and its derivation</a></li><li><a href="#why-stopping-distance-grows-quickly-with-speed">Why stopping distance grows quickly with speed</a></li><li><a href="#gravitational-potential-energy">Gravitational potential energy</a></li><li><a href="#power">Power</a></li><li><a href="#modelling-real-situations-with-work-and-energy">Modelling real situations with work and energy</a></li><li><a href="#elastic-potential-energy-higher-level-only">Elastic potential energy (Higher Level only)</a></li><li><a href="#deriving-e-p-1-2ks2-higher-level-only">Deriving E_P = ½ks² (Higher Level only)</a></li><li><a href="#using-e-p-1-2ks2-higher-level-only">Using E_P = ½ks² (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="work-done-by-a-constant-force">
+      <h2>Work done by a constant force</h2>
+      <p class="np-lead">In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.</p>
+      <ul>
+        <li>Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.</li>
+        <li>Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).</li>
+        <li>One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.</li>
+        <li>Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.</li>
+        <li>Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="special-cases-no-work-lifting-and-friction">
+      <h2>Special cases: no work, lifting and friction</h2>
+      <p class="np-lead">The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.</p>
+      <ul>
+        <li>If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.</li>
+        <li>No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.</li>
+        <li>No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.</li>
+        <li>Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.</li>
+        <li>Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).</li>
+        <li>Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.</li>
+        <li>Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.</li>
+        <li>Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="energy-and-its-forms">
+      <h2>Energy and its forms</h2>
+      <p class="np-lead">Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.</p>
+      <ul>
+        <li>Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.</li>
+        <li>Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.</li>
+        <li>Energy can be changed from one form to another (transformed) and transferred from one object to another.</li>
+        <li>Mechanical energy is the sum of the kinetic energy and the potential energy of an object.</li>
+        <li>Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="kinetic-energy">
+      <h2>Kinetic energy</h2>
+      <p class="np-lead">A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.</p>
+      <ul>
+        <li>Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.</li>
+        <li>The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.</li>
+        <li>Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.</li>
+        <li>At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-work-energy-relation-and-its-derivation">
+      <h2>The work–energy relation and its derivation</h2>
+      <p class="np-lead">Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.</p>
+      <ul>
+        <li>The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.</li>
+        <li>Derivation, step 1: the resultant force is F = ma.</li>
+        <li>Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.</li>
+        <li>Step 3: the work done is W = Fs = mas.</li>
+        <li>Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².</li>
+        <li>Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.</li>
+        <li>Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-stopping-distance-grows-quickly-with-speed">
+      <h2>Why stopping distance grows quickly with speed</h2>
+      <p class="np-lead">A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.</p>
+      <ul>
+        <li>To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².</li>
+        <li>For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.</li>
+        <li>Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 26 flashcards on Work, energy and power are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="gravitational-potential-energy">
+      <h2>Gravitational potential energy</h2>
+      <p class="np-lead">An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.</p>
+      <ul>
+        <li>Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².</li>
+        <li>What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.</li>
+        <li>E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.</li>
+        <li>E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.</li>
+        <li>E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.</li>
+        <li>Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="power">
+      <h2>Power</h2>
+      <p class="np-lead">Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.</p>
+      <ul>
+        <li>Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.</li>
+        <li>Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).</li>
+        <li>Power says how fast the work is done. A crane with twice the power does the same work in half the time.</li>
+        <li>For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.</li>
+        <li>Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.</li>
+        <li>Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.</li>
+        <li>Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.</li>
+        <li>The output power of a motor or a lift is the work it does per second.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="modelling-real-situations-with-work-and-energy">
+      <h2>Modelling real situations with work and energy</h2>
+      <p class="np-lead">A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.</p>
+      <ul>
+        <li>1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.</li>
+        <li>Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.</li>
+        <li>An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.</li>
+        <li>A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.</li>
+        <li>Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.</li>
+        <li>A sprinter or cyclist's power is the work done per second against resistance, P = W/t.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="elastic-potential-energy-higher-level-only">
+      <h2>Elastic potential energy (Higher Level only)</h2>
+      <p class="np-lead">A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.</p>
+      <ul>
+        <li>Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.</li>
+        <li>The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.</li>
+        <li>Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.</li>
+        <li>Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.</li>
+        <li>Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.</li>
+        <li>It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="deriving-e-p-1-2ks2-higher-level-only">
+      <h2>Deriving E_P = ½ks² (Higher Level only)</h2>
+      <p class="np-lead">The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.</p>
+      <ul>
+        <li>Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.</li>
+        <li>Step 2: the work done equals the area under the force–extension graph.</li>
+        <li>Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.</li>
+        <li>Step 4: with F = ks, the work done is ½ × s × ks = ½ks².</li>
+        <li>Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².</li>
+      </ul>
+    </section>
+    <section class="np-block" id="using-e-p-1-2ks2-higher-level-only">
+      <h2>Using E_P = ½ks² (Higher Level only)</h2>
+      <p class="np-lead">Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.</p>
+      <ul>
+        <li>The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².</li>
+        <li>Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.</li>
+        <li>To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.</li>
+        <li>Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.</li>
+        <li>Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.</li>
+        <li>To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.</li>
+        <li>To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.</li>
+        <li>To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Work done</dt><dd>The product of a force and the distance moved in the direction of the force, W = Fs; measured in joules.</dd></div>
+        <div><dt>Joule</dt><dd>The unit of work and energy; the work done when a force of one newton moves its point of application one metre in the direction of the force.</dd></div>
+        <div><dt>Energy</dt><dd>The ability to do work, measured in joules.</dd></div>
+        <div><dt>Mechanical energy</dt><dd>The sum of the kinetic energy and the potential energy of an object.</dd></div>
+        <div><dt>Kinetic energy</dt><dd>The energy an object has because of its motion, E_k = ½mv².</dd></div>
+        <div><dt>Gravitational potential energy</dt><dd>The energy an object has because of its height above a reference level in a gravitational field, E_P = mgh.</dd></div>
+        <div><dt>Work–energy relation</dt><dd>The work done by the resultant force on an object equals the change in its kinetic energy, Fs = ½mv² − ½mu².</dd></div>
+        <div><dt>Power</dt><dd>The rate of doing work or transferring energy, P = W/t; measured in watts.</dd></div>
+        <div><dt>Watt</dt><dd>The unit of power; one joule of work done per second, 1 W = 1 J s⁻¹.</dd></div>
+        <div><dt>Scalar</dt><dd>A quantity with magnitude but no direction, such as work, energy and power.</dd></div>
+        <div><dt>Resultant force</dt><dd>The single net force that is equivalent to all the forces acting on an object.</dd></div>
+        <div><dt>Elastic potential energy (Higher Level only)</dt><dd>The energy stored in a stretched or compressed elastic object because of the work done on it, E_P = ½ks².</dd></div>
+        <div><dt>Spring constant</dt><dd>The force needed per metre of extension of a spring, k = F/s, measured in N m⁻¹.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Define work done by a constant force and state its unit. A 40 kg box is pushed 6.0 m along a floor by a steady horizontal force of 90 N. Calculate the work done.</p><span class="np-marks">6 marks</span></li>
+        <li><p>A girl of mass 55 kg climbs a hill that is 25 m high in 4.0 minutes. Calculate (a) the increase in her gravitational potential energy, (b) the average power she develops against gravity. Use g = 9.8 m s⁻².</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/hookes-law-work-and-energy/stretching-compressing-and-hookes-law/"><span>Previous</span>Stretching, compressing and Hooke's law</a>
+      <a class="next" href="/leaving-cert-physics/hookes-law-work-and-energy/conservation-of-energy/"><span>Next</span>Conservation of energy</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/hookes-law-work-and-energy/">Hooke's Law, Work and Energy</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/hookes-law-work-and-energy/stretching-compressing-and-hookes-law/">Stretching, compressing and Hooke's law</a></li>
+          <li aria-current="page"><span>Work, energy and power</span></li>
+          <li><a href="/leaving-cert-physics/hookes-law-work-and-energy/conservation-of-energy/">Conservation of energy</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>26 flashcards</strong> for this section and <strong>13 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Hooke's Law, Work and Energy.</h2>
+        <p>Reading is step one. In the app, Hooke's Law, Work and Energy becomes 79 flashcards and 13 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

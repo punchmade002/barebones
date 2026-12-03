@@ -8,11 +8,11 @@
 "needs": []
 },
 "hist-eur6-s13.0.1": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-eur6-s13.0.2": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-eur6-s13.0.3": {
@@ -21,81 +21,31 @@
 },
 "hist-eur6-s13.0.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur6-s13.0.3",
+"strength": "essential",
+"why": "uses military-industrial complex",
+"confidence": "high"
+}
+]
 },
 "hist-eur6-s13.0.5": {
 "cost": 1,
-"needs": []
-},
-"hist-eur6-s13.0.6": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-eur6-s2.0.1",
+"id": "hist-eur6-s13.0.3",
 "strength": "helpful",
-"why": "uses the Soviet atomic test",
+"why": "military-industrial complex",
 "confidence": "high"
 },
 {
-"id": "hist-eur6-s13.0.0",
+"id": "hist-eur6-s6.3.2",
 "strength": "helpful",
-"why": "links to the thermonuclear bomb",
+"why": "defence contractors",
 "confidence": "high"
 }
 ]
-},
-"hist-eur6-s13.0.7": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur6-s13.0.1",
-"strength": "helpful",
-"why": "uses Soviet and US missiles",
-"confidence": "high"
-},
-{
-"id": "hist-eur6-s13.0.4",
-"strength": "helpful",
-"why": "satellite pictures revealed the lead",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.0.8": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur6-s13.0.1",
-"strength": "essential",
-"why": "uses Minuteman missiles",
-"confidence": "high"
-},
-{
-"id": "hist-eur6-s13.0.2",
-"strength": "helpful",
-"why": "uses Polaris submarines",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.0.9": {
-"cost": 2,
-"needs": []
-},
-"hist-eur6-s13.0.10": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s5.4.1",
-"strength": "helpful",
-"why": "uses the Strategic Defense Initiative",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.0.11": {
-"cost": 1,
-"needs": []
 },
 "hist-eur6-s13.1.b": {
 "cost": 1,
@@ -103,19 +53,47 @@
 },
 "hist-eur6-s13.1.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur6-s13.0.1",
+"strength": "helpful",
+"why": "1949 Soviet atomic test",
+"confidence": "high"
+}
+]
 },
 "hist-eur6-s13.1.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur6-s13.1.b",
+"strength": "helpful",
+"why": "hydrogen bomb",
+"confidence": "high"
+}
+]
 },
 "hist-eur6-s13.1.2": {
-"cost": 2,
-"needs": []
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.1.1",
+"strength": "essential",
+"why": "opposed the hydrogen bomb decision",
+"confidence": "high"
+}
+]
 },
 "hist-eur6-s13.1.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur6-s13.1.b",
+"strength": "helpful",
+"why": "thermonuclear weapon",
+"confidence": "high"
+}
+]
 },
 "hist-eur6-s13.1.4": {
 "cost": 1,
@@ -123,102 +101,33 @@
 {
 "id": "hist-eur6-s13.1.3",
 "strength": "helpful",
-"why": "responds to Gagarin",
+"why": "American thermonuclear test lead",
 "confidence": "high"
 }
 ]
-},
-"hist-eur6-s13.1.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.1.4",
-"strength": "helpful",
-"why": "serves the Moon landing goal",
-"confidence": "low"
-}
-]
-},
-"hist-eur6-s13.1.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur6-s13.1.0",
-"strength": "essential",
-"why": "uses Sputnik",
-"confidence": "high"
-},
-{
-"id": "hist-eur6-s6.2.4",
-"strength": "helpful",
-"why": "uses National Defense Education Act",
-"confidence": "high"
-},
-{
-"id": "hist-eur6-s13.1.1",
-"strength": "helpful",
-"why": "links to creation of NASA",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.1.7": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.1.8": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur6-s13.1.3",
-"strength": "essential",
-"why": "uses Gagarin success",
-"confidence": "high"
-},
-{
-"id": "hist-eur6-s2.4.3",
-"strength": "essential",
-"why": "uses the Bay of Pigs",
-"confidence": "high"
-},
-{
-"id": "hist-eur6-s13.1.4",
-"strength": "helpful",
-"why": "explains the Moon decision",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.1.9": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.2.3",
-"strength": "helpful",
-"why": "uses lunar and command modules",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.1.10": {
-"cost": 1,
-"needs": []
 },
 "hist-eur6-s13.2.b": {
 "cost": 1,
 "needs": []
 },
 "hist-eur6-s13.2.0": {
-"cost": 2,
-"needs": []
-},
-"hist-eur6-s13.2.1": {
 "cost": 1,
 "needs": []
 },
-"hist-eur6-s13.2.2": {
+"hist-eur6-s13.2.1": {
 "cost": 2,
 "needs": []
+},
+"hist-eur6-s13.2.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.2.1",
+"strength": "essential",
+"why": "uses ICBMs",
+"confidence": "high"
+}
+]
 },
 "hist-eur6-s13.2.3": {
 "cost": 1,
@@ -226,72 +135,40 @@
 },
 "hist-eur6-s13.2.4": {
 "cost": 2,
-"needs": []
-},
-"hist-eur6-s13.2.5": {
-"cost": 2,
-"needs": []
-},
-"hist-eur6-s13.2.6": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.2.7": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.2.8": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur6-s13.2.1",
-"strength": "essential",
-"why": "describes the Saturn V",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.2.9": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.5.3",
-"strength": "helpful",
-"why": "uses integrated circuits",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.2.10": {
-"cost": 2,
 "needs": [
 {
 "id": "hist-eur6-s13.2.3",
 "strength": "helpful",
-"why": "uses command and lunar modules",
+"why": "nuclear-powered submarines",
 "confidence": "high"
 }
 ]
 },
-"hist-eur6-s13.2.11": {
+"hist-eur6-s13.2.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.2.1",
+"strength": "helpful",
+"why": "Minuteman missiles",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.2.6": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur6-s13.2.0",
+"id": "hist-eur6-s13.2.5",
+"strength": "essential",
+"why": "uses MIRVs",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s5.4.3",
 "strength": "helpful",
-"why": "uses programme employment",
+"why": "arms control limits on warheads",
 "confidence": "low"
-}
-]
-},
-"hist-eur6-s13.2.12": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.2.2",
-"strength": "helpful",
-"why": "criticises the cost",
-"confidence": "high"
 }
 ]
 },
@@ -305,103 +182,33 @@
 },
 "hist-eur6-s13.3.1": {
 "cost": 1,
-"needs": []
-},
-"hist-eur6-s13.3.2": {
-"cost": 1,
 "needs": [
 {
 "id": "hist-eur6-s13.3.0",
-"strength": "helpful",
-"why": "uses Armstrong",
+"strength": "essential",
+"why": "the missile gap claim",
 "confidence": "high"
 },
 {
-"id": "hist-eur6-s13.2.3",
+"id": "hist-eur6-s13.2.1",
 "strength": "helpful",
-"why": "uses the lunar module",
+"why": "ICBM numbers",
 "confidence": "high"
 }
 ]
+},
+"hist-eur6-s13.3.2": {
+"cost": 1,
+"needs": []
 },
 "hist-eur6-s13.3.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur6-s13.3.0",
-"strength": "essential",
-"why": "uses Armstrong and Aldrin",
-"confidence": "high"
-},
-{
 "id": "hist-eur6-s13.3.2",
 "strength": "helpful",
-"why": "follows the landing",
+"why": "risky U-2 flights",
 "confidence": "high"
-}
-]
-},
-"hist-eur6-s13.3.4": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.3.5": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.3.6": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.3.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.3.2",
-"strength": "essential",
-"why": "describes the landing of Eagle",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.3.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.3.3",
-"strength": "essential",
-"why": "elaborates Armstrong first words",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.3.9": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.3.10": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.3.11": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.3.2",
-"strength": "helpful",
-"why": "contrasts with the Apollo landing",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.3.12": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s2.5.13",
-"strength": "helpful",
-"why": "uses protests against the war",
-"confidence": "low"
 }
 ]
 },
@@ -413,19 +220,32 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur6-s13.3.2",
+"id": "hist-eur6-s13.0.3",
+"strength": "essential",
+"why": "military-industrial complex",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s6.3.2",
 "strength": "helpful",
-"why": "follows Apollo 11 landing",
+"why": "major defence contractors",
 "confidence": "high"
 }
 ]
 },
 "hist-eur6-s13.4.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur6-s6.2.3",
+"strength": "helpful",
+"why": "civilian spin-offs of defence research",
+"confidence": "high"
+}
+]
 },
 "hist-eur6-s13.4.2": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-eur6-s13.4.3": {
@@ -433,49 +253,12 @@
 "needs": []
 },
 "hist-eur6-s13.4.4": {
-"cost": 2,
-"needs": []
-},
-"hist-eur6-s13.4.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur6-s13.2.6",
+"id": "hist-eur6-s13.4.3",
 "strength": "essential",
-"why": "uses Apollo 13 explosion",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.4.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.4.0",
-"strength": "helpful",
-"why": "uses the later Apollo missions",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.4.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.3.2",
-"strength": "helpful",
-"why": "describes the landing",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.4.8": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur6-s13.4.4",
-"strength": "essential",
-"why": "uses the Challenger disaster",
+"why": "uses SDI",
 "confidence": "high"
 }
 ]
@@ -489,100 +272,61 @@
 "needs": []
 },
 "hist-eur6-s13.5.1": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.5.2": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.5.3": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur6-s13.5.1",
+"id": "hist-eur6-s13.5.0",
 "strength": "helpful",
-"why": "builds on the transistor",
+"why": "Sputnik launch",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s13.0.2",
+"strength": "helpful",
+"why": "von Braun",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.5.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.5.0",
+"strength": "essential",
+"why": "Sputnik launch",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.5.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.5.2",
+"strength": "helpful",
+"why": "alarm over Soviet education",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s6.2.6",
+"strength": "helpful",
+"why": "National Defense Education Act",
 "confidence": "high"
 }
 ]
 },
 "hist-eur6-s13.5.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.5.3",
-"strength": "helpful",
-"why": "uses components on a chip",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur6-s13.5.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur6-s13.5.3",
+"id": "hist-eur6-s13.5.0",
 "strength": "helpful",
-"why": "builds on the integrated circuit",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.5.6": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.5.7": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur6-s13.5.5",
-"strength": "helpful",
-"why": "uses the microprocessor",
-"confidence": "low"
-}
-]
-},
-"hist-eur6-s13.5.8": {
-"cost": 1,
-"needs": []
-},
-"hist-eur6-s13.5.9": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.5.6",
-"strength": "helpful",
-"why": "uses the ARPANET",
-"confidence": "high"
-},
-{
-"id": "hist-eur6-s13.1.0",
-"strength": "helpful",
-"why": "uses Sputnik",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.5.10": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s6.3.3",
-"strength": "helpful",
-"why": "defence contracts aided Silicon Valley",
-"confidence": "high"
-}
-]
-},
-"hist-eur6-s13.5.11": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur6-s13.5.7",
-"strength": "helpful",
-"why": "uses the IBM PC",
+"why": "created after Sputnik",
 "confidence": "high"
 }
 ]
@@ -605,12 +349,23 @@
 {
 "id": "hist-eur6-s13.6.1",
 "strength": "helpful",
-"why": "uses Telstar satellite",
+"why": "Mercury programme",
 "confidence": "high"
 }
 ]
 },
 "hist-eur6-s13.6.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.6.2",
+"strength": "helpful",
+"why": "compared with Shepard flight",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.6.4": {
 "cost": 1,
 "needs": []
 },
@@ -622,10 +377,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur6-s13.2.9",
-"strength": "helpful",
-"why": "uses computing advances",
-"confidence": "low"
+"id": "hist-eur6-s13.6.0",
+"strength": "essential",
+"why": "Gagarin flight",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s2.9.4",
+"strength": "essential",
+"why": "Bay of Pigs invasion",
+"confidence": "high"
 }
 ]
 },
@@ -633,9 +394,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur6-s13.2.2",
+"id": "hist-eur6-s13.7.0",
 "strength": "helpful",
-"why": "uses the cost of Apollo",
+"why": "why Kennedy decided",
 "confidence": "high"
 }
 ]
@@ -644,9 +405,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur6-s13.2.12",
+"id": "hist-eur6-s13.7.1",
 "strength": "helpful",
-"why": "uses criticism of cost",
+"why": "Moon goal",
 "confidence": "high"
 }
 ]
@@ -655,16 +416,619 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur6-s13.4.1",
+"id": "hist-eur6-s13.9.1",
 "strength": "helpful",
-"why": "uses lack of follow-up missions",
+"why": "command and lunar modules",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.7.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.7.3",
+"strength": "helpful",
+"why": "rendezvous method",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.7.5": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.8.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.8.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.9.1",
+"strength": "helpful",
+"why": "command and lunar modules",
 "confidence": "high"
 },
 {
-"id": "hist-eur6-s13.5.6",
+"id": "hist-eur6-s13.9.0",
 "strength": "helpful",
-"why": "uses computing technologies",
+"why": "Saturn V stages",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.8.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.8.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.0.2",
+"strength": "helpful",
+"why": "von Braun",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.8.3": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.8.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s6.3.4",
+"strength": "helpful",
+"why": "defence contracts in California",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.8.5": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.8.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.8.5",
+"strength": "helpful",
+"why": "cost of Apollo",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.9.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.9.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.9.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.9.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.15.4",
+"strength": "helpful",
+"why": "integrated circuit",
 "confidence": "low"
+}
+]
+},
+"hist-eur6-s13.9.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.9.1",
+"strength": "helpful",
+"why": "Apollo spacecraft",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.9.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.9.1",
+"strength": "helpful",
+"why": "command module",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.9.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.9.4",
+"strength": "essential",
+"why": "Apollo 8 mission",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.9.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.9.1",
+"strength": "helpful",
+"why": "lunar module",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.10.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.9.1",
+"strength": "helpful",
+"why": "command and lunar modules",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.9.0",
+"strength": "helpful",
+"why": "Saturn V",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.9.1",
+"strength": "helpful",
+"why": "lunar module",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.10.2",
+"strength": "essential",
+"why": "Eagle landing",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.10.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.10.2",
+"strength": "helpful",
+"why": "Eagle landing",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.10.5": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.10.6": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.11.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.11.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.11.2": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.11.3": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.11.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.10.2",
+"strength": "helpful",
+"why": "Apollo 11 on surface",
+"confidence": "low"
+}
+]
+},
+"hist-eur6-s13.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.12.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.7.1",
+"strength": "essential",
+"why": "Kennedy's 1961 pledge",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.12.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.12.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.7.5",
+"strength": "essential",
+"why": "N1 failure",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.12.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.8.6",
+"strength": "helpful",
+"why": "critics of the cost",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s6.8.5",
+"strength": "helpful",
+"why": "poverty despite the boom",
+"confidence": "low"
+}
+]
+},
+"hist-eur6-s13.12.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.12.3",
+"strength": "helpful",
+"why": "protest at spending",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.13.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.13.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.13.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.13.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.13.0",
+"strength": "helpful",
+"why": "Apollo landings that did happen",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.13.3": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.14.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.14.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.14.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.14.0",
+"strength": "helpful",
+"why": "Shuttle programme",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.14.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.14.1",
+"strength": "essential",
+"why": "Challenger disaster",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.14.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.14.1",
+"strength": "essential",
+"why": "Challenger disaster",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s13.14.2",
+"strength": "helpful",
+"why": "O-ring cause",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.15.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.15.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.15.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.15.2": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.15.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s6.5.1",
+"strength": "helpful",
+"why": "IBM's growth",
+"confidence": "low"
+}
+]
+},
+"hist-eur6-s13.15.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.15.2",
+"strength": "helpful",
+"why": "transistors",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.15.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.15.4",
+"strength": "essential",
+"why": "chip components",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.15.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.15.4",
+"strength": "helpful",
+"why": "chip technology",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.16.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.16.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.5.5",
+"strength": "essential",
+"why": "ARPA",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.16.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.16.2": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.16.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s6.3.4",
+"strength": "essential",
+"why": "Silicon Valley and defence contracts",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.16.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.15.4",
+"strength": "helpful",
+"why": "early chips",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s6.2.2",
+"strength": "helpful",
+"why": "federal defence spending",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.16.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.16.4",
+"strength": "helpful",
+"why": "military and NASA demand",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.17.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.17.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.17.1": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.17.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur6-s13.17.1",
+"strength": "helpful",
+"why": "communications satellites",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.17.3": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.18.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur6-s13.18.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.7.1",
+"strength": "essential",
+"why": "Kennedy's decade deadline",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s13.12.1",
+"strength": "helpful",
+"why": "Cold War victory",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.18.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.8.5",
+"strength": "essential",
+"why": "cost of Apollo",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.18.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.17.3",
+"strength": "helpful",
+"why": "technological spin-offs",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.18.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.14.3",
+"strength": "essential",
+"why": "Challenger management failure",
+"confidence": "high"
+},
+{
+"id": "hist-eur6-s13.13.2",
+"strength": "helpful",
+"why": "cuts after race won",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.18.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.12.3",
+"strength": "helpful",
+"why": "critics and poverty",
+"confidence": "high"
+}
+]
+},
+"hist-eur6-s13.18.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur6-s13.13.2",
+"strength": "helpful",
+"why": "lack of follow-up missions",
+"confidence": "high"
 }
 ]
 }

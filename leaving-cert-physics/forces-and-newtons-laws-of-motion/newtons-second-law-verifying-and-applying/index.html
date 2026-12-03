@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Newton's second law: verifying and applying | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Newton's second law: verifying and applying. Newton's second law says F_net = ma, but a law has to be tested. This investigation…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/forces-and-newtons-laws-of-motion/newtons-second-law-verifying-and-applying/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/forces-and-newtons-laws-of-motion/newtons-second-law-verifying-and-applying/" />
+<meta property="og:title" content="Newton's second law: verifying and applying | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Newton's second law: verifying and applying. Newton's second law says F_net = ma, but a law has to be tested. This investigation…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Forces and Newton's Laws of Motion",
+     "item": "https://barebones.ie/leaving-cert-physics/forces-and-newtons-laws-of-motion/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Newton's second law: verifying and applying",
+     "item": "https://barebones.ie/leaving-cert-physics/forces-and-newtons-laws-of-motion/newtons-second-law-verifying-and-applying/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/forces-and-newtons-laws-of-motion/newtons-second-law-verifying-and-applying/#notes",
+   "name": "Newton's second law: verifying and applying: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Newton's second law: verifying and applying. Newton's second law says F_net = ma, but a law has to be tested. This investigation…",
+   "url": "https://barebones.ie/leaving-cert-physics/forces-and-newtons-laws-of-motion/newtons-second-law-verifying-and-applying/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Newton's second law: verifying and applying"
+   },
+   "teaches": [
+    "Investigation: aim and theory",
+    "Investigation: apparatus and set-up",
+    "Investigation, part (a): acceleration against force, steps 1 to 4",
+    "Investigation, part (a): changing the force, repeating and the table",
+    "Investigation, part (b): acceleration against mass",
+    "Results and graphs",
+    "Friction and the a–F graph",
+    "Precautions, errors and improvements",
+    "Secondary data: verifying from a table",
+    "Applying F_net = ma: a method",
+    "Worked example: a braking vehicle",
+    "Worked example: a lift",
+    "Worked example: a falling object with air resistance",
+    "Worked example: a body pulled along a rough surface",
+    "Worked example: connected bodies",
+    "Force from a change of velocity in a given time"
+   ],
+   "keywords": "Resultant force, Acceleration, Independent variable, Dependent variable, Controlled variable, Light gate, Friction compensation, Line of best fit, Gradient of the a–F graph, Systematic error, Random error, Secondary data, Terminal velocity, Normal reaction, Tension",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/forces-and-newtons-laws-of-motion/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/forces-and-newtons-laws-of-motion/">Forces and Newton's Laws of Motion</a></li><li aria-current="page">Newton's second law: verifying and applying</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Forces and Newton's Laws of Motion</span>Newton's second law: verifying and applying</h1>
+        <p class="np-meta">16 sections · 15 key terms · Syllabus 1.2.2, 1.2.3</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#investigation-aim-and-theory">Investigation: aim and theory</a></li><li><a href="#investigation-apparatus-and-set-up">Investigation: apparatus and set-up</a></li><li><a href="#investigation-part-a-acceleration-against-force">Investigation, part (a): acceleration against force, steps 1 to 4</a></li><li><a href="#investigation-part-a-changing-the-force-repeating">Investigation, part (a): changing the force, repeating and the table</a></li><li><a href="#investigation-part-b-acceleration-against-mass">Investigation, part (b): acceleration against mass</a></li><li><a href="#results-and-graphs">Results and graphs</a></li><li><a href="#friction-and-the-a-f-graph">Friction and the a–F graph</a></li><li><a href="#precautions-errors-and-improvements">Precautions, errors and improvements</a></li><li><a href="#secondary-data-verifying-from-a-table">Secondary data: verifying from a table</a></li><li><a href="#applying-f-net-ma-a-method">Applying F_net = ma: a method</a></li><li><a href="#worked-example-a-braking-vehicle">Worked example: a braking vehicle</a></li><li><a href="#worked-example-a-lift">Worked example: a lift</a></li><li><a href="#worked-example-a-falling-object-with-air">Worked example: a falling object with air resistance</a></li><li><a href="#worked-example-a-body-pulled-along-a-rough-surface">Worked example: a body pulled along a rough surface</a></li><li><a href="#worked-example-connected-bodies">Worked example: connected bodies</a></li><li><a href="#force-from-a-change-of-velocity-in-a-given-time">Force from a change of velocity in a given time</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="investigation-aim-and-theory">
+      <h2>Investigation: aim and theory</h2>
+      <p class="np-lead">Newton's second law says F_net = ma, but a law has to be tested. This investigation checks it in two parts: how acceleration depends on force, and how it depends on mass.</p>
+      <ul>
+        <li>Aim: to verify Newton's second law, F_net = ma, by showing (a) that for a fixed mass the acceleration is proportional to the resultant force, and (b) that for a fixed force the acceleration is inversely proportional to the mass.</li>
+        <li>Theory: F_net = ma gives a = F/m. For a fixed mass, a graph of acceleration (y-axis) against force (x-axis) should be a straight line through the origin with gradient 1/m.</li>
+        <li>For a fixed force, a graph of acceleration (y-axis) against 1/m (x-axis) should be a straight line through the origin with gradient F. A graph of a against m is a curve, so a straight-line graph is needed to verify the relationship.</li>
+        <li>The acceleration is found from measured speeds and times using the definition a = Δv/Δt and the equations of motion v = u + at, s = ut + ½at² and v² = u² + 2as.</li>
+        <li>Part (a): the independent variable (the one you change) is the resultant force F, and the total mass is controlled. Part (b): the independent variable is the mass m, and the resultant force is controlled.</li>
+        <li>The dependent variable (the one you measure) is the acceleration a. Other controlled variables are the friction compensation, the track and the timing set-up.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-apparatus-and-set-up">
+      <h2>Investigation: apparatus and set-up</h2>
+      <p class="np-lead">The trolley is pulled along a runway by a falling hanger, and light gates time how fast it goes at two points. Friction would spoil the result, so it is dealt with before any readings are taken.</p>
+      <ul>
+        <li>Apparatus: a trolley (or an air-track rider) on a long runway or air track; a string over a pulley at the end of the runway; a hanger carrying slotted masses; two light gates connected to an electronic timer (or data logger); and a card of known width on the trolley.</li>
+        <li>A double-interrupt card with two gaps may be used with one gate. Also needed are a metre stick to measure the gate separation and the card width, a balance for the masses, and a buffer or sandbag to stop the trolley and catch the masses.</li>
+        <li>Alternative ways of finding the acceleration: a motion sensor and data logger; a ticker timer on the trolley with a tape (dots at intervals of 0.02 s at 50 Hz, so speed = distance between dots ÷ 0.02 s); or video analysis. The method below uses light gates.</li>
+        <li>Friction compensation: friction would reduce the resultant force, so raise the end of the runway slightly (or use an air track). Check by giving the trolley a small push: it should move at constant velocity, with equal light-gate speeds. This means the component of weight down the slope balances friction.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the runway with the trolley, string, pulley and hanger with slotted masses. Mark the card, the two light gates, the timer, the metre stick and the buffer. Mark the force F as the weight of the hanger (and its masses) acting down, and the acceleration to the right.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a close-up of a card cutting a light-gate beam, with the card width d marked.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-part-a-acceleration-against-force">
+      <h2>Investigation, part (a): acceleration against force, steps 1 to 4</h2>
+      <p class="np-lead">To see how acceleration depends on force, the force must change while the total mass being accelerated stays the same. This is done by moving slotted masses from the trolley to the hanger.</p>
+      <ul>
+        <li>1. Measure the mass of the trolley, the hanger and each slotted mass with a balance. Record the total mass that will be accelerated: trolley + hanger + all slotted masses, whether on the trolley or on the hanger.</li>
+        <li>2. Compensate for friction by raising the end of the runway until the trolley moves at constant velocity when pushed.</li>
+        <li>3. Start with all the slotted masses on the trolley and only the hanger on the string. Release the trolley from rest.</li>
+        <li>The string joins the trolley and the hanger, so the whole system accelerates, and the resultant force on it is the weight of whatever hangs: F = m_hanging × g.</li>
+        <li>4. Record the speed at the first gate u = d/t₁, the speed at the second gate v = d/t₂, and the time t between the gates (or the gate separation s).</li>
+        <li>In step 4, d is the width of the card and t₁, t₂ are the times in the beams. Calculate a = (v − u)/t, or a = (v² − u²)/2s.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-part-a-changing-the-force-repeating">
+      <h2>Investigation, part (a): changing the force, repeating and the table</h2>
+      <p class="np-lead">Moving masses one at a time from the trolley to the hanger changes the force, and the results go in a table.</p>
+      <ul>
+        <li>5. Move one slotted mass from the trolley to the hanger, so the total mass stays constant but F increases by the weight of that mass. Repeat steps 3 and 4. Do at least five values of F.</li>
+        <li>6. Repeat each run (for example three times) and average the acceleration for each force.</li>
+        <li>Table headings: hanging mass (kg); F = m_h g (N); t₁ (s); t₂ (s); u (m s⁻¹); v (m s⁻¹); t (s); a (m s⁻²).</li>
+        <li>Moving masses from the trolley to the hanger, rather than adding masses to the hanger, keeps the total mass constant, which is the control in part (a).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-part-b-acceleration-against-mass">
+      <h2>Investigation, part (b): acceleration against mass</h2>
+      <p class="np-lead">Now the force is held constant and the mass is changed. If the second law is right, a heavier system should accelerate less.</p>
+      <ul>
+        <li>Keep the hanging mass constant, so F is constant, for example the hanger plus one slotted mass.</li>
+        <li>Add masses to the trolley, in steps, to increase the total mass m (trolley + loads + hanging mass). Measure a each time as in part (a). Do at least five values of m.</li>
+        <li>When masses are added to the trolley the force stays constant but the mass accelerated increases, so the acceleration falls.</li>
+        <li>Plot a against 1/m, or show that the product m × a is constant and equals F.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="results-and-graphs">
+      <h2>Results and graphs</h2>
+      <p class="np-lead">The graphs turn the readings into a test of the law. If F_net = ma is correct, both graphs must be straight lines through the origin with gradients that match the measured quantities.</p>
+      <ul>
+        <li>Plot a (m s⁻², y-axis) against F (N, x-axis) and draw the line of best fit. A straight line through the origin shows a ∝ F.</li>
+        <li>The gradient of the a–F line is 1/m, so the mass accelerated is m = 1/gradient. This should match the total mass found with the balance, which checks that F = ma holds with the constant equal to 1.</li>
+        <li>Plot a against 1/m. A straight line through the origin shows a ∝ 1/m, and the gradient equals the constant force F.</li>
+        <li>Conclusion: the results verify F_net = ma. The acceleration is directly proportional to the resultant force when the mass is constant, and inversely proportional to the mass when the force is constant. The gradient gives the mass (or the force) within experimental error.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="friction-and-the-a-f-graph">
+      <h2>Friction and the a–F graph</h2>
+      <p class="np-lead">If friction is not compensated, the graph gives it away. The line still has the right slope but is shifted so it no longer passes through the origin.</p>
+      <ul>
+        <li>If a constant frictional force f acts, F_net = F − f, so a = (F − f)/m.</li>
+        <li>The a–F graph is still a straight line with gradient 1/m, but it does not pass through the origin. It cuts the F-axis at F = f, because the trolley does not move until F exceeds f.</li>
+        <li>Sketch it parallel to the correct line and shifted to the right.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> an a–F graph with a (m s⁻²) on the y-axis and F (N) on the x-axis. Draw the correct line through the origin, and a parallel line with uncompensated friction cutting the F-axis at f.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="precautions-errors-and-improvements">
+      <h2>Precautions, errors and improvements</h2>
+      <p class="np-lead">A good answer says what could go wrong and how to fix it. The key is to separate errors that repeating the experiment cures from those it does not.</p>
+      <ul>
+        <li>Safety: catch the falling hanger on a cushion, sandbag or the floor, and stop the trolley with a buffer. Keep feet clear and secure the runway. On an air track keep the compressor away from hair or wires, and keep the string off the floor and other obstacles.</li>
+        <li>Systematic errors, which do not cancel on repeating: uncompensated or imperfectly compensated friction (an intercept on the F-axis); friction in the pulley; a runway not level or not straight.</li>
+        <li>More systematic errors: the card width measured inaccurately; the mass of the string and pulley not included; or the string not parallel to the runway.</li>
+        <li>Random errors: timing (reading the timer, a release not exactly from rest), reading scales, and variations between runs. They are reduced by repeating and averaging, and by more data values and a line of best fit.</li>
+        <li>Improvements: use an air track (or a motion sensor) to reduce friction. Use a narrow card and a short light-gate time so the measured speed is closer to the speed at the gate.</li>
+        <li>More improvements: use light gates and a data logger instead of a stopwatch, and use a wider range of forces.</li>
+        <li>The hanging mass uses g: F = m_h g assumes g = 9.8 m s⁻². The actual tension in the string is a little less than m_h g, because the hanger also accelerates.</li>
+        <li>The resultant force on the whole system is m_h g and the mass accelerated is the total mass, so F_net = (total mass) × a still holds exactly.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 29 flashcards on Newton's second law: verifying and applying are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="secondary-data-verifying-from-a-table">
+      <h2>Secondary data: verifying from a table</h2>
+      <p class="np-lead">Sometimes the readings are given to you. You then analyse someone else's data in the same way, using numbers from the table to back up each statement.</p>
+      <ul>
+        <li>Calculate F or 1/m for each row, plot the graph, find the gradient, and compare the result with the known mass or force (a percentage difference). Then decide whether the data are consistent with F_net = ma.</li>
+        <li>Sample data, part (a): total mass 0.500 kg. Hanging masses 0.020, 0.040, 0.060, 0.080, 0.100 kg give F = 0.196, 0.392, 0.588, 0.784, 0.980 N. Measured a = 0.39, 0.79, 1.17, 1.57, 1.95 m s⁻². The ratio a/F is about 2.0 m s⁻² N⁻¹ throughout.</li>
+        <li>The gradient is (1.95 − 0.39)/(0.980 − 0.196) = 1.56/0.784 = 1.99 m s⁻² N⁻¹, so m = 1/1.99 = 0.50 kg, matching the balance reading of 0.500 kg. The line is straight through the origin, so a ∝ F and F = ma is verified.</li>
+        <li>Sample data, part (b): constant F = 0.980 N. Total masses 0.50, 0.75, 1.00, 1.25, 1.50 kg give 1/m = 2.00, 1.33, 1.00, 0.80, 0.67 kg⁻¹ and measured a = 1.95, 1.31, 0.98, 0.78, 0.65 m s⁻².</li>
+        <li>The product m × a = 0.98 N in every row, equal to F. The gradient of a against 1/m is (1.95 − 0.65)/(2.00 − 0.67) = 0.98 N, the constant force.</li>
+        <li>Check for friction: if the best-fit line cuts the F-axis at a positive value, a frictional force of that size acted. If it cuts the a-axis, the intercept points to a systematic error, such as a run in which the track was tilted.</li>
+        <li>Say the readings are consistent with the law if the points scatter randomly about the line and the percentage difference between the experimental and the known value is small.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="applying-f-net-ma-a-method">
+      <h2>Applying F_net = ma: a method</h2>
+      <p class="np-lead">F_net = ma links forces to motion. Once you have the acceleration from the forces, the equations of motion give speeds, times and distances.</p>
+      <ul>
+        <li>The equations of motion v = u + at, s = ut + ½at² and v² = u² + 2as apply only when the resultant force, and so a, is constant.</li>
+        <li>Method: (1) draw the free-body diagram; (2) choose a positive direction; (3) find the resultant force F_net with its sign; (4) use a = F_net/m; (5) use the equations of motion to find speed, time or distance; (6) give each vector answer a direction.</li>
+        <li>A negative acceleration is a deceleration only if the object is moving in the positive direction. The negative sign means the acceleration is opposite to the positive direction chosen.</li>
+        <li>If a = 0 then F_net = 0, so at constant velocity the driving force equals the opposing forces (friction and air resistance).</li>
+        <li>Pulls at an angle and inclined planes need the force resolved into components first; that method is in Scalars, vectors and resultants.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-a-braking-vehicle">
+      <h2>Worked example: a braking vehicle</h2>
+      <p class="np-lead">A braking force acts against the motion, so the acceleration is negative. The stopping distance then follows from the equations of motion.</p>
+      <ul>
+        <li>A braking force F_b acts opposite to the motion, so a = −F_b/m. With u known and v = 0 at rest, the stopping distance is s = −u²/(2a) and the time is t = −u/a.</li>
+        <li>Sample data: a car of mass 1200 kg at 20 m s⁻¹ is stopped by a constant braking force of 6000 N. a = −6000/1200 = −5.0 m s⁻² (opposite to the motion).</li>
+        <li>In the same example, s = (0² − 20²)/(2 × (−5.0)) = 40 m. t = (0 − 20)/(−5.0) = 4.0 s.</li>
+        <li>Sample data: a car of mass 900 kg at 15 m s⁻¹ stops in 30 m. a = (0² − 15²)/(2 × 30) = −3.75 m s⁻². F = 900 × 3.75 = 3375 N ≈ 3.4 × 10³ N, opposite to the motion.</li>
+        <li>The stopping distance is proportional to u², because v² = u² + 2as. Doubling the speed multiplies it by four for the same braking force. At 40 m s⁻¹ the first car stops in s = 40²/(2 × 5.0) = 160 m, four times as far.</li>
+        <li>A heavier vehicle needs a larger braking force for the same stopping distance (F = ma). The same braking force gives a heavier vehicle a smaller deceleration.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-a-lift">
+      <h2>Worked example: a lift</h2>
+      <p class="np-lead">In a lift you feel heavier or lighter when it accelerates. A scale under your feet reads the normal reaction, which is not always your weight.</p>
+      <ul>
+        <li>The forces on a person in a lift are the weight mg downwards and the normal reaction R (the scale reading) upwards. Taking up as positive, R − mg = ma, so R = m(g + a).</li>
+        <li>If the lift accelerates upwards (or decelerates while moving down), a is positive and R &gt; mg, so the person feels heavier. If it accelerates downwards (or decelerates while moving up), a is negative, R &lt; mg, and they feel lighter.</li>
+        <li>At constant velocity or at rest, R = mg. In free fall (a = −g), R = 0 and the person feels weightless, though the weight is still mg.</li>
+        <li>Sample data: a person of mass 60 kg, g = 9.8 m s⁻², weighs 588 N. Lift accelerating up at 1.5 m s⁻²: R = 60 × (9.8 + 1.5) = 678 N.</li>
+        <li>In the same example, a lift accelerating down at 1.5 m s⁻² gives R = 60 × (9.8 − 1.5) = 498 N. At constant speed, R = 588 N.</li>
+        <li>For the lift cable, with total mass M (lift plus contents), T − Mg = Ma, so T = M(g + a) for upward acceleration a.</li>
+        <li>Sample data: a lift and passengers of total mass 500 kg accelerating upwards at 2.0 m s⁻²: T = 500 × (9.8 + 2.0) = 5900 N upwards. At constant speed T = 500 × 9.8 = 4900 N.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-a-falling-object-with-air">
+      <h2>Worked example: a falling object with air resistance</h2>
+      <p class="np-lead">A falling object does not have a constant acceleration, because air resistance grows as it speeds up. So the equations of motion cannot be used for the whole fall.</p>
+      <ul>
+        <li>The forces are weight mg downwards and air resistance R upwards, which increases with speed. Taking down as positive, a = (mg − R)/m.</li>
+        <li>The object starts from rest with R = 0 and a = g. As its speed increases, R increases and a decreases. When R = mg, a = 0 and the object moves at terminal velocity.</li>
+        <li>Because a changes, v = u + at and the other equations can't be used. At any single instant, find a from a = F_net/m.</li>
+        <li>Sample data: a body of mass 2.0 kg has weight 2.0 × 9.8 = 19.6 N. At one instant the air resistance is 5.0 N, so a = (19.6 − 5.0)/2.0 = 7.3 m s⁻² downwards. At terminal velocity the air resistance is 19.6 N and a = 0.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a speed (m s⁻¹, y-axis) against time (s, x-axis) graph. It starts at the origin with gradient g, the gradient decreases, and the curve levels off horizontally at the terminal velocity.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-a-body-pulled-along-a-rough-surface">
+      <h2>Worked example: a body pulled along a rough surface</h2>
+      <p class="np-lead">Only the forces along the direction of motion give the acceleration. The vertical forces balance and drop out.</p>
+      <ul>
+        <li>A horizontal pull P on a body of mass m on a rough horizontal surface with friction f gives F_net = P − f, so a = (P − f)/m. The normal reaction R = mg, because the vertical forces balance.</li>
+        <li>If P = f there is no net force: a moving body keeps moving at constant velocity, and a body at rest stays at rest.</li>
+        <li>When the pull is removed the only horizontal force is friction, so the body decelerates: a = −f/m. It stops after a time and distance found from the equations of motion.</li>
+        <li>Sample data: a crate of mass 10 kg is pulled by a constant horizontal force of 50 N against friction of 20 N. F_net = 30 N, so a = 3.0 m s⁻².</li>
+        <li>In the same example, from rest after 4.0 s: v = 3.0 × 4.0 = 12 m s⁻¹ and s = ½ × 3.0 × 4.0² = 24 m.</li>
+        <li>With the pull removed: a = −20/10 = −2.0 m s⁻². It stops after t = 12/2.0 = 6.0 s, in a distance s = 12²/(2 × 2.0) = 36 m.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-connected-bodies">
+      <h2>Worked example: connected bodies</h2>
+      <p class="np-lead">A mass on a table joined by a string over a pulley to a hanging mass shows how to treat connected bodies.</p>
+      <ul>
+        <li>Connected bodies: a mass M on a smooth horizontal table is joined by a string over a pulley to a hanging mass m. Treat the pair as one system: m g = (M + m)a, so a = m g/(M + m).</li>
+        <li>The tension is T = Ma (from the body on the table) = m(g − a) (from the hanging mass). T is less than mg.</li>
+        <li>Sample data: M = 3.0 kg, m = 1.0 kg, g = 9.8 m s⁻². a = 1.0 × 9.8/(3.0 + 1.0) = 2.45 m s⁻². T = 3.0 × 2.45 = 7.35 N, and the check m(g − a) = 1.0 × (9.8 − 2.45) = 7.35 N agrees.</li>
+        <li>In the same example, the weight of the hanging mass is 9.8 N, larger than T.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="force-from-a-change-of-velocity-in-a-given-time">
+      <h2>Force from a change of velocity in a given time</h2>
+      <p class="np-lead">When an object is stopped or bounced back quickly, you can find the average force on it from how much its velocity changes and how long the change takes.</p>
+      <ul>
+        <li>When a moving object is brought to rest, or changes velocity, in a short time t, the acceleration is a = (v − u)/t and the (average, constant) force is F = ma = m(v − u)/t.</li>
+        <li>Take the direction of the initial velocity as positive, so a rebound has v negative.</li>
+        <li>Sample data: a ball of mass 0.20 kg moving at 5.0 m s⁻¹ hits a wall and rebounds at 5.0 m s⁻¹, in contact for 0.10 s.</li>
+        <li>With the initial direction positive, u = +5.0 and v = −5.0 m s⁻¹, so a = (−5.0 − 5.0)/0.10 = −100 m s⁻².</li>
+        <li>Then F = 0.20 × (−100) = −20 N. The wall exerts 20 N on the ball, opposite to its initial direction. By the third law the ball exerts 20 N on the wall in its initial direction.</li>
+        <li>The same change of velocity over a longer time gives a smaller force, as in a cricket catch, an air bag or landing with bent knees.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Resultant force</dt><dd>The single force that has the same effect as all the forces acting on an object; the vector sum of the forces.</dd></div>
+        <div><dt>Acceleration</dt><dd>The rate of change of velocity, a = Δv/Δt, measured in m s⁻².</dd></div>
+        <div><dt>Independent variable</dt><dd>The quantity the experimenter deliberately changes; here the resultant force in part (a) and the mass in part (b).</dd></div>
+        <div><dt>Dependent variable</dt><dd>The quantity that is measured as a result of the change; here the acceleration.</dd></div>
+        <div><dt>Controlled variable</dt><dd>A quantity kept constant so the test is fair; here the total mass in part (a) and the resultant force in part (b).</dd></div>
+        <div><dt>Light gate</dt><dd>A sensor connected to a timer that records how long a card on the trolley blocks a light beam, so speed = card width ÷ time.</dd></div>
+        <div><dt>Friction compensation</dt><dd>Raising the end of the runway slightly so the component of weight down the slope balances friction, and the trolley moves at constant velocity when pushed.</dd></div>
+        <div><dt>Line of best fit</dt><dd>The straight line drawn through plotted points so they scatter about it as evenly as possible.</dd></div>
+        <div><dt>Gradient of the a–F graph</dt><dd>The slope of a graph of acceleration against force, which equals 1/m, so m = 1/gradient.</dd></div>
+        <div><dt>Systematic error</dt><dd>An error that shifts all readings the same way, such as uncompensated friction, and which repeating does not remove.</dd></div>
+        <div><dt>Random error</dt><dd>An error that varies from reading to reading, such as in timing, and which is reduced by repeating and averaging.</dd></div>
+        <div><dt>Secondary data</dt><dd>Data collected by someone else, which you analyse by calculating, plotting and comparing with the known value.</dd></div>
+        <div><dt>Terminal velocity</dt><dd>The constant velocity reached when air resistance equals weight, so the resultant force is zero.</dd></div>
+        <div><dt>Normal reaction</dt><dd>The force a surface exerts on an object pressing on it; the reading on a scale in a lift.</dd></div>
+        <div><dt>Tension</dt><dd>The pulling force transmitted along a stretched string, rope or cable.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A student investigates how the acceleration of a trolley depends on the force on it. (a) Draw a labelled diagram of the apparatus. (b) Describe how the student made the force vary while keeping the mass accelerated constant, and how the acceleration was measured. (c) State how friction was dealt with.</p><span class="np-marks">12 marks</span></li>
+        <li><p>The table gives (sample data) the force on a trolley and its acceleration: F (N) 0.30, 0.60, 0.90, 1.20, 1.50; a (m s⁻²) 0.60, 1.21, 1.79, 2.42, 2.99. (a) Draw a graph of a against F. (b) Explain how the graph verifies that a ∝ F. (c) Use the graph to calculate the mass accelerated. (d) Sketch the graph if friction of 0.1 N had not been compensated.</p><span class="np-marks">10 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/forces-and-newtons-laws-of-motion/newtons-laws-and-types-of-force/"><span>Previous</span>Newton's laws and types of force</a>
+      <a class="next" href="/leaving-cert-physics/density-and-pressure/"><span>Next chapter</span>Density and Pressure</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/forces-and-newtons-laws-of-motion/">Forces and Newton's Laws of Motion</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/forces-and-newtons-laws-of-motion/newtons-laws-and-types-of-force/">Newton's laws and types of force</a></li>
+          <li aria-current="page"><span>Newton's second law: verifying and applying</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>29 flashcards</strong> for this section and <strong>20 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Forces and Newton's Laws of Motion.</h2>
+        <p>Reading is step one. In the app, Forces and Newton's Laws of Motion becomes 63 flashcards and 20 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

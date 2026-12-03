@@ -1,0 +1,345 @@
+{
+  "loId": "phy13-s3",
+  "chapterId": "phy13",
+  "subsection": "3. Optics in technology and medicine",
+  "syllabusRef": "2.3.4",
+  "notes": [
+    {
+      "h": "How to investigate with secondary sources",
+      "b": "This outcome asks you to research how optics is used in technology and medicine, not just to recall facts. You work from information collected by others and build an argument from it.",
+      "points": [
+        "Secondary sources are information collected by others: textbooks, encyclopaedias, websites, journal articles, news reports, manufacturers' material, reports from health services and standards bodies, and videos. Primary data are what the student measures.",
+        "An investigation has a question (for example, how does an optical fibre carry a signal, and what are its advantages over a copper cable?), a short list of sources, the key physics, evidence for and against, and a conclusion that answers the question and is justified by the evidence.",
+        "Use at least two independent sources for a key claim, and compare them. Note where they differ and why, and quote the source and date.",
+        "Convert any data to SI units and note the conditions, so that figures from different sources can be compared fairly.",
+        "The physics of refraction, total internal reflection and lenses is applied here, not re-derived. There is more on this in Refraction and total internal reflection and in Lenses."
+      ],
+      "tip": "The specification asks for an investigation, not only recall. Show how you judged your sources, and end with a justified conclusion."
+    },
+    {
+      "h": "Judging a source and telling evidence from opinion",
+      "b": "Not every source deserves the same trust. A good investigation says why it trusts each source, and separates facts that can be checked from claims that cannot.",
+      "points": [
+        "Who wrote it, and what is their expertise? A health service, a university, a peer-reviewed journal, a standards body or a textbook is more reliable than an anonymous post, a social media video or an advertisement.",
+        "When was it written? Technology and medical advice date, so a recent source is usually better.",
+        "Does it give evidence and data, not only claims, and is it balanced?",
+        "Does the author gain from the claim? A manufacturer or a clinic selling a product has a reason to praise it.",
+        "Do other independent sources agree?",
+        "A risk or benefit with a number and a source is evidence. An unsupported claim such as it is safe or it is the best is opinion.",
+        "If you quote a percentage (success rate, complication rate, data rate), it must come from a source you can name. Do not state one as fact without it."
+      ],
+      "tip": "Judge a source by the author's expertise, the date, the evidence, the balance, any gain for the author, and whether other sources agree."
+    },
+    {
+      "h": "Optical fibres in telecommunications: how they work",
+      "b": "An optical fibre carries information as light along a thin strand of glass. Total internal reflection keeps the light inside, even when the fibre bends.",
+      "points": [
+        "An optical fibre is a thin strand of very pure glass (or plastic) with a central core surrounded by cladding of lower refractive index. Light entering the end of the core travels along it by repeated total internal reflection at the core-cladding boundary.",
+        "TIR needs light going from the higher n (core) to the lower n (cladding), with the angle of incidence at the boundary greater than the critical angle. Rays enter nearly along the axis, so they strike the wall at a large angle of incidence.",
+        "A fibre can be bent gently without light leaking out. A very sharp bend makes the angle of incidence smaller than C, and light escapes.",
+        "The cladding gives the lower-n boundary needed for TIR. It also protects the core's surface from scratches, dirt and moisture, and stops light leaking between neighbouring fibres where they touch.",
+        "To send a signal, electrical signals (telephone, internet, TV) are converted by a laser or LED to pulses of light, usually invisible near-infrared. The light travels along the fibre, and a photodetector at the far end converts the pulses back to an electrical signal.",
+        "There is no electric current in the glass: the signal is light pulses.",
+        "Diagram: a labelled cross-section of a fibre with the core, the cladding, and a ray zigzagging by TIR along the core. Mark the angle of incidence at the core-cladding boundary and note that it is greater than the critical angle."
+      ],
+      "tip": "TIR in a fibre happens at the boundary between the core and the cladding, not at the outer surface, and the light is going from higher to lower refractive index. Examiners have asked students to draw the path of a ray in a fibre."
+    },
+    {
+      "h": "Calculations with the speed of light in a fibre",
+      "b": "Light in glass travels more slowly than in a vacuum, which sets how long a signal takes to cross a cable. The calculation also works in reverse to find n.",
+      "points": [
+        "Light travels in glass at c/n. For n = 1.5 (sample data) this is 3.0 × 10⁸ ÷ 1.5 = 2.0 × 10⁸ m s⁻¹.",
+        "Time = distance ÷ speed. Worked (sample data): over 3000 km (3.0 × 10⁶ m) the time is 3.0 × 10⁶ ÷ 2.0 × 10⁸ = 0.015 s, which is 15 ms.",
+        "Finding n: worked (sample data) for a cable 5500 km long and a signal time of 28 ms. The speed is v = 5.5 × 10⁶ ÷ 0.028 = 1.96 × 10⁸ m s⁻¹.",
+        "Then n = c ÷ v = 3.0 × 10⁸ ÷ 1.96 × 10⁸ = 1.53."
+      ],
+      "tip": "A calculation using n and the speed of light in a cable has been asked: find the time for a signal to cross a known length, then n."
+    },
+    {
+      "h": "Optical fibres: evaluating the technology",
+      "b": "A fair evaluation weighs what fibre does better than copper cable against what it costs and where it falls short. It also names real uses.",
+      "points": [
+        "Advantages over copper cable: a very large carrying capacity, because light has a very high frequency, which allows very high data rates. Signals also lose little strength (low attenuation), so they travel far before amplification.",
+        "Fibres are not affected by electromagnetic interference and there is no crosstalk between fibres. They are thin and light, so many fit in one cable, and they are hard to tap without detection, so they are secure. There is no electrical hazard or sparks.",
+        "Disadvantages: the cost of installation and equipment (lasers, detectors, splicing). Fibre is fragile when bent sharply or stretched, and needs specialist joining.",
+        "Signals still weaken, so amplifiers or repeaters are needed over very long routes, and they need power. Light cannot carry electrical power to the receiver, and connecting to homes (the last stretch) can be expensive.",
+        "Uses: telecommunications and broadband, cable television, undersea and transatlantic cables, networks inside buildings, endoscopes, lighting and decoration, and sensors.",
+        "Health link: fibre broadband supports telehealth. Sustainability link: fibres have a very long life and are light, but the cable has glass and plastic parts that are hard to recycle, and the equipment uses electricity."
+      ],
+      "tip": "Two uses of optical fibres have been asked for. A comparison of fibre with copper should give a conclusion with its limits, such as fibre for high capacity over long distance."
+    },
+    {
+      "h": "Endoscopes",
+      "b": "An endoscope uses optical fibres to let a doctor look inside the body without a large operation. It is a direct use of total internal reflection in medicine.",
+      "points": [
+        "An endoscope is a narrow flexible tube containing two bundles of optical fibres. It is passed into the body through a natural opening (the mouth, for the stomach) or a small cut (keyhole surgery).",
+        "One bundle carries light from an external source into the body to light up the inside. This bundle need not keep the fibres in order.",
+        "The other is a coherent bundle, in which the fibres have the same order at both ends. It carries the image back to an eyepiece or camera, and each fibre carries one point of the picture by TIR.",
+        "Many endoscopes also have a channel for instruments, to take a small tissue sample (biopsy) or perform surgery, and a channel for water or air.",
+        "Benefits: smaller cuts, lower infection risk, shorter recovery than open surgery, and diagnosis without a large operation.",
+        "Limits and risks: the image is made of the number of fibres, so detail is limited. There is a risk of perforation or infection if the instrument is not properly cleaned, sedation is often needed, and the equipment is costly.",
+        "Diagram: a labelled endoscope showing the light source and illuminating bundle, the imaging bundle to an eyepiece or camera, the instrument channel, and the tip in the body."
+      ]
+    },
+    {
+      "h": "The eye as an optical system",
+      "b": "The eye works like a camera with a lens that can change shape. Each part has a job in forming a sharp image on the retina.",
+      "points": [
+        "The cornea (the clear front surface) does most of the bending of light. The lens makes fine adjustments of focus.",
+        "The iris controls the size of the pupil and so the amount of light entering. The retina at the back has light-sensitive cells, and the optic nerve takes the signal to the brain.",
+        "The image on the retina is real and inverted, and the brain interprets it as upright.",
+        "Accommodation is the change in the shape of the lens to focus on near or far objects. The ciliary muscle does this by acting on the suspensory ligaments that hold the lens.",
+        "When the ciliary muscle contracts, the suspensory ligaments slacken and the lens becomes thicker (more curved). A thicker lens has a shorter focal length and brings near objects into focus.",
+        "When the muscle relaxes, the ligaments pull the lens thinner (flatter). A thinner lens has a longer focal length and focuses distant objects.",
+        "The normal near point is about 25 cm, the nearest distance at which a normal eye can see clearly. The far point is at infinity for a relaxed eye.",
+        "Diagram: a labelled eye showing the cornea, lens, iris, pupil, retina and optic nerve."
+      ],
+      "tip": "The image on the retina is real and inverted; the brain turns it upright. A magnifying glass gives a virtual image and a camera a real image."
+    },
+    {
+      "h": "Eye defects and corrective lenses",
+      "b": "If the eye focuses light in the wrong place, the image is blurred. A lens placed in front of the eye shifts the focus back onto the retina.",
+      "points": [
+        "Short sight (myopia): distant objects are blurred, because the eye focuses light from a distant object in front of the retina. The eyeball is too long, or the lens too strong.",
+        "A diverging (concave) lens corrects it. It spreads the rays slightly so that the image forms further back, on the retina.",
+        "Long sight (hyperopia, hypermetropia): near objects are blurred, because light from a near object would focus behind the retina. The eyeball is too short, or the lens too weak.",
+        "A converging (convex) lens corrects it. It bends the rays inwards so that the image forms on the retina.",
+        "Presbyopia: with age the lens becomes stiffer and the near point moves further away. Reading glasses (converging lenses) correct it.",
+        "Contact lenses and glasses correct by the same refraction. The choice (comfort, cost, convenience, risk of infection with contact lenses) is a health and technology evaluation.",
+        "A stronger lens has a shorter focal length. Calculations of lens power are not needed.",
+        "Diagram: two small ray diagrams. Short sight with the image in front of the retina, corrected by a diverging lens so the image is on the retina; long sight with the image behind the retina, corrected by a converging lens."
+      ],
+      "tip": "The two defects are often reversed. Short sight is distant objects blurred and is corrected by a diverging lens; long sight is near objects blurred and is corrected by a converging lens."
+    },
+    {
+      "h": "Cameras",
+      "b": "A camera forms a small real image on a light-sensitive surface. The lens formula tells you how to focus it.",
+      "points": [
+        "A camera has a converging lens (or lens system), an aperture (diaphragm) controlling how much light enters, a shutter controlling how long light enters, and a light-sensitive surface. This is a digital sensor, or in older cameras, film.",
+        "The image is real, inverted and (for objects further than twice the focal length) diminished, and is formed on the sensor.",
+        "Using 1/f = 1/u + 1/v: for a nearer object the image distance v is larger, so the lens is moved further from the sensor to focus. A phone camera adjusts its lens position.",
+        "A larger aperture lets in more light, which is useful in dim conditions, but a smaller aperture gives a larger range of distances in focus (depth of field).",
+        "A longer exposure lets in more light but blurs moving objects.",
+        "Technology and health links: digital sensors, mobile phone cameras, and medical photography and imaging.",
+        "Diagram: a labelled camera showing the lens, aperture, shutter and sensor, with a ray diagram of an inverted real image of a distant arrow on the sensor."
+      ],
+      "tip": "In a camera the lens moves to change focus for different object distances, and the lens formula links u and v."
+    },
+    {
+      "h": "Microscopes and magnifying glasses",
+      "b": "A microscope makes small, close objects look bigger by using lenses in two stages. The simplest case is a single lens used as a magnifying glass.",
+      "points": [
+        "A magnifying glass (simple microscope) is a converging lens with the object inside the focal length. It gives an upright, magnified virtual image. Uses include reading, inspecting small objects, and jewellers.",
+        "A compound microscope has two converging lenses. The objective has a very short focal length. The object is placed just outside its focal length, and it forms a real, inverted, magnified image.",
+        "The eyepiece acts as a magnifying glass on that image and forms a final virtual, magnified image.",
+        "Uses: biology, medicine (cells, blood samples, disease diagnosis), and materials science.",
+        "Diagram: a labelled compound microscope showing the objective, the eyepiece, the intermediate real image and the final virtual image."
+      ],
+      "tip": "A microscope and a telescope have a real intermediate image and a virtual final image. The objective forms the first image."
+    },
+    {
+      "h": "Refracting telescopes",
+      "b": "A telescope makes distant objects appear larger and brighter. Like a microscope it uses two converging lenses, but arranged for far-away objects.",
+      "points": [
+        "The objective of a refracting telescope has a long focal length. It forms a real, inverted, diminished image of a distant object close to its focal point.",
+        "The eyepiece, a magnifying glass, forms a magnified virtual image of that image.",
+        "A larger diameter objective collects more light, so fainter objects can be seen.",
+        "A microscope magnifies small, close objects, while a telescope makes distant objects appear larger and brighter. The final image is virtual in both.",
+        "Diagram: a labelled refracting telescope showing the objective, the eyepiece and the intermediate image."
+      ],
+      "tip": "Uses of a magnifying glass, camera, telescope and spectacles have all been asked. The eyepiece of a telescope is a converging lens giving a virtual image."
+    },
+    {
+      "h": "Laser eye surgery: how it works",
+      "b": "Short sight and long sight can come from the shape of the cornea, which does most of the focusing. Laser surgery changes that shape, so it is refraction applied to medicine.",
+      "points": [
+        "Laser eye surgery (for example LASIK or PRK) uses a laser to remove a very thin layer of tissue and change the curvature of the cornea. Light is then focused on the retina, and glasses or contact lenses may no longer be needed.",
+        "For short sight the centre of the cornea is flattened, which gives it less bending power. For long sight the cornea is made steeper, which gives it more bending power.",
+        "Treatment uses an ultraviolet excimer laser. Its short-wavelength light, of wavelength 193 nm, removes tissue very precisely without heating the surrounding tissue.",
+        "In LASIK a thin flap of the cornea is cut and lifted (by a blade or a laser), the laser reshapes the tissue underneath, and the flap is replaced. In PRK the surface layer is removed first and no flap is made.",
+        "The change in focus is a refraction effect, because the cornea's curvature changes how much light is bent. It uses refraction and lenses, not new physics.",
+        "The laser is simply a narrow beam of light of one wavelength."
+      ]
+    },
+    {
+      "h": "Laser eye surgery: evaluation and conclusion",
+      "b": "A fair judgement of laser surgery weighs its benefits against its risks for a particular person, using evidence from reliable sources.",
+      "points": [
+        "Benefits: less need for glasses or contact lenses, treatment that is usually quick, and good outcomes for most people.",
+        "Risks and limits: it is permanent and cannot be undone. Some people have dry eyes, glare or halos at night, or under- or over-correction, and a few have serious complications.",
+        "It is not suitable for everyone, because the prescription should be stable and the cornea thick enough. It is also costly, and usually private.",
+        "Ethical and health considerations: informed consent, the long-term outcomes, cost and access, and the need for medical assessment first.",
+        "These are qualitative points. Any figure for success or complication rates must come from a cited source.",
+        "A justified conclusion weighs these for a particular person and states the limits of the evidence."
+      ],
+      "tip": "Compare laser surgery with glasses or contact lenses on convenience, cost, permanence and risk."
+    },
+    {
+      "h": "Writing up and comparing technologies",
+      "b": "A written investigation follows a fixed order, and the strongest answers compare technologies on the same points.",
+      "points": [
+        "Structure: (1) the question; (2) sources used, judged for reliability; (3) the physics involved, in your own words and with a labelled diagram; (4) evidence for and against, with numbers where a source gives them; (5) a conclusion that states the finding and its limits.",
+        "Apply the cross-cutting themes: Technology (the devices and how they work), Health (medical use, risks and benefits) and Sustainability (materials, energy, lifetime, waste). Give one point on each where it applies, for example endoscopes reduce recovery time, and fibres have low signal loss.",
+        "Optical fibre against copper or radio links: compare capacity, loss, cost and interference.",
+        "Endoscopy against open surgery: compare risk, recovery, cost and detail.",
+        "Laser surgery against glasses or contact lenses: compare convenience, cost, permanence and risk.",
+        "A good conclusion states which option the evidence supports, why, and what the limits are. For example, fibre is better for high capacity over long distance, but copper is still used for the last short stretch where cost matters."
+      ],
+      "tip": "Expect a short passage or a diagram of an endoscope or an eye, followed by short parts. Identify the physics, calculate, state an advantage and suggest a limitation."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Secondary source",
+      "definition": "Information collected by others, such as a textbook, website, journal article or report."
+    },
+    {
+      "term": "Reliable source",
+      "definition": "A source whose author has expertise, which is recent, gives evidence, is balanced, has no gain from the claim and agrees with other independent sources."
+    },
+    {
+      "term": "Optical fibre",
+      "definition": "A thin strand of very pure glass with a core and a lower-index cladding that guides light by total internal reflection."
+    },
+    {
+      "term": "Core",
+      "definition": "The central part of an optical fibre, of higher refractive index, in which the light travels."
+    },
+    {
+      "term": "Cladding",
+      "definition": "The outer layer of an optical fibre, of lower refractive index, that makes total internal reflection possible and protects the core."
+    },
+    {
+      "term": "Photodetector",
+      "definition": "A device at the end of a fibre that converts pulses of light back into an electrical signal."
+    },
+    {
+      "term": "Endoscope",
+      "definition": "A narrow flexible tube with two bundles of optical fibres, used to look inside the body."
+    },
+    {
+      "term": "Coherent bundle",
+      "definition": "A bundle of optical fibres with the same order at both ends, so it carries an image."
+    },
+    {
+      "term": "Cornea",
+      "definition": "The clear front surface of the eye, which does most of the bending of light."
+    },
+    {
+      "term": "Retina",
+      "definition": "The light-sensitive layer at the back of the eye on which the image forms."
+    },
+    {
+      "term": "Accommodation",
+      "definition": "The change in the shape of the eye lens, by the ciliary muscle, to focus on near or far objects."
+    },
+    {
+      "term": "Near point",
+      "definition": "The nearest distance at which a normal eye can see clearly, about 25 cm."
+    },
+    {
+      "term": "Short sight (myopia)",
+      "definition": "A defect in which distant objects are blurred because light focuses in front of the retina; corrected by a diverging lens."
+    },
+    {
+      "term": "Long sight (hyperopia)",
+      "definition": "A defect in which near objects are blurred because light would focus behind the retina; corrected by a converging lens."
+    },
+    {
+      "term": "Aperture",
+      "definition": "The opening in a camera that controls how much light enters."
+    },
+    {
+      "term": "Laser eye surgery",
+      "definition": "Treatment in which a laser reshapes the cornea so that light is focused on the retina."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Optical fibre: structure and principle",
+      "definition": "A core of higher refractive index inside cladding of lower refractive index; light travels by repeated total internal reflection at the core-cladding boundary."
+    },
+    {
+      "term": "Optical fibre: conditions for TIR",
+      "definition": "Light going from the core (higher n) to the cladding (lower n), with the angle of incidence greater than the critical angle."
+    },
+    {
+      "term": "Optical fibre: how a signal is sent",
+      "definition": "Electrical signals become pulses of near-infrared light from a laser or LED; a photodetector at the far end converts them back."
+    },
+    {
+      "term": "Optical fibre: advantages over copper",
+      "definition": "Large carrying capacity, low loss, no electromagnetic interference or crosstalk, thin and light, and secure."
+    },
+    {
+      "term": "Optical fibre: disadvantages",
+      "definition": "Cost, fragile when bent sharply, needs specialist joining, signals still need repeaters, and the last stretch to homes can be expensive."
+    },
+    {
+      "term": "Optical fibre: uses",
+      "definition": "Telecommunications and broadband, cable television, undersea cables, networks in buildings, endoscopes, lighting and decoration, sensors."
+    },
+    {
+      "term": "Time for a signal in a fibre (sample data)",
+      "definition": "Speed = c/n = 2.0 × 10⁸ m s⁻¹ for n = 1.5, so 3000 km takes 3.0 × 10⁶ ÷ 2.0 × 10⁸ = 15 ms."
+    },
+    {
+      "term": "Endoscope: the two bundles",
+      "definition": "One bundle carries light in to light up the inside; a coherent bundle carries the image back to an eyepiece or camera."
+    },
+    {
+      "term": "Short sight: cause and correction",
+      "definition": "Light from distant objects focuses in front of the retina; corrected by a diverging (concave) lens."
+    },
+    {
+      "term": "Long sight: cause and correction",
+      "definition": "Light from near objects would focus behind the retina; corrected by a converging (convex) lens."
+    },
+    {
+      "term": "Ciliary muscle and the lens",
+      "definition": "Contraction slackens the suspensory ligaments and the lens becomes thicker, with a shorter focal length, for near vision; relaxed, the lens is thinner for distant vision."
+    },
+    {
+      "term": "Compound microscope: the lenses",
+      "definition": "The objective (very short focal length) makes a real, inverted, magnified image; the eyepiece forms a final virtual, magnified image."
+    },
+    {
+      "term": "Refracting telescope: the lenses",
+      "definition": "The objective (long focal length) makes a real, inverted, diminished image near its focal point; the eyepiece forms a magnified virtual image."
+    },
+    {
+      "term": "Camera: parts",
+      "definition": "A converging lens, an aperture for how much light, a shutter for how long, and a sensor; the image is real and inverted."
+    },
+    {
+      "term": "Laser eye surgery: what changes",
+      "definition": "The curvature of the cornea: flattened for short sight, steepened for long sight, using a 193 nm ultraviolet excimer laser."
+    },
+    {
+      "term": "Judging a source: the checks",
+      "definition": "Author's expertise, date, evidence and data, balance, any gain for the author, and agreement with other independent sources."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Explain, with a labelled diagram, how light travels along an optical fibre. State two conditions for total internal reflection and give two advantages of using optical fibres rather than copper cables for telecommunications.",
+      "model": "An optical fibre has a core of higher refractive index surrounded by cladding of lower refractive index. Light entering the core strikes the core-cladding boundary at a large angle of incidence, because it travels nearly along the axis, and is totally internally reflected repeatedly along the fibre. The diagram shows the core, the cladding and a ray zigzagging along the core, with the angle of incidence marked. The two conditions are that the light goes from the higher to the lower refractive index and that the angle of incidence is greater than the critical angle. Advantages: a very large carrying capacity and low signal loss, and no electromagnetic interference or crosstalk."
+    },
+    {
+      "marks": 6,
+      "prompt": "Light takes 28 ms to travel along an optical cable 5500 km long. Calculate the speed of light in the cable and the refractive index of the glass. (Use c = 3.0 × 10⁸ m s⁻¹.)",
+      "model": "Distance = 5500 km = 5.5 × 10⁶ m and time = 28 ms = 0.028 s. Speed v = distance ÷ time = 5.5 × 10⁶ ÷ 0.028 = 1.96 × 10⁸ m s⁻¹. n = c ÷ v = 3.0 × 10⁸ ÷ 1.96 × 10⁸ = 1.53."
+    },
+    {
+      "marks": 6,
+      "prompt": "A student cannot see distant objects clearly. (a) Name the defect. (b) Explain, with a ray diagram, what happens to light from a distant object in this eye. (c) Name the type of lens that corrects it and show its effect on the rays.",
+      "model": "(a) Short sight (myopia). (b) Light from a distant object is focused in front of the retina, because the eyeball is too long or the lens too strong, so the image on the retina is blurred. The diagram shows the rays meeting in front of the retina. (c) A diverging lens corrects it. It spreads the rays slightly before they enter the eye, so the image forms further back, on the retina."
+    },
+    {
+      "marks": 8,
+      "prompt": "Investigate laser eye surgery as a way of correcting short sight. In your answer describe what changes in the eye, give one benefit and two risks or limits, say how you would judge the reliability of two secondary sources, and give a justified conclusion.",
+      "model": "In laser eye surgery an ultraviolet laser removes a thin layer of tissue and reshapes the cornea. For short sight the centre of the cornea is flattened, so that light is focused on the retina. A benefit is less need for glasses or contact lenses. Risks and limits: it is permanent, and some people have dry eyes or glare, and it is not suitable for everyone. To judge two sources, check the author and their expertise, the date, whether they give evidence, whether they are balanced and independent, and whether they agree with each other. A health service page is more reliable than a clinic advertisement, because the clinic gains from the claim. Conclusion: for a person with a stable prescription and a suitable cornea, the benefits can outweigh the risks, but the evidence has limits and the decision needs a medical assessment."
+    }
+  ]
+}

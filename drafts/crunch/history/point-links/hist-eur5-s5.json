@@ -8,222 +8,71 @@
 "needs": []
 },
 "hist-eur5-s5.0.1": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-eur5-s5.0.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.0.1",
-"strength": "helpful",
-"why": "three main ethnic groups",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur5-s5.0.3": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.0.2",
-"strength": "helpful",
-"why": "federation of regions",
-"confidence": "low"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.0.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.0.2",
-"strength": "essential",
-"why": "the three regions",
-"confidence": "high"
-}
-]
+"needs": []
 },
-"hist-eur5-s5.0.5": {
+"hist-eur5-s5.1.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.0.3",
-"strength": "helpful",
-"why": "Azikiwe and the Queen as head of state",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.0.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.0.1",
-"strength": "helpful",
-"why": "regional ethnic groups",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.0.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.0.2",
-"strength": "helpful",
-"why": "the Eastern Region",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur5-s5.1.0": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.0.6",
-"strength": "helpful",
-"why": "the federal prime minister Balewa",
-"confidence": "low"
-},
-{
-"id": "hist-eur5-s5.0.1",
-"strength": "helpful",
-"why": "Igbo and northern groups",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.1.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.1.0",
-"strength": "essential",
-"why": "the January 1966 coup",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur5-s5.1.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.1.1",
-"strength": "helpful",
-"why": "Gowon coup and unrest in 1966",
-"confidence": "low"
-},
-{
-"id": "hist-eur5-s5.0.1",
-"strength": "helpful",
-"why": "Igbo in the north",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur5-s5.1.3": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.0.2",
-"strength": "essential",
-"why": "the Eastern Region",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.1.2",
-"strength": "helpful",
-"why": "massacres driving Igbo east",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.1.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.1.3",
-"strength": "essential",
-"why": "Biafra and the blockade",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.1.5": {
 "cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.1.3",
-"strength": "essential",
-"why": "Biafra",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur5-s5.1.6": {
 "cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.1.3",
-"strength": "essential",
-"why": "Biafra's declaration",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.1.1",
-"strength": "helpful",
-"why": "Gowon taking power",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.0.7",
-"strength": "helpful",
-"why": "oil in the Eastern Region",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.1.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.1.4",
-"strength": "essential",
-"why": "the Biafran War ending",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.1.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.1.4",
-"strength": "helpful",
-"why": "the famine in Biafra",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur5-s5.2.b": {
 "cost": 1,
 "needs": []
 },
 "hist-eur5-s5.2.0": {
-"cost": 2,
-"needs": []
-},
-"hist-eur5-s5.2.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.2.0",
+"id": "hist-eur5-s5.1.2",
 "strength": "helpful",
-"why": "the Congo Free State before 1908",
+"why": "indirect rule",
 "confidence": "high"
 }
 ]
+},
+"hist-eur5-s5.2.1": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.2.2": {
 "cost": 1,
@@ -231,40 +80,65 @@
 },
 "hist-eur5-s5.2.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur5-s5.1.3",
+"strength": "helpful",
+"why": "federation defined",
+"confidence": "high"
+}
+]
 },
 "hist-eur5-s5.2.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur5-s5.2.3",
+"strength": "essential",
+"why": "uses the three regions",
+"confidence": "high"
+}
+]
 },
 "hist-eur5-s5.2.5": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s5.2.1",
+"strength": "helpful",
+"why": "ethnic groups behind parties",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.2.3",
+"strength": "helpful",
+"why": "regional bases",
+"confidence": "high"
+}
+]
 },
 "hist-eur5-s5.2.6": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.2.5",
+"id": "hist-eur5-s5.2.3",
 "strength": "helpful",
-"why": "Belgian promise of independence",
+"why": "Eastern Region",
 "confidence": "high"
 }
 ]
+},
+"hist-eur5-s5.3.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.3.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.2.4",
+"id": "hist-eur5-s5.2.5",
 "strength": "essential",
-"why": "Lumumba and the MNC",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.2.6",
-"strength": "helpful",
-"why": "independence date",
+"why": "uses the NPC and NCNC",
 "confidence": "high"
 }
 ]
@@ -273,9 +147,15 @@
 "cost": 1,
 "needs": [
 {
+"id": "hist-eur5-s5.1.1",
+"strength": "helpful",
+"why": "Commonwealth defined",
+"confidence": "high"
+},
+{
 "id": "hist-eur5-s5.3.0",
 "strength": "helpful",
-"why": "Lumumba as prime minister",
+"why": "Balewa as prime minister",
 "confidence": "high"
 }
 ]
@@ -284,10 +164,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.2.3",
+"id": "hist-eur5-s5.3.1",
 "strength": "essential",
-"why": "the Force Publique and Belgian officers",
+"why": "uses independence and Queen as head",
 "confidence": "high"
+},
+{
+"id": "hist-eur5-s5.2.3",
+"strength": "helpful",
+"why": "regions of Nigeria",
+"confidence": "low"
 }
 ]
 },
@@ -295,92 +181,52 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.2.2",
+"id": "hist-eur5-s5.2.4",
 "strength": "helpful",
-"why": "Katanga's mineral wealth",
+"why": "regional parties and tension",
 "confidence": "low"
 }
 ]
 },
-"hist-eur5-s5.3.4": {
+"hist-eur5-s5.4.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.3.2",
-"strength": "helpful",
-"why": "the mutiny and Belgian troops",
-"confidence": "high"
-}
-]
+"needs": []
 },
-"hist-eur5-s5.3.5": {
-"cost": 1,
+"hist-eur5-s5.4.0": {
+"cost": 2,
 "needs": [
 {
 "id": "hist-eur5-s5.3.0",
 "strength": "essential",
-"why": "Kasa-Vubu and Lumumba in office",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.3.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.3.5",
-"strength": "essential",
-"why": "the dismissal dispute",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.3.7": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.3.6",
-"strength": "essential",
-"why": "Lumumba confined under Mobutu",
+"why": "uses Balewa",
 "confidence": "high"
 },
 {
-"id": "hist-eur5-s5.3.3",
+"id": "hist-eur5-s5.2.1",
 "strength": "helpful",
-"why": "Katanga",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.4.0": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.3.6",
-"strength": "essential",
-"why": "Mobutu's earlier intervention",
+"why": "uses the Igbo",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.4.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s5.4.0",
 "strength": "helpful",
-"why": "Mobutu's regime",
+"why": "follows the January coup",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.4.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.4.1",
+"id": "hist-eur5-s5.2.1",
 "strength": "helpful",
-"why": "Zaire and Mobutu's regime",
+"why": "uses the Igbo",
 "confidence": "high"
 }
 ]
@@ -389,27 +235,27 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.4.0",
+"id": "hist-eur5-s5.4.2",
 "strength": "helpful",
-"why": "Mobutu's regime",
-"confidence": "high"
+"why": "crisis being settled",
+"confidence": "low"
 }
 ]
 },
 "hist-eur5-s5.4.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.4.0",
-"strength": "helpful",
-"why": "Mobutu's regime",
+"id": "hist-eur5-s5.2.3",
+"strength": "essential",
+"why": "uses the Eastern Region",
 "confidence": "high"
 },
 {
-"id": "hist-eur5-s5.3.3",
+"id": "hist-eur5-s5.2.6",
 "strength": "helpful",
-"why": "Katanga secession",
-"confidence": "low"
+"why": "oil in the east",
+"confidence": "high"
 }
 ]
 },
@@ -417,9 +263,15 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.4.3",
+"id": "hist-eur5-s5.4.4",
 "strength": "essential",
-"why": "the one-party state",
+"why": "follows the twelve states decree",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.1.4",
+"strength": "helpful",
+"why": "secession defined",
 "confidence": "high"
 }
 ]
@@ -430,7 +282,14 @@
 },
 "hist-eur5-s5.5.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-eur5-s5.4.5",
+"strength": "essential",
+"why": "uses the Biafran secession",
+"confidence": "high"
+}
+]
 },
 "hist-eur5-s5.5.1": {
 "cost": 1,
@@ -440,20 +299,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.5.1",
+"id": "hist-eur5-s5.4.5",
 "strength": "essential",
-"why": "Nyerere and TANU",
+"why": "uses Biafra",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.5.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.5.2",
+"id": "hist-eur5-s5.0.4",
 "strength": "helpful",
-"why": "Tanganyika's independence",
+"why": "Soviet and Western rivalry",
 "confidence": "low"
 }
 ]
@@ -462,15 +321,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.5.2",
-"strength": "essential",
-"why": "Tanganyika",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.5.3",
-"strength": "essential",
-"why": "Zanzibar's revolution",
+"id": "hist-eur5-s5.5.0",
+"strength": "helpful",
+"why": "uses the Biafran famine",
 "confidence": "high"
 }
 ]
@@ -479,105 +332,54 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.5.4",
-"strength": "helpful",
-"why": "the united Tanzania",
+"id": "hist-eur5-s5.5.0",
+"strength": "essential",
+"why": "uses the end of the war",
 "confidence": "high"
 }
 ]
 },
-"hist-eur5-s5.5.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.5.2",
-"strength": "helpful",
-"why": "Nyerere as leader",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.5.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.5.4",
-"strength": "helpful",
-"why": "Tanzania",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.6.0": {
+"hist-eur5-s5.6.b": {
 "cost": 1,
 "needs": []
 },
-"hist-eur5-s5.6.1": {
+"hist-eur5-s5.6.0": {
 "cost": 2,
+"needs": []
+},
+"hist-eur5-s5.6.1": {
+"cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s5.6.0",
-"strength": "essential",
-"why": "Portuguese rule of Angola",
+"strength": "helpful",
+"why": "follows Leopold's rule",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.6.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.6.1",
-"strength": "helpful",
-"why": "the war of independence",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.6.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.6.0",
-"strength": "essential",
-"why": "Portugal's Estado Novo regime",
+"id": "hist-eur5-s5.1.5",
+"strength": "helpful",
+"why": "uses the Force Publique",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.6.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.6.2",
-"strength": "essential",
-"why": "the three movements",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.6.3",
-"strength": "essential",
-"why": "Portuguese agreement to independence",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-eur5-s5.6.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-eur5-s5.6.2",
-"strength": "essential",
-"why": "the MPLA, UNITA and FNLA",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.6.4",
-"strength": "helpful",
-"why": "the Alvor breakdown",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.6.6": {
 "cost": 1,
@@ -585,36 +387,34 @@
 {
 "id": "hist-eur5-s5.6.5",
 "strength": "helpful",
-"why": "independence in 1975",
+"why": "follows promise of independence",
 "confidence": "high"
 }
 ]
+},
+"hist-eur5-s5.7.b": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.7.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.0.5",
-"strength": "essential",
-"why": "the republic of 1963",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.0.7",
+"id": "hist-eur5-s5.6.4",
 "strength": "helpful",
-"why": "Shell-BP oil",
+"why": "uses Lumumba and the MNC",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.7.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.2.2",
-"strength": "essential",
-"why": "the Union Minière",
-"confidence": "high"
+"id": "hist-eur5-s5.7.0",
+"strength": "helpful",
+"why": "uses Baudouin and Lumumba",
+"confidence": "low"
 }
 ]
 },
@@ -622,26 +422,26 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.6.5",
+"id": "hist-eur5-s5.1.5",
 "strength": "helpful",
-"why": "the war that followed independence",
+"why": "uses the Force Publique",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.7.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.5.7",
+"id": "hist-eur5-s5.1.4",
 "strength": "helpful",
-"why": "Tanzania and Britain",
-"confidence": "low"
+"why": "secession defined",
+"confidence": "high"
 },
 {
-"id": "hist-eur5-s5.1.5",
+"id": "hist-eur5-s5.6.2",
 "strength": "helpful",
-"why": "British arms to Nigeria",
+"why": "uses Katanga's mines",
 "confidence": "low"
 }
 ]
@@ -650,9 +450,65 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s4.0.7",
+"id": "hist-eur5-s5.1.5",
 "strength": "helpful",
-"why": "co-operation accords with France",
+"why": "ONUC defined",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.7.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s5.7.0",
+"strength": "essential",
+"why": "uses Kasa-Vubu and Lumumba",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.7.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.7.5",
+"strength": "essential",
+"why": "uses the dismissal of Lumumba",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.0.4",
+"strength": "helpful",
+"why": "Soviet help in the Cold War",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.7.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.7.6",
+"strength": "essential",
+"why": "follows Lumumba's capture",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.7.3",
+"strength": "helpful",
+"why": "uses Katanga",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.8.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.7.5",
+"strength": "helpful",
+"why": "uses first power seizure",
 "confidence": "high"
 }
 ]
@@ -661,32 +517,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.0.0",
-"strength": "helpful",
-"why": "indirect rule",
+"id": "hist-eur5-s5.7.5",
+"strength": "essential",
+"why": "uses the first coup",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.8.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.0.1",
-"strength": "essential",
-"why": "the three main ethnic groups",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.1.0",
-"strength": "essential",
-"why": "the 1966 coups",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.1.2",
+"id": "hist-eur5-s5.8.0",
 "strength": "helpful",
-"why": "the massacres",
+"why": "Mobutu in power",
 "confidence": "high"
 }
 ]
@@ -695,22 +539,16 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s5.2.4",
+"id": "hist-eur5-s5.1.6",
 "strength": "helpful",
-"why": "Lumumba's MNC",
+"why": "Zairianisation defined",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.8.1",
+"strength": "helpful",
+"why": "uses Zaire under Mobutu",
 "confidence": "low"
-},
-{
-"id": "hist-eur5-s5.3.0",
-"strength": "helpful",
-"why": "Kasa-Vubu",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.3.3",
-"strength": "helpful",
-"why": "Katanga",
-"confidence": "high"
 }
 ]
 },
@@ -718,113 +556,592 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.3.3",
-"strength": "essential",
-"why": "Katanga's secession",
+"id": "hist-eur5-s5.8.0",
+"strength": "helpful",
+"why": "uses Mobutu's regime",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.8.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s5.5.5",
-"strength": "essential",
-"why": "Swahili as national language",
-"confidence": "high"
-}
-]
-},
-"hist-eur5-s5.9.0": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-eur5-s5.5.4",
+"id": "hist-eur5-s5.0.4",
 "strength": "helpful",
-"why": "Tanzania's union",
+"why": "Cold War anti-communism",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.7.3",
+"strength": "helpful",
+"why": "Katangan exiles",
 "confidence": "low"
 }
 ]
 },
-"hist-eur5-s5.9.1": {
+"hist-eur5-s5.8.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.2.3",
-"strength": "helpful",
-"why": "few trained Congolese",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.3.2",
+"id": "hist-eur5-s5.8.3",
 "strength": "essential",
-"why": "the mutiny",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.3.3",
-"strength": "essential",
-"why": "Katanga's secession",
+"why": "uses the one-party state",
 "confidence": "high"
 }
 ]
+},
+"hist-eur5-s5.9.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.9.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.9.1": {
+"cost": 1,
+"needs": []
 },
 "hist-eur5-s5.9.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-eur5-s5.1.4",
+"id": "hist-eur5-s5.9.1",
 "strength": "essential",
-"why": "the Biafran War",
-"confidence": "high"
-},
-{
-"id": "hist-eur5-s5.0.7",
-"strength": "helpful",
-"why": "Nigeria's oil",
+"why": "uses Nyerere and TANU",
 "confidence": "high"
 }
 ]
 },
 "hist-eur5-s5.9.3": {
 "cost": 1,
+"needs": []
+},
+"hist-eur5-s5.9.4": {
+"cost": 2,
 "needs": [
 {
-"id": "hist-eur5-s5.1.0",
+"id": "hist-eur5-s5.9.3",
 "strength": "essential",
-"why": "the 1966 coups",
+"why": "uses Zanzibar after the revolution",
 "confidence": "high"
 },
 {
-"id": "hist-eur5-s5.1.4",
-"strength": "essential",
-"why": "the Biafran War",
+"id": "hist-eur5-s5.9.2",
+"strength": "helpful",
+"why": "uses Tanganyika's independence",
 "confidence": "high"
 }
 ]
 },
-"hist-eur5-s5.9.4": {
-"cost": 1,
-"needs": []
-},
 "hist-eur5-s5.9.5": {
 "cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.9.2",
+"strength": "helpful",
+"why": "uses Nyerere as leader",
+"confidence": "low"
+}
+]
+},
+"hist-eur5-s5.10.b": {
+"cost": 1,
 "needs": []
 },
-"hist-eur5-s5.9.6": {
+"hist-eur5-s5.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.10.0",
+"strength": "helpful",
+"why": "uses Tanzania's many groups",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.10.2": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.1.1",
+"strength": "essential",
+"why": "Commonwealth defined",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.10.2",
+"strength": "helpful",
+"why": "uses the break with Britain",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.11.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.1.5",
+"strength": "helpful",
+"why": "Estado Novo defined",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.11.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s5.11.0",
+"strength": "helpful",
+"why": "Portuguese refusal behind the war",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.11.2": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.11.3": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.11.4": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.11.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.11.0",
+"strength": "helpful",
+"why": "uses the Portuguese regime",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.12.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.11.b",
+"strength": "helpful",
+"why": "names the three movements",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.12.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.11.2",
+"strength": "essential",
+"why": "uses the MPLA",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.12.0",
+"strength": "helpful",
+"why": "follows the Alvor settlement",
+"confidence": "low"
+}
+]
+},
+"hist-eur5-s5.12.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s5.11.b",
+"strength": "helpful",
+"why": "uses the three movements",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.0.4",
+"strength": "helpful",
+"why": "Cold War backers",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.12.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.11.5",
+"strength": "helpful",
+"why": "Portugal's withdrawal",
+"confidence": "low"
+}
+]
+},
+"hist-eur5-s5.12.4": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.13.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.13.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s5.3.2",
+"strength": "essential",
+"why": "uses the 1963 republic",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.5.3",
+"strength": "helpful",
+"why": "arms in the Biafran War",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.2.6",
+"strength": "helpful",
+"why": "uses Shell-BP oil",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.13.1": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-eur5-s5.6.2",
 "strength": "essential",
-"why": "the three movements",
+"why": "uses the Union Minière",
 "confidence": "high"
 },
 {
-"id": "hist-eur5-s5.6.5",
+"id": "hist-eur5-s5.7.3",
+"strength": "helpful",
+"why": "uses Katanga's secession",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.8.4",
+"strength": "helpful",
+"why": "Belgian support for Mobutu",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.13.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.6.2",
 "strength": "essential",
-"why": "the civil war",
+"why": "uses the Union Minière",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.8.0",
+"strength": "helpful",
+"why": "uses Mobutu in power",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.13.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.11.5",
+"strength": "helpful",
+"why": "Portugal's exit in 1974",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.12.3",
+"strength": "helpful",
+"why": "few skilled people left",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.13.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.10.2",
+"strength": "essential",
+"why": "uses the Rhodesia break",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.10.3",
+"strength": "helpful",
+"why": "uses Commonwealth membership",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.13.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s4.2.2",
+"strength": "helpful",
+"why": "uses co-operation accords",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.14.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.14.0",
+"strength": "helpful",
+"why": "uses colonial ethnic policy",
+"confidence": "low"
+}
+]
+},
+"hist-eur5-s5.14.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.1.0",
+"strength": "helpful",
+"why": "tribalism defined",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.14.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.2.5",
+"strength": "essential",
+"why": "uses the three main parties",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.4.0",
+"strength": "helpful",
+"why": "uses the 1966 coups",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.14.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-eur5-s5.6.4",
+"strength": "helpful",
+"why": "uses Lumumba and the MNC",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.7.0",
+"strength": "helpful",
+"why": "uses Kasa-Vubu",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.7.3",
+"strength": "helpful",
+"why": "uses Tshombe",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.14.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.7.3",
+"strength": "essential",
+"why": "uses Katanga's secession",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.14.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.10.1",
+"strength": "essential",
+"why": "uses Swahili and national identity",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.14.1",
+"strength": "helpful",
+"why": "contrast with Nigeria",
+"confidence": "low"
+}
+]
+},
+"hist-eur5-s5.15.b": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.15.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.10.1",
+"strength": "helpful",
+"why": "uses Nyerere's national unity",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.15.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.6.3",
+"strength": "essential",
+"why": "uses lack of trained Congolese",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.7.2",
+"strength": "helpful",
+"why": "uses the mutiny",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.7.3",
+"strength": "helpful",
+"why": "uses Katanga's secession",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.15.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.5.5",
+"strength": "helpful",
+"why": "uses the end of the Biafran War",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.2.6",
+"strength": "helpful",
+"why": "uses Nigeria's oil",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.15.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.4.0",
+"strength": "helpful",
+"why": "uses the 1966 coups",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.4.5",
+"strength": "helpful",
+"why": "uses Biafra's secession",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.15.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.12.2",
+"strength": "essential",
+"why": "uses the Angolan civil war",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.11.b",
+"strength": "helpful",
+"why": "uses the three movements",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.15.5": {
+"cost": 1,
+"needs": []
+},
+"hist-eur5-s5.15.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.0.1",
+"strength": "helpful",
+"why": "uses colonial borders",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.0.4",
+"strength": "helpful",
+"why": "uses the Cold War",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.14.0",
+"strength": "helpful",
+"why": "uses colonial ethnic policies",
+"confidence": "high"
+}
+]
+},
+"hist-eur5-s5.15.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-eur5-s5.15.0",
+"strength": "helpful",
+"why": "uses Tanzania example",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.15.1",
+"strength": "helpful",
+"why": "uses the Congo crisis",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.15.3",
+"strength": "helpful",
+"why": "uses Nigeria's war",
+"confidence": "high"
+},
+{
+"id": "hist-eur5-s5.15.4",
+"strength": "helpful",
+"why": "uses Angola's war",
 "confidence": "high"
 }
 ]

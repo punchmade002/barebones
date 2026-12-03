@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Stretching, compressing and Hooke's law | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Stretching, compressing and Hooke's law. A force can change the shape or size of an object. Springs are the standard example…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/stretching-compressing-and-hookes-law/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/stretching-compressing-and-hookes-law/" />
+<meta property="og:title" content="Stretching, compressing and Hooke's law | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Stretching, compressing and Hooke's law. A force can change the shape or size of an object. Springs are the standard example…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Hooke's Law, Work and Energy",
+     "item": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Stretching, compressing and Hooke's law",
+     "item": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/stretching-compressing-and-hookes-law/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/stretching-compressing-and-hookes-law/#notes",
+   "name": "Stretching, compressing and Hooke's law: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Stretching, compressing and Hooke's law. A force can change the shape or size of an object. Springs are the standard example…",
+   "url": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/stretching-compressing-and-hookes-law/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Stretching, compressing and Hooke's law"
+   },
+   "teaches": [
+    "Stretching, compressing and natural length",
+    "Elastic and plastic behaviour",
+    "Hooke's law",
+    "The spring constant",
+    "The force–extension graph and the limits of Hooke's law",
+    "Investigation: aim and variables",
+    "Investigation: apparatus, diagram and safety",
+    "Investigation: method for stretching",
+    "Investigation: compressing a spring",
+    "Investigation: results, graph and conclusion",
+    "Investigation: errors and precautions",
+    "Secondary data: analysing someone else's results",
+    "Solving problems on stretched and compressed materials",
+    "More problem types and a graph question"
+   ],
+   "keywords": "Natural length, Extension, Compression, Elastic, Plastic change, Restoring force, Hooke's law, Spring constant, Limit of proportionality, Elastic limit, Parallax error, Secondary data, Line of best fit",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/hookes-law-work-and-energy/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/hookes-law-work-and-energy/">Hooke's Law, Work and Energy</a></li><li aria-current="page">Stretching, compressing and Hooke's law</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Hooke's Law, Work and Energy</span>Stretching, compressing and Hooke's law</h1>
+        <p class="np-meta">14 sections · 13 key terms · Syllabus 1.3.1, 1.3 LA, 1.3.2, 1.3.3</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#stretching-compressing-and-natural-length">Stretching, compressing and natural length</a></li><li><a href="#elastic-and-plastic-behaviour">Elastic and plastic behaviour</a></li><li><a href="#hookes-law">Hooke's law</a></li><li><a href="#the-spring-constant">The spring constant</a></li><li><a href="#the-force-extension-graph-and-the-limits-of">The force–extension graph and the limits of Hooke's law</a></li><li><a href="#investigation-aim-and-variables">Investigation: aim and variables</a></li><li><a href="#investigation-apparatus-diagram-and-safety">Investigation: apparatus, diagram and safety</a></li><li><a href="#investigation-method-for-stretching">Investigation: method for stretching</a></li><li><a href="#investigation-compressing-a-spring">Investigation: compressing a spring</a></li><li><a href="#investigation-results-graph-and-conclusion">Investigation: results, graph and conclusion</a></li><li><a href="#investigation-errors-and-precautions">Investigation: errors and precautions</a></li><li><a href="#secondary-data-analysing-someone-elses-results">Secondary data: analysing someone else's results</a></li><li><a href="#solving-problems-on-stretched-and-compressed">Solving problems on stretched and compressed materials</a></li><li><a href="#more-problem-types-and-a-graph-question">More problem types and a graph question</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="stretching-compressing-and-natural-length">
+      <h2>Stretching, compressing and natural length</h2>
+      <p class="np-lead">A force can change the shape or size of an object. Springs are the standard example because their change in length is easy to see and measure.</p>
+      <ul>
+        <li>To stretch an object, forces pull on its ends. To compress it, forces push on its ends. A stretched object is said to have an extension, and a compressed one a compression.</li>
+        <li>The natural length is the length of a spring (or other object) when no stretching or compressing force acts on it. It is the reference every measurement starts from.</li>
+        <li>The extension (or compression) s is the change in length, in metres. For a stretch, s = (new length) − (natural length). For a compression, s = (natural length) − (new length).</li>
+        <li>Always subtract: s is a change in length, not the whole length. A spring of natural length 0.250 m stretched to 0.310 m has s = 0.060 m, not 0.310 m.</li>
+        <li>Everyday objects that stretch or compress include the spring in a newton balance (its scale is read from the stretch), a pen spring, car suspension springs, a trampoline, a mattress and a bungee cord.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="elastic-and-plastic-behaviour">
+      <h2>Elastic and plastic behaviour</h2>
+      <p class="np-lead">When the stretching force is removed, some objects go back to their original shape and some do not. The difference decides whether a spring can be used again and again.</p>
+      <ul>
+        <li>An elastic object returns to its original shape and size when the force is removed, for example a steel spring or a rubber band within its limit.</li>
+        <li>A plastic change stays after the force is removed, for example modelling clay, or a spring pulled so far that it stays longer.</li>
+        <li>A stretched or compressed object pulls or pushes back on whatever is deforming it, towards its natural length. This is the restoring force.</li>
+        <li>A spring hung with a mass is stretched until the upward pull of the spring equals the weight of the mass, and then the mass hangs at rest. This is why mg = ks is used in problems.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="hookes-law">
+      <h2>Hooke's law</h2>
+      <p class="np-lead">Hooke's law links the force on a spring to how far the spring stretches or compresses. It is the simplest rule for how elastic objects behave.</p>
+      <ul>
+        <li>Hooke's law: the restoring force exerted by an elastic object is directly proportional to its displacement (its extension or compression) from its natural length, as long as the limit of proportionality is not exceeded.</li>
+        <li>An equivalent statement is that the extension is directly proportional to the applied force. Doubling the force doubles the extension, and the same holds for compression of a coil spring.</li>
+        <li>In symbols, F = −ks. F is the restoring force the object exerts, s is the displacement from the natural length and k is the spring constant.</li>
+        <li>The minus sign is about direction: the force opposes the displacement. A stretched spring pulls back and a compressed spring pushes back out.</li>
+        <li>In calculations use the size, F = ks, and state the direction in words, for example directed towards the natural length. Do not use the minus sign to give a negative size.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-spring-constant">
+      <h2>The spring constant</h2>
+      <p class="np-lead">The constant in Hooke's law tells you how stiff a particular spring is. Two springs of the same length can have very different values.</p>
+      <ul>
+        <li>The spring constant k (also called the force constant or elastic constant) is k = F/s. It is the force needed per metre of extension.</li>
+        <li>Its unit is the newton per metre, N m⁻¹. It is not N and not m. A value in N cm⁻¹ must be converted, because 1 N cm⁻¹ = 100 N m⁻¹.</li>
+        <li>A large k means a stiff spring, which needs a big force for each metre of stretch. A small k means an easily stretched spring.</li>
+        <li>The value of k depends on the spring itself (its material and shape), not on how far it is stretched, so it stays the same for any extension below the limit.</li>
+        <li>Worked example (sample data): a force of 8.0 N extends a spring by 0.020 m. k = F/s = 8.0/0.020 = 400 N m⁻¹.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-force-extension-graph-and-the-limits-of">
+      <h2>The force–extension graph and the limits of Hooke's law</h2>
+      <p class="np-lead">Plotting force against extension shows at a glance whether an object obeys Hooke's law and where the law stops working.</p>
+      <ul>
+        <li>Plot force F in N on the vertical axis and extension s in m on the horizontal axis. For a spring obeying Hooke's law the graph is a straight line through the origin, and its gradient is k.</li>
+        <li>A graph of extension against force has gradient 1/k. A graph of force against length is also a straight line, but it does not pass through the origin, because force is proportional to the extension, not the length.</li>
+        <li>The limit of proportionality is the point beyond which the line bends. After it, F is no longer proportional to s and Hooke's law no longer applies.</li>
+        <li>The elastic limit is the point beyond which the object does not return to its original length when the force is removed, because it has been permanently deformed. For a metal spring the two limits are close together.</li>
+        <li>A graph that curves does not disprove Hooke's law. It shows the limit of proportionality has been passed, so the law applies only to the part below it.</li>
+        <li>Not all stretchable objects obey Hooke's law. A rubber band gives a curved force–extension graph, so its extension is not proportional to the force.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> force–extension graph, F (N) vertical, s (m) horizontal. Straight line from the origin labelled Hooke's law region, gradient = k. Line bending away at a point labelled limit of proportionality. Second, curved line labelled rubber band.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-aim-and-variables">
+      <h2>Investigation: aim and variables</h2>
+      <p class="np-lead">This investigation tests whether the extension of a spring is directly proportional to the force applied. A clear aim and a fair test are the first things to describe.</p>
+      <ul>
+        <li>Aim: to investigate how the extension (or compression) of a spring depends on the force applied, and so to verify Hooke's law and find the spring constant k. The question tested is whether extension is directly proportional to force.</li>
+        <li>The independent variable (the one you change) is the force F, which is the weight of the masses hung on the spring, F = mg.</li>
+        <li>The dependent variable (the one you measure) is the extension s.</li>
+        <li>Control variables (kept the same): the same spring, the same ruler and zero position, the same starting point for the length, and the same temperature, because heating a spring could change its stiffness.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-apparatus-diagram-and-safety">
+      <h2>Investigation: apparatus, diagram and safety</h2>
+      <p class="np-lead">The set-up hangs a spring from a clamp and measures its length with a vertical ruler as masses are added.</p>
+      <ul>
+        <li>Apparatus: a retort stand with boss and clamp, fixed to the bench with a G-clamp so it cannot topple; a steel coil spring; a mass hanger; slotted masses (for example 50 g each); and a metre stick or 30 cm ruler with a millimetre scale, held vertically beside the spring.</li>
+        <li>Also use a small marker, such as a pin or a strip of card, fixed to the bottom of the spring as a pointer; a set square to read straight across; and a box or cushion on the bench below to catch falling masses.</li>
+        <li>Slotted masses of 50 g are a typical choice, not a requirement. Any set that gives about six increments in the straight region works.</li>
+        <li>Safety: wear safety glasses, because a spring or mass can fly off or snap back. Keep feet away from under the masses and handle the masses carefully.</li>
+        <li>Do not overload the spring. Stop at the largest load recommended for it, so the spring is not permanently stretched.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> stand and clamp holding the spring at the top; mass hanger with masses at the bottom; vertical ruler beside the spring; pointer on the bottom coil level with the scale; box beneath. Label each item and mark the length L from the clamp to the pointer.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 26 flashcards on Stretching, compressing and Hooke's law are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="investigation-method-for-stretching">
+      <h2>Investigation: method for stretching</h2>
+      <p class="np-lead">The method adds one mass at a time and records the length each time. Reading the ruler carefully at each step is what makes the results reliable.</p>
+      <ul>
+        <li>1. Hang the spring from the clamp with the hanger attached and read the ruler at the pointer. This reading is L₀. The hanger's own weight takes the slack out of the coils, so L₀ is the starting reading and only differences in length matter.</li>
+        <li>2. Add a 50 g mass and wait for the spring to stop oscillating. Read the ruler at the pointer with your eye level with the pointer, and record the length L.</li>
+        <li>3. Add 50 g at a time, up to about six masses (about 0.3 kg), recording L each time.</li>
+        <li>4. Remove the masses one at a time and read L again each time. This checks that the spring returns to the same reading, which shows it is elastic, and gives two readings to average.</li>
+        <li>5. Calculate F = mg for the added masses (g = 9.8 m s⁻²) and s = L − L₀ for each.</li>
+        <li>6. Plot F against s, draw the line of best fit and find its gradient.</li>
+        <li>7. Optional: with a spare spring or the teacher's permission, keep adding masses until the graph begins to curve, to find the limit of proportionality.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-compressing-a-spring">
+      <h2>Investigation: compressing a spring</h2>
+      <p class="np-lead">Compression is investigated in the same way, but the spring stands upright and the masses push it down.</p>
+      <ul>
+        <li>Stand an open-coil compression spring upright on the bench with a light flat platform, such as a card or lid, on top. Measure its natural height with a ruler.</li>
+        <li>Add one mass at a time to the platform and measure the compressed height each time. The compression s = natural height − compressed height, and F = mg.</li>
+        <li>Plot F against s exactly as for stretching. A spring made to be stretched, with its coils touching, cannot be compressed, so choose an open-coil spring.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-results-graph-and-conclusion">
+      <h2>Investigation: results, graph and conclusion</h2>
+      <p class="np-lead">The results table and graph turn the readings into a spring constant, and the shape of the graph is the evidence for or against Hooke's law.</p>
+      <ul>
+        <li>Table columns: mass m (kg); force F = mg (N); length L (m); extension s = L − L₀ (m); F/s (N m⁻¹). Convert grams to kilograms and centimetres or millimetres to metres before calculating.</li>
+        <li>Sample data for a steel spring with L₀ = 0.100 m: masses 0.050 to 0.250 kg give F = 0.49, 0.98, 1.47, 1.96, 2.45 N, and L = 0.110 to 0.150 m gives s = 0.010, 0.020, 0.030, 0.040, 0.050 m. F/s = 49.0 N m⁻¹ in every row.</li>
+        <li>Gradient of the F–s graph = (2.45 − 0.49)/(0.050 − 0.010) = 1.96/0.040 = 49 N m⁻¹, so k = 49 N m⁻¹.</li>
+        <li>A straight line through the origin shows F ∝ s, so the spring obeys Hooke's law over the range tested. F/s is nearly constant and close to the gradient.</li>
+        <li>A line that is straight but misses the origin points to a zero error, for example in the ruler or the starting reading, not a failure of Hooke's law. A line that bends shows the limit of proportionality has been passed.</li>
+        <li>Conclusion: within the range tested the extension was directly proportional to the applied force, so the spring obeys Hooke's law. The spring constant is 49 N m⁻¹. Mention the range and, if seen, the limit of proportionality.</li>
+        <li>Other objects: repeat with a rubber band or an elastic cord and plot the same graph. Its graph is curved, so it does not obey Hooke's law, unlike the straight line for the spring.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> graph of F (N) vertical against s (m) horizontal. Mark the points, the line of best fit through the origin and a gradient triangle with its rise and run labelled.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-errors-and-precautions">
+      <h2>Investigation: errors and precautions</h2>
+      <p class="np-lead">Every measurement has some uncertainty. Good practice reduces it, and you should be able to name each precaution and say why it helps.</p>
+      <ul>
+        <li>Parallax (reading from the wrong angle) gives a false reading. Read the pointer straight across at eye level, using a set square or a mirror strip behind the scale.</li>
+        <li>A reading uncertainty of about ±0.5 mm on a millimetre scale is a larger percentage of a small extension. Use extensions of several centimetres to make this percentage small.</li>
+        <li>Wait for the spring to stop oscillating before you read, because a moving pointer cannot be read accurately.</li>
+        <li>Check the slotted masses on a balance, because the stated values may be off.</li>
+        <li>Do not exceed the limit, or the spring is permanently stretched and later readings are wrong.</li>
+        <li>Repeat and average the loading and unloading readings, which reduces random error. Plot a best-fit line rather than joining the points.</li>
+        <li>A systematic error, such as a wrongly marked ruler, moves the whole line. A random error scatters the points about it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="secondary-data-analysing-someone-elses-results">
+      <h2>Secondary data: analysing someone else's results</h2>
+      <p class="np-lead">Secondary data are data collected by someone else, such as a textbook, an online data set or another group. You analyse them in the same way as your own readings, and you also judge how good they are.</p>
+      <ul>
+        <li>1. Check the units and convert them to SI. 2. Work out F (if masses are given) and s. 3. Calculate F/s for each row. 4. Plot F against s and draw the line of best fit. 5. Find the gradient k.</li>
+        <li>Then note the range of forces and whether any point lies off the line, as an outlier or a point past the limit. State the conclusion and its limits.</li>
+        <li>To judge the data, look at the number of readings, whether the spring was loaded and unloaded, the size of the smallest division of the instrument compared with the extension, whether the range included the limit, and where the data came from.</li>
+        <li>To test a claim such as the spring obeys Hooke's law up to 3.4 N, compare each F/s with the k from the straight part of the graph and work out the percentage difference.</li>
+        <li>A difference larger than the agreed tolerance marks the limit of proportionality, so a claim that holds for all points below it is supported and a claim beyond it is not. State any assumption, for example that the spring was within its elastic limit.</li>
+        <li>Sample data, same spring as above: 0.350 kg gives F = 3.43 N, s = 0.072 m, F/s = 47.6 N m⁻¹, which is 2.8% below 49. With a 3% tolerance (chosen for this example) that point is just inside it.</li>
+        <li>0.400 kg gives F = 3.92 N, s = 0.088 m, F/s = 44.5 N m⁻¹, which is 9.1% below 49 and outside the tolerance. So the limit of proportionality lies between about 3.4 N and 3.9 N.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="solving-problems-on-stretched-and-compressed">
+      <h2>Solving problems on stretched and compressed materials</h2>
+      <p class="np-lead">Every problem in this topic uses F = ks, sometimes with F = mg. A fixed method keeps the units and the extension right.</p>
+      <ul>
+        <li>1. Write the data in SI units. 2. Find the extension s = (new length) − (natural length). 3. The force is F = ks.</li>
+        <li>4. If a mass hangs at rest from the spring, the force is its weight, so mg = ks. 5. Give the answer with units and, for a force, a direction.</li>
+        <li>Do not give a force in kg: a mass of 0.300 kg weighs 0.300 × 9.8 = 2.94 N. Use g = 9.8 m s⁻².</li>
+        <li>The force the spring exerts and the force applied to the spring are equal in size and opposite in direction, and the problems use that size.</li>
+        <li>Find k from one force and extension, k = F/s. Sample data: natural length 0.250 m and a 0.300 kg mass hanging at rest at 0.310 m. s = 0.060 m, F = 0.300 × 9.8 = 2.94 N, k = 2.94/0.060 = 49 N m⁻¹.</li>
+        <li>Find the extension or new length from s = F/k. Same spring with a 0.500 kg mass: F = 4.90 N, s = 4.90/49 = 0.100 m, so the length is 0.250 + 0.100 = 0.350 m. For a compression, subtract s instead.</li>
+        <li>Find the force from F = ks. Sample data: a compression spring with k = 2.0 × 10³ N m⁻¹ compressed by 3.0 cm, so s = 0.030 m. F = 2.0 × 10³ × 0.030 = 60 N, pushing back out.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="more-problem-types-and-a-graph-question">
+      <h2>More problem types and a graph question</h2>
+      <p class="np-lead">Some problems compare two loads, find an unknown mass or read k from a graph. Each is the same law used in a slightly different way.</p>
+      <ul>
+        <li>Two loads on the same spring: F₁/s₁ = F₂/s₂, both equal to k, so s₂ = s₁ × F₂/F₁. This works only if both loads are below the limit.</li>
+        <li>Sample data: 8.0 N extends a spring by 0.020 m. A force of 20 N gives s = 0.020 × (20/8.0) = 0.050 m, as long as 20 N is within the limit.</li>
+        <li>Find an unknown mass from the stretch it causes: m = ks/g. Sample data: k = 120 N m⁻¹ and s = 0.040 m give m = 120 × 0.040/9.8 = 0.49 kg (to 2 s.f.).</li>
+        <li>Read k from the gradient of a force–extension graph. Sample data: a straight line through (0, 0) and (0.080 m, 6.0 N) gives k = 6.0/0.080 = 75 N m⁻¹. For a force of 4.5 N, s = 4.5/75 = 0.060 m.</li>
+        <li>Watch the axes of a graph, because the extension may be in cm or mm, and the gradient must be converted to N m⁻¹.</li>
+        <li>A newton balance has an evenly spaced scale because extension is proportional to force. The same spring cannot be used beyond its limit, because the reading would be wrong and the spring damaged.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Natural length</dt><dd>The length of a spring or other object when no stretching or compressing force acts on it.</dd></div>
+        <div><dt>Extension</dt><dd>The change in length of a stretched object, s = (new length) − (natural length), measured in metres.</dd></div>
+        <div><dt>Compression</dt><dd>The change in length of a compressed object, s = (natural length) − (new length), measured in metres.</dd></div>
+        <div><dt>Elastic</dt><dd>Describes an object that returns to its original shape and size when the deforming force is removed.</dd></div>
+        <div><dt>Plastic change</dt><dd>A change in shape or size that stays after the deforming force is removed.</dd></div>
+        <div><dt>Restoring force</dt><dd>The force a stretched or compressed object exerts on whatever is deforming it, directed towards its natural length.</dd></div>
+        <div><dt>Hooke's law</dt><dd>The restoring force of an elastic object is directly proportional to its extension or compression from its natural length, as long as the limit of proportionality is not exceeded.</dd></div>
+        <div><dt>Spring constant</dt><dd>The force needed per metre of extension, k = F/s, measured in N m⁻¹; a large value means a stiff spring.</dd></div>
+        <div><dt>Limit of proportionality</dt><dd>The point beyond which force is no longer proportional to extension and Hooke's law no longer applies.</dd></div>
+        <div><dt>Elastic limit</dt><dd>The point beyond which an object does not return to its original length when the force is removed, because it has been permanently deformed.</dd></div>
+        <div><dt>Parallax error</dt><dd>A false reading caused by viewing a scale or pointer from the wrong angle; avoided by reading straight across at eye level.</dd></div>
+        <div><dt>Secondary data</dt><dd>Data collected by someone else, such as a textbook, an online data set or another group.</dd></div>
+        <div><dt>Line of best fit</dt><dd>The line drawn through a set of plotted points so that it follows their trend, with points scattered about it.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>State Hooke's law. A spring of natural length 0.200 m is stretched to 0.248 m by a force of 12 N. Calculate the spring constant.</p><span class="np-marks">6 marks</span></li>
+        <li><p>Describe an experiment to verify Hooke's law for a steel spring. Say how you would find the spring constant from your results and give two precautions.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/hookes-law-work-and-energy/"><span>Chapter</span>Hooke's Law, Work and Energy</a>
+      <a class="next" href="/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/"><span>Next</span>Work, energy and power</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/hookes-law-work-and-energy/">Hooke's Law, Work and Energy</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Stretching, compressing and Hooke's law</span></li>
+          <li><a href="/leaving-cert-physics/hookes-law-work-and-energy/work-energy-and-power/">Work, energy and power</a></li>
+          <li><a href="/leaving-cert-physics/hookes-law-work-and-energy/conservation-of-energy/">Conservation of energy</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>26 flashcards</strong> for this section and <strong>13 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Hooke's Law, Work and Energy.</h2>
+        <p>Reading is step one. In the app, Hooke's Law, Work and Energy becomes 79 flashcards and 13 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

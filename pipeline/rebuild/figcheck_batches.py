@@ -23,7 +23,12 @@ def main(subject):
         for it in json.loads(f.read_text()):
             if 'id' in it and it.get('figure') and answers.get(it['id'], {}).get('by') == 'haiku':
                 slim = {k: v for k, v in it.items() if not k.startswith('hint')}  # hints are not needed to check
-                items.setdefault(it['id'].split('|')[0], []).append({**slim, 'answer': answers[it['id']]['model']})
+                item = {**slim, 'answer': answers[it['id']]['model']}
+                item['scheme'] = list(item.get('scheme') or [])
+                while item['scheme'] and len(json.dumps(item, ensure_ascii=False)) > 1950:   # fit Read's line limit
+                    i = max(range(len(item['scheme'])), key=lambda j: len(item['scheme'][j]))
+                    item['scheme'][i] = item['scheme'][i][:len(item['scheme'][i]) * 3 // 4].rstrip() + '…'
+                items.setdefault(it['id'].split('|')[0], []).append(item)
     keys = sorted(items)
     out = fill / 'figcheck'
     out.mkdir(exist_ok=True)

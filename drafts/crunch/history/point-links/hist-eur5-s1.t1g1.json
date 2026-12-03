@@ -23,36 +23,6 @@
   "cost": 1,
   "needs": []
  },
- "hist-eur5-s1.0.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur5-s1.0.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur5-s1.0.7": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.0.1",
-    "strength": "helpful",
-    "why": "Indian prisoners captured at Singapore",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.0.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.0.2",
-    "strength": "helpful",
-    "why": "loss of Burmese rice imports",
-    "confidence": "low"
-   }
-  ]
- },
  "hist-eur5-s1.1.b": {
   "cost": 1,
   "needs": []
@@ -63,48 +33,39 @@
  },
  "hist-eur5-s1.1.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur5-s1.1.0",
+    "strength": "helpful",
+    "why": "colonial rule definition",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur5-s1.1.2": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.5.2",
+    "strength": "helpful",
+    "why": "1942 dominion offer",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur5-s1.1.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur5-s1.1.2",
+    "strength": "essential",
+    "why": "Commonwealth and dominions",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur5-s1.1.4": {
   "cost": 1,
-  "needs": []
- },
- "hist-eur5-s1.1.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur5-s1.1.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.1.5",
-    "strength": "helpful",
-    "why": "Congress provincial ministries",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.1.7": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.1.6",
-    "strength": "helpful",
-    "why": "Congress's wartime stance on India",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.1.8": {
-  "cost": 2,
   "needs": []
  },
  "hist-eur5-s1.2.b": {
@@ -116,60 +77,32 @@
   "needs": []
  },
  "hist-eur5-s1.2.1": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.2.0",
-    "strength": "helpful",
-    "why": "the Muslim League",
-    "confidence": "high"
-   }
-  ]
+  "cost": 2,
+  "needs": []
  },
  "hist-eur5-s1.2.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.2.1",
-    "strength": "helpful",
-    "why": "Jinnah leading the League",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur5-s1.2.3": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.2.1",
-    "strength": "helpful",
-    "why": "Jinnah's leadership of League",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur5-s1.2.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.2.0",
-    "strength": "helpful",
-    "why": "the Muslim League",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur5-s1.2.5": {
   "cost": 1,
   "needs": []
  },
  "hist-eur5-s1.2.6": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.1.6",
-    "strength": "essential",
-    "why": "Congress ministries' resignation in 1939",
+    "id": "hist-eur5-s1.2.1",
+    "strength": "helpful",
+    "why": "fall of Singapore",
     "confidence": "high"
    }
   ]
@@ -183,104 +116,41 @@
   "needs": []
  },
  "hist-eur5-s1.3.1": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.2.1",
+    "strength": "helpful",
+    "why": "prisoners taken at Singapore",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur5-s1.3.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur5-s1.3.1",
+    "strength": "essential",
+    "why": "the INA",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur5-s1.3.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur5-s1.3.2",
+    "strength": "essential",
+    "why": "the Red Fort trials",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur5-s1.3.4": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.3",
-    "strength": "essential",
-    "why": "uses Cabinet Mission failure",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.2.1",
-    "strength": "helpful",
-    "why": "the Muslim League",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.3.5": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
- },
- "hist-eur5-s1.3.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.5",
-    "strength": "essential",
-    "why": "Mountbatten replacing Wavell",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.2.2",
-    "strength": "helpful",
-    "why": "demand for Pakistan",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.3.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.2.1",
-    "strength": "essential",
-    "why": "Jinnah and the League",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.3.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.3",
-    "strength": "essential",
-    "why": "the failed Cabinet Mission",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.3.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.5",
-    "strength": "helpful",
-    "why": "Mountbatten's appointment as Viceroy",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.3.10": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.6",
-    "strength": "essential",
-    "why": "the 3 June 1947 plan",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.2.5",
-    "strength": "helpful",
-    "why": "Punjab and Bengal problem",
-    "confidence": "high"
-   }
-  ]
  },
  "hist-eur5-s1.4.b": {
   "cost": 1,
@@ -288,63 +158,52 @@
  },
  "hist-eur5-s1.4.0": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.6",
-    "strength": "helpful",
-    "why": "Mountbatten's plan for partition",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.4.1": {
-  "cost": 1,
   "needs": []
  },
- "hist-eur5-s1.4.2": {
-  "cost": 1,
+ "hist-eur5-s1.4.1": {
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-eur5-s1.2.5",
+    "id": "hist-eur5-s1.1.4",
     "strength": "helpful",
-    "why": "Punjab and Bengal division",
+    "why": "satyagraha defined",
     "confidence": "high"
    }
   ]
  },
+ "hist-eur5-s1.4.2": {
+  "cost": 2,
+  "needs": []
+ },
  "hist-eur5-s1.4.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-eur5-s1.4.1",
     "strength": "helpful",
-    "why": "the new Pakistan border",
+    "why": "civil disobedience method",
     "confidence": "high"
    }
   ]
  },
  "hist-eur5-s1.4.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-eur5-s1.3.4",
+    "id": "hist-eur5-s1.4.1",
     "strength": "helpful",
-    "why": "communal violence after Direct Action Day",
+    "why": "satyagraha",
     "confidence": "high"
    }
   ]
  },
  "hist-eur5-s1.4.5": {
   "cost": 1,
-  "needs": []
- },
- "hist-eur5-s1.4.6": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.4.5",
+    "id": "hist-eur5-s1.4.4",
     "strength": "essential",
-    "why": "princely states' accession to India",
+    "why": "the Salt March",
     "confidence": "high"
    }
   ]
@@ -354,12 +213,12 @@
   "needs": []
  },
  "hist-eur5-s1.5.0": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-eur5-s1.4.4",
+    "id": "hist-eur5-s1.0.3",
     "strength": "helpful",
-    "why": "communal violence Gandhi tried to stop",
+    "why": "1935 Act reforms",
     "confidence": "high"
    }
   ]
@@ -368,20 +227,20 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.4.6",
-    "strength": "essential",
-    "why": "Kashmir's accession and fighting",
+    "id": "hist-eur5-s1.5.0",
+    "strength": "helpful",
+    "why": "Congress ministries",
     "confidence": "high"
    }
   ]
  },
  "hist-eur5-s1.5.2": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-eur5-s1.2.1",
+    "id": "hist-eur5-s1.1.2",
     "strength": "helpful",
-    "why": "Jinnah as League leader",
+    "why": "dominion status",
     "confidence": "high"
    }
   ]
@@ -390,24 +249,38 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.4.0",
+    "id": "hist-eur5-s1.5.2",
     "strength": "helpful",
-    "why": "dominion status from 1947",
+    "why": "Cripps failure",
     "confidence": "high"
    }
   ]
  },
  "hist-eur5-s1.5.4": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur5-s1.5.3",
+    "strength": "essential",
+    "why": "Quit India resolution",
+    "confidence": "high"
+   }
+  ]
  },
- "hist-eur5-s1.5.5": {
+ "hist-eur5-s1.6.b": {
   "cost": 1,
   "needs": []
  },
  "hist-eur5-s1.6.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur5-s1.0.2",
+    "strength": "helpful",
+    "why": "Congress",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur5-s1.6.1": {
   "cost": 1,
@@ -415,22 +288,21 @@
  },
  "hist-eur5-s1.6.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.4.0",
-    "strength": "helpful",
-    "why": "partition of 1947",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur5-s1.6.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.5.3",
+    "id": "hist-eur5-s1.5.1",
+    "strength": "essential",
+    "why": "Congress ministries resigning",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur5-s1.6.1",
     "strength": "helpful",
-    "why": "remaining in the Commonwealth",
+    "why": "Jinnah",
     "confidence": "high"
    }
   ]
@@ -439,9 +311,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.5.3",
-    "strength": "essential",
-    "why": "India's republic and Commonwealth membership",
+    "id": "hist-eur5-s1.6.3",
+    "strength": "helpful",
+    "why": "League claims",
     "confidence": "high"
    }
   ]
@@ -450,104 +322,50 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.0.7",
-    "strength": "essential",
-    "why": "the INA trials",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.3.2",
-    "strength": "essential",
-    "why": "the 1946 naval mutiny",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.0.6",
+    "id": "hist-eur5-s1.6.1",
     "strength": "helpful",
-    "why": "the British Indian Army",
+    "why": "Jinnah",
     "confidence": "high"
    }
   ]
  },
+ "hist-eur5-s1.7.b": {
+  "cost": 1,
+  "needs": []
+ },
  "hist-eur5-s1.7.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.1.7",
+    "id": "hist-eur5-s1.6.1",
     "strength": "helpful",
-    "why": "Quit India movement",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.1.3",
-    "strength": "helpful",
-    "why": "non-cooperation movement",
+    "why": "Jinnah",
     "confidence": "high"
    }
   ]
  },
  "hist-eur5-s1.7.1": {
-  "cost": 2,
-  "needs": []
- },
- "hist-eur5-s1.7.2": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.3.0",
+    "id": "hist-eur5-s1.6.0",
     "strength": "helpful",
-    "why": "Labour's 1945 election win",
+    "why": "the League",
     "confidence": "high"
    }
   ]
+ },
+ "hist-eur5-s1.7.2": {
+  "cost": 1,
+  "needs": []
  },
  "hist-eur5-s1.7.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.0.7",
+    "id": "hist-eur5-s1.7.2",
     "strength": "essential",
-    "why": "the INA trials",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.3.2",
-    "strength": "essential",
-    "why": "the 1946 naval mutiny",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.7.4": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.4",
-    "strength": "helpful",
-    "why": "Calcutta violence",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.3.9",
-    "strength": "helpful",
-    "why": "Mountbatten's judgement",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.7.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.6",
-    "strength": "essential",
-    "why": "the brought-forward date",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.3.9",
-    "strength": "helpful",
-    "why": "Mountbatten's role",
+    "why": "Punjab and Bengal mixed populations",
     "confidence": "high"
    }
   ]
@@ -561,110 +379,50 @@
   "needs": []
  },
  "hist-eur5-s1.8.1": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.1.1",
-    "strength": "helpful",
-    "why": "satyagraha",
-    "confidence": "high"
-   }
-  ]
+  "cost": 2,
+  "needs": []
  },
  "hist-eur5-s1.8.2": {
   "cost": 1,
   "needs": []
  },
  "hist-eur5-s1.8.3": {
-  "cost": 2,
-  "needs": []
- },
- "hist-eur5-s1.8.4": {
   "cost": 1,
   "needs": []
  },
- "hist-eur5-s1.8.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.2.3",
-    "strength": "helpful",
-    "why": "Jinnah's claim about Hindus",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.8.6": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.0.7",
-    "strength": "helpful",
-    "why": "INA unrest",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.3.2",
-    "strength": "helpful",
-    "why": "naval unrest",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur5-s1.8.3",
-    "strength": "helpful",
-    "why": "Ambedkar's criticism",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.8.7": {
-  "cost": 2,
-  "needs": []
- },
- "hist-eur5-s1.8.8": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.8.3",
-    "strength": "essential",
-    "why": "Ambedkar's demand for separate electorates",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur5-s1.8.9": {
+ "hist-eur5-s1.9.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur5-s1.3.4",
-    "strength": "helpful",
-    "why": "communal violence in 1946",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur5-s1.9.0": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-eur5-s1.1.4",
     "strength": "helpful",
-    "why": "the Salt March",
+    "why": "Cabinet Mission term",
     "confidence": "high"
    }
   ]
  },
  "hist-eur5-s1.9.1": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.9.0",
+    "strength": "essential",
+    "why": "the Cabinet Mission plan",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur5-s1.9.2": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.1.7",
-    "strength": "essential",
-    "why": "the Quit India movement",
+    "id": "hist-eur5-s1.6.0",
+    "strength": "helpful",
+    "why": "the League",
     "confidence": "high"
    }
   ]
@@ -673,9 +431,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.3.6",
-    "strength": "essential",
-    "why": "the June 1947 decision",
+    "id": "hist-eur5-s1.9.2",
+    "strength": "helpful",
+    "why": "earlier communal violence",
     "confidence": "high"
    }
   ]
@@ -684,41 +442,617 @@
   "cost": 1,
   "needs": []
  },
- "hist-eur5-s1.9.5": {
+ "hist-eur5-s1.10.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.10.0": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.3.6",
+    "id": "hist-eur5-s1.8.0",
     "strength": "helpful",
-    "why": "1947 brought-forward withdrawal",
+    "why": "Attlee",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur5-s1.7.0",
+    "strength": "helpful",
+    "why": "Viceroy Wavell",
     "confidence": "high"
    }
   ]
  },
- "hist-eur5-s1.9.6": {
+ "hist-eur5-s1.10.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.3.4",
+    "id": "hist-eur5-s1.10.0",
+    "strength": "helpful",
+    "why": "Mountbatten replacing Wavell",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.10.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.10.1",
+    "strength": "helpful",
+    "why": "Mountbatten",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.10.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.7.2",
+    "strength": "helpful",
+    "why": "Punjab and Bengal division",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.10.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.10.3",
+    "strength": "essential",
+    "why": "the 3 June plan",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur5-s1.10.0",
+    "strength": "essential",
+    "why": "June 1948 deadline",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.11.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.11.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.10.4",
+    "strength": "helpful",
+    "why": "independence date",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.11.1": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-eur5-s1.11.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.11.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.7.2",
+    "strength": "helpful",
+    "why": "Punjab and Bengal boundary",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.11.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.11.3",
+    "strength": "essential",
+    "why": "Radcliffe boundary",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.11.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.12.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.12.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.12.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.12.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.12.1",
+    "strength": "helpful",
+    "why": "Punjab violence",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.12.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.0.1",
+    "strength": "essential",
+    "why": "princely states",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.12.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.12.3",
+    "strength": "helpful",
+    "why": "Hyderabad case",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.12.5": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.12.3",
+    "strength": "helpful",
+    "why": "Kashmir princely state",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.13.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.13.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.13.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.13.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.12.5",
+    "strength": "essential",
+    "why": "Kashmir war",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.13.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.1.2",
+    "strength": "helpful",
+    "why": "Commonwealth membership",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.13.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.13.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.14.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.14.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.0.0",
+    "strength": "helpful",
+    "why": "the Raj",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.14.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.1.2",
+    "strength": "helpful",
+    "why": "Commonwealth",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.14.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.14.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.13.3",
+    "strength": "essential",
+    "why": "London Declaration",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.14.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.12.5",
+    "strength": "helpful",
+    "why": "Kashmir dispute",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.15.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.15.0": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.4.3",
+    "strength": "helpful",
+    "why": "non-cooperation",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur5-s1.5.3",
+    "strength": "helpful",
+    "why": "Quit India",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.15.1": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.8.2",
+    "strength": "essential",
+    "why": "sterling balances",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.15.2": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.8.0",
+    "strength": "helpful",
+    "why": "Labour 1945 government",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.15.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.3.3",
+    "strength": "helpful",
+    "why": "INA trials",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur5-s1.8.3",
+    "strength": "helpful",
+    "why": "1946 naval mutiny",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.15.4": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.9.2",
+    "strength": "helpful",
+    "why": "Calcutta violence",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur5-s1.10.2",
+    "strength": "essential",
+    "why": "Mountbatten fearing civil war",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.16.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.16.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.9.1",
+    "strength": "helpful",
+    "why": "Cabinet Mission failure",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur5-s1.9.4",
+    "strength": "helpful",
+    "why": "interim government",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.16.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.9.2",
     "strength": "essential",
     "why": "Direct Action Day",
     "confidence": "high"
    }
   ]
  },
- "hist-eur5-s1.9.7": {
+ "hist-eur5-s1.16.2": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur5-s1.4.2",
+    "id": "hist-eur5-s1.12.3",
+    "strength": "essential",
+    "why": "princely states",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.16.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.10.4",
     "strength": "helpful",
-    "why": "the Radcliffe boundary",
+    "why": "date brought forward",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.16.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.11.3",
+    "strength": "essential",
+    "why": "Radcliffe boundary work",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.17.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.17.0": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-eur5-s1.17.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.1.4",
+    "strength": "helpful",
+    "why": "satyagraha",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.17.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.17.3": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-eur5-s1.17.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.17.5": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.17.4",
+    "strength": "helpful",
+    "why": "separate electorates dispute",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.17.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.5.4",
+    "strength": "helpful",
+    "why": "1942 imprisonment",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.17.7": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.9.3",
+    "strength": "helpful",
+    "why": "Noakhali violence",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.18.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.18.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.18.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.6.5",
+    "strength": "helpful",
+    "why": "Jinnah two-nation view",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.18.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.17.5",
+    "strength": "essential",
+    "why": "separate electorates clash",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.18.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.18.4": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.15.b",
+    "strength": "helpful",
+    "why": "explanations of withdrawal",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.18.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.19.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.19.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.4.4",
+    "strength": "essential",
+    "why": "the Salt March",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.19.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.19.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.5.3",
+    "strength": "essential",
+    "why": "Quit India",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.19.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.10.4",
+    "strength": "helpful",
+    "why": "June 1947 partition plan",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.19.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur5-s1.19.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.11.3",
+    "strength": "helpful",
+    "why": "boundary settlement",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.19.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.9.2",
+    "strength": "essential",
+    "why": "Direct Action Day",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur5-s1.19.7": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur5-s1.18.1",
+    "strength": "helpful",
+    "why": "Jinnah criticism",
     "confidence": "high"
    },
    {
-    "id": "hist-eur5-s1.3.6",
+    "id": "hist-eur5-s1.18.2",
     "strength": "helpful",
-    "why": "speed of withdrawal",
+    "why": "Ambedkar criticism",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur5-s1.16.3",
+    "strength": "helpful",
+    "why": "Mountbatten haste",
     "confidence": "high"
    }
   ]

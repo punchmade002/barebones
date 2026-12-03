@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Models in physics Notes | barebones</title>
+<meta name="description" content="Leaving Cert Physics notes: Models in physics. Real systems are far too complicated to describe completely. Physicists work with models: simplified…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/the-nature-of-science/models-in-physics/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/the-nature-of-science/models-in-physics/" />
+<meta property="og:title" content="Leaving Cert Physics: Models in physics Notes | barebones" />
+<meta property="og:description" content="Leaving Cert Physics notes: Models in physics. Real systems are far too complicated to describe completely. Physicists work with models: simplified…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "The Nature of Science",
+     "item": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Models in physics",
+     "item": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/models-in-physics/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/models-in-physics/#notes",
+   "name": "Models in physics: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Models in physics. Real systems are far too complicated to describe completely. Physicists work with models: simplified…",
+   "url": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/models-in-physics/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Models in physics"
+   },
+   "teaches": [
+    "What a model is",
+    "Generating a model",
+    "Using a model to predict and explain",
+    "Models from the course: motion, heat and waves",
+    "Models from the course: fields, light, atoms and particles",
+    "Verifying a model: the method",
+    "Verifying a model: evidence and worked examples",
+    "When data and model disagree",
+    "Changing, extending and evaluating models"
+   ],
+   "keywords": "Model, Assumption, Range of validity, Mathematical model, Physical model, Prediction, Direct proportion, Inverse square relationship, Verify, Limiting case, Wave model, Photon model, Field-line model, Particle model of heat, Standard model",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/the-nature-of-science/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/the-nature-of-science/">The Nature of Science</a></li><li aria-current="page">Models in physics</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · The Nature of Science</span>Models in physics</h1>
+        <p class="np-meta">9 sections · 15 key terms · Syllabus U4.1–U4.2, U4 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-a-model-is">What a model is</a></li><li><a href="#generating-a-model">Generating a model</a></li><li><a href="#using-a-model-to-predict-and-explain">Using a model to predict and explain</a></li><li><a href="#models-from-the-course-motion-heat-and-waves">Models from the course: motion, heat and waves</a></li><li><a href="#models-from-the-course-fields-light-atoms-and">Models from the course: fields, light, atoms and particles</a></li><li><a href="#verifying-a-model-the-method">Verifying a model: the method</a></li><li><a href="#verifying-a-model-evidence-and-worked-examples">Verifying a model: evidence and worked examples</a></li><li><a href="#when-data-and-model-disagree">When data and model disagree</a></li><li><a href="#changing-extending-and-evaluating-models">Changing, extending and evaluating models</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="what-a-model-is">
+      <h2>What a model is</h2>
+      <p class="np-lead">Real systems are far too complicated to describe completely. Physicists work with models: simplified representations that keep what matters for the question and leave out the rest.</p>
+      <ul>
+        <li>A model is a simplified representation of a complex system or phenomenon. It can be expressed in words, diagrams, numbers, graphs and equations.</li>
+        <li>A model leaves out detail on purpose. It keeps what matters for the question and ignores the rest, which is what makes it useful.</li>
+        <li>Every model has underlying assumptions (what is taken to be true or negligible). A model is valid only where its assumptions hold, so stating the assumptions and the range of validity is part of using it.</li>
+        <li>One model can have several representations: a sentence ('the force is proportional to the extension'), an equation (F = ks), a table of values, a graph (a straight line through the origin) and a diagram. Each gives the same information in a different way.</li>
+        <li>Physical models (a scale model, an analogy, a diagram of field lines) and mathematical models (an equation) both count as models.</li>
+        <li>Models are not copies of reality, and they are not simply true or false. They are better or worse for a purpose, judged on how well they describe and predict within their range.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="generating-a-model">
+      <h2>Generating a model</h2>
+      <p class="np-lead">Models are built, not found. The usual route is from observation to a proposed relationship, and then back to the data to test it.</p>
+      <ul>
+        <li>1. Observe a system.</li>
+        <li>2. Identify the quantities that matter.</li>
+        <li>3. Make simplifying assumptions.</li>
+        <li>4. Propose a relationship (a rule, graph or equation) between the quantities.</li>
+        <li>5. Use it to make a prediction, then test the prediction against data.</li>
+        <li>Data can suggest a model. Plot the data: a straight line through the origin suggests y is directly proportional to x, and if y against x² is a straight line the model is y ∝ x². The method is in the notes on error and analysing data.</li>
+        <li>Choosing what to include is a judgement about what is negligible. A model of a falling object may ignore air resistance for a dense object over a short fall, but not for a feather or a parachute.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="using-a-model-to-predict-and-explain">
+      <h2>Using a model to predict and explain</h2>
+      <p class="np-lead">The point of a model is what it lets you do: predict how a system behaves, explain why, and choose between options. Proportional reasoning is the quickest way to use one.</p>
+      <ul>
+        <li>A model can predict the behaviour of a system. Given the values of some quantities it gives the value of another, or the way one changes when another changes.</li>
+        <li>If y ∝ x, doubling x doubles y. If y ∝ x², doubling x multiplies y by 4. If y ∝ 1/x, doubling x halves y.</li>
+        <li>If y ∝ 1/x², doubling x divides y by 4 and tripling x divides y by 9. If y ∝ √x, doubling x multiplies y by √2 ≈ 1.4. If y ∝ x³, doubling x multiplies y by 8.</li>
+        <li>Sample model: the power output of a wind turbine is proportional to v³ (a sample model, not a checked formula), so doubling v multiplies the power by 2³ = 8. Sample model: intensity from a point source ∝ 1/r², so tripling the distance divides the intensity by 9.</li>
+        <li>A model can show that a quantity does not matter, as well as that it does. In the model for escape velocity, the mass of the escaping object does not appear, so a heavy and a light rocket have the same escape velocity.</li>
+        <li>A justified prediction states the model, substitutes, gives the prediction with a unit, and says what assumption is being made. Where asked, say what it would take for the prediction to be wrong.</li>
+        <li>Use a model to explain a phenomenon, not only to calculate, by linking the cause to the effect in the model's terms. You can also use a model to compare two options and justify the choice with a calculation.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="models-from-the-course-motion-heat-and-waves">
+      <h2>Models from the course: motion, heat and waves</h2>
+      <p class="np-lead">For each model, know what it represents, its key assumption, one thing it predicts and one limit.</p>
+      <ul>
+        <li>Newton's laws and the kinematic equations represent the motion of objects. They predict the acceleration from the net force.</li>
+        <li>The assumptions are that the object is a point mass, with constant acceleration for the kinematic equations and resistive forces negligible unless included. The limit is that they fail near the speed of light and at the subatomic scale.</li>
+        <li>The particle model of heat says matter is made of particles in constant motion, and a hotter object's particles have more energy on average. It predicts how heat flows and how a substance heats. The simple version ignores forces between particles.</li>
+        <li>The wave model says energy is carried by a disturbance with wavelength, frequency and speed (v = fλ). It explains reflection, refraction, diffraction and interference. It does not explain the photoelectric effect.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="models-from-the-course-fields-light-atoms-and">
+      <h2>Models from the course: fields, light, atoms and particles</h2>
+      <p class="np-lead">These models follow the same pattern of representation, assumption, prediction and limit, and one phenomenon can need more than one model.</p>
+      <ul>
+        <li>The field-line model uses lines to show the direction of the force on a test object, and the closeness of the lines to show the strength. The lines are a way to draw the field, not physical objects.</li>
+        <li>The photon model says light and other electromagnetic radiation come in packets of energy, and a photon's energy is hf. It explains the photoelectric effect, but it needs the wave model to describe diffraction.</li>
+        <li>Atomic models: Thomson (electrons in a positive sphere), Rutherford (a small dense nucleus), Bohr (electron energy levels) and the quantum-mechanical model (probability).</li>
+        <li>The standard model says matter is made of fermions (quarks and leptons) and forces are communicated by bosons.</li>
+        <li>The same phenomenon can need different models. Light is modelled as a wave to explain interference and diffraction, and as photons to explain the photoelectric effect. Neither model alone covers everything, and the photon model does not replace the wave model.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 29 flashcards on Models in physics are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="verifying-a-model-the-method">
+      <h2>Verifying a model: the method</h2>
+      <p class="np-lead">To verify a model is to give evidence to support its truth by predicting, measuring and comparing.</p>
+      <ul>
+        <li>'Verify' means to give evidence to support the truth of a statement. A model is verified (supported) when its predictions agree with measurements.</li>
+        <li>1. State the model's prediction, for example a straight line through the origin of y against x.</li>
+        <li>2. Collect data under controlled conditions.</li>
+        <li>3. Compare the data with the prediction, and decide whether the difference is within the uncertainty.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="verifying-a-model-evidence-and-worked-examples">
+      <h2>Verifying a model: evidence and worked examples</h2>
+      <p class="np-lead">Good evidence and an agreement within the uncertainty are what make a verification convincing.</p>
+      <ul>
+        <li>The model's equation says what to plot. The gradient, or the constant ratio from the data, gives the value of a quantity in the model, which can be compared with a value found another way.</li>
+        <li>The evidence must be of good quality (reliable, accurate and precise), obtained with integrity (honest recording, all data included), from a safe and fair experiment (one variable changed at a time, the others controlled).</li>
+        <li>Agreement means the measured and predicted values differ by less than the combined uncertainty, or the points lie on the predicted line within the error bars, or a predicted ratio or product is constant within the uncertainty.</li>
+        <li>Worked example (sample data): s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s. The model s = ½at² predicts s ∝ t². Then s/t² = 0.49, 0.50, 0.50 m s⁻², constant to about 3%, so a ≈ 1.0 m s⁻².</li>
+        <li>Worked example (sample data): the predicted value is 0.52 m s⁻² and the measured value is 0.50 m s⁻². The difference of 0.02 m s⁻² is 4% of 0.50. With an estimated uncertainty of 5%, the values agree.</li>
+        <li>With secondary data, such as a table in the question, check the same prediction with the same decision rule and give the numbers from the table.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="when-data-and-model-disagree">
+      <h2>When data and model disagree</h2>
+      <p class="np-lead">A mismatch is information, but it does not automatically mean the model is wrong. The order in which you look for the cause matters.</p>
+      <ul>
+        <li>A mismatch means either the model does not apply (an assumption fails) or the data have an error.</li>
+        <li>Check the method first, for example for a systematic error, and then check the model's assumptions.</li>
+        <li>A repeated, well-controlled mismatch means the model needs changing.</li>
+        <li>A verified model has been supported, not proved. A later test might fail, and the model holds only over the range tested.</li>
+        <li>A straight line supports the model only if the quantities plotted are the ones the model says should be linear.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="changing-extending-and-evaluating-models">
+      <h2>Changing, extending and evaluating models</h2>
+      <p class="np-lead">Models are never finished. Each new measurement can confirm, refine or overturn them, and the best evidence for a model is often something it predicted before anyone saw it.</p>
+      <ul>
+        <li>Models are modified as more data become available. When a measurement contradicts a prediction, the model is revised (an assumption removed or a term added) or replaced.</li>
+        <li>A newer model usually includes the older one as a limiting case. Newtonian mechanics still gives the right answer at everyday speeds even though relativity is the better model near the speed of light.</li>
+        <li>Examples of change are the atomic model, from Thomson to Rutherford to Bohr to the quantum-mechanical model of de Broglie, Schrödinger and Heisenberg, and the standard model, which is 'forever being updated'.</li>
+        <li>A model that predicts something not yet seen can be tested by looking for it. The Higgs boson was predicted in 1964 and observed at CERN in 2012, which supports the standard model.</li>
+        <li>Rival models can coexist until data decide between them. The test is which fits all the data better and which makes testable predictions.</li>
+        <li>To evaluate a model, say the range over which it works, how well it fits the data, which assumptions are unrealistic, and what it cannot explain.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Model</dt><dd>A simplified representation of a complex system or phenomenon, which can be words, diagrams, numbers, graphs or equations.</dd></div>
+        <div><dt>Assumption</dt><dd>Something a model takes to be true or negligible, which limits where the model is valid.</dd></div>
+        <div><dt>Range of validity</dt><dd>The conditions over which a model's assumptions hold and its predictions can be trusted.</dd></div>
+        <div><dt>Mathematical model</dt><dd>A model expressed as an equation that links quantities.</dd></div>
+        <div><dt>Physical model</dt><dd>A model such as a scale model, an analogy or a diagram of field lines.</dd></div>
+        <div><dt>Prediction</dt><dd>The value, or the change, that a model gives for a quantity in a stated situation.</dd></div>
+        <div><dt>Direct proportion</dt><dd>A relationship in which doubling one quantity doubles the other, shown by a straight line through the origin.</dd></div>
+        <div><dt>Inverse square relationship</dt><dd>A relationship y ∝ 1/x², in which doubling x divides y by 4.</dd></div>
+        <div><dt>Verify</dt><dd>To give evidence to support the truth of a statement.</dd></div>
+        <div><dt>Limiting case</dt><dd>A situation in which a newer model reduces to an older one, as relativity does to Newtonian mechanics at everyday speeds.</dd></div>
+        <div><dt>Wave model</dt><dd>A model in which energy is carried by a disturbance with wavelength, frequency and speed.</dd></div>
+        <div><dt>Photon model</dt><dd>A model in which electromagnetic radiation comes in packets of energy, each of energy hf.</dd></div>
+        <div><dt>Field-line model</dt><dd>A way of drawing a field in which line direction shows the direction of the force and line closeness shows the strength.</dd></div>
+        <div><dt>Particle model of heat</dt><dd>A model in which matter is made of particles in constant motion, hotter objects having particles with more energy on average.</dd></div>
+        <div><dt>Standard model</dt><dd>The model in which matter is made of fermions (quarks and leptons) and forces are communicated by bosons.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Explain what is meant by a model in physics. Give one assumption made by the kinematic equations for motion and say what happens when it does not hold.</p><span class="np-marks">6 marks</span></li>
+        <li><p>A model says that the intensity of a lamp's light is inversely proportional to the square of the distance from the lamp. A student measures the intensity at 1.0 m and 2.0 m. (i) What does the model predict for the ratio of the two intensities? (ii) The measured intensity at 2.0 m is 26% of the intensity at 1.0 m. Does the data support the model? Justify your answer.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/"><span>Previous</span>Units, dimensions and orders of magnitude</a>
+      <a class="next" href="/leaving-cert-physics/the-nature-of-science/the-physics-in-practice-investigation/"><span>Next</span>The Physics in Practice Investigation</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/the-nature-of-science/">The Nature of Science</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/the-nature-of-science/how-science-works-and-science-in-society/">How science works and science in society</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/questions-hypotheses-and-designing-investigations/">Questions, hypotheses and designing investigations</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/error-and-analysing-data/">Error and analysing data</a></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/units-dimensions-and-orders-of-magnitude/">Units, dimensions and orders of magnitude</a></li>
+          <li aria-current="page"><span>Models in physics</span></li>
+          <li><a href="/leaving-cert-physics/the-nature-of-science/the-physics-in-practice-investigation/">The Physics in Practice Investigation</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>29 flashcards</strong> for this section and <strong>3 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill The Nature of Science.</h2>
+        <p>Reading is step one. In the app, The Nature of Science becomes 187 flashcards and 3 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

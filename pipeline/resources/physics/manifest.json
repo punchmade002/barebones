@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "subject": "physics",
+  "level": "Higher",
+  "unitCount": 5,
+  "topicCount": 85,
+  "alignmentStatus": "aligned",
+  "sources": {
+    "syllabus": {
+      "authority": "NCCA",
+      "url": "https://www.curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf",
+      "effectiveFrom": "September 2025 (fifth year); first examined June 2027",
+      "firstExamYear": 2027,
+      "downloadedAt": "2026-11-26"
+    },
+    "research": {
+      "provider": "SimpleStudy",
+      "accessedAt": "2026-11-26",
+      "level": "Higher",
+      "accessSurface": "public subject catalogue",
+      "catalogueUrl": "https://simplestudy.com/ie/leaving-cert/physics",
+      "note": "The public page lists 85 topic cards and 24 experiment cards but does not expose unit grouping; unitCount is the NCCA spec's Unifying Strand plus 4 strands."
+    }
+  }
+}

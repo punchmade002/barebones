@@ -1,0 +1,278 @@
+{
+  "loId": "phy17-s1",
+  "chapterId": "phy17",
+  "subsection": "1. Charge and charging",
+  "syllabusRef": "3.1 LA, 3.1.1",
+  "notes": [
+    {
+      "h": "Neutral objects and the atom",
+      "b": "Everything around you is made of atoms, and atoms contain charged particles. Yet most objects show no sign of charge, because the positive and negative charges inside them cancel exactly.",
+      "points": [
+        "Matter is made of atoms. An atom has a very small, dense nucleus at its centre, made of protons and neutrons, with electrons moving in the space around it.",
+        "An atom is about 10⁻¹⁰ m across and its nucleus about 10⁻¹⁵ m, which shows how small the nucleus is.",
+        "Protons carry positive charge, electrons carry negative charge and neutrons carry no charge. The proton and electron charges are equal in size and opposite in sign.",
+        "An atom has equal numbers of protons and electrons, so its positive and negative charges cancel and it is electrically neutral. A neutral object is not 'without charge': it holds equal amounts of positive and negative charge.",
+        "An ion is an atom (or group of atoms) with unequal numbers of protons and electrons. Losing electrons gives a positive ion; gaining electrons gives a negative ion."
+      ],
+      "tip": "Neutral does not mean 'no charge'. Say that a neutral object contains equal positive and negative charges."
+    },
+    {
+      "h": "The coulomb and counting charges",
+      "b": "Charge is measured in coulombs, and the charge on an object is a whole number of electron charges.",
+      "points": [
+        "The unit of charge is the coulomb (C). The charge on one electron is −e and on one proton is +e, where e = 1.6 × 10⁻¹⁹ C.",
+        "One coulomb is the charge of about 6.25 × 10¹⁸ electrons (about 6 × 10¹⁸), because 1 ÷ (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸.",
+        "Charge comes in whole multiples of e, so the charge on an object is Q = ne, where n is the number of electrons gained or lost. The number of electrons is n = Q/e.",
+        "Sample data: a rod that has gained 3.0 × 10¹⁰ electrons has Q = −(3.0 × 10¹⁰)(1.6 × 10⁻¹⁹) = −4.8 × 10⁻⁹ C. A charge of +8.0 × 10⁻⁹ C means n = 8.0 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 5.0 × 10¹⁰ electrons lost."
+      ]
+    },
+    {
+      "h": "Free electrons and bound electrons",
+      "b": "Not every electron is held equally tightly. Whether electrons can wander through a material decides whether it can carry charge, and it explains why only electrons ever move when an object is charged.",
+      "points": [
+        "Electrons are held to the nucleus by the attraction between opposite charges. In an insulator all the electrons are bound: each stays with its own atom or molecule and cannot move through the material.",
+        "In a metal the outer electrons of each atom are not tied to one atom. These free electrons move throughout the metal, while the positive ions (the atoms minus those electrons) stay fixed in a lattice, a regular array.",
+        "In a solid only electrons move from place to place, because protons are fixed in the nuclei. So an object becomes positively charged by losing electrons and negatively charged by gaining them.",
+        "Positive charge is never 'added' by moving protons. The mass change when electrons are gained or lost is far too small to notice.",
+        "Diagram: draw a metal as a regular array of fixed circled '+' ions with small '−' electrons moving between them. Beside it draw an insulator, atoms each with its own electrons close by. Label 'fixed positive ions', 'free electrons', 'bound electrons'."
+      ],
+      "tip": "Only electrons move in solids. Never say that protons move or that positive charge is added."
+    },
+    {
+      "h": "Conservation of charge",
+      "b": "Charging an object does not make new charge. It moves charge that was already there, and the total never changes. This principle lets you predict the result of any charging process.",
+      "points": [
+        "Charge is never created or destroyed; it is only transferred from one object to another. The total charge before an interaction equals the total charge after it. This is the principle of conservation of charge.",
+        "When two objects are charged by rubbing, one gains the electrons that the other loses, so they get equal and opposite charges and the total stays zero. Friction does not create charge.",
+        "When two identical conducting spheres touch, their total charge is shared equally. Each ends with half of the total, and the sum is kept including signs.",
+        "Sample data: two identical conducting spheres on insulating stands carry +6.0 µC and −2.0 µC. They are touched together and separated. The total is +6.0 + (−2.0) = +4.0 µC, so each sphere gets +4.0 ÷ 2 = +2.0 µC.",
+        "A sphere with +6.0 µC touched to an identical neutral sphere leaves +3.0 µC on each, because the total of +6.0 µC is shared equally."
+      ],
+      "tip": "It is the net (total) charge that is conserved, not the number of electrons: electrons move from one object to another."
+    },
+    {
+      "h": "Charging by friction",
+      "b": "Rubbing two materials together is the oldest way to charge them. It works because rubbing brings the surfaces into close contact, and electrons can then move from one surface to the other.",
+      "points": [
+        "Two different insulating materials rubbed together can exchange electrons. The material that gains electrons becomes negatively charged; the material that loses them becomes positively charged. The two charges are equal in size and opposite in sign.",
+        "Which material gains electrons depends on the pair of materials, so the sign of the charge on a rod is only known for a given pair. A polythene rod rubbed with a cloth (or wool or fur) becomes negative.",
+        "A glass rod rubbed with silk becomes positive and the silk negative. A cellulose acetate rod rubbed with a cloth becomes positive. These pairs are the ones to remember: the sign depends on the pair.",
+        "Rubbing brings the surfaces into close contact over a large area and then separates them. The charge stays where it formed because the materials are insulators, and bound electrons cannot spread it away.",
+        "A metal rod held in the hand cannot be charged by rubbing, because the charge flows away through the hand and body to the Earth. It can be charged if it has an insulating handle.",
+        "Charge builds up best in dry air. In humid air a thin film of water on surfaces conducts the charge away."
+      ],
+      "tip": "Rubbing does not create charge; it moves electrons from one object to the other. Don't write that conductors cannot be charged by rubbing: they can, if insulated from the hand and ground."
+    },
+    {
+      "h": "Charging by contact",
+      "b": "Touching is the simplest way to give charge to a conductor. The charge is shared between the two objects, so the result is easy to predict.",
+      "points": [
+        "In charging by contact (conduction), touching a neutral conductor with a charged object shares charge between them. Both end with the same sign of charge.",
+        "This is not the same as induction. Contact leaves the conductor with the same sign as the charged object, whereas induction leaves it with the opposite sign."
+      ],
+      "tip": "Induction and contact give opposite results: induction leaves the sphere with the opposite sign to the rod; touching leaves the same sign."
+    },
+    {
+      "h": "Grounding (earthing)",
+      "b": "Charged objects can be made neutral by connecting them to the ground. The Earth acts as an enormous store of electrons that can give or take any number the object needs.",
+      "points": [
+        "Grounding (earthing) is connecting an object to the ground by a conductor. The Earth is so large that it can supply electrons to an object or take electrons from it without any noticeable change in the Earth.",
+        "A positively charged object that is earthed gains electrons from the Earth and becomes neutral. A negatively charged object that is earthed loses electrons to the Earth and becomes neutral.",
+        "Earthing a charged object therefore discharges it. Charge is still conserved overall, because the Earth gains or loses the same amount.",
+        "Touching a conductor with a hand earths it, because the body is a conductor and leads to the ground."
+      ],
+      "tip": "Earthing and grounding mean the same thing. Say that electrons flow to or from the Earth, not 'charge flows'. A charged sphere that is earthed becomes neutral; it does not become the opposite charge."
+    },
+    {
+      "h": "Charging by induction: a single sphere",
+      "b": "Induction charges an object without touching it. Using an insulated metal sphere, a charged rod and an earth connection, the sphere ends up with the opposite sign to the rod.",
+      "points": [
+        "Induction charges an object without touching it. The sphere ends with a charge of the opposite sign to the charged object brought near.",
+        "1. The metal sphere is neutral and sits on an insulating stand. 2. Bring the negatively charged rod close to the sphere without touching it.",
+        "3. The rod repels free electrons in the sphere to the far side, so the near side becomes positive and the far side negative. The induced charges are equal and opposite, and the sphere is still neutral overall.",
+        "4. Earth the sphere by touching it with a finger or connecting it to the ground. Electrons flow from the far side to the Earth, leaving the sphere with a net positive charge.",
+        "5. Remove the earth connection first, while the rod is still near. 6. Then remove the rod. The positive charge spreads evenly over the sphere."
+      ],
+      "tip": "Write the steps in order: bring the rod near, earth the sphere, remove the earth first, then remove the rod. Never touch the sphere with the charged rod, and use an insulated metal sphere, not an electroscope."
+    },
+    {
+      "h": "Charging by induction: order of steps, a positive rod and the diagram",
+      "b": "The order of the steps matters, and the same method works with a positively charged rod.",
+      "points": [
+        "The order matters. If the rod is taken away while the sphere is still earthed, the electrons flow back and the sphere ends neutral. So take away the earth first, then the rod.",
+        "With a positively charged rod the electrons are attracted to the near side of the sphere. On earthing, electrons flow from the Earth onto the sphere, and it ends negatively charged. The rod loses no charge, so it can be used again.",
+        "Diagram of four sketches in a row: (a) negative rod near an insulated sphere, + on the near side and − on the far side; (b) sphere earthed, arrow showing electrons to Earth; (c) earth removed, rod still there; (d) rod removed, + evenly spread.",
+        "Label the diagram 'insulating stand', 'negatively charged rod', 'to earth' and 'induced charges'."
+      ],
+      "tip": "A labelled diagram can carry the marks as well as words."
+    },
+    {
+      "h": "Investigation: aim, apparatus and method for forces between charged objects",
+      "b": "This investigation finds out, by observation, which pairs of objects attract and which repel. The question is what forces act between two charged objects, and between a charged and a neutral object.",
+      "points": [
+        "Aim: to show that objects with the same sign of charge repel, objects with opposite signs attract, and a charged object attracts a neutral object.",
+        "Apparatus: two rods (for example polythene, and cellulose acetate or glass), cloth and fur or wool, and a thread or a pivot (a watch glass) to hang or balance one rod.",
+        "Also needed: small pieces of paper or aluminium foil, a light foil-covered ball on a thread, an insulating stand, a thin stream of tap water and an inflated balloon.",
+        "Method A (rod and rod): rub one rod with its cloth and suspend it so it can turn freely. Rub a second rod and bring it near the first. Record attraction or repulsion. Try the same material against the same material, then different materials.",
+        "Method B (charged and neutral): bring a charged rod near small pieces of paper, a thin stream of water or a hanging neutral foil-covered ball, and record what happens. Method C: rub a balloon on hair or wool and hold it against a wall or door; it sticks.",
+        "Record each result in a table: what was charged, with what, and whether the force was attraction or repulsion. The independent variable is the combination of charges (like, unlike, charged with neutral); the observation is the direction of the force.",
+        "Control the variables: keep the distance and the amount of rubbing the same (the same number of strokes) and keep everything dry.",
+        "Safety: the charges are small and harmless, but keep the apparatus dry and away from sensitive electronic equipment, and don't use it near flammable liquids or vapours, because a spark could ignite them. Don't rub hard enough to break equipment. The balloon is latex, so take care with anyone allergic."
+      ]
+    },
+    {
+      "h": "Investigation: results, conclusion and errors for forces between charged objects",
+      "b": "The results show which pairs attract and which repel, and the sources of error explain how to improve them.",
+      "points": [
+        "Results: charged rods of the same kind repel. A rod of one kind and a rod of a different kind (with opposite charge) attract.",
+        "Any charged rod picks up small neutral pieces of paper and attracts a neutral foil ball, which may then repel it after touching. A stream of water is attracted to a charged rod of either sign.",
+        "Conclusion: like charges repel, unlike charges attract, and charged objects attract neutral objects. The force is bigger when the charges are bigger and closer together, and weaker when far apart.",
+        "Sources of error: stray charge on the apparatus or the student, humidity making charge leak away, air currents moving the suspended rod, and a force that is hard to compare by eye. Reduce them by drying and wiping the apparatus, working away from draughts and repeating.",
+        "Diagram: draw a charged rod hung from a thread and a second charged rod held near one end, with arrows showing attraction or repulsion. Label 'thread', 'suspended rod', 'second rod', 'force'."
+      ],
+      "tip": "A charged object attracts a neutral object. Don't write that a neutral object is attracted because it is oppositely charged. Describe the force in words only here."
+    },
+    {
+      "h": "Why a charged object attracts a neutral one",
+      "b": "A neutral object has no net charge, yet it is pulled towards any charged object. This happens because the charged object makes the neutral one's charges shift slightly.",
+      "points": [
+        "Neutral conductor: the charged object induces a separation of charge, as in induction. The side of the neutral object nearest the charged object gets the opposite charge, and the far side gets the same charge.",
+        "Neutral insulator: the electrons stay bound, but each atom or molecule is slightly distorted, with its charges pulled a little to one side. This leaves a thin layer of opposite charge on the surface nearest the charged object. This is polarisation.",
+        "In both cases the nearer, opposite charge is pulled harder than the farther, same-sign charge is pushed, because the force gets weaker as the distance grows. So there is a net attraction, whichever sign the charged object has.",
+        "A balloon sticks to a wall because the charged balloon polarises the surface of the wall, or induces opposite charge, and is attracted. It stays up until the charge leaks away.",
+        "After touching, a neutral conductor such as a foil ball takes some of the charge and is then repelled by the charged object, since both now have the same sign."
+      ],
+      "tip": "Describe an experiment showing a charged rod attracts a neutral object, then explain: a separation of charge, the nearer opposite charge pulled harder, and so a net attraction."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Electrically neutral",
+      "definition": "Having equal amounts of positive and negative charge, so the net charge is zero."
+    },
+    {
+      "term": "Coulomb (C)",
+      "definition": "The unit of electric charge."
+    },
+    {
+      "term": "Elementary charge (e)",
+      "definition": "The size of the charge on one electron, e = 1.6 × 10⁻¹⁹ C; the electron's charge is −e and the proton's is +e."
+    },
+    {
+      "term": "Free electron",
+      "definition": "An outer electron in a metal that is not tied to one atom and can move throughout the metal."
+    },
+    {
+      "term": "Bound electron",
+      "definition": "An electron that stays with its own atom or molecule and cannot move through the material, as in an insulator."
+    },
+    {
+      "term": "Ion",
+      "definition": "An atom or group of atoms with unequal numbers of protons and electrons, so it carries a net charge."
+    },
+    {
+      "term": "Conservation of charge",
+      "definition": "The principle that charge is never created or destroyed, only transferred, so the total charge before and after an interaction is equal."
+    },
+    {
+      "term": "Charging by friction",
+      "definition": "Charging by rubbing two different insulating materials together so that electrons move from one to the other."
+    },
+    {
+      "term": "Charging by contact",
+      "definition": "Charging a conductor by touching it with a charged object, so charge is shared and both end with the same sign."
+    },
+    {
+      "term": "Grounding (earthing)",
+      "definition": "Connecting an object to the ground by a conductor so electrons can flow to or from the Earth."
+    },
+    {
+      "term": "Charging by induction",
+      "definition": "Charging an object without touching it, so that it ends with the opposite sign to the charged object brought near."
+    },
+    {
+      "term": "Charge separation",
+      "definition": "The movement of free electrons in a neutral conductor so one side becomes positive and the other negative, while the conductor stays neutral overall."
+    },
+    {
+      "term": "Polarisation",
+      "definition": "The slight distortion of the atoms or molecules in a neutral insulator, leaving a thin layer of opposite charge on the surface nearest a charged object."
+    },
+    {
+      "term": "Insulating stand",
+      "definition": "A support made of an insulator that keeps a charged or neutral conductor from losing charge to the ground."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Charge on n electrons: formula",
+      "definition": "Q = ne, where Q is the charge in coulombs (C), n is the number of electrons gained or lost and e = 1.6 × 10⁻¹⁹ C. The number of electrons is n = Q/e."
+    },
+    {
+      "term": "How many electrons make one coulomb?",
+      "definition": "About 6.25 × 10¹⁸ electrons (about 6 × 10¹⁸), because 1 ÷ (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸."
+    },
+    {
+      "term": "Rod gains 3.0 × 10¹⁰ electrons (sample data): charge?",
+      "definition": "Q = −(3.0 × 10¹⁰)(1.6 × 10⁻¹⁹) = −4.8 × 10⁻⁹ C."
+    },
+    {
+      "term": "Charge +8.0 × 10⁻⁹ C: how many electrons lost?",
+      "definition": "n = 8.0 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 5.0 × 10¹⁰ electrons."
+    },
+    {
+      "term": "Induction steps with a negative rod and an insulated sphere",
+      "definition": "Bring the rod near; earth the sphere so electrons flow to the Earth; remove the earth first; then remove the rod. The sphere ends positive."
+    },
+    {
+      "term": "Induction with a positive rod: the result",
+      "definition": "Electrons flow from the Earth onto the sphere when it is earthed, so the sphere ends negatively charged."
+    },
+    {
+      "term": "Why must the earth be removed before the rod?",
+      "definition": "If the rod is removed first, the electrons flow back from the Earth and the sphere ends neutral."
+    },
+    {
+      "term": "Charge sharing by identical spheres (sample data)",
+      "definition": "+6.0 µC and −2.0 µC touched together give a total of +4.0 µC, so +2.0 µC on each. A +6.0 µC sphere touched to a neutral one leaves +3.0 µC on each."
+    },
+    {
+      "term": "Charges produced by rubbing: three pairs",
+      "definition": "Glass rubbed with silk: glass positive, silk negative. Polythene rubbed with a cloth: polythene negative. Cellulose acetate rubbed with a cloth: positive. The sign depends on the pair."
+    },
+    {
+      "term": "Contact versus induction",
+      "definition": "Contact leaves a conductor with the same sign as the charged object; induction leaves it with the opposite sign."
+    },
+    {
+      "term": "Why a charged object attracts a neutral one",
+      "definition": "The nearer, opposite charge is pulled harder than the farther, same-sign charge is pushed, because the force weakens with distance, so there is a net attraction."
+    },
+    {
+      "term": "Why charge builds up best in dry air",
+      "definition": "In humid air a thin film of water on surfaces conducts the charge away."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Describe, with the aid of a labelled diagram, how an insulated metal sphere can be given a negative charge by induction using a positively charged rod.",
+      "model": "Place the neutral metal sphere on an insulating stand. Bring the positively charged rod close to the sphere without touching it. The rod attracts free electrons in the sphere to the near side, so the near side becomes negative and the far side positive; the sphere is still neutral overall. Earth the sphere by touching it with a finger or connecting it to the ground. Electrons flow from the Earth onto the sphere. Remove the earth connection first, while the rod is still near. Then remove the rod. The extra electrons spread evenly over the sphere, which is left negatively charged. If the rod were removed first, the electrons would flow back and the sphere would end neutral. Diagram: four sketches in a row showing the rod near the sphere with - on the near side and + on the far side, the earthing wire with electrons flowing from the Earth, the earth removed with the rod still there, and the rod removed with - evenly spread. Label 'insulating stand', 'positively charged rod', 'to earth' and 'induced charges'."
+    },
+    {
+      "marks": 4,
+      "prompt": "A polythene rod is rubbed with a cloth and becomes negatively charged. (i) Explain what happens to the electrons. (ii) State the sign of the charge on the cloth and explain why.",
+      "model": "(i) Electrons move from the cloth to the polythene rod. Only electrons move in a solid, because protons are fixed in the nuclei. The rod gains electrons, so it becomes negatively charged. (ii) The cloth is positively charged. It has lost the electrons that the rod gained, so it has equal and opposite charge to the rod. The total charge stays zero because charge is conserved: friction does not create charge, it only transfers electrons."
+    },
+    {
+      "marks": 5,
+      "prompt": "A metal sphere has a charge of −2.4 × 10⁻⁹ C. (i) Does it have an excess or a deficiency of electrons? (ii) Calculate the number of electrons involved. (iii) The sphere touches an identical neutral metal sphere and they are separated; what charge is on each sphere afterwards? (Use e = 1.6 × 10⁻¹⁹ C.)",
+      "model": "(i) The charge is negative, so the sphere has an excess of electrons, because an object becomes negatively charged by gaining electrons. (ii) n = Q/e = 2.4 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 1.5 × 10¹⁰ electrons. (iii) Charge is shared equally between identical conducting spheres, so each has half the total: −2.4 × 10⁻⁹ ÷ 2 = −1.2 × 10⁻⁹ C. Both spheres have the same sign, because contact leaves the same sign of charge."
+    },
+    {
+      "marks": 4,
+      "prompt": "Describe an experiment to show that a charged rod attracts a neutral object, and explain the attraction.",
+      "model": "Rub a polythene rod with a cloth so that it is charged. Bring the rod close to small pieces of paper, a thin stream of water or a hanging neutral foil-covered ball, without touching. The paper is picked up, the stream bends towards the rod and the ball is attracted. Keep the apparatus dry. Explanation: the rod causes a separation of charge in the neutral object. The side nearest the rod gets the opposite charge, and the far side gets the same charge. In an insulator the atoms are slightly distorted instead, which is polarisation. The nearer, opposite charge is pulled harder than the farther charge is pushed, because the force gets weaker as the distance grows, so there is a net attraction."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "loId": "phy23-s4",
+  "chapterId": "phy23",
+  "subsection": "4. Generation and the National Grid",
+  "syllabusRef": "3.6.5, 3.6.6",
+  "notes": [
+    {
+      "h": "Electricity from power station to home: the National Grid",
+      "b": "Electrical energy is made in power stations and used far away, in homes, shops and factories. The National Grid is the network that connects the two.",
+      "points": [
+        "A generator produces electrical energy from kinetic energy. In a power station, a turbine turns the generator.",
+        "The turbine is driven by steam (made by burning a fuel such as gas or coal, or from nuclear fission), by flowing water (hydroelectric), or by wind.",
+        "The National Grid is the network of power stations, overhead lines and underground cables, transformers and sub-stations that carries electrical energy from where it is generated to where it is used, across the whole country.",
+        "EirGrid operates the Irish transmission system. ESB Networks operates the distribution system, the lower-voltage network that reaches homes.",
+        "The grid is run so that the supply always equals the demand. The a.c. frequency (50 Hz in Ireland and the rest of Europe) is kept steady, and if the supply falls below demand, the frequency falls."
+      ],
+      "tip": "Name the operators correctly: EirGrid for transmission and ESB Networks for distribution."
+    },
+    {
+      "h": "The path of electricity from generator to home",
+      "b": "On its journey the voltage is changed several times by transformers. This is possible because the grid uses alternating current.",
+      "points": [
+        "1. The generator in the power station produces the electrical energy.",
+        "2. A step-up transformer raises the voltage, then high-voltage transmission lines (on pylons) carry the energy across the country.",
+        "3. Step-down transformers at sub-stations reduce the voltage, and lower-voltage distribution lines and cables carry it on.",
+        "4. A local transformer, on a pole or in a ground-mounted unit, reduces it to 230 V for homes.",
+        "The grid uses a.c. because the voltage of an a.c. supply can easily be changed by a transformer. A d.c. voltage cannot be changed with a transformer.",
+        "Diagram: a block diagram from left to right. Label: power station generator, step-up transformer, high-voltage transmission lines, step-down transformers at sub-stations, distribution lines, local transformer, homes at 230 V."
+      ],
+      "tip": "Name the type of transformer at each stage: step-up at the power station and step-down at the sub-stations and local transformers."
+    },
+    {
+      "h": "Why energy is lost in transmission",
+      "b": "The cables of the grid are very long, and every metre of wire has some resistance. Current in a resistance produces heat, so some of the energy is lost on the way.",
+      "points": [
+        "When a current I flows in a wire of resistance R, the power lost as heat is P_loss = I²R. This energy is lost to the surroundings and is not delivered to the customers.",
+        "The cables are long and have resistance, even though copper and aluminium are good conductors. The longer the line, the greater the resistance R.",
+        "The power delivered is P = VI. So for a given power P, a larger transmission voltage V means a smaller current I = P/V.",
+        "Combining the two: P_loss = (P/V)² R. For the same power and the same line, doubling the voltage halves the current and cuts the loss to a quarter.",
+        "Raising the voltage ten times cuts the loss to one hundredth. The loss falls as the square of the voltage."
+      ],
+      "tip": "The loss is I²R, so the current matters, not the voltage on its own. Explain the chain: high V, low I, low I²R."
+    },
+    {
+      "h": "Why the grid uses high voltage",
+      "b": "Power stations send the energy at very high voltage because that makes the current small. A transformer then brings it down to 230 V near the customer.",
+      "points": [
+        "Electrical energy is transmitted at high voltage, of the order of hundreds of kilovolts. High voltage means low current for the same power, and therefore less heat is lost in the cables.",
+        "Low-voltage transmission would need a large current for the same power, so much more energy would be lost as heat.",
+        "High voltage does not reduce the resistance of the cables, and it does not reduce the power that the customer receives. It reduces the current.",
+        "Why not use thicker cables to reduce R? Thicker cables are heavier and more expensive and need stronger pylons. It is better to raise the voltage with transformers, because a transformer costs little compared with the savings.",
+        "Why not always use a very high voltage? Higher voltages need larger insulators, taller pylons and more clearance from the ground, are more dangerous, and cost more. The grid uses a range of voltages, balancing the cost of the losses against the cost of the equipment."
+      ],
+      "tip": "Don't say high voltage is used because it is safer. It is used to reduce I²R losses, and it is dangerous, which is why pylons need large clearances."
+    },
+    {
+      "h": "Calculating transmission losses",
+      "b": "A transmission calculation follows the chain current, power lost, percentage lost. Comparing two voltages shows how much raising the voltage saves.",
+      "points": [
+        "1. Find the current from I = P/V.",
+        "2. Find the power loss from P_loss = I²R.",
+        "3. Find the percentage lost = P_loss ÷ P × 100.",
+        "4. Compare for the second voltage and say how much is saved.",
+        "Worked example (sample data, not a real line): 100 MW (1.00 × 10⁸ W) is sent along a line of total resistance 10 Ω. At 100 kV, I = 1.00 × 10⁸ ÷ 1.00 × 10⁵ = 1000 A.",
+        "At 100 kV, P_loss = 1000² × 10 = 1.0 × 10⁷ W = 10 MW, which is 10% of the power.",
+        "At 400 kV, I = 1.00 × 10⁸ ÷ 4.00 × 10⁵ = 250 A, and P_loss = 250² × 10 = 6.25 × 10⁵ W = 0.63 MW, which is 0.63% of the power.",
+        "The voltage is four times larger, so the loss is 16 times smaller."
+      ],
+      "tip": "Use the current in P_loss = I²R, not the transmission voltage. Show each step and finish with a comment on how much the loss falls."
+    },
+    {
+      "h": "Other losses and why a.c. won",
+      "b": "Heating of the cables is not the only place where energy is lost between the fuel and the customer. The history of a.c. also shows why the grid is built the way it is.",
+      "points": [
+        "Energy is also lost as heat in the transformers. There is more on this in Transformers.",
+        "A power station that burns fuel wastes a large part of the fuel's energy as heat, because its efficiency is well below 100%.",
+        "Edison v Tesla: the current war was about whether a.c. or d.c. should be used. Edison claimed d.c. was safer because it was transmitted at a lower voltage.",
+        "A.c. won because its voltage can be changed with transformers. It could be transmitted at high voltage with lower losses and then reduced for use at home."
+      ],
+      "tip": "If you are asked why a.c. is used in the grid, say that its voltage can easily be changed by a transformer."
+    },
+    {
+      "h": "Research: transmission losses and how to reduce them",
+      "b": "This part of the course asks you to investigate transmission losses using secondary sources, which are information that others have published. Your conclusion must be justified with evidence.",
+      "points": [
+        "Research question: why are there losses in the National Grid, and how are they reduced?",
+        "Kinds of source: EirGrid and ESB Networks publications (the operators), the Commission for Regulation of Utilities (CRU), SEAI (the Sustainable Energy Authority of Ireland) energy statistics, and a university or engineering body's educational material.",
+        "Judge sources carefully. An operator's page tells how the system works but may promote itself. A regulator or SEAI gives data. Compare two sources and check the date, because figures change.",
+        "The key physics is P_loss = I²R and I = P/V, so a higher voltage gives a lower current and a lower loss.",
+        "For high voltage: much lower losses for the same power. Against: larger insulators and pylons, step-up and step-down transformers, land use and visual impact, and public concern, so some lines are placed underground at greater cost.",
+        "Ways of reducing losses: raise the voltage; use cables of lower resistance, such as thicker cables or a material of lower resistivity; generate closer to where electricity is used, for example local solar or wind; use highly efficient transformers.",
+        "A justified conclusion: the main reason for a high-voltage grid is that it greatly reduces I²R losses. The remaining losses can be reduced only by cost-effective measures and are accepted as part of the cost of delivering electricity."
+      ],
+      "tip": "Support a conclusion with evidence from at least two sources, and say what each one is and when it was published."
+    },
+    {
+      "h": "Research: issues in generation and distribution",
+      "b": "Every way of generating electricity has advantages and disadvantages. A good investigation weighs them with evidence from dated, reliable sources.",
+      "points": [
+        "Research question: what are the advantages and disadvantages of different ways of generating electricity, and what issues arise in distributing it?",
+        "Use the same kinds of source as above. For Irish bodies, name EirGrid, SEAI, the CSO and the CRU. For the mix of generation sources, use an official, dated report.",
+        "Don't quote shares, capacities, costs or carbon figures without a source and period. Say \"check the latest report from EirGrid or SEAI\" instead.",
+        "A justified conclusion states a view, for example that a mix of sources with storage and interconnection is needed. Give two pieces of evidence for it, one counter-point, and say what further data would settle it."
+      ],
+      "tip": "Give a conclusion with a stated view, two pieces of evidence and one counter-point. Don't use figures that you cannot name a source for."
+    },
+    {
+      "h": "Generation sources: fossil fuels and renewables",
+      "b": "Fossil-fuel and renewable power stations make electricity in different ways, with different strengths and weaknesses.",
+      "points": [
+        "Fossil-fuel power stations (gas, coal, oil, peat) burn the fuel to make steam that turns a turbine. Their output is controllable, so it can be turned up when needed.",
+        "But burning fuel releases carbon dioxide, a greenhouse gas that contributes to climate change. The fuel is a finite resource, and imported fuel means a dependence on other countries.",
+        "Renewable sources (wind, solar, hydroelectric, and tidal and wave) release no carbon dioxide while generating, and the energy source is not used up.",
+        "But their output depends on the weather or the time of day, which is called intermittency. Their energy density is lower, so they use large areas of land or sea, and building them has a cost and an environmental impact.",
+        "Wind is a major renewable source of electricity in Ireland. Its output varies with the wind speed, from nothing to a maximum. It can be too high when demand is low, or fall to near zero when demand is high. Wind farms are built on land and at sea.",
+        "Hydroelectric power uses water falling through a turbine, as at Ardnacrusha on the River Shannon. It is reliable and fast to start, but needs a suitable river and reservoir and has a local environmental effect.",
+        "Solar photovoltaic panels convert light directly to electricity. Output is zero at night and low in winter, so solar is less productive in Ireland than in sunnier countries.",
+        "Nuclear fission is another way to boil water for a turbine, with no carbon dioxide emitted in generating. Ireland has no nuclear power station."
+      ],
+      "tip": "Keep both sides in an evaluation. Renewables have costs and environmental effects, and the problem with fossil fuels is carbon dioxide and imported fuel, not unreliability."
+    },
+    {
+      "h": "Intermittency, storage and interconnectors",
+      "b": "Renewable output cannot be controlled to match demand. The grid needs ways of keeping supply equal to demand when the wind drops or the sun sets.",
+      "points": [
+        "Intermittency means that output varies with the weather or the time of day. It is not about machinery failing.",
+        "To keep supply equal to demand, the grid needs backup generation, storage, flexible demand (using electricity when it is plentiful) and connections to other grids.",
+        "Pumped storage pumps water uphill to a reservoir when electricity is in surplus, then releases it through turbines when it is needed. An Irish example is Turlough Hill in County Wicklow. Batteries also store energy.",
+        "Storage turns surplus into stored energy and returns it later, but not all of it is returned. The efficiency of storage is below 100%.",
+        "Interconnectors are cables that link the Irish grid to other grids, so that electricity can be imported when supply is short and exported when there is a surplus.",
+        "Irish examples are the East West Interconnector (Ireland and Wales) and the Moyle Interconnector (Northern Ireland and Scotland)."
+      ],
+      "tip": "For intermittency, name the cause (weather or time of day) and then give two ways of dealing with it, such as storage and interconnectors."
+    },
+    {
+      "h": "Issues in distribution",
+      "b": "Generating electricity is only half the problem. It also has to be carried to the people who use it, and this raises its own issues.",
+      "points": [
+        "Power is often generated far from where it is used, such as on windy coasts, while demand is in cities and industry. Carrying it needs new lines.",
+        "Overhead lines or underground cables involve a choice between cost, visual impact and public acceptance.",
+        "Grid capacity must grow to cope with new demand, for example from electric vehicles, heat pumps and data centres.",
+        "Security of supply means that the system must keep supplying electricity when a power station or a line fails."
+      ],
+      "tip": "In a distribution question, give the issue, why it arises and a way of dealing with it."
+    }
+  ],
+  "keyTerms": [
+    { "term": "National Grid", "definition": "The network of power stations, cables, transformers and sub-stations that carries electrical energy across the country." },
+    { "term": "Transmission", "definition": "The carrying of electrical energy at high voltage over long distances from power stations to sub-stations." },
+    { "term": "Distribution", "definition": "The lower-voltage network that carries electricity from sub-stations to homes and businesses." },
+    { "term": "Sub-station", "definition": "A site where step-down transformers reduce the voltage of the grid." },
+    { "term": "Power loss in a cable", "definition": "The power lost as heat in a wire, P_loss = I²R." },
+    { "term": "Transmission voltage", "definition": "The high voltage, of the order of hundreds of kilovolts, at which electricity is sent along the grid to keep the current small." },
+    { "term": "Renewable source", "definition": "An energy source that is not used up, such as wind, solar or hydroelectric power." },
+    { "term": "Fossil fuel", "definition": "A finite fuel, such as gas, coal, oil or peat, that releases carbon dioxide when burned." },
+    { "term": "Intermittency", "definition": "The variation of a renewable source's output with the weather or the time of day." },
+    { "term": "Pumped storage", "definition": "Storing energy by pumping water uphill to a reservoir and releasing it through turbines when it is needed." },
+    { "term": "Interconnector", "definition": "A cable linking one country's grid to another's so that electricity can be imported or exported." },
+    { "term": "Security of supply", "definition": "The ability of the system to keep supplying electricity when a power station or line fails." },
+    { "term": "Secondary source", "definition": "Information gathered and published by others, such as a report, a website or a textbook." },
+    { "term": "EirGrid", "definition": "The operator of the Irish transmission system." },
+    { "term": "ESB Networks", "definition": "The operator of the Irish distribution system." }
+  ],
+  "factCards": [
+    { "term": "Path of electricity from generator to home", "definition": "Generator, step-up transformer, high-voltage transmission lines, step-down transformers at sub-stations, distribution lines, local transformer, homes at 230 V." },
+    { "term": "Why the grid uses a.c.", "definition": "The voltage of a.c. can easily be changed by a transformer; a d.c. voltage cannot." },
+    { "term": "Formulas for transmission losses", "definition": "P_loss = I²R, P = VI, so I = P/V and P_loss = (P/V)²R." },
+    { "term": "Why electricity is transmitted at high voltage", "definition": "High voltage means a low current for the same power, so less energy is lost as heat in the cables (I²R)." },
+    { "term": "Effect of doubling the transmission voltage", "definition": "The current halves and the power loss falls to a quarter." },
+    { "term": "Two reasons not to use a very high voltage always", "definition": "Larger insulators, taller pylons and more clearance are needed, and it is more dangerous and more costly." },
+    { "term": "Method for a transmission loss problem", "definition": "Find I = P/V, then P_loss = I²R, then percentage lost = P_loss ÷ P × 100, then compare the two voltages." },
+    { "term": "Worked example: 100 MW along a 10 Ω line (sample data)", "definition": "At 100 kV the loss is 10 MW (10%). At 400 kV it is 0.63 MW (0.63%): four times the voltage gives a loss 16 times smaller." },
+    { "term": "Four ways of reducing transmission losses", "definition": "Raise the voltage, use cables of lower resistance, generate closer to where it is used, and use highly efficient transformers." },
+    { "term": "Advantages and disadvantages of fossil-fuel generation", "definition": "Controllable output, but it releases carbon dioxide and the fuel is finite and often imported." },
+    { "term": "Advantages and disadvantages of renewable generation", "definition": "No carbon dioxide released while generating and not used up, but output is intermittent, it needs a lot of land or sea, and building it has a cost and an environmental effect." },
+    { "term": "Ways of dealing with intermittency", "definition": "Backup generation, storage, flexible demand and interconnectors." },
+    { "term": "Pumped storage example in Ireland", "definition": "Turlough Hill in County Wicklow; water is pumped uphill when electricity is in surplus and released through turbines when needed." },
+    { "term": "Irish interconnectors", "definition": "The East West Interconnector (Ireland and Wales) and the Moyle Interconnector (Northern Ireland and Scotland)." },
+    { "term": "Irish hydroelectric example", "definition": "Ardnacrusha on the River Shannon." },
+    { "term": "Edison v Tesla: why a.c. won", "definition": "A.c. voltage can be changed with transformers, so it could be sent at high voltage with lower losses and then reduced for use at home." }
+  ],
+  "questions": [
+    {
+      "marks": 7,
+      "prompt": "Explain why electrical energy is transmitted at high voltage in the National Grid and reduced to 230 V before it enters a house. Name the device used.",
+      "model": "When a current I flows in a cable of resistance R, the power lost as heat is I²R. The power delivered is P = VI, so for a given power a higher transmission voltage means a smaller current, I = P/V. A small current means much less energy is lost as heat in the cables, because the loss depends on the square of the current. So the energy is transmitted at high voltage. The voltage is then reduced to 230 V before it enters a house, using a transformer (a step-down transformer). A transformer works because the grid uses a.c."
+    },
+    {
+      "marks": 8,
+      "prompt": "A power station delivers 50 MW through cables of total resistance 8.0 Ω. Calculate the power lost as heat if the power is transmitted at (a) 50 kV, (b) 200 kV. Comment on the difference.",
+      "model": "(a) I = P/V = 5.0 × 10⁷ ÷ 5.0 × 10⁴ = 1000 A. P_loss = I²R = 1000² × 8.0 = 8.0 × 10⁶ W = 8.0 MW, which is 16% of the power. (b) I = 5.0 × 10⁷ ÷ 2.0 × 10⁵ = 250 A. P_loss = 250² × 8.0 = 5.0 × 10⁵ W = 0.50 MW, which is 1.0% of the power. The voltage is four times larger, so the current is four times smaller and the loss is 16 times smaller."
+    },
+    {
+      "marks": 8,
+      "prompt": "Wind farms are a major renewable source of electricity in Ireland. Evaluate the issues that wind power raises for the electricity grid, and describe two ways of dealing with them.",
+      "model": "Wind farms release no carbon dioxide while generating and the wind is not used up. But the output depends on the wind speed, so it varies from nothing to a maximum. This is intermittency. Output can be too high when demand is low, or fall to near zero when demand is high, and the grid must keep supply equal to demand. Wind farms are also often on windy coasts, far from the cities, so new lines are needed. Two ways of dealing with this: storage, such as pumped storage, where water is pumped uphill when there is surplus electricity and released through turbines when it is needed, although not all the energy is returned; and interconnectors, cables to other grids so that electricity can be imported when wind is low and exported when there is a surplus. Backup generation, such as gas, or flexible demand are alternatives. Conclusion: wind power is valuable but needs storage, interconnection and backup, so a mix of sources is needed."
+    },
+    {
+      "marks": 6,
+      "prompt": "Describe the path of electrical energy from a power station to a house, naming the type of transformer used at each stage.",
+      "model": "The generator in the power station produces the electrical energy. A step-up transformer at the power station raises the voltage. High-voltage transmission lines on pylons carry the energy across the country. Step-down transformers at sub-stations reduce the voltage, and lower-voltage distribution lines carry it on. A local step-down transformer, on a pole or in a ground-mounted unit, reduces the voltage to 230 V for the house."
+    }
+  ]
+}

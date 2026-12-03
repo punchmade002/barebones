@@ -1,0 +1,369 @@
+{
+  "loId": "phy11-s2",
+  "chapterId": "phy11",
+  "subsection": "2. Heat pumps, efficiency, U-values and insulation",
+  "syllabusRef": "2.1 LA, 2.1.5, 2.1.6",
+  "notes": [
+    {
+      "h": "What a heat pump does",
+      "b": "Heat flows by itself from hot to cold, never the other way. A heat pump is a device that forces it the other way, which is how a fridge keeps its inside colder than your kitchen.",
+      "points": [
+        "Heat flows naturally from a hotter to a colder region. A heat pump is a device that transfers energy from a colder region to a warmer one, a means of transferring heat from a cold region to a warm region.",
+        "To do this it needs an energy input (work), usually electrical energy driving a compressor (a pump that squeezes a gas).",
+        "A heat pump is a closed system of pipes containing a circulating fluid called the refrigerant. It has four parts: an evaporator, a compressor, a condenser and an expansion valve (a narrow valve or restriction).",
+        "Energy balance: the heat delivered to the warm region equals the heat taken from the cold region plus the work done by the compressor, by conservation of energy. A heat pump does not create energy, it moves it."
+      ],
+      "tip": "Do not describe a heat pump as pumping heat 'up' like water uphill without saying work is needed. Heat flows from cold to hot only because work is done."
+    },
+    {
+      "h": "How the heat pump cycle works",
+      "b": "The refrigerant goes round the loop in a fixed order, absorbing heat where it evaporates and releasing it where it condenses. Each part changes the refrigerant's pressure, temperature or state to make that possible.",
+      "points": [
+        "1. Evaporator (in the cold region, such as inside a fridge or in outside air): the refrigerant, a low-pressure liquid at a low temperature, evaporates and absorbs latent heat (the energy needed to change state) from its surroundings, which cool.",
+        "2. Compressor: the gas is compressed. Work is done on it, so its pressure and temperature rise to a temperature above that of the warm region.",
+        "3. Condenser (in the warm region, such as the coils at the back of a fridge or a radiator in a room): the hot, high-pressure gas condenses to a liquid and releases its latent heat to the surroundings, which warm.",
+        "4. Expansion valve: the liquid is forced through a narrow valve, so its pressure and temperature fall. It returns to the evaporator and the cycle repeats.",
+        "The refrigerant absorbs and releases a large amount of energy at nearly constant temperature as it changes state, so a small mass can move a large amount of energy.",
+        "The energy absorbed in evaporating a mass m is Q = ml, where l is its specific latent heat of vaporisation. There is more on this in Latent heat and heat problems.",
+        "Diagram: a closed loop with arrows in the order evaporator, compressor, condenser, expansion valve, back to evaporator.",
+        "Label the cold region with 'heat absorbed' at the evaporator, the warm region with 'heat released' at the condenser, 'work in' at the compressor, the low-pressure and high-pressure sides, and the liquid and gas."
+      ],
+      "tip": "Do not swap the evaporator and the condenser. The fluid absorbs energy by evaporating at the evaporator and releases it by condensing at the condenser. The compressor does not create cold, and the fluid does not 'burn' or 'react'. Label your diagram, show a closed system and a circulating fluid."
+    },
+    {
+      "h": "The refrigerant, and where heat pumps are used",
+      "b": "Not every liquid would work in a heat pump. The refrigerant has to move a lot of energy and evaporate at low temperatures. Once those properties are clear, the everyday uses make sense.",
+      "points": [
+        "A good refrigerant has a high specific latent heat of vaporisation, so each kilogram moves a lot of energy. It also has a low boiling point, so it evaporates at the low temperatures inside a fridge or in cold outside air.",
+        "It also helps if the refrigerant is volatile (evaporates easily) with weak forces between its molecules, which is another way of saying it boils at a low temperature.",
+        "A refrigerator or freezer takes heat from the inside and releases it into the room, which is why the back of a fridge is warm. An air-conditioner is the same, with the room as the cold region.",
+        "A home heat pump takes heat from the outside air or the ground, even when it is cold, and delivers it indoors. Some units can run in reverse to heat or cool a building.",
+        "A fridge with its door left open does not cool a room. The heat released at the back is more than the heat taken from the inside, because it includes the compressor's work, so the room warms slightly.",
+        "Extension, not on the specification: the coefficient of performance of a heat pump used for heating is the heat delivered divided by the electrical energy used.",
+        "It can be greater than 1, because most of the delivered energy was taken from outside. This does not break energy conservation, and it is not a percentage efficiency."
+      ],
+      "tip": "For the properties of the fluid, give a high specific latent heat of vaporisation and a low boiling point. Do not name a refrigerant or give its latent heat from memory: use the value the question gives."
+    },
+    {
+      "h": "Heat pump calculations",
+      "b": "Heat pump questions combine two earlier formulas: Q = ml for the refrigerant evaporating, and Q = mcΔθ for the cooling of the air or water. All figures here are sample data.",
+      "points": [
+        "Sample data: the refrigerant has l = 2.0 × 10⁵ J kg⁻¹ (an invented value, not a real refrigerant) and absorbs 8000 J as it evaporates. Using m = Q/l, m = 8000 / 2.0 × 10⁵ = 0.040 kg.",
+        "The air in a fridge of volume 0.50 m³ has mass = density × volume = 1.23 × 0.50 = 0.615 kg (density of air 1.23 kg m⁻³).",
+        "Fall in air temperature = Q / (mc) = 8000 / (0.615 × 1005) = 8000 / 618 = 12.9 K, with c for air = 1005 J kg⁻¹ K⁻¹. The air cools by about 13 °C. Use the values a question gives.",
+        "Sample data: a fridge cools 1.5 kg of water from 28 °C to 6 °C in 600 s. The energy removed is Q = mcΔθ = 1.5 × 4180 × 22 = 1.379 × 10⁵ J, using c for water = 4180 J kg⁻¹ K⁻¹.",
+        "The rate of removal of heat is energy divided by time = 1.379 × 10⁵ / 600 = 230 W. This is the rate of heat removal, not the electrical power the fridge uses, unless the question says so.",
+        "Extension, sample data: a heat pump uses 1.0 kW of electrical power and delivers 3.0 kW of heat. Coefficient of performance = 3.0 / 1.0 = 3, and the other 2.0 kW is taken from outside."
+      ],
+      "tip": "A question may ask for the mass of refrigerant evaporated from the energy and its specific latent heat, then the fall in temperature of the air from its volume, density and specific heat capacity. Do the parts in order, because later parts reuse earlier answers."
+    },
+    {
+      "h": "Efficiency: useful output compared with input",
+      "b": "No machine turns all the energy it receives into the job you want. Efficiency measures what fraction of the input ends up as useful output, and the rest is waste.",
+      "points": [
+        "Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ is the input power (as printed in the specification). Equivalently, efficiency (%) = (useful energy out ÷ total energy in) × 100, over the same time.",
+        "Efficiency has no unit. It is a percentage, or a decimal between 0 and 1. For a machine or appliance it can never exceed 100%, because the energy out cannot exceed the energy in.",
+        "Energy is conserved: energy in = useful energy out + wasted energy. The wasted energy is usually released as heat (and sometimes sound) to the surroundings, where it is no longer useful. It is not destroyed.",
+        "So the input power = useful output power + wasted power.",
+        "Main sources of waste: friction in moving parts (heat and sound), the heating effect of a current in a resistor (I²R), heat lost through poor insulation, and air resistance.",
+        "For electrical devices, the input power of an appliance is P = VI. The heat lost in the coil of a motor or drill is I²R, which is waste, not useful output."
+      ],
+      "tip": "Use the useful output. In a drill the I²R heat is the waste, not the useful output, and in a kettle the useful energy is what heats the water. Efficiency is a ratio of useful to total, not 'how much energy is lost'."
+    },
+    {
+      "h": "Efficiency calculations and units",
+      "b": "Efficiency questions come in a few standard types. Convert to SI units first, then follow the formula step by step. All figures here are sample data.",
+      "points": [
+        "Units: power is in watts (W = J s⁻¹) and energy in joules (J).",
+        "1 kilowatt-hour (kWh) is the energy used by a 1 kW device in 1 hour: 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J. Convert kWh to joules, kW to W and minutes to seconds before calculating.",
+        "From power: a motor takes 600 W and delivers 450 W of useful output. Efficiency = 450 × 100 / 600 = 75%, and the wasted power = 600 − 450 = 150 W.",
+        "From energy (a kettle): a 2.0 kW kettle heats 1.0 kg of water from 20 °C to 100 °C in 200 s.",
+        "Useful energy = mcΔθ = 1.0 × 4180 × 80 = 3.344 × 10⁵ J, and energy supplied = Pt = 2000 × 200 = 4.0 × 10⁵ J.",
+        "Efficiency of the kettle = 3.344 × 10⁵ × 100 / 4.0 × 10⁵ = 83.6% ≈ 84%."
+      ],
+      "tip": "Convert kWh to J (× 3.6 × 10⁶), kW to W, minutes to seconds and cm to m before you calculate. Do the parts in order, because later parts reuse earlier answers."
+    },
+    {
+      "h": "Efficiency in solar panels, series stages and real life",
+      "b": "Three more kinds of efficiency question: a solar panel, two machines in series, and everyday devices.",
+      "points": [
+        "Solar panel: irradiance 800 W m⁻² and panel area 1.6 m² give a power falling on the panel of 800 × 1.6 = 1280 W. With efficiency 20%, useful output = 0.20 × 1280 = 256 W. Use the irradiance the question gives.",
+        "Two stages in series: a motor of efficiency 80% drives a pump of efficiency 90%. The overall efficiency is the product of the two as decimals: 0.80 × 0.90 = 0.72, so 72%.",
+        "Real-life contexts include a crane or lift (useful output = work done in lifting ÷ time), an electric kettle, a drill or motor, a solar panel, and an LED against a filament lamp."
+      ]
+    },
+    {
+      "h": "Improving efficiency",
+      "b": "Improving efficiency means cutting the waste, so the same useful output needs less input. Less energy used also means lower cost and, where fuel is burned, fewer carbon dioxide emissions.",
+      "points": [
+        "Lubricate moving parts, so there is less friction. Add insulation or a lid so less heat escapes, for example a lid, or a fire closer to the water, for a pit that heats water with hot stones.",
+        "Replace a filament lamp, which gives out most of its energy as heat, with an LED, which uses less power for the same light. Use a heat pump rather than direct electric heating. Switch devices off rather than leaving them on standby. Insulate a house.",
+        "For the same useful output, a higher efficiency needs less input: Pᵢ = P₀ × 100 / efficiency (%). The saving in power is Pᵢ(old) − Pᵢ(new), and the energy saved is that power × time, in joules or in kWh.",
+        "Sample data: a heater must deliver 2100 W of useful heat. At 70% efficiency it needs 2100 × 100 / 70 = 3000 W. At 90% it needs 2100 × 100 / 90 = 2333 W. The saving = 667 W ≈ 0.67 kW.",
+        "Sample data: replacing a 60 W filament lamp with a 9 W LED of the same light output saves 51 W.",
+        "In 5.0 h (18 000 s) that is 51 × 18 000 = 9.18 × 10⁵ J. In kWh: 0.051 kW × 5.0 h = 0.255 kWh, and 0.255 × 3.6 × 10⁶ = 9.18 × 10⁵ J.",
+        "Diagram: an energy flow diagram with an arrow for the input energy splitting into one arrow for the useful output and one for the wasted energy (as heat). Label each arrow, with arrow widths in proportion."
+      ],
+      "tip": "A short, specific suggestion is better than 'save energy': name the change (a lid, a lubricant, an LED) and say what waste it cuts."
+    },
+    {
+      "h": "U-value",
+      "b": "The U-value tells you how easily heat passes through a wall, roof, window or door. A low U-value means a good insulator.",
+      "points": [
+        "The specification's wording is: the U-value is the rate of transfer of heat through a material. Learn this wording and write it out in full.",
+        "Standard definition: the U-value (thermal transmittance) of a structure (a wall, roof, floor, window or door) is the rate of heat transfer through 1 m² of it for a temperature difference of 1 K between its two sides.",
+        "The unit of U-value is W m⁻² K⁻¹ (watts per square metre per kelvin).",
+        "A low U-value means a good insulator, with little heat lost per m² per kelvin. A high U-value means a poor insulator. Halving U halves the heat loss for the same area and temperature difference.",
+        "A U-value is a rate (power per area per kelvin), not an amount of heat. Do not confuse it with specific heat capacity, which is an energy per kg per kelvin.",
+        "U-values describe heat loss through a structure. They do not include air leakage and ventilation."
+      ],
+      "tip": "A low U-value is good insulation, so do not say a high U-value is better. A U-value is not a total energy and is not specific heat capacity."
+    },
+    {
+      "h": "Heat loss through a structure: P = UAΔθ",
+      "b": "The specification prints no U-value formula, but the unit gives you one. The units W m⁻² K⁻¹ tell you to multiply the U-value by the area and the temperature difference to get watts.",
+      "points": [
+        "Built from the unit: P = UAΔθ, where P is the rate of heat loss in W, U is the U-value in W m⁻² K⁻¹ and A is the area in m².",
+        "Δθ is the temperature difference between the inside and the outside in K (a difference in °C is the same number).",
+        "Check by units: (W m⁻² K⁻¹) × m² × K = W. The energy lost in a time t is E = UAΔθt, and the rate of heat loss per square metre is UΔθ.",
+        "Δθ is the difference between inside and outside. It is not the average of the two. Use the total area if the question says 'both doors' or 'all the windows'.",
+        "Heat loss grows with the area, with the temperature difference and with the U-value. Upgrading a structure saves power (U₁ − U₂)AΔθ and energy (U₁ − U₂)AΔθt."
+      ],
+      "tip": "The specification prints no formula, so build P = UAΔθ from the unit. Extension, not on the specification: for one uniform layer of thickness d and thermal conductivity k (unit W m⁻¹ K⁻¹), U = k/d, so a thicker layer or a lower conductivity gives a lower U-value."
+    },
+    {
+      "h": "Heat loss worked examples",
+      "b": "These worked examples apply P = UAΔθ to a wall, a window and a whole house. All figures are sample data.",
+      "points": [
+        "Sample data: a wall of area 25 m², inside 20 °C, outside 4 °C (Δθ = 16 K). Before: U = 1.5, so P = 1.5 × 25 × 16 = 600 W.",
+        "After: U = 0.30, so P = 0.30 × 25 × 16 = 120 W. The saving is 480 W.",
+        "Energy saved in one hour = 480 × 3600 = 1.728 × 10⁶ J ≈ 1.73 × 10⁶ J (= 0.48 kWh).",
+        "Sample data: U = 0.25 W m⁻² K⁻¹ and a temperature difference of 14 K give a heat loss per m² of 0.25 × 14 = 3.5 W (3.5 W m⁻²).",
+        "Sample data (not real window values): a window of area 2.0 m² with Δθ = 15 K. Single glazing, U = 4.8: P = 4.8 × 2.0 × 15 = 144 W.",
+        "Double glazing, U = 2.0: P = 2.0 × 2.0 × 15 = 60 W. The saving is 84 W.",
+        "Whole house: the total heat loss is the sum of UAΔθ over all the walls, roof, floor, windows and doors, plus the heat lost by air leakage and ventilation.",
+        "To keep the inside at a steady temperature the heating must supply power equal to the heat loss, for example 600 W for the wall above."
+      ]
+    },
+    {
+      "h": "Insulation: where a house loses heat and how to cut it",
+      "b": "Insulating a home is a research question: how does it change energy consumption, and how sustainable is it? The investigation uses secondary sources (reports, data and websites by others), not measurements by the student. First you need to know where the heat goes and what each measure targets.",
+      "points": [
+        "A house loses heat by conduction through walls, roof, floor, windows and doors. It also loses heat by convection and air leakage (draughts through gaps, and warm air rising and escaping through the roof) and by radiation, especially through windows.",
+        "Roof or attic insulation: a thick layer of mineral wool or similar fibre or foam in the attic floor. It traps air (a poor conductor) and stops warm air rising and escaping.",
+        "Wall insulation: a cavity wall has its cavity filled with insulating beads, foam or mineral wool, so the air cannot circulate and conduction is reduced. A solid wall is insulated with boards (for example polystyrene or mineral wool boards) fixed to the inside or outside.",
+        "Polystyrene insulates because it traps air in small pockets.",
+        "Single glazing has one pane. Double glazing has two panes with a sealed gap filled with air or argon, and triple glazing has three panes and two gaps.",
+        "More panes with narrow gaps lower the U-value because the gas in the gap is a poor conductor and a narrow gap limits convection.",
+        "A special coating on a window can reduce radiation, and draught-proofing strips around doors and windows reduce air leakage.",
+        "Other measures: floor insulation, reflective foil behind a radiator (reflects radiation back into the room), thick curtains and a lagged hot-water cylinder (one wrapped in insulation)."
+      ]
+    },
+    {
+      "h": "Insulation and sustainability: benefits, costs and the BER",
+      "b": "A good evaluation weighs the energy saved against the costs, including the energy used to make the insulation. Ireland rates the energy performance of homes on a scale that insulation can improve.",
+      "points": [
+        "The Building Energy Rating (BER) is a rating for a home from A (most efficient) to G (least efficient) that describes its energy performance. In Ireland it is administered by the Sustainable Energy Authority of Ireland (SEAI). Better insulation improves the rating.",
+        "SEAI runs grants for home energy upgrades. Ireland's Building Regulations include a part on the conservation of fuel and energy (Technical Guidance Document L) that sets standards for new buildings.",
+        "Benefits: less energy used for the same temperature, and lower bills. There are lower carbon dioxide emissions where the heating uses fossil fuels, and a warmer, drier home helps health by reducing damp and mould.",
+        "Insulation also reduces energy poverty (households unable to heat their home affordably), and heat pumps work best in well-insulated homes. These link to the three themes: sustainability (energy and emissions), health (warmth and damp) and technology (materials and heat pumps).",
+        "Embodied energy is the energy used to extract, manufacture, transport and install a material. Polystyrene is made from oil and mineral wool is made in furnaces. Sheep's wool and recycled paper are other insulating materials, with different embodied energies.",
+        "A good evaluation compares the energy saved over the life of the insulation with its embodied energy.",
+        "Limitations: the upfront cost and the payback time (payback = cost ÷ saving per year), and disruption. There is also the embodied energy and disposal of the materials, and the need for ventilation in a well-sealed home (fresh air, damp and health).",
+        "The rebound effect means some households use the saving to heat to a higher temperature, so less energy is saved than predicted. The saving measured in real homes is often less than predicted."
+      ],
+      "tip": "Give a judgement with evidence on both sides, including the embodied energy and the rebound effect. A one-line link to sustainability, health or technology can strengthen an answer."
+    },
+    {
+      "h": "Judging sources and reaching a conclusion",
+      "b": "Research on insulation relies on secondary sources, and sources vary in how far they can be trusted. The physics gives you a way to check what a source claims and to build a justified conclusion.",
+      "points": [
+        "Check who published the source and why: a government agency such as SEAI, a university, an independent group, or a manufacturer selling a product. Check the date, because regulations, prices and technologies change.",
+        "Check whether it gives measured data or a model prediction, and the sample size and the conditions. Check whether it gives units and defines terms (U-value against thermal resistance, kWh against MJ), and whether two or more independent sources agree.",
+        "Use the physics as evidence: estimate the saving from UAΔθ before and after, convert the power to energy per day or year, and compare with the cost in the source. A numerical estimate beats a general statement.",
+        "To reach a justified conclusion, state the evidence for (savings, health, emissions) and against (cost, embodied energy, ventilation, rebound). Weigh them with numbers where available.",
+        "Say which measure gives the biggest saving for the least cost or embodied energy, and state what you are unsure of.",
+        "The physics here (heat loss, U-values, insulation and efficiency) underlies a home-energy investigation. The year's brief is covered in the Physics in Practice notes."
+      ],
+      "tip": "A research answer without figures is fine, but a wrong figure is not. Do not quote a real U-value, BER threshold, grant, price or payback from memory."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Heat pump",
+      "definition": "A device that uses an energy input (work) to transfer energy from a colder region to a warmer one."
+    },
+    {
+      "term": "Refrigerant",
+      "definition": "The fluid that circulates round a heat pump, absorbing latent heat as it evaporates and releasing it as it condenses."
+    },
+    {
+      "term": "Evaporator",
+      "definition": "The part of a heat pump in the cold region where the refrigerant evaporates and absorbs heat from its surroundings."
+    },
+    {
+      "term": "Compressor",
+      "definition": "The part of a heat pump that compresses the gas, doing work on it so its pressure and temperature rise."
+    },
+    {
+      "term": "Condenser",
+      "definition": "The part of a heat pump in the warm region where the hot gas condenses and releases latent heat to the surroundings."
+    },
+    {
+      "term": "Expansion valve",
+      "definition": "A narrow valve through which the liquid refrigerant is forced, so its pressure and temperature fall before it returns to the evaporator."
+    },
+    {
+      "term": "Latent heat",
+      "definition": "The energy absorbed or released when a substance changes state at constant temperature."
+    },
+    {
+      "term": "Efficiency",
+      "definition": "The useful output power divided by the input power, as a percentage: efficiency (%) = P₀ × 100 / Pᵢ."
+    },
+    {
+      "term": "Useful output power (P₀)",
+      "definition": "The power a device delivers in the form wanted, measured in watts."
+    },
+    {
+      "term": "Input power (Pᵢ)",
+      "definition": "The total power supplied to a device, measured in watts."
+    },
+    {
+      "term": "Wasted energy",
+      "definition": "Energy not delivered as useful output, usually released as heat or sound to the surroundings, where it is no longer useful."
+    },
+    {
+      "term": "Kilowatt-hour (kWh)",
+      "definition": "The energy used by a 1 kW device in 1 hour, equal to 3.6 × 10⁶ J."
+    },
+    {
+      "term": "U-value",
+      "definition": "The rate of transfer of heat through a material: the heat transferred per second through 1 m² of a structure for a temperature difference of 1 K, in W m⁻² K⁻¹."
+    },
+    {
+      "term": "Insulator",
+      "definition": "A material with a low U-value that reduces heat loss, often because it traps air in small pockets."
+    },
+    {
+      "term": "Building Energy Rating (BER)",
+      "definition": "A rating from A (most efficient) to G (least efficient) of a home's energy performance, administered in Ireland by SEAI."
+    },
+    {
+      "term": "SEAI",
+      "definition": "The Sustainable Energy Authority of Ireland, which administers the BER and runs grants for home energy upgrades."
+    },
+    {
+      "term": "Embodied energy",
+      "definition": "The energy used to extract, manufacture, transport and install a material."
+    },
+    {
+      "term": "Payback time",
+      "definition": "The cost of an upgrade divided by the saving per year."
+    },
+    {
+      "term": "Rebound effect",
+      "definition": "When households use the saving from better insulation to heat to a higher temperature, so less energy is saved than predicted."
+    },
+    {
+      "term": "Secondary source",
+      "definition": "A report, data set or website produced by someone else, used as evidence instead of the student's own measurements."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Heat pump: the four parts in order",
+      "definition": "Evaporator, compressor, condenser, expansion valve, then back to the evaporator, in a closed system of pipes with a circulating refrigerant."
+    },
+    {
+      "term": "Heat pump: what happens at the evaporator and the condenser",
+      "definition": "Evaporator (cold region): the refrigerant evaporates and absorbs latent heat. Condenser (warm region): the hot gas condenses and releases latent heat."
+    },
+    {
+      "term": "Two properties of a good refrigerant",
+      "definition": "A high specific latent heat of vaporisation (so each kilogram moves a lot of energy) and a low boiling point (so it evaporates at low temperatures)."
+    },
+    {
+      "term": "Heat pump: energy balance",
+      "definition": "Heat delivered to the warm region = heat taken from the cold region + work done by the compressor. A heat pump moves energy, it does not create it."
+    },
+    {
+      "term": "Efficiency formula and symbols",
+      "definition": "Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ is the input power, both in W. Efficiency has no unit."
+    },
+    {
+      "term": "Input power from useful output and efficiency",
+      "definition": "Pᵢ = P₀ × 100 / efficiency (%). A higher efficiency needs less input for the same useful output."
+    },
+    {
+      "term": "Efficiency of two stages in series",
+      "definition": "Multiply the two efficiencies as decimals: 80% and 90% give 0.80 × 0.90 = 0.72, so 72%."
+    },
+    {
+      "term": "Kilowatt-hour in joules",
+      "definition": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J."
+    },
+    {
+      "term": "Sources of wasted energy",
+      "definition": "Friction in moving parts, the heating effect of a current in a resistor (I²R), heat lost through poor insulation, and air resistance."
+    },
+    {
+      "term": "Four ways to improve efficiency",
+      "definition": "Lubricate moving parts, add insulation or a lid, replace a filament lamp with an LED, and use a heat pump instead of direct electric heating."
+    },
+    {
+      "term": "U-value: unit and meaning",
+      "definition": "The rate of heat transfer through 1 m² of a structure per 1 K temperature difference, in W m⁻² K⁻¹. A low U-value means a good insulator."
+    },
+    {
+      "term": "Heat loss through a structure: formula and symbols",
+      "definition": "P = UAΔθ, where P is the power in W, U is the U-value in W m⁻² K⁻¹, A is the area in m² and Δθ is the inside-outside temperature difference in K. Energy in time t: E = UAΔθt."
+    },
+    {
+      "term": "Heat loss per square metre",
+      "definition": "UΔθ, in W m⁻². For U = 0.25 and Δθ = 14 K it is 0.25 × 14 = 3.5 W m⁻² (sample data)."
+    },
+    {
+      "term": "Where a house loses heat",
+      "definition": "Conduction through walls, roof, floor, windows and doors; convection and air leakage; and radiation, especially through windows."
+    },
+    {
+      "term": "Double glazing: why it lowers the U-value",
+      "definition": "Two panes with a sealed gap of air or argon: the gas is a poor conductor and the narrow gap limits convection."
+    },
+    {
+      "term": "Benefits of insulating a home",
+      "definition": "Less energy for the same temperature, lower bills, lower CO₂ emissions where fossil fuels are used, and a warmer, drier home that helps health."
+    },
+    {
+      "term": "Limitations of insulating a home",
+      "definition": "Upfront cost and payback time, disruption, embodied energy and disposal, the need for ventilation, and the rebound effect."
+    },
+    {
+      "term": "Judging a secondary source",
+      "definition": "Who published it and why, the date, measured data or model prediction, sample size and conditions, units and defined terms, and whether independent sources agree."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Describe, with a labelled diagram, how a heat pump in a fridge works. State two properties of the fluid used.",
+      "model": "Diagram: a closed loop of pipes with arrows going round in the order evaporator, compressor, condenser, expansion valve, and back to the evaporator. Label the evaporator inside the fridge (heat absorbed), the condenser at the back (heat released), work in at the compressor, the low-pressure and high-pressure sides, and the liquid and gas. A fluid (the refrigerant) circulates in the closed system. In the evaporator the low-pressure liquid evaporates and absorbs latent heat from the contents of the fridge, which cool. The compressor does work on the gas, so its pressure and temperature rise above the temperature of the room. In the condenser the hot gas condenses and releases its latent heat to the room, which is why the back of a fridge is warm. The liquid is forced through the expansion valve, so its pressure and temperature fall, and it returns to the evaporator. Work is needed to move heat from cold to warm. Two properties of the fluid: a high specific latent heat of vaporisation and a low boiling point."
+    },
+    {
+      "marks": 10,
+      "prompt": "A lift motor takes an input power of 2.5 kW and raises a load of 400 kg through 9.0 m in 20 s. (i) Calculate the useful output power. (ii) Calculate the efficiency. (iii) A new motor with an efficiency of 85% does the same job. Calculate its input power and the power saved. (iv) State one way the wasted energy is released.",
+      "model": "(i) Useful output power = work done ÷ time = mgh / t = 400 × 9.8 × 9.0 / 20 = 1764 W. (ii) Input power = 2.5 kW = 2500 W. Efficiency = P₀ × 100 / Pᵢ = 1764 × 100 / 2500 = 70.6%. (iii) New input power = 1764 × 100 / 85 = 2075 W ≈ 2.08 kW. Power saved = 2500 − 2075 = 425 W. (iv) The wasted energy is released as heat (and sound) to the surroundings, from friction in moving parts and the heating effect of the current in the coils."
+    },
+    {
+      "marks": 10,
+      "prompt": "Explain what is meant by U-value. A wall of area 30 m² has a U-value of 1.2 W m⁻² K⁻¹. The inside temperature is 21 °C and the outside temperature is 5 °C. (i) Calculate the rate of heat loss through the wall. (ii) After insulation the U-value is 0.25 W m⁻² K⁻¹. Calculate the energy saved in one hour.",
+      "model": "The U-value is the rate of transfer of heat through a material. More exactly, it is the rate of heat transfer through 1 m² of a structure for a temperature difference of 1 K between its two sides, with unit W m⁻² K⁻¹. (i) Δθ = 21 − 5 = 16 K. P = UAΔθ = 1.2 × 30 × 16 = 576 W. (ii) After insulation, P = 0.25 × 30 × 16 = 120 W. The power saved = 576 − 120 = 456 W. Energy saved in one hour = 456 × 3600 = 1.64 × 10⁶ J."
+    },
+    {
+      "marks": 12,
+      "prompt": "A student reads a manufacturer's leaflet that says fitting attic insulation will cut a home's heating bill by a large amount. Describe how the student should judge this source, name two sustainability benefits of attic insulation and two limitations, and say what further evidence would allow a justified conclusion.",
+      "model": "Judging the source: the leaflet is from a manufacturer selling a product, so it may be biased. The student should check who published it and why, its date, whether it gives measured data or a model prediction, the sample size and conditions, whether it defines terms and gives units, and whether independent sources, such as SEAI or a university, agree. Benefits: less energy is used to keep the same temperature, so there are lower bills and lower carbon dioxide emissions where fossil fuels are burned. A warmer, drier home also helps health. Limitations: the upfront cost and payback time, and the embodied energy of the insulation (for example mineral wool is made in furnaces). The rebound effect, where households heat to a higher temperature, also means less energy is saved than predicted. Further evidence: estimate the saving from UAΔθ before and after, convert it to energy per year, and compare with the cost in several independent sources. Weigh the evidence for (savings, health, emissions) against the evidence against (cost, embodied energy, ventilation, rebound) and say what is unsure."
+    }
+  ]
+}

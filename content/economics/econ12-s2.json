@@ -1,0 +1,236 @@
+{
+  "loId": "econ12-s2",
+  "chapterId": "econ12",
+  "subsection": "2. Fiscal policy and the business cycle",
+  "syllabusRef": "4.2.3, 4.2.4",
+  "notes": [
+    {
+      "h": "What fiscal policy is",
+      "b": "Fiscal policy is one of the two main tools a government has for steering the economy. It works through taxes and spending, which are the government's own decisions.",
+      "points": [
+        "Fiscal policy is the government's use of its decisions on taxation and spending (and so on borrowing) to influence the level of economic activity, to meet aims such as stable growth, high employment and stable prices.",
+        "The SEC's meaning is government actions that influence the timing, size and structure of revenue and expenditure.",
+        "It is decided by the government in the annual Budget and in the year. Monetary policy (interest rates and money supply) is decided by the central bank, the ECB for Ireland, and is not part of fiscal policy.",
+        "The instruments are government spending (current and capital), taxation (rates, bands, credits and reliefs) and transfer payments such as welfare. The net effect is the budget balance.",
+        "The aim is to stabilise the business cycle, that is, to smooth booms and recessions so that output grows at a steady pace and unemployment and inflation stay low.",
+        "Fiscal policy works through aggregate demand: a change in spending or taxes changes injections and leakages in the circular flow, and the multiplier magnifies the effect."
+      ],
+      "tip": "Fiscal policy is tax and spending decisions by government, and monetary policy is interest rates and the money supply, set by the ECB for Ireland. Do not mix them. Explaining monetary policy as a contrast is a good way to show the difference."
+    },
+    {
+      "h": "The three stances",
+      "b": "A stance describes which way the government is pushing demand. The three stances are defined by what happens to spending and taxes.",
+      "points": [
+        "Expansionary fiscal policy: the government raises its spending, cuts taxes, or both, to increase aggregate demand. It usually moves the budget towards deficit or reduces a surplus.",
+        "Contractionary fiscal policy: the government cuts spending, raises taxes, or both, to reduce aggregate demand. It usually moves the budget towards surplus or reduces a deficit.",
+        "Neutral fiscal policy: spending and taxes are set so that the budget has no net effect on demand. Spending equals tax revenue, a balanced budget, with no change in stance.",
+        "Reading the stance: spending above revenue (a deficit) is described as expansionary, a surplus as contractionary, and balance as neutral. The SEC accepts this reading from a chart of revenue and spending.",
+        "Summary: expansionary means G up and/or T down, AD up, a deficit, used in a recession. Contractionary means G down and/or T up, AD down, a surplus, used in a boom. Neutral means G = T, no change in AD, a balanced budget.",
+        "Expansionary instruments include more capital spending, more spending on services, higher welfare payments, cuts in income tax rates and a VAT reduction. Contractionary instruments include spending cuts, higher tax rates, cuts in welfare and higher excise duties."
+      ],
+      "tip": "Expansionary means more demand, not more expensive. Contractionary does not mean a recession, it means a policy that reduces demand. Do not describe a deficit as neutral. A deficit year is read as expansionary, and the SEC accepts this reading."
+    },
+    {
+      "h": "Using fiscal policy against a recession",
+      "b": "In a recession demand is weak and jobs are being lost. Fiscal policy can step in because the government can spend or cut taxes when private spending is falling.",
+      "points": [
+        "In a recession output falls, unemployment rises and demand is weak. The government uses expansionary policy: more spending, especially on capital projects that create jobs, and tax cuts to raise disposable income.",
+        "How it works: more spending is an injection, and tax cuts raise disposable income and consumption. The multiplier raises national income by more than the initial change, so output and employment rise and unemployment falls.",
+        "Sample data: the government raises spending by €2bn and the multiplier is 1.43, so national income rises by about 2 × 1.43 = €2.86bn.",
+        "The cost is that the budget deficit and the national debt rise, because borrowing is needed.",
+        "Example from the SEC: in 2020 spending on health, education and unemployment benefit rose in response to the pandemic and the budget was in deficit, which is an expansionary stance."
+      ]
+    },
+    {
+      "h": "Using fiscal policy against a boom, and pro-cyclical policy",
+      "b": "In a boom the problem is the opposite: too much demand. Policy should lean against the cycle, but governments often do the reverse.",
+      "points": [
+        "In a boom demand is strong, employment is high and prices rise (demand-pull inflation), so the economy may overheat. The government uses contractionary policy: cut spending growth, raise taxes, or use the surplus.",
+        "How it works: higher taxes and lower spending lower disposable income and demand, reducing pressure on prices. A surplus can also be saved for a downturn.",
+        "The ideal pattern is counter-cyclical policy: deficits in recessions and surpluses in booms, so that the budget averages out over the cycle.",
+        "Pro-cyclical policy is the opposite and makes the cycle worse. It means boosting spending or cutting taxes in a boom, and cutting spending or raising taxes in a recession.",
+        "Ireland's experience: spending and tax cuts grew in the boom years on revenue from property-related taxes. Then austerity cuts and tax rises in the recession, which the SEC calls pro-cyclical, deepened the downturn."
+      ],
+      "tip": "Pro-cyclical is not the same as expansionary. Austerity in a recession is contractionary and pro-cyclical."
+    },
+    {
+      "h": "Automatic stabilisers and discretionary policy",
+      "b": "Some stabilising happens without anyone deciding anything. It is built into the tax and welfare system, and it is different from the deliberate changes announced in a Budget.",
+      "points": [
+        "Automatic stabilisers are features of the tax and welfare system that move the budget towards deficit in a recession and towards surplus in a boom, without any new decision. The main ones are progressive income tax and unemployment benefit.",
+        "In a recession tax receipts fall as incomes fall and welfare payments rise, so the budget moves to deficit and supports demand. In a boom tax receipts rise and welfare spending falls, so the budget moves towards surplus and slows demand.",
+        "Discretionary fiscal policy is deliberate changes in tax rates and spending, announced by the government in the Budget or in a supplementary Budget.",
+        "Automatic stabilisers act quickly with no decision lag but are not large enough to remove a deep recession. Discretionary policy can be larger but needs decisions and time.",
+        "The SEC's description of a good tax system includes that it should have a stabilising influence: slowing the rise of activity in a boom and cushioning its fall in a recession."
+      ],
+      "tip": "Automatic stabilisers need no decision, but discretionary policy does. A tax cut announced in the Budget is discretionary."
+    },
+    {
+      "h": "Limitations of fiscal policy: timing and information",
+      "b": "Fiscal policy looks powerful on paper. These limits explain why it often arrives late, is the wrong size or depends on forecasts that turn out to be wrong.",
+      "points": [
+        "Time lags: it takes time to recognise the problem, decide, pass the Budget and spend the money, and then for the multiplier to work. The policy may arrive when the cycle has turned and then be pro-cyclical.",
+        "Imperfect information: forecasts of output and revenue are uncertain, so the government may judge wrongly the size or timing of the cycle. Revenue forecasts are especially uncertain when they depend on a few firms.",
+        "Expectations and confidence: if people expect taxes to rise to repay the debt, they may save a tax cut rather than spend it.",
+        "Capacity constraints: if the economy is near full employment, extra spending raises prices more than output. Construction and labour shortages also limit what extra capital spending can achieve, and housing shortages cannot be fixed quickly by spending alone.",
+        "Reliance on windfall revenue: surpluses based on corporation tax from a few firms may be temporary, so a tax cut or spending increase based on them may be hard to reverse."
+      ],
+      "tip": "A policy is limited by time lags in both directions, so do not list only one."
+    },
+    {
+      "h": "Limitations of fiscal policy: an open economy with debt",
+      "b": "Ireland is small, open and in the euro, which brings extra limits. A discussion answer should give the limitation, explain why it weakens the policy and add an Irish reason.",
+      "points": [
+        "Leakages in a small open economy: much of the extra income is spent on imports or saved, so the multiplier is small and part of the effect goes abroad to other economies.",
+        "Exposure to world demand: Irish output depends heavily on exports and foreign investment, which the government's budget does not control.",
+        "Crowding out: borrowing to finance a deficit may raise interest rates and reduce private investment. The ECB's policy rate does not move with Irish borrowing, but Irish bond yields can rise with the debt.",
+        "Debt and borrowing costs: a high national debt means high interest payments and less room to borrow in a recession, and markets may charge more to lend.",
+        "Political pressures: governments find it easy to cut taxes and raise spending in good times and hard to do the reverse. Pressure from voters, public-sector workers and interest groups leads to pro-cyclical policy.",
+        "EU fiscal rules limit the size of deficits and debt. There is more on this in Fiscal policy in the EU and the eurozone."
+      ],
+      "tip": "Fiscal discipline and the EU's Stability and Growth rules limit flexibility, and this counts as a valid limit. Finish a discussion with an Irish reason such as a small open economy, euro membership or corporation tax reliance."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Fiscal policy",
+      "definition": "The government's use of taxation and spending decisions to influence the level of economic activity."
+    },
+    {
+      "term": "Monetary policy",
+      "definition": "Policy on interest rates and the money supply, set by the central bank (the ECB for Ireland)."
+    },
+    {
+      "term": "Expansionary fiscal policy",
+      "definition": "Higher government spending, lower taxes or both, to raise aggregate demand."
+    },
+    {
+      "term": "Contractionary fiscal policy",
+      "definition": "Lower government spending, higher taxes or both, to reduce aggregate demand."
+    },
+    {
+      "term": "Neutral fiscal policy",
+      "definition": "Spending equal to tax revenue, so the budget has no net effect on demand."
+    },
+    {
+      "term": "Fiscal stance",
+      "definition": "The direction in which the budget pushes aggregate demand, judged by whether it is in deficit, surplus or balance."
+    },
+    {
+      "term": "Counter-cyclical policy",
+      "definition": "Policy that leans against the cycle: deficits in recessions and surpluses in booms."
+    },
+    {
+      "term": "Pro-cyclical policy",
+      "definition": "Policy that adds to the cycle, such as austerity in a recession."
+    },
+    {
+      "term": "Automatic stabiliser",
+      "definition": "A feature of the tax and welfare system that moves the budget towards deficit in a recession and surplus in a boom without a new decision."
+    },
+    {
+      "term": "Discretionary fiscal policy",
+      "definition": "Deliberate changes in tax rates and spending announced by the government."
+    },
+    {
+      "term": "Aggregate demand",
+      "definition": "Total spending in the economy."
+    },
+    {
+      "term": "Time lag",
+      "definition": "The delay between a problem arising and a policy taking full effect."
+    },
+    {
+      "term": "Crowding out",
+      "definition": "When government borrowing raises interest rates and reduces private investment."
+    },
+    {
+      "term": "Overheating",
+      "definition": "When strong demand in a boom pushes prices up."
+    },
+    {
+      "term": "Windfall revenue",
+      "definition": "Unexpected extra revenue, such as corporation tax from a few firms, which may be temporary."
+    },
+    {
+      "term": "Austerity",
+      "definition": "Cuts in spending and rises in taxes, which are contractionary and pro-cyclical in a recession."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Expansionary versus contractionary fiscal policy",
+      "definition": "Expansionary: G up and/or T down, aggregate demand up, towards deficit, used in a recession. Contractionary: G down and/or T up, aggregate demand down, towards surplus, used in a boom."
+    },
+    {
+      "term": "What makes fiscal policy neutral?",
+      "definition": "G = T, a balanced budget, no change in aggregate demand."
+    },
+    {
+      "term": "How the SEC reads the stance from a chart",
+      "definition": "Spending above revenue is expansionary, a surplus is contractionary, balance is neutral."
+    },
+    {
+      "term": "How expansionary policy works in a recession",
+      "definition": "More spending is an injection and tax cuts raise consumption. The multiplier raises national income by more than the change, so output and jobs rise."
+    },
+    {
+      "term": "Cost of expansionary policy",
+      "definition": "The deficit and national debt rise because borrowing is needed."
+    },
+    {
+      "term": "Sample: spending up €2bn, multiplier 1.43",
+      "definition": "National income rises by about 2 × 1.43 = €2.86bn (sample data)."
+    },
+    {
+      "term": "Pro-cyclical policy in Ireland",
+      "definition": "Spending and tax cuts grew in the boom on property-related revenue, then austerity in the recession deepened it."
+    },
+    {
+      "term": "Two main automatic stabilisers",
+      "definition": "Progressive income tax and unemployment benefit."
+    },
+    {
+      "term": "Automatic versus discretionary",
+      "definition": "Automatic stabilisers act without a decision. Discretionary changes are announced in the Budget."
+    },
+    {
+      "term": "Four limitations of fiscal policy",
+      "definition": "Time lags, imperfect information, leakages in a small open economy, and crowding out."
+    },
+    {
+      "term": "Why is Ireland's fiscal policy limited by being small and open?",
+      "definition": "Much extra income goes on imports or saving, so the multiplier is small and output depends on exports and FDI."
+    },
+    {
+      "term": "Why does windfall revenue limit policy?",
+      "definition": "Surpluses from a few firms' corporation tax may be temporary, so tax cuts or spending based on them are hard to reverse."
+    },
+    {
+      "term": "Why is capacity a limit near full employment?",
+      "definition": "Extra spending raises prices more than output, and shortages of labour and construction capacity limit what spending can achieve."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Distinguish between expansionary and contractionary fiscal policy. Give one example of each.",
+      "model": "Expansionary fiscal policy is when the government raises spending, cuts taxes or both, to increase aggregate demand, and it usually moves the budget towards deficit. An example is a cut in income tax rates. Contractionary fiscal policy is when the government cuts spending, raises taxes or both, to reduce aggregate demand, and it usually moves the budget towards surplus. An example is higher excise duties."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain how the government could use fiscal policy to reduce the effects of a recession.",
+      "model": "In a recession output falls, unemployment rises and demand is weak, so the government uses expansionary policy. It raises spending, especially on capital projects that create jobs, and cuts taxes to raise disposable income. More spending is an injection and tax cuts raise consumption, and the multiplier raises national income by more than the initial change, so output and employment rise and unemployment falls. The cost is that the deficit and national debt rise because borrowing is needed. A limit is time lags: the policy may arrive when the cycle has turned, and in a small open economy much of the extra income leaks into imports."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain what is meant by automatic stabilisers and give one example.",
+      "model": "Automatic stabilisers are features of the tax and welfare system that move the budget towards deficit in a recession and towards surplus in a boom, without any new decision. An example is unemployment benefit: in a recession welfare payments rise and tax receipts fall as incomes fall, so the budget moves to deficit and supports demand. In a boom tax receipts rise and welfare spending falls, so the budget moves towards surplus and slows demand. They act quickly with no decision lag, but they are not large enough to remove a deep recession."
+    },
+    {
+      "marks": 10,
+      "prompt": "Discuss two limitations of fiscal policy in stabilising the Irish economy.",
+      "model": "First, leakages in a small open economy. Much of any extra income is spent on imports or saved, so the multiplier is small and part of the effect goes abroad. Irish output also depends on exports and foreign investment, which the budget does not control. Second, time lags. It takes time to recognise the problem, pass the Budget and spend the money, and for the multiplier to work, so the policy may arrive when the cycle has turned and be pro-cyclical. Irish revenue forecasts are also uncertain because they depend on a few multinational firms. Overall fiscal policy helps but is limited, and the limits are greater for a small, open, euro-area economy."
+    }
+  ]
+}

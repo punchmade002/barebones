@@ -1,0 +1,303 @@
+TARGET phy7-s1: 1. Stretching, compressing and Hooke's law
+[phy7-s1.0.b] A force can change the shape or size of an object. Springs are the standard example because their change in length is easy to see and measure.
+[phy7-s1.0.0] To stretch an object, forces pull on its ends. To compress it, forces push on its ends. A stretched object is said to have an extension, and a compressed one a compression.
+[phy7-s1.0.1] The natural length is the length of a spring (or other object) when no stretching or compressing force acts on it. It is the reference every measurement starts from.
+[phy7-s1.0.2] The extension (or compression) s is the change in length, in metres. For a stretch, s = (new length) − (natural length). For a compression, s = (natural length) − (new length).
+[phy7-s1.0.3] Always subtract: s is a change in length, not the whole length. A spring of natural length 0.250 m stretched to 0.310 m has s = 0.060 m, not 0.310 m.
+[phy7-s1.0.4] Everyday objects that stretch or compress include the spring in a newton balance (its scale is read from the stretch), a pen spring, car suspension springs, a trampoline, a mattress and a bungee cord.
+[phy7-s1.1.b] When the stretching force is removed, some objects go back to their original shape and some do not. The difference decides whether a spring can be used again and again.
+[phy7-s1.1.0] An elastic object returns to its original shape and size when the force is removed, for example a steel spring or a rubber band within its limit.
+[phy7-s1.1.1] A plastic change stays after the force is removed, for example modelling clay, or a spring pulled so far that it stays longer.
+[phy7-s1.1.2] A stretched or compressed object pulls or pushes back on whatever is deforming it, towards its natural length. This is the restoring force.
+[phy7-s1.1.3] A spring hung with a mass is stretched until the upward pull of the spring equals the weight of the mass, and then the mass hangs at rest. This is why mg = ks is used in problems.
+[phy7-s1.2.b] Hooke's law links the force on a spring to how far the spring stretches or compresses. It is the simplest rule for how elastic objects behave.
+[phy7-s1.2.0] Hooke's law: the restoring force exerted by an elastic object is directly proportional to its displacement (its extension or compression) from its natural length, as long as the limit of proportionality is not exceeded.
+[phy7-s1.2.1] An equivalent statement is that the extension is directly proportional to the applied force. Doubling the force doubles the extension, and the same holds for compression of a coil spring.
+[phy7-s1.2.2] In symbols, F = −ks. F is the restoring force the object exerts, s is the displacement from the natural length and k is the spring constant.
+[phy7-s1.2.3] The minus sign is about direction: the force opposes the displacement. A stretched spring pulls back and a compressed spring pushes back out.
+[phy7-s1.2.4] In calculations use the size, F = ks, and state the direction in words, for example directed towards the natural length. Do not use the minus sign to give a negative size.
+[phy7-s1.3.b] The constant in Hooke's law tells you how stiff a particular spring is. Two springs of the same length can have very different values.
+[phy7-s1.3.0] The spring constant k (also called the force constant or elastic constant) is k = F/s. It is the force needed per metre of extension.
+[phy7-s1.3.1] Its unit is the newton per metre, N m⁻¹. It is not N and not m. A value in N cm⁻¹ must be converted, because 1 N cm⁻¹ = 100 N m⁻¹.
+[phy7-s1.3.2] A large k means a stiff spring, which needs a big force for each metre of stretch. A small k means an easily stretched spring.
+[phy7-s1.3.3] The value of k depends on the spring itself (its material and shape), not on how far it is stretched, so it stays the same for any extension below the limit.
+[phy7-s1.3.4] Worked example (sample data): a force of 8.0 N extends a spring by 0.020 m. k = F/s = 8.0/0.020 = 400 N m⁻¹.
+[phy7-s1.4.b] Plotting force against extension shows at a glance whether an object obeys Hooke's law and where the law stops working.
+[phy7-s1.4.0] Plot force F in N on the vertical axis and extension s in m on the horizontal axis. For a spring obeying Hooke's law the graph is a straight line through the origin, and its gradient is k.
+[phy7-s1.4.1] A graph of extension against force has gradient 1/k. A graph of force against length is also a straight line, but it does not pass through the origin, because force is proportional to the extension, not the length.
+[phy7-s1.4.2] The limit of proportionality is the point beyond which the line bends. After it, F is no longer proportional to s and Hooke's law no longer applies.
+[phy7-s1.4.3] The elastic limit is the point beyond which the object does not return to its original length when the force is removed, because it has been permanently deformed. For a metal spring the two limits are close together.
+[phy7-s1.4.4] A graph that curves does not disprove Hooke's law. It shows the limit of proportionality has been passed, so the law applies only to the part below it.
+[phy7-s1.4.5] Not all stretchable objects obey Hooke's law. A rubber band gives a curved force–extension graph, so its extension is not proportional to the force.
+[phy7-s1.4.6] Diagram: force–extension graph, F (N) vertical, s (m) horizontal. Straight line from the origin labelled Hooke's law region, gradient = k. Line bending away at a point labelled limit of proportionality. Second, curved line labelled rubber band.
+[phy7-s1.5.b] This investigation tests whether the extension of a spring is directly proportional to the force applied. A clear aim and a fair test are the first things to describe.
+[phy7-s1.5.0] Aim: to investigate how the extension (or compression) of a spring depends on the force applied, and so to verify Hooke's law and find the spring constant k. The question tested is whether extension is directly proportional to force.
+[phy7-s1.5.1] The independent variable (the one you change) is the force F, which is the weight of the masses hung on the spring, F = mg.
+[phy7-s1.5.2] The dependent variable (the one you measure) is the extension s.
+[phy7-s1.5.3] Control variables (kept the same): the same spring, the same ruler and zero position, the same starting point for the length, and the same temperature, because heating a spring could change its stiffness.
+[phy7-s1.6.b] The set-up hangs a spring from a clamp and measures its length with a vertical ruler as masses are added.
+[phy7-s1.6.0] Apparatus: a retort stand with boss and clamp, fixed to the bench with a G-clamp so it cannot topple; a steel coil spring; a mass hanger; slotted masses (for example 50 g each); and a metre stick or 30 cm ruler with a millimetre scale, held vertically beside the spring.
+[phy7-s1.6.1] Also use a small marker, such as a pin or a strip of card, fixed to the bottom of the spring as a pointer; a set square to read straight across; and a box or cushion on the bench below to catch falling masses.
+[phy7-s1.6.2] Slotted masses of 50 g are a typical choice, not a requirement. Any set that gives about six increments in the straight region works.
+[phy7-s1.6.3] Safety: wear safety glasses, because a spring or mass can fly off or snap back. Keep feet away from under the masses and handle the masses carefully.
+[phy7-s1.6.4] Do not overload the spring. Stop at the largest load recommended for it, so the spring is not permanently stretched.
+[phy7-s1.6.5] Diagram: stand and clamp holding the spring at the top; mass hanger with masses at the bottom; vertical ruler beside the spring; pointer on the bottom coil level with the scale; box beneath. Label each item and mark the length L from the clamp to the pointer.
+[phy7-s1.7.b] The method adds one mass at a time and records the length each time. Reading the ruler carefully at each step is what makes the results reliable.
+[phy7-s1.7.0] 1. Hang the spring from the clamp with the hanger attached and read the ruler at the pointer. This reading is L₀. The hanger's own weight takes the slack out of the coils, so L₀ is the starting reading and only differences in length matter.
+[phy7-s1.7.1] 2. Add a 50 g mass and wait for the spring to stop oscillating. Read the ruler at the pointer with your eye level with the pointer, and record the length L.
+[phy7-s1.7.2] 3. Add 50 g at a time, up to about six masses (about 0.3 kg), recording L each time.
+[phy7-s1.7.3] 4. Remove the masses one at a time and read L again each time. This checks that the spring returns to the same reading, which shows it is elastic, and gives two readings to average.
+[phy7-s1.7.4] 5. Calculate F = mg for the added masses (g = 9.8 m s⁻²) and s = L − L₀ for each.
+[phy7-s1.7.5] 6. Plot F against s, draw the line of best fit and find its gradient.
+[phy7-s1.7.6] 7. Optional: with a spare spring or the teacher's permission, keep adding masses until the graph begins to curve, to find the limit of proportionality.
+[phy7-s1.8.b] Compression is investigated in the same way, but the spring stands upright and the masses push it down.
+[phy7-s1.8.0] Stand an open-coil compression spring upright on the bench with a light flat platform, such as a card or lid, on top. Measure its natural height with a ruler.
+[phy7-s1.8.1] Add one mass at a time to the platform and measure the compressed height each time. The compression s = natural height − compressed height, and F = mg.
+[phy7-s1.8.2] Plot F against s exactly as for stretching. A spring made to be stretched, with its coils touching, cannot be compressed, so choose an open-coil spring.
+[phy7-s1.9.b] The results table and graph turn the readings into a spring constant, and the shape of the graph is the evidence for or against Hooke's law.
+[phy7-s1.9.0] Table columns: mass m (kg); force F = mg (N); length L (m); extension s = L − L₀ (m); F/s (N m⁻¹). Convert grams to kilograms and centimetres or millimetres to metres before calculating.
+[phy7-s1.9.1] Sample data for a steel spring with L₀ = 0.100 m: masses 0.050 to 0.250 kg give F = 0.49, 0.98, 1.47, 1.96, 2.45 N, and L = 0.110 to 0.150 m gives s = 0.010, 0.020, 0.030, 0.040, 0.050 m. F/s = 49.0 N m⁻¹ in every row.
+[phy7-s1.9.2] Gradient of the F–s graph = (2.45 − 0.49)/(0.050 − 0.010) = 1.96/0.040 = 49 N m⁻¹, so k = 49 N m⁻¹.
+[phy7-s1.9.3] A straight line through the origin shows F ∝ s, so the spring obeys Hooke's law over the range tested. F/s is nearly constant and close to the gradient.
+[phy7-s1.9.4] A line that is straight but misses the origin points to a zero error, for example in the ruler or the starting reading, not a failure of Hooke's law. A line that bends shows the limit of proportionality has been passed.
+[phy7-s1.9.5] Conclusion: within the range tested the extension was directly proportional to the applied force, so the spring obeys Hooke's law. The spring constant is 49 N m⁻¹. Mention the range and, if seen, the limit of proportionality.
+[phy7-s1.9.6] Other objects: repeat with a rubber band or an elastic cord and plot the same graph. Its graph is curved, so it does not obey Hooke's law, unlike the straight line for the spring.
+[phy7-s1.9.7] Diagram: graph of F (N) vertical against s (m) horizontal. Mark the points, the line of best fit through the origin and a gradient triangle with its rise and run labelled.
+[phy7-s1.10.b] Every measurement has some uncertainty. Good practice reduces it, and you should be able to name each precaution and say why it helps.
+[phy7-s1.10.0] Parallax (reading from the wrong angle) gives a false reading. Read the pointer straight across at eye level, using a set square or a mirror strip behind the scale.
+[phy7-s1.10.1] A reading uncertainty of about ±0.5 mm on a millimetre scale is a larger percentage of a small extension. Use extensions of several centimetres to make this percentage small.
+[phy7-s1.10.2] Wait for the spring to stop oscillating before you read, because a moving pointer cannot be read accurately.
+[phy7-s1.10.3] Check the slotted masses on a balance, because the stated values may be off.
+[phy7-s1.10.4] Do not exceed the limit, or the spring is permanently stretched and later readings are wrong.
+[phy7-s1.10.5] Repeat and average the loading and unloading readings, which reduces random error. Plot a best-fit line rather than joining the points.
+[phy7-s1.10.6] A systematic error, such as a wrongly marked ruler, moves the whole line. A random error scatters the points about it.
+[phy7-s1.11.b] Secondary data are data collected by someone else, such as a textbook, an online data set or another group. You analyse them in the same way as your own readings, and you also judge how good they are.
+[phy7-s1.11.0] 1. Check the units and convert them to SI. 2. Work out F (if masses are given) and s. 3. Calculate F/s for each row. 4. Plot F against s and draw the line of best fit. 5. Find the gradient k.
+[phy7-s1.11.1] Then note the range of forces and whether any point lies off the line, as an outlier or a point past the limit. State the conclusion and its limits.
+[phy7-s1.11.2] To judge the data, look at the number of readings, whether the spring was loaded and unloaded, the size of the smallest division of the instrument compared with the extension, whether the range included the limit, and where the data came from.
+[phy7-s1.11.3] To test a claim such as the spring obeys Hooke's law up to 3.4 N, compare each F/s with the k from the straight part of the graph and work out the percentage difference.
+[phy7-s1.11.4] A difference larger than the agreed tolerance marks the limit of proportionality, so a claim that holds for all points below it is supported and a claim beyond it is not. State any assumption, for example that the spring was within its elastic limit.
+[phy7-s1.11.5] Sample data, same spring as above: 0.350 kg gives F = 3.43 N, s = 0.072 m, F/s = 47.6 N m⁻¹, which is 2.8% below 49. With a 3% tolerance (chosen for this example) that point is just inside it.
+[phy7-s1.11.6] 0.400 kg gives F = 3.92 N, s = 0.088 m, F/s = 44.5 N m⁻¹, which is 9.1% below 49 and outside the tolerance. So the limit of proportionality lies between about 3.4 N and 3.9 N.
+[phy7-s1.12.b] Every problem in this topic uses F = ks, sometimes with F = mg. A fixed method keeps the units and the extension right.
+[phy7-s1.12.0] 1. Write the data in SI units. 2. Find the extension s = (new length) − (natural length). 3. The force is F = ks.
+[phy7-s1.12.1] 4. If a mass hangs at rest from the spring, the force is its weight, so mg = ks. 5. Give the answer with units and, for a force, a direction.
+[phy7-s1.12.2] Do not give a force in kg: a mass of 0.300 kg weighs 0.300 × 9.8 = 2.94 N. Use g = 9.8 m s⁻².
+[phy7-s1.12.3] The force the spring exerts and the force applied to the spring are equal in size and opposite in direction, and the problems use that size.
+[phy7-s1.12.4] Find k from one force and extension, k = F/s. Sample data: natural length 0.250 m and a 0.300 kg mass hanging at rest at 0.310 m. s = 0.060 m, F = 0.300 × 9.8 = 2.94 N, k = 2.94/0.060 = 49 N m⁻¹.
+[phy7-s1.12.5] Find the extension or new length from s = F/k. Same spring with a 0.500 kg mass: F = 4.90 N, s = 4.90/49 = 0.100 m, so the length is 0.250 + 0.100 = 0.350 m. For a compression, subtract s instead.
+[phy7-s1.12.6] Find the force from F = ks. Sample data: a compression spring with k = 2.0 × 10³ N m⁻¹ compressed by 3.0 cm, so s = 0.030 m. F = 2.0 × 10³ × 0.030 = 60 N, pushing back out.
+[phy7-s1.13.b] Some problems compare two loads, find an unknown mass or read k from a graph. Each is the same law used in a slightly different way.
+[phy7-s1.13.0] Two loads on the same spring: F₁/s₁ = F₂/s₂, both equal to k, so s₂ = s₁ × F₂/F₁. This works only if both loads are below the limit.
+[phy7-s1.13.1] Sample data: 8.0 N extends a spring by 0.020 m. A force of 20 N gives s = 0.020 × (20/8.0) = 0.050 m, as long as 20 N is within the limit.
+[phy7-s1.13.2] Find an unknown mass from the stretch it causes: m = ks/g. Sample data: k = 120 N m⁻¹ and s = 0.040 m give m = 120 × 0.040/9.8 = 0.49 kg (to 2 s.f.).
+[phy7-s1.13.3] Read k from the gradient of a force–extension graph. Sample data: a straight line through (0, 0) and (0.080 m, 6.0 N) gives k = 6.0/0.080 = 75 N m⁻¹. For a force of 4.5 N, s = 4.5/75 = 0.060 m.
+[phy7-s1.13.4] Watch the axes of a graph, because the extension may be in cm or mm, and the gradient must be converted to N m⁻¹.
+[phy7-s1.13.5] A newton balance has an evenly spaced scale because extension is proportional to force. The same spring cannot be used beyond its limit, because the reading would be wrong and the spring damaged.
+
+CANDIDATES phy4-s1: 1. Newton's laws and types of force
+[phy4-s1.0.b] To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.
+[phy4-s1.0.0] A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.
+[phy4-s1.0.1] Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.
+[phy4-s1.0.2] The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².
+[phy4-s1.0.3] Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons.
+[phy4-s1.0.4] Diagram: a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow for the weight.
+[phy4-s1.1.b] Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.
+[phy4-s1.1.0] Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).
+[phy4-s1.1.1] Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.
+[phy4-s1.1.2] Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.
+[phy4-s1.1.3] Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.
+[phy4-s1.1.4] Worked example: a 5 kg book has weight W = mg = 5 × 9.8 = 49 N, downwards. If it rests on a horizontal table with nothing else pressing on it, the table pushes up on it with a normal reaction R = 49 N.
+[phy4-s1.2.b] A real object is spread out in space, which makes its motion hard to describe. The centre of mass lets you treat the whole object as if it were a single point.
+[phy4-s1.2.0] The centre of mass of an object is the point at which the whole mass of the object can be taken to act (be concentrated) when its motion, or the effect of its weight, is being considered.
+[phy4-s1.2.1] For a regular object of uniform density the centre of mass is at its geometric centre. A uniform metre stick has its centre of mass at the 50 cm mark.
+[phy4-s1.2.2] The centre of mass need not lie inside the object. A ring has its centre of mass at its centre, which is empty space.
+[phy4-s1.2.3] For an irregular object, suspend it from one point and hang a plumb line (a string with a weight on the end) from the same point. Mark where the line falls, repeat from a second point, and the two lines cross at the centre of mass.
+[phy4-s1.2.4] The idea is useful because an object can be treated as a particle at its centre of mass. Its motion under forces is then modelled as the motion of a single point, and its weight is drawn as one arrow from that point.
+[phy4-s1.3.b] The first law answers a basic question: what does it take to keep something moving? The surprising answer is that it takes nothing at all, only a force is needed to change the motion.
+[phy4-s1.3.0] Statement: an object remains at rest, or moves with constant velocity (constant speed in a straight line), unless acted on by a resultant (net) force.
+[phy4-s1.3.1] A resultant force is needed to change velocity (speed or direction), not to keep an object moving. If the resultant force is zero the velocity does not change, so the acceleration is zero.
+[phy4-s1.3.2] Passengers lurch forwards when a car brakes suddenly because inertia keeps them moving at the old velocity, until the seat belts act on them. A coin on a card stays put when the card is flicked away for the same reason.
+[phy4-s1.3.3] A book slid along a table stops only because friction acts on it. Without that force it would carry on at constant velocity.
+[phy4-s1.3.4] A spacecraft far from any planet or star, with its engines off, keeps moving at constant velocity because (almost) no force acts on it.
+[phy4-s1.3.5] When the resultant force on an object is zero it is in equilibrium. It is then either at rest or moving with constant velocity, and in both cases a = 0.
+[phy4-s1.3.6] Common wrong idea: 'a moving object must have a force in the direction of motion.' Constant velocity needs zero resultant force. If a driving force acts, a friction or resistance force of equal size acts the opposite way.
+[phy4-s1.4.b] The second law says what happens when there is a resultant force: the motion changes. Newton stated it in terms of momentum, the quantity that combines mass and velocity.
+[phy4-s1.4.0] Momentum p = mv is the product of mass and velocity. It is a vector in kg m s⁻¹, pointing in the direction of the velocity.
+[phy4-s1.4.1] Statement: the rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force. In symbols, F ∝ (mv − mu)/t, where u is the initial velocity, v the final velocity and t the time.
+[phy4-s1.4.2] In the specification's notation, for constant mass the law is F_net = ma, where F_net is the resultant (net) force on the object, m its mass and a its acceleration.
+[phy4-s1.4.3] At constant mass, acceleration is proportional to the resultant force (a ∝ F). Double the force and you double the acceleration.
+[phy4-s1.4.4] For a constant resultant force, acceleration is inversely proportional to mass (a ∝ 1/m). The same push gives a lighter object a larger acceleration because it has less inertia.
+[phy4-s1.4.5] The acceleration is in the same direction as the resultant force. Since a = F_net/m, a zero resultant force gives zero acceleration, so the first law is a special case of the second.
+[phy4-s1.4.6] F = ma uses the resultant force, not any one force. It is the vector sum of all the forces on the object.
+[phy4-s1.5.b] F = ma is not a separate law. It follows from Newton's momentum statement once the mass is constant, and exams ask you to show the steps.
+[phy4-s1.5.0] 1. Start from the statement: F ∝ (mv − mu)/t.
+[phy4-s1.5.1] 2. Replace the proportionality sign with a constant k: F = k m(v − u)/t, where k is a constant.
+[phy4-s1.5.2] 3. The change of velocity per unit time is the acceleration, (v − u)/t = a, so F = k m a.
+[phy4-s1.5.3] 4. The newton is defined as the force that gives 1 kg an acceleration of 1 m s⁻². Putting F = 1 N, m = 1 kg and a = 1 m s⁻² into F = kma gives k = 1.
+[phy4-s1.5.4] 5. Therefore F = ma. This is why F = ma is called a special case of Newton's second law: it is the form that holds when the mass is constant.
+[phy4-s1.6.b] The same change of velocity can be produced by a large force acting briefly or a small force acting for longer. This is why so many safety devices work by stretching out the time.
+[phy4-s1.6.0] For a given change of velocity, a force acting for a longer time is smaller. A longer time means a smaller acceleration, a = (v − u)/t, and so a smaller force by F = ma.
+[phy4-s1.6.1] A cricketer draws her hands back while catching a fast ball. This lengthens the stopping time, so the acceleration of the ball, and the force on her hands, is smaller.
+[phy4-s1.6.2] The same idea explains crumple zones in cars, air bags, and landing with bent knees.
+[phy4-s1.7.b] Forces never act alone. Whenever one object pushes or pulls another, the second object pushes or pulls back, and this pairing explains how rockets, walkers and swimmers move.
+[phy4-s1.7.0] Statement: when object A exerts a force on object B, object B exerts an equal and opposite force on object A. Often given as 'to every action there is an equal and opposite reaction'.
+[phy4-s1.7.1] The two forces in a pair are equal in magnitude, opposite in direction, of the same type (both gravitational, or both contact), and act at the same time. They act on different objects, so they never cancel each other.
+[phy4-s1.7.2] A rocket pushes hot exhaust gas downwards (backwards), so the gas pushes the rocket upwards (forwards) with an equal and opposite force. The rocket accelerates when this force exceeds its weight, and it does not need air to push against.
+[phy4-s1.7.3] Walking: a foot pushes backwards on the ground (by friction), and the ground pushes forwards on the foot. Swimming: the swimmer pushes the water backwards and the water pushes the swimmer forwards.
+[phy4-s1.7.4] A book rests on a table. The pair for 'Earth pulls the book down (weight)' is 'the book pulls the Earth up'. The pair for 'the table pushes up on the book (normal reaction)' is 'the book pushes down on the table'.
+[phy4-s1.7.5] The weight and the normal reaction on the book are not a third-law pair. They act on the same object and are different types of force. They are equal and opposite because the resultant on the book is zero.
+[phy4-s1.7.6] Equal forces do not mean equal accelerations. The two objects have different masses, so by F = ma the lighter one accelerates more. A person stepping off a boat pushes the boat back as the boat pushes the person forwards, and the lighter object moves more.
+[phy4-s1.7.7] The third law is also the starting point for conservation of momentum, because the equal and opposite forces in a collision act for the same time.
+[phy4-s1.8.b] Newton's laws are not just facts about falling apples. They are a mathematical model: a set of rules that predict motion from forces, valid when certain assumptions hold.
+[phy4-s1.8.0] The model predicts the motion of an object from the forces on it. It assumes the object can be treated as a particle at its centre of mass, with constant mass, moving at speeds far below the speed of light.
+[phy4-s1.8.1] The laws have been confirmed by experiment and observation. They model systems as different as the planets of the solar system and helium atoms moving in a container.
+[phy4-s1.8.2] The model breaks down for objects moving close to the speed of light, and for objects at the subatomic scale, where quantum mechanics is the more appropriate model.
+[phy4-s1.9.b] Two forces act on almost every everyday object: gravity pulling it down and the surface it rests on pushing back.
+[phy4-s1.9.0] The gravitational force is the attraction between objects because of their masses. Near the Earth's surface it acts on an object as its weight, W = mg, directed downwards and acting at the centre of mass.
+[phy4-s1.9.1] The normal reaction (normal contact force), R, is the force a surface exerts on an object pressing on it. It acts perpendicular ('normal') to the surface, away from the surface.
+[phy4-s1.9.2] The normal reaction is a push, never a pull. Its size adjusts to what the situation needs.
+[phy4-s1.9.3] For an object at rest on a horizontal surface with no other vertical forces, R = mg. It is not always equal to the weight, for example if someone pulls upwards on the object, so work it out from the forces and F_net = ma.
+[phy4-s1.10.b] Friction is the force that stops things sliding. It is useful when you want grip and a nuisance when you want smooth motion.
+[phy4-s1.10.0] Friction, F_f, is the force between two surfaces in contact that opposes their relative motion, or the tendency to move. It acts along (parallel to) the surfaces.
+[phy4-s1.10.1] It arises from the roughness of the surfaces, so it is larger for rougher surfaces. It produces heat and wear.
+[phy4-s1.10.2] Friction is useful for walking, braking, gripping a rope and tyre grip on a road. It is a nuisance because of wear, wasted energy and the heating of moving parts.
+[phy4-s1.10.3] It can be reduced by lubrication (oil), air cushions (as on an air track), smooth surfaces, and wheels or ball bearings.
+[phy4-s1.10.4] Friction on an object at rest does not exceed what is needed to stop it sliding. If you push gently on a heavy box that does not move, the friction equals your push. Only when the push exceeds the maximum friction does the box start to move.
+[phy4-s1.10.5] Friction acts opposite to the relative motion (or tendency to move), not always opposite to the direction the object travels. The friction on a foot in walking points forwards.
+[phy4-s1.11.b] Objects moving through air or water are slowed by the fluid. Unlike friction between solids, this force grows with speed, which leads to a steady maximum speed for a falling object.
+[phy4-s1.11.0] A resistant force (fluid resistance: air resistance or drag) is the force opposing the motion of an object through a fluid (air or a liquid). It acts opposite to the velocity, and it increases as the speed increases.
+[phy4-s1.11.1] For a falling object, weight acts downwards and stays constant. Air resistance acts upwards and grows with speed.
+[phy4-s1.11.2] The resultant force, and so the acceleration, decreases as the object speeds up, because the air resistance gets closer to the weight.
+[phy4-s1.11.3] When the air resistance equals the weight, the resultant force is zero, the acceleration is zero, and the object falls at constant velocity. This is the terminal velocity.
+[phy4-s1.11.4] A parachute increases the air resistance, so the terminal velocity is smaller.
+[phy4-s1.12.b] A rope, string or cable can pull but not push. The pull it transmits is called tension.
+[phy4-s1.12.0] Tension, T, is the pulling force transmitted along a string, rope, cable or rod when it is stretched. It acts along the string, pulling on whatever is attached to its ends.
+[phy4-s1.12.1] For a light string passing over a smooth pulley the tension is the same throughout.
+[phy4-s1.12.2] An example is the tension in a lift cable, which pulls the lift upwards.
+[phy4-s1.13.b] A fluid pushes up on objects placed in it. This upward force explains why boats float and why things feel lighter in water.
+[phy4-s1.13.0] Buoyancy (upthrust), U, is the upward force a fluid exerts on an object that is partly or wholly in it.
+[phy4-s1.13.1] It arises because the pressure in a fluid increases with depth. The push up on the bottom of the object is therefore greater than the push down on its top.
+[phy4-s1.13.2] Archimedes' principle: the upthrust equals the weight of the fluid displaced by the object. So U = ρ_fluid × V × g, where V is the volume of fluid displaced (the submerged volume).
+[phy4-s1.13.3] An object floats at rest when U equals its weight. It sinks if its weight is greater than the greatest upthrust it can have, which is when it is fully submerged.
+[phy4-s1.13.4] An object floats when its average density is less than the fluid's.
+[phy4-s1.13.5] Worked example (sample data): a block of volume 2.0 × 10⁻³ m³ fully under water of density 1000 kg m⁻³ has U = 1000 × 2.0 × 10⁻³ × 9.8 = 19.6 N upwards.
+[phy4-s1.14.b] Every situation in this topic uses some of the same few forces. This summary gives each one's symbol, direction, source and a typical example.
+[phy4-s1.14.0] Weight, W: acts down, exerted by the Earth. Example: a book.
+[phy4-s1.14.1] Normal reaction, R: acts perpendicular to the surface, exerted by the surface. Example: a table.
+[phy4-s1.14.2] Friction, F_f: acts along the surface, opposite to the motion. Example: a sliding box.
+[phy4-s1.14.3] Air resistance: acts opposite to the velocity, exerted by the air. Example: a falling parachutist.
+[phy4-s1.14.4] Tension, T: acts along the string, exerted by the string. Example: a lift cable.
+[phy4-s1.14.5] Upthrust, U: acts up, exerted by a fluid. Example: a floating boat.
+[phy4-s1.14.6] All these everyday forces result from a small number of fundamental interactions, gravitational and electromagnetic. Contact forces such as the normal reaction, friction and tension arise from electromagnetic forces between particles in the surfaces.
+[phy4-s1.15.b] Real objects usually have several forces acting at once. What matters for motion is their combined effect, called the resultant.
+[phy4-s1.15.0] The resultant (net) force is the single force that has the same effect as all the forces on the object together. It is the vector sum of all the forces.
+[phy4-s1.15.1] For forces on the same line, choose one direction as positive. Add forces in that direction and subtract forces in the opposite direction. The sign of the answer gives the direction.
+[phy4-s1.15.2] If the sum is zero the forces are balanced and the object is in equilibrium (first law). If not, the object accelerates in the direction of the resultant (second law).
+[phy4-s1.15.3] Worked example (sample data): a crate is pushed right with 40 N and friction on it is 15 N to the left. Taking right as positive, F_net = 40 − 15 = +25 N, so 25 N to the right.
+[phy4-s1.15.4] For a 10 kg crate in the same example, a = 25 ÷ 10 = 2.5 m s⁻² to the right.
+[phy4-s1.16.b] A second worked example and the case of forces at right angles show the same idea with different directions.
+[phy4-s1.16.0] Worked example (sample data): a body of mass 9 kg has forces of 6 N and 3 N acting to the left and 5 N to the right. With left positive, F_net = 6 + 3 − 5 = 4 N to the left.
+[phy4-s1.16.1] In the same example, a = 4 ÷ 9 = 0.44 m s⁻² to the left.
+[phy4-s1.16.2] For two forces at right angles, the resultant has magnitude √(F₁² + F₂²) (Pythagoras), at an angle θ to F₁ where tan θ = F₂/F₁.
+[phy4-s1.16.3] Worked example (sample data): forces of 3 N and 4 N at right angles give F_net = √(3² + 4²) = 5 N, at an angle θ to the 4 N force with tan θ = 3/4, so θ = 36.9°.
+[phy4-s1.17.b] A free-body diagram is the standard way to show every force on one object, so you don't miss one when you work out the resultant.
+[phy4-s1.17.0] A free-body diagram shows one object only, drawn as a box or dot, with an arrow for every force acting on it. Don't include forces it exerts on others.
+[phy4-s1.17.1] Each arrow starts on the object and points the way the force acts, with its length roughly proportional to the size of the force. Label each with its name and its value if known. Don't draw the velocity or the acceleration as a force.
+[phy4-s1.17.2] Steps to model a situation: (1) pick the object; (2) list every force on it and its direction; (3) draw the free-body diagram; (4) choose a positive direction; (5) find the resultant; (6) use F_net = ma.
+[phy4-s1.17.3] A free-body diagram never includes both members of a third-law pair, because those forces act on different objects. Forces on a stationary object are balanced and in equilibrium, but the forces in each interaction are on different objects.
+[phy4-s1.17.4] Diagram: five free-body diagrams. (a) Book at rest on a table: weight down, normal reaction up, equal. (b) Box pulled along a rough floor: weight, normal reaction, pull, friction.
+[phy4-s1.17.5] Diagram, continued: (c) Lift being lifted: tension up, weight down. (d) Parachutist: weight down, air resistance up. (e) Floating boat: weight down, upthrust up.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.

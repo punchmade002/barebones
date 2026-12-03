@@ -1,0 +1,378 @@
+{
+  "loId": "phy20-s1",
+  "chapterId": "phy20",
+  "subsection": "1. Doping, the diode and non-ohmic conductors",
+  "syllabusRef": "3.3 LA, 3.3.3, 3.3.5",
+  "notes": [
+    {
+      "h": "Conductors, insulators and semiconductors",
+      "b": "Materials differ in how easily current flows through them, and that depends on how many charges are free to move. Semiconductors sit between the two extremes, which is what makes them so useful in electronics.",
+      "points": [
+        "A conductor, such as a metal, has many free charge carriers (charges that can move and carry current) and a low resistivity, so current flows easily. An insulator has almost no free carriers and a very high resistivity, so almost no current flows.",
+        "A semiconductor is a material whose resistivity lies between those of a good conductor and a good insulator.",
+        "Silicon and germanium are semiconductors, and silicon is the most widely used. Each atom has four electrons in its outer shell and shares one with each of four neighbours, forming a regular crystal.",
+        "In a pure semiconductor at low temperature, nearly all the outer electrons are held in these shared bonds. There are very few free carriers, so it conducts poorly."
+      ],
+      "tip": "When asked what a semiconductor is, say that its resistivity lies between that of a conductor and that of an insulator."
+    },
+    {
+      "h": "Electrons and holes: how a semiconductor conducts",
+      "b": "A pure semiconductor can conduct a little when something gives its bound electrons enough energy to escape. Each escape leaves a gap behind, and the gap matters as much as the electron.",
+      "points": [
+        "Heat or light can give a bound electron enough energy to break free from its bond. It leaves behind a gap called a hole. Each freed electron makes one electron–hole pair.",
+        "A hole behaves as a positive charge carrier: a neighbouring bound electron can move into the gap, so the gap moves the opposite way. A hole is not a particle; it is the place where an electron is missing.",
+        "So the charge carriers in a semiconductor are electrons (negative) and holes (positive). In a metal they are electrons only.",
+        "The resistivity of a semiconductor decreases as its temperature rises, because more electron–hole pairs form and more carriers are available. This is the opposite of a metal, whose resistance rises with temperature.",
+        "A pure semiconductor conducts only through the pairs made by heat or light. Adding impurities, called doping, raises its conductivity far more. Older papers call these two cases pure (intrinsic) and doped (extrinsic), so you may meet those words."
+      ],
+      "tip": "Name both carriers: electrons and holes. Remember that metals and semiconductors go opposite ways as they warm: a metal's resistance rises, a semiconductor's falls."
+    },
+    {
+      "h": "Doping and the two types of semiconductor",
+      "b": "Pure silicon conducts poorly, so makers add a tiny amount of a different element to it. This deliberate contamination is called doping, and the element chosen decides which carrier does most of the conducting.",
+      "points": [
+        "Doping is adding a very small amount of a different element (an impurity) to a pure semiconductor crystal to increase its conductivity, which means decreasing its resistivity.",
+        "n-type: dope with an element that has five outer electrons, such as phosphorus or arsenic. Four of its electrons bond with neighbouring silicon atoms; the fifth is only loosely held, so it is free to move.",
+        "In n-type material the extra free electrons are the majority carriers (the more numerous kind). The few holes made by heat are the minority carriers.",
+        "p-type: dope with an element that has three outer electrons, such as boron, aluminium or gallium. It makes only three bonds, which leaves one bond with a missing electron: a hole.",
+        "In p-type material the extra holes are the majority carriers, and the few electrons made by heat are the minority carriers.",
+        "Both types are electrically neutral overall, because a doped atom has equal numbers of protons and electrons. The n stands for negative carriers (electrons) and the p for positive carriers (holes); it does not mean the material is charged.",
+        "Diagram: a silicon crystal as a grid of atoms with bonds drawn as pairs of dots. Draw one version with a phosphorus atom and a spare free electron (n-type), and one with a boron atom and an empty bond marked as a hole (p-type)."
+      ],
+      "tip": "Name one dopant for each type: phosphorus (P) for n-type and boron (B) for p-type. Say that doped material is neutral, not charged."
+    },
+    {
+      "h": "The p-n junction and the depletion layer",
+      "b": "A diode is built from p-type and n-type material joined together. Where they meet, a thin layer forms with almost no free carriers, and this layer decides how the diode behaves.",
+      "points": [
+        "A p-n junction is where a piece of p-type and a piece of n-type semiconductor meet in one crystal. It is the basic structure of a diode.",
+        "When they are joined, free electrons from the n side diffuse (spread from where there are many to where there are few) across the junction into the p side and combine with holes. Holes from the p side diffuse across and combine with electrons.",
+        "Electrons leaving the n side leave fixed positive atoms behind (the dopant atoms that lost their spare electron). On the p side the filled holes leave fixed negative atoms. So near the junction the n side is positively charged and the p side negatively charged; everything further away is neutral.",
+        "The depletion layer is the thin region either side of the junction that has been emptied of free charge carriers, because electrons and holes have combined. It is a poor conductor (high resistance), so it acts as an insulating region between the p and n sides.",
+        "The charged layers set up an electric field across the junction that opposes any further diffusion. The layer stops growing when the field balances the diffusion. This field means a minimum voltage, the junction voltage, is needed to push carriers across.",
+        "The depletion layer forms by diffusion and recombination, not by an applied voltage, so it exists with no battery connected.",
+        "Diagram: a p-n junction, p region on the left and n on the right. Shade the depletion layer, put minus signs on its p side and plus signs on its n side, label the rest neutral, and show the field direction.",
+        "Diagram: the structure of a diode, p-type joined to n-type. Label the connection to the p side the anode and the connection to the n side the cathode."
+      ],
+      "tip": "In the labelled diagram, put the minus signs on the p side of the layer and the plus signs on the n side. Say that the layer forms as electrons and holes move across and combine, with no voltage applied."
+    },
+    {
+      "h": "The diode in forward and reverse bias",
+      "b": "A diode is useful because it behaves differently depending on which way round it is connected. Bias is just the word for how the supply is connected across it.",
+      "points": [
+        "A diode is a component that conducts well in one direction and hardly at all in the other. Its circuit symbol is a triangle with a bar at its tip. The triangle points the way conventional current flows in forward bias.",
+        "The anode is the p side (the triangle) and the cathode is the n side (the bar).",
+        "Forward bias: the anode is connected to the positive terminal of the supply and the cathode to the negative. The applied voltage opposes the field across the junction, so the depletion layer becomes narrower and carriers are pushed towards the junction.",
+        "Below the junction voltage the current is almost zero. Once the applied voltage reaches the junction voltage, the depletion layer is effectively removed and carriers cross the junction freely, so the current rises very steeply for a small further rise in voltage.",
+        "For silicon the junction voltage is typically about 0.6 to 0.7 V; for germanium it is about 0.3 V. In a question or data set, use the junction voltage the data show, which may be a little different.",
+        "Reverse bias: the anode is connected to the negative terminal and the cathode to the positive. The applied voltage adds to the field across the junction, so the depletion layer becomes wider and practically no current flows. A tiny leakage current (microamperes or less) comes from the few minority carriers.",
+        "So a diode allows current in one direction only and blocks it in the other. One use is to protect a circuit against a supply connected the wrong way round."
+      ],
+      "tip": "Forward bias is p to positive and n to negative. To remember it, current flows the way the triangle in the symbol points. A diode does not conduct until the junction voltage is reached."
+    },
+    {
+      "h": "The diode I–V graph and why a diode is not ohmic",
+      "b": "A graph of current against voltage shows a diode's behaviour at a glance. Its shape also shows that a diode does not obey Ohm's law, and it explains why a diode needs a resistor in series.",
+      "points": [
+        "Forward bias: the graph is flat near zero until the junction voltage, then curves upward ever more steeply. Mark the junction voltage on the voltage axis.",
+        "Reverse bias: almost no current flows, so the graph stays flat along the voltage axis.",
+        "A diode does not obey Ohm's law, because its graph is not a straight line through the origin. Its resistance, V/I, is very large below the junction voltage and falls sharply above it.",
+        "A protective resistor is put in series with a diode because above the junction voltage the diode's own resistance is tiny. A small rise in supply voltage would send a very large current that overheats and destroys the diode, and the resistor limits that current.",
+        "Choose the resistor from R = (supply voltage − junction voltage) ÷ the largest safe current.",
+        "If the diode is connected the wrong way round in such a circuit (reverse bias), the current is almost zero: the diode blocks it.",
+        "Diagram: current I (mA) on the vertical axis against voltage V (V) on the horizontal axis. Forward: flat until the junction voltage, marked on the V axis, then a curve rising steeply. Reverse: a flat line along the V axis at almost zero current."
+      ],
+      "tip": "If asked whether Ohm's law is obeyed, answer no and give the reason: the graph is not a straight line through the origin. If asked why a resistor is in series, say it limits the current."
+    },
+    {
+      "h": "Worked calculations: diode resistance and the protective resistor",
+      "b": "Two calculations come from the diode: finding its resistance at a point on the graph, and choosing the protective resistor. Each uses a formula you already know, applied step by step.",
+      "points": [
+        "Resistance at a point is R = V/I using that point's own values, with the current converted from mA to A first. It is not the gradient of the graph.",
+        "Sample data, forward-biased silicon diode, V (V) against I (mA): 0 → 0, 0.2 → 0, 0.4 → 0.1, 0.5 → 0.5, 0.6 → 3, 0.65 → 11, 0.70 → 38.",
+        "At 0.5 V: R = V/I = 0.5 ÷ 0.0005 = 1000 Ω. At 0.6 V: R = 0.6 ÷ 0.003 = 200 Ω.",
+        "At 0.70 V: R = 0.70 ÷ 0.038 = 18 Ω (to 2 significant figures).",
+        "The resistance falls from 1000 Ω to 18 Ω, so it is not constant and the diode is not ohmic. The current starts to rise steeply at about 0.5 to 0.6 V, which is the junction voltage estimate for these data.",
+        "Reverse bias, sample data: 0 to −5 V gives a current below 1 µA.",
+        "Protective resistor, sample data: supply 6.0 V, diode voltage about 0.7 V when conducting, largest safe current 20 mA.",
+        "R = (6.0 − 0.7) ÷ 0.020 = 5.3 ÷ 0.020 = 265 Ω."
+      ],
+      "tip": "Convert mA to A before dividing, and give a unit with each answer. Use the resistance values you calculated as your evidence that the resistance changes."
+    },
+    {
+      "h": "Investigation: current and voltage for a diode (circuit and method)",
+      "b": "This experiment asks how the current through a diode depends on the voltage across it, in forward and in reverse bias, and whether Ohm's law is obeyed. You change the voltage in steps and measure both quantities.",
+      "points": [
+        "Apparatus: a d.c. supply (variable, or a fixed supply with a variable resistor to change the voltage across the diode), a silicon diode, a protective resistor in series with it, a milliammeter, a voltmeter, a switch and connecting leads. A microammeter is needed for reverse bias.",
+        "1. Forward bias: connect the supply, switch, protective resistor, diode and milliammeter in series, with the diode's anode on the positive side. Connect the voltmeter across the diode only.",
+        "2. Start at 0 V and raise the voltage in small steps (for example 0.1 V), recording V and I at each step.",
+        "3. Take smaller steps as the current begins to rise, because the graph is steepest there. Never let the current exceed the diode's maximum rating, which is given with the diode.",
+        "Reverse bias: reverse the diode, replace the milliammeter with a microammeter, and remove the protective resistor, because the current is tiny and needs no limiting. Raise the voltage in steps of a volt or so up to a safe value, recording V and I.",
+        "Move the voltmeter across the diode and the microammeter together. The reverse current is only microamperes, so a voltmeter across the diode alone would add its own small current to the ammeter's reading. Across both, the ammeter reads only the diode's current.",
+        "Diagram (forward bias): supply, switch, protective resistor and diode in series with the anode on the positive side, a milliammeter in series, and a voltmeter across the diode only. Label each component.",
+        "Diagram (reverse bias): the same circuit with the diode reversed, a microammeter in place of the milliammeter, no protective resistor, and the voltmeter across the diode and the microammeter together."
+      ],
+      "tip": "Draw the voltmeter in parallel and the ammeter in series. For reverse bias, give all three changes: a microammeter, the voltmeter across the diode and microammeter, and the protective resistor removed."
+    },
+    {
+      "h": "Investigation: diode graph, conclusion and precautions",
+      "b": "Once the readings are in, you plot them, read off the junction voltage and decide whether Ohm's law is obeyed. Good precautions and an honest account of errors finish the write-up.",
+      "points": [
+        "Plot I (vertical) against V (horizontal): a smooth curve for forward bias, and near-zero current for reverse bias.",
+        "Read the junction voltage from the point where the curve leaves the axis and begins to rise steeply. This is an estimate, so say how you found it.",
+        "Calculate V/I at two points to show that the resistance is not constant.",
+        "Conclusion: the curve is not a straight line through the origin, so the diode does not obey Ohm's law. Current is almost zero until the junction voltage and rises steeply after it; in reverse bias it is almost zero.",
+        "Precautions: do not exceed the maximum current; check the diode's direction before switching on; read meters straight on to avoid parallax error; take extra points where the graph is steep.",
+        "Errors: a meter zero error is systematic (it shifts every reading the same way). The limited resolution of a meter at small currents is random. At high current the diode warms and its readings drift, so keep readings brief or let them settle."
+      ],
+      "tip": "State how you found the junction voltage from the graph, and quote two V/I values as evidence that Ohm's law is not obeyed."
+    },
+    {
+      "h": "Non-ohmic conductors and the filament bulb",
+      "b": "Ohm's law holds for some conductors only. The filament bulb and the diode are the two non-ohmic conductors named on the specification, and they break the law in different ways.",
+      "points": [
+        "An ohmic conductor obeys Ohm's law: at constant temperature the current is directly proportional to the voltage, so its I–V graph is a straight line through the origin and V/I is constant.",
+        "A non-ohmic conductor does not obey Ohm's law. Its I–V graph is not a straight line through the origin, so V/I, its resistance, changes.",
+        "A filament bulb contains a thin coil of tungsten wire that the current heats white-hot. As the voltage rises, the current rises less and less steeply, so the graph curves towards the voltage axis.",
+        "Reversing the supply gives the same shape the other way, so the graph is symmetrical about the origin. A bulb works equally well in either direction.",
+        "Resistance at any point is V/I using that point's own values. It is not the gradient of the I–V graph. For the bulb, the resistance at higher voltage is bigger than at lower voltage.",
+        "At low voltage the filament is nearly cold and the graph is nearly straight, so the bulb is nearly ohmic there.",
+        "The bulb's graph is a curve through the origin that flattens, because its resistance rises with current. The diode's graph has almost no current at first and then rises steeply, because its resistance falls with voltage.",
+        "The thermistor and the LDR are also non-ohmic. There is more on these in Transistors and semiconductors in the real world."
+      ],
+      "tip": "The resistance of a non-ohmic component is V/I at a point, not the gradient of the graph. Quote the point's own V and I."
+    },
+    {
+      "h": "Why a filament's resistance rises with voltage",
+      "b": "Saying that the resistance changes is not an explanation. To explain the bulb's curved graph you need the chain of cause and effect, from the voltage through to the electrons.",
+      "points": [
+        "1. Increasing the voltage increases the current through the filament.",
+        "2. The current heats the filament, so its temperature rises.",
+        "3. At a higher temperature the metal ions (the lattice, the regular arrangement of ions that stays in place) vibrate with larger amplitude.",
+        "4. The free electrons collide with the vibrating ions more often, so they move less freely: their average drift for the same field is smaller.",
+        "5. So the resistance rises, and the current is smaller than direct proportionality would give.",
+        "The number of free electrons does not change much, so the rise comes from more collisions, not from fewer carriers.",
+        "Diagram: current I (vertical) against voltage V (horizontal) for a filament bulb. Draw a curve through the origin that bends towards the voltage axis, with the matching curve in the opposite quadrant for reversed polarity."
+      ],
+      "tip": "Don't say the bulb is non-ohmic just because it is a bulb. Give the sequence: voltage, current, temperature, lattice vibration, collisions, resistance, and refer to the free electrons."
+    },
+    {
+      "h": "Investigation: current and voltage for a filament bulb",
+      "b": "This experiment asks whether a filament bulb obeys Ohm's law and how its resistance changes with the voltage across it. The key is to let the filament settle at each reading, because its temperature controls its resistance.",
+      "points": [
+        "Apparatus: a d.c. power supply (variable, or fixed with a variable resistor), a filament bulb with its rated voltage given, an ammeter, a voltmeter, a switch and leads.",
+        "1. Connect the supply, switch, variable resistor (or use a variable supply), bulb and ammeter in series. Connect the voltmeter across the bulb only.",
+        "2. Start at 0 V and raise the voltage in steps (for example 1 V) up to the bulb's rated voltage, but not above it.",
+        "3. At each step wait a few seconds for the filament to reach a steady temperature, then record V and I.",
+        "4. Repeat the readings, or reduce the voltage again and compare, to check that they are consistent.",
+        "Optional extension: reverse the connections to the bulb and repeat, to show that the I–V graph is symmetrical.",
+        "Diagram: supply, switch, variable resistor (or variable supply) and bulb in series, with an ammeter in series and a voltmeter across the bulb only. Label each component."
+      ],
+      "tip": "Put the voltmeter across the bulb only and the ammeter in series. Don't exceed the bulb's rated voltage."
+    },
+    {
+      "h": "Investigation: bulb analysis, conclusion and errors",
+      "b": "The graph and a table of V/I values turn the readings into evidence. Your conclusion must use that evidence and the temperature explanation.",
+      "points": [
+        "Plot I (vertical) against V (horizontal) and draw a smooth curve. It is not a straight line, so Ohm's law is not obeyed.",
+        "Calculate R = V/I at each point, using a table. R increases as V increases.",
+        "Conclusion: the bulb is non-ohmic because the filament's temperature rises with the current, which raises its resistance. Quote the resistance at a low voltage and at a high voltage from the table.",
+        "Safety: do not exceed the rated voltage; the glass and filament get hot, so avoid touching the bulb after use; check the meter polarity and ranges.",
+        "Random errors: reading the meters, and small fluctuations in the supply. Systematic errors: a meter zero error, and the voltmeter taking a little current.",
+        "Improvements: repeat each reading, use digital meters, and allow longer for the filament to settle."
+      ],
+      "tip": "Support the conclusion with two resistance values from your table, one at low voltage and one at high voltage, and give the temperature reason."
+    },
+    {
+      "h": "Worked calculation: resistance of a filament bulb",
+      "b": "The bulb's resistance is found at each reading from V/I, and the values show how it climbs. Work with the current in amperes.",
+      "points": [
+        "Sample data, filament bulb, V (V) against I (mA): 1 → 30, 2 → 55, 3 → 76, 4 → 94, 5 → 110, 6 → 124.",
+        "At 2 V: R = V/I = 2 ÷ 0.055 = 36 Ω.",
+        "At 6 V: R = 6 ÷ 0.124 = 48 Ω.",
+        "All six resistances are 33 Ω, 36 Ω, 39 Ω, 43 Ω, 45 Ω and 48 Ω. The resistance rises with voltage, so the bulb is not ohmic.",
+        "The ratio I ÷ V falls from 30 to 21 mA per volt, so the graph bends towards the voltage axis."
+      ],
+      "tip": "Use each point's own V and I, and convert mA to A first."
+    },
+    {
+      "h": "Secondary data: analysing data on diodes and bulbs",
+      "b": "Secondary data are readings that someone else collected. You analyse them rather than describe how they were taken, and the same steps work for a diode or a bulb.",
+      "points": [
+        "Check the units (mA or A, V), the range and the number of points. Do not describe how the data were collected, because you did not collect them.",
+        "Plot I against V, or read the graph supplied. State whether the points lie on a straight line through the origin; if not, say the component is non-ohmic.",
+        "Calculate V/I at several points in a table, converting mA to A first, and say whether it is constant, rises or falls.",
+        "For a diode: find the junction voltage (where the current begins to rise steeply), state the current in reverse bias, and compare the forward resistance below and above the junction voltage.",
+        "For a bulb: describe how R changes with V and explain it with the sequence of temperature, lattice vibration and collisions.",
+        "Write a conclusion that names the component, gives the evidence (two values from the table or graph) and states the reason."
+      ],
+      "tip": "End with a conclusion that names the component, quotes two values and gives the physical reason."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Semiconductor",
+      "definition": "A material whose resistivity lies between those of a good conductor and a good insulator, such as silicon or germanium."
+    },
+    {
+      "term": "Hole",
+      "definition": "The gap left where a bound electron has broken free; it behaves as a positive charge carrier."
+    },
+    {
+      "term": "Electron–hole pair",
+      "definition": "A freed electron and the hole it leaves behind, made when heat or light breaks an electron free from its bond."
+    },
+    {
+      "term": "Doping",
+      "definition": "Adding a very small amount of a different element (an impurity) to a pure semiconductor to increase its conductivity."
+    },
+    {
+      "term": "n-type semiconductor",
+      "definition": "A semiconductor doped with an element that has five outer electrons, such as phosphorus, so that free electrons are the majority carriers."
+    },
+    {
+      "term": "p-type semiconductor",
+      "definition": "A semiconductor doped with an element that has three outer electrons, such as boron, so that holes are the majority carriers."
+    },
+    {
+      "term": "Majority carriers",
+      "definition": "The more numerous charge carriers in a doped semiconductor: electrons in n-type material and holes in p-type material."
+    },
+    {
+      "term": "p-n junction",
+      "definition": "The boundary where p-type and n-type semiconductor meet in one crystal; it is the basic structure of a diode."
+    },
+    {
+      "term": "Depletion layer",
+      "definition": "The thin region either side of a p-n junction that is emptied of free charge carriers because electrons and holes have combined; it is a poor conductor."
+    },
+    {
+      "term": "Junction voltage",
+      "definition": "The minimum forward voltage needed before a diode conducts well, typically about 0.6 to 0.7 V for silicon."
+    },
+    {
+      "term": "Diode",
+      "definition": "A component that conducts well in one direction (forward bias) and hardly at all in the other (reverse bias)."
+    },
+    {
+      "term": "Forward bias",
+      "definition": "Connecting a diode with the anode (p side) to the positive terminal and the cathode (n side) to the negative terminal, so the depletion layer narrows."
+    },
+    {
+      "term": "Reverse bias",
+      "definition": "Connecting a diode with the anode to the negative terminal and the cathode to the positive, so the depletion layer widens and almost no current flows."
+    },
+    {
+      "term": "Anode and cathode",
+      "definition": "The two connections of a diode: the anode joins the p side (the triangle in the symbol) and the cathode joins the n side (the bar)."
+    },
+    {
+      "term": "Ohmic conductor",
+      "definition": "A conductor that obeys Ohm's law: at constant temperature its current is directly proportional to the voltage, giving a straight-line I–V graph through the origin."
+    },
+    {
+      "term": "Non-ohmic conductor",
+      "definition": "A conductor whose I–V graph is not a straight line through the origin, so its resistance V/I changes; the filament bulb and the diode are examples."
+    },
+    {
+      "term": "Filament bulb",
+      "definition": "A lamp containing a thin coil of tungsten wire that the current heats white-hot."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "What is a semiconductor?",
+      "definition": "A material whose resistivity lies between those of a good conductor and a good insulator, for example silicon or germanium."
+    },
+    {
+      "term": "Charge carriers in a semiconductor versus a metal",
+      "definition": "In a semiconductor they are electrons (negative) and holes (positive); in a metal they are electrons only."
+    },
+    {
+      "term": "How temperature changes resistance: a metal versus a semiconductor",
+      "definition": "A metal's resistance rises as it warms; a semiconductor's resistivity falls as it warms, because more electron–hole pairs form."
+    },
+    {
+      "term": "n-type doping: dopant and carriers",
+      "definition": "Dope with an element with five outer electrons (phosphorus, arsenic); the fifth electron is free, so electrons are the majority carriers and holes the minority carriers."
+    },
+    {
+      "term": "p-type doping: dopant and carriers",
+      "definition": "Dope with an element with three outer electrons (boron, aluminium, gallium); the missing bond is a hole, so holes are the majority carriers and electrons the minority carriers."
+    },
+    {
+      "term": "Is doped semiconductor charged?",
+      "definition": "No. Both n-type and p-type are electrically neutral overall, because each doped atom has equal numbers of protons and electrons."
+    },
+    {
+      "term": "How the depletion layer forms",
+      "definition": "Electrons from the n side and holes from the p side diffuse across the junction and combine, leaving fixed positive atoms on the n side and fixed negative atoms on the p side."
+    },
+    {
+      "term": "Charges either side of the junction",
+      "definition": "The n side next to the junction is positive and the p side next to it is negative; everything further away is neutral."
+    },
+    {
+      "term": "Forward bias: connections and effect",
+      "definition": "Anode (p) to the positive terminal, cathode (n) to the negative; the depletion layer narrows, and above the junction voltage the current rises steeply."
+    },
+    {
+      "term": "Reverse bias: connections and effect",
+      "definition": "Anode to the negative terminal, cathode to the positive; the depletion layer widens and only a tiny leakage current flows."
+    },
+    {
+      "term": "Junction voltage for silicon and germanium",
+      "definition": "Silicon is typically about 0.6 to 0.7 V and germanium about 0.3 V; use the value the data show."
+    },
+    {
+      "term": "Why put a resistor in series with a diode?",
+      "definition": "Above the junction voltage the diode's resistance is tiny, so a small rise in voltage would send a very large current; the resistor limits it. R = (supply voltage − junction voltage) ÷ largest safe current."
+    },
+    {
+      "term": "Shape of the diode I–V graph",
+      "definition": "Flat near zero until the junction voltage, then rising ever more steeply in forward bias; almost no current in reverse bias."
+    },
+    {
+      "term": "Reverse-bias diode circuit: three changes",
+      "definition": "Replace the milliammeter with a microammeter, put the voltmeter across the diode and microammeter together, and remove the protective resistor."
+    },
+    {
+      "term": "Resistance of a non-ohmic component at a point",
+      "definition": "R = V/I using that point's own values, not the gradient of the I–V graph."
+    },
+    {
+      "term": "Why a filament bulb's resistance rises: the sequence",
+      "definition": "Voltage up, current up, filament hotter, lattice vibrates more, more electron collisions, resistance rises."
+    },
+    {
+      "term": "Shape of the filament bulb I–V graph",
+      "definition": "A curve through the origin that bends towards the voltage axis, symmetrical about the origin when the supply is reversed."
+    },
+    {
+      "term": "Diode versus bulb: how resistance changes",
+      "definition": "The diode's resistance falls with voltage after the junction voltage; the bulb's resistance rises with voltage as the filament heats."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Explain what is meant by doping a semiconductor and how n-type and p-type material differ. Give one dopant for each.",
+      "model": "Doping is adding a very small amount of a different element (an impurity) to a pure semiconductor crystal to increase its conductivity. In n-type material the dopant has five outer electrons, for example phosphorus. Four of its electrons bond with neighbouring silicon atoms and the fifth is loosely held and free to move, so the majority carriers are electrons and the few holes made by heat are the minority carriers. In p-type material the dopant has three outer electrons, for example boron. It makes only three bonds, which leaves a missing electron, a hole, so the majority carriers are holes and the few electrons made by heat are the minority carriers. The carriers in a semiconductor are therefore electrons (negative) and holes (positive). Both types are electrically neutral overall."
+    },
+    {
+      "marks": 9,
+      "prompt": "A p-n junction is formed. Describe how the depletion layer forms and state which regions near the junction are positively charged, which negatively, and which neutral. Draw a labelled diagram.",
+      "model": "Free electrons from the n side diffuse across the junction into the p side and combine with holes. Holes from the p side diffuse across and combine with electrons. Leaving the n side leaves fixed positive atoms there, and the filled holes on the p side leave fixed negative atoms. The depletion layer is the thin region either side of the junction that has been emptied of free charge carriers; it is a poor conductor and acts as an insulating region. The region of the layer on the n side is positively charged, the region on the p side is negatively charged, and everything further from the junction is neutral. The charged layers set up an electric field across the junction that opposes further diffusion, and the layer stops growing when the field balances the diffusion. Diagram: p region on the left and n region on the right, a shaded depletion layer between them with minus signs on the p side of the layer and plus signs on the n side, the rest of each side labelled neutral, and an arrow showing the direction of the field across the layer."
+    },
+    {
+      "marks": 10,
+      "prompt": "The sample data in Checked facts E7 are for a diode in forward bias. Plot the graph, estimate the junction voltage, calculate the diode's resistance at 0.6 V and at 0.70 V, and state, with a reason, whether Ohm's law is obeyed. Say why a resistor is connected in series with the diode.",
+      "model": "Sample data, V (V) against I (mA): 0 → 0, 0.2 → 0, 0.4 → 0.1, 0.5 → 0.5, 0.6 → 3, 0.65 → 11, 0.70 → 38. Plot I (vertical, mA) against V (horizontal, V) and draw a smooth curve. The current is almost zero and then begins to rise steeply at about 0.5 to 0.6 V, so the junction voltage is about 0.5 to 0.6 V. At 0.6 V, R = V/I = 0.6 ÷ 0.003 = 200 Ω. At 0.70 V, R = 0.70 ÷ 0.038 = 18 Ω. The resistance is not constant, and the graph is not a straight line through the origin, so Ohm's law is not obeyed. A resistor is connected in series because above the junction voltage the diode's own resistance is tiny, so a small rise in voltage would send a very large current that would overheat and destroy it. The resistor limits the current."
+    },
+    {
+      "marks": 8,
+      "prompt": "A student plots current against voltage for a filament bulb and obtains a curve. Draw the circuit used, explain the shape of the graph and calculate the resistance at 2 V and at 6 V from the sample data in Checked facts G6.",
+      "model": "Circuit: a supply, a switch, a variable resistor (or a variable supply) and the bulb in series, with an ammeter in series and a voltmeter connected across the bulb only. The graph curves towards the voltage axis. Increasing the voltage increases the current, and the current heats the filament. At a higher temperature the metal ions of the lattice vibrate with larger amplitude, so the free electrons collide with them more often and move less freely. The resistance therefore rises and the current is smaller than direct proportionality would give, so the graph is not a straight line and Ohm's law is not obeyed. Sample data: at 2 V the current is 55 mA, so R = 2 ÷ 0.055 = 36 Ω. At 6 V the current is 124 mA, so R = 6 ÷ 0.124 = 48 Ω. The resistance is higher at the higher voltage."
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "loId": "econ14-s2",
+  "chapterId": "econ14",
+  "subsection": "2. Causes and consequences of inflation and deflation",
+  "syllabusRef": "4.4.2",
+  "notes": [
+    {
+      "h": "Demand-pull inflation",
+      "b": "The first cause of inflation is too much spending. This block explains the idea and the chain of events, in words, with no diagram.",
+      "points": [
+        "Demand-pull inflation occurs when total (aggregate) demand for goods and services is greater than total (aggregate) supply, so excess demand pulls up the price level. It is too much money chasing too few goods.",
+        "It usually happens when the economy is at or near full employment and cannot easily produce more output, so extra demand raises prices rather than output.",
+        "Demand can rise because of higher consumer spending (more disposable income, tax cuts, or savings built up during COVID-19 being released), higher government spending, higher investment, rising exports and credit growth through cheap borrowing.",
+        "Mechanism: demand rises; firms sell more and stocks run down; firms raise prices and bid for labour and materials; wages and costs rise; the price level rises."
+      ],
+      "tip": "More spending in the economy at full employment raises demand-pull inflation, which is the link between full employment and price stability. Define the term and then give the mechanism."
+    },
+    {
+      "h": "Cost-push and imported inflation",
+      "b": "The second cause comes from the supply side. Costs of production rise and firms pass them on, even if demand has not changed.",
+      "points": [
+        "Cost-push inflation occurs when the costs of production rise and firms pass the higher costs on to consumers in higher prices, without a matching rise in productivity (output per worker).",
+        "Costs rise because of higher wages, higher raw material and energy prices (including world commodity prices), higher indirect taxes (VAT, excise), higher rents and interest costs, and supply shortages or supply chain disruption.",
+        "Imported inflation is a form of cost-push where the prices of imported inputs or goods rise. Ireland is a small open economy that imports much of its energy and many raw materials, so world price changes pass through quickly.",
+        "A fall in the value of the euro against other currencies (depreciation) raises the euro price of imports, which raises costs and prices in Ireland. A rise in the value of the euro lowers import prices.",
+        "Examples from the papers: dearer cement and timber lifting house prices; a tripling of cocoa prices passed on in chocolate prices, with a time lag and a supply shock; and more costly environmentally friendly raw materials in toilet paper.",
+        "Demand-pull usually comes with rising output and falling unemployment, while cost-push can come with falling output.",
+        "To tell them apart, ask whether the stimulus is higher spending or higher costs. In the cocoa example demand did not need to rise, because cost did."
+      ],
+      "tip": "A rise in oil prices is cost-push, and also imported, not demand-pull. Imported inflation is about the price of imports, not the volume of imports. Higher wages can be both a cost source and, through spending, a demand source, so say which link the question wants."
+    },
+    {
+      "h": "Expectations and the wage-price spiral",
+      "b": "Inflation can feed itself. If people expect prices to rise, they act in ways that make it happen.",
+      "points": [
+        "Expectations: if people expect prices to keep rising, workers ask for higher pay and firms put up prices in advance, which helps cause the inflation they expect.",
+        "A wage-price spiral occurs when workers demand higher wages to keep up with rising prices, firms raise prices to cover the higher labour costs, and prices rise again, prompting further wage demands. A low unemployment rate strengthens workers' bargaining power.",
+        "It matters because it can keep inflation high after the original shock has faded. This is why central banks watch wage growth and inflation expectations."
+      ]
+    },
+    {
+      "h": "Money and credit",
+      "b": "A third cause is the amount of money and credit in the economy. It works through demand rather than on its own.",
+      "points": [
+        "If the money supply and bank credit grow faster than real output (the volume of goods and services produced), there is more money chasing fewer goods, so inflation rises. Easy credit raises spending on housing and goods.",
+        "Cheap credit and low interest rates raise borrowing and demand, which is a source of demand-pull. Tighter credit and higher interest rates reduce them.",
+        "Money and credit work through demand and expectations, so they are one cause among several. A fall in output from a supply shock can raise prices without any rise in money."
+      ],
+      "tip": "Do not explain the ECB's tools here. Mention interest rates only as a way of reducing demand."
+    },
+    {
+      "h": "Consequences of inflation for consumers",
+      "b": "Inflation affects households very unevenly. Some lose a lot, and a few gain, so evaluation depends on who you are.",
+      "points": [
+        "Purchasing power and real income fall if incomes rise more slowly than prices, so the standard of living falls.",
+        "Fixed incomes lose most, such as pensioners and people on welfare. The poorest spend a large share of income on food and energy, so they are hit hardest, and inflation can raise inequality and poverty.",
+        "Savers lose if the interest rate on savings is lower than inflation, because the real value of their savings falls, which discourages saving.",
+        "Borrowers gain if the inflation rate exceeds the interest rate, because the real burden of debt falls. The real interest rate (nominal rate minus inflation rate) can be negative.",
+        "Workers seek higher pay, and consumers cut spending on non-essentials, so sales and jobs in discretionary sectors fall.",
+        "Asset owners gain, because house prices and other assets tend to rise with inflation. This helps owners and hurts first-time buyers.",
+        "In short, inflation redistributes income from savers, lenders and those on fixed incomes to borrowers and to those whose pay or profits rise faster than prices."
+      ],
+      "tip": "Do not say inflation always hurts everyone. Borrowers gain, and savers lose only if the real interest rate is negative. Name the group and say who gains and who loses."
+    },
+    {
+      "h": "Consequences of inflation for firms",
+      "b": "Firms face higher costs and more uncertainty, though some firms benefit.",
+      "points": [
+        "Higher input costs, such as raw materials, energy and wages, cut profit margins unless prices can be raised.",
+        "Uncertainty makes it harder to plan, price and invest, so investment may fall.",
+        "Menu costs are the costs of changing prices, such as reprinting menus and price lists and updating systems.",
+        "Workers press for higher pay, which adds to firms' costs.",
+        "If Irish inflation is higher than that of trading partners, Irish goods become dearer and export sales fall. Lower relative inflation improves competitiveness.",
+        "Winners are firms whose prices rise faster than their costs, and firms with borrowings."
+      ]
+    },
+    {
+      "h": "Consequences of inflation for the whole economy",
+      "b": "Effects spread beyond households and firms to trade, interest rates and the government's finances.",
+      "points": [
+        "Higher relative inflation lowers export demand and raises import demand, a loss of international competitiveness that affects the balance of payments.",
+        "High inflation leads the ECB to raise interest rates, which raises borrowing costs and slows spending and growth.",
+        "Government spending rises through higher welfare, pension and public sector pay. Revenue also rises in cash terms through VAT and income tax.",
+        "Fiscal drag occurs when tax bands and credits are not indexed to inflation. Higher nominal wages move people into higher tax bands, so a larger share of income is taxed and real income falls.",
+        "Inequality grows, and there may be social unrest and loss of confidence. Investment may be skewed to property as a hedge, away from productive investment.",
+        "The effect on growth and employment is uncertain. Moderate inflation with growth may be benign, but high inflation lowers growth and jobs. Evaluate by size and speed."
+      ],
+      "tip": "Fiscal drag needs tax bands that are not indexed. Do not explain budget design here."
+    },
+    {
+      "h": "Low inflation, disinflation and deflation",
+      "b": "Low inflation is good, but falling prices are dangerous. This block explains the difference and why deflation is feared.",
+      "points": [
+        "Benefits of low inflation: stable purchasing power and real wages, better competitiveness against trading partners, wage restraint, easier planning and more investment, and savings that keep their value.",
+        "Costs of very low inflation: consumers delay spending if they expect lower prices, wage increases are harder to give, the real burden of debt rises, asset values rise slowly, and there is a risk of slipping into deflation.",
+        "Deflation is dangerous because consumers postpone purchases waiting for lower prices, so demand falls. Businesses lose revenue and profit, delay investment and cut jobs, so unemployment rises and demand falls further.",
+        "In deflation, debts rise in real terms, so borrowers lose and lenders gain, and asset values fall. Wages are hard to cut, so firms cut jobs. It can become a vicious spiral of falling profits, closures, falling employment and income, and loan defaults.",
+        "Possible benefits of deflation: the purchasing power of money rises, and exports may become more competitive. Good deflation, a fall in prices from higher productivity, differs from deflation from collapsing demand.",
+        "Japan had a long period of falling or stagnant prices and weak growth from the 1990s. Use it only as an illustration of a deflation episode.",
+        "Disinflation means prices still rise but more slowly. For consumers it is better than high inflation, giving a rise in purchasing power and less pressure for wage increases, but prices do not fall back.",
+        "The cost of inflation depends on its size, whether it is expected, whether wages and benefits rise with it, and who holds the debt. The aim is low, stable inflation, not zero or negative."
+      ],
+      "tip": "Falling inflation is not falling prices, and deflation is falling prices. For deflation questions, give two dangers with reasons, such as postponed spending and the rising real debt burden."
+    },
+    {
+      "h": "The 2022 to 2023 inflation episode",
+      "b": "A real case helps you apply the causes. Use the pattern, not figures.",
+      "points": [
+        "Consumer price inflation in Ireland, the euro area and elsewhere rose sharply during 2021 and 2022 to levels not seen for many years. It then fell back during 2023 and 2024, which is disinflation.",
+        "Causes: a rebound in demand after the COVID-19 closures and supply chain disruption, and energy prices rising sharply after Russia's invasion of Ukraine in 2022, a cost-push shock and imported inflation because Ireland imports its energy. Later, higher wages and services prices added to it. It was mostly cost-push.",
+        "Consequences: loss of purchasing power for consumers and pensioners, a cost-of-living crisis, pressure on firms' costs, wage demands, ECB interest rate rises from mid-2022, and government cost-of-living supports.",
+        "Government measures to help households: energy credits, fuel allowance, increases in social welfare and pensions, VAT cuts on gas and electricity, income tax changes, and childcare and transport cost cuts. They help incomes but cost the exchequer and can add to demand.",
+        "Inflation fell because energy prices eased, supply chains recovered and higher interest rates cooled demand."
+      ],
+      "tip": "Do not quote inflation rates, peaks or the amounts of energy credits from memory."
+    },
+    {
+      "h": "Policy responses to inflation in brief",
+      "b": "The right policy depends on the cause, because a cure for too much demand does not remove a cost shock.",
+      "points": [
+        "Demand-pull: reduce demand with higher interest rates (set by the ECB), higher direct taxes, lower government current spending and tighter credit.",
+        "Cost-push: cut the cost of production by lowering the cost of government-provided utilities, reducing indirect taxes on energy, raising productivity, or subsidising energy.",
+        "Limits: raising interest rates for cost-push inflation slows growth and raises unemployment, and tax and spending changes take time and have side effects."
+      ],
+      "tip": "For one method to address rising inflation, name it and say how it cuts demand or costs, such as higher direct tax or lower current spending."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Demand-pull inflation",
+      "definition": "Inflation that occurs when aggregate demand exceeds aggregate supply, pulling up the price level."
+    },
+    {
+      "term": "Cost-push inflation",
+      "definition": "Inflation that occurs when firms pass rising costs of production on to consumers in higher prices."
+    },
+    {
+      "term": "Imported inflation",
+      "definition": "A form of cost-push inflation caused by a rise in the prices of imported inputs or goods."
+    },
+    {
+      "term": "Wage-price spiral",
+      "definition": "A process in which wage demands and price rises feed each other, keeping inflation high."
+    },
+    {
+      "term": "Inflation expectations",
+      "definition": "What people expect future inflation to be; if prices are expected to rise, workers and firms act in ways that help cause it."
+    },
+    {
+      "term": "Productivity",
+      "definition": "Output per worker; cost-push inflation occurs when costs rise without a matching rise in productivity."
+    },
+    {
+      "term": "Depreciation",
+      "definition": "A fall in the value of the euro against other currencies, which raises the euro price of imports."
+    },
+    {
+      "term": "Real interest rate",
+      "definition": "The nominal interest rate minus the inflation rate; negative when inflation exceeds the interest rate."
+    },
+    {
+      "term": "Menu costs",
+      "definition": "The costs to firms of changing prices, such as reprinting price lists and updating systems."
+    },
+    {
+      "term": "Fiscal drag",
+      "definition": "When tax bands and credits are not indexed to inflation, higher nominal wages pull people into higher tax bands, so real income falls."
+    },
+    {
+      "term": "International competitiveness",
+      "definition": "How attractive a country's goods are abroad on price; it falls if domestic inflation is higher than that of trading partners."
+    },
+    {
+      "term": "Deflation",
+      "definition": "A sustained fall in the general price level."
+    },
+    {
+      "term": "Disinflation",
+      "definition": "A fall in the rate of inflation while prices are still rising."
+    },
+    {
+      "term": "Good deflation",
+      "definition": "A fall in prices that comes from higher productivity rather than collapsing demand."
+    },
+    {
+      "term": "Cost-of-living crisis",
+      "definition": "A period in which prices rise faster than incomes, cutting households' purchasing power."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Demand-pull vs cost-push",
+      "definition": "Demand-pull: aggregate demand exceeds supply (demand side). Cost-push: rising production costs passed on in prices (cost side)."
+    },
+    {
+      "term": "Five sources of cost-push inflation",
+      "definition": "Higher wages, higher raw material and energy prices, higher indirect taxes, higher rents and interest costs, and supply shortages."
+    },
+    {
+      "term": "Five sources of rising demand",
+      "definition": "Higher consumer spending, higher government spending, higher investment, rising exports, and credit growth."
+    },
+    {
+      "term": "Wage-price spiral: steps",
+      "definition": "Prices rise, workers demand higher wages, firms raise prices to cover labour costs, prices rise again."
+    },
+    {
+      "term": "Who gains and who loses from inflation",
+      "definition": "Losers: savers (if real interest is negative), lenders and fixed incomes. Gainers: borrowers and those whose pay or profits rise faster than prices."
+    },
+    {
+      "term": "Effects of inflation on firms",
+      "definition": "Higher input costs, uncertainty and lower investment, menu costs, wage demands, and lost competitiveness."
+    },
+    {
+      "term": "Effects of inflation on the economy",
+      "definition": "Lost competitiveness and exports, ECB rate rises, higher government spending, fiscal drag, inequality, and uncertain growth."
+    },
+    {
+      "term": "Four dangers of deflation",
+      "definition": "Postponed spending and falling demand, lower profits and job cuts, a rising real debt burden, and falling asset values."
+    },
+    {
+      "term": "Benefits of low inflation",
+      "definition": "Stable purchasing power, competitiveness, wage restraint, easier planning and investment, and savings that keep their value."
+    },
+    {
+      "term": "Costs of very low inflation",
+      "definition": "Delayed spending, wage rises hard to give, a rising real debt burden, and the risk of deflation."
+    },
+    {
+      "term": "Causes of the 2022 inflation episode",
+      "definition": "Rebound in demand after COVID-19, supply chain disruption, and energy prices rising after Russia's invasion of Ukraine."
+    },
+    {
+      "term": "Government measures against high inflation",
+      "definition": "Energy credits, fuel allowance, higher welfare and pensions, VAT cuts on gas and electricity, income tax changes, and childcare and transport cost cuts."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Using one example of each, show how demand-side and cost-side pressures on prices differ.",
+      "model": "Demand-pull inflation occurs when aggregate demand is greater than aggregate supply, so excess demand pulls up the price level: too much money chasing too few goods. For example, when the economy is at or near full employment and consumers spend savings built up during COVID-19, firms cannot easily produce more, so prices rise rather than output. Cost-push inflation occurs when the costs of production rise and firms pass them on to consumers in higher prices without a matching rise in productivity. For example, a tripling of cocoa prices raises the cost of chocolate, and demand did not need to rise. The source of the pressure differs: the demand side for demand-pull and the cost side for cost-push."
+    },
+    {
+      "marks": 10,
+      "prompt": "Discuss two effects of high inflation on consumers in Ireland.",
+      "model": "First, purchasing power and real income fall if incomes rise more slowly than prices, so the standard of living falls. Fixed incomes, such as pensions and welfare, lose most, and the poorest are hit hardest because they spend a large share of income on food and energy. Second, savers lose if the interest rate on savings is lower than inflation, because the real value of their savings falls, which discourages saving. Evaluation: not everyone loses. Borrowers gain if inflation exceeds the interest rate, because the real burden of debt falls, and asset owners may gain as house prices rise. So the effect depends on who the consumer is and whether their income keeps pace with prices."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain two dangers of deflation for an economy.",
+      "model": "First, consumers postpone purchases while waiting for lower prices, so demand falls. Businesses lose revenue and profit, delay investment and cut jobs, so unemployment rises and demand falls further. Second, debts rise in real terms, so borrowers lose and lenders gain, and asset values fall. Wages are hard to cut, so firms cut jobs. Together these can create a vicious spiral of falling profits, closures, falling employment and income, and loan defaults."
+    },
+    {
+      "marks": 12,
+      "prompt": "Evaluate the view that low inflation is always good for the economy.",
+      "model": "Low inflation brings benefits. It keeps purchasing power and real wages stable, improves competitiveness against trading partners, restrains wage demands, makes planning and investment easier and lets savings keep their value. However, very low inflation has costs. Consumers delay spending if they expect lower prices, wage increases are harder to give, and the real burden of debt rises, with a risk of slipping into deflation. Deflation is dangerous because falling demand cuts profits and jobs, which lowers demand further, and debts rise in real terms. So the view is too simple. The cost of inflation depends on its size, whether it is expected, whether wages and benefits rise with it and who holds the debt. My judgement is that stable, low, positive inflation is best, not zero or negative."
+    }
+  ]
+}

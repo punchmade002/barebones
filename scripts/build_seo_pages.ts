@@ -36,6 +36,10 @@ const SUBJECTS = [
     blurb: "Leaving Cert Chemistry notes covering atomic structure, bonding, stoichiometry, rates, equilibrium, organic chemistry and the mandatory experiments.",
   },
   {
+    id: "physics", slug: "leaving-cert-physics", name: "Physics",
+    blurb: "Leaving Cert Physics notes for the new specification: motion and forces, energy, heat, waves, light and sound, electricity and magnetism, and modern and particle physics, with the experiments and calculations you need.",
+  },
+  {
     id: "history", slug: "leaving-cert-history", name: "History",
     blurb: "Leaving Cert History notes for the Irish and European topics, with the key personalities, case studies, dates and terms you need for document and essay questions.",
   },

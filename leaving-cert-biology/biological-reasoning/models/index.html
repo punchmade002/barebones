@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Biological Reasoning – Models Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Biological Reasoning – Models. The Higher Level detail of enzyme structure is in “Enzyme structure and specificity”. Here the…" />
+<meta name="description" content="Leaving Cert Biology notes: Biological Reasoning – Models. Biologists rarely study a living system directly, so they work with models instead. A model is a…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/biological-reasoning/models/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/biological-reasoning/models/" />
 <meta property="og:title" content="Leaving Cert Biology: Biological Reasoning – Models Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Biological Reasoning – Models. The Higher Level detail of enzyme structure is in “Enzyme structure and specificity”. Here the…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Biological Reasoning – Models. Biologists rarely study a living system directly, so they work with models instead. A model is a…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/biological-reasoning/models/#notes",
    "name": "Biological Reasoning – Models: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Biological Reasoning – Models. The Higher Level detail of enzyme structure is in “Enzyme structure and specificity”. Here the…",
+   "description": "Leaving Cert Biology notes: Biological Reasoning – Models. Biologists rarely study a living system directly, so they work with models instead. A model is a…",
    "url": "https://barebones.ie/leaving-cert-biology/biological-reasoning/models/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -85,17 +85,20 @@
    "teaches": [
     "What a model is",
     "Types of model",
-    "How models are generated and used",
+    "How models are generated",
+    "Evaluating models and how they differ from theories",
     "Worked example 1: enzyme action, from lock and key to induced fit",
-    "Worked example 2: the cell membrane, from sandwich to fluid mosaic",
+    "Worked example 2: the cell membrane, the sandwich model and why it failed",
+    "Worked example 2 (continued): the fluid mosaic model",
     "Worked example 3: the DNA double helix, a model that predicted",
-    "Further models in the course"
+    "Further models in the course: breathing and genetics",
+    "Further models in the course: ecology, disease and homeostasis"
    ],
    "keywords": "Model, Assumption, Simulation, Model organism, Active site, Induced fit, Fluid mosaic model, Hydrophilic, Hydrophobic, Punnett square",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/biological-reasoning/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -134,92 +137,130 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Biological Reasoning</span>Models</h1>
-        <p class="np-meta">7 sections · 10 key terms · Syllabus U4.1</p>
+        <p class="np-meta">10 sections · 10 key terms · Syllabus U4.1</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-a-model-is">What a model is</a></li><li><a href="#types-of-model">Types of model</a></li><li><a href="#how-models-are-generated-and-used">How models are generated and used</a></li><li><a href="#worked-example-1-enzyme-action-from-lock-and-key">Worked example 1: enzyme action, from lock and key to induced fit</a></li><li><a href="#worked-example-2-the-cell-membrane-from-sandwich">Worked example 2: the cell membrane, from sandwich to fluid mosaic</a></li><li><a href="#worked-example-3-the-dna-double-helix-a-model">Worked example 3: the DNA double helix, a model that predicted</a></li><li><a href="#further-models-in-the-course">Further models in the course</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-a-model-is">What a model is</a></li><li><a href="#types-of-model">Types of model</a></li><li><a href="#how-models-are-generated">How models are generated</a></li><li><a href="#evaluating-models-and-how-they-differ-from">Evaluating models and how they differ from theories</a></li><li><a href="#worked-example-1-enzyme-action-from-lock-and-key">Worked example 1: enzyme action, from lock and key to induced fit</a></li><li><a href="#worked-example-2-the-cell-membrane-the-sandwich">Worked example 2: the cell membrane, the sandwich model and why it failed</a></li><li><a href="#worked-example-2-continued-the-fluid-mosaic-model">Worked example 2 (continued): the fluid mosaic model</a></li><li><a href="#worked-example-3-the-dna-double-helix-a-model">Worked example 3: the DNA double helix, a model that predicted</a></li><li><a href="#further-models-in-the-course-breathing-and">Further models in the course: breathing and genetics</a></li><li><a href="#further-models-in-the-course-ecology-disease-and">Further models in the course: ecology, disease and homeostasis</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="what-a-model-is">
       <h2>What a model is</h2>
+      <p class="np-lead">Biologists rarely study a living system directly, so they work with models instead. A model is a stand-in that is easier to handle than the real thing, and it is only useful if you know what it keeps and what it leaves out.</p>
       <ul>
         <li>A model is a simplified representation of an idea, structure, process or system, used to describe, explain or predict how it behaves.</li>
         <li>Models are needed because real biological systems are too small (molecules, cells), too large (ecosystems, the biosphere), too slow (evolution), too fast (nerve impulses), too complex (the human body), or too dangerous or unethical to study directly.</li>
-        <li>Every model is simplified: it keeps the features that matter for its purpose and leaves out others. A model is judged by how useful it is for its purpose, not by whether it is a perfect copy. No model is complete.</li>
+        <li>Every model is simplified: it keeps the features that matter for its purpose and leaves out others. A model is judged by how useful it is for its purpose, not by whether it is a perfect copy, because no model is complete.</li>
         <li>Every model rests on assumptions, which are things taken to be true so that the model can work. For example, a Punnett square assumes that fertilisation is random. If an assumption does not hold, the model’s predictions fail.</li>
-        <li>Models can be modified as more data become available. When new observations do not fit, the model is changed or replaced (worked examples 1 and 2 below).</li>
+        <li>Models can be modified as more data become available. When new observations do not fit, the model is changed or replaced (worked examples 1 and 2 below show this happening).</li>
         <li>Models can predict. A good model predicts how the system will behave in new conditions, and testing those predictions is how models are checked (worked example 3 below).</li>
       </ul>
     </section>
     <section class="np-block" id="types-of-model">
       <h2>Types of model</h2>
+      <p class="np-lead">A model can take many forms, from a sentence to a computer program. The form is chosen to suit what the model has to show, and each one leaves different things out.</p>
       <ul>
         <li>Words (verbal or descriptive models), e.g. a written description of natural selection as variation, competition, survival of the better adapted, and inheritance.</li>
         <li>Diagrams, e.g. a food web, a diagram of the carbon or nitrogen cycle, a labelled diagram of a cell, a flowchart of a negative-feedback loop, or a pyramid of numbers.</li>
-        <li>Equations, e.g. the balanced equation for photosynthesis, 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. It models what goes in and comes out, but not the many steps in between. The reproduction number R₀ is used in models of disease spread.</li>
-        <li>Physical (concrete) models, e.g. Watson and Crick’s model of DNA, a bell-jar model of the lungs, a plastic model of the heart, and ball-and-stick models of molecules.</li>
+        <li>Equations, e.g. the balanced equation for photosynthesis, 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. It models what goes in and comes out, but not the many steps in between.</li>
+        <li>The reproduction number R₀ (the average number of people one infected person infects) is an equation-based quantity used in models of disease spread.</li>
+        <li>Physical (concrete) models, e.g. Watson and Crick’s model of DNA, a bell-jar model of the lungs, a plastic model of the heart, and ball-and-stick models of molecules. You can handle them and see the structure in three dimensions.</li>
         <li>Simulations, often computer models, e.g. models of how an infectious disease spreads through a population, climate models, and computer models of protein folding. Simulations can run “what if” scenarios quickly and safely.</li>
-        <li>Model organisms are a different use of the word: species studied in detail because they are easy to keep and breed and share much biology with others, e.g. the bacterium Escherichia coli, yeast, the fruit fly Drosophila melanogaster, the plant Arabidopsis thaliana, and the house mouse. The assumption is that what is true of them is true of other organisms. The limitation is that results do not always transfer to humans.</li>
+        <li>Model organisms are a different use of the word: species studied in detail because they are easy to keep and breed and share much biology with others, e.g. the bacterium Escherichia coli, yeast, the fruit fly Drosophila melanogaster, the plant Arabidopsis thaliana, and the house mouse.</li>
+        <li>The assumption behind a model organism is that what is true of it is true of other organisms. The limitation is that results do not always transfer to humans.</li>
       </ul>
     </section>
-    <section class="np-block" id="how-models-are-generated-and-used">
-      <h2>How models are generated and used</h2>
+    <section class="np-block" id="how-models-are-generated">
+      <h2>How models are generated</h2>
+      <p class="np-lead">Models are built and improved in a cycle: observe, represent, predict, test, then revise. Each step exists so that the model stays tied to real data.</p>
       <ul>
-        <li>Generating a model: 1. Observe the system and collect data.</li>
-        <li>2. Identify its key parts and how they interact.</li>
-        <li>3. Represent them simply, often by analogy with something familiar, e.g. “lock and key”.</li>
-        <li>4. Use the model to make predictions.</li>
-        <li>5. Test the predictions against new data.</li>
-        <li>6. Keep, modify or replace the model.</li>
-        <li>Evaluating a model asks: what does it show, and for what purpose? What does it leave out? What assumptions does it make? Does it fit the data? Can it explain and predict? How could it be improved? Answers about a model should always name at least one strength and one limitation.</li>
-        <li>A model is not the same as a theory. A theory is a broad, well-tested explanation; a model is a representation that may be used to explain part of a theory or to make its predictions concrete (theories are in “<a href="/leaving-cert-biology/scientific-knowledge/the-nature-of-scientific-knowledge/">The nature of scientific knowledge</a>”). Two different models of the same thing can both be useful for different purposes.</li>
+        <li>Generating a model: 1. Observe the system and collect data, because a model must start from real observations.</li>
+        <li>2. Identify its key parts and how they interact, so that you know what the model must include.</li>
+        <li>3. Represent them simply, often by analogy with something familiar, e.g. “lock and key”, which compares an enzyme and its substrate to a lock and its key.</li>
+        <li>4. Use the model to make predictions, for example about what will happen if one part changes.</li>
+        <li>5. Test the predictions against new data, which is how you find out whether the model works.</li>
+        <li>6. Keep, modify or replace the model, depending on whether the predictions held.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="evaluating-models-and-how-they-differ-from">
+      <h2>Evaluating models and how they differ from theories</h2>
+      <p class="np-lead">Once a model exists, it has to be judged. The same questions apply to any model, whether it is a diagram, an equation or a simulation.</p>
+      <ul>
+        <li>Evaluating a model asks: what does it show, and for what purpose? What does it leave out? What assumptions does it make?</li>
+        <li>It also asks: does it fit the data? Can it explain and predict? How could it be improved? Answers about a model should always name at least one strength and one limitation, so that you give a balanced evaluation.</li>
+        <li>A model is not the same as a theory. A theory is a broad, well-tested explanation; a model is a representation that may be used to explain part of a theory or to make its predictions concrete.</li>
+        <li>Two different models of the same thing can both be useful for different purposes, because each is built for a different job. There is more on theories in “<a href="/leaving-cert-biology/scientific-knowledge/the-nature-of-scientific-knowledge/">The nature of scientific knowledge</a>”.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-1-enzyme-action-from-lock-and-key">
       <h2>Worked example 1: enzyme action, from lock and key to induced fit</h2>
-      <p class="np-lead">The Higher Level detail of enzyme structure is in “<a href="/leaving-cert-biology/enzymes/enzyme-structure-and-specificity/">Enzyme structure and specificity</a>”. Here the example shows how a model changes.</p>
+      <p class="np-lead">Enzymes are proteins that speed up reactions, and the part of the enzyme where the reaction happens is the active site. The way biologists have pictured the active site has changed as new data arrived, which makes it a good example of a model being modified. The Higher Level detail of enzyme structure is in “<a href="/leaving-cert-biology/enzymes/enzyme-structure-and-specificity/">Enzyme structure and specificity</a>”.</p>
       <ul>
-        <li>Lock-and-key model, proposed by Emil Fischer in 1894: the enzyme’s active site has a rigid shape that exactly fits its substrate, as only one key fits a lock. It explains why enzymes are specific, so that each catalyses one reaction.</li>
-        <li>Its assumption is that the active site is rigid. New data did not fit. Some enzymes act on several similar substrates, and later structural studies, e.g. X-ray crystallography, showed that some enzymes change shape when the substrate binds. For example, the enzyme hexokinase closes around glucose.</li>
-        <li>Induced-fit model, proposed by Daniel Koshland in 1958: the active site is flexible. When the substrate enters, the active site changes shape slightly to mould tightly around it, like a glove around a hand. This strains the substrate’s bonds and helps the reaction.</li>
+        <li>Lock-and-key model, proposed by Emil Fischer in 1894: the enzyme’s active site has a rigid shape that exactly fits its substrate (the molecule the enzyme acts on), as only one key fits a lock. It explains why enzymes are specific, so that each catalyses one reaction.</li>
+        <li>Its assumption is that the active site is rigid. Some enzymes act on several similar substrates, and later structural studies, e.g. X-ray crystallography (which reveals the 3D shape of molecules), showed that some enzymes change shape when the substrate binds.</li>
+        <li>For example, the enzyme hexokinase closes around glucose. A rigid lock cannot do this, so the new data did not fit the model.</li>
+        <li>Induced-fit model, proposed by Daniel Koshland in 1958: the active site is flexible. When the substrate enters, the active site changes shape slightly to mould tightly around it, like a glove around a hand.</li>
+        <li>This strains the substrate’s bonds and helps the reaction, so induced fit explains how the enzyme speeds the reaction up as well as why it is specific.</li>
         <li>The induced-fit model replaced lock and key as the better model, although lock and key is still useful as a simple first explanation of specificity.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> two rows of three stages each. The first row shows lock and key: enzyme with rigid active site and substrate, then enzyme–substrate complex, then products released with the enzyme unchanged. The second row shows induced fit: the same stages, with the active site changing shape as the substrate binds. Label the active site, substrate, enzyme–substrate complex and products.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two rows of three stages. Row one, lock and key: enzyme with rigid active site and substrate, then enzyme–substrate complex, then products released with the enzyme unchanged. Row two, induced fit: same stages, active site changing shape as substrate binds. Label active site, substrate, enzyme–substrate complex, products.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 10 flashcards on Models are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
-    <section class="np-block" id="worked-example-2-the-cell-membrane-from-sandwich">
-      <h2>Worked example 2: the cell membrane, from sandwich to fluid mosaic</h2>
+    <section class="np-block" id="worked-example-2-the-cell-membrane-the-sandwich">
+      <h2>Worked example 2: the cell membrane, the sandwich model and why it failed</h2>
+      <p class="np-lead">The cell membrane is the thin boundary that controls what enters and leaves a cell. Its structure was first modelled as a simple layered sandwich, then new evidence forced a rethink.</p>
       <ul>
-        <li>The earlier model, proposed by Hugh Davson and James Danielli in 1935, was a phospholipid bilayer sandwiched between two continuous layers of protein. Its assumption was that proteins form uniform layers on each surface.</li>
-        <li>New data did not fit. Membrane proteins vary greatly in type and amount between membranes. Freeze-fracture electron microscopy, which splits a membrane down the middle of the bilayer, showed proteins embedded in and passing through the bilayer.</li>
+        <li>The earlier model, proposed by Hugh Davson and James Danielli in 1935, was a phospholipid bilayer (a double layer of fat-based molecules) sandwiched between two continuous layers of protein. Its assumption was that proteins form uniform layers on each surface.</li>
+        <li>New data did not fit. Membrane proteins vary greatly in type and amount between membranes, which a uniform protein layer cannot explain. Freeze-fracture electron microscopy, which splits a membrane down the middle of the bilayer, showed proteins embedded in and passing through the bilayer.</li>
         <li>In 1970 Larry Frye and Michael Edidin fused a mouse cell and a human cell whose membrane proteins had been labelled differently. The proteins mixed over the surface of the combined cell, showing that membrane components move.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-2-continued-the-fluid-mosaic-model">
+      <h2>Worked example 2 (continued): the fluid mosaic model</h2>
+      <p class="np-lead">The fluid mosaic model replaced the sandwich. It pictures proteins scattered through a moving bilayer rather than lying in sheets on its surfaces.</p>
+      <ul>
         <li>The fluid mosaic model, proposed by Seymour Singer and Garth Nicolson in 1972, describes a phospholipid bilayer with hydrophilic (water-attracting) phosphate heads facing the watery fluid inside and outside the cell, and hydrophobic (water-repelling) fatty-acid tails facing inwards.</li>
-        <li>In the fluid mosaic model, proteins are scattered in the bilayer like tiles in a mosaic, some on the surface and some passing right through, as channel and carrier proteins do. The phospholipids and many proteins move sideways, so the membrane is fluid.</li>
+        <li>Proteins are scattered in the bilayer like tiles in a mosaic, some on the surface and some passing right through, as channel and carrier proteins do. The phospholipids and many proteins move sideways, so the membrane is fluid.</li>
         <li>Animal cell membranes also contain cholesterol, and many proteins and lipids carry carbohydrate chains (glycoproteins and glycolipids) on the outer surface.</li>
-        <li>The model explains why small non-polar molecules such as O₂ and CO₂ diffuse straight through the bilayer, while ions and glucose need protein channels or carriers. It also explains why membranes can fuse and re-seal, e.g. in endocytosis. Transport is taught in “<a href="/leaving-cert-biology/transport-across-membranes/diffusion-osmosis-and-active-transport/">Diffusion, osmosis and active transport</a>”.</li>
-        <li>Limitations: the fluid mosaic model is still being refined. Membranes are not uniformly fluid, and some proteins are held in place by the cytoskeleton. Membranes are more crowded with protein than the usual diagram shows, and small regions of the membrane, called lipid rafts, differ in composition.</li>
+        <li>The model explains why small non-polar molecules such as O₂ and CO₂ diffuse straight through the bilayer, while ions and glucose need protein channels or carriers. Transport is taught in “<a href="/leaving-cert-biology/transport-across-membranes/diffusion-osmosis-and-active-transport/">Diffusion, osmosis and active transport</a>”.</li>
+        <li>It also explains why membranes can fuse and re-seal, e.g. in endocytosis (the cell taking in material by folding its membrane around it), because the fluid bilayer can break and rejoin.</li>
+        <li>Limitations: the fluid mosaic model is still being refined, so it is not final. Membranes are not uniformly fluid, and some proteins are held in place by the cytoskeleton (the cell’s internal protein scaffold).</li>
+        <li>Membranes are also more crowded with protein than the usual diagram shows, and small regions of the membrane, called lipid rafts, differ in composition.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a section of membrane showing the phospholipid bilayer with heads and tails labelled hydrophilic and hydrophobic, a channel protein passing through, a surface protein, a glycoprotein with its carbohydrate chain on the outside, and cholesterol.</li>
       </ul>
     </section>
     <section class="np-block" id="worked-example-3-the-dna-double-helix-a-model">
       <h2>Worked example 3: the DNA double helix, a model that predicted</h2>
-      <p class="np-lead">DNA structure itself is taught in “<a href="/leaving-cert-biology/dna-rna-and-the-genetic-code/nucleotides-dna-and-rna/">Nucleotides, DNA and RNA</a>”.</p>
+      <p class="np-lead">Watson and Crick’s DNA model shows a model doing its most important job: pulling existing data together and then predicting something new that was later tested. DNA structure itself is taught in “<a href="/leaving-cert-biology/dna-rna-and-the-genetic-code/nucleotides-dna-and-rna/">Nucleotides, DNA and RNA</a>”.</p>
       <ul>
         <li>In 1953 James Watson and Francis Crick, at the University of Cambridge, built a physical model of DNA from metal plates and rods.</li>
-        <li>They used X-ray diffraction images of DNA made by Rosalind Franklin and Raymond Gosling at King’s College London, including the image known as Photo 51; data from Maurice Wilkins; and Erwin Chargaff’s finding that in DNA the amount of adenine equals that of thymine, and the amount of cytosine equals that of guanine.</li>
+        <li>They used X-ray diffraction images of DNA (patterns showing its structure) made by Rosalind Franklin and Raymond Gosling at King’s College London, including the image known as Photo 51, and data from Maurice Wilkins.</li>
+        <li>They also used Erwin Chargaff’s finding that in DNA the amount of adenine equals that of thymine, and the amount of cytosine equals that of guanine, which a model of the base pairing had to explain.</li>
         <li>The model showed two strands wound into a double helix, with a sugar–phosphate backbone on the outside and bases paired inside: adenine with thymine, and cytosine with guanine. It explained Chargaff’s data and the X-ray pattern.</li>
         <li>Prediction: complementary base pairing suggested that each strand could act as a template for a new strand, so that DNA could copy itself. Watson and Crick noted this in their 1953 paper.</li>
-        <li>In 1958 Matthew Meselson and Franklin Stahl showed experimentally that DNA replication is semi-conservative, as the model predicted. Replication is taught in “<a href="/leaving-cert-biology/cell-division-and-cancer/dna-replication-and-mitosis-in-the-cell-cycle/">DNA replication and mitosis in the cell cycle</a>”.</li>
+        <li>In 1958 Matthew Meselson and Franklin Stahl showed experimentally that DNA replication is semi-conservative (each new DNA molecule keeps one old strand), as the model predicted. Replication is taught in “<a href="/leaving-cert-biology/cell-division-and-cancer/dna-replication-and-mitosis-in-the-cell-cycle/">DNA replication and mitosis in the cell cycle</a>”.</li>
         <li>Limitations: the model shows one short, straight, static section. In cells, DNA is extremely long, is wound around histone proteins and coiled into chromosomes, and moves and unwinds. Atoms are shown as solid shapes.</li>
         <li>Watson, Crick and Wilkins received the Nobel Prize in Physiology or Medicine in 1962. Franklin had died in 1958, and the prize is not awarded after death. Her contribution is now widely recognised, and the case is an example of how credit is shared in science.</li>
       </ul>
     </section>
-    <section class="np-block" id="further-models-in-the-course">
-      <h2>Further models in the course</h2>
+    <section class="np-block" id="further-models-in-the-course-breathing-and">
+      <h2>Further models in the course: breathing and genetics</h2>
+      <p class="np-lead">Models turn up throughout the course. For each one, know what it represents and at least one assumption or limitation, because that is how models are evaluated.</p>
       <ul>
-        <li>Bell-jar model of breathing: a bell jar represents the chest, balloons the lungs, a rubber sheet the diaphragm and a tube the trachea. Pulling the sheet down increases the volume in the jar, lowering the pressure, so air enters the balloons. Limitations: the jar’s walls are rigid, whereas the ribs move; there are no intercostal muscles; the rubber sheet is pulled down, whereas the diaphragm contracts and flattens; and the balloons have no alveoli (see “<a href="/leaving-cert-biology/the-breathing-system/gas-exchange-and-the-breathing-mechanism/">Gas exchange and the breathing mechanism</a>”).</li>
-        <li>Punnett square: predicts the expected ratios of offspring genotypes and phenotypes. Assumptions: one gene controls the trait; each gamete carries one allele; fertilisation is random; all offspring survive. Limitations: the ratios are only probabilities, so small families often differ; and it does not apply to traits controlled by many genes or by the environment (see “<a href="/leaving-cert-biology/genetic-inheritance/monohybrid-crosses/">Monohybrid crosses</a>” and “<a href="/leaving-cert-biology/genetic-inheritance/benefits-and-limitations-of-mendelian-genetics/">Benefits and limitations of Mendelian genetics</a>”).</li>
-        <li>Food chains, food webs and pyramids of numbers model feeding relationships and energy flow. Limitations: real feeding relationships are more complex, and pyramids of numbers can be inverted, e.g. many insects on one tree (see “<a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/energy-and-nutrient-transfer/">Energy and nutrient transfer</a>” and “<a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/pyramids-of-numbers/">Pyramids of numbers</a>”).</li>
-        <li>Carbon and nitrogen cycle diagrams model how matter moves between living things and the environment. They show processes but not their rates or amounts (see “<a href="/leaving-cert-biology/nutrient-cycling/the-carbon-cycle/">The carbon cycle</a>” and “<a href="/leaving-cert-biology/nutrient-cycling/the-nitrogen-cycle/">The nitrogen cycle</a>”).</li>
-        <li>Disease-spread models use R₀, the average number of people one infected person infects in a population with no immunity. They predict that an outbreak grows if R₀ is above 1 and dies out if it is below 1, and how many people must be immune to stop spread. Assumptions: people mix randomly and R₀ stays constant. In reality, behaviour, vaccination, seasons and new variants change it, so predictions are updated as new data come in (see “<a href="/leaving-cert-biology/immunity/emergence-and-spread-of-infectious-disease/">Emergence and spread of infectious disease</a>”).</li>
-        <li>Homeostasis as a stimulus–response model, with negative feedback (see “<a href="/leaving-cert-biology/homeostasis/homeostasis-as-a-stimulus-response-model/">Homeostasis as a stimulus-response model</a>”).</li>
+        <li>Bell-jar model of breathing: a bell jar represents the chest, balloons the lungs, a rubber sheet the diaphragm and a tube the trachea. Pulling the sheet down increases the volume in the jar, lowering the pressure, so air enters the balloons.</li>
+        <li>Limitations of the bell jar: its walls are rigid, whereas the ribs move; there are no intercostal muscles (the muscles between the ribs); and the rubber sheet is pulled down, whereas the diaphragm contracts and flattens.</li>
+        <li>The balloons also have no alveoli (the air sacs of the lungs). There is more on this in “<a href="/leaving-cert-biology/the-breathing-system/gas-exchange-and-the-breathing-mechanism/">Gas exchange and the breathing mechanism</a>”.</li>
+        <li>Punnett square: predicts the expected ratios of offspring genotypes (the alleles they carry) and phenotypes (their observable features).</li>
+        <li>Assumptions of the Punnett square: one gene controls the trait; each gamete (sex cell) carries one allele; fertilisation is random; all offspring survive.</li>
+        <li>Limitations of the Punnett square: the ratios are only probabilities, so small families often differ from them; and it does not apply to traits controlled by many genes or by the environment. There is more on this in “<a href="/leaving-cert-biology/genetic-inheritance/monohybrid-crosses/">Monohybrid crosses</a>” and “<a href="/leaving-cert-biology/genetic-inheritance/benefits-and-limitations-of-mendelian-genetics/">Benefits and limitations of Mendelian genetics</a>”.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="further-models-in-the-course-ecology-disease-and">
+      <h2>Further models in the course: ecology, disease and homeostasis</h2>
+      <p class="np-lead">Diagrams and equations model whole systems, such as ecosystems, matter cycles and outbreaks. Each shows the pattern but leaves out detail.</p>
+      <ul>
+        <li>Food chains, food webs and pyramids of numbers model feeding relationships and energy flow. Limitations: real feeding relationships are more complex, and pyramids of numbers can be inverted, e.g. many insects on one tree. There is more on this in “<a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/energy-and-nutrient-transfer/">Energy and nutrient transfer</a>” and “<a href="/leaving-cert-biology/ecology-ecosystems-and-biodiversity/pyramids-of-numbers/">Pyramids of numbers</a>”.</li>
+        <li>Carbon and nitrogen cycle diagrams model how matter moves between living things and the environment. They show processes but not their rates or amounts, so they cannot tell you how fast carbon moves or how much is stored.</li>
+        <li>There is more on these cycles in “<a href="/leaving-cert-biology/nutrient-cycling/the-carbon-cycle/">The carbon cycle</a>” and “<a href="/leaving-cert-biology/nutrient-cycling/the-nitrogen-cycle/">The nitrogen cycle</a>”.</li>
+        <li>Disease-spread models use R₀, the average number of people one infected person infects in a population with no immunity. They predict that an outbreak grows if R₀ is above 1 and dies out if it is below 1, and how many people must be immune to stop spread.</li>
+        <li>Assumptions of disease models: people mix randomly and R₀ stays constant. In reality, behaviour, vaccination, seasons and new variants change it, so predictions are updated as new data come in. There is more on this in “<a href="/leaving-cert-biology/immunity/emergence-and-spread-of-infectious-disease/">Emergence and spread of infectious disease</a>”.</li>
+        <li>Homeostasis (keeping the body’s internal conditions steady) is modelled as a stimulus–response model, with negative feedback. There is more on this in “<a href="/leaving-cert-biology/homeostasis/homeostasis-as-a-stimulus-response-model/">Homeostasis as a stimulus-response model</a>”.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

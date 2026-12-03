@@ -1,0 +1,253 @@
+TARGET phy19-s2: 2. Ohm's law, resistivity and temperature
+[phy19-s2.0.b] Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+[phy19-s2.0.0] Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+[phy19-s2.0.1] The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+[phy19-s2.0.2] In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+[phy19-s2.0.3] A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.
+[phy19-s2.0.4] A variable resistor (rheostat) changes the current by changing the length of wire the current passes through, because a longer length gives a larger resistance.
+[phy19-s2.0.5] The resistance of connecting wires is ignored in circuit diagrams.
+[phy19-s2.0.6] R = V/I is the definition of resistance and applies to any component. It does not mean R is constant. Whether R is constant is what Ohm's law is about.
+[phy19-s2.1.b] For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+[phy19-s2.1.0] Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+[phy19-s2.1.1] Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+[phy19-s2.1.2] An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+[phy19-s2.1.3] A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+[phy19-s2.1.4] Temperature must be constant because a conductor heats up as current passes, and a metal's resistance rises when it is hotter. A large current can make a metal look non-ohmic, so keep the current small and switch off between readings.
+[phy19-s2.2.b] A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+[phy19-s2.2.0] On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+[phy19-s2.2.1] A graph of V against I has gradient R instead, so say which axes you are using.
+[phy19-s2.2.2] Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+[phy19-s2.2.3] Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+[phy19-s2.2.4] Worked example (sample data): a lamp has 6.0 V across it and a current of 0.30 A. R = V/I = 6.0/0.30 = 20 Ω.
+[phy19-s2.2.5] Diagram: a graph of I (A) against V (V) with a straight line through the origin labelled ohmic, gradient = 1/R, and a second, steeper line labelled smaller R.
+[phy19-s2.3.b] The aim is to test whether the current through a resistor is directly proportional to the p.d. across it at constant temperature. Set up the circuit first and decide what you will change and what you will keep the same.
+[phy19-s2.3.0] Question: is the current through a resistor directly proportional to the p.d. across it, at constant temperature?
+[phy19-s2.3.1] Apparatus: a variable d.c. power supply (or a battery with a variable resistor in series), a fixed resistor of known approximate size, an ammeter, a voltmeter, a switch and connecting leads.
+[phy19-s2.3.2] Circuit: the resistor, ammeter, switch and supply in series, with the voltmeter across the resistor only. The voltmeter goes across so that it reads the p.d. between the resistor's two ends.
+[phy19-s2.3.3] Independent variable: the p.d. V across the resistor, changed with the supply or the variable resistor. Dependent variable: the current I.
+[phy19-s2.3.4] Controlled variables: the resistor itself and its temperature.
+[phy19-s2.3.5] Diagram: supply, switch, ammeter and resistor in series, with a voltmeter across the resistor and a variable resistor (rheostat) in series. Label every part and mark the + terminal.
+[phy19-s2.4.b] The readings are taken in equal steps and plotted. The shape of the graph is the evidence for the conclusion.
+[phy19-s2.4.0] 1. Switch on and set a small p.d. 2. Read V and I. 3. Increase V in equal steps, for example 1.0 V to 6.0 V, and record at least six pairs. 4. Switch off between readings so the resistor stays cool.
+[phy19-s2.4.1] Repeat the readings with the p.d. decreasing and average them if time allows.
+[phy19-s2.4.2] Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line. A straight line through the origin shows I ∝ V, which verifies Ohm's law for this resistor.
+[phy19-s2.4.3] The gradient is 1/R, so R = 1/gradient. Compare this with the value on the resistor or with an ohmmeter reading.
+[phy19-s2.4.4] Safety: use a low voltage, don't exceed the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm.
+[phy19-s2.4.5] Errors: the resistor heats and its resistance changes; meter zero errors (check with the circuit off); parallax (reading the meter at an angle); poor connections; and the resistor's stated value is only approximate (a few per cent tolerance).
+[phy19-s2.4.6] The voltmeter takes a very small current, so the ammeter reading is very slightly more than the current in the resistor.
+[phy19-s2.5.b] Secondary data are readings collected by someone else. You judge them by working out whether V/I stays constant.
+[phy19-s2.5.0] Check the units and the claimed temperature before using the data, because Ohm's law only holds at constant temperature.
+[phy19-s2.5.1] For each row work out V/I. If it is constant, within the scatter, the conductor is ohmic. Alternatively plot I against V and see whether the points lie on a straight line through the origin, then find the gradient.
+[phy19-s2.5.2] Worked example (sample data): V = 1.0, 2.0, 3.0, 4.0, 5.0, 6.0 V and I = 21, 43, 64, 85, 107, 128 mA give V/I = 47.6, 46.5, 46.9, 47.1, 46.7, 46.9 Ω. All are about 47 Ω, so the resistor is ohmic.
+[phy19-s2.5.3] From the graph, the gradient is 128 mA/6.0 V = 0.0213 A V⁻¹, so R = 1/0.0213 = 47 Ω.
+[phy19-s2.5.4] Conclusion: state R with its unit and say the data support I ∝ V at constant temperature. If V/I changes steadily with V, the conductor is not ohmic.
+[phy19-s2.5.5] Evaluate the data: how many points there are, how much scatter, whether the temperature is stated, and the precision of the meters.
+[phy19-s2.6.b] Two wires of the same metal can have very different resistances. Resistance depends on the size and shape of the piece, and resistivity is the property of the material itself.
+[phy19-s2.6.0] The resistance of a conductor depends on its material, its length and its cross-sectional area (and its temperature).
+[phy19-s2.6.1] For a given material and temperature, R is directly proportional to the length l (R ∝ l) and inversely proportional to the cross-sectional area A (R ∝ 1/A).
+[phy19-s2.6.2] Resistivity ρ is the constant of proportionality that depends only on the material at a given temperature: R = ρl/A, so ρ = RA/l. R is in ohms (Ω), l in metres (m), A in square metres (m²) and ρ in ohm metres (Ω m).
+[phy19-s2.6.3] Resistance describes a particular piece of wire, and it changes with length and area. Resistivity describes the material and does not change with size or shape. A short thick copper wire and a long thin copper wire have the same resistivity but different resistances.
+[phy19-s2.6.4] A good conductor has a low resistivity, and an insulator has a very high resistivity.
+[phy19-s2.6.5] A rheostat works on R ∝ l: sliding the contact changes the length of wire in the circuit.
+[phy19-s2.7.b] Because area depends on the radius squared, a small change in the diameter makes a big change in resistance. Take care with the area and its units.
+[phy19-s2.7.0] Area of a round wire: A = πr² = πd²/4, with the radius r or diameter d in metres. 1 mm² = 10⁻⁶ m² and 1 mm = 10⁻³ m.
+[phy19-s2.7.1] A thin wire's diameter is measured with a micrometer screw gauge or digital callipers, and its length with a metre stick, with the wire taut and no kinks.
+[phy19-s2.7.2] Doubling the length doubles R. Doubling the diameter makes the area four times as big, so R falls to one quarter. Tripling the diameter makes R one ninth. For combined changes, multiply the factors.
+[phy19-s2.7.3] Method: find A in m², write R = ρl/A, substitute, calculate and give the unit. To find ρ, l or A, rearrange the formula.
+[phy19-s2.7.4] Worked example (sample data): nichrome wire of length 3.0 m and diameter 0.50 mm, ρ = 1.1 × 10⁻⁶ Ω m. r = 0.25 × 10⁻³ m, so A = π(0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m².
+[phy19-s2.7.5] Then R = ρl/A = 1.1 × 10⁻⁶ × 3.0/1.96 × 10⁻⁷ = 17 Ω (2 s.f.).
+[phy19-s2.7.6] Worked example (sample data): copper wire of length 10 m and area 1.5 mm² (1.5 × 10⁻⁶ m²), ρ = 1.7 × 10⁻⁸ Ω m. R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 0.11 Ω.
+[phy19-s2.8.b] Different materials have very different resistivities, and engineers choose a material and shape to suit the job.
+[phy19-s2.8.0] At about room temperature, copper has a resistivity of about 1.7 × 10⁻⁸ Ω m and nichrome about 1.1 × 10⁻⁶ Ω m.
+[phy19-s2.8.1] Nichrome is used for heating elements because its resistivity is high, so a wire of reasonable length has a large resistance.
+[phy19-s2.8.2] To make a large resistance from a metal, use a long, thin wire of high-resistivity material.
+[phy19-s2.8.3] To carry current with little loss, use a short, thick wire of low-resistivity material.
+[phy19-s2.9.b] A metal wire's resistance is not fixed: it changes as the wire warms. This is why Ohm's law needs a constant temperature.
+[phy19-s2.9.0] The resistance of a metallic conductor increases as its temperature increases.
+[phy19-s2.9.1] Reason: at a higher temperature the positive ions vibrate with larger amplitude, so the free electrons collide with them more often. The flow of electrons is hindered more, and the resistance rises. The number of free electrons does not change much with temperature.
+[phy19-s2.9.2] Graph of R (y-axis, Ω) against temperature θ (x-axis, °C): a straight line, over a modest range, with a positive gradient. It does not pass through the origin, and the intercept on the R axis is the resistance at 0 °C.
+[phy19-s2.9.3] R increases linearly with θ but is not directly proportional to θ in °C.
+[phy19-s2.9.4] The gradient is the rate of change of resistance with temperature, in Ω °C⁻¹ (equal to Ω K⁻¹, because a change of 1 °C equals a change of 1 K).
+[phy19-s2.9.5] Using the graph: read R for a chosen temperature, or the temperature for a chosen R. Read R at 0 °C from the intercept. Extend the line only a little beyond the data and say it is an estimate.
+[phy19-s2.9.6] For a thermistor (a semiconductor) the resistance falls as the temperature rises, the opposite of a metal.
+[phy19-s2.9.7] Diagram: a graph of R (Ω) against θ (°C), a straight line sloping up from a positive intercept on the R axis, with a triangle on the line marking the gradient ΔR/Δθ.
+[phy19-s2.10.b] The aim is to find how the resistance of a metal conductor changes with temperature. A water bath lets you change the temperature slowly and measure it with a thermometer.
+[phy19-s2.10.0] Question: how does the resistance of a metallic conductor change as its temperature changes?
+[phy19-s2.10.1] Apparatus: a coil of insulated metal wire (for example copper) that can be put in a liquid, a beaker of water (or oil above 100 °C), a thermometer, a heat source with a heatproof mat, a stirrer, an ohmmeter (or multimeter on resistance) and ice for a 0 °C reading.
+[phy19-s2.10.2] Independent variable: the temperature θ, set by the bath. Dependent variable: the resistance R.
+[phy19-s2.10.3] Controlled variables: the wire (its length, area and material) and the same ohmmeter and range.
+[phy19-s2.10.4] An alternative way to measure R is an ammeter and voltmeter with R = V/I, using a small current to avoid heating the coil. The ohmmeter is simpler.
+[phy19-s2.10.5] Diagram: a beaker of water on a heat source, with a wire coil and a thermometer both in the water, a stirrer, and the coil's two ends connected by leads to an ohmmeter outside. Label wire coil, ohmmeter, thermometer, water and heat source.
+[phy19-s2.11.b] The readings run from 0 °C upwards, and each one needs the coil and the water at the same temperature.
+[phy19-s2.11.0] 1. Connect the coil to the ohmmeter and put the coil and thermometer in the water. 2. Read the resistance and the temperature starting at 0 °C, using ice and water.
+[phy19-s2.11.1] 3. Heat the bath slowly, stirring, and read R at intervals of about 10 °C up to 80 °C or so. Wait a minute at each reading so the coil and water are at the same temperature. 4. Record θ (°C) and R (Ω) in a table.
+[phy19-s2.11.2] Plot R (y-axis, Ω) against θ (x-axis, °C) and draw a straight line of best fit. Conclusion: the resistance of a metallic conductor increases, linearly over this range, with temperature. The gradient is the rate of change of resistance with temperature.
+[phy19-s2.11.3] Safety: hot water and a hot plate can burn, so use tongs or a clamp, wear goggles and keep leads clear of the heat source. Insulate the coil so no current passes through the water, use a low voltage, and stir gently.
+[phy19-s2.11.4] Errors: coil and thermometer not at the same temperature (so stir and wait); heat from the current; poor contact in leads and clips; parallax on the thermometer; the resistance of the leads, a systematic error that adds a constant; and the ohmmeter's zero error.
+[phy19-s2.12.b] With a table of readings you plot the graph, find the gradient and read values from the line.
+[phy19-s2.12.0] Given a table of θ and R, plot R against θ, draw the best-fit line and decide whether the relationship is a straight line.
+[phy19-s2.12.1] Find the gradient from two points far apart on the line, not from table points that are off the line. Give it in Ω °C⁻¹.
+[phy19-s2.12.2] Worked example (sample data): θ = 0, 20, 40, 60, 80 °C and R = 10.0, 10.8, 11.6, 12.4, 13.2 Ω. Gradient = (13.2 − 10.0)/(80 − 0) = 0.040 Ω °C⁻¹, and the intercept is 10.0 Ω.
+[phy19-s2.12.3] From that line, R at 50 °C is 12.0 Ω, and R = 11.2 Ω at 30 °C.
+[phy19-s2.12.4] Second example (sample data): θ = 10, 30, 50, 70, 90 °C and R = 4.40, 4.72, 5.04, 5.36, 5.68 Ω. Gradient = (5.68 − 4.40)/80 = 0.016 Ω °C⁻¹.
+[phy19-s2.12.5] Then R at 0 °C = 4.40 − 10 × 0.016 = 4.24 Ω, by the intercept, and R at 40 °C = 4.88 Ω, by interpolation.
+[phy19-s2.12.6] Evaluate: the range of temperatures, the number of readings, the scatter about the line and the units. If the data show a curve, say that the straight-line description holds only over a limited range.
+
+CANDIDATES phy19-s1: 1. Current, potential difference and emf
+[phy19-s1.0.b] Every electrical idea starts with charge moving. Current tells you how fast charge is flowing past a point, and it is a rate, like speed, not an amount.
+[phy19-s1.0.0] Charge is measured in coulombs (C). A metal contains free electrons (electrons not tied to one atom, so they can move through the metal), and each carries charge −e, where e = 1.60 × 10⁻¹⁹ C.
+[phy19-s1.0.1] Electric current is the rate of flow of charge: I = q/t. I is the current in amperes (A), q the charge in coulombs (C) and t the time in seconds (s).
+[phy19-s1.0.2] One ampere is one coulomb per second (1 A = 1 C s⁻¹). Rearranged, the formula gives q = It and t = q/I.
+[phy19-s1.0.3] Convert before substituting, because the formula needs seconds and amperes: 1 mA = 10⁻³ A, 1 µA = 10⁻⁶ A, and minutes are multiplied by 60.
+[phy19-s1.0.4] Charge comes in whole numbers of electrons: q = ne. So the number of electrons passing a point is n = q/e.
+[phy19-s1.0.5] In a metal wire the charge carriers (the particles that move and carry the current) are the free electrons.
+[phy19-s1.0.6] Current is not used up. The same charge that leaves the source returns to it, so an ammeter reads the same on either side of a lamp. What the components use up is the energy the charge carries.
+[phy19-s1.1.b] A graph shows how charge and current are linked, and a water analogy gives a picture of a circuit. The analogy helps you think, but it has limits.
+[phy19-s1.1.0] On a graph of charge q (C, y-axis) against time t (s, x-axis), a steady current gives a straight line through the origin. The gradient is the current, because gradient = Δq/Δt = I.
+[phy19-s1.1.1] On a graph of current I (A, y-axis) against time t (s, x-axis), the area under the line is the charge that has passed, because current × time = charge.
+[phy19-s1.1.2] Analogy: a circuit is like a closed loop of pipe full of water driven round by a pump. The water flowing past a point is like the current, the pump is like the source and the pressure difference between two points is like the potential difference.
+[phy19-s1.1.3] The analogy has a limit: water is not electrical, and the pressure picture says nothing about how the energy is carried by the charge.
+[phy19-s1.1.4] Diagram: two graphs side by side. Left: q (C) against t (s), a straight line through the origin labelled gradient = I. Right: I (A) against t (s), a horizontal line with the area under it shaded and labelled charge q.
+[phy19-s1.2.b] Current has a direction, and the convention is to draw it from positive to negative. In a metal the electrons actually move the other way.
+[phy19-s1.2.0] Conventional current is the direction in which positive charge would flow: out of the positive terminal of the source, round the external circuit and back to the negative terminal.
+[phy19-s1.2.1] In a metal the moving charges are electrons, which are negative, so they move the opposite way: from the negative terminal round to the positive terminal.
+[phy19-s1.2.2] Current arrows on circuit diagrams use conventional current, and so do the rules for the direction of forces in magnetic fields later in the course.
+[phy19-s1.2.3] Both descriptions give the same sizes for I = q/t and V = IR, so the choice of direction does not change any calculation.
+[phy19-s1.2.4] Diagram: a loop of a cell, a lamp and a switch. Label the cell's + and − terminals, draw an arrow for conventional current leaving + and a second arrow for electron flow in the opposite direction, and label both arrows.
+[phy19-s1.3.b] Charge only moves round a circuit because it is given energy, and it hands that energy over as it passes through each component. Potential difference measures how much energy each coulomb hands over.
+[phy19-s1.3.0] Potential difference (p.d.) between two points in a circuit is the work done (energy transferred) per unit charge moving from one point to the other: V = W/q.
+[phy19-s1.3.1] V is the p.d. in volts (V), W the work done or energy transferred in joules (J) and q the charge in coulombs (C). One volt is one joule per coulomb (1 V = 1 J C⁻¹).
+[phy19-s1.3.2] Rearranged: W = qV and q = W/V.
+[phy19-s1.3.3] The p.d. across a component is the electrical energy that each coulomb passing through it converts into other forms. For a lamp, that means light and heat, and a larger p.d. means more energy per coulomb.
+[phy19-s1.3.4] Voltage is the everyday word for potential difference, and both are measured in volts.
+[phy19-s1.3.5] A p.d. exists between two points, so a voltmeter is always connected across a component, never through it. In circuits, only differences between points are used.
+[phy19-s1.4.b] Something has to give the charge its energy in the first place. The emf of a source measures how much energy it gives to each coulomb.
+[phy19-s1.4.0] The emf of a source is the electrical energy it supplies per unit charge it moves round the whole circuit. In other words, it is the energy converted from another form (chemical, light, heat, kinetic) into electrical energy per coulomb. Its unit is the volt.
+[phy19-s1.4.1] Sources of emf include a cell or battery (from chemical energy), a solar cell (from light), a thermocouple (from heat), a generator or dynamo (from kinetic energy) and the mains supply. A battery is two or more cells connected together.
+[phy19-s1.4.2] Emf and p.d. are both energy per unit charge and both in volts, but they are opposite ends of the energy transfer. Emf is energy given to each coulomb by the source; p.d. is energy taken from each coulomb by a component.
+[phy19-s1.4.3] Energy is conserved. In a complete circuit whose source has no resistance of its own, the p.d.s across the components add up to the emf, and the p.d. across the terminals of the source equals its emf.
+[phy19-s1.4.4] Emf is not a force. It is measured in volts, not newtons, so write it as emf in words.
+[phy19-s1.5.b] Current questions and energy questions are often linked through the charge. Find q first, then use it in whichever formula you need.
+[phy19-s1.5.0] Method: write the formula, convert prefixes and minutes, substitute, and give the answer with its unit and a sensible number of significant figures.
+[phy19-s1.5.1] Worked example (sample data): 450 C passes a point in 3.0 min. t = 3.0 × 60 = 180 s. I = q/t = 450/180 = 2.5 A.
+[phy19-s1.5.2] Number of electrons (sample data): a current of 3.2 A flows for 25 s. q = It = 3.2 × 25 = 80 C. n = q/e = 80/(1.60 × 10⁻¹⁹) = 5.0 × 10²⁰ electrons.
+[phy19-s1.5.3] Work from charge and p.d. (sample data): 8.0 C passes through a lamp with 12 V across it. W = qV = 8.0 × 12 = 96 J, so 96 J of electrical energy is converted.
+[phy19-s1.5.4] In reverse: 480 J converted by 40 C gives V = W/q = 480/40 = 12 V.
+[phy19-s1.5.5] Combined (sample data): a 6.0 V battery drives 0.50 A for 2.0 min. q = 0.50 × 120 = 60 C. Energy supplied W = qV = 60 × 6.0 = 360 J.
+[phy19-s1.6.b] A circuit diagram is a map drawn in symbols, and you are expected to draw and recognise them. These are the ones to learn, with what each looks like.
+[phy19-s1.6.0] Cell: a long thin line and a short thick line. The long line is the positive terminal. A battery is two or more cells drawn in a row.
+[phy19-s1.6.1] Switch: a gap in the wire with a hinged contact. Filament lamp: a circle with a curved filament inside. A circle with a cross inside is a signal lamp.
+[phy19-s1.6.2] Fixed resistor: a rectangle. Variable resistor: a rectangle with an arrow through it.
+[phy19-s1.6.3] Ammeter: a circle with A. Voltmeter: a circle with V. Ohmmeter: a circle with Ω.
+[phy19-s1.6.4] Diode: a triangle pointing at a bar, drawn inside a circle. LED: a diode with two small arrows pointing away from it. LDR: a resistor rectangle inside a circle, with two arrows pointing in towards it.
+[phy19-s1.6.5] Thermistor: a resistor rectangle crossed by a slanted line with a short flat foot at its lower end. npn transistor: a circle with a bar for the base, two angled lines for collector and emitter, and an arrow on the emitter pointing out.
+[phy19-s1.6.6] Circuit diagrams use straight lines for connecting wires, which are taken to have no resistance.
+[phy19-s1.6.7] Diagram: a series circuit of a cell, a switch, a variable resistor and a lamp, with an ammeter in series and a voltmeter across the lamp. Label every part.
+[phy19-s1.7.b] Each symbol stands for a part with a job. Knowing the job lets you explain why the part is in a circuit.
+[phy19-s1.7.0] Voltage source (cell, battery, power supply): provides the emf that pushes charge round the circuit.
+[phy19-s1.7.1] Switch: opens or closes the circuit. An open switch breaks the circuit, so no current flows.
+[phy19-s1.7.2] Light bulb (lamp): converts electrical energy to light and heat.
+[phy19-s1.7.3] Resistor: a component with a known resistance, used to limit the current or to convert electrical energy to heat.
+[phy19-s1.7.4] Variable resistor (rheostat): its resistance can be changed, so it changes the current in a circuit. Use it in series with the component to adjust the current.
+[phy19-s1.7.5] Diode: lets current pass in one direction only. LED (light-emitting diode): a diode that gives out light when current passes through it in the forward direction.
+[phy19-s1.7.6] LDR (light-dependent resistor): its resistance changes with the light falling on it, and it falls when the light gets brighter. Thermistor: its resistance changes with temperature, and for the type on this course it falls when the temperature rises.
+[phy19-s1.7.7] Transistor: used as an electronic switch, controlled by a small current or voltage at one connection.
+[phy19-s1.8.b] A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.
+[phy19-s1.8.0] An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.
+[phy19-s1.8.1] A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.
+[phy19-s1.8.2] An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.
+[phy19-s1.8.3] A multimeter can be set to read current, voltage or resistance.
+[phy19-s1.8.4] Diagram: a lamp with a cell and switch in series, an ammeter drawn in the same loop and a voltmeter drawn on a branch across the lamp's two terminals.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.

@@ -1,0 +1,278 @@
+{
+  "loId": "econ11-s5",
+  "chapterId": "econ11",
+  "subsection": "5. Irish macro data and the business cycle",
+  "syllabusRef": "4.1.6",
+  "notes": [
+    {
+      "h": "Reading the five data series",
+      "b": "Questions on this outcome give a graph or table and ask you to describe a pattern, so the skill is reading data. Five series are used, and a good description follows a fixed method.",
+      "points": [
+        "The five series are national income (GDP, GNP or GNI*, in real terms to show growth), the price level (the Consumer Price Index, CPI), the unemployment rate (the percentage of the labour force unemployed), government expenditure (spending by the state) and the national debt (the total owed by the government).",
+        "To describe a trend, say the direction (rising, falling or flat), name two or more figures with their years, give the size of the change (the difference or the percentage change) and name the turning points.",
+        "Compare series by showing how they move together. Unemployment rises when output falls, spending on welfare rises in recessions, and debt rises when borrowing rises.",
+        "Use real national income to compare years, because nominal figures rise with prices.",
+        "The price level is not inflation: the price level is the index, and inflation is its rate of change."
+      ],
+      "tip": "For a graph question, name the period, give the direction with two figures and then the reason. Do not give figures from memory: read the figures in the question."
+    },
+    {
+      "h": "Irish data, 2015–2025: checked figures",
+      "b": "These are the five series for Ireland from the CSO. Growth is in real terms, inflation is the annual average CPI change, and unemployment is the annual average of the monthly ILO rate.",
+      "points": [
+        "Real GDP growth (CSO): 2020 +7.0%, 2021 +16.6%, 2022 +8.2%, 2023 −3.3%, 2024 +3.6%, 2025 +8.0%.",
+        "Real GNI* growth (CSO): 2020 −3.7%, 2021 +14.0%, 2022 +4.6%, 2023 +6.1%, 2024 +6.4%, 2025 +4.7%. GDP grew in 2020 while GNI* fell, which shows why GDP misleads for Ireland.",
+        "CPI inflation (CSO): 2015 −0.3%, 2019 0.9%, 2020 −0.3%, 2021 2.3%, 2022 7.8%, 2023 6.3%, 2024 2.1%, 2025 2.2%.",
+        "Unemployment rate (CSO): 2015 9.9%, 2019 5.0%, 2020 5.9%, 2021 6.3%, 2022 4.5%, 2023 4.3%, 2024 4.3%, 2025 4.7%. These are standard ILO rates; the CSO's COVID-adjusted rate for 2020–21 was far higher.",
+        "Government expenditure (CSO): €76.4bn in 2015, €102.1bn in 2020 and €134.1bn in 2025.",
+        "Gross government debt (CSO): €201.6bn in 2015, a peak of €235.2bn in 2021 and €209.9bn in 2025. As a share of GNI* it fell from about 120% in 2015 to about 63% in 2025.",
+        "Government balance (CSO): a deficit of €18.8bn in 2020, then surpluses from 2022, including €23.4bn in 2024 (with a one-off €14.2bn from the EU Court of Justice ruling on Apple) and €10.7bn in 2025."
+      ],
+      "tip": "In an exam, use the figures the question gives. A dated, sourced figure from here can add an example, such as \"inflation reached 7.8% in 2022 (CSO)\"."
+    },
+    {
+      "h": "Percentage change, percentage points and ratios",
+      "b": "Two small skills decide many marks on data questions: telling a percentage change from a percentage-point change, and reading a ratio against the right base.",
+      "points": [
+        "Percentage change = (new − old) ÷ old × 100.",
+        "A percentage-point change is the difference between two percentages. Sample data: a rate falling from 12% to 5% is a fall of 7 percentage points, which is a 58.3% fall. Do not call it a 7% fall.",
+        "Ratios allow comparison over time and between countries. Debt ratio = debt ÷ national income × 100, and the deficit ratio is the budget deficit as a percentage of national income.",
+        "Sample data: debt €200bn, GDP €500bn and GNI* €250bn. Debt is 200 ÷ 500 = 40% of GDP and 200 ÷ 250 = 80% of GNI*.",
+        "The GNI* ratio is higher because GNI* is smaller. A ratio can also fall because debt falls or because national income grows.",
+        "Sample data: a deficit of €4bn against GNI* of €250bn is 4 ÷ 250 = 1.6% of GNI*."
+      ],
+      "tip": "A fall in unemployment of 7 percentage points is not a fall of 7%, so name which one the question asks for. Say which measure a debt ratio uses, because Ireland's GNI* ratio is higher than its GDP ratio."
+    },
+    {
+      "h": "The business cycle and its phases",
+      "b": "Output does not grow smoothly. The business cycle is the pattern of ups and downs around a long-run trend, and it has four recognised phases.",
+      "points": [
+        "The business cycle is the pattern of fluctuations in the output of the economy, in which periods of fast growth alternate with periods of slow growth or falling output, around a long-run trend.",
+        "The four phases are (1) boom or peak, the top of the cycle with strong growth, high employment and rising prices, (2) recession or contraction, when output falls, (3) trough, the lowest point with high unemployment and low demand, and (4) recovery or expansion, when output grows again.",
+        "The SEC defines a recession as a period of negative economic growth lasting at least two consecutive quarters. A quarter is three months.",
+        "The cycle fluctuates around a line of long-run growth, so an economy that grows steadily on average still has booms and recessions.",
+        "A depression or slump is a deep and long recession. The notes use the term severe recession for the 2008–2012 Irish experience, without a precise definition.",
+        "To identify phases on a real GDP graph, treat a sustained rise over several quarters as a boom or recovery, a fall over two or more consecutive quarters as a recession, and the lowest point as the trough."
+      ],
+      "tip": "A recession is two consecutive quarters of falling output, not when times are hard and not one bad quarter. A fall in the growth rate is not a fall in output, because output can keep rising more slowly."
+    },
+    {
+      "h": "What each phase looks like, and the diagram",
+      "b": "In each phase the five data series move in a typical way. Knowing the pattern lets you explain why series move together.",
+      "points": [
+        "In a boom output is above trend, unemployment is low, demand is strong, inflation is rising, tax revenue is high, government borrowing is low, confidence is high and profits rise.",
+        "In a recession output falls, unemployment rises, demand falls, inflation falls, tax revenue falls, spending on welfare rises, borrowing rises and business failures rise.",
+        "Across the cycle, the price level rises fastest in booms and in shocks. Government spending on welfare rises in a recession and tax revenue falls, so the deficit and debt rise, and surpluses in booms help reduce debt.",
+        "The cycle is not regular: the phases vary in length and size.",
+        "Diagram: Output (real GDP) on the vertical axis and Time on the horizontal. Draw a rising straight trend line and a wavy line crossing it. Label the peak or boom, the recession (falling part), the trough and the recovery (rising part). Mark one cycle from peak to peak."
+      ],
+      "tip": "Be ready to draw and label the cycle, then mark and describe the boom and the trough. Do not call the business cycle regular."
+    },
+    {
+      "h": "Factors that cause fluctuations in output",
+      "b": "A critical answer names a factor and then traces how it changed spending, investment or exports, and through them output and employment.",
+      "points": [
+        "Changes in aggregate demand: consumer spending, investment and exports (the injections in the circular flow) can change. A fall in confidence causes a fall in spending.",
+        "Credit and interest rates: easy credit and low interest rates fuel spending and borrowing in a boom, and a credit crunch cuts spending in a recession.",
+        "Property and asset bubbles: rising property prices lead to borrowing and construction, and when the bubble bursts, investment and spending collapse.",
+        "Exports and the world economy: Ireland is a small open economy, so a global boom or recession changes demand for Irish exports and the flow of foreign direct investment (FDI).",
+        "Government policy: tax and spending decisions (fiscal policy) can expand or reduce demand. Policy that adds to a boom, or cuts in a recession, makes the cycle worse and is called pro-cyclical policy.",
+        "Shocks (sudden events), such as oil and energy price rises, a pandemic, a war, a banking crisis or supply chain disruption.",
+        "Expectations: if people expect growth they spend and invest, which causes growth, and if they expect recession they save, which causes recession."
+      ],
+      "tip": "Answer shape for a factors question: name the factor, explain how it changed spending, investment or exports, then explain how that changed output and employment. Add an Irish detail."
+    },
+    {
+      "h": "The Irish cycle: Celtic Tiger, bubble, crash and bailout",
+      "b": "The Irish story from the mid-1990s to 2013 is the standard case study. It shows a boom, a bubble, a crash and a policy response in order.",
+      "points": [
+        "The Celtic Tiger boom ran from the mid-1990s to the mid-2000s. Rapid growth was driven by FDI, a low corporation tax rate, a young and well-educated workforce, EU membership and the single market, falling unemployment and, later, a surge in credit and property.",
+        "The property bubble: low interest rates after joining the euro, easy bank lending and speculation pushed up property prices and construction. Tax revenue came to depend on property-related taxes.",
+        "The crash from 2007–2008: the property bubble burst and the global financial crisis hit. Banks that had lent heavily on property became insolvent, and the Irish government issued a blanket guarantee for the banks in 2008.",
+        "The recession: output fell sharply, unemployment rose and emigration rose. The budget deficit and national debt rose because of the cost of rescuing the banks and the fall in tax revenue.",
+        "The bailout: in 2010 Ireland entered a financial support programme with the EU, ECB and IMF (the troika). The government cut spending and raised taxes (austerity), which were pro-cyclical and deepened the recession."
+      ],
+      "tip": "Do not mix up the cause (the property bubble) and the policy response (austerity): the two made the recession worse for different reasons. Describe direction and cause, not numbers."
+    },
+    {
+      "h": "The Irish cycle: recovery, COVID-19 and inflation",
+      "b": "After the bailout, the next shocks came from outside the country. Each one shows how an open economy is moved by events abroad.",
+      "points": [
+        "Recovery: from the early 2010s exports, FDI and global growth drove growth, unemployment fell and the economy returned to growth. The programme ended in late 2013.",
+        "COVID-19: public health restrictions from 2020 reduced output and employment sharply. Government supports such as wage subsidies and the Pandemic Unemployment Payment raised government spending and borrowing.",
+        "The 2021–2023 inflation shock: after reopening, demand rose while supply chain disruption (COVID-19, Brexit and the invasion of Ukraine in 2022) and energy prices raised inflation. The central bank raised interest rates to control it.",
+        "Recent years: strong multinational activity has raised GDP and corporation tax receipts, leading to budget surpluses. GNI* grows more slowly than GDP, and the economy depends heavily on a few multinationals."
+      ]
+    },
+    {
+      "h": "Critical examination of the fluctuations",
+      "b": "The syllabus asks you to examine the factors critically. That means weighing causes, not listing them.",
+      "points": [
+        "There was no single cause. The 2008 recession combined domestic factors (the property bubble, bank lending, reliance on property taxes and pro-cyclical policy) with an external one (the global crisis), and the Irish economy was exposed because it is open.",
+        "Ireland's output figures are distorted by multinational activity, so GDP can move without a real change in resident incomes. GNI* is a better guide to the cycle for the domestic economy.",
+        "Austerity was needed to meet the bailout and restore confidence, but it cut demand and deepened the recession. This is the pro-cyclical criticism.",
+        "The cycle can be softened but not removed. Governments use fiscal policy, and central banks use monetary policy.",
+        "Long-term data covers many years, so look at turning points, causes and the relationship between series, not just the direction."
+      ],
+      "tip": "The SEC has asked which of two periods on an Irish real GDP graph is a boom and which a recession, and one economic factor behind the change from 2008 to 2011, such as the global financial crisis, property collapse, unemployment, emigration or austerity."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Business cycle",
+      "definition": "The pattern of fluctuations in output, with periods of fast growth alternating with slow growth or falling output around a long-run trend."
+    },
+    {
+      "term": "Boom (peak)",
+      "definition": "The top of the cycle, with strong growth, high employment and rising prices."
+    },
+    {
+      "term": "Recession",
+      "definition": "A period of negative economic growth lasting at least two consecutive quarters."
+    },
+    {
+      "term": "Trough",
+      "definition": "The lowest point of the cycle, with high unemployment and low demand."
+    },
+    {
+      "term": "Recovery (expansion)",
+      "definition": "The phase in which output grows again after the trough."
+    },
+    {
+      "term": "Trend growth",
+      "definition": "The long-run line of growth around which the cycle fluctuates."
+    },
+    {
+      "term": "Consumer Price Index (CPI)",
+      "definition": "The index that measures the price level."
+    },
+    {
+      "term": "Unemployment rate",
+      "definition": "The percentage of the labour force that is unemployed."
+    },
+    {
+      "term": "National debt",
+      "definition": "The total owed by the government."
+    },
+    {
+      "term": "Percentage change",
+      "definition": "(new − old) ÷ old × 100."
+    },
+    {
+      "term": "Percentage-point change",
+      "definition": "The difference between two percentages, for example 12% falling to 5% is a fall of 7 percentage points."
+    },
+    {
+      "term": "Debt ratio",
+      "definition": "National debt ÷ national income × 100."
+    },
+    {
+      "term": "Pro-cyclical policy",
+      "definition": "Policy that adds to a boom or deepens a recession, such as austerity in a recession."
+    },
+    {
+      "term": "Austerity",
+      "definition": "Cuts in government spending and rises in taxes, as in the programme with the EU, ECB and IMF."
+    },
+    {
+      "term": "Bank guarantee",
+      "definition": "The blanket guarantee the Irish government issued for the banks in 2008."
+    },
+    {
+      "term": "Troika",
+      "definition": "The EU, ECB and IMF, which provided Ireland's financial support programme from 2010."
+    },
+    {
+      "term": "Foreign direct investment (FDI)",
+      "definition": "Investment by foreign firms in Ireland, which supports exports, jobs and output."
+    },
+    {
+      "term": "Credit crunch",
+      "definition": "A sharp cut in lending that reduces spending in a recession."
+    },
+    {
+      "term": "Shock",
+      "definition": "A sudden event, such as an energy price rise, a pandemic or a war, that moves output."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "SEC definition of a recession",
+      "definition": "Negative economic growth lasting at least two consecutive quarters (a quarter is three months)."
+    },
+    {
+      "term": "Four phases of the business cycle in order",
+      "definition": "Boom (peak), recession, trough, recovery."
+    },
+    {
+      "term": "Five series used to read Irish macro data",
+      "definition": "National income, the price level (CPI), the unemployment rate, government expenditure and the national debt."
+    },
+    {
+      "term": "Percentage-point change versus percentage change",
+      "definition": "Unemployment falling from 14% to 6% is a fall of 8 percentage points and a 57.1% fall (sample data)."
+    },
+    {
+      "term": "Debt ratio sample (debt €200bn, GDP €500bn, GNI* €250bn)",
+      "definition": "40% of GDP and 80% of GNI*, because GNI* is smaller (sample data)."
+    },
+    {
+      "term": "How to describe a trend from a graph",
+      "definition": "Give the direction, name two figures with their years, give the size of the change and name the turning points."
+    },
+    {
+      "term": "Features of a boom",
+      "definition": "Output above trend, low unemployment, strong demand, rising inflation, high tax revenue, low government borrowing and high confidence."
+    },
+    {
+      "term": "Features of a recession",
+      "definition": "Falling output, rising unemployment, falling demand, falling inflation, falling tax revenue, rising welfare spending and borrowing, and more business failures."
+    },
+    {
+      "term": "Seven factors that cause fluctuations",
+      "definition": "Aggregate demand, credit and interest rates, property bubbles, exports and the world economy, government policy, shocks and expectations."
+    },
+    {
+      "term": "Why did Ireland grow in the Celtic Tiger years?",
+      "definition": "FDI, a low corporation tax rate, an educated young workforce, EU membership and the single market, and later credit and property."
+    },
+    {
+      "term": "Order of events in the Irish crash",
+      "definition": "Property bubble bursts and global financial crisis in 2007–2008, bank guarantee in 2008, support programme with the EU, ECB and IMF from 2010, programme ends in late 2013."
+    },
+    {
+      "term": "Why was austerity pro-cyclical?",
+      "definition": "Cutting spending and raising taxes in a recession cut demand further and deepened the recession."
+    },
+    {
+      "term": "Why is GNI* a better guide to the Irish cycle?",
+      "definition": "GDP can move because of multinational activity without any change in resident incomes."
+    },
+    {
+      "term": "Shocks behind the 2021–2023 inflation",
+      "definition": "Supply chain disruption (COVID-19, Brexit, the 2022 invasion of Ukraine) and energy prices, with demand rising after reopening."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Define recession. Explain two features of a recession.",
+      "model": "A recession is a period of negative economic growth lasting at least two consecutive quarters. First feature: unemployment rises, because falling demand leads firms to cut output and jobs. Second feature: tax revenue falls and spending on welfare rises, so government borrowing rises and the deficit and debt increase."
+    },
+    {
+      "marks": 8,
+      "prompt": "Draw and label a business cycle diagram. Mark and describe the boom and the trough.",
+      "model": "Draw Output (real GDP) on the vertical axis and Time on the horizontal axis. Draw a rising straight trend line and a wavy line crossing it, and label the peak or boom, the recession (the falling part), the trough and the recovery (the rising part). The boom is the top of the cycle, with strong growth, output above trend, low unemployment, strong demand, rising prices and high tax revenue. The trough is the lowest point, with high unemployment, low demand and falling prices, and from there output grows again in the recovery."
+    },
+    {
+      "marks": 10,
+      "prompt": "Describe and explain two factors that contributed to the fall in Irish output after 2008.",
+      "model": "First, the property bubble burst. Low interest rates after joining the euro and easy bank lending had pushed up property prices and construction, and when the bubble burst, investment and spending collapsed. Banks that had lent heavily on property became insolvent, and the government issued a blanket guarantee in 2008, so the cost of rescuing the banks raised the deficit and debt. Second, the global financial crisis cut demand for Irish exports and FDI, so output and employment fell. In 2010 the programme with the EU, ECB and IMF brought austerity, which was pro-cyclical and deepened the recession. Together these show that the cause was both domestic and external."
+    },
+    {
+      "marks": 6,
+      "prompt": "Sample data: unemployment falls from 14% to 6%. Calculate the change in percentage points and as a percentage, and say which describes the fall better.",
+      "model": "The change in percentage points is 6 − 14 = −8 percentage points. The percentage change is (6 − 14) ÷ 14 × 100 = −57.1%. The percentage-point change describes the fall in the rate itself, and the percentage change describes it relative to the starting rate. Both are correct, but you must name which one you are giving, and you must not call 8 percentage points an 8% fall."
+    }
+  ]
+}

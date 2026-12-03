@@ -1,7 +1,14 @@
 {
 "hist-ire4-s3.0.b": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s1.2.5",
+"strength": "helpful",
+"why": "Famine emigrants poor, Catholic, unskilled",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.0.0": {
 "cost": 1,
@@ -9,14 +16,7 @@
 },
 "hist-ire4-s3.0.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s1.2.3",
-"strength": "helpful",
-"why": "Famine-era mass emigration",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire4-s3.0.2": {
 "cost": 1,
@@ -39,12 +39,12 @@
 "needs": []
 },
 "hist-ire4-s3.1.0": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-ire4-s3.0.0",
 "strength": "helpful",
-"why": "anti-Catholic hostility to Irish",
+"why": "Protestant-Catholic hostility",
 "confidence": "high"
 }
 ]
@@ -55,7 +55,7 @@
 {
 "id": "hist-ire4-s3.1.b",
 "strength": "helpful",
-"why": "uses the nativism movement",
+"why": "defines nativism",
 "confidence": "high"
 }
 ]
@@ -66,7 +66,7 @@
 {
 "id": "hist-ire4-s3.1.1",
 "strength": "essential",
-"why": "uses the Know-Nothings",
+"why": "names the Know-Nothings",
 "confidence": "high"
 }
 ]
@@ -77,7 +77,7 @@
 {
 "id": "hist-ire4-s3.1.1",
 "strength": "essential",
-"why": "uses the Know-Nothings",
+"why": "the Know-Nothings movement",
 "confidence": "high"
 }
 ]
@@ -92,14 +92,21 @@
 {
 "id": "hist-ire4-s3.0.4",
 "strength": "helpful",
-"why": "ape-like racial stereotype",
+"why": "apelike racial stereotype",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s3.1.6": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.1.b",
+"strength": "helpful",
+"why": "nativist hostility responded to",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.2.b": {
 "cost": 1,
@@ -130,7 +137,14 @@
 },
 "hist-ire4-s3.2.4": {
 "cost": 2,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.2.b",
+"strength": "essential",
+"why": "defines the Fenians",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.2.5": {
 "cost": 1,
@@ -138,7 +152,7 @@
 {
 "id": "hist-ire4-s3.2.4",
 "strength": "helpful",
-"why": "Fenian scare after Clerkenwell",
+"why": "Fenian scares after Clerkenwell",
 "confidence": "high"
 }
 ]
@@ -149,13 +163,13 @@
 {
 "id": "hist-ire4-s3.0.1",
 "strength": "helpful",
-"why": "blamed for typhus and poverty",
+"why": "blamed for disease and crime",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s3.3.b": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire4-s3.3.0": {
@@ -166,9 +180,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire4-s3.3.0",
+"id": "hist-ire4-s3.3.b",
 "strength": "helpful",
-"why": "Democratic Party help for immigrants",
+"why": "patronage and city machines",
 "confidence": "high"
 }
 ]
@@ -177,9 +191,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire4-s3.3.1",
+"id": "hist-ire4-s3.3.b",
 "strength": "helpful",
-"why": "patronage in ward politics",
+"why": "patronage explained",
 "confidence": "high"
 }
 ]
@@ -189,7 +203,7 @@
 "needs": []
 },
 "hist-ire4-s3.3.4": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire4-s3.3.5": {
@@ -198,7 +212,14 @@
 },
 "hist-ire4-s3.3.6": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.3.1",
+"strength": "helpful",
+"why": "police jobs given through party",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.3.7": {
 "cost": 1,
@@ -209,8 +230,8 @@
 "needs": [
 {
 "id": "hist-ire4-s3.3.2",
-"strength": "essential",
-"why": "uses Tammany Hall",
+"strength": "helpful",
+"why": "Tammany Hall machine",
 "confidence": "high"
 }
 ]
@@ -225,7 +246,7 @@
 {
 "id": "hist-ire4-s3.4.0",
 "strength": "helpful",
-"why": "Croker's background",
+"why": "Croker's early life",
 "confidence": "high"
 }
 ]
@@ -236,7 +257,7 @@
 {
 "id": "hist-ire4-s3.3.2",
 "strength": "essential",
-"why": "uses Tammany Hall",
+"why": "Tammany Hall and patronage",
 "confidence": "high"
 }
 ]
@@ -247,7 +268,7 @@
 {
 "id": "hist-ire4-s3.4.2",
 "strength": "helpful",
-"why": "Croker's control of Tammany",
+"why": "Croker led Tammany",
 "confidence": "high"
 }
 ]
@@ -258,14 +279,21 @@
 {
 "id": "hist-ire4-s3.4.2",
 "strength": "essential",
-"why": "Croker's leadership of Tammany",
+"why": "Croker's Tammany system",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s3.4.5": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.4.4",
+"strength": "helpful",
+"why": "Croker left leadership in 1902",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.4.6": {
 "cost": 1,
@@ -273,7 +301,7 @@
 {
 "id": "hist-ire4-s3.4.2",
 "strength": "helpful",
-"why": "Croker's patronage system",
+"why": "Croker's corrupt patronage",
 "confidence": "high"
 }
 ]
@@ -282,9 +310,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire4-s3.4.2",
+"id": "hist-ire4-s3.4.6",
 "strength": "helpful",
-"why": "Croker's machine politics",
+"why": "contemporary views of Croker",
 "confidence": "high"
 }
 ]
@@ -295,14 +323,7 @@
 },
 "hist-ire4-s3.5.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire4-s3.3.4",
-"strength": "helpful",
-"why": "Mayor John F. Fitzgerald",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire4-s3.5.1": {
 "cost": 1,
@@ -322,18 +343,18 @@
 {
 "id": "hist-ire4-s3.5.3",
 "strength": "essential",
-"why": "his post as ambassador",
+"why": "ambassador to Britain",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s3.5.5": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-ire4-s3.5.4",
-"strength": "helpful",
-"why": "his appeasement stance",
+"strength": "essential",
+"why": "his appeasement and defeatism",
 "confidence": "high"
 }
 ]
@@ -343,8 +364,8 @@
 "needs": [
 {
 "id": "hist-ire4-s3.5.4",
-"strength": "essential",
-"why": "his appeasement and resignation",
+"strength": "helpful",
+"why": "appeaser whose career ended",
 "confidence": "high"
 }
 ]
@@ -359,11 +380,25 @@
 },
 "hist-ire4-s3.6.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.6.0",
+"strength": "helpful",
+"why": "who O'Dwyer was",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.6.2": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire4-s3.6.0",
+"strength": "helpful",
+"why": "who O'Dwyer was",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.6.3": {
 "cost": 1,
@@ -374,7 +409,7 @@
 "needs": [
 {
 "id": "hist-ire4-s3.6.3",
-"strength": "helpful",
+"strength": "essential",
 "why": "his Northern Ireland views",
 "confidence": "high"
 }
@@ -384,9 +419,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire4-s3.6.3",
+"id": "hist-ire4-s3.6.4",
 "strength": "helpful",
-"why": "civil rights and Irish nationalism",
+"why": "liberal views and Irish causes",
 "confidence": "high"
 }
 ]
@@ -400,12 +435,12 @@
 "needs": []
 },
 "hist-ire4-s3.7.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire4-s3.7.0",
-"strength": "helpful",
-"why": "organised Irish voters in Britain",
+"strength": "essential",
+"why": "Parnell and Irish voters",
 "confidence": "high"
 }
 ]
@@ -420,46 +455,74 @@
 {
 "id": "hist-ire4-s3.7.2",
 "strength": "essential",
-"why": "uses T. P. O'Connor",
+"why": "T. P. O'Connor",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s3.7.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.7.0",
+"strength": "helpful",
+"why": "Irish Parliamentary Party and Home Rule",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.7.5": {
 "cost": 1,
 "needs": []
 },
 "hist-ire4-s3.7.6": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire4-s3.3.b",
+"strength": "helpful",
+"why": "naturalisation needed in USA",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.8.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire4-s3.8.0": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-ire4-s3.8.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.8.0",
+"strength": "helpful",
+"why": "the Molly Maguires society",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.8.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.8.0",
+"strength": "helpful",
+"why": "the Mollies",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.8.3": {
 "cost": 2,
 "needs": [
 {
 "id": "hist-ire4-s3.8.0",
-"strength": "helpful",
-"why": "the Molly Maguires society",
+"strength": "essential",
+"why": "infiltrated the Mollies",
 "confidence": "high"
 }
 ]
@@ -470,7 +533,7 @@
 {
 "id": "hist-ire4-s3.8.3",
 "strength": "essential",
-"why": "McParland's infiltration of the society",
+"why": "McParland and Pinkertons",
 "confidence": "high"
 }
 ]
@@ -481,7 +544,7 @@
 {
 "id": "hist-ire4-s3.8.4",
 "strength": "helpful",
-"why": "the trials and convictions",
+"why": "trials leading to hangings",
 "confidence": "high"
 }
 ]
@@ -490,9 +553,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire4-s3.8.5",
+"id": "hist-ire4-s3.8.4",
 "strength": "helpful",
-"why": "the trials and hangings",
+"why": "trials being judged",
 "confidence": "high"
 }
 ]
@@ -503,7 +566,7 @@
 {
 "id": "hist-ire4-s3.8.5",
 "strength": "essential",
-"why": "uses Jack Kehoe's hanging",
+"why": "Jack Kehoe hanged",
 "confidence": "high"
 }
 ]
@@ -522,22 +585,49 @@
 {
 "id": "hist-ire4-s3.3.2",
 "strength": "helpful",
-"why": "machine politics, Tammany example",
+"why": "machine politics example",
 "confidence": "high"
 }
 ]
 },
 "hist-ire4-s3.9.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.3.5",
+"strength": "essential",
+"why": "Al Smith",
+"confidence": "high"
+},
+{
+"id": "hist-ire4-s3.5.b",
+"strength": "helpful",
+"why": "Joseph Kennedy",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.9.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.4.6",
+"strength": "helpful",
+"why": "Croker as corrupt vs friend",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.9.4": {
 "cost": 2,
-"needs": []
+"needs": [
+{
+"id": "hist-ire4-s3.9.b",
+"strength": "helpful",
+"why": "assimilation as the thread",
+"confidence": "high"
+}
+]
 },
 "hist-ire4-s3.9.5": {
 "cost": 2,
@@ -545,7 +635,7 @@
 {
 "id": "hist-ire4-s3.7.0",
 "strength": "helpful",
-"why": "Irish Parliamentary Party organisation",
+"why": "Irish Parliamentary Party channel",
 "confidence": "high"
 }
 ]

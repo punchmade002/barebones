@@ -1,19 +1,26 @@
 {
 "hist-ire3-s3.0.b": {
 "cost": 1,
-"needs": []
-},
-"hist-ire3-s3.0.0": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s1.1.1",
+"id": "hist-ire3-s2.5.1",
+"strength": "helpful",
+"why": "1918 election result",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s3.0.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire3-s1.3.1",
 "strength": "helpful",
 "why": "uses the Ulster Covenant",
 "confidence": "high"
 },
 {
-"id": "hist-ire3-s1.1.2",
+"id": "hist-ire3-s1.3.2",
 "strength": "helpful",
 "why": "uses the UVF",
 "confidence": "high"
@@ -24,68 +31,54 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire3-s1.2.0",
-"strength": "essential",
+"id": "hist-ire3-s1.4.0",
+"strength": "helpful",
 "why": "county option proposal",
 "confidence": "high"
 },
 {
-"id": "hist-ire3-s1.2.2",
-"strength": "essential",
+"id": "hist-ire3-s1.4.3",
+"strength": "helpful",
 "why": "Buckingham Palace Conference",
 "confidence": "high"
 },
 {
-"id": "hist-ire3-s1.6.7",
-"strength": "essential",
-"why": "Lloyd George proposals of 1916",
+"id": "hist-ire3-s1.9.6",
+"strength": "helpful",
+"why": "Lloyd George 1916 proposals",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s3.0.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire3-s1.6.7",
+"id": "hist-ire3-s1.9.6",
 "strength": "essential",
-"why": "the 1916 Lloyd George plan",
+"why": "the 1916 plan collapsing",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s3.0.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s1.6.b",
-"strength": "helpful",
-"why": "effect of the Rising on opinion",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire3-s3.0.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s2.2.2",
-"strength": "essential",
-"why": "1918 election seat results",
+"id": "hist-ire3-s2.5.1",
+"strength": "helpful",
+"why": "1918 election seat totals",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s3.0.5": {
 "cost": 2,
-"needs": [
-{
-"id": "hist-ire3-s3.0.4",
-"strength": "helpful",
-"why": "1918 election divide",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire3-s3.0.6": {
 "cost": 1,
@@ -95,10 +88,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.1.0",
+"id": "hist-ire3-s2.12.0",
 "strength": "helpful",
-"why": "Government of Ireland Act detail",
-"confidence": "high"
+"why": "Government of Ireland Act 1920",
+"confidence": "low"
 }
 ]
 },
@@ -108,15 +101,22 @@
 },
 "hist-ire3-s3.1.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s3.0.7",
+"strength": "helpful",
+"why": "Government of Ireland Act background",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s3.1.1": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire3-s3.1.0",
-"strength": "essential",
-"why": "the Northern parliament created by the Act",
+"strength": "helpful",
+"why": "the Northern parliament",
 "confidence": "high"
 }
 ]
@@ -125,9 +125,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.7.3",
+"id": "hist-ire3-s1.0.2",
 "strength": "helpful",
-"why": "Craig becoming Prime Minister",
+"why": "Craig as unionist leader",
 "confidence": "high"
 }
 ]
@@ -136,9 +136,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.1.0",
-"strength": "essential",
-"why": "Southern Ireland parliament created by the Act",
+"id": "hist-ire3-s3.1.1",
+"strength": "helpful",
+"why": "the same 1921 election",
 "confidence": "high"
 }
 ]
@@ -149,8 +149,8 @@
 {
 "id": "hist-ire3-s3.1.0",
 "strength": "helpful",
-"why": "Northern Ireland created by the Act",
-"confidence": "high"
+"why": "Northern Ireland as a state",
+"confidence": "low"
 }
 ]
 },
@@ -159,8 +159,8 @@
 "needs": [
 {
 "id": "hist-ire3-s3.1.4",
-"strength": "helpful",
-"why": "Treaty opt-out of Northern Ireland",
+"strength": "essential",
+"why": "the Treaty and border",
 "confidence": "high"
 }
 ]
@@ -171,7 +171,7 @@
 {
 "id": "hist-ire3-s3.1.5",
 "strength": "essential",
-"why": "the Boundary Commission and its members",
+"why": "the Boundary Commission",
 "confidence": "high"
 }
 ]
@@ -182,7 +182,13 @@
 {
 "id": "hist-ire3-s3.1.6",
 "strength": "essential",
-"why": "the 1925 agreement on the border",
+"why": "the Tripartite Agreement",
+"confidence": "high"
+},
+{
+"id": "hist-ire3-s3.1.0",
+"strength": "helpful",
+"why": "the Council of Ireland",
 "confidence": "high"
 }
 ]
@@ -203,35 +209,35 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s2.3.0",
+"id": "hist-ire3-s2.6.0",
 "strength": "helpful",
-"why": "the Dáil that organised the boycott",
+"why": "the Dáil",
 "confidence": "low"
 }
 ]
 },
 "hist-ire3-s3.2.3": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-ire3-s3.2.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.2.3",
+"id": "hist-ire3-s2.0.4",
 "strength": "helpful",
-"why": "the Special Constabulary context",
-"confidence": "low"
+"why": "the RIC",
+"confidence": "high"
 }
 ]
 },
 "hist-ire3-s3.2.5": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire3-s3.7.5",
+"id": "hist-ire3-s3.7.3",
 "strength": "helpful",
-"why": "Craig negotiating with Collins",
+"why": "Craig-Collins pacts",
 "confidence": "low"
 }
 ]
@@ -242,7 +248,7 @@
 {
 "id": "hist-ire3-s3.2.5",
 "strength": "helpful",
-"why": "internment after the IRA offensive",
+"why": "internment",
 "confidence": "high"
 }
 ]
@@ -251,9 +257,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.2.6",
+"id": "hist-ire3-s3.2.5",
 "strength": "helpful",
-"why": "internment under the Special Powers Act",
+"why": "internment of republicans",
 "confidence": "high"
 }
 ]
@@ -266,10 +272,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s2.2.4",
+"id": "hist-ire3-s3.1.1",
 "strength": "helpful",
-"why": "Devlin and the Nationalist Party",
-"confidence": "low"
+"why": "nationalist abstention",
+"confidence": "high"
 }
 ]
 },
@@ -287,21 +293,14 @@
 {
 "id": "hist-ire3-s3.3.2",
 "strength": "helpful",
-"why": "earlier abolition of PR locally",
+"why": "PR defined and abolished locally",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s3.3.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.3.2",
-"strength": "helpful",
-"why": "redrawn electoral areas and gerrymandering",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire3-s3.3.5": {
 "cost": 1,
@@ -341,7 +340,7 @@
 {
 "id": "hist-ire3-s3.4.b",
 "strength": "helpful",
-"why": "the discrimination debate",
+"why": "discrimination being argued over",
 "confidence": "high"
 }
 ]
@@ -383,14 +382,7 @@
 },
 "hist-ire3-s3.5.5": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.5.1",
-"strength": "helpful",
-"why": "unemployment behind the strike",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s3.6.b": {
 "cost": 1,
@@ -402,14 +394,7 @@
 },
 "hist-ire3-s3.6.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.5.0",
-"strength": "helpful",
-"why": "linen and shipbuilding industries",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s3.6.2": {
 "cost": 1,
@@ -436,98 +421,102 @@
 "needs": []
 },
 "hist-ire3-s3.7.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire3-s1.1.2",
+"id": "hist-ire3-s1.3.4",
 "strength": "helpful",
-"why": "uses the UVF",
+"why": "the Larne gun-running",
 "confidence": "high"
 },
 {
-"id": "hist-ire3-s1.1.4",
-"strength": "essential",
-"why": "the Larne gun-running",
+"id": "hist-ire3-s1.3.2",
+"strength": "helpful",
+"why": "the UVF",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s3.7.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s1.0.2",
+"strength": "helpful",
+"why": "Carson as unionist leader",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s3.7.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s1.1.0",
+"id": "hist-ire3-s3.2.5",
 "strength": "helpful",
-"why": "Carson as Unionist leader",
+"why": "the Craig-Collins pacts",
+"confidence": "high"
+},
+{
+"id": "hist-ire3-s3.1.5",
+"strength": "helpful",
+"why": "the Boundary Commission",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s3.7.4": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire3-s3.2.4",
+"strength": "helpful",
+"why": "the RUC",
+"confidence": "high"
+},
+{
+"id": "hist-ire3-s3.2.6",
+"strength": "helpful",
+"why": "the Special Powers Act",
+"confidence": "high"
+},
+{
+"id": "hist-ire3-s3.3.3",
+"strength": "helpful",
+"why": "abolition of PR",
+"confidence": "high"
+},
+{
+"id": "hist-ire3-s3.4.4",
+"strength": "helpful",
+"why": "the 1934 Protestant state remark",
+"confidence": "high"
+},
+{
+"id": "hist-ire3-s3.5.3",
+"strength": "helpful",
+"why": "step by step policy",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s3.7.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.1.5",
-"strength": "essential",
-"why": "the Boundary Commission",
-"confidence": "high"
-},
-{
-"id": "hist-ire3-s3.2.5",
+"id": "hist-ire3-s3.2.1",
 "strength": "helpful",
-"why": "Craig-Collins pacts",
-"confidence": "high"
+"why": "violence of 1920-22",
+"confidence": "low"
 }
 ]
 },
 "hist-ire3-s3.7.6": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.2.4",
-"strength": "essential",
-"why": "creation of the RUC",
-"confidence": "high"
-},
-{
-"id": "hist-ire3-s3.2.6",
-"strength": "essential",
-"why": "the Special Powers Act",
-"confidence": "high"
-},
-{
-"id": "hist-ire3-s3.3.2",
-"strength": "essential",
-"why": "abolition of PR",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s3.7.7": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.5.3",
-"strength": "helpful",
-"why": "copying British social policy",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s3.7.8": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s3.7.9": {
-"cost": 2,
 "needs": []
 },
 "hist-ire3-s3.8.b": {
@@ -538,9 +527,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s1.1.2",
+"id": "hist-ire3-s1.3.2",
 "strength": "helpful",
-"why": "uses the UVF",
+"why": "the UVF",
 "confidence": "high"
 }
 ]
@@ -549,15 +538,15 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.2.6",
-"strength": "essential",
-"why": "the Special Powers Act",
-"confidence": "high"
-},
-{
 "id": "hist-ire3-s3.2.4",
 "strength": "helpful",
 "why": "the RUC",
+"confidence": "high"
+},
+{
+"id": "hist-ire3-s3.2.6",
+"strength": "helpful",
+"why": "the Special Powers Act",
 "confidence": "high"
 }
 ]
@@ -566,15 +555,21 @@
 "cost": 1,
 "needs": [
 {
+"id": "hist-ire3-s3.2.6",
+"strength": "helpful",
+"why": "the Special Powers Act",
+"confidence": "high"
+},
+{
 "id": "hist-ire3-s3.3.2",
-"strength": "essential",
-"why": "Local Government Act 1922",
+"strength": "helpful",
+"why": "PR abolished locally",
 "confidence": "high"
 },
 {
 "id": "hist-ire3-s3.3.3",
-"strength": "essential",
-"why": "1929 change for Stormont",
+"strength": "helpful",
+"why": "1929 Stormont change",
 "confidence": "high"
 }
 ]
@@ -592,10 +587,21 @@
 },
 "hist-ire3-s3.8.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s3.2.6",
+"strength": "helpful",
+"why": "the powers created in 1922",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s3.8.5": {
-"cost": 2,
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s3.8.6": {
+"cost": 1,
 "needs": []
 },
 "hist-ire3-s3.9.b": {
@@ -612,7 +618,7 @@
 {
 "id": "hist-ire3-s3.5.3",
 "strength": "essential",
-"why": "step-by-step welfare policy",
+"why": "step-by-step parity policy",
 "confidence": "high"
 }
 ]
@@ -622,18 +628,18 @@
 "needs": [
 {
 "id": "hist-ire3-s3.2.6",
-"strength": "essential",
+"strength": "helpful",
 "why": "emergency powers",
 "confidence": "high"
 },
 {
-"id": "hist-ire3-s3.2.4",
+"id": "hist-ire3-s3.2.3",
 "strength": "helpful",
-"why": "largely Protestant police",
+"why": "Protestant police",
 "confidence": "high"
 },
 {
-"id": "hist-ire3-s3.3.2",
+"id": "hist-ire3-s3.3.3",
 "strength": "helpful",
 "why": "manipulated electoral rules",
 "confidence": "high"
@@ -646,7 +652,7 @@
 {
 "id": "hist-ire3-s3.3.5",
 "strength": "helpful",
-"why": "one-party permanent majority",
+"why": "one-party Unionist rule",
 "confidence": "high"
 }
 ]
@@ -661,7 +667,7 @@
 {
 "id": "hist-ire3-s3.4.5",
 "strength": "helpful",
-"why": "the discrimination debate among historians",
+"why": "historians disagree on discrimination",
 "confidence": "high"
 }
 ]

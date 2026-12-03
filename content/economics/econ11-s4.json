@@ -1,0 +1,155 @@
+{
+  "loId": "econ11-s4",
+  "chapterId": "econ11",
+  "subsection": "4. The multiplier",
+  "syllabusRef": "4.1.5",
+  "notes": [
+    {
+      "h": "The multiplier effect",
+      "b": "When money is injected into the economy it does not stop at the first person who receives it. It is spent again and again, so national income rises by more than the original injection.",
+      "points": [
+        "The multiplier effect is that any injection into the circular flow of income (investment, government spending or exports) leads to a larger rise in national income than the injection itself, because the money is spent again and again.",
+        "Example: with a multiplier of 2, an injection of €100m raises national income by €200m.",
+        "The multiplier is the number by which the change in injection is multiplied to give the change in national income: change in national income = multiplier × change in injection.",
+        "The multiplier also works in reverse. A fall in an injection, or a rise in a leakage, causes a larger fall in national income, which is a negative multiplier effect.",
+        "The idea is associated with the economist John Maynard Keynes."
+      ],
+      "tip": "Define the multiplier as any injection leading to a more-than-proportional rise in national income, and give an example. Do not say the multiplier creates money: it shows the rounds of spending and income that follow."
+    },
+    {
+      "h": "How the process works, round by round",
+      "b": "The multiplier is a chain of spending. Each round creates income for someone, who then spends part of it, so the chain gets smaller as it goes.",
+      "points": [
+        "Round 1: the injection is paid out as income, for example wages to builders, so income rises by the amount of the injection.",
+        "Round 2: the recipients spend part of their extra income on domestically produced goods and services. This spending is the next person's income.",
+        "Each round is smaller than the last, because at each step some income leaks out into savings, taxes and imports.",
+        "The rounds add up to a finite total, which is the full rise in national income. Sample data: €100m injected, 80% re-spent each round, no tax or imports: 100 + 80 + 64 + 51.2 + 40.96 + ... tends to €500m, a multiplier of 5.",
+        "The larger the leakage at each round (the more is saved, taxed or spent on imports), the smaller the multiplier.",
+        "Diagram: a table of rounds with columns for round, income created and the amount re-spent. The total of the rounds equals multiplier × injection."
+      ]
+    },
+    {
+      "h": "The marginal propensities",
+      "b": "A marginal propensity says what fraction of each extra euro of income goes in a particular direction. Four of them are needed for the formulae.",
+      "points": [
+        "Marginal propensity to consume (MPC) = change in consumption ÷ change in income (ΔC ÷ ΔY). It is the fraction of each extra euro of income that is spent.",
+        "Marginal propensity to save (MPS) = change in savings ÷ change in income (ΔS ÷ ΔY). MPS = 1 − MPC. This is how the SEC finds MPS.",
+        "Marginal propensity to import (MPM) = change in imports ÷ change in income (ΔM ÷ ΔY). It is the fraction of each extra euro spent on imports.",
+        "Marginal propensity to tax (MPT) = change in taxes ÷ change in income (ΔT ÷ ΔY). It is the fraction of each extra euro paid in tax.",
+        "Each propensity is a decimal between 0 and 1. For example, 0.25 means 25 cent of each extra euro.",
+        "From data, sample data: income rises from €300m to €340m and consumption from €150m to €178m, so MPC = 28 ÷ 40 = 0.7 and MPS = 0.3. If imports rise from €80m to €84m, MPM = 4 ÷ 40 = 0.1.",
+        "The multiplier depends on the leakages (MPS, MPM, MPT), not on the size of the injection."
+      ],
+      "tip": "Use MPS = 1 − MPC even when MPM and MPT are given. Do not look for another MPS, and do not subtract MPM from MPC."
+    },
+    {
+      "h": "The multiplier formulae",
+      "b": "There is one formula for each type of economy. The multiplier is always one divided by the sum of the leakages, so the more that leaks, the smaller the multiplier.",
+      "points": [
+        "Closed economy (no foreign sector, no government): multiplier = 1 ÷ MPS = 1 ÷ (1 − MPC). No 2015–2026 paper sets a closed-economy case, so this is standard theory.",
+        "Open economy: multiplier = 1 ÷ (MPS + MPM). The SEC also accepts 1 ÷ (1 − (MPC − MPM)), which gives the same answer. Use the MPS form in your own working.",
+        "Open economy with government: multiplier = 1 ÷ (MPS + MPM + MPT). Ordinary Level papers give the formula, but at Higher Level it is not printed.",
+        "Change in national income = multiplier × change in injection. Injection needed = required change in national income ÷ multiplier.",
+        "Closed sample data: MPC 0.8, so MPS 0.2 and multiplier = 1 ÷ 0.2 = 5.",
+        "Open sample data: MPC 0.75, MPM 0.25, MPS 0.25, so multiplier = 1 ÷ (0.25 + 0.25) = 2. Alternative form: 1 ÷ (1 − (0.75 − 0.25)) = 1 ÷ 0.5 = 2.",
+        "Open with government sample data: MPC 0.8, MPM 0.1, MPT 0.1, so MPS = 1 − 0.8 = 0.2 and multiplier = 1 ÷ (0.2 + 0.1 + 0.1) = 1 ÷ 0.4 = 2.5.",
+        "Say what it means: a multiplier of 2.5 means each €1 injected raises national income by €2.50."
+      ],
+      "tip": "Use the leakage form 1 ÷ (MPS + MPM + MPT), not 1 ÷ (MPC + MPM + MPT) and not 1 ÷ MPC. A multiplier below 1 usually means a mistake. In an open economy do not use the closed formula when the question gives MPM."
+    },
+    {
+      "h": "Steps for a calculation",
+      "b": "Show every step: the working is how you show the method. The same order works for every multiplier question.",
+      "points": [
+        "Step order: (1) write the formula, (2) find MPS = 1 − MPC, (3) substitute the values, (4) state the multiplier to two decimal places, (5) state its meaning, (6) if asked, multiply by the injection to find the change in national income.",
+        "Full-employment question, sample data: national income is €400m and the full-employment level is €520m. MPC is 0.7 and MPM is 0.2, so MPS is 0.3 and multiplier = 1 ÷ (0.3 + 0.2) = 2.",
+        "National income must rise by 520 − 400 = €120m, so the injection needed is 120 ÷ 2 = €60m.",
+        "A rise, sample data: investment rises by €40m and the multiplier is 2.5, so national income rises by 40 × 2.5 = €100m.",
+        "A fall, sample data: exports fall by €30m and the multiplier is 2, so national income falls by 30 × 2 = €60m.",
+        "Show all working and round the multiplier to two decimal places, saying so."
+      ],
+      "tip": "Do not confuse the multiplier with the change in national income: national income changes by injection × multiplier. Use proper rounding to two decimal places."
+    },
+    {
+      "h": "What changes the size of the multiplier",
+      "b": "The multiplier is bigger when less income leaks out and smaller when more does. Each point below changes one of the leakages.",
+      "points": [
+        "A fall in MPC (people save more or spend less) raises MPS, so the multiplier falls. Example from the SEC: a compulsory workplace pension contribution lowers the income people have to spend, so the multiplier effect is weaker.",
+        "A cut in income tax rates lowers MPT, so the multiplier rises. A rise in tax rates lowers the multiplier.",
+        "A rise in the marginal propensity to import (MPM) lowers the multiplier, because more of each extra euro goes abroad.",
+        "Ireland's multiplier is small, because Ireland is a small open economy with a high MPM (many goods are imported) and high marginal tax rates. Much of each extra euro leaks out.",
+        "A closed economy has a bigger multiplier than an open economy with the same MPC, because it has no import leakage."
+      ],
+      "tip": "A lower MPC lowers the multiplier and a lower MPT raises it. Do not reverse these."
+    },
+    {
+      "h": "Evaluation and limits",
+      "b": "The formulae give tidy numbers, but real economies are less tidy. A good evaluation names two limits and says what the result depends on.",
+      "points": [
+        "Time lags: the full effect takes several rounds, which can take months or years, so the injection may arrive late.",
+        "Capacity constraints: if the economy is already at full employment, extra demand pushes up prices (inflation) rather than output, so the real multiplier is smaller.",
+        "Crowding out: if the government borrows to fund an injection, higher interest rates may reduce private investment and offset part of the effect.",
+        "Leakages are not constant. The MPC, MPM and MPT can change, so the multiplier is only an estimate.",
+        "Expectations and confidence: if people expect higher taxes or job losses, they save the extra income and the multiplier falls.",
+        "Negative multiplier: the fall in national income is also multiplied, for example when a large firm leaves rented property, and rents, jobs and spending fall in the area.",
+        "Government uses the multiplier to estimate how much to spend, which links to fiscal policy."
+      ],
+      "tip": "Answer shape: calculate, state the meaning, then evaluate with two limits and say what the result depends on. Discussing negative multiplier effects of a large firm leaving rented property is a typical question."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Multiplier effect", "definition": "The process by which an injection leads to a larger rise in national income because the money is spent again and again." },
+    { "term": "Multiplier", "definition": "The number by which a change in injection is multiplied to give the change in national income." },
+    { "term": "Negative multiplier effect", "definition": "The larger fall in national income that follows a fall in an injection or a rise in a leakage." },
+    { "term": "Marginal propensity to consume (MPC)", "definition": "Change in consumption ÷ change in income (ΔC ÷ ΔY): the fraction of each extra euro that is spent." },
+    { "term": "Marginal propensity to save (MPS)", "definition": "Change in savings ÷ change in income (ΔS ÷ ΔY), found as 1 − MPC." },
+    { "term": "Marginal propensity to import (MPM)", "definition": "Change in imports ÷ change in income (ΔM ÷ ΔY): the fraction of each extra euro spent on imports." },
+    { "term": "Marginal propensity to tax (MPT)", "definition": "Change in taxes ÷ change in income (ΔT ÷ ΔY): the fraction of each extra euro paid in tax." },
+    { "term": "Leakage", "definition": "Income that leaves the flow of spending on domestic goods, through savings, taxes and imports." },
+    { "term": "Injection", "definition": "Money added to the circular flow, such as investment, government spending and exports." },
+    { "term": "Closed economy", "definition": "An economy with no foreign sector, so it has no import leakage." },
+    { "term": "Open economy", "definition": "An economy that trades with the rest of the world, so imports are a leakage." },
+    { "term": "Full employment", "definition": "The level of national income at which the economy's resources are fully used." },
+    { "term": "Crowding out", "definition": "When government borrowing raises interest rates and reduces private investment, offsetting part of the injection." },
+    { "term": "Time lag", "definition": "The delay between an injection and its full effect on national income, because the rounds take time." },
+    { "term": "John Maynard Keynes", "definition": "The economist associated with the multiplier idea." }
+  ],
+  "factCards": [
+    { "term": "Open-economy multiplier formula", "definition": "1 ÷ (MPS + MPM), with MPS = 1 − MPC. Equivalent form accepted: 1 ÷ (1 − (MPC − MPM))." },
+    { "term": "Multiplier with a tax rate", "definition": "1 ÷ (MPS + MPM + MPT), which equals 1 ÷ ((1 − MPC) + MPM + MPT)." },
+    { "term": "Closed-economy multiplier", "definition": "1 ÷ MPS = 1 ÷ (1 − MPC). No 2015–2026 paper sets a closed case." },
+    { "term": "Change in national income from an injection", "definition": "Change in national income = multiplier × change in injection." },
+    { "term": "Injection needed to reach full employment", "definition": "Injection = (full-employment income − current income) ÷ multiplier." },
+    { "term": "How to find MPS", "definition": "MPS = 1 − MPC, even when MPM and MPT are given." },
+    { "term": "Steps for a multiplier calculation", "definition": "Write the formula, find MPS, substitute, state the multiplier to two decimal places, state its meaning, then multiply by the injection if asked." },
+    { "term": "Effect of a fall in MPC on the multiplier", "definition": "MPS rises, so the multiplier falls. A compulsory pension contribution is an example." },
+    { "term": "Effect of a cut in income tax on the multiplier", "definition": "MPT falls, so the multiplier rises." },
+    { "term": "Effect of a rise in MPM on the multiplier", "definition": "More of each extra euro goes abroad, so the multiplier falls." },
+    { "term": "Why is Ireland's multiplier small?", "definition": "Ireland is a small open economy with a high MPM and high marginal tax rates, so much of each extra euro leaks out." },
+    { "term": "Four limits of the multiplier", "definition": "Time lags, capacity constraints (inflation), crowding out and changing leakages or expectations." },
+    { "term": "Sample open multiplier: MPC 0.6, MPM 0.2", "definition": "MPS = 0.4, so multiplier = 1 ÷ (0.4 + 0.2) = 1.67 (sample data). Each €1 injected raises national income by €1.67." },
+    { "term": "What does a multiplier of 2.5 mean?", "definition": "Each €1 injected raises national income by €2.50 (sample data)." }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "MPC is 0.6 and MPM is 0.2. Calculate the multiplier for this open economy and say what it means.",
+      "model": "Formula for an open economy: multiplier = 1 ÷ (MPS + MPM). MPS = 1 − MPC = 1 − 0.6 = 0.4. Multiplier = 1 ÷ (0.4 + 0.2) = 1 ÷ 0.6 = 1.67 (two decimal places). This means each €1 injected raises national income by €1.67."
+    },
+    {
+      "marks": 10,
+      "prompt": "MPC 0.7, MPM 0.2, MPT 0.1. Calculate the multiplier. National income is €300m and full employment is €390m. How much must the government inject?",
+      "model": "Formula: multiplier = 1 ÷ (MPS + MPM + MPT). MPS = 1 − 0.7 = 0.3. Multiplier = 1 ÷ (0.3 + 0.2 + 0.1) = 1 ÷ 0.6 = 1.67. The gap to full employment is 390 − 300 = €90m. Injection needed = gap ÷ multiplier = 90 ÷ 1.67 = about €54m."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain how a fall in the marginal propensity to import would affect the multiplier. Give a reason why the effect may be less than expected.",
+      "model": "The multiplier is 1 ÷ (MPS + MPM + MPT), so a fall in MPM reduces the total leakage. Less of each extra euro goes abroad, so more is re-spent on Irish goods and the multiplier rises. The effect may be less than expected because of time lags: the extra spending takes many rounds to work through. Leakages are also not constant, so the MPC, MPM and MPT may change and the multiplier is only an estimate."
+    },
+    {
+      "marks": 6,
+      "prompt": "Outline two reasons why the multiplier in a small open economy such as Ireland is small.",
+      "model": "First, Ireland has a high marginal propensity to import: many goods are imported, so a large part of each extra euro flows abroad and does not create Irish income. Second, high marginal tax rates mean a larger share of each extra euro goes to government rather than being re-spent. Because the multiplier is one divided by the sum of the leakages, a bigger total leakage makes the multiplier smaller."
+    }
+  ]
+}

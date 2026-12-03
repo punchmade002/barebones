@@ -195,6 +195,11 @@ window.EXAM_BREAKDOWN["physics"] = {
             "Saying a formula is 'wrong' because it does not match a memorised one. Check its units instead"
           ]
         }
+      ],
+      "bank": [
+        {
+          "sectionId": "phy-shortParts"
+        }
       ]
     },
     {
@@ -315,6 +320,14 @@ window.EXAM_BREAKDOWN["physics"] = {
             "Converting units (km h-1 to m s-1) in your head. Show it",
             "Not using the booklet for symbols or constants when told to"
           ]
+        }
+      ],
+      "bank": [
+        {
+          "sectionId": "phy-sectionA"
+        },
+        {
+          "sectionId": "phy-sectionB"
         }
       ]
     }

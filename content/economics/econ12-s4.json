@@ -1,0 +1,285 @@
+{
+  "loId": "econ12-s4",
+  "chapterId": "econ12",
+  "subsection": "4. Taxation and inequality",
+  "syllabusRef": "4.2.6",
+  "notes": [
+    {
+      "h": "The purposes of taxation",
+      "b": "Taxes do more than fund the government. Knowing the purposes lets you argue what a particular tax is for and judge whether it works.",
+      "points": [
+        "Raise revenue to pay for public services, welfare, infrastructure and the interest on the national debt.",
+        "Redistribute income and wealth: progressive taxes on higher incomes, with transfers to lower incomes, reduce inequality.",
+        "Correct market failure: taxes on goods with negative externalities, such as carbon tax and excise duties on tobacco and alcohol, make users pay more of the full cost and cut consumption of demerit goods.",
+        "Stabilise the economy: tax changes alter disposable income and aggregate demand, and progressive tax acts as an automatic stabiliser.",
+        "Influence behaviour and meet other aims, for example to attract investment (a low corporation tax rate), encourage saving or discourage use of fossil fuels."
+      ]
+    },
+    {
+      "h": "The canons of a good tax",
+      "b": "The canons are the principles used to judge any tax. Learn all four from Adam Smith and the further principles the SEC accepts, so you can give any two.",
+      "points": [
+        "Adam Smith's four canons are equity (fair, based on ability to pay), certainty (the taxpayer knows what is owed and when), convenience (easy to pay at a suitable time, such as PAYE deducted at source) and economy (the cost of collecting is small compared with the yield).",
+        "Further principles the SEC accepts: a tax should not be a disincentive to work, invest or save, it should help redistribute income, it should be consistent with national economic aims, it should have a stabilising influence on the economy, and evasion should be difficult.",
+        "Use the canons to judge a tax. For example, VAT is convenient and cheap to collect (economy) but regressive (equity)."
+      ],
+      "tip": "Equity (fairness) is not the same as equality: a tax can be fair (progressive) without making everyone equal."
+    },
+    {
+      "h": "Types of tax: direct, indirect, progressive, proportional, regressive",
+      "b": "Taxes are classified in two ways: by what is taxed (direct or indirect) and by how the burden changes with income. The second is about the percentage of income taken, not the amount.",
+      "points": [
+        "A direct tax is charged on income or wealth and paid by the person or firm on whom it falls (income tax, corporation tax, capital gains tax, capital acquisitions tax). An indirect tax is charged on spending and paid when buying goods and services (VAT, excise duties).",
+        "A progressive tax takes a rising percentage of income as income rises, so the rich pay a higher share. Income tax with higher rates for higher bands is progressive. It follows the ability-to-pay principle.",
+        "A proportional tax takes the same percentage of income at every income level, as with a flat-rate tax.",
+        "A regressive tax takes a falling percentage of income as income rises, so the poor pay a higher share. Indirect taxes such as VAT are regressive because low earners spend a larger share of income, and so pay more tax as a share of income.",
+        "The marginal tax rate is the tax on each extra euro of income. The average tax rate is total tax ÷ total income. A progressive tax has a marginal rate above the average rate.",
+        "In Ireland income tax is progressive, VAT is regressive because everyone pays the same rate on goods and services, and the Local Property Tax is described by the SEC as regressive because it does not take account of ability to pay."
+      ],
+      "tip": "Progressive means the percentage of income paid rises with income, not that the amount paid rises, since the amount rises in every tax. VAT is indirect and regressive in effect, so do not call it proportional. Classify with a reason: say what the tax does to the percentage of income."
+    },
+    {
+      "h": "Worked examples of progressive, regressive and proportional tax",
+      "b": "Classification questions can give figures. Work out the percentage of income taken at each level, then compare. All figures here are sample data.",
+      "points": [
+        "Progressive, sample data: 10% on the first €30,000 and 30% above. For an income of €50,000, tax = 3,000 + 6,000 = €9,000. The average rate is 9,000 ÷ 50,000 = 18% and the marginal rate is 30%.",
+        "On an income of €20,000 the tax is €2,000, which is an average rate of 10%. The average rate rises with income, so the tax is progressive.",
+        "Regressive, sample data: a 10% sales tax on spending. A earns €20,000 and spends €18,000 (90%), so the tax is €1,800, which is 9% of income.",
+        "B earns €80,000 and spends €40,000 (50%), so the tax is €4,000, which is 5% of income. The percentage falls as income rises, so the tax is regressive.",
+        "Proportional, sample data: a flat 15%. An income of €20,000 pays €3,000 and an income of €80,000 pays €12,000, which is 15% each."
+      ]
+    },
+    {
+      "h": "The impact of taxation on incentives and demand",
+      "b": "Taxes change what people and firms choose to do. The debate answer gives each effect with its cause, and then a counter-point.",
+      "points": [
+        "Work incentives: higher income tax reduces take-home pay and may reduce hours worked, effort or the move into work. Some people work more to keep income, and high marginal rates matter most.",
+        "Saving and investment: taxes on interest, profits and capital gains reduce the reward for saving and investing. Lower corporation tax raises after-tax profit and encourages investment.",
+        "Consumption: higher taxes reduce disposable income and spending, lowering aggregate demand and output. Lower taxes do the opposite, and a lower marginal tax rate raises the multiplier.",
+        "Prices and inflation: indirect taxes raise prices. A cut in VAT lowers prices and can raise demand, while a rise adds to inflation.",
+        "Competitiveness and FDI: high business or labour taxes raise costs for firms and may discourage foreign investment. Ireland's low corporation tax rate has been a major attraction for FDI, which brings employment and tax revenue."
+      ]
+    },
+    {
+      "h": "The impact of taxation on revenue and the tax base",
+      "b": "The size of the tax base matters as much as the rate. These effects explain why governments think hard about which taxes to rely on.",
+      "points": [
+        "Fiscal drag: if tax bands and credits are not raised with inflation, rising pay moves people into higher tax bands. A higher share of income is taken in tax, which cuts real incomes.",
+        "Hidden economy: high taxes can push activity out of the system.",
+        "Government revenue: a high rate does not always raise more revenue if it cuts the activity taxed, so the base matters.",
+        "A broad tax base: broadening the base, with fewer reliefs and exemptions, spreads the burden, makes revenue more stable and fairer, and may allow lower rates. Ireland's base is described by the SEC as narrow.",
+        "Answer shape for the debate: give the effect with the cause (cause then effect), then a counter-point, and use Ireland, for example FDI and a narrow base."
+      ],
+      "tip": "Explaining broaden the tax base and outlining two benefits is a question the SEC has asked, and so is why Ireland keeps a low corporation tax rate. Say what a rise would do to FDI."
+    },
+    {
+      "h": "Inequality, the Lorenz curve and the Gini coefficient",
+      "b": "Tax is judged partly by its effect on inequality. The Lorenz curve and Gini coefficient show that effect in a diagram and a number. Only a short account is needed here.",
+      "points": [
+        "Inequality is the unequal distribution of income and wealth between people or households. Poverty is a lack of income to meet basic needs.",
+        "The Lorenz curve shows the cumulative share of income (vertical axis, %) held by the cumulative share of households (horizontal axis, %, poorest to richest). The 45° line is perfect equality, and the further the curve bows below it, the greater the inequality.",
+        "The Gini coefficient is the area between the line of equality and the Lorenz curve, as a fraction of the area under the line of equality. It runs from 0 (perfect equality) to 1 (perfect inequality), and the country with the lower value is more equal.",
+        "Tax and transfers narrow the gap. Progressive taxes take more from the rich, and transfers (welfare payments, child benefit, pensions) raise low incomes, so the Lorenz curve moves towards the line of equality and the Gini coefficient falls. Sample data: Gini 0.40 before and 0.30 after.",
+        "The Gini can be compared before and after tax and transfers, and income share ratios (the share of income of the top and bottom groups) are another measure.",
+        "Diagram: axes Cumulative % of households (poorest to richest) and Cumulative % of income. Draw the 45° line labelled line of equality, a Lorenz curve before tax and transfers below it, and a curve nearer the line labelled after tax and transfers."
+      ],
+      "tip": "The Lorenz curve is below the 45° line, and the nearer the line, the more equal. Tax and transfers together reduce inequality: the transfers are the spending side, not a tax. Gini values are given as decimals, and the lowest is the most equal."
+    },
+    {
+      "h": "Using tax policy to address inequality",
+      "b": "A government can use the design of taxes, and the way it spends the revenue, to narrow the gap between rich and poor. Each tool has a limit.",
+      "points": [
+        "Progressive income tax: higher rates on higher bands and tax credits for low earners.",
+        "Reduce regressive taxes or exempt basic goods, for example a lower rate or zero rate on necessities such as basic foods, which cuts the burden on low incomes. The SEC lists milk and bread among zero-rated goods.",
+        "Taxes on wealth and capital (capital gains, inheritance and property taxes) reach those with assets.",
+        "Use the revenue for transfers and public services, such as welfare, health and education, which help low-income households. Targeted supports use less money than universal ones and do more for equality.",
+        "Tax credits and a tax-free threshold remove or reduce tax for low earners.",
+        "Limits: very high rates cut incentives, may push activity into the hidden economy or move the rich or firms abroad. Indirect taxes are hard to make progressive, and taxes alone do not address causes of inequality such as education and skills.",
+        "A higher tax on high earners: for it, more equality, more revenue, less reliance on regressive taxes and an international comparison with higher top rates. Against it, a work disincentive, brain drain, a small base so little revenue, and competitiveness."
+      ],
+      "tip": "Agreeing or disagreeing with a higher rate of income tax on high earners, and justifying it, is a question the SEC has asked. Give an advantage, a disadvantage and a judgement."
+    },
+    {
+      "h": "Debate on Ireland's tax mix",
+      "b": "Ireland's tax system is progressive in income tax but depends heavily on a few sources. A debate on the tax mix weighs fairness, efficiency and revenue.",
+      "points": [
+        "Irish income tax is progressive and indirect taxes such as VAT are regressive. Revenue depends on income tax, VAT and corporation tax.",
+        "A small number of employees and multinationals pay a very large share of income tax and corporation tax, so revenue is concentrated and exposed to the decisions of a few firms. The SEC cites this as a risk.",
+        "For a low corporation tax rate: it attracts FDI, jobs and revenue. Against: windfall revenue is volatile and dependent on a few multinationals, the rate costs revenue from the global firms, and there is EU and international pressure to raise tax.",
+        "Broaden the tax base and use more stable sources, such as property and carbon taxes, or reduce reliance on a few multinational taxpayers. The benefits are stability, sustainability, fairness and efficiency.",
+        "Evaluation: any tax change has a trade-off between equity (fairness), efficiency (incentives) and revenue, and the judgement depends on aims and on Ireland's reliance on FDI."
+      ],
+      "tip": "The corporation tax rate is a tax on profit, not on turnover, so do not say consumers pay it. Over-reliance on multinationals is asked as two risks."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Direct tax",
+      "definition": "A tax charged on income or wealth and paid by the person or firm on whom it falls."
+    },
+    {
+      "term": "Indirect tax",
+      "definition": "A tax charged on spending, paid when buying goods and services."
+    },
+    {
+      "term": "Progressive tax",
+      "definition": "A tax that takes a higher percentage of income as income rises."
+    },
+    {
+      "term": "Proportional tax",
+      "definition": "A tax that takes the same percentage of income at every income level."
+    },
+    {
+      "term": "Regressive tax",
+      "definition": "A tax that takes a lower percentage of income as income rises."
+    },
+    {
+      "term": "Marginal tax rate",
+      "definition": "The tax on each extra euro of income."
+    },
+    {
+      "term": "Average tax rate",
+      "definition": "Total tax ÷ total income."
+    },
+    {
+      "term": "Canons of taxation",
+      "definition": "The principles of a good tax: equity, certainty, convenience and economy."
+    },
+    {
+      "term": "Equity (in tax)",
+      "definition": "Fairness based on ability to pay."
+    },
+    {
+      "term": "Fiscal drag",
+      "definition": "When tax bands and credits are not raised with inflation, so rising pay moves people into higher tax bands and a higher share of income is taken in tax."
+    },
+    {
+      "term": "Tax base",
+      "definition": "The incomes, assets and activities that are taxed."
+    },
+    {
+      "term": "Broadening the tax base",
+      "definition": "Bringing more incomes, assets and activities into the tax net, for example by cutting reliefs and exemptions."
+    },
+    {
+      "term": "Inequality",
+      "definition": "The unequal distribution of income and wealth between people or households."
+    },
+    {
+      "term": "Lorenz curve",
+      "definition": "A curve showing the cumulative share of income held by the cumulative share of households, from poorest to richest."
+    },
+    {
+      "term": "Gini coefficient",
+      "definition": "The area between the line of equality and the Lorenz curve as a fraction of the area under the line of equality, from 0 (equality) to 1 (inequality)."
+    },
+    {
+      "term": "Transfer payment",
+      "definition": "A welfare payment, such as child benefit or a pension, that moves income to lower incomes."
+    },
+    {
+      "term": "Tax credit",
+      "definition": "A reduction in tax that helps low earners."
+    },
+    {
+      "term": "Zero-rated goods",
+      "definition": "Basic goods such as milk and bread that carry no VAT, which cuts the burden on low incomes."
+    },
+    {
+      "term": "Tax evasion",
+      "definition": "Illegally hiding income to avoid paying tax."
+    },
+    {
+      "term": "Corporation tax",
+      "definition": "A direct tax on company profits, not on turnover."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Four canons of taxation (Adam Smith)",
+      "definition": "Equity, certainty, convenience and economy."
+    },
+    {
+      "term": "Further principles the SEC accepts",
+      "definition": "Not a disincentive to work, invest or save; helps redistribute income; consistent with national aims; stabilising influence; evasion difficult."
+    },
+    {
+      "term": "Five purposes of taxation",
+      "definition": "Raise revenue, redistribute, correct market failure, stabilise the economy, and influence behaviour."
+    },
+    {
+      "term": "Why is VAT regressive?",
+      "definition": "Everyone pays the same rate, but low earners spend a larger share of income, so it takes a larger percentage of their income."
+    },
+    {
+      "term": "Why is the Local Property Tax regressive?",
+      "definition": "The SEC describes it as regressive because it does not take account of ability to pay."
+    },
+    {
+      "term": "Marginal rate versus average rate",
+      "definition": "Marginal is the tax on the next euro. Average is total tax ÷ total income. In a progressive tax the marginal rate is above the average rate."
+    },
+    {
+      "term": "Sample: 10% on first €30,000, 30% above, income €50,000",
+      "definition": "Tax = €9,000, average rate 18%, marginal rate 30% (sample data)."
+    },
+    {
+      "term": "Sample regressive tax: 10% sales tax",
+      "definition": "A earning €20,000 pays 9% of income. B earning €80,000 pays 5% of income. Regressive (sample data)."
+    },
+    {
+      "term": "Effect of tax and transfers on the Lorenz curve",
+      "definition": "The curve moves towards the line of equality and the Gini coefficient falls, for example 0.40 before and 0.30 after (sample data)."
+    },
+    {
+      "term": "Gini coefficient range",
+      "definition": "0 is perfect equality and 1 is perfect inequality. A lower value means a more equal country."
+    },
+    {
+      "term": "Four ways to use tax against inequality",
+      "definition": "Progressive income tax, zero-rating necessities, taxes on wealth and capital, and tax credits with a tax-free threshold. Revenue funds transfers and services."
+    },
+    {
+      "term": "Limits of using tax against inequality",
+      "definition": "Very high rates cut incentives and may push activity into the hidden economy, indirect taxes are hard to make progressive, and taxes do not fix causes like skills."
+    },
+    {
+      "term": "Arguments for a higher tax on high earners",
+      "definition": "More equality, more revenue, less reliance on regressive taxes and an international comparison with higher top rates."
+    },
+    {
+      "term": "Arguments against a higher tax on high earners",
+      "definition": "Work disincentive, brain drain, a small base so little revenue, and competitiveness."
+    },
+    {
+      "term": "Why does reliance on a few multinationals matter?",
+      "definition": "A small number of employees and multinationals pay a very large share, so revenue is concentrated and exposed to their decisions."
+    },
+    {
+      "term": "Benefits of broadening the tax base",
+      "definition": "Spreads the burden, makes revenue more stable and fairer, and may allow lower rates."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Explain the difference between a progressive and a regressive tax. Give one example of each.",
+      "model": "A progressive tax takes a higher percentage of income as income rises, so the rich pay a higher share. Income tax is progressive, because higher bands are taxed at higher rates. A regressive tax takes a lower percentage of income as income rises, so the poor pay a higher share of their income. VAT is regressive, because everyone pays the same rate on goods and services and low earners spend a larger share of their income."
+    },
+    {
+      "marks": 8,
+      "prompt": "Sample data: a tax takes €3,000 from an income of €30,000 and €20,000 from an income of €100,000. Is the tax progressive, proportional or regressive? Show your working.",
+      "model": "Percentage of income taken at €30,000 = 3,000 ÷ 30,000 × 100 = 10%. Percentage taken at €100,000 = 20,000 ÷ 100,000 × 100 = 20%. The percentage of income taken rises as income rises, so the tax is progressive. The amount paid also rises, but that is true of every tax, so the percentage is what decides the type."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain two ways a government could use tax and welfare payments to reduce inequality. Use a Lorenz curve diagram.",
+      "model": "First, a progressive income tax with higher rates on higher bands and tax credits for low earners takes more from the rich. Second, using the revenue for transfers and services, such as welfare payments, child benefit and pensions, raises low incomes. Diagram: Cumulative % of households (poorest to richest) on the horizontal axis and Cumulative % of income on the vertical axis. Draw the 45° line of equality, a Lorenz curve before tax and transfers below it, and a curve nearer the line after tax and transfers. The curve moves towards the line of equality, so the Gini coefficient falls, for example from 0.40 to 0.30 (sample data)."
+    },
+    {
+      "marks": 10,
+      "prompt": "Debate whether the Irish government should raise the top rate of income tax.",
+      "model": "For: a higher top rate raises more revenue, reduces reliance on regressive taxes, and makes the system more progressive, which reduces inequality. Against: a higher marginal rate may reduce the incentive to work, and may cause brain drain or discourage foreign investment, since high labour taxes raise costs for firms. A small number of high earners pay a large share of income tax, so revenue is concentrated and a small base may produce little extra revenue. Broadening the tax base would spread the burden and make revenue more stable. Evaluation: any tax change has a trade-off between equity, efficiency and revenue, and the judgement depends on the government's aims and on Ireland's reliance on FDI."
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "loId": "phy25-s1",
+  "chapterId": "phy25",
+  "subsection": "1. Atomic models and emission spectra",
+  "syllabusRef": "4.3.1, 4.3 LA, 4.3.2",
+  "notes": [
+    {
+      "h": "Why the model of the atom changed",
+      "b": "A model in physics is a simplified picture of something we can't see directly. The picture of the atom has been replaced several times, each time because experiments showed the old picture was incomplete.",
+      "points": [
+        "A model explains the observations made so far and predicts new ones. It is kept while its predictions match experiments, and changed or replaced when they do not. The models of the atom are the standard example of this.",
+        "Atom basics: an atom is electrically neutral. Its nucleus (the central core) contains protons, with charge +e, and neutrons, with no charge. Electrons, with charge −e, are outside it, and their number equals the number of protons. e = 1.602 × 10⁻¹⁹ C.",
+        "In 1897 J. J. Thomson identified the electron from cathode rays, which are very light negative particles that come out of atoms. This showed that atoms have parts and are not indivisible, so any model had to say where the electrons are.",
+        "An alpha particle is a helium nucleus: two protons and two neutrons, with charge +2e. Some radioactive substances emit it, and it is the projectile (the fired particle) in Rutherford's experiment.",
+        "An atom is about 10⁻¹⁰ m across, but its nucleus is about 10⁻¹⁵ to 10⁻¹⁴ m across, so the nucleus is roughly ten thousand to a hundred thousand times smaller. Nearly all the mass of an atom is in the nucleus.",
+        "The neutron was not discovered until 1932, by Chadwick, so the early models describe the nucleus only as a positive core."
+      ],
+      "tip": "Rutherford did not discover the electron or the atom. Link each model to the evidence that led to it. Write the name as Thomson, not Thompson."
+    },
+    {
+      "h": "The Thomson (plum pudding) model",
+      "b": "In 1904 Thomson proposed the first model of an atom with parts inside it. It had to explain two things: atoms are neutral, yet electrons can be pulled out of them.",
+      "points": [
+        "The plum pudding model: the atom is a sphere of uniform positive charge with electrons embedded in it, like plums in a pudding or raisins in a bun.",
+        "The model explains why atoms are neutral, because the positive charge cancels the charge of the electrons, and why electrons can be removed from atoms.",
+        "It makes a prediction. The positive charge is spread out and electrons are far too light to deflect a heavy alpha particle, so fast alpha particles fired at a thin foil should pass straight through with only very small deflections.",
+        "Limit 1: it could not explain the large deflections later seen in the gold-foil experiment.",
+        "Limit 2: it could not explain why atoms emit light only at particular frequencies, which gives a line spectrum.",
+        "Diagram: a large circle shaded to show positive charge, with small dots marked − (electrons) scattered inside it. Label 'positive charge spread through the atom' and 'electrons'."
+      ],
+      "tip": "Don't write that the foil experiment simply proved the plum pudding model wrong. Say what was observed, then why this model could not explain it."
+    },
+    {
+      "h": "Rutherford's gold-foil experiment: setup and observations",
+      "b": "In 1909 Geiger and Marsden, working under Rutherford, fired alpha particles at a thin gold foil and watched where they went. Their results did not match the plum pudding prediction.",
+      "points": [
+        "Source: alpha particles from a source in a lead container with a narrow opening, which gives a narrow beam.",
+        "Target: a very thin gold foil. Gold can be beaten into very thin foil, so each alpha particle meets only a few layers of atoms.",
+        "Detector: a zinc sulfide screen that gives a tiny flash of light when an alpha particle strikes it, viewed through a microscope. The screen can be moved round the foil to count flashes at different angles.",
+        "The whole apparatus is in a vacuum, so that air does not absorb the alpha particles.",
+        "Observation 1: most alpha particles passed straight through the foil or were deflected only slightly.",
+        "Observation 2: a small number were deflected through large angles.",
+        "Observation 3: a very few rebounded almost straight back towards the source.",
+        "Diagram: alpha source in a lead box with a narrow opening, thin gold foil, and a movable zinc sulfide screen with a microscope. Draw four alpha paths (straight through, small deflection, large deflection, rebound) and label each."
+      ],
+      "tip": "Give conclusions in pairs: the observation first, then what it shows about the atom."
+    },
+    {
+      "h": "Rutherford's conclusions and the nuclear model",
+      "b": "Each observation points to a feature of the atom that the plum pudding model could not explain. In 1911 Rutherford put them together as the nuclear model.",
+      "points": [
+        "Most alpha particles pass straight through, so the atom is mostly empty space.",
+        "A few are deflected through large angles, so the positive charge of the atom is concentrated in a very small region, the nucleus. A positive alpha particle passing close to a positive nucleus is strongly repelled, which cannot happen if the positive charge is spread through a sphere.",
+        "A few rebound, so the nucleus is also very massive (dense) and holds almost all the mass of the atom. An alpha particle can only bounce back from something much heavier than itself.",
+        "The nuclear model: a small, dense, positively charged nucleus at the centre, with electrons around it at relatively great distances. The electrons are too light to deflect alpha particles noticeably.",
+        "Limit 1: in classical physics (physics before quantum ideas) an electron moving round a nucleus is accelerating, so it should radiate electromagnetic waves, lose energy and spiral into the nucleus. Atoms are stable, so the model is incomplete.",
+        "Limit 2: it could not explain line spectra.",
+        "Diagram: a dot for the nucleus, with an alpha path curving away from it. Label 'alpha particle repelled by the nucleus'."
+      ],
+      "tip": "For conclusions about charge and mass in the atom, link charge to the large deflections and mass to the rebounds."
+    },
+    {
+      "h": "The Bohr model: energy levels",
+      "b": "Rutherford's atom could not explain why atoms are stable or why they give out light at only certain frequencies. In 1913 Bohr built on the nuclear model to explain the line spectrum of hydrogen.",
+      "points": [
+        "Electrons move round the nucleus only in certain allowed orbits, each with a definite fixed energy. These energies are the energy levels of the atom.",
+        "An electron in an allowed level does not radiate energy. This went against classical physics, but Bohr accepted it because it explained the hydrogen spectrum.",
+        "The energy of an electron in an atom is quantised, which means restricted to certain separate amounts, with no values in between.",
+        "Success: the model gave the correct frequencies for the hydrogen spectrum."
+      ],
+      "tip": "In the Bohr model an electron radiates only when it changes level, not while it stays in one."
+    },
+    {
+      "h": "The Bohr model: quantum leaps",
+      "b": "Light comes from electrons changing level. Each change is a jump, and each fall gives out one photon (a packet of light energy).",
+      "points": [
+        "An electron can move from one level to another, a quantum leap or quantum jump, only by gaining or losing exactly the energy difference between the two levels. It cannot exist between levels.",
+        "When an electron falls from a higher level to a lower level, the atom emits one photon whose energy equals the difference in energy between the two levels.",
+        "The lowest level is the ground state; any higher level is an excited state. An atom in its ground state can absorb energy from heating, an electric current, collisions or a photon of exactly the right energy, and an electron jumps up to a higher level.",
+        "Energies of bound electrons are written as negative numbers, because zero is the energy of a free electron that has just escaped the atom. The energy needed to remove an electron completely is the ionisation energy.",
+        "Diagram 1: nucleus at the centre and three circles for the first three levels. Show an electron on an outer circle with an arrow to an inner circle, and a wavy arrow labelled 'photon emitted'.",
+        "Diagram 2: an energy-level diagram of horizontal lines with energies in eV, ground state at the bottom. Draw upward arrows labelled 'absorbs energy' and downward arrows labelled 'emits photon'."
+      ],
+      "tip": "Light is emitted when an electron falls, not when it is excited. The electron jumps rather than moving gradually, and the photon energy is the gap between two levels, not the energy of either level."
+    },
+    {
+      "h": "From Bohr to the quantum-mechanical model",
+      "b": "Bohr's model works for hydrogen and was a big step, but it is a model, and it was improved on as new evidence arrived. The accepted picture today is the quantum-mechanical model.",
+      "points": [
+        "Limits of Bohr's model: it worked well for hydrogen, which has one electron, but not for atoms with more electrons. It did not explain why only certain orbits are allowed, and it pictures the electron as a particle in a definite circular orbit.",
+        "In 1924 de Broglie suggested that matter, including electrons, has wave properties.",
+        "Schrödinger (1926) and Heisenberg (1927) developed the quantum-mechanical model. The electron is described by a wave function, and its position is given only as a probability, an 'electron cloud'. Heisenberg showed that exact position and momentum cannot both be known.",
+        "The quantum-mechanical model keeps discrete energy levels but drops definite orbits. It is the model accepted today, though the specification says models are changed or abandoned when further experiments require it.",
+        "Summary: Thomson (1904), a positive sphere with electrons, from the discovery of the electron. Rutherford (1911), the nuclear model, from the gold-foil experiment. Bohr (1913), energy levels, from the hydrogen line spectrum. Quantum-mechanical model (1920s), from the wave properties of electrons.",
+        "Each model replaced the one before because new evidence did not fit it."
+      ],
+      "tip": "Say that Bohr's model works for hydrogen and was improved on. Don't call it wrong."
+    },
+    {
+      "h": "Emission spectra: continuous and line",
+      "b": "Hot or excited matter gives out light. Spreading that light into its separate wavelengths shows what kind of source it came from, and there are two kinds of emission spectrum.",
+      "points": [
+        "A continuous spectrum contains all wavelengths (colours) in a range with no gaps. It is emitted by a hot solid, for example the filament of a lamp.",
+        "A line emission spectrum is bright lines at certain specific wavelengths (frequencies) on a dark background. It is emitted by an excited gas of separate atoms at low pressure, for example hydrogen in a gas-discharge tube or a sodium lamp, whose yellow light is strongest at about 589 nm.",
+        "Each element has its own pattern of lines, which acts like a fingerprint, so the pattern can be used to identify the element.",
+        "To show the lines, the light is spread out into its separate wavelengths by a prism or a diffraction grating.",
+        "An atom absorbs photons of exactly the same energies it emits. Cooler gas in front of a source of continuous light therefore removes those wavelengths, leaving dark lines (an absorption spectrum) at the positions of the element's emission lines."
+      ],
+      "tip": "A line spectrum is bright lines on a dark background from a gas of atoms; a continuous spectrum has all wavelengths. Emission has bright lines and absorption has dark lines, at the same positions."
+    },
+    {
+      "h": "How a line emission spectrum is produced",
+      "b": "A line spectrum is direct evidence for energy levels. In a gas-discharge tube the steps follow the Bohr model.",
+      "points": [
+        "1. Energy is supplied to the gas, by an electric current or by heat.",
+        "2. Electrons in the atoms absorb energy and jump to higher (excited) energy levels.",
+        "3. The electrons are unstable there, so they fall back to lower levels, directly or in steps.",
+        "4. Each fall emits one photon whose energy equals the difference between the two levels.",
+        "The result is lines and not a continuous band because the levels have only certain energies. So only certain energy gaps exist, and only photons of certain energies, and therefore certain frequencies and wavelengths, are emitted.",
+        "This is the main evidence that energy levels in atoms are quantised."
+      ],
+      "tip": "Give the steps in order: energy in, electron jumps up, electron falls, photon out. Say why there are lines, not a band: only certain gaps exist."
+    },
+    {
+      "h": "The relationship E₂ − E₁ = hf (Higher Level only)",
+      "b": "Higher Level adds the equation that links the size of an energy gap to the light given out. It lets you work out the frequency and wavelength of a spectral line from the energy levels.",
+      "points": [
+        "E₂ − E₁ = hf, where E₂ is the energy of the higher level, E₁ the energy of the lower level, h Planck's constant and f the frequency of the photon emitted when an electron falls from E₂ to E₁. It is the same photon energy as E = hf.",
+        "h = 6.626 × 10⁻³⁴ J s. Frequency and wavelength are linked by c = fλ, with c = 2.998 × 10⁸ m s⁻¹, so E₂ − E₁ = hc/λ.",
+        "Use joules in the equation. Convert from electronvolts first, using 1 eV = 1.602 × 10⁻¹⁹ J (the energy gained by one electron through 1 V). Mixing eV and J is the usual mistake.",
+        "The bigger the energy gap, the larger the photon energy, the higher the frequency and the shorter the wavelength. To rank transitions by wavelength, rank the gaps and reverse the order.",
+        "A photon is absorbed only if its energy matches an energy gap exactly. A photon with too little energy is not absorbed, and extra energy does not get stored.",
+        "Level energies are negative, so keep the sign when subtracting. E₂ is the higher level, which is the less negative one."
+      ],
+      "tip": "Convert eV to J first. A bigger energy gap means a shorter wavelength."
+    },
+    {
+      "h": "Energy-level calculations (Higher Level only)",
+      "b": "Exam questions give the level energies in a diagram or table, so use the values you are given. These worked examples show the method for each type of question.",
+      "points": [
+        "Hydrogen (Bohr model) levels: level 1 is −13.6 eV, level 2 is −3.40 eV and level 3 is −1.51 eV. For the fall from level 3 to level 2, E₂ − E₁ = −1.51 − (−3.40) = 1.89 eV.",
+        "Convert to joules: 1.89 × 1.602 × 10⁻¹⁹ = 3.03 × 10⁻¹⁹ J.",
+        "Frequency: f = (3.03 × 10⁻¹⁹) ÷ (6.626 × 10⁻³⁴) = 4.57 × 10¹⁴ Hz.",
+        "Wavelength: λ = c ÷ f = (2.998 × 10⁸) ÷ (4.57 × 10¹⁴) = 6.56 × 10⁻⁷ m = 656 nm, which is red light.",
+        "The fall from level 2 to level 1 gives 10.2 eV and λ = 122 nm, which is ultraviolet and not visible. The fall 4 → 2 (level 4 is −0.85 eV) gives 2.55 eV and 486 nm, shorter than 3 → 2 because its gap is larger.",
+        "Finding a level (sample data): an electron falls from a level of −1.0 × 10⁻¹⁹ J and gives light of frequency 5.0 × 10¹⁴ Hz. hf = 6.626 × 10⁻³⁴ × 5.0 × 10¹⁴ = 3.31 × 10⁻¹⁹ J.",
+        "So E₁ = E₂ − hf = −1.0 × 10⁻¹⁹ − 3.31 × 10⁻¹⁹ = −4.31 × 10⁻¹⁹ J.",
+        "Ranking (sample data): four falls have gaps of 2.0, 3.0, 1.5 and 4.5 × 10⁻¹⁹ J. The shortest wavelength comes from the 4.5 gap, then 3.0, then 2.0, and the longest from the 1.5 gap."
+      ],
+      "tip": "Show each step with its units, and keep the negative signs on the level energies until you subtract."
+    },
+    {
+      "h": "What spectra tell us about stars",
+      "b": "A star is too far away to sample, but its light carries a record of what it is made of. Matching that record to laboratory spectra identifies its elements.",
+      "points": [
+        "The light from a star passes through the star's cooler outer gas, which absorbs particular wavelengths and leaves dark lines. Matching these lines with line spectra of elements measured in the laboratory identifies which elements are in the star.",
+        "The Sun and other stars are made mostly of hydrogen and helium.",
+        "Helium: in 1868 a bright yellow line in the Sun's spectrum matched no known element, so it was named helium after the Greek word for the Sun. Helium was found on Earth only in 1895, the standard example of an element found in space first.",
+        "Spectra are also used in the laboratory to identify the elements in a sample."
+      ],
+      "tip": "When asked for a use of spectroscopy (the analysis of spectra), give one clear use, such as identifying the elements in a star or a sample."
+    },
+    {
+      "h": "Red shift and the expanding universe",
+      "b": "Spectra also show how galaxies move. The lines of a given element appear in the light from a distant galaxy, but not quite where they appear in the laboratory.",
+      "points": [
+        "Red shift: lines in the light from distant galaxies appear at longer wavelengths (lower frequencies) than the same lines produced in the laboratory, shifted towards the red end of the spectrum.",
+        "It is the Doppler effect (a change in observed frequency caused by relative motion) for light from a source moving away from us. The speed can be found from the shift. Light from a source moving towards us is blue-shifted.",
+        "The more distant galaxies show larger red shifts, so they are moving away faster. The galaxies are moving apart, which shows that the universe is expanding. Hubble found this in 1929, and it leads to the Big Bang model.",
+        "Red shift does not mean the light turns red or that the galaxy is red. It means the lines have moved to longer wavelengths."
+      ],
+      "tip": "A question on the speed of a galaxy from the shift in a spectral line uses the Doppler formula."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Model",
+      "definition": "A simplified picture that explains the observations made so far and predicts new ones, and is changed or replaced when its predictions fail."
+    },
+    {
+      "term": "Nucleus",
+      "definition": "The small, dense, positively charged core of an atom that holds protons and neutrons and almost all of the atom's mass."
+    },
+    {
+      "term": "Plum pudding model",
+      "definition": "Thomson's 1904 model of the atom as a sphere of uniform positive charge with electrons embedded in it."
+    },
+    {
+      "term": "Alpha particle",
+      "definition": "A helium nucleus of two protons and two neutrons, with charge +2e."
+    },
+    {
+      "term": "Nuclear model",
+      "definition": "Rutherford's 1911 model of the atom as a small, dense, positive nucleus with electrons around it, mostly empty space."
+    },
+    {
+      "term": "Energy level",
+      "definition": "One of the definite, fixed energies that an electron in an atom can have."
+    },
+    {
+      "term": "Quantised",
+      "definition": "Restricted to certain separate amounts, with no values in between."
+    },
+    {
+      "term": "Quantum leap",
+      "definition": "The jump of an electron from one energy level to another, by gaining or losing exactly the energy difference between them."
+    },
+    {
+      "term": "Ground state",
+      "definition": "The lowest energy level of an atom."
+    },
+    {
+      "term": "Excited state",
+      "definition": "Any energy level of an atom higher than the ground state."
+    },
+    {
+      "term": "Ionisation energy",
+      "definition": "The energy needed to remove an electron completely from an atom."
+    },
+    {
+      "term": "Photon",
+      "definition": "A packet of light energy; the atom emits one when an electron falls from a higher level to a lower level."
+    },
+    {
+      "term": "Continuous spectrum",
+      "definition": "Light containing all wavelengths in a range with no gaps, emitted by a hot solid."
+    },
+    {
+      "term": "Line emission spectrum",
+      "definition": "Bright lines at certain wavelengths on a dark background, emitted by an excited gas of separate atoms."
+    },
+    {
+      "term": "Absorption spectrum",
+      "definition": "A continuous spectrum with dark lines at the wavelengths that a cooler gas in front of the source has absorbed."
+    },
+    {
+      "term": "Red shift",
+      "definition": "The movement of spectral lines in light from a receding source to longer wavelengths than in the laboratory."
+    },
+    {
+      "term": "(Higher Level) E₂ − E₁ = hf",
+      "definition": "The energy of the photon emitted equals the difference between the higher and lower levels, which equals Planck's constant h times the photon's frequency f."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Gold-foil experiment: three observations and what each shows",
+      "definition": "Most alpha particles go straight through, so the atom is mostly empty space. A few are deflected through large angles, so the positive charge is in a tiny nucleus. A very few rebound, so the nucleus is massive."
+    },
+    {
+      "term": "Gold-foil experiment: apparatus",
+      "definition": "Alpha source in a lead container with a narrow opening, very thin gold foil, and a movable zinc sulfide screen viewed through a microscope, all in a vacuum so air does not absorb the alpha particles."
+    },
+    {
+      "term": "Plum pudding model: prediction and limits",
+      "definition": "It predicts that fast alpha particles pass straight through a thin foil with only very small deflections. It could not explain large deflections or line spectra."
+    },
+    {
+      "term": "Rutherford's nuclear model: a limit",
+      "definition": "An orbiting electron is accelerating, so classical physics says it should radiate, lose energy and spiral into the nucleus. Atoms are stable, so the model is incomplete."
+    },
+    {
+      "term": "Bohr model: key ideas",
+      "definition": "Electrons move only in allowed orbits of fixed energy, called energy levels. An electron does not radiate in a level, and a photon is emitted only when it falls to a lower level."
+    },
+    {
+      "term": "Models of the atom: who, when and the evidence",
+      "definition": "Thomson 1904, plum pudding, from the electron. Rutherford 1911, nuclear model, from the gold-foil experiment. Bohr 1913, energy levels, from the hydrogen line spectrum. Quantum-mechanical model, 1920s, from the wave properties of electrons."
+    },
+    {
+      "term": "Quantum-mechanical model: key ideas",
+      "definition": "The electron is described by a wave function and its position is only a probability (an electron cloud). Energy levels are kept but definite orbits are dropped."
+    },
+    {
+      "term": "How a line emission spectrum is produced: four steps",
+      "definition": "Energy is supplied to the gas. Electrons absorb it and jump to excited levels. They fall back to lower levels. Each fall emits one photon whose energy equals the gap."
+    },
+    {
+      "term": "Why a line spectrum has lines and not a continuous band",
+      "definition": "Energy levels have only certain energies, so only certain gaps exist and only photons of certain frequencies and wavelengths are emitted."
+    },
+    {
+      "term": "Continuous, line emission and absorption spectra compared",
+      "definition": "Continuous: all wavelengths, from a hot solid. Line emission: bright lines on a dark background, from an excited gas. Absorption: dark lines at the same positions, from a cooler gas in front of a continuous source."
+    },
+    {
+      "term": "Helium: discovery from the Sun's spectrum",
+      "definition": "A bright yellow line in the Sun's spectrum in 1868 matched no known element and the element was named helium. It was found on Earth in 1895."
+    },
+    {
+      "term": "Red shift and the expanding universe",
+      "definition": "Lines in the light from distant galaxies are at longer wavelengths than in the laboratory. More distant galaxies show larger shifts, so they recede faster and the universe is expanding (Hubble, 1929)."
+    },
+    {
+      "term": "Size of the atom and its nucleus",
+      "definition": "The atom is about 10⁻¹⁰ m across and the nucleus about 10⁻¹⁵ to 10⁻¹⁴ m, so the nucleus is ten thousand to a hundred thousand times smaller. Nearly all the mass is in the nucleus."
+    },
+    {
+      "term": "(Higher Level) E₂ − E₁ = hf: symbols and units",
+      "definition": "E₂ is the higher level energy and E₁ the lower, in J. h is Planck's constant, 6.626 × 10⁻³⁴ J s, and f is the photon frequency in Hz. Convert eV to J first: 1 eV = 1.602 × 10⁻¹⁹ J."
+    },
+    {
+      "term": "(Higher Level) Hydrogen: the fall from level 3 to level 2",
+      "definition": "Levels are −1.51 eV and −3.40 eV, so the gap is 1.89 eV = 3.03 × 10⁻¹⁹ J. The frequency is 4.57 × 10¹⁴ Hz and the wavelength 656 nm, which is red."
+    },
+    {
+      "term": "(Higher Level) Ranking transitions by wavelength",
+      "definition": "A bigger energy gap gives a larger photon energy, a higher frequency and a shorter wavelength. Rank the gaps, then reverse the order to rank the wavelengths."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Describe Rutherford's gold-foil experiment and explain what each of the three observations shows about the structure of the atom.",
+      "model": "Alpha particles from a source in a lead container with a narrow opening form a narrow beam that hits a very thin gold foil, so each particle meets only a few layers of atoms. A zinc sulfide screen, viewed through a microscope, gives a flash of light when an alpha particle hits it, and it can be moved round the foil to count flashes at different angles. The apparatus is in a vacuum so that air does not absorb the alpha particles. Most alpha particles passed straight through or were deflected only slightly, which shows that the atom is mostly empty space. A small number were deflected through large angles, which shows that the positive charge is concentrated in a very small region, the nucleus, because a positive alpha particle passing close to a positive nucleus is strongly repelled. A very few rebounded almost straight back, which shows that the nucleus is very massive and holds almost all the mass of the atom, because an alpha particle can only bounce back from something much heavier than itself. This gives the nuclear model: a small, dense, positive nucleus with electrons around it at relatively great distances."
+    },
+    {
+      "marks": 7,
+      "prompt": "Describe how the Thomson model of the atom differs from the nuclear model, and say which piece of evidence caused the change.",
+      "model": "In Thomson's plum pudding model the atom is a sphere of uniform positive charge with electrons embedded in it, so the positive charge is spread out. It predicts that fast alpha particles fired at a thin foil pass straight through with only very small deflections, because the electrons are far too light to deflect them. In the nuclear model the positive charge and almost all the mass are concentrated in a very small, dense nucleus at the centre, with electrons around it at relatively great distances, so the atom is mostly empty space. The evidence that caused the change was the gold-foil experiment. Most alpha particles passed through, but a small number were deflected through large angles and a very few rebounded. The plum pudding model could not explain these, but a small, massive, positive nucleus strongly repels a positive alpha particle passing close to it. A model is kept while its predictions match experiments and is replaced when they do not."
+    },
+    {
+      "marks": 6,
+      "prompt": "Use the Bohr model to explain how a line emission spectrum is produced by a gas in a discharge tube. Why does the spectrum contain lines and not a continuous band?",
+      "model": "In the Bohr model electrons move round the nucleus only in allowed orbits, each with a definite fixed energy, and the energy of an electron is quantised. Energy is supplied to the gas by an electric current or heat. Electrons absorb energy and jump to higher, excited energy levels. They are unstable there and fall back to lower levels, directly or in steps. Each fall emits one photon whose energy equals the difference in energy between the two levels. The spectrum contains lines and not a continuous band because the levels have only certain energies, so only certain energy gaps exist. Only photons of certain energies, and therefore certain frequencies and wavelengths, are emitted, and each shows as a bright line on a dark background."
+    },
+    {
+      "marks": 9,
+      "prompt": "(Higher Level) The electron in a hydrogen atom falls from the level of energy −1.51 eV to the level of energy −3.40 eV. (a) Calculate the energy of the photon in joules. (b) Calculate its frequency and wavelength. (c) State the colour. (d) Say which of the two transitions, 3 → 2 or 4 → 2, gives the shorter wavelength and why.",
+      "model": "(a) E₂ − E₁ = −1.51 − (−3.40) = 1.89 eV. In joules this is 1.89 × 1.602 × 10⁻¹⁹ = 3.03 × 10⁻¹⁹ J. (b) From E₂ − E₁ = hf, f = (3.03 × 10⁻¹⁹) ÷ (6.626 × 10⁻³⁴) = 4.57 × 10¹⁴ Hz. The wavelength is λ = c ÷ f = (2.998 × 10⁸) ÷ (4.57 × 10¹⁴) = 6.56 × 10⁻⁷ m, which is 656 nm. (c) The light is red. (d) The transition 4 → 2 has the shorter wavelength. Its gap is 2.55 eV, which is larger than the 1.89 eV gap of 3 → 2, and a larger gap gives a larger photon energy, a higher frequency and so a shorter wavelength."
+    },
+    {
+      "marks": 5,
+      "prompt": "Explain how the analysis of the light from the Sun led to the discovery of helium, and how the spectra of distant galaxies show that the universe is expanding.",
+      "model": "Light from a star passes through its cooler outer gas, which absorbs particular wavelengths and leaves dark lines. Matching these lines with the line spectra of elements measured in the laboratory identifies the elements in the star. In 1868 a bright yellow line in the Sun's spectrum matched no known element, so the new element was named helium, after the Greek word for the Sun. It was found on Earth only in 1895. In the light from distant galaxies the lines appear at longer wavelengths than the same lines in the laboratory, which is red shift, the Doppler effect for a source moving away from us. The more distant galaxies show larger red shifts, so they are moving away faster. The galaxies are moving apart, which shows that the universe is expanding."
+    }
+  ]
+}

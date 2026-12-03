@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>DNA replication and mitosis in the cell cycle | Leaving Cert Biology Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: DNA replication and mitosis in the cell cycle. DNA replication is the process by which a DNA molecule makes an exact copy of…" />
+<meta name="description" content="Leaving Cert Biology notes: DNA replication and mitosis in the cell cycle. Before a cell divides, it has to copy its DNA, the molecule that carries its…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/dna-replication-and-mitosis-in-the-cell-cycle/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/dna-replication-and-mitosis-in-the-cell-cycle/" />
 <meta property="og:title" content="DNA replication and mitosis in the cell cycle | Leaving Cert Biology Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: DNA replication and mitosis in the cell cycle. DNA replication is the process by which a DNA molecule makes an exact copy of…" />
+<meta property="og:description" content="Leaving Cert Biology notes: DNA replication and mitosis in the cell cycle. Before a cell divides, it has to copy its DNA, the molecule that carries its…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/dna-replication-and-mitosis-in-the-cell-cycle/#notes",
    "name": "DNA replication and mitosis in the cell cycle: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: DNA replication and mitosis in the cell cycle. DNA replication is the process by which a DNA molecule makes an exact copy of…",
+   "description": "Leaving Cert Biology notes: DNA replication and mitosis in the cell cycle. Before a cell divides, it has to copy its DNA, the molecule that carries its…",
    "url": "https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/dna-replication-and-mitosis-in-the-cell-cycle/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -85,13 +85,14 @@
    "teaches": [
     "What DNA replication is",
     "How DNA is replicated",
+    "Why the two new DNA molecules are identical",
     "The role of replication and mitosis in the cell cycle"
    ],
    "keywords": "DNA replication, Template strand, Complementary base pairing, Semi-conservative replication, Mutation",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/cell-division-and-cancer/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -130,39 +131,52 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Cell Division and Cancer</span>DNA replication and mitosis in the cell cycle</h1>
-        <p class="np-meta">3 sections · 5 key terms · Syllabus 2.3.3</p>
+        <p class="np-meta">4 sections · 5 key terms · Syllabus 2.3.3</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-dna-replication-is">What DNA replication is</a></li><li><a href="#how-dna-is-replicated">How DNA is replicated</a></li><li><a href="#the-role-of-replication-and-mitosis-in-the-cell">The role of replication and mitosis in the cell cycle</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-dna-replication-is">What DNA replication is</a></li><li><a href="#how-dna-is-replicated">How DNA is replicated</a></li><li><a href="#why-the-two-new-dna-molecules-are-identical">Why the two new DNA molecules are identical</a></li><li><a href="#the-role-of-replication-and-mitosis-in-the-cell">The role of replication and mitosis in the cell cycle</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="what-dna-replication-is">
       <h2>What DNA replication is</h2>
+      <p class="np-lead">Before a cell divides, it has to copy its DNA, the molecule that carries its genetic instructions. This copying is called DNA replication, and it is what lets one cell become two with the same instructions.</p>
       <ul>
         <li>DNA replication is the process by which a DNA molecule makes an exact copy of itself, giving two identical DNA molecules.</li>
-        <li>In eukaryotic cells it happens in the nucleus during interphase, before the cell divides; it is the DNA-synthesis part of the cell cycle (see 'The cell cycle'). Every chromosome in the nucleus is copied once, and only once, per cycle.</li>
+        <li>In eukaryotic cells (cells with a nucleus) it happens in the nucleus during interphase, the growing phase before the cell divides. It is the DNA-synthesis part of the cell cycle, the repeating sequence of events in a dividing cell.</li>
+        <li>Every chromosome in the nucleus is copied once, and only once, per cell cycle, so the DNA is doubled exactly one time before each division.</li>
         <li>Replication is needed because a cell that divides must give each daughter cell a complete and identical set of genetic instructions. Without replication each daughter cell would receive only half the DNA.</li>
       </ul>
     </section>
     <section class="np-block" id="how-dna-is-replicated">
       <h2>How DNA is replicated</h2>
+      <p class="np-lead">A DNA molecule is a double helix (a twisted ladder) made of two strands held together by pairs of bases. Replication works by pulling the two strands apart and using each one as a pattern for a new partner strand. Follow the steps in order.</p>
       <ul>
-        <li>1. Enzymes unwind the double helix and separate (unzip) the two strands by breaking the weak hydrogen bonds between the base pairs. The strong bonds of each sugar–phosphate backbone are not broken, so each strand stays intact.</li>
-        <li>2. Each separated single strand acts as a template (pattern) for building a new strand.</li>
+        <li>1. Enzymes (proteins that speed up reactions) unwind the double helix and separate, or unzip, the two strands by breaking the weak hydrogen bonds between the base pairs. The strong bonds of each sugar–phosphate backbone are not broken, so each strand stays intact.</li>
+        <li>2. Each separated single strand acts as a template (pattern) for building a new strand, because its exposed bases decide which nucleotides can attach.</li>
         <li>3. Free DNA nucleotides in the nucleus line up against the exposed bases of each template strand by complementary base pairing: A pairs with T, and C pairs with G.</li>
         <li>4. Enzymes join the new nucleotides to each other to form a new sugar–phosphate backbone, making a complementary strand; hydrogen bonds form between the new and old bases.</li>
-        <li>5. Each new DNA molecule winds back into a double helix. The result is two DNA molecules, each made of one original (parent) strand and one new strand, which is why replication is described as semi-conservative (the evidence is in 'Modelling DNA replication and information flow').</li>
-        <li>Because base pairing is fixed, each new strand is an exact complement of its template, so both new molecules have the same base sequence as the original. For example, a section of DNA with one strand ATTGCA and the other strand TAACGT separates: ATTGCA is a template for a new TAACGT, and TAACGT is a template for a new ATTGCA, giving two molecules identical to the original.</li>
-        <li>Enzymes make replication fast and accurate; they also check the new strands and correct most mistakes. A rare uncorrected mistake changes the base sequence, which is a mutation (detail in 'Mutations').</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a short section of DNA (about four base pairs) drawn as a ladder, showing the parent molecule, the strands separating with free nucleotides pairing with the exposed bases, and two daughter molecules each with one old strand (drawn dark) and one new strand (drawn light). Label parent strand, new strand, hydrogen bonds broken, free nucleotide, complementary base pair and enzyme.</li>
+        <li>5. Each new DNA molecule winds back into a double helix. The result is two DNA molecules, each made of one original (parent) strand and one new strand.</li>
+        <li>This is why replication is described as semi-conservative: half of each new molecule is conserved from the parent. There is more on the evidence for this in Modelling DNA replication and information flow.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 5 flashcards on DNA replication and mitosis in the cell cycle are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="why-the-two-new-dna-molecules-are-identical">
+      <h2>Why the two new DNA molecules are identical</h2>
+      <p class="np-lead">Replication has to be accurate, because any error is passed on to every daughter cell. Fixed base pairing and checking enzymes are what keep the copies exact.</p>
+      <ul>
+        <li>Because base pairing is fixed, each new strand is an exact complement of its template, so both new molecules have the same base sequence as the original.</li>
+        <li>For example, a section of DNA with one strand ATTGCA and the other strand TAACGT separates: ATTGCA is a template for a new TAACGT, and TAACGT is a template for a new ATTGCA, giving two molecules identical to the original.</li>
+        <li>Enzymes make replication fast and accurate; they also check the new strands and correct most mistakes. A rare uncorrected mistake changes the base sequence, which is a mutation (a change in the DNA).</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a short section of DNA (about four base pairs) as a ladder: parent molecule, strands separating with free nucleotides pairing, two daughter molecules each with one old strand (dark) and one new strand (light). Label parent strand, new strand, hydrogen bonds broken, free nucleotide, complementary base pair, enzyme.</li>
       </ul>
     </section>
     <section class="np-block" id="the-role-of-replication-and-mitosis-in-the-cell">
       <h2>The role of replication and mitosis in the cell cycle</h2>
+      <p class="np-lead">Replication copies the DNA, but copying alone does not make two cells. Mitosis (the division of the nucleus) and cytokinesis (the division of the rest of the cell) then share the copies out, so each new cell ends up with a full set.</p>
       <ul>
         <li>Replication in interphase doubles the DNA. Afterwards each chromosome consists of two identical copies joined together, so the cell temporarily has twice the normal amount of DNA. A human cell still has 46 chromosomes, but each one is double.</li>
         <li>Mitosis then separates the two copies of every chromosome, sending one copy to each end of the cell, so each daughter nucleus receives one copy of every chromosome: 46 chromosomes in each human daughter cell, with the same number and the same genes as the parent.</li>
         <li>Cytokinesis then divides the cell, so the amount of DNA in each daughter cell returns to the amount in the parent cell before replication. Each daughter cell can then grow and repeat the cycle.</li>
-        <li>Replication and mitosis together keep the genetic information the same in every cell of a multicellular organism, and pass identical copies to offspring in asexual reproduction (roles in 'Mitosis and meiosis').</li>
-        <li>Order matters: replication must be complete before mitosis begins, which the cell checks, and it happens only once per cycle. Otherwise daughter cells would get missing or extra DNA. When this control fails, cells can be damaged or become cancerous (see 'Cancer').</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a graph of the amount of DNA per cell (y-axis, in arbitrary units) against time (x-axis) over two cell cycles. The amount is steady at one level in early interphase, rises to double during DNA replication, stays at double until the end of mitosis, then drops back to the original level at cytokinesis. Label interphase, DNA replication, mitosis and cytokinesis.</li>
+        <li>Replication and mitosis together keep the genetic information the same in every cell of a multicellular organism, and pass identical copies to offspring in asexual reproduction. There is more on these roles in Mitosis and meiosis.</li>
+        <li>Order matters: replication must be complete before mitosis begins, which the cell checks, and it happens only once per cycle. Otherwise daughter cells would get missing or extra DNA. When this control fails, cells can be damaged or become cancerous.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a graph of DNA per cell (y-axis, arbitrary units) against time (x-axis) over two cell cycles. DNA is steady at one level in early interphase, rises to double during replication, stays double until the end of mitosis, then drops back at cytokinesis. Label interphase, DNA replication, mitosis, cytokinesis.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">
@@ -199,7 +213,7 @@
           <li><a href="/leaving-cert-biology/cell-division-and-cancer/causes-prevention-and-treatment-of-cancer/">Causes, prevention and treatment of cancer</a></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>5 flashcards</strong> for this section and <strong>13 past exam questions</strong> for the chapter.</p>
+          <p><strong>5 flashcards</strong> for this section and <strong>14 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -212,7 +226,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill Cell Division and Cancer.</h2>
-        <p>Reading is step one. In the app, Cell Division and Cancer becomes 43 flashcards and 13 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, Cell Division and Cancer becomes 43 flashcards and 14 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

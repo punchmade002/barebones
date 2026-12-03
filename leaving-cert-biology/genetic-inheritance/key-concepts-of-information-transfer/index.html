@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: Key concepts of information transfer Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Key concepts of information transfer. Definitions and examples for the four Higher Level terms; full treatment is in the notes…" />
+<meta name="description" content="Leaving Cert Biology notes: Key concepts of information transfer. Inheritance starts with a few basic ideas: what counts as one kind of organism, what is…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/genetic-inheritance/key-concepts-of-information-transfer/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/genetic-inheritance/key-concepts-of-information-transfer/" />
 <meta property="og:title" content="Leaving Cert Biology: Key concepts of information transfer Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Key concepts of information transfer. Definitions and examples for the four Higher Level terms; full treatment is in the notes…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Key concepts of information transfer. Inheritance starts with a few basic ideas: what counts as one kind of organism, what is…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/genetic-inheritance/key-concepts-of-information-transfer/#notes",
    "name": "Key concepts of information transfer: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Key concepts of information transfer. Definitions and examples for the four Higher Level terms; full treatment is in the notes…",
+   "description": "Leaving Cert Biology notes: Key concepts of information transfer. Inheritance starts with a few basic ideas: what counts as one kind of organism, what is…",
    "url": "https://barebones.ie/leaving-cert-biology/genetic-inheritance/key-concepts-of-information-transfer/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -83,7 +83,8 @@
     "name": "Key concepts of information transfer"
    },
    "teaches": [
-    "Species, heredity and how information passes between generations",
+    "Species, heredity and chromosomes",
+    "Gametes, fertilisation and how information passes between generations",
     "Genes and alleles",
     "Genotype and phenotype",
     "Dominant and recessive alleles",
@@ -94,7 +95,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/genetic-inheritance/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -133,32 +134,41 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Genetic Inheritance</span>Key concepts of information transfer</h1>
-        <p class="np-meta">6 sections · 17 key terms · Syllabus 1.4.1</p>
+        <p class="np-meta">7 sections · 17 key terms · Syllabus 1.4.1</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#species-heredity-and-how-information-passes">Species, heredity and how information passes between generations</a></li><li><a href="#genes-and-alleles">Genes and alleles</a></li><li><a href="#genotype-and-phenotype">Genotype and phenotype</a></li><li><a href="#dominant-and-recessive-alleles">Dominant and recessive alleles</a></li><li><a href="#gene-expression">Gene expression</a></li><li><a href="#further-key-terms-higher-level-only">Further key terms (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
-    <section class="np-block" id="species-heredity-and-how-information-passes">
-      <h2>Species, heredity and how information passes between generations</h2>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#species-heredity-and-chromosomes">Species, heredity and chromosomes</a></li><li><a href="#gametes-fertilisation-and-how-information-passes">Gametes, fertilisation and how information passes between generations</a></li><li><a href="#genes-and-alleles">Genes and alleles</a></li><li><a href="#genotype-and-phenotype">Genotype and phenotype</a></li><li><a href="#dominant-and-recessive-alleles">Dominant and recessive alleles</a></li><li><a href="#gene-expression">Gene expression</a></li><li><a href="#further-key-terms-higher-level-only">Further key terms (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="species-heredity-and-chromosomes">
+      <h2>Species, heredity and chromosomes</h2>
+      <p class="np-lead">Inheritance starts with a few basic ideas: what counts as one kind of organism, what is passed on, and what carries it. These terms are used throughout genetics.</p>
       <ul>
-        <li>A species is a group of organisms with similar features that can interbreed in natural conditions to produce fertile offspring. A horse and a donkey can mate, but their offspring, the mule, is sterile, so horses and donkeys are different species.</li>
-        <li>The definition cannot be applied to organisms that reproduce only asexually, or to fossils. How new species form is covered in “<a href="/leaving-cert-biology/evolution-the-origins-of-life/evidence-for-evolution/">Evidence for evolution</a>”.</li>
-        <li>Heredity is the passing of characteristics (traits), by means of genes, from parents to offspring, that is, from one generation to the next. Genetics is the study of heredity and of variation.</li>
-        <li>A chromosome is the structure that carries genes from one generation to the next (see “<a href="/leaving-cert-biology/genetic-inheritance/chromosome-structure-and-genes/">Chromosome structure and genes</a>”). Body cells carry chromosomes in homologous pairs, and each gamete carries one chromosome from each pair.</li>
+        <li>A species is a group of organisms with similar features that can interbreed in natural conditions to produce fertile offspring (offspring that can themselves reproduce). A horse and a donkey can mate, but their offspring, the mule, is sterile, so horses and donkeys are different species.</li>
+        <li>The species definition has limits: it cannot be applied to organisms that reproduce only asexually, because they never interbreed, or to fossils, because dead organisms cannot be tested for interbreeding. There is more on how new species form in Evidence for evolution.</li>
+        <li>Heredity is the passing of characteristics (traits), by means of genes, from parents to offspring, that is, from one generation to the next. A gene is a section of DNA that carries the instructions for a trait.</li>
+        <li>Genetics is the study of heredity (how traits are passed on) and of variation (the differences between individuals).</li>
+        <li>A chromosome is the structure that carries genes from one generation to the next. Body cells carry chromosomes in homologous pairs (two matching chromosomes, one from each parent), and each gamete carries one chromosome from each pair.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="gametes-fertilisation-and-how-information-passes">
+      <h2>Gametes, fertilisation and how information passes between generations</h2>
+      <p class="np-lead">Parents pass genes on through special sex cells. Following the chromosome number from parent to gametes to zygote shows how each generation gets its genes and why the number stays constant.</p>
+      <ul>
         <li>A gamete is a sex cell: a sperm or egg in animals, or in flowering plants the male gamete nucleus in the pollen grain and the egg cell in the ovule.</li>
-        <li>Gametes are haploid, with one set of chromosomes, one from each pair; a human gamete has 23 chromosomes. They are made by meiosis (see “<a href="/leaving-cert-biology/cell-division-and-cancer/mitosis-and-meiosis/">Mitosis and meiosis</a>”).</li>
-        <li>Sexual reproduction involves the fusion of two gametes, usually from two parents. The offspring receive half their chromosomes from each parent, so they are genetically different from both parents and from each other (see “<a href="/leaving-cert-biology/evolution-the-origins-of-life/variation/">Variation</a>”).</li>
-        <li>Asexual reproduction involves one parent and no gametes, and produces genetically identical offspring, called clones.</li>
-        <li>Fertilisation is the fusion of the nucleus of a male gamete with the nucleus of a female gamete to form a diploid zygote, the first cell of the new organism. It restores the diploid number: in humans 23 + 23 = 46 chromosomes.</li>
+        <li>Gametes are haploid, with one set of chromosomes (one from each pair), so a human gamete has 23 chromosomes. They are made by meiosis. Gametes must be haploid because fertilisation adds the two sets together, so otherwise the chromosome number would double every generation.</li>
+        <li>Sexual reproduction involves the fusion of two gametes, usually from two parents. The offspring receive half their chromosomes from each parent, so they are genetically different from both parents and from each other. There is more on this in Variation.</li>
+        <li>Asexual reproduction involves one parent and no gametes, so it produces genetically identical offspring, called clones.</li>
+        <li>Fertilisation is the fusion of the nucleus of a male gamete with the nucleus of a female gamete to form a diploid zygote (a cell with two sets of chromosomes), the first cell of the new organism. It restores the diploid number: in humans 23 + 23 = 46 chromosomes.</li>
         <li>The zygote divides by mitosis, so every body cell carries the same set of chromosomes.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> life-cycle flow: parent (2n = 46) → meiosis → gametes (n = 23, sperm and egg) → fertilisation → zygote (2n = 46) → mitosis → offspring; label haploid, diploid, meiosis, fertilisation and mitosis.</li>
       </ul>
     </section>
     <section class="np-block" id="genes-and-alleles">
       <h2>Genes and alleles</h2>
+      <p class="np-lead">A gene is a section of DNA for one trait, such as seed shape. Genes come in slightly different versions, and these versions, called alleles, are what make individuals differ.</p>
       <ul>
-        <li>An allele is one of the alternative forms of a gene, found at the same locus on homologous chromosomes. Alleles differ slightly in base sequence, as they arise by mutation, so they may produce different versions of the trait.</li>
+        <li>An allele is one of the alternative forms of a gene, found at the same locus (position) on homologous chromosomes. Alleles differ slightly in base sequence, as they arise by mutation, so they may produce different versions of the trait.</li>
         <li>In peas, the gene for seed shape has an allele for round seeds (R) and one for wrinkled seeds (r).</li>
-        <li>A diploid organism has two alleles for each autosomal gene, one on each homologous chromosome, one inherited from each parent.</li>
-        <li>A population may have more than two alleles of a gene, but each individual carries only two: the human ABO blood-group gene has three alleles (A, B and O) in the population.</li>
+        <li>A diploid organism has two alleles for each autosomal gene (a gene on a non-sex chromosome), one on each homologous chromosome, one inherited from each parent.</li>
+        <li>A population may have more than two alleles of a gene, but each individual carries only two, because it has only two homologous chromosomes. The human ABO blood-group gene has three alleles (A, B and O) in the population.</li>
         <li>Homozygous means having two identical alleles of a gene (RR or rr). A homozygous organism is also called pure-breeding, because it passes on the same allele in every gamete.</li>
         <li>Heterozygous means having two different alleles of a gene (Rr). A heterozygous organism is also called a hybrid for that gene.</li>
         <li class="np-diagram"><span class="np-tag">Diagram</span> a pair of homologous chromosomes with one gene locus marked, one chromosome carrying R and the other r (heterozygous); a second pair carrying r and r (homozygous); label homologous chromosomes, locus and allele.</li>
@@ -166,48 +176,52 @@
     </section>
     <section class="np-block" id="genotype-and-phenotype">
       <h2>Genotype and phenotype</h2>
+      <p class="np-lead">Two terms separate what an organism's genes are from what it looks like or does. They are not always the same, because the environment and dominance both play a part.</p>
       <ul>
-        <li>Genotype is the genetic make-up of an organism: the alleles it has for a particular trait, written with letters, e.g. RR, Rr or rr.</li>
-        <li>Phenotype is the observable (physical, chemical or behavioural) characteristics of an organism that result from its genotype, e.g. round or wrinkled seeds, or blood group A.</li>
+        <li>Genotype is the genetic make-up of an organism: the alleles it has for a particular trait, written with letters, such as RR, Rr or rr.</li>
+        <li>Phenotype is the observable (physical, chemical or behavioural) characteristics of an organism that result from its genotype, such as round or wrinkled seeds, or blood group A.</li>
         <li>Phenotype = genotype + environment. The genotype sets the possible range, and the environment affects how it is expressed.</li>
-        <li>Identical twins have the same genotype but may differ in mass because of diet and exercise.</li>
-        <li>Hydrangea plants of the same variety have blue flowers in acid soil and pink flowers in alkaline soil.</li>
-        <li>A plant with the genes for chlorophyll is pale yellow if grown in the dark.</li>
-        <li>Different genotypes can give the same phenotype: RR and Rr are both round, because one allele is dominant. So the phenotype does not always reveal the genotype; how to find the genotype (the test cross) is covered in “<a href="/leaving-cert-biology/genetic-inheritance/monohybrid-crosses/">Monohybrid crosses</a>”.</li>
+        <li>Identical twins have the same genotype but may differ in mass because of diet and exercise, so the same genes can give different phenotypes.</li>
+        <li>Hydrangea plants of the same variety have blue flowers in acid soil and pink flowers in alkaline soil, so soil pH changes the phenotype.</li>
+        <li>A plant with the genes for chlorophyll is pale yellow if grown in the dark, because the environment (no light) stops the pigment forming.</li>
+        <li>Different genotypes can give the same phenotype: RR and Rr are both round, because one allele is dominant. So the phenotype does not always reveal the genotype. There is more on how to find the genotype (the test cross) in Monohybrid crosses.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 17 flashcards on Key concepts of information transfer are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="dominant-and-recessive-alleles">
       <h2>Dominant and recessive alleles</h2>
+      <p class="np-lead">When an organism is heterozygous, the two alleles do not always show equally. Dominant and recessive describe which allele is seen in the phenotype and which is hidden.</p>
       <ul>
         <li>A dominant allele is expressed in the phenotype of a heterozygote, masking the effect of the other allele. It is written with a capital letter (R), and a dominant trait shows in both RR and Rr.</li>
         <li>A recessive allele is expressed in the phenotype only when no dominant allele is present, that is, only in the homozygous condition (rr). It is written with the lower-case letter (r).</li>
-        <li>In a heterozygote, a recessive allele is present but hidden, and can still be passed on.</li>
+        <li>In a heterozygote, a recessive allele is present but hidden, and it can still be passed on to offspring. It does not disappear and is not weaker.</li>
         <li>Often the dominant allele codes for a working protein and the recessive allele for a non-working one. One working copy makes enough protein, so Rr looks the same as RR.</li>
-        <li>In peas, R codes for a working starch-branching enzyme; rr seeds make less starch and wrinkle (the full chain is in “<a href="/leaving-cert-biology/dna-rna-and-the-genetic-code/genes-proteins-and-traits/">Genes, proteins and traits</a>”).</li>
+        <li>In peas, R codes for a working starch-branching enzyme; rr seeds make less starch and wrinkle. There is more on this chain in Genes, proteins and traits.</li>
         <li>Dominant does not mean common or better. The allele causing Huntington's disease is dominant but rare, and harmful.</li>
         <li>Cystic fibrosis and albinism are caused by recessive alleles, so two carriers (heterozygotes) can have an affected child.</li>
-        <li>A carrier is a heterozygous individual who carries a recessive allele for a condition but does not show it. The term is used in “<a href="/leaving-cert-biology/genetic-inheritance/sex-linked-traits/">Sex-linked traits</a>”.</li>
+        <li>A carrier is a heterozygous individual who carries a recessive allele for a condition but does not show it.</li>
       </ul>
     </section>
     <section class="np-block" id="gene-expression">
       <h2>Gene expression</h2>
+      <p class="np-lead">Having a gene is not the same as using it. Gene expression is how a cell turns the information in a gene into something that affects the organism.</p>
       <ul>
         <li>Gene expression is the process by which the information in a gene is used to make its product (a protein or a functional RNA), so that the gene affects the phenotype.</li>
         <li>A gene that is being used is switched on (expressed); one that is not is switched off.</li>
-        <li>Every body cell has the same genes, but each cell type expresses only some of them, which is why cells become specialised (the insulin and haemoglobin examples are in “<a href="/leaving-cert-biology/dna-rna-and-the-genetic-code/genes-proteins-and-traits/">Genes, proteins and traits</a>”).</li>
-        <li>Expression is controlled by regulatory DNA (see “<a href="/leaving-cert-biology/genetic-inheritance/chromosome-structure-and-genes/">Chromosome structure and genes</a>”), by signals such as hormones, and by the environment: some genes are switched on only in response to a stimulus.</li>
-        <li>How the environment and behaviour change gene expression is covered in “<a href="/leaving-cert-biology/genetic-inheritance/genetic-and-epigenetic-mechanisms/">Genetic and epigenetic mechanisms</a>”.</li>
+        <li>Every body cell has the same genes, but each cell type expresses only some of them, which is why cells become specialised.</li>
+        <li>Expression is controlled by regulatory DNA (stretches of DNA that switch genes on or off), by signals such as hormones, and by the environment: some genes are switched on only in response to a stimulus.</li>
+        <li>There is more on how the environment and behaviour change expression in Genetic and epigenetic mechanisms.</li>
       </ul>
     </section>
     <section class="np-block" id="further-key-terms-higher-level-only">
       <h2>Further key terms (Higher Level only)</h2>
-      <p class="np-lead">Definitions and examples for the four Higher Level terms; full treatment is in the notes named in each point.</p>
+      <p class="np-lead">Four more terms extend the basic vocabulary. Each has a short definition and, where there is one, a named example.</p>
       <ul>
-        <li>Epigenetic expression is a change in gene expression that is not caused by a change in the DNA base sequence, but by chemical tags on the DNA or on the histones that switch genes on or off. The tags can be caused by the environment and behaviour, can be passed on when cells divide, and some are reversible. Full treatment is in “<a href="/leaving-cert-biology/genetic-inheritance/genetic-and-epigenetic-mechanisms/">Genetic and epigenetic mechanisms</a>”.</li>
-        <li>Incomplete dominance means neither allele is dominant over the other, so the heterozygote has a phenotype intermediate between the two homozygotes. For example, red-flowered and white-flowered snapdragons give pink-flowered heterozygotes. This contrasts with complete dominance, where the heterozygote looks like the dominant homozygote. Crosses are in “<a href="/leaving-cert-biology/genetic-inheritance/incomplete-dominance/">Incomplete dominance</a>”.</li>
-        <li>Linkage: genes located on the same chromosome are linked and tend to be inherited together, because they do not separate into different gametes. Linked genes do not assort independently. Detail is in “<a href="/leaving-cert-biology/genetic-inheritance/linkage/">Linkage</a>”.</li>
-        <li>Sex-linkage: a gene located on a sex chromosome (in humans almost always the X chromosome) is sex-linked, so the trait's inheritance pattern differs between males and females. Examples are red–green colour blindness and haemophilia, which are much more common in males. Detail is in “<a href="/leaving-cert-biology/genetic-inheritance/sex-linked-traits/">Sex-linked traits</a>”.</li>
+        <li>Epigenetic expression is a change in gene expression that is not caused by a change in the DNA base sequence, but by chemical tags on the DNA or on the histones (the proteins DNA is wound around) that switch genes on or off.</li>
+        <li>Epigenetic tags can be caused by the environment and behaviour, can be passed on when cells divide, and some are reversible.</li>
+        <li>Incomplete dominance means neither allele is dominant over the other, so the heterozygote has a phenotype intermediate between the two homozygotes. For example, red-flowered and white-flowered snapdragons give pink-flowered heterozygotes. This contrasts with complete dominance, where the heterozygote looks like the dominant homozygote.</li>
+        <li>Linkage: genes located on the same chromosome are linked and tend to be inherited together, because they do not separate into different gametes. Linked genes do not assort independently.</li>
+        <li>Sex-linkage: a gene located on a sex chromosome (in humans almost always the X chromosome) is sex-linked, so the trait's inheritance pattern differs between males and females. Examples are red–green colour blindness and haemophilia, which are much more common in males.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">
@@ -263,7 +277,7 @@
           <li><a href="/leaving-cert-biology/genetic-inheritance/benefits-and-limitations-of-mendelian-genetics/">Benefits and limitations of Mendelian genetics</a></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>17 flashcards</strong> for this section and <strong>20 past exam questions</strong> for the chapter.</p>
+          <p><strong>17 flashcards</strong> for this section and <strong>21 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -276,7 +290,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill Genetic Inheritance.</h2>
-        <p>Reading is step one. In the app, Genetic Inheritance becomes 74 flashcards and 20 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, Genetic Inheritance becomes 74 flashcards and 21 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

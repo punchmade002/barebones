@@ -121,7 +121,9 @@ Biology, Geography, History and PE all have Crunch; Chemistry doesn't yet. Follo
 3. Run the backtest (`crunch_map.py`) and export with `crunch_export.js`.
 4. Add the subject to `CRUNCH_FILES`.
 Physics has no on-spec papers, so its exam value has to come from old papers re-mapped onto
-the new spec. That needs a decision from you when we get there.
+the new spec. **Decided 2026-12-01:** use the old papers' on-spec parts (off-spec parts flagged in
+the bank are skipped), weight the two 2027 sample papers heavily over them, and show a disclaimer
+on the Physics Crunch page saying it is built on old-course data.
 
 ## 4. Rough size and cost (estimates)
 

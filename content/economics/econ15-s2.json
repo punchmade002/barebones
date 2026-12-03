@@ -1,0 +1,245 @@
+{
+  "loId": "econ15-s2",
+  "chapterId": "econ15",
+  "subsection": "2. Credit creation",
+  "syllabusRef": "4.5.2",
+  "notes": [
+    {
+      "h": "What commercial banks do",
+      "b": "Commercial banks sit between savers and borrowers. Their lending is the starting point for credit creation, because most of the money in an economy exists as bank deposits.",
+      "points": [
+        "A commercial bank is a privately owned financial institution that accepts deposits from the public and lends to households, firms and others.",
+        "Banks also provide payment services (current accounts, cards and transfers), foreign exchange, safe custody for valuables and financial advice.",
+        "A bank earns a margin: it charges borrowers a higher interest rate than it pays depositors, and the difference is its income from lending.",
+        "Most of the money in an economy is held as bank deposits, not as notes and coins. So how banks lend affects the amount of money in circulation."
+      ],
+      "tip": "Credit creation is not the central bank printing money. Commercial banks create credit by lending, and the central bank controls the conditions."
+    },
+    {
+      "h": "Fractional reserve banking and how credit is created",
+      "b": "A bank does not keep all your deposit in a vault. Because depositors rarely all withdraw at the same time, the bank keeps a fraction and lends the rest, and this lending is how credit is created.",
+      "points": [
+        "A bank keeps only a fraction of deposits as reserves (cash and liquid assets that can be turned into cash quickly) and lends the rest. This is fractional reserve banking.",
+        "Reserve ratio = reserves ÷ deposits. A 10% reserve ratio means the bank keeps €10 for every €100 deposited. It is a fraction of deposits, not of loans.",
+        "When a bank lends, the borrower spends the money and it ends up deposited, often in another bank. That bank keeps a fraction and lends the rest again. Each round creates new deposits, so deposits and credit grow by a multiple of the original cash deposit.",
+        "Example in sample data: €1,000 is deposited and the reserve ratio is 10%. Round 1: the bank keeps €100 and lends €900. The €900 is spent and redeposited.",
+        "Round 2: the next bank keeps €90 and lends €810. Round 3: it keeps €81 and lends €729. The rounds continue, with total deposits approaching €10,000 and total lending approaching €9,000.",
+        "The reserve ratio is set by regulation (ECB reserve requirement and liquidity rules). Banks must also hold enough cash to meet customers' demand for withdrawals."
+      ],
+      "tip": "To explain credit creation, state the reserve ratio, then the chain: deposit, loan, spending, redeposit, another loan. Use a numerical example to show the growth in deposits."
+    },
+    {
+      "h": "The credit multiplier and maximum new lending",
+      "b": "The credit multiplier turns the reserve ratio into one number: how many times the original deposit can grow into total deposits. It gives a maximum, not a prediction.",
+      "points": [
+        "Credit multiplier = 1 ÷ reserve ratio, with the ratio as a decimal or fraction (10% = 0.1). Maximum total deposits = initial deposit × credit multiplier. Maximum new lending = maximum total deposits − initial deposit, which is initial deposit × (credit multiplier − 1).",
+        "Worked example 1 in sample data: initial deposit €1,000, reserve ratio 10%. Multiplier = 1 ÷ 0.1 = 10. Maximum total deposits = €1,000 × 10 = €10,000. Maximum new lending = €10,000 − €1,000 = €9,000.",
+        "Worked example 2 in sample data: initial deposit €2,000, reserve ratio 5%. Multiplier = 1 ÷ 0.05 = 20. Total deposits = €40,000. New lending = €38,000.",
+        "A higher reserve ratio means a smaller multiplier and less credit. In example 2, raising the ratio to 20% cuts the multiplier to 5 and maximum total deposits to €10,000, so new lending falls to €8,000.",
+        "A lower reserve ratio means a larger multiplier. New lending is not the same as total deposits, because total deposits include the original deposit.",
+        "The formula gives a maximum. It assumes all money lent is redeposited in the banking system (no cash held outside banks), that banks lend all they can, and that borrowers exist. In practice lending is lower.",
+        "Credit multiplier = 1 ÷ reserve ratio is the standard textbook form. The papers ask about limits and consequences of credit rather than this calculation."
+      ],
+      "tip": "Show each step: the multiplier, then total deposits, then subtract the original deposit for new lending. Call it the credit multiplier, and do not confuse it with the government spending multiplier."
+    },
+    {
+      "h": "Limits on credit creation: customers and the economy",
+      "b": "The multiplier is only an upper limit. In practice a bank can lend only if it has funds, willing borrowers and the confidence to lend, so these limits matter at least as much as the reserve ratio.",
+      "points": [
+        "Creditworthy customers: banks lend only to borrowers they expect to repay. In a recession fewer borrowers are creditworthy, so lending falls.",
+        "Cash deposits: the more customers deposit, the more a bank has to lend. A bank that cannot attract deposits has fewer funds.",
+        "Demand for loans: if households and firms are not borrowing (because of uncertainty or high rates), banks cannot lend, whatever their reserves.",
+        "Customers' demand for cash: banks must keep enough cash and liquid assets to meet withdrawals. More cash payments mean fewer funds to lend.",
+        "Expectations: banks that are optimistic about the economy lend more, and those that expect a downturn or defaults lend less.",
+        "Competition in the sector: less competition may mean tighter lending standards, because banks face less pressure to win customers."
+      ],
+      "tip": "For a 'three limits' question, name each limit and then say in one sentence how it stops lending. Good choices are creditworthy customers, cash deposits, demand for loans and customers' demand for cash."
+    },
+    {
+      "h": "Limits on credit creation: rules, funding and evaluation",
+      "b": "Rules and the cost of funds also limit how much banks can lend. Taken together, they show why the textbook multiplier overstates real lending.",
+      "points": [
+        "Rules from the ECB and the Central Bank: the reserve requirement, liquidity ratios, capital requirements (the amount of the bank's own capital held relative to its loans) and ECB interest rates, which set the cost of funds.",
+        "Ability to raise funds on international markets: banks that borrow abroad can lend more when markets are open and less when they close.",
+        "Central Bank mortgage measures are rules limiting the size of a mortgage relative to the buyer's income and the property's value. They are a direct limit on lending for house purchase.",
+        "Evaluation: in practice banks are limited by capital rules, risk and the demand for loans at least as much as by the reserve ratio. So the multiplier is an upper limit, and the multiplier effect also depends on borrowers redepositing the funds."
+      ],
+      "tip": "Do not state the multiplier as a fact about the real world. Say it is a maximum under assumptions, and add one real-world limit as evaluation."
+    },
+    {
+      "h": "Consequences of credit creation: the benefits",
+      "b": "Credit creation lets an economy spend and invest more than it could from existing cash alone. When it is controlled, this helps the economy.",
+      "points": [
+        "It provides finance for investment, house purchase and consumer spending, so people and firms can act before they have saved the full amount.",
+        "Higher spending raises output and jobs, because firms produce more to meet the demand.",
+        "Firms, especially small firms, can start and expand using borrowed funds, which supports enterprise and growth."
+      ],
+      "tip": "Credit is not the problem; too much of it is. A balanced answer on consequences gives both benefits and costs."
+    },
+    {
+      "h": "Consequences of credit creation: the costs",
+      "b": "When credit grows too fast, the benefits turn into risks. The main problems are inflation, bubbles, heavy debt and a banking crisis.",
+      "points": [
+        "Inflation: if credit and spending grow faster than the economy's capacity to produce, demand-pull inflation (prices rising because demand exceeds supply) can follow.",
+        "Asset bubbles: easy credit pushes up demand for property or shares and so their prices. This draws in more borrowing on the expectation of further rises, until the bubble bursts.",
+        "Over-indebtedness: households and firms with heavy debt are exposed to higher interest rates or lost income, and defaults rise when asset prices fall.",
+        "Banking crisis and credit crunch: when borrowers default, banks make losses and may fail or stop lending (a credit crunch), which deepens a recession.",
+        "Cost to the State: if the State has to support the banks, national debt rises and other spending is squeezed, which is an opportunity cost.",
+        "Distribution: the gains go to borrowers and asset owners in a boom, while savers and non-owners may lose out through higher prices and house prices.",
+        "Leakage: credit-funded spending can go on imports, which raises imports and affects the balance of payments."
+      ],
+      "tip": "A 2021 Higher question asked why gross debt per person rose in the late 2000s. The answer was the recession from the housing bubble and financial crisis, with banks bailed out or nationalised."
+    },
+    {
+      "h": "The Irish property bubble",
+      "b": "Ireland's experience in the 2000s is the standard example of credit creation going wrong. Heavy bank lending fed a property bubble that burst and left the State with much higher debt.",
+      "points": [
+        "In the 2000s Irish banks lent heavily, especially for property development and mortgages. Some of the funds were raised on international markets.",
+        "House prices rose rapidly, then fell after 2007. Many borrowers and developers could not repay, and the banks made large losses. The cause was excessive risk-taking and reckless property-related lending by Irish-controlled banks.",
+        "The State guaranteed the banks' liabilities in September 2008 and later put capital into the banks, nationalising some. This raised the national debt.",
+        "A recession followed, and an EU–IMF assistance programme ran from late 2010 to the end of 2013.",
+        "Lessons drawn: tighter rules on bank capital and lending, closer supervision, and mortgage limits. The Central Bank's limits on mortgage lending set a loan-to-income limit of 3.5 times gross income from 2015, raised to 4 times for first-time buyers from January 2023.",
+        "Limits on loans relative to income now restrict mortgage lending directly."
+      ],
+      "tip": "On the Irish bubble, name the chain: heavy property lending, falling prices, bank losses, the State rescue and higher debt. Give no cost figures."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Commercial bank",
+      "definition": "A privately owned financial institution that accepts deposits from the public and lends to households, firms and others."
+    },
+    {
+      "term": "Bank margin",
+      "definition": "The difference between the higher rate a bank charges borrowers and the rate it pays depositors."
+    },
+    {
+      "term": "Reserves",
+      "definition": "Cash and liquid assets that a bank keeps back from deposits to meet withdrawals."
+    },
+    {
+      "term": "Reserve ratio",
+      "definition": "The fraction of deposits that a bank keeps as reserves: reserves ÷ deposits."
+    },
+    {
+      "term": "Fractional reserve banking",
+      "definition": "A system in which banks keep only a fraction of deposits as reserves and lend the rest."
+    },
+    {
+      "term": "Credit creation",
+      "definition": "The growth in deposits and loans that happens as money lent by banks is spent, redeposited and lent again."
+    },
+    {
+      "term": "Credit multiplier",
+      "definition": "1 ÷ reserve ratio: the number of times an initial deposit can grow into total deposits."
+    },
+    {
+      "term": "Maximum new lending",
+      "definition": "Maximum total deposits minus the initial deposit."
+    },
+    {
+      "term": "Creditworthy",
+      "definition": "A borrower the bank expects to be able to repay a loan."
+    },
+    {
+      "term": "Capital requirement",
+      "definition": "A rule on how much of a bank's own capital it must hold relative to its loans."
+    },
+    {
+      "term": "Central Bank mortgage measures",
+      "definition": "Rules limiting the size of a mortgage loan relative to the buyer's income and the value of the property."
+    },
+    {
+      "term": "Asset bubble",
+      "definition": "A rise in the price of property or shares driven by easy credit and expectations of further rises, until it bursts."
+    },
+    {
+      "term": "Credit crunch",
+      "definition": "A sharp fall in bank lending, often after losses, which deepens a recession."
+    },
+    {
+      "term": "Demand-pull inflation",
+      "definition": "Rising prices caused by spending growing faster than the economy's capacity to produce."
+    },
+    {
+      "term": "Bank guarantee",
+      "definition": "The State's promise in September 2008 to stand behind the banks' liabilities."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Credit multiplier formula",
+      "definition": "Credit multiplier = 1 ÷ reserve ratio, with the ratio as a decimal (10% = 0.1). It is the standard textbook form."
+    },
+    {
+      "term": "Maximum total deposits and new lending",
+      "definition": "Total deposits = initial deposit × multiplier. New lending = total deposits − initial deposit, which is initial deposit × (multiplier − 1)."
+    },
+    {
+      "term": "Sample data: €1,000 at a 10% reserve ratio",
+      "definition": "Multiplier 10; maximum total deposits €10,000; maximum new lending €9,000."
+    },
+    {
+      "term": "Sample data: €2,000 at a 5% reserve ratio",
+      "definition": "Multiplier 20; total deposits €40,000; new lending €38,000. At a 20% ratio the multiplier is 5, deposits €10,000 and new lending €8,000."
+    },
+    {
+      "term": "Three rounds of lending in sample data",
+      "definition": "€1,000 deposit at 10%: lend €900, then €810, then €729 (the bank keeps €100, €90, then €81)."
+    },
+    {
+      "term": "Assumptions behind the credit multiplier",
+      "definition": "All money lent is redeposited in banks, banks lend all they can, and there are borrowers. So it is a maximum."
+    },
+    {
+      "term": "Limits on credit creation: eight to name",
+      "definition": "Creditworthy customers, cash deposits, demand for loans, customers' demand for cash, ECB and Central Bank rules, international funding, expectations, competition."
+    },
+    {
+      "term": "Three rules that limit lending",
+      "definition": "The reserve requirement, liquidity ratios and capital requirements, plus ECB interest rates as the cost of funds."
+    },
+    {
+      "term": "Consequences of credit creation: costs",
+      "definition": "Inflation, asset bubbles, over-indebtedness, banking crisis and credit crunch, cost to the State, unequal gains and leakage into imports."
+    },
+    {
+      "term": "Consequences of credit creation: benefits",
+      "definition": "Finance for investment, house purchase and spending; more output and jobs; start-up and expansion of firms."
+    },
+    {
+      "term": "Irish property bubble: the chain of events",
+      "definition": "Heavy bank lending for property in the 2000s, falling prices after 2007, bank losses, the State guarantee in September 2008, and a rise in national debt."
+    },
+    {
+      "term": "EU–IMF programme",
+      "definition": "The assistance programme that followed the recession, from late 2010 to the end of 2013."
+    },
+    {
+      "term": "Central Bank mortgage limit on loan to income",
+      "definition": "3.5 times gross income from 2015, raised to 4 times for first-time buyers from January 2023 (Central Bank of Ireland mortgage measures)."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Outline two factors that limit the ability of commercial banks to create credit.",
+      "model": "First, the availability of creditworthy customers: banks lend only to borrowers they expect to repay, so in a recession, when fewer borrowers are creditworthy, lending falls. Second, demand for loans: if households and firms are not borrowing, perhaps because of uncertainty or high interest rates, banks cannot lend however much cash they hold."
+    },
+    {
+      "marks": 8,
+      "prompt": "In sample data, €5,000 is deposited and the reserve ratio is 10%. Calculate the credit multiplier, the maximum total deposits and the maximum new lending.",
+      "model": "Credit multiplier = 1 ÷ reserve ratio = 1 ÷ 0.1 = 10. Maximum total deposits = initial deposit × credit multiplier = €5,000 × 10 = €50,000. Maximum new lending = maximum total deposits − initial deposit = €50,000 − €5,000 = €45,000. This is a maximum: it assumes all the money lent is redeposited in banks and that banks lend all they can."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain how commercial banks create credit.",
+      "model": "Banks accept deposits, but depositors do not all withdraw at the same time, so a bank keeps only a fraction of deposits as reserves and lends the rest. This is fractional reserve banking. The reserve ratio is reserves ÷ deposits, for example 10%. When the bank lends, the borrower spends the money and it is redeposited, often in another bank, which keeps a fraction and lends the rest again. Each round creates new deposits. In sample data, a €1,000 deposit at a 10% reserve ratio leads to a loan of €900, then €810, then €729, so total deposits and credit grow by a multiple of the original deposit."
+    },
+    {
+      "marks": 10,
+      "prompt": "Discuss the consequences for an economy of banks creating too much credit. Refer to Ireland.",
+      "model": "Credit gives finance for investment, house purchase and spending, which raises output and jobs. Too much credit has costs. If credit and spending grow faster than the economy's capacity to produce, demand-pull inflation can follow. Easy credit pushes up demand for property and so its price, drawing in more borrowing in the expectation of further rises, until the bubble bursts. Households and firms become over-indebted, and defaults rise when asset prices fall. Banks then make losses and may stop lending, a credit crunch, which deepens a recession. In Ireland in the 2000s, banks lent heavily for property and mortgages, partly with funds raised on international markets. House prices fell after 2007 and the banks made large losses. The State guaranteed the banks in September 2008 and later put capital into them, which raised the national debt, and an EU–IMF programme followed from late 2010 to the end of 2013. Judgement: credit supports growth when controlled, but unchecked lending can cost the whole economy far more than it gains, which is why rules on capital and mortgage lending were tightened."
+    }
+  ]
+}

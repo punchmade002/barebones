@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Investigation: reducing sugars, quantitatively | Leaving Cert Biology Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Investigation: reducing sugars, quantitatively. Aim: to compare the concentration of reducing sugar in a range of food samples…" />
+<meta name="description" content="Leaving Cert Biology notes: Investigation: reducing sugars, quantitatively. A food test that only says &quot;reducing sugar present&quot; is qualitative. This…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/biomolecules-the-chemicals-of-life/investigation-reducing-sugars-quantitatively/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/biomolecules-the-chemicals-of-life/investigation-reducing-sugars-quantitatively/" />
 <meta property="og:title" content="Investigation: reducing sugars, quantitatively | Leaving Cert Biology Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Investigation: reducing sugars, quantitatively. Aim: to compare the concentration of reducing sugar in a range of food samples…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Investigation: reducing sugars, quantitatively. A food test that only says &quot;reducing sugar present&quot; is qualitative. This…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/biomolecules-the-chemicals-of-life/investigation-reducing-sugars-quantitatively/#notes",
    "name": "Investigation: reducing sugars, quantitatively: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Investigation: reducing sugars, quantitatively. Aim: to compare the concentration of reducing sugar in a range of food samples…",
+   "description": "Leaving Cert Biology notes: Investigation: reducing sugars, quantitatively. A food test that only says \"reducing sugar present\" is qualitative. This…",
    "url": "https://barebones.ie/leaving-cert-biology/biomolecules-the-chemicals-of-life/investigation-reducing-sugars-quantitatively/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -83,7 +83,8 @@
     "name": "Investigation: reducing sugars, quantitatively"
    },
    "teaches": [
-    "Planning the quantitative investigation",
+    "Planning the investigation: aim, hypothesis and principle",
+    "Planning the investigation: variables, controls, equipment and samples",
     "Method: making the standard glucose solutions",
     "Method: preparing the food samples",
     "Method: the Benedict's test against a colour scale",
@@ -97,7 +98,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/biomolecules-the-chemicals-of-life/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -136,75 +137,94 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Biomolecules — The Chemicals of Life</span>Investigation: reducing sugars, quantitatively</h1>
-        <p class="np-meta">9 sections · 6 key terms · Syllabus 1.2.6</p>
+        <p class="np-meta">10 sections · 6 key terms · Syllabus 1.2.6</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#planning-the-quantitative-investigation">Planning the quantitative investigation</a></li><li><a href="#method-making-the-standard-glucose-solutions">Method: making the standard glucose solutions</a></li><li><a href="#method-preparing-the-food-samples">Method: preparing the food samples</a></li><li><a href="#method-the-benedicts-test-against-a-colour-scale">Method: the Benedict's test against a colour scale</a></li><li><a href="#more-quantitative-method-1-colorimeter">More quantitative method 1: colorimeter</a></li><li><a href="#more-quantitative-method-2-glucose-test-strips">More quantitative method 2: glucose test strips</a></li><li><a href="#safety">Safety</a></li><li><a href="#results-and-conclusion">Results and conclusion</a></li><li><a href="#sources-of-error-and-improvements">Sources of error and improvements</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
-    <section class="np-block" id="planning-the-quantitative-investigation">
-      <h2>Planning the quantitative investigation</h2>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#planning-the-investigation-aim-hypothesis-and">Planning the investigation: aim, hypothesis and principle</a></li><li><a href="#planning-the-investigation-variables-controls">Planning the investigation: variables, controls, equipment and samples</a></li><li><a href="#method-making-the-standard-glucose-solutions">Method: making the standard glucose solutions</a></li><li><a href="#method-preparing-the-food-samples">Method: preparing the food samples</a></li><li><a href="#method-the-benedicts-test-against-a-colour-scale">Method: the Benedict's test against a colour scale</a></li><li><a href="#more-quantitative-method-1-colorimeter">More quantitative method 1: colorimeter</a></li><li><a href="#more-quantitative-method-2-glucose-test-strips">More quantitative method 2: glucose test strips</a></li><li><a href="#safety">Safety</a></li><li><a href="#results-and-conclusion">Results and conclusion</a></li><li><a href="#sources-of-error-and-improvements">Sources of error and improvements</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="planning-the-investigation-aim-hypothesis-and">
+      <h2>Planning the investigation: aim, hypothesis and principle</h2>
+      <p class="np-lead">A food test that only says &quot;reducing sugar present&quot; is qualitative. This investigation goes a step further and compares how much reducing sugar (a sugar that reduces the copper(II) ions in Benedict's solution) different foods contain, by checking each food against glucose solutions of known concentration.</p>
       <ul>
         <li>Aim: to compare the concentration of reducing sugar in a range of food samples, by comparing their Benedict's results with those of glucose solutions of known concentration.</li>
-        <li>Hypothesis, e.g.: “Grape juice contains a higher concentration of reducing sugar than milk.” A prediction that ranks the foods is also acceptable.</li>
-        <li>Principle: the more reducing sugar in a sample, the more blue copper(II) ions are reduced to brick-red copper(I) oxide. The colour therefore moves further along the scale described in “<a href="/leaving-cert-biology/biomolecules-the-chemicals-of-life/investigation-food-tests/">Investigation: food tests</a>”, and more precipitate forms. This works only if Benedict's is in excess, so the colour keeps changing with sugar concentration across the range tested.</li>
-        <li>Independent variable: the food sample, and for the standards the known glucose concentration. Dependent variable: the concentration of reducing sugar, judged from the colour, or measured as absorbance with a colorimeter.</li>
-        <li>Controlled variables: the mass of food and the volume of water used to make each extract; the volume of sample and of Benedict's solution; the concentration of Benedict's; the water-bath temperature; the heating time; and the time before the colours are compared.</li>
-        <li>Controls: a tube of distilled water with Benedict's solution (0%, no reducing sugar) is the negative control and stays blue. The standard glucose solutions act as positive controls and as the reference scale.</li>
-        <li>Equipment and materials: glucose powder, electronic balance, volumetric flask or graduated cylinder, beakers, distilled water, graduated pipettes or syringes, test tubes and rack, labels, mortar and pestle, filter funnel and paper, hot water bath with thermometer, test-tube holder, timer, Benedict's solution, white tile or card and safety glasses. Optionally a colorimeter with cuvettes and glucose test strips.</li>
-        <li>Example food samples: grape juice, apple juice, orange juice, honey, milk, onion, a sports drink, and a table-sugar solution, which is expected to stay blue because sucrose is non-reducing.</li>
+        <li>Hypothesis, for example: &quot;Grape juice contains a higher concentration of reducing sugar than milk.&quot; A prediction that ranks the foods in order is also acceptable.</li>
+        <li>Principle: the more reducing sugar in a sample, the more blue copper(II) ions are reduced to brick-red copper(I) oxide. The colour therefore moves further along the scale blue, green, yellow, orange, brick red.</li>
+        <li>More precipitate (solid that forms in the tube) appears as well. There is more on the colour scale in Investigation: food tests.</li>
+        <li>This works only if Benedict's is in excess, meaning there is more than enough to react with all the sugar. Then the colour keeps changing as sugar concentration rises, right across the range tested.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="planning-the-investigation-variables-controls">
+      <h2>Planning the investigation: variables, controls, equipment and samples</h2>
+      <p class="np-lead">A fair test changes one thing at a time and keeps everything else the same. Here the standards give a reference scale and the controls show that any colour change really comes from the sugar.</p>
+      <ul>
+        <li>Independent variable (the thing you change): the food sample, and for the standards the known glucose concentration. Dependent variable (the thing you measure): the concentration of reducing sugar, judged from the colour, or measured as absorbance with a colorimeter.</li>
+        <li>Controlled variables (kept the same, so the test is fair): the mass of food and the volume of water used to make each extract; the volume of sample and of Benedict's solution; the concentration of Benedict's; the water-bath temperature; the heating time; and the time before the colours are compared.</li>
+        <li>Negative control: a tube of distilled water with Benedict's solution (0%, no reducing sugar) stays blue, which shows the reagent alone does not change colour.</li>
+        <li>Positive controls: the standard glucose solutions, which are known to contain reducing sugar. They also act as the reference scale that the food tubes are compared against.</li>
+        <li>Equipment and materials: glucose powder, electronic balance, volumetric flask or graduated cylinder, beakers, distilled water, graduated pipettes or syringes, test tubes and rack, labels, mortar and pestle, filter funnel and paper.</li>
+        <li>Also needed: hot water bath with thermometer, test-tube holder, timer, Benedict's solution, white tile or card and safety glasses. Optionally a colorimeter with cuvettes and glucose test strips.</li>
+        <li>Example food samples: grape juice, apple juice, orange juice, honey, milk, onion, a sports drink, and a table-sugar solution. The table-sugar solution is expected to stay blue because sucrose is non-reducing.</li>
       </ul>
     </section>
     <section class="np-block" id="method-making-the-standard-glucose-solutions">
       <h2>Method: making the standard glucose solutions</h2>
+      <p class="np-lead">To read a food's sugar level you need a scale of solutions whose concentration you know exactly. You make these by diluting (adding water to) a single stock solution, which is a stronger solution you start from.</p>
       <ul>
-        <li>Step 1: make a stock solution of 1% glucose by dissolving 1 g of glucose in distilled water and making it up to 100 cm³.</li>
-        <li>Step 2: dilute the stock with distilled water to make a range of known concentrations, e.g. 1%, 0.5%, 0.25%, 0.1% and 0% (distilled water only).</li>
-        <li>Worked dilutions: 5 cm³ of 1% stock plus 5 cm³ of water gives 0.5%; 2.5 cm³ of stock plus 7.5 cm³ of water gives 0.25%; 1 cm³ of stock plus 9 cm³ of water gives 0.1%.</li>
-        <li>Step 3: label each tube with its concentration. Any evenly spread range is acceptable; a serial dilution, halving the concentration each time, also works.</li>
+        <li>1. Make a stock solution of 1% glucose by dissolving 1 g of glucose in distilled water and making it up to 100 cm³.</li>
+        <li>2. Dilute the stock with distilled water to make a range of known concentrations, for example 1%, 0.5%, 0.25%, 0.1% and 0% (distilled water only).</li>
+        <li>Worked dilutions: 5 cm³ of 1% stock plus 5 cm³ of water gives 0.5%, because the same amount of glucose is spread through twice the volume. 2.5 cm³ of stock plus 7.5 cm³ of water gives 0.25%, and 1 cm³ of stock plus 9 cm³ of water gives 0.1%.</li>
+        <li>3. Label each tube with its concentration. Any evenly spread range is acceptable; a serial dilution, halving the concentration each time, also works.</li>
       </ul>
     </section>
     <section class="np-block" id="method-preparing-the-food-samples">
       <h2>Method: preparing the food samples</h2>
+      <p class="np-lead">The Benedict's test needs a clear liquid, and every food must be prepared in the same way so that differences in colour reflect sugar content and not the preparation.</p>
       <ul>
-        <li>Step 1: weigh the same mass of each solid food, e.g. 5 g, on an electronic balance.</li>
-        <li>Step 2: crush it with a mortar and pestle in the same volume of distilled water, e.g. 50 cm³.</li>
-        <li>Step 3: filter to give a clear extract.</li>
-        <li>Step 4: dilute liquid foods by the same factor, e.g. 1 cm³ of juice plus 9 cm³ of water, so that very sweet samples fall within the range of the standards. Record the dilution so the original concentration can be worked out.</li>
+        <li>1. Weigh the same mass of each solid food, for example 5 g, on an electronic balance.</li>
+        <li>2. Crush it with a mortar and pestle in the same volume of distilled water, for example 50 cm³, so that the sugar dissolves out of the food.</li>
+        <li>3. Filter to give a clear extract, because solid pieces would cloud the tube and hide the colour.</li>
+        <li>4. Dilute liquid foods by the same factor, for example 1 cm³ of juice plus 9 cm³ of water, so that very sweet samples fall within the range of the standards. Record the dilution so the original concentration can be worked out.</li>
       </ul>
     </section>
     <section class="np-block" id="method-the-benedicts-test-against-a-colour-scale">
       <h2>Method: the Benedict's test against a colour scale</h2>
+      <p class="np-lead">All the standards and food extracts are now treated in exactly the same way, so the colours can be compared directly. The standards, once heated, form a colour scale that you match each food against.</p>
       <ul>
-        <li>Step 1: place 2 cm³ of each standard and 2 cm³ of each food extract in separate labelled test tubes.</li>
-        <li>Step 2: add 2 cm³ of Benedict's solution to every tube and mix.</li>
-        <li>Step 3: place all the tubes in the same hot water bath (near boiling, at least about 80 °C) at the same time, and heat them for exactly the same time, e.g. 5 minutes.</li>
-        <li>Step 4: remove all the tubes at the same time and place them in a rack in front of a white background.</li>
-        <li>Step 5: arrange the standards in order to form a colour scale.</li>
-        <li>Step 6: compare each food tube with the scale and record the standard it matches most closely, or the two it lies between.</li>
-        <li>Step 7: repeat the whole test three times for each food and use the most common or average result.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a row of test tubes of the standards after heating, labelled 0%, 0.1%, 0.25%, 0.5% and 1%, with colours running from blue at 0% through green, yellow and orange to brick red at the highest concentration, and a food tube being matched against them. Do not tie an exact colour to each concentration, as it depends on the Benedict's volume and heating time.</li>
-      </ul>
-    </section>
-    <section class="np-block" id="more-quantitative-method-1-colorimeter">
-      <h2>More quantitative method 1: colorimeter</h2>
-      <ul>
-        <li>A colorimeter measures how much light of a chosen colour passes through a solution (transmission) or is absorbed by it (absorbance). It gives a number instead of a judgement by eye.</li>
-        <li>Method: after heating, let the precipitate settle, or filter or centrifuge each tube, to leave the remaining blue solution. Zero the colorimeter with a cuvette of distilled water.</li>
-        <li>Measure the absorbance of each standard's solution using a red filter, because blue solutions absorb red light.</li>
-        <li>The more reducing sugar that was present, the more copper(II) ions were used up. The remaining solution is paler blue, so its absorbance is lower and its transmission higher.</li>
-        <li>Plot a calibration curve: absorbance on the y-axis against known glucose concentration on the x-axis for the standards, with a line or smooth curve of best fit. Measure the absorbance of each food extract and read its concentration from the curve, then multiply by any dilution factor.</li>
+        <li>1. Place 2 cm³ of each standard and 2 cm³ of each food extract in separate labelled test tubes.</li>
+        <li>2. Add 2 cm³ of Benedict's solution to every tube and mix.</li>
+        <li>3. Place all the tubes in the same hot water bath (near boiling, at least about 80 °C) at the same time, and heat them for exactly the same time, for example 5 minutes.</li>
+        <li>4. Remove all the tubes at the same time and place them in a rack in front of a white background, which makes the colours easier to judge.</li>
+        <li>5. Arrange the standards in order to form a colour scale. 6. Compare each food tube with the scale and record the standard it matches most closely, or the two it lies between.</li>
+        <li>7. Repeat the whole test three times for each food and use the most common or average result, because repeats show whether the result is reliable.</li>
+        <li>Do not tie an exact colour to each concentration, as the colour depends on the Benedict's volume and heating time.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a row of test tubes of the standards after heating, labelled 0%, 0.1%, 0.25%, 0.5% and 1%, colours from blue at 0% through green, yellow and orange to brick red at the highest, and a food tube matched against them.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 6 flashcards on Investigation: reducing sugars, quantitatively are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="more-quantitative-method-1-colorimeter">
+      <h2>More quantitative method 1: colorimeter</h2>
+      <p class="np-lead">Judging colour by eye is a matter of opinion. A colorimeter replaces the eye with a measurement, so the result is a number that can be plotted and compared.</p>
+      <ul>
+        <li>A colorimeter measures how much light of a chosen colour passes through a solution (transmission) or is absorbed by it (absorbance). It gives a number instead of a judgement by eye.</li>
+        <li>Method: after heating, let the precipitate settle, or filter or centrifuge (spin to separate solids) each tube, to leave the remaining blue solution. Zero the colorimeter with a cuvette (a small clear holder for the liquid) of distilled water.</li>
+        <li>Measure the absorbance of each standard's solution using a red filter, because blue solutions absorb red light.</li>
+        <li>The more reducing sugar that was present, the more copper(II) ions were used up. The remaining solution is paler blue, so its absorbance is lower and its transmission higher.</li>
+        <li>Plot a calibration curve (a graph of readings from known solutions): absorbance on the y-axis against known glucose concentration on the x-axis for the standards, with a line or smooth curve of best fit. The curve falls as concentration rises.</li>
+        <li>Measure the absorbance of each food extract and read its concentration from the curve, then multiply by any dilution factor to give the concentration in the original food.</li>
+      </ul>
+    </section>
     <section class="np-block" id="more-quantitative-method-2-glucose-test-strips">
       <h2>More quantitative method 2: glucose test strips</h2>
+      <p class="np-lead">Glucose test strips are a quick alternative that uses an enzyme instead of Benedict's solution. Because enzymes are specific, the strips behave differently from Benedict's.</p>
       <ul>
-        <li>A glucose test strip has a pad containing the enzymes glucose oxidase and peroxidase and a dye. When dipped in a solution, the pad changes colour according to the glucose concentration, and the colour is matched to a chart on the container that gives the concentration. Test the standards first to check the strips.</li>
-        <li>Limitation: the enzyme is specific to glucose, so strips detect glucose only, not other reducing sugars such as fructose, lactose or maltose. Milk, for example, gives a negative or low strip result but a positive Benedict's result.</li>
-        <li>Strips have a limited range, so samples may need diluting.</li>
-        <li>Technology and health link: similar strips and electronic glucose meters are used by people with diabetes to monitor their glucose (see “The Endocrine System”).</li>
+        <li>A glucose test strip has a pad containing the enzymes glucose oxidase and peroxidase and a dye. When dipped in a solution, the pad changes colour according to the glucose concentration.</li>
+        <li>The colour is matched to a chart on the container that gives the concentration. Test the standards first to check the strips.</li>
+        <li>Limitation: the enzyme is specific to glucose, so strips detect glucose only, not other reducing sugars such as fructose, lactose or maltose. Milk, for example, gives a negative or low strip result but a positive Benedict's result, because its sugar is lactose.</li>
+        <li>Strips have a limited range, so samples may need diluting to bring them within the chart.</li>
+        <li>Technology and health link: similar strips and electronic glucose meters are used by people with diabetes to monitor their glucose. There is more on this in The Endocrine System.</li>
       </ul>
     </section>
     <section class="np-block" id="safety">
       <h2>Safety</h2>
+      <p class="np-lead">This investigation uses Benedict's solution, which is harmful if swallowed or splashed in the eyes, along with near-boiling water and food in a lab, so each risk needs a specific precaution.</p>
       <ul>
         <li>Wear safety glasses. Benedict's solution is harmful if swallowed or splashed in the eyes; wash splashes off with water.</li>
         <li>Heat only in a water bath, never directly in a flame, because the mixture can boil suddenly and spurt. Use a test-tube holder, and take care with near-boiling water and hot tubes.</li>
@@ -213,19 +233,22 @@
     </section>
     <section class="np-block" id="results-and-conclusion">
       <h2>Results and conclusion</h2>
+      <p class="np-lead">The results are primary data (measurements you collected yourself), and the conclusion must be built from them. Because the match is made by eye, the answer is a range, not an exact figure.</p>
       <ul>
         <li>Record primary data in a table: food sample; colour after heating; matching standard, as an estimated percentage of reducing sugar; repeats; and, with a colorimeter, absorbance and the concentration read from the curve.</li>
-        <li>Expected pattern: honey and grape juice give orange to brick red, showing high reducing sugar, mostly glucose and fructose. Other fruit juices and sports drinks give yellow to orange. Milk gives green to yellow, because of its lactose. The table-sugar solution and water stay blue. Actual results depend on the products used, so exact percentages are not given here.</li>
-        <li>Conclusion: rank the foods by reducing-sugar concentration, give each an estimated range, e.g. “between 0.25% and 0.5%”, state whether the results support the hypothesis, and refer to the primary data.</li>
+        <li>Expected pattern: honey and grape juice give orange to brick red, showing high reducing sugar, mostly glucose and fructose. Other fruit juices and sports drinks give yellow to orange.</li>
+        <li>Milk gives green to yellow, because of its lactose. The table-sugar solution and water stay blue, because sucrose is non-reducing. Actual results depend on the products used, so exact percentages are not given here.</li>
+        <li>Conclusion: rank the foods by reducing-sugar concentration, give each an estimated range, for example &quot;between 0.25% and 0.5%&quot;, state whether the results support the hypothesis, and refer to the primary data.</li>
         <li>This method is semi-quantitative: it estimates a range rather than an exact value, because matching colours by eye is a judgement. The colorimeter gives a more precise and objective value.</li>
       </ul>
     </section>
     <section class="np-block" id="sources-of-error-and-improvements">
       <h2>Sources of error and improvements</h2>
+      <p class="np-lead">Every step above can introduce error. For each weakness, state the problem and the matching improvement, and repeating the test is the general safeguard.</p>
       <ul>
         <li>Judging colour by eye is subjective. Improve it with a colorimeter, or by having several people judge independently.</li>
         <li>Unequal heating, such as tubes put in or taken out at different times, or a water bath that cools, changes the colour. Heat all tubes together for the same time, and check the bath temperature with a thermometer.</li>
-        <li>If Benedict's is not in excess, all the copper(II) ions are used up and every concentrated sample looks brick red. Dilute the samples or use more Benedict's.</li>
+        <li>If Benedict's is not in excess, all the copper(II) ions are used up and every concentrated sample looks brick red, so they cannot be told apart. Dilute the samples or use more Benedict's.</li>
         <li>Coloured or cloudy food extracts affect the colour. Filter them and dilute coloured juices.</li>
         <li>The precipitate settles over time, changing the appearance. Compare all the tubes at the same time after heating.</li>
         <li>Inaccurate measuring of volumes and masses. Use graduated pipettes or syringes and an electronic balance.</li>
@@ -270,7 +293,7 @@
           <li aria-current="page"><span>Investigation: reducing sugars, quantitatively</span></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>6 flashcards</strong> for this section and <strong>27 past exam questions</strong> for the chapter.</p>
+          <p><strong>6 flashcards</strong> for this section and <strong>28 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -283,7 +306,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill Biomolecules — The Chemicals of Life.</h2>
-        <p>Reading is step one. In the app, Biomolecules — The Chemicals of Life becomes 55 flashcards and 27 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, Biomolecules — The Chemicals of Life becomes 55 flashcards and 28 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

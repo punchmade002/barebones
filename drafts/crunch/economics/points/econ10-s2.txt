@@ -1,0 +1,291 @@
+TARGET econ10-s2: 2. Correcting market failure, and government failure
+[econ10-s2.0.b] Governments have several tools, and the skill is matching the tool to the cause of the failure.
+[econ10-s2.0.0] The aim of intervention is to bring output and prices closer to what is best for society. It does this by making the market take account of social costs and benefits, providing goods the market will not, correcting information gaps, limiting market power and protecting fairness.
+[econ10-s2.0.1] The specification names three groups of tool: taxation (and subsidies, the price-based tools), regulation (legal rules) and direct government intervention (provision). Tradable permits and information and education campaigns are other tools.
+[econ10-s2.0.2] Negative externalities: corrective taxes, regulation and tradable permits. Positive externalities and merit goods: subsidies, direct provision and information.
+[econ10-s2.0.3] Demerit goods: taxes, bans or age limits, advertising and packaging rules, and information. Public goods: direct provision.
+[econ10-s2.0.4] Imperfect information: information campaigns, labelling and disclosure rules, and regulation. Monopoly power: competition policy and regulation.
+[econ10-s2.0.5] Immobility of factors: retraining, housing and transport policy. Inequity: tax and welfare, and direct provision.
+[econ10-s2.1.b] A tax on a good with an external cost makes the buyer or seller pay for the harm. This pushes output back down to the efficient level.
+[econ10-s2.1.0] A corrective tax is set on a good that causes a negative externality, ideally equal to the external cost per unit. It makes the producer or consumer pay the full social cost, which is the polluter pays principle.
+[econ10-s2.1.1] The tax shifts the supply (MPC) curve up by the amount of the tax so that it coincides with MSC. The new equilibrium is at Q*, with a higher price and a lower quantity.
+[econ10-s2.1.2] Sample data, from the market failure example: D: P = 50 − Q, MPC: P = 10 + Q, external cost €10 per unit. Before the tax Q_m = 20 at a price of €30.
+[econ10-s2.1.3] A tax of €10 raises the supply curve to P = 20 + Q (= MSC). The new equilibrium is 50 − Q = 20 + Q, so Q* = 15.
+[econ10-s2.1.4] Buyers pay €35 and the producer keeps 35 − 10 = €25. Tax revenue = €10 × 15 = €150, and output falls by 5 units to the efficient level.
+[econ10-s2.1.5] Irish examples: the carbon tax on fossil fuels such as petrol, diesel and home heating fuel, the plastic bag levy, the sugar tax on sweetened drinks, and excise duty on tobacco and alcohol. These are indirect taxes (taxes on spending).
+[econ10-s2.1.6] Taxes on demerit goods such as cigarettes and alcohol work the same way: a higher price, lower consumption, and revenue to fund healthcare costs.
+[econ10-s2.1.7] Diagram: price / cost (€) against quantity. Draw D, MPC and a higher MSC. Shift MPC up by the tax until it meets MSC. Mark the new equilibrium at Q*, left of Q_m, with the higher price.
+[econ10-s2.2.b] A tax is neat in theory but depends on how consumers react and who pays. A debate answer weighs the strengths against the problems.
+[econ10-s2.2.0] Advantages: it uses the price mechanism and leaves choice with the consumer.
+[econ10-s2.2.1] It raises revenue that can fund public services or be returned to households. It also encourages firms to find cleaner methods, an investment incentive, and fits the polluter pays principle.
+[econ10-s2.2.2] Disadvantages: it is hard to measure the external cost and set the right rate.
+[econ10-s2.2.3] It is regressive, because poorer households spend a larger share of their income on fuel and heating. It also hits rural households with few alternatives, such as poor public transport.
+[econ10-s2.2.4] It raises business costs and may reduce export competitiveness. It may also encourage a hidden economy or cross-border shopping.
+[econ10-s2.2.5] If demand is inelastic (PED below 1), especially in the short run, the tax cuts consumption only a little.
+[econ10-s2.2.6] Evaluation: the effect depends on PED (more elastic demand means a bigger cut in quantity), the availability of substitutes such as public transport or renewable energy, the size of the tax, and how the revenue is used. Recycling it to low-income households reduces the regressive effect.
+[econ10-s2.3.b] A subsidy lowers the cost of a good with external benefits so that more is produced and consumed. It pushes output up to the efficient level.
+[econ10-s2.3.0] A subsidy is a payment from the government to producers or consumers that lowers the cost of a good with positive externalities, so more is produced and consumed.
+[econ10-s2.3.1] A subsidy equal to the external benefit shifts the demand (or supply) curve so that equilibrium moves to Q*, where MSB equals supply. Quantity rises and the price consumers pay falls.
+[econ10-s2.3.2] Sample data: D (MPB): P = 40 − Q, supply: P = 10 + Q, external benefit €6 per unit so MSB: P = 46 − Q. Before the subsidy Q_m = 15.
+[econ10-s2.3.3] A subsidy of €6 per unit shifts effective demand to 46 − Q. New equilibrium Q* = 18, and producers receive €28. Consumers pay €28 at the till, and their net cost after the €6 subsidy is €22 (down from €25).
+[econ10-s2.3.4] The cost to the government is €6 × 18 = €108. Irish examples include SEAI (Sustainable Energy Authority of Ireland) grants for home energy upgrades and electric vehicles, and subsidised public transport.
+[econ10-s2.3.5] Advantages: it raises output of goods with external benefits, lowers the cost to low-income households and encourages greener choices.
+[econ10-s2.3.6] Disadvantages: it costs the taxpayer (an opportunity cost), and the money may go to people who would have bought anyway. It is hard to set at the right level, may encourage inefficiency by producers, and may attract too much demand for the supply that exists.
+[econ10-s2.3.7] Diagram: price / cost (€) against quantity. Draw D (= MPB), a higher MSB and supply. Shift demand or supply by the subsidy until equilibrium reaches Q*, where MSB meets supply, right of Q_m. Mark the lower price paid.
+[econ10-s2.4.b] Regulation uses the law to require or ban behaviour. It is direct and certain, but it costs money to enforce and is less flexible than a tax.
+[econ10-s2.4.0] Regulation means laws and rules that require or ban behaviour. Examples are bans, age limits, standards (health and safety, emission limits), licensing, advertising and packaging rules (health warnings, plain packaging), planning rules, and fines and penalties for breaking them.
+[econ10-s2.4.1] Information and consumer law forces firms to give accurate information and prohibits misleading claims. In Ireland this includes the Consumer Protection Act 2007.
+[econ10-s2.4.2] The CCPC (Competition and Consumer Protection Commission) enforces consumer law, and the Central Bank of Ireland protects consumers of financial services.
+[econ10-s2.4.3] Advantages: it is direct and certain, because a ban removes the harm. It protects consumers from unsafe products and exploitation, prevents anti-competitive behaviour, protects the environment and sets minimum standards for everyone.
+[econ10-s2.4.4] It also works where price changes would not, such as when demand is inelastic.
+[econ10-s2.4.5] Disadvantages: the costs of enforcement and compliance, especially for small firms, and less flexibility than a tax because firms have no incentive to go beyond the limit.
+[econ10-s2.4.6] It can reduce choice and competition, and bans may create a black market. Penalties must be large enough, and the chance of being caught high enough, to deter breaches.
+[econ10-s2.4.7] Evaluation: regulation suits harms that are serious and clear, such as safety and age limits. Taxes suit harms that vary in size and where flexibility is needed. Many policies combine them, for example a tax, age limits and advertising restrictions on vapes.
+[econ10-s2.5.b] Tradable permits, also called cap and trade, set the total amount of pollution and let the market decide who cuts it. This is different from a tax, where the price is set and the market decides the quantity.
+[econ10-s2.5.0] The government sets a limit (cap) on total pollution and issues or sells permits up to that limit. Firms that want to emit more must buy permits from firms that cut emissions and sell theirs.
+[econ10-s2.5.1] It works because it fixes the total amount of pollution, and the permit price rewards firms that can cut pollution cheaply, so the reduction is achieved at the lowest cost.
+[econ10-s2.5.2] The EU Emissions Trading System (EU ETS) is the EU-wide cap-and-trade system for greenhouse gas emissions.
+[econ10-s2.5.3] Disadvantages: it is difficult to set and monitor the cap, and the permit price can fluctuate. Free allocation can reward existing polluters, and it is complicated to administer.
+[econ10-s2.6.b] When the market will not provide a good, or provides too little, the government can supply it directly and pay for it from taxation.
+[econ10-s2.6.0] The government can supply goods and services directly, paid for by taxation. Examples are public goods (national defence, street lighting), merit goods (education, healthcare, vaccination programmes), social and public housing, and public transport.
+[econ10-s2.6.1] It overcomes the free-rider problem by compelling everyone to pay through taxes.
+[econ10-s2.6.2] It provides merit goods at a level above the market's and makes them available regardless of income, which improves equity. It can also supply where private firms would find it unprofitable.
+[econ10-s2.6.3] Disadvantages: the cost to taxpayers and an opportunity cost (the money could be used elsewhere). There may be inefficiency and long waiting times without competition or a profit incentive.
+[econ10-s2.6.4] There may also be less choice, the government may not know what people want, and there is a risk of waste.
+[econ10-s2.6.5] The government can also fund and support rather than provide, through grants and vouchers. It can invest to improve mobility (retraining, housing, transport) and information.
+[econ10-s2.6.6] Other direct measures: minimum prices or price controls (see Taxes, subsidies, price controls and legislation in markets), and nationalisation or state-owned companies (see The government in a mixed economy).
+[econ10-s2.7.b] Where the problem is that people do not know enough, the cheapest fix is to tell them. This keeps choice with the consumer.
+[econ10-s2.7.0] The government can overcome information failure by giving people better information. Examples are public awareness campaigns, information websites for consumers, labelling and mandatory disclosure of prices and product details, publishing price histories, health warnings, education in schools, and penalties for misleading claims.
+[econ10-s2.7.1] Advantages: low cost, it preserves choice, it helps rational decisions and it builds trust in markets.
+[econ10-s2.7.2] Disadvantages: it is slow to change behaviour, and consumers may ignore or misunderstand it. It does not solve externalities or public goods, and firms' advertising may drown it out.
+[econ10-s2.8.b] Intervention is not always an improvement. Government failure is when the cure is worse than the disease, or does not justify its cost.
+[econ10-s2.8.0] Government failure is government intervention that leaves society worse off than it would be without it, or fails to improve the situation as much as it costs, so the outcome is inefficient or inequitable.
+[econ10-s2.8.1] Lack of information: the government may not know the true external cost or the correct tax or subsidy level.
+[econ10-s2.8.2] Unintended consequences: a tax may drive trade into the hidden economy, a ban may create a black market, or consumers may switch to other harmful goods.
+[econ10-s2.8.3] High administration and enforcement costs, bureaucracy and delay, and political pressure and short-term thinking (lobbying, voting cycles) can also cause failure.
+[econ10-s2.8.4] Poor design or targeting means some groups lose out or demand cannot be met. An example is a scheme introduced quickly whose demand outstripped the transport available.
+[econ10-s2.8.5] Moral hazard: if people expect the State to rescue them, they take less care. Over-regulation can also reduce competitiveness.
+[econ10-s2.8.6] Generic examples: a high tax that sends consumers to cheaper cross-border or illegal sources, a subsidy that goes mostly to households who would have acted anyway, and a regulation that costs more to enforce than it saves.
+[econ10-s2.8.7] Government failure does not mean doing nothing is better. Compare the costs of intervention with the costs of the market failure, and design policies that are targeted, measured against their aims and reviewed.
+[econ10-s2.9.b] 'Debate' means setting out both sides and reaching a reasoned judgement about which tool suits the failure best.
+[econ10-s2.9.0] Criteria to judge a policy: effectiveness (does it reach the efficient output?), cost to government and firms, fairness (who gains and who loses, and is it regressive?), ease of enforcement, side effects, and how people respond (PED).
+[econ10-s2.9.1] Answer shape: name the failure, name the tool, explain the mechanism (with the diagram if asked), give one or two advantages and one or two disadvantages, and give a judgement saying which tool is best here and why.
+[econ10-s2.9.2] Example judgement: in the short run a carbon tax may have little effect on quantity because demand is inelastic. Over time, with alternatives available, it becomes more effective, and recycling revenue reduces its unfairness.
+[econ10-s2.9.3] Typical pairings: a carbon tax versus subsidies for renewable energy, a tax versus a ban on harmful goods, information versus regulation, and provision versus subsidy.
+
+CANDIDATES econ10-s1: 1. Causes of market failure
+[econ10-s1.0.b] Markets usually work well, but not always. Market failure is the name for the cases where the price mechanism gets the answer wrong.
+[econ10-s1.0.0] In a free market the price mechanism (prices set by demand and supply) normally allocates scarce resources efficiently. Firms produce what consumers will pay for, at a price that covers their costs.
+[econ10-s1.0.1] Market failure occurs when the price mechanism in a free market leads to an inefficient or inequitable allocation of resources. The quantity produced or consumed then differs from what is best for society.
+[econ10-s1.0.2] Complete market failure is where a market does not exist at all, for example national defence. Partial market failure is where the market exists but produces the wrong price or quantity, for example too much of a harmful good, or too little housing or healthcare.
+[econ10-s1.0.3] Social cost = private cost + external cost, and social benefit = private benefit + external benefit. The market looks only at private costs and benefits, so it gets output wrong when the two differ.
+[econ10-s1.0.4] The efficient output is where social benefit equals social cost, and the free market does not reach it.
+[econ10-s1.0.5] The main causes are externalities, demerit and merit goods, public goods, imperfect information, monopoly power, immobility of factors and inequality. Market failure is the reason governments may intervene.
+[econ10-s1.1.b] An externality is a cost or benefit that lands on someone outside the deal. Because nobody pays for it or is paid for it, the market price ignores it.
+[econ10-s1.1.0] An externality is a cost or benefit that falls on someone who is not part of the transaction (a third party), as a result of production or consumption, and is not reflected in the market price.
+[econ10-s1.1.1] A negative externality is an external cost imposed on third parties. Examples are pollution from a factory or from burning fossil fuels, noise such as loud audio on a train, and the burden on taxpayers and health services from over-consumption of alcohol or tobacco.
+[econ10-s1.1.2] With a negative externality, private cost is below social cost, because the producer or consumer ignores the external cost.
+[econ10-s1.1.3] A positive externality is an external benefit to third parties. Examples are a vaccination (protects others and reduces pressure on hospitals), education (a more skilled workforce), a new regional university benefiting a region, and exercise (better public health).
+[econ10-s1.1.4] With a positive externality, private benefit is below social benefit.
+[econ10-s1.1.5] Externalities can arise in production (a factory's pollution) or in consumption (cigarette smoke, vaccination).
+[econ10-s1.1.6] A free market over-produces goods with negative externalities, because the price is too low. It under-produces goods with positive externalities, because the price is too high.
+[econ10-s1.2.b] The diagram shows how the market ignores an external cost and so over-produces. The social cost curve sits above the private cost curve.
+[econ10-s1.2.0] Demand D is the marginal private benefit. Supply is the marginal private cost (MPC). The marginal social cost curve (MSC) is above MPC by the external cost per unit.
+[econ10-s1.2.1] The market settles where D meets MPC, at Q_m and P_m. The socially efficient quantity is Q*, where D meets MSC, which lies to the left of Q_m.
+[econ10-s1.2.2] The distance from Q* to Q_m is over-production, and the market price is too low.
+[econ10-s1.2.3] Sample data: D: P = 50 − Q, MPC: P = 10 + Q, external cost €10 per unit so MSC: P = 20 + Q.
+[econ10-s1.2.4] Market: 50 − Q = 10 + Q gives Q_m = 20 and P_m = €30.
+[econ10-s1.2.5] Social optimum: 50 − Q = 20 + Q gives Q* = 15 and P* = €35.
+[econ10-s1.2.6] The market over-produces by 5 units, and the price is €5 too low.
+[econ10-s1.2.7] Diagram: price / cost (€) on the vertical axis, quantity on the horizontal axis. Draw D, MPC and a higher MSC. Mark Q_m and P_m where D meets MPC, and Q* where D meets MSC, left of Q_m. Shade the gap as over-production.
+[econ10-s1.3.b] With a positive externality the market ignores an external benefit, so it under-produces. Here the social benefit curve sits above the private benefit curve.
+[econ10-s1.3.0] Demand D is the marginal private benefit (MPB). The marginal social benefit curve (MSB) is above D by the external benefit per unit. Supply is the marginal cost.
+[econ10-s1.3.1] The market settles where D meets supply, at Q_m. The efficient quantity Q* is where MSB meets supply, to the right of Q_m.
+[econ10-s1.3.2] The distance from Q_m to Q* is under-consumption.
+[econ10-s1.3.3] Sample data: D (MPB): P = 40 − Q, supply: P = 10 + Q, external benefit €6 per unit so MSB: P = 46 − Q.
+[econ10-s1.3.4] Market: 40 − Q = 10 + Q gives Q_m = 15 and P_m = €25.
+[econ10-s1.3.5] Social optimum: 46 − Q = 10 + Q gives Q* = 18 and P* = €28. The market under-provides by 3 units.
+[econ10-s1.3.6] Diagram: price / cost (€) on the vertical axis, quantity on the horizontal axis. Draw D (= MPB), a higher MSB, and supply. Mark Q_m where D meets supply and Q* where MSB meets supply, right of Q_m. Shade the gap as under-consumption.
+[econ10-s1.4.b] Some goods are a market failure because people misjudge them, not only because of what they do to others. These are demerit goods.
+[econ10-s1.4.0] A demerit good is a good whose benefits consumers tend to overestimate and whose harms they underestimate or do not know. Usually it also has negative externalities. Examples are cigarettes, alcohol and vaping products.
+[econ10-s1.4.1] Why this is a market failure: in a free market demerit goods are over-produced and over-consumed. The price does not reflect the true private and social cost, and a price that did would be much higher.
+[econ10-s1.4.2] Effects: over-consumption, and negative externalities on third parties such as healthcare costs paid by taxpayers, crime, and debt for families of users.
+[econ10-s1.4.3] There is also the cost of government programmes to treat addiction. This is set against the employment and tax revenue the industry provides.
+[econ10-s1.4.4] A demerit good is not 'bad' in a moral sense. The term refers to consumers misjudging benefits and harms.
+[econ10-s1.5.b] Merit goods are the opposite case: consumers undervalue them, so the market provides too little. They often come with positive externalities.
+[econ10-s1.5.0] A merit good is a good whose benefits consumers tend to underestimate, so it is under-consumed in a free market. Usually it also has positive externalities. Examples are education, healthcare, vaccination and measures that improve learning in school.
+[econ10-s1.5.1] Why this is a market failure: the free-market price and quantity are too low compared with the social benefit.
+[econ10-s1.5.2] Merit goods are under-consumed because benefits are underestimated, not only because they are expensive, although low income also matters.
+[econ10-s1.5.3] A demerit good is not the same as a negative externality, nor a merit good the same as a positive externality, but they usually go together.
+[econ10-s1.5.4] Demerit goods cause consumers to misjudge benefits, and they impose external costs on others.
+[econ10-s1.6.b] Some goods can never be sold at a profit, however much people want them. These are public goods, and the market either under-provides them or does not provide them at all.
+[econ10-s1.6.0] A public good is non-excludable, which means once it is provided no one can be stopped from using it. It is also non-rival, which means one person's use does not reduce what is available to others.
+[econ10-s1.6.1] Examples are national defence and street lighting. Roads, schools and hospitals are provided by the State but are not pure public goods, because people can be excluded or they are used up.
+[econ10-s1.6.2] The free-rider problem: because people can benefit without paying, many will refuse to pay, so a private firm cannot make a profit by providing the good.
+[econ10-s1.6.3] So a free market under-provides public goods or does not provide them at all, which is a complete market failure. They are normally provided by the government and paid for out of taxation.
+[econ10-s1.6.4] The provider cannot charge by use, so the price mechanism cannot work. With no price there is no signal about how much people want.
+[econ10-s1.7.b] Markets work well only if buyers and sellers know what they are buying. When they do not, resources flow to the wrong places.
+[econ10-s1.7.0] Imperfect information means buyers and sellers lack full or accurate information about quality, price, risk or consequences.
+[econ10-s1.7.1] Asymmetric information means one party knows more than the other, usually the seller. The consumer is at a disadvantage and may be exploited.
+[econ10-s1.7.2] Examples: retailers advertising a price as discounted when it was never lower, so consumers pay more than they need. Greenwashing, where firms exaggerate how environmentally friendly a product is. Consumers underestimating the harm of smoking or vaping. Poor knowledge of financial products.
+[econ10-s1.7.3] Consequences: consumers buy the wrong goods and pay too much. Resources are misallocated, because money flows to misleading products and away from genuine ones.
+[econ10-s1.7.4] Trust falls, which can reduce demand for genuine products and even make a market fail to exist (a missing market).
+[econ10-s1.7.5] Adverse selection is when hidden information attracts the wrong customers. For example, people who know they are at high risk are the ones keenest to buy insurance, so premiums rise.
+[econ10-s1.7.6] Moral hazard is when a person takes more risk because someone else bears the cost. For example, an insured person takes less care, or an owner expects the State to bear the cost of neglect.
+[econ10-s1.8.b] Three further causes complete the list. Each breaks a different assumption of the free market: competition, mobile resources, and fairness.
+[econ10-s1.8.0] Monopoly power is when a firm or group of firms has enough market power to set price above the competitive level without losing all its sales.
+[econ10-s1.8.1] It is a market failure because output is lower and price higher than in a competitive market, so consumers pay more and get less. The firm can earn supernormal profit at consumers' expense.
+[econ10-s1.8.2] With no competitive pressure the firm may lack the incentive to cut costs or innovate, and choice is limited. Cartels, where firms agree to fix prices or restrict supply, are another form of market power.
+[econ10-s1.8.3] Market power therefore leads to an inefficient allocation of resources. It also leads to an inequitable allocation, as consumers' incomes are transferred to the firm.
+[econ10-s1.8.4] Immobility of factors: if workers cannot easily move to where jobs are, unemployment and vacancies exist at the same time and resources are wasted. The price mechanism cannot reallocate them quickly.
+[econ10-s1.8.5] Inequity: the market distributes goods according to ability to pay, not need. Those with little income may not afford healthcare, housing or education, so the outcome may be inequitable even if it is efficient.
+[econ10-s1.8.6] Housing is an Irish example of a partial failure: a shortage of housing in the market, with rents and prices rising and affordability problems.
+[econ10-s1.9.b] A discuss answer ranks the causes and does not treat all of them as equally serious. Irish examples make an answer concrete.
+[econ10-s1.9.0] Irish examples to use: the housing shortage, alcohol, tobacco and vape products as demerit goods, emissions from fossil fuels, vaccination (a positive externality), a regional university, noise on trains, misleading discount claims by retailers, greenwashing and derelict properties.
+[econ10-s1.9.1] Which cause is most serious? Judge by the size of the harm, how widespread it is and how easily the government can correct it.
+[econ10-s1.9.2] Externalities such as climate change are large and hard to correct. Information failure is often easier to correct by labelling and regulation. Public goods will never be provided privately.
+[econ10-s1.9.3] Market failure does not mean markets are bad. Markets work well for most goods, failures are specific, and the right response depends on the cause.
+
+CANDIDATES econ7-s2: 2. Taxes, subsidies, price controls and legislation in markets
+[econ7-s2.0.b] A free market settles price and quantity where demand equals supply. The government may judge that outcome to be wrong, and it has a set of tools to change it.
+[econ7-s2.0.0] The government may think the market price is too high or too low, that too much or too little is produced or consumed, or that the result is unfair to some groups.
+[econ7-s2.0.1] Reasons to intervene: correct a market failure (a negative externality such as pollution, a demerit good such as tobacco, under-provision of a merit good, or information failure), protect low-income consumers or producers, raise revenue, or support an industry, jobs or an environmental aim.
+[econ7-s2.0.2] The main tools are taxes, subsidies and grants, price controls (maximum and minimum prices), quotas, legislation and regulation, and information and education. Each changes the price, the quantity, or both.
+[econ7-s2.0.3] Incentives work by changing costs and rewards. A positive incentive (a subsidy, grant or tax relief) makes an activity cheaper or more rewarding. A negative incentive (a tax or fine) makes it dearer.
+[econ7-s2.1.b] Taxes fall into two groups depending on what they are charged on. The difference matters because indirect taxes change prices in a market, which is what this section is about.
+[econ7-s2.1.0] A direct tax is placed on income and wealth and is paid directly by the person or firm to Revenue. PAYE (tax deducted from pay) and capital gains tax are examples.
+[econ7-s2.1.1] An indirect tax is placed on spending on goods and services. It is collected by the seller and passed to the State. VAT, excise duty and customs duties are examples.
+[econ7-s2.1.2] A specific (unit) tax is a fixed amount per unit sold. Excise duty is charged this way on products such as alcohol, tobacco and petrol.
+[econ7-s2.1.3] An ad valorem tax is a percentage of the price. VAT is an example. Sample data: a 10% tax on a €50 item adds €5, so the price becomes €55.
+[econ7-s2.2.b] A tax charged on sellers is an extra cost of production for every unit they sell. This block shows how that moves the market and who ends up paying.
+[econ7-s2.2.0] Because the tax is an extra cost at each quantity, it shifts the supply curve upwards (to the left) by the amount of the tax per unit. Demand does not shift.
+[econ7-s2.2.1] At the new equilibrium the price is higher and the quantity is lower. The price rises by less than the tax, because some buyers drop out as the price rises.
+[econ7-s2.2.2] Impact is who the tax is first charged on, the seller. Incidence is who finally bears it. Incidence is the extent to which consumer and producer each end up paying.
+[econ7-s2.2.3] The consumer pays the price rise. The producer keeps the new price minus the tax, so the producer's revenue per unit falls. Together they pay the whole tax.
+[econ7-s2.2.4] Sample data: a €3 tax per unit raises the price from €6 to €8 and cuts quantity from 60 to 40. Consumers pay €2 more and producers receive €5, which is €1 less than before, so consumers bear €2 of the €3 and producers €1.
+[econ7-s2.2.5] Diagram: Price (€) and Quantity axes. Draw D, S₁, and S₂ parallel above S₁ by the tax. Mark E₁ (P₁, Q₁), E₂ (P₂, Q₂), the tax as the vertical gap at Q₂, the revenue rectangle, and the producer's price (P₂ minus tax) on S₁.
+[econ7-s2.3.b] The split of the tax between buyer and seller is not fixed. It depends on how responsive buyers and sellers are to a price change.
+[econ7-s2.3.0] Price elasticity of demand (PED) measures how much quantity demanded falls when price rises. The less elastic demand is compared with supply, the more of the tax falls on the consumer, because buyers keep buying even at the higher price.
+[econ7-s2.3.1] Where supply is relatively inelastic, more of the tax falls on the producer. For example, for cigarettes and alcohol demand is inelastic, so the consumer bears most of the burden.
+[econ7-s2.3.2] Tax revenue = tax per unit × quantity sold after the tax. It is the rectangle between the two prices on the diagram.
+[econ7-s2.3.3] Revenue is greater when demand is inelastic, because quantity falls by less. Sample data: €3 × 40 units = €120.
+[econ7-s2.3.4] A tax on a good with inelastic demand raises revenue but changes behaviour little. A tax on a good with elastic demand changes behaviour more but raises less revenue. The government's main aim decides which tax is chosen.
+[econ7-s2.4.b] Governments rely heavily on indirect taxes, but they have costs as well as benefits. Questions ask for one of each, with the reason.
+[econ7-s2.4.0] Advantage: low collection cost, because sellers collect the tax. They are hard to avoid, because they are built into the price.
+[econ7-s2.4.1] Advantage: they are less of a disincentive to work than income tax, and may be more acceptable than other tax rises.
+[econ7-s2.4.2] Advantage: they can change consumption by making the private cost of a good match its social cost, as the sugar tax and carbon tax aim to do. They also act as a built-in stabiliser.
+[econ7-s2.4.3] Disadvantage: they raise prices, so they add to inflation and may lead to wage demands.
+[econ7-s2.4.4] Disadvantage: they are regressive (they take a larger share of a low income), because low-income households spend more of their income on necessities.
+[econ7-s2.4.5] Disadvantage: revenue is less certain than from direct taxes, because it depends on what people buy. Retailers also carry the burden of collection.
+[econ7-s2.5.b] Some taxes are meant to change what people do, not just to raise money. Excise duty on alcohol, tobacco and petrol is the standard example.
+[econ7-s2.5.0] Reasons for excise duty: to discourage goods that cause negative externalities (costs to others), to raise revenue, and to fund public services. Because demand for these goods is inelastic, revenue stays high, but consumption falls only a little.
+[econ7-s2.5.1] Negative effects of higher tax on alcohol and tobacco: it is regressive, adds to inflation, and encourages cross-border shopping, where consumers buy cheaper goods in Northern Ireland, so sales and revenue fall.
+[econ7-s2.5.2] A higher tax can also cause growth of the hidden economy (smuggling and illegal sales), job losses in pubs and retail, and a fall in revenue in the long run if sales fall.
+[econ7-s2.5.3] The plastic bag levy, introduced in 2002, discouraged use of plastic bags. The carbon tax is charged on fossil fuels. A tax on sugar-sweetened drinks was announced in Budget 2018 and is still in force.
+[econ7-s2.5.4] A tax on firms using plastic packaging makes polluters pay, discourages use and raises revenue that can fund recycling.
+[econ7-s2.5.5] A windfall tax on excess profits has two sides. For: it reduces consumer exploitation and raises revenue. Against: it may deter future investment.
+[econ7-s2.6.b] A subsidy works like a tax in reverse. It lowers costs, so firms supply more and the price to buyers falls.
+[econ7-s2.6.0] A subsidy is a payment from the government to producers (or consumers) to encourage production or consumption of a good or service. For public transport, the government pays part of the cost to the provider.
+[econ7-s2.6.1] A grant is a payment, usually one-off and for a stated purpose, such as buying equipment or improving buildings. Examples are grants for milking machines, electric vehicles, retrofitting and solar panels.
+[econ7-s2.6.2] A subsidy lowers the cost of production, so supply increases and S shifts to the right (or down). The new equilibrium price is lower and the quantity higher.
+[econ7-s2.6.3] Consumers pay less. Producers receive more per unit than the new market price (the market price plus the subsidy). The total cost to the government is subsidy per unit × quantity sold after the subsidy.
+[econ7-s2.6.4] Sample data: a €3 subsidy per unit lowers the price from €6 to €4 and raises quantity from 60 to 80. Consumers gain €2 of each €3 and producers €1, and the cost to the government is €3 × 80 = €240.
+[econ7-s2.6.5] Diagram: Price (€) and Quantity axes. Draw D and S₁, then S₂ to the right (below S₁ by the subsidy). Mark E₁ (P₁, Q₁) and E₂ (P₂, Q₂), the subsidy as the vertical gap, and the government cost rectangle (subsidy × Q₂).
+[econ7-s2.7.b] Subsidies are popular because they reward the behaviour the government wants. But they cost money, and a tax may be a better tool for the same aim.
+[econ7-s2.7.0] Reasons for subsidies: cut household costs (public transport to sports finals), encourage positive externalities such as less congestion and pollution, make green products affordable (heat pumps, home insulation, biodegradable packaging), encourage innovation and jobs, protect farm incomes, and support social inclusion.
+[econ7-s2.7.1] Evaluation: there is an opportunity cost, because the money could fund health, housing or education. The cost also rises if the quantity rises.
+[econ7-s2.7.2] A subsidy may mainly help those who could afford the product anyway. It may also encourage over-reliance, and it does not make polluters pay.
+[econ7-s2.7.3] Tax versus subsidy for the same aim: a tax discourages the harmful activity and raises revenue (the polluter pays), while a subsidy encourages the better alternative and costs the government money.
+[econ7-s2.7.4] Either can be argued. Give reasons and say what the answer depends on, such as elasticity and the cost to the government.
+[econ7-s2.8.b] A maximum price is a legal limit above which a good cannot be sold. The aim is to protect consumers, but it creates a shortage if it is set too low.
+[econ7-s2.8.0] A maximum price is meant to stop consumers being charged what the government judges excessive prices. To have any effect it must be set below the equilibrium price. A ceiling above equilibrium does nothing.
+[econ7-s2.8.1] At the controlled price, quantity demanded is greater than quantity supplied. This is a shortage (excess demand). The quantity actually traded is the lower quantity supplied.
+[econ7-s2.8.2] Consequences: rationing (queues or favours), a black market where goods change hands above the legal price, and a fall in quality and in new supply because producers earn less. Consumers who find the good gain, while others go without.
+[econ7-s2.8.3] Rent controls are an example, aimed at keeping rents affordable. Landlords say rent control, taxation and changing laws led some to leave the market, which reduces supply of rental homes, shifts supply left and raises the market rent.
+[econ7-s2.8.4] Irish rent controls are called Rent Pressure Zones, introduced in 2016 to limit rent increases in designated areas. A proposed EU limit on electricity prices during the 2022 energy crisis is another example of a ceiling set below the market price.
+[econ7-s2.8.5] Sample data: at a maximum price of €4, demand is 80 and supply is 20, so the shortage is 60.
+[econ7-s2.8.6] Diagram: Price (€) and Quantity axes, with S, D and equilibrium E (Pₑ, Qₑ). Draw a horizontal line at P_max below Pₑ. Mark Q_S and Q_D at that price and label the gap as the shortage (excess demand).
+[econ7-s2.9.b] A minimum price is a legal floor below which a good cannot be sold. The aim is to protect producers or deter consumption, but it creates a surplus if it is set above equilibrium.
+[econ7-s2.9.0] Purposes: protect incomes, stabilise markets, encourage production, prevent unfair competition, or enforce public health measures. To have any effect it must be set above the equilibrium price.
+[econ7-s2.9.1] At the controlled price, quantity supplied is greater than quantity demanded. This is a surplus (excess supply). The quantity actually traded is the lower quantity demanded.
+[econ7-s2.9.2] Consequences: unsold goods, and the government may buy the surplus, costing taxpayers. Producers may be encouraged to over-produce, and consumers pay more and buy less.
+[econ7-s2.9.3] Minimum unit pricing on alcohol sets a minimum price per unit of alcohol to deter consumption of products that are harmful. It is set under the Public Health (Alcohol) Act 2018.
+[econ7-s2.9.4] The national minimum wage is a price floor in the labour market. Its effect on employment is covered in the Labour market chapter.
+[econ7-s2.9.5] A quota is a maximum limit on the quantity that may be produced, with penalties if it is exceeded. Irish milk quotas were removed in 2015.
+[econ7-s2.9.6] Sample data: at a minimum price of €8, demand is 40 and supply is 100, so the surplus is 60. If the government bought the surplus, the cost would be €8 × 60 = €480.
+[econ7-s2.9.7] Diagram: Price (€) and Quantity axes, with S, D and equilibrium E. Draw a horizontal line at P_min above Pₑ. Mark Q_D and Q_S at that price and label the gap as the surplus (excess supply).
+[econ7-s2.10.b] Laws and information campaigns change behaviour without directly setting a price. They are the specification's named minimum tool, alongside taxation.
+[econ7-s2.10.0] Legislation means laws that ban, limit or require. Types: bans (smoking in workplaces, in force in Ireland since 2004), age limits on alcohol and tobacco sales, product standards and safety rules, and licensing.
+[econ7-s2.10.1] Other laws restrict advertising, such as prohibiting fast food advertising near schools, and require labelling and warnings, such as health warnings on alcohol.
+[econ7-s2.10.2] Information and education, such as advertising campaigns and school programmes, overcome information failure (consumers not knowing the full facts) and change behaviour.
+[econ7-s2.10.3] Grants, tax reliefs and schemes reward good behaviour. Examples are grants for electric vehicles, retrofitting and solar panels, and the cycle-to-work scheme. Fines punish offences such as motoring offences.
+[econ7-s2.10.4] A vacant property tax is charged on empty property. It raises revenue, reduces a waste of scarce resources (empty homes while others cannot find one) and is more equitable, with a larger burden on owners of more than one property.
+[econ7-s2.10.5] Legislation works best where compliance is easy to monitor and the harm is serious. But it costs money to enforce, may be avoided or lead to a black market, can reduce choice and freedom, and may be slow to adapt.
+[econ7-s2.11.b] Evaluation means judging whether an intervention works and what it costs. Use the same checklist for any tool the question names.
+[econ7-s2.11.0] Effectiveness: does it achieve its aim? This depends on elasticity (a tax on a good with inelastic demand barely changes quantity), enforcement and the time period, because demand is more elastic in the long run.
+[econ7-s2.11.1] Efficiency: does it fix the market failure, or create a new distortion such as a shortage, a surplus or a black market?
+[econ7-s2.11.2] Equity: who gains and loses. Indirect taxes are regressive for low-income households, and rent controls favour sitting tenants over people looking for a home.
+[econ7-s2.11.3] Cost: the revenue lost or spent, such as a subsidy's cost or enforcement costs, plus the opportunity cost.
+[econ7-s2.11.4] Unintended consequences: cross-border shopping, a hidden economy, inflation, reduced supply, loss of competitiveness and wage demands.
+[econ7-s2.11.5] Alternatives: another tool may do better, such as a tax versus a subsidy or regulation versus a price control, and a measure may work best in combination.
+[econ7-s2.11.6] Answer shape: name the tool, show its effect on price and quantity with a diagram where asked, give a benefit and a cost, and judge with reasons.
+
+CANDIDATES econ7-s3: 3. Regulation in the Irish economy
+[econ7-s3.0.b] Regulation is a different tool from a tax or subsidy. Instead of changing prices, it sets rules that firms must follow, and a public body checks that they do.
+[econ7-s3.0.0] Regulation is a set of rules, backed by law, that governs how firms and markets behave. It is enforced by a public body called a regulator.
+[econ7-s3.0.1] It differs from a tax or subsidy, which change prices. Regulation sets standards and conditions on what firms may do.
+[econ7-s3.0.2] It is one way the government corrects market failure (when the market gives a poor outcome) and protects consumers, workers and the environment.
+[econ7-s3.0.3] Forms of regulation: standards for safety and quality; licensing (a firm must be authorised to operate); and rules on competition, such as merger approval and bans on cartels and abuse of dominance.
+[econ7-s3.0.4] More forms: price and revenue regulation for monopoly infrastructure; information duties such as labelling and fair advertising; conduct rules and reporting for firms such as banks; and penalties and fines for breaking the rules.
+[econ7-s3.1.b] Regulation is justified where unregulated markets leave some people badly placed or harm others. Each reason below links to a market failure or a vulnerable group.
+[econ7-s3.1.0] Protect consumers from exploitation, fraud, scams and misleading information, because consumers are at a disadvantage when the seller knows more.
+[econ7-s3.1.1] Prevent anti-competitive behaviour and the growth of monopoly power, such as cartels (firms agreeing to fix prices), abuse of a dominant position, and mergers that reduce competition.
+[econ7-s3.1.2] Protect the vulnerable, such as children and addicts. Regulation of gambling, for example, aims to protect under-18s and people at risk of debt.
+[econ7-s3.1.3] Control natural monopolies and essential services. Where one firm supplies a network, such as electricity lines or water, a regulator sets or approves prices so consumers are not overcharged, and checks quality and investment.
+[econ7-s3.1.4] Set health, safety and product standards, so consumers are protected from substandard and unsafe products.
+[econ7-s3.1.5] Protect the environment and deal with negative externalities, such as emissions and waste, where the pollution cost falls on third parties.
+[econ7-s3.1.6] Protect financial stability and savings, with rules on how banks lend, hold capital and treat customers, so that failures do not cause a financial crisis and customers' money is safe.
+[econ7-s3.1.7] Provide fairness at work, for example in the gig economy (short-term, app-based work), where regulation can set employment conditions.
+[econ7-s3.2.b] Each regulator covers one part of the economy. Learn the name and what it regulates, because exams ask which body covers which market.
+[econ7-s3.2.0] The Competition and Consumer Protection Commission (CCPC) enforces competition law and consumer protection law in Ireland and reviews mergers that meet the notification rules.
+[econ7-s3.2.1] The Commission for Regulation of Utilities (CRU) regulates the electricity and gas markets and water and wastewater services. It sets or approves network prices and charges, licenses companies and protects customers. It was formerly the Commission for Energy Regulation.
+[econ7-s3.2.2] The Commission for Communications Regulation (ComReg) regulates electronic communications (telephone and broadband), radio spectrum and postal services.
+[econ7-s3.2.3] The Central Bank of Ireland regulates banks and other financial firms, including consumer protection in financial services. It contributes to financial stability, to the Eurosystem's monetary policy, and to payment, settlement and currency systems.
+[econ7-s3.2.4] KBC Bank Ireland was fined by the Central Bank over the tracker mortgage scandal, an example of the Central Bank enforcing consumer protection.
+[econ7-s3.2.5] The Health Insurance Authority (HIA) regulates the private health insurance market.
+[econ7-s3.2.6] Others: Commission for Aviation Regulation (airport charges at Dublin Airport), Coimisiún na Meán (media and online safety), Residential Tenancies Board (rented homes), Environmental Protection Agency (environment), Health and Safety Authority (workplace safety), Food Safety Authority of Ireland (food) and Data Protection Commission (data protection).
+[econ7-s3.2.7] Ombudsmen handle complaints, and the government appoints regulators and ombudsmen to oversee private industries.
+[econ7-s3.3.b] The Central Bank of Ireland and the ECB (the euro area's central bank) are linked but are separate bodies with different jobs. Knowing the split avoids a common mix-up.
+[econ7-s3.3.0] The ECB sets monetary policy (control of interest rates and money) for the whole euro area. The Central Bank of Ireland contributes to that policy and supervises Irish financial firms.
+[econ7-s3.3.1] Since its 2021 strategy review, the ECB's aim is inflation of 2% over the medium term, and the aim is symmetric, so inflation below and above 2% are both undesirable.
+[econ7-s3.3.2] Older exam answers, before 2021, word the aim as below, but close to, 2%. Use the 2% wording for current answers.
+[econ7-s3.3.3] The Central Bank's duties include consumer protection in financial services, contributing to Eurosystem monetary policy, financial stability, payment, settlement and currency systems, and providing independent economic advice and statistics.
+[econ7-s3.4.b] Many rules that govern Irish markets are made at EU level, not in Dublin. They apply across the Single Market (the EU's shared market), so firms face one set of standards.
+[econ7-s3.4.0] EU regulations apply directly in every member state. EU directives must be written into national law by each member state.
+[econ7-s3.4.1] Competition: the European Commission can block mergers, fine cartels and act against abuse of dominance.
+[econ7-s3.4.2] Other areas: product safety and standards, consumer rights, and data protection through the GDPR (the EU's data protection regulation), which in Ireland is enforced by the Data Protection Commission.
+[econ7-s3.4.3] Financial regulation: banking rules, the ECB's role in supervising large banks, and the Central Bank of Ireland's role in national supervision.
+[econ7-s3.4.4] Advantages: one set of rules makes trade easier, protection operates on a larger scale, and enforcement against multinational firms is stronger. Limit: the Irish government and regulators have less freedom to set rules to suit the Irish economy.
+[econ7-s3.5.b] Deregulation is the opposite move to regulation. Instead of adding rules, the government removes barriers so that new firms can enter a market.
+[econ7-s3.5.0] Deregulation occurs when the laws that prohibit new firms from entering a market are removed. Its aim is more competition. It does not mean no rules.
+[econ7-s3.5.1] Reasons a government deregulates: more consumer choice (non-price competition), lower prices (price competition), greater efficiency and less waste, more research and development, and less state involvement so the government can focus on essential services.
+[econ7-s3.5.2] Risks: new entrants may cherry-pick profitable customers, quality or safety may fall, and a few large firms may still dominate, so regulation of competition is still needed. Essential services may be cut in areas that are not profitable.
+[econ7-s3.5.3] Irish electricity supply moved from a state monopoly (one firm in 2005) to an oligopoly (a few firms) of several suppliers by 2019.
+[econ7-s3.5.4] The government plans to end ESB Networks' monopoly on electricity lines, so private firms can install lines between renewable generators and large business users.
+[econ7-s3.5.5] Effects of that plan: more demand for labour in installation, maintenance and regulation (the CRU), lower connection costs and more renewable supply for large users, but possible job losses in ESB Networks and short-term infrastructure costs passed on.
+[econ7-s3.5.6] Privatisation sells the state firm, while deregulation opens the market to new firms. A government may choose privatisation instead to raise revenue, end taxpayer funding of loss-making services, improve efficiency and reduce its involvement.
+[econ7-s3.6.b] A regulator needs real powers and independence to do its job. These are what separate a regulator from a government department.
+[econ7-s3.6.0] Powers: license firms, set standards, set or approve prices for monopoly networks, investigate complaints, require information, fine or penalise firms that break the rules, and approve or block mergers.
+[econ7-s3.6.1] Independence: regulators are independent of both the firms and the government, so decisions are based on rules and evidence rather than political or industry pressure.
+[econ7-s3.6.2] Price regulation of a natural monopoly (such as water): the regulator approves the revenue the firm may collect and the structure of tariffs. This protects customers from abuse of monopoly power while the firm can still invest in the network.
+[econ7-s3.7.b] Regulation can protect people, but it also has costs. Judging it means comparing the outcome with the aim and the cost.
+[econ7-s3.7.0] Benefits: it protects consumers and workers, improves safety and trust, keeps markets competitive, supports financial stability and deals with externalities.
+[econ7-s3.7.1] Costs: compliance costs for firms (staff, paperwork, reporting), which may be passed on in higher prices or deter small firms and new businesses. Running the regulator also costs taxpayers.
+[econ7-s3.7.2] Over-regulation reduces flexibility and investment, and may drive firms to other countries. For the gig economy, companies might relocate, reduce investment or cut flexible work, and pass higher costs to consumers.
+[econ7-s3.7.3] Water (a natural monopoly): for regulation, fair prices, clean water, investment and protection of the environment. Against, the case for letting the market set prices and leaving funds free for innovation.
+[econ7-s3.8.b] Regulation fails when it is too weak, captured by the industry, poorly enforced or out of date.
+[econ7-s3.8.0] Under-regulation lets risk build up, for example in finance, where weak rules allow risk to grow unseen. The Irish banking crisis of 2008 is widely linked to weak financial regulation.
+[econ7-s3.8.1] Regulatory capture means the regulator comes to act in the interests of the industry it regulates, through close contact or staff moving between the regulator and firms, so it protects firms more than consumers.
+[econ7-s3.8.2] Enforcement gaps: rules work only if monitored and penalties are large enough to deter. Small fines can be treated as a cost of doing business, and smaller regulators have limited staff.
+[econ7-s3.8.3] Information gaps: the regulator knows less than the firm about its costs, so it may set prices too high or too low. Rules also lag behind new technology such as digital platforms and online gambling.
+[econ7-s3.8.4] To judge effectiveness, compare the outcome with the aim (are consumers better protected, are prices fair, did complaints fall?), the cost, and whether firms comply.

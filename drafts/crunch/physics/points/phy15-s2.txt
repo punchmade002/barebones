@@ -1,0 +1,319 @@
+TARGET phy15-s2: 2. Ultrasound
+[phy15-s2.0.b] Ultrasound is sound that is pitched too high for people to hear. It is ordinary sound in every other way, which is why everything you know about sound waves applies to it.
+[phy15-s2.0.0] Ultrasound is sound with a frequency above the upper limit of human hearing, above about 20 kHz (20 000 Hz). It is not a different kind of wave: it is a longitudinal, mechanical sound wave that needs a medium, and it reflects, refracts, diffracts and interferes like any other sound.
+[phy15-s2.0.1] Medical ultrasound uses frequencies in the megahertz (MHz) range, typically a few MHz and up to about 20 MHz. One MHz is 10⁶ Hz.
+[phy15-s2.0.2] From λ = c/f, a higher frequency gives a shorter wavelength in the same medium. The speed of ultrasound in soft tissue is 1540 m s⁻¹.
+[phy15-s2.0.3] Sample data: at 3.0 MHz, λ = 1540/(3.0 × 10⁶) = 5.1 × 10⁻⁴ m = 0.51 mm. At 15 MHz, λ = 1540/(15 × 10⁶) = 1.0 × 10⁻⁴ m = 0.10 mm.
+[phy15-s2.0.4] Ultrasound is not 'louder' sound. It is simply sound too high-pitched for humans to hear. Infrasound, below 20 Hz, is the other end of the range.
+[phy15-s2.1.b] A device called a transducer makes and receives ultrasound. The frequency used is a trade-off between fine detail and how far the beam can reach.
+[phy15-s2.1.0] A transducer is a device that converts one form of energy to another. The usual kind uses a piezoelectric crystal: when an alternating voltage is applied across it, it vibrates at that frequency and gives out ultrasound.
+[phy15-s2.1.1] When ultrasound hits the crystal, it vibrates and produces a small alternating voltage. The same crystal can therefore generate and detect ultrasound.
+[phy15-s2.1.2] Ultrasound can be sent as short pulses, very short bursts lasting a few millionths of a second, with the crystal acting as a detector in the long gaps between them.
+[phy15-s2.1.3] High frequency is used for imaging and testing because a shorter wavelength lets a beam show smaller detail. The smallest detail that can be seen is about one wavelength.
+[phy15-s2.1.4] A beam of short wavelength also spreads less by diffraction (the spreading of a wave through a gap), so it can be aimed in a narrow, steady beam.
+[phy15-s2.1.5] The cost is that higher frequencies are absorbed more strongly, so they do not travel as far into the body or a material.
+[phy15-s2.2.b] Scanners, sonar and parking sensors all work the same way. They send out a short pulse of ultrasound and time how long the echo takes to come back.
+[phy15-s2.2.0] When ultrasound reaches the boundary between two different media, such as two different tissues or metal and a crack, part of it is reflected and part passes on. The reflected pulse, the echo, returns to the transducer.
+[phy15-s2.2.1] The time between sending the pulse and receiving the echo gives the distance to the boundary: d = ct/2.
+[phy15-s2.2.2] Here c is the speed of the ultrasound in the medium, t is the time for the round trip, and the 2 is there because the pulse travels to the boundary and back.
+[phy15-s2.2.3] Worked example (sample data): an echo from an organ boundary returns after 65 μs (65 × 10⁻⁶ s). d = ct/2 = 1540 × 65 × 10⁻⁶/2 = 0.050 m = 5.0 cm.
+[phy15-s2.2.4] The bigger the difference between the two media, the stronger the echo. Boundaries between tissues of different density, such as muscle and bone or fluid and tissue, reflect strongly.
+[phy15-s2.3.b] The gel, the scanning direction and the diagram complete the pulse–echo picture.
+[phy15-s2.3.0] A boundary between air and skin reflects almost all the ultrasound, so a gel is spread on the skin to remove the air gap and let the pulse enter the body.
+[phy15-s2.3.1] A scanner sends pulses along many directions. From the arrival time of each echo it works out the position of the reflecting surface, and from the strength of the echo it sets the brightness on the screen, building a picture.
+[phy15-s2.3.2] Diagram: a transducer (probe) on the skin with a layer of gel, a beam of pulses entering the body, a boundary with an arrow for the pulse out and the echo back, and the distance d marked.
+[phy15-s2.3.3] Or draw a graph of echo strength against time showing a transmitted pulse then echoes at times t₁ and t₂.
+[phy15-s2.4.b] Doctors use ultrasound to look inside the body and, in some cases, to treat it. Each use has benefits and limits, and an evaluation needs both.
+[phy15-s2.4.0] Medical imaging: ultrasound scans produce images of soft tissue and organs, such as the heart, liver, kidneys, bladder, tendons and blood vessels, without cutting into the body.
+[phy15-s2.4.1] Pre-natal scans: the same technique images the developing baby in the womb to check its position, growth and development.
+[phy15-s2.4.2] Ultrasound is non-ionising, which means it does not have enough energy to remove electrons from atoms and damage cells as X-rays can.
+[phy15-s2.4.3] At the intensities used in diagnosis there is no established evidence of harm, which is why it is used in pregnancy, with exposure kept as low as reasonably possible.
+[phy15-s2.5.b] Ultrasound also treats patients, and it has limits that an evaluation must name.
+[phy15-s2.5.0] Physiotherapy: ultrasound at a therapeutic setting is applied to an injured muscle, tendon or ligament. The tissue absorbs the vibrations, which heat or gently agitate it, and this is used to help healing and ease pain. The evidence that it works better than other treatments is limited and debated.
+[phy15-s2.5.1] Breaking kidney stones (lithotripsy): focused high-energy sound pulses, called shock waves, are aimed from outside the body at a kidney stone and break it into small pieces that can pass out in the urine. This avoids surgery.
+[phy15-s2.5.2] Doppler ultrasound measures the speed of blood flow and detects blockages by the change in frequency of the echoes from moving blood. The physics is in the notes on the Doppler effect.
+[phy15-s2.5.3] Limits: ultrasound is reflected almost completely by bone and by gas-filled organs, such as the lungs and bowel, so it cannot image what lies behind them.
+[phy15-s2.5.4] The image has less detail than from some other methods, the quality depends on the skill of the operator, and a higher frequency gives finer detail but a shallower reach.
+[phy15-s2.6.b] Outside medicine, the same pulse–echo idea measures distance and finds hidden flaws, and a different effect cleans objects.
+[phy15-s2.6.0] Sonar and echo-sounding: a ship sends pulses of sound or ultrasound down through water and times the echo from the sea bed, a shoal of fish or a submarine, giving the depth d = ct/2. Sonar stands for sound navigation and ranging.
+[phy15-s2.6.1] Sound is used in water because it travels well there, whereas radio waves and light are absorbed within a short distance.
+[phy15-s2.6.2] Worked example (sample data): in sea water, c = 1480 m s⁻¹, an echo from the sea bed returns after 0.080 s. d = 1480 × 0.080/2 = 59 m.
+[phy15-s2.6.3] Flaw detection (non-destructive testing): pulses of ultrasound are sent into a metal part, such as a weld, a railway rail or an aircraft component.
+[phy15-s2.6.4] A crack or hole inside reflects part of the pulse, so an extra, earlier echo appears before the echo from the back of the part. The part is tested without being cut or damaged.
+[phy15-s2.6.5] Worked example (sample data): the echo from the back wall of a 12 cm block returns after 48 μs, and an extra echo comes after 20 μs.
+[phy15-s2.6.6] The time is proportional to the depth when the speed is the same, so the crack is at 20/48 × 12 = 5.0 cm from the front face.
+[phy15-s2.7.b] Ultrasound also cleans objects and measures short distances in air.
+[phy15-s2.7.0] Cleaning: an object such as jewellery, spectacles, surgical instruments or electronic parts is placed in a bath of liquid and ultrasound is passed through the liquid.
+[phy15-s2.7.1] The sound creates tiny bubbles that form and collapse violently, an effect called cavitation, and this shakes dirt from the surface, even in small crevices.
+[phy15-s2.7.2] Distance measurement: ultrasonic sensors, such as car parking sensors and electronic distance meters, send a pulse and time the echo from the nearest object, using d = ct/2 and the speed of sound in air.
+[phy15-s2.7.3] Worked example (sample data): a parking sensor in air, c = 340 m s⁻¹, gets an echo after 3.0 ms. d = 340 × 3.0 × 10⁻³/2 = 0.51 m.
+[phy15-s2.8.b] Ultrasound can reduce harm in some ways and cause it in others. A balanced answer on this specification names both.
+[phy15-s2.8.0] Noise from sonar in the ocean can disturb whales and dolphins, which use sound to find food and to communicate.
+[phy15-s2.8.1] Ultrasonic cleaning avoids the need for harsh solvents, and flaw detection avoids cutting up parts to check them. Non-destructive testing reduces waste.
+[phy15-s2.8.2] High ultrasound intensities can heat tissue and cause cavitation, which is why exposure in medicine is kept low.
+[phy15-s2.9.b] Sonar copies something animals have done for much longer. Bats and dolphins find their way by pulse–echo.
+[phy15-s2.9.0] Bats and dolphins use echolocation. They send out short calls or clicks, many of them ultrasonic, and listen for the echoes.
+[phy15-s2.9.1] The time delay and the character of each echo tell them where food and obstacles are, in the dark or in murky water. This is natural pulse–echo, and it is what sonar copies.
+[phy15-s2.9.2] Ultrasound suits them because short wavelengths reflect from small objects, such as insects, and give fine detail.
+[phy15-s2.10.b] This outcome asks you to research ultrasound from sources other than your own measurements. The skill is judging what you find and reaching a justified conclusion.
+[phy15-s2.10.0] Secondary sources are made by someone else: textbooks, science websites, health-service and hospital information pages, manufacturers' technical pages, reports and news items, and scientific journals. A primary source would be your own measurements.
+[phy15-s2.10.1] To judge a source, ask: who wrote it, and are they an expert? When was it written, since technology and medical advice change? Is the claim supported by evidence or data? Does the author or company gain from the claim (a bias)? Do two or three independent sources agree?
+[phy15-s2.10.2] Prefer a health-service, university, professional-body or journal source to an advertisement, because it is less likely to be biased.
+[phy15-s2.10.3] How to write the research answer: 1. State the question. 2. Name the sources used and say why they are reliable. 3. Explain the physics (pulse–echo, d = ct/2, frequency and wavelength).
+[phy15-s2.10.4] 4. Give the evidence on each side, benefits and limits or risks. 5. Reach a conclusion that follows from the evidence, with a reason.
+[phy15-s2.11.b] A worked evaluation shows how to weigh two methods and reach a conclusion.
+[phy15-s2.11.0] Worked evaluation, ultrasound against X-rays for imaging a baby: ultrasound does not use ionising radiation and gives a live picture of soft tissue, so it is chosen for pregnancy.
+[phy15-s2.11.1] X-rays are absorbed by dense bone, so they show bone well, but they are ionising, so they are avoided where another method works.
+[phy15-s2.11.2] The conclusion depends on what is being imaged: soft tissue or bone.
+[phy15-s2.11.3] Cross-cutting themes: Technology (sonar, flaw detection, parking sensors), Health (scans, therapy and lithotripsy, with benefit weighed against risk and limits), and Sustainability (non-destructive testing reduces waste, and ocean noise harms marine life).
+
+CANDIDATES phy15-s1: 1. Sound: wave nature, pitch and loudness
+[phy15-s1.0.b] Every sound starts with something vibrating. The vibration is passed through the surrounding material as a wave, and that wave carries energy to your ear.
+[phy15-s1.0.0] Every sound has a source that vibrates, such as a loudspeaker cone, a guitar string, the prongs of a tuning fork or vocal cords. The vibrating source pushes and pulls on the nearby particles of the medium (the material the sound travels through: air, water or a solid).
+[phy15-s1.0.1] Those particles pass the vibration on to their neighbours, so a disturbance travels outward as a wave. The particles only vibrate about their rest positions and do not travel with the wave.
+[phy15-s1.0.2] The wave carries energy from the source to the listener's ear, where it makes the ear drum vibrate.
+[phy15-s1.0.3] The frequency of the sound equals the frequency of the source's vibration, because the source sets the pace. Frequency is the number of complete vibrations per second, measured in hertz (Hz).
+[phy15-s1.0.4] In air, sound travels as alternating regions of higher pressure (compressions, where the particles are squeezed together) and lower pressure (rarefactions, where they are spread apart).
+[phy15-s1.0.5] A microphone responds to these pressure changes and changes them into a varying voltage, which is why it can feed a sound wave to an oscilloscope.
+[phy15-s1.0.6] Human hearing covers about 20 Hz to 20 kHz, and this range narrows with age. Frequencies below it are infrasound, and frequencies above it are ultrasound.
+[phy15-s1.1.b] A mechanical wave is a wave that needs material to travel through. Sound is one, and this is the main difference between sound and light.
+[phy15-s1.1.0] A mechanical wave can only travel through a material medium, because it is passed on from particle to particle. Sound is a mechanical wave, so it cannot travel through a vacuum (empty space).
+[phy15-s1.1.1] Electromagnetic waves, such as light, do not need a medium, so they travel through a vacuum. This is why sunlight reaches the Earth but no sound from the Sun does.
+[phy15-s1.1.2] It is also why you can still see an object in a vacuum that you cannot hear.
+[phy15-s1.2.b] The bell jar experiment tests the idea directly. A ringing bell is placed in a sealed jar, and the air is pumped out while you listen.
+[phy15-s1.2.0] Aim: to show that sound needs air (a medium) to travel through.
+[phy15-s1.2.1] Apparatus: an electric bell and a battery, a bell jar on a base plate with a seal, and a vacuum pump.
+[phy15-s1.2.2] Method: 1. Hang the ringing bell inside the jar on thin wires or a thread, or rest it on a foam pad, so the vibration cannot travel to the outside through a solid support.
+[phy15-s1.2.3] 2. Switch the bell on and listen to it through the jar. 3. Switch on the pump and slowly remove the air, listening as the air is removed. 4. Let the air back in and listen again.
+[phy15-s1.2.4] Observation: the sound gets fainter and then cannot be heard, although the bell can still be seen ringing. When air is let back in, the sound returns.
+[phy15-s1.3.b] The results show that sound needs a medium. Read the sources of error and the safety point before you write the experiment up.
+[phy15-s1.3.0] Conclusion: sound needs a medium (the air), so it is a mechanical wave. The bell still being visible shows that light does not need a medium.
+[phy15-s1.3.1] Sources of error: the bell cannot be silenced completely if its vibration travels through its mounting or the jar base to the outside. A good seal and a soft mounting reduce this. A pump never removes all the air, so the sound becomes very faint rather than totally absent.
+[phy15-s1.3.2] Safety: the glass jar is under the pressure of the outside air once it is evacuated, so use a jar designed for it and never one that is chipped or cracked.
+[phy15-s1.3.3] Diagram: bell jar on a base plate with the seal, an electric bell hanging inside on a thread, and a tube to the vacuum pump. Labels: bell jar, electric bell, thread, base plate, seal, 'to vacuum pump'.
+[phy15-s1.4.b] Waves are either longitudinal or transverse, depending on how the particles move compared with the way the wave travels. Sound is longitudinal, and this has a useful consequence for what sound can and cannot do.
+[phy15-s1.4.0] In a longitudinal wave the particles vibrate parallel to (back and forth along) the direction in which the wave travels. This is why a sound wave in air is a series of compressions and rarefactions.
+[phy15-s1.4.1] In a transverse wave the vibration is at right angles to the direction of travel. Sound cannot be a transverse wave in air or in any fluid.
+[phy15-s1.4.2] Polarisation is the restriction of a transverse wave to vibrate in a single plane. Sound waves cannot be polarised because their vibrations are along the direction of travel, so there is no sideways direction to select.
+[phy15-s1.4.3] Light can be polarised, which shows that light is transverse.
+[phy15-s1.4.4] Sound can show reflection (bouncing off a surface), refraction (changing direction at a boundary), diffraction (spreading through a gap) and interference (waves combining), but not polarisation.
+[phy15-s1.4.5] Diagram: a spring (slinky) or a row of dots showing a sound wave in air, with a compression and a rarefaction labelled, an arrow for the direction of travel, and the direction of particle vibration marked parallel to it.
+[phy15-s1.5.b] How fast sound travels depends on what it is travelling through. It does not depend on how high or how loud the note is.
+[phy15-s1.5.0] The speed of a sound wave depends on the medium, not on its frequency or loudness. In the same medium at the same temperature, a high note and a low note travel at the same speed, which is why a band's notes arrive together.
+[phy15-s1.5.1] Sound generally travels faster in solids than in liquids, and faster in liquids than in gases. The particles are closer together and more strongly bound in a solid, so vibrations pass between them more quickly.
+[phy15-s1.5.2] Speed of sound in air: 340 m s⁻¹ is the value used in most SEC questions, and 330 and 343 m s⁻¹ also appear. The question gives the value to use.
+[phy15-s1.5.3] Speed of sound in water: 1480 m s⁻¹. Speed of sound in soft tissue: 1540 m s⁻¹, the average value used in medical ultrasound.
+[phy15-s1.5.4] For a sound wave, c = fλ, where c is the speed of sound in m s⁻¹, f is the frequency in Hz and λ is the wavelength in m.
+[phy15-s1.5.5] When sound moves from one medium into another, its frequency stays the same, because the source sets it. Its speed and wavelength both change.
+[phy15-s1.6.b] A wave can bounce off a surface. Sound does this too, and you hear the result as an echo.
+[phy15-s1.6.0] Sound reflects from hard, smooth surfaces. An echo is a sound reflected from a surface and heard after the original sound. The angle of incidence equals the angle of reflection, as with any wave.
+[phy15-s1.6.1] Echoes are heard in a large hall or from a cliff or wall.
+[phy15-s1.6.2] Timing the return of a pulse of sound gives the distance to the surface, d = ct/2. The 2 is there because the sound travels to the surface and back.
+[phy15-s1.6.3] Sample data: a clap's echo from a wall returns after 0.20 s, so d = 340 × 0.20/2 = 34 m.
+[phy15-s1.6.4] Soft, rough materials absorb sound instead of reflecting it, which is why curtains and carpets deaden a room.
+[phy15-s1.6.5] Reflection on its own does not prove that sound is a wave, because a bouncing ball reflects too. The interference result below is the real test.
+[phy15-s1.7.b] Diffraction is the spreading out of a wave as it passes through a gap or around an obstacle. How much a wave spreads depends on its wavelength compared with the size of the gap.
+[phy15-s1.7.0] Diffraction is greatest when the gap or obstacle is about the same size as the wavelength, or smaller.
+[phy15-s1.7.1] Sound has wavelengths of about 17 mm (at 20 kHz) to 17 m (at 20 Hz) in air, from λ = c/f with c = 340 m s⁻¹. For 20 kHz, 340/20 000 = 0.017 m, and for 20 Hz, 340/20 = 17 m.
+[phy15-s1.7.2] These wavelengths are the same size as doorways and windows, so sound spreads out strongly when it passes through a doorway. This is why you can hear a person speaking round a corner or in the next room even when you cannot see them.
+[phy15-s1.7.3] Light has a wavelength of about 400 to 700 nm, thousands of times smaller than a doorway, so light shows no noticeable diffraction there and travels in straight lines. This is why you cannot see round a corner.
+[phy15-s1.7.4] Sample data: a 340 Hz sound has λ = 340/340 = 1.0 m, about the width of a doorway.
+[phy15-s1.8.b] Interference is the best evidence that sound is a wave. When two waves meet, they combine, and the result depends on whether they arrive in step.
+[phy15-s1.8.0] Interference is the effect when two waves meet and combine at a point. Where the waves arrive in step, the sound is louder (constructive interference). Where they arrive out of step, the sound is quieter (destructive interference).
+[phy15-s1.8.1] Interference is the test of a wave, because particles do not cancel each other out like this.
+[phy15-s1.8.2] In one line: constructive where the two waves arrive in step, with a path difference (the difference in the distances they travelled) of a whole number of wavelengths. Destructive where they are out of step, with a path difference of a half wavelength or an odd number of half wavelengths.
+[phy15-s1.9.b] Two experiments show interference of sound. One uses two loudspeakers and the other uses a single tuning fork.
+[phy15-s1.9.0] Two loudspeakers. Aim: to show that sound waves undergo interference. Apparatus: a signal generator, two loudspeakers connected to the same generator, and a metre rule or tape. Connected this way, the speakers emit the same frequency in step, so they are two coherent sources (sources with a fixed phase relationship).
+[phy15-s1.9.1] Method: 1. Place the loudspeakers about 1 m apart facing the same direction. 2. Set a steady note on the generator, around 1 kHz.
+[phy15-s1.9.2] 3. Walk slowly along a line parallel to the speakers, a few metres in front of them, or move a microphone connected to an oscilloscope along the line. 4. Note the positions where the sound is loud and where it is quiet.
+[phy15-s1.9.3] Observation: the loudness alternates between loud and nearly silent positions as you move along the line. Conclusion: sound waves from the two speakers interfere, so sound is a wave.
+[phy15-s1.9.4] Precautions: reflections from walls cause extra interference, so use a large room or an open space. Keep the volume comfortable and keep your head height the same.
+[phy15-s1.9.5] Tuning fork. Apparatus: a tuning fork struck gently on a rubber pad, never on a hard bench. Method: hold the vibrating fork close to your ear and slowly rotate it about its stem through a full turn.
+[phy15-s1.9.6] Observation: the loudness rises and falls as the fork turns. Explanation: the two prongs vibrate in opposite directions and act like two sources, so their waves interfere constructively in some directions and destructively in others.
+[phy15-s1.9.7] Diagram: top view of two loudspeakers side by side with arcs of wavefronts overlapping, 'loud' positions on a line in front where the arcs meet crest to crest, and 'quiet' positions between them. Label the generator joined to both speakers.
+[phy15-s1.10.b] Waves change direction when they cross from one medium into another. For sound, the cause is a change of speed.
+[phy15-s1.10.0] Refraction is the change in direction of a wave when it passes from one medium to another, caused by the change in the wave's speed. For sound, the speed changes when it passes between media, for example from water to air or from cool air to warm air.
+[phy15-s1.10.1] A sound wave refracts towards the normal (the line at right angles to the boundary) when it passes into a medium where it travels slower. It refracts away from the normal when it passes into a medium where it travels faster.
+[phy15-s1.10.2] So sound going from water (1480 m s⁻¹) into air (340 m s⁻¹) bends towards the normal, because its speed is lower in air.
+[phy15-s1.10.3] The frequency does not change on refraction. The wavelength changes in proportion to the speed, from λ = c/f.
+[phy15-s1.10.4] Diagram: a ray or wavefront diagram of a sound wave going from water into air. Draw the normal, the boundary labelled 'water' and 'air', the incident ray making a larger angle with the normal than the refracted ray, and label the angles i and r.
+[phy15-s1.11.b] Pitch is how high or low a note sounds. It is linked to a single property of the wave: its frequency.
+[phy15-s1.11.0] Pitch is how high or low a note sounds to the ear. A higher frequency gives a higher pitch and a lower frequency a lower pitch. Pitch is a sensation, while frequency is the physical quantity measured in Hz.
+[phy15-s1.11.1] Pitch depends on frequency alone, not on the amplitude and not on the speed of the wave. A change of frequency in one medium changes the wavelength (λ = c/f) but not the speed.
+[phy15-s1.11.2] Music example: pressing a guitar string against a fret shortens the vibrating part, which raises its frequency and so the pitch. Concert pitch A is 440 Hz. There is more on this in the notes on stationary waves on strings.
+[phy15-s1.11.3] To read the frequency from an oscilloscope trace, find the period T, the time for one complete wave. Read it along the time axis using the time-base setting (time per division). Then f = 1/T.
+[phy15-s1.11.4] More waves across the screen at the same time-base setting means a higher frequency and a higher pitch.
+[phy15-s1.11.5] Worked example (sample data): one complete wave takes 4.0 divisions with the time-base at 2.0 ms per division. T = 4.0 × 2.0 ms = 8.0 ms = 0.0080 s, f = 1/0.0080 = 125 Hz, and λ = c/f = 340/125 = 2.7 m.
+[phy15-s1.11.6] Doubling the frequency to 250 Hz halves T to 4.0 ms and halves λ to 1.4 m.
+[phy15-s1.12.b] Loudness is how strong a sound seems to the ear. On this course it is linked to a single property of the wave: its amplitude.
+[phy15-s1.12.0] Loudness is how loud a sound seems to the ear. It depends on the amplitude of the sound wave (the maximum pressure change from the rest value, shown as the height of the trace on an oscilloscope). A larger amplitude gives a louder sound.
+[phy15-s1.12.1] A larger amplitude means the wave carries more energy each second to the ear, which is why a very loud sound can hurt the ear.
+[phy15-s1.12.2] Loudness depends on the amplitude only if the listener or microphone stays at the same distance from the source. The amplitude falls as the sound spreads out, so a sound is quieter far from the source even though the source's amplitude is the same.
+[phy15-s1.12.3] A change in amplitude changes the loudness but not the pitch. A change in frequency changes the pitch but, for the same amplitude, not the amplitude. They can be changed independently.
+[phy15-s1.12.4] This specification uses no unit for loudness. The only measure used here is the amplitude of the wave.
+[phy15-s1.13.b] A signal generator, loudspeaker, microphone and oscilloscope let you change one property of a sound at a time and watch the trace. This shows which wave property goes with which sensation.
+[phy15-s1.13.0] Aim: to relate the pitch of a sound to its frequency and the loudness to its amplitude. Apparatus: a signal generator with a frequency control and an amplitude (volume) control, a loudspeaker, a microphone, an oscilloscope (or a computer or phone app that shows the waveform) and connecting leads.
+[phy15-s1.13.1] Method: 1. Connect the generator to the loudspeaker. 2. Connect the microphone to the oscilloscope and keep it at a fixed distance from the loudspeaker. 3. Set a sine wave and listen.
+[phy15-s1.13.2] 4. Raise the frequency in steps, for example 250 Hz, 500 Hz and 1000 Hz, at the same amplitude. Listen to the pitch and read the period from the trace each time.
+[phy15-s1.13.3] 5. Set a fixed frequency and raise the amplitude in steps, listening to the loudness and reading the height of the trace each time.
+[phy15-s1.14.b] The readings link pitch to frequency and loudness to amplitude. Errors, precautions and secondary data complete the write-up.
+[phy15-s1.14.0] Observations: a higher frequency gives a higher pitch, with the waves on the screen closer together (smaller period). A higher amplitude gives a louder sound and a taller trace, with the same pitch (the same number of waves across the screen).
+[phy15-s1.14.1] Conclusion: pitch is related to frequency and loudness to amplitude. Variables: independent (frequency, then amplitude), dependent (pitch, then loudness, read from the trace), controlled (microphone distance, the setting of the other control, the room).
+[phy15-s1.14.2] Errors and precautions: judging loudness by ear is subjective, so use the trace height as the measure. A loudspeaker and a room do not respond equally at every frequency, so check the trace height rather than assume it.
+[phy15-s1.14.3] Background noise and wall reflections change the reading. Keep the volume safe for hearing.
+[phy15-s1.14.4] Secondary data (data collected by someone else) are analysed the same way. Find the period, then f = 1/T, and compare amplitudes by comparing heights. State a conclusion linking pitch to frequency and loudness to amplitude, and say the data are secondary.
+[phy15-s1.14.5] Diagram: signal generator connected by leads to a loudspeaker, and a microphone a fixed distance from the loudspeaker connected to an oscilloscope. Label each part and 'fixed distance'.
+[phy15-s1.14.6] Also draw two traces, with axes 'time' and 'microphone voltage' and the period T marked: one pair with different frequency and the same height, one pair with the same frequency and different heights.
+
+CANDIDATES phy12-s3: 3. Wave behaviour
+[phy12-s3.0.b] When a wave meets something new, its behaviour changes. These changes follow patterns that only waves show, and that is why light and sound are modelled as waves.
+[phy12-s3.0.0] Waves change when they meet their environment: a barrier, a gap, another medium (material) or another wave. This produces five behaviours: reflection, refraction, diffraction, interference and polarisation.
+[phy12-s3.0.1] Because both light and sound show these behaviours, they are modelled as waves. Each behaviour is evidence for the wave model, and polarisation, which only transverse waves show, shows that light is transverse.
+[phy12-s3.0.2] Reflection: a wave bounces off a surface. Example: an echo of sound, or light from a mirror.
+[phy12-s3.0.3] Refraction: a wave changes speed as it passes into a new medium. Example: light going from air into glass.
+[phy12-s3.0.4] Diffraction: a wave spreads out through a gap or round an obstacle. Example: sound spreading through a doorway.
+[phy12-s3.0.5] Interference: two waves meet and combine. Example: loud and quiet places from two loudspeakers.
+[phy12-s3.0.6] Polarisation: the vibrations of a transverse wave are restricted to one plane. Example: light through a polarising filter.
+[phy12-s3.0.7] Ripple tank (a shallow tank of water): the standard laboratory way to show water waves reflecting from a straight barrier, refracting over a shallower region, diffracting through a gap and interfering from two dippers.
+[phy12-s3.1.b] To show how waves travel we use two kinds of line. Wavefronts show the wave itself, and rays show where it is going.
+[phy12-s3.1.0] A wavefront joins points that are vibrating in step, for example all the crests. A ray is a line showing the direction of travel of the wave and is at right angles to the wavefronts.
+[phy12-s3.1.1] Ray diagrams show how a beam of light travels. Draw straight arrowed lines, mark the normal (the line at 90° to the surface) as a dotted line, and label the angles of incidence and reflection.
+[phy12-s3.1.2] Diagram: draw plane wavefronts as parallel lines, with arrows (rays) at right angles to them.
+[phy12-s3.2.b] Reflection is the easiest wave behaviour to see: it is how mirrors work and how echoes form. Two simple laws describe it exactly.
+[phy12-s3.2.0] Reflection is a wave rebounding (bouncing off) a surface and staying in the same medium. The wave keeps its speed, frequency and wavelength.
+[phy12-s3.2.1] Terms: the incident ray is the ray arriving and the reflected ray is the ray leaving. The normal is the line at 90° to the surface at the point of incidence.
+[phy12-s3.2.2] The angle of incidence i and the angle of reflection r are both measured between the ray and the normal.
+[phy12-s3.2.3] Law 1: the incident ray, the reflected ray and the normal are in the same plane. Law 2: the angle of incidence equals the angle of reflection, i = r.
+[phy12-s3.2.4] A plane mirror image is virtual, the same size as the object, the same distance behind the mirror as the object is in front, and laterally inverted (left and right swapped).
+[phy12-s3.2.5] A virtual image is formed by rays that only appear to come from it, so it cannot be put on a screen.
+[phy12-s3.2.6] Reflection of sound is an echo, from a distant wall or cliff. Other uses are mirrors, periscopes (two plane mirrors) and reflecting road signs. Ultrasound scans use reflection of ultrasound.
+[phy12-s3.2.7] Diagram: a plane mirror with the incident ray, reflected ray and dotted normal, with i and r marked and equal. Also draw an object in front of a plane mirror with its image behind, rays traced back as dotted lines.
+[phy12-s3.3.b] You can check the law i = r with a plane mirror and a protractor. Write the experiment as apparatus, method and result.
+[phy12-s3.3.0] Apparatus: a plane mirror standing on a sheet of paper, a ray box or pins to make an incident ray, and a protractor.
+[phy12-s3.3.1] 1. Stand the mirror upright on the paper and draw a line along its back.
+[phy12-s3.3.2] 2. Send a ray at the mirror with a ray box, or line up pins, and mark points along the incident ray and the reflected ray.
+[phy12-s3.3.3] 3. Remove the mirror and draw the incident and reflected rays and the normal at 90° to the mirror line at the point of incidence.
+[phy12-s3.3.4] 4. Measure i and r from the normal with a protractor, and repeat for several angles.
+[phy12-s3.3.5] Result: r = i each time, which supports the law of reflection.
+[phy12-s3.4.b] Refraction is the change of speed when a wave moves from one medium into another. This subsection only introduces it, and the next chapter develops it.
+[phy12-s3.4.0] Refraction is the change in speed of a wave when it passes from one medium into another, which usually changes its direction as well. A wave entering the new medium along the normal changes speed but not direction.
+[phy12-s3.4.1] In refraction the frequency stays the same, and the speed and wavelength change (v = fλ with f fixed). Light slows down going from air to glass.
+[phy12-s3.4.2] Sample data: light of frequency 5.0 × 10¹⁴ Hz has λ = 6.0 × 10⁻⁷ m in air. In glass, where the speed is lower, f is still 5.0 × 10¹⁴ Hz and λ is smaller.
+[phy12-s3.4.3] The angles are related by n = sin i / sin r, and the experiment and total internal reflection are in the chapter on refraction, lenses and optics.
+[phy12-s3.4.4] Diagram: a ray bending towards the normal on entering glass from air, labelled incident ray, refracted ray, normal, air and glass.
+[phy12-s3.5.b] Waves do not travel only in straight lines. When they pass through a gap or round an obstacle they spread out, and how much they spread depends on the size of the gap.
+[phy12-s3.5.0] Diffraction is the spreading out of a wave as it passes through a gap or around an obstacle.
+[phy12-s3.5.1] The effect is largest when the width of the gap is about the same as the wavelength. A gap much wider than the wavelength gives little spreading.
+[phy12-s3.5.2] Sound has wavelengths of about a metre, so it spreads round a doorway or corner, which is why we hear people in the next room. Sample data: sound of 340 Hz in air (340 m s⁻¹) has λ = 1.0 m, similar to a doorway width.
+[phy12-s3.5.3] Visible light has λ of about 4 × 10⁻⁷ m to 7 × 10⁻⁷ m, far smaller than a doorway, so it does not noticeably diffract. This is why we cannot see round a corner.
+[phy12-s3.5.4] Light diffracts only through gaps of about its own wavelength, such as the slits of a diffraction grating.
+[phy12-s3.5.5] Diffraction is evidence for the wave model, because only waves spread out in this way.
+[phy12-s3.5.6] Diagram: plane wavefronts meeting a wide gap, with little spreading, and a narrow gap about one wavelength wide, with semicircular wavefronts spreading out.
+[phy12-s3.6.b] When two waves meet, they do not bounce off each other. They pass through and add together while they overlap, and the result can be bigger or smaller than either wave.
+[phy12-s3.6.0] Interference happens when two or more waves meet and combine (superposition). The resultant displacement is the sum of the individual displacements.
+[phy12-s3.6.1] Constructive interference: crests meet crests (the waves are in phase, moving together), giving a larger amplitude.
+[phy12-s3.6.2] Destructive interference: a crest meets a trough, giving a smaller amplitude. Total destruction needs waves of the same amplitude and a crest meeting a trough exactly.
+[phy12-s3.6.3] Evidence for the wave model: an alternating pattern of loud and quiet (sound) or bright and dark (light) can only be explained with waves. A particle model does not explain interference.
+[phy12-s3.6.4] Sound demonstration: connect two loudspeakers to the same signal generator and walk along a line in front of them, and the loudness rises and falls. Alternatively, rotate a vibrating tuning fork held near the ear.
+[phy12-s3.6.5] Diagram: two sine waves added, with constructive interference giving a large resultant, labelled crest + crest, and destructive interference giving a flat resultant, labelled crest + trough.
+[phy12-s3.7.b] Polarisation is the one behaviour that only transverse waves can show. It is the strongest evidence that light is transverse.
+[phy12-s3.7.0] Polarisation is restricting the vibrations of a transverse wave to one plane. An unpolarised beam has vibrations in all planes at right angles to its direction of travel.
+[phy12-s3.7.1] Only transverse waves can be polarised. Light can be, so light is transverse. Sound is longitudinal and cannot be polarised.
+[phy12-s3.7.2] Polarising filters (polaroid) pass vibrations only in one plane. Two polaroids with their planes parallel pass light, and as one is rotated the light fades.
+[phy12-s3.7.3] When the planes are at 90° to each other, almost no light passes. Rotating one polaroid once in this way is the demonstration.
+[phy12-s3.7.4] Experiment: the apparatus is a light source and two pieces of polaroid. Look through both and rotate one. The intensity (brightness) decreases to near zero.
+[phy12-s3.7.5] Applications: polarising sunglasses cut glare from reflected light, which is partly polarised. Polarising filters are used on cameras. In stress analysis, transparent plastic models between polarisers show colour patterns where the material is under stress, which checks for defects.
+[phy12-s3.7.6] Diagram: an unpolarised beam with vibrations in several planes passes through a first polaroid (vibrations in one plane only) and then a second polaroid at 90° (no light passes), with the planes of vibration labelled.
+[phy12-s3.8.b] Putting the five behaviours together shows what light and sound really are. The pattern of which ones each shows leads to a firm conclusion.
+[phy12-s3.8.0] Light shows reflection, refraction, diffraction, interference and polarisation.
+[phy12-s3.8.1] Sound shows reflection, refraction, diffraction and interference, but not polarisation.
+[phy12-s3.8.2] Conclusion: light and sound are waves. Light is transverse, because it can be polarised, and sound is longitudinal, because it cannot.
+[phy12-s3.8.3] Behaviours such as interference are not explained by a particle model of light, which the chapter on the wave nature of light develops with Young's experiment.
+
+CANDIDATES phy2-s1: 1. Describing motion and motion graphs
+[phy2-s1.0.b] Physics begins by simplifying. To describe how something moves, we picture it as a single point travelling along one straight line, and then ask only where it is and how that changes with time.
+[phy2-s1.0.0] In the particle model the object is treated as a single point, so its size and spin are ignored. Only its position, and how that position changes with time, matter. This is the "model" the specification asks you to use.
+[phy2-s1.0.1] Motion in a straight line is motion in one dimension. Choose a fixed starting point, called the origin, and choose which way along the line is positive.
+[phy2-s1.0.2] Positions on one side of the origin are then positive and positions on the other side are negative. Direction is shown by a plus or minus sign, so no arrows are needed.
+[phy2-s1.0.3] Four quantities are enough to describe this motion: displacement, velocity, acceleration and time. Each is defined from the one before it, as the next blocks show.
+[phy2-s1.1.b] Displacement and distance both measure "how far", but only one of them cares about direction. Telling them apart is the first step in describing motion correctly.
+[phy2-s1.1.0] Displacement (s) is how far an object is from its starting point, in a stated direction. In other words, it is the change in its position. Its SI unit is the metre (m).
+[phy2-s1.1.1] In one dimension, displacement is positive or negative according to the positive direction you chose. A displacement of −3 m means 3 m in the negative direction.
+[phy2-s1.1.2] Distance is the total length of path travelled, whatever the direction. It is never negative and never decreases, because walking back over the same ground still adds to the distance.
+[phy2-s1.1.3] This is why a round trip can have zero displacement but a large distance: you end up where you began, yet you have still travelled.
+[phy2-s1.1.4] Time interval (Δt) is the time taken for a change. Its SI unit is the second (s). The symbol Δ means "change in", which is the final value minus the initial value.
+[phy2-s1.1.5] Change in displacement is Δs = s_final − s_initial. A negative Δs means the object moved in the negative direction.
+[phy2-s1.2.b] Velocity tells you how fast an object's position is changing and in which direction. Speed is the same idea with the direction thrown away, so the two must be kept apart.
+[phy2-s1.2.0] Velocity is the rate of change of displacement: v = Δs/Δt. Its SI unit is m s⁻¹ (metres per second).
+[phy2-s1.2.1] Velocity has a direction, shown by a sign in one dimension. A negative velocity means motion in the negative direction.
+[phy2-s1.2.2] Speed is distance travelled per unit time. It has no direction and is never negative. Average speed = total distance ÷ total time.
+[phy2-s1.2.3] Average velocity = total displacement ÷ total time. For a return trip it is zero, even though the average speed is not.
+[phy2-s1.2.4] Worked example (sample data): a runner goes 400 m along a straight track and back to the start in 100 s. Average speed = 800 m ÷ 100 s = 8 m s⁻¹. Average velocity = 0 ÷ 100 s = 0 m s⁻¹.
+[phy2-s1.2.5] Instantaneous speed is the size (magnitude) of the instantaneous velocity. Average speed is not the magnitude of the average velocity, as the runner shows: zero average velocity, non-zero average speed.
+[phy2-s1.2.6] Constant (uniform) velocity means displacement changes by equal amounts in equal times, in a straight line. The object keeps the same speed and the same direction throughout. For this case v = Δs/Δt rearranges to s = vt.
+[phy2-s1.3.b] In real motion the velocity usually changes. The formula v = Δs/Δt still works, but it then gives an average, and the size of the time interval decides how well it describes one moment.
+[phy2-s1.3.0] When velocity varies, v = Δs/Δt gives the average velocity over the interval Δt.
+[phy2-s1.3.1] The smaller the interval, the closer this average gets to the velocity at one instant, called the instantaneous velocity. A speedometer reading is (close to) an instantaneous speed.
+[phy2-s1.3.2] Speeds are often given in km h⁻¹, but formulas need SI units (m and s). Since 1 km h⁻¹ = 1000 m ÷ 3600 s = (1/3.6) m s⁻¹, divide by 3.6 to go from km h⁻¹ to m s⁻¹ and multiply by 3.6 to go back.
+[phy2-s1.3.3] Sample data: 36 km h⁻¹ = 10 m s⁻¹; 72 km h⁻¹ = 20 m s⁻¹; 90 km h⁻¹ = 25 m s⁻¹.
+[phy2-s1.3.4] Convert km, minutes and hours to metres and seconds before substituting in a formula, because Δt in the denominator must be a time in seconds.
+[phy2-s1.4.b] Acceleration measures how quickly velocity changes. Because velocity has a direction, acceleration has one too, and the signs of velocity and acceleration together tell you whether an object is speeding up or slowing down.
+[phy2-s1.4.0] Acceleration is the rate of change of velocity: a = Δv/Δt, where Δv = v_final − v_initial. Its SI unit is m s⁻², which means the velocity changes by that many m s⁻¹ every second.
+[phy2-s1.4.1] Acceleration needs a direction, shown by a sign in one dimension. It is positive if the velocity is increasing in the positive direction.
+[phy2-s1.4.2] Velocity and acceleration in the same direction (the same sign) mean the object is speeding up. In opposite directions (opposite signs) it is slowing down.
+[phy2-s1.4.3] Deceleration is the everyday word for slowing down: an acceleration opposite to the velocity. When the motion is in the positive direction, that is a negative acceleration.
+[phy2-s1.4.4] A negative acceleration does not always mean slowing down. An object moving in the negative direction with a negative acceleration speeds up, because the two signs agree.
+[phy2-s1.4.5] Constant (uniform) acceleration means the velocity changes by equal amounts in equal times: a = 2 m s⁻² means the velocity goes up by 2 m s⁻¹ every second. Zero acceleration means constant velocity, including zero velocity (at rest).
+[phy2-s1.4.6] An object at rest for an instant can still be accelerating. A ball at the top of its flight has v = 0 for an instant, but its velocity is still changing.
+[phy2-s1.4.7] Worked example (sample data): a car moving east at 20 m s⁻¹ brakes to rest in 8 s. Taking east as positive, a = (0 − 20)/8 = −2.5 m s⁻², which is 2.5 m s⁻² west, a deceleration.
+[phy2-s1.5.b] Displacement, velocity, acceleration and time form a chain: each quantity is the rate of change of the one before it. A short table keeps them straight.
+[phy2-s1.5.0] Displacement is measured in metres (m), and time in seconds (s).
+[phy2-s1.5.1] Velocity is measured in m s⁻¹ and is defined from displacement: v = Δs/Δt.
+[phy2-s1.5.2] Acceleration is measured in m s⁻² and is defined from velocity: a = Δv/Δt.
+[phy2-s1.5.3] Worked example (sample data): a car speeds up from 4 m s⁻¹ to 16 m s⁻¹ in 6 s, heading east. a = (16 − 4)/6 = 2 m s⁻² east.
+[phy2-s1.6.b] A graph turns motion into a picture. On a displacement–time graph the steepness of the line tells you the velocity, so you can read a whole journey from its shape.
+[phy2-s1.6.0] Time (s) goes on the horizontal axis and displacement (m) on the vertical axis.
+[phy2-s1.6.1] The gradient (slope) of the graph is the velocity: gradient = Δs/Δt = v.
+[phy2-s1.6.2] A horizontal line means at rest (zero velocity). A straight sloping line means constant velocity, and a steeper line means a higher speed.
+[phy2-s1.6.3] A line sloping downwards has a negative gradient, so the object is moving in the negative direction.
+[phy2-s1.6.4] A curve means the gradient, and so the velocity, is changing, which is acceleration. A curve getting steeper means speeding up; one getting flatter means slowing down (for motion in the positive direction).
+[phy2-s1.6.5] Uniform acceleration from rest gives a curve that bends upwards, a parabola.
+[phy2-s1.6.6] The velocity at one instant is the gradient of the tangent to the curve at that point. Draw a straight line touching the curve there and find its Δs/Δt using a large triangle.
+[phy2-s1.6.7] Worked example (sample data): a straight line from (0 s, 0 m) to (8 s, 20 m) has gradient 20/8 = 2.5 m s⁻¹.
+[phy2-s1.7.b] A few more features of s–t graphs are easy to misread, so it pays to know what the line cannot show as well as what it can.
+[phy2-s1.7.0] The graph returns to s = 0 when the object is back at its starting point. Where it crosses the time axis the displacement is zero, which is not the same as being at rest.
+[phy2-s1.7.1] A displacement–time graph can never have two values of s at the same time, because an object cannot be in two places at once.
+[phy2-s1.7.2] It shows motion along one line only, so it cannot show direction of travel in two dimensions.
+[phy2-s1.7.3] The area under a displacement–time graph has no use in this course.
+[phy2-s1.7.4] Diagram: three small s–t graphs side by side. (a) horizontal line, "at rest"; (b) straight rising line, "constant velocity"; (c) curve steepening, "accelerating". Label the axes "Time (s)" and "Displacement (m)".
+[phy2-s1.8.b] A velocity–time graph gives two things at once. Its gradient is the acceleration, and the area between the line and the time axis is the displacement.
+[phy2-s1.8.0] Time (s) goes on the horizontal axis and velocity (m s⁻¹) on the vertical axis.
+[phy2-s1.8.1] The gradient is the acceleration: gradient = Δv/Δt = a.
+[phy2-s1.8.2] A horizontal line means constant velocity (zero acceleration). A straight sloping line means constant acceleration, and a line along the time axis means at rest.
+[phy2-s1.8.3] A line sloping up in the positive region means speeding up. A line sloping down towards the time axis means slowing down (deceleration). A curve means the acceleration is changing.
+[phy2-s1.8.4] The area between the graph and the time axis is the displacement: area = Σ v Δt, where velocity × time has the unit m.
+[phy2-s1.8.5] Area above the time axis is displacement in the positive direction, and area below it is displacement in the negative direction. So displacement = (area above) − (area below), while total distance is the sum of all the areas counted as positive.
+[phy2-s1.9.b] To use the area under a velocity–time graph you break it into simple shapes. A line that crosses the time axis shows the object turning round.
+[phy2-s1.9.0] Rectangle: base × height, for constant velocity.
+[phy2-s1.9.1] Triangle: ½ × base × height, for uniform acceleration from rest or to rest.
+[phy2-s1.9.2] Trapezium: ½ × (sum of the parallel sides) × width, when the graph slopes between two non-zero values.
+[phy2-s1.9.3] For a curve, count the squares on the graph paper and multiply by the value of one square.
+[phy2-s1.9.4] A graph that crosses the time axis shows the velocity changing direction, so the object turns round. The gradient can keep the same sign on both sides: a ball thrown up has constant gradient −g while its velocity goes from positive through zero to negative.
+[phy2-s1.9.5] Worked example (sample data): a straight line from (0 s, +10 m s⁻¹) to (4 s, −10 m s⁻¹) has gradient (−10 − 10)/4 = −5 m s⁻². It crosses the axis at 2 s.
+[phy2-s1.9.6] In the same example (sample data), displacement = area above (½ × 2 × 10 = 10 m) minus area below (½ × 2 × 10 = 10 m) = 0 m, but the distance is 20 m.
+[phy2-s1.10.b] Most graph questions describe a journey and ask for a sketch, then for a displacement or average speed. The method is the same each time: build the graph stage by stage, then use gradients and areas.
+[phy2-s1.10.0] To sketch a v–t graph, label both axes with quantity and unit. Draw a sloping straight line for each stage of constant acceleration, a horizontal line for each stage of constant velocity, and a line back down to the axis for braking to rest.
+[phy2-s1.10.1] Mark the key values on the axes of a v–t sketch.
+[phy2-s1.10.2] Worked journey (sample data): a car starts from rest and accelerates uniformly at 0.5 m s⁻² to 20 m s⁻¹, travels at that speed for 100 s, then brakes uniformly to rest in 25 s.
+[phy2-s1.10.3] Stage 1: time = 20/0.5 = 40 s, and displacement = ½ × 40 × 20 = 400 m. Stage 2: 20 × 100 = 2000 m.
+[phy2-s1.10.4] Stage 3: a = (0 − 20)/25 = −0.8 m s⁻², and displacement = ½ × 25 × 20 = 250 m.
+[phy2-s1.10.5] Total time is 165 s and total displacement is 400 + 2000 + 250 = 2650 m. Average speed = 2650/165 = 16.1 m s⁻¹ (3 s.f.).
+[phy2-s1.10.6] The same total comes from one trapezium: ½ × (165 + 100) × 20 = 2650 m.
+[phy2-s1.10.7] Diagram: a velocity–time graph with three stages (speeding up uniformly from rest, constant velocity, braking uniformly to rest). Shade the area under it and label it "displacement". Label the stages "a > 0", "a = 0" and "a < 0".
+[phy2-s1.11.b] The two graphs describe the same motion, so they fit together. Knowing what each gradient and area means lets you move from one to the other.
+[phy2-s1.11.0] On an s–t graph, the gradient is the velocity. On a v–t graph, the gradient is the acceleration and the area is the displacement.
+[phy2-s1.11.1] So the velocity at an instant comes from the gradient of the s–t graph, the displacement over an interval comes from the area under the v–t graph, and the acceleration comes from the gradient of the v–t graph.
+[phy2-s1.11.2] Worked example (sample data), from a table: v = 0, 2.0, 3.5, 4.5, 5.0 m s⁻¹ at t = 0, 1, 2, 3, 4 s. Each 1 s strip is a trapezium, giving 1.0, 2.75, 4.0 and 4.75 m, a total of 12.5 m.
+[phy2-s1.11.3] In the same table the acceleration falls from 2.0 to 0.5 m s⁻², which is a curve flattening out.
+[phy2-s1.11.4] A graph of motion is a model. It uses a smooth line through measured points, but real motion has small irregularities and the measurements have uncertainty.
+[phy2-s1.11.5] Graph questions often give a described journey and ask for a sketch, or give a graph and ask for the acceleration, distance or average speed. The routes are the gradient (for v or a) and the area (for displacement or distance).

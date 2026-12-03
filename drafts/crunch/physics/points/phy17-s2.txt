@@ -1,0 +1,159 @@
+TARGET phy17-s2: 2. Conductors, insulators and static phenomena
+[phy17-s2.0.b] Materials differ in how easily charge moves through them. This one property decides where charge goes when you add it to an object, and how the object can be used.
+[phy17-s2.0.0] A conductor is a material that lets electric charge move through it easily. In a metal the charge carriers are the free electrons, the outer electrons that are not tied to one atom.
+[phy17-s2.0.1] An insulator is a material that does not let charge move through it easily, because its electrons are bound to their atoms. Charge put on an insulator stays where it was put.
+[phy17-s2.0.2] Conductors include metals (copper, aluminium, iron, steel, silver, gold, brass) and graphite, a form of carbon. Insulators include plastics (polythene, PVC, perspex), rubber, glass, dry wood, dry paper, dry air, cloth such as silk and wool, ceramic and porcelain.
+[phy17-s2.0.3] The classification is a matter of degree: materials are very good conductors, very good insulators or in between. Silicon and germanium are semiconductors, which lie between the two.
+[phy17-s2.0.4] Conditions matter. Wet paper or wood and damp air conduct better than the dry versions, because water with impurities conducts. This is why charge leaks away on humid days.
+[phy17-s2.0.5] The human body conducts well enough to earth charge, so a person touching a conductor earths it.
+[phy17-s2.1.b] A simple circuit can sort materials into conductors and insulators. If a material lets current through, a lamp lights; if not, it stays off.
+[phy17-s2.1.0] Question: which materials in a set are conductors and which are insulators? The independent variable is the material; the observation is whether the lamp lights, or the reading of an ammeter.
+[phy17-s2.1.1] Apparatus: a cell or battery of low voltage (for example 3 V to 6 V), a filament lamp or LED with a series resistor, or an ammeter, and connecting leads with crocodile clips.
+[phy17-s2.1.2] Test materials of similar size: a copper wire, an iron nail, an aluminium strip, a graphite (pencil) lead, a plastic ruler, a rubber, a glass rod, a dry wood splint, a paper strip and a piece of cloth.
+[phy17-s2.1.3] Method: connect the cell, lamp and two leads in series, leaving a gap between two crocodile clips. Clip the test material across the gap and record whether the lamp lights or whether the ammeter reads a current.
+[phy17-s2.1.4] Repeat for each material and record the results in a table (material, lamp on or off, class).
+[phy17-s2.1.5] Keep constant the voltage, the same lamp, the length and size of each sample, and the clips' contact with the sample (clean the surfaces).
+[phy17-s2.1.6] Safety: use only a low-voltage battery, never the mains. Don't short-circuit the cell by connecting the two clips together directly, and keep a lamp or LED in the circuit so wires don't get hot. Dispose of sharp material safely.
+[phy17-s2.1.7] Diagram: draw a cell, a lamp (or ammeter) and two crocodile clips in series, with a gap between the clips and a box for the material under test. Label 'cell', 'lamp', 'clips', 'test material'.
+[phy17-s2.2.b] The results sort the materials, a static-charge test gives a second way to check, and the sources of error show how reliable the result is.
+[phy17-s2.2.0] Results and conclusion: materials that light the lamp or give a reading are conductors; materials that don't are insulators. A dim lamp or very small current means a poor conductor (a partial conductor); a bright lamp means a good conductor.
+[phy17-s2.2.1] Sample data for a results table: copper wire (lamp bright, conductor), iron nail (bright, conductor), pencil lead (dim, poor conductor), plastic ruler (off, insulator), rubber (off, insulator), glass rod (off, insulator).
+[phy17-s2.2.2] Static-charge check as an alternative: rub a sample while holding it in the hand. An insulator such as a plastic ruler picks up small pieces of paper afterwards.
+[phy17-s2.2.3] A metal rod held in the hand does not pick up paper, because the charge leaks away through the hand and body to earth. A metal rod with an insulating handle can be charged.
+[phy17-s2.2.4] Sources of error: poor contact between clip and sample (dirt, oxide), samples that are damp or dirty, and a lamp too dim to show a small current, where a meter is more reliable.
+[phy17-s2.2.5] 'No light' does not mean a perfect insulator, because the current may just be too small to see.
+[phy17-s2.3.b] In a conductor the free electrons can move, so charge does not stay where it is put. This explains how conductors are charged, discharged and used.
+[phy17-s2.3.0] Free electrons can move in a conductor, so charge put on any part of it spreads over its whole surface almost at once.
+[phy17-s2.3.1] A conductor can be charged by induction: its free electrons separate when a charged object is brought near, and the conductor stays neutral overall.
+[phy17-s2.3.2] A conductor held in the hand, or touching the ground, loses its charge through the body to the Earth. To keep charge on a conductor, mount it on an insulating stand.
+[phy17-s2.3.3] A conductor can be discharged by earthing. A neutral conductor touched by a charged one shares the charge.
+[phy17-s2.3.4] Conductors are used where charge must be carried away or moved: earthing wires, the metal rod of a lightning conductor and anti-static straps.
+[phy17-s2.4.b] In an insulator the electrons are bound, so charge cannot travel through the material. Insulators are the materials most easily charged by friction, and they are used to keep charge and current where they belong.
+[phy17-s2.4.0] In an insulator the bound electrons do not move through the material, so charge put on one spot stays on that spot. It stays where it was rubbed, and an insulator can hold different charges on different parts at the same time.
+[phy17-s2.4.1] An insulator can be charged by friction and keeps its charge until it leaks away through damp air, or touches a conductor or the earth.
+[phy17-s2.4.2] An insulator held in the hand can still be charged, because the charge cannot move away through it.
+[phy17-s2.4.3] A neutral insulator near a charged object is polarised: its atoms are slightly distorted, with no free charge movement. So it is still attracted to a charged object.
+[phy17-s2.4.4] Insulators are used to stop charge or current going where it is not wanted: plastic coatings on wires, insulating stands in experiments, rubber handles and the rubber sole of a shoe.
+[phy17-s2.5.b] Like charges repel, and in a conductor they are free to move. So extra charge pushes itself as far apart as it can, which sets where it ends up.
+[phy17-s2.5.0] Excess charge on a charged conductor sits on its outer surface. There is no excess charge inside the material of a solid conductor. For a hollow conductor there is none on the inside surface either, when nothing charged is inside.
+[phy17-s2.5.1] The reason is that like charges repel each other and are free to move in a conductor. They move as far apart as they can, to the outer surface, and stop moving when the repulsion on each charge is balanced.
+[phy17-s2.5.2] On an isolated sphere the charge is spread evenly over the surface, with the same amount on each part.
+[phy17-s2.5.3] On a conductor that is not spherical the charge is not even. It is most concentrated where the surface is most sharply curved, at a point or edge, and least where the surface is flat or gently curved.
+[phy17-s2.5.4] On a pear-shaped body the charge is greatest at the narrow, pointed end.
+[phy17-s2.5.5] Diagram: draw (i) a circle with '+' signs evenly spaced around the outside and nothing inside; (ii) a pear-shaped outline with '+' signs close together at the narrow end and widely spaced along the broad end. Label 'charge on outer surface only' and 'more charge at the point'.
+[phy17-s2.6.b] A simple experiment with a hollow metal container shows where the charge is, and a car shows why it matters.
+[phy17-s2.6.0] Experiment to show the charge is on the outside: charge an insulated hollow metal container, for example a metal can on an insulating stand.
+[phy17-s2.6.1] Touch a small metal ball on an insulating handle to the inside wall, then test the ball with a charge detector, for example a charge sensor connected to a data logger. No charge is found.
+[phy17-s2.6.2] Touch the ball to the outside wall and test it again: charge is found. The conclusion is that the charge is on the outside surface only.
+[phy17-s2.6.3] A person inside a metal car is protected from a lightning strike because the car's metal body carries the charge around the outside.
+[phy17-s2.7.b] Charge on an insulator cannot move, so it does not spread out or head for the surface and points as it does on a conductor. It stays where it was deposited.
+[phy17-s2.7.0] Excess charge on an insulator cannot move, so it stays where it was deposited, on the surface in the area rubbed or touched. It does not spread evenly. A rod rubbed at one end is charged only at that end.
+[phy17-s2.7.1] Charge on an insulator can be unevenly distributed and in patches, for example a plastic comb or ruler charged on one side.
+[phy17-s2.7.2] In contrast, charge on a conductor moves freely and goes to the outside surface and the sharpest points, while charge on an insulator stays put.
+[phy17-s2.8.b] Charge piles up at a sharp point, and that makes a pointed conductor lose its charge into the air. This is point discharge, and it is the idea behind the lightning conductor.
+[phy17-s2.8.0] Charge concentrates at a sharp point. Near the point the electric field is very strong and the air molecules there are ionised: the strong field pulls electrons off the air molecules, giving positive and negative ions.
+[phy17-s2.8.1] Ions of the opposite sign to the point's charge are attracted to the point and neutralise its charge. Ions of the same sign are repelled from the point and move away. The net effect is that the conductor loses its charge gradually into the air.
+[phy17-s2.8.2] Demonstration (a teacher demonstration, because it needs a high-voltage supply): place a lit candle in front of a sharp point on a charged conductor. The flame is blown away from the point, whichever sign the point has.
+[phy17-s2.8.3] The repelled ions form a stream, the electric wind, that pushes the air and blows the flame away.
+[phy17-s2.8.4] In point discharge it is ions in the air that move, and in a metal it is free electrons that move.
+[phy17-s2.9.b] Lightning is static electricity on a huge scale. A lightning conductor uses point discharge and an earth connection to protect a building.
+[phy17-s2.9.0] In a thunderstorm the parts of a cloud become charged, typically with the base negative, and a very large charge builds up. The cloud induces the opposite charge on the ground and on tall objects beneath it.
+[phy17-s2.9.1] When the air breaks down, a huge charge is discharged in a very short time as lightning, releasing a large amount of energy.
+[phy17-s2.9.2] A lightning conductor is a pointed metal rod fixed to the top of a building and connected by a thick metal strip or cable to the ground (earthed). Its function is to protect the building and the people inside.
+[phy17-s2.9.3] Charge induced on the building escapes gradually from the point as point discharge, which lowers the chance of a strike. If lightning does strike, the thick conductor carries the charge safely to earth instead of through the building.
+[phy17-s2.9.4] The power in a lightning flash is P = E ÷ t, the energy released divided by the time it takes.
+[phy17-s2.9.5] Diagram: draw a building with a pointed rod on the roof, joined by a thick conductor to a plate buried in the ground, and a charged cloud above with the negative base marked.
+[phy17-s2.9.6] On the diagram show + charge on the rod and its point, with arrows for discharge, and label 'pointed metal rod', 'thick conductor', 'earth' and 'charged cloud'.
+[phy17-s2.10.b] Charge produced by friction can be a nuisance or a danger. Knowing where it comes from shows how to prevent it.
+[phy17-s2.10.0] Refuelling: fuel flowing through the hose and nozzle gains charge by friction. The vehicle or container can build up charge, and a spark may ignite fuel vapour, which is a fire hazard.
+[phy17-s2.10.1] This risk is reduced by earthing the equipment, bonding the nozzle to the tank so the charge cannot build up, and letting the fuel flow slowly.
+[phy17-s2.10.2] Dust on screens: a screen can become charged, for example when wiped, and it attracts dust and small light particles from the air, as a charged object attracts neutral objects. An anti-static cloth or spray removes the charge.
+[phy17-s2.10.3] Electrostatic discharge (ESD) damage: a person can build up charge by walking on a carpet or wearing synthetic clothing. When they touch a component, a spark may pass and destroy sensitive parts, such as the thin layers inside microchips.
+[phy17-s2.10.4] Anti-static wrist straps and mats earth the person, and anti-static packaging stops charge building up.
+[phy17-s2.10.5] Everyday shocks and clinging: the small shock from a door handle or car door, hair standing up after combing and clothes clinging after tumble drying are all charge produced by friction and then moving or neutralising.
+[phy17-s2.11.b] Static charge can also do useful work. Each use below relies on the same ideas: like charges repel, and charged objects attract neutral ones.
+[phy17-s2.11.0] Electrostatic spraying, for example paint on a car body: the droplets of paint are all given the same charge, so they repel one another and spread into a fine mist.
+[phy17-s2.11.1] The object is earthed (or oppositely charged) and attracts the droplets, so the coating is even, goes round the object and less paint is wasted.
+[phy17-s2.11.2] Photocopier (simplified): a drum coated with a light-sensitive material is charged. Light reflected from the white parts of the page discharges those parts. The toner, a charged powder, sticks only to the parts still charged, is transferred to the paper and is fixed by heat.
+[phy17-s2.11.3] Electrostatic precipitator: dust particles in waste gases are given a charge and attracted to earthed plates, where they are collected before the gases leave a chimney.
+[phy17-s2.12.b] Problems on static charge use the same few relationships: counting electrons, sharing charge, and the power and current in a discharge. Convert prefixes before you substitute.
+[phy17-s2.12.0] Convert prefixes first: µC = 10⁻⁶ C, nC = 10⁻⁹ C, ms = 10⁻³ s, GJ = 10⁹ J.
+[phy17-s2.12.1] Counting charges: Q = ne and n = Q/e, with e = 1.6 × 10⁻¹⁹ C. Sample data: a charge of −3.2 × 10⁻⁹ C gives n = 3.2 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 2.0 × 10¹⁰ electrons gained.
+[phy17-s2.12.2] Sharing charge: two identical conducting spheres each end with half of the total charge, with signs.
+[phy17-s2.12.3] Sample data: sphere A (+5.0 nC) and sphere B (−1.0 nC) touch and are separated. The total is +4.0 nC, so each sphere has +2.0 nC. If B had been neutral, each would have +2.5 nC.
+[phy17-s2.12.4] Power of a discharge: P = E ÷ t, the energy released divided by the time.
+[phy17-s2.12.5] Sample data: a flash releases 2.4 GJ in 0.6 ms. E = 2.4 × 10⁹ J and t = 0.6 × 10⁻³ = 6 × 10⁻⁴ s, so P = 2.4 × 10⁹ ÷ 6 × 10⁻⁴ = 4 × 10¹² W.
+[phy17-s2.12.6] Average current in a discharge: I = Q ÷ t. Sample data: a flash transfers 6.0 C in 0.20 ms. I = 6.0 ÷ 2.0 × 10⁻⁴ = 3.0 × 10⁴ A.
+[phy17-s2.12.7] Reasoning questions ask which way electrons move (to or from the Earth, or from the cloud), which part of a conductor holds most charge, why an earthed metal object cannot hold charge, why charge leaks away in humid air, and which of two materials will be a conductor.
+
+CANDIDATES phy17-s1: 1. Charge and charging
+[phy17-s1.0.b] Everything around you is made of atoms, and atoms contain charged particles. Yet most objects show no sign of charge, because the positive and negative charges inside them cancel exactly.
+[phy17-s1.0.0] Matter is made of atoms. An atom has a very small, dense nucleus at its centre, made of protons and neutrons, with electrons moving in the space around it.
+[phy17-s1.0.1] An atom is about 10⁻¹⁰ m across and its nucleus about 10⁻¹⁵ m, which shows how small the nucleus is.
+[phy17-s1.0.2] Protons carry positive charge, electrons carry negative charge and neutrons carry no charge. The proton and electron charges are equal in size and opposite in sign.
+[phy17-s1.0.3] An atom has equal numbers of protons and electrons, so its positive and negative charges cancel and it is electrically neutral. A neutral object is not 'without charge': it holds equal amounts of positive and negative charge.
+[phy17-s1.0.4] An ion is an atom (or group of atoms) with unequal numbers of protons and electrons. Losing electrons gives a positive ion; gaining electrons gives a negative ion.
+[phy17-s1.1.b] Charge is measured in coulombs, and the charge on an object is a whole number of electron charges.
+[phy17-s1.1.0] The unit of charge is the coulomb (C). The charge on one electron is −e and on one proton is +e, where e = 1.6 × 10⁻¹⁹ C.
+[phy17-s1.1.1] One coulomb is the charge of about 6.25 × 10¹⁸ electrons (about 6 × 10¹⁸), because 1 ÷ (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸.
+[phy17-s1.1.2] Charge comes in whole multiples of e, so the charge on an object is Q = ne, where n is the number of electrons gained or lost. The number of electrons is n = Q/e.
+[phy17-s1.1.3] Sample data: a rod that has gained 3.0 × 10¹⁰ electrons has Q = −(3.0 × 10¹⁰)(1.6 × 10⁻¹⁹) = −4.8 × 10⁻⁹ C. A charge of +8.0 × 10⁻⁹ C means n = 8.0 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 5.0 × 10¹⁰ electrons lost.
+[phy17-s1.2.b] Not every electron is held equally tightly. Whether electrons can wander through a material decides whether it can carry charge, and it explains why only electrons ever move when an object is charged.
+[phy17-s1.2.0] Electrons are held to the nucleus by the attraction between opposite charges. In an insulator all the electrons are bound: each stays with its own atom or molecule and cannot move through the material.
+[phy17-s1.2.1] In a metal the outer electrons of each atom are not tied to one atom. These free electrons move throughout the metal, while the positive ions (the atoms minus those electrons) stay fixed in a lattice, a regular array.
+[phy17-s1.2.2] In a solid only electrons move from place to place, because protons are fixed in the nuclei. So an object becomes positively charged by losing electrons and negatively charged by gaining them.
+[phy17-s1.2.3] Positive charge is never 'added' by moving protons. The mass change when electrons are gained or lost is far too small to notice.
+[phy17-s1.2.4] Diagram: draw a metal as a regular array of fixed circled '+' ions with small '−' electrons moving between them. Beside it draw an insulator, atoms each with its own electrons close by. Label 'fixed positive ions', 'free electrons', 'bound electrons'.
+[phy17-s1.3.b] Charging an object does not make new charge. It moves charge that was already there, and the total never changes. This principle lets you predict the result of any charging process.
+[phy17-s1.3.0] Charge is never created or destroyed; it is only transferred from one object to another. The total charge before an interaction equals the total charge after it. This is the principle of conservation of charge.
+[phy17-s1.3.1] When two objects are charged by rubbing, one gains the electrons that the other loses, so they get equal and opposite charges and the total stays zero. Friction does not create charge.
+[phy17-s1.3.2] When two identical conducting spheres touch, their total charge is shared equally. Each ends with half of the total, and the sum is kept including signs.
+[phy17-s1.3.3] Sample data: two identical conducting spheres on insulating stands carry +6.0 µC and −2.0 µC. They are touched together and separated. The total is +6.0 + (−2.0) = +4.0 µC, so each sphere gets +4.0 ÷ 2 = +2.0 µC.
+[phy17-s1.3.4] A sphere with +6.0 µC touched to an identical neutral sphere leaves +3.0 µC on each, because the total of +6.0 µC is shared equally.
+[phy17-s1.4.b] Rubbing two materials together is the oldest way to charge them. It works because rubbing brings the surfaces into close contact, and electrons can then move from one surface to the other.
+[phy17-s1.4.0] Two different insulating materials rubbed together can exchange electrons. The material that gains electrons becomes negatively charged; the material that loses them becomes positively charged. The two charges are equal in size and opposite in sign.
+[phy17-s1.4.1] Which material gains electrons depends on the pair of materials, so the sign of the charge on a rod is only known for a given pair. A polythene rod rubbed with a cloth (or wool or fur) becomes negative.
+[phy17-s1.4.2] A glass rod rubbed with silk becomes positive and the silk negative. A cellulose acetate rod rubbed with a cloth becomes positive. These pairs are the ones to remember: the sign depends on the pair.
+[phy17-s1.4.3] Rubbing brings the surfaces into close contact over a large area and then separates them. The charge stays where it formed because the materials are insulators, and bound electrons cannot spread it away.
+[phy17-s1.4.4] A metal rod held in the hand cannot be charged by rubbing, because the charge flows away through the hand and body to the Earth. It can be charged if it has an insulating handle.
+[phy17-s1.4.5] Charge builds up best in dry air. In humid air a thin film of water on surfaces conducts the charge away.
+[phy17-s1.5.b] Touching is the simplest way to give charge to a conductor. The charge is shared between the two objects, so the result is easy to predict.
+[phy17-s1.5.0] In charging by contact (conduction), touching a neutral conductor with a charged object shares charge between them. Both end with the same sign of charge.
+[phy17-s1.5.1] This is not the same as induction. Contact leaves the conductor with the same sign as the charged object, whereas induction leaves it with the opposite sign.
+[phy17-s1.6.b] Charged objects can be made neutral by connecting them to the ground. The Earth acts as an enormous store of electrons that can give or take any number the object needs.
+[phy17-s1.6.0] Grounding (earthing) is connecting an object to the ground by a conductor. The Earth is so large that it can supply electrons to an object or take electrons from it without any noticeable change in the Earth.
+[phy17-s1.6.1] A positively charged object that is earthed gains electrons from the Earth and becomes neutral. A negatively charged object that is earthed loses electrons to the Earth and becomes neutral.
+[phy17-s1.6.2] Earthing a charged object therefore discharges it. Charge is still conserved overall, because the Earth gains or loses the same amount.
+[phy17-s1.6.3] Touching a conductor with a hand earths it, because the body is a conductor and leads to the ground.
+[phy17-s1.7.b] Induction charges an object without touching it. Using an insulated metal sphere, a charged rod and an earth connection, the sphere ends up with the opposite sign to the rod.
+[phy17-s1.7.0] Induction charges an object without touching it. The sphere ends with a charge of the opposite sign to the charged object brought near.
+[phy17-s1.7.1] 1. The metal sphere is neutral and sits on an insulating stand. 2. Bring the negatively charged rod close to the sphere without touching it.
+[phy17-s1.7.2] 3. The rod repels free electrons in the sphere to the far side, so the near side becomes positive and the far side negative. The induced charges are equal and opposite, and the sphere is still neutral overall.
+[phy17-s1.7.3] 4. Earth the sphere by touching it with a finger or connecting it to the ground. Electrons flow from the far side to the Earth, leaving the sphere with a net positive charge.
+[phy17-s1.7.4] 5. Remove the earth connection first, while the rod is still near. 6. Then remove the rod. The positive charge spreads evenly over the sphere.
+[phy17-s1.8.b] The order of the steps matters, and the same method works with a positively charged rod.
+[phy17-s1.8.0] The order matters. If the rod is taken away while the sphere is still earthed, the electrons flow back and the sphere ends neutral. So take away the earth first, then the rod.
+[phy17-s1.8.1] With a positively charged rod the electrons are attracted to the near side of the sphere. On earthing, electrons flow from the Earth onto the sphere, and it ends negatively charged. The rod loses no charge, so it can be used again.
+[phy17-s1.8.2] Diagram of four sketches in a row: (a) negative rod near an insulated sphere, + on the near side and − on the far side; (b) sphere earthed, arrow showing electrons to Earth; (c) earth removed, rod still there; (d) rod removed, + evenly spread.
+[phy17-s1.8.3] Label the diagram 'insulating stand', 'negatively charged rod', 'to earth' and 'induced charges'.
+[phy17-s1.9.b] This investigation finds out, by observation, which pairs of objects attract and which repel. The question is what forces act between two charged objects, and between a charged and a neutral object.
+[phy17-s1.9.0] Aim: to show that objects with the same sign of charge repel, objects with opposite signs attract, and a charged object attracts a neutral object.
+[phy17-s1.9.1] Apparatus: two rods (for example polythene, and cellulose acetate or glass), cloth and fur or wool, and a thread or a pivot (a watch glass) to hang or balance one rod.
+[phy17-s1.9.2] Also needed: small pieces of paper or aluminium foil, a light foil-covered ball on a thread, an insulating stand, a thin stream of tap water and an inflated balloon.
+[phy17-s1.9.3] Method A (rod and rod): rub one rod with its cloth and suspend it so it can turn freely. Rub a second rod and bring it near the first. Record attraction or repulsion. Try the same material against the same material, then different materials.
+[phy17-s1.9.4] Method B (charged and neutral): bring a charged rod near small pieces of paper, a thin stream of water or a hanging neutral foil-covered ball, and record what happens. Method C: rub a balloon on hair or wool and hold it against a wall or door; it sticks.
+[phy17-s1.9.5] Record each result in a table: what was charged, with what, and whether the force was attraction or repulsion. The independent variable is the combination of charges (like, unlike, charged with neutral); the observation is the direction of the force.
+[phy17-s1.9.6] Control the variables: keep the distance and the amount of rubbing the same (the same number of strokes) and keep everything dry.
+[phy17-s1.9.7] Safety: the charges are small and harmless, but keep the apparatus dry and away from sensitive electronic equipment, and don't use it near flammable liquids or vapours, because a spark could ignite them. Don't rub hard enough to break equipment. The balloon is latex, so take care with anyone allergic.
+[phy17-s1.10.b] The results show which pairs attract and which repel, and the sources of error explain how to improve them.
+[phy17-s1.10.0] Results: charged rods of the same kind repel. A rod of one kind and a rod of a different kind (with opposite charge) attract.
+[phy17-s1.10.1] Any charged rod picks up small neutral pieces of paper and attracts a neutral foil ball, which may then repel it after touching. A stream of water is attracted to a charged rod of either sign.
+[phy17-s1.10.2] Conclusion: like charges repel, unlike charges attract, and charged objects attract neutral objects. The force is bigger when the charges are bigger and closer together, and weaker when far apart.
+[phy17-s1.10.3] Sources of error: stray charge on the apparatus or the student, humidity making charge leak away, air currents moving the suspended rod, and a force that is hard to compare by eye. Reduce them by drying and wiping the apparatus, working away from draughts and repeating.
+[phy17-s1.10.4] Diagram: draw a charged rod hung from a thread and a second charged rod held near one end, with arrows showing attraction or repulsion. Label 'thread', 'suspended rod', 'second rod', 'force'.
+[phy17-s1.11.b] A neutral object has no net charge, yet it is pulled towards any charged object. This happens because the charged object makes the neutral one's charges shift slightly.
+[phy17-s1.11.0] Neutral conductor: the charged object induces a separation of charge, as in induction. The side of the neutral object nearest the charged object gets the opposite charge, and the far side gets the same charge.
+[phy17-s1.11.1] Neutral insulator: the electrons stay bound, but each atom or molecule is slightly distorted, with its charges pulled a little to one side. This leaves a thin layer of opposite charge on the surface nearest the charged object. This is polarisation.
+[phy17-s1.11.2] In both cases the nearer, opposite charge is pulled harder than the farther, same-sign charge is pushed, because the force gets weaker as the distance grows. So there is a net attraction, whichever sign the charged object has.
+[phy17-s1.11.3] A balloon sticks to a wall because the charged balloon polarises the surface of the wall, or induces opposite charge, and is attracted. It stays up until the charge leaks away.
+[phy17-s1.11.4] After touching, a neutral conductor such as a foil ball takes some of the charge and is then repelled by the charged object, since both now have the same sign.

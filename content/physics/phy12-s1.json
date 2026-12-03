@@ -1,0 +1,262 @@
+{
+  "loId": "phy12-s1",
+  "chapterId": "phy12",
+  "subsection": "1. Travelling waves and their characteristics",
+  "syllabusRef": "2.2.1, 2.2 LA",
+  "notes": [
+    {
+      "h": "What a travelling wave is",
+      "b": "Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A wave is a way of thinking about a disturbance that moves from place to place while the material it moves through stays where it is.",
+      "points": [
+        "A wave is a model for a disturbance (a vibration or oscillation) that travels from one place to another. Each particle of the medium (the material the wave moves through) only vibrates about its rest position, while the disturbance moves on.",
+        "A travelling wave transfers energy from the source to other places without transferring matter. This is the key idea of the whole chapter.",
+        "Evidence: a floating cork or duck on water bobs up and down and stays in about the same place as the ripples pass. In a Mexican wave in a stadium, people move up and down but nobody travels round the stadium.",
+        "A wave is started by a vibrating source, such as a hand shaking a rope, a vibrating tuning fork or a vibrating charge (an electric charge that is shaken back and forth).",
+        "Waves model many things: sound, light, water ripples, waves on a rope or spring, seismic waves (waves from earthquakes) and radio waves. The model lets us make predictions about speed, wavelength and behaviour, in words, diagrams and equations."
+      ],
+      "tip": "Do not say a wave carries matter. Energy moves along the wave, but the matter only vibrates in place, like the cork that bobs and does not travel with the ripples."
+    },
+    {
+      "h": "Mechanical and electromagnetic waves",
+      "b": "Waves fall into two families depending on whether they need something to travel through. Knowing which family a wave belongs to tells you whether it can cross empty space.",
+      "points": [
+        "A mechanical wave needs a material medium (a solid, liquid or gas) to travel through, because the disturbance is passed on from particle to particle. Examples are sound, waves on a rope or spring, water ripples and seismic waves.",
+        "An electromagnetic wave needs no medium and can travel through a vacuum (empty space). It is a disturbance of electric and magnetic fields. Examples are light, radio waves, microwaves and X-rays.",
+        "All electromagnetic waves travel at the same speed in a vacuum. This speed is called c.",
+        "Evidence for the difference: sound cannot cross a vacuum, but light from the Sun and stars reaches us across the vacuum of space.",
+        "Radiation is energy transferred by electromagnetic waves, which need no medium. Sunlight is the example: it reaches the Earth through space."
+      ],
+      "tip": "An electromagnetic wave does not need a medium and a mechanical wave always does. Sound cannot travel through a vacuum."
+    },
+    {
+      "h": "Transverse and longitudinal waves",
+      "b": "Waves also differ in the direction the vibration takes compared with the direction the wave travels. This one comparison sorts every wave into a transverse or a longitudinal type.",
+      "points": [
+        "In a transverse wave, the vibration of the particles or fields is at right angles (perpendicular) to the direction in which the wave travels. Examples are waves on a stretched rope, and light and all other electromagnetic waves.",
+        "In a longitudinal wave, the vibration of the particles is parallel to the direction in which the wave travels. Examples are sound and a pushed-and-pulled spring (a slinky).",
+        "A transverse wave is a series of crests (the high points) and troughs (the low points). A longitudinal wave is a series of compressions (particles close together, high pressure) and rarefactions (particles spread apart, low pressure).",
+        "A longitudinal wave always needs a medium. A transverse wave may be mechanical, like a wave on a rope, or electromagnetic, like light.",
+        "Only transverse waves can be polarised (have their vibrations restricted to one plane). This is why the difference matters when you study wave behaviour.",
+        "Optional example: earthquake waves include P waves, which are longitudinal, and S waves, which are transverse.",
+        "Diagram: draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vibration at 90° to direction of travel. In the other, a push-pull gives compressions and rarefactions, with both directions parallel."
+      ],
+      "tip": "To distinguish the two types, compare the direction of vibration with the direction of travel. A labelled diagram can show this clearly. Transverse does not mean light only, and longitudinal does not mean sound only: a rope wave is transverse and a pushed spring is longitudinal."
+    },
+    {
+      "h": "Describing a wave: the characteristics",
+      "b": "To compare waves, physicists use a small set of measurable quantities. Each has a precise definition and an SI unit, and the definitions are often asked for in exams.",
+      "points": [
+        "Rest position (equilibrium position) is where a particle sits when no wave passes. Displacement (s or y) is how far a particle is from its rest position at an instant, in a stated direction: positive above, negative below. Unit m.",
+        "A crest is the point of maximum positive displacement and a trough is the point of maximum negative displacement. These apply to transverse waves.",
+        "Amplitude (A) is the maximum displacement from the rest position. Unit m. It is measured from the rest line to a crest or to a trough, not from crest to trough.",
+        "Wavelength (λ) is the distance between two consecutive crests or two consecutive troughs, or between any two successive points in phase (moving the same way together). Unit m. For a longitudinal wave, it is the distance between two consecutive compressions.",
+        "Time period (T) is the time for one complete wave, one full vibration, to pass a point. Unit s.",
+        "Frequency (f) is the number of complete waves (vibrations) passing a point per second. Unit hertz (Hz), where 1 Hz is 1 wave per second, which is 1 s⁻¹.",
+        "Velocity or speed (v) of the wave is the distance the wave travels per second. Unit m s⁻¹. This is not the speed of a vibrating particle, because each particle only vibrates about its rest position.",
+        "Diagram: a smooth sine curve on a rest line, labelled with crest, trough, rest position, amplitude (rest line to crest), wavelength (crest to next crest) and the direction of travel."
+      ],
+      "tip": "Amplitude is rest line to crest, not crest to trough. Wavelength is crest to the next crest, not crest to the next trough. Exams ask you to define wavelength and amplitude, so give the distance and say between which points it is measured."
+    },
+    {
+      "h": "Two graphs of the same wave",
+      "b": "One wave can be drawn in two different ways, and the two graphs look alike but tell you different things. Knowing which axis is which is how you read the right quantity.",
+      "points": [
+        "A displacement–distance graph is a snapshot of the whole wave at one instant. The horizontal axis is distance along the wave (m), so the wavelength is read off it.",
+        "A displacement–time graph follows one particle over time. The horizontal axis is time (s), so the time period is read off it.",
+        "Both graphs have displacement (m) on the vertical axis and both show the same amplitude.",
+        "Reading a wavelength from a time axis is wrong, because a time axis measures seconds, not metres. Always check the label on the horizontal axis first.",
+        "Diagram: the two graphs side by side, with axes labelled Distance (m) or Time (s) and Displacement (m). Mark λ on the first graph and T on the second."
+      ],
+      "tip": "A displacement–distance graph shows wavelength and a displacement–time graph shows period. Check the horizontal axis label before reading a value."
+    },
+    {
+      "h": "Frequency, period and the wave equation",
+      "b": "Frequency, period, wavelength and speed are linked by short equations.",
+      "points": [
+        "Frequency and period are inverses: T = 1/f, and f = 1/T. T is in s and f in Hz, so a higher frequency means a shorter time period.",
+        "Sample data: f = 50 Hz gives T = 1/50 = 0.020 s, and T = 0.25 s gives f = 1/0.25 = 4.0 Hz.",
+        "The wave equation is v = fλ, with v in m s⁻¹, f in Hz and λ in m. It holds because in one period T the wave moves forward one wavelength, so v = λ/T = fλ.",
+        "For electromagnetic waves in a vacuum the same equation is written c = fλ, where c is the speed of light.",
+        "Rearrangements are λ = v/f and f = v/λ. Use SI units: convert MHz (× 10⁶), GHz (× 10⁹), km, cm and nm (× 10⁻⁹) to Hz and m before substituting."
+      ],
+      "tip": "Set out a calculation as: formula, known values with units, substitution, then the answer with its unit. Convert MHz, GHz, nm and cm before you substitute. Frequency is in Hz and period in s, so do not swap them."
+    },
+    {
+      "h": "Worked examples with the wave equation",
+      "b": "With the equations you can find any one of these quantities from the others, and the speed depends on the medium.",
+      "points": [
+        "Sample data, rope wave: f = 2.0 Hz and λ = 0.60 m give v = 2.0 × 0.60 = 1.2 m s⁻¹.",
+        "Sample data, sound: take the speed of sound in air as 340 m s⁻¹. A note of 512 Hz has λ = 340/512 = 0.66 m, and a note of 340 Hz has λ = 1.0 m.",
+        "Speed of light in a vacuum: c = 2.998 × 10⁸ m s⁻¹ in the Formulae and Tables booklet, though calculations often use 3.0 × 10⁸ m s⁻¹. Sample data: a 100 MHz radio wave has λ = 3.0 × 10⁸ / 1.0 × 10⁸ = 3.0 m.",
+        "When the source fixes the frequency and the medium changes, the speed and wavelength change together but the frequency does not. Sample data: a 10 Hz wave at 5.0 m s⁻¹ has λ = 0.50 m, and at 3.0 m s⁻¹ has λ = 0.30 m."
+      ]
+    },
+    {
+      "h": "Amplitude and the energy a wave carries",
+      "b": "A wave is mainly a way of moving energy, so it matters how much it carries. The amount depends on how large the vibration is.",
+      "points": [
+        "The larger the amplitude, the more energy the wave carries, because a bigger vibration at the source puts in more energy.",
+        "Everyday links: a sound wave of larger amplitude is heard as louder, a light wave of larger amplitude is brighter, and a bigger ocean wave carries more energy. Pitch is linked to frequency, not amplitude.",
+        "At a fixed frequency, the energy carried is proportional to the square of the amplitude, E ∝ A². Doubling the amplitude gives four times the energy and tripling it gives nine times. This result is not printed in the Formulae and Tables booklet.",
+        "Sample data: amplitude 2.0 cm to 4.0 cm gives energy × 4, and amplitude 1.0 cm to 3.0 cm gives energy × 9.",
+        "Changing the amplitude does not change the frequency or the wavelength of the wave.",
+        "As a wave spreads out or is absorbed by the medium, its amplitude falls, and so does the energy it carries per unit area. The frequency stays the same."
+      ],
+      "tip": "Energy depends on amplitude. At a fixed frequency, doubling the amplitude gives four times the energy, and frequency also affects energy. Greater amplitude means a louder sound, not a higher one: do not say a louder sound has a higher frequency, because that is pitch."
+    },
+    {
+      "h": "Using the wave model",
+      "b": "The wave model is useful because it turns a picture into numbers. You can read a graph, calculate, and predict what a wave will do.",
+      "points": [
+        "Given a wave graph, read off the amplitude, the wavelength or the period, then calculate the frequency and the speed. This lets you describe and compare waves.",
+        "To model means to make justified predictions, describe phenomena and solve problems using words, diagrams, numbers, graphs and equations. A wave graph with its equation does all of these.",
+        "Radio, television and mobile signals are electromagnetic waves, so the wave model supports technology.",
+        "Ultrasound scanning in medicine uses mechanical waves, so the wave model also supports health.",
+        "Ocean waves carry energy that can be used for power, which links the model to sustainability."
+      ],
+      "tip": "Expect to read values from a graph or table, use v = fλ, and say which quantity changes when amplitude or frequency changes."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Wave",
+      "definition": "A model for a disturbance that travels from one place to another, transferring energy without transferring matter."
+    },
+    {
+      "term": "Medium",
+      "definition": "The material (solid, liquid or gas) that a mechanical wave travels through."
+    },
+    {
+      "term": "Mechanical wave",
+      "definition": "A wave that needs a material medium to travel through, such as sound or a wave on a rope."
+    },
+    {
+      "term": "Electromagnetic wave",
+      "definition": "A disturbance of electric and magnetic fields that needs no medium and can travel through a vacuum, such as light."
+    },
+    {
+      "term": "Radiation",
+      "definition": "Energy transferred by electromagnetic waves, which need no medium."
+    },
+    {
+      "term": "Transverse wave",
+      "definition": "A wave in which the vibration is at right angles to the direction the wave travels."
+    },
+    {
+      "term": "Longitudinal wave",
+      "definition": "A wave in which the vibration is parallel to the direction the wave travels."
+    },
+    {
+      "term": "Compression",
+      "definition": "A region of a longitudinal wave where the particles are close together and the pressure is high."
+    },
+    {
+      "term": "Rarefaction",
+      "definition": "A region of a longitudinal wave where the particles are spread apart and the pressure is low."
+    },
+    {
+      "term": "Rest position",
+      "definition": "The position of a particle when no wave passes; also called the equilibrium position."
+    },
+    {
+      "term": "Displacement",
+      "definition": "How far a particle is from its rest position at an instant, in a stated direction, measured in metres."
+    },
+    {
+      "term": "Crest",
+      "definition": "The point of maximum positive displacement in a transverse wave."
+    },
+    {
+      "term": "Trough",
+      "definition": "The point of maximum negative displacement in a transverse wave."
+    },
+    {
+      "term": "Amplitude",
+      "definition": "The maximum displacement from the rest position, measured in metres."
+    },
+    {
+      "term": "Wavelength",
+      "definition": "The distance between two consecutive crests, two consecutive troughs, or any two successive points in phase, measured in metres."
+    },
+    {
+      "term": "Time period",
+      "definition": "The time for one complete wave to pass a point, measured in seconds."
+    },
+    {
+      "term": "Frequency",
+      "definition": "The number of complete waves passing a point per second, measured in hertz (Hz)."
+    },
+    {
+      "term": "Wave speed",
+      "definition": "The distance the wave travels per second, in m s⁻¹; it is not the speed of a vibrating particle."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Frequency and period: formula",
+      "definition": "T = 1/f and f = 1/T, where T is the time period in s and f is the frequency in Hz. A higher frequency means a shorter period."
+    },
+    {
+      "term": "Wave equation: formula and symbols",
+      "definition": "v = fλ, where v is wave speed in m s⁻¹, f is frequency in Hz and λ is wavelength in m. It holds because the wave moves one wavelength in one period."
+    },
+    {
+      "term": "Wave equation for light in a vacuum",
+      "definition": "c = fλ, where c is the speed of light, 2.998 × 10⁸ m s⁻¹ in the booklet and often taken as 3.0 × 10⁸ m s⁻¹."
+    },
+    {
+      "term": "Method for a wave calculation",
+      "definition": "Write the formula, list the known values with units, convert MHz, GHz, cm and nm to Hz and m, substitute, then give the answer with its unit."
+    },
+    {
+      "term": "Evidence that waves transfer energy but not matter",
+      "definition": "A floating cork bobs up and down and stays in about the same place as ripples pass, and people in a Mexican wave move up and down without travelling round the stadium."
+    },
+    {
+      "term": "Transverse versus longitudinal: how to tell",
+      "definition": "In a transverse wave the vibration is at 90° to the direction of travel; in a longitudinal wave it is parallel. Light and rope waves are transverse, sound and a pushed spring are longitudinal."
+    },
+    {
+      "term": "What changes with amplitude",
+      "definition": "A larger amplitude means more energy: at a fixed frequency E ∝ A², so doubling the amplitude gives four times the energy. Frequency and wavelength do not change."
+    },
+    {
+      "term": "Amplitude and wavelength: where to measure",
+      "definition": "Amplitude is from the rest line to a crest or trough; wavelength is from a crest to the next crest. Do not measure amplitude crest to trough."
+    },
+    {
+      "term": "Two graphs of the same wave",
+      "definition": "A displacement–distance graph gives wavelength on its horizontal axis in m; a displacement–time graph gives the time period on its horizontal axis in s. Both show the same amplitude."
+    },
+    {
+      "term": "Sample data: wavelength of a 512 Hz note",
+      "definition": "With the speed of sound in air as 340 m s⁻¹, λ = v/f = 340/512 = 0.66 m."
+    },
+    {
+      "term": "Mechanical versus electromagnetic waves",
+      "definition": "A mechanical wave always needs a medium, such as sound or a rope wave. An electromagnetic wave needs none and travels at c in a vacuum, such as light."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "A student shakes the end of a long rope and sends a wave along it. Explain what is meant by a transverse wave and say what is transferred along the rope.",
+      "model": "In a transverse wave the vibration of the particles is at right angles (perpendicular) to the direction in which the wave travels. Here each piece of rope moves up and down or sideways while the wave moves along the rope. What is transferred along the rope is energy, not matter. Each particle of the rope only vibrates about its rest position, so the rope itself does not travel along with the wave, but the energy given by the student's hand is carried to the far end."
+    },
+    {
+      "marks": 8,
+      "prompt": "A wave on a rope has crests 0.80 m apart, passes a fixed point 3.0 times each second and has a maximum height 5.0 cm above the rest position. State the wavelength, frequency, amplitude and period, and calculate the speed.",
+      "model": "The wavelength is the distance between consecutive crests, so λ = 0.80 m. The frequency is the number of waves passing a point per second, so f = 3.0 Hz. The amplitude is the maximum displacement from the rest position, so A = 5.0 cm (0.050 m). The period is T = 1/f = 1/3.0 = 0.33 s. The speed is v = fλ = 3.0 × 0.80 = 2.4 m s⁻¹."
+    },
+    {
+      "marks": 6,
+      "prompt": "Compare a longitudinal wave with a transverse wave, with a labelled diagram of each, and give one example of each.",
+      "model": "In a transverse wave the vibration is at right angles to the direction of travel, and the wave is a series of crests and troughs. Diagram: a sine curve with crest, trough, direction of vibration at 90° and direction of travel labelled. In a longitudinal wave the vibration is parallel to the direction of travel, and the wave is a series of compressions (particles close together) and rarefactions (particles spread apart). Diagram: a stretched spring with compressions and rarefactions marked and both directions parallel. Example of a transverse wave: light. Example of a longitudinal wave: sound. A longitudinal wave needs a medium; a transverse wave may be mechanical or electromagnetic."
+    },
+    {
+      "marks": 6,
+      "prompt": "A radio station broadcasts at 98 MHz. Calculate the wavelength of the waves, taking c = 3.0 × 10⁸ m s⁻¹. State whether the waves need a medium.",
+      "model": "Radio waves are electromagnetic, so c = fλ and λ = c/f. Convert the frequency: 98 MHz = 9.8 × 10⁷ Hz. Then λ = 3.0 × 10⁸ / 9.8 × 10⁷ = 3.1 m. The waves do not need a medium, because they are transverse electromagnetic waves and can travel through a vacuum."
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+TARGET phy21-s2: 2. Fuses, circuit breakers and mains safety
+[phy21-s2.0.b] The safety devices in this subsection all sit in the wiring that brings mains electricity to an appliance. To see what each one does, you first need the supply and its three wires.
+[phy21-s2.0.0] The mains supply to a home in Ireland is alternating current (a.c., current that keeps reversing direction) at a nominal 230 V. A question may give a different value, such as 220 V, so use the value in the question.
+[phy21-s2.0.1] The live wire (brown) carries the current from the supply to the appliance and is at the high voltage. The neutral wire (blue) carries the current back to the supply and is at a voltage close to that of Earth.
+[phy21-s2.0.2] The earth wire (green and yellow stripes) is a safety wire that carries no current in normal use.
+[phy21-s2.0.3] Household appliances are connected in parallel across the supply. Each appliance then has the full 230 V across it, and each can be switched on and off independently of the others.
+[phy21-s2.0.4] The distribution board (the consumer unit, or fuse box) divides the supply into separate circuits. The electricity meter measures the energy used in kilowatt-hours.
+[phy21-s2.0.5] Diagram: a three-pin plug as a labelled sketch. Label the live (brown), neutral (blue) and earth (green and yellow) wires, the fuse in the live line, and the cable grip.
+[phy21-s2.1.b] Mains electricity can harm a building through too much current and can harm a person through a fault that makes a metal casing live. Each danger needs its own kind of protection.
+[phy21-s2.1.0] Overload: too many appliances, or an appliance drawing too much power, on one circuit makes the total current larger than the cables can carry safely. The cables overheat because of the heating effect (P = I²R), which can melt the insulation and cause a fire.
+[phy21-s2.1.1] Short circuit: a fault gives the current a path of very low resistance between live and neutral, for example when damaged insulation lets the live wire touch the neutral wire. By I = V/R, a very small resistance gives a very large current, so the wires heat up very quickly.
+[phy21-s2.1.2] Earth fault: damaged insulation lets the live wire touch the metal casing of an appliance, so the casing becomes live (at the mains voltage).
+[phy21-s2.1.3] Someone who touches a live casing while standing on the ground gives the current a path through the body to Earth. This is an electric shock, and a current through the body can be dangerous.
+[phy21-s2.1.4] Damp skin has a lower resistance than dry skin, so more current flows through it at the same voltage.
+[phy21-s2.1.5] So two kinds of protection are needed: fuses and MCBs protect the wiring and appliance against too much current, and earthing and the RCD protect people against a current that leaks to Earth.
+[phy21-s2.2.b] A fuse is a deliberate weak point in a circuit. When the current gets too big, the fuse melts first and switches the appliance off before the wires can overheat.
+[phy21-s2.2.0] A fuse is a short, thin piece of wire (or a strip) of a metal with a low melting point, inside a small cartridge. It is connected in series with the appliance, so all the current to the appliance passes through it.
+[phy21-s2.2.1] The fuse wire is thinner than the other wires, so its resistance is greater and it heats up more (P = I²R). Up to its rating, the heat it produces is lost to its surroundings as fast as it is made.
+[phy21-s2.2.2] If the current is greater than its rating, the wire gets hot enough to melt (the fuse "blows"). This breaks the circuit and stops the current, so the appliance is switched off and the wires are saved from overheating and fire.
+[phy21-s2.2.3] The current rating of a fuse is the largest current it can carry without melting: a 3 A fuse blows when the current is greater than 3 A. A larger overcurrent makes it melt more quickly.
+[phy21-s2.2.4] A blown fuse must be replaced by a new fuse of the same rating, after the fault is found.
+[phy21-s2.2.5] A fuse is not a switch and does not detect leakage to Earth: it responds only to a large current in the live wire. Alone it does not reliably protect a person from electric shock.
+[phy21-s2.3.b] A fuse only helps if it cuts the appliance off from the dangerous wire. That is why its position in the circuit matters as well as its rating.
+[phy21-s2.3.0] A fuse is fitted in series, in the live wire. When it blows, the appliance is disconnected from the live supply.
+[phy21-s2.3.1] If the fuse were in the neutral wire, the appliance would still be connected to the live wire after the fuse blew, and its parts would remain at the high voltage. The fuse is never placed in the earth wire.
+[phy21-s2.3.2] Fuses are used in the three-pin plug of an appliance, where the fuse protects the appliance and its flex (its cable). Ordinary fuses can also be used in the distribution board, where MCBs are now the usual device.
+[phy21-s2.3.3] Diagram: a circuit with a fuse in series in the live line to a heater, a switch, and the neutral line returning. Mark the live, the neutral, the fuse symbol and the direction of the current.
+[phy21-s2.4.b] A fuse must carry the appliance's normal current without blowing, yet blow if the current becomes too high. The rating is a current in amperes, so the first step is to work out the appliance's normal current.
+[phy21-s2.4.0] 1. Find the normal current of the appliance, I = P/V, from its power rating and the mains voltage.
+[phy21-s2.4.1] 2. Choose the standard fuse with the smallest rating that is greater than this current. Plug fuses named in past papers are 3 A, 5 A and 13 A.
+[phy21-s2.4.2] 3. The fuse then does not blow in normal use, but it blows if the current becomes too high.
+[phy21-s2.4.3] If the fuse rating is too low, it blows in normal use. If it is too high, a fault could let a current well above what the appliance's flex can carry flow before the fuse blows, so the flex could overheat and the fuse would not protect it.
+[phy21-s2.4.4] Never replace a fuse by a wire, foil or a higher-rated fuse, because none of these would melt at the right current.
+[phy21-s2.4.5] The maximum power through a 13 A plug is P = VI = 13 × 230 = 2990 W, which is about 3.0 kW. An appliance of higher power, such as a cooker, is connected to its own circuit and not through a 13 A plug.
+[phy21-s2.5.b] Each calculation finds the normal current with I = P/V and then picks the smallest of 3 A, 5 A and 13 A that is above it. The powers are sample data and the supply is 230 V.
+[phy21-s2.5.0] A 40 W lamp: I = 40 / 230 = 0.17 A, so a 3 A fuse.
+[phy21-s2.5.1] A 920 W toaster: I = 920 / 230 = 4.0 A, so a 5 A fuse. A 3 A fuse would blow in normal use.
+[phy21-s2.5.2] An 1800 W heater: I = 1800 / 230 = 7.8 A, so a 13 A fuse. Both 3 A and 5 A are below 7.8 A.
+[phy21-s2.5.3] A 2500 W electric fire: I = 2500 / 230 = 10.9 A, so a 13 A fuse.
+[phy21-s2.5.4] For the 1800 W heater, a 3 A fuse blows as soon as it is switched on, and a 5 A fuse is also too low. The 13 A fuse is the smallest of the three above 7.8 A.
+[phy21-s2.6.b] The 13 A fuse sets a ceiling on the power an appliance can draw through an ordinary plug. This sample-data example shows an appliance that is just over it.
+[phy21-s2.6.0] Maximum power through a 13 A plug on 230 V: P = VI = 13 × 230 = 2990 W, which is about 3.0 kW.
+[phy21-s2.6.1] Sample data: a 3.2 kW appliance at 230 V would need I = 3200 / 230 = 13.9 A.
+[phy21-s2.6.2] 13.9 A is above 13 A, so it could not be run safely through a 13 A plug fuse.
+[phy21-s2.7.b] A circuit breaker does the fuse's job of cutting off a circuit when the current is too high, but it can be switched back on instead of being thrown away. The miniature circuit breaker (MCB) is the version used in the distribution board.
+[phy21-s2.7.0] A circuit breaker is an automatic switch that opens (trips) and breaks the circuit when the current is greater than a set value. It does not melt, so after the fault is cleared it is reset by flicking a switch back on, and nothing has to be replaced.
+[phy21-s2.7.1] A miniature circuit breaker (MCB) is a circuit breaker in the distribution board that protects one circuit of the house, for example the lighting circuit. Each MCB has a current rating chosen to suit the cables in its circuit.
+[phy21-s2.7.2] In an electromagnetic circuit breaker the current passes through the coil of an electromagnet. Above the rating, the magnetic force pulls a small iron piece (the armature), which releases the latch holding the switch closed, so the contacts spring open and break the circuit.
+[phy21-s2.7.3] An MCB also has a bimetallic strip (two metals bonded together that expand by different amounts). A moderate overcurrent for a longer time heats the strip, which bends and trips the switch, while the magnetic part acts quickly for a large current such as a short circuit.
+[phy21-s2.7.4] Advantages of an MCB over a fuse: it can be reset instead of replaced, and it acts more quickly and more accurately at its rating (it is more sensitive to current). The disadvantage is that it costs more than a fuse.
+[phy21-s2.7.5] Both the fuse and the MCB protect the wiring and appliance from too much current. They respond to the size of the current in the live wire and do not detect a small leakage current to Earth.
+[phy21-s2.7.6] In this subsection "circuit breaker" means a device that trips and resets. The SEC has called a fuse a type of circuit breaker, and has accepted MCB, RCD and trip switch as circuit breakers in the distribution board, so read the question to see which device is meant.
+[phy21-s2.8.b] Earthing protects a person from an appliance whose metal casing has become live. It does this in two steps: it keeps the casing safe, and it makes the fuse or MCB operate.
+[phy21-s2.8.0] Earthing means connecting the metal casing of an appliance to Earth through the earth wire, which is joined to the earth pin at the plug and to the Earth at the house. It has a very low resistance, and in normal use no current flows in it.
+[phy21-s2.8.1] If the live wire touches the metal casing, a large current flows through the casing and the low-resistance earth wire to Earth. It is greater than the rating of the fuse or MCB, so the fuse blows (or the MCB trips) and the supply is cut off.
+[phy21-s2.8.2] Meanwhile the casing stays at a voltage close to that of Earth, so a person touching it receives little or no current. Without the earth wire, the casing would stay live and the person would provide the path to Earth.
+[phy21-s2.8.3] The earth wire gives the fault current a path of lower resistance than the person's body, so most of the current goes through the earth wire and not through the person.
+[phy21-s2.8.4] Appliances with a metal casing, such as a washing machine, a cooker, a kettle with a metal body or a metal-cased heater, need an earth wire.
+[phy21-s2.8.5] A double-insulated appliance is marked with a square within a square. All its metal parts are covered by plastic that cannot become live, so it does not need an earth wire, and its plug often has only two wires (live and neutral).
+[phy21-s2.8.6] Earthing works together with the fuse or MCB and does not replace them. The earth pin and wire must never be removed.
+[phy21-s2.8.7] Diagram: an appliance with a metal casing and the live wire touching the casing in a fault. Draw the earth wire from the casing to Earth and the fuse in the live line. Label "fault current", "casing stays safe" and "fuse blows".
+[phy21-s2.9.b] A fuse or MCB cannot detect the small leak of current that passes through a person who touches a live part. The residual current device (RCD) is built to detect exactly that.
+[phy21-s2.9.0] An RCD is a safety device in the distribution board (or built into a socket or a plug) that protects people from electric shock and reduces the risk of fire. It is also called an RCB or ELCB.
+[phy21-s2.9.1] In a healthy circuit, the live current going to the appliance equals the neutral current returning. If some current leaks to Earth, for example through a person touching a live part, the live current is greater than the neutral current. The RCD continuously compares the two.
+[phy21-s2.9.2] Both wires pass through a coil arrangement on the same iron core. Equal and opposite currents have magnetic effects that cancel, so nothing is detected. If the live current exceeds the neutral current, the difference (the residual current) operates the switch and cuts off the supply.
+[phy21-s2.9.3] A domestic RCD is rated 30 mA (0.030 A): it trips if the difference between the live and neutral currents is greater than 30 mA.
+[phy21-s2.9.4] A leakage of a few tens of milliamps through a person is dangerous, but it is far smaller than the rating of any fuse or MCB, so neither would operate. An RCD detects a leakage of this size.
+[phy21-s2.9.5] A fuse or MCB responds to a large current in the live wire (an overload or short circuit). An RCD responds to a small difference between the live and neutral currents (a leak to Earth).
+[phy21-s2.9.6] An RCD does not protect against an overload or a short circuit between live and neutral, because the two currents remain equal. So it works with a fuse or MCB, not in place of one.
+[phy21-s2.10.b] An RCD that has silently stopped working gives no protection, so every RCD has a way to check it.
+[phy21-s2.10.0] Every RCD has a test button. Pressing it makes a small current flow that bypasses the coil on one side, so the two currents differ, and a working RCD trips. It is used to check that the RCD is working properly.
+[phy21-s2.10.1] An RCD is specially important where electricity is used near water or outdoors, such as a garden tool or a bathroom.
+[phy21-s2.11.b] Each device guards against a different fault, which is why a home uses several of them together.
+[phy21-s2.11.0] Fuse: melts, is found in the plug, protects the wiring and appliance from too much current, and is replaced after use.
+[phy21-s2.11.1] MCB: trips, is found in the distribution board, protects a circuit's wiring from too much current, and is reset.
+[phy21-s2.11.2] Earth wire: carries a fault current to Earth, keeps the casing safe and makes the fuse or MCB operate.
+[phy21-s2.11.3] RCD: compares the live and neutral currents, trips at about 30 mA, protects people from shock, and is reset.
+[phy21-s2.11.4] Everyday safety: do not overload sockets, replace damaged flexes and plugs, keep appliances away from water, and do not touch a switch with wet hands. Damaged flexes and wrongly wired plugs cause most accidents with appliances.
+[phy21-s2.12.b] A fault can give the current a path of very low resistance. This sample-data example uses I = V/R to show why the fuse blows almost at once.
+[phy21-s2.12.0] Sample data: a fault gives a path of 0.50 Ω between live and neutral on 230 V.
+[phy21-s2.12.1] I = V/R = 230 / 0.50 = 460 A, far above the 13 A rating, so the fuse blows almost at once. Without a fuse the cable would overheat quickly.
+[phy21-s2.12.2] Sample data: live touches the casing and the fault path through the earth wire to Earth has a resistance of 0.50 Ω.
+[phy21-s2.12.3] Fault current I = 230 / 0.50 = 460 A, much greater than 13 A, so the fuse blows and the supply is cut off.
+[phy21-s2.13.b] The RCD compares the two currents, so the calculation is a subtraction. The trip level is 30 mA, so convert the difference to milliamps.
+[phy21-s2.13.0] Sample data: the live current is 8.00 A and the neutral current is 7.95 A.
+[phy21-s2.13.1] The difference is 8.00 − 7.95 = 0.05 A = 50 mA. This is greater than 30 mA, so the RCD trips.
+[phy21-s2.13.2] Sample data: now the currents are 8.00 A and 7.99 A. The difference is 0.01 A = 10 mA.
+[phy21-s2.13.3] 10 mA is less than 30 mA, so the RCD does not trip.
+
+CANDIDATES phy21-s1: 1. Electrical energy, power and the heating effect
+[phy21-s1.0.b] A circuit takes energy from its supply and converts it into other forms in its components. Power measures how fast that conversion happens, and P = VI is the starting point for everything else in this subsection.
+[phy21-s1.0.0] Current is the rate of flow of charge, I = Q/t, in amperes (A = C s⁻¹), where the coulomb (C) is the unit of charge. Potential difference is the energy converted per coulomb moving between two points, V = W/q, in volts (V = J C⁻¹).
+[phy21-s1.0.1] Conventional current is drawn flowing from the positive terminal of the supply to the negative terminal, the way positive charge would move. Electrons in a metal move the opposite way. The power formulae use only the size of I, so direction does not matter.
+[phy21-s1.0.2] When charge q moves through a potential difference V, the energy converted is W = qV. Since q = It, this becomes W = VIt. The energy comes from the supply (a battery or generator) and is converted into other forms in the components.
+[phy21-s1.0.3] Power is the rate of conversion of energy, P = W/t, measured in watts (1 W = 1 J s⁻¹). Putting W = VIt into this gives P = VI, so the rate at which a component converts electrical energy is its potential difference times its current.
+[phy21-s1.0.4] Check the unit: volt × ampere = (J C⁻¹)(C s⁻¹) = J s⁻¹ = watt. Larger units are 1 kW = 1000 W and 1 MW = 10⁶ W.
+[phy21-s1.0.5] P = VI applies to every component, whether it is a resistor, a lamp, a motor, a heater or a diode. V must be the potential difference across that component and I the current through it.
+[phy21-s1.0.6] Energy is conserved, so the power supplied by the source equals the sum of the powers converted in all the components. In other words, the supply's V × total current equals the sum of the VI values of the components.
+[phy21-s1.0.7] Diagram: a circuit with a supply, a resistor (or heater), an ammeter in series with it and a voltmeter in parallel with it. Label V across the component and I through it, and write P = VI beside it.
+[phy21-s1.1.b] When a current passes through a conductor, the conductor gets hotter. This is called the heating effect, and it is sometimes the whole point of an appliance and sometimes an unwanted loss.
+[phy21-s1.1.0] Electrical energy is converted into thermal energy (heat) in the conductor whenever a current flows through it.
+[phy21-s1.1.1] The model: a potential difference makes the free electrons (electrons not tied to one atom) in a metal drift along it. They collide repeatedly with the vibrating positive ions of the lattice (the regular arrangement of ions) and give them energy. The ions vibrate more, which means a higher temperature.
+[phy21-s1.1.2] Electric heaters, kettles, toasters, immersion heaters, hair dryers and electric cookers are designed so that this conversion is the useful effect. Their heating element is made of an alloy such as nichrome, which has a high resistance and a high melting point.
+[phy21-s1.1.3] The same effect heats the cables, the wires inside appliances and the coils of motors. There the heat is waste, because the energy is released as heat and not as the useful effect. It is also the reason a fuse works.
+[phy21-s1.1.4] A filament lamp is a heating effect meant to glow: the current heats its filament until it gives out light. Most of the energy becomes heat and only a little becomes light. An LED has no filament to heat, so it gives more light for the same power.
+[phy21-s1.2.b] Joule's heating formulae come from the energy formula W = VIt and Ohm's law. Following the algebra once shows why three different-looking power formulae all describe the same thing for a resistor.
+[phy21-s1.2.0] 1. Start from the electrical energy converted, W = VIt, which comes from W = qV with q = It.
+[phy21-s1.2.1] 2. For a resistor of resistance R, Ohm's law gives V = IR. Replace V with IR.
+[phy21-s1.2.2] 3. So W = (IR) × I × t = I²Rt. This is the electrical energy converted into heat in a resistor of resistance R carrying a current I for a time t, in joules (J).
+[phy21-s1.2.3] 4. Power is energy per second, so P = W/t = I²Rt/t = I²R, in watts (W). The specification prints both W = I²Rt and P = I²R.
+[phy21-s1.2.4] 5. Since I = V/R, P = VI becomes P = V²/R. This form is not printed in the specification, but it follows from P = VI and V = IR, and it saves time when V and R are known.
+[phy21-s1.2.5] For a resistor the three forms P = VI, P = I²R and P = V²/R are equal, so you can choose whichever uses the quantities you are given.
+[phy21-s1.2.6] The State Examinations Commission (SEC) used the name Joule's law for the result that, for a constant resistance, the heat produced per second is proportional to the square of the current, P ∝ I². For a given current it is also proportional to the resistance.
+[phy21-s1.3.b] Each of the three power formulae is easiest when you already know a particular pair of quantities. Picking the right one saves a step, and knowing where each one is valid avoids a common mistake.
+[phy21-s1.3.0] Use P = VI when V and I are both known, and for any component. It is the only form that works for a component that is not just a resistor.
+[phy21-s1.3.1] Use P = I²R when the current and resistance are known. This is the natural choice for resistors in series, because the same current flows through each.
+[phy21-s1.3.2] Use P = V²/R when the potential difference across a resistor and its resistance are known. This is the natural choice for resistors in parallel, because the same potential difference is across each.
+[phy21-s1.3.3] P = I²R and P = V²/R apply to a resistor, where all the energy becomes heat. A motor is different: P = VI is its input power, and I²R (with R the resistance of its coil) is only the part wasted as heat in the coil.
+[phy21-s1.3.4] Doubling the voltage across a fixed resistance quadruples the power, because P = V²/R. So "double the voltage, double the power" is wrong for a fixed resistor.
+[phy21-s1.4.b] These two short calculations show P = VI when the current is known and P = V²/R when the resistance is known. Both use sample data.
+[phy21-s1.4.0] Sample data: an electric heater draws 6.5 A from a 230 V supply. Use P = VI.
+[phy21-s1.4.1] P = VI = 230 × 6.5 = 1495 W, which is about 1.5 kW.
+[phy21-s1.4.2] Sample data: a 24 Ω resistor is connected to a 12 V supply. Use P = V²/R because V and R are known.
+[phy21-s1.4.3] P = V²/R = 12² / 24 = 144 / 24 = 6.0 W.
+[phy21-s1.4.4] Check with the other forms: I = V/R = 12 / 24 = 0.50 A, so P = I²R = 0.50² × 24 = 6.0 W and P = VI = 12 × 0.50 = 6.0 W. All three agree, as they must for a resistor.
+[phy21-s1.5.b] A power rating on an appliance gives you the current it draws and, for a resistive appliance, its resistance. This sample-data example uses all three power formulae as a check.
+[phy21-s1.5.0] Sample data: a kettle is rated 1840 W at 230 V. The rating means it converts 1840 W when connected to 230 V.
+[phy21-s1.5.1] Current: I = P/V = 1840 / 230 = 8.0 A.
+[phy21-s1.5.2] Resistance: R = V/I = 230 / 8.0 = 28.75 Ω, which is about 29 Ω.
+[phy21-s1.5.3] Check with P = I²R: 8.0² × 28.75 = 1840 W.
+[phy21-s1.5.4] Check with P = V²/R: 230² / 28.75 = 1840 W. Both forms give the rating, so the answers are consistent.
+[phy21-s1.6.b] This sample-data calculation uses W = I²Rt and then shows how strongly the power depends on the current. Notice that the time must be in seconds.
+[phy21-s1.6.0] Sample data: a heating coil of resistance 20 Ω carries 3.0 A for 2.0 minutes. First convert the time: t = 2.0 × 60 = 120 s.
+[phy21-s1.6.1] Energy converted to heat: W = I²Rt = 3.0² × 20 × 120 = 2.16 × 10⁴ J.
+[phy21-s1.6.2] Power: P = I²R = 3.0² × 20 = 180 W.
+[phy21-s1.6.3] Double the current to 6.0 A: P = 6.0² × 20 = 720 W.
+[phy21-s1.6.4] 720 W is 4 × 180 W. Doubling the current makes the power four times as great, because P is proportional to I².
+[phy21-s1.7.b] Because P depends on I², a small rise in current gives a much larger rise in heating. Which of two resistors gets hotter then depends on whether the current or the voltage is the same through both.
+[phy21-s1.7.0] For a fixed resistance, doubling the current makes the power four times as great (P ∝ I²), and trebling it makes the power nine times as great.
+[phy21-s1.7.1] The graph of power (y-axis, W) against current (x-axis, A) for a fixed resistor is a parabola through the origin. The graph of power against I² (x-axis, A²) is a straight line through the origin, with gradient R.
+[phy21-s1.7.2] Resistors in series carry the same current, so P = I²R means the resistor with the larger resistance gets hotter (P ∝ R).
+[phy21-s1.7.3] Resistors in parallel have the same potential difference across each, so P = V²/R means the resistor with the smaller resistance converts more power (P ∝ 1/R).
+[phy21-s1.7.4] Diagram: two graphs. (a) Power (W) against current (A): a parabola from the origin. (b) Power (W) against I² (A²): a straight line through the origin, labelled "gradient = R".
+[phy21-s1.8.b] The same two resistors behave in opposite ways depending on how they are connected. This sample-data example works out both cases.
+[phy21-s1.8.0] Sample data: a 4.0 Ω and a 12 Ω resistor.
+[phy21-s1.8.1] In series with 2.0 A, the same current flows through both. P₄ = 2.0² × 4.0 = 16 W and P₁₂ = 2.0² × 12 = 48 W.
+[phy21-s1.8.2] The 12 Ω resistor converts three times as much power, because its resistance is three times as big. The total is 64 W.
+[phy21-s1.8.3] In parallel across 12 V, the same potential difference is across both. P₄ = 12² / 4.0 = 36 W and P₁₂ = 12² / 12 = 12 W.
+[phy21-s1.8.4] Now the 4.0 Ω resistor converts three times as much power, because P ∝ 1/R. The total is 48 W.
+[phy21-s1.9.b] Every component converts electrical energy into other forms, and P = VI gives the rate at which it does so. What differs from one component to the next is the form of the output.
+[phy21-s1.9.0] A resistor or heater converts electrical energy into heat. A filament lamp converts it into heat and light, mostly heat. An LED converts it into light and a little heat.
+[phy21-s1.9.1] A motor converts electrical energy into kinetic energy of its rotor and heat. A loudspeaker converts it into sound and heat. A battery being charged converts it into chemical energy and heat. An electric fan converts it into kinetic energy of the moving air and heat.
+[phy21-s1.9.2] The useful part of the energy is the part in the form wanted, and the rest is wasted, usually as heat. Efficiency (%) = P₀ × 100 / Pᵢ, where P₀ is the useful output power and Pᵢ = VI is the electrical input power.
+[phy21-s1.9.3] The power rating on an appliance (for example 1840 W, 230 V) states the power it converts when connected to that voltage. From P = VI, the current it draws is I = P/V, and for a resistive appliance its resistance is R = V²/P.
+[phy21-s1.9.4] A filament lamp or a diode is non-ohmic, so its resistance is not constant. Use P = VI with the V and I at that moment. A formula that uses R applies only for the value of R at that moment.
+[phy21-s1.10.b] A motor is the case where P = V²/R must not be used. This sample-data example separates the input power from the heat wasted in the coil.
+[phy21-s1.10.0] Sample data: a motor on 230 V draws 4.0 A, and its coil has a resistance of 15 Ω.
+[phy21-s1.10.1] Input power: P = VI = 230 × 4.0 = 920 W.
+[phy21-s1.10.2] Heat wasted in the coil: P = I²R = 4.0² × 15 = 240 W.
+[phy21-s1.10.3] At most 920 − 240 = 680 W is available as useful output, so the efficiency is at most 680 × 100 / 920 = 73.9%, which is about 74%. Other losses, such as friction, lower it further.
+[phy21-s1.10.4] Do not use P = V²/R = 230² / 15 here, because that would treat the whole motor as a resistor and most of its input is not converted to heat.
+[phy21-s1.11.b] A heating coil in water lets you use data to check that the heat produced per second is proportional to I². Past papers set this as an experiment, but the specification does not require it, so treat it as a model of the relationship.
+[phy21-s1.11.0] A heating coil of resistance R carries a current I for a time t in a mass m of water. If all the heat goes into the water, I²Rt = mcΔθ, where c is the specific heat capacity and Δθ the temperature rise. So Δθ = (Rt/mc) I².
+[phy21-s1.11.1] Prediction: a graph of Δθ against I² (not against I) is a straight line through the origin, with gradient Rt/(mc). A graph of Δθ against I would be a curve (a parabola). The straight line is how P ∝ I² is checked.
+[phy21-s1.11.2] To find R from the gradient, rearrange: R = gradient × mc / t.
+[phy21-s1.11.3] Keep constant the mass of water, the time for which the current flows, the initial temperature and the same coil (so that R is constant). Use a lid and lagging (insulation), and stir, to reduce heat loss.
+[phy21-s1.11.4] Heat lost to the surroundings and absorbed by the container and thermometer makes the measured Δθ smaller than predicted. The gradient is then smaller, so R calculated from it is less than the true R.
+[phy21-s1.11.5] The coil's resistance rises slightly as it heats, so the line may curve slightly upward at high current.
+[phy21-s1.11.6] Diagram: a power supply with a variable resistor, an ammeter in series with the heating coil, the coil in a lagged beaker of water with a lid, a thermometer, a stirrer and a stopwatch.
+[phy21-s1.11.7] Diagram: a graph of temperature rise Δθ (y-axis, K or °C) against I² (x-axis, A²): a straight line through the origin, labelled "gradient = Rt/mc".
+[phy21-s1.12.b] This sample-data calculation combines W = I²Rt with Q = mcΔθ, taking the heat from the coil as all going into the water.
+[phy21-s1.12.0] Sample data: a 5.0 Ω coil carries 2.0 A for 150 s in 0.200 kg of water, with no heat lost. Use c = 4180 J kg⁻¹ K⁻¹ (or the value a question gives).
+[phy21-s1.12.1] Energy from the coil: W = I²Rt = 2.0² × 5.0 × 150 = 3000 J.
+[phy21-s1.12.2] This heat goes into the water, so W = mcΔθ and Δθ = W / mc.
+[phy21-s1.12.3] Δθ = 3000 / (0.200 × 4180) = 3000 / 836 = 3.6 K.
+[phy21-s1.13.b] This sample-data example shows how a table of current and temperature rise gives the coil's resistance. The key step is squaring the current before plotting.
+[phy21-s1.13.0] Sample data: coil of resistance 2.5 Ω, t = 120 s, m = 0.100 kg of water. Currents I = 1.0, 1.5, 2.0, 2.5, 3.0, 3.5 A gave Δθ = 0.7, 1.6, 2.9, 4.5, 6.5, 8.8 K.
+[phy21-s1.13.1] Square each current: I² = 1.00, 2.25, 4.00, 6.25, 9.00, 12.25 A². Plot Δθ against I²; the points lie on a straight line through the origin.
+[phy21-s1.13.2] Gradient = (8.8 − 0.7) / (12.25 − 1.00) = 8.1 / 11.25 = 0.72 K A⁻².
+[phy21-s1.13.3] R = gradient × mc / t = 0.72 × (0.100 × 4180) / 120 = 0.72 × 418 / 120 = 2.5 Ω.
+[phy21-s1.13.4] The result matches the coil's resistance, which shows the model works.
+[phy21-s1.14.b] Every cable has some resistance, so every cable heats when it carries current. If a cable gets too hot, its insulation can fail, so supply cables are chosen to suit the current they carry.
+[phy21-s1.14.0] A cable heats at the rate P = I²R_cable. Some of this heat is lost to the surroundings, but if the current is large enough that the cable gets too hot, the plastic insulation can melt or burn and cause a short circuit or fire.
+[phy21-s1.14.1] Every cable therefore has a current rating, the largest current it can carry safely. A large current needs a cable with a low resistance.
+[phy21-s1.14.2] A thicker cable (a larger cross-sectional area A) has a smaller resistance, because R = ρl/A, so less heat is produced at the same current. This is why a cooker or an electric shower, which draws a large current, needs a thicker cable than a lamp.
+[phy21-s1.14.3] Plugging several high-power appliances into one socket through adaptors draws a large total current. A long cable coiled up on a reel cannot lose its heat easily. Both can make a cable overheat. There is more on this in Fuses, circuit breakers and mains safety.
+[phy21-s1.14.4] Power wasted as heat in the supply cables is not available to the appliance, which is why cables should have a low resistance.
+[phy21-s1.14.5] Sample data: a cable section of resistance 0.10 Ω gives P = 10² × 0.10 = 10 W at 10 A and P = 20² × 0.10 = 40 W at 20 A. Double the current gives four times the heating.
+[phy21-s1.15.b] Power stations are far from homes, so electrical energy travels along long lines of wire. The heating effect in those lines wastes energy, and a high transmission voltage cuts that waste.
+[phy21-s1.15.0] The lines have a resistance R_line, so the power wasted as heat in them is P_loss = I²R_line, where I is the current in the line.
+[phy21-s1.15.1] The power delivered is P = VI. For the same power P, a higher transmission voltage V means a smaller current, I = P/V.
+[phy21-s1.15.2] The loss depends on I², so reducing the current by a factor of 10 reduces the power loss by a factor of 100. Raising the voltage by a factor of 10 for the same power therefore cuts the loss by a factor of 100.
+[phy21-s1.15.3] So electrical energy is transmitted at a high voltage and a small current to reduce the heating loss in the lines. A transformer (a device that changes the voltage) at the power station steps the voltage up, and transformers near homes step it down to the safe mains voltage.
+[phy21-s1.15.4] It is the smaller current that reduces the loss, not the high voltage itself.
+[phy21-s1.16.b] Comparing the same power sent at three different voltages shows how fast the loss falls. All the numbers here are invented sample data, not figures for the real grid.
+[phy21-s1.16.0] Sample data: 2.0 MW (2.0 × 10⁶ W) is sent through a line of resistance 5.0 Ω.
+[phy21-s1.16.1] At 230 V: I = P/V = 2.0 × 10⁶ / 230 = 8.7 × 10³ A. P_loss = I²R = (8.7 × 10³)² × 5.0 = 3.8 × 10⁸ W. This is far more than the 2.0 × 10⁶ W sent, so it is impossible.
+[phy21-s1.16.2] At 20 kV (2.0 × 10⁴ V): I = 100 A. P_loss = 100² × 5.0 = 5.0 × 10⁴ W (50 kW), which is 2.5% of 2.0 MW.
+[phy21-s1.16.3] At 200 kV (2.0 × 10⁵ V): I = 10 A. P_loss = 10² × 5.0 = 500 W, which is 0.025% of 2.0 MW.
+[phy21-s1.16.4] A tenfold rise in voltage gave a hundredfold fall in loss.
+[phy21-s1.17.b] Joules are far too small for household bills, so electrical energy is sold in kilowatt-hours. The calculation is a multiplication, but the units must be right.
+[phy21-s1.17.0] The energy used is E = Pt, in joules when P is in W and t is in s.
+[phy21-s1.17.1] For household use the unit is the kilowatt-hour (kWh), the energy used by a 1 kW device running for 1 hour: 1 kWh = 3.6 × 10⁶ J.
+[phy21-s1.17.2] Energy in kWh = power in kW × time in hours. Convert W to kW by dividing by 1000, and minutes to hours by dividing by 60. One "unit" on an electricity bill is one kWh.
+[phy21-s1.17.3] The electricity meter in a home measures the energy used in kWh. It is an energy meter, not a power meter.
+[phy21-s1.17.4] Cost = (number of kWh) × (price per kWh). A question gives the price, or you use a price labelled sample data.
+[phy21-s1.17.5] A kilowatt-hour is a unit of energy, not of power, so "kW per hour" is wrong.
+[phy21-s1.18.b] These two sample-data calculations turn a power and a time into kWh, a cost and joules.
+[phy21-s1.18.0] Sample data: a 2.0 kW heater runs for 2.5 h at 25 cent per unit (an invented price, not a real tariff).
+[phy21-s1.18.1] Energy = 2.0 × 2.5 = 5.0 kWh. Cost = 5.0 × 25 = 125 cent = €1.25.
+[phy21-s1.18.2] Sample data: the 1840 W kettle runs for 6.0 minutes. First t = 6.0 / 60 = 0.10 h, and P = 1.84 kW.
+[phy21-s1.18.3] Energy = 1.84 kW × 0.10 h = 0.184 kWh.
+[phy21-s1.18.4] In joules: 0.184 × 3.6 × 10⁶ = 6.6 × 10⁵ J. Check: 1840 W × 360 s = 6.62 × 10⁵ J.
+
+CANDIDATES phy19-s3: 3. Series and parallel circuits
+[phy19-s3.0.b] In a series circuit the components are lined up one after another, so the charge has only one route to follow. That single route fixes how current and p.d. behave.
+[phy19-s3.0.0] In a series circuit the components are connected one after another in a single path, so there is only one route for the charge.
+[phy19-s3.0.1] The current is the same at every point: I = I₁ = I₂ = I₃.
+[phy19-s3.0.2] The p.d. across the source is shared among the components: V = V₁ + V₂ + V₃. A larger resistance gets a larger share of the p.d., because V = IR with the same I.
+[phy19-s3.0.3] The total (effective) resistance is the sum: R = R₁ + R₂ + R₃ + … It is bigger than the biggest single resistance. For n equal resistors of R each, it is nR.
+[phy19-s3.0.4] If one component fails or the switch opens, the single path is broken and the current is zero everywhere.
+[phy19-s3.0.5] Diagram: a cell with three resistors R₁, R₂, R₃ in a single loop, an ammeter in the loop and a voltmeter across each resistor and across the cell.
+[phy19-s3.1.b] In a parallel circuit the charge has a choice of routes. Each route sees the same push from the source, and the current divides between them.
+[phy19-s3.1.0] In a parallel circuit the components are connected on separate branches between the same two points, so charge has more than one route.
+[phy19-s3.1.1] The p.d. across each branch is the same, and equal to the p.d. across the source: V = V₁ = V₂ = V₃.
+[phy19-s3.1.2] The current from the source divides between the branches, and the branch currents add up: I = I₁ + I₂ + I₃. The branch with the smaller resistance carries the larger current, because I = V/R with the same V.
+[phy19-s3.1.3] The total (effective) resistance is given by 1/R = 1/R₁ + 1/R₂ + 1/R₃ + … It is smaller than the smallest single resistance. For n equal resistors of R each, it is R/n.
+[phy19-s3.1.4] Adding another resistor in parallel lowers the total resistance, because the charge has one more route, and so raises the total current.
+[phy19-s3.1.5] For two resistors only: R = R₁R₂/(R₁ + R₂), or product over sum. This does not work for three or more resistors.
+[phy19-s3.1.6] If one branch is broken, the other branches still work, because each has the full p.d. across it.
+[phy19-s3.1.7] Diagram: a cell with three resistors on three branches between the same two junctions, an ammeter in the main wire, an ammeter in each branch and one voltmeter across a branch.
+[phy19-s3.2.b] The rules for series and parallel circuits are not extra facts to memorise. They follow from two ideas: charge is not created or destroyed, and energy is conserved.
+[phy19-s3.2.0] Conservation of charge: charge is not made or destroyed. At a junction the total current flowing in equals the total current flowing out, so I = I₁ + I₂ in a parallel circuit.
+[phy19-s3.2.1] Conservation of energy: each coulomb gains energy from the source (the emf) and gives it up in the components (the p.d.s) as it goes round a complete loop. Around a series circuit the p.d.s add up to the emf: V = V₁ + V₂ + V₃.
+[phy19-s3.2.2] Together these give the rules: charge gives the same current in series and currents that add in parallel. Energy gives p.d.s that add in series and the same p.d. across parallel branches.
+[phy19-s3.2.3] Each coulomb passes through only one branch, so it gives up the same energy whichever branch it takes. This is why the p.d. across every branch is the same.
+[phy19-s3.3.b] To derive the formula, start from the two conservation ideas and the definition V = IR. The steps give R = R₁ + R₂.
+[phy19-s3.3.0] 1. Draw two resistors R₁ and R₂ in series across a supply. Label the p.d.s V₁ and V₂ and the total p.d. V.
+[phy19-s3.3.1] 2. The same current I passes through both, because charge is conserved. The total p.d. is the sum of the p.d.s across the resistors, because energy is conserved: V = V₁ + V₂.
+[phy19-s3.3.2] 3. Use V = IR for each: V₁ = IR₁ and V₂ = IR₂. For the combination of effective resistance R, V = IR.
+[phy19-s3.3.3] 4. Substitute: IR = IR₁ + IR₂.
+[phy19-s3.3.4] 5. Divide by I: R = R₁ + R₂. For three resistors, R = R₁ + R₂ + R₃.
+[phy19-s3.3.5] Layout of a derivation answer: a labelled diagram, the current or p.d. relationship, the substitution with V = IR, then the final formula.
+[phy19-s3.4.b] The parallel derivation works the same way, but now the p.d. is shared and the current divides. Use I = V/R this time.
+[phy19-s3.4.0] 1. Draw two resistors R₁ and R₂ in parallel across a supply. Show the currents I₁ and I₂ in the branches and I in the main wire.
+[phy19-s3.4.1] 2. The p.d. V is the same across both branches, because energy is conserved. The current divides, I = I₁ + I₂, because charge is conserved.
+[phy19-s3.4.2] 3. Use I = V/R for each: I₁ = V/R₁ and I₂ = V/R₂. For the combination, I = V/R.
+[phy19-s3.4.3] 4. Substitute: V/R = V/R₁ + V/R₂.
+[phy19-s3.4.4] 5. Divide by V: 1/R = 1/R₁ + 1/R₂. For three resistors, 1/R = 1/R₁ + 1/R₂ + 1/R₃.
+[phy19-s3.5.b] Equivalent resistance is the single resistance that would do the same job as a whole group. The method is different for series and parallel, and a quick check catches most errors.
+[phy19-s3.5.0] Series: add the resistances. Parallel: add the reciprocals (1/R values), then invert the answer. The common error is stopping at 1/R.
+[phy19-s3.5.1] Check the answer: a series total is bigger than the largest resistor, and a parallel total is smaller than the smallest.
+[phy19-s3.5.2] Method for a network: work from the inside out. Replace each parallel group by its equivalent resistance, then add the series resistances.
+[phy19-s3.5.3] Convert kΩ to Ω before adding.
+[phy19-s3.5.4] Worked example (sample data), 5 Ω and 20 Ω. Series: R = 5 + 20 = 25 Ω. Parallel: 1/R = 1/5 + 1/20 = 5/20, so R = 4.0 Ω (or 5 × 20/25 = 4.0 Ω).
+[phy19-s3.5.5] With 10 V across the parallel pair, I₁ = 10/5 = 2.0 A and I₂ = 10/20 = 0.50 A. The total is 2.5 A, and the check R = 10/2.5 = 4.0 Ω agrees.
+[phy19-s3.5.6] Three in parallel: 4 Ω, 6 Ω and 12 Ω give 1/R = 3/12 + 2/12 + 1/12 = 6/12, so R = 2.0 Ω, smaller than 4 Ω.
+[phy19-s3.5.7] A very large resistance in parallel with a small one has almost no effect: a 20 000 Ω voltmeter in parallel with a 2.5 Ω coil gives 2.5 Ω (2 s.f.).
+[phy19-s3.6.b] Once you know the total resistance, the rules tell you the current and the p.d. in each part. Two short examples show the pattern.
+[phy19-s3.6.0] Series (sample data): 10 Ω and 20 Ω across 6.0 V. R = 30 Ω and I = 6.0/30 = 0.20 A in both.
+[phy19-s3.6.1] Then V₁ = 0.20 × 10 = 2.0 V and V₂ = 0.20 × 20 = 4.0 V. The p.d.s add to the 6.0 V supply, and the larger resistor takes the larger share.
+[phy19-s3.6.2] Parallel (sample data): 6 Ω and 12 Ω across 12 V. I₁ = 12/6 = 2.0 A and I₂ = 12/12 = 1.0 A, so I = 3.0 A.
+[phy19-s3.6.3] Then R = 12/3.0 = 4.0 Ω, which agrees with 6 × 12/18 = 4.0 Ω, and it is smaller than both resistors.
+[phy19-s3.7.b] A mixed network has both series and parallel parts. Work inwards to find the total, then outwards again to find the current and p.d. in each part.
+[phy19-s3.7.0] 1. Replace the parallel groups by single resistors. 2. Add the series resistances to get the total R. 3. Find the total current I = V/R.
+[phy19-s3.7.1] 4. Find the p.d. across each series part with V = IR, and across a parallel group with V = I × R(group). 5. Find each branch current with I = V/R using that p.d. 6. Check the branch currents add to the total.
+[phy19-s3.7.2] The p.d. across a parallel group equals the p.d. across each branch in it, and the p.d.s across the series parts add up to the supply p.d.
+[phy19-s3.7.3] Worked example (sample data): an 18 V supply, a 5 Ω resistor in series with a 20 Ω and a 5 Ω resistor in parallel. The pair gives 20 × 5/25 = 4.0 Ω.
+[phy19-s3.7.4] Total R = 5 + 4.0 = 9.0 Ω, so I = 18/9.0 = 2.0 A. P.d. across the series 5 Ω: 2.0 × 5 = 10 V. P.d. across the pair: 2.0 × 4.0 = 8.0 V. Check: 10 + 8 = 18 V.
+[phy19-s3.7.5] Branch currents: 8.0/20 = 0.40 A and 8.0/5 = 1.6 A. Check: 0.40 + 1.6 = 2.0 A.
+[phy19-s3.7.6] Diagram: a supply with a resistor in series with a pair of resistors in parallel. Label the junctions X and Y, the total current I, the branch currents and the p.d. across the pair.
+[phy19-s3.8.b] Opening a switch or removing a bulb changes the total resistance, and that changes the current and the p.d.s. Reason it out from the rules above.
+[phy19-s3.8.0] Opening a switch in a parallel branch removes that branch. The total resistance rises and the total current falls, so the p.d. across a series resistor falls and the p.d. across the remaining parallel part rises.
+[phy19-s3.8.1] Worked example (sample data): in the 18 V circuit above, open the switch in the 5 Ω branch. R = 5 + 20 = 25 Ω and I = 18/25 = 0.72 A.
+[phy19-s3.8.2] The p.d. across the series 5 Ω is now 3.6 V, so the p.d. across the 20 Ω is 14.4 V, up from 8.0 V.
+[phy19-s3.8.3] Opening a switch in a series path stops the current in every component.
+[phy19-s3.8.4] For identical bulbs, the bulb carrying more current is brighter. In one bulb in series with two identical bulbs in parallel, the single bulb carries the full current and the other two carry half each. The single bulb is brightest, and the pair are equal and dimmer.
+[phy19-s3.8.5] Removing one identical bulb from a series string puts them all out. Removing one from a parallel arrangement leaves the others at the same brightness.
+[phy19-s3.8.6] Household appliances are wired in parallel because each gets the full supply p.d. and can be switched on and off independently.
+[phy19-s3.8.7] Adding more appliances in parallel increases the total current from the supply, because the total resistance falls.
+[phy19-s3.9.b] The aim is to check whether measured resistances agree with the formulae. Measure each resistor on its own first, because their labelled values are only approximate.
+[phy19-s3.9.0] Question: does the equivalent resistance of resistors in series and in parallel agree with R = R₁ + R₂ and 1/R = 1/R₁ + 1/R₂?
+[phy19-s3.9.1] Apparatus: at least two fixed resistors of different known values (for example 10 Ω and 22 Ω), an ohmmeter (or multimeter) and, for the second method, a d.c. supply, an ammeter, a voltmeter and leads.
+[phy19-s3.9.2] Independent variable: the arrangement and the resistors used. Dependent variable: the measured total resistance.
+[phy19-s3.9.3] Controlled variables: the temperature, which stays steady if the currents are small, and the same meter.
+[phy19-s3.9.4] Diagram: two circuits side by side, (a) two resistors in series and (b) two resistors in parallel, each connected to an ohmmeter (or a supply with an ammeter in series and a voltmeter across the combination). Label every part.
+[phy19-s3.10.b] There are two ways to measure the total resistance. Both are then compared with the value the formula predicts.
+[phy19-s3.10.0] Method A (ohmmeter): measure each resistor alone. Connect them in series and measure the total, then connect them in parallel and measure the total. Repeat with a third resistor added and record all values.
+[phy19-s3.10.1] Method B (V and I): connect the combination to a low-voltage supply, with an ammeter in series and a voltmeter across the combination. Read V and I, calculate R = V/I, and repeat at two or three p.d.s.
+[phy19-s3.10.2] In the series circuit also read the p.d. across each resistor, and in the parallel circuit the current in each branch, to test V = V₁ + V₂ and I = I₁ + I₂.
+[phy19-s3.10.3] Analysis: calculate the predicted R from the formula and compare it with the measured value. Agreement within the resistors' tolerance (a few per cent) verifies the formulae.
+[phy19-s3.10.4] A graph of measured R against predicted R is a straight line of gradient 1 through the origin.
+[phy19-s3.10.5] Safety: use a low voltage and don't exceed the resistors' current rating, because the resistors may become warm.
+[phy19-s3.10.6] Errors: resistor tolerance (so measure each one first); contact resistance at clips and joints; the ohmmeter's zero error and range; heating of resistors if the current is large; and parallax when reading meters.
+[phy19-s3.11.b] With secondary data you work out what the formula predicts and see how far the measured totals are from it.
+[phy19-s3.11.0] Given a table of individual resistances and measured totals for series and parallel arrangements, calculate each predicted total. Then find the difference between measured and predicted values as a percentage.
+[phy19-s3.11.1] Worked example (sample data): resistors of 10 Ω and 22 Ω, measured separately as 9.9 Ω and 22.1 Ω. Predicted series: 32.0 Ω. Measured: 31.8 Ω, a difference of 0.6%.
+[phy19-s3.11.2] Predicted parallel: 10 × 22/32 = 6.9 Ω (6.875). Measured: 6.8 Ω, a difference of 1.1%. Both are inside a few per cent. Using the separately measured values the predictions are 32.0 Ω and 6.84 Ω.
+[phy19-s3.11.3] Conclusion: if the differences lie within the quoted tolerance, the data support the formulae. A systematic difference (always bigger or always smaller) suggests contact resistance or meter error.
+[phy19-s3.11.4] Evaluate: how many arrangements there were, how the resistors were measured, whether the tolerance is stated, and the precision of the meter.
+
+CANDIDATES phy19-s2: 2. Ohm's law, resistivity and temperature
+[phy19-s2.0.b] Some components let current through easily and others hold it back. Resistance is the measure of how much a component opposes the flow of current.
+[phy19-s2.0.0] Resistance is a measure of how much a component opposes the flow of current: R = V/I, the p.d. across the component per unit current through it.
+[phy19-s2.0.1] The unit is the ohm (Ω), and 1 Ω = 1 V A⁻¹. Larger units are kΩ = 10³ Ω and MΩ = 10⁶ Ω, so convert before substituting.
+[phy19-s2.0.2] In a metal, the free electrons that carry the current collide with the vibrating positive ions of the metal (and with impurities) and lose energy to them as heat. The more collisions there are, the larger the resistance.
+[phy19-s2.0.3] A resistor is a component with a chosen resistance, and an ohmmeter measures resistance.
+[phy19-s2.0.4] A variable resistor (rheostat) changes the current by changing the length of wire the current passes through, because a longer length gives a larger resistance.
+[phy19-s2.0.5] The resistance of connecting wires is ignored in circuit diagrams.
+[phy19-s2.0.6] R = V/I is the definition of resistance and applies to any component. It does not mean R is constant. Whether R is constant is what Ohm's law is about.
+[phy19-s2.1.b] For many conductors, doubling the p.d. doubles the current. Ohm's law states this, but only under one condition, and that condition is what separates it from the definition of resistance.
+[phy19-s2.1.0] Ohm's law: the current through a conductor is directly proportional to the p.d. across it, provided its temperature (and other physical conditions) stays constant. In symbols, V = IR with R constant.
+[phy19-s2.1.1] Rearrangements: V = IR, I = V/R and R = V/I, with V in volts, I in amperes and R in ohms.
+[phy19-s2.1.2] An ohmic conductor is one that obeys Ohm's law, so its resistance is constant. Metals at a constant temperature, and ordinary resistors, are ohmic.
+[phy19-s2.1.3] A conductor that does not obey Ohm's law, so its I–V graph is a curve, is non-ohmic. A filament lamp and a diode are examples.
+[phy19-s2.1.4] Temperature must be constant because a conductor heats up as current passes, and a metal's resistance rises when it is hotter. A large current can make a metal look non-ohmic, so keep the current small and switch off between readings.
+[phy19-s2.2.b] A graph shows at a glance whether a conductor is ohmic, and the gradient gives its resistance.
+[phy19-s2.2.0] On a graph of I (y-axis, A) against V (x-axis, V), an ohmic conductor gives a straight line through the origin. The gradient is 1/R, so a steeper line means a smaller resistance.
+[phy19-s2.2.1] A graph of V against I has gradient R instead, so say which axes you are using.
+[phy19-s2.2.2] Method for calculations: write the formula, convert units, substitute, and give the answer with its unit.
+[phy19-s2.2.3] Worked example (sample data): a 24 Ω resistor has a current of 0.50 A. V = IR = 0.50 × 24 = 12 V.
+[phy19-s2.2.4] Worked example (sample data): a lamp has 6.0 V across it and a current of 0.30 A. R = V/I = 6.0/0.30 = 20 Ω.
+[phy19-s2.2.5] Diagram: a graph of I (A) against V (V) with a straight line through the origin labelled ohmic, gradient = 1/R, and a second, steeper line labelled smaller R.
+[phy19-s2.3.b] The aim is to test whether the current through a resistor is directly proportional to the p.d. across it at constant temperature. Set up the circuit first and decide what you will change and what you will keep the same.
+[phy19-s2.3.0] Question: is the current through a resistor directly proportional to the p.d. across it, at constant temperature?
+[phy19-s2.3.1] Apparatus: a variable d.c. power supply (or a battery with a variable resistor in series), a fixed resistor of known approximate size, an ammeter, a voltmeter, a switch and connecting leads.
+[phy19-s2.3.2] Circuit: the resistor, ammeter, switch and supply in series, with the voltmeter across the resistor only. The voltmeter goes across so that it reads the p.d. between the resistor's two ends.
+[phy19-s2.3.3] Independent variable: the p.d. V across the resistor, changed with the supply or the variable resistor. Dependent variable: the current I.
+[phy19-s2.3.4] Controlled variables: the resistor itself and its temperature.
+[phy19-s2.3.5] Diagram: supply, switch, ammeter and resistor in series, with a voltmeter across the resistor and a variable resistor (rheostat) in series. Label every part and mark the + terminal.
+[phy19-s2.4.b] The readings are taken in equal steps and plotted. The shape of the graph is the evidence for the conclusion.
+[phy19-s2.4.0] 1. Switch on and set a small p.d. 2. Read V and I. 3. Increase V in equal steps, for example 1.0 V to 6.0 V, and record at least six pairs. 4. Switch off between readings so the resistor stays cool.
+[phy19-s2.4.1] Repeat the readings with the p.d. decreasing and average them if time allows.
+[phy19-s2.4.2] Plot I (y-axis, A) against V (x-axis, V) and draw the best-fit line. A straight line through the origin shows I ∝ V, which verifies Ohm's law for this resistor.
+[phy19-s2.4.3] The gradient is 1/R, so R = 1/gradient. Compare this with the value on the resistor or with an ohmmeter reading.
+[phy19-s2.4.4] Safety: use a low voltage, don't exceed the current rating of the resistor, keep the supply off while changing the circuit, and remember the resistor can get warm.
+[phy19-s2.4.5] Errors: the resistor heats and its resistance changes; meter zero errors (check with the circuit off); parallax (reading the meter at an angle); poor connections; and the resistor's stated value is only approximate (a few per cent tolerance).
+[phy19-s2.4.6] The voltmeter takes a very small current, so the ammeter reading is very slightly more than the current in the resistor.
+[phy19-s2.5.b] Secondary data are readings collected by someone else. You judge them by working out whether V/I stays constant.
+[phy19-s2.5.0] Check the units and the claimed temperature before using the data, because Ohm's law only holds at constant temperature.
+[phy19-s2.5.1] For each row work out V/I. If it is constant, within the scatter, the conductor is ohmic. Alternatively plot I against V and see whether the points lie on a straight line through the origin, then find the gradient.
+[phy19-s2.5.2] Worked example (sample data): V = 1.0, 2.0, 3.0, 4.0, 5.0, 6.0 V and I = 21, 43, 64, 85, 107, 128 mA give V/I = 47.6, 46.5, 46.9, 47.1, 46.7, 46.9 Ω. All are about 47 Ω, so the resistor is ohmic.
+[phy19-s2.5.3] From the graph, the gradient is 128 mA/6.0 V = 0.0213 A V⁻¹, so R = 1/0.0213 = 47 Ω.
+[phy19-s2.5.4] Conclusion: state R with its unit and say the data support I ∝ V at constant temperature. If V/I changes steadily with V, the conductor is not ohmic.
+[phy19-s2.5.5] Evaluate the data: how many points there are, how much scatter, whether the temperature is stated, and the precision of the meters.
+[phy19-s2.6.b] Two wires of the same metal can have very different resistances. Resistance depends on the size and shape of the piece, and resistivity is the property of the material itself.
+[phy19-s2.6.0] The resistance of a conductor depends on its material, its length and its cross-sectional area (and its temperature).
+[phy19-s2.6.1] For a given material and temperature, R is directly proportional to the length l (R ∝ l) and inversely proportional to the cross-sectional area A (R ∝ 1/A).
+[phy19-s2.6.2] Resistivity ρ is the constant of proportionality that depends only on the material at a given temperature: R = ρl/A, so ρ = RA/l. R is in ohms (Ω), l in metres (m), A in square metres (m²) and ρ in ohm metres (Ω m).
+[phy19-s2.6.3] Resistance describes a particular piece of wire, and it changes with length and area. Resistivity describes the material and does not change with size or shape. A short thick copper wire and a long thin copper wire have the same resistivity but different resistances.
+[phy19-s2.6.4] A good conductor has a low resistivity, and an insulator has a very high resistivity.
+[phy19-s2.6.5] A rheostat works on R ∝ l: sliding the contact changes the length of wire in the circuit.
+[phy19-s2.7.b] Because area depends on the radius squared, a small change in the diameter makes a big change in resistance. Take care with the area and its units.
+[phy19-s2.7.0] Area of a round wire: A = πr² = πd²/4, with the radius r or diameter d in metres. 1 mm² = 10⁻⁶ m² and 1 mm = 10⁻³ m.
+[phy19-s2.7.1] A thin wire's diameter is measured with a micrometer screw gauge or digital callipers, and its length with a metre stick, with the wire taut and no kinks.
+[phy19-s2.7.2] Doubling the length doubles R. Doubling the diameter makes the area four times as big, so R falls to one quarter. Tripling the diameter makes R one ninth. For combined changes, multiply the factors.
+[phy19-s2.7.3] Method: find A in m², write R = ρl/A, substitute, calculate and give the unit. To find ρ, l or A, rearrange the formula.
+[phy19-s2.7.4] Worked example (sample data): nichrome wire of length 3.0 m and diameter 0.50 mm, ρ = 1.1 × 10⁻⁶ Ω m. r = 0.25 × 10⁻³ m, so A = π(0.25 × 10⁻³)² = 1.96 × 10⁻⁷ m².
+[phy19-s2.7.5] Then R = ρl/A = 1.1 × 10⁻⁶ × 3.0/1.96 × 10⁻⁷ = 17 Ω (2 s.f.).
+[phy19-s2.7.6] Worked example (sample data): copper wire of length 10 m and area 1.5 mm² (1.5 × 10⁻⁶ m²), ρ = 1.7 × 10⁻⁸ Ω m. R = 1.7 × 10⁻⁸ × 10/1.5 × 10⁻⁶ = 0.11 Ω.
+[phy19-s2.8.b] Different materials have very different resistivities, and engineers choose a material and shape to suit the job.
+[phy19-s2.8.0] At about room temperature, copper has a resistivity of about 1.7 × 10⁻⁸ Ω m and nichrome about 1.1 × 10⁻⁶ Ω m.
+[phy19-s2.8.1] Nichrome is used for heating elements because its resistivity is high, so a wire of reasonable length has a large resistance.
+[phy19-s2.8.2] To make a large resistance from a metal, use a long, thin wire of high-resistivity material.
+[phy19-s2.8.3] To carry current with little loss, use a short, thick wire of low-resistivity material.
+[phy19-s2.9.b] A metal wire's resistance is not fixed: it changes as the wire warms. This is why Ohm's law needs a constant temperature.
+[phy19-s2.9.0] The resistance of a metallic conductor increases as its temperature increases.
+[phy19-s2.9.1] Reason: at a higher temperature the positive ions vibrate with larger amplitude, so the free electrons collide with them more often. The flow of electrons is hindered more, and the resistance rises. The number of free electrons does not change much with temperature.
+[phy19-s2.9.2] Graph of R (y-axis, Ω) against temperature θ (x-axis, °C): a straight line, over a modest range, with a positive gradient. It does not pass through the origin, and the intercept on the R axis is the resistance at 0 °C.
+[phy19-s2.9.3] R increases linearly with θ but is not directly proportional to θ in °C.
+[phy19-s2.9.4] The gradient is the rate of change of resistance with temperature, in Ω °C⁻¹ (equal to Ω K⁻¹, because a change of 1 °C equals a change of 1 K).
+[phy19-s2.9.5] Using the graph: read R for a chosen temperature, or the temperature for a chosen R. Read R at 0 °C from the intercept. Extend the line only a little beyond the data and say it is an estimate.
+[phy19-s2.9.6] For a thermistor (a semiconductor) the resistance falls as the temperature rises, the opposite of a metal.
+[phy19-s2.9.7] Diagram: a graph of R (Ω) against θ (°C), a straight line sloping up from a positive intercept on the R axis, with a triangle on the line marking the gradient ΔR/Δθ.
+[phy19-s2.10.b] The aim is to find how the resistance of a metal conductor changes with temperature. A water bath lets you change the temperature slowly and measure it with a thermometer.
+[phy19-s2.10.0] Question: how does the resistance of a metallic conductor change as its temperature changes?
+[phy19-s2.10.1] Apparatus: a coil of insulated metal wire (for example copper) that can be put in a liquid, a beaker of water (or oil above 100 °C), a thermometer, a heat source with a heatproof mat, a stirrer, an ohmmeter (or multimeter on resistance) and ice for a 0 °C reading.
+[phy19-s2.10.2] Independent variable: the temperature θ, set by the bath. Dependent variable: the resistance R.
+[phy19-s2.10.3] Controlled variables: the wire (its length, area and material) and the same ohmmeter and range.
+[phy19-s2.10.4] An alternative way to measure R is an ammeter and voltmeter with R = V/I, using a small current to avoid heating the coil. The ohmmeter is simpler.
+[phy19-s2.10.5] Diagram: a beaker of water on a heat source, with a wire coil and a thermometer both in the water, a stirrer, and the coil's two ends connected by leads to an ohmmeter outside. Label wire coil, ohmmeter, thermometer, water and heat source.
+[phy19-s2.11.b] The readings run from 0 °C upwards, and each one needs the coil and the water at the same temperature.
+[phy19-s2.11.0] 1. Connect the coil to the ohmmeter and put the coil and thermometer in the water. 2. Read the resistance and the temperature starting at 0 °C, using ice and water.
+[phy19-s2.11.1] 3. Heat the bath slowly, stirring, and read R at intervals of about 10 °C up to 80 °C or so. Wait a minute at each reading so the coil and water are at the same temperature. 4. Record θ (°C) and R (Ω) in a table.
+[phy19-s2.11.2] Plot R (y-axis, Ω) against θ (x-axis, °C) and draw a straight line of best fit. Conclusion: the resistance of a metallic conductor increases, linearly over this range, with temperature. The gradient is the rate of change of resistance with temperature.
+[phy19-s2.11.3] Safety: hot water and a hot plate can burn, so use tongs or a clamp, wear goggles and keep leads clear of the heat source. Insulate the coil so no current passes through the water, use a low voltage, and stir gently.
+[phy19-s2.11.4] Errors: coil and thermometer not at the same temperature (so stir and wait); heat from the current; poor contact in leads and clips; parallax on the thermometer; the resistance of the leads, a systematic error that adds a constant; and the ohmmeter's zero error.
+[phy19-s2.12.b] With a table of readings you plot the graph, find the gradient and read values from the line.
+[phy19-s2.12.0] Given a table of θ and R, plot R against θ, draw the best-fit line and decide whether the relationship is a straight line.
+[phy19-s2.12.1] Find the gradient from two points far apart on the line, not from table points that are off the line. Give it in Ω °C⁻¹.
+[phy19-s2.12.2] Worked example (sample data): θ = 0, 20, 40, 60, 80 °C and R = 10.0, 10.8, 11.6, 12.4, 13.2 Ω. Gradient = (13.2 − 10.0)/(80 − 0) = 0.040 Ω °C⁻¹, and the intercept is 10.0 Ω.
+[phy19-s2.12.3] From that line, R at 50 °C is 12.0 Ω, and R = 11.2 Ω at 30 °C.
+[phy19-s2.12.4] Second example (sample data): θ = 10, 30, 50, 70, 90 °C and R = 4.40, 4.72, 5.04, 5.36, 5.68 Ω. Gradient = (5.68 − 4.40)/80 = 0.016 Ω °C⁻¹.
+[phy19-s2.12.5] Then R at 0 °C = 4.40 − 10 × 0.016 = 4.24 Ω, by the intercept, and R at 40 °C = 4.88 Ω, by interpolation.
+[phy19-s2.12.6] Evaluate: the range of temperatures, the number of readings, the scatter about the line and the units. If the data show a curve, say that the straight-line description holds only over a limited range.

@@ -5,7 +5,14 @@
 },
 "hist-ire2-s8.0.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s2.1.0",
+"strength": "helpful",
+"why": "the 1877-79 agricultural depression",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.0.1": {
 "cost": 1,
@@ -28,66 +35,23 @@
 },
 "hist-ire2-s8.0.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.0.3",
-"strength": "essential",
-"why": "co-operative creameries model",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s8.0.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.0.0",
-"strength": "essential",
-"why": "Horace Plunkett",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s8.0.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.0.5",
-"strength": "helpful",
-"why": "AE and the Irish Homestead",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s8.1.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.0.0",
-"strength": "helpful",
-"why": "Horace Plunkett",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s8.1.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.0.3",
-"strength": "helpful",
-"why": "co-operative societies",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s8.1.1": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s8.1.0",
-"strength": "essential",
-"why": "the IAOS",
+"strength": "helpful",
+"why": "Plunkett as Unionist reformer",
 "confidence": "high"
 }
 ]
@@ -97,8 +61,8 @@
 "needs": [
 {
 "id": "hist-ire2-s8.0.3",
-"strength": "helpful",
-"why": "co-operative creameries",
+"strength": "essential",
+"why": "the Danish co-operative creamery model",
 "confidence": "high"
 }
 ]
@@ -107,53 +71,49 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.0.2",
+"id": "hist-ire2-s8.1.2",
 "strength": "helpful",
-"why": "moneylenders and shopkeepers",
+"why": "the co-operative creamery model",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s8.1.4": {
 "cost": 1,
-"needs": []
-},
-"hist-ire2-s8.1.5": {
-"cost": 2,
 "needs": [
 {
 "id": "hist-ire2-s8.1.0",
 "strength": "helpful",
-"why": "co-operative societies body",
-"confidence": "low"
+"why": "Plunkett's movement",
+"confidence": "high"
 }
 ]
 },
-"hist-ire2-s8.1.6": {
+"hist-ire2-s8.1.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.0.3",
+"id": "hist-ire2-s8.1.4",
 "strength": "helpful",
-"why": "creamery separators",
+"why": "AE as supporter of Plunkett",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s8.2.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.0.0",
-"strength": "helpful",
-"why": "Horace Plunkett",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s8.2.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s8.1.0",
+"strength": "helpful",
+"why": "Plunkett as founder",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.2.1": {
 "cost": 1,
@@ -161,24 +121,18 @@
 {
 "id": "hist-ire2-s8.2.0",
 "strength": "essential",
-"why": "the Recess Committee",
+"why": "the IAOS",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s8.2.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.2.1",
-"strength": "essential",
-"why": "Recess Committee recommendation",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s8.0.0",
+"id": "hist-ire2-s8.1.2",
 "strength": "helpful",
-"why": "Plunkett",
+"why": "co-operative creamery model",
 "confidence": "high"
 }
 ]
@@ -187,10 +141,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.2.2",
+"id": "hist-ire2-s8.0.4",
 "strength": "essential",
-"why": "DATI",
+"why": "gombeen men",
 "confidence": "high"
+},
+{
+"id": "hist-ire2-s8.2.0",
+"strength": "helpful",
+"why": "IAOS-organised societies",
+"confidence": "low"
 }
 ]
 },
@@ -198,9 +158,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.2.2",
-"strength": "essential",
-"why": "Plunkett as DATI vice-president",
+"id": "hist-ire2-s8.2.0",
+"strength": "helpful",
+"why": "the IAOS movement",
 "confidence": "high"
 }
 ]
@@ -209,15 +169,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.2.2",
-"strength": "essential",
-"why": "DATI",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s8.2.4",
+"id": "hist-ire2-s8.2.0",
 "strength": "helpful",
-"why": "Plunkett losing vice-presidency",
+"why": "the co-operative societies",
 "confidence": "high"
 }
 ]
@@ -227,12 +181,12 @@
 "needs": []
 },
 "hist-ire2-s8.3.0": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s8.0.1",
+"id": "hist-ire2-s8.1.0",
 "strength": "helpful",
-"why": "Plunkett as Unionist MP",
+"why": "Plunkett as chairman",
 "confidence": "high"
 }
 ]
@@ -241,21 +195,27 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.0.1",
-"strength": "helpful",
-"why": "Plunkett as Unionist",
+"id": "hist-ire2-s8.3.0",
+"strength": "essential",
+"why": "the Recess Committee",
 "confidence": "high"
+},
+{
+"id": "hist-ire2-s8.0.3",
+"strength": "helpful",
+"why": "Danish methods studied",
+"confidence": "low"
 }
 ]
 },
 "hist-ire2-s8.3.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.0.1",
-"strength": "helpful",
-"why": "Plunkett's 1900 defeat",
-"confidence": "low"
+"id": "hist-ire2-s8.3.1",
+"strength": "essential",
+"why": "the recommendation for a department",
+"confidence": "high"
 }
 ]
 },
@@ -263,24 +223,26 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.1.2",
-"strength": "helpful",
-"why": "creameries competing",
+"id": "hist-ire2-s8.3.2",
+"strength": "essential",
+"why": "DATI",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s8.3.4": {
 "cost": 1,
-"needs": []
-},
-"hist-ire2-s8.3.5": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s2.5.2",
+"id": "hist-ire2-s8.3.2",
 "strength": "essential",
-"why": "Congested Districts Board",
+"why": "his DATI vice-presidency",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.4.0",
+"strength": "helpful",
+"why": "Irish Party hostility",
 "confidence": "high"
 }
 ]
@@ -290,47 +252,81 @@
 "needs": []
 },
 "hist-ire2-s8.4.0": {
-"cost": 2,
-"needs": []
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.3.4",
+"strength": "helpful",
+"why": "losing the vice-presidency in 1907",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.4.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s8.2.5",
+"strength": "helpful",
+"why": "movement weakest in Ulster",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.4.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s8.1.1",
+"strength": "essential",
+"why": "his South Dublin seat lost in 1900",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.4.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s8.4.2",
+"strength": "helpful",
+"why": "his 1900 defeat",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.4.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s8.2.2",
+"strength": "helpful",
+"why": "co-operative creameries",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.4.5": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s8.2.2",
+"strength": "helpful",
+"why": "creamery results",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.4.6": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.4.1",
+"id": "hist-ire2-s2.6.2",
 "strength": "helpful",
-"why": "linen industry",
+"why": "the Congested Districts Board",
 "confidence": "high"
 }
 ]
-},
-"hist-ire2-s8.4.7": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s8.4.8": {
-"cost": 1,
-"needs": []
 },
 "hist-ire2-s8.5.b": {
 "cost": 1,
@@ -341,63 +337,16 @@
 "needs": []
 },
 "hist-ire2-s8.5.1": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s8.5.0",
-"strength": "helpful",
-"why": "Harland and Wolff yard",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s8.5.2": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.5.0",
-"strength": "helpful",
-"why": "Harland and Wolff yard",
-"confidence": "low"
-}
-]
-},
-"hist-ire2-s8.5.3": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.5.2",
-"strength": "essential",
-"why": "the Titanic",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s8.5.4": {
 "cost": 1,
 "needs": []
 },
-"hist-ire2-s8.5.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.5.0",
-"strength": "helpful",
-"why": "Harland and Wolff",
-"confidence": "high"
-}
-]
+"hist-ire2-s8.5.2": {
+"cost": 2,
+"needs": []
 },
-"hist-ire2-s8.5.6": {
+"hist-ire2-s8.5.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.5.2",
-"strength": "helpful",
-"why": "Olympic and Titanic",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s8.6.b": {
 "cost": 1,
@@ -405,121 +354,74 @@
 },
 "hist-ire2-s8.6.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.4.1",
-"strength": "helpful",
-"why": "linen mills",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s8.6.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s8.6.0",
+"strength": "essential",
+"why": "the linen industry",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.6.2": {
 "cost": 1,
 "needs": []
 },
 "hist-ire2-s8.6.3": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-ire2-s8.6.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.6.2",
-"strength": "helpful",
-"why": "Protestant dominance of skilled jobs",
-"confidence": "low"
-}
-]
-},
-"hist-ire2-s8.6.5": {
-"cost": 1,
 "needs": []
-},
-"hist-ire2-s8.6.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.6.2",
-"strength": "helpful",
-"why": "Protestant industrial interests",
-"confidence": "low"
-}
-]
-},
-"hist-ire2-s8.6.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.6.0",
-"strength": "helpful",
-"why": "mill workers",
-"confidence": "high"
-}
-]
 },
 "hist-ire2-s8.7.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire2-s8.7.0": {
-"cost": 1,
+"cost": 2,
+"needs": []
+},
+"hist-ire2-s8.7.1": {
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s8.4.1",
-"strength": "helpful",
-"why": "linen",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s8.5.b",
-"strength": "helpful",
-"why": "shipbuilding",
+"id": "hist-ire2-s8.7.0",
+"strength": "essential",
+"why": "the Harland and Wolff yard",
 "confidence": "high"
 }
 ]
 },
-"hist-ire2-s8.7.1": {
-"cost": 1,
-"needs": []
-},
 "hist-ire2-s8.7.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s8.7.1",
+"strength": "essential",
+"why": "Pirrie",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.7.0",
+"strength": "helpful",
+"why": "Harland founded the yard",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s8.7.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s8.7.4": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s8.7.0",
 "strength": "helpful",
-"why": "Belfast's export economy",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s8.6.6",
-"strength": "helpful",
-"why": "industrial interests and unionism",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s8.7.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s8.4.5",
-"strength": "helpful",
-"why": "Catholic districts of Belfast",
+"why": "the rival Harland and Wolff yard",
 "confidence": "high"
 }
 ]
@@ -529,35 +431,23 @@
 "needs": []
 },
 "hist-ire2-s8.8.0": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.3.4",
-"strength": "helpful",
-"why": "co-operative results",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s8.4.b",
-"strength": "helpful",
-"why": "Belfast industrial growth",
+"id": "hist-ire2-s8.7.0",
+"strength": "essential",
+"why": "Harland and Wolff",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s8.8.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.3.5",
+"id": "hist-ire2-s8.8.0",
 "strength": "helpful",
-"why": "western farmers and Ulster",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s8.6.2",
-"strength": "helpful",
-"why": "sectarian divisions in work",
+"why": "Olympic and Titanic built",
 "confidence": "high"
 }
 ]
@@ -566,27 +456,258 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s8.3.0",
-"strength": "helpful",
-"why": "nationalist suspicion of Plunkett",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s8.6.6",
-"strength": "helpful",
-"why": "unionist Belfast and the Union",
+"id": "hist-ire2-s8.8.0",
+"strength": "essential",
+"why": "the Titanic as an Olympic-class liner",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s8.8.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.7.0",
+"strength": "helpful",
+"why": "Harland and Wolff",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.7.3",
+"strength": "helpful",
+"why": "the two yards",
+"confidence": "low"
+}
+]
+},
+"hist-ire2-s8.9.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.9.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.6.0",
+"strength": "helpful",
+"why": "the linen mills",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.9.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.9.0",
+"strength": "helpful",
+"why": "mill working conditions",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.9.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.7.0",
+"strength": "helpful",
+"why": "shipyard work",
+"confidence": "low"
+}
+]
+},
+"hist-ire2-s8.9.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.9.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.7.0",
+"strength": "helpful",
+"why": "Harland and Wolff expulsions",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.7.3",
+"strength": "helpful",
+"why": "Workman Clark expulsions",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.10.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.10.2",
+"strength": "essential",
+"why": "Protestant opposition to Home Rule",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.11.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.6.0",
+"strength": "helpful",
+"why": "linen",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.7.0",
+"strength": "helpful",
+"why": "shipbuilding",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.11.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.11.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.9.3",
+"strength": "helpful",
+"why": "skilled Belfast shipyard men",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.11.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.10.2",
+"strength": "helpful",
+"why": "Belfast opposition to Home Rule",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.11.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.10.3",
+"strength": "essential",
+"why": "industry depending on British markets",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.11.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s8.12.0": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s2.8.b",
+"id": "hist-ire2-s8.4.5",
 "strength": "helpful",
-"why": "land reform comparison",
+"why": "co-operative results",
 "confidence": "high"
+},
+{
+"id": "hist-ire2-s8.5.0",
+"strength": "helpful",
+"why": "Belfast industrial growth",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.12.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s8.4.6",
+"strength": "helpful",
+"why": "poor west not reached",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.4.1",
+"strength": "helpful",
+"why": "slow Ulster uptake",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.9.0",
+"strength": "helpful",
+"why": "harsh mill conditions",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.9.4",
+"strength": "helpful",
+"why": "sectarian divisions",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.12.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s8.4.0",
+"strength": "helpful",
+"why": "nationalist suspicion of Plunkett",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.10.3",
+"strength": "helpful",
+"why": "Belfast prosperity tied to the Union",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s8.12.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s2.9.0",
+"strength": "helpful",
+"why": "land reform achievements",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s8.4.5",
+"strength": "helpful",
+"why": "co-operative results",
+"confidence": "low"
 }
 ]
 }

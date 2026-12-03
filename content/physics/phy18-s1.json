@@ -1,0 +1,205 @@
+{
+ "loId": "phy18-s1",
+ "chapterId": "phy18",
+ "subsection": "1. Coulomb's law",
+ "syllabusRef": "3.2.1, 3.2 LA",
+ "notes": [
+  {
+   "h": "Modelling the force between charges",
+   "b": "Charged objects push or pull on each other without touching. To describe that force with a simple rule, physics replaces each object with a point charge and measures charge in coulombs.",
+   "points": [
+    "Like charges repel and unlike charges attract. This is a non-contact force, which means the two charged objects exert it across the gap between them without touching.",
+    "Charge is written q or Q and measured in coulombs (C). The charge of an electron is −e and of a proton is +e, where e = 1.60 × 10⁻¹⁹ C.",
+    "A point charge is a charged object so small, compared with its distance from other charges, that all its charge can be treated as sitting at one point. This is the model the specification asks you to use.",
+    "A charged sphere acts like a point charge at its centre for points outside it, so distances are measured from the centre of the sphere.",
+    "The coulomb is a very large amount of charge for static electricity, so the charges you meet are tiny fractions of it: micro (µC, 10⁻⁶ C), nano (nC, 10⁻⁹ C) and pico (pC, 10⁻¹² C)."
+   ],
+   "tip": "The distance d is between the charges, centre to centre for spheres, not from the surface. Convert prefixes such as µC and nC before substituting (10⁻⁶, 10⁻⁹)."
+  },
+  {
+   "h": "Coulomb's law",
+   "b": "Coulomb's law tells you how the size of the force between two point charges depends on the charges and on the distance between them. It is the rule behind every electrostatic force in this course.",
+   "points": [
+    "Coulomb's law: the force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them. In symbols, F ∝ q₁q₂/d².",
+    "The force acts along the straight line joining the two charges, so its direction is always along that line.",
+    "The two charges exert forces on each other that are equal in size and opposite in direction (a Newton's third law pair), even if the charges are different sizes. The larger charge does not feel the larger force.",
+    "For like charges the force is repulsion: each charge is pushed along the line, away from the other charge. For unlike charges it is attraction: each charge is pulled along the line, towards the other charge.",
+    "Diagram: two small circles labelled q₁ and q₂ a distance d apart on a line, with arrows showing equal and opposite forces: pointing apart for like charges, pointing together for unlike charges."
+   ],
+   "tip": "When you state the law, give both halves: proportional to the product of the charges, and inversely proportional to the square of the distance between them. Say what each letter stands for: force, charge, and distance between the charges."
+  },
+  {
+   "h": "The inverse square law",
+   "b": "Coulomb's law is an example of an inverse square law, one of the most common patterns in physics. Knowing how the force scales lets you answer many questions without a calculator.",
+   "points": [
+    "An inverse square law is one in which a quantity is proportional to 1/d². When the distance doubles, the force falls to one quarter (÷4); when it triples, the force falls to one ninth (÷9); when it halves, the force becomes four times larger (×4).",
+    "The force is directly proportional to each charge, so doubling one charge doubles the force, and doubling both charges makes the force four times larger (×4).",
+    "Combined changes are found by multiplying the factors. For example, one charge doubled and the distance tripled gives a force of 2 × (1/9) = 2/9 of the original.",
+    "The force never becomes exactly zero at any finite distance, but it becomes very small at large distances because 1/d² keeps shrinking.",
+    "A graph of F against d is a curve that falls steeply and then flattens out, never touching the d axis. A graph of F against 1/d² is a straight line through the origin, so the law can be checked from data.",
+    "Newton's law of universal gravitation, F = Gm₁m₂/r², is the other inverse square law you need. Coulomb's law is the electrostatic example.",
+    "Diagram: a graph of force F (N) on the vertical axis against distance d (m) on the horizontal axis, a curve falling steeply then levelling off, with F, F/4 and F/9 marked at d, 2d and 3d."
+   ],
+   "tip": "Doubling the distance divides the force by 4, not by 2, while doubling a charge multiplies the force by 2, not by 4. If asked what an inverse square law means, say that when the distance doubles the force falls to a quarter."
+  },
+  {
+   "h": "Electrostatic force compared with gravity",
+   "b": "Coulomb's law and Newton's law of gravitation have the same mathematical form, but the forces behave very differently. Comparing them is a common way to test whether you understand both.",
+   "points": [
+    "Similarities: both forces act across empty space without contact, both are inverse square laws, both depend on a product (of masses or of charges), and both act along the line joining the two bodies.",
+    "Gravity is always attractive, but the electrostatic force can attract or repel, because there are two kinds of charge but only one kind of mass.",
+    "Gravity depends on mass, but the electrostatic force depends on charge.",
+    "For charged particles the electrostatic force is vastly stronger than the gravitational force: for an electron and a proton it is about 10³⁹ times larger.",
+    "Large objects are usually neutral overall, so their positive and negative charges cancel and gravity dominates at large scales.",
+    "The constants show the difference in strength. G = 6.67 × 10⁻¹¹ N m² kg⁻² is tiny, and the constant in Coulomb's law is far larger (given in the Higher Level block below)."
+   ],
+   "tip": "When asked for differences, say that gravity only attracts while the electrostatic force can attract or repel, and that the electrostatic force is far stronger for charged particles."
+  },
+  {
+   "h": "Coulomb's law as a formula (Higher Level only)",
+   "b": "At Higher Level the proportionality becomes an equation with a constant, so you can calculate the actual force in newtons. The method is always: convert units, substitute, then decide the direction from the signs.",
+   "points": [
+    "Formula: F = (1/4πε₀)(q₁q₂/d²). F is the force in newtons (N), q₁ and q₂ are the charges in coulombs (C), d is the distance between the charges in metres (m), and ε₀ is the permittivity of free space.",
+    "ε₀ = 8.85 × 10⁻¹² F m⁻¹, so the constant 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻² (about 9.0 × 10⁹). The law as written is for charges in a vacuum; air gives almost the same result.",
+    "Use the sizes of the charges, without their signs, to find the size of the force, then decide attraction or repulsion from the signs. A negative answer is confusing, so keep signs out of the formula.",
+    "Method for a force: 1. write the law; 2. convert to coulombs and metres; 3. substitute; 4. calculate; 5. give the answer in newtons with its direction (attractive or repulsive, along the line joining the charges).",
+    "Worked example (sample data): charges +2.0 µC and +3.0 µC are 0.30 m apart in air. F = 8.99 × 10⁹ × (2.0 × 10⁻⁶)(3.0 × 10⁻⁶)/(0.30)² = 0.60 N, repulsive, so each charge is pushed away from the other.",
+    "Worked example (sample data): a proton and an electron in a hydrogen atom, 53 pm apart (53 × 10⁻¹² m). F = 8.99 × 10⁹ × (1.60 × 10⁻¹⁹)²/(53 × 10⁻¹²)² = 8.2 × 10⁻⁸ N, attractive.",
+    "Method for scaling: write F₂/F₁ as the ratio of the changed factors (charges up, distance down) and multiply, so no ε₀ is needed. In the first example, 0.60 m instead of 0.30 m gives one quarter, 0.15 N, and 0.10 m gives 9 times as much, 5.4 N."
+   ],
+   "tip": "The distance must be in metres, not cm. The Formulae and Tables booklet gives the constants, and the law is written F = (1/4πε₀)(q₁q₂/d²) here."
+  },
+  {
+   "h": "Finding a charge or distance (Higher Level only)",
+   "b": "Sometimes the force is given and you must find an unknown charge or distance. You rearrange Coulomb's law first, then substitute.",
+   "points": [
+    "Method for an unknown: rearrange the law first, for example d = √(1/(4πε₀) × q₁q₂/F) or q₂ = F d² × 4πε₀/q₁, then substitute in coulombs and metres.",
+    "Worked example (sample data): two equal charges repel each other with a force of 0.040 N when 0.050 m apart. q² = F d²/8.99 × 10⁹ = 0.040 × 0.0025/8.99 × 10⁹ = 1.11 × 10⁻¹⁴ C², so q = 1.05 × 10⁻⁷ C = 0.11 µC (2 s.f.).",
+    "For equal charges, q₁q₂ becomes q², so take a square root at the end to find q."
+   ],
+   "tip": "Keep a note of each unit conversion as you go. A slip between nC and C or between cm and m changes the answer by a large power of ten."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Coulomb's law",
+   "definition": "The force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them."
+  },
+  {
+   "term": "Point charge",
+   "definition": "A charged object so small, compared with the distance to other charges, that all its charge can be treated as being at one point."
+  },
+  {
+   "term": "Coulomb (C)",
+   "definition": "The SI unit of electric charge."
+  },
+  {
+   "term": "Elementary charge (e)",
+   "definition": "The size of the charge of a proton or electron, e = 1.60 × 10⁻¹⁹ C."
+  },
+  {
+   "term": "Non-contact force",
+   "definition": "A force that acts between objects across the space between them without touching."
+  },
+  {
+   "term": "Electrostatic force",
+   "definition": "The force between charged objects: attraction for unlike charges and repulsion for like charges."
+  },
+  {
+   "term": "Inverse square law",
+   "definition": "A law in which a quantity is proportional to 1/d², so doubling the distance divides it by 4."
+  },
+  {
+   "term": "Repulsion",
+   "definition": "The force that pushes like charges apart along the line joining them."
+  },
+  {
+   "term": "Attraction",
+   "definition": "The force that pulls unlike charges together along the line joining them."
+  },
+  {
+   "term": "Permittivity of free space (ε₀)",
+   "definition": "The constant in Coulomb's law for charges in a vacuum, ε₀ = 8.85 × 10⁻¹² F m⁻¹ (Higher Level)."
+  },
+  {
+   "term": "Newton's law of universal gravitation",
+   "definition": "The other inverse square law you need: F = Gm₁m₂/r², the force between two masses."
+  }
+ ],
+ "factCards": [
+  {
+   "term": "Coulomb's law: statement",
+   "definition": "The force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them."
+  },
+  {
+   "term": "Coulomb's law formula (Higher Level)",
+   "definition": "F = (1/4πε₀)(q₁q₂/d²). F in N, q₁ and q₂ in C, d in m, ε₀ the permittivity of free space."
+  },
+  {
+   "term": "Value of ε₀ and 1/(4πε₀) (Higher Level)",
+   "definition": "ε₀ = 8.85 × 10⁻¹² F m⁻¹; 1/(4πε₀) is about 8.99 × 10⁹ N m² C⁻²."
+  },
+  {
+   "term": "Charge of a proton and an electron",
+   "definition": "+e for a proton and −e for an electron, where e = 1.60 × 10⁻¹⁹ C."
+  },
+  {
+   "term": "Charge prefixes",
+   "definition": "micro (µC) = 10⁻⁶ C, nano (nC) = 10⁻⁹ C, pico (pC) = 10⁻¹² C."
+  },
+  {
+   "term": "Distance doubled",
+   "definition": "The electrostatic force falls to one quarter, because it is an inverse square law."
+  },
+  {
+   "term": "Distance halved",
+   "definition": "The force becomes four times larger."
+  },
+  {
+   "term": "One charge doubled, distance tripled",
+   "definition": "The force becomes 2 × (1/9) = 2/9 of the original."
+  },
+  {
+   "term": "Direction of the electrostatic force",
+   "definition": "Along the line joining the charges: repulsion for like charges, attraction for unlike charges, equal and opposite on the two charges."
+  },
+  {
+   "term": "Two ways electrostatic force differs from gravity",
+   "definition": "It can attract or repel while gravity only attracts, and it is far stronger for charged particles (about 10³⁹ times for an electron and a proton)."
+  },
+  {
+   "term": "Graph shape of F against d and F against 1/d²",
+   "definition": "F against d is a curve that falls steeply and flattens without touching the axis; F against 1/d² is a straight line through the origin."
+  },
+  {
+   "term": "Method for a Coulomb's law calculation (Higher Level)",
+   "definition": "Write the law, convert to C and m, substitute, calculate, give newtons with the direction (attractive or repulsive)."
+  },
+  {
+   "term": "Another inverse square law",
+   "definition": "Newton's law of universal gravitation, F = Gm₁m₂/r²."
+  }
+ ],
+ "questions": [
+  {
+   "marks": 6,
+   "prompt": "State Coulomb's law. Two small spheres carry equal positive charges. The distance between them is doubled. What happens to the force between them?",
+   "model": "Coulomb's law: the force between two point charges is directly proportional to the product of the charges and inversely proportional to the square of the distance between them. Doubling the distance makes the force one quarter of its original size, because the force is proportional to 1/d². The force is still repulsive, since the charges are both positive."
+  },
+  {
+   "marks": 6,
+   "prompt": "Calculate the force between a charge of +4.0 µC and a charge of −2.5 µC placed 0.20 m apart in a vacuum. Say whether the force is attractive or repulsive. (Higher Level)",
+   "model": "F = (1/4πε₀)(q₁q₂/d²) with 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻². Use the sizes of the charges: F = 8.99 × 10⁹ × (4.0 × 10⁻⁶)(2.5 × 10⁻⁶)/(0.20)² = 2.2 N (2 s.f.). The charges have opposite signs, so the force is attractive."
+  },
+  {
+   "marks": 6,
+   "prompt": "The force between two charges is F. (a) One charge is tripled and the distance between them is halved. What is the new force in terms of F? (b) State two ways in which the electrostatic force differs from the force of gravity between two small objects.",
+   "model": "(a) The force is proportional to each charge, so tripling one charge gives × 3. Halving the distance makes the force 4 times larger, because it is an inverse square law. The new force is 3 × 4 = 12F. (b) The electrostatic force can repel as well as attract, but gravity only attracts. The electrostatic force is far stronger than gravity for charged particles."
+  },
+  {
+   "marks": 6,
+   "prompt": "Two identical small spheres each carry a charge of 5.0 nC. Find the distance between them if the force is 1.8 × 10⁻³ N. (Higher Level)",
+   "model": "Rearrange F = (1/4πε₀)(q₁q₂/d²) to give d² = 8.99 × 10⁹ × q₁q₂/F. d² = 8.99 × 10⁹ × (5.0 × 10⁻⁹)²/1.8 × 10⁻³ = 1.25 × 10⁻⁴ m². d = 0.011 m (1.1 cm)."
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+  "loId": "econ4-s1",
+  "chapterId": "econ4",
+  "subsection": "1. Demand, supply and the price mechanism",
+  "syllabusRef": "2.1.1",
+  "notes": [
+    {
+      "h": "What a market is and how a market economy works",
+      "b": "Every economy has to decide what to produce, how to produce it and who gets it. In a market economy those decisions are made mainly by buyers and sellers meeting in markets, and two ideas, demand and supply, describe what each side wants.",
+      "points": [
+        "A market is any arrangement that brings buyers and sellers of a good, a service or a factor of production (a resource such as labour) together to trade. It need not be a place, because online markets count.",
+        "In a market economy, most decisions on what, how and for whom to produce are made by households and firms responding to prices, with limited government direction. Scarcity (not enough resources to meet every want) forces these choices.",
+        "Demand is the quantity of a good that consumers are willing and able to buy at each price, in a given period, ceteris paribus ('other things being equal', meaning every other influence is held constant).",
+        "'Able' matters because a want without purchasing power is not demand. A student who wants a car but cannot pay for one is not part of the demand for cars.",
+        "Supply is the quantity of a good that producers are willing and able to offer for sale at each price, in a given period, ceteris paribus."
+      ],
+      "tip": "Demand is not 'want', and it is not the same as quantity demanded. Define it with 'willing and able', a period of time and ceteris paribus."
+    },
+    {
+      "h": "Demand and the law of demand",
+      "b": "Buyers react to price. The law of demand says that the cheaper a good is, the more of it people buy, and the demand curve is the picture of that rule.",
+      "points": [
+        "Law of demand: as price falls, quantity demanded rises, and as price rises, quantity demanded falls, ceteris paribus. This is why the demand curve slopes downward.",
+        "Substitution effect: when a good gets cheaper relative to its substitutes (alternative goods that meet the same need), buyers switch towards it, so quantity demanded rises.",
+        "Income effect: a lower price raises real purchasing power (what a given income can buy), so buyers can afford more of the good.",
+        "Diminishing marginal utility: each extra unit of a good gives less extra satisfaction than the one before, so buyers will only take more units if the price is lower.",
+        "A demand schedule is a table of prices and the quantity demanded at each. A demand curve is the graph of that schedule.",
+        "Market demand is the sum of all the individual demands at each price, so it is found by adding every buyer's quantity at that price."
+      ],
+      "tip": "A change in the good's own price is a movement along the demand curve (a change in quantity demanded), never a shift. Keep the two ideas apart."
+    },
+    {
+      "h": "Supply and the law of supply",
+      "b": "Sellers react to price in the opposite direction to buyers. The higher the price, the more producers are willing to offer, which gives an upward-sloping supply curve.",
+      "points": [
+        "Law of supply: as price rises, quantity supplied rises, and as price falls, quantity supplied falls, ceteris paribus. This is why the supply curve slopes upward.",
+        "A higher price raises the profit on each unit, so existing firms produce more and new firms are attracted into the market.",
+        "Producing more usually raises the cost of each extra unit (rising marginal cost, the cost of one more unit of output), so a higher price is needed to cover it.",
+        "Market supply is the sum of the supplies of all firms at each price."
+      ],
+      "tip": "Supply slopes up because of rising costs and the profit incentive. Do not write that it slopes up 'because firms like higher prices'."
+    },
+    {
+      "h": "Equilibrium, surplus and shortage",
+      "b": "Demand and supply only meet at one price. At any other price one side wants more than the other, and the gap pushes the price back towards the point where they agree.",
+      "points": [
+        "Equilibrium price is the price at which quantity demanded equals quantity supplied, and the quantity traded there is the equilibrium quantity. On the graph it is where the demand and supply curves cross.",
+        "At equilibrium the market clears (every buyer who wants to buy finds a seller), so there is no tendency for the price to change.",
+        "Surplus (excess supply): at a price above equilibrium, quantity supplied exceeds quantity demanded. Unsold stock builds up, so sellers cut prices. Quantity demanded rises and quantity supplied falls until equilibrium is reached.",
+        "Shortage (excess demand): at a price below equilibrium, quantity demanded exceeds quantity supplied. Buyers compete for the limited stock, so sellers raise prices. Quantity supplied rises and quantity demanded falls until equilibrium is reached.",
+        "The size of a surplus or shortage is the horizontal distance between the supply and demand curves at that price, read as a difference in quantity.",
+        "Only a change in the good's own price causes a movement along a curve. Other factors, such as incomes or costs, shift the whole curve, and that is taught in the notes on changes in demand and supply.",
+        "Diagram: axes Price (€) and Quantity. Downward-sloping D, upward-sloping S, crossing at E with P₀ and Q₀ on the axes (dotted lines). Above P₀ mark P₁ with Qd, Qs and the gap 'Surplus'. Below P₀ mark P₂ with the gap 'Shortage'. Arrows to P₀."
+      ],
+      "tip": "Surplus is above the equilibrium price and shortage is below it, so check your diagram. Equilibrium does not mean fair or desirable, only that the market clears."
+    },
+    {
+      "h": "Reading equilibrium from a table (sample data)",
+      "b": "Exam questions often give a schedule of prices and quantities instead of a graph. You find equilibrium by looking for the price where the two quantities match, then compare the others.",
+      "points": [
+        "Sample data (own figures, not real). Price (€): 2, 4, 6, 8, 10. Quantity demanded: 100, 80, 60, 40, 20. Quantity supplied: 20, 40, 60, 80, 100.",
+        "Equilibrium is €6 and a quantity of 60, because that is the only price where quantity demanded equals quantity supplied.",
+        "At €10, quantity supplied is 100 and quantity demanded is 20, so there is a surplus of 80 (100 − 20). Sellers must cut price to clear their stock.",
+        "At €2, quantity demanded is 100 and quantity supplied is 20, so there is a shortage of 80 (100 − 20). Buyers compete, so the price is pushed up.",
+        "The equations behind these figures are Qd = 120 − 10P and Qs = 10P. Setting them equal gives 120 − 10P = 10P, so P = 6."
+      ],
+      "tip": "Show the subtraction (supplied minus demanded for a surplus, demanded minus supplied for a shortage) and state which one it is, with the price."
+    },
+    {
+      "h": "The price mechanism and its functions",
+      "b": "Nobody tells firms and households what to do in a market economy. Instead, changing prices pass information and give reasons to act. This process is the price mechanism.",
+      "points": [
+        "The price mechanism is the way changes in prices, driven by demand and supply, coordinate the decisions of buyers and sellers without a central planner. Adam Smith called this the 'invisible hand' (Wealth of Nations, 1776).",
+        "Signalling: a rising price tells producers that a good is scarce or in demand, and a falling price tells them demand has weakened.",
+        "Rationing: price shares out a limited supply to those willing and able to pay, so the good is not given out at random or by queue.",
+        "Incentive: higher prices and profits reward firms for supplying more and encourage consumers to economise, while lower prices discourage production and encourage consumption.",
+        "Allocation of resources: through these three functions, resources move towards the goods consumers want most (what to produce), firms choose the cheapest method (how), and goods go to those whose demand is backed by purchasing power (for whom).",
+        "Worked chain: demand rises, so a shortage appears and price rises. The price signals scarcity, higher profit attracts more output, quantity rises, and the shortage closes."
+      ],
+      "tip": "'Price mechanism' is the process and 'market equilibrium' is the result. Describe the functions as steps: signal, ration, incentive, allocation."
+    },
+    {
+      "h": "Critical analysis of the price mechanism: strengths",
+      "b": "To analyse the price mechanism critically you must weigh what it does well against where it fails. The strengths come first.",
+      "points": [
+        "It responds quickly and automatically to change, because prices move as soon as demand or supply moves.",
+        "It needs no central planner to hold all the information, because prices carry the information about scarcity to everyone.",
+        "It rewards efficiency and innovation, because firms that cut costs or produce what people want earn more profit.",
+        "It gives consumers choice, and resources move to where they are most valued."
+      ],
+      "tip": "A 'critically analyse' question wants both sides: pair each strength with a weakness and finish with a judgement."
+    },
+    {
+      "h": "Critical analysis of the price mechanism: weaknesses",
+      "b": "Markets do not always give results that are efficient or fair. These weaknesses are called market failure when the market misallocates resources, and they are the reason governments step in.",
+      "points": [
+        "Inequality: the market gives goods to those with money, not those with need, because the price mechanism takes the existing distribution of income as given.",
+        "Externalities (costs or benefits that fall on third parties): the market price reflects only private costs and benefits, so goods with harmful side effects, such as pollution, are over-produced. Goods with beneficial side effects are under-produced.",
+        "Public goods are non-excludable (you cannot stop people using them) and non-rival (one person's use does not leave less for others), such as street lighting and national defence. They cannot be sold for a price, so the market does not supply them.",
+        "Merit goods, such as education and vaccination, are under-consumed because people undervalue the benefit. Demerit goods are over-consumed.",
+        "Information problems: the model assumes buyers and sellers know prices and quality. In practice they may not, and sellers may exploit this.",
+        "Instability and market power: prices of goods with unpredictable supply can swing, and a firm with market power (the ability to set prices) can restrict output and raise price.",
+        "Governments respond with taxes, subsidies, regulation, public provision and price controls. There is more on these in the Government intervention notes."
+      ],
+      "tip": "Housing is a good Irish context for a shortage, but do not quote prices, rents or building figures."
+    },
+    {
+      "h": "Evaluation: how well does the price mechanism allocate resources?",
+      "b": "A critical analysis ends with a verdict that the answer has justified. The verdict depends on the conditions in the market.",
+      "points": [
+        "The price mechanism works best where markets are competitive, information is good and there are no externalities, because then prices reflect true costs and benefits.",
+        "Where those conditions fail, the market misallocates resources, and outcomes may be judged unfair even when the market clears.",
+        "A well-supported verdict is that the price mechanism is efficient at allocating many goods, but needs government support where markets fail or outcomes are judged unfair.",
+        "Justify the verdict, because stating it without reasons earns little. Name the strength or weakness that decides it, for example externalities for pollution or inequality for housing."
+      ],
+      "tip": "A critical analysis question wants a reasoned verdict. Answer shape: define, explain the mechanism, use a labelled diagram or data, apply it to a context, then evaluate."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Market",
+      "definition": "Any arrangement that brings buyers and sellers of a good, service or factor together to trade, whether or not in a physical place."
+    },
+    {
+      "term": "Market economy",
+      "definition": "An economy in which most decisions on what, how and for whom to produce are made by households and firms responding to prices."
+    },
+    {
+      "term": "Demand",
+      "definition": "The quantity of a good that consumers are willing and able to buy at each price, in a given period, ceteris paribus."
+    },
+    {
+      "term": "Ceteris paribus",
+      "definition": "A Latin phrase meaning 'other things being equal': all influences other than the one being studied are held constant."
+    },
+    {
+      "term": "Law of demand",
+      "definition": "As price falls, quantity demanded rises, and as price rises, quantity demanded falls, ceteris paribus."
+    },
+    {
+      "term": "Substitution effect",
+      "definition": "The switch towards a good that has become cheaper relative to its substitutes."
+    },
+    {
+      "term": "Income effect",
+      "definition": "The rise in real purchasing power caused by a lower price, which lets buyers afford more of the good."
+    },
+    {
+      "term": "Diminishing marginal utility",
+      "definition": "Each extra unit of a good gives less extra satisfaction than the one before."
+    },
+    {
+      "term": "Demand schedule",
+      "definition": "A table showing the quantity demanded at each price."
+    },
+    {
+      "term": "Market demand",
+      "definition": "The sum of all individual demands at each price."
+    },
+    {
+      "term": "Supply",
+      "definition": "The quantity of a good that producers are willing and able to offer for sale at each price, in a given period, ceteris paribus."
+    },
+    {
+      "term": "Law of supply",
+      "definition": "As price rises, quantity supplied rises, and as price falls, quantity supplied falls, ceteris paribus."
+    },
+    {
+      "term": "Market supply",
+      "definition": "The sum of the supplies of all firms at each price."
+    },
+    {
+      "term": "Equilibrium price",
+      "definition": "The price at which quantity demanded equals quantity supplied, so the market clears."
+    },
+    {
+      "term": "Surplus",
+      "definition": "Excess supply: at a price above equilibrium, quantity supplied exceeds quantity demanded."
+    },
+    {
+      "term": "Shortage",
+      "definition": "Excess demand: at a price below equilibrium, quantity demanded exceeds quantity supplied."
+    },
+    {
+      "term": "Price mechanism",
+      "definition": "The way changes in prices, driven by demand and supply, coordinate the decisions of buyers and sellers without a central planner."
+    },
+    {
+      "term": "Externality",
+      "definition": "A cost or benefit of production or consumption that falls on a third party, so it is not reflected in the market price."
+    },
+    {
+      "term": "Public good",
+      "definition": "A good that is non-excludable and non-rival, so the market does not supply it; street lighting and national defence are examples."
+    },
+    {
+      "term": "Merit good",
+      "definition": "A good, such as education or vaccination, that is under-consumed because people undervalue its benefit."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Law of demand: shape of the curve and why",
+      "definition": "The demand curve slopes downward: a lower price brings a substitution effect, an income effect and diminishing marginal utility, so quantity demanded rises."
+    },
+    {
+      "term": "Law of supply: shape of the curve and why",
+      "definition": "The supply curve slopes upward: a higher price raises profit per unit and covers rising marginal cost, so firms produce more and new firms enter."
+    },
+    {
+      "term": "Where is the surplus on the diagram?",
+      "definition": "At a price above equilibrium (P₁): quantity supplied is greater than quantity demanded, and sellers cut price."
+    },
+    {
+      "term": "Where is the shortage on the diagram?",
+      "definition": "At a price below equilibrium (P₂): quantity demanded is greater than quantity supplied, and sellers raise price."
+    },
+    {
+      "term": "How to find the size of a surplus or shortage",
+      "definition": "Take the horizontal distance between the supply and demand curves at that price, which is the difference between quantity supplied and quantity demanded."
+    },
+    {
+      "term": "Sample data: equilibrium",
+      "definition": "With Qd = 120 − 10P and Qs = 10P, equilibrium is €6 and a quantity of 60."
+    },
+    {
+      "term": "Sample data: surplus at €10",
+      "definition": "Quantity supplied is 100 and quantity demanded is 20, so the surplus is 80."
+    },
+    {
+      "term": "Sample data: shortage at €2",
+      "definition": "Quantity demanded is 100 and quantity supplied is 20, so the shortage is 80."
+    },
+    {
+      "term": "Labels for the equilibrium diagram",
+      "definition": "Axes Price (€) and Quantity; curves D and S; equilibrium E with P₀ and Q₀ and dotted lines; P₁ above for the surplus (Qd, Qs) and P₂ below for the shortage; arrows to P₀."
+    },
+    {
+      "term": "Four functions of the price mechanism",
+      "definition": "Signalling, rationing, incentive and allocation of resources."
+    },
+    {
+      "term": "Price mechanism: chain after a rise in demand",
+      "definition": "Demand rises, a shortage appears, price rises and signals scarcity, higher profit attracts more output, quantity rises and the shortage closes."
+    },
+    {
+      "term": "Strengths of the price mechanism",
+      "definition": "It responds quickly, needs no central planner, rewards efficiency and innovation, gives consumer choice, and moves resources to where they are valued."
+    },
+    {
+      "term": "Weaknesses of the price mechanism",
+      "definition": "Inequality, externalities, public goods not supplied, merit and demerit goods, information problems, instability and market power."
+    },
+    {
+      "term": "Best-supported verdict on the price mechanism",
+      "definition": "It is efficient at allocating many goods, but needs government support where markets fail or outcomes are judged unfair."
+    },
+    {
+      "term": "Who coined 'invisible hand'?",
+      "definition": "Adam Smith, in the Wealth of Nations, 1776."
+    },
+    {
+      "term": "Ways governments respond to market failure",
+      "definition": "Taxes, subsidies, regulation, public provision and price controls."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Using the sample schedule below, draw a demand and supply diagram, state the equilibrium price and quantity, and identify the surplus or shortage at €10. Price (€): 2, 4, 6, 8, 10. Quantity demanded: 100, 80, 60, 40, 20. Quantity supplied: 20, 40, 60, 80, 100.",
+      "model": "Diagram: label the vertical axis Price (€) and the horizontal axis Quantity. Plot the demand points (2, 100) to (10, 20) and join them to give a downward-sloping curve D. Plot the supply points (2, 20) to (10, 100) and join them to give an upward-sloping curve S. The curves cross at E, with P₀ = €6 and Q₀ = 60, shown by dotted lines to the axes. Demand is the quantity consumers are willing and able to buy at each price, ceteris paribus, and supply is the quantity producers are willing and able to offer at each price. Equilibrium is the price at which quantity demanded equals quantity supplied, so the market clears. Equilibrium price is €6 and equilibrium quantity is 60. At €10, which is above equilibrium, quantity supplied is 100 and quantity demanded is 20, so there is a surplus of 80. Sellers are left with unsold stock, so they cut the price. Quantity demanded rises and quantity supplied falls until the price returns to €6."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain how a shortage in a market is removed by the price mechanism.",
+      "model": "A shortage (excess demand) occurs at a price below equilibrium, where quantity demanded is greater than quantity supplied. Buyers compete for the limited stock, so sellers raise prices. The rising price signals to producers that the good is scarce or in demand. It also acts as an incentive: higher prices and profits reward firms for supplying more, so quantity supplied rises, while consumers economise, so quantity demanded falls. This continues until quantity demanded equals quantity supplied at the equilibrium price. In short, demand rises, a shortage appears, price rises, higher profit attracts more output, quantity rises and the shortage closes."
+    },
+    {
+      "marks": 10,
+      "prompt": "Critically analyse the role of the price mechanism in allocating resources in a market economy.",
+      "model": "The price mechanism is the way changes in prices, driven by demand and supply, coordinate the decisions of buyers and sellers without a central planner. It does this through four functions. Signalling: a rising price tells producers a good is scarce or in demand, and a falling price tells them demand has weakened. Rationing: price shares out limited supply to those willing and able to pay. Incentive: higher prices and profits reward firms for supplying more and encourage consumers to economise. Allocation: resources move towards the goods consumers want most (what to produce), firms choose the cheapest method (how), and goods go to those whose demand is backed by purchasing power (for whom). Strengths: it responds quickly and automatically, needs no central planner to hold the information, rewards efficiency and innovation, and gives consumer choice. Weaknesses: it takes the existing distribution of income as given, so goods go to those with money rather than need, which means inequality. Prices reflect only private costs and benefits, so goods with harmful externalities such as pollution are over-produced. Public goods such as street lighting cannot be sold for a price, so the market does not supply them, and merit goods such as education are under-consumed. Information may be poor, prices of some goods can swing, and firms with market power can restrict output and raise price. Governments respond with taxes, subsidies, regulation, public provision and price controls. Verdict: the price mechanism works best where markets are competitive, information is good and there are no externalities. It is efficient at allocating many goods, but it needs government support where markets fail or outcomes are judged unfair, because equilibrium only means the market clears, not that the result is fair."
+    },
+    {
+      "marks": 4,
+      "prompt": "Distinguish between a surplus and a shortage.",
+      "model": "A surplus (excess supply) occurs at a price above equilibrium, where quantity supplied exceeds quantity demanded. Unsold stock builds up, so sellers cut prices until equilibrium is reached. A shortage (excess demand) occurs at a price below equilibrium, where quantity demanded exceeds quantity supplied. Buyers compete for limited stock, so sellers raise prices until equilibrium is reached. In each case the size is the horizontal distance between the supply and demand curves at that price."
+    }
+  ]
+}

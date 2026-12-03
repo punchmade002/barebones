@@ -1,14 +1,7 @@
 {
  "hist-ire6-s8.0.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.0.0",
-    "strength": "helpful",
-    "why": "population decline",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.0.0": {
   "cost": 1,
@@ -16,105 +9,52 @@
  },
  "hist-ire6-s8.0.1": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.0.6",
-    "strength": "helpful",
-    "why": "net emigration falling",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.0.2": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire6-s8.0.3": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire6-s8.0.4": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.0.8",
-    "strength": "essential",
-    "why": "heavy 1980s emigration",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire6-s8.0.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire6-s8.0.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.0.5",
+    "id": "hist-ire6-s1.8.1",
     "strength": "helpful",
     "why": "1950s emigration",
     "confidence": "high"
    }
   ]
  },
- "hist-ire6-s8.0.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.0.6",
-    "strength": "helpful",
-    "why": "earlier emigration flow",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire6-s8.0.8": {
+ "hist-ire6-s8.0.3": {
   "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.0.7",
-    "strength": "helpful",
-    "why": "reversal of the flow",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
- "hist-ire6-s8.0.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.0.5",
-    "strength": "helpful",
-    "why": "emigration",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire6-s8.1.0": {
+ "hist-ire6-s8.0.4": {
   "cost": 1,
   "needs": []
  },
- "hist-ire6-s8.1.1": {
+ "hist-ire6-s8.0.5": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.1.0",
+    "id": "hist-ire6-s3.0.0",
     "strength": "helpful",
-    "why": "urban growth",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire6-s3.6.3",
-    "strength": "helpful",
-    "why": "new towns around Dublin",
+    "why": "equality of opportunity",
     "confidence": "high"
    }
   ]
  },
- "hist-ire6-s8.1.2": {
+ "hist-ire6-s8.1.b": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.1.0": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire6-s8.1.1": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire6-s8.1.2": {
+  "cost": 2,
   "needs": []
  },
  "hist-ire6-s8.1.3": {
@@ -123,114 +63,77 @@
  },
  "hist-ire6-s8.1.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.1.3",
-    "strength": "essential",
-    "why": "falling family size",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
+ },
+ "hist-ire6-s8.2.b": {
+  "cost": 1,
+  "needs": []
  },
  "hist-ire6-s8.2.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire6-s1.8.1",
+    "strength": "helpful",
+    "why": "1950s net emigration",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire6-s8.2.1": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.2.0",
-    "strength": "helpful",
-    "why": "bars on married women",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.2.2": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire6-s8.2.3": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.2.2",
-    "strength": "essential",
-    "why": "the Commission",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire6-s8.2.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.2.3",
-    "strength": "essential",
-    "why": "the Commission report",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
+ },
+ "hist-ire6-s8.2.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.3.b": {
+  "cost": 1,
+  "needs": []
  },
  "hist-ire6-s8.3.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire6-s8.3.1": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.3.0",
-    "strength": "essential",
-    "why": "the IWLM",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.3.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.3.1",
-    "strength": "essential",
-    "why": "the contraceptive train",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.3.3": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.3.0",
-    "strength": "helpful",
-    "why": "women's movement",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.3.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.3.0",
+    "id": "hist-ire6-s8.6.4",
     "strength": "helpful",
-    "why": "women's organisations",
+    "why": "contraception legalised late 1970s",
     "confidence": "high"
    }
   ]
  },
  "hist-ire6-s8.4.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.3.1",
-    "strength": "helpful",
-    "why": "contraceptive train",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.4.0": {
   "cost": 1,
@@ -242,85 +145,70 @@
    {
     "id": "hist-ire6-s8.4.0",
     "strength": "essential",
-    "why": "Mary McGee case",
+    "why": "the marriage bar",
     "confidence": "high"
    }
   ]
  },
  "hist-ire6-s8.4.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.4.1",
-    "strength": "helpful",
-    "why": "McGee ruling",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.4.3": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.4.1",
-    "strength": "essential",
-    "why": "McGee ruling",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire6-s8.4.2",
-    "strength": "helpful",
-    "why": "failed 1974 bill",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire6-s8.4.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-ire6-s8.4.3",
     "strength": "essential",
-    "why": "1979 Act",
+    "why": "the Commission on the Status of Women",
     "confidence": "high"
    }
   ]
  },
  "hist-ire6-s8.4.5": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire6-s8.5.0": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.2.0",
-    "strength": "helpful",
-    "why": "marriage bar removal",
+    "id": "hist-ire6-s8.4.4",
+    "strength": "essential",
+    "why": "the Commission's reports",
     "confidence": "high"
    }
   ]
  },
- "hist-ire6-s8.5.1": {
+ "hist-ire6-s8.5.b": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.5.0": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire6-s8.5.1": {
+  "cost": 2,
   "needs": [
    {
     "id": "hist-ire6-s8.5.0",
     "strength": "helpful",
-    "why": "equal pay",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire6-s8.2.3",
-    "strength": "helpful",
-    "why": "equal pay recommendation",
+    "why": "the movement that wrote it",
     "confidence": "high"
    }
   ]
  },
  "hist-ire6-s8.5.2": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.0.3",
+    "strength": "essential",
+    "why": "the contraception ban",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire6-s8.5.3": {
   "cost": 1,
@@ -328,7 +216,7 @@
    {
     "id": "hist-ire6-s8.5.2",
     "strength": "essential",
-    "why": "the 1977 Act",
+    "why": "the train protest",
     "confidence": "high"
    }
   ]
@@ -338,7 +226,11 @@
   "needs": []
  },
  "hist-ire6-s8.5.5": {
-  "cost": 2,
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.6.b": {
+  "cost": 1,
   "needs": []
  },
  "hist-ire6-s8.6.0": {
@@ -346,50 +238,93 @@
   "needs": []
  },
  "hist-ire6-s8.6.1": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.6.0",
+    "strength": "essential",
+    "why": "Mary McGee's case",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire6-s8.6.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire6-s8.6.1",
+    "strength": "essential",
+    "why": "the McGee ruling",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire6-s8.6.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire6-s8.6.1",
+    "strength": "helpful",
+    "why": "McGee ruling prompted a bill",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire6-s8.6.4": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.6.2",
+    "strength": "helpful",
+    "why": "sale still restricted after McGee",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.6.5": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.8.1",
+    "id": "hist-ire6-s8.6.4",
+    "strength": "essential",
+    "why": "the 1979 Act",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.6.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.0.3",
     "strength": "helpful",
-    "why": "Robinson in the Seanad",
+    "why": "1968 papal encyclical",
     "confidence": "high"
    }
   ]
  },
  "hist-ire6-s8.7.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.5.3",
-    "strength": "helpful",
-    "why": "Employment Equality Agency",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.7.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire6-s8.0.2",
+    "strength": "helpful",
+    "why": "EEC membership",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire6-s8.7.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.5.3",
-    "strength": "essential",
-    "why": "Employment Equality Agency",
+    "id": "hist-ire6-s8.0.4",
+    "strength": "helpful",
+    "why": "definition of discrimination",
     "confidence": "high"
    }
   ]
@@ -398,54 +333,32 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.5.2",
+    "id": "hist-ire6-s8.7.1",
     "strength": "essential",
-    "why": "Employment Equality Act 1977",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire6-s8.5.1",
-    "strength": "helpful",
-    "why": "equal pay law",
+    "why": "the 1977 Act",
     "confidence": "high"
    }
   ]
  },
  "hist-ire6-s8.7.3": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.7.1",
-    "strength": "essential",
-    "why": "the agency",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.7.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.7.1",
-    "strength": "helpful",
-    "why": "the agency",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.7.5": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.7.6": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.7.1",
+    "id": "hist-ire6-s8.0.2",
     "strength": "helpful",
-    "why": "the agency",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire6-s8.5.2",
-    "strength": "helpful",
-    "why": "1970s equality laws",
+    "why": "EEC membership",
     "confidence": "high"
    }
   ]
@@ -455,7 +368,7 @@
   "needs": []
  },
  "hist-ire6-s8.8.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire6-s8.8.1": {
@@ -463,80 +376,46 @@
   "needs": []
  },
  "hist-ire6-s8.8.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.4.1",
+    "id": "hist-ire6-s8.5.0",
     "strength": "helpful",
-    "why": "contraception law",
+    "why": "Nuala Fennell as activist",
     "confidence": "high"
    }
   ]
  },
  "hist-ire6-s8.8.3": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.5.4",
-    "strength": "essential",
-    "why": "Juries Act 1976",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire6-s8.8.4": {
-  "cost": 2,
-  "needs": []
- },
- "hist-ire6-s8.8.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire6-s8.8.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire6-s8.8.7": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.8.2",
+    "id": "hist-ire6-s8.10.1",
     "strength": "helpful",
-    "why": "contraception bills",
+    "why": "Robinson in the Seanad",
     "confidence": "high"
    }
   ]
+ },
+ "hist-ire6-s8.9.b": {
+  "cost": 1,
+  "needs": []
  },
  "hist-ire6-s8.9.0": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire6-s8.2.0",
-    "strength": "helpful",
-    "why": "marriage bar",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire6-s8.5.1",
-    "strength": "helpful",
-    "why": "equal pay law",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire6-s8.4.4",
-    "strength": "helpful",
-    "why": "contraception legal",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire6-s8.9.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.6.0",
-    "strength": "helpful",
-    "why": "women in politics",
+    "id": "hist-ire6-s8.7.2",
+    "strength": "essential",
+    "why": "the Employment Equality Agency",
     "confidence": "high"
    }
   ]
@@ -545,15 +424,176 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire6-s8.4.5",
+    "id": "hist-ire6-s8.7.0",
     "strength": "helpful",
-    "why": "Church opposition",
-    "confidence": "low"
+    "why": "equal pay law",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire6-s8.7.1",
+    "strength": "helpful",
+    "why": "equal treatment law",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire6-s8.9.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.7.2",
+    "strength": "helpful",
+    "why": "the agency's role",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.9.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.9.2",
+    "strength": "helpful",
+    "why": "her agency work",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.9.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.7.2",
+    "strength": "helpful",
+    "why": "the agency's limited powers",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.10.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.10.0": {
   "cost": 2,
   "needs": []
+ },
+ "hist-ire6-s8.10.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.7.3",
+    "strength": "helpful",
+    "why": "Juries Act 1976",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.10.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.0.3",
+    "strength": "helpful",
+    "why": "contraception ban",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.10.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.10.4": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire6-s8.10.5": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.10.3",
+    "strength": "essential",
+    "why": "Robinson's homosexuality reform work",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.10.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.10.7": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.10.8": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.11.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.11.0": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.4.1",
+    "strength": "helpful",
+    "why": "marriage bar ended",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire6-s8.7.0",
+    "strength": "helpful",
+    "why": "equal pay",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire6-s8.7.1",
+    "strength": "helpful",
+    "why": "employment equality",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire6-s8.6.4",
+    "strength": "helpful",
+    "why": "contraception available",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.11.1": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.8.0",
+    "strength": "helpful",
+    "why": "women scarce in politics",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire6-s8.4.2",
+    "strength": "helpful",
+    "why": "pay gaps",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire6-s8.11.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire6-s8.11.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire6-s8.0.2",
+    "strength": "helpful",
+    "why": "EEC law",
+    "confidence": "high"
+   }
+  ]
  }
 }

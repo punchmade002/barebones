@@ -1,0 +1,377 @@
+{
+  "loId": "phy8-s2",
+  "chapterId": "phy8",
+  "subsection": "2. Measuring g: four models",
+  "syllabusRef": "1.5.1, 1.5 LA",
+  "notes": [
+    {
+      "h": "What the models are and how they are tested",
+      "b": "The acceleration due to gravity, g, can be found in four different ways. Each way is a mathematical model, and checking that the model works is called verifying it.",
+      "points": [
+        "A mathematical model of g is a formula that gives g in terms of quantities that can be measured.",
+        "Verifying a model means measuring those quantities and showing they follow the predicted relationship (a straight-line graph through the origin). The value of g found must also agree with the accepted 9.8 m s⁻² within the uncertainty.",
+        "The course requires at least one model verified with primary data (data the student measures) and all four analysed with secondary data (data collected by someone else, given as a table or graph).",
+        "The three models for all students are free fall, g = 2s/t², the gravitational field, g = GM/r², and the pressure of a fluid, g = P/(hρ). The fourth model, the pendulum, is Higher Level only and has its own block below.",
+        "Method for any model: 1. Write the model. 2. Rearrange it into the form y = mx (or y = mx + c) so the graph is a straight line. 3. List the measurements. 4. Tabulate and plot y against x.",
+        "Method for any model, continued: 5. Find the gradient. 6. Calculate g from the gradient. 7. Compare with 9.8 m s⁻². 8. State the sources of error and one improvement."
+      ]
+    },
+    {
+      "h": "Checking a model: percentage difference, units and graphs",
+      "points": [
+        "Percentage difference = |g measured − 9.8| ÷ 9.8 × 100. A small difference, points scattered about the line and an intercept close to zero support the model. A large difference or an intercept far from zero suggests a systematic error (one that shifts every reading the same way).",
+        "Unit check: every model reduces to m s⁻². For 2s/t² it is m ÷ s². For GM/r² it is (N m² kg⁻²) × kg ÷ m² = N kg⁻¹ = m s⁻².",
+        "Unit check for the pressure model: for P/(hρ) it is Pa ÷ (m × kg m⁻³) = (kg m⁻¹ s⁻²) ÷ (kg m⁻²) = m s⁻².",
+        "A graph is better than a single value because it uses all the data, averages out random errors, shows whether the relationship is linear, and reveals a systematic error through the intercept. The value of g comes from the gradient.",
+        "Each model has assumptions, and a model is only as good as its assumptions hold. They are given with each model below."
+      ],
+      "tip": "To verify a model, use the gradient (or a ratio that stays constant), quote numbers from the table and say whether they agree within the uncertainty. One calculated value is not enough. Percentage difference is relative to the accepted value, 9.8, not the experimental one.",
+      "b": "Once the data is in, a few checks show how well the model fits and why a graph is better than a single value."
+    },
+    {
+      "h": "Free fall: the model g = 2s/t²",
+      "b": "If you release an object from rest and time its fall over a measured distance, you can find g. The graph has to be chosen so that it comes out as a straight line.",
+      "points": [
+        "An object released from rest falls with constant acceleration g if air resistance is ignored. From s = ut + ½at² with u = 0 and a = g, s = ½gt², so g = 2s/t².",
+        "Graph: s (y-axis, m) against t² (x-axis, s²) is a straight line through the origin with gradient g/2. So g = 2 × gradient.",
+        "A graph of s against t is a curve (a parabola), so it cannot be used directly to check the model.",
+        "Variables: the independent variable (the one you change) is the distance fallen s. The dependent variable (the one you measure) is the time t.",
+        "Controlled variables are the object (the same ball), the release method, the starting position (release from rest) and the timing set-up.",
+        "Assumptions: the acceleration is constant (g the same over the fall), the object starts from rest, air resistance is negligible and the timing is accurate."
+      ],
+      "tip": "Plot the straight-line form, s against t², not s against t. Don't forget to double the gradient to get g."
+    },
+    {
+      "h": "Free fall investigation: apparatus and method",
+      "b": "The aim is to time a ball falling through different distances accurately enough to test g = 2s/t². The fall lasts only a fraction of a second, so the timing method is what matters.",
+      "points": [
+        "Apparatus: a small, dense, smooth ball (a steel ball bearing); an electromagnet (or a release clamp) at the top to hold and release the ball; an electronic timer (or data logger).",
+        "Apparatus, continued: a trapdoor or pressure plate at the bottom; a metre stick; a retort stand and clamp; a soft landing pad or tray.",
+        "How the timer works: cutting the current to the electromagnet releases the ball and starts the timer. The ball landing on the trapdoor (or pressure plate) opens or closes a switch and stops the timer.",
+        "Alternatives: a light gate just below the release point and another above the plate; a motion sensor above the ball; or video of the fall analysed frame by frame.",
+        "Another alternative: a card (or a 'picket fence' of equally spaced bars) falling through a light gate with a data logger, where the gradient of a speed against time graph is g."
+      ]
+    },
+    {
+      "h": "Free fall investigation: procedure, table and safety",
+      "points": [
+        "Method: 1. Set up the apparatus and measure s from the bottom of the ball to the plate with the metre stick. 2. Release the ball from rest by switching off the electromagnet and record the time t.",
+        "3. Repeat at least three times for the same s and take the average t (or the smallest value, as both ways of improving accuracy are accepted). 4. Change s in steps, at least six values, for example 0.30 m to 1.30 m. 5. Calculate t² for each s.",
+        "Table headings: s (m); t (s), repeated values; average t (s); t² (s²); 2s/t² (m s⁻²).",
+        "Safety: keep feet clear of the landing area, catch the ball in a tray or pad, and secure the stand so it doesn't tip.",
+        "Diagram: retort stand with the electromagnet and ball at the top connected to the timer; the metre stick alongside; s marked from the bottom of the ball to the top of the trapdoor (or plate); the trapdoor connected back to the timer; the landing pad."
+      ],
+      "tip": "Measure s from the bottom of the ball to the plate, from the same points each time, with the ball released from rest. The timer must be electronic, not a stopwatch.",
+      "b": "The procedure is a set of timed drops from different heights, repeated and recorded in a table, with a safe set-up."
+    },
+    {
+      "h": "Free fall: results, errors and secondary data",
+      "b": "Once the times are in, the graph gives g. The size of the error and its pattern tell you how well the model fits and where the experiment falls short.",
+      "points": [
+        "Results: plot s (y-axis) against t² (x-axis) and draw a line of best fit through the origin. Gradient = Δs/Δ(t²) = g/2, so g = 2 × gradient. Compare with 9.8 m s⁻².",
+        "Worked (sample data): s = 0.30 to 1.30 m and t² = 0.0610 to 0.2652 s². Gradient = (1.30 − 0.30) ÷ (0.2652 − 0.0610) = 1.00 ÷ 0.2042 = 4.90 m s⁻². So g = 2 × 4.90 = 9.8 m s⁻², a percentage difference of about 0.1%.",
+        "Single-row check: s = 0.70 m and t = 0.378 s give g = 2 × 0.70 ÷ 0.378² = 9.80 m s⁻².",
+        "The object is small, dense and smooth to reduce the effect of air resistance, so its acceleration is closer to g. This reduces air resistance but doesn't remove it.",
+        "Delay in the electromagnet releasing the ball (residual magnetism) or in the trapdoor opening makes t too long. A small piece of paper between the ball and the magnet helps. Read the metre stick without parallax (the apparent shift when you view a scale from an angle)."
+      ]
+    },
+    {
+      "h": "Free fall: reducing errors and using secondary data",
+      "points": [
+        "Use an electronic timer, not a stopwatch, because human reaction time is about 0.2 s, comparable to the fall time of about 0.25 to 0.52 s for s = 0.3 m to 1.3 m.",
+        "Keep s to a few metres at most, since larger distances are hard to measure and align with the plate.",
+        "Repeating and averaging reduces random errors. It doesn't reduce systematic errors such as a timer delay or a mis-measured s.",
+        "Secondary data: a table of s and t is analysed the same way: calculate t², plot, find the gradient, calculate g, find the percentage difference and comment on scatter and intercept.",
+        "A line that cuts the s-axis at a positive or negative value shows a systematic error, such as a wrong zero for s or a constant timing delay."
+      ],
+      "tip": "Examiners ask for ways of improving accuracy and for why a small, dense ball is used. Repeat and average (or take the smallest time), use paper between ball and magnet, and use an electronic timer.",
+      "b": "Better timing, a sensible range of distances and repeats cut the errors, and secondary data is analysed the same way."
+    },
+    {
+      "h": "The gravitational model: g = GM/r²",
+      "b": "The field model gives g from the mass and radius of a body. It can be tested against a direct measurement and against tables of data, but not by changing the height in a school laboratory.",
+      "points": [
+        "Model: at a distance r from the centre of a body of mass M, g = GM/r². At the Earth's surface r = R, the radius of the Earth, so g = GM/R². G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+        "Primary-data check at one place: measure g directly (by free fall), calculate GM/R² from published values of G, M and R, and compare the two (percentage difference).",
+        "Steps: 1. Measure g by one of the other experiments. 2. Look up M and R for the Earth and convert to kg and m.",
+        "3. Calculate GM/R² = 9.81 m s⁻² (with R = 6.371 × 10⁶ m). 4. Compare the two values and comment on the agreement and the data sources.",
+        "The distance dependence cannot be tested in a school laboratory. Raising the apparatus by 100 m changes g by only about 0.003%, far below the uncertainty of the measurement. Use secondary data for the r-dependence instead.",
+        "Assumptions: a spherical body, mass concentrated at the centre, r measured from the centre, other bodies ignored and rotation ignored.",
+        "Errors: the published values of G and M are uncertain. G is hard to measure, so the product GM is known more precisely than either value. Measuring r from the surface instead of the centre gives a wrong result."
+      ],
+      "tip": "Don't invent an experiment that varies the height of the apparatus. The r-dependence is tested with secondary data."
+    },
+    {
+      "h": "The gravitational model: secondary data",
+      "b": "With a table of g at several distances from the Earth's centre, you can check the inverse square law and even find the Earth's mass.",
+      "points": [
+        "Plot g (y-axis, m s⁻²) against 1/r² (x-axis, m⁻²). A straight line through the origin shows g ∝ 1/r². The gradient is GM, so M = gradient ÷ G. Compare with the accepted mass of the Earth.",
+        "Worked (sample data): r (×10⁶ m) = 6.4, 7.4, 8.4, 10.4, 12.4 and g (m s⁻²) = 9.72, 7.27, 5.64, 3.68, 2.59. Then 1/r² (×10⁻¹⁴ m⁻²) = 2.441, 1.826, 1.417, 0.925, 0.650.",
+        "Gradient = (9.72 − 2.59) ÷ ((2.441 − 0.650) × 10⁻¹⁴) = 3.98 × 10¹⁴ m³ s⁻², which is GM.",
+        "So M = 3.98 × 10¹⁴ ÷ 6.67 × 10⁻¹¹ = 5.97 × 10²⁴ kg, matching the accepted mass of the Earth. The straight line through the origin verifies g ∝ 1/r².",
+        "For different bodies: with the mass and radius given, calculate GM/R² for each and compare with the g quoted, for example in a table of several planets or moons. Say whether the model fits the data.",
+        "Diagram: graph of g (y-axis, m s⁻²) against 1/r² (x-axis, m⁻²), a straight line through the origin with the gradient labelled GM."
+      ],
+      "tip": "Plot g against 1/r², not g against r. Measure r from the centre of the Earth and convert to metres before squaring."
+    },
+    {
+      "h": "Pressure in a fluid: the model g = P/(hρ)",
+      "b": "The pressure at depth in a liquid depends on g, so measuring pressure at different depths gives g. This model needs the density of the liquid.",
+      "points": [
+        "Model: the pressure at depth h in a fluid of density ρ is P = hρg, so g = P/(hρ). P is the pressure due to the fluid (gauge pressure) in Pa, h is the depth in m and ρ is the density in kg m⁻³.",
+        "Graph: P (y-axis, Pa) against h (x-axis, m) is a straight line through the origin with gradient ρg. So g = gradient ÷ ρ.",
+        "Variables: the independent variable is the depth h and the dependent variable is the pressure P. The liquid and its density, the temperature and the sensor are controlled.",
+        "Apparatus: a tall transparent cylinder (or tank) of water; a pressure sensor (a gauge, or a data logger probe with a tube); a metre stick or ruler; a tray to catch spills. The density of water, about 1.0 × 10³ kg m⁻³, is taken from a table or the question.",
+        "Method: 1. Fill the cylinder with water. 2. With the probe in the air, zero the sensor (or note the atmospheric reading). 3. Lower the probe to depth h, measured from the surface to the sensing opening. 4. Wait for a steady reading and record P."
+      ]
+    },
+    {
+      "h": "Pressure in a fluid: repeats, gauge pressure and diagram",
+      "points": [
+        "5. Repeat for at least six depths, for example 0.05 m to 0.30 m. 6. Repeat and average if possible. 7. Plot P against h.",
+        "Gauge versus absolute pressure: g = P/(hρ) needs the pressure due to the liquid only. If the sensor reads absolute pressure (liquid plus atmosphere, about 1.01 × 10⁵ Pa), subtract the atmospheric reading first.",
+        "On a graph of absolute pressure against h the gradient is still ρg and the P-axis intercept is atmospheric pressure.",
+        "Diagram: the cylinder of water with the surface marked; the probe at depth h connected to the data logger; the ruler beside the cylinder; h marked from the surface to the sensing opening."
+      ],
+      "tip": "Use gauge pressure, the pressure due to the liquid, and measure h from the surface of the liquid. Convert kPa to Pa before using g = P/(hρ).",
+      "b": "The last method steps, the difference between gauge and absolute pressure, and a diagram complete this model."
+    },
+    {
+      "h": "Pressure in a fluid: results, errors and secondary data",
+      "b": "The gradient of the pressure against depth graph gives ρg. Pressures in a school cylinder are small, so the quality of the readings matters.",
+      "points": [
+        "Worked (sample data): water, h (m) = 0.05, 0.10, 0.15, 0.20, 0.25, 0.30 and P (Pa) = 500, 970, 1480, 1950, 2460, 2930.",
+        "Gradient = (2930 − 500) ÷ (0.30 − 0.05) = 9720 Pa m⁻¹. So g = 9720 ÷ 1.0 × 10³ = 9.7 m s⁻², about 0.8% from 9.8.",
+        "Secondary data, a second liquid (sample data): an oil of density 800 kg m⁻³ with h (m) = 0.10, 0.20, 0.30, 0.40, 0.50 and P (Pa) = 790, 1560, 2370, 3120, 3930.",
+        "For the oil, gradient = (3930 − 790) ÷ 0.40 = 7850 Pa m⁻¹, so g = 7850 ÷ 800 = 9.8 m s⁻².",
+        "Assumptions: the fluid is at rest, its density is the same at all depths (incompressible), g is constant over the depth and the temperature is constant.",
+        "Errors: air bubbles in the tube, the depth measured from the wrong reference, the sensor not zeroed, and a wrong value of ρ (it varies with temperature). Pressures at 0.3 m depth are only a few kilopascals, so the percentage uncertainty in P is larger.",
+        "Precautions: keep the probe still and vertical, remove bubbles, read h at eye level, keep the data logger away from water and mop spills, and secure a glass cylinder."
+      ],
+      "tip": "Depth h is measured from the surface of the liquid, not from the bottom of the cylinder. Atmospheric pressure is not part of hρg."
+    },
+    {
+      "h": "Comparing and evaluating the models",
+      "b": "Each model measures the same quantity, g, in a different way. Comparing them shows which measurements matter most and why agreement between them is so convincing.",
+      "points": [
+        "Free fall: plot s against t², and the gradient is g/2. Gravitational field: plot g against 1/r², and the gradient is GM. Pressure: plot P against h, and the gradient is ρg.",
+        "Free fall measures g directly with apparatus in the laboratory. The field model gives g from tabulated data for any body. The pressure model needs a pressure sensor and the density of the fluid.",
+        "Time is squared in g = 2s/t², so the percentage uncertainty in t counts twice in the percentage uncertainty in g. This is why the timing method matters most, with electronic timing and repeated readings.",
+        "The same quantity g found by independent routes that agree within uncertainty gives much stronger support for g being a single constant than any single measurement. If two routes disagree, look for a systematic error in the assumptions of one of them, such as air resistance or a wrong density.",
+        "Secondary-data question skeleton: 1. State the model and its straight-line form. 2. Calculate the plotted quantity for each row. 3. Plot or describe the graph. 4. Find the gradient using two points far apart on the line.",
+        "Secondary-data question skeleton, continued: 5. Calculate g. 6. Give the percentage difference from 9.8 m s⁻². 7. Comment on scatter and intercept. 8. State one possible source of error."
+      ],
+      "tip": "The sample papers use words such as verify, deduce and evaluate. Expect a table, a graph, a gradient, a comparison with 9.8 m s⁻² and a comment on assumptions."
+    },
+    {
+      "h": "The simple pendulum: the model g = 4π²l/T² (Higher Level only)",
+      "b": "A pendulum swings more slowly when it is longer, and the relationship involves g. The formula is given as a model for g, not derived.",
+      "points": [
+        "Model: a small bob on a light string of length l, swinging through a small angle, has period T = 2π√(l/g). T is the time for one complete oscillation (to and fro). Squaring gives T² = 4π²l/g, so g = 4π²l/T².",
+        "Graph: T² (y-axis, s²) against l (x-axis, m) is a straight line through the origin with gradient 4π²/g. So g = 4π² ÷ gradient, with 4π² = 39.5. A graph of T against l is a curve.",
+        "Variables: the independent variable is the length l and the dependent variable is the period T. Controlled variables are the bob, the string, the amplitude (small) and the timing method.",
+        "Why a small angle: the formula is only accurate for small angles of swing. For larger angles the period is longer than the formula predicts.",
+        "Unit check: 4π²l/T² has units m ÷ s² = m s⁻². Time is squared here as well, so the percentage uncertainty in T counts twice. This is why 20 oscillations are timed.",
+        "For a pendulum of given length the period changes as g changes, T ∝ 1/√g. A pendulum on the Moon (g ≈ 1.6 m s⁻²) has a period about √(9.8 ÷ 1.6) ≈ 2.5 times that on Earth."
+      ],
+      "tip": "Plot T² against l. Divide 4π² by the gradient to get g. T is the time for one oscillation, not for 20. Don't derive the formula."
+    },
+    {
+      "h": "The simple pendulum: method (Higher Level only)",
+      "b": "The aim is to time a pendulum of different lengths accurately. Careful set-up and timing many oscillations keep the errors small.",
+      "points": [
+        "Apparatus: a small dense bob (a metal sphere) on a thin, inextensible (non-stretching) string; a retort stand with a clamp.",
+        "Apparatus, continued: a split cork (or two pieces of wood) to hold the string at a fixed point of suspension; a metre stick; a stopwatch; a pointer at the middle of the swing.",
+        "Method: 1. Clamp the string in the split cork so it cannot slip, and measure l from the point of suspension to the centre of the bob.",
+        "Method, continued: 2. Pull the bob aside by a small angle (less than about 10°, a few centimetres) and release it so it swings in a plane.",
+        "Method, continued: 3. Start the stopwatch as the bob passes the equilibrium position (the pointer), counting that as zero. 4. Time 20 complete oscillations and record t. 5. Calculate T = t ÷ 20.",
+        "Method, continued: 6. Change l in steps, at least six values, for example 0.25 m to 0.75 m. 7. Calculate T² and plot T² against l."
+      ]
+    },
+    {
+      "h": "Pendulum method: reasons for the choices, table and diagram (Higher Level only)",
+      "points": [
+        "Why time 20 oscillations: the reaction time error in starting and stopping the stopwatch (about 0.2 s) is the same each time, so it is a smaller percentage of a longer time.",
+        "It is also hard to judge when a single oscillation starts and ends. The largest t has the smallest percentage error.",
+        "Why a fixed point of suspension: otherwise the string can slip or the pivot move, so l changes during the swing. Why l is to the centre of the bob: the bob's mass acts as if it were at its centre.",
+        "Table headings: l (m); t for 20 oscillations (s); T = t ÷ 20 (s); T² (s²).",
+        "Safety: secure the stand so it cannot tip and keep the swing area clear.",
+        "Diagram: stand and clamp with the split cork gripping the string at the fixed point of suspension; string and bob; l marked from the bottom of the cork to the centre of the bob; a small swing angle marked; the pointer at the equilibrium position."
+      ],
+      "tip": "Measure l to the centre of the bob, not to the end of the string or the top of the bob. Time from the equilibrium position, not from the end of the swing.",
+      "b": "Each choice in the pendulum method, such as timing 20 oscillations, is there to keep the errors small."
+    },
+    {
+      "h": "The simple pendulum: results and errors (Higher Level only)",
+      "b": "The gradient of the T² against l graph gives g. Errors in l show up as an intercept on the length axis.",
+      "points": [
+        "Worked (sample data): l (m) = 0.25, 0.35, 0.45, 0.55, 0.65, 0.75 and t for 20 oscillations (s) = 20.1, 23.7, 26.9, 29.8, 32.4, 34.8. So T = 1.005, 1.185, 1.345, 1.490, 1.620, 1.740 s and T² = 1.010, 1.404, 1.809, 2.220, 2.624, 3.028 s².",
+        "Gradient = (3.028 − 1.010) ÷ (0.75 − 0.25) = 4.04 s² m⁻¹. So g = 4π² ÷ 4.04 = 9.78 m s⁻² ≈ 9.8 m s⁻², a percentage difference of about 0.2%.",
+        "Single-row check: l = 0.45 m and T² = 1.809 give g = 4π² × 0.45 ÷ 1.809 = 9.82 m s⁻².",
+        "Errors: random error in timing, reduced by timing more oscillations and repeating; l not measured to the centre of the bob, or the string stretching (systematic); an amplitude that is too large; the pendulum swinging in an ellipse instead of a plane; air resistance; the string not being light.",
+        "Improvements: use a light gate and data logger to time the period, a longer string for a longer period, careful measurement of l with the metre stick, and a smaller amplitude. A small dense bob reduces air resistance.",
+        "Secondary data: given l and t (or T), calculate T² (and T = t ÷ the number of oscillations), plot T² against l, find the gradient, calculate g = 4π² ÷ gradient, give the percentage difference and comment.",
+        "A line cutting the l-axis at a value x₀ means l was measured too long or too short by x₀, a systematic error."
+      ],
+      "tip": "If a graph does not pass through the origin, look at how l was measured. Quote the intercept and say what it shows."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Mathematical model",
+      "definition": "A formula that gives a quantity, here g, in terms of other quantities that can be measured."
+    },
+    {
+      "term": "Verify a model",
+      "definition": "To use measured or given data to show the relationship the model predicts holds, and that the value found agrees with the accepted value within the uncertainty."
+    },
+    {
+      "term": "Primary data",
+      "definition": "Data that the student measures in their own experiment."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data collected by someone else and given as a table or graph."
+    },
+    {
+      "term": "Percentage difference",
+      "definition": "|g measured − 9.8| ÷ 9.8 × 100, the difference from the accepted value as a percentage of that value."
+    },
+    {
+      "term": "Gradient",
+      "definition": "The slope of a straight-line graph, Δy/Δx, from which g is calculated."
+    },
+    {
+      "term": "Systematic error",
+      "definition": "An error that shifts every reading in the same direction, such as a timer delay; averaging does not remove it."
+    },
+    {
+      "term": "Random error",
+      "definition": "An error that varies unpredictably from reading to reading and is reduced by repeating and averaging."
+    },
+    {
+      "term": "Free fall",
+      "definition": "Motion with gravity as the only force; an object released from rest travels s = ½gt²."
+    },
+    {
+      "term": "Air resistance",
+      "definition": "The drag of the air on a moving object, reduced by using a small, dense, smooth ball."
+    },
+    {
+      "term": "Gauge pressure",
+      "definition": "The pressure due to the liquid alone, P = hρg, excluding atmospheric pressure."
+    },
+    {
+      "term": "Density (ρ)",
+      "definition": "Mass per unit volume, in kg m⁻³; about 1.0 × 10³ kg m⁻³ for water."
+    },
+    {
+      "term": "Independent variable",
+      "definition": "The quantity the experimenter changes, such as the distance fallen s."
+    },
+    {
+      "term": "Dependent variable",
+      "definition": "The quantity that is measured and responds to the change, such as the time t."
+    },
+    {
+      "term": "Period (Higher Level only)",
+      "definition": "The time T for one complete oscillation (to and fro) of a pendulum."
+    },
+    {
+      "term": "Simple pendulum (Higher Level only)",
+      "definition": "A small bob on a light string swinging through a small angle, with T = 2π√(l/g)."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Free fall model and graph",
+      "definition": "g = 2s/t². Plot s against t²: a straight line through the origin with gradient g/2, so g = 2 × gradient."
+    },
+    {
+      "term": "Free fall: the apparatus",
+      "definition": "A small dense ball held by an electromagnet, an electronic timer, a trapdoor or pressure plate at the bottom, a metre stick, a retort stand and a landing pad."
+    },
+    {
+      "term": "Free fall: how the timer starts and stops",
+      "definition": "Cutting the current to the electromagnet releases the ball and starts the timer. The ball landing on the trapdoor stops it."
+    },
+    {
+      "term": "Free fall: ways to improve accuracy",
+      "definition": "Repeat and average the time (or take the smallest), put paper between the ball and the magnet, use an electronic timer and measure s from the same points each time."
+    },
+    {
+      "term": "Why a small, dense, smooth ball is used",
+      "definition": "To reduce air resistance, so that the acceleration is closer to g."
+    },
+    {
+      "term": "Why not a stopwatch for free fall?",
+      "definition": "Human reaction time is about 0.2 s, comparable to a fall time of about 0.3 to 0.5 s."
+    },
+    {
+      "term": "Gravitational model graph",
+      "definition": "g = GM/r². Plot g against 1/r²: a straight line through the origin with gradient GM, so M = gradient ÷ G."
+    },
+    {
+      "term": "Why r cannot be varied in a school laboratory",
+      "definition": "Raising the apparatus by 100 m changes g by only about 0.003%, far below the uncertainty, so the r-dependence is tested with secondary data."
+    },
+    {
+      "term": "Pressure model and graph",
+      "definition": "g = P/(hρ). Plot P against h: a straight line through the origin with gradient ρg, so g = gradient ÷ ρ."
+    },
+    {
+      "term": "Gauge and absolute pressure",
+      "definition": "g = P/(hρ) needs the pressure due to the liquid only. With absolute pressure, subtract atmospheric pressure (about 1.01 × 10⁵ Pa) or use the gradient."
+    },
+    {
+      "term": "Assumptions of the pressure model",
+      "definition": "The fluid is at rest, its density is the same at all depths, g is constant over the depth and the temperature is constant."
+    },
+    {
+      "term": "Percentage difference formula",
+      "definition": "|g measured − 9.8| ÷ 9.8 × 100, relative to the accepted value."
+    },
+    {
+      "term": "Meaning of an intercept far from zero",
+      "definition": "A systematic error, such as a wrong zero for s or a constant timing delay."
+    },
+    {
+      "term": "Why time enters twice in the uncertainty for free fall",
+      "definition": "Time is squared in g = 2s/t², so the percentage uncertainty in t counts twice in the percentage uncertainty in g."
+    },
+    {
+      "term": "Pendulum model and graph (Higher Level only)",
+      "definition": "g = 4π²l/T². Plot T² against l: a straight line through the origin with gradient 4π²/g, so g = 4π² ÷ gradient."
+    },
+    {
+      "term": "Pendulum: why 20 oscillations (Higher Level only)",
+      "definition": "The reaction time error is the same for each timing, so it is a smaller percentage of a longer time; it is also hard to judge when one oscillation starts and ends."
+    },
+    {
+      "term": "Pendulum: why a small angle (Higher Level only)",
+      "definition": "T = 2π√(l/g) is only accurate for small angles; for larger angles the period is longer than the formula predicts."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "A student determines g by timing a ball falling from rest through different distances. (a) Draw a labelled diagram of the apparatus. (b) Describe how the distance and the time were measured. (c) Explain what graph is plotted and how g is found from it. (d) Give two reasons for using a small, dense ball and an electronic timer.",
+      "model": "(a) Diagram: a retort stand with an electromagnet at the top holding a steel ball, connected to an electronic timer; a trapdoor or pressure plate at the bottom connected back to the timer; a metre stick alongside; s marked from the bottom of the ball to the plate; a landing pad. (b) The distance s is measured from the bottom of the ball to the plate with the metre stick. Switching off the electromagnet releases the ball from rest and starts the timer, and the ball landing on the trapdoor stops it, giving t. This is repeated and averaged for each s, and s is changed in steps. (c) Plot s (y-axis) against t² (x-axis). From s = ½gt² the graph is a straight line through the origin with gradient g/2, so g = 2 × gradient. (d) A small, dense ball reduces the effect of air resistance, so its acceleration is closer to g. An electronic timer avoids human reaction time (about 0.2 s), which is comparable to the fall time."
+    },
+    {
+      "marks": 10,
+      "prompt": "The table gives (sample data) the distance s and time t for a ball released from rest: s (m) 0.20, 0.40, 0.60, 0.80, 1.00; t (s) 0.202, 0.286, 0.350, 0.404, 0.452. (a) Plot a graph of s against t². (b) Use the gradient to calculate g. (c) Calculate the percentage difference from 9.8 m s⁻². (d) Does the graph verify the model s = ½gt²? Give two reasons.",
+      "model": "(a) t² = 0.0408, 0.0818, 0.1225, 0.1632, 0.2043 s². Plot s (y-axis, m) against t² (x-axis, s²) with a line of best fit. (b) Gradient = (1.00 − 0.20) ÷ (0.2043 − 0.0408) = 4.89 m s⁻². g = 2 × gradient = 9.79 ≈ 9.8 m s⁻². (c) Percentage difference = |9.79 − 9.8| ÷ 9.8 × 100 = about 0.1%. (d) Yes. The graph is a straight line through the origin, as the model s = ½gt² predicts, and g found from the gradient is very close to the accepted 9.8 m s⁻²."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) A pendulum's period T was measured for different lengths l (sample data): l (m) 0.20, 0.40, 0.60, 0.80, 1.00; T (s) 0.90, 1.27, 1.55, 1.80, 2.01. (a) Which graph gives a straight line? Plot it. (b) Use the gradient to calculate g. (c) Why was the time for 20 oscillations measured, and why was the pendulum released from a small angle?",
+      "model": "(a) T² against l, because T² = 4π²l/g is a straight line through the origin. T² = 0.81, 1.61, 2.40, 3.24, 4.04 s². (b) Gradient = (4.04 − 0.81) ÷ (1.00 − 0.20) = 4.04 s² m⁻¹. g = 4π² ÷ gradient = 39.5 ÷ 4.04 = 9.78 ≈ 9.8 m s⁻². (c) The reaction time error in starting and stopping the stopwatch is the same for each timing, so it is a smaller percentage of the longer time of 20 oscillations. Dividing by 20 gives the period. A small angle is used because the formula T = 2π√(l/g) is only accurate for small angles of swing."
+    },
+    {
+      "marks": 8,
+      "prompt": "A student uses a pressure sensor to find g. The sensor gives the gauge pressure P of water (ρ = 1.0 × 10³ kg m⁻³) at depth h (sample data): h (m) 0.08, 0.16, 0.24, 0.32, 0.40; P (kPa) 0.78, 1.57, 2.35, 3.14, 3.92. (a) State the model used. (b) Calculate g from the gradient of a graph of P against h. (c) State two assumptions of the model and one source of error.",
+      "model": "(a) The pressure at depth h in a fluid of density ρ is P = hρg, so g = P/(hρ). A graph of P against h is a straight line through the origin with gradient ρg. (b) Gradient = (3.92 − 0.78) ÷ (0.40 − 0.08) = 9.81 kPa m⁻¹ = 9.81 × 10³ Pa m⁻¹. g = gradient ÷ ρ = 9.81 × 10³ ÷ 1.0 × 10³ = 9.8 m s⁻². (c) Assumptions: the fluid is at rest and its density is the same at all depths (incompressible); g is constant over the depth. A source of error is the depth h being measured from the wrong reference, or air bubbles in the tube of the probe."
+    }
+  ]
+}

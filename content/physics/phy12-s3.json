@@ -1,0 +1,266 @@
+{
+  "loId": "phy12-s3",
+  "chapterId": "phy12",
+  "subsection": "3. Wave behaviour",
+  "syllabusRef": "2.3.1, 2.3 LA",
+  "notes": [
+    {
+      "h": "Wave behaviour and the wave model",
+      "b": "When a wave meets something new, its behaviour changes. These changes follow patterns that only waves show, and that is why light and sound are modelled as waves.",
+      "points": [
+        "Waves change when they meet their environment: a barrier, a gap, another medium (material) or another wave. This produces five behaviours: reflection, refraction, diffraction, interference and polarisation.",
+        "Because both light and sound show these behaviours, they are modelled as waves. Each behaviour is evidence for the wave model, and polarisation, which only transverse waves show, shows that light is transverse.",
+        "Reflection: a wave bounces off a surface. Example: an echo of sound, or light from a mirror.",
+        "Refraction: a wave changes speed as it passes into a new medium. Example: light going from air into glass.",
+        "Diffraction: a wave spreads out through a gap or round an obstacle. Example: sound spreading through a doorway.",
+        "Interference: two waves meet and combine. Example: loud and quiet places from two loudspeakers.",
+        "Polarisation: the vibrations of a transverse wave are restricted to one plane. Example: light through a polarising filter.",
+        "Ripple tank (a shallow tank of water): the standard laboratory way to show water waves reflecting from a straight barrier, refracting over a shallower region, diffracting through a gap and interfering from two dippers."
+      ],
+      "tip": "Exams ask you to list the behaviours that sound and light show together: both show reflection, refraction, diffraction and interference, and light also shows polarisation. Be ready to explain a result using the wave model."
+    },
+    {
+      "h": "Rays, wavefronts and ray diagrams",
+      "b": "To show how waves travel we use two kinds of line. Wavefronts show the wave itself, and rays show where it is going.",
+      "points": [
+        "A wavefront joins points that are vibrating in step, for example all the crests. A ray is a line showing the direction of travel of the wave and is at right angles to the wavefronts.",
+        "Ray diagrams show how a beam of light travels. Draw straight arrowed lines, mark the normal (the line at 90° to the surface) as a dotted line, and label the angles of incidence and reflection.",
+        "Diagram: draw plane wavefronts as parallel lines, with arrows (rays) at right angles to them."
+      ]
+    },
+    {
+      "h": "Reflection and the laws of reflection",
+      "b": "Reflection is the easiest wave behaviour to see: it is how mirrors work and how echoes form. Two simple laws describe it exactly.",
+      "points": [
+        "Reflection is a wave rebounding (bouncing off) a surface and staying in the same medium. The wave keeps its speed, frequency and wavelength.",
+        "Terms: the incident ray is the ray arriving and the reflected ray is the ray leaving. The normal is the line at 90° to the surface at the point of incidence.",
+        "The angle of incidence i and the angle of reflection r are both measured between the ray and the normal.",
+        "Law 1: the incident ray, the reflected ray and the normal are in the same plane. Law 2: the angle of incidence equals the angle of reflection, i = r.",
+        "A plane mirror image is virtual, the same size as the object, the same distance behind the mirror as the object is in front, and laterally inverted (left and right swapped).",
+        "A virtual image is formed by rays that only appear to come from it, so it cannot be put on a screen.",
+        "Reflection of sound is an echo, from a distant wall or cliff. Other uses are mirrors, periscopes (two plane mirrors) and reflecting road signs. Ultrasound scans use reflection of ultrasound.",
+        "Diagram: a plane mirror with the incident ray, reflected ray and dotted normal, with i and r marked and equal. Also draw an object in front of a plane mirror with its image behind, rays traced back as dotted lines."
+      ],
+      "tip": "Angles in reflection are measured from the normal, not from the mirror surface. A virtual image cannot be formed on a screen, so do not say the light went behind the mirror. Exams ask for the laws of reflection and an example of reflection of sound."
+    },
+    {
+      "h": "Investigation: the laws of reflection",
+      "b": "You can check the law i = r with a plane mirror and a protractor. Write the experiment as apparatus, method and result.",
+      "points": [
+        "Apparatus: a plane mirror standing on a sheet of paper, a ray box or pins to make an incident ray, and a protractor.",
+        "1. Stand the mirror upright on the paper and draw a line along its back.",
+        "2. Send a ray at the mirror with a ray box, or line up pins, and mark points along the incident ray and the reflected ray.",
+        "3. Remove the mirror and draw the incident and reflected rays and the normal at 90° to the mirror line at the point of incidence.",
+        "4. Measure i and r from the normal with a protractor, and repeat for several angles.",
+        "Result: r = i each time, which supports the law of reflection."
+      ],
+      "tip": "Describe this experiment in the order apparatus, method, result, and say that the angles are measured from the normal."
+    },
+    {
+      "h": "Refraction: an introduction",
+      "b": "Refraction is the change of speed when a wave moves from one medium into another. This subsection only introduces it, and the next chapter develops it.",
+      "points": [
+        "Refraction is the change in speed of a wave when it passes from one medium into another, which usually changes its direction as well. A wave entering the new medium along the normal changes speed but not direction.",
+        "In refraction the frequency stays the same, and the speed and wavelength change (v = fλ with f fixed). Light slows down going from air to glass.",
+        "Sample data: light of frequency 5.0 × 10¹⁴ Hz has λ = 6.0 × 10⁻⁷ m in air. In glass, where the speed is lower, f is still 5.0 × 10¹⁴ Hz and λ is smaller.",
+        "The angles are related by n = sin i / sin r, and the experiment and total internal reflection are in the chapter on refraction, lenses and optics.",
+        "Diagram: a ray bending towards the normal on entering glass from air, labelled incident ray, refracted ray, normal, air and glass."
+      ],
+      "tip": "Refraction changes the speed and wavelength, not the frequency. Diffraction is not the same as refraction: diffraction is spreading at a gap or edge, and refraction is a speed change at a boundary."
+    },
+    {
+      "h": "Diffraction",
+      "b": "Waves do not travel only in straight lines. When they pass through a gap or round an obstacle they spread out, and how much they spread depends on the size of the gap.",
+      "points": [
+        "Diffraction is the spreading out of a wave as it passes through a gap or around an obstacle.",
+        "The effect is largest when the width of the gap is about the same as the wavelength. A gap much wider than the wavelength gives little spreading.",
+        "Sound has wavelengths of about a metre, so it spreads round a doorway or corner, which is why we hear people in the next room. Sample data: sound of 340 Hz in air (340 m s⁻¹) has λ = 1.0 m, similar to a doorway width.",
+        "Visible light has λ of about 4 × 10⁻⁷ m to 7 × 10⁻⁷ m, far smaller than a doorway, so it does not noticeably diffract. This is why we cannot see round a corner.",
+        "Light diffracts only through gaps of about its own wavelength, such as the slits of a diffraction grating.",
+        "Diffraction is evidence for the wave model, because only waves spread out in this way.",
+        "Diagram: plane wavefronts meeting a wide gap, with little spreading, and a narrow gap about one wavelength wide, with semicircular wavefronts spreading out."
+      ],
+      "tip": "Exams ask why sound diffracts at a doorway but light does not, and the reason is the wavelength compared with the gap width. Do not say light does not diffract: it diffracts less noticeably in everyday life because its wavelength is so small."
+    },
+    {
+      "h": "Interference",
+      "b": "When two waves meet, they do not bounce off each other. They pass through and add together while they overlap, and the result can be bigger or smaller than either wave.",
+      "points": [
+        "Interference happens when two or more waves meet and combine (superposition). The resultant displacement is the sum of the individual displacements.",
+        "Constructive interference: crests meet crests (the waves are in phase, moving together), giving a larger amplitude.",
+        "Destructive interference: a crest meets a trough, giving a smaller amplitude. Total destruction needs waves of the same amplitude and a crest meeting a trough exactly.",
+        "Evidence for the wave model: an alternating pattern of loud and quiet (sound) or bright and dark (light) can only be explained with waves. A particle model does not explain interference.",
+        "Sound demonstration: connect two loudspeakers to the same signal generator and walk along a line in front of them, and the loudness rises and falls. Alternatively, rotate a vibrating tuning fork held near the ear.",
+        "Diagram: two sine waves added, with constructive interference giving a large resultant, labelled crest + crest, and destructive interference giving a flat resultant, labelled crest + trough."
+      ],
+      "tip": "Interference is not waves bouncing off each other. For total destructive interference, state the two conditions: the same amplitude and a crest meeting a trough. Exams ask you to describe an experiment showing interference of sound."
+    },
+    {
+      "h": "Polarisation",
+      "b": "Polarisation is the one behaviour that only transverse waves can show. It is the strongest evidence that light is transverse.",
+      "points": [
+        "Polarisation is restricting the vibrations of a transverse wave to one plane. An unpolarised beam has vibrations in all planes at right angles to its direction of travel.",
+        "Only transverse waves can be polarised. Light can be, so light is transverse. Sound is longitudinal and cannot be polarised.",
+        "Polarising filters (polaroid) pass vibrations only in one plane. Two polaroids with their planes parallel pass light, and as one is rotated the light fades.",
+        "When the planes are at 90° to each other, almost no light passes. Rotating one polaroid once in this way is the demonstration.",
+        "Experiment: the apparatus is a light source and two pieces of polaroid. Look through both and rotate one. The intensity (brightness) decreases to near zero.",
+        "Applications: polarising sunglasses cut glare from reflected light, which is partly polarised. Polarising filters are used on cameras. In stress analysis, transparent plastic models between polarisers show colour patterns where the material is under stress, which checks for defects.",
+        "Diagram: an unpolarised beam with vibrations in several planes passes through a first polaroid (vibrations in one plane only) and then a second polaroid at 90° (no light passes), with the planes of vibration labelled."
+      ],
+      "tip": "Sound is not polarised because it is longitudinal. Do not give 'sound is not an electromagnetic wave' as the reason."
+    },
+    {
+      "h": "Wave behaviour as evidence",
+      "b": "Putting the five behaviours together shows what light and sound really are. The pattern of which ones each shows leads to a firm conclusion.",
+      "points": [
+        "Light shows reflection, refraction, diffraction, interference and polarisation.",
+        "Sound shows reflection, refraction, diffraction and interference, but not polarisation.",
+        "Conclusion: light and sound are waves. Light is transverse, because it can be polarised, and sound is longitudinal, because it cannot.",
+        "Behaviours such as interference are not explained by a particle model of light, which the chapter on the wave nature of light develops with Young's experiment."
+      ],
+      "tip": "A question will ask why sound is not polarised: the answer is that sound is longitudinal."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Reflection",
+      "definition": "A wave rebounding off a surface and staying in the same medium, with its speed, frequency and wavelength unchanged."
+    },
+    {
+      "term": "Normal",
+      "definition": "The line at 90° to a surface at the point where a ray meets it."
+    },
+    {
+      "term": "Angle of incidence",
+      "definition": "The angle between the incident ray and the normal."
+    },
+    {
+      "term": "Angle of reflection",
+      "definition": "The angle between the reflected ray and the normal."
+    },
+    {
+      "term": "Virtual image",
+      "definition": "An image formed by rays that only appear to come from it, which cannot be put on a screen."
+    },
+    {
+      "term": "Lateral inversion",
+      "definition": "The swapping of left and right in a plane mirror image."
+    },
+    {
+      "term": "Wavefront",
+      "definition": "A line joining points that are vibrating in step, such as all the crests."
+    },
+    {
+      "term": "Ray",
+      "definition": "A line showing the direction of travel of a wave, at right angles to the wavefronts."
+    },
+    {
+      "term": "Refraction",
+      "definition": "The change in speed of a wave when it passes from one medium into another, which usually changes its direction as well."
+    },
+    {
+      "term": "Diffraction",
+      "definition": "The spreading out of a wave as it passes through a gap or around an obstacle."
+    },
+    {
+      "term": "Interference",
+      "definition": "The combining of two or more waves that meet, so that the resultant displacement is the sum of the individual displacements."
+    },
+    {
+      "term": "Constructive interference",
+      "definition": "Interference in which crests meet crests, giving a larger amplitude."
+    },
+    {
+      "term": "Destructive interference",
+      "definition": "Interference in which a crest meets a trough, giving a smaller amplitude."
+    },
+    {
+      "term": "Polarisation",
+      "definition": "Restricting the vibrations of a transverse wave to one plane."
+    },
+    {
+      "term": "Polaroid",
+      "definition": "A polarising filter that passes vibrations in only one plane."
+    },
+    {
+      "term": "Ripple tank",
+      "definition": "A shallow tank of water used to show reflection, refraction, diffraction and interference of water waves."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Laws of reflection",
+      "definition": "The incident ray, the reflected ray and the normal are in the same plane, and the angle of incidence equals the angle of reflection, i = r. Both angles are measured from the normal."
+    },
+    {
+      "term": "Plane mirror image: four properties",
+      "definition": "It is virtual, the same size as the object, as far behind the mirror as the object is in front, and laterally inverted."
+    },
+    {
+      "term": "Experiment: laws of reflection",
+      "definition": "Stand a plane mirror on paper, mark incident and reflected rays with a ray box or pins, draw the normal, and measure i and r with a protractor for several angles. r = i each time."
+    },
+    {
+      "term": "Reflection of sound: example",
+      "definition": "An echo, which is sound reflected from a distant wall or cliff."
+    },
+    {
+      "term": "What stays the same in refraction",
+      "definition": "The frequency stays the same. The speed and wavelength change, using v = fλ with f fixed."
+    },
+    {
+      "term": "When diffraction is greatest",
+      "definition": "It is greatest when the gap width is about the same as the wavelength. A gap much wider than the wavelength gives little spreading."
+    },
+    {
+      "term": "Why sound diffracts at a doorway but light does not",
+      "definition": "Sound has a wavelength of about 1 m, similar to a doorway, so it spreads. Light has a wavelength of about 10⁻⁷ m, far smaller than the doorway, so it does not noticeably spread."
+    },
+    {
+      "term": "Conditions for total destructive interference",
+      "definition": "The two waves must have the same amplitude, and a crest must meet a trough exactly."
+    },
+    {
+      "term": "Experiment: interference of sound",
+      "definition": "Connect two loudspeakers to one signal generator and walk along a line in front of them. The loudness rises and falls. A rotated tuning fork near the ear also works."
+    },
+    {
+      "term": "Experiment: polarisation of light",
+      "definition": "Look through two pieces of polaroid and rotate one. The light fades and almost none passes when the planes are at 90°."
+    },
+    {
+      "term": "Polarisation: three applications",
+      "definition": "Polarising sunglasses to reduce glare, camera filters, and stress analysis of transparent plastic models to check for defects."
+    },
+    {
+      "term": "Why sound cannot be polarised",
+      "definition": "Sound is a longitudinal wave, and only transverse waves can be polarised."
+    },
+    {
+      "term": "Behaviours shown by light and sound",
+      "definition": "Light shows reflection, refraction, diffraction, interference and polarisation. Sound shows all of these except polarisation."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "State the two laws of reflection of light. A ray strikes a plane mirror at an angle of 35° to the mirror surface. Calculate the angle of reflection.",
+      "model": "Law 1: the incident ray, the reflected ray and the normal are in the same plane. Law 2: the angle of incidence equals the angle of reflection, i = r. Both angles are measured between the ray and the normal, not the mirror surface. The ray makes 35° with the surface, so the angle of incidence is 90° − 35° = 55°. Therefore the angle of reflection is r = 55°."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain why you can hear someone speaking in the next room through a doorway but cannot see them, using diffraction. Sound has a wavelength of about 1 m and light about 5 × 10⁻⁷ m.",
+      "model": "Diffraction is the spreading out of a wave as it passes through a gap or round an obstacle. The effect is largest when the gap is about the same as the wavelength. Take a doorway about as wide as the sound's wavelength (1 m, sample data), so sound spreads out a lot and we hear the person. Light has a wavelength of about 5 × 10⁻⁷ m, so the doorway is about 10⁶ times the wavelength of light. A gap much wider than the wavelength gives almost no spreading, so light does not noticeably diffract and we cannot see round the corner. Diffraction is evidence for the wave model, because only waves spread out in this way."
+    },
+    {
+      "marks": 8,
+      "prompt": "Describe an experiment to show that light is a transverse wave. What is observed, and why can sound not give the same result?",
+      "model": "Apparatus: a light source and two pieces of polaroid (polarising filter). Method: look through both pieces of polaroid at the light, and rotate one. Observation: when the planes of the polaroids are parallel, light passes. As one is rotated the light fades, and when their planes are at 90° to each other almost no light passes. This happens because polaroid passes vibrations in one plane only, so a polarised beam can be blocked, and only transverse waves can be polarised. So light is transverse. Sound cannot give this result because it is a longitudinal wave, with vibrations parallel to the direction of travel, so it cannot be polarised."
+    },
+    {
+      "marks": 6,
+      "prompt": "What is meant by interference? Describe an experiment to show interference of sound waves.",
+      "model": "Interference happens when two or more waves meet and combine (superposition), so that the resultant displacement is the sum of the individual displacements. Where crests meet crests the amplitude is larger (constructive), and where a crest meets a trough the amplitude is smaller (destructive). Experiment: connect two loudspeakers to the same signal generator and place them side by side. Walk along a line in front of them. The loudness rises and falls, giving an alternating pattern of loud and quiet places. This can only be explained with waves, so it is evidence for the wave model."
+    }
+  ]
+}

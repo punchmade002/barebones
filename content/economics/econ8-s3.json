@@ -1,0 +1,279 @@
+{
+  "loId": "econ8-s3",
+  "chapterId": "econ8",
+  "subsection": "3. Monopoly",
+  "syllabusRef": "3.1.3, 3.1.4, 3.1.5",
+  "notes": [
+    {
+      "h": "What a monopoly is",
+      "b": "A monopoly is a market with one seller. Having no rivals gives the firm power over price, but demand still limits what it can charge.",
+      "points": [
+        "A monopoly exists when there is only one firm in the industry: the firm is the industry and the sole supplier of a good or service in the market.",
+        "The firm has monopoly power and is a price maker. It can control price or quantity supplied, but not both. If it sets the price, the demand curve decides how much is bought. If it sets the quantity, the demand curve decides the price.",
+        "It faces the whole market demand curve, which slopes downwards, so to sell more it must lower its price. AR (= demand) is downward-sloping and MR lies below AR, because the lower price applies to every unit sold.",
+        "Barriers to entry stop new firms entering, so a monopoly can earn supernormal profit (profit above normal) in both the short run and the long run. The firm aims to maximise profit where MC = MR, with MC rising.",
+        "A pure monopoly is rare. Irish examples are Irish Rail (Iarnród Éireann), Irish Water (now Uisce Éireann), An Post and ESB Networks' control of electricity lines. A firm in a small market, such as the only shop in a village, may also be a monopoly."
+      ],
+      "tip": "A monopoly does not set any price it likes. It chooses price or quantity, not both, and demand limits it. It can also make a loss in the short run if demand is weak or costs are high."
+    },
+    {
+      "h": "Sources of monopoly power: barriers to entry",
+      "b": "A monopoly keeps its profit only if rivals cannot enter. Barriers to entry are the obstacles that stop them, and several are examined.",
+      "points": [
+        "Legal or statutory monopoly: the government gives one firm the sole right to produce a good or supply a service, a legal restriction on competition.",
+        "Patents and copyright give the sole right to a product or process for a period, such as a new drug. Without this protection, inventors might not invent.",
+        "Ownership or control of raw materials or an essential resource: a firm with the sole right to the available raw materials, such as an oil exploration company, can stop others producing.",
+        "Economies of scale and high capital cost: the capital needed is so large that only one firm can raise it, and a new entrant would face higher unit costs. This leads to a natural monopoly.",
+        "Mergers and takeovers: a firm merges with or buys rivals until it is the only supplier.",
+        "Collusion, trade agreements and cartels: firms agree to stop others supplying a segment of the market. This is illegal in Ireland and the EU.",
+        "Limit pricing and unfair practices: selling at exceptionally low prices to drive out or deter entrants, or intimidation and threats, such as in the supply of illegal drugs.",
+        "Network effects: the value of a product rises as more people use it, so new entrants struggle to attract users. A social platform is an example."
+      ],
+      "tip": "Barriers to entry are obstacles to new firms, not the monopoly's high prices. For one barrier other than a patent, give it and a reason it stops entry."
+    },
+    {
+      "h": "Equilibrium and supernormal profit",
+      "b": "A monopoly picks the output where MC = MR, but it charges the price buyers will pay at that output. That gap between price and cost is its profit.",
+      "points": [
+        "Equilibrium output is where MC = MR, with MC rising. The price is read off the demand (AR) curve at that output, not off the MR or MC curve. This is why the monopoly price is above MC.",
+        "Supernormal profit = (AR − AC) × Q, shown as the rectangle between the price and AC at that output. Because of barriers, supernormal profit lasts in the long run, so the long-run diagram is the same as the short-run one.",
+        "A monopoly can make a loss in the short run if AC is above AR at every output. In the long run it leaves the market unless its position improves.",
+        "Diagram: Price/Cost (€) and Quantity axes. Draw downward-sloping D = AR, MR below it (twice as steep for a straight-line demand), rising MC and U-shaped AC. Mark E, Q₁, P₁ on AR and C₁ on AC, and shade supernormal profit (SNP).",
+        "The 11 labels to include: price axis, quantity axis, P₁, Q₁, C₁, E, D/AR, MR, MC, AC and SNP.",
+        "Explanation points: equilibrium at E where MC = MR; produces Q₁; sells at P₁; costs at level C₁; supernormal profit as AR > AC; inefficient as costs are not at the minimum point of the AC curve.",
+        "The monopolist is productively inefficient (not at the minimum of AC) and allocatively inefficient (price is above MC), so it wastes scarce resources."
+      ],
+      "tip": "The monopoly price comes off the demand (AR) curve above the MC = MR point, not from MC or MR. Reading price at E is the most common error."
+    },
+    {
+      "h": "Worked example: a monopoly's best output",
+      "b": "These sample numbers show why the monopoly produces 3 units at €14. All figures are sample data.",
+      "points": [
+        "Sample data: demand is P = €20 − €2 × Q and fixed costs are €10. At outputs 1 to 6 the price (AR) is €18, 16, 14, 12, 10 and 8, and TR is €18, 32, 42, 48, 50 and 48.",
+        "MR is the change in TR for each extra unit: €18, 14, 10, 6, 2 and −2. MC is €8, 6, 8, 10, 12 and 14, and TC is €18, 24, 32, 42, 54 and 68.",
+        "The third unit adds MR of €10 and MC of €8, so it adds to profit. The fourth adds MR of €6 and MC of €10, so it reduces profit. The best output is 3 units.",
+        "Price is read from demand at 3 units: €14. AC is €32 ÷ 3 = €10.67. Supernormal profit = (€14 − €10.67) × 3 = €10, which equals TR €42 minus TC €32.",
+        "Profit is lower at 2 units (€8), 4 units (€6), 5 units (a loss of €4) and 6 units (a loss of €20)."
+      ],
+      "tip": "Show each step: find the output where MC = MR, read the price off demand, then find profit as (AR − AC) × Q."
+    },
+    {
+      "h": "A change in demand or costs",
+      "b": "The same diagram can be used to show what happens when demand or costs change. Because rivals cannot enter, a monopoly's profit is not competed away.",
+      "points": [
+        "A rise in demand shifts D = AR and MR to the right. MC = MR at a higher output, so output rises and the price usually rises, and supernormal profit rises.",
+        "A fall in demand does the reverse. Output and price fall, and supernormal profit shrinks or becomes a loss.",
+        "A rise in costs, for example a per-unit tax or higher wages, shifts MC (and AC) up. MC meets MR at a lower output, so price rises, output falls and supernormal profit falls. A fall in costs has the opposite effect.",
+        "Because there is no entry, a rise in profit is not competed away. This differs from perfect competition.",
+        "Diagram: draw the same monopoly diagram with a second demand (D₂, MR₂) or second cost curves (MC₂, AC₂), the new equilibrium E₂, and the old and new price and quantity labelled."
+      ],
+      "tip": "For a cost rise: MC shifts up, MC = MR is at a lower output, price rises and output and profit fall."
+    },
+    {
+      "h": "Comparison with perfect competition",
+      "b": "Putting the two extremes side by side shows what monopoly costs consumers. The comparison assumes both face the same costs.",
+      "points": [
+        "A monopoly produces less and charges a higher price than a firm in perfect competition. Perfect competition produces where price equals MC. The monopolist produces where MC = MR, which is at a lower output, then charges the higher price on the demand curve.",
+        "In the sample data, the monopolist produces 3 units at €14. Perfect competition under the same costs would produce 4 units at €12.",
+        "Profit: perfect competition earns normal profit in the long run, while monopoly earns supernormal profit.",
+        "Efficiency: perfect competition is productively and allocatively efficient in the long run. Monopoly is neither.",
+        "Qualification: the comparison assumes the same costs. A monopoly may have lower costs because of economies of scale, so the outcome for price may differ."
+      ],
+      "tip": "Say monopoly produces fewer goods at a higher price than perfect competition, and add that this assumes the same costs."
+    },
+    {
+      "h": "Advantages and disadvantages of monopoly",
+      "b": "Monopoly is not always bad for consumers. A good evaluation gives one benefit and one cost, each explained.",
+      "points": [
+        "Advantages: economies of scale, with cost savings that may be passed on as lower prices. Supply of an essential service is guaranteed where profit is low, such as bus services in areas of low population.",
+        "Further advantages: secure employment and better pay, and less use of scarce resources because there is less duplication and no wasteful advertising, as with train tracks and the electricity grid.",
+        "Supernormal profit funds research and development, and patents protect inventors. Quality and safety can be standardised where the monopoly is heavily regulated.",
+        "Disadvantages: higher prices and exploitation of consumers, and fewer goods produced than under perfect competition. Choice is limited.",
+        "Further disadvantages: inefficient use of scarce resources (not at the minimum of AC), less incentive to innovate and improve, and risk of supply problems if one firm has production difficulties. A monopoly may also lobby against rivals.",
+        "Judgement: the balance depends on whether the monopoly is regulated, whether it is natural, and how much it invests."
+      ],
+      "tip": "For one advantage and one disadvantage, state each and explain why. Do not describe monopolies as always bad."
+    },
+    {
+      "h": "Natural monopoly",
+      "b": "In some industries, one firm really is the cheapest way to serve everyone. Splitting the market would only raise costs.",
+      "points": [
+        "A natural monopoly arises where fixed costs, such as building a network, are so high that one firm can supply the whole market at a lower average cost than two or more firms could. Average cost keeps falling as output rises over the whole range of demand.",
+        "Examples are railway track and the electricity grid, where duplication would be wasteful.",
+        "Because competition cannot work, the usual response is regulation of price and quality, or public ownership.",
+        "Technology and policy can change this. A plan is to end ESB Networks' monopoly on electricity lines between renewable generators and large business users."
+      ],
+      "tip": "Natural monopoly is a market where one firm is efficient because of scale. Do not use the term for any monopoly."
+    },
+    {
+      "h": "Price discrimination",
+      "b": "A monopoly with market power can sometimes charge different customers different prices for the same product. This is price discrimination, and the SEC asks it in the monopoly context.",
+      "points": [
+        "Price discrimination is when a firm charges a different price for the same product to different consumers and the difference is not due to a difference in the cost of production.",
+        "Examples: reduced-price cinema or sporting tickets for teenagers and pensioners, Netflix or Spotify charging different subscription prices in different countries, airlines charging more for a seat nearer the departure date, and banks offering lower mortgage rates to new customers.",
+        "Condition 1: the firm must have some monopoly power, otherwise rivals would undercut the higher price.",
+        "Condition 2: it must be able to separate the market into groups with different price elasticities of demand. The group with more inelastic demand is charged more, and pensioners and students are more elastic.",
+        "Condition 3: the groups must be kept apart so that resale (buying cheap and selling dear) is not possible.",
+        "Consumer characteristics that allow it: ignorance (unaware the product is cheaper elsewhere), indifference (the difference is too small to mind) and attitude (believing it is worth paying more, or preferring to pay than do without).",
+        "Effect: the firm earns more revenue and supernormal profit. Consumers in the elastic group pay less and may get access they would not otherwise have, while consumers in the inelastic group pay more.",
+        "This is third-degree price discrimination, charging different groups of consumers different prices."
+      ],
+      "tip": "A price difference caused by cost, such as delivery to a remote area, is not price discrimination. It needs market separation as well as monopoly power. Do not draw a price discrimination diagram."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Monopoly",
+      "definition": "A market with only one firm in the industry, which is the sole supplier."
+    },
+    {
+      "term": "Price maker",
+      "definition": "A firm that can control price or quantity supplied, but not both."
+    },
+    {
+      "term": "Monopoly power",
+      "definition": "The ability of a firm with a large market share to set prices."
+    },
+    {
+      "term": "Barriers to entry",
+      "definition": "Obstacles, such as patents, legal rights, high capital cost or control of resources, that stop new firms entering a market."
+    },
+    {
+      "term": "Legal monopoly",
+      "definition": "A monopoly created where the law gives one firm the sole right to supply."
+    },
+    {
+      "term": "Patent",
+      "definition": "The sole legal right to a product or process for a set period."
+    },
+    {
+      "term": "Natural monopoly",
+      "definition": "A market where one firm can supply everyone at lower average cost than two or more firms could."
+    },
+    {
+      "term": "Supernormal profit",
+      "definition": "Profit above normal profit, earned where AR is greater than AC."
+    },
+    {
+      "term": "Marginal revenue (MR)",
+      "definition": "The extra revenue from selling one more unit; for a monopoly it is below AR."
+    },
+    {
+      "term": "Productive inefficiency",
+      "definition": "Not producing at the lowest point of the AC curve."
+    },
+    {
+      "term": "Allocative inefficiency",
+      "definition": "Price above marginal cost, so resources are not used in line with what consumers value."
+    },
+    {
+      "term": "Limit pricing",
+      "definition": "Selling at an exceptionally low price to drive out or deter entrants."
+    },
+    {
+      "term": "Network effects",
+      "definition": "The value of a product rises as more people use it, which makes entry harder for new firms."
+    },
+    {
+      "term": "Price discrimination",
+      "definition": "Charging different consumers different prices for the same product where the difference is not due to cost."
+    },
+    {
+      "term": "Market separation",
+      "definition": "Keeping groups of consumers apart so that resale between them is impossible."
+    },
+    {
+      "term": "Resale",
+      "definition": "Buying a product at a low price and selling it to others at a higher price."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Monopoly: key features",
+      "definition": "One firm, barriers to entry, price maker, downward-sloping demand, MC = MR and supernormal profit that can last in the long run."
+    },
+    {
+      "term": "Irish monopoly examples",
+      "definition": "Irish Rail, Irish Water (now Uisce Éireann), An Post and ESB Networks' electricity lines."
+    },
+    {
+      "term": "Barriers to entry: list",
+      "definition": "Legal monopoly, patents and copyright, control of raw materials, economies of scale and capital cost, mergers, collusion and cartels, limit pricing and unfair practices, and network effects."
+    },
+    {
+      "term": "Monopoly diagram: 11 labels",
+      "definition": "Price axis, quantity axis, P₁, Q₁, C₁, E, D/AR, MR, MC, AC and SNP."
+    },
+    {
+      "term": "Monopoly explanation points",
+      "definition": "Equilibrium at E where MC = MR; output Q₁; price P₁; cost C₁; supernormal profit as AR > AC; inefficient as not at the lowest point of AC."
+    },
+    {
+      "term": "Where is the monopoly price read from?",
+      "definition": "Off the demand (AR) curve above the output where MC = MR."
+    },
+    {
+      "term": "Sample data: monopoly equilibrium",
+      "definition": "Demand P = €20 − €2Q and fixed costs €10: 3 units at €14, supernormal profit €10."
+    },
+    {
+      "term": "Sample data: monopoly versus perfect competition",
+      "definition": "The monopolist produces 3 units at €14; perfect competition with the same costs would produce 4 units at €12."
+    },
+    {
+      "term": "Effect of a rise in costs on a monopoly",
+      "definition": "MC shifts up, output falls, price rises and supernormal profit falls."
+    },
+    {
+      "term": "Advantages of monopoly",
+      "definition": "Economies of scale, guaranteed supply of essential services, secure employment, less duplication, funds for research and development, and standardised quality."
+    },
+    {
+      "term": "Disadvantages of monopoly",
+      "definition": "Higher prices, fewer goods, limited choice, inefficiency, less innovation and supply risk."
+    },
+    {
+      "term": "Natural monopoly examples",
+      "definition": "Railway track and the electricity grid, where duplication would be wasteful."
+    },
+    {
+      "term": "Price discrimination: three conditions",
+      "definition": "Monopoly power, separation of the market into groups with different elasticities, and no resale between groups."
+    },
+    {
+      "term": "Price discrimination: consumer characteristics",
+      "definition": "Ignorance, indifference and attitude."
+    },
+    {
+      "term": "Price discrimination examples",
+      "definition": "Reduced-price tickets for teenagers and pensioners, different Netflix prices by country, airline fares nearer departure and cheaper mortgage rates for new customers."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 19,
+      "prompt": "A firm is the only supplier of its product, and barriers keep rivals out. Draw a fully labelled long-run diagram for this firm and explain its output, price, costs and profit.",
+      "model": "Diagram: Price/Cost (€) on the vertical axis and Quantity on the horizontal. Draw a downward-sloping D/AR, with MR below it and steeper, a rising MC and a U-shaped AC. Mark E where MC cuts MR from below, then Q₁ below E, P₁ on the AR curve above Q₁, and C₁ on the AC curve at Q₁. Shade the rectangle between P₁ and C₁ as SNP. Explanation: equilibrium is at E where MC = MR. The firm produces Q₁ and sells at P₁, read from the demand curve. Costs are C₁. Supernormal profit is earned because AR > AC. Because barriers to entry stop new firms entering, supernormal profit lasts in the long run. The firm is inefficient: price is above MC, and costs are not at the minimum point of the AC curve, so scarce resources are wasted."
+    },
+    {
+      "marks": 6,
+      "prompt": "Outline two barriers to entry that allow a monopoly to continue to earn supernormal profit.",
+      "model": "First, patents and copyright give a firm the sole right to a product or process for a period, such as a new drug, so rivals cannot legally copy it. Second, economies of scale and high capital cost mean the capital needed is so large that only one firm can raise it, and a new entrant would face higher unit costs. Because these barriers stop new firms entering, the monopoly's supernormal profit is not competed away."
+    },
+    {
+      "marks": 8,
+      "prompt": "A monopoly's costs rise. Show and explain the effect on price, output and profit.",
+      "model": "Diagram: draw the monopoly diagram with D = AR, MR, MC₁ and AC₁, equilibrium E₁ at P₁ and Q₁. A rise in costs, such as a per-unit tax or higher wages, shifts MC and AC up to MC₂ and AC₂. MC₂ meets MR at a lower output, Q₂, so output falls. The price read from the demand curve at Q₂ is higher, P₂. Supernormal profit falls, because costs are higher and fewer units are sold. Because there is no entry, the profit that remains is not competed away."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain what is meant by price discrimination, with an example, and outline two conditions necessary for it to occur.",
+      "model": "Price discrimination is when a firm charges a different price for the same product to different consumers and the difference is not due to a difference in the cost of production. Example: a cinema charges lower prices to teenagers and pensioners. Condition 1: the firm must have some monopoly power, otherwise rivals would undercut the higher price. Condition 2: it must be able to separate the market into groups with different price elasticities of demand, charging more to the group with more inelastic demand, and keep the groups apart so that resale is not possible."
+    },
+    {
+      "marks": 8,
+      "prompt": "Discuss whether a monopoly is always bad for consumers.",
+      "model": "A monopoly can harm consumers. It charges a higher price and produces fewer goods than perfect competition, choice is limited, and with no rivals there is less incentive to innovate. But it is not always bad. Where the monopoly is natural, such as railway track or the electricity grid, one firm can supply at lower average cost because duplication would be wasteful, and economies of scale may be passed on as lower prices. It can guarantee supply of an essential service where profit is low, and supernormal profit can fund research and development. So whether it is bad depends on whether it is regulated, whether it is natural and how much it invests. A regulated natural monopoly can be good for consumers, while an unregulated one with high barriers is likely to exploit them."
+    }
+  ]
+}

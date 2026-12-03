@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Chemistry: The lithium-ion cell Notes | barebones</title>
-<meta name="description" content="Leaving Cert Chemistry notes: The lithium-ion cell. A lithium-ion cell is a rechargeable (secondary) cell; see “Primary and secondary cells”." />
+<meta name="description" content="Leaving Cert Chemistry notes: The lithium-ion cell. A lithium-ion cell stores energy in two electrodes (the solid conductors where the reactions happen)…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/the-lithium-ion-cell/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/the-lithium-ion-cell/" />
 <meta property="og:title" content="Leaving Cert Chemistry: The lithium-ion cell Notes | barebones" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: The lithium-ion cell. A lithium-ion cell is a rechargeable (secondary) cell; see “Primary and secondary cells”." />
+<meta property="og:description" content="Leaving Cert Chemistry notes: The lithium-ion cell. A lithium-ion cell stores energy in two electrodes (the solid conductors where the reactions happen)…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/the-lithium-ion-cell/#notes",
    "name": "The lithium-ion cell: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: The lithium-ion cell. A lithium-ion cell is a rechargeable (secondary) cell; see “Primary and secondary cells”.",
+   "description": "Leaving Cert Chemistry notes: The lithium-ion cell. A lithium-ion cell stores energy in two electrodes (the solid conductors where the reactions happen)…",
    "url": "https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/the-lithium-ion-cell/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -97,7 +97,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/environmental-chemistry/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -141,37 +141,40 @@
       <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#structure-of-a-lithium-ion-cell">Structure of a lithium-ion cell</a></li><li><a href="#discharging-a-galvanic-cell">Discharging: a galvanic cell</a></li><li><a href="#recharging-an-electrolytic-cell">Recharging: an electrolytic cell</a></li><li><a href="#why-lithium">Why lithium</a></li><li><a href="#life-cycle-mining">Life cycle: mining</a></li><li><a href="#life-cycle-usage-and-applications">Life cycle: usage and applications</a></li><li><a href="#life-cycle-disposal-and-recycling">Life cycle: disposal and recycling</a></li><li><a href="#recovering-metals-from-used-batteries">Recovering metals from used batteries</a></li><li><a href="#the-life-cycle-as-a-whole">The life cycle as a whole</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="structure-of-a-lithium-ion-cell">
       <h2>Structure of a lithium-ion cell</h2>
+      <p class="np-lead">A lithium-ion cell stores energy in two electrodes (the solid conductors where the reactions happen) that lithium ions can move in and out of. Knowing what each part is made of, and why, lets you explain both discharging and recharging.</p>
       <ul>
-        <li>A lithium-ion cell is a rechargeable (secondary) cell; see “Primary and secondary cells”.</li>
-        <li>The negative electrode is graphite, in which lithium atoms are stored between layers of carbon atoms; when fully charged it is written LiC₆.</li>
+        <li>A lithium-ion cell is a rechargeable (secondary) cell, meaning its reaction can be reversed by an electrical supply so it can be used again. There is more on this in Galvanic and electrolytic cells.</li>
+        <li>The negative electrode is graphite, in which lithium atoms are stored between layers of carbon atoms; when the cell is fully charged this is written LiC₆.</li>
         <li>The positive electrode is a lithium metal oxide, e.g. lithium cobalt oxide, LiCoO₂; other types use nickel–manganese–cobalt oxides or lithium iron phosphate, LiFePO₄.</li>
-        <li>The electrolyte is a lithium salt, e.g. LiPF₆, dissolved in an organic (non-aqueous) solvent, which lets Li⁺ ions move between the electrodes.</li>
+        <li>The electrolyte (the substance between the electrodes that carries charge as moving ions) is a lithium salt, e.g. LiPF₆, dissolved in an organic (non-aqueous) solvent, which lets Li⁺ ions move between the electrodes.</li>
         <li>Water cannot be used as the solvent because lithium reacts with it.</li>
-        <li>Electrons flow only through the external circuit; in the electrolyte the charge is carried by ions.</li>
-        <li>A porous plastic separator between the electrodes lets Li⁺ ions pass but stops the electrodes touching, which would short-circuit the cell.</li>
-        <li>Li⁺ ions move in and out of the layered structures of both electrodes without destroying them (intercalation), so the cell can be charged and discharged many times.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> graphite negative electrode (left) and metal oxide positive electrode (right), each on a current collector, with electrolyte between them and a separator in the middle, and an external circuit with a device; arrows show Li⁺ moving through the electrolyte and electrons moving through the external circuit, labelled for discharging (both towards the positive electrode) and charging (both towards the graphite).</li>
+        <li>Electrons flow only through the external circuit (the wires and device outside the cell); in the electrolyte the charge is carried by ions.</li>
+        <li>A porous plastic separator between the electrodes lets Li⁺ ions pass but stops the electrodes touching, which would short-circuit the cell (let current bypass the device).</li>
+        <li>Li⁺ ions move in and out of the layered structures of both electrodes without destroying them (a process called intercalation), so the cell can be charged and discharged many times.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> graphite negative electrode (left) and metal oxide positive electrode (right) with a separator between them in the electrolyte, joined by an external circuit with a device; Li⁺ moves through the electrolyte and electrons through the circuit, towards the positive electrode on discharge and towards the graphite on charge.</li>
       </ul>
     </section>
     <section class="np-block" id="discharging-a-galvanic-cell">
       <h2>Discharging: a galvanic cell</h2>
+      <p class="np-lead">Discharging is the cell doing its job of powering a device. The cell then behaves as a galvanic cell, and each electrode has its own half-reaction.</p>
       <ul>
-        <li>When the cell powers a device it acts as a galvanic cell: a spontaneous redox reaction converts chemical energy into electrical energy (see “The galvanic cell”).</li>
-        <li>At the negative electrode, which is the anode during discharge, lithium is oxidised: LiC₆ → C₆ + Li⁺ + e⁻ (in simplest form, Li → Li⁺ + e⁻).</li>
+        <li>When the cell powers a device it acts as a galvanic cell: a spontaneous redox reaction (one with electron transfer, happening by itself) converts chemical energy into electrical energy. There is more on this in Galvanic and electrolytic cells.</li>
+        <li>At the negative electrode, which is the anode during discharge (the anode is the electrode where oxidation, loss of electrons, happens), lithium is oxidised: LiC₆ → C₆ + Li⁺ + e⁻ (in simplest form, Li → Li⁺ + e⁻).</li>
         <li>The electrons flow through the external circuit to the positive electrode, doing electrical work in the device on the way.</li>
-        <li>The Li⁺ ions move through the electrolyte and separator to the positive electrode.</li>
-        <li>At the positive electrode, which is the cathode during discharge, the metal oxide is reduced as it takes in Li⁺ ions and electrons: CoO₂ + Li⁺ + e⁻ → LiCoO₂.</li>
+        <li>The Li⁺ ions move through the electrolyte and separator to the positive electrode, which keeps the charge balanced as electrons leave the negative electrode.</li>
+        <li>At the positive electrode, which is the cathode during discharge (the electrode where reduction, gain of electrons, happens), the metal oxide is reduced as it takes in Li⁺ ions and electrons: CoO₂ + Li⁺ + e⁻ → LiCoO₂.</li>
         <li>Overall discharge reaction: LiC₆ + CoO₂ → C₆ + LiCoO₂.</li>
         <li>A typical LiCoO₂–graphite cell gives about 3.6–3.7 V; LiFePO₄ cells give about 3.2 V.</li>
       </ul>
     </section>
     <section class="np-block" id="recharging-an-electrolytic-cell">
       <h2>Recharging: an electrolytic cell</h2>
+      <p class="np-lead">Recharging runs the discharge reaction backwards. Because that reverse reaction does not happen by itself, a charger must force it, and the cell then behaves as an electrolytic cell.</p>
       <ul>
-        <li>When the cell is connected to a charger it acts as an electrolytic cell: an external electrical supply drives the non-spontaneous reverse reaction, converting electrical energy into chemical energy (see “The electrolytic cell”).</li>
-        <li>At the metal oxide electrode, which is now the anode, oxidation releases Li⁺ ions and electrons: LiCoO₂ → CoO₂ + Li⁺ + e⁻.</li>
+        <li>When the cell is connected to a charger it acts as an electrolytic cell: an external electrical supply drives the non-spontaneous reverse reaction, converting electrical energy into chemical energy. There is more on this in Galvanic and electrolytic cells.</li>
+        <li>At the metal oxide electrode, which is now the anode (where oxidation happens), oxidation releases Li⁺ ions and electrons: LiCoO₂ → CoO₂ + Li⁺ + e⁻.</li>
         <li>The charger pushes the electrons through the external circuit to the graphite electrode, and the Li⁺ ions move back through the electrolyte to it.</li>
-        <li>At the graphite electrode, now the cathode, Li⁺ ions are reduced and stored between the graphite layers: C₆ + Li⁺ + e⁻ → LiC₆.</li>
+        <li>At the graphite electrode, now the cathode (where reduction happens), Li⁺ ions are reduced and stored between the graphite layers: C₆ + Li⁺ + e⁻ → LiC₆.</li>
         <li>Overall charge reaction: C₆ + LiCoO₂ → LiC₆ + CoO₂.</li>
         <li>Charging stores energy in the changed electrodes, not as stored electrons; the charge stays balanced throughout.</li>
         <li>The anode is always the electrode where oxidation happens, so the graphite electrode is the anode on discharge and the cathode on charge; it remains the negative terminal throughout.</li>
@@ -179,32 +182,35 @@
     </section>
     <section class="np-block" id="why-lithium">
       <h2>Why lithium</h2>
+      <p class="np-lead">Lithium is chosen because its properties give a battery that is light and delivers a high voltage. Together these make a lot of energy available from a small mass.</p>
       <ul>
         <li>Lithium is the least dense metal, with a density of 0.53 g cm⁻³, so batteries are light.</li>
-        <li>Lithium is at the top of the electrochemical series, with a standard electrode potential of −3.04 V (see “The electrochemical series and displacement”).</li>
+        <li>Lithium is at the top of the electrochemical series (the list of species ranked by how readily they gain or lose electrons), with a standard electrode potential of −3.04 V. There is more on this in Balancing redox equations and the electrochemical series.</li>
         <li>Lithium loses electrons very easily, so lithium cells have a high voltage.</li>
         <li>Together these properties give a high energy density, meaning a large amount of energy stored per kilogram, which suits portable devices and vehicles.</li>
-        <li>Lithium-ion cells hold their charge well when not in use and have no memory effect.</li>
+        <li>Lithium-ion cells hold their charge well when not in use and have no memory effect (a loss of capacity that some older rechargeable batteries suffer).</li>
         <li>The lithium-ion battery was developed by John B. Goodenough, M. Stanley Whittingham and Akira Yoshino, who shared the 2019 Nobel Prize in Chemistry.</li>
         <li>Sony sold the first commercial lithium-ion batteries in 1991.</li>
       </ul>
     </section>
     <section class="np-block" id="life-cycle-mining">
       <h2>Life cycle: mining</h2>
+      <p class="np-lead">A battery's life cycle starts with getting its raw materials out of the ground. Mining is the first stage where the battery has environmental and social costs.</p>
       <ul>
         <li>A lithium-ion battery needs lithium and, depending on its type, cobalt, nickel, manganese, graphite, copper and aluminium.</li>
         <li>Lithium is extracted from hard rock, the mineral spodumene, which is mined mainly in Australia.</li>
-        <li>Lithium is also extracted from salty brines pumped from under salt flats in South America, the “lithium triangle” of Chile, Argentina and Bolivia, where the water is evaporated in large ponds.</li>
+        <li>Lithium is also extracted from brines (very salty water) pumped from under salt flats in South America, the “lithium triangle” of Chile, Argentina and Bolivia, where the water is evaporated in large ponds.</li>
         <li>Brine extraction uses large amounts of water in some of the driest places on Earth, affecting local farmers, Indigenous communities and wildlife.</li>
         <li>Hard-rock mining needs energy and produces waste rock, dust and emissions.</li>
         <li>About 70% of the world's cobalt comes from the Democratic Republic of the Congo, where some is mined by hand in unsafe conditions, including by children.</li>
         <li>This has led to responsible-sourcing schemes and to cobalt-free battery types, e.g. lithium iron phosphate.</li>
-        <li>Refining the raw materials and manufacturing cells uses a lot of energy, so a battery has a large carbon footprint before it is used.</li>
+        <li>Refining the raw materials and manufacturing cells uses a lot of energy, so a battery has a large carbon footprint (total greenhouse gas emissions caused) before it is used.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 12 flashcards on The lithium-ion cell are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="life-cycle-usage-and-applications">
       <h2>Life cycle: usage and applications</h2>
+      <p class="np-lead">In use, lithium-ion batteries bring real benefits, but they also wear out and carry a safety hazard. A life-cycle answer needs both sides.</p>
       <ul>
         <li>Applications include mobile phones, laptops, tablets, cordless tools, e-bikes and e-scooters, electric vehicles, and large batteries that store electricity from wind and solar power for the grid.</li>
         <li>Electric vehicles produce no exhaust emissions, which improves air quality in towns.</li>
@@ -213,36 +219,39 @@
         <li>The capacity falls gradually with each charge–discharge cycle and with age, because of side reactions at the electrodes, so batteries eventually need replacing.</li>
         <li>Avoiding very high temperatures and keeping the charge between full and empty extends battery life.</li>
         <li>If a cell is damaged, overcharged, short-circuited or overheated, it can undergo thermal runaway: it heats up uncontrollably, and the flammable organic electrolyte can catch fire or explode.</li>
-        <li>Batteries include a battery management system to prevent overcharging and overheating.</li>
+        <li>Batteries include a battery management system (electronics that monitor the cell) to prevent overcharging and overheating.</li>
       </ul>
     </section>
     <section class="np-block" id="life-cycle-disposal-and-recycling">
       <h2>Life cycle: disposal and recycling</h2>
+      <p class="np-lead">At the end of its life a battery holds both hazardous and valuable materials. Where it ends up decides whether it is a fire risk or a resource.</p>
       <ul>
         <li>Used lithium-ion batteries must never go in household bins, because crushed or punctured batteries cause fires in bin lorries and waste facilities.</li>
-        <li>Used batteries contain toxic and valuable materials.</li>
+        <li>Used batteries contain toxic and valuable materials, which is why they should be collected separately.</li>
         <li>In Ireland, shops that sell batteries take back used batteries free of charge, and used batteries can be left at recycling centres.</li>
         <li>Vehicle batteries are returned through the dealers.</li>
         <li>Recycling reduces the need for new mining, the waste sent to landfill and the risk of pollution.</li>
         <li>Recycling is technically difficult, costly and energy-demanding, and only a fraction of batteries are currently recycled.</li>
         <li>The EU Batteries Regulation (2023) sets rising targets for collection, recovery of materials and recycled content.</li>
-        <li>Used vehicle batteries with reduced capacity can have a “second life” as stationary storage before they are recycled.</li>
+        <li>Used vehicle batteries with reduced capacity can have a “second life” as stationary storage (a fixed battery that stores electricity) before they are recycled, which extends their use.</li>
       </ul>
     </section>
     <section class="np-block" id="recovering-metals-from-used-batteries">
       <h2>Recovering metals from used batteries</h2>
+      <p class="np-lead">Recycling works in three steps that turn whole batteries into a powder from which metals can be recovered. Two methods can then be used, with different strengths.</p>
       <ul>
-        <li>Step 1: The batteries are collected and discharged.</li>
-        <li>Step 2: The batteries are dismantled and shredded to a powder called “black mass”.</li>
-        <li>Step 3: Metals are recovered from the black mass.</li>
-        <li>Pyrometallurgy is smelting at high temperature; it recovers cobalt, nickel and copper, but uses a lot of energy and loses most of the lithium.</li>
-        <li>Hydrometallurgy dissolves the metals in acid and separates them by precipitation; it recovers more, including lithium.</li>
+        <li>1. The batteries are collected and discharged, which makes them safer to handle.</li>
+        <li>2. The batteries are dismantled and shredded to a powder called “black mass”.</li>
+        <li>3. Metals are recovered from the black mass.</li>
+        <li>Pyrometallurgy is smelting (heating to extract metal) at high temperature; it recovers cobalt, nickel and copper, but uses a lot of energy and loses most of the lithium.</li>
+        <li>Hydrometallurgy dissolves the metals in acid and separates them by precipitation (making a dissolved metal form a solid so it can be filtered off); it recovers more, including lithium.</li>
       </ul>
     </section>
     <section class="np-block" id="the-life-cycle-as-a-whole">
       <h2>The life cycle as a whole</h2>
+      <p class="np-lead">Putting the stages together gives a balanced judgement: lithium-ion batteries help the environment in use but cost something at every stage.</p>
       <ul>
-        <li>Lithium-ion batteries help cut fossil-fuel use, but each stage of the life cycle has environmental and social costs; longer battery life, responsible sourcing and recycling reduce those costs but do not remove them.</li>
+        <li>Lithium-ion batteries help cut fossil-fuel use, but each stage of the life cycle (mining, usage, disposal and recycling) has environmental and social costs; longer battery life, responsible sourcing and recycling reduce those costs but do not remove them.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

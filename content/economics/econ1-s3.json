@@ -1,0 +1,278 @@
+{
+  "loId": "econ1-s3",
+  "chapterId": "econ1",
+  "subsection": "3. Working with economic data",
+  "syllabusRef": "1.1.5",
+  "notes": [
+    {
+      "h": "Kinds of data",
+      "b": "Before you can use data you need to know what kind it is and where it came from. The kind of data decides how it can be collected, shown and trusted.",
+      "points": [
+        "Primary data are collected first-hand for a purpose, for example by a survey, an interview, an experiment or a count by the researcher.",
+        "Secondary data were collected by someone else and are used again. Examples are CSO, Central Bank, Eurostat and ECB publications, newspapers and company reports.",
+        "Primary data are specific, up to date and under the researcher's control, but they are slow, costly and often small in sample.",
+        "Secondary data are quick, cheap and often large and reliable, but they may be out of date, collected for another purpose or defined differently.",
+        "Qualitative data describe opinions, attitudes and reasons, such as why shoppers choose a brand. Quantitative data are numbers, such as prices, quantities, incomes and rates.",
+        "Time-series data follow one variable over time, such as inflation each month. Cross-section data compare many units at one time, such as unemployment in different countries in one year.",
+        "A variable is something that can change, such as price or income. A sample is part of a population studied, and a bigger, random sample is more representative."
+      ]
+    },
+    {
+      "h": "Sources of Irish and EU data",
+      "b": "Knowing which body publishes which data saves time and points you to reliable evidence. Official sources follow set definitions and methods.",
+      "points": [
+        "The CSO (Central Statistics Office) publishes Irish official statistics on prices, employment, national accounts, population and households. Its online database is PxStat.",
+        "The Central Bank of Ireland publishes bulletins and statistics on banking, credit and the economy. The Department of Finance publishes budget and public finance data.",
+        "The ECB publishes euro area data such as interest rates, inflation and the money supply. Eurostat publishes EU-wide comparable data.",
+        "Other bodies that publish data or research include the ESRI (Economic and Social Research Institute), the Revenue Commissioners, the OECD, the IMF and the World Bank.",
+        "Official sources are generally more reliable because they follow set definitions and methods. Cite the source and the date with every figure.",
+        "Technology collects data through online databases, spreadsheets such as Excel or Google Sheets, downloaded CSV files and online surveys. Without technology you can use a paper questionnaire, interviews or counting."
+      ],
+      "tip": "Do not give any real Irish figure to illustrate a point. Use sample data and say that it is invented."
+    },
+    {
+      "h": "Organising data",
+      "b": "Raw data are hard to read. Organising them into a clear table makes patterns visible and prepares them for calculation and charts.",
+      "points": [
+        "Put raw data into a table with clear headings, units and a source line. Order the rows by time or size, and add totals, averages and changes in extra columns.",
+        "A frequency table counts how often each value or group occurs. A percentage column shows each group as a share of the total.",
+        "Average (mean) = total of the values ÷ number of values. An outlier (a value far from the pattern) can distort the mean.",
+        "The median is the middle value when the values are ranked. It is less affected by an outlier than the mean.",
+        "A spreadsheet can sort, filter, calculate columns and draw charts automatically. Without technology, do it by hand with a calculator and ruler."
+      ]
+    },
+    {
+      "h": "Presenting data: tables and charts",
+      "b": "Each type of chart suits one purpose. Choosing the right one, and labelling it properly, is part of presenting data well.",
+      "points": [
+        "A table gives exact values and is best when exact figures matter or there are several variables.",
+        "A line graph shows a trend over time, using time-series data, with time on the horizontal axis.",
+        "A bar chart compares quantities between categories or places at one time, or a few time points. Bars should start at zero.",
+        "A pie chart shows the shares of a whole, with percentages adding to 100%, and works only with few categories.",
+        "A scatter diagram plots two variables against each other, such as income and spending, to see whether they move together.",
+        "Choosing a chart: trend over time means a line graph, comparing categories means a bar chart, shares of a whole means a pie chart, and a relationship between two variables means a scatter diagram.",
+        "Every chart needs a title, labelled axes with units, a scale that starts at a sensible point, a key if there is more than one series, and a source.",
+        "Diagram: line graph of the sample inflation series. Horizontal axis 'Year' (2019 to 2023); vertical axis 'Inflation (% per year)'; one line through 1.0, −0.5, 2.0, 7.5, 6.0; label the 2022 peak; title and source line."
+      ],
+      "tip": "The sample data are invented. Use them to practise, not as Irish figures."
+    },
+    {
+      "h": "Calculations: percentage change and percentage points",
+      "b": "Every Higher Level paper from 2021 to 2026 asks for at least one of these calculations or a trend comment. Show the formula and finish with the unit.",
+      "points": [
+        "Percentage change = (new value − old value) ÷ old value × 100. Always divide by the old (earlier) value, not the new one. Write the % sign, because a mark is deducted if it is missing.",
+        "Sample data: jobs in a town rose from 4,000 to 4,600. Change = 4,600 − 4,000 = 600. Percentage change = 600 ÷ 4,000 × 100 = 15%.",
+        "A fall is a negative change. Sample data: a price falls from €20 to €17. Change = −3, so −3 ÷ 20 × 100 = −15%. Say 'fell by 15%'.",
+        "Percentage-point change = the new rate − the old rate, when both are percentages. Sample data: an unemployment rate rises from 6% to 8%, which is 2 percentage points.",
+        "As a percentage change the same rise is 2 ÷ 6 × 100 = 33.3%. Do not mix the two up, and name which one you calculate.",
+        "A rate or share as a percentage = part ÷ whole × 100. Sample data: savings of €5 bn and disposable income of €40 bn give 5 ÷ 40 × 100 = 12.5%.",
+        "The same percentage change form works for any two readings of an index, such as a property price index: later minus earlier, divided by earlier, times 100."
+      ],
+      "tip": "Percentage change divides by the old value. Show the working, write the % sign and quote the figures with their units."
+    },
+    {
+      "h": "Calculations: index numbers, per capita and real values",
+      "b": "These calculations make figures comparable. Each one removes a difference, such as units, population size or price changes.",
+      "points": [
+        "An index number sets a base year to 100. Index for another year = (value in that year ÷ value in the base year) × 100. Indices compare change when the units differ.",
+        "Sample data with base year 2020 = 100: values of 80 in 2020, 84 in 2021 and 92 in 2022. Index 2021 = 84 ÷ 80 × 100 = 105. Index 2022 = 92 ÷ 80 × 100 = 115, so 15% above the base year.",
+        "A simple price index is current price ÷ base price × 100, for example 55 ÷ 50 × 100 = 110. The base year is 100, not 0, and 115 means 15% above the base, not 115% higher.",
+        "Per capita = total ÷ population. Sample data: output of €120 bn and a population of 5 million gives €120 bn ÷ 5 m = €24,000 per person. It allows fair comparison between countries or years of different size.",
+        "Nominal values are measured at the prices of the time. Real values are adjusted for price changes, so they show purchasing power. A nominal rise can be a real fall if prices rise faster.",
+        "The approximation is: real change ≈ nominal change − inflation. Sample data: nominal wages rise 4% while prices rise 6%, so real wages change by 4 − 6 = −2% and purchasing power falls.",
+        "To deflate a value, use real value = nominal value ÷ price index × 100. Sample data: pay of €600 when the price index is 120 gives 600 ÷ 120 × 100 = €500 in base-year prices.",
+        "In a spreadsheet, write the formula once (for example a percentage change column) and copy it down the series. Check one value by hand."
+      ],
+      "tip": "Do not mix the real wage form with the real interest rate formula, which is taught with the money market. The weighted price index (CPI) is taught in the inflation notes."
+    },
+    {
+      "h": "Analysing and interpreting data",
+      "b": "Describing a chart is not enough. Quote figures from the chart, the size of the change and a reason.",
+      "points": [
+        "To describe a trend, say what happened, quote start and end values with units and dates, give the size of the change and say whether it rose, fell or was stable.",
+        "Sample data trend comment: inflation rose from 2.0% in 2021 to a peak of 7.5% in 2022, a rise of 5.5 percentage points, then fell to 6.0% in 2023, still above its 2019 level.",
+        "Find the highest and lowest values and the turning points. An outlier is a value far from the pattern, caused by a one-off event, an error or a real shock. Identify and explain it, do not ignore it.",
+        "When you compare two series, such as country against country or one period against another, use the same measure and period.",
+        "To interpret, say what the pattern means for the economy or a group, give a reason that links back to an economic concept, and say what it might mean for policy.",
+        "Correlation is not causation. Two series moving together may be linked by a third factor or by chance, so do not conclude a cause from a chart alone.",
+        "Time periods and base years matter. A trend depends on the start and end dates chosen, and a growth rate depends on the base year."
+      ],
+      "tip": "Do not describe a chart without quoting figures. For a trend question, give the start and end values, the size of the change and a reason."
+    },
+    {
+      "h": "Reliability, bias and misleading charts",
+      "b": "Data can mislead even when the arithmetic is right. Judging reliability is part of evaluating evidence.",
+      "points": [
+        "Reliable data come from a trusted source, use a clear definition, have a large and representative sample, are recent and can be checked by others.",
+        "Sources of bias include a small or unrepresentative sample, leading questions, missing data, a source with an interest in the result and selective use of figures.",
+        "Limits of data: they may be out of date, revised later, defined differently across countries, or be estimates rather than exact counts.",
+        "A bar chart whose vertical axis does not start at zero exaggerates differences. A line graph may use a shortened axis if it is marked.",
+        "Other misleading features are uneven or unlabelled scales, a very short or hand-picked time period, two different scales on one chart, 3D effects and missing units or source.",
+        "Comparing nominal amounts across years, or total amounts across countries of different size, can mislead. A real value, a rate or a per capita figure is fairer."
+      ],
+      "tip": "For a misleading-chart question, name the feature, say how it distorts and what a fair chart would do."
+    },
+    {
+      "h": "Reaching an informed view",
+      "b": "The specification asks you to use data to reach and justify a view on a current issue or policy. This is also the process behind the Research Study.",
+      "points": [
+        "Follow the steps in order. State the question, choose and collect suitable data, organise and present it, analyse it by calculating, finding the trend and comparing, interpret what it means, evaluate the limits, reliability and other factors, and conclude with a view.",
+        "Say what further data would help.",
+        "A justified view uses the data as evidence, quoting figures, links them to economic reasoning, weighs the other side and states the limits. Do not state an opinion without data, or data without a conclusion.",
+        "To evaluate a current issue or policy, ask whether the measured value moved as the policy intended, who gained or lost, and what else changed in the same period.",
+        "The Research Study is assessed on collecting and presenting data, analysing it and reaching a justified conclusion. It is worth 20% of the marks and uses the same process."
+      ],
+      "tip": "Finish with a conclusion that quotes figures and names one limit of the data. Opinion without data, or data without a conclusion, is incomplete."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Primary data",
+      "definition": "Data collected first-hand by the researcher for a purpose, for example by a survey or interview."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data collected by someone else and used again, for example CSO or Eurostat publications."
+    },
+    {
+      "term": "Qualitative data",
+      "definition": "Data that describe opinions, attitudes and reasons."
+    },
+    {
+      "term": "Quantitative data",
+      "definition": "Data in the form of numbers such as prices, quantities, incomes and rates."
+    },
+    {
+      "term": "Time-series data",
+      "definition": "Data that follow one variable over time."
+    },
+    {
+      "term": "Cross-section data",
+      "definition": "Data that compare many units at one point in time."
+    },
+    {
+      "term": "Sample",
+      "definition": "The part of a population that is actually studied."
+    },
+    {
+      "term": "Mean",
+      "definition": "The total of the values divided by the number of values."
+    },
+    {
+      "term": "Median",
+      "definition": "The middle value when the values are ranked, less affected by an outlier than the mean."
+    },
+    {
+      "term": "Outlier",
+      "definition": "A value far from the pattern, caused by a one-off event, an error or a real shock."
+    },
+    {
+      "term": "Percentage change",
+      "definition": "(new value − old value) ÷ old value × 100."
+    },
+    {
+      "term": "Percentage-point change",
+      "definition": "The new rate minus the old rate, when both are percentages."
+    },
+    {
+      "term": "Index number",
+      "definition": "A value expressed against a base year set at 100."
+    },
+    {
+      "term": "Per capita",
+      "definition": "A total divided by the population."
+    },
+    {
+      "term": "Nominal value",
+      "definition": "A value measured at the prices of the time."
+    },
+    {
+      "term": "Real value",
+      "definition": "A value adjusted for price changes so that it shows purchasing power."
+    },
+    {
+      "term": "Correlation is not causation",
+      "definition": "Two series moving together do not prove that one causes the other."
+    },
+    {
+      "term": "Bias",
+      "definition": "A distortion in data caused by a small or unrepresentative sample, leading questions, missing data or selective use of figures."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Percentage change formula",
+      "definition": "(new value − old value) ÷ old value × 100. New is the later value, old is the earlier. Write the % sign."
+    },
+    {
+      "term": "Percentage points against percentage change",
+      "definition": "6% to 8% is a rise of 2 percentage points but a 33.3% rise in relative terms. Name which one you calculate."
+    },
+    {
+      "term": "Rate or share formula",
+      "definition": "Part ÷ whole × 100, for example savings rate = household savings ÷ household disposable income × 100."
+    },
+    {
+      "term": "Index number formula",
+      "definition": "(value in the year ÷ value in the base year) × 100, with the base year at 100. An index of 115 is 15% above the base."
+    },
+    {
+      "term": "Per capita formula",
+      "definition": "Total ÷ population. It allows fair comparison between countries or years of different size."
+    },
+    {
+      "term": "Real value (deflating)",
+      "definition": "Real value = nominal value ÷ price index × 100, with the base year at 100."
+    },
+    {
+      "term": "Real change approximation",
+      "definition": "Real change ≈ nominal change − inflation (the approximation)."
+    },
+    {
+      "term": "Which chart to use",
+      "definition": "Trend over time: line graph. Comparing categories: bar chart. Shares of a whole: pie chart. Relationship between two variables: scatter diagram."
+    },
+    {
+      "term": "What every chart needs",
+      "definition": "Title, labelled axes with units, a sensible scale, a key if more than one series, and a source."
+    },
+    {
+      "term": "Five ways a chart can mislead",
+      "definition": "A vertical axis not starting at zero on a bar chart, uneven or unlabelled scales, a short or hand-picked period, two scales on one chart, and 3D effects or missing units."
+    },
+    {
+      "term": "How to describe a trend",
+      "definition": "Quote start and end values with units and dates, give the size of the change, say whether it rose, fell or was stable, then give a reason."
+    },
+    {
+      "term": "Steps to an informed view",
+      "definition": "Question, collect, organise and present, analyse, interpret, evaluate, then conclude with a view."
+    },
+    {
+      "term": "Irish and EU data sources",
+      "definition": "CSO, Central Bank of Ireland, Department of Finance, ECB and Eurostat."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Employment in a region rose from 52,000 to 57,200 between two years (sample data). Calculate the percentage change, showing your workings, and say what it means.",
+      "model": "Percentage change = (new value − old value) ÷ old value × 100. The change is 57,200 − 52,000 = 5,200. Percentage change = 5,200 ÷ 52,000 × 100 = 10%. Employment rose by 10% between the two years, which means one extra job for every ten that existed at the start. Quote the start and end values with the change when describing the trend."
+    },
+    {
+      "marks": 6,
+      "prompt": "The sample table shows inflation rates (% per year): 2019 1.0; 2020 −0.5; 2021 2.0; 2022 7.5; 2023 6.0. Comment on the trend using figures and name one limit of using these data to judge the effect of a policy.",
+      "model": "Inflation rose from 2.0% in 2021 to a peak of 7.5% in 2022, a rise of 5.5 percentage points, then fell to 6.0% in 2023, still above its 2019 level of 1.0%. The 2022 value is the peak and a turning point, and the fall to −0.5% in 2020 is the lowest. One limit is that correlation is not causation: a policy that coincided with the fall may not have caused it, because other factors changed in the same period. Another limit is that the trend depends on the start and end dates chosen and that data may be revised later."
+    },
+    {
+      "marks": 8,
+      "prompt": "A rate of unemployment rose from 5% to 7.5%. Calculate (i) the percentage-point change and (ii) the percentage change, and explain why they differ.",
+      "model": "(i) Percentage-point change = new rate − old rate = 7.5 − 5 = 2.5 percentage points. (ii) Percentage change = (7.5 − 5) ÷ 5 × 100 = 2.5 ÷ 5 × 100 = 50%. They differ because the percentage-point change is the plain difference between two rates, while the percentage change measures that difference relative to the starting rate. A rise from 5% to 7.5% is a small number of points but a large relative increase of 50%, so it is important to say which one you are giving."
+    },
+    {
+      "marks": 6,
+      "prompt": "A bar chart's vertical axis starts at 90 instead of 0. Explain why it may mislead and name two other ways a chart can mislead.",
+      "model": "A bar chart should start at zero because the length of each bar is meant to show its size. If the axis starts at 90, small differences between bars look very large, which exaggerates the differences. Two other ways a chart can mislead are uneven or unlabelled scales, and a very short or hand-picked time period that hides the longer trend. Others include two different scales on one chart, 3D effects, missing units or source, and showing absolute numbers when a rate or per capita figure is needed."
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Orbits, Kepler's third law and satellites | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Orbits, Kepler's third law and satellites. An orbit is what you get when gravity keeps pulling a moving body towards a larger…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/orbits-keplers-third-law-and-satellites/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/orbits-keplers-third-law-and-satellites/" />
+<meta property="og:title" content="Orbits, Kepler's third law and satellites | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Orbits, Kepler's third law and satellites. An orbit is what you get when gravity keeps pulling a moving body towards a larger…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Circular Motion and Orbits",
+     "item": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Orbits, Kepler's third law and satellites",
+     "item": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/orbits-keplers-third-law-and-satellites/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/orbits-keplers-third-law-and-satellites/#notes",
+   "name": "Orbits, Kepler's third law and satellites: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Orbits, Kepler's third law and satellites. An orbit is what you get when gravity keeps pulling a moving body towards a larger…",
+   "url": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/orbits-keplers-third-law-and-satellites/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Orbits, Kepler's third law and satellites"
+   },
+   "teaches": [
+    "What an orbit is",
+    "Why satellites do not fall, and weightlessness",
+    "Gravity as the centripetal force: speed and period (Higher Level only)",
+    "Using the orbit formulas (Higher Level only)",
+    "Evidence that gravity is the centripetal force (Higher Level only)",
+    "Kepler's third law and how to verify it (Higher Level only)",
+    "Checked data for Kepler's third law (Higher Level only)",
+    "Low Earth orbit and polar orbits",
+    "The lowest possible orbit and ISS figures (Higher Level only)",
+    "Geostationary satellites",
+    "Geostationary and GPS orbits: calculations (Higher Level only)",
+    "Medium Earth orbit, GPS and an orbit summary"
+   ],
+   "keywords": "Orbit, Satellite, Period of an orbit, Free fall, Weightlessness, Kepler's third law, Gravitational constant, Near-Earth orbit, Geostationary orbit, Medium Earth orbit, Polar orbit, GPS, Secondary data",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/circular-motion-and-orbits/">Circular Motion and Orbits</a></li><li aria-current="page">Orbits, Kepler's third law and satellites</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Circular Motion and Orbits</span>Orbits, Kepler's third law and satellites</h1>
+        <p class="np-meta">12 sections · 13 key terms · Syllabus 1.6.3, 1.6 LA, 1.6.4</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-an-orbit-is">What an orbit is</a></li><li><a href="#why-satellites-do-not-fall-and-weightlessness">Why satellites do not fall, and weightlessness</a></li><li><a href="#gravity-as-the-centripetal-force-speed-and-period">Gravity as the centripetal force: speed and period (Higher Level only)</a></li><li><a href="#using-the-orbit-formulas-higher-level-only">Using the orbit formulas (Higher Level only)</a></li><li><a href="#evidence-that-gravity-is-the-centripetal-force">Evidence that gravity is the centripetal force (Higher Level only)</a></li><li><a href="#keplers-third-law-and-how-to-verify-it-higher">Kepler's third law and how to verify it (Higher Level only)</a></li><li><a href="#checked-data-for-keplers-third-law-higher-level">Checked data for Kepler's third law (Higher Level only)</a></li><li><a href="#low-earth-orbit-and-polar-orbits">Low Earth orbit and polar orbits</a></li><li><a href="#the-lowest-possible-orbit-and-iss-figures-higher">The lowest possible orbit and ISS figures (Higher Level only)</a></li><li><a href="#geostationary-satellites">Geostationary satellites</a></li><li><a href="#geostationary-and-gps-orbits-calculations-higher">Geostationary and GPS orbits: calculations (Higher Level only)</a></li><li><a href="#medium-earth-orbit-gps-and-an-orbit-summary">Medium Earth orbit, GPS and an orbit summary</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="what-an-orbit-is">
+      <h2>What an orbit is</h2>
+      <p class="np-lead">An orbit is what you get when gravity keeps pulling a moving body towards a larger one without ever bringing it down. Planets, moons and satellites all follow orbits.</p>
+      <ul>
+        <li>An orbit is the path of one body round another under gravity: a planet round the Sun, a moon round a planet, or an artificial satellite round the Earth.</li>
+        <li>A satellite is any object that orbits a larger body. The Moon is the Earth's natural satellite; the International Space Station (ISS) and weather satellites are artificial satellites. On this course orbits are treated as circles, which is a good approximation for the planets.</li>
+        <li>The force that keeps an orbiting body on its path is the gravitational force of the central body (the Sun or the Earth). It always points towards the centre of the orbit.</li>
+        <li>The period T is the time for one complete orbit. The number of orbits in a day is 24 h divided by T, with T in hours. When a question says full orbits, count only whole orbits.</li>
+        <li>An orbiting body has constant speed but changing velocity, because its direction of travel keeps changing. It is accelerating towards the centre of the orbit, not moving at constant velocity.</li>
+        <li>Worked example (sample data): a space station that orbits once every 90 minutes makes 1440/90 = 16 full orbits in 24 h (1440 minutes).</li>
+      </ul>
+    </section>
+    <section class="np-block" id="why-satellites-do-not-fall-and-weightlessness">
+      <h2>Why satellites do not fall, and weightlessness</h2>
+      <p class="np-lead">Gravity is pulling a satellite all the time, yet it never reaches the ground. The reason is its sideways speed.</p>
+      <ul>
+        <li>A satellite is falling continuously towards the Earth, but it also has a large velocity at right angles to the pull of gravity. The Earth's surface curves away beneath it as fast as it falls, so it never gets closer.</li>
+        <li>Without the sideways velocity the satellite would fall straight down. Without gravity it would move off in a straight line along the tangent (the line touching the orbit at that point).</li>
+        <li>Astronauts in orbit appear weightless because they and the spacecraft are in free fall together, with the same acceleration (the acceleration due to gravity at that height). So there is no contact force (normal reaction) between them and the floor.</li>
+        <li>Gravity has not disappeared: at the height of the ISS, g is still about 90 % of its value at the Earth's surface. Their mass is unchanged and the gravitational force on them is not zero.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the Earth with a circular orbit round it. A satellite at two points, each with the velocity along the tangent and the gravitational force towards the centre. The orbit radius r marked from the centre of the Earth.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="gravity-as-the-centripetal-force-speed-and-period">
+      <h2>Gravity as the centripetal force: speed and period (Higher Level only)</h2>
+      <p class="np-lead">If gravity alone keeps a satellite on its circle, then the gravitational force is the centripetal force. Setting the two equal gives the speed and period of any circular orbit.</p>
+      <ul>
+        <li>Condition for a circular orbit: GMm/R² = mv²/R, where M is the mass of the central body, m the mass of the satellite, R the distance between their centres and G the gravitational constant.</li>
+        <li>Cancelling m and one R gives v² = GM/R, so the orbital speed is v = √(GM/R). It depends on the central mass and the radius, not on the satellite's mass, so all satellites at the same radius move at the same speed.</li>
+        <li>Derivation of T² = 4π²R³/GM: 1. Centripetal force = gravitational force. 2. mv²/R = GMm/R². 3. v² = GM/R.</li>
+        <li>4. The period is circumference over speed, T = 2πR/v, so v = 2πR/T. 5. Substitute: 4π²R²/T² = GM/R. 6. T² = 4π²R³/GM.</li>
+        <li>The specification writes this as T² = 4π²R³/GM, with R the radius of the orbit. In terms of angular velocity (ω = 2π/T) it is ω²R³ = GM.</li>
+        <li>The centripetal acceleration of the satellite, v²/R = GM/R², equals the acceleration due to gravity at that height, so it does not depend on the satellite's mass.</li>
+        <li>R is the distance from the centre of the central body, so R = (radius of the planet) + (height above its surface). Using the height alone is the commonest error. Convert the period to seconds and distances to metres first.</li>
+        <li>Unit check: G is in N m² kg⁻² = m³ kg⁻¹ s⁻², so GM is in m³ s⁻², R³/GM is in s², and T² is in s². The formula is dimensionally consistent.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="using-the-orbit-formulas-higher-level-only">
+      <h2>Using the orbit formulas (Higher Level only)</h2>
+      <p class="np-lead">Once T² = 4π²R³/GM is known, a satellite problem is a matter of choosing the right rearrangement and converting units.</p>
+      <ul>
+        <li>To find the radius of an orbit of known period: R = (GMT²/4π²)^(1/3). To find the speed: v = 2πR/T (or √(GM/R)).</li>
+        <li>To find the mass of the central body: M = 4π²R³/(GT²). This works for any satellite whose period and radius are known: the Moon for the Earth, a moon for its planet.</li>
+        <li>Scaling: T² ∝ R³, so T ∝ R^(3/2). Doubling the radius multiplies the period by 2^(3/2) = 2.83 and multiplies the speed by 1/√2 = 0.71. A higher orbit has a longer period and a lower speed.</li>
+        <li>Method: 1. Write down which of M, R, T, v, ω is known. 2. Convert to SI units. 3. Choose from T² = 4π²R³/GM, v = 2πR/T, v = √(GM/R) and ω = 2π/T.</li>
+        <li>4. Find R from the Earth's centre, and subtract the Earth's radius to get the height. 5. Give the answer with units and sensible significant figures. If the speed is given instead of the period, use v = √(GM/R) to find R, then T = 2πR/v and ω = v/R.</li>
+        <li>Constants: G = 6.67 × 10⁻¹¹ N m² kg⁻², mass of the Earth M_E = 5.97 × 10²⁴ kg, mean radius of the Earth R_E = 6371 km = 6.371 × 10⁶ m. Use the values given in the question, because exam papers use their own roundings.</li>
+        <li>Worked example (sample data): a satellite has a period of 6.0 h, so T = 21 600 s. R = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 21 600²/4π²)^(1/3) = 1.68 × 10⁷ m.</li>
+        <li>Then h = 1.68 × 10⁷ − 6.371 × 10⁶ = 1.04 × 10⁷ m, and v = 2πR/T = 4.87 × 10³ m s⁻¹. Check: √(GM/R) gives the same 4.87 × 10³ m s⁻¹.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="evidence-that-gravity-is-the-centripetal-force">
+      <h2>Evidence that gravity is the centripetal force (Higher Level only)</h2>
+      <p class="np-lead">The claim that the Earth's gravity holds the Moon in orbit has to be tested. Newton's test compares two numbers that are calculated in completely different ways.</p>
+      <ul>
+        <li>Newton's test with the Moon: the Moon moves in a circle of radius R_m = 3.84 × 10⁸ m with period 27.3 days (2.36 × 10⁶ s). Its centripetal acceleration is a = 4π²R_m/T² = 2.7 × 10⁻³ m s⁻².</li>
+        <li>If gravity follows an inverse-square law, then at 60 times the Earth's radius (R_m/R_E = 60) g is reduced by 60²: 9.8/3600 = 2.7 × 10⁻³ m s⁻².</li>
+        <li>The two values agree to about 1 %. So the force that holds the Moon in orbit is the same gravitational force that makes an apple fall, and gravity is an inverse-square force.</li>
+        <li>The orbits of all the planets obey T² ∝ R³ with the same constant for one central body. This is exactly what T² = 4π²R³/GM predicts if gravity provides the centripetal force, so matching data is further evidence.</li>
+        <li>The constant T²/R³ = 4π²/GM depends only on the central mass. It is the same for every planet round the Sun, and has a different value for the moons of Jupiter or satellites of the Earth.</li>
+        <li>The Earth's force on the Moon is F = GM_E M_m/R_m² = 1.98 × 10²⁰ N, using M_m = 7.35 × 10²² kg for the Moon. The same force acts on the Earth in the opposite direction, by Newton's third law.</li>
+        <li>Worked example: the Moon's orbit gives the mass of the Earth, M = 4π²R_m³/(GT_m²) = 6.02 × 10²⁴ kg, which is 0.9 % above the accepted 5.97 × 10²⁴ kg.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="keplers-third-law-and-how-to-verify-it-higher">
+      <h2>Kepler's third law and how to verify it (Higher Level only)</h2>
+      <p class="np-lead">Kepler's third law links the time a planet takes to orbit with the size of its orbit. You can verify it using secondary data, which are periods and radii that other people have already measured.</p>
+      <ul>
+        <li>Kepler's third law: the square of the period of a planet's orbit is proportional to the cube of its average orbital radius, T² ∝ R³. In other words T²/R³ is the same for all the planets orbiting the Sun.</li>
+        <li>Johannes Kepler found it from observation, and Newton's law of gravitation explains it. Only the third law is on the specification. For an elliptical orbit, R is the average distance from the central body.</li>
+        <li>Aim: to verify T² ∝ R³, and to find the mass of the central body, using the orbital periods and radii of several planets (about the Sun) or several moons (about one planet).</li>
+        <li>Method: 1. Convert each period to seconds and each radius to metres. 2. Calculate T² and R³ for each body. 3. Either calculate T²/R³ for each, which should be constant within error, or plot T² (y-axis, s²) against R³ (x-axis, m³) and draw the line of best fit.</li>
+        <li>4. A straight line through the origin verifies T² ∝ R³. The gradient is 4π²/GM, so the mass of the central body is M = 4π²/(G × gradient).</li>
+        <li>Compare with the accepted mass: percentage error = |experimental − accepted|/accepted × 100. Alternatively, plot lg T against lg R: the line is straight with gradient 3/2, because T = kR^(3/2).</li>
+        <li>Quote values from the table to make the case, and draw the conclusion from the numbers, not from the graph's shape alone. Example: the ratio T²/R³ is 2.976 × 10⁻¹⁹ s² m⁻³ for Mercury and 2.970 × 10⁻¹⁹ s² m⁻³ for Jupiter, the same within rounding, so T²/R³ is constant.</li>
+        <li>Limitations: orbits are treated as circles, the mass of each orbiting body is ignored compared with the central body, the data are rounded, and the data were collected by others, so their uncertainty is unknown. A result within a percent or two of the accepted value is a good verification.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 29 flashcards on Orbits, Kepler's third law and satellites are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="checked-data-for-keplers-third-law-higher-level">
+      <h2>Checked data for Kepler's third law (Higher Level only)</h2>
+      <p class="np-lead">These are the periods and radii to use as sample data when you practise the verification. In every row R is the mean orbital radius and T the period.</p>
+      <ul>
+        <li>Planets: Mercury R = 5.79 × 10¹⁰ m, T = 87.97 days. Venus R = 1.082 × 10¹¹ m, T = 224.7 days. Earth R = 1.496 × 10¹¹ m, T = 365.25 days.</li>
+        <li>Mars R = 2.279 × 10¹¹ m, T = 687.0 days. Jupiter R = 7.785 × 10¹¹ m, T = 4333 days.</li>
+        <li>T²/R³ for these five (in s² m⁻³) is 2.976, 2.975, 2.974, 2.977 and 2.970, all × 10⁻¹⁹: they agree to 0.3 %. The mean is 2.974 × 10⁻¹⁹ s² m⁻³.</li>
+        <li>So M_Sun = 4π²/(G × 2.974 × 10⁻¹⁹) = 1.99 × 10³⁰ kg, which is the accepted value.</li>
+        <li>Jupiter's moons: Io R = 4.217 × 10⁸ m, T = 1.769 days. Europa R = 6.711 × 10⁸ m, T = 3.551 days. Ganymede R = 1.0704 × 10⁹ m, T = 7.155 days. Callisto R = 1.8827 × 10⁹ m, T = 16.69 days.</li>
+        <li>T²/R³ for the four moons is 3.115, 3.114, 3.116 and 3.116, all × 10⁻¹⁶ s² m⁻³. So M_Jupiter = 4π²/(G × 3.115 × 10⁻¹⁶) = 1.90 × 10²⁷ kg, against the accepted 1.898 × 10²⁷ kg. Io alone gives the same, 1.90 × 10²⁷ kg.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a graph with T² (s²) on the y-axis and R³ (m³) on the x-axis; a straight line through the origin with the plotted points scattered closely about it; a gradient triangle marked on the line.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="low-earth-orbit-and-polar-orbits">
+      <h2>Low Earth orbit and polar orbits</h2>
+      <p class="np-lead">Satellites that stay close to the Earth go round quickly and see the ground in detail. That makes them the choice for observation.</p>
+      <ul>
+        <li>Near-Earth (low Earth) orbit is a few hundred kilometres above the Earth's surface; the ISS is at about 400 km, and the Hubble Space Telescope is also in low Earth orbit.</li>
+        <li>A satellite there completes an orbit in about 90 minutes at about 7.7 km s⁻¹, about 15 orbits per day.</li>
+        <li>Low orbits are used for observing the Earth (images, mapping, weather and environmental monitoring), for space telescopes above the atmosphere, and for crewed space stations.</li>
+        <li>Because the satellite is close to the ground, it gives detailed images. But it sees only a small part of the Earth at once and passes over a place for only a short time.</li>
+        <li>A polar orbit is a low orbit passing close to the poles. As the Earth turns beneath it, the satellite sees the whole surface over a day or so, which suits mapping and environmental monitoring.</li>
+        <li>Qualitative rule: the higher the orbit, the longer the period and the slower the speed. The lower the orbit, the shorter the period and the faster the speed.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-lowest-possible-orbit-and-iss-figures-higher">
+      <h2>The lowest possible orbit and ISS figures (Higher Level only)</h2>
+      <p class="np-lead">The smallest possible orbit grazes the Earth's surface. Its speed and period set the limit for every real near-Earth orbit.</p>
+      <ul>
+        <li>The smallest orbit is just above the surface, R ≈ R_E. There the centripetal acceleration is g, so g = v²/R_E and v = √(gR_E) = √(9.8 × 6.371 × 10⁶) = 7.90 × 10³ m s⁻¹, or 7.9 km s⁻¹.</li>
+        <li>The period is T = 2π√(R_E/g) = 5.06 × 10³ s = 84 minutes. Real near-Earth orbits are a little higher, so their speed is a little lower and their period a little longer.</li>
+        <li>Worked example for the ISS (400 km): R = 6.771 × 10⁶ m, v = √(GM/R) = 7.67 × 10³ m s⁻¹ (7.7 km s⁻¹), T = 2πR/v = 5.55 × 10³ s = 92.5 minutes.</li>
+        <li>Orbits per day = 86 400/5.55 × 10³ = 15.6, so 15 full orbits. At that height g = 9.8 × (6371/6771)² = 8.7 m s⁻², which is 89 % of 9.8 m s⁻².</li>
+      </ul>
+    </section>
+    <section class="np-block" id="geostationary-satellites">
+      <h2>Geostationary satellites</h2>
+      <p class="np-lead">A geostationary satellite appears to hang motionless in the sky. That is useful for anything that needs to point at a fixed spot, such as communications and weather monitoring.</p>
+      <ul>
+        <li>A geostationary orbit is directly above the equator, with a period equal to the Earth's period of rotation (24 hours), moving in the same direction as the Earth (west to east). The satellite stays above the same point on the Earth's surface.</li>
+        <li>The orbit must be in the plane of the equator because the centre of the orbit must be the centre of the Earth, and only an equatorial orbit keeps the satellite above one point on the surface.</li>
+        <li>Only one orbital radius gives a period of 24 h, so all geostationary satellites are at the same height above the surface.</li>
+        <li>Uses: communications (television broadcasting and telephone links) and weather monitoring. Meteosat satellites, for example, provide Met Éireann with images.</li>
+        <li>Advantages: a fixed dish on the ground can point at the satellite permanently, and one satellite sees the same large area all the time. Limits: a delay in the signal, and poor coverage near the poles.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="geostationary-and-gps-orbits-calculations-higher">
+      <h2>Geostationary and GPS orbits: calculations (Higher Level only)</h2>
+      <p class="np-lead">The same formulas give the height of a geostationary orbit and show why a satellite with a different period cannot be geostationary.</p>
+      <ul>
+        <li>Height of a geostationary orbit: R = (GMT²/4π²)^(1/3) with T = 24 h = 86 400 s (the exam uses 24 h). This gives R = 4.2225 × 10⁷ m from the Earth's centre.</li>
+        <li>The height above the surface is h = R − R_E = 3.59 × 10⁷ m (about 3.6 × 10⁷ m, or 36 000 km). The speed is about 3.07 × 10³ m s⁻¹ and ω = 7.27 × 10⁻⁵ rad s⁻¹.</li>
+        <li>Using the true rotation period of 23 h 56 min instead gives a height of about 3.58 × 10⁷ m.</li>
+        <li>Signal delay: the minimum one-way time for a signal from the satellite to the ground directly below is h/c = 3.59 × 10⁷/3.00 × 10⁸ = 0.12 s.</li>
+        <li>A satellite with a 12 h period has R = 2.66 × 10⁷ m, h = 2.02 × 10⁷ m and v = 3.87 × 10³ m s⁻¹. Its minimum signal time directly overhead is t = h/c = 0.067 s (c = 3.00 × 10⁸ m s⁻¹).</li>
+        <li>Because T² = 4π²R³/GM, a 12 h orbit has a smaller radius than a 24 h orbit, so it cannot be geostationary.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="medium-earth-orbit-gps-and-an-orbit-summary">
+      <h2>Medium Earth orbit, GPS and an orbit summary</h2>
+      <p class="np-lead">Between low and geostationary heights sit the navigation satellites. Their different periods mean they move across the sky instead of staying put.</p>
+      <ul>
+        <li>Medium Earth orbit (MEO) lies between low and geostationary heights. Navigation satellites such as GPS (32 satellites) orbit here with a period of about 12 hours.</li>
+        <li>A GPS satellite is not geostationary because its period is not 24 h, so it does not stay above one point; it moves across the sky.</li>
+        <li>Because the satellites move, a receiver needs signals from several satellites at once (at least four) to fix its position.</li>
+        <li>Summary table. Low Earth: height a few hundred km, period about 90 min, used for imaging and space stations. Medium Earth: about 2 × 10⁴ km, about 12 h, used for navigation. Geostationary: about 3.6 × 10⁴ km, 24 h, used for communications and weather.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Orbit</dt><dd>The path of one body round another under gravity, treated as a circle on this course.</dd></div>
+        <div><dt>Satellite</dt><dd>Any object that orbits a larger body; the Moon is a natural satellite and the ISS is an artificial one.</dd></div>
+        <div><dt>Period of an orbit</dt><dd>The time T for one complete orbit.</dd></div>
+        <div><dt>Free fall</dt><dd>Motion under gravity alone; an orbiting spacecraft and its astronauts are in free fall together, which is why they seem weightless.</dd></div>
+        <div><dt>Weightlessness</dt><dd>The feeling of floating when there is no normal reaction between a person and their surroundings, because both accelerate equally under gravity.</dd></div>
+        <div><dt>Kepler's third law</dt><dd>The square of the period of an orbit is proportional to the cube of its average radius, T² ∝ R³.</dd></div>
+        <div><dt>Gravitational constant</dt><dd>The constant G = 6.67 × 10⁻¹¹ N m² kg⁻² in the law of gravitation.</dd></div>
+        <div><dt>Near-Earth orbit</dt><dd>An orbit a few hundred kilometres above the Earth's surface, with a period of about 90 minutes.</dd></div>
+        <div><dt>Geostationary orbit</dt><dd>A 24 hour orbit directly above the equator, in the same direction as the Earth's rotation, so the satellite stays over one point on the surface.</dd></div>
+        <div><dt>Medium Earth orbit</dt><dd>An orbit between low and geostationary heights, used for navigation satellites with a period of about 12 hours.</dd></div>
+        <div><dt>Polar orbit</dt><dd>A low orbit passing close to the poles, which lets a satellite see the whole surface over a day or so.</dd></div>
+        <div><dt>GPS</dt><dd>A navigation system of 32 satellites in medium Earth orbit; a receiver needs signals from at least four to fix its position.</dd></div>
+        <div><dt>Secondary data</dt><dd>Data that were collected by other people, such as published orbital periods and radii.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>(a) State Newton's law of universal gravitation. (b) A satellite of mass m orbits a planet of mass M in a circular orbit of radius R. Derive an expression for the period T of the satellite. (c) State Kepler's third law and explain how your result is consistent with it.</p><span class="np-marks">12 marks</span></li>
+        <li><p>A communications satellite has a period of 6.0 h. (M_E = 5.97 × 10²⁴ kg; R_E = 6371 km; G = 6.67 × 10⁻¹¹ N m² kg⁻².) (a) Calculate the radius of its orbit. (b) Calculate its height above the Earth's surface. (c) Calculate its speed. (d) The satellite is moved to an orbit of twice the radius. By what factor does its period change?</p><span class="np-marks">12 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 6 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/circular-motion-and-orbits/centripetal-force-and-circular-motion/"><span>Previous</span>Centripetal force and circular motion</a>
+      <a class="next" href="/leaving-cert-physics/temperature-heat-capacity-and-latent-heat/"><span>Next chapter</span>Temperature, Heat Capacity and Latent Heat</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/circular-motion-and-orbits/">Circular Motion and Orbits</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/circular-motion-and-orbits/centripetal-force-and-circular-motion/">Centripetal force and circular motion</a></li>
+          <li aria-current="page"><span>Orbits, Kepler's third law and satellites</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>29 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Circular Motion and Orbits.</h2>
+        <p>Reading is step one. In the app, Circular Motion and Orbits becomes 56 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

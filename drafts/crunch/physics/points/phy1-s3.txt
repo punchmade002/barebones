@@ -1,0 +1,154 @@
+TARGET phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.
+
+CANDIDATES phy1-s2: 2. Questions, hypotheses and designing investigations
+[phy1-s2.0.b] Every investigation starts with a question that evidence can answer. Turning that question into a hypothesis and then a prediction gives you something definite to test.
+[phy1-s2.0.0] A scientific question can be answered by observing or measuring something. 'How does the release height of a trolley affect its speed at the bottom of a ramp?' is scientific. 'Is physics the best subject?' is not, because it is a matter of opinion.
+[phy1-s2.0.1] A good investigable question names two quantities that can be measured and the relationship between them: how does changing X affect Y?
+[phy1-s2.0.2] The order is observation, then question, then prediction. A prediction is a statement of what you expect to happen in a specific test, and it comes from the hypothesis.
+[phy1-s2.0.3] A hypothesis is a testable explanation or proposed relationship, built from scientific theory (it contains a 'because'). It is not a guess, and it must be possible to show it false (falsifiable).
+[phy1-s2.0.4] Write a hypothesis as: 'If [independent variable changes in this way], then [dependent variable changes in this way], because [physics reason].' A hypothesis with a physics reason is stronger than one without.
+[phy1-s2.0.5] Sample hypothesis: if the height of a ball on a ramp is increased, then its speed at the bottom increases, because more gravitational potential energy is converted to kinetic energy.
+[phy1-s2.0.6] A null result or an unexpected result is still a valid result. You do not need the result you predicted.
+[phy1-s2.1.b] An investigation is only worth anything if the data are honest. Objectivity means letting the measurements speak, even when they disagree with you.
+[phy1-s2.1.0] Read and record what the instrument shows, not what you hoped it would show.
+[phy1-s2.1.1] Record every result, including anomalies (readings that do not fit the pattern), because leaving them out changes the picture.
+[phy1-s2.1.2] Do not select data to fit the prediction. Accept that the data may contradict your hypothesis.
+[phy1-s2.1.3] Don't say a result 'proves' the hypothesis. One supportive investigation supports it, and one result that cannot be explained otherwise can refute it.
+[phy1-s2.2.b] To show that one quantity affects another, everything else must stay the same. Naming the variables is how you plan that.
+[phy1-s2.2.0] The independent variable is the quantity you deliberately change. The dependent variable is the quantity you measure as a result.
+[phy1-s2.2.1] Controlled variables are the quantities kept the same, so that only the independent variable can affect the result.
+[phy1-s2.2.2] A fair test changes one variable at a time and controls all the others. Say how each controlled variable will be kept constant, and at what value.
+[phy1-s2.2.3] In the ramp example the independent variable is the height (m) and the dependent variable is the speed (m s⁻¹), found from a card of known length passing a light gate. The ball, the ramp surface, the ramp length and the gate position are controlled.
+[phy1-s2.2.4] A control is a trial in which the independent variable is not changed. It shows that the effect really comes from the variable you changed. It is not the same as a controlled variable.
+[phy1-s2.2.5] Choose a range wide enough to show a pattern, and use at least five or six values of the independent variable, spread evenly across the range, so a graph can be drawn and a trend recognised.
+[phy1-s2.2.6] Qualitative data are descriptions (the bulb glowed brighter). Quantitative data are measurements with units. Prefer quantitative data, because they can be graphed and compared with a model.
+[phy1-s2.3.b] A design is a plan another student could follow. It joins the question, the hypothesis, the variables and the equipment into a method with its data handling and its safety.
+[phy1-s2.3.0] The steps in a design are: question, hypothesis, variables, equipment, a method as numbered steps another student could repeat, how the data will be recorded and analysed, and hazards with precautions.
+[phy1-s2.3.1] Write the method in the order done and, when reporting, in the past tense. Give measured values with units and include a labelled diagram of the set-up.
+[phy1-s2.3.2] Choose an instrument whose range covers the quantity and whose resolution (smallest division) is small compared with the quantity measured, and say why. A more precise instrument reduces the percentage uncertainty, and so does a larger measured value.
+[phy1-s2.3.3] Sample data: a metre stick reads to 1 mm, and a stopwatch usually reads to 0.01 s, but human reaction time (about 0.2 s as sample data) is the real limit.
+[phy1-s2.3.4] Diagram: the set-up, showing each piece of apparatus, the quantity measured and its instrument, and the measured distances, all labelled.
+[phy1-s2.4.b] A good plan expects things to go wrong and builds in a remedy before the experiment starts. The precise definitions of these terms are in the notes on error and analysing data.
+[phy1-s2.4.0] Reliability: repeat each measurement at least three times and take a mean. Repeating shows how much the readings spread and reduces the effect of random error. A result is reliable if repeating gives consistent values.
+[phy1-s2.4.1] Sample data: readings of 2.31, 2.28 and 2.35 s have a mean of (2.31 + 2.28 + 2.35) ÷ 3 = 2.31 s.
+[phy1-s2.4.2] Accuracy: choose instruments and methods that give values close to the true value, by checking zero errors, calibrating and avoiding parallax (reading a scale from an angle).
+[phy1-s2.4.3] Precision: choose a fine resolution and repeat, so repeated values are consistent.
+[phy1-s2.4.4] Identify likely sources of random and systematic error before the experiment and reduce them. For example, time many swings and divide, check zero errors, and read the scale at eye level.
+[phy1-s2.4.5] Sample data: a reaction-time uncertainty of 0.2 s on a 2.0 s period is 10%. Timing 20 swings (40 s) with the same 0.2 s uncertainty gives 0.5%, a twentyfold reduction.
+[phy1-s2.4.6] Repeating readings reduces random error but cannot remove a systematic error. A zero error stays however many times you repeat.
+[phy1-s2.5.b] A good investigation is safe for the people doing it and honest in what it reports. Both are planned, not left to chance.
+[phy1-s2.5.0] Carry out a risk assessment before starting. For each hazard, say what could go wrong and what precaution prevents it, and follow teacher and lab rules.
+[phy1-s2.5.1] Hot water or steam: wear goggles, handle with tongs or cloth, and keep away from the edge.
+[phy1-s2.5.2] Mains equipment: dry hands, no liquids near sockets, and use a residual current device if provided.
+[phy1-s2.5.3] Falling masses: use a sandbox or tray below. Laser: never look into the beam and do not point it at people.
+[phy1-s2.5.4] Integrity: record readings honestly as you take them, in a log. Do not change, invent or omit results, give credit for ideas and data from others, and report problems with the method.
+[phy1-s2.5.5] Keep an investigative log: dated notes of ideas, decisions, readings, sources and changes of plan.
+[phy1-s2.6.b] Data can come from your own measurements or from somewhere else, and either can be collected by hand or by a sensor. Each source has its own uses and limits.
+[phy1-s2.6.0] Primary data are collected by you in your experiment. Secondary data are collected by someone else, such as a data table in a textbook, a data set or a published graph.
+[phy1-s2.6.1] Use secondary data to compare with your own result or to test a model when you cannot measure it yourself.
+[phy1-s2.6.2] When you use secondary data, say its source, check its units and range, and check its reliability as you would any source. Don't describe it as if you had measured it.
+[phy1-s2.6.3] A data logger or sensor can sample quickly and display a graph live. This reduces human reaction-time error, but it has its own resolution and calibration limits.
+[phy1-s2.7.b] There is usually more than one way to test the same hypothesis. Comparing the ways against fixed criteria lets you choose one and defend the choice.
+[phy1-s2.7.0] Compare strategies using criteria: accuracy and precision of the result, the number of readings possible, safety, cost and availability, time, and how well each controls other variables.
+[phy1-s2.7.1] Example, timing a ball over 1.00 m. With a stopwatch it is cheap and quick, but reaction time of about 0.2 s on a time of about 1 s is 20%, it is hard to repeat exactly, and each run gives one result.
+[phy1-s2.7.2] With two light gates and a data logger, time is recorded to a thousandth of a second, the percentage uncertainty is far smaller, and many repeats are quick. It costs more and needs setting up.
+[phy1-s2.7.3] Choose a strategy and justify it using the criteria. Then say what you gave up by choosing it, for example cost or set-up time.
+[phy1-s2.8.b] The last stage is to look back, to use the same skills on a new problem and to present the work in a form that suits the reader.
+[phy1-s2.8.0] Review the investigation: what worked and what did not, which skills you used (measuring, controlling variables, plotting, analysing, reasoning), and where the plan changed and why.
+[phy1-s2.8.1] Suggest specific improvements, each linked to a weakness found, such as using a longer time interval to reduce the percentage uncertainty in the time. Suggest extensions too, such as a further variable to test.
+[phy1-s2.8.2] Apply the same skills to an unfamiliar context: identify the variables, suggest a testable hypothesis, outline a fair design, and say what data would support or refute it.
+[phy1-s2.8.3] A technical report for a physics reader has these sections: aim or question, hypothesis, method, results, analysis, conclusion, evaluation and references. Use scientific terms and units.
+[phy1-s2.8.4] A short summary or poster for a general reader gives a clear claim, one key graph and plain language.
+[phy1-s2.8.5] Use the representation that fits the purpose: tables for data, labelled diagrams for apparatus, graphs for relationships, equations for models and words for reasoning. Title, label and refer to each in the text.
+[phy1-s2.8.6] Use scientific terminology exactly: accuracy, precision, uncertainty, hypothesis, variable, valid and reliable. Do not use 'proved'.

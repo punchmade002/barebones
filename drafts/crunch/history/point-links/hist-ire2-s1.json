@@ -1,6 +1,6 @@
 {
 "hist-ire2-s1.0.b": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-ire2-s1.0.0": {
@@ -9,11 +9,25 @@
 },
 "hist-ire2-s1.0.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s1.0.0",
+"strength": "helpful",
+"why": "the Union being undone",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s1.0.2": {
 "cost": 2,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s1.2.b",
+"strength": "helpful",
+"why": "Isaac Butt",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s1.0.3": {
 "cost": 1,
@@ -21,125 +35,88 @@
 {
 "id": "hist-ire2-s1.0.2",
 "strength": "essential",
-"why": "Gladstone's 1870 Land Act",
+"why": "the Fenians",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.0.4": {
+"cost": 2,
+"needs": []
+},
+"hist-ire2-s1.0.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.0.0",
-"strength": "helpful",
-"why": "O'Connell's agitation",
+"id": "hist-ire2-s1.0.4",
+"strength": "essential",
+"why": "the 1870 Land Act",
 "confidence": "high"
 }
 ]
 },
-"hist-ire2-s1.0.5": {
+"hist-ire2-s1.0.6": {
 "cost": 1,
 "needs": []
 },
 "hist-ire2-s1.1.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.0.b",
-"strength": "helpful",
-"why": "Home Rule as moderate alternative",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s1.1.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s1.0.2",
+"strength": "helpful",
+"why": "Fenian republican demand",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s1.1.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.0.0",
-"strength": "helpful",
-"why": "Young Ireland and O'Connell",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire2-s1.1.2": {
 "cost": 1,
-"needs": []
-},
-"hist-ire2-s1.1.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s1.1.4": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.1.2",
+"id": "hist-ire2-s1.0.1",
 "strength": "helpful",
-"why": "Home Rule movement",
-"confidence": "high"
+"why": "O’Connell’s mass agitation",
+"confidence": "low"
 }
 ]
-},
-"hist-ire2-s1.1.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s1.1.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.1.2",
-"strength": "helpful",
-"why": "Home Government Association",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s1.1.7": {
-"cost": 1,
-"needs": []
 },
 "hist-ire2-s1.2.b": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.1.6",
+"id": "hist-ire2-s1.1.0",
 "strength": "helpful",
-"why": "the Home Rule League",
+"why": "Home Rule",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.2.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.2.1": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s1.1.6",
-"strength": "essential",
-"why": "Home Rule League and party",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s1.2.1": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.2.0",
+"id": "hist-ire2-s1.0.1",
 "strength": "helpful",
-"why": "the 1874 Home Rule MPs",
-"confidence": "high"
+"why": "O’Connell and Young Ireland",
+"confidence": "low"
 },
 {
-"id": "hist-ire2-s1.1.6",
+"id": "hist-ire2-s1.0.2",
 "strength": "helpful",
-"why": "the League",
+"why": "the 1869 amnesty campaign",
 "confidence": "high"
 }
 ]
@@ -148,39 +125,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.1.3",
-"strength": "helpful",
-"why": "Butt's Home Rule programme",
+"id": "hist-ire2-s1.1.0",
+"strength": "essential",
+"why": "Home Rule",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.2.3": {
 "cost": 1,
-"needs": []
-},
-"hist-ire2-s1.2.4": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s1.2.5": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.3.1",
+"id": "hist-ire2-s1.0.2",
 "strength": "helpful",
-"why": "Biggar and obstruction",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s1.2.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.3.b",
-"strength": "helpful",
-"why": "obstructionists",
+"why": "Fenian physical force",
 "confidence": "high"
 }
 ]
@@ -197,37 +155,24 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.3.0",
-"strength": "essential",
-"why": "obstruction",
+"id": "hist-ire2-s1.1.0",
+"strength": "helpful",
+"why": "Home Rule",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.3.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.3.1",
-"strength": "helpful",
-"why": "Biggar's obstruction",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s1.3.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.1.7",
+"id": "hist-ire2-s1.3.2",
 "strength": "helpful",
-"why": "Butt's caution",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s1.0.1",
-"strength": "helpful",
-"why": "Fenians and executions",
+"why": "the Ballot Act and pressure on voters",
 "confidence": "high"
 }
 ]
@@ -236,90 +181,64 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.1.6",
-"strength": "helpful",
-"why": "Home Rule organisation",
-"confidence": "low"
-}
-]
-},
-"hist-ire2-s1.3.5": {
-"cost": 2,
-"needs": [
-{
 "id": "hist-ire2-s1.3.0",
 "strength": "essential",
-"why": "obstruction",
+"why": "the Home Government Association",
 "confidence": "high"
 }
 ]
 },
-"hist-ire2-s1.3.6": {
+"hist-ire2-s1.3.5": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s1.3.0",
-"strength": "helpful",
-"why": "obstruction",
+"strength": "essential",
+"why": "the Association",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.3.4",
+"strength": "essential",
+"why": "the League",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.4.b": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s1.0.1",
-"strength": "helpful",
-"why": "Fenians",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire2-s1.4.0": {
 "cost": 1,
 "needs": []
 },
 "hist-ire2-s1.4.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.0.1",
-"strength": "helpful",
-"why": "Fenian rising and prisoners",
+"id": "hist-ire2-s1.3.4",
+"strength": "essential",
+"why": "the Home Rule League",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.4.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire2-s1.4.1",
-"strength": "essential",
-"why": "Davitt and Devoy",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire2-s1.4.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.4.2",
-"strength": "essential",
-"why": "the Devoy offer",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s1.4.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.4.3",
-"strength": "essential",
-"why": "the New Departure",
+"id": "hist-ire2-s1.3.4",
+"strength": "helpful",
+"why": "the League",
 "confidence": "high"
 }
 ]
@@ -328,53 +247,39 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.4.3",
+"id": "hist-ire2-s1.5.0",
 "strength": "helpful",
-"why": "the New Departure",
-"confidence": "high"
+"why": "aggressive policy of obstruction",
+"confidence": "low"
 }
 ]
 },
 "hist-ire2-s1.4.6": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.4.3",
-"strength": "essential",
-"why": "the New Departure",
+"id": "hist-ire2-s1.5.0",
+"strength": "helpful",
+"why": "the obstructionists",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.5.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.4.b",
-"strength": "helpful",
-"why": "the New Departure forces",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s1.5.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.4.5",
-"strength": "helpful",
-"why": "land question and national politics",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire2-s1.5.1": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s1.5.0",
-"strength": "helpful",
-"why": "Land League",
+"strength": "essential",
+"why": "obstruction",
 "confidence": "high"
 }
 ]
@@ -383,9 +288,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.3.2",
-"strength": "helpful",
-"why": "Parnell's career",
+"id": "hist-ire2-s1.5.0",
+"strength": "essential",
+"why": "obstruction",
 "confidence": "high"
 }
 ]
@@ -394,10 +299,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.1.6",
+"id": "hist-ire2-s1.0.2",
 "strength": "helpful",
-"why": "the Home Rule party",
-"confidence": "low"
+"why": "the Fenians",
+"confidence": "high"
 }
 ]
 },
@@ -405,20 +310,26 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.5.0",
-"strength": "helpful",
-"why": "the movement's press",
-"confidence": "low"
+"id": "hist-ire2-s1.3.5",
+"strength": "essential",
+"why": "the Confederation of Great Britain",
+"confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.5.5": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-ire2-s1.5.0",
 "strength": "essential",
-"why": "the suppressed Land League",
+"why": "obstruction",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.8.0",
+"strength": "helpful",
+"why": "the 1881 coercion bill",
 "confidence": "high"
 }
 ]
@@ -427,24 +338,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.2.1",
-"strength": "helpful",
-"why": "no pledge among MPs",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s1.5.7": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s1.5.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.5.5",
+"id": "hist-ire2-s1.5.0",
 "strength": "essential",
-"why": "National League",
+"why": "obstruction",
 "confidence": "high"
 }
 ]
@@ -461,20 +357,32 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s1.5.0",
+"id": "hist-ire2-s1.0.3",
 "strength": "essential",
-"why": "the Land League",
+"why": "Clan na Gael",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.0.2",
+"strength": "helpful",
+"why": "Fenians",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.6.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire2-s1.6.1",
 "strength": "essential",
-"why": "Parnell's imprisonment",
+"why": "Devoy and Clan na Gael",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.0.3",
+"strength": "helpful",
+"why": "Clan na Gael",
 "confidence": "high"
 }
 ]
@@ -485,7 +393,7 @@
 {
 "id": "hist-ire2-s1.6.2",
 "strength": "essential",
-"why": "the Kilmainham settlement",
+"why": "Devoy’s offer to Parnell",
 "confidence": "high"
 }
 ]
@@ -494,26 +402,26 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.6.0",
+"id": "hist-ire2-s1.6.3",
+"strength": "essential",
+"why": "the New Departure",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.0.2",
 "strength": "helpful",
-"why": "Forster's coercion",
+"why": "the IRB",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.6.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.6.4",
-"strength": "essential",
-"why": "Cavendish's appointment",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s1.6.2",
+"id": "hist-ire2-s1.6.3",
 "strength": "helpful",
-"why": "the Kilmainham settlement",
+"why": "the New Departure",
 "confidence": "high"
 }
 ]
@@ -522,31 +430,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.6.5",
+"id": "hist-ire2-s1.6.3",
 "strength": "essential",
-"why": "the Phoenix Park murders",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s1.6.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.6.5",
-"strength": "essential",
-"why": "the Invincibles' murders",
-"confidence": "high"
-}
-]
-},
-"hist-ire2-s1.6.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire2-s1.5.5",
-"strength": "helpful",
-"why": "National League",
+"why": "the New Departure alliance",
 "confidence": "high"
 }
 ]
@@ -556,37 +442,38 @@
 "needs": []
 },
 "hist-ire2-s1.7.0": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s1.7.1": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s1.7.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s1.3.2",
+"id": "hist-ire2-s1.6.1",
 "strength": "helpful",
-"why": "Meath election and obstruction",
-"confidence": "high"
-},
-{
-"id": "hist-ire2-s1.5.0",
-"strength": "helpful",
-"why": "Land League presidency",
+"why": "Davitt",
 "confidence": "high"
 }
 ]
+},
+"hist-ire2-s1.7.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.7.0",
+"strength": "helpful",
+"why": "the Land League movement",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.7.2": {
+"cost": 1,
+"needs": []
 },
 "hist-ire2-s1.7.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.7.2",
-"strength": "helpful",
-"why": "Parnell's career",
+"id": "hist-ire2-s1.4.6",
+"strength": "essential",
+"why": "Shaw as Butt’s successor",
 "confidence": "high"
 }
 ]
@@ -595,33 +482,31 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.5.0",
-"strength": "helpful",
-"why": "Land League tenants",
+"id": "hist-ire2-s1.7.0",
+"strength": "essential",
+"why": "the Land League",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.7.3",
+"strength": "essential",
+"why": "the party chairmanship",
 "confidence": "high"
 }
 ]
-},
-"hist-ire2-s1.7.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire2-s1.7.6": {
-"cost": 2,
-"needs": []
 },
 "hist-ire2-s1.8.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire2-s1.8.0": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.2.0",
+"id": "hist-ire2-s1.0.4",
 "strength": "helpful",
-"why": "Butt's 1874 seats",
-"confidence": "high"
+"why": "Gladstone’s Irish policy",
+"confidence": "low"
 }
 ]
 },
@@ -629,9 +514,15 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire2-s1.5.6",
+"id": "hist-ire2-s1.7.0",
+"strength": "essential",
+"why": "the Land League",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.8.0",
 "strength": "helpful",
-"why": "pledge and conventions",
+"why": "Forster’s coercion",
 "confidence": "high"
 }
 ]
@@ -640,9 +531,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.0.2",
-"strength": "helpful",
-"why": "the 1870 Act",
+"id": "hist-ire2-s1.8.1",
+"strength": "essential",
+"why": "Parnell’s imprisonment",
 "confidence": "high"
 }
 ]
@@ -651,28 +542,408 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.3.0",
-"strength": "helpful",
-"why": "disruption by obstruction",
+"id": "hist-ire2-s1.8.2",
+"strength": "essential",
+"why": "the Kilmainham arrangement",
 "confidence": "high"
 }
 ]
 },
 "hist-ire2-s1.8.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire2-s1.8.0",
+"strength": "essential",
+"why": "Forster as Chief Secretary",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.8.2",
+"strength": "helpful",
+"why": "Parnell’s release",
+"confidence": "high"
+}
+]
 },
 "hist-ire2-s1.8.5": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s1.8.2",
+"strength": "essential",
+"why": "the Kilmainham arrangement",
+"confidence": "high"
+}
+]
 },
-"hist-ire2-s1.8.6": {
+"hist-ire2-s1.9.b": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire2-s1.6.2",
+"id": "hist-ire2-s1.8.2",
+"strength": "helpful",
+"why": "the Kilmainham understanding",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.9.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.8.0",
+"strength": "helpful",
+"why": "Forster as Chief Secretary",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.9.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.9.0",
 "strength": "essential",
-"why": "the Kilmainham settlement",
+"why": "the Phoenix Park murders",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.9.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.9.0",
+"strength": "essential",
+"why": "the Phoenix Park murders",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.9.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.9.1",
+"strength": "essential",
+"why": "the Invincibles",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.7.0",
+"strength": "essential",
+"why": "the suppressed Land League",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.10.1",
+"strength": "essential",
+"why": "the National League",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.4.4",
+"strength": "helpful",
+"why": "Butt’s lack of local roots",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.4.1",
+"strength": "helpful",
+"why": "weak discipline without a pledge",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.10.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.10.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.10.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.10.3",
+"strength": "helpful",
+"why": "the pledged disciplined party",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.11.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.11.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.11.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s1.5.2",
+"strength": "helpful",
+"why": "Meath election and obstruction",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.5.4",
+"strength": "helpful",
+"why": "the Confederation",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.7.0",
+"strength": "helpful",
+"why": "the Land League",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.7.3",
+"strength": "helpful",
+"why": "party chairmanship",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.8.1",
+"strength": "helpful",
+"why": "Kilmainham imprisonment",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.10.1",
+"strength": "helpful",
+"why": "the National League",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.10.3",
+"strength": "helpful",
+"why": "the pledge",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.11.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.6.3",
+"strength": "helpful",
+"why": "Davitt and Devoy alliance",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.7.0",
+"strength": "helpful",
+"why": "leading the Land League",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.11.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s1.6.0",
+"strength": "helpful",
+"why": "the agricultural depression",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.6.1",
+"strength": "helpful",
+"why": "Fenian and American pressure",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.8.1",
+"strength": "helpful",
+"why": "coercion and imprisonment",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.9.0",
+"strength": "helpful",
+"why": "the Phoenix Park murders",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.11.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.7.0",
+"strength": "helpful",
+"why": "the Land League campaign",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.11.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.11.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.10.5",
+"strength": "helpful",
+"why": "the Parnell Tribute",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.11.8": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.12.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s1.4.1",
+"strength": "helpful",
+"why": "Butt’s lack of discipline",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.4.4",
+"strength": "helpful",
+"why": "Butt’s lack of money and base",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.12.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire2-s1.10.3",
+"strength": "helpful",
+"why": "the pledge and conventions",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.10.0",
+"strength": "helpful",
+"why": "the party press",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.7.0",
+"strength": "helpful",
+"why": "mass base via land movement",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.12.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire2-s1.12.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.6.5",
+"strength": "helpful",
+"why": "Home Rule tied to land",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.12.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.5.0",
+"strength": "helpful",
+"why": "Parnell’s disruption",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.4.3",
+"strength": "helpful",
+"why": "Butt’s persuasion",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.12.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.10.2",
+"strength": "helpful",
+"why": "parish-based mass movement",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.12.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.5.0",
+"strength": "helpful",
+"why": "Parnell’s tactics",
+"confidence": "high"
+}
+]
+},
+"hist-ire2-s1.12.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire2-s1.12.0",
+"strength": "helpful",
+"why": "Butt’s foundation",
+"confidence": "high"
+},
+{
+"id": "hist-ire2-s1.12.1",
+"strength": "helpful",
+"why": "Parnell’s machine",
 "confidence": "high"
 }
 ]

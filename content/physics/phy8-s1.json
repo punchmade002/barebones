@@ -1,0 +1,274 @@
+{
+  "loId": "phy8-s1",
+  "chapterId": "phy8",
+  "subsection": "1. Universal gravitation and field strength",
+  "syllabusRef": "1.5 LA, 1.5.2, 1.5.3",
+  "notes": [
+    {
+      "h": "Newton's law of universal gravitation",
+      "b": "Gravity is not only the force that pulls things to the ground. Newton showed that every body in the universe attracts every other body, and that one rule gives the size of that pull.",
+      "points": [
+        "The law: every body attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between them (between their centres, for spheres).",
+        "In symbols, F = Gm₁m₂/r². F is the gravitational force in newtons (N), m₁ and m₂ are the two masses in kg, r is the distance between their centres in m, and G is the universal gravitational constant.",
+        "G = 6.67 × 10⁻¹¹ N m² kg⁻². It is a constant of nature, with the same value everywhere and for all bodies. Use the value the exam or the Formulae and Tables booklet gives.",
+        "The force is always attractive and acts along the straight line joining the two bodies. It never pushes the bodies apart.",
+        "By Newton's third law, each body pulls on the other with an equal force in the opposite direction, whatever the masses. The Earth pulls on you with the same size of force as you pull on the Earth.",
+        "Spheres such as planets and moons act as if all their mass were at their centre. This is why r is the distance between centres, not between surfaces.",
+        "G is very small, so the force between everyday objects is tiny and unnoticeable. Gravity only matters when at least one body is enormous, such as a planet, a moon or the Sun.",
+        "Diagram: two spheres of masses m₁ and m₂ with centres a distance r apart. Draw an equal and opposite force arrow F on each, along the line joining the centres, pointing towards the other sphere."
+      ],
+      "tip": "The force is the same size on both bodies. The accelerations differ because the masses differ, so don't write that the larger body 'feels a bigger pull'."
+    },
+    {
+      "h": "The inverse square law and how the force changes",
+      "b": "The law tells you what happens to the force when the masses or the distance change. The distance matters most, because it is squared.",
+      "points": [
+        "The factors that affect the force are the two masses and the distance between them (and the constant G). Doubling one mass doubles F, so doubling both masses makes F four times larger.",
+        "Inverse square means F ∝ 1/r². Doubling the distance makes the force one quarter, tripling it makes the force one ninth, and halving it makes the force four times larger.",
+        "The force gets weaker with distance but never becomes zero, because 1/r² only gets smaller and smaller. The range of gravity is unlimited.",
+        "A graph of F (N) against r (m) is a curve that falls steeply and then flattens out. It never reaches the r-axis.",
+        "A graph of F against 1/r² is a straight line through the origin, because F = (Gm₁m₂) × (1/r²). Its gradient is Gm₁m₂.",
+        "Diagram: graph of F (y-axis, N) against r (x-axis, m), a decreasing curve that never reaches the r-axis. Mark F at r and F/4 at 2r."
+      ],
+      "tip": "Doubling the distance divides the force by 4, not by 2. Write the factor as (1/2)² each time."
+    },
+    {
+      "h": "Gravity and the fundamental forces",
+      "b": "Gravity is one of the fundamental forces of nature. Comparing it with the electric force explains why it dominates for planets but not for atoms.",
+      "points": [
+        "The law of gravitation is one of two inverse square laws among the fundamental forces. The other is the electric (electromagnetic) force between charges, given by Coulomb's law.",
+        "Gravity is the weakest of the four fundamental forces, it is always attractive and it has unlimited range.",
+        "Gravity is negligible between sub-atomic particles because their masses are so small, so F = Gm₁m₂/r² gives a tiny force.",
+        "Gravity matters on the scale of planets, stars and galaxies, because the masses are enormous and the force always attracts, so the effects add up."
+      ],
+      "tip": "Questions ask which force is weakest and which two obey inverse square laws: gravitational and electromagnetic. If asked why gravity can be ignored for particles, say the masses are very small and gravity is the weakest force."
+    },
+    {
+      "h": "Gravitational field and field strength",
+      "b": "A planet pulls on any mass near it, even without touching. Physicists describe this with a field, and measure it with the field strength g.",
+      "points": [
+        "A gravitational field is a region of space in which a mass experiences a force because of the mass of another body. It is a field of force.",
+        "Gravitational field strength g at a point is the force per unit mass that acts on a small mass placed at that point: g = F/m.",
+        "The unit of g is N kg⁻¹, which is the same as m s⁻², the acceleration of free fall (falling with gravity as the only force). g is a vector that points towards the centre of the body creating the field.",
+        "Derivation of g = GM/r²: 1. The force on a small mass m at distance r from the centre of a body of mass M is F = GMm/r². 2. By definition g = F/m. 3. So g = GM/r².",
+        "In g = GM/r², M is the mass of the body producing the field (the planet) and r is the distance from the point to the centre of that body. The small mass m cancels, so g does not depend on m.",
+        "Because g is independent of m, all objects at the same place accelerate at the same rate when only gravity acts. A heavier object feels a larger force but has more inertia (resistance to a change in motion), so F = ma with F = mg gives a = g.",
+        "Air resistance is why a feather falls more slowly than a coin in air. In a vacuum they fall together, at the same rate."
+      ],
+      "tip": "The force F = GMm/r² depends on the small mass m, but g does not. A question that asks whether g depends on the falling object wants the answer no, with the cancelling of m as the reason."
+    },
+    {
+      "h": "How g varies: at the surface, with height and from body to body",
+      "b": "Because g = GM/r² depends on distance and on the mass of the body, it changes with height and differs from planet to planet. Everyday problems can treat it as constant, because near the ground it hardly changes.",
+      "points": [
+        "At the surface of a planet of radius R, g = GM/R². For the Earth, g = 9.8 m s⁻², the value used in this course and by the SEC.",
+        "At a height h above the surface the distance from the centre is r = R + h, so g = GM/(R + h)². g is proportional to 1/r², so it falls with height but never reaches zero.",
+        "At a distance of 2R from the centre (a height R above the surface) g is one quarter of the surface value. At 3R it is one ninth. Always measure r from the centre of the planet, not from the surface.",
+        "Near the Earth's surface the field is effectively uniform. Up to about 30 km g changes by only about 0.9%, and over 100 m by about 0.003%, so g can be taken as 9.8 m s⁻² in everyday problems. Further out the field is radial and decreases with distance.",
+        "g on other bodies: g = GM/R² depends on that body's mass and radius. The Moon's surface g is about 1.6 m s⁻², about one sixth of the Earth's, because the Moon has far less mass.",
+        "Ratio reasoning for planets: if M doubles with R the same, g doubles. If R doubles with M the same, g falls to a quarter.",
+        "The model assumes a spherical body with its mass at the centre and no other bodies nearby. The real g at the Earth's surface differs very slightly from GM/R² because the Earth rotates and is not a perfect sphere.",
+        "Diagram: the Earth with field lines as arrows pointing radially inwards, closer together near the surface and further apart far away. Add a small patch of surface with parallel, evenly spaced downward arrows (uniform field)."
+      ],
+      "tip": "Graph of g (m s⁻²) against r: it starts at 9.8 m s⁻² at r = R and falls as a curve towards zero, with g/4 marked at r = 2R. 'Describe how g changes with distance' wants: it decreases as distance increases, following an inverse square law."
+    },
+    {
+      "h": "Weight, mass and weightlessness",
+      "b": "Weight and g are linked by W = mg, which explains why an astronaut weighs less on the Moon. It also explains why astronauts in orbit float even though gravity is still acting.",
+      "points": [
+        "Weight is the force of gravity on an object, W = mg, in newtons. Mass is the amount of matter in the object, in kg, and is the same everywhere.",
+        "The same object weighs less on the Moon than on Earth, about one sixth as much, but has the same mass. It weighs less because g is smaller there, not because its mass is smaller.",
+        "Astronauts in a space station float not because g is zero but because they and the station are in free fall around the Earth together. There is no normal reaction (the contact force from a surface) on them.",
+        "g is still about 90% of its surface value at the height of the International Space Station, which orbits at roughly 400 km above the Earth. Using the inverse square law, g there is about 8.7 m s⁻²."
+      ],
+      "tip": "Don't write 'there is no gravity in space' or 'less gravity makes the mass smaller'. Say weightlessness is free fall, and that mass stays the same while weight changes with g."
+    },
+    {
+      "h": "Calculations with F = Gm₁m₂/r² and g = GM/r²",
+      "b": "Gravity calculations follow the same steps every time. The commonest mistakes are in unit conversion and in using the wrong distance.",
+      "points": [
+        "Method: 1. Write the formula. 2. Convert every quantity to kg and m (km to m: multiply by 10³). 3. Substitute. 4. Give the answer with its unit and 2 or 3 significant figures. For height problems, use r = R + h.",
+        "Worked (sample data): two 1.0 kg masses 1.0 m apart. F = 6.67 × 10⁻¹¹ × 1.0 × 1.0 ÷ 1.0² = 6.67 × 10⁻¹¹ N, which shows how small the force between everyday objects is.",
+        "Worked (sample data): masses 2.0 kg and 3.0 kg, centres 0.50 m apart. F = 6.67 × 10⁻¹¹ × 6.0 ÷ 0.25 = 1.6 × 10⁻⁹ N. At 1.0 m the distance is doubled, so the force is one quarter: 4.0 × 10⁻¹⁰ N.",
+        "Worked, Earth and Moon: M = 5.97 × 10²⁴ kg, m = 7.35 × 10²² kg, distance 3.84 × 10⁸ m (centre to centre). F = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 7.35 × 10²² ÷ (3.84 × 10⁸)² ≈ 2.0 × 10²⁰ N.",
+        "Worked, g at the Earth's surface: g = GM/R² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ (6.371 × 10⁶)² = 9.81 m s⁻². If R is taken as 6.4 × 10⁶ m the answer is 9.7 m s⁻², so the result depends slightly on the data given."
+      ]
+    },
+    {
+      "h": "Calculations with g = GM/r²: the Moon, height and other planets",
+      "points": [
+        "Worked, g on the Moon: g = 6.67 × 10⁻¹¹ × 7.35 × 10²² ÷ (1.737 × 10⁶)² = 1.6 m s⁻².",
+        "A 60 kg astronaut weighs 60 × 1.62 = 97 N on the Moon and 60 × 9.8 = 588 N on Earth. The mass is 60 kg in both places.",
+        "Worked, 500 km above the Earth: r = 6.371 × 10⁶ + 5.0 × 10⁵ = 6.871 × 10⁶ m, so g = 3.98 × 10¹⁴ ÷ (6.871 × 10⁶)² = 8.43 m s⁻². Here 3.98 × 10¹⁴ m³ s⁻² is GM for the Earth.",
+        "Worked, ratio method: at a height R above the surface r = 2R, so g = 9.8 ÷ 4 = 2.45 m s⁻².",
+        "Worked (sample data): a planet of mass 4.0 × 10²⁴ kg and radius 5.0 × 10⁶ m has g = 6.67 × 10⁻¹¹ × 4.0 × 10²⁴ ÷ (5.0 × 10⁶)² = 10.7 m s⁻²."
+      ],
+      "tip": "Forgetting to add the radius to the height is the commonest mistake. Convert km to m before substituting, and quote the unit with every answer.",
+      "b": "These examples find g and weight away from the Earth's surface: on the Moon, at a height above the Earth and on a sample planet."
+    },
+    {
+      "h": "Escape velocity (Higher Level only)",
+      "b": "A ball thrown upwards comes back down, but a fast enough projectile never returns. Escape velocity is the speed at which the planet's pull can no longer bring it back.",
+      "points": [
+        "Escape velocity is the minimum speed at which an object must be projected from the surface of a body so that it escapes the body's gravitational field completely, never to return, with no further propulsion. It just reaches infinite distance with zero speed.",
+        "v_e = √(2GM/r), where M is the mass of the body in kg, r is the distance from its centre in m (R at the surface) and v_e is in m s⁻¹.",
+        "Reasoning, using an energy argument: 1. The energy needed to take a mass m from distance r to infinity is GMm/r (given as a result). 2. Set the kinetic energy at launch equal to this: ½mv² = GMm/r. 3. m cancels, so v² = 2GM/r. 4. v_e = √(2GM/r).",
+        "v_e does not depend on the mass of the escaping object, because m cancels. A heavy rocket and a small probe launched from the same place need the same escape speed, though the heavier one needs more energy. v_e increases with M and decreases with r.",
+        "Scaling: if M doubles, v_e is multiplied by √2. If r doubles, v_e is divided by √2."
+      ]
+    },
+    {
+      "h": "Escape velocity calculations (Higher Level only)",
+      "points": [
+        "At the surface GM = gR², so v_e = √(2gR). This gives the escape velocity from g and R without needing G or M.",
+        "Worked, Earth's surface: v_e = √(2 × 3.98 × 10¹⁴ ÷ 6.371 × 10⁶) ≈ 1.12 × 10⁴ m s⁻¹ (about 11.2 km s⁻¹). Worked, Moon's surface: v_e ≈ 2.4 × 10³ m s⁻¹, much smaller because of the Moon's smaller mass.",
+        "Worked, 500 km above the Earth: r = 6.871 × 10⁶ m, so v_e ≈ 1.08 × 10⁴ m s⁻¹, smaller than at the surface because r is larger.",
+        "Worked (sample data): a planet with M = 4.0 × 10²⁴ kg and R = 5.0 × 10⁶ m has v_e ≈ 1.03 × 10⁴ m s⁻¹."
+      ],
+      "tip": "If asked how the mass of a rocket affects escape velocity, say it doesn't, because m cancels. Use √(2GM/r), not √(GM/r), and measure r from the centre. A rocket needn't be launched at v_e, because its engines keep supplying energy. Ignore air resistance and rotation.",
+      "b": "Escape velocity can be found from g and R, and the worked examples show how it changes with the body and the height."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Newton's law of universal gravitation",
+      "definition": "Every body attracts every other body with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres."
+    },
+    {
+      "term": "Universal gravitational constant (G)",
+      "definition": "The constant in F = Gm₁m₂/r², equal to 6.67 × 10⁻¹¹ N m² kg⁻², with the same value everywhere."
+    },
+    {
+      "term": "Inverse square law",
+      "definition": "A law in which a quantity is proportional to 1/r², so doubling the distance makes it one quarter."
+    },
+    {
+      "term": "Gravitational field",
+      "definition": "A region of space in which a mass experiences a force because of the mass of another body."
+    },
+    {
+      "term": "Gravitational field strength (g)",
+      "definition": "The force per unit mass on a small mass placed at a point in a gravitational field, g = F/m, measured in N kg⁻¹."
+    },
+    {
+      "term": "Radial field",
+      "definition": "A field whose field lines point towards the centre of a body, and which gets weaker with distance."
+    },
+    {
+      "term": "Uniform field",
+      "definition": "A field with the same strength and direction everywhere, such as g near the Earth's surface over small heights."
+    },
+    {
+      "term": "Weight",
+      "definition": "The force of gravity on an object, W = mg, measured in newtons."
+    },
+    {
+      "term": "Mass",
+      "definition": "The amount of matter in an object, measured in kg; it is the same everywhere."
+    },
+    {
+      "term": "Free fall",
+      "definition": "Motion in which gravity is the only force acting, so every object accelerates at g."
+    },
+    {
+      "term": "Weightlessness",
+      "definition": "The feeling of floating when you and your surroundings are in free fall together, so there is no normal reaction."
+    },
+    {
+      "term": "Fundamental forces",
+      "definition": "The four basic forces of nature; gravity is the weakest, always attractive and of unlimited range."
+    },
+    {
+      "term": "Escape velocity (Higher Level only)",
+      "definition": "The minimum speed at which an object must be projected from a body's surface to escape its gravitational field completely with no further propulsion."
+    },
+    {
+      "term": "Centre of a sphere",
+      "definition": "The point from which the distance r is measured, because a sphere acts as if all its mass were there."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Law of universal gravitation in symbols",
+      "definition": "F = Gm₁m₂/r², where F is the force in N, m₁ and m₂ the masses in kg, r the distance between centres in m and G = 6.67 × 10⁻¹¹ N m² kg⁻²."
+    },
+    {
+      "term": "Doubling the distance in an inverse square law",
+      "definition": "The force falls to one quarter. Tripling the distance makes it one ninth; halving the distance makes it four times larger."
+    },
+    {
+      "term": "Graph shapes for gravitational force",
+      "definition": "F against r is a curve that falls steeply, then flattens and never reaches zero. F against 1/r² is a straight line through the origin with gradient Gm₁m₂."
+    },
+    {
+      "term": "Which two fundamental forces obey inverse square laws?",
+      "definition": "Gravitational and electromagnetic (electric) forces. Gravity is the weakest of the four fundamental forces."
+    },
+    {
+      "term": "Why gravity is ignored for sub-atomic particles",
+      "definition": "Their masses are so small that the gravitational force is negligible, and gravity is the weakest force."
+    },
+    {
+      "term": "Gravitational field strength: definition, formula and unit",
+      "definition": "The force per unit mass on a small mass at a point: g = F/m, in N kg⁻¹ (equal to m s⁻²)."
+    },
+    {
+      "term": "Derive g = GM/r²",
+      "definition": "1. F = GMm/r² on a small mass m. 2. g = F/m. 3. So g = GM/r². The mass m cancels."
+    },
+    {
+      "term": "g at a height h above a planet's surface",
+      "definition": "g = GM/(R + h)², where r = R + h is measured from the centre. At r = 2R, g is one quarter of the surface value; at 3R, one ninth."
+    },
+    {
+      "term": "g on the Moon",
+      "definition": "About 1.6 m s⁻², about one sixth of the Earth's 9.8 m s⁻², because the Moon has far less mass."
+    },
+    {
+      "term": "Mass versus weight",
+      "definition": "Mass (kg) is the amount of matter and is the same everywhere. Weight W = mg (N) changes with g, so an object weighs about one sixth as much on the Moon."
+    },
+    {
+      "term": "Why astronauts float in a space station",
+      "definition": "They and the station are in free fall around the Earth together, so there is no normal reaction. g is still about 90% of its surface value there."
+    },
+    {
+      "term": "Earth data for gravity calculations",
+      "definition": "Mass 5.97 × 10²⁴ kg, mean radius 6.371 × 10⁶ m (6.4 × 10⁶ m if the equatorial radius is given), g = 9.8 m s⁻². GM for the Earth is 3.98 × 10¹⁴ m³ s⁻²."
+    },
+    {
+      "term": "Escape velocity formula (Higher Level only)",
+      "definition": "v_e = √(2GM/r), with M in kg, r from the centre in m and v_e in m s⁻¹. At the surface it is also √(2gR)."
+    },
+    {
+      "term": "Escape velocity and the mass of the object (Higher Level only)",
+      "definition": "It does not depend on the mass of the object, because m cancels in ½mv² = GMm/r. It increases with M and decreases with r."
+    },
+    {
+      "term": "Escape velocity values (Higher Level only)",
+      "definition": "About 1.12 × 10⁴ m s⁻¹ (11.2 km s⁻¹) at the Earth's surface and about 2.4 × 10³ m s⁻¹ at the Moon's surface."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 7,
+      "prompt": "State Newton's law of universal gravitation. Two spheres of masses 4.0 kg and 6.0 kg are 0.80 m apart (centre to centre). Calculate the gravitational force between them, and the force when the distance is doubled.",
+      "model": "Every body attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres. In symbols F = Gm₁m₂/r², where G = 6.67 × 10⁻¹¹ N m² kg⁻². F = 6.67 × 10⁻¹¹ × 4.0 × 6.0 ÷ 0.80² = 6.67 × 10⁻¹¹ × 24 ÷ 0.64 = 2.5 × 10⁻⁹ N, towards each other. Doubling the distance to 1.6 m makes the force one quarter, because F is proportional to 1/r²: 6.3 × 10⁻¹⁰ N."
+    },
+    {
+      "marks": 8,
+      "prompt": "(a) Define gravitational field strength and state its unit. (b) Derive the expression g = GM/r². (c) A planet has mass 5.0 × 10²³ kg and radius 3.0 × 10⁶ m. Calculate g at its surface and at a height of 3.0 × 10⁶ m above the surface.",
+      "model": "(a) Gravitational field strength is the force per unit mass on a small mass placed at that point, g = F/m. Its unit is N kg⁻¹ (equal to m s⁻²). (b) The force on a small mass m at distance r from the centre of a body of mass M is F = GMm/r². Since g = F/m, g = GMm/(r² m) = GM/r². The mass m cancels, so g does not depend on it. (c) At the surface g = GM/R² = 6.67 × 10⁻¹¹ × 5.0 × 10²³ ÷ (3.0 × 10⁶)² = 3.7 m s⁻². At a height of 3.0 × 10⁶ m, r = 3.0 × 10⁶ + 3.0 × 10⁶ = 6.0 × 10⁶ m, so g = 6.67 × 10⁻¹¹ × 5.0 × 10²³ ÷ (6.0 × 10⁶)² = 0.93 m s⁻², which is one quarter of the surface value."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain the difference between the mass and the weight of an astronaut. An astronaut of mass 80 kg stands on the Moon, where g = 1.6 m s⁻². Calculate her weight on the Moon and on the Earth. Why does she appear to float inside a space station that orbits the Earth?",
+      "model": "Mass is the amount of matter in the astronaut, measured in kg, and is the same everywhere. Weight is the force of gravity on her, W = mg, measured in newtons, and it changes with g. On the Moon W = 80 × 1.6 = 128 N. On the Earth W = 80 × 9.8 = 784 N. Her mass is 80 kg in both places. She appears to float because she and the space station are in free fall around the Earth together, so there is no normal reaction on her. Gravity has not gone: g is still about 90% of its surface value at the height of the station."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) (a) Define escape velocity. (b) A moon has mass 6.0 × 10²² kg and radius 1.5 × 10⁶ m. Calculate the escape velocity from its surface. (c) Predict, with a reason, how the escape velocity would change if the mass of the rocket were doubled and if the radius of the moon were doubled.",
+      "model": "(a) Escape velocity is the minimum speed at which an object must be projected from the surface of a body so that it escapes the body's gravitational field completely, never to return, with no further propulsion. (b) v_e = √(2GM/r) = √(2 × 6.67 × 10⁻¹¹ × 6.0 × 10²² ÷ 1.5 × 10⁶) = 2.3 × 10³ m s⁻¹. (c) Doubling the mass of the rocket makes no change, because the mass m cancels in ½mv² = GMm/r. Doubling the radius divides v_e by √2, because v_e is proportional to 1/√r, giving about 1.6 × 10³ m s⁻¹."
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Flux and the laws of induction Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Flux and the laws of induction. A current in a wire produces a magnetic field. Michael Faraday discovered the reverse: a…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/" />
+<meta property="og:title" content="Leaving Cert Physics: Flux and the laws of induction Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Flux and the laws of induction. A current in a wire produces a magnetic field. Michael Faraday discovered the reverse: a…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electromagnetic Induction, Generators and Transformers",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Flux and the laws of induction",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/#notes",
+   "name": "Flux and the laws of induction: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Flux and the laws of induction. A current in a wire produces a magnetic field. Michael Faraday discovered the reverse: a…",
+   "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Flux and the laws of induction"
+   },
+   "teaches": [
+    "Electromagnetic induction: making a current from a magnetic field",
+    "Investigation: apparatus for induced emf in a coil",
+    "Investigation: method and observations",
+    "Investigation: conclusions, variables and errors",
+    "Magnetic flux (Higher Level only)",
+    "Faraday's law (Higher Level only)",
+    "Faraday's law as an equation (Higher Level only)",
+    "Calculating induced emf: method and a coil example (Higher Level only)",
+    "Calculating induced emf: a loop entering a field and a turning coil (Higher Level only)",
+    "Lenz's law (Higher Level only)",
+    "Finding the direction of an induced current (Higher Level only)"
+   ],
+   "keywords": "Electromagnetic induction, Induced emf, Induced current, Generator effect, (Higher Level) Magnetic flux density (B), Galvanometer, Magnetic flux (Φ), Weber (Wb), Faraday's law, Rate of change of flux, Lenz's law, Flux linked with a coil of N turns",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/">Electromagnetic Induction, Generators and Transformers</a></li><li aria-current="page">Flux and the laws of induction</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electromagnetic Induction, Generators and Transformers</span>Flux and the laws of induction</h1>
+        <p class="np-meta">11 sections · 12 key terms · Syllabus 3.6 LA, 3.6.1</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#electromagnetic-induction-making-a-current-from-a">Electromagnetic induction: making a current from a magnetic field</a></li><li><a href="#investigation-apparatus-for-induced-emf-in-a-coil">Investigation: apparatus for induced emf in a coil</a></li><li><a href="#investigation-method-and-observations">Investigation: method and observations</a></li><li><a href="#investigation-conclusions-variables-and-errors">Investigation: conclusions, variables and errors</a></li><li><a href="#magnetic-flux-higher-level-only">Magnetic flux (Higher Level only)</a></li><li><a href="#faradays-law-higher-level-only">Faraday's law (Higher Level only)</a></li><li><a href="#faradays-law-as-an-equation-higher-level-only">Faraday's law as an equation (Higher Level only)</a></li><li><a href="#calculating-induced-emf-method-and-a-coil-example">Calculating induced emf: method and a coil example (Higher Level only)</a></li><li><a href="#calculating-induced-emf-a-loop-entering-a-field">Calculating induced emf: a loop entering a field and a turning coil (Higher Level only)</a></li><li><a href="#lenzs-law-higher-level-only">Lenz's law (Higher Level only)</a></li><li><a href="#finding-the-direction-of-an-induced-current">Finding the direction of an induced current (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="electromagnetic-induction-making-a-current-from-a">
+      <h2>Electromagnetic induction: making a current from a magnetic field</h2>
+      <p class="np-lead">A current in a wire produces a magnetic field. Michael Faraday discovered the reverse: a changing magnetic field can produce a current. This effect, called electromagnetic induction, is the basis of generators and transformers.</p>
+      <ul>
+        <li>Electromagnetic induction is the production of an emf (a potential difference) in a conductor when the magnetic flux linked with it, meaning the magnetic field through it, changes.</li>
+        <li>If the conductor is part of a closed circuit, the induced emf drives a current round the circuit. This is called the induced current.</li>
+        <li>An emf can be induced in four ways: by moving a magnet relative to a coil, by moving a coil in a magnetic field, by changing the current in a nearby coil, or by turning a coil in a field.</li>
+        <li>What matters is the change in flux, not the flux itself. A magnet held still inside a coil induces no emf and no current, however strong the magnet is, because nothing is changing.</li>
+        <li>The emf lasts only while the flux is changing. When the movement stops, the emf and the current fall back to zero.</li>
+        <li>This is called the generator effect: the kinetic (movement) energy used to change the flux is converted into electrical energy. The last of the four ways above is the basis of the generator, and changing the current in a nearby coil is the basis of the transformer.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-apparatus-for-induced-emf-in-a-coil">
+      <h2>Investigation: apparatus for induced emf in a coil</h2>
+      <p class="np-lead">In this investigation you collect your own measurements (primary data) to find out how a change in magnetic flux through a coil affects the induced emf and the current in the coil.</p>
+      <ul>
+        <li>Question being tested: how does a change in the magnetic flux through a coil affect the induced emf and the current in the coil?</li>
+        <li>Apparatus: a coil (solenoid) of many turns of insulated copper wire; a centre-zero galvanometer connected to the coil by leads (a very sensitive meter whose zero is in the middle of the scale); a bar magnet.</li>
+        <li>A galvanometer is used rather than an ammeter because the induced current is very small and the galvanometer is much more sensitive. Its centre-zero scale also shows the direction of the current.</li>
+        <li>A sensitive voltmeter or a data-logger (an instrument that records readings against time) can be used instead of the galvanometer.</li>
+        <li>Safety: nothing special is needed, but keep the magnet away from phones, bank cards and electronic equipment.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a bar magnet with N and S poles marked, being moved towards a coil. Label the coil, the galvanometer, the connecting leads and the direction of movement of the magnet.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-method-and-observations">
+      <h2>Investigation: method and observations</h2>
+      <p class="np-lead">The method changes one thing at a time and watches the galvanometer. The pattern of deflections shows that an emf appears only while the flux is changing.</p>
+      <ul>
+        <li>1. Push the N pole of the magnet into the coil. The galvanometer needle deflects one way.</li>
+        <li>2. Hold the magnet still inside the coil. The needle returns to zero, because the flux is no longer changing.</li>
+        <li>3. Pull the magnet out of the coil. The needle deflects the opposite way, so the induced current has reversed.</li>
+        <li>4. Repeat steps 1 to 3 with the S pole going in first. All the deflections are reversed compared with the N pole.</li>
+        <li>5. Move the magnet faster. The deflection is larger, because the flux changes more quickly.</li>
+        <li>6. Use a stronger magnet, or a coil with more turns. The deflection is larger again.</li>
+        <li>7. Move a copper rod of similar size in and out of the coil. There is no deflection, because copper is not a magnet and nothing changes the flux through the coil.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-conclusions-variables-and-errors">
+      <h2>Investigation: conclusions, variables and errors</h2>
+      <p class="np-lead">The observations lead to a conclusion, but a good investigation also controls its variables and checks for sources of error.</p>
+      <ul>
+        <li>Conclusion: an emf and a current are induced only while the flux is changing. Reversing the direction of motion, or the pole, reverses the direction of the current.</li>
+        <li>The size of the emf increases with the rate of change of flux, so it grows with the speed of the magnet, the strength of the magnet and the number of turns on the coil.</li>
+        <li>Variables: change one factor at a time, such as the speed of the magnet, the number of turns or the strength of the magnet. The dependent variable is the galvanometer reading, or the peak emf from a data-logger.</li>
+        <li>Control the other factors: use the same coil, the same magnet and the same distance moved each time, so that only the factor you are testing differs.</li>
+        <li>To make it quantitative with a data-logger, record the peak emf for coils with different numbers of turns N, using the same magnet at the same speed. A straight line through the origin on a graph of peak emf against N shows emf is proportional to turns.</li>
+        <li>Error: moving the magnet by hand gives an uneven speed. Dropping the magnet through the coil from a fixed height, or using a trolley, gives a steadier speed.</li>
+        <li>Further errors: the needle moves quickly and is read by eye; stray fields from nearby magnets and equipment; the turns not counted exactly; a zero error on the galvanometer.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="magnetic-flux-higher-level-only">
+      <h2>Magnetic flux (Higher Level only)</h2>
+      <p class="np-lead">To put numbers on induction we need a measure of how much magnetic field passes through a coil. This measure is called magnetic flux.</p>
+      <ul>
+        <li>Magnetic flux Φ through a surface is the magnetic flux density B multiplied by the area A of the surface, when the field is perpendicular (at right angles) to the surface: Φ = BA.</li>
+        <li>B is in tesla (T), A is in m² and Φ is in weber (Wb). So 1 Wb = 1 T m², and 1 T = 1 Wb m⁻². This is why B is also called the flux density, meaning flux per unit area. Flux is a scalar.</li>
+        <li>Picture the flux as the number of magnetic field lines passing through the surface. A stronger field (lines closer together) or a larger area gives more flux.</li>
+        <li>The flux through a coil changes if B changes, if the area A changes, or if the angle between the field and the coil changes. A coil turned from perpendicular to the field to parallel to it has its flux fall to zero.</li>
+        <li>For a coil of N turns, the flux linked with the whole coil is NΦ, which is the flux through each turn multiplied by the number of turns.</li>
+        <li>Worked example (sample data): B = 0.20 T is perpendicular to a coil of area 0.030 m². Φ = BA = 0.20 × 0.030 = 6.0 × 10⁻³ Wb.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="faradays-law-higher-level-only">
+      <h2>Faraday's law (Higher Level only)</h2>
+      <p class="np-lead">The investigation showed that a faster change gives a larger emf. Faraday's law states this exactly: the emf depends on how quickly the flux changes.</p>
+      <ul>
+        <li>Faraday's law: the magnitude of the emf induced in a circuit is proportional to the rate of change of magnetic flux linked with the circuit.</li>
+        <li>The rate of change of flux is the flux change divided by the time taken, in Wb s⁻¹. As a unit check, 1 Wb s⁻¹ = 1 V.</li>
+        <li>The emf in a coil increases with a stronger magnet or field, more turns, a larger area, and faster relative motion or a faster change. Each of these makes the flux change more quickly, or makes more turns share the change.</li>
+        <li>Only relative motion matters. A coil moving into a field and a magnet moving into a coil give the same induced emf.</li>
+        <li>A single loop pulled wholly into a uniform field has an emf only while the flux is changing. Once the loop is completely inside the field, the flux is constant, so the emf is zero.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 24 flashcards on Flux and the laws of induction are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="faradays-law-as-an-equation-higher-level-only">
+      <h2>Faraday's law as an equation (Higher Level only)</h2>
+      <p class="np-lead">The law is written as an equation so that we can calculate the emf. For a coil, the average emf also depends on the number of turns.</p>
+      <ul>
+        <li>In symbols, E = −dΦ/dt, where dΦ/dt is the rate of change of flux. For a change over a measured time, the average emf is E = −ΔΦ/Δt.</li>
+        <li>For a coil of N turns, each turn has the same flux change, so the emfs add up: E = −N ΔΦ/Δt. For a single loop, N = 1.</li>
+        <li>The minus sign shows that the induced emf acts to oppose the change in flux, which is Lenz's law. It does not make the emf negative or smaller.</li>
+        <li>When a question asks for the size (magnitude) of the emf, drop the minus sign and give a positive value.</li>
+        <li>Don't multiply by N twice. Either find the flux through one turn and multiply by N once in the emf, or work with the whole-coil flux NΦ throughout.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="calculating-induced-emf-method-and-a-coil-example">
+      <h2>Calculating induced emf: method and a coil example (Higher Level only)</h2>
+      <p class="np-lead">Every induced-emf calculation follows the same five steps. Working through them one at a time keeps the units and the number of turns right.</p>
+      <ul>
+        <li>1. Find the initial and final flux using Φ = BA, with the area in m². Convert cm² or cm to m² or m first.</li>
+        <li>2. Find the change in flux, ΔΦ = final flux − initial flux.</li>
+        <li>3. Find the time Δt. For a loop moving into a field, Δt = distance ÷ speed.</li>
+        <li>4. Use E = N ΔΦ/Δt for the size of the emf.</li>
+        <li>5. If the resistance R of the coil is given, find the current from I = E/R.</li>
+        <li>Worked example (sample data): a coil has 200 turns and the flux through each turn rises by 4.0 × 10⁻³ Wb in 0.050 s. E = N ΔΦ/Δt = 200 × 4.0 × 10⁻³ ÷ 0.050 = 16 V.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="calculating-induced-emf-a-loop-entering-a-field">
+      <h2>Calculating induced emf: a loop entering a field and a turning coil (Higher Level only)</h2>
+      <p class="np-lead">Two common situations are a loop moving into a magnetic field and a coil turning from perpendicular to parallel. Both use the same five steps.</p>
+      <ul>
+        <li>Loop entering a field (sample data): a square loop of side 0.10 m moves into a field B = 0.50 T at 2.0 m s⁻¹, with the field perpendicular to the loop. Its area is A = 0.10 × 0.10 = 0.010 m².</li>
+        <li>The flux at the end is Φ = BA = 0.50 × 0.010 = 5.0 × 10⁻³ Wb. The time taken is Δt = 0.10 ÷ 2.0 = 0.050 s.</li>
+        <li>So E = ΔΦ/Δt = 5.0 × 10⁻³ ÷ 0.050 = 0.10 V. If the loop has resistance 0.50 Ω, then I = E/R = 0.10 ÷ 0.50 = 0.20 A.</li>
+        <li>Shortcut: for a square or rectangular loop of side length ℓ moving at speed v into a field B, the flux changes at the rate Bℓv, so E = Bℓv. Check: 0.50 × 0.10 × 2.0 = 0.10 V. This is a shortcut only, not a formula from the specification.</li>
+        <li>Turning coil (sample data): a coil of 100 turns and area 0.020 m² turns from perpendicular to the field B = 0.30 T to parallel to it in 0.10 s.</li>
+        <li>The initial flux is 0.30 × 0.020 = 6.0 × 10⁻³ Wb and the final flux is 0, so ΔΦ = 6.0 × 10⁻³ Wb in magnitude.</li>
+        <li>E = N ΔΦ/Δt = 100 × 6.0 × 10⁻³ ÷ 0.10 = 6.0 V.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="lenzs-law-higher-level-only">
+      <h2>Lenz's law (Higher Level only)</h2>
+      <p class="np-lead">Faraday's law gives the size of the induced emf. Lenz's law tells us its direction, and it is the reason for the minus sign in the equation.</p>
+      <ul>
+        <li>Lenz's law: the direction of an induced current (or emf) is such as to oppose the change that causes it.</li>
+        <li>Push the N pole of a magnet into a coil. The induced current makes that end of the coil a N pole, which repels the approaching magnet.</li>
+        <li>Pull the N pole away. The induced current now makes that end of the coil a S pole, which attracts the retreating magnet. In both cases the induced current resists the motion.</li>
+        <li>Lenz's law is conservation of energy applied to induction. Whoever moves the magnet must do work against the opposing force, and that work becomes the electrical energy of the induced current.</li>
+        <li>If the induced current helped the motion instead, the magnet would speed up by itself and energy would be created from nothing, which cannot happen.</li>
+        <li>Lenz's law says the induced current opposes the change, not the original field. Pulling a magnet away induces a field that attracts it, which points the same way as the original field.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="finding-the-direction-of-an-induced-current">
+      <h2>Finding the direction of an induced current (Higher Level only)</h2>
+      <p class="np-lead">Lenz's law gives a short method for finding which way the induced current flows, using the poles it creates.</p>
+      <ul>
+        <li>1. Say what is changing: for example, the N pole of a magnet is moving towards the coil.</li>
+        <li>2. Say what the induced field must do: it must oppose that change, so the end of the coil nearest the magnet becomes a N pole and repels it.</li>
+        <li>3. The direction of the current follows from the pole produced at that end of the coil.</li>
+        <li>For an approaching N pole, the near end becomes N. For a receding N pole, the near end becomes S.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a bar magnet's N pole moving towards a coil connected to a galvanometer. Label the direction of motion, the induced N pole at the end of the coil nearest the magnet, and the direction of the induced current.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Electromagnetic induction</dt><dd>The production of an emf in a conductor when the magnetic flux linked with it changes.</dd></div>
+        <div><dt>Induced emf</dt><dd>The potential difference produced across a conductor by a changing magnetic flux.</dd></div>
+        <div><dt>Induced current</dt><dd>The current driven round a closed circuit by an induced emf.</dd></div>
+        <div><dt>Generator effect</dt><dd>The conversion of kinetic energy into electrical energy by changing the magnetic flux through a conductor.</dd></div>
+        <div><dt>(Higher Level) Magnetic flux density (B)</dt><dd>The strength of a magnetic field, measured in tesla (T); it is the flux per unit area.</dd></div>
+        <div><dt>Galvanometer</dt><dd>A very sensitive meter used to detect small currents; a centre-zero one also shows their direction.</dd></div>
+        <div><dt>Magnetic flux (Φ)</dt><dd>(Higher Level) The product of flux density and the area perpendicular to the field, Φ = BA, measured in weber (Wb).</dd></div>
+        <div><dt>Weber (Wb)</dt><dd>(Higher Level) The unit of magnetic flux; 1 Wb = 1 T m².</dd></div>
+        <div><dt>Faraday's law</dt><dd>(Higher Level) The magnitude of the induced emf is proportional to the rate of change of magnetic flux linked with the circuit.</dd></div>
+        <div><dt>Rate of change of flux</dt><dd>(Higher Level) The change in flux divided by the time taken, measured in Wb s⁻¹; 1 Wb s⁻¹ = 1 V.</dd></div>
+        <div><dt>Lenz's law</dt><dd>(Higher Level) The direction of an induced current is such as to oppose the change that causes it.</dd></div>
+        <div><dt>Flux linked with a coil of N turns</dt><dd>(Higher Level) NΦ, the flux through each turn multiplied by the number of turns.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A student pushes a bar magnet into a coil connected to a centre-zero galvanometer. State and explain what the galvanometer shows when the magnet is (a) moving into the coil, (b) held still inside the coil, (c) pulled out of the coil.</p><span class="np-marks">6 marks</span></li>
+        <li><p>Describe an experiment to show that the size of the induced emf depends on how fast the magnet moves. Include a labelled diagram.</p><span class="np-marks">8 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/"><span>Chapter</span>Electromagnetic Induction, Generators and Transformers</a>
+      <a class="next" href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/"><span>Next</span>Generators, alternating current and uses of induction</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/">Electromagnetic Induction, Generators and Transformers</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Flux and the laws of induction</span></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/">Generators, alternating current and uses of induction</a></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/">Transformers</a></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/">Generation and the National Grid</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>24 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electromagnetic Induction, Generators and Transformers.</h2>
+        <p>Reading is step one. In the app, Electromagnetic Induction, Generators and Transformers becomes 111 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

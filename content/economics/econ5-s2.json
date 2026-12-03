@@ -1,0 +1,244 @@
+{
+  "loId": "econ5-s2",
+  "chapterId": "econ5",
+  "subsection": "2. Price elasticity of demand",
+  "syllabusRef": "2.2.3",
+  "notes": [
+    {
+      "h": "What elasticity and price elasticity of demand measure",
+      "b": "A demand curve tells you that quantity falls when price rises. Elasticity tells you by how much, which is what firms and governments need to know before changing a price.",
+      "points": [
+        "Elasticity measures how responsive one variable is to a change in another.",
+        "Price elasticity of demand (PED) measures how responsive the quantity demanded of a good is to a change in its price.",
+        "For some goods, quantity demanded changes by a larger percentage than the price does. For others it changes by a smaller percentage. PED measures which is the case.",
+        "The slope of a demand curve depends on the units used (euro or cent, kilos or tonnes), so slope alone cannot be compared across goods. PED is a unit-free ratio of percentages, so it can be compared across goods."
+      ],
+      "tip": "PED is not ΔQ ÷ ΔP alone, which is the inverse of the slope. Multiply it by the sum of the prices ÷ the sum of the quantities."
+    },
+    {
+      "h": "The PED formulas",
+      "b": "The SEC marks every PED calculation with one formula, the midpoint form. Learn it in this shape, because Ordinary Level papers print it exactly like this.",
+      "points": [
+        "The formula: PED = (ΔQ ÷ ΔP) × ((P₁ + P₂) ÷ (Q₁ + Q₂)). Δ means 'change in'. P₁ and Q₁ are the original price and quantity; P₂ and Q₂ are the new ones.",
+        "Using it: ΔQ = Q₂ − Q₁ and ΔP = P₂ − P₁, keeping their signs. Add the two prices and the two quantities. Multiply ΔQ ÷ ΔP by the sum of the prices ÷ the sum of the quantities.",
+        "Why it works: it is the midpoint (arc) form. Each change is measured against the average of the old and new values, so the answer is the same whichever direction the change is measured. The halves in the two averages cancel, so sums are used.",
+        "Every SEC marking scheme from 2021 to 2026, at both levels, uses this formula, and Ordinary Level papers print it on the paper.",
+        "Some textbooks give a simple percentage form: % change in quantity demanded ÷ % change in price, measured from the original values. It gives a different number for the same data, so do not use it when you are given prices and quantities.",
+        "If a question gives the percentage changes directly, for example 'price rises by 10% and quantity falls by 4%', divide the % change in quantity by the % change in price.",
+        "Demand curves slope downward, so price and quantity move in opposite directions and PED is negative. Many courses quote the absolute value (ignore the sign) when classifying. Show the sign in your working and state which convention you use."
+      ],
+      "tip": "Put the prices on top of the second fraction and the quantities underneath, and keep the signs of ΔQ and ΔP. Show the substitution before the answer."
+    },
+    {
+      "h": "Stating and interpreting the answer",
+      "b": "A PED number means little until you classify it and say what it means for buyers. The size of the number, ignoring the sign, decides the class.",
+      "points": [
+        "Calculation steps: 1. Write the formula. 2. Find ΔQ and ΔP with their signs. 3. Find P₁ + P₂ and Q₁ + Q₂. 4. Substitute and multiply out. 5. State the number with its sign, to two decimal places. 6. Say what it means.",
+        "Elastic demand: the size of PED is greater than 1, so quantity demanded changes by a larger percentage than price. Consumers are responsive.",
+        "Inelastic demand: the size of PED is less than 1, so quantity demanded changes by a smaller percentage than price. Consumers are not very responsive.",
+        "Unit elastic demand: the size of PED equals 1, so quantity demanded changes by the same percentage as price.",
+        "Perfectly inelastic demand: PED = 0. Quantity demanded does not change when price changes, so the demand curve is vertical.",
+        "Perfectly elastic demand: PED = infinity (∞). At one price consumers will buy any amount, and at any higher price they buy none, so the demand curve is horizontal.",
+        "Model sentence: 'PED = −1.8. Demand is price elastic: quantity demanded changes by a larger percentage than price.'",
+        "The sign is negative for ordinary goods. Exam answers use the negative sign for normal downward-sloping demand."
+      ],
+      "tip": "A negative sign does not mean inelastic: −1.8 is elastic. Compare the sizes, so do not call −0.54 'greater than' −1.8. Inelastic does not mean no response; it means a response smaller in percentage terms than the price change."
+    },
+    {
+      "h": "Worked calculations",
+      "b": "Work through these examples, which use sample data, to practise the six steps with the SEC formula. One is elastic, one inelastic and one unit elastic.",
+      "points": [
+        "Elastic example (sample data): price falls from €5 to €4 and quantity demanded rises from 200 to 300. ΔQ = +100 and ΔP = −1. The sum of the prices is 9 and the sum of the quantities is 500.",
+        "PED = (100 ÷ −1) × (9 ÷ 500) = −100 × 0.018 = −1.8. The size is greater than 1, so demand is elastic.",
+        "Inelastic example (sample data): price rises from €20 to €22 and quantity demanded falls from 1,000 to 950. ΔQ = −50 and ΔP = +2. The sums are 42 and 1,950.",
+        "PED = (−50 ÷ 2) × (42 ÷ 1,950) = −25 × 0.0215 = −0.54. The size is less than 1, so demand is inelastic.",
+        "Unit elastic example (sample data): price rises from €10 to €12 and quantity demanded falls from 120 to 100. PED = (−20 ÷ 2) × (22 ÷ 220) = −10 × 0.1 = −1.0. Total revenue stays at €1,200.",
+        "For comparison, the simple percentage form on the elastic data gives +50% ÷ −20% = −2.5. The class is the same but the number differs, which is why you use the SEC formula."
+      ],
+      "tip": "Show every step: the formula, ΔQ and ΔP, the two sums, the substitution, the answer with its sign, then what it means."
+    },
+    {
+      "h": "The PED diagram",
+      "b": "Elasticity can be shown on a graph. The steepness of a demand curve gives a first idea, but there is a trap: slope and elasticity are not the same thing.",
+      "points": [
+        "A steep demand curve is inelastic: the same price change leads to a small change in quantity. A flat demand curve is elastic: the same price change leads to a large change in quantity.",
+        "Special cases: a vertical line is perfectly inelastic (PED = 0), a horizontal line is perfectly elastic (PED = ∞), and a rectangular hyperbola (a curve bowed towards the origin) is unit elastic (PED = 1 at every point).",
+        "Along a straight-line demand curve, PED is not constant. It is higher (more elastic) at high prices and low quantities, and lower (more inelastic) at low prices and high quantities.",
+        "The slope of a straight line is constant, so slope and elasticity are not the same thing. A flat curve is not simply elastic at every point.",
+        "Total revenue (price × quantity) can be shown as a rectangle on the diagram, so the effect of a price change on revenue can be seen.",
+        "Diagram: axes Price (€) on the vertical and Quantity on the horizontal. Draw a steep D (inelastic) and a flat D (elastic) through the same starting point with the same price change marked. Add a vertical line (PED = 0) and a horizontal line (PED = ∞)."
+      ],
+      "tip": "A change in quantity demanded because of a price change is a movement along the curve, not a shift."
+    },
+    {
+      "h": "Determinants of PED",
+      "b": "Why is demand for some goods elastic and for others inelastic? Six main factors explain it, and exams ask you to explain them with examples.",
+      "points": [
+        "Availability and closeness of substitutes: the more and closer the substitutes, the more elastic demand is, because consumers can switch easily when the price rises.",
+        "Necessity or luxury: necessities such as basic food, home heating and medicine are inelastic, because people must buy them. Luxuries and discretionary goods (ones you can do without) are more elastic.",
+        "Share of income: goods that take a small share of income, such as salt or a newspaper, are inelastic because a price rise is hardly noticed. Goods that take a large share, such as a car or a holiday, are more elastic.",
+        "Habit and addiction: demand for goods such as cigarettes is inelastic, because consumers keep buying despite a price rise.",
+        "Time: demand is more elastic in the long run, because people have time to find substitutes and change habits. It is more inelastic in the short run.",
+        "How the market is defined: demand for a broad category such as food is more inelastic than for one brand of cereal, which has close substitutes."
+      ],
+      "tip": "Give the factor, the direction (more elastic or more inelastic) and a reason or example for each factor you name."
+    },
+    {
+      "h": "PED and total revenue",
+      "b": "Firms care about PED because it tells them what a price change does to their income. Total revenue is what the firm receives from sales, and it depends on both price and quantity.",
+      "points": [
+        "Total revenue (TR) = price × quantity sold.",
+        "If demand is elastic (size of PED greater than 1), a price cut raises total revenue, because the percentage rise in quantity is larger than the percentage fall in price. A price rise lowers total revenue.",
+        "If demand is inelastic (size of PED less than 1), a price rise raises total revenue, because the percentage fall in quantity is smaller than the percentage rise in price. A price cut lowers total revenue.",
+        "If demand is unit elastic (size of PED equal to 1), total revenue is unchanged by a price change.",
+        "Summary. Elastic: price up, TR down; price down, TR up. Inelastic: price up, TR up; price down, TR down. Unit elastic: no change either way.",
+        "Check using the elastic sample data: TR before = 5 × 200 = €1,000 and TR after = 4 × 300 = €1,200. The price cut raised TR, as expected for elastic demand.",
+        "Check using the inelastic sample data: TR before = 20 × 1,000 = €20,000 and TR after = 22 × 950 = €20,900. The price rise raised TR, as expected for inelastic demand.",
+        "Limits: the result assumes PED stays the same over the price change and that other things are equal. A firm cares about profit, not just revenue, so costs matter too: a price rise with inelastic demand also cuts quantity and so lowers total cost."
+      ],
+      "tip": "Total revenue rises with a price cut only if demand is elastic. With inelastic demand a price cut lowers revenue. Always give the percentage comparison as the reason."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Elasticity",
+      "definition": "A measure of how responsive one variable is to a change in another."
+    },
+    {
+      "term": "Price elasticity of demand (PED)",
+      "definition": "A measure of how responsive the quantity demanded of a good is to a change in its price."
+    },
+    {
+      "term": "PED formula",
+      "definition": "PED = (ΔQ ÷ ΔP) × ((P₁ + P₂) ÷ (Q₁ + Q₂)): the midpoint form used in every SEC marking scheme."
+    },
+    {
+      "term": "Elastic demand",
+      "definition": "Demand where the size of PED is greater than 1, so quantity demanded changes by a larger percentage than price."
+    },
+    {
+      "term": "Inelastic demand",
+      "definition": "Demand where the size of PED is less than 1, so quantity demanded changes by a smaller percentage than price."
+    },
+    {
+      "term": "Unit elastic demand",
+      "definition": "Demand where the size of PED equals 1, so quantity demanded changes by the same percentage as price."
+    },
+    {
+      "term": "Perfectly inelastic demand",
+      "definition": "Demand where PED = 0: quantity demanded does not change when price changes, shown by a vertical demand curve."
+    },
+    {
+      "term": "Perfectly elastic demand",
+      "definition": "Demand where PED = infinity: consumers buy any amount at one price and none at any higher price, shown by a horizontal demand curve."
+    },
+    {
+      "term": "Midpoint formula",
+      "definition": "The form of PED that measures each change against the average of the old and new values, so the answer is the same in either direction. It is the formula the SEC uses."
+    },
+    {
+      "term": "Substitute",
+      "definition": "A good that can be used in place of another, so that more and closer substitutes make demand more elastic."
+    },
+    {
+      "term": "Necessity",
+      "definition": "A good people must buy, such as basic food or home heating, so its demand is inelastic."
+    },
+    {
+      "term": "Total revenue",
+      "definition": "The money a firm receives from sales: price × quantity sold."
+    },
+    {
+      "term": "Ceteris paribus",
+      "definition": "A Latin phrase meaning 'other things being equal': all other influences on demand are held constant."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "PED: the SEC formula",
+      "definition": "PED = (ΔQ ÷ ΔP) × ((P₁ + P₂) ÷ (Q₁ + Q₂)), where ΔQ = Q₂ − Q₁ and ΔP = P₂ − P₁, keeping their signs."
+    },
+    {
+      "term": "PED: simple percentage form",
+      "definition": "% change in quantity demanded ÷ % change in price. It gives a different number from the SEC formula, so use it only when the question gives the percentage changes."
+    },
+    {
+      "term": "PED: six steps for a calculation",
+      "definition": "1. Write the formula. 2. ΔQ and ΔP with their signs. 3. P₁ + P₂ and Q₁ + Q₂. 4. Substitute and multiply. 5. State the number with its sign. 6. Say what it means."
+    },
+    {
+      "term": "PED classes by size",
+      "definition": "Size greater than 1 elastic; less than 1 inelastic; equal to 1 unit elastic; 0 perfectly inelastic; infinity perfectly elastic."
+    },
+    {
+      "term": "PED worked example: elastic (sample data)",
+      "definition": "Price €5 to €4, quantity 200 to 300: (100 ÷ −1) × (9 ÷ 500) = −1.8, so demand is elastic."
+    },
+    {
+      "term": "PED worked example: inelastic (sample data)",
+      "definition": "Price €20 to €22, quantity 1,000 to 950: (−50 ÷ 2) × (42 ÷ 1,950) = −0.54, so demand is inelastic."
+    },
+    {
+      "term": "PED model sentence",
+      "definition": "'PED = −1.8. Demand is price elastic: quantity demanded changes by a larger percentage than price.'"
+    },
+    {
+      "term": "PED diagram: shapes",
+      "definition": "Steep curve inelastic; flat curve elastic; vertical line PED = 0; horizontal line PED = ∞; rectangular hyperbola unit elastic."
+    },
+    {
+      "term": "PED along a straight-line demand curve",
+      "definition": "Not constant: more elastic at high prices and low quantities, more inelastic at low prices and high quantities."
+    },
+    {
+      "term": "Determinants of PED: list six",
+      "definition": "Substitutes, necessity or luxury, share of income, habit and addiction, time, and how the market is defined."
+    },
+    {
+      "term": "Effect of time on PED",
+      "definition": "More elastic in the long run, because people can find substitutes and change habits; more inelastic in the short run."
+    },
+    {
+      "term": "Elastic demand and total revenue",
+      "definition": "Price up, total revenue down; price down, total revenue up."
+    },
+    {
+      "term": "Inelastic demand and total revenue",
+      "definition": "Price up, total revenue up; price down, total revenue down."
+    },
+    {
+      "term": "Unit elastic demand and total revenue",
+      "definition": "Total revenue is unchanged by a price change in either direction."
+    },
+    {
+      "term": "Total revenue check (sample data)",
+      "definition": "Elastic: €5 × 200 = €1,000 rises to €4 × 300 = €1,200 after a price cut. Inelastic: €20 × 1,000 = €20,000 rises to €22 × 950 = €20,900 after a price rise."
+    },
+    {
+      "term": "Limits of the PED and revenue rule",
+      "definition": "It assumes PED stays constant and other things are equal; a firm wants profit, not just revenue, so costs matter too."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "The price of a product falls from €8 to €6 and quantity demanded rises from 40 to 60. Calculate PED and state whether demand is elastic or inelastic. Calculate the change in total revenue.",
+      "model": "PED = (ΔQ ÷ ΔP) × ((P₁ + P₂) ÷ (Q₁ + Q₂)). ΔQ = 60 − 40 = +20 and ΔP = 6 − 8 = −2. PED = (20 ÷ −2) × ((8 + 6) ÷ (40 + 60)) = −10 × 0.14 = −1.4. The size is greater than 1, so demand is elastic: quantity demanded changes by a larger percentage than price. Total revenue before = 8 × 40 = €320. Total revenue after = 6 × 60 = €360. Total revenue rises by €40, as expected, because the percentage rise in quantity is larger than the percentage fall in price."
+    },
+    {
+      "marks": 6,
+      "prompt": "The price of a product rises from €50 to €55 and quantity demanded falls from 200 to 190. Calculate PED, say what it means and state the effect on total revenue.",
+      "model": "PED = (ΔQ ÷ ΔP) × ((P₁ + P₂) ÷ (Q₁ + Q₂)). ΔQ = 190 − 200 = −10 and ΔP = 55 − 50 = +5. PED = (−10 ÷ 5) × ((50 + 55) ÷ (200 + 190)) = −2 × 0.269 = −0.54. The size is less than 1, so demand is inelastic: quantity demanded changes by a smaller percentage than price. Total revenue before = 50 × 200 = €10,000 and after = 55 × 190 = €10,450, a rise of €450. With inelastic demand a price rise raises total revenue, because the percentage fall in quantity is smaller than the percentage rise in price."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain three factors that determine the price elasticity of demand for a good. Use a diagram to show elastic and inelastic demand.",
+      "model": "First, the availability and closeness of substitutes: the more and closer the substitutes, the more elastic demand is, because consumers can switch when price rises. Second, necessity or luxury: necessities such as home heating are inelastic because people must buy them, while luxuries are more elastic. Third, time: demand is more elastic in the long run, because people have time to find substitutes and change habits, and more inelastic in the short run. Other factors include share of income, habit and addiction, and how the market is defined. Diagram: price (€) on the vertical axis and quantity on the horizontal axis. A steep demand curve is labelled inelastic: the same price change leads to a small change in quantity. A flat demand curve is labelled elastic: the same price change leads to a large change in quantity. A vertical line shows perfectly inelastic demand (PED = 0) and a horizontal line shows perfectly elastic demand (PED = ∞)."
+    },
+    {
+      "marks": 4,
+      "prompt": "A firm's demand is price inelastic. Explain what happens to its total revenue if it cuts its price.",
+      "model": "If demand is inelastic, the size of PED is less than 1, so quantity demanded changes by a smaller percentage than price. When the firm cuts its price, the percentage rise in quantity demanded is smaller than the percentage fall in price. Total revenue (price × quantity) therefore falls. The firm would raise its total revenue by raising price, not cutting it."
+    }
+  ]
+}

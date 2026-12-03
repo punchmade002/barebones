@@ -7,9 +7,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s6.4.0",
+"id": "hist-ire6-s2.2.5",
 "strength": "helpful",
-"why": "the common external tariff",
+"why": "the First Programme",
 "confidence": "high"
 }
 ]
@@ -18,35 +18,35 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s6.5.4",
+"id": "hist-ire6-s2.7.2",
 "strength": "helpful",
-"why": "1972 referendum on membership",
+"why": "Anglo-Irish Free Trade Agreement",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s7.0.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s6.5.7",
-"strength": "helpful",
-"why": "Hillery as first Commissioner",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s7.0.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s6.6.4",
+"strength": "helpful",
+"why": "de Gaulle vetoing British entry",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.0.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s2.0.2",
+"id": "hist-ire6-s6.7.5",
 "strength": "helpful",
-"why": "dependence on the British market",
+"why": "the 1972 referendum",
 "confidence": "high"
 }
 ]
@@ -55,7 +55,7 @@
 "cost": 1,
 "needs": []
 },
-"hist-ire6-s7.0.6": {
+"hist-ire6-s7.1.b": {
 "cost": 1,
 "needs": []
 },
@@ -65,86 +65,91 @@
 },
 "hist-ire6-s7.1.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s7.1.0",
-"strength": "helpful",
-"why": "EEC guaranteed prices",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s7.1.2": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s7.1.3": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire6-s7.1.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s7.1.0",
-"strength": "essential",
-"why": "guaranteed prices and surpluses",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
-"hist-ire6-s7.1.5": {
+"hist-ire6-s7.2.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s7.2.0": {
-"cost": 2,
-"needs": []
-},
-"hist-ire6-s7.2.1": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s7.2.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.2.0",
+"id": "hist-ire6-s7.1.0",
 "strength": "helpful",
-"why": "regional fund spending",
+"why": "common external tariff",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.2.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire6-s6.7.5",
+"strength": "helpful",
+"why": "Third Amendment referendum",
 "confidence": "low"
 }
 ]
 },
-"hist-ire6-s7.2.3": {
+"hist-ire6-s7.2.2": {
 "cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s6.6.0",
-"strength": "helpful",
-"why": "the Single European Act",
-"confidence": "high"
-}
-]
+"needs": []
+},
+"hist-ire6-s7.2.3": {
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s7.2.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.2.1",
+"id": "hist-ire6-s7.0.2",
 "strength": "helpful",
-"why": "the European Social Fund",
+"why": "dependence on British market",
 "confidence": "high"
 }
 ]
 },
-"hist-ire6-s7.3.0": {
-"cost": 2,
+"hist-ire6-s7.2.5": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s2.2.4",
+"id": "hist-ire6-s7.1.1",
 "strength": "helpful",
-"why": "IDA grants",
+"why": "CAP farm support",
+"confidence": "low"
+}
+]
+},
+"hist-ire6-s7.2.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.3.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.3.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.1.1",
+"strength": "essential",
+"why": "CAP and intervention",
 "confidence": "high"
 }
 ]
@@ -153,9 +158,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.3.0",
+"id": "hist-ire6-s7.2.0",
 "strength": "helpful",
-"why": "foreign firms in Ireland",
+"why": "farm prices brought into line",
 "confidence": "high"
 }
 ]
@@ -164,9 +169,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s2.6.4",
+"id": "hist-ire6-s7.3.1",
 "strength": "helpful",
-"why": "free trade threatening protected firms",
+"why": "higher guaranteed prices",
 "confidence": "high"
 }
 ]
@@ -175,20 +180,49 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.3.2",
+"id": "hist-ire6-s7.3.1",
 "strength": "helpful",
-"why": "job losses in protected industries",
+"why": "higher farm prices",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s7.3.4": {
 "cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.3.0",
+"strength": "essential",
+"why": "guaranteed prices",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.3.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.3.1",
+"strength": "helpful",
+"why": "farm incomes rising",
+"confidence": "low"
+}
+]
+},
+"hist-ire6-s7.4.b": {
+"cost": 1,
 "needs": []
 },
 "hist-ire6-s7.4.0": {
-"cost": 2,
-"needs": []
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.1.4",
+"strength": "helpful",
+"why": "the ERDF",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.4.1": {
 "cost": 1,
@@ -196,37 +230,40 @@
 },
 "hist-ire6-s7.4.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s7.4.0",
+"strength": "helpful",
+"why": "regional fund money",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.4.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s7.4.4": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s6.6.2",
+"id": "hist-ire6-s6.9.0",
 "strength": "helpful",
-"why": "the Crotty case",
+"why": "Single European Act",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s7.5.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s6.5.2",
-"strength": "helpful",
-"why": "accession negotiations",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire6-s7.5.0": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire6-s2.3.4",
+"strength": "helpful",
+"why": "Industrial Development Authority",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.5.1": {
 "cost": 1,
@@ -234,114 +271,118 @@
 },
 "hist-ire6-s7.5.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s7.5.0",
+"strength": "helpful",
+"why": "foreign firms attracted by IDA",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.5.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s2.7.4",
+"strength": "helpful",
+"why": "free trade threatening protected firms",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.5.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s7.5.3",
+"strength": "helpful",
+"why": "closures of traditional industry",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.5.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.5.4",
+"id": "hist-ire6-s7.5.0",
 "strength": "helpful",
-"why": "Bord Iascaigh Mhara",
-"confidence": "high"
+"why": "foreign firms exporting",
+"confidence": "low"
 }
 ]
 },
-"hist-ire6-s7.5.6": {
+"hist-ire6-s7.6.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s7.6.0": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s7.6.1": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s7.6.0",
-"strength": "essential",
-"why": "equal access principle",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s6.5.2",
+"id": "hist-ire6-s7.1.4",
 "strength": "helpful",
-"why": "the accession negotiations",
-"confidence": "low"
+"why": "EEC directives",
+"confidence": "high"
 }
 ]
+},
+"hist-ire6-s7.6.1": {
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s7.6.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.6.1",
+"id": "hist-ire6-s7.1.4",
 "strength": "helpful",
-"why": "the government's fishing terms",
+"why": "EEC directives",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s7.6.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s7.1.0",
+"strength": "helpful",
+"why": "free movement of workers",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.6.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s7.2.1",
+"strength": "helpful",
+"why": "EEC law over Irish law",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.6.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s7.6.4",
-"strength": "essential",
-"why": "the Common Fisheries Policy",
-"confidence": "high"
-}
-]
-},
-"hist-ire6-s7.6.6": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.6.4",
+"id": "hist-ire6-s6.9.3",
 "strength": "helpful",
-"why": "the Common Fisheries Policy",
+"why": "the Crotty case",
 "confidence": "high"
 }
 ]
 },
-"hist-ire6-s7.6.7": {
+"hist-ire6-s7.7.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s7.6.5",
-"strength": "essential",
-"why": "national quotas",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s7.7.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s7.5.4",
-"strength": "helpful",
-"why": "Bord Iascaigh Mhara",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s7.7.1": {
 "cost": 1,
@@ -357,44 +398,38 @@
 },
 "hist-ire6-s7.7.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s7.6.5",
-"strength": "helpful",
-"why": "quotas",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s7.7.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.6.5",
+"id": "hist-ire6-s7.7.4",
 "strength": "helpful",
-"why": "quotas",
+"why": "BIM created in 1952",
 "confidence": "high"
 }
 ]
+},
+"hist-ire6-s7.7.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.8.b": {
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s7.8.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s7.6.3",
-"strength": "helpful",
-"why": "the 200-mile limit",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s7.8.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s7.6.5",
-"strength": "helpful",
-"why": "national quotas",
+"id": "hist-ire6-s7.1.2",
+"strength": "essential",
+"why": "derogation",
 "confidence": "high"
 }
 ]
@@ -403,26 +438,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s7.6.5",
-"strength": "helpful",
-"why": "Ireland's quota share",
+"id": "hist-ire6-s7.8.1",
+"strength": "essential",
+"why": "the terms obtained for fishing",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s7.8.3": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s7.6.3",
+"id": "hist-ire6-s7.8.1",
 "strength": "helpful",
-"why": "preferences obtained at The Hague",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s7.6.1",
-"strength": "helpful",
-"why": "the 12-mile zone",
+"why": "the 12-mile Irish zone",
 "confidence": "low"
 }
 ]
@@ -431,87 +460,235 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s6.8.3",
-"strength": "helpful",
-"why": "the Common Market Defence Campaign",
+"id": "hist-ire6-s7.8.1",
+"strength": "essential",
+"why": "derogation ending in 1982",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s7.8.5": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire6-s7.1.3",
+"strength": "essential",
+"why": "TACs and relative stability",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s7.8.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.8.4",
+"strength": "essential",
+"why": "the Common Fisheries Policy",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.8.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.8.5",
+"strength": "essential",
+"why": "national quotas",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.9.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s7.9.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.7.4",
+"strength": "helpful",
+"why": "BIM grants",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.9.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.9.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.9.3": {
+"cost": 2,
+"needs": []
+},
+"hist-ire6-s7.9.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.7.3",
+"strength": "helpful",
+"why": "foreign trawlers in Irish waters",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.9.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.8.4",
+"strength": "helpful",
+"why": "the CFP access arrangements",
+"confidence": "low"
+}
+]
+},
+"hist-ire6-s7.9.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.8.5",
+"strength": "helpful",
+"why": "quota shares",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.10.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.8.3",
+"strength": "essential",
+"why": "the 200-mile limit",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.10.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.8.5",
+"strength": "helpful",
+"why": "quotas limiting catches",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s7.8.7",
+"strength": "helpful",
+"why": "small Irish quotas",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.10.4": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s7.1.1",
+"id": "hist-ire6-s7.8.1",
 "strength": "helpful",
-"why": "farm price rises",
+"why": "the 12-mile zone",
 "confidence": "high"
 },
 {
-"id": "hist-ire6-s7.3.0",
+"id": "hist-ire6-s7.8.3",
+"strength": "essential",
+"why": "the Hague preferences",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.10.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s6.8.4",
+"strength": "helpful",
+"why": "Common Market Defence Campaign",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s7.10.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s7.11.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire6-s7.3.1",
+"strength": "helpful",
+"why": "better-priced farm markets",
+"confidence": "high"
+},
+{
+"id": "hist-ire6-s7.5.0",
 "strength": "helpful",
 "why": "foreign investment",
 "confidence": "high"
 },
 {
-"id": "hist-ire6-s7.4.0",
+"id": "hist-ire6-s7.6.0",
 "strength": "helpful",
 "why": "equality legislation",
 "confidence": "high"
 }
 ]
 },
-"hist-ire6-s7.9.1": {
+"hist-ire6-s7.11.1": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s7.3.2",
+"id": "hist-ire6-s7.5.3",
 "strength": "helpful",
-"why": "protected firms closed",
+"why": "protected firms closing",
 "confidence": "high"
 },
 {
-"id": "hist-ire6-s7.1.3",
+"id": "hist-ire6-s7.3.3",
 "strength": "helpful",
-"why": "small farms gained less",
+"why": "small farms gaining least",
 "confidence": "high"
 },
 {
-"id": "hist-ire6-s7.8.1",
+"id": "hist-ire6-s7.10.2",
 "strength": "helpful",
-"why": "fishing costs",
+"why": "fishing gaining less",
 "confidence": "high"
 }
 ]
 },
-"hist-ire6-s7.9.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s6.8.3",
-"strength": "helpful",
-"why": "opponents' arguments",
-"confidence": "high"
-}
-]
+"hist-ire6-s7.11.2": {
+"cost": 1,
+"needs": []
 },
-"hist-ire6-s7.9.3": {
+"hist-ire6-s7.11.3": {
 "cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s6.9.1",
-"strength": "helpful",
-"why": "the EEC's impact",
-"confidence": "low"
-}
-]
+"needs": []
 }
 }

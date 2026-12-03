@@ -1,0 +1,465 @@
+TARGET phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy4-s1: 1. Newton's laws and types of force
+[phy4-s1.0.b] To predict how anything moves, you first need to know what is pushing or pulling it. A force is that push or pull, and because it has a direction as well as a size it behaves differently from everyday quantities like mass.
+[phy4-s1.0.0] A force is a push or a pull that can change the shape, the speed or the direction of motion of an object. A footballer kicking a ball changes all three: the ball squashes, speeds up and moves off in a new direction.
+[phy4-s1.0.1] Force is a vector quantity (one with both magnitude, or size, and direction). So every force needs both, such as 20 N to the left, and it is drawn as an arrow pointing the way the force acts.
+[phy4-s1.0.2] The unit of force is the newton (N). One newton is the force that gives a mass of 1 kg an acceleration of 1 m s⁻² in the direction of the force, so 1 N = 1 kg m s⁻².
+[phy4-s1.0.3] Force is measured with a newton balance (a spring balance), which reads the stretch of a spring in newtons.
+[phy4-s1.0.4] Diagram: a newton balance with a mass hung from its hook. Label the scale in N, the hook, the mass and a downward arrow for the weight.
+[phy4-s1.1.b] Mass and weight are often used as if they meant the same thing, but in physics they are different quantities. Mass says how much matter an object has, while weight is a force that depends on where the object is.
+[phy4-s1.1.0] Mass is the amount of matter in an object and is also a measure of its inertia. It is a scalar (it has size but no direction), and its unit is the kilogram (kg).
+[phy4-s1.1.1] Inertia is the tendency of an object to keep its state of rest or of constant velocity. The larger the mass, the larger the inertia, so the harder it is to start, stop or turn the object.
+[phy4-s1.1.2] Weight is the gravitational force the Earth exerts on an object: W = mg, where g = 9.8 m s⁻² near the Earth's surface. Weight is a force, so it is a vector, directed towards the centre of the Earth (downwards), and measured in newtons.
+[phy4-s1.1.3] Mass is the same everywhere. Weight depends on g, so it changes with location. A mass of 1 kg weighs about 9.8 N on the Earth's surface.
+[phy4-s1.1.4] Worked example: a 5 kg book has weight W = mg = 5 × 9.8 = 49 N, downwards. If it rests on a horizontal table with nothing else pressing on it, the table pushes up on it with a normal reaction R = 49 N.
+[phy4-s1.2.b] A real object is spread out in space, which makes its motion hard to describe. The centre of mass lets you treat the whole object as if it were a single point.
+[phy4-s1.2.0] The centre of mass of an object is the point at which the whole mass of the object can be taken to act (be concentrated) when its motion, or the effect of its weight, is being considered.
+[phy4-s1.2.1] For a regular object of uniform density the centre of mass is at its geometric centre. A uniform metre stick has its centre of mass at the 50 cm mark.
+[phy4-s1.2.2] The centre of mass need not lie inside the object. A ring has its centre of mass at its centre, which is empty space.
+[phy4-s1.2.3] For an irregular object, suspend it from one point and hang a plumb line (a string with a weight on the end) from the same point. Mark where the line falls, repeat from a second point, and the two lines cross at the centre of mass.
+[phy4-s1.2.4] The idea is useful because an object can be treated as a particle at its centre of mass. Its motion under forces is then modelled as the motion of a single point, and its weight is drawn as one arrow from that point.
+[phy4-s1.3.b] The first law answers a basic question: what does it take to keep something moving? The surprising answer is that it takes nothing at all, only a force is needed to change the motion.
+[phy4-s1.3.0] Statement: an object remains at rest, or moves with constant velocity (constant speed in a straight line), unless acted on by a resultant (net) force.
+[phy4-s1.3.1] A resultant force is needed to change velocity (speed or direction), not to keep an object moving. If the resultant force is zero the velocity does not change, so the acceleration is zero.
+[phy4-s1.3.2] Passengers lurch forwards when a car brakes suddenly because inertia keeps them moving at the old velocity, until the seat belts act on them. A coin on a card stays put when the card is flicked away for the same reason.
+[phy4-s1.3.3] A book slid along a table stops only because friction acts on it. Without that force it would carry on at constant velocity.
+[phy4-s1.3.4] A spacecraft far from any planet or star, with its engines off, keeps moving at constant velocity because (almost) no force acts on it.
+[phy4-s1.3.5] When the resultant force on an object is zero it is in equilibrium. It is then either at rest or moving with constant velocity, and in both cases a = 0.
+[phy4-s1.3.6] Common wrong idea: 'a moving object must have a force in the direction of motion.' Constant velocity needs zero resultant force. If a driving force acts, a friction or resistance force of equal size acts the opposite way.
+[phy4-s1.4.b] The second law says what happens when there is a resultant force: the motion changes. Newton stated it in terms of momentum, the quantity that combines mass and velocity.
+[phy4-s1.4.0] Momentum p = mv is the product of mass and velocity. It is a vector in kg m s⁻¹, pointing in the direction of the velocity.
+[phy4-s1.4.1] Statement: the rate of change of an object's momentum is proportional to the resultant force acting on it, and takes place in the direction of the force. In symbols, F ∝ (mv − mu)/t, where u is the initial velocity, v the final velocity and t the time.
+[phy4-s1.4.2] In the specification's notation, for constant mass the law is F_net = ma, where F_net is the resultant (net) force on the object, m its mass and a its acceleration.
+[phy4-s1.4.3] At constant mass, acceleration is proportional to the resultant force (a ∝ F). Double the force and you double the acceleration.
+[phy4-s1.4.4] For a constant resultant force, acceleration is inversely proportional to mass (a ∝ 1/m). The same push gives a lighter object a larger acceleration because it has less inertia.
+[phy4-s1.4.5] The acceleration is in the same direction as the resultant force. Since a = F_net/m, a zero resultant force gives zero acceleration, so the first law is a special case of the second.
+[phy4-s1.4.6] F = ma uses the resultant force, not any one force. It is the vector sum of all the forces on the object.
+[phy4-s1.5.b] F = ma is not a separate law. It follows from Newton's momentum statement once the mass is constant, and exams ask you to show the steps.
+[phy4-s1.5.0] 1. Start from the statement: F ∝ (mv − mu)/t.
+[phy4-s1.5.1] 2. Replace the proportionality sign with a constant k: F = k m(v − u)/t, where k is a constant.
+[phy4-s1.5.2] 3. The change of velocity per unit time is the acceleration, (v − u)/t = a, so F = k m a.
+[phy4-s1.5.3] 4. The newton is defined as the force that gives 1 kg an acceleration of 1 m s⁻². Putting F = 1 N, m = 1 kg and a = 1 m s⁻² into F = kma gives k = 1.
+[phy4-s1.5.4] 5. Therefore F = ma. This is why F = ma is called a special case of Newton's second law: it is the form that holds when the mass is constant.
+[phy4-s1.6.b] The same change of velocity can be produced by a large force acting briefly or a small force acting for longer. This is why so many safety devices work by stretching out the time.
+[phy4-s1.6.0] For a given change of velocity, a force acting for a longer time is smaller. A longer time means a smaller acceleration, a = (v − u)/t, and so a smaller force by F = ma.
+[phy4-s1.6.1] A cricketer draws her hands back while catching a fast ball. This lengthens the stopping time, so the acceleration of the ball, and the force on her hands, is smaller.
+[phy4-s1.6.2] The same idea explains crumple zones in cars, air bags, and landing with bent knees.
+[phy4-s1.7.b] Forces never act alone. Whenever one object pushes or pulls another, the second object pushes or pulls back, and this pairing explains how rockets, walkers and swimmers move.
+[phy4-s1.7.0] Statement: when object A exerts a force on object B, object B exerts an equal and opposite force on object A. Often given as 'to every action there is an equal and opposite reaction'.
+[phy4-s1.7.1] The two forces in a pair are equal in magnitude, opposite in direction, of the same type (both gravitational, or both contact), and act at the same time. They act on different objects, so they never cancel each other.
+[phy4-s1.7.2] A rocket pushes hot exhaust gas downwards (backwards), so the gas pushes the rocket upwards (forwards) with an equal and opposite force. The rocket accelerates when this force exceeds its weight, and it does not need air to push against.
+[phy4-s1.7.3] Walking: a foot pushes backwards on the ground (by friction), and the ground pushes forwards on the foot. Swimming: the swimmer pushes the water backwards and the water pushes the swimmer forwards.
+[phy4-s1.7.4] A book rests on a table. The pair for 'Earth pulls the book down (weight)' is 'the book pulls the Earth up'. The pair for 'the table pushes up on the book (normal reaction)' is 'the book pushes down on the table'.
+[phy4-s1.7.5] The weight and the normal reaction on the book are not a third-law pair. They act on the same object and are different types of force. They are equal and opposite because the resultant on the book is zero.
+[phy4-s1.7.6] Equal forces do not mean equal accelerations. The two objects have different masses, so by F = ma the lighter one accelerates more. A person stepping off a boat pushes the boat back as the boat pushes the person forwards, and the lighter object moves more.
+[phy4-s1.7.7] The third law is also the starting point for conservation of momentum, because the equal and opposite forces in a collision act for the same time.
+[phy4-s1.8.b] Newton's laws are not just facts about falling apples. They are a mathematical model: a set of rules that predict motion from forces, valid when certain assumptions hold.
+[phy4-s1.8.0] The model predicts the motion of an object from the forces on it. It assumes the object can be treated as a particle at its centre of mass, with constant mass, moving at speeds far below the speed of light.
+[phy4-s1.8.1] The laws have been confirmed by experiment and observation. They model systems as different as the planets of the solar system and helium atoms moving in a container.
+[phy4-s1.8.2] The model breaks down for objects moving close to the speed of light, and for objects at the subatomic scale, where quantum mechanics is the more appropriate model.
+[phy4-s1.9.b] Two forces act on almost every everyday object: gravity pulling it down and the surface it rests on pushing back.
+[phy4-s1.9.0] The gravitational force is the attraction between objects because of their masses. Near the Earth's surface it acts on an object as its weight, W = mg, directed downwards and acting at the centre of mass.
+[phy4-s1.9.1] The normal reaction (normal contact force), R, is the force a surface exerts on an object pressing on it. It acts perpendicular ('normal') to the surface, away from the surface.
+[phy4-s1.9.2] The normal reaction is a push, never a pull. Its size adjusts to what the situation needs.
+[phy4-s1.9.3] For an object at rest on a horizontal surface with no other vertical forces, R = mg. It is not always equal to the weight, for example if someone pulls upwards on the object, so work it out from the forces and F_net = ma.
+[phy4-s1.10.b] Friction is the force that stops things sliding. It is useful when you want grip and a nuisance when you want smooth motion.
+[phy4-s1.10.0] Friction, F_f, is the force between two surfaces in contact that opposes their relative motion, or the tendency to move. It acts along (parallel to) the surfaces.
+[phy4-s1.10.1] It arises from the roughness of the surfaces, so it is larger for rougher surfaces. It produces heat and wear.
+[phy4-s1.10.2] Friction is useful for walking, braking, gripping a rope and tyre grip on a road. It is a nuisance because of wear, wasted energy and the heating of moving parts.
+[phy4-s1.10.3] It can be reduced by lubrication (oil), air cushions (as on an air track), smooth surfaces, and wheels or ball bearings.
+[phy4-s1.10.4] Friction on an object at rest does not exceed what is needed to stop it sliding. If you push gently on a heavy box that does not move, the friction equals your push. Only when the push exceeds the maximum friction does the box start to move.
+[phy4-s1.10.5] Friction acts opposite to the relative motion (or tendency to move), not always opposite to the direction the object travels. The friction on a foot in walking points forwards.
+[phy4-s1.11.b] Objects moving through air or water are slowed by the fluid. Unlike friction between solids, this force grows with speed, which leads to a steady maximum speed for a falling object.
+[phy4-s1.11.0] A resistant force (fluid resistance: air resistance or drag) is the force opposing the motion of an object through a fluid (air or a liquid). It acts opposite to the velocity, and it increases as the speed increases.
+[phy4-s1.11.1] For a falling object, weight acts downwards and stays constant. Air resistance acts upwards and grows with speed.
+[phy4-s1.11.2] The resultant force, and so the acceleration, decreases as the object speeds up, because the air resistance gets closer to the weight.
+[phy4-s1.11.3] When the air resistance equals the weight, the resultant force is zero, the acceleration is zero, and the object falls at constant velocity. This is the terminal velocity.
+[phy4-s1.11.4] A parachute increases the air resistance, so the terminal velocity is smaller.
+[phy4-s1.12.b] A rope, string or cable can pull but not push. The pull it transmits is called tension.
+[phy4-s1.12.0] Tension, T, is the pulling force transmitted along a string, rope, cable or rod when it is stretched. It acts along the string, pulling on whatever is attached to its ends.
+[phy4-s1.12.1] For a light string passing over a smooth pulley the tension is the same throughout.
+[phy4-s1.12.2] An example is the tension in a lift cable, which pulls the lift upwards.
+[phy4-s1.13.b] A fluid pushes up on objects placed in it. This upward force explains why boats float and why things feel lighter in water.
+[phy4-s1.13.0] Buoyancy (upthrust), U, is the upward force a fluid exerts on an object that is partly or wholly in it.
+[phy4-s1.13.1] It arises because the pressure in a fluid increases with depth. The push up on the bottom of the object is therefore greater than the push down on its top.
+[phy4-s1.13.2] Archimedes' principle: the upthrust equals the weight of the fluid displaced by the object. So U = ρ_fluid × V × g, where V is the volume of fluid displaced (the submerged volume).
+[phy4-s1.13.3] An object floats at rest when U equals its weight. It sinks if its weight is greater than the greatest upthrust it can have, which is when it is fully submerged.
+[phy4-s1.13.4] An object floats when its average density is less than the fluid's.
+[phy4-s1.13.5] Worked example (sample data): a block of volume 2.0 × 10⁻³ m³ fully under water of density 1000 kg m⁻³ has U = 1000 × 2.0 × 10⁻³ × 9.8 = 19.6 N upwards.
+[phy4-s1.14.b] Every situation in this topic uses some of the same few forces. This summary gives each one's symbol, direction, source and a typical example.
+[phy4-s1.14.0] Weight, W: acts down, exerted by the Earth. Example: a book.
+[phy4-s1.14.1] Normal reaction, R: acts perpendicular to the surface, exerted by the surface. Example: a table.
+[phy4-s1.14.2] Friction, F_f: acts along the surface, opposite to the motion. Example: a sliding box.
+[phy4-s1.14.3] Air resistance: acts opposite to the velocity, exerted by the air. Example: a falling parachutist.
+[phy4-s1.14.4] Tension, T: acts along the string, exerted by the string. Example: a lift cable.
+[phy4-s1.14.5] Upthrust, U: acts up, exerted by a fluid. Example: a floating boat.
+[phy4-s1.14.6] All these everyday forces result from a small number of fundamental interactions, gravitational and electromagnetic. Contact forces such as the normal reaction, friction and tension arise from electromagnetic forces between particles in the surfaces.
+[phy4-s1.15.b] Real objects usually have several forces acting at once. What matters for motion is their combined effect, called the resultant.
+[phy4-s1.15.0] The resultant (net) force is the single force that has the same effect as all the forces on the object together. It is the vector sum of all the forces.
+[phy4-s1.15.1] For forces on the same line, choose one direction as positive. Add forces in that direction and subtract forces in the opposite direction. The sign of the answer gives the direction.
+[phy4-s1.15.2] If the sum is zero the forces are balanced and the object is in equilibrium (first law). If not, the object accelerates in the direction of the resultant (second law).
+[phy4-s1.15.3] Worked example (sample data): a crate is pushed right with 40 N and friction on it is 15 N to the left. Taking right as positive, F_net = 40 − 15 = +25 N, so 25 N to the right.
+[phy4-s1.15.4] For a 10 kg crate in the same example, a = 25 ÷ 10 = 2.5 m s⁻² to the right.
+[phy4-s1.16.b] A second worked example and the case of forces at right angles show the same idea with different directions.
+[phy4-s1.16.0] Worked example (sample data): a body of mass 9 kg has forces of 6 N and 3 N acting to the left and 5 N to the right. With left positive, F_net = 6 + 3 − 5 = 4 N to the left.
+[phy4-s1.16.1] In the same example, a = 4 ÷ 9 = 0.44 m s⁻² to the left.
+[phy4-s1.16.2] For two forces at right angles, the resultant has magnitude √(F₁² + F₂²) (Pythagoras), at an angle θ to F₁ where tan θ = F₂/F₁.
+[phy4-s1.16.3] Worked example (sample data): forces of 3 N and 4 N at right angles give F_net = √(3² + 4²) = 5 N, at an angle θ to the 4 N force with tan θ = 3/4, so θ = 36.9°.
+[phy4-s1.17.b] A free-body diagram is the standard way to show every force on one object, so you don't miss one when you work out the resultant.
+[phy4-s1.17.0] A free-body diagram shows one object only, drawn as a box or dot, with an arrow for every force acting on it. Don't include forces it exerts on others.
+[phy4-s1.17.1] Each arrow starts on the object and points the way the force acts, with its length roughly proportional to the size of the force. Label each with its name and its value if known. Don't draw the velocity or the acceleration as a force.
+[phy4-s1.17.2] Steps to model a situation: (1) pick the object; (2) list every force on it and its direction; (3) draw the free-body diagram; (4) choose a positive direction; (5) find the resultant; (6) use F_net = ma.
+[phy4-s1.17.3] A free-body diagram never includes both members of a third-law pair, because those forces act on different objects. Forces on a stationary object are balanced and in equilibrium, but the forces in each interaction are on different objects.
+[phy4-s1.17.4] Diagram: five free-body diagrams. (a) Book at rest on a table: weight down, normal reaction up, equal. (b) Box pulled along a rough floor: weight, normal reaction, pull, friction.
+[phy4-s1.17.5] Diagram, continued: (c) Lift being lifted: tension up, weight down. (d) Parachutist: weight down, air resistance up. (e) Floating boat: weight down, upthrust up.
+
+CANDIDATES phy2-s2: 2. The equations of motion
+[phy2-s2.0.b] The three equations of motion are a shortcut for one particular kind of motion: a straight line with an acceleration that never changes. Knowing when they apply, and what each symbol means, comes before using them.
+[phy2-s2.0.0] The three kinematic equations are a model of straight-line motion under constant (uniform) acceleration. The acceleration does not change in size or direction during the motion.
+[phy2-s2.0.1] The symbols are u = initial velocity, v = final velocity, a = acceleration, s = displacement and t = time. All are measured in the same chosen positive direction, so u, v, a and s can each be negative.
+[phy2-s2.0.2] Units are u and v in m s⁻¹, a in m s⁻², s in m and t in s. Convert km h⁻¹, cm and minutes to SI units first.
+[phy2-s2.0.3] The equations do not apply when the acceleration varies, for example a car with a changing engine force, or a falling object once air resistance becomes large. In that case use a graph, with its gradient and area.
+[phy2-s2.0.4] On a velocity–time graph the gradient is the acceleration and the area under the line is the displacement, so for constant acceleration the equations can be read straight from the graph.
+[phy2-s2.0.5] Constant velocity is the special case a = 0. Then v = u and s = ut, which is the same as s = vt.
+[phy2-s2.1.b] There are three equations, and each one leaves out one of the five quantities. The skill is picking the one that matches the data you have.
+[phy2-s2.1.0] v = u + at gives the final velocity from the initial velocity, acceleration and time. It has no s.
+[phy2-s2.1.1] s = ut + ½at² gives the displacement from the initial velocity, acceleration and time. It has no v.
+[phy2-s2.1.2] v² = u² + 2as gives the final velocity from the initial velocity, acceleration and displacement. It has no t.
+[phy2-s2.2.b] To pick the right equation, ask which quantity is neither given nor wanted, then check that the units balance.
+[phy2-s2.2.0] Choose the equation by asking which quantity is neither given nor wanted. If it is s, use v = u + at. If it is v, use s = ut + ½at². If it is t, use v² = u² + 2as.
+[phy2-s2.2.1] Starting from rest means u = 0, so the equations become v = at, s = ½at² and v² = 2as. Coming to rest means v = 0.
+[phy2-s2.2.2] A fourth form for constant acceleration is s = ½(u + v)t. It says displacement = average velocity × time, where the average velocity is (u + v)/2 only when the acceleration is constant. It is used in the derivations.
+[phy2-s2.2.3] A units check catches mistakes, because every term in an equation has the same unit. In v = u + at: m s⁻¹ = m s⁻¹ + (m s⁻²)(s).
+[phy2-s2.2.4] Units check for the other two equations. In s = ut + ½at²: m = (m s⁻¹)(s) + (m s⁻²)(s²). In v² = u² + 2as: m² s⁻² = m² s⁻² + (m s⁻²)(m).
+[phy2-s2.2.5] The number ½ and the 2 have no units. A formula whose terms have different units is wrong.
+[phy2-s2.3.b] Most equation questions can be solved with the same six steps. Following them in order stops the sign and unit mistakes that cost the most marks.
+[phy2-s2.3.0] 1. Draw a sketch and choose the positive direction.
+[phy2-s2.3.1] 2. List u, v, a, s and t. Mark the one you want, and write 0 for "from rest" (u = 0) or "to rest" (v = 0).
+[phy2-s2.3.2] 3. Choose the equation that contains the three known quantities and the wanted one.
+[phy2-s2.3.3] 4. Rearrange, substitute with units and calculate.
+[phy2-s2.3.4] 5. State the answer with its unit, sign and direction.
+[phy2-s2.3.5] 6. Check that it is sensible.
+[phy2-s2.3.6] Wording gives known values: "from rest" means u = 0, "comes to rest" means v = 0, and "uniformly" or "constant" means the acceleration is constant.
+[phy2-s2.4.b] These worked examples show the two most common jobs for the equations: finding an acceleration from a change in velocity, and finding how far something goes while it accelerates.
+[phy2-s2.4.0] To find acceleration from a change in velocity and a time, use v = u + at.
+[phy2-s2.4.1] Worked example (sample data): a plane accelerates uniformly from rest and reaches 250 km h⁻¹ in 30 s. v = 250/3.6 = 69.4 m s⁻¹, so a = (69.4 − 0)/30 = 2.31 m s⁻². As a multiple of g this is 2.31/9.8 = 0.236 g.
+[phy2-s2.4.2] To find displacement while accelerating, use s = ut + ½at² when t is known, and v² = u² + 2as when t is not.
+[phy2-s2.4.3] Worked example (sample data): a trolley with u = 0.50 m s⁻¹ accelerates at 0.80 m s⁻² for 3.0 s. s = 0.50 × 3.0 + ½ × 0.80 × 3.0² = 1.5 + 3.6 = 5.1 m, and v = 0.50 + 0.80 × 3.0 = 2.9 m s⁻¹.
+[phy2-s2.4.4] Check with s = ½(u + v)t = ½ × 3.4 × 3.0 = 5.1 m, which agrees.
+[phy2-s2.4.5] Using v = Δs/Δt here would be wrong when velocity is changing, because Δs/Δt gives only the average velocity.
+[phy2-s2.5.b] Some problems need a little more care: braking has a negative acceleration, motion in two stages passes a velocity from one stage to the next, and a quadratic equation gives two answers of which only one is real.
+[phy2-s2.5.0] For stopping distance or braking acceleration, v = 0, so use v² = u² + 2as. The acceleration comes out negative because it is opposite to the motion.
+[phy2-s2.5.1] Worked example (sample data): a car at 25 m s⁻¹ stops in 50 m with constant braking. 0 = 625 + 2a(50), so a = −6.25 m s⁻², which is 6.25 m s⁻² opposite to the motion. Time: t = (0 − 25)/(−6.25) = 4.0 s.
+[phy2-s2.5.2] In two-stage problems the final velocity of stage 1 is the initial velocity of stage 2. Add the displacements and the times, and draw a velocity–time graph to check.
+[phy2-s2.5.3] Worked example (sample data): a car goes from rest at 2.0 m s⁻² for 5.0 s, then at constant velocity for 8.0 s. Stage 1: v = 2.0 × 5.0 = 10 m s⁻¹ and s₁ = ½ × 2.0 × 25 = 25 m.
+[phy2-s2.5.4] In the same example, stage 2 is at constant velocity: s₂ = 10 × 8.0 = 80 m.
+[phy2-s2.5.5] The total is 105 m in 13 s, so the average speed is 105/13 = 8.1 m s⁻¹.
+[phy2-s2.5.6] When a quadratic in t arises (s = ut + ½at² with s, u and a known), take the positive root that makes physical sense. The other root is a time before the motion began or after the object has returned.
+[phy2-s2.5.7] Worked example (sample data): from rest at 4.0 m s⁻², how long to cover 50 m? 50 = ½ × 4.0 × t², so t² = 25 and t = 5.0 s.
+[phy2-s2.6.b] An object moving freely under gravity has a constant acceleration, so the same three equations solve falling and thrown-up problems. Here g is simply a known acceleration.
+[phy2-s2.6.0] Free-fall problems use a = g = 9.8 m s⁻². Use the value the question gives, because one sample paper also uses 9.81.
+[phy2-s2.6.1] Take down as positive for a falling object, so a = +9.8 m s⁻². Or take up as positive, so a = −9.8 m s⁻². The answer must be consistent with your choice.
+[phy2-s2.6.2] For an object thrown up, v = 0 at the highest point. At that point the acceleration is still 9.8 m s⁻² downwards, so it is not zero.
+[phy2-s2.6.3] Worked example (sample data): a ball is thrown up at 14 m s⁻¹, with up as positive and a = −9.8 m s⁻². At the top v = 0, so 0 = 14² + 2(−9.8)s and s = 196/19.6 = 10 m.
+[phy2-s2.6.4] Time up: 0 = 14 − 9.8t, so t = 1.43 s. The time to return to the thrower's hand is 2 × 1.43 = 2.86 s, and it returns with a speed of 14 m s⁻¹ downward.
+[phy2-s2.6.5] Worked example (sample data): an object is dropped from rest from a height of 20 m, with down as positive. v² = 0 + 2(9.8)(20) = 392, so v = 19.8 m s⁻¹ (3 s.f.), and t = 19.8/9.8 = 2.02 s.
+[phy2-s2.6.6] In free fall with air resistance ignored, all objects have the same acceleration, so the equations do not depend on mass. Air resistance makes this model less accurate for light objects or high speeds, where the model breaks down.
+[phy2-s2.7.b] At Higher Level you must be able to derive the equations, starting from the definition of acceleration or from a velocity–time graph. Every derivation assumes motion in a straight line with constant acceleration.
+[phy2-s2.7.0] To derive v = u + at, start from the definition of acceleration as the rate of change of velocity: a = Δv/Δt = (v − u)/t.
+[phy2-s2.7.1] 1. Multiply both sides by t: at = v − u. 2. Add u to both sides: v = u + at.
+[phy2-s2.7.2] To derive s = ut + ½at² from a velocity–time graph, note that for uniform acceleration the graph is a straight line from u at t = 0 to v at time t. The displacement is the area under the line.
+[phy2-s2.7.3] That area is a rectangle (height u, width t) plus a triangle (base t, height v − u), so s = ut + ½t(v − u). Substituting v − u = at gives s = ut + ½at².
+[phy2-s2.7.4] The same result comes from the average velocity. For uniform acceleration it is (u + v)/2, so s = ½(u + v)t. Substituting v = u + at gives s = ½(2u + at)t = ut + ½at².
+[phy2-s2.8.b] Two routes give the third equation: one squares v = u + at, and the other removes the time.
+[phy2-s2.8.0] Route 1 for v² = u² + 2as: 1. Start with v = u + at. 2. Square both sides: v² = u² + 2uat + a²t².
+[phy2-s2.8.1] Route 1, continued: 3. Take 2a out of the last two terms: v² = u² + 2a(ut + ½at²). 4. The bracket is s, so v² = u² + 2as.
+[phy2-s2.8.2] Route 2 for v² = u² + 2as: from v = u + at write t = (v − u)/a. Substitute in s = ½(u + v)t to get s = (v + u)(v − u)/2a = (v² − u²)/2a, so v² = u² + 2as.
+[phy2-s2.8.3] State the starting definitions (a = (v − u)/t, or the graph), show every algebraic step and end with the required formula. State the assumption of straight-line motion with constant acceleration.
+
+CANDIDATES phy7-s1: 1. Stretching, compressing and Hooke's law
+[phy7-s1.0.b] A force can change the shape or size of an object. Springs are the standard example because their change in length is easy to see and measure.
+[phy7-s1.0.0] To stretch an object, forces pull on its ends. To compress it, forces push on its ends. A stretched object is said to have an extension, and a compressed one a compression.
+[phy7-s1.0.1] The natural length is the length of a spring (or other object) when no stretching or compressing force acts on it. It is the reference every measurement starts from.
+[phy7-s1.0.2] The extension (or compression) s is the change in length, in metres. For a stretch, s = (new length) − (natural length). For a compression, s = (natural length) − (new length).
+[phy7-s1.0.3] Always subtract: s is a change in length, not the whole length. A spring of natural length 0.250 m stretched to 0.310 m has s = 0.060 m, not 0.310 m.
+[phy7-s1.0.4] Everyday objects that stretch or compress include the spring in a newton balance (its scale is read from the stretch), a pen spring, car suspension springs, a trampoline, a mattress and a bungee cord.
+[phy7-s1.1.b] When the stretching force is removed, some objects go back to their original shape and some do not. The difference decides whether a spring can be used again and again.
+[phy7-s1.1.0] An elastic object returns to its original shape and size when the force is removed, for example a steel spring or a rubber band within its limit.
+[phy7-s1.1.1] A plastic change stays after the force is removed, for example modelling clay, or a spring pulled so far that it stays longer.
+[phy7-s1.1.2] A stretched or compressed object pulls or pushes back on whatever is deforming it, towards its natural length. This is the restoring force.
+[phy7-s1.1.3] A spring hung with a mass is stretched until the upward pull of the spring equals the weight of the mass, and then the mass hangs at rest. This is why mg = ks is used in problems.
+[phy7-s1.2.b] Hooke's law links the force on a spring to how far the spring stretches or compresses. It is the simplest rule for how elastic objects behave.
+[phy7-s1.2.0] Hooke's law: the restoring force exerted by an elastic object is directly proportional to its displacement (its extension or compression) from its natural length, as long as the limit of proportionality is not exceeded.
+[phy7-s1.2.1] An equivalent statement is that the extension is directly proportional to the applied force. Doubling the force doubles the extension, and the same holds for compression of a coil spring.
+[phy7-s1.2.2] In symbols, F = −ks. F is the restoring force the object exerts, s is the displacement from the natural length and k is the spring constant.
+[phy7-s1.2.3] The minus sign is about direction: the force opposes the displacement. A stretched spring pulls back and a compressed spring pushes back out.
+[phy7-s1.2.4] In calculations use the size, F = ks, and state the direction in words, for example directed towards the natural length. Do not use the minus sign to give a negative size.
+[phy7-s1.3.b] The constant in Hooke's law tells you how stiff a particular spring is. Two springs of the same length can have very different values.
+[phy7-s1.3.0] The spring constant k (also called the force constant or elastic constant) is k = F/s. It is the force needed per metre of extension.
+[phy7-s1.3.1] Its unit is the newton per metre, N m⁻¹. It is not N and not m. A value in N cm⁻¹ must be converted, because 1 N cm⁻¹ = 100 N m⁻¹.
+[phy7-s1.3.2] A large k means a stiff spring, which needs a big force for each metre of stretch. A small k means an easily stretched spring.
+[phy7-s1.3.3] The value of k depends on the spring itself (its material and shape), not on how far it is stretched, so it stays the same for any extension below the limit.
+[phy7-s1.3.4] Worked example (sample data): a force of 8.0 N extends a spring by 0.020 m. k = F/s = 8.0/0.020 = 400 N m⁻¹.
+[phy7-s1.4.b] Plotting force against extension shows at a glance whether an object obeys Hooke's law and where the law stops working.
+[phy7-s1.4.0] Plot force F in N on the vertical axis and extension s in m on the horizontal axis. For a spring obeying Hooke's law the graph is a straight line through the origin, and its gradient is k.
+[phy7-s1.4.1] A graph of extension against force has gradient 1/k. A graph of force against length is also a straight line, but it does not pass through the origin, because force is proportional to the extension, not the length.
+[phy7-s1.4.2] The limit of proportionality is the point beyond which the line bends. After it, F is no longer proportional to s and Hooke's law no longer applies.
+[phy7-s1.4.3] The elastic limit is the point beyond which the object does not return to its original length when the force is removed, because it has been permanently deformed. For a metal spring the two limits are close together.
+[phy7-s1.4.4] A graph that curves does not disprove Hooke's law. It shows the limit of proportionality has been passed, so the law applies only to the part below it.
+[phy7-s1.4.5] Not all stretchable objects obey Hooke's law. A rubber band gives a curved force–extension graph, so its extension is not proportional to the force.
+[phy7-s1.4.6] Diagram: force–extension graph, F (N) vertical, s (m) horizontal. Straight line from the origin labelled Hooke's law region, gradient = k. Line bending away at a point labelled limit of proportionality. Second, curved line labelled rubber band.
+[phy7-s1.5.b] This investigation tests whether the extension of a spring is directly proportional to the force applied. A clear aim and a fair test are the first things to describe.
+[phy7-s1.5.0] Aim: to investigate how the extension (or compression) of a spring depends on the force applied, and so to verify Hooke's law and find the spring constant k. The question tested is whether extension is directly proportional to force.
+[phy7-s1.5.1] The independent variable (the one you change) is the force F, which is the weight of the masses hung on the spring, F = mg.
+[phy7-s1.5.2] The dependent variable (the one you measure) is the extension s.
+[phy7-s1.5.3] Control variables (kept the same): the same spring, the same ruler and zero position, the same starting point for the length, and the same temperature, because heating a spring could change its stiffness.
+[phy7-s1.6.b] The set-up hangs a spring from a clamp and measures its length with a vertical ruler as masses are added.
+[phy7-s1.6.0] Apparatus: a retort stand with boss and clamp, fixed to the bench with a G-clamp so it cannot topple; a steel coil spring; a mass hanger; slotted masses (for example 50 g each); and a metre stick or 30 cm ruler with a millimetre scale, held vertically beside the spring.
+[phy7-s1.6.1] Also use a small marker, such as a pin or a strip of card, fixed to the bottom of the spring as a pointer; a set square to read straight across; and a box or cushion on the bench below to catch falling masses.
+[phy7-s1.6.2] Slotted masses of 50 g are a typical choice, not a requirement. Any set that gives about six increments in the straight region works.
+[phy7-s1.6.3] Safety: wear safety glasses, because a spring or mass can fly off or snap back. Keep feet away from under the masses and handle the masses carefully.
+[phy7-s1.6.4] Do not overload the spring. Stop at the largest load recommended for it, so the spring is not permanently stretched.
+[phy7-s1.6.5] Diagram: stand and clamp holding the spring at the top; mass hanger with masses at the bottom; vertical ruler beside the spring; pointer on the bottom coil level with the scale; box beneath. Label each item and mark the length L from the clamp to the pointer.
+[phy7-s1.7.b] The method adds one mass at a time and records the length each time. Reading the ruler carefully at each step is what makes the results reliable.
+[phy7-s1.7.0] 1. Hang the spring from the clamp with the hanger attached and read the ruler at the pointer. This reading is L₀. The hanger's own weight takes the slack out of the coils, so L₀ is the starting reading and only differences in length matter.
+[phy7-s1.7.1] 2. Add a 50 g mass and wait for the spring to stop oscillating. Read the ruler at the pointer with your eye level with the pointer, and record the length L.
+[phy7-s1.7.2] 3. Add 50 g at a time, up to about six masses (about 0.3 kg), recording L each time.
+[phy7-s1.7.3] 4. Remove the masses one at a time and read L again each time. This checks that the spring returns to the same reading, which shows it is elastic, and gives two readings to average.
+[phy7-s1.7.4] 5. Calculate F = mg for the added masses (g = 9.8 m s⁻²) and s = L − L₀ for each.
+[phy7-s1.7.5] 6. Plot F against s, draw the line of best fit and find its gradient.
+[phy7-s1.7.6] 7. Optional: with a spare spring or the teacher's permission, keep adding masses until the graph begins to curve, to find the limit of proportionality.
+[phy7-s1.8.b] Compression is investigated in the same way, but the spring stands upright and the masses push it down.
+[phy7-s1.8.0] Stand an open-coil compression spring upright on the bench with a light flat platform, such as a card or lid, on top. Measure its natural height with a ruler.
+[phy7-s1.8.1] Add one mass at a time to the platform and measure the compressed height each time. The compression s = natural height − compressed height, and F = mg.
+[phy7-s1.8.2] Plot F against s exactly as for stretching. A spring made to be stretched, with its coils touching, cannot be compressed, so choose an open-coil spring.
+[phy7-s1.9.b] The results table and graph turn the readings into a spring constant, and the shape of the graph is the evidence for or against Hooke's law.
+[phy7-s1.9.0] Table columns: mass m (kg); force F = mg (N); length L (m); extension s = L − L₀ (m); F/s (N m⁻¹). Convert grams to kilograms and centimetres or millimetres to metres before calculating.
+[phy7-s1.9.1] Sample data for a steel spring with L₀ = 0.100 m: masses 0.050 to 0.250 kg give F = 0.49, 0.98, 1.47, 1.96, 2.45 N, and L = 0.110 to 0.150 m gives s = 0.010, 0.020, 0.030, 0.040, 0.050 m. F/s = 49.0 N m⁻¹ in every row.
+[phy7-s1.9.2] Gradient of the F–s graph = (2.45 − 0.49)/(0.050 − 0.010) = 1.96/0.040 = 49 N m⁻¹, so k = 49 N m⁻¹.
+[phy7-s1.9.3] A straight line through the origin shows F ∝ s, so the spring obeys Hooke's law over the range tested. F/s is nearly constant and close to the gradient.
+[phy7-s1.9.4] A line that is straight but misses the origin points to a zero error, for example in the ruler or the starting reading, not a failure of Hooke's law. A line that bends shows the limit of proportionality has been passed.
+[phy7-s1.9.5] Conclusion: within the range tested the extension was directly proportional to the applied force, so the spring obeys Hooke's law. The spring constant is 49 N m⁻¹. Mention the range and, if seen, the limit of proportionality.
+[phy7-s1.9.6] Other objects: repeat with a rubber band or an elastic cord and plot the same graph. Its graph is curved, so it does not obey Hooke's law, unlike the straight line for the spring.
+[phy7-s1.9.7] Diagram: graph of F (N) vertical against s (m) horizontal. Mark the points, the line of best fit through the origin and a gradient triangle with its rise and run labelled.
+[phy7-s1.10.b] Every measurement has some uncertainty. Good practice reduces it, and you should be able to name each precaution and say why it helps.
+[phy7-s1.10.0] Parallax (reading from the wrong angle) gives a false reading. Read the pointer straight across at eye level, using a set square or a mirror strip behind the scale.
+[phy7-s1.10.1] A reading uncertainty of about ±0.5 mm on a millimetre scale is a larger percentage of a small extension. Use extensions of several centimetres to make this percentage small.
+[phy7-s1.10.2] Wait for the spring to stop oscillating before you read, because a moving pointer cannot be read accurately.
+[phy7-s1.10.3] Check the slotted masses on a balance, because the stated values may be off.
+[phy7-s1.10.4] Do not exceed the limit, or the spring is permanently stretched and later readings are wrong.
+[phy7-s1.10.5] Repeat and average the loading and unloading readings, which reduces random error. Plot a best-fit line rather than joining the points.
+[phy7-s1.10.6] A systematic error, such as a wrongly marked ruler, moves the whole line. A random error scatters the points about it.
+[phy7-s1.11.b] Secondary data are data collected by someone else, such as a textbook, an online data set or another group. You analyse them in the same way as your own readings, and you also judge how good they are.
+[phy7-s1.11.0] 1. Check the units and convert them to SI. 2. Work out F (if masses are given) and s. 3. Calculate F/s for each row. 4. Plot F against s and draw the line of best fit. 5. Find the gradient k.
+[phy7-s1.11.1] Then note the range of forces and whether any point lies off the line, as an outlier or a point past the limit. State the conclusion and its limits.
+[phy7-s1.11.2] To judge the data, look at the number of readings, whether the spring was loaded and unloaded, the size of the smallest division of the instrument compared with the extension, whether the range included the limit, and where the data came from.
+[phy7-s1.11.3] To test a claim such as the spring obeys Hooke's law up to 3.4 N, compare each F/s with the k from the straight part of the graph and work out the percentage difference.
+[phy7-s1.11.4] A difference larger than the agreed tolerance marks the limit of proportionality, so a claim that holds for all points below it is supported and a claim beyond it is not. State any assumption, for example that the spring was within its elastic limit.
+[phy7-s1.11.5] Sample data, same spring as above: 0.350 kg gives F = 3.43 N, s = 0.072 m, F/s = 47.6 N m⁻¹, which is 2.8% below 49. With a 3% tolerance (chosen for this example) that point is just inside it.
+[phy7-s1.11.6] 0.400 kg gives F = 3.92 N, s = 0.088 m, F/s = 44.5 N m⁻¹, which is 9.1% below 49 and outside the tolerance. So the limit of proportionality lies between about 3.4 N and 3.9 N.
+[phy7-s1.12.b] Every problem in this topic uses F = ks, sometimes with F = mg. A fixed method keeps the units and the extension right.
+[phy7-s1.12.0] 1. Write the data in SI units. 2. Find the extension s = (new length) − (natural length). 3. The force is F = ks.
+[phy7-s1.12.1] 4. If a mass hangs at rest from the spring, the force is its weight, so mg = ks. 5. Give the answer with units and, for a force, a direction.
+[phy7-s1.12.2] Do not give a force in kg: a mass of 0.300 kg weighs 0.300 × 9.8 = 2.94 N. Use g = 9.8 m s⁻².
+[phy7-s1.12.3] The force the spring exerts and the force applied to the spring are equal in size and opposite in direction, and the problems use that size.
+[phy7-s1.12.4] Find k from one force and extension, k = F/s. Sample data: natural length 0.250 m and a 0.300 kg mass hanging at rest at 0.310 m. s = 0.060 m, F = 0.300 × 9.8 = 2.94 N, k = 2.94/0.060 = 49 N m⁻¹.
+[phy7-s1.12.5] Find the extension or new length from s = F/k. Same spring with a 0.500 kg mass: F = 4.90 N, s = 4.90/49 = 0.100 m, so the length is 0.250 + 0.100 = 0.350 m. For a compression, subtract s instead.
+[phy7-s1.12.6] Find the force from F = ks. Sample data: a compression spring with k = 2.0 × 10³ N m⁻¹ compressed by 3.0 cm, so s = 0.030 m. F = 2.0 × 10³ × 0.030 = 60 N, pushing back out.
+[phy7-s1.13.b] Some problems compare two loads, find an unknown mass or read k from a graph. Each is the same law used in a slightly different way.
+[phy7-s1.13.0] Two loads on the same spring: F₁/s₁ = F₂/s₂, both equal to k, so s₂ = s₁ × F₂/F₁. This works only if both loads are below the limit.
+[phy7-s1.13.1] Sample data: 8.0 N extends a spring by 0.020 m. A force of 20 N gives s = 0.020 × (20/8.0) = 0.050 m, as long as 20 N is within the limit.
+[phy7-s1.13.2] Find an unknown mass from the stretch it causes: m = ks/g. Sample data: k = 120 N m⁻¹ and s = 0.040 m give m = 120 × 0.040/9.8 = 0.49 kg (to 2 s.f.).
+[phy7-s1.13.3] Read k from the gradient of a force–extension graph. Sample data: a straight line through (0, 0) and (0.080 m, 6.0 N) gives k = 6.0/0.080 = 75 N m⁻¹. For a force of 4.5 N, s = 4.5/75 = 0.060 m.
+[phy7-s1.13.4] Watch the axes of a graph, because the extension may be in cm or mm, and the gradient must be converted to N m⁻¹.
+[phy7-s1.13.5] A newton balance has an evenly spaced scale because extension is proportional to force. The same spring cannot be used beyond its limit, because the reading would be wrong and the spring damaged.
+
+CANDIDATES phy3-s1: 1. Scalars, vectors and resultants
+[phy3-s1.0.b] Some quantities are fully described by a number and a unit. Others also need a direction. Physics splits every measurable quantity into these two groups, scalar and vector, because they follow different rules when combined.
+[phy3-s1.0.0] A scalar quantity has magnitude (size) only. A vector quantity has both magnitude and direction. These are the two wordings to use whenever a question asks you to distinguish them.
+[phy3-s1.0.1] Scalar examples: distance, speed, mass, time, energy, work, power, temperature, density, volume, pressure and electric charge. None of these has a direction, so a number and a unit say everything about them.
+[phy3-s1.0.2] Vector examples: displacement, velocity, acceleration, force (including weight), momentum, electric field strength and magnetic flux density. Each only makes sense with a direction, such as 20 N to the left.
+[phy3-s1.0.3] Distance (scalar) pairs with displacement (vector). Distance is the length of the path travelled. Displacement is the straight-line change in position, with a direction.
+[phy3-s1.0.4] Speed (scalar) pairs with velocity (vector). Speed is the magnitude of the velocity, which means it is the velocity with the direction removed.
+[phy3-s1.0.5] A vector changes whenever its direction changes, even if its size stays the same. The Moon orbiting the Earth at constant speed has a changing velocity because its direction of motion keeps changing.
+[phy3-s1.0.6] A quantity that seems to have a direction in everyday speech is not automatically a vector. Electric current has a direction round a circuit but is a scalar, and pressure acts in all directions and is a scalar.
+[phy3-s1.1.b] A vector answer is incomplete without a direction. This also changes how quantities are added: scalars add as ordinary numbers, vectors do not.
+[phy3-s1.1.0] A vector is stated by giving its size, its unit and its direction, for example 20 N to the left, 5 m s⁻¹ due north, or 30 N at 40° above the horizontal. A number alone, such as "force is 20", is not a full statement of a vector.
+[phy3-s1.1.1] On a straight line, the direction is given by a sign. Choose one direction as positive, and then a vector in the opposite direction is negative.
+[phy3-s1.1.2] A scalar is added by ordinary arithmetic: 2 kg + 3 kg = 5 kg. Vectors must be added with their directions taken into account.
+[phy3-s1.1.3] The size of a resultant (the single vector that has the same effect as all those added) can be smaller than, equal to, or larger than the sizes of the vectors added.
+[phy3-s1.1.4] Forces of 3 N and 4 N can give 1 N, 5 N or 7 N, or any value between.
+[phy3-s1.1.5] Adding the magnitudes only works when the vectors point the same way. For 3 N and 4 N at right angles the answer is 5 N, not 7 N.
+[phy3-s1.2.b] A vector can be drawn as an arrow, which shows its size and its direction at a glance. Scale drawings and every force diagram rely on this.
+[phy3-s1.2.0] The length of the arrow is proportional to the magnitude, using a stated scale such as 1 cm = 2 N. The arrowhead shows the direction, and the tail is where the vector starts.
+[phy3-s1.2.1] In writing, a vector is shown in bold or with an arrow over the letter, F or F⃗. The plain letter F, or |F|, stands for its magnitude only.
+[phy3-s1.2.2] Label every arrow in a diagram with its name and, where known, its size and unit. An arrow without an arrowhead or a label is incomplete.
+[phy3-s1.2.3] Two vectors are equal if they have the same magnitude and the same direction, wherever they are drawn. So a vector can be moved across a diagram without turning it or changing its length.
+[phy3-s1.2.4] The negative of a vector, −A, has the same magnitude and the opposite direction. This is why a vector pointing left is −F when right is chosen as positive.
+[phy3-s1.2.5] Diagram: two arrows from separate starting points, A drawn 3 units long to the right and B drawn 4 units long pointing up. Show the scale, arrowheads on both, and the labels A and B.
+[phy3-s1.3.b] Once you can draw vectors, you can combine them. The result is the resultant, and for two special cases (along one line, or at right angles) it needs only simple arithmetic or Pythagoras.
+[phy3-s1.3.0] The resultant of two or more vectors is the single vector that has the same effect as all of them together: their vector sum. For forces, it is the net (resultant) force.
+[phy3-s1.3.1] Vectors added must be the same kind of quantity, forces with forces or velocities with velocities. The resultant has the same unit as the vectors added.
+[phy3-s1.3.2] Along the same line, choose a positive direction and add with signs. In the same direction the sizes add: 3 N + 4 N = 7 N.
+[phy3-s1.3.3] In opposite directions you subtract, and the resultant points the way the larger one does: 4 N right and 3 N left give 1 N right.
+[phy3-s1.3.4] Worked example (sample data): forces of 12 N to the right and 5 N to the left act on a block. Taking right as positive, 12 − 5 = +7, so the resultant is 7 N to the right.
+[phy3-s1.4.b] When two vectors are at right angles they are the two shorter sides of a right-angled triangle, and the resultant is the longest side.
+[phy3-s1.4.0] At right angles, draw the vectors head to tail (the second starts where the first ends). The resultant is the hypotenuse (longest side) of the right-angled triangle, so its magnitude is R = √(A² + B²), by Pythagoras.
+[phy3-s1.4.1] Its direction is θ = tan⁻¹(B/A), the angle measured from A. Say which vector the angle is measured from, since the angle means nothing without a reference line.
+[phy3-s1.4.2] Worked example (sample data): a hiker walks 3.0 km east then 4.0 km north. The distance walked is 3.0 + 4.0 = 7.0 km. The displacement is √(3.0² + 4.0²) = 5.0 km at tan⁻¹(4.0/3.0) = 53.1° north of east.
+[phy3-s1.4.3] This shows why distance (scalar) and displacement (vector) differ: the hiker walked 7.0 km but ended only 5.0 km from the start, and the displacement has a direction.
+[phy3-s1.5.b] Most real vectors are not along one line or at right angles. Two drawing methods give the resultant for any angle, and both give the same answer.
+[phy3-s1.5.0] Triangle (head-to-tail) method: draw the first vector, then draw the second starting at the head of the first. The resultant goes from the tail of the first to the head of the second.
+[phy3-s1.5.1] The order does not matter, A + B = B + A, so you get the same resultant whichever vector you draw first.
+[phy3-s1.5.2] Parallelogram method: draw both vectors from the same point, then complete the parallelogram. The resultant is the diagonal from that starting point, and it is the same resultant as the triangle gives.
+[phy3-s1.5.3] A scale drawing finds the resultant by measuring. Measure the diagonal with a ruler and the angle with a protractor, then convert the length back to a size using the scale.
+[phy3-s1.5.4] For more than two vectors, add them one at a time head to tail, or use components (the method in the later blocks). Components are more accurate than a drawing.
+[phy3-s1.5.5] Diagram: the parallelogram for two forces F₁ and F₂ at an angle, with the diagonal labelled R (resultant) and arrowheads on all vectors. Draw the triangle version beside it.
+[phy3-s1.6.b] Resolving is the reverse of finding a resultant. A slanted vector is replaced by two perpendicular vectors, called components, which together have the same effect. This turns a two-dimensional problem into two one-dimensional ones.
+[phy3-s1.6.0] Resolving a vector means replacing it with two perpendicular vectors (components) whose sum is the original vector. They are usually along two perpendicular axes, horizontal and vertical or parallel and perpendicular to a surface.
+[phy3-s1.6.1] For a vector F at an angle θ to the x-axis, the component along x is Fx = F cos θ and the component along y is Fy = F sin θ. Cos goes with the component next to the angle, and sin with the component opposite it.
+[phy3-s1.6.2] To get back from components: F = √(Fx² + Fy²) and θ = tan⁻¹(Fy/Fx).
+[phy3-s1.6.3] If the angle φ is measured from the vertical instead, cos and sin swap: the vertical component is F cos φ and the horizontal component is F sin φ.
+[phy3-s1.6.4] Perpendicular components act independently, so the horizontal component has no effect on the vertical balance of forces or the vertical motion, and vice versa.
+[phy3-s1.6.5] Signs follow your chosen positive directions, so a component pointing left or down is negative.
+[phy3-s1.6.6] Worked example (sample data): a force of 50 N acts at 30° above the horizontal. Horizontal component = 50 cos 30° = 43.3 N. Vertical component = 50 sin 30° = 25.0 N. Check: 43.3² + 25.0² = 2500, which is 50².
+[phy3-s1.6.7] Diagram: an arrow F at angle θ above a horizontal axis. Add dashed lines to the axes to make a right-angled triangle, and label Fx = F cos θ along the axis and Fy = F sin θ vertical, with arrowheads.
+[phy3-s1.7.b] The method for resolving is the same every time. Once you can resolve, you can add any number of vectors at any angles by adding their components.
+[phy3-s1.7.0] Method for resolving: 1. Draw the vector and choose two perpendicular axes.
+[phy3-s1.7.1] 2. Mark the angle θ between the vector and one axis.
+[phy3-s1.7.2] 3. Draw the right-angled triangle with the vector as the hypotenuse.
+[phy3-s1.7.3] 4. The component next to θ is F cos θ, and the component opposite θ is F sin θ.
+[phy3-s1.7.4] 5. Give each component its direction and unit. 6. Check that Fx² + Fy² = F².
+[phy3-s1.7.5] Worked example (sample data): a velocity of 40 m s⁻¹ at 25° to the horizontal has a horizontal component 40 cos 25° = 36.3 m s⁻¹ and a vertical component 40 sin 25° = 16.9 m s⁻¹.
+[phy3-s1.8.b] To add vectors at any angle without a scale drawing, resolve each one along the same two axes, add the components, and recombine. This is the exact method, and it includes combined velocities such as a boat in a river.
+[phy3-s1.8.0] Method: 1. Resolve each vector along the same two axes. 2. Add the x-components, with signs, to get Rx. 3. Add the y-components to get Ry.
+[phy3-s1.8.1] 4. R = √(Rx² + Ry²). 5. θ = tan⁻¹(Ry/Rx), and state which axis it is measured from. 6. Give the direction in words, for example "12.5° to the water flow".
+[phy3-s1.8.2] Use the signs of Rx and Ry to place the angle in the right quadrant (quarter of the plane). If Rx is negative and Ry is positive, the resultant points up and to the left.
+[phy3-s1.8.3] Worked example (sample data): 8.0 N along the x-axis and 6.0 N at 60° to it. Rx = 8.0 + 6.0 cos 60° = 11.0 N. Ry = 6.0 sin 60° = 5.20 N.
+[phy3-s1.8.4] In the same example, R = √(11.0² + 5.20²) = 12.2 N, at θ = tan⁻¹(5.20/11.0) = 25.3° from the 8.0 N force.
+[phy3-s1.8.5] Check by the cosine rule (an optional check, not the main method): R² = 8.0² + 6.0² + 2(8.0)(6.0) cos 60° = 148, so R = 12.2 N.
+[phy3-s1.9.b] A swimmer or boat in a flowing river has two velocities, and components give the velocity over the ground.
+[phy3-s1.9.0] Worked example (sample data): a swimmer heads straight across a river at 1.2 m s⁻¹ and the current is 0.9 m s⁻¹. The resultant velocity is √(1.2² + 0.9²) = 1.5 m s⁻¹, at tan⁻¹(0.9/1.2) = 36.9° from the line across, downstream.
+[phy3-s1.9.1] Worked example in the style of a boat question (sample data): a boat moves at 3.0 m s⁻¹ at 30° to a water flow of 1.0 m s⁻¹, both measured downstream. Parallel component = 3.0 cos 30° = 2.60 m s⁻¹.
+[phy3-s1.9.2] In the same boat example, the perpendicular component = 3.0 sin 30° = 1.50 m s⁻¹.
+[phy3-s1.9.3] Add the flow to the parallel component: 2.60 + 1.0 = 3.60 m s⁻¹. The resultant is √(3.60² + 1.50²) = 3.90 m s⁻¹, at tan⁻¹(1.50/3.60) = 22.6° to the water flow.
+[phy3-s1.10.b] A push or pull that is not along the surface has two effects. Resolving it shows which part moves the object along and which part changes how hard the surface pushes back.
+[phy3-s1.10.0] For an object on a horizontal surface pulled at angle θ above the horizontal, the horizontal component F cos θ pulls it along. The vertical component F sin θ partly lifts it.
+[phy3-s1.10.1] The normal reaction (the push of the surface on the object, at right angles to the surface) is therefore N = mg − F sin θ for a pull, less than mg. For a downward push at an angle it is N = mg + F sin θ.
+[phy3-s1.10.2] Worked example (sample data): a 20 kg case is pulled with 60 N at 35° above the horizontal. Horizontal component = 60 cos 35° = 49.1 N. Vertical component = 60 sin 35° = 34.4 N.
+[phy3-s1.10.3] Weight = 20 × 9.8 = 196 N, so N = 196 − 34.4 = 162 N. If the surface is smooth (no friction), a = 49.1/20 = 2.46 m s⁻², using F_net = ma.
+[phy3-s1.10.4] Equilibrium means the resultant is zero, so the components in each direction add to zero separately: ΣFx = 0 and ΣFy = 0. Three forces in equilibrium form a closed triangle when drawn head to tail.
+[phy3-s1.11.b] On a slope, horizontal and vertical axes are awkward. It is easier to resolve the weight along and at right angles to the slope, so that the motion is along one axis only.
+[phy3-s1.11.0] For a slope at angle θ to the horizontal, resolve the weight W = mg into a component parallel to the slope, mg sin θ (down the slope), and a component perpendicular to the slope, mg cos θ (into the slope). Choose axes parallel and perpendicular to the plane.
+[phy3-s1.11.1] The angle between the weight and the perpendicular to the slope equals the angle of the slope, θ. This is why the perpendicular component is mg cos θ and the parallel one is mg sin θ.
+[phy3-s1.11.2] There is no acceleration perpendicular to the slope, so the normal reaction is N = mg cos θ, when no other force has a perpendicular component. It is not mg.
+[phy3-s1.11.3] Along the slope, F_net = mg sin θ − friction if the object slides down, and a = F_net/m. On a smooth slope a = g sin θ, which does not depend on the mass.
+[phy3-s1.11.4] Worked example (sample data): a 5.0 kg block on a smooth 30° slope. W = 5.0 × 9.8 = 49 N. Down the slope: 49 sin 30° = 24.5 N. Perpendicular: 49 cos 30° = 42.4 N, so N = 42.4 N.
+[phy3-s1.11.5] In the same example, a = 24.5/5.0 = 4.9 m s⁻² down the slope, which equals g sin 30°.
+[phy3-s1.12.b] Friction and a driving force change the sums along the slope, and a labelled diagram shows all the forces.
+[phy3-s1.12.0] With friction (sample data): the same block with a friction force of 10 N up the slope has F_net = 24.5 − 10 = 14.5 N down the slope, so a = 14.5/5.0 = 2.9 m s⁻².
+[phy3-s1.12.1] A car moving at constant speed up a hill has zero resultant force. The driving force equals friction plus mg sin θ, and the normal reaction is mg cos θ.
+[phy3-s1.12.2] The car's four forces are the weight (vertical), the normal reaction (perpendicular to the slope), friction (down the slope) and the driving force (up the slope).
+[phy3-s1.12.3] Diagram: a block on a slope with the angle θ marked. Draw weight mg vertical, dashed components mg sin θ (down the slope) and mg cos θ (into the slope), and normal reaction N out of the slope. Mark θ again between mg and the perpendicular.
+[phy3-s1.13.b] This experiment tests the idea behind the whole chapter. If a third force balances two others, then the third must be equal in size and opposite in direction to the resultant of those two.
+[phy3-s1.13.0] Aim and law: the vector sum (resultant) of two forces is equal in size and opposite in direction to the third force that balances them. Equivalently, the three forces F₁, F₂ and F₃ in equilibrium add to zero as vectors.
+[phy3-s1.13.1] Apparatus: a ring (or knotted string) joined to three newton balances (spring balances that read force in newtons), with a drawing board and paper under the ring, the balances hooked to pins or fixed points, a protractor, a ruler and a pencil.
+[phy3-s1.13.2] Three systems of weights and pulleys can replace the balances.
+[phy3-s1.14.b] The method balances two forces with a third, then compares the third force with the drawn resultant of the other two.
+[phy3-s1.14.0] Method: 1. Pull the three balances to different positions so the ring rests at the centre of the paper with the strings at different angles. 2. When the ring is stationary, read each force F₁, F₂ and F₃, after checking the zero error of each balance.
+[phy3-s1.14.1] 3. Mark the direction of each string on the paper with pencil dots. 4. Remove the paper and draw the three forces from the ring along those directions. 5. Choose a scale, for example 1 cm = 1 N.
+[phy3-s1.14.2] 6. Draw F₁ and F₂ head to tail (or as a parallelogram), and measure the diagonal (the resultant) and its angle. 7. Compare it with F₃: it should have the same size and the opposite direction. 8. Repeat for different angles and forces.
+[phy3-s1.14.3] Result: the resultant of F₁ and F₂ equals F₃ in magnitude within the experimental uncertainty and points opposite to F₃, along the same line. The three forces form a closed triangle. Equivalently, the x-components of the three forces add to zero, and so do the y-components.
+[phy3-s1.14.4] Precautions: zero the balances and read them with the eye level with the pointer, to avoid parallax error. Hold the balances horizontal and in the plane of the paper, and take readings only when the ring is stationary. Measure angles carefully. A zero error is a systematic error.
+[phy3-s1.14.5] Diagram: a ring at the centre of a board with three strings to three newton balances labelled F₁, F₂ and F₃, with the angles shown. Beside it draw the scale diagram, the parallelogram or triangle.
+[phy3-s1.15.b] The law also has to be checked along a straight line, and from readings someone else collected. The method is the same comparison.
+[phy3-s1.15.0] One dimension: two balances (or two forces) act along one straight line on a trolley or ring, with a third force balancing them. The resultant of two opposite forces is their difference, in the direction of the larger.
+[phy3-s1.15.1] Secondary data (readings taken by someone else): given a table of F₁, F₂ and F₃ and the angles between them, resolve the forces into components or draw to scale. Check that the components in each direction add to zero, or that the resultant equals F₃ in size.
+[phy3-s1.15.2] To decide whether the law is verified, calculate the percentage difference between the calculated resultant and F₃ and compare it with the uncertainty.
+[phy3-s1.15.3] Worked example (sample data): F₁ = 3.1 N along the x-axis, F₂ = 4.0 N along the y-axis, and the third balance reads F₃ = 5.1 N. The resultant of F₁ and F₂ is √(3.1² + 4.0²) = 5.06 N at tan⁻¹(4.0/3.1) = 52.2° above the x-axis.
+[phy3-s1.15.4] F₃ = 5.1 N should point opposite to this, at 52.2° below the negative x-axis. The resultant equals F₃ to within 1%, so the law is verified.
+[phy3-s1.15.5] No graph is needed because the check is a comparison of size and direction. For several trials, an optional graph of calculated resultant (y) against measured F₃ (x) should be a straight line through the origin with gradient 1.

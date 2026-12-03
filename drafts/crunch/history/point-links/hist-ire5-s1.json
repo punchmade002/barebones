@@ -9,18 +9,18 @@
 },
 "hist-ire5-s1.0.1": {
 "cost": 1,
-"needs": []
-},
-"hist-ire5-s1.0.2": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.0.1",
-"strength": "essential",
-"why": "responds to the Republic of Ireland Act",
+"id": "hist-ire5-s1.0.0",
+"strength": "helpful",
+"why": "Northern Ireland created by partition",
 "confidence": "high"
 }
 ]
+},
+"hist-ire5-s1.0.2": {
+"cost": 1,
+"needs": []
 },
 "hist-ire5-s1.0.3": {
 "cost": 1,
@@ -28,37 +28,27 @@
 {
 "id": "hist-ire5-s1.0.2",
 "strength": "essential",
-"why": "the Ireland Act consent guarantee",
+"why": "the Republic of Ireland Act",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.0.4": {
 "cost": 1,
-"needs": []
-},
-"hist-ire5-s1.0.5": {
-"cost": 2,
-"needs": []
-},
-"hist-ire5-s1.0.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire5-s1.0.7": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.0.1",
+"id": "hist-ire5-s1.0.3",
+"strength": "essential",
+"why": "the consent guarantee",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.1.0",
 "strength": "helpful",
-"why": "declaration of the Republic",
+"why": "unionist majority at Stormont",
 "confidence": "high"
 }
 ]
-},
-"hist-ire5-s1.0.8": {
-"cost": 1,
-"needs": []
 },
 "hist-ire5-s1.1.b": {
 "cost": 1,
@@ -66,53 +56,75 @@
 },
 "hist-ire5-s1.1.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.0.0",
+"strength": "helpful",
+"why": "the Stormont parliament",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.1.1": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire5-s1.0.6",
+"id": "hist-ire5-s1.0.2",
+"strength": "essential",
+"why": "declaration of the Republic",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.1.0",
 "strength": "helpful",
-"why": "the restricted local franchise",
+"why": "Unionist dominance at Stormont",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.1.2": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.1.0",
+"strength": "helpful",
+"why": "Unionist control of councils",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.1.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.1.2",
+"strength": "helpful",
+"why": "local election rules",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.1.4": {
-"cost": 1,
-"needs": []
-},
-"hist-ire5-s1.1.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire5-s1.1.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire5-s1.1.7": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire5-s1.1.0",
 "strength": "helpful",
-"why": "Brooke succeeded by O'Neill",
-"confidence": "high"
+"why": "nationalist opposition",
+"confidence": "low"
 }
 ]
 },
 "hist-ire5-s1.2.b": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.1.0",
+"strength": "helpful",
+"why": "the party kept in power",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.2.0": {
 "cost": 1,
@@ -120,45 +132,53 @@
 },
 "hist-ire5-s1.2.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.1.2",
+"strength": "helpful",
+"why": "local election rules",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.1.3",
+"strength": "helpful",
+"why": "the limited franchise",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.2.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.2.1",
+"id": "hist-ire5-s1.2.0",
 "strength": "helpful",
-"why": "grammar school tier of tripartite system",
+"why": "Brooke as Prime Minister",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.2.3": {
-"cost": 2,
-"needs": []
-},
-"hist-ire5-s1.2.4": {
 "cost": 1,
-"needs": []
-},
-"hist-ire5-s1.2.5": {
-"cost": 2,
 "needs": [
 {
 "id": "hist-ire5-s1.2.0",
 "strength": "essential",
-"why": "uses free secondary education",
+"why": "Brooke as Prime Minister",
 "confidence": "high"
 }
 ]
 },
-"hist-ire5-s1.2.6": {
-"cost": 1,
-"needs": []
-},
 "hist-ire5-s1.3.b": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.3.3",
+"strength": "helpful",
+"why": "divided nationalist opposition",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.3.0": {
 "cost": 1,
@@ -169,72 +189,60 @@
 "needs": []
 },
 "hist-ire5-s1.3.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire5-s1.3.1",
 "strength": "helpful",
-"why": "the Housing Trust",
+"why": "the RUC alongside the Specials",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.3.3": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.3.4",
+"id": "hist-ire5-s1.1.0",
 "strength": "helpful",
-"why": "explains gerrymandering",
+"why": "nationalists as permanent opposition",
 "confidence": "high"
-}
-]
-},
-"hist-ire5-s1.3.4": {
-"cost": 1,
-"needs": []
-},
-"hist-ire5-s1.3.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire5-s1.3.2",
-"strength": "helpful",
-"why": "council housing allocation",
-"confidence": "high"
-}
-]
-},
-"hist-ire5-s1.3.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire5-s1.3.4",
-"strength": "helpful",
-"why": "unionist control by gerrymandering",
-"confidence": "low"
 }
 ]
 },
 "hist-ire5-s1.4.b": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.4.0",
+"strength": "helpful",
+"why": "British welfare reforms",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.4.0": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire5-s1.4.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.4.b",
+"strength": "helpful",
+"why": "parity with Britain",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.4.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.4.0",
+"id": "hist-ire5-s1.4.b",
 "strength": "essential",
-"why": "uses UK-wide benefits parity",
+"why": "the principle of parity",
 "confidence": "high"
 }
 ]
@@ -243,9 +251,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.4.2",
-"strength": "essential",
-"why": "uses the principle of parity",
+"id": "hist-ire5-s1.4.b",
+"strength": "helpful",
+"why": "the welfare state and parity",
 "confidence": "high"
 }
 ]
@@ -256,25 +264,38 @@
 {
 "id": "hist-ire5-s1.4.2",
 "strength": "essential",
-"why": "formalises the parity principle",
+"why": "the principle of parity",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.4.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.4.2",
+"id": "hist-ire5-s1.4.b",
 "strength": "helpful",
-"why": "uses welfare parity",
+"why": "the welfare services",
 "confidence": "high"
+},
+{
+"id": "hist-ire5-s1.6.2",
+"strength": "helpful",
+"why": "housing discrimination",
+"confidence": "low"
 }
 ]
 },
 "hist-ire5-s1.5.b": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.4.b",
+"strength": "helpful",
+"why": "British school reforms and parity",
+"confidence": "low"
+}
+]
 },
 "hist-ire5-s1.5.0": {
 "cost": 1,
@@ -282,24 +303,45 @@
 },
 "hist-ire5-s1.5.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.5.0",
+"strength": "helpful",
+"why": "secondary education for all",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.5.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.5.1",
+"strength": "essential",
+"why": "the tripartite system",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.5.3": {
 "cost": 2,
-"needs": []
-},
-"hist-ire5-s1.5.4": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-ire5-s1.5.3",
+"id": "hist-ire5-s1.5.1",
 "strength": "helpful",
-"why": "new industry grants and incentives",
+"why": "the school system",
 "confidence": "high"
+}
+]
+},
+"hist-ire5-s1.5.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire5-s1.5.2",
+"strength": "helpful",
+"why": "the route to university",
+"confidence": "low"
 }
 ]
 },
@@ -307,20 +349,34 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.5.2",
-"strength": "helpful",
-"why": "links to high unemployment",
+"id": "hist-ire5-s1.5.0",
+"strength": "essential",
+"why": "free secondary education",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.5.6": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.5.3",
+"strength": "helpful",
+"why": "Catholic voluntary schools",
+"confidence": "low"
+}
+]
 },
 "hist-ire5-s1.6.b": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.6.2",
+"strength": "helpful",
+"why": "council housing allocation",
+"confidence": "low"
+}
+]
 },
 "hist-ire5-s1.6.0": {
 "cost": 1,
@@ -330,123 +386,108 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.1.5",
-"strength": "helpful",
-"why": "introduces the Royal Ulster Constabulary",
+"id": "hist-ire5-s1.6.0",
+"strength": "essential",
+"why": "the Housing Trust",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.6.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire5-s1.5.0",
+"id": "hist-ire5-s1.6.0",
 "strength": "helpful",
-"why": "the Belfast shipyards",
+"why": "the Trust contrasted with councils",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.1.2",
+"strength": "helpful",
+"why": "unionist control of councils",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.6.3": {
 "cost": 1,
-"needs": []
-},
-"hist-ire5-s1.6.4": {
-"cost": 1,
-"needs": []
-},
-"hist-ire5-s1.6.5": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-ire5-s1.1.4",
+"id": "hist-ire5-s1.6.2",
 "strength": "essential",
-"why": "introduces the B Specials",
-"confidence": "high"
-},
-{
-"id": "hist-ire5-s1.1.5",
-"strength": "helpful",
-"why": "introduces the RUC",
+"why": "council allocation of houses",
 "confidence": "high"
 }
 ]
 },
-"hist-ire5-s1.6.6": {
+"hist-ire5-s1.6.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.6.2",
+"strength": "helpful",
+"why": "discriminatory allocation",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.7.b": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.7.0",
+"strength": "helpful",
+"why": "gerrymandering",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.7.0": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire5-s1.7.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.7.0",
+"id": "hist-ire5-s1.1.0",
 "strength": "helpful",
-"why": "the Border Campaign",
-"confidence": "high"
+"why": "Unionist dominance",
+"confidence": "low"
 }
 ]
 },
 "hist-ire5-s1.7.2": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
 "id": "hist-ire5-s1.7.0",
+"strength": "essential",
+"why": "gerrymandering",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.7.1",
 "strength": "helpful",
-"why": "response to the IRA campaign",
+"why": "Londonderry Corporation",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.7.3": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire5-s1.7.0",
-"strength": "essential",
-"why": "uses the start of the campaign",
-"confidence": "high"
-}
-]
-},
-"hist-ire5-s1.7.4": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire5-s1.7.0",
 "strength": "essential",
-"why": "ends the Border Campaign",
+"why": "gerrymandering",
 "confidence": "high"
-}
-]
 },
-"hist-ire5-s1.7.5": {
-"cost": 2,
-"needs": [
 {
-"id": "hist-ire5-s1.7.4",
-"strength": "essential",
-"why": "follows the campaign's failure",
-"confidence": "high"
-}
-]
-},
-"hist-ire5-s1.7.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire5-s1.7.0",
+"id": "hist-ire5-s1.6.2",
 "strength": "helpful",
-"why": "the Border Campaign",
+"why": "council housing allocation",
 "confidence": "high"
 }
 ]
@@ -465,17 +506,54 @@
 },
 "hist-ire5-s1.8.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.8.0",
+"strength": "helpful",
+"why": "declining industries",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.8.1",
+"strength": "helpful",
+"why": "declining industries",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.8.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire5-s1.8.2",
+"strength": "helpful",
+"why": "the weak economy",
+"confidence": "high"
+}
+]
 },
 "hist-ire5-s1.8.4": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.8.3",
+"strength": "helpful",
+"why": "new industry",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.7.1",
+"strength": "helpful",
+"why": "Derry and the west",
+"confidence": "low"
+}
+]
+},
+"hist-ire5-s1.8.5": {
 "cost": 1,
 "needs": []
 },
-"hist-ire5-s1.8.5": {
+"hist-ire5-s1.9.b": {
 "cost": 1,
 "needs": []
 },
@@ -483,44 +561,44 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.2.0",
+"id": "hist-ire5-s1.3.1",
 "strength": "helpful",
-"why": "education reform",
+"why": "the RUC",
 "confidence": "high"
 },
 {
-"id": "hist-ire5-s1.3.0",
+"id": "hist-ire5-s1.0.1",
 "strength": "helpful",
-"why": "the NHS",
+"why": "the Catholic minority",
 "confidence": "high"
 }
 ]
 },
 "hist-ire5-s1.9.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.7.0",
+"id": "hist-ire5-s1.8.0",
 "strength": "helpful",
-"why": "the IRA border campaign",
-"confidence": "high"
+"why": "Belfast shipyards",
+"confidence": "low"
 }
 ]
 },
 "hist-ire5-s1.9.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.6.b",
+"id": "hist-ire5-s1.1.2",
 "strength": "helpful",
-"why": "discrimination against Catholics",
+"why": "unionist-controlled councils",
 "confidence": "high"
 },
 {
-"id": "hist-ire5-s1.3.2",
+"id": "hist-ire5-s1.9.0",
 "strength": "helpful",
-"why": "housing allocation",
-"confidence": "high"
+"why": "under-representation of Catholics",
+"confidence": "low"
 }
 ]
 },
@@ -528,9 +606,15 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire5-s1.5.b",
+"id": "hist-ire5-s1.6.2",
 "strength": "helpful",
-"why": "economic decline and distribution",
+"why": "housing discrimination",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.1.3",
+"strength": "helpful",
+"why": "local voting",
 "confidence": "high"
 }
 ]
@@ -539,9 +623,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire5-s1.1.b",
+"id": "hist-ire5-s1.9.3",
 "strength": "helpful",
-"why": "Brooke's stability and loyalty",
+"why": "the nationalist claim of discrimination",
 "confidence": "high"
 }
 ]
@@ -550,37 +634,294 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire5-s1.1.3",
-"strength": "essential",
-"why": "uses the Special Powers Act",
-"confidence": "high"
-}
-]
-},
-"hist-ire5-s1.9.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire5-s1.4.5",
+"id": "hist-ire5-s1.3.1",
 "strength": "helpful",
-"why": "welfare reforms and Catholic grievance",
+"why": "the RUC",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.3.2",
+"strength": "helpful",
+"why": "the Specials",
 "confidence": "high"
 }
 ]
 },
-"hist-ire5-s1.9.7": {
+"hist-ire5-s1.10.b": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire5-s1.2.0",
+"id": "hist-ire5-s1.0.1",
 "strength": "helpful",
-"why": "1947 education reforms",
+"why": "the two communities",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.10.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire5-s1.5.6",
+"strength": "helpful",
+"why": "segregated schools",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.6.4",
+"strength": "helpful",
+"why": "segregated housing",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.10.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire5-s1.10.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire5-s1.10.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire5-s1.10.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire5-s1.10.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire5-s1.0.0",
+"strength": "helpful",
+"why": "partition-era violence",
+"confidence": "low"
+}
+]
+},
+"hist-ire5-s1.11.b": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire5-s1.0.0",
+"strength": "helpful",
+"why": "partition",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.11.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.11.b",
+"strength": "helpful",
+"why": "the Border Campaign",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.3.1",
+"strength": "helpful",
+"why": "the RUC",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.11.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.11.0",
+"strength": "essential",
+"why": "the Border Campaign",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.11.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.11.0",
+"strength": "essential",
+"why": "the Border Campaign",
 "confidence": "high"
 },
 {
 "id": "hist-ire5-s1.3.0",
 "strength": "helpful",
-"why": "the NHS",
+"why": "internment",
+"confidence": "low"
+}
+]
+},
+"hist-ire5-s1.11.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.11.2",
+"strength": "helpful",
+"why": "internment on both sides",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.11.0",
+"strength": "helpful",
+"why": "the Border Campaign",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.11.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire5-s1.11.0",
+"strength": "essential",
+"why": "the Border Campaign",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.11.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire5-s1.11.4",
+"strength": "helpful",
+"why": "the campaign failure",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire5-s1.12.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.4.b",
+"strength": "helpful",
+"why": "welfare reforms",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.5.b",
+"strength": "helpful",
+"why": "education reforms",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.6.b",
+"strength": "helpful",
+"why": "housing",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.12.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.11.3",
+"strength": "helpful",
+"why": "the defeated border campaign",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.0.4",
+"strength": "helpful",
+"why": "security of the Union",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.12.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.9.3",
+"strength": "helpful",
+"why": "discrimination",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.7.b",
+"strength": "helpful",
+"why": "gerrymandering",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.1.2",
+"strength": "helpful",
+"why": "local voting",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.12.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.8.2",
+"strength": "helpful",
+"why": "unemployment and emigration",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.8.4",
+"strength": "helpful",
+"why": "uneven distribution of industry",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.12.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire5-s1.2.b",
+"strength": "helpful",
+"why": "Brooke's stability",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.12.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire5-s1.3.0",
+"strength": "helpful",
+"why": "the Special Powers Act",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.9.3",
+"strength": "helpful",
+"why": "discrimination",
+"confidence": "high"
+}
+]
+},
+"hist-ire5-s1.12.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire5-s1.12.0",
+"strength": "helpful",
+"why": "welfare gains",
+"confidence": "high"
+},
+{
+"id": "hist-ire5-s1.12.2",
+"strength": "helpful",
+"why": "unresolved grievances",
 "confidence": "high"
 }
 ]

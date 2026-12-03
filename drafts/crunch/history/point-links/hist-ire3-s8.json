@@ -17,28 +17,9 @@
 },
 "hist-ire3-s8.0.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s6.5.0",
-"strength": "essential",
-"why": "Treaty ports returned in 1938",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.0.4": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s8.0.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s8.0.6": {
-"cost": 2,
-"needs": []
-},
-"hist-ire3-s8.0.7": {
 "cost": 1,
 "needs": []
 },
@@ -50,27 +31,27 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s8.0.0",
+"id": "hist-ire3-s6.0.0",
 "strength": "helpful",
-"why": "the Emergency declaration",
+"why": "dominion status",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s8.1.1": {
 "cost": 1,
+"needs": []
+},
+"hist-ire3-s8.1.2": {
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire3-s8.1.0",
-"strength": "helpful",
-"why": "emergency powers and censorship",
+"id": "hist-ire3-s6.7.0",
+"strength": "essential",
+"why": "the 1938 ports handover",
 "confidence": "high"
 }
 ]
-},
-"hist-ire3-s8.1.2": {
-"cost": 1,
-"needs": []
 },
 "hist-ire3-s8.1.3": {
 "cost": 1,
@@ -78,13 +59,16 @@
 },
 "hist-ire3-s8.1.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s6.4.4",
+"strength": "helpful",
+"why": "IRA banned in 1936",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s8.1.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s8.1.6": {
 "cost": 1,
 "needs": []
 },
@@ -102,29 +86,36 @@
 {
 "id": "hist-ire3-s8.2.0",
 "strength": "helpful",
-"why": "army expansion",
+"why": "Emergency Powers Act",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s8.2.2": {
 "cost": 1,
-"needs": []
-},
-"hist-ire3-s8.2.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s8.2.4": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s6.3.4",
+"id": "hist-ire3-s8.2.1",
 "strength": "helpful",
-"why": "IRA banned in 1936",
+"why": "wartime censorship",
 "confidence": "high"
 }
 ]
+},
+"hist-ire3-s8.2.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.2.2",
+"strength": "helpful",
+"why": "press censorship",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.2.4": {
+"cost": 1,
+"needs": []
 },
 "hist-ire3-s8.2.5": {
 "cost": 1,
@@ -134,27 +125,12 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s8.2.5",
+"id": "hist-ire3-s8.2.2",
 "strength": "helpful",
-"why": "IRA campaign background",
+"why": "press censorship",
 "confidence": "high"
 }
 ]
-},
-"hist-ire3-s8.2.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.2.4",
-"strength": "helpful",
-"why": "Offences Against the State Act",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s8.2.8": {
-"cost": 1,
-"needs": []
 },
 "hist-ire3-s8.3.b": {
 "cost": 1,
@@ -162,14 +138,7 @@
 },
 "hist-ire3-s8.3.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s7.4.b",
-"strength": "helpful",
-"why": "Lemass as minister",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.3.1": {
 "cost": 1,
@@ -177,29 +146,16 @@
 },
 "hist-ire3-s8.3.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s8.3.1",
+"strength": "helpful",
+"why": "the LDF",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s8.3.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s8.3.4": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s8.3.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s8.3.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s8.3.7": {
-"cost": 2,
-"needs": []
-},
-"hist-ire3-s8.3.8": {
 "cost": 1,
 "needs": []
 },
@@ -208,85 +164,38 @@
 "needs": []
 },
 "hist-ire3-s8.4.0": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s8.0.2",
+"id": "hist-ire3-s6.4.4",
 "strength": "helpful",
-"why": "partition and Northern Ireland",
+"why": "IRA banned in 1936",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s8.4.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.4.0",
-"strength": "essential",
-"why": "the MacDonald offer",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.4.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s6.5.0",
-"strength": "essential",
-"why": "return of the Treaty ports",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.4.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s8.4.2",
+"id": "hist-ire3-s8.4.0",
 "strength": "helpful",
-"why": "Britain's interest in the ports",
+"why": "the 1939 Offences Act",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s8.4.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.3.b",
-"strength": "helpful",
-"why": "wartime supply shortages",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s8.4.5": {
-"cost": 1,
 "needs": []
-},
-"hist-ire3-s8.4.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire3-s8.4.5",
-"strength": "helpful",
-"why": "American pressure on neutrality",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s8.4.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.4.6",
-"strength": "essential",
-"why": "the American Note",
-"confidence": "high"
-}
-]
 },
 "hist-ire3-s8.5.b": {
 "cost": 1,
@@ -298,7 +207,14 @@
 },
 "hist-ire3-s8.5.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s8.5.0",
+"strength": "helpful",
+"why": "rationing",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s8.5.2": {
 "cost": 1,
@@ -312,32 +228,6 @@
 "cost": 1,
 "needs": []
 },
-"hist-ire3-s8.5.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire3-s8.5.4",
-"strength": "helpful",
-"why": "German bombing of Ireland",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s8.5.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.5.5",
-"strength": "essential",
-"why": "the North Strand bombing",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s8.5.7": {
-"cost": 1,
-"needs": []
-},
 "hist-ire3-s8.6.b": {
 "cost": 1,
 "needs": []
@@ -348,58 +238,15 @@
 },
 "hist-ire3-s8.6.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.6.0",
-"strength": "helpful",
-"why": "de Valera's condolence visit",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.6.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.6.0",
-"strength": "essential",
-"why": "the Hempel visit",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.6.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.0.3",
-"strength": "helpful",
-"why": "Churchill and the ports",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s8.6.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire3-s8.6.3",
-"strength": "essential",
-"why": "Churchill's victory broadcast",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s8.6.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.6.4",
-"strength": "essential",
-"why": "de Valera's reply broadcast",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.7.b": {
 "cost": 1,
@@ -411,37 +258,29 @@
 },
 "hist-ire3-s8.7.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s8.7.0",
+"strength": "essential",
+"why": "the 1940 MacDonald offer",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s8.7.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s8.1.2",
+"strength": "essential",
+"why": "the return of the Treaty ports",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s8.7.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.1.b",
-"strength": "helpful",
-"why": "emergency powers and censorship",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s8.7.4": {
-"cost": 1,
 "needs": []
-},
-"hist-ire3-s8.7.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.5.3",
-"strength": "helpful",
-"why": "Irish serving in British forces",
-"confidence": "high"
-}
-]
 },
 "hist-ire3-s8.8.b": {
 "cost": 1,
@@ -453,49 +292,207 @@
 },
 "hist-ire3-s8.8.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.0.5",
-"strength": "helpful",
-"why": "Civil War divisions",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.8.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.1.b",
-"strength": "helpful",
-"why": "censorship and controls",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s8.8.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s8.6.b",
-"strength": "helpful",
-"why": "isolation at war's end",
-"confidence": "low"
-}
-]
-},
-"hist-ire3-s8.8.4": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.6.4",
-"strength": "helpful",
-"why": "Churchill's criticism",
+"id": "hist-ire3-s8.8.2",
+"strength": "essential",
+"why": "the American Note",
 "confidence": "high"
 }
 ]
 },
-"hist-ire3-s8.8.5": {
+"hist-ire3-s8.9.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.9.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.9.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.9.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.9.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.10.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.10.1",
+"strength": "essential",
+"why": "the North Strand bombing",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.10.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.11.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.11.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.11.0",
+"strength": "helpful",
+"why": "the visit to Hempel",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.11.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.11.0",
+"strength": "helpful",
+"why": "the visit to Hempel",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.11.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.1.2",
+"strength": "helpful",
+"why": "the Treaty ports",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.11.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.11.3",
+"strength": "essential",
+"why": "Churchill's victory broadcast",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.11.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.11.4",
+"strength": "helpful",
+"why": "de Valera's reply",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.12.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.12.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.12.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.12.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.2.0",
+"strength": "helpful",
+"why": "emergency powers",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.12.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.12.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.9.3",
+"strength": "helpful",
+"why": "Irish people in British forces",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s8.13.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.13.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.13.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.13.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.13.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s8.13.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s8.11.3",
+"strength": "helpful",
+"why": "Churchill's attack on neutrality",
+"confidence": "low"
+}
+]
+},
+"hist-ire3-s8.13.5": {
 "cost": 2,
 "needs": []
 }

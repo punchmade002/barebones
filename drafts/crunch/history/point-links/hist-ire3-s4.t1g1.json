@@ -7,9 +7,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.5.6",
+    "id": "hist-ire3-s2.1.3",
     "strength": "helpful",
-    "why": "George V speech and invitation",
+    "why": "IRA loyal to Dáil",
     "confidence": "high"
    }
   ]
@@ -18,48 +18,48 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.0",
+    "id": "hist-ire3-s3.1.0",
+    "strength": "essential",
+    "why": "uses Government of Ireland Act 1920",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s3.7.2",
     "strength": "helpful",
-    "why": "invitation and Truce",
+    "why": "James Craig as NI leader",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.0.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.1",
+    "id": "hist-ire3-s2.12.1",
     "strength": "helpful",
-    "why": "July talks",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s3.1.0",
-    "strength": "helpful",
-    "why": "six counties of Northern Ireland",
-    "confidence": "high"
+    "why": "George V speech, Lloyd George invitation",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire3-s4.0.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.2",
-    "strength": "essential",
-    "why": "the British offer rejected",
-    "confidence": "high"
+    "id": "hist-ire3-s2.14.5",
+    "strength": "helpful",
+    "why": "de Valera leading talks with Lloyd George",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire3-s4.0.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.3",
+    "id": "hist-ire3-s3.0.5",
     "strength": "helpful",
-    "why": "Crown and external association",
+    "why": "the six counties",
     "confidence": "high"
    }
   ]
@@ -68,47 +68,32 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.3",
-    "strength": "helpful",
-    "why": "association with Empire",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.0.6": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.5.8",
-    "strength": "helpful",
-    "why": "reasons Britain sought talks",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.0.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.9.2",
-    "strength": "helpful",
-    "why": "IRA short of arms",
+    "id": "hist-ire3-s4.0.4",
+    "strength": "essential",
+    "why": "the British offer rejected",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.1.b": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire3-s4.1.0": {
-  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s2.3.3",
+    "id": "hist-ire3-s4.0.5",
     "strength": "helpful",
-    "why": "Dáil cabinet ministers",
-    "confidence": "low"
+    "why": "offer refused",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.1.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.0.5",
+    "strength": "helpful",
+    "why": "external association and Crown",
+    "confidence": "high"
    }
   ]
  },
@@ -118,8 +103,8 @@
    {
     "id": "hist-ire3-s4.1.0",
     "strength": "helpful",
-    "why": "the Irish delegation",
-    "confidence": "high"
+    "why": "Crown and self-determination dispute",
+    "confidence": "low"
    }
   ]
  },
@@ -127,74 +112,20 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.0",
+    "id": "hist-ire3-s2.12.3",
     "strength": "helpful",
-    "why": "the Irish delegation",
+    "why": "reasons Britain sought talks",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.1.3": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s2.3.3",
-    "strength": "helpful",
-    "why": "Brugha and cabinet roles",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s4.1.0",
-    "strength": "helpful",
-    "why": "delegation he stayed from",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.1.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.3",
-    "strength": "essential",
-    "why": "de Valera staying in Dublin",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.1.5": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.1.0",
+    "id": "hist-ire3-s2.16.2",
     "strength": "helpful",
-    "why": "the delegates",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.1.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.1.5",
-    "strength": "essential",
-    "why": "plenipotentiary credentials",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.1.7": {
-  "cost": 2,
-  "needs": []
- },
- "hist-ire3-s4.1.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.1.7",
-    "strength": "helpful",
-    "why": "the British team",
+    "why": "IRA short of arms",
     "confidence": "high"
    }
   ]
@@ -204,47 +135,21 @@
   "needs": []
  },
  "hist-ire3-s4.2.0": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.0.5",
-    "strength": "helpful",
-    "why": "conference opening 11 October",
-    "confidence": "high"
-   }
-  ]
+  "cost": 2,
+  "needs": []
  },
  "hist-ire3-s4.2.1": {
   "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.0.3",
-    "strength": "essential",
-    "why": "external association",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s4.4.2",
-    "strength": "helpful",
-    "why": "oath in the Treaty",
-    "confidence": "low"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s4.2.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s3.1.0",
+    "id": "hist-ire3-s4.2.0",
     "strength": "helpful",
-    "why": "six-county Northern Ireland",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s4.4.5",
-    "strength": "helpful",
-    "why": "Boundary Commission outcome",
-    "confidence": "high"
+    "why": "Collins as delegate",
+    "confidence": "low"
    }
   ]
  },
@@ -252,74 +157,64 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.2",
+    "id": "hist-ire3-s2.14.5",
     "strength": "helpful",
-    "why": "British demand for ports",
-    "confidence": "high"
+    "why": "de Valera as head of state",
+    "confidence": "low"
+   },
+   {
+    "id": "hist-ire3-s2.6.3",
+    "strength": "helpful",
+    "why": "Brugha and Stack in ministry",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire3-s4.2.4": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.2",
-    "strength": "helpful",
-    "why": "free trade demand",
+    "id": "hist-ire3-s4.2.3",
+    "strength": "essential",
+    "why": "de Valera staying in Dublin",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.2.5": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s3.7.b",
-    "strength": "helpful",
-    "why": "Craig, Northern leader",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s4.2.6": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.3",
-    "strength": "helpful",
-    "why": "cabinet and de Valera in Dublin",
+    "id": "hist-ire3-s4.2.5",
+    "strength": "essential",
+    "why": "plenipotentiary powers",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.2.7": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire3-s4.2.8": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.1.8",
-    "strength": "essential",
-    "why": "Jones and Curtis as go-betweens",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s4.1.7",
-    "strength": "helpful",
-    "why": "Birkenhead on British team",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s4.3.b": {
   "cost": 1,
   "needs": []
  },
  "hist-ire3-s4.3.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.2.2",
-    "strength": "essential",
-    "why": "Boundary Commission and Ulster",
+    "id": "hist-ire3-s4.2.0",
+    "strength": "helpful",
+    "why": "Griffith and Collins as delegates",
     "confidence": "high"
    }
   ]
@@ -328,9 +223,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.2.1",
+    "id": "hist-ire3-s4.0.5",
     "strength": "essential",
-    "why": "the oath dispute",
+    "why": "external association",
     "confidence": "high"
    }
   ]
@@ -339,59 +234,52 @@
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s4.3.1",
+    "id": "hist-ire3-s4.0.1",
     "strength": "helpful",
-    "why": "cabinet instruction before signing",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s4.2.5",
-    "strength": "helpful",
-    "why": "Craig and the courier",
+    "why": "existing partition and Northern Ireland",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.3.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-ire3-s4.3.2",
-    "strength": "essential",
-    "why": "Lloyd George war threat",
+    "strength": "helpful",
+    "why": "Ulster problem",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s3.1.5",
+    "strength": "helpful",
+    "why": "Boundary Commission",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.3.4": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.3.2",
-    "strength": "essential",
-    "why": "war threat and deadline",
+    "id": "hist-ire3-s4.0.4",
+    "strength": "helpful",
+    "why": "British control of defence and ports",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.3.5": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.1.0",
-    "strength": "helpful",
-    "why": "five Irish delegates",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s4.3.6": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.3.5",
+    "id": "hist-ire3-s3.7.2",
     "strength": "helpful",
-    "why": "the signing",
+    "why": "Craig as Northern leader",
     "confidence": "high"
    }
   ]
@@ -400,28 +288,53 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.6",
+    "id": "hist-ire3-s4.2.0",
     "strength": "helpful",
-    "why": "instruction to report text",
+    "why": "the delegates",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire3-s4.3.8": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.2.8",
+    "strength": "essential",
+    "why": "Jones and Curtis as go-betweens",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.4.b": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire3-s4.2.6",
+    "strength": "helpful",
+    "why": "signing without referring back",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire3-s4.4.0": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.3.3",
+    "strength": "essential",
+    "why": "the Boundary Commission",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire3-s4.4.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.4.0",
+    "id": "hist-ire3-s4.3.1",
     "strength": "helpful",
-    "why": "dominion status",
+    "why": "the oath",
     "confidence": "high"
    }
   ]
@@ -430,20 +343,20 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.2.1",
+    "id": "hist-ire3-s4.3.6",
     "strength": "helpful",
-    "why": "oath dispute",
-    "confidence": "high"
+    "why": "Craig and the North",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire3-s4.4.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.2.3",
-    "strength": "helpful",
-    "why": "British defence demands",
+    "id": "hist-ire3-s4.4.2",
+    "strength": "essential",
+    "why": "Lloyd George ultimatum",
     "confidence": "high"
    }
   ]
@@ -452,36 +365,55 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.2.4",
+    "id": "hist-ire3-s4.4.2",
+    "strength": "essential",
+    "why": "threat of war",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s4.2.2",
     "strength": "helpful",
-    "why": "debt and counter-claims",
+    "why": "Hans Place",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.4.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.2.2",
+    "id": "hist-ire3-s4.2.0",
     "strength": "helpful",
-    "why": "Boundary Commission and Ulster",
+    "why": "the five delegates",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.4.6": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire3-s4.4.5",
+    "strength": "essential",
+    "why": "the signing of the Treaty",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire3-s4.4.7": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s3.1.0",
+    "id": "hist-ire3-s4.4.5",
     "strength": "helpful",
-    "why": "Parliament of Southern Ireland",
+    "why": "the signing",
     "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s4.2.6",
+    "strength": "helpful",
+    "why": "delegates not referring back",
+    "confidence": "low"
    }
   ]
  },
@@ -493,9 +425,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.3.5",
+    "id": "hist-ire3-s4.0.4",
     "strength": "helpful",
-    "why": "the Treaty signed",
+    "why": "dominion status",
     "confidence": "high"
    }
   ]
@@ -505,26 +437,33 @@
   "needs": [
    {
     "id": "hist-ire3-s4.5.0",
-    "strength": "helpful",
-    "why": "cabinet split on Treaty",
+    "strength": "essential",
+    "why": "dominion status",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.5.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.3",
-    "strength": "essential",
-    "why": "external association",
+    "id": "hist-ire3-s4.3.1",
+    "strength": "helpful",
+    "why": "the oath dispute",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.5.3": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.3.4",
+    "strength": "helpful",
+    "why": "defence demands",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire3-s4.5.4": {
   "cost": 1,
@@ -534,16 +473,29 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.3.1",
+    "id": "hist-ire3-s4.3.5",
     "strength": "helpful",
-    "why": "1919 Declaration of Independence",
+    "why": "trade and finance dispute",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.5.6": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.3.3",
+    "strength": "helpful",
+    "why": "Boundary Commission",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s3.1.4",
+    "strength": "helpful",
+    "why": "Northern Ireland opting out",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-ire3-s4.5.7": {
   "cost": 1,
@@ -551,37 +503,19 @@
  },
  "hist-ire3-s4.5.8": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.5.7",
-    "strength": "essential",
-    "why": "Dáil vote on Treaty",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.5.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.4.6",
-    "strength": "helpful",
-    "why": "Provisional Government",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire3-s4.6.b": {
   "cost": 1,
   "needs": []
  },
  "hist-ire3-s4.6.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.0.0",
+    "id": "hist-ire3-s4.4.5",
     "strength": "helpful",
-    "why": "Griffith founding Sinn Féin",
+    "why": "the signed Treaty",
     "confidence": "high"
    }
   ]
@@ -590,34 +524,27 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.0.5",
+    "id": "hist-ire3-s4.6.0",
     "strength": "helpful",
-    "why": "1917 Sinn Féin presidency",
+    "why": "cabinet vote on Treaty",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.6.2": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s2.7.4",
-    "strength": "helpful",
-    "why": "de Valera American tour",
+    "id": "hist-ire3-s4.0.5",
+    "strength": "essential",
+    "why": "external association",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.6.3": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.2.2",
-    "strength": "helpful",
-    "why": "Crown and Ulster talks",
-    "confidence": "high"
-   }
-  ]
+  "cost": 2,
+  "needs": []
  },
  "hist-ire3-s4.6.4": {
   "cost": 1,
@@ -627,18 +554,14 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.5.8",
+    "id": "hist-ire3-s2.6.1",
     "strength": "helpful",
-    "why": "elected Dáil President",
-    "confidence": "high"
+    "why": "1919 Declaration of Independence",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire3-s4.6.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire3-s4.6.7": {
   "cost": 1,
   "needs": []
  },
@@ -650,10 +573,10 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s2.6.3",
+    "id": "hist-ire3-s4.6.0",
     "strength": "helpful",
-    "why": "Collins as Finance and intelligence",
-    "confidence": "high"
+    "why": "Treaty debate and sides",
+    "confidence": "low"
    }
   ]
  },
@@ -661,89 +584,35 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.7",
+    "id": "hist-ire3-s4.7.0",
     "strength": "helpful",
-    "why": "Birkenhead and Churchill",
+    "why": "Treaty vote",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.7.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.2.2",
+    "id": "hist-ire3-s4.5.7",
     "strength": "essential",
-    "why": "Boundary Commission clause",
+    "why": "the Provisional Government",
     "confidence": "high"
    }
   ]
- },
- "hist-ire3-s4.7.3": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.3.2",
-    "strength": "helpful",
-    "why": "5 December war threat",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.7.4": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.5.4",
-    "strength": "helpful",
-    "why": "freedom to achieve freedom",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.7.5": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.5.9",
-    "strength": "helpful",
-    "why": "Provisional Government formed",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.7.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.7.0",
-    "strength": "helpful",
-    "why": "Collins and the IRB",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire3-s4.7.7": {
-  "cost": 1,
-  "needs": []
  },
  "hist-ire3-s4.8.b": {
   "cost": 1,
   "needs": []
  },
  "hist-ire3-s4.8.0": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s4.0.1",
-    "strength": "essential",
-    "why": "July 1921 talks",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s4.0.3",
+    "id": "hist-ire3-s2.2.0",
     "strength": "helpful",
-    "why": "external association",
+    "why": "Griffith founding Sinn Féin, dual monarchy",
     "confidence": "high"
    }
   ]
@@ -752,15 +621,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.3",
-    "strength": "essential",
-    "why": "staying in Dublin",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s4.1.6",
+    "id": "hist-ire3-s2.3.2",
     "strength": "helpful",
-    "why": "delegates instructions",
+    "why": "de Valera replacing Griffith as president",
     "confidence": "high"
    }
   ]
@@ -769,60 +632,57 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.2.1",
+    "id": "hist-ire3-s2.6.3",
     "strength": "helpful",
-    "why": "Crown and oath issue",
-    "confidence": "high"
+    "why": "Griffith in Dáil ministry",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire3-s4.8.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.6",
+    "id": "hist-ire3-s4.4.0",
+    "strength": "essential",
+    "why": "Griffith letter of 2 December",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire3-s4.3.3",
     "strength": "helpful",
-    "why": "instruction to report text",
+    "why": "Boundary Commission",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.8.4": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire3-s4.5.2",
-    "strength": "essential",
-    "why": "Document No. 2",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire3-s4.0.3",
-    "strength": "helpful",
-    "why": "external association",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire3-s4.8.5": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.4",
+    "id": "hist-ire3-s4.7.1",
     "strength": "helpful",
-    "why": "absence of de Valera",
-    "confidence": "low"
+    "why": "Griffith elected President",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.8.6": {
-  "cost": 2,
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s4.8.7": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.1.3",
+    "id": "hist-ire3-s2.2.0",
     "strength": "helpful",
-    "why": "de Valera staying at home",
-    "confidence": "high"
+    "why": "Griffith founding Sinn Féin",
+    "confidence": "low"
    }
   ]
  },
@@ -834,9 +694,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.4.0",
+    "id": "hist-ire3-s2.1.3",
     "strength": "helpful",
-    "why": "Free State dominion status",
+    "why": "the IRB",
     "confidence": "high"
    }
   ]
@@ -845,10 +705,10 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.4.b",
+    "id": "hist-ire3-s4.2.0",
     "strength": "helpful",
-    "why": "Treaty terms: Crown, oath, bases",
-    "confidence": "high"
+    "why": "delegates and politicians",
+    "confidence": "low"
    }
   ]
  },
@@ -856,50 +716,199 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.5.4",
+    "id": "hist-ire3-s4.9.0",
     "strength": "helpful",
-    "why": "freedom to achieve freedom",
-    "confidence": "high"
+    "why": "Collins roles",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire3-s4.9.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s4.3.2",
-    "strength": "helpful",
-    "why": "ultimatum pressure to sign",
+    "id": "hist-ire3-s4.3.3",
+    "strength": "essential",
+    "why": "the Boundary Commission",
     "confidence": "high"
    }
   ]
  },
  "hist-ire3-s4.9.4": {
-  "cost": 2,
-  "needs": []
- },
- "hist-ire3-s4.9.5": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire3-s4.4.5",
+    "id": "hist-ire3-s4.4.4",
     "strength": "helpful",
-    "why": "Boundary Commission",
+    "why": "night of 5 December",
     "confidence": "high"
    }
   ]
  },
+ "hist-ire3-s4.9.5": {
+  "cost": 1,
+  "needs": []
+ },
  "hist-ire3-s4.9.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.5.7",
+    "strength": "helpful",
+    "why": "the Provisional Government",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.9.7": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.9.0",
+    "strength": "essential",
+    "why": "Collins as IRB president",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.9.8": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s4.10.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s4.10.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.0.5",
+    "strength": "helpful",
+    "why": "external association",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.10.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.2.3",
+    "strength": "helpful",
+    "why": "de Valera staying home",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.10.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s4.10.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.4.4",
+    "strength": "helpful",
+    "why": "signing without cabinet approval",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire3-s4.10.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.6.2",
+    "strength": "essential",
+    "why": "Document No. 2",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.10.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.2.4",
+    "strength": "helpful",
+    "why": "criticism of de Valera staying",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire3-s4.10.6": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire3-s4.11.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s4.11.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire3-s4.11.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.5.b",
+    "strength": "helpful",
+    "why": "terms of the Treaty",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.11.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.4.4",
+    "strength": "helpful",
+    "why": "war threat at signing",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.11.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.4.4",
+    "strength": "helpful",
+    "why": "pressure to sign",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.11.4": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-ire3-s4.11.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire3-s4.5.6",
+    "strength": "helpful",
+    "why": "Boundary Commission clause",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire3-s4.11.6": {
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire3-s4.3.3",
+    "id": "hist-ire3-s4.4.3",
     "strength": "helpful",
-    "why": "ultimatum bluff",
+    "why": "the ultimatum",
     "confidence": "high"
    },
    {
-    "id": "hist-ire3-s4.1.3",
+    "id": "hist-ire3-s4.2.4",
     "strength": "helpful",
     "why": "de Valera absence",
     "confidence": "high"

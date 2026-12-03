@@ -1,0 +1,299 @@
+TARGET phy19-s1: 1. Current, potential difference and emf
+[phy19-s1.0.b] Every electrical idea starts with charge moving. Current tells you how fast charge is flowing past a point, and it is a rate, like speed, not an amount.
+[phy19-s1.0.0] Charge is measured in coulombs (C). A metal contains free electrons (electrons not tied to one atom, so they can move through the metal), and each carries charge −e, where e = 1.60 × 10⁻¹⁹ C.
+[phy19-s1.0.1] Electric current is the rate of flow of charge: I = q/t. I is the current in amperes (A), q the charge in coulombs (C) and t the time in seconds (s).
+[phy19-s1.0.2] One ampere is one coulomb per second (1 A = 1 C s⁻¹). Rearranged, the formula gives q = It and t = q/I.
+[phy19-s1.0.3] Convert before substituting, because the formula needs seconds and amperes: 1 mA = 10⁻³ A, 1 µA = 10⁻⁶ A, and minutes are multiplied by 60.
+[phy19-s1.0.4] Charge comes in whole numbers of electrons: q = ne. So the number of electrons passing a point is n = q/e.
+[phy19-s1.0.5] In a metal wire the charge carriers (the particles that move and carry the current) are the free electrons.
+[phy19-s1.0.6] Current is not used up. The same charge that leaves the source returns to it, so an ammeter reads the same on either side of a lamp. What the components use up is the energy the charge carries.
+[phy19-s1.1.b] A graph shows how charge and current are linked, and a water analogy gives a picture of a circuit. The analogy helps you think, but it has limits.
+[phy19-s1.1.0] On a graph of charge q (C, y-axis) against time t (s, x-axis), a steady current gives a straight line through the origin. The gradient is the current, because gradient = Δq/Δt = I.
+[phy19-s1.1.1] On a graph of current I (A, y-axis) against time t (s, x-axis), the area under the line is the charge that has passed, because current × time = charge.
+[phy19-s1.1.2] Analogy: a circuit is like a closed loop of pipe full of water driven round by a pump. The water flowing past a point is like the current, the pump is like the source and the pressure difference between two points is like the potential difference.
+[phy19-s1.1.3] The analogy has a limit: water is not electrical, and the pressure picture says nothing about how the energy is carried by the charge.
+[phy19-s1.1.4] Diagram: two graphs side by side. Left: q (C) against t (s), a straight line through the origin labelled gradient = I. Right: I (A) against t (s), a horizontal line with the area under it shaded and labelled charge q.
+[phy19-s1.2.b] Current has a direction, and the convention is to draw it from positive to negative. In a metal the electrons actually move the other way.
+[phy19-s1.2.0] Conventional current is the direction in which positive charge would flow: out of the positive terminal of the source, round the external circuit and back to the negative terminal.
+[phy19-s1.2.1] In a metal the moving charges are electrons, which are negative, so they move the opposite way: from the negative terminal round to the positive terminal.
+[phy19-s1.2.2] Current arrows on circuit diagrams use conventional current, and so do the rules for the direction of forces in magnetic fields later in the course.
+[phy19-s1.2.3] Both descriptions give the same sizes for I = q/t and V = IR, so the choice of direction does not change any calculation.
+[phy19-s1.2.4] Diagram: a loop of a cell, a lamp and a switch. Label the cell's + and − terminals, draw an arrow for conventional current leaving + and a second arrow for electron flow in the opposite direction, and label both arrows.
+[phy19-s1.3.b] Charge only moves round a circuit because it is given energy, and it hands that energy over as it passes through each component. Potential difference measures how much energy each coulomb hands over.
+[phy19-s1.3.0] Potential difference (p.d.) between two points in a circuit is the work done (energy transferred) per unit charge moving from one point to the other: V = W/q.
+[phy19-s1.3.1] V is the p.d. in volts (V), W the work done or energy transferred in joules (J) and q the charge in coulombs (C). One volt is one joule per coulomb (1 V = 1 J C⁻¹).
+[phy19-s1.3.2] Rearranged: W = qV and q = W/V.
+[phy19-s1.3.3] The p.d. across a component is the electrical energy that each coulomb passing through it converts into other forms. For a lamp, that means light and heat, and a larger p.d. means more energy per coulomb.
+[phy19-s1.3.4] Voltage is the everyday word for potential difference, and both are measured in volts.
+[phy19-s1.3.5] A p.d. exists between two points, so a voltmeter is always connected across a component, never through it. In circuits, only differences between points are used.
+[phy19-s1.4.b] Something has to give the charge its energy in the first place. The emf of a source measures how much energy it gives to each coulomb.
+[phy19-s1.4.0] The emf of a source is the electrical energy it supplies per unit charge it moves round the whole circuit. In other words, it is the energy converted from another form (chemical, light, heat, kinetic) into electrical energy per coulomb. Its unit is the volt.
+[phy19-s1.4.1] Sources of emf include a cell or battery (from chemical energy), a solar cell (from light), a thermocouple (from heat), a generator or dynamo (from kinetic energy) and the mains supply. A battery is two or more cells connected together.
+[phy19-s1.4.2] Emf and p.d. are both energy per unit charge and both in volts, but they are opposite ends of the energy transfer. Emf is energy given to each coulomb by the source; p.d. is energy taken from each coulomb by a component.
+[phy19-s1.4.3] Energy is conserved. In a complete circuit whose source has no resistance of its own, the p.d.s across the components add up to the emf, and the p.d. across the terminals of the source equals its emf.
+[phy19-s1.4.4] Emf is not a force. It is measured in volts, not newtons, so write it as emf in words.
+[phy19-s1.5.b] Current questions and energy questions are often linked through the charge. Find q first, then use it in whichever formula you need.
+[phy19-s1.5.0] Method: write the formula, convert prefixes and minutes, substitute, and give the answer with its unit and a sensible number of significant figures.
+[phy19-s1.5.1] Worked example (sample data): 450 C passes a point in 3.0 min. t = 3.0 × 60 = 180 s. I = q/t = 450/180 = 2.5 A.
+[phy19-s1.5.2] Number of electrons (sample data): a current of 3.2 A flows for 25 s. q = It = 3.2 × 25 = 80 C. n = q/e = 80/(1.60 × 10⁻¹⁹) = 5.0 × 10²⁰ electrons.
+[phy19-s1.5.3] Work from charge and p.d. (sample data): 8.0 C passes through a lamp with 12 V across it. W = qV = 8.0 × 12 = 96 J, so 96 J of electrical energy is converted.
+[phy19-s1.5.4] In reverse: 480 J converted by 40 C gives V = W/q = 480/40 = 12 V.
+[phy19-s1.5.5] Combined (sample data): a 6.0 V battery drives 0.50 A for 2.0 min. q = 0.50 × 120 = 60 C. Energy supplied W = qV = 60 × 6.0 = 360 J.
+[phy19-s1.6.b] A circuit diagram is a map drawn in symbols, and you are expected to draw and recognise them. These are the ones to learn, with what each looks like.
+[phy19-s1.6.0] Cell: a long thin line and a short thick line. The long line is the positive terminal. A battery is two or more cells drawn in a row.
+[phy19-s1.6.1] Switch: a gap in the wire with a hinged contact. Filament lamp: a circle with a curved filament inside. A circle with a cross inside is a signal lamp.
+[phy19-s1.6.2] Fixed resistor: a rectangle. Variable resistor: a rectangle with an arrow through it.
+[phy19-s1.6.3] Ammeter: a circle with A. Voltmeter: a circle with V. Ohmmeter: a circle with Ω.
+[phy19-s1.6.4] Diode: a triangle pointing at a bar, drawn inside a circle. LED: a diode with two small arrows pointing away from it. LDR: a resistor rectangle inside a circle, with two arrows pointing in towards it.
+[phy19-s1.6.5] Thermistor: a resistor rectangle crossed by a slanted line with a short flat foot at its lower end. npn transistor: a circle with a bar for the base, two angled lines for collector and emitter, and an arrow on the emitter pointing out.
+[phy19-s1.6.6] Circuit diagrams use straight lines for connecting wires, which are taken to have no resistance.
+[phy19-s1.6.7] Diagram: a series circuit of a cell, a switch, a variable resistor and a lamp, with an ammeter in series and a voltmeter across the lamp. Label every part.
+[phy19-s1.7.b] Each symbol stands for a part with a job. Knowing the job lets you explain why the part is in a circuit.
+[phy19-s1.7.0] Voltage source (cell, battery, power supply): provides the emf that pushes charge round the circuit.
+[phy19-s1.7.1] Switch: opens or closes the circuit. An open switch breaks the circuit, so no current flows.
+[phy19-s1.7.2] Light bulb (lamp): converts electrical energy to light and heat.
+[phy19-s1.7.3] Resistor: a component with a known resistance, used to limit the current or to convert electrical energy to heat.
+[phy19-s1.7.4] Variable resistor (rheostat): its resistance can be changed, so it changes the current in a circuit. Use it in series with the component to adjust the current.
+[phy19-s1.7.5] Diode: lets current pass in one direction only. LED (light-emitting diode): a diode that gives out light when current passes through it in the forward direction.
+[phy19-s1.7.6] LDR (light-dependent resistor): its resistance changes with the light falling on it, and it falls when the light gets brighter. Thermistor: its resistance changes with temperature, and for the type on this course it falls when the temperature rises.
+[phy19-s1.7.7] Transistor: used as an electronic switch, controlled by a small current or voltage at one connection.
+[phy19-s1.8.b] A meter only gives the right reading if it is wired the right way. The key is whether it measures what passes through a component or what is across it.
+[phy19-s1.8.0] An ammeter measures current. It is connected in series with the component, so that the same current passes through it. An ideal ammeter has no resistance, so it does not change the current.
+[phy19-s1.8.1] A voltmeter measures p.d. It is connected in parallel across the component (or the source). An ideal voltmeter has a very large resistance, so it draws almost no current.
+[phy19-s1.8.2] An ohmmeter measures resistance. It supplies its own small current, so the component must be disconnected from any power supply, and taken out of the circuit, before you measure.
+[phy19-s1.8.3] A multimeter can be set to read current, voltage or resistance.
+[phy19-s1.8.4] Diagram: a lamp with a cell and switch in series, an ammeter drawn in the same loop and a voltmeter drawn on a branch across the lamp's two terminals.
+
+CANDIDATES phy17-s1: 1. Charge and charging
+[phy17-s1.0.b] Everything around you is made of atoms, and atoms contain charged particles. Yet most objects show no sign of charge, because the positive and negative charges inside them cancel exactly.
+[phy17-s1.0.0] Matter is made of atoms. An atom has a very small, dense nucleus at its centre, made of protons and neutrons, with electrons moving in the space around it.
+[phy17-s1.0.1] An atom is about 10⁻¹⁰ m across and its nucleus about 10⁻¹⁵ m, which shows how small the nucleus is.
+[phy17-s1.0.2] Protons carry positive charge, electrons carry negative charge and neutrons carry no charge. The proton and electron charges are equal in size and opposite in sign.
+[phy17-s1.0.3] An atom has equal numbers of protons and electrons, so its positive and negative charges cancel and it is electrically neutral. A neutral object is not 'without charge': it holds equal amounts of positive and negative charge.
+[phy17-s1.0.4] An ion is an atom (or group of atoms) with unequal numbers of protons and electrons. Losing electrons gives a positive ion; gaining electrons gives a negative ion.
+[phy17-s1.1.b] Charge is measured in coulombs, and the charge on an object is a whole number of electron charges.
+[phy17-s1.1.0] The unit of charge is the coulomb (C). The charge on one electron is −e and on one proton is +e, where e = 1.6 × 10⁻¹⁹ C.
+[phy17-s1.1.1] One coulomb is the charge of about 6.25 × 10¹⁸ electrons (about 6 × 10¹⁸), because 1 ÷ (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸.
+[phy17-s1.1.2] Charge comes in whole multiples of e, so the charge on an object is Q = ne, where n is the number of electrons gained or lost. The number of electrons is n = Q/e.
+[phy17-s1.1.3] Sample data: a rod that has gained 3.0 × 10¹⁰ electrons has Q = −(3.0 × 10¹⁰)(1.6 × 10⁻¹⁹) = −4.8 × 10⁻⁹ C. A charge of +8.0 × 10⁻⁹ C means n = 8.0 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 5.0 × 10¹⁰ electrons lost.
+[phy17-s1.2.b] Not every electron is held equally tightly. Whether electrons can wander through a material decides whether it can carry charge, and it explains why only electrons ever move when an object is charged.
+[phy17-s1.2.0] Electrons are held to the nucleus by the attraction between opposite charges. In an insulator all the electrons are bound: each stays with its own atom or molecule and cannot move through the material.
+[phy17-s1.2.1] In a metal the outer electrons of each atom are not tied to one atom. These free electrons move throughout the metal, while the positive ions (the atoms minus those electrons) stay fixed in a lattice, a regular array.
+[phy17-s1.2.2] In a solid only electrons move from place to place, because protons are fixed in the nuclei. So an object becomes positively charged by losing electrons and negatively charged by gaining them.
+[phy17-s1.2.3] Positive charge is never 'added' by moving protons. The mass change when electrons are gained or lost is far too small to notice.
+[phy17-s1.2.4] Diagram: draw a metal as a regular array of fixed circled '+' ions with small '−' electrons moving between them. Beside it draw an insulator, atoms each with its own electrons close by. Label 'fixed positive ions', 'free electrons', 'bound electrons'.
+[phy17-s1.3.b] Charging an object does not make new charge. It moves charge that was already there, and the total never changes. This principle lets you predict the result of any charging process.
+[phy17-s1.3.0] Charge is never created or destroyed; it is only transferred from one object to another. The total charge before an interaction equals the total charge after it. This is the principle of conservation of charge.
+[phy17-s1.3.1] When two objects are charged by rubbing, one gains the electrons that the other loses, so they get equal and opposite charges and the total stays zero. Friction does not create charge.
+[phy17-s1.3.2] When two identical conducting spheres touch, their total charge is shared equally. Each ends with half of the total, and the sum is kept including signs.
+[phy17-s1.3.3] Sample data: two identical conducting spheres on insulating stands carry +6.0 µC and −2.0 µC. They are touched together and separated. The total is +6.0 + (−2.0) = +4.0 µC, so each sphere gets +4.0 ÷ 2 = +2.0 µC.
+[phy17-s1.3.4] A sphere with +6.0 µC touched to an identical neutral sphere leaves +3.0 µC on each, because the total of +6.0 µC is shared equally.
+[phy17-s1.4.b] Rubbing two materials together is the oldest way to charge them. It works because rubbing brings the surfaces into close contact, and electrons can then move from one surface to the other.
+[phy17-s1.4.0] Two different insulating materials rubbed together can exchange electrons. The material that gains electrons becomes negatively charged; the material that loses them becomes positively charged. The two charges are equal in size and opposite in sign.
+[phy17-s1.4.1] Which material gains electrons depends on the pair of materials, so the sign of the charge on a rod is only known for a given pair. A polythene rod rubbed with a cloth (or wool or fur) becomes negative.
+[phy17-s1.4.2] A glass rod rubbed with silk becomes positive and the silk negative. A cellulose acetate rod rubbed with a cloth becomes positive. These pairs are the ones to remember: the sign depends on the pair.
+[phy17-s1.4.3] Rubbing brings the surfaces into close contact over a large area and then separates them. The charge stays where it formed because the materials are insulators, and bound electrons cannot spread it away.
+[phy17-s1.4.4] A metal rod held in the hand cannot be charged by rubbing, because the charge flows away through the hand and body to the Earth. It can be charged if it has an insulating handle.
+[phy17-s1.4.5] Charge builds up best in dry air. In humid air a thin film of water on surfaces conducts the charge away.
+[phy17-s1.5.b] Touching is the simplest way to give charge to a conductor. The charge is shared between the two objects, so the result is easy to predict.
+[phy17-s1.5.0] In charging by contact (conduction), touching a neutral conductor with a charged object shares charge between them. Both end with the same sign of charge.
+[phy17-s1.5.1] This is not the same as induction. Contact leaves the conductor with the same sign as the charged object, whereas induction leaves it with the opposite sign.
+[phy17-s1.6.b] Charged objects can be made neutral by connecting them to the ground. The Earth acts as an enormous store of electrons that can give or take any number the object needs.
+[phy17-s1.6.0] Grounding (earthing) is connecting an object to the ground by a conductor. The Earth is so large that it can supply electrons to an object or take electrons from it without any noticeable change in the Earth.
+[phy17-s1.6.1] A positively charged object that is earthed gains electrons from the Earth and becomes neutral. A negatively charged object that is earthed loses electrons to the Earth and becomes neutral.
+[phy17-s1.6.2] Earthing a charged object therefore discharges it. Charge is still conserved overall, because the Earth gains or loses the same amount.
+[phy17-s1.6.3] Touching a conductor with a hand earths it, because the body is a conductor and leads to the ground.
+[phy17-s1.7.b] Induction charges an object without touching it. Using an insulated metal sphere, a charged rod and an earth connection, the sphere ends up with the opposite sign to the rod.
+[phy17-s1.7.0] Induction charges an object without touching it. The sphere ends with a charge of the opposite sign to the charged object brought near.
+[phy17-s1.7.1] 1. The metal sphere is neutral and sits on an insulating stand. 2. Bring the negatively charged rod close to the sphere without touching it.
+[phy17-s1.7.2] 3. The rod repels free electrons in the sphere to the far side, so the near side becomes positive and the far side negative. The induced charges are equal and opposite, and the sphere is still neutral overall.
+[phy17-s1.7.3] 4. Earth the sphere by touching it with a finger or connecting it to the ground. Electrons flow from the far side to the Earth, leaving the sphere with a net positive charge.
+[phy17-s1.7.4] 5. Remove the earth connection first, while the rod is still near. 6. Then remove the rod. The positive charge spreads evenly over the sphere.
+[phy17-s1.8.b] The order of the steps matters, and the same method works with a positively charged rod.
+[phy17-s1.8.0] The order matters. If the rod is taken away while the sphere is still earthed, the electrons flow back and the sphere ends neutral. So take away the earth first, then the rod.
+[phy17-s1.8.1] With a positively charged rod the electrons are attracted to the near side of the sphere. On earthing, electrons flow from the Earth onto the sphere, and it ends negatively charged. The rod loses no charge, so it can be used again.
+[phy17-s1.8.2] Diagram of four sketches in a row: (a) negative rod near an insulated sphere, + on the near side and − on the far side; (b) sphere earthed, arrow showing electrons to Earth; (c) earth removed, rod still there; (d) rod removed, + evenly spread.
+[phy17-s1.8.3] Label the diagram 'insulating stand', 'negatively charged rod', 'to earth' and 'induced charges'.
+[phy17-s1.9.b] This investigation finds out, by observation, which pairs of objects attract and which repel. The question is what forces act between two charged objects, and between a charged and a neutral object.
+[phy17-s1.9.0] Aim: to show that objects with the same sign of charge repel, objects with opposite signs attract, and a charged object attracts a neutral object.
+[phy17-s1.9.1] Apparatus: two rods (for example polythene, and cellulose acetate or glass), cloth and fur or wool, and a thread or a pivot (a watch glass) to hang or balance one rod.
+[phy17-s1.9.2] Also needed: small pieces of paper or aluminium foil, a light foil-covered ball on a thread, an insulating stand, a thin stream of tap water and an inflated balloon.
+[phy17-s1.9.3] Method A (rod and rod): rub one rod with its cloth and suspend it so it can turn freely. Rub a second rod and bring it near the first. Record attraction or repulsion. Try the same material against the same material, then different materials.
+[phy17-s1.9.4] Method B (charged and neutral): bring a charged rod near small pieces of paper, a thin stream of water or a hanging neutral foil-covered ball, and record what happens. Method C: rub a balloon on hair or wool and hold it against a wall or door; it sticks.
+[phy17-s1.9.5] Record each result in a table: what was charged, with what, and whether the force was attraction or repulsion. The independent variable is the combination of charges (like, unlike, charged with neutral); the observation is the direction of the force.
+[phy17-s1.9.6] Control the variables: keep the distance and the amount of rubbing the same (the same number of strokes) and keep everything dry.
+[phy17-s1.9.7] Safety: the charges are small and harmless, but keep the apparatus dry and away from sensitive electronic equipment, and don't use it near flammable liquids or vapours, because a spark could ignite them. Don't rub hard enough to break equipment. The balloon is latex, so take care with anyone allergic.
+[phy17-s1.10.b] The results show which pairs attract and which repel, and the sources of error explain how to improve them.
+[phy17-s1.10.0] Results: charged rods of the same kind repel. A rod of one kind and a rod of a different kind (with opposite charge) attract.
+[phy17-s1.10.1] Any charged rod picks up small neutral pieces of paper and attracts a neutral foil ball, which may then repel it after touching. A stream of water is attracted to a charged rod of either sign.
+[phy17-s1.10.2] Conclusion: like charges repel, unlike charges attract, and charged objects attract neutral objects. The force is bigger when the charges are bigger and closer together, and weaker when far apart.
+[phy17-s1.10.3] Sources of error: stray charge on the apparatus or the student, humidity making charge leak away, air currents moving the suspended rod, and a force that is hard to compare by eye. Reduce them by drying and wiping the apparatus, working away from draughts and repeating.
+[phy17-s1.10.4] Diagram: draw a charged rod hung from a thread and a second charged rod held near one end, with arrows showing attraction or repulsion. Label 'thread', 'suspended rod', 'second rod', 'force'.
+[phy17-s1.11.b] A neutral object has no net charge, yet it is pulled towards any charged object. This happens because the charged object makes the neutral one's charges shift slightly.
+[phy17-s1.11.0] Neutral conductor: the charged object induces a separation of charge, as in induction. The side of the neutral object nearest the charged object gets the opposite charge, and the far side gets the same charge.
+[phy17-s1.11.1] Neutral insulator: the electrons stay bound, but each atom or molecule is slightly distorted, with its charges pulled a little to one side. This leaves a thin layer of opposite charge on the surface nearest the charged object. This is polarisation.
+[phy17-s1.11.2] In both cases the nearer, opposite charge is pulled harder than the farther, same-sign charge is pushed, because the force gets weaker as the distance grows. So there is a net attraction, whichever sign the charged object has.
+[phy17-s1.11.3] A balloon sticks to a wall because the charged balloon polarises the surface of the wall, or induces opposite charge, and is attracted. It stays up until the charge leaks away.
+[phy17-s1.11.4] After touching, a neutral conductor such as a foil ball takes some of the charge and is then repelled by the charged object, since both now have the same sign.
+
+CANDIDATES phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy18-s2: 2. Electric fields and potential
+[phy18-s2.0.b] Two charges push or pull on each other across empty space. The electric field is the model physics uses to explain this: the first charge changes the space around it, and the second charge reacts to that change.
+[phy18-s2.0.0] An electric field is the region of space around a charged object in which another charged object experiences a force. The first charge sets up the field, and the second feels the force from the field at its own position.
+[phy18-s2.0.1] A charge does not feel its own field; it feels the field made by the other charges. Without a second charge there is still a field, because the field belongs to the charge that makes it.
+[phy18-s2.0.2] The electric field is a vector field: at each point it has a size (magnitude) and a direction. By convention, the direction of the field at a point is the direction of the force on a small positive charge placed there.
+[phy18-s2.0.3] A positive charge in the field is pushed in the direction of the field. A negative charge is pushed in the opposite direction to the field, so the force on an electron points against the field arrow.
+[phy18-s2.0.4] The test charge is small so that it does not disturb the field it is measuring; the field is not caused by the test charge.
+[phy18-s2.0.5] Compared with gravity: both are fields of force that act across empty space and have a size and direction at each point.
+[phy18-s2.0.6] Gravitational field strength is force per unit mass (g = F/m) and always points towards the mass. Electric field strength is force per unit charge and points away from positive charges and towards negative charges, so electric forces can push or pull.
+[phy18-s2.1.b] The field exists everywhere around a charge, but to compare fields you need a number. Electric field strength measures how big the force is per unit of charge at a point.
+[phy18-s2.1.0] Electric field strength (E) at a point is the force per unit (positive) charge acting on a small charge placed at that point.
+[phy18-s2.1.1] Its unit is the newton per coulomb (N C⁻¹), which is a force divided by a charge. It is also correct to write volt per metre (V m⁻¹), because the two units are the same thing: 1 N C⁻¹ = 1 V m⁻¹.
+[phy18-s2.1.2] E is a vector pointing in the direction of the force on a positive charge.
+[phy18-s2.1.3] The field strength at a point depends on the charges that make the field and on the position, not on the size of the small charge placed there, because the small charge cancels in force divided by charge.
+[phy18-s2.1.4] A larger field strength means a larger force on the same charge.
+[phy18-s2.2.b] At Higher Level the definition of field strength becomes a formula, and the same formula rearranged gives the force on any charge placed in a known field.
+[phy18-s2.2.0] Formula: E = F/q. E is the field strength in N C⁻¹, F is the force on the charge in N, and q is the (small test) charge in C.
+[phy18-s2.2.1] Force on a charge in a field: F = qE. The force on a positive charge is in the direction of E; on a negative charge it is opposite to E. This is the form used when finding the force on an electron, which has charge −1.60 × 10⁻¹⁹ C.
+[phy18-s2.2.2] Worked example (sample data): a charge of +2.0 nC feels a force of 3.0 × 10⁻⁵ N at a point. E = F/q = 3.0 × 10⁻⁵/2.0 × 10⁻⁹ = 1.5 × 10⁴ N C⁻¹, in the direction of the force.
+[phy18-s2.2.3] Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field.
+[phy18-s2.3.b] The simplest field is the one around a single point charge or a charged sphere. It is the same in every direction, and it gets weaker as you move away.
+[phy18-s2.3.0] The field of a point charge (or of a charged sphere, outside it) is radial: the field lines point directly away from a positive charge and directly towards a negative charge. The size of the field falls as the distance increases.
+[phy18-s2.3.1] The field strength is inversely proportional to d², so doubling the distance divides E by 4, and it is directly proportional to the charge Q. This follows from Coulomb's law, which is also an inverse square law.
+[phy18-s2.3.2] The direction is away from the sphere or point charge if it is positive, and towards it if it is negative.
+[phy18-s2.3.3] For a charged sphere, d is measured from the centre of the sphere, not from its surface: for a point at a distance x from the surface of a sphere of radius r, d = r + x. A sphere of diameter 10 cm has r = 5 cm.
+[phy18-s2.3.4] Outside the sphere the field is the same as if all the charge were at the centre.
+[phy18-s2.3.5] Fields from more than one charge add as vectors: the field at a point is the vector sum of the fields from each charge there. Two fields in the same direction add; two in opposite directions subtract, and the larger one wins; at right angles they combine as a vector.
+[phy18-s2.4.b] Putting Coulomb's law into E = F/q gives a formula for the field of a point charge.
+[phy18-s2.4.0] Formula: E = (1/4πε₀)(Q/d²). It comes from putting the force from Coulomb's law, F = (1/4πε₀)(Qq/d²), into E = F/q, where the test charge q cancels. Here Q is the charge making the field and d is the distance from it.
+[phy18-s2.4.1] With 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻², the field is E = 8.99 × 10⁹ × Q/d², with Q in coulombs and d in metres. The force on a charge q placed in this field is F = qE, which agrees with Coulomb's law.
+[phy18-s2.4.2] Worked example (sample data): E at 0.20 m from a point charge of +5.0 nC. E = 8.99 × 10⁹ × 5.0 × 10⁻⁹/(0.20)² = 1.1 × 10³ N C⁻¹, directed away from the charge. At 0.40 m the field is a quarter of this: 2.8 × 10² N C⁻¹.
+[phy18-s2.4.3] Worked example (sample data): a metal sphere of diameter 10 cm carries +4.0 µC. For a point 2.0 cm from its surface, d = 5.0 + 2.0 = 7.0 cm = 0.070 m. E = 8.99 × 10⁹ × 4.0 × 10⁻⁶/(0.070)² = 7.3 × 10⁶ N C⁻¹, radially outwards.
+[phy18-s2.5.b] The same formula lets you find an unknown charge and add the fields of two charges.
+[phy18-s2.5.0] Finding a charge (sample data): E = 1.5 × 10³ N C⁻¹ at 0.10 m from a point charge.
+[phy18-s2.5.1] Q = E d² × 4πε₀ = 1.5 × 10³ × (0.10)²/8.99 × 10⁹ = 1.7 × 10⁻⁹ C, so about 1.7 nC. Decide the sign from the direction of the field.
+[phy18-s2.5.2] Two point charges: find E from each charge, then add if the fields point the same way and subtract if they point in opposite directions.
+[phy18-s2.5.3] Worked example (sample data): a point X lies between a +2.0 nC and a −2.0 nC charge, each 0.10 m from X.
+[phy18-s2.5.4] Each gives E = 8.99 × 10⁹ × 2.0 × 10⁻⁹/(0.10)² = 1.8 × 10³ N C⁻¹, and both point from + towards − (the same direction), so E = 3.6 × 10³ N C⁻¹ towards the negative charge.
+[phy18-s2.5.5] At a point beyond the two charges the contributions oppose, so you subtract them instead.
+[phy18-s2.6.b] Field lines are a drawing convention that shows both the direction and the relative strength of a field. They are a model, not real lines in space.
+[phy18-s2.6.0] A field line shows the direction in which a small positive charge would move if it were free to move. Draw an arrowhead on every line, because without one the direction is lost.
+[phy18-s2.6.1] Field lines start on positive charges and end on negative charges. Lines never cross, because the field at a point has only one direction.
+[phy18-s2.6.2] The tangent to a field line at a point gives the direction of the field at that point.
+[phy18-s2.6.3] Closer lines mean a stronger field and lines further apart mean a weaker field. The spacing shows relative strength only.
+[phy18-s2.6.4] Field lines meet the surface of a conductor at right angles in a static situation.
+[phy18-s2.7.b] Exam questions ask you to draw the field around charges, and each pattern has a recognisable shape.
+[phy18-s2.7.0] Isolated positive point charge or positively charged sphere: straight radial lines pointing outwards, evenly spaced around it and further apart at larger distances. An isolated negative charge has the same pattern with the arrows pointing inwards.
+[phy18-s2.7.1] Two opposite charges (+ and −): lines curve from the positive charge to the negative charge, close together between the two charges (a stronger field) and spreading out at the sides.
+[phy18-s2.7.2] Two like charges (+ and +, or − and −): lines curve away from each other and do not join. Midway between equal charges the field is zero (a neutral point), where the lines from each are bent away.
+[phy18-s2.7.3] Two oppositely charged parallel plates: straight, parallel, equally spaced lines from the positive plate to the negative plate. This is a uniform field, one with the same size and direction at every point, and the lines bulge outwards slightly at the edges where the field is not uniform.
+[phy18-s2.7.4] A small positive charge near a large charged sphere: the field lines near the surface look straight and parallel but are radial overall.
+[phy18-s2.8.b] Each diagram needs arrows showing the direction of the field.
+[phy18-s2.8.0] Diagram: a small circle marked + with 8 straight lines radiating outwards with arrowheads; a second sketch of − with the arrows pointing inwards.
+[phy18-s2.8.1] Diagram: + and − circles side by side with curved lines running from + to −, arrowheads pointing away from + and towards −.
+[phy18-s2.8.2] Diagram: two + circles with curved lines pushing away from each other, with the neutral point marked midway between them.
+[phy18-s2.8.3] Diagram: two horizontal plates, + on top and − below, with evenly spaced vertical arrows pointing down from the + plate to the − plate, bulging slightly at the edges.
+[phy18-s2.9.b] You can make a field pattern visible with a simple experiment. Small insulating grains line up along the field lines in an oil bath, which shows the shape of the field between two electrodes.
+[phy18-s2.9.0] Aim: to show the field pattern between charged electrodes.
+[phy18-s2.9.1] 1. Pour castor oil (or another insulating oil) into a shallow dish and sprinkle semolina or grass seeds on top.
+[phy18-s2.9.2] 2. Place two metal electrodes in the oil and connect them to a high voltage supply of several kilovolts, which the teacher controls.
+[phy18-s2.9.3] 3. Switch on and watch. The seeds line up along the field lines, so the pattern becomes visible.
+[phy18-s2.9.4] Different shaped electrodes (a point and a plate, two points, two parallel plates) give different patterns. The lines run from the positive electrode to the negative one.
+[phy18-s2.9.5] Diagram: a dish of oil with semolina on it, two electrodes labelled + and −, the high voltage supply connected to them, and the seed lines drawn between the electrodes.
+[phy18-s2.10.b] Moving a charge through a field takes work or releases it, just as lifting a mass in gravity does. Electric potential difference measures that energy per unit charge.
+[phy18-s2.10.0] Electric potential difference (V) between two points is the work done per unit charge in moving a positive charge from one point to the other.
+[phy18-s2.10.1] Its unit is the volt (V), which is the joule per coulomb: 1 V = 1 J C⁻¹. So 1 volt means that 1 joule of work is done in moving 1 coulomb of charge between the two points.
+[phy18-s2.10.2] Moving a positive charge against the direction of the field requires work to be done on it, so it gains electric potential energy and goes to a higher potential. Moving it in the direction of the field, the field does the work and the charge goes to a lower potential.
+[phy18-s2.10.3] Potential is a scalar, so it has no direction. The potential of a point is its potential difference from a chosen zero, which for an isolated charge is a point infinitely far away and in practice is earth. Only differences between points matter in calculations.
+[phy18-s2.10.4] In a uniform field between parallel plates, the potential falls from the positive plate to the negative plate, so the positive plate is at the higher potential.
+[phy18-s2.10.5] Comparison with gravity: raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the electric field gives it electric potential energy. A higher potential for a positive charge is like a greater height.
+[phy18-s2.10.6] The same relationship is used for circuits: the potential difference across a component is the energy transferred per coulomb passing through it.
+[phy18-s2.11.b] At Higher Level the definition of potential difference is written as a formula and used to find the work done on a charge or the potential difference between two points.
+[phy18-s2.11.0] Formula: V = W/q. V is the potential difference in volts (V), W is the work done in joules (J) and q is the charge in coulombs (C). Rearranged, W = qV and q = W/V.
+[phy18-s2.11.1] Worked example (sample data): 0.60 J of work moves 0.20 C between two points. V = W/q = 0.60/0.20 = 3.0 V.
+[phy18-s2.11.2] Worked example (sample data): the work done moving 3.0 µC through 4.0 V is W = qV = 12 µJ. Equally, 12 µJ for 3.0 µC gives 4.0 V.

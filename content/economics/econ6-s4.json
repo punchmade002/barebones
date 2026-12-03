@@ -1,0 +1,261 @@
+{
+  "loId": "econ6-s4",
+  "chapterId": "econ6",
+  "subsection": "4. Economies and diseconomies of scale",
+  "syllabusRef": "2.3.5",
+  "notes": [
+    {
+      "h": "Scale and the long-run average cost curve",
+      "b": "In the long run a firm can choose how big to be, not just how much to produce. The long-run average cost curve shows the lowest cost per unit it can reach at each output once it has chosen the best size.",
+      "points": [
+        "Scale of production is the size of a firm's plant and operation, meaning its whole set of fixed factors. In the long run a firm can change its scale, because all factors are variable.",
+        "Moving along one SRAC (short-run average cost) curve is a change of output with a given scale. Moving to a different SRAC curve is a change of scale, because the plant size has changed.",
+        "Long-run average cost (LRAC) is the lowest cost per unit at which each output can be produced when the firm can choose the best scale for that output.",
+        "The LRAC is built from several SRAC curves, one for each plant size. It is the smooth curve that touches each SRAC curve that gives the lowest cost for some output, usually at a point other than that curve's own minimum.",
+        "Only the SRAC at the LRAC's lowest point is touched at its own minimum.",
+        "Shape: LRAC falls because economies of scale dominate, may be flat (constant costs), then rises because diseconomies of scale dominate.",
+        "Economies of scale are the reduction in average cost that comes as a firm increases its scale of production. Diseconomies of scale are the factors that raise average cost as a firm or its industry grows.",
+        "Diagram: axes 'Average cost (€)' and 'Output (Q)'. Draw at least four U-shaped SRAC curves (SRAC 1 to 4) left to right, then a U-shaped LRAC touching each from below. Label LRAC, each SRAC and the output at the lowest point. Falling LRAC means economies dominate; rising means diseconomies."
+      ],
+      "tip": "LRAC does not pass through the minimum of every SRAC. It touches the SRAC curves that give the lowest cost for each output. Explain the shape as economies dominating then diseconomies. A fall in AC along one SRAC (spreading fixed cost) is not an economy of scale."
+    },
+    {
+      "h": "Internal economies of scale",
+      "b": "Internal economies of scale arise inside the firm as it grows, and they lower its average total cost. The exam gives a mark for naming each economy and further marks for applying it.",
+      "points": [
+        "Technical: larger firms can use bigger, more specialised or more advanced machines, and can afford technology that is only worthwhile at a high output (because it cannot be split into smaller units).",
+        "Labour and managerial: more specialisation and division of labour, and specialist managers (finance, marketing, production) rather than one person doing everything. Only the best managers are kept after a merger.",
+        "Purchasing (bulk buying): large orders win discounts from suppliers, which lowers the cost per unit of raw materials.",
+        "Financial: larger firms are less risky to lenders, so they can borrow at lower interest rates and from a wider range of sources.",
+        "Marketing: advertising and sales costs are spread over a larger output, so each unit carries less. Risk-bearing: larger firms can spread risk over several products or markets, so one failure matters less.",
+        "Other economies of scale: using the same basic components across products (economies in raw materials and by-products) and lower distribution costs per unit when more locations or bigger loads are served.",
+        "How to write an example: name the economy, say what the firm does differently, and say why this lowers cost per unit."
+      ],
+      "tip": "Name the economy, apply it to the firm in the question, and say why cost per unit falls. Economies of scale are about lower average cost, not about making a higher profit."
+    },
+    {
+      "h": "Internal diseconomies of scale",
+      "b": "Beyond a certain size, growth starts to push average cost up again. These are internal diseconomies of scale: factors that raise average cost as a firm becomes too large.",
+      "points": [
+        "Management and coordination: more layers of management mean more time and money spent on supervision and administration. Decisions are slower because they pass through several levels.",
+        "Communication: information passes less easily, so mistakes and misunderstandings increase.",
+        "Motivation and industrial relations: workers feel less valued and repeated narrow tasks cause boredom, lower quality, more absence and staff turnover, and so more recruitment and training. There may also be conflict between management and staff.",
+        "Supply chain and storage: bulk ordering of perishable goods raises storage costs and waste if demand falls short.",
+        "Higher overheads, such as higher rent for bigger or busier premises and more electricity, water and equipment maintenance, raise cost per unit.",
+        "In each case the extra cost per unit is greater than the saving from size, so the firm has passed the point at which its LRAC is lowest.",
+        "Diseconomies are not inevitable, because good management and technology can delay them."
+      ],
+      "tip": "Bigger does not always mean better: diseconomies raise cost per unit. For a retailer, accepted examples are managerial problems, storage, labour costs, rent and slower decisions. Do not confuse them with diminishing returns, which are short-run."
+    },
+    {
+      "h": "External economies and diseconomies",
+      "b": "Some cost changes come from the size of the whole industry or area rather than from the firm itself. These are external, and they affect every firm in the industry.",
+      "points": [
+        "External economies of scale arise outside the firm, when the whole industry grows or becomes concentrated in one area. They lower the costs of every firm in the industry, because all of them share the benefit.",
+        "Examples such as a pool of skilled workers and specialist training courses in the area, a cluster of suppliers and related firms, better transport and infrastructure, shared research and knowledge, and supporting services such as finance, legal and repairs.",
+        "External diseconomies: as an industry or area becomes crowded, costs rise for all firms, through congestion, higher rents and wages, pressure on infrastructure, and competition for the same workers and inputs.",
+        "Internal against external: internal economies are specific to one firm's size, while external ones are shared by all firms in the industry or area.",
+        "An LRAC curve shows internal changes. External changes shift the whole curve down (economies) or up (diseconomies).",
+        "Agricultural examples: co-operative processing and marketing, shared machinery or contractors, and a cluster of agri-food suppliers and research bodies."
+      ],
+      "tip": "Internal economies belong to one firm; external economies belong to the whole industry or area. Do not name a place as a cluster unless the question gives it."
+    },
+    {
+      "h": "Minimum efficient scale and the size of firms",
+      "b": "The lowest point of the LRAC tells you how big a firm has to be to compete on cost. Compare that size with the size of the market and you can predict how many firms it will hold.",
+      "points": [
+        "Minimum efficient scale (MES) is the smallest output at which LRAC reaches its lowest level, the lowest cost possible.",
+        "If MES is large relative to the market (cars, aircraft, cloud services), only a few large firms can reach it, so the market tends to be dominated by big firms or a monopoly or oligopoly.",
+        "If MES is small relative to the market (hairdressing, cafes, small farms), many small firms can reach it and the market has many firms.",
+        "Sample data: if the whole market is 1,000 units and MES is 300 units, about three firms can reach MES, so a market of a few large firms. If MES is 10 units, many small firms can each reach it.",
+        "Firms below MES have higher costs per unit and may be at a disadvantage against larger rivals.",
+        "Economies of scale explain why firms grow, by organic growth or merger. Diseconomies explain why they stop growing. A merger can bring internal economies, though competition authorities may check the effect on competition.",
+        "Economies of scale lower costs and can pass lower prices to consumers, but a very large firm may use its power to raise prices.",
+        "Returns to scale: if output rises by a greater proportion than inputs, there are increasing returns to scale and LRAC falls. Equal proportions give constant returns, and a smaller proportion gives decreasing returns and LRAC rises."
+      ]
+    },
+    {
+      "h": "Sample LRAC data",
+      "b": "A worked table shows how to find economies, constant costs, diseconomies and MES from numbers. All figures are sample data.",
+      "points": [
+        "Output 100, 200, 300, 400, 500, 600 gives LRAC (€ per unit) of 10, 8, 6.50, 6.50, 8, 10. Total cost is 1,000; 1,600; 1,950; 2,600; 4,000; 6,000.",
+        "LRAC falls by 35% from 100 to 300 units: (6.50 − 10) ÷ 10 × 100 = −35%. This is economies of scale.",
+        "It is flat from 300 to 400, which is constant costs, and rises from 500 onwards, which is diseconomies.",
+        "Minimum efficient scale = 300 units, the smallest output at €6.50. Total cost check: 300 × 6.50 = €1,950."
+      ],
+      "tip": "Give MES as the smallest output at the lowest cost, not the largest. State the percentage fall with its working."
+    },
+    {
+      "h": "Why small firms survive",
+      "b": "If economies of scale lower cost, you might expect only large firms to survive. Small firms do survive, and the exam asks why.",
+      "points": [
+        "Niche or specialised market: the product is custom made or exclusive, so it suits a small firm, for example personalised service.",
+        "Small market: a large firm may not find it worthwhile to supply a small or local market.",
+        "Customer loyalty and reputation are built up over time through personal service, so customers stay with a small firm.",
+        "Flexibility: small firms can adapt to change and make quick decisions, and they do not suffer management diseconomies.",
+        "Low overheads and owner management: the owner's own labour and low rent keep costs low, and the owner may have goals other than profit growth, such as lifestyle and independence.",
+        "Some products cannot be mass produced or stored, or are costly to transport, such as fresh produce, personal services and repairs.",
+        "Some small firms act as suppliers to large firms, and State supports exist for small businesses."
+      ],
+      "tip": "Give two distinct reasons, each in a sentence: a personalised or exclusive product, loyalty, a niche market or a small market."
+    },
+    {
+      "h": "Evaluation and the answer shape",
+      "b": "Questions on scale usually end with a judgement: can a firm be too big, and what decides how big firms are? Use the points below to support it.",
+      "points": [
+        "Can a firm become too big? Yes: beyond MES diseconomies raise cost per unit. Whether they are large depends on management and the industry.",
+        "Economies of scale and market power: lower costs benefit consumers if passed on, but a few dominant firms may reduce competition.",
+        "Which firm sizes dominate depends on MES relative to market size, the technology, and how big diseconomies are, so the answer differs by industry.",
+        "Short run against long run: economies and diseconomies of scale are long-run effects, while diminishing returns are a short-run effect.",
+        "Answer shape: define, explain the cause (which cost falls or rises and why), illustrate with a diagram or the firm's case, and judge what determines firm size."
+      ],
+      "tip": "For the diagram, draw SRAC curves left to right and a smooth LRAC touching them, and label every curve and both axes."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Scale of production",
+      "definition": "The size of a firm's plant and operation, meaning its whole set of fixed factors."
+    },
+    {
+      "term": "Long-run average cost (LRAC)",
+      "definition": "The lowest cost per unit at which each output can be produced when the firm can choose the best scale."
+    },
+    {
+      "term": "Economies of scale",
+      "definition": "The reduction in average cost that comes as a firm increases its scale of production."
+    },
+    {
+      "term": "Diseconomies of scale",
+      "definition": "Factors that raise average cost as a firm or its industry grows."
+    },
+    {
+      "term": "Internal economies",
+      "definition": "Economies arising inside the firm as it grows, lowering its average cost."
+    },
+    {
+      "term": "External economies",
+      "definition": "Economies arising outside the firm when the industry grows or concentrates in one area, lowering every firm's costs."
+    },
+    {
+      "term": "Technical economy",
+      "definition": "Using bigger, more specialised or more advanced machines that are only worthwhile at high output."
+    },
+    {
+      "term": "Purchasing economy",
+      "definition": "Bulk-buying discounts from suppliers that lower cost per unit."
+    },
+    {
+      "term": "Managerial economy",
+      "definition": "Using specialist managers, such as finance and marketing, rather than one person doing everything."
+    },
+    {
+      "term": "Financial economy",
+      "definition": "Larger firms borrow at lower interest rates and from a wider range of sources."
+    },
+    {
+      "term": "Marketing economy",
+      "definition": "Advertising and sales costs spread over a larger output."
+    },
+    {
+      "term": "Minimum efficient scale (MES)",
+      "definition": "The smallest output at which LRAC reaches its lowest level."
+    },
+    {
+      "term": "Constant returns to scale",
+      "definition": "Output rises in the same proportion as inputs, so LRAC is flat."
+    },
+    {
+      "term": "Niche market",
+      "definition": "A specialised market that suits a small firm, such as custom or exclusive products."
+    },
+    {
+      "term": "Envelope curve",
+      "definition": "The smooth LRAC curve that touches the SRAC curves giving the lowest cost for each output."
+    },
+    {
+      "term": "Cluster",
+      "definition": "A concentration of related firms, suppliers and skilled workers in one area, giving external economies."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Definition of economies of scale",
+      "definition": "The reduction in average cost that comes as a firm increases its scale of production."
+    },
+    {
+      "term": "Definition of diseconomies of scale",
+      "definition": "Factors that raise average cost as a firm or its industry expands."
+    },
+    {
+      "term": "Internal economies: the list",
+      "definition": "Technical, labour, managerial, purchasing, raw materials, distribution, marketing and financial."
+    },
+    {
+      "term": "Internal diseconomies: examples",
+      "definition": "Managerial and coordination, communication, motivation, storage and supply chain, and higher overheads."
+    },
+    {
+      "term": "External economies: examples",
+      "definition": "Skilled labour pool, supplier cluster, better infrastructure, shared research and supporting services."
+    },
+    {
+      "term": "External diseconomies: examples",
+      "definition": "Congestion, higher rents and wages, pressure on infrastructure, and competition for workers and inputs."
+    },
+    {
+      "term": "How LRAC is built",
+      "definition": "Several U-shaped SRAC curves, one per plant size, with a smooth LRAC touching each; usually not at the SRAC's own minimum."
+    },
+    {
+      "term": "Shape of the LRAC",
+      "definition": "Falls (economies dominate), may be flat (constant costs), then rises (diseconomies dominate)."
+    },
+    {
+      "term": "Minimum efficient scale: definition",
+      "definition": "The smallest output at which LRAC reaches its lowest level."
+    },
+    {
+      "term": "MES and market size",
+      "definition": "Large MES relative to the market: few large firms. Small MES: many small firms."
+    },
+    {
+      "term": "Why small firms survive",
+      "definition": "Niche market, small market, customer loyalty, flexibility, low overheads, products that cannot be mass produced."
+    },
+    {
+      "term": "Sample LRAC reading",
+      "definition": "LRAC 10, 8, 6.50, 6.50, 8, 10 for 100 to 600 units: falls 35% to 300 units, MES = 300, diseconomies from 500."
+    },
+    {
+      "term": "Returns to scale and LRAC",
+      "definition": "Increasing returns: LRAC falls. Constant returns: LRAC flat. Decreasing returns: LRAC rises."
+    },
+    {
+      "term": "How to write an economy of scale",
+      "definition": "Name the economy, say what the firm does differently, and say why this lowers cost per unit."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Explain two internal economies of scale that a growing Irish bakery might gain.",
+      "model": "Internal economies of scale are falls in average cost that arise inside the firm as it grows. First, a purchasing economy: a larger bakery orders flour in bulk and wins discounts from suppliers, which lowers the cost per unit of its raw materials and so its average cost. Second, a marketing economy: advertising and sales costs are spread over a larger output, and a single marketing team serves a wider range of products, so marketing cost per loaf falls. Another example is a technical economy: a bigger bakery can afford a larger, more advanced oven that is only worthwhile at high output, and one oven used for more bread lowers cost per unit."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain what is meant by diseconomies of scale and give one example for a firm expanding to many outlets.",
+      "model": "Diseconomies of scale are factors that raise average cost as a firm or its industry grows. For a firm expanding to many outlets, a managerial example is that more layers of management and more supervision and administration are needed. Decisions are also slower because they pass through several levels, so the extra cost per unit becomes greater than the saving from size. Another example is storage: bulk ordering of perishable goods raises storage costs and waste if demand falls short. Once these costs outweigh the economies of scale, LRAC rises."
+    },
+    {
+      "marks": 10,
+      "prompt": "Draw and explain a long-run average cost curve for a firm, showing how it is built from short-run curves. Say where the firm should aim to produce and why.",
+      "model": "Diagram: axes 'Average cost (€)' and 'Output (Q)'. Draw four U-shaped SRAC curves, SRAC 1 to SRAC 4, left to right, each for a different plant size. Draw a smooth, U-shaped LRAC touching each SRAC from below; it touches each SRAC curve that gives the lowest cost for some output, usually not at that curve's own minimum. Long-run average cost is the lowest cost per unit at which each output can be produced when the best scale can be chosen. LRAC falls because economies of scale, such as bulk buying and specialisation, dominate, then may be flat, then rises because diseconomies, such as management and coordination costs, dominate. The firm should aim for the minimum efficient scale, the smallest output at the lowest point of LRAC, because that gives the lowest cost per unit."
+    },
+    {
+      "marks": 6,
+      "prompt": "In sample data, a firm's LRAC is €12 at 100 units, €9 at 200 units and €9 at 300 units and €11 at 400 units. Identify the minimum efficient scale and say what happens after 300 units.",
+      "model": "Minimum efficient scale is the smallest output at which LRAC reaches its lowest level. The lowest LRAC is €9, first reached at 200 units, so MES is 200 units. LRAC is flat at €9 from 200 to 300 units, which is constant costs. After 300 units LRAC rises to €11 at 400 units, which is diseconomies of scale: the extra cost per unit from the firm's size is greater than the saving."
+    }
+  ]
+}

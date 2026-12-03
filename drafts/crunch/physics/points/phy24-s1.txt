@@ -1,0 +1,505 @@
+TARGET phy24-s1: 1. The electron and thermionic emission
+[phy24-s1.0.b] Before anyone knew what an electron was, physicists saw a glow in a pumped-out glass tube. Working out what caused it led to the discovery of the first particle smaller than an atom.
+[phy24-s1.0.0] Pump most of the air out of a glass tube and put a high voltage across two metal electrodes (the cathode is the negative one, the anode the positive one). The glass opposite the cathode glows, so something must travel from the cathode. These were named cathode rays.
+[phy24-s1.0.1] The rays are a stream of negatively charged particles. They travel in straight lines, so an object in the way casts a sharp shadow on the glowing screen.
+[phy24-s1.0.2] They are deflected by electric fields towards the positive plate, and by magnetic fields, in the directions expected for negative charge.
+[phy24-s1.0.3] They behave the same whatever metal the cathode is made of and whatever gas is left in the tube, so the particles are part of every kind of matter.
+[phy24-s1.0.4] In 1897 J. J. Thomson measured how far known electric and magnetic fields bent the rays. This gave their charge-to-mass ratio, about 1.76 × 10¹¹ C kg⁻¹, which is about 1800 times that of a hydrogen ion (the lightest charged atom).
+[phy24-s1.0.5] With the same charge, such a large ratio means the particles have a mass about 1800 times smaller than the lightest atom. Thomson's work is the traditional discovery of the electron, and he won the Nobel Prize in Physics in 1906.
+[phy24-s1.1.b] The electron has a small set of properties that questions return to again and again. One of them, its charge, is the smallest amount of charge that has been found.
+[phy24-s1.1.0] Charge: negative, −e. The electron's mass is 9.11 × 10⁻³¹ kg, about 1/1800 of the mass of a proton (1.67 × 10⁻²⁷ kg), so the proton is about 1800 times heavier.
+[phy24-s1.1.1] Electrons are found outside the nucleus of an atom. The electron is a fundamental particle, which means it is not made of smaller particles, as far as is known.
+[phy24-s1.1.2] Electrons are deflected by electric and magnetic fields. In a metal, some electrons are free to move, which is why metals conduct.
+[phy24-s1.1.3] The electron carries the indivisible quantity of charge, e = 1.602 × 10⁻¹⁹ C (written 1.60 × 10⁻¹⁹ C in calculations, and this subsection uses 1.60). Indivisible means no smaller charge has been found on any isolated object.
+[phy24-s1.1.4] So any charge on an object is a whole-number multiple of e. That is the idea behind Q = ne, where n is the number of electrons.
+[phy24-s1.1.5] Optional evidence: in Millikan's oil-drop experiment (about 1909 to 1913), the charge on tiny oil drops held still between charged plates was always a whole-number multiple of one smallest value, 1.6 × 10⁻¹⁹ C.
+[phy24-s1.2.b] Most of a beam's electrons are absorbed by the metal rather than bouncing off it. What happens to the electrons, and to their energy, explains why targets and anodes get hot.
+[phy24-s1.2.0] When a beam of electrons hits a metal, most of the electrons are absorbed. They join the electrons already in the metal and are carried away as a current, which is why the anode of a tube collects the electrons.
+[phy24-s1.2.1] The kinetic energy of the absorbed electrons becomes heat in the metal, which is why a target hit by a beam gets hot.
+[phy24-s1.3.b] Metals are full of free electrons, but they stay inside the metal when it is cold. Heating the metal is the simplest way to get them out and into a beam.
+[phy24-s1.3.0] Thermionic emission is the emission of electrons from the surface of a hot metal.
+[phy24-s1.3.1] A metal contains free electrons moving at random inside it. At room temperature they do not have enough energy to leave the surface. Heating gives the electrons more kinetic energy, and those with enough energy escape through the surface.
+[phy24-s1.3.2] The number of electrons emitted per second rises very rapidly as the temperature rises, and is almost zero when the metal is cold.
+[phy24-s1.3.3] The emitting electrode is the cathode, and it is negative because it is joined to the negative terminal of the high-voltage supply. The emitted electrons are repelled away from it and attracted to the positive anode.
+[phy24-s1.3.4] The cathode is hot because it is heated, and negative because of how it is connected. These are two different ideas.
+[phy24-s1.3.5] In practice the cathode is heated by a current in a filament (a heating coil) from a low-voltage supply. The high voltage is a separate supply between the cathode and the anode.
+[phy24-s1.4.b] A cathode ray tube makes thermionic emission useful. It produces a beam of electrons, speeds it up and shows where it lands.
+[phy24-s1.4.0] A heated filament or cathode emits electrons by thermionic emission. An anode, positive and with a hole through it, attracts and accelerates the electrons, and they pass through the hole as a beam.
+[phy24-s1.4.1] A high voltage between cathode and anode, of the order of kilovolts, is the source of the acceleration. The electrons speed up in a straight line, and the kinetic energy each gains equals the energy it gains from the voltage.
+[phy24-s1.4.2] Deflection plates or coils control where the beam goes. A fluorescent screen (a screen coated with a material that glows when struck) shows where the beam arrives. Zinc sulphide is an example of such a coating.
+[phy24-s1.4.3] Each electron that hits the screen turns some of its kinetic energy into light, so a spot of light shows where the beam strikes. The beam is detected as light on the screen.
+[phy24-s1.4.4] The tube is a vacuum. If it held air, the electrons would collide with gas molecules, lose energy and be stopped or scattered, so they could not travel as a beam. The hot filament would also burn in air.
+[phy24-s1.4.5] Uses include oscilloscopes, older television and computer screens, and ECG monitors. They have largely been replaced by flat screens.
+[phy24-s1.4.6] Diagram: a glass tube widening to a screen; filament and cathode on the negative terminal of a high-voltage supply; anode with a hole on the positive; beam as a line to the screen; deflection plates. Label heated cathode, anode, high voltage, vacuum, electron beam, deflection plates, screen, heater supply.
+[phy24-s1.5.b] The specification asks you to verify thermionic emission using data collected by someone else. The setting is a vacuum diode, and four principles are checked against its results.
+[phy24-s1.5.0] Question: what is the evidence that heating a metal makes it emit electrons, that the electrons are negative, and how does the emission depend on temperature?
+[phy24-s1.5.1] A vacuum diode is a heated filament as cathode and a metal anode in an evacuated glass tube. A low-voltage supply and ammeter run the heater, and a high-voltage supply and microammeter sit between anode and cathode, with a switch or reversing connection for the polarity of the anode.
+[phy24-s1.5.2] Diagram: the evacuated tube with filament cathode and metal anode, a heater circuit (low-voltage supply, ammeter), and an anode circuit (high-voltage supply, microammeter, reversing switch). Label each part and show which terminal of the supply is joined to the anode.
+[phy24-s1.5.3] Principle 1: no current flows when the cathode is cold. Principle 2: current flows when it is hot and rises steeply with temperature, which is set by the heater current.
+[phy24-s1.5.4] Principle 3: current flows only when the anode is positive, and reversing it gives zero. Principle 4: at a fixed temperature the current rises with anode voltage and then levels off (saturates), because all the electrons emitted each second are being collected.
+[phy24-s1.6.b] Here are two sets of sample data, not real measurements. Work out what each shows, then ask how far the data can be trusted.
+[phy24-s1.6.0] Sample data A (anode at +200 V): heater current in A, anode current in µA: 0.0 → 0; 0.8 → 0; 1.0 → 2; 1.2 → 14; 1.4 → 90; 1.6 → 500. There is no current when cold or only warm, then a small rise and a steeper one.
+[phy24-s1.6.1] A graph of anode current against heater current curves upwards, so emission increases rapidly with temperature.
+[phy24-s1.6.2] Sample data B (heater 1.4 A): anode voltage in V, anode current in µA: 0 → 4; 20 → 45; 50 → 80; 100 → 89; 150 → 90; 200 → 90. The current rises, then stays constant at 90 µA. That is saturation: every emitted electron is collected.
+[phy24-s1.6.3] At zero voltage a few electrons still reach the anode because they leave the cathode with some kinetic energy. With the anode at −200 V and the heater at 1.4 A the current is 0 µA, because electrons are negative and a negative anode repels them.
+[phy24-s1.6.4] Conclusion: electrons are emitted by the hot cathode only, since the current vanishes when it is cold. They are negative, since they flow only to a positive anode. Emission rises rapidly with temperature, and at saturation the anode collects all the emitted electrons.
+[phy24-s1.6.5] To judge secondary data, ask who collected it and how (a laboratory or textbook that states its method), whether repeated results agree, whether the conclusion follows from the numbers, and whether other sources show the same trend.
+[phy24-s1.6.6] A limit of this sample: it is for one filament and one tube, so it shows the trend but cannot say how another cathode behaves.
+[phy24-s1.7.b] An electron accelerated by a voltage gains energy, and that energy decides how fast the electron moves. Physicists measure these small energies in a unit called the electronvolt.
+[phy24-s1.7.0] One electronvolt (eV) is the kinetic energy gained by an electron accelerated through a potential difference of 1 V: 1 eV = 1.60 × 10⁻¹⁹ J.
+[phy24-s1.7.1] An electron accelerated through V volts gains kinetic energy eV, in joules (e in C, V in V), or V electronvolts.
+[phy24-s1.7.2] Speed from rest: ½mv² = eV, so v = √(2eV/m). Use m = 9.11 × 10⁻³¹ kg and e = 1.60 × 10⁻¹⁹ C. Exam questions accept this formula even at tens of kilovolts, although it overestimates the speed at the higher voltages.
+[phy24-s1.7.3] Worked example (sample data): an electron accelerated from rest through 2500 V. Kinetic energy = eV = 1.60 × 10⁻¹⁹ × 2500 = 4.0 × 10⁻¹⁶ J (2500 eV).
+[phy24-s1.7.4] Speed: v = √(2 × 4.0 × 10⁻¹⁶ ÷ 9.11 × 10⁻³¹) = √(8.78 × 10¹⁴) = 2.96 × 10⁷ m s⁻¹, about 10% of the speed of light.
+[phy24-s1.8.b] A beam of electrons can be steered by electric and magnetic fields. Before any numbers, you need to know which way the beam bends.
+[phy24-s1.8.0] In a uniform electric field (the same strength and direction everywhere between two plates) an electron feels a force opposite to the field direction, towards the positive plate, because its charge is negative. A positive charge would feel a force along the field.
+[phy24-s1.8.1] So a beam passing between a positive and a negative plate bends towards the positive plate.
+[phy24-s1.8.2] In a magnetic field, the force on a moving electron is perpendicular both to its velocity and to the magnetic field. It acts only on a moving charge.
+[phy24-s1.8.3] The magnetic force changes the direction of the electron without changing its speed, because the force does no work. An electric field does change the electron's speed.
+[phy24-s1.8.4] To find the direction, use Fleming's left-hand rule. Electrons flow opposite to the conventional current, so point the second finger (current) opposite to the electron's velocity.
+[phy24-s1.8.5] Worked example (sample data): an electron moving to the right in a field pointing into the page is pushed down the page. A positive charge moving the same way would be pushed up the page.
+[phy24-s1.8.6] Diagram: (i) two horizontal plates, top positive, bottom negative, field arrows downwards, the beam entering left and curving up. (ii) a beam moving right through crosses (field into the page), curving down in a circular arc. Label B into page, force perpendicular to velocity, radius r.
+[phy24-s1.9.b] Questions often ask what happens to the path if something is altered. The answer follows from the direction rules and how fast the beam travels.
+[phy24-s1.9.0] A faster beam, from a higher accelerating voltage, spends less time in the field and is deflected less by the same field, so the new path is straighter.
+[phy24-s1.9.1] A stronger electric or magnetic field deflects the beam more.
+[phy24-s1.9.2] Reversing the field reverses the direction of the deflection.
+[phy24-s1.10.b] In a uniform electric field the force on the electron is constant, so the beam follows the same kind of path as a projectile. The size of the deflection can be calculated step by step.
+[phy24-s1.10.0] The size of the force is F = qE = eE, where E is the electric field strength. The force is constant in size and always points the same way, perpendicular to the original direction of the beam.
+[phy24-s1.10.1] So the acceleration a = eE/m is constant, and the path in the field is a parabola, like a projectile. The speed along the beam stays constant between the plates, because no force acts that way.
+[phy24-s1.10.2] Weight is negligible: an electron's weight is 9.11 × 10⁻³¹ × 9.8 = 8.9 × 10⁻³⁰ N, against 1.60 × 10⁻¹⁵ N for the electric force in the example below, about 10¹⁴ times smaller.
+[phy24-s1.10.3] Method: find the speed v along the beam, then the time between the plates t = L/v (L is the length of the plates), then a = eE/m, then the sideways displacement y = ½at².
+[phy24-s1.10.4] Worked example (sample data): E = 1.0 × 10⁴ N C⁻¹ (given), plate length 0.040 m, v = 2.96 × 10⁷ m s⁻¹. F = eE = 1.60 × 10⁻¹⁵ N.
+[phy24-s1.10.5] a = 1.60 × 10⁻¹⁵ ÷ 9.11 × 10⁻³¹ = 1.76 × 10¹⁵ m s⁻². t = 0.040 ÷ 2.96 × 10⁷ = 1.35 × 10⁻⁹ s.
+[phy24-s1.10.6] y = ½ × 1.76 × 10¹⁵ × (1.35 × 10⁻⁹)² = 1.6 × 10⁻³ m, which is 1.6 mm, towards the positive plate.
+[phy24-s1.11.b] A magnetic force is always at right angles to the electron's velocity and constant in size. That is exactly the condition for motion in a circle, so the radius of the circle can be found.
+[phy24-s1.11.0] The force on a charge q moving at speed v perpendicular to a uniform field B is F = Bqv, and for an electron F = Bev.
+[phy24-s1.11.1] A force of constant size, perpendicular to the velocity, makes the electron move in a circle: Bev = mv²/r, so r = mv/(Be).
+[phy24-s1.11.2] A faster electron has a bigger radius, and a stronger field gives a smaller radius.
+[phy24-s1.11.3] Worked example (sample data): the electron from the 2500 V example (v = 2.96 × 10⁷ m s⁻¹) enters a uniform field of 3.0 mT perpendicular to its motion. F = Bev = 3.0 × 10⁻³ × 1.60 × 10⁻¹⁹ × 2.96 × 10⁷ = 1.42 × 10⁻¹⁴ N.
+[phy24-s1.11.4] r = mv/(Be) = (9.11 × 10⁻³¹ × 2.96 × 10⁷) ÷ (3.0 × 10⁻³ × 1.60 × 10⁻¹⁹) = 5.6 × 10⁻² m, which is 5.6 cm.
+[phy24-s1.12.b] Thomson used an electric and a magnetic field together. If their forces on the electron are made equal and opposite, the beam goes straight, and that fixes the speed.
+[phy24-s1.12.0] The electric force eE and the magnetic force Bev can be made equal and opposite so that the beam is not deflected: eE = Bev, so v = E/B.
+[phy24-s1.12.1] Worked example (sample data): E = 1.0 × 10⁴ N C⁻¹ and B = 2.0 mT. v = 1.0 × 10⁴ ÷ 2.0 × 10⁻³ = 5.0 × 10⁶ m s⁻¹.
+
+CANDIDATES phy17-s1: 1. Charge and charging
+[phy17-s1.0.b] Everything around you is made of atoms, and atoms contain charged particles. Yet most objects show no sign of charge, because the positive and negative charges inside them cancel exactly.
+[phy17-s1.0.0] Matter is made of atoms. An atom has a very small, dense nucleus at its centre, made of protons and neutrons, with electrons moving in the space around it.
+[phy17-s1.0.1] An atom is about 10⁻¹⁰ m across and its nucleus about 10⁻¹⁵ m, which shows how small the nucleus is.
+[phy17-s1.0.2] Protons carry positive charge, electrons carry negative charge and neutrons carry no charge. The proton and electron charges are equal in size and opposite in sign.
+[phy17-s1.0.3] An atom has equal numbers of protons and electrons, so its positive and negative charges cancel and it is electrically neutral. A neutral object is not 'without charge': it holds equal amounts of positive and negative charge.
+[phy17-s1.0.4] An ion is an atom (or group of atoms) with unequal numbers of protons and electrons. Losing electrons gives a positive ion; gaining electrons gives a negative ion.
+[phy17-s1.1.b] Charge is measured in coulombs, and the charge on an object is a whole number of electron charges.
+[phy17-s1.1.0] The unit of charge is the coulomb (C). The charge on one electron is −e and on one proton is +e, where e = 1.6 × 10⁻¹⁹ C.
+[phy17-s1.1.1] One coulomb is the charge of about 6.25 × 10¹⁸ electrons (about 6 × 10¹⁸), because 1 ÷ (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸.
+[phy17-s1.1.2] Charge comes in whole multiples of e, so the charge on an object is Q = ne, where n is the number of electrons gained or lost. The number of electrons is n = Q/e.
+[phy17-s1.1.3] Sample data: a rod that has gained 3.0 × 10¹⁰ electrons has Q = −(3.0 × 10¹⁰)(1.6 × 10⁻¹⁹) = −4.8 × 10⁻⁹ C. A charge of +8.0 × 10⁻⁹ C means n = 8.0 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 5.0 × 10¹⁰ electrons lost.
+[phy17-s1.2.b] Not every electron is held equally tightly. Whether electrons can wander through a material decides whether it can carry charge, and it explains why only electrons ever move when an object is charged.
+[phy17-s1.2.0] Electrons are held to the nucleus by the attraction between opposite charges. In an insulator all the electrons are bound: each stays with its own atom or molecule and cannot move through the material.
+[phy17-s1.2.1] In a metal the outer electrons of each atom are not tied to one atom. These free electrons move throughout the metal, while the positive ions (the atoms minus those electrons) stay fixed in a lattice, a regular array.
+[phy17-s1.2.2] In a solid only electrons move from place to place, because protons are fixed in the nuclei. So an object becomes positively charged by losing electrons and negatively charged by gaining them.
+[phy17-s1.2.3] Positive charge is never 'added' by moving protons. The mass change when electrons are gained or lost is far too small to notice.
+[phy17-s1.2.4] Diagram: draw a metal as a regular array of fixed circled '+' ions with small '−' electrons moving between them. Beside it draw an insulator, atoms each with its own electrons close by. Label 'fixed positive ions', 'free electrons', 'bound electrons'.
+[phy17-s1.3.b] Charging an object does not make new charge. It moves charge that was already there, and the total never changes. This principle lets you predict the result of any charging process.
+[phy17-s1.3.0] Charge is never created or destroyed; it is only transferred from one object to another. The total charge before an interaction equals the total charge after it. This is the principle of conservation of charge.
+[phy17-s1.3.1] When two objects are charged by rubbing, one gains the electrons that the other loses, so they get equal and opposite charges and the total stays zero. Friction does not create charge.
+[phy17-s1.3.2] When two identical conducting spheres touch, their total charge is shared equally. Each ends with half of the total, and the sum is kept including signs.
+[phy17-s1.3.3] Sample data: two identical conducting spheres on insulating stands carry +6.0 µC and −2.0 µC. They are touched together and separated. The total is +6.0 + (−2.0) = +4.0 µC, so each sphere gets +4.0 ÷ 2 = +2.0 µC.
+[phy17-s1.3.4] A sphere with +6.0 µC touched to an identical neutral sphere leaves +3.0 µC on each, because the total of +6.0 µC is shared equally.
+[phy17-s1.4.b] Rubbing two materials together is the oldest way to charge them. It works because rubbing brings the surfaces into close contact, and electrons can then move from one surface to the other.
+[phy17-s1.4.0] Two different insulating materials rubbed together can exchange electrons. The material that gains electrons becomes negatively charged; the material that loses them becomes positively charged. The two charges are equal in size and opposite in sign.
+[phy17-s1.4.1] Which material gains electrons depends on the pair of materials, so the sign of the charge on a rod is only known for a given pair. A polythene rod rubbed with a cloth (or wool or fur) becomes negative.
+[phy17-s1.4.2] A glass rod rubbed with silk becomes positive and the silk negative. A cellulose acetate rod rubbed with a cloth becomes positive. These pairs are the ones to remember: the sign depends on the pair.
+[phy17-s1.4.3] Rubbing brings the surfaces into close contact over a large area and then separates them. The charge stays where it formed because the materials are insulators, and bound electrons cannot spread it away.
+[phy17-s1.4.4] A metal rod held in the hand cannot be charged by rubbing, because the charge flows away through the hand and body to the Earth. It can be charged if it has an insulating handle.
+[phy17-s1.4.5] Charge builds up best in dry air. In humid air a thin film of water on surfaces conducts the charge away.
+[phy17-s1.5.b] Touching is the simplest way to give charge to a conductor. The charge is shared between the two objects, so the result is easy to predict.
+[phy17-s1.5.0] In charging by contact (conduction), touching a neutral conductor with a charged object shares charge between them. Both end with the same sign of charge.
+[phy17-s1.5.1] This is not the same as induction. Contact leaves the conductor with the same sign as the charged object, whereas induction leaves it with the opposite sign.
+[phy17-s1.6.b] Charged objects can be made neutral by connecting them to the ground. The Earth acts as an enormous store of electrons that can give or take any number the object needs.
+[phy17-s1.6.0] Grounding (earthing) is connecting an object to the ground by a conductor. The Earth is so large that it can supply electrons to an object or take electrons from it without any noticeable change in the Earth.
+[phy17-s1.6.1] A positively charged object that is earthed gains electrons from the Earth and becomes neutral. A negatively charged object that is earthed loses electrons to the Earth and becomes neutral.
+[phy17-s1.6.2] Earthing a charged object therefore discharges it. Charge is still conserved overall, because the Earth gains or loses the same amount.
+[phy17-s1.6.3] Touching a conductor with a hand earths it, because the body is a conductor and leads to the ground.
+[phy17-s1.7.b] Induction charges an object without touching it. Using an insulated metal sphere, a charged rod and an earth connection, the sphere ends up with the opposite sign to the rod.
+[phy17-s1.7.0] Induction charges an object without touching it. The sphere ends with a charge of the opposite sign to the charged object brought near.
+[phy17-s1.7.1] 1. The metal sphere is neutral and sits on an insulating stand. 2. Bring the negatively charged rod close to the sphere without touching it.
+[phy17-s1.7.2] 3. The rod repels free electrons in the sphere to the far side, so the near side becomes positive and the far side negative. The induced charges are equal and opposite, and the sphere is still neutral overall.
+[phy17-s1.7.3] 4. Earth the sphere by touching it with a finger or connecting it to the ground. Electrons flow from the far side to the Earth, leaving the sphere with a net positive charge.
+[phy17-s1.7.4] 5. Remove the earth connection first, while the rod is still near. 6. Then remove the rod. The positive charge spreads evenly over the sphere.
+[phy17-s1.8.b] The order of the steps matters, and the same method works with a positively charged rod.
+[phy17-s1.8.0] The order matters. If the rod is taken away while the sphere is still earthed, the electrons flow back and the sphere ends neutral. So take away the earth first, then the rod.
+[phy17-s1.8.1] With a positively charged rod the electrons are attracted to the near side of the sphere. On earthing, electrons flow from the Earth onto the sphere, and it ends negatively charged. The rod loses no charge, so it can be used again.
+[phy17-s1.8.2] Diagram of four sketches in a row: (a) negative rod near an insulated sphere, + on the near side and − on the far side; (b) sphere earthed, arrow showing electrons to Earth; (c) earth removed, rod still there; (d) rod removed, + evenly spread.
+[phy17-s1.8.3] Label the diagram 'insulating stand', 'negatively charged rod', 'to earth' and 'induced charges'.
+[phy17-s1.9.b] This investigation finds out, by observation, which pairs of objects attract and which repel. The question is what forces act between two charged objects, and between a charged and a neutral object.
+[phy17-s1.9.0] Aim: to show that objects with the same sign of charge repel, objects with opposite signs attract, and a charged object attracts a neutral object.
+[phy17-s1.9.1] Apparatus: two rods (for example polythene, and cellulose acetate or glass), cloth and fur or wool, and a thread or a pivot (a watch glass) to hang or balance one rod.
+[phy17-s1.9.2] Also needed: small pieces of paper or aluminium foil, a light foil-covered ball on a thread, an insulating stand, a thin stream of tap water and an inflated balloon.
+[phy17-s1.9.3] Method A (rod and rod): rub one rod with its cloth and suspend it so it can turn freely. Rub a second rod and bring it near the first. Record attraction or repulsion. Try the same material against the same material, then different materials.
+[phy17-s1.9.4] Method B (charged and neutral): bring a charged rod near small pieces of paper, a thin stream of water or a hanging neutral foil-covered ball, and record what happens. Method C: rub a balloon on hair or wool and hold it against a wall or door; it sticks.
+[phy17-s1.9.5] Record each result in a table: what was charged, with what, and whether the force was attraction or repulsion. The independent variable is the combination of charges (like, unlike, charged with neutral); the observation is the direction of the force.
+[phy17-s1.9.6] Control the variables: keep the distance and the amount of rubbing the same (the same number of strokes) and keep everything dry.
+[phy17-s1.9.7] Safety: the charges are small and harmless, but keep the apparatus dry and away from sensitive electronic equipment, and don't use it near flammable liquids or vapours, because a spark could ignite them. Don't rub hard enough to break equipment. The balloon is latex, so take care with anyone allergic.
+[phy17-s1.10.b] The results show which pairs attract and which repel, and the sources of error explain how to improve them.
+[phy17-s1.10.0] Results: charged rods of the same kind repel. A rod of one kind and a rod of a different kind (with opposite charge) attract.
+[phy17-s1.10.1] Any charged rod picks up small neutral pieces of paper and attracts a neutral foil ball, which may then repel it after touching. A stream of water is attracted to a charged rod of either sign.
+[phy17-s1.10.2] Conclusion: like charges repel, unlike charges attract, and charged objects attract neutral objects. The force is bigger when the charges are bigger and closer together, and weaker when far apart.
+[phy17-s1.10.3] Sources of error: stray charge on the apparatus or the student, humidity making charge leak away, air currents moving the suspended rod, and a force that is hard to compare by eye. Reduce them by drying and wiping the apparatus, working away from draughts and repeating.
+[phy17-s1.10.4] Diagram: draw a charged rod hung from a thread and a second charged rod held near one end, with arrows showing attraction or repulsion. Label 'thread', 'suspended rod', 'second rod', 'force'.
+[phy17-s1.11.b] A neutral object has no net charge, yet it is pulled towards any charged object. This happens because the charged object makes the neutral one's charges shift slightly.
+[phy17-s1.11.0] Neutral conductor: the charged object induces a separation of charge, as in induction. The side of the neutral object nearest the charged object gets the opposite charge, and the far side gets the same charge.
+[phy17-s1.11.1] Neutral insulator: the electrons stay bound, but each atom or molecule is slightly distorted, with its charges pulled a little to one side. This leaves a thin layer of opposite charge on the surface nearest the charged object. This is polarisation.
+[phy17-s1.11.2] In both cases the nearer, opposite charge is pulled harder than the farther, same-sign charge is pushed, because the force gets weaker as the distance grows. So there is a net attraction, whichever sign the charged object has.
+[phy17-s1.11.3] A balloon sticks to a wall because the charged balloon polarises the surface of the wall, or induces opposite charge, and is attracted. It stays up until the charge leaks away.
+[phy17-s1.11.4] After touching, a neutral conductor such as a foil ball takes some of the charge and is then repelled by the charged object, since both now have the same sign.
+
+CANDIDATES phy18-s2: 2. Electric fields and potential
+[phy18-s2.0.b] Two charges push or pull on each other across empty space. The electric field is the model physics uses to explain this: the first charge changes the space around it, and the second charge reacts to that change.
+[phy18-s2.0.0] An electric field is the region of space around a charged object in which another charged object experiences a force. The first charge sets up the field, and the second feels the force from the field at its own position.
+[phy18-s2.0.1] A charge does not feel its own field; it feels the field made by the other charges. Without a second charge there is still a field, because the field belongs to the charge that makes it.
+[phy18-s2.0.2] The electric field is a vector field: at each point it has a size (magnitude) and a direction. By convention, the direction of the field at a point is the direction of the force on a small positive charge placed there.
+[phy18-s2.0.3] A positive charge in the field is pushed in the direction of the field. A negative charge is pushed in the opposite direction to the field, so the force on an electron points against the field arrow.
+[phy18-s2.0.4] The test charge is small so that it does not disturb the field it is measuring; the field is not caused by the test charge.
+[phy18-s2.0.5] Compared with gravity: both are fields of force that act across empty space and have a size and direction at each point.
+[phy18-s2.0.6] Gravitational field strength is force per unit mass (g = F/m) and always points towards the mass. Electric field strength is force per unit charge and points away from positive charges and towards negative charges, so electric forces can push or pull.
+[phy18-s2.1.b] The field exists everywhere around a charge, but to compare fields you need a number. Electric field strength measures how big the force is per unit of charge at a point.
+[phy18-s2.1.0] Electric field strength (E) at a point is the force per unit (positive) charge acting on a small charge placed at that point.
+[phy18-s2.1.1] Its unit is the newton per coulomb (N C⁻¹), which is a force divided by a charge. It is also correct to write volt per metre (V m⁻¹), because the two units are the same thing: 1 N C⁻¹ = 1 V m⁻¹.
+[phy18-s2.1.2] E is a vector pointing in the direction of the force on a positive charge.
+[phy18-s2.1.3] The field strength at a point depends on the charges that make the field and on the position, not on the size of the small charge placed there, because the small charge cancels in force divided by charge.
+[phy18-s2.1.4] A larger field strength means a larger force on the same charge.
+[phy18-s2.2.b] At Higher Level the definition of field strength becomes a formula, and the same formula rearranged gives the force on any charge placed in a known field.
+[phy18-s2.2.0] Formula: E = F/q. E is the field strength in N C⁻¹, F is the force on the charge in N, and q is the (small test) charge in C.
+[phy18-s2.2.1] Force on a charge in a field: F = qE. The force on a positive charge is in the direction of E; on a negative charge it is opposite to E. This is the form used when finding the force on an electron, which has charge −1.60 × 10⁻¹⁹ C.
+[phy18-s2.2.2] Worked example (sample data): a charge of +2.0 nC feels a force of 3.0 × 10⁻⁵ N at a point. E = F/q = 3.0 × 10⁻⁵/2.0 × 10⁻⁹ = 1.5 × 10⁴ N C⁻¹, in the direction of the force.
+[phy18-s2.2.3] Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field.
+[phy18-s2.3.b] The simplest field is the one around a single point charge or a charged sphere. It is the same in every direction, and it gets weaker as you move away.
+[phy18-s2.3.0] The field of a point charge (or of a charged sphere, outside it) is radial: the field lines point directly away from a positive charge and directly towards a negative charge. The size of the field falls as the distance increases.
+[phy18-s2.3.1] The field strength is inversely proportional to d², so doubling the distance divides E by 4, and it is directly proportional to the charge Q. This follows from Coulomb's law, which is also an inverse square law.
+[phy18-s2.3.2] The direction is away from the sphere or point charge if it is positive, and towards it if it is negative.
+[phy18-s2.3.3] For a charged sphere, d is measured from the centre of the sphere, not from its surface: for a point at a distance x from the surface of a sphere of radius r, d = r + x. A sphere of diameter 10 cm has r = 5 cm.
+[phy18-s2.3.4] Outside the sphere the field is the same as if all the charge were at the centre.
+[phy18-s2.3.5] Fields from more than one charge add as vectors: the field at a point is the vector sum of the fields from each charge there. Two fields in the same direction add; two in opposite directions subtract, and the larger one wins; at right angles they combine as a vector.
+[phy18-s2.4.b] Putting Coulomb's law into E = F/q gives a formula for the field of a point charge.
+[phy18-s2.4.0] Formula: E = (1/4πε₀)(Q/d²). It comes from putting the force from Coulomb's law, F = (1/4πε₀)(Qq/d²), into E = F/q, where the test charge q cancels. Here Q is the charge making the field and d is the distance from it.
+[phy18-s2.4.1] With 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻², the field is E = 8.99 × 10⁹ × Q/d², with Q in coulombs and d in metres. The force on a charge q placed in this field is F = qE, which agrees with Coulomb's law.
+[phy18-s2.4.2] Worked example (sample data): E at 0.20 m from a point charge of +5.0 nC. E = 8.99 × 10⁹ × 5.0 × 10⁻⁹/(0.20)² = 1.1 × 10³ N C⁻¹, directed away from the charge. At 0.40 m the field is a quarter of this: 2.8 × 10² N C⁻¹.
+[phy18-s2.4.3] Worked example (sample data): a metal sphere of diameter 10 cm carries +4.0 µC. For a point 2.0 cm from its surface, d = 5.0 + 2.0 = 7.0 cm = 0.070 m. E = 8.99 × 10⁹ × 4.0 × 10⁻⁶/(0.070)² = 7.3 × 10⁶ N C⁻¹, radially outwards.
+[phy18-s2.5.b] The same formula lets you find an unknown charge and add the fields of two charges.
+[phy18-s2.5.0] Finding a charge (sample data): E = 1.5 × 10³ N C⁻¹ at 0.10 m from a point charge.
+[phy18-s2.5.1] Q = E d² × 4πε₀ = 1.5 × 10³ × (0.10)²/8.99 × 10⁹ = 1.7 × 10⁻⁹ C, so about 1.7 nC. Decide the sign from the direction of the field.
+[phy18-s2.5.2] Two point charges: find E from each charge, then add if the fields point the same way and subtract if they point in opposite directions.
+[phy18-s2.5.3] Worked example (sample data): a point X lies between a +2.0 nC and a −2.0 nC charge, each 0.10 m from X.
+[phy18-s2.5.4] Each gives E = 8.99 × 10⁹ × 2.0 × 10⁻⁹/(0.10)² = 1.8 × 10³ N C⁻¹, and both point from + towards − (the same direction), so E = 3.6 × 10³ N C⁻¹ towards the negative charge.
+[phy18-s2.5.5] At a point beyond the two charges the contributions oppose, so you subtract them instead.
+[phy18-s2.6.b] Field lines are a drawing convention that shows both the direction and the relative strength of a field. They are a model, not real lines in space.
+[phy18-s2.6.0] A field line shows the direction in which a small positive charge would move if it were free to move. Draw an arrowhead on every line, because without one the direction is lost.
+[phy18-s2.6.1] Field lines start on positive charges and end on negative charges. Lines never cross, because the field at a point has only one direction.
+[phy18-s2.6.2] The tangent to a field line at a point gives the direction of the field at that point.
+[phy18-s2.6.3] Closer lines mean a stronger field and lines further apart mean a weaker field. The spacing shows relative strength only.
+[phy18-s2.6.4] Field lines meet the surface of a conductor at right angles in a static situation.
+[phy18-s2.7.b] Exam questions ask you to draw the field around charges, and each pattern has a recognisable shape.
+[phy18-s2.7.0] Isolated positive point charge or positively charged sphere: straight radial lines pointing outwards, evenly spaced around it and further apart at larger distances. An isolated negative charge has the same pattern with the arrows pointing inwards.
+[phy18-s2.7.1] Two opposite charges (+ and −): lines curve from the positive charge to the negative charge, close together between the two charges (a stronger field) and spreading out at the sides.
+[phy18-s2.7.2] Two like charges (+ and +, or − and −): lines curve away from each other and do not join. Midway between equal charges the field is zero (a neutral point), where the lines from each are bent away.
+[phy18-s2.7.3] Two oppositely charged parallel plates: straight, parallel, equally spaced lines from the positive plate to the negative plate. This is a uniform field, one with the same size and direction at every point, and the lines bulge outwards slightly at the edges where the field is not uniform.
+[phy18-s2.7.4] A small positive charge near a large charged sphere: the field lines near the surface look straight and parallel but are radial overall.
+[phy18-s2.8.b] Each diagram needs arrows showing the direction of the field.
+[phy18-s2.8.0] Diagram: a small circle marked + with 8 straight lines radiating outwards with arrowheads; a second sketch of − with the arrows pointing inwards.
+[phy18-s2.8.1] Diagram: + and − circles side by side with curved lines running from + to −, arrowheads pointing away from + and towards −.
+[phy18-s2.8.2] Diagram: two + circles with curved lines pushing away from each other, with the neutral point marked midway between them.
+[phy18-s2.8.3] Diagram: two horizontal plates, + on top and − below, with evenly spaced vertical arrows pointing down from the + plate to the − plate, bulging slightly at the edges.
+[phy18-s2.9.b] You can make a field pattern visible with a simple experiment. Small insulating grains line up along the field lines in an oil bath, which shows the shape of the field between two electrodes.
+[phy18-s2.9.0] Aim: to show the field pattern between charged electrodes.
+[phy18-s2.9.1] 1. Pour castor oil (or another insulating oil) into a shallow dish and sprinkle semolina or grass seeds on top.
+[phy18-s2.9.2] 2. Place two metal electrodes in the oil and connect them to a high voltage supply of several kilovolts, which the teacher controls.
+[phy18-s2.9.3] 3. Switch on and watch. The seeds line up along the field lines, so the pattern becomes visible.
+[phy18-s2.9.4] Different shaped electrodes (a point and a plate, two points, two parallel plates) give different patterns. The lines run from the positive electrode to the negative one.
+[phy18-s2.9.5] Diagram: a dish of oil with semolina on it, two electrodes labelled + and −, the high voltage supply connected to them, and the seed lines drawn between the electrodes.
+[phy18-s2.10.b] Moving a charge through a field takes work or releases it, just as lifting a mass in gravity does. Electric potential difference measures that energy per unit charge.
+[phy18-s2.10.0] Electric potential difference (V) between two points is the work done per unit charge in moving a positive charge from one point to the other.
+[phy18-s2.10.1] Its unit is the volt (V), which is the joule per coulomb: 1 V = 1 J C⁻¹. So 1 volt means that 1 joule of work is done in moving 1 coulomb of charge between the two points.
+[phy18-s2.10.2] Moving a positive charge against the direction of the field requires work to be done on it, so it gains electric potential energy and goes to a higher potential. Moving it in the direction of the field, the field does the work and the charge goes to a lower potential.
+[phy18-s2.10.3] Potential is a scalar, so it has no direction. The potential of a point is its potential difference from a chosen zero, which for an isolated charge is a point infinitely far away and in practice is earth. Only differences between points matter in calculations.
+[phy18-s2.10.4] In a uniform field between parallel plates, the potential falls from the positive plate to the negative plate, so the positive plate is at the higher potential.
+[phy18-s2.10.5] Comparison with gravity: raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the electric field gives it electric potential energy. A higher potential for a positive charge is like a greater height.
+[phy18-s2.10.6] The same relationship is used for circuits: the potential difference across a component is the energy transferred per coulomb passing through it.
+[phy18-s2.11.b] At Higher Level the definition of potential difference is written as a formula and used to find the work done on a charge or the potential difference between two points.
+[phy18-s2.11.0] Formula: V = W/q. V is the potential difference in volts (V), W is the work done in joules (J) and q is the charge in coulombs (C). Rearranged, W = qV and q = W/V.
+[phy18-s2.11.1] Worked example (sample data): 0.60 J of work moves 0.20 C between two points. V = W/q = 0.60/0.20 = 3.0 V.
+[phy18-s2.11.2] Worked example (sample data): the work done moving 3.0 µC through 4.0 V is W = qV = 12 µJ. Equally, 12 µJ for 3.0 µC gives 4.0 V.
+
+CANDIDATES phy7-s2: 2. Work, energy and power
+[phy7-s2.0.b] In physics, work has a precise meaning. It is what a force does when it moves something, and it is the way energy is passed from one object to another.
+[phy7-s2.0.0] Work done by a constant force is the product of the force and the distance moved in the direction of the force: W = Fs. F is the force in newtons and s is the distance moved, in metres, in the direction of the force.
+[phy7-s2.0.1] Work is a scalar quantity, which means it has magnitude but no direction. Its unit is the joule (J).
+[phy7-s2.0.2] One joule is the work done when a force of one newton moves its point of application one metre in the direction of the force, so 1 J = 1 N m.
+[phy7-s2.0.3] Work is a way of transferring energy. When a force does work on an object, energy is transferred to the object, or from it if the force takes energy away. Work done = energy transferred.
+[phy7-s2.0.4] Worked example (sample data): a steady 50 N force pushes a crate 4.0 m along a floor. W = Fs = 50 × 4.0 = 200 J.
+[phy7-s2.1.b] The formula W = Fs only counts movement along the force. This explains why some forces do no work, and how lifting a load and pushing against friction differ.
+[phy7-s2.1.0] If the force is at an angle to the movement, only its component (the part acting along the movement) does work. For a force at an angle θ, W = Fs cos θ. Use W = Fs for forces along the motion.
+[phy7-s2.1.1] No work is done (W = 0) if the object does not move, for example holding a heavy bag still, because the distance moved is zero.
+[phy7-s2.1.2] No work is done if the force is at right angles to the motion, for example the weight of a bag carried at constant height along a level path, or the gravity force on a satellite in a circular orbit.
+[phy7-s2.1.3] Work done against gravity in raising a mass m by a height h: at constant speed the force needed equals the weight, F = mg, and the distance is h, so W = mgh.
+[phy7-s2.1.4] Worked example (sample data): lifting a 250 kg load vertically 8.0 m at constant speed. W = mgh = 250 × 9.8 × 8.0 = 19 600 J (1.96 × 10⁴ J).
+[phy7-s2.1.5] Work done against friction (or air resistance) is transferred as heat, and some sound, to the surroundings. It is not stored as a useful form of energy.
+[phy7-s2.1.6] Worked example (sample data): a crate is pushed at constant speed against a steady 40 N friction force over 5.0 m. W = 40 × 5.0 = 200 J, all transferred as heat.
+[phy7-s2.1.7] Friction does negative work on the object, because it removes energy from it. Give the direction of the energy transfer.
+[phy7-s2.2.b] Energy is the quantity that links all of mechanics. It comes in several forms and can be changed from one form to another.
+[phy7-s2.2.0] Energy is the ability to do work, which means the ability to cause change. Its unit is the joule and it is a scalar. Energy is not the same as force or power.
+[phy7-s2.2.1] Energy exists in different forms: kinetic, gravitational potential, elastic potential, heat, light, sound, chemical, electrical and nuclear.
+[phy7-s2.2.2] Energy can be changed from one form to another (transformed) and transferred from one object to another.
+[phy7-s2.2.3] Mechanical energy is the sum of the kinetic energy and the potential energy of an object.
+[phy7-s2.2.4] Instruments: a joulemeter measures energy transferred electrically, a newton balance measures force, a metre stick measures distance and a stopwatch measures time.
+[phy7-s2.3.b] A moving object can do work on whatever it hits, so it carries energy. This kinetic energy depends on both its mass and its speed, but much more strongly on speed.
+[phy7-s2.3.0] Kinetic energy is the energy an object has because of its motion: E_k = ½mv², where m is the mass in kg and v is the speed in m s⁻¹. It is a scalar and is never negative.
+[phy7-s2.3.1] The speed is squared, so doubling the speed multiplies the kinetic energy by four, while doubling the mass only doubles it.
+[phy7-s2.3.2] Worked example (sample data): a car of mass 1200 kg at 20 m s⁻¹ has E_k = ½ × 1200 × 20² = 240 000 J = 2.4 × 10⁵ J.
+[phy7-s2.3.3] At 40 m s⁻¹ the same car has ½ × 1200 × 40² = 960 000 J, which is four times as much.
+[phy7-s2.4.b] Doing work on an object changes its kinetic energy. This follows directly from Newton's second law and the equations of motion.
+[phy7-s2.4.0] The work done by the resultant force (the net force on the object) equals the change in its kinetic energy: Fs = ½mv² − ½mu², where u is the starting speed and v is the final speed.
+[phy7-s2.4.1] Derivation, step 1: the resultant force is F = ma.
+[phy7-s2.4.2] Step 2: for constant acceleration, v² = u² + 2as, so as = (v² − u²)/2.
+[phy7-s2.4.3] Step 3: the work done is W = Fs = mas.
+[phy7-s2.4.4] Step 4: substituting as gives W = m(v² − u²)/2 = ½mv² − ½mu².
+[phy7-s2.4.5] Step 5: for an object starting from rest (u = 0), the work done equals ½mv², the kinetic energy it has gained.
+[phy7-s2.4.6] Worked example (sample data): a 2.0 kg trolley starts from rest and a net force of 6.0 N acts over 3.0 m. W = 18 J = E_k, so v² = 2 × 18/2.0 = 18 and v = 4.2 m s⁻¹.
+[phy7-s2.5.b] A braking vehicle has to get rid of all its kinetic energy. Because that energy depends on the square of the speed, faster vehicles need far more room.
+[phy7-s2.5.0] To stop a vehicle, the braking force must do work equal to its kinetic energy: F × s = ½mv².
+[phy7-s2.5.1] For the same braking force the stopping distance s is proportional to v². Double the speed and the stopping distance is four times as great.
+[phy7-s2.5.2] Worked example (sample data): the same 1200 kg car at 20 m s⁻¹ is stopped by a constant 6000 N braking force. s = ½mv²/F = 240 000/6000 = 40 m.
+[phy7-s2.6.b] An object lifted against gravity stores energy because of its position. That stored energy can be turned back into motion when it falls.
+[phy7-s2.6.0] Gravitational potential energy is the energy an object has because of its position in a gravitational field, here its height above a chosen reference level: E_P = mgh. m is the mass in kg, h is the height in m and g = 9.8 m s⁻².
+[phy7-s2.6.1] What matters is the change, ΔE_P = mgΔh. The zero (reference level) can be chosen for convenience, for example the ground or the bottom of a slope.
+[phy7-s2.6.2] E_P = mgh comes from the work done raising the mass at constant speed, W = mgh, which equals the energy stored.
+[phy7-s2.6.3] E_P depends only on the vertical height gained, not on the path. A ramp or a ladder gives the same energy for the same vertical rise. A 4 m ramp that rises 1 m gives E_P for 1 m.
+[phy7-s2.6.4] E_P = mgh is for heights small compared with the Earth's radius, so that g can be taken as constant. It is valid near the surface only.
+[phy7-s2.6.5] Worked example (sample data): a 60 kg person climbs 5.0 m up a stairs. ΔE_P = 60 × 9.8 × 5.0 = 2940 J.
+[phy7-s2.7.b] Two machines can do the same work at very different speeds. Power measures how fast the work is done, not how much work is done.
+[phy7-s2.7.0] Power is the rate of doing work, or of transferring energy: P = W/t. The unit is the watt (W), where 1 W = 1 J s⁻¹. It is a scalar. An equivalent form is P = E/t.
+[phy7-s2.7.1] Larger units are the kilowatt (1 kW = 1000 W) and the megawatt (1 MW = 10⁶ W).
+[phy7-s2.7.2] Power says how fast the work is done. A crane with twice the power does the same work in half the time.
+[phy7-s2.7.3] For a force F moving an object at constant velocity v in its own direction, P = Fv. This comes from P = Fs/t and v = s/t.
+[phy7-s2.7.4] Worked example (sample data): the 2940 J of work in the stair climb is done in 12 s. P = 2940/12 = 245 W.
+[phy7-s2.7.5] Worked example (sample data): the 19 600 J lifting work done in 20 s gives P = 19 600/20 = 980 W.
+[phy7-s2.7.6] Worked example (sample data): a car moves at a constant 15 m s⁻¹ against a total resistive force of 800 N. The driving force is 800 N, so P = Fv = 800 × 15 = 12 000 W = 12 kW.
+[phy7-s2.7.7] The output power of a motor or a lift is the work it does per second.
+[phy7-s2.8.b] A work–energy model turns a real situation into a few equations. It often gives a much simpler analysis than Newton's laws, because work and energy are scalars.
+[phy7-s2.8.0] 1. Choose the object and the stages. 2. Say which energy forms it has at each stage. 3. Work out the work done by forces, or the energy changes. 4. Equate them.
+[phy7-s2.8.1] Examples of equating: the work done by the resultant force equals the change in kinetic energy, and the work done raising an object equals the increase in gravitational potential energy.
+[phy7-s2.8.2] An object lifted at constant speed: W = ΔE_P. A vehicle braking to a stop: the work done by friction equals the loss in E_k.
+[phy7-s2.8.3] A person climbing a hill does work against gravity, and the power is that work divided by the time. A car at constant speed has P = Fv against the resistance.
+[phy7-s2.8.4] Because energy and work are scalars, a problem on a curved path can be done without resolving forces or knowing the shape of the path. The vertical drop is enough.
+[phy7-s2.8.5] A sprinter or cyclist's power is the work done per second against resistance, P = W/t.
+[phy7-s2.9.b] A stretched or compressed spring stores energy, because work was done to deform it. This stored energy can be released to do work.
+[phy7-s2.9.0] Elastic potential energy is the energy stored in a stretched or compressed elastic object because of the work done on it. It is stored as long as the object is below its elastic limit and returns to its original shape.
+[phy7-s2.9.1] The work done in stretching or compressing a spring by s from its natural length is the energy stored: E_P = ½ks². k is the spring constant in N m⁻¹ and s is the extension or compression in m. The unit is the joule.
+[phy7-s2.9.2] Doubling the extension multiplies the stored energy by four, because E_P ∝ s². Doubling the spring constant doubles it. The same formula applies to compression.
+[phy7-s2.9.3] Worked example (sample data): a spring with k = 49 N m⁻¹ stretched by 0.060 m. E_P = ½ × 49 × 0.060² = ½ × 49 × 0.0036 = 0.0882 J. At 0.120 m it is 0.353 J, four times as much.
+[phy7-s2.9.4] Energy stored is lost if the object is stretched past its elastic limit. Part of the work done goes to permanently changing its shape and heating it, so the object does not return all the energy.
+[phy7-s2.9.5] It is not ks² and not ½ks. It is also not Fs: F × s would be twice the energy, because the force is not constant.
+[phy7-s2.10.b] The force needed to stretch a spring is not constant, so W = Fs cannot be used with the final force. The area under the force–extension graph gets round this.
+[phy7-s2.10.0] Step 1: the force needed rises steadily from 0 to F = ks as the spring is extended from 0 to s. It is not constant, so W = Fs cannot be used with the final force.
+[phy7-s2.10.1] Step 2: the work done equals the area under the force–extension graph.
+[phy7-s2.10.2] Step 3: the graph is a straight line through the origin, so the area is a triangle: ½ × base × height = ½ × s × F.
+[phy7-s2.10.3] Step 4: with F = ks, the work done is ½ × s × ks = ½ks².
+[phy7-s2.10.4] Equivalent: the average force is ½(0 + ks) = ½ks, and the work done is average force × distance = ½ks × s.
+[phy7-s2.10.5] Diagram: force–extension graph from the origin to a chosen extension s. Axes F (N) and s (m). Shade the triangle under the line, label the point (s, ks) and label the area as work done = ½ks².
+[phy7-s2.11.b] Once the formula is known, it can be used to find energies, to compare two extensions and to check a data set.
+[phy7-s2.11.0] The energy stored between two extensions s₁ and s₂ is ½k(s₂² − s₁²), or the area of the trapezium under the graph between them. It is not ½k(s₂ − s₁)².
+[phy7-s2.11.1] Sample data: k = 49 N m⁻¹, between s = 0.020 m and s = 0.040 m. The trapezium is ½ × (0.98 + 1.96) × 0.020 = 0.0294 J, and ½ × 49 × (0.040² − 0.020²) = 24.5 × 0.0012 = 0.0294 J.
+[phy7-s2.11.2] To verify E_P = ½ks² from data, show the graph is a straight line, find k from the gradient, and find the area under the graph up to a chosen s by counting squares or using the triangle formula.
+[phy7-s2.11.3] Then calculate ½ks² for the same s, compare the two numbers and give the percentage difference. The model is supported if they agree within the uncertainty.
+[phy7-s2.11.4] Sample data: k = 49 N m⁻¹ and s = 0.050 m. The area is ½ × 0.050 × 2.45 = 0.06125 J, and ½ks² = ½ × 49 × 0.050² = 0.06125 J. They agree exactly because the sample data are exact.
+[phy7-s2.11.5] To find the energy stored, use E_P = ½ks²: with k = 150 N m⁻¹ and s = 0.080 m, E_P = ½ × 150 × 0.080² = 0.48 J.
+[phy7-s2.11.6] To find s from a given energy, rearrange: with E_P = 0.54 J and k = 150 N m⁻¹, s² = 2 × 0.54/150 = 0.0072, so s = 0.085 m.
+[phy7-s2.11.7] To find k from a given energy, rearrange E_P = ½ks² to k = 2E_P/s². For the speed a mass gets when released from a spring, see Conservation of energy.
+
+CANDIDATES phy22-s2: 2. The motor effect and the DC motor
+[phy22-s2.0.b] A wire carrying a current is surrounded by its own magnetic field. Place it in another magnetic field and the two fields interact, which pushes the wire. This push is the motor effect, and it is how electric motors work.
+[phy22-s2.0.0] A current-carrying conductor placed in a magnetic field, with the current not parallel to the field, experiences a force. This is the motor effect, also called the electromagnetic force on a conductor.
+[phy22-s2.0.1] It happens because the current (moving charges) has its own magnetic field, which interacts with the external field. The force is sideways to both the current and the field.
+[phy22-s2.0.2] Model: the circular field of the wire and the uniform field of the magnet add together on one side of the wire, making the field stronger there, and partly cancel on the other side. The wire is pushed from the stronger side towards the weaker side.
+[phy22-s2.0.3] The force reverses if the current is reversed, and it reverses if the field is reversed. If both are reversed, the force is unchanged.
+[phy22-s2.0.4] The force is greatest when the conductor is at right angles to the field, and zero when it is parallel to the field.
+[phy22-s2.0.5] Energy: electrical energy is converted to kinetic energy, the principal conversion in a motor. Some energy also goes to heat in the wire.
+[phy22-s2.0.6] The motor effect is used in the DC motor, and in the moving-coil loudspeaker, which here is only an example of a use.
+[phy22-s2.1.b] The force on a conductor is not fixed. Four things control its size, and they explain how to make the force bigger or smaller in an experiment or a device.
+[phy22-s2.1.0] Magnetic flux density: the strength of the field. A stronger field gives a bigger force.
+[phy22-s2.1.1] Current: a larger current in the conductor gives a bigger force, because more moving charge means a stronger field around the wire.
+[phy22-s2.1.2] Length of conductor in the field: only the part of the wire inside the field feels the force, so a longer length in the field gives a bigger force.
+[phy22-s2.1.3] Angle between the conductor and the field: the force is greatest at right angles and zero when the conductor is parallel to the field.
+[phy22-s2.1.4] Any two or three of these can be asked for. A coil of many turns in the field multiplies the force, because each turn adds its own length of wire in the field.
+[phy22-s2.2.b] A simple demonstration shows that a current in a field gives a force, and that the force depends on the directions of the current and the field.
+[phy22-s2.2.0] Apparatus: a strip of aluminium foil (or a light wire or a rod on rails) held loosely between the poles of a horseshoe magnet, connected to a low-voltage d.c. supply with a switch.
+[phy22-s2.2.1] Method: close the switch to pass a current through the foil.
+[phy22-s2.2.2] Observation: the foil moves, jumping or being pushed sideways.
+[phy22-s2.2.3] Reverse the current, or turn the magnet over: the movement reverses. Switch the current off: there is no movement.
+[phy22-s2.2.4] Place the foil parallel to the field: there is no movement, because the force is zero when the conductor is parallel to the field.
+[phy22-s2.2.5] Diagram: the foil between the N and S poles of a horseshoe magnet, with the supply and switch in series, the field direction and current direction marked and an arrow for the movement.
+[phy22-s2.3.b] To test how the force depends on the current, the force must be measured. A balance can do this, because the force on the wire has an equal and opposite force on the magnet.
+[phy22-s2.3.0] The question: how does the force on a current-carrying conductor depend on the current? With the field and the length in the field fixed, the force should be directly proportional to the current, so a graph of force against current should be a straight line through the origin.
+[phy22-s2.3.1] Apparatus: a pair of identical permanent magnets on a steel yoke, or a U-shaped magnet, placed on an electronic balance. A rigid straight horizontal copper wire is clamped to a stand in the gap between the poles, at right angles to the field and not touching the magnet.
+[phy22-s2.3.2] The wire is connected to a d.c. supply with a variable resistor (or a variable supply), a switch and an ammeter in series. The balance carries only the magnet, not the wire.
+[phy22-s2.3.3] Variables: the independent variable is the current I, read on the ammeter. The dependent variable is the force F. Controlled: the magnets and their field, the length of wire in the field, the right angle, and the position of the wire.
+[phy22-s2.3.4] To test the length instead, use the same current with 1, 2 and 3 identical magnet pairs side by side, which increases the length of conductor in the field, and plot the force against that length.
+[phy22-s2.3.5] Safety: high currents make the wire hot, so switch off between readings and use thick wire and a low-voltage supply. Strong magnets can pinch fingers and damage watches, cards and phones, and must be kept away from pacemakers and electronics. Keep other iron objects away so they are not pulled.
+[phy22-s2.3.6] Diagram: the magnets on the balance, the wire clamped between the poles at right angles to the field, and the circuit with supply, variable resistor, switch and ammeter in series.
+[phy22-s2.4.b] The method turns a change in the balance reading into a force, and the graph shows the relationship. Knowing the sources of error is part of the answer.
+[phy22-s2.4.0] 1. Switch the balance on and zero it with the magnet in place and no current.
+[phy22-s2.4.1] 2. Switch the current on and read the new mass. The equal and opposite force on the magnet changes the reading by Δm. The force is F = Δm g, with Δm in kg (convert grams) and g = 9.8 m s⁻².
+[phy22-s2.4.2] 3. Increase the current in equal steps, for example 1.0 A to 5.0 A, switching off between readings to avoid heating. Take at least five values and repeat each reading and average.
+[phy22-s2.4.3] 4. Plot F (y-axis, N) against I (x-axis, A). The graph is a straight line through the origin, so F is directly proportional to I.
+[phy22-s2.4.4] Conclusion: F is directly proportional to I, and to the length of wire in the field. A graph that does not pass through the origin shows a systematic error, such as a zero error on the balance.
+[phy22-s2.4.5] Errors: the balance resolution is small compared with the force (0.01 g is about 1 × 10⁻⁴ N). The field is not uniform near the edges of the poles, so the length in the field is uncertain (systematic). The wire may not be exactly at right angles (systematic).
+[phy22-s2.4.6] More errors: heating changes the wire's resistance and so the current (random and systematic), the balance reading drifts (random), and iron or other magnets nearby disturb the field. To improve, use more turns of wire (a coil multiplies the force), a stronger field and repeats.
+[phy22-s2.5.b] The gradient of the force-current graph gives the flux density, which links the experiment to the formula F = BIL.
+[phy22-s2.5.0] The model being tested is F = BIL, so the gradient of the graph of F against I is BL. Hence B = gradient ÷ L, where L is the length of wire in the field (the width of the pole faces).
+[phy22-s2.5.1] Sample data: the wire in the field has L = 0.050 m. The balance changes Δm (g) for I = 1.0, 2.0, 3.0, 4.0, 5.0 A are 0.31, 0.61, 0.92, 1.22, 1.53 g.
+[phy22-s2.5.2] Force F = Δm g gives 0.0030, 0.0060, 0.0090, 0.0120, 0.0150 N for the same currents.
+[phy22-s2.5.3] The gradient of the line is 0.0030 N A⁻¹.
+[phy22-s2.5.4] B = gradient ÷ L = 0.0030 ÷ 0.050 = 0.060 T.
+[phy22-s2.5.5] The straight line through the origin supports F = BIL, so the graph checks the formula.
+[phy22-s2.6.b] The force on a current in a field has a definite direction, found with a hand rule. For the motor effect the rule uses the left hand.
+[phy22-s2.6.0] Hold the left hand with thumb and first two fingers at right angles. First finger points along the magnetic Field (N to S), the seCond finger along the Current (conventional, positive to negative), and the Thumb gives the Thrust (the force) and motion.
+[phy22-s2.6.1] Right-hand version: with the right hand flat, fingers pointing along the field and thumb along the conventional current, the force on the conductor comes out of the palm. It is the equivalent convention.
+[phy22-s2.6.2] The force is perpendicular to both the field and the current. It is never along the wire and never along the field.
+[phy22-s2.6.3] Worked direction example (sample data): the field runs from left to right across the page and the current comes out of the page (a dot). The force on the wire is up the page. Reverse the current (a cross) and the force is down the page.
+[phy22-s2.6.4] Fleming's right-hand rule is a different rule, used for the generator effect, which makes a current by moving a conductor in a field. There is more on this in Electromagnetic Induction, Generators and Transformers.
+[phy22-s2.6.5] Diagram: a side-view of a conductor between N and S poles, with the field lines, the current direction as a dot or cross and the force arrow, all labelled.
+[phy22-s2.7.b] A moving charge is a tiny current, so a charged particle moving in a magnetic field feels a force just as a wire does. This force has a special feature: it never speeds the particle up.
+[phy22-s2.7.0] A charged particle moving in a magnetic field experiences a force, because a moving charge is a current. A charge at rest, or moving parallel to the field, experiences no magnetic force.
+[phy22-s2.7.1] The direction of the force is perpendicular to both the field and the velocity, found with Fleming's left-hand rule, with the second finger along the motion of a positive charge.
+[phy22-s2.7.2] For a negative charge such as an electron, the conventional current is opposite to its velocity. Point the second finger opposite to the electron's motion; the force is then opposite to that on a positive charge moving the same way.
+[phy22-s2.7.3] Because the force is always perpendicular to the velocity, it does no work. It changes the direction of the velocity but not the speed or the kinetic energy.
+[phy22-s2.7.4] In a uniform field, a charge entering at right angles to the field moves in a circular arc, because the force supplies the centripetal force.
+[phy22-s2.7.5] An electric field is different: it exerts a force along or against the field, so it can speed the charge up. There is more on electron beams in The Electron, the Photoelectric Effect and X-Rays.
+[phy22-s2.8.b] The size of the force on a conductor at right angles to a field is given by a formula that also defines the unit of magnetic flux density, the tesla.
+[phy22-s2.8.0] F = BIL, for a conductor of length L in a uniform field B, carrying current I at right angles to the field. F is in newtons, B in tesla, I in amperes and L in metres.
+[phy22-s2.8.1] The magnetic flux density B is the force per unit length per unit current on a conductor at right angles to the field: B = F/(IL). Its SI unit is the tesla (T), where 1 T = 1 N A⁻¹ m⁻¹.
+[phy22-s2.8.2] A field of 1 T exerts a force of 1 N on a 1 m length carrying 1 A at right angles. Smaller units: 1 mT = 10⁻³ T and 1 μT = 10⁻⁶ T.
+[phy22-s2.8.3] The force is greatest when the conductor is at right angles to the field. At another angle θ it is F = BIL sin θ. When a question says "at right angles" or "maximum force", use F = BIL.
+[phy22-s2.8.4] Rearrangements: B = F/(IL), I = F/(BL) and L = F/(BI). Convert units first: cm to m, mA to A, mN or μN to N, mT to T.
+[phy22-s2.8.5] A coil of N turns, each with a length L in the field, has N times the force: F = N BIL, which is used in the motor.
+[phy22-s2.8.6] Diagram: a conductor of length L in a uniform field with B, I and F labelled and the right angles marked.
+[phy22-s2.9.b] Each example uses sample data and follows the same pattern: choose the form of the formula, convert units, substitute, and state the answer with its unit.
+[phy22-s2.9.0] (a) Find F, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL = 0.50 × 4.0 × 0.10 = 0.20 N.
+[phy22-s2.9.1] (b) Find B, with F = 0.036 N, I = 2.5 A and L = 12 cm = 0.12 m: B = F/(IL) = 0.036 ÷ (2.5 × 0.12) = 0.12 T.
+[phy22-s2.9.2] (c) A wire of length 15 cm carries 40 mA and the maximum force on it is 90 μN. Convert first: L = 0.15 m, I = 0.040 A, F = 90 × 10⁻⁶ N. Then B = 90 × 10⁻⁶ ÷ (0.040 × 0.15) = 0.015 T.
+[phy22-s2.9.3] (d) At 30° to the field, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL sin θ = 0.50 × 4.0 × 0.10 × sin 30° = 0.10 N, half the right-angle value.
+[phy22-s2.10.b] For a single charge the force is given by a formula like F = BIL, with the charge and speed in place of the current and length.
+[phy22-s2.10.0] F = Bqv, for a charge q moving at speed v at right angles to a field B. F is in newtons, B in tesla, q in coulombs and v in m s⁻¹.
+[phy22-s2.10.1] A charge moving at an angle θ to the field has F = Bqv sin θ. Use F = Bqv when told "perpendicular" or "maximum".
+[phy22-s2.10.2] Worked example (sample data): an electron at 2.0 × 10⁶ m s⁻¹ at right angles to B = 0.040 T, with e = 1.60 × 10⁻¹⁹ C. F = 0.040 × 1.60 × 10⁻¹⁹ × 2.0 × 10⁶ = 1.28 × 10⁻¹⁴ N.
+[phy22-s2.10.3] Finding v (sample data): a proton (q = 1.60 × 10⁻¹⁹ C) feels a force of 3.2 × 10⁻¹⁶ N at right angles to B = 0.020 T. v = F/(Bq) = 3.2 × 10⁻¹⁶ ÷ (0.020 × 1.60 × 10⁻¹⁹) = 1.0 × 10⁵ m s⁻¹.
+[phy22-s2.11.b] F = Bqv follows from F = BIL by writing the current as moving charge. Each step is short, so learn the order.
+[phy22-s2.11.0] 1. For a conductor of length L at right angles to the field, F = BIL.
+[phy22-s2.11.1] 2. The current is charge per unit time: I = q/t.
+[phy22-s2.11.2] 3. The charge moves the length L in time t, so L = vt.
+[phy22-s2.11.3] 4. Substituting both into the formula: F = B(q/t)(vt).
+[phy22-s2.11.4] 5. The t's cancel: F = Bqv.
+[phy22-s2.12.b] A charge entering a uniform field at right angles moves in a circle, because the magnetic force acts as the centripetal force. This gives the radius of the circle.
+[phy22-s2.12.0] Set the magnetic force equal to the centripetal force: Bqv = mv²/r, so r = mv/(Bq).
+[phy22-s2.12.1] A faster particle or a heavier particle gives a larger circle, because it takes more force to turn it. A stronger field gives a smaller circle.
+[phy22-s2.12.2] Radius of the electron's path (sample data), with m = 9.11 × 10⁻³¹ kg: r = (9.11 × 10⁻³¹ × 2.0 × 10⁶) ÷ (0.040 × 1.60 × 10⁻¹⁹) = 2.85 × 10⁻⁴ m, or 0.29 mm.
+[phy22-s2.12.3] The force does no work, so the kinetic energy and the speed stay constant around the circle.
+[phy22-s2.13.b] A DC motor turns electrical energy into rotation. Four parts do the job, and each one has a role you may be asked about.
+[phy22-s2.13.0] Coil (armature): a rectangular coil of insulated wire mounted on an axle so that it can turn.
+[phy22-s2.13.1] Magnets: two permanent magnets (or electromagnets) with opposite poles facing each other, giving a uniform field across the coil.
+[phy22-s2.13.2] Split-ring commutator: a ring cut into two halves, insulated from each other, fixed to the axle and turning with the coil.
+[phy22-s2.13.3] Brushes: two carbon blocks that press on the commutator and connect it to the d.c. supply. They stay still and make a sliding electrical contact with the rotating commutator. Carbon conducts well and is soft and slippery, so it wears the commutator little.
+[phy22-s2.13.4] Diagram: a labelled DC motor with N and S magnets, rectangular coil ABCD with the current direction marked, axle, the two halves of the split ring, two carbon brushes, the d.c. supply, and arrows for the forces on the two sides.
+[phy22-s2.14.b] The coil turns because the two long sides of the coil are pushed in opposite directions at the same moment.
+[phy22-s2.14.0] The two long sides of the coil carry current in opposite directions, so in the field they feel forces in opposite directions (Fleming's left-hand rule).
+[phy22-s2.14.1] These forces form a turning effect on the coil, and it rotates about the axle. The coil turns because both sides are pushed, not because one side is pushed alone.
+[phy22-s2.14.2] When the coil reaches the vertical position, its plane is at right angles to the field and the forces on the sides act through the axis. They give no turning effect there, and the coil's momentum carries it past this position.
+[phy22-s2.14.3] Energy: electrical energy from the supply is converted to kinetic energy of rotation, plus some heat and sound.
+[phy22-s2.14.4] Torque, moments and couples are not needed. Describe it as a turning effect in words.
+[phy22-s2.15.b] Without something extra, the coil would stop. The commutator keeps it turning the same way by reversing the current every half-turn.
+[phy22-s2.15.0] At the vertical position each brush crosses the gap and now touches the other half of the ring, so the current in the coil reverses.
+[phy22-s2.15.1] The force on each side reverses too, so it pushes in the direction that keeps the coil turning the same way.
+[phy22-s2.15.2] Without the commutator, the coil would swing back and settle in the vertical position. The commutator changes the direction of the current in the coil every half-turn so that the turning effect keeps the same sense.
+[phy22-s2.15.3] The commutator reverses the current in the coil, not the supply, and it does not make the motor alternating. The brushes stay fixed; the commutator turns.
+[phy22-s2.16.b] The speed and the turning effect of a motor, and its direction, can be changed. Real motors improve on the simple design.
+[phy22-s2.16.0] To make the motor turn faster or give a bigger turning effect: increase the current, use stronger magnets, or use more turns on the coil. A larger coil also increases it.
+[phy22-s2.16.1] A larger current also heats the wire, so it can't be raised without limit.
+[phy22-s2.16.2] To reverse the direction of rotation: reverse the current, or reverse the magnetic poles, but not both.
+[phy22-s2.16.3] Real motors use several coils at different angles and a commutator with several segments, to give a smoother turning effect, and a soft iron core to strengthen the field.
+[phy22-s2.16.4] The DC generator has the same parts but is turned by a mechanical energy source to produce a current. There is more on this in Electromagnetic Induction, Generators and Transformers.
+[phy22-s2.16.5] Motors are used in appliances, vehicles and industrial machines. The main faults of a motor with a commutator are brush wear and sparking at the brushes.
+
+CANDIDATES phy9-s1: 1. Centripetal force and circular motion
+[phy9-s1.0.b] An object going round a circle at a steady speed is still accelerating. To see why, you have to keep speed and velocity apart.
+[phy9-s1.0.0] Speed is distance per unit time. Velocity is speed with a direction (a vector, meaning it has both size and direction).
+[phy9-s1.0.1] In uniform circular motion (a circle at constant speed) the speed never changes, but the direction of travel changes at every instant. The velocity is therefore not constant.
+[phy9-s1.0.2] The velocity points along the tangent, the straight line that just touches the circle at the object's position, at right angles to the radius at that point.
+[phy9-s1.0.3] A changing velocity means acceleration, so the object accelerates even though its speed is constant. The rest of this subsection explains in which direction, and what force causes it.
+[phy9-s1.1.b] Describing a circle by distance travelled is awkward, because points at different distances from the centre travel different distances. Angle is a better measure, and the radian is the angle unit that makes the formulas simple.
+[phy9-s1.1.0] The radian: an angle θ at the centre of a circle is θ = s/r, where s is the length of arc and r is the radius. θ is a ratio of two lengths, so it has no dimensions; rad is a unit label, not a physical unit.
+[phy9-s1.1.1] One full turn has arc length s = 2πr, so 2π rad = 360°, and 1 rad ≈ 57.3°. To convert degrees to radians, multiply by π/180.
+[phy9-s1.1.2] Angular velocity ω is the rate of change of angle: ω = θ/t, for constant angular velocity, with θ in radians and t in seconds. Its unit is rad s⁻¹ (often written s⁻¹).
+[phy9-s1.1.3] Every point on a rotating object has the same ω, whatever its distance from the axis, because the whole object turns through the same angle in the same time.
+[phy9-s1.1.4] The period T is the time for one complete revolution. The frequency f is the number of revolutions per second, f = 1/T, measured in hertz (Hz).
+[phy9-s1.1.5] For one revolution θ = 2π and t = T, so ω = 2π/T. In other words T = 2π/ω and ω = 2πf.
+[phy9-s1.1.6] To change revolutions per minute (rev/min) into rad s⁻¹, multiply by 2π and divide by 60. Worked example (sample data): a wheel turning at 300 rev/min has ω = 300 × 2π/60 = 31.4 rad s⁻¹, so T = 2π/ω = 0.200 s and f = 5.00 Hz.
+[phy9-s1.1.7] Diagram: a circle with centre O and radius r; a point P on it; the arc length s and the angle θ at O marked. Second panel: P moving with velocity v along the tangent.
+[phy9-s1.2.b] The speed along the path and the rate of turning are linked through the radius. Deriving the link from the two definitions is a standard exam task.
+[phy9-s1.2.0] In time t the object moves a distance s along the arc, so its linear speed is v = s/t. Its direction is along the tangent and keeps changing.
+[phy9-s1.2.1] Derivation of v = rω, one step at a time:
+[phy9-s1.2.2] 1. From the definition of the radian, θ = s/r, so s = rθ.
+[phy9-s1.2.3] 2. Linear speed is v = s/t, so v = rθ/t.
+[phy9-s1.2.4] 3. Angular velocity is ω = θ/t, so v = rω.
+[phy9-s1.2.5] Two points on the same rotating object have the same ω, but the point farther from the axis has the larger v because it covers a longer arc in the same time. v is in m s⁻¹ when r is in metres and ω in rad s⁻¹.
+[phy9-s1.2.6] Combined with ω = 2π/T this gives v = 2πr/T, which is just the circumference divided by the period.
+[phy9-s1.3.b] Because the velocity keeps changing direction, there must be an acceleration. It always points inwards, which is where its name comes from.
+[phy9-s1.3.0] The acceleration of an object in uniform circular motion is directed towards the centre of the circle, perpendicular to the velocity at every instant. It is called centripetal (centre-seeking) acceleration.
+[phy9-s1.3.1] Its size is a = v²/r. Using v = rω, this becomes a = rω². Its unit is m s⁻².
+[phy9-s1.3.2] Derivation of a = rω²: start with a = v²/r, substitute v = rω, then a = (rω)²/r = rω².
+[phy9-s1.3.3] Why a = v²/r (a short argument). 1. In a small time Δt the velocity turns through a small angle Δθ = ωΔt without changing size.
+[phy9-s1.3.4] 2. The change in velocity has size Δv ≈ vΔθ and points towards the centre.
+[phy9-s1.3.5] 3. So a = Δv/Δt = vω = v²/r.
+[phy9-s1.4.b] An acceleration needs a resultant force. For circular motion that force points to the centre, and its size follows directly from Newton's second law.
+[phy9-s1.4.0] Centripetal force is the force, directed towards the centre of the circle, that is required to keep an object moving in a circle.
+[phy9-s1.4.1] By Newton's second law F = ma, and with a = v²/r the force is F = mv²/r. Using v = rω, F = mrω². Its unit is the newton (N).
+[phy9-s1.4.2] Centripetal force is not a new kind of force. It is the name for the resultant force pointing to the centre, supplied by something real: tension in a string, friction between tyres and road, gravity on a satellite, a normal reaction, or a combination.
+[phy9-s1.4.3] The force is perpendicular to the velocity, so it does no work. It changes the direction of the velocity but not the speed.
+[phy9-s1.4.4] F is proportional to m and to v² (or ω²), and inversely proportional to r for fixed v. Doubling the speed needs four times the force; halving the radius at fixed speed doubles it; at fixed ω, F is proportional to r.
+[phy9-s1.4.5] If the force stops (a string is cut, a ball is released, tyre friction is lost) the object moves off in a straight line along the tangent at the speed it had, by Newton's first law.
+[phy9-s1.4.6] It does not fly outwards or keep circling. A discus or hammer released by an athlete does this.
+[phy9-s1.5.b] A worked example finds the speed, acceleration and force for a ball whirled on a string.
+[phy9-s1.5.0] Worked example (sample data): a 2.5 kg ball on a 0.90 m string is whirled in a horizontal circle at ω = 15 rad s⁻¹. v = rω = 0.90 × 15 = 13.5 m s⁻¹.
+[phy9-s1.5.1] In the same example, a = rω² = 0.90 × 15² = 202.5 m s⁻², towards the centre. F = ma = 2.5 × 202.5 = 506 N, the tension, along the string towards the centre. Check: mv²/r = 2.5 × 13.5²/0.90 = 506 N.
+[phy9-s1.5.2] Diagram: an object on a circular path; the velocity arrow along the tangent; the centripetal force arrow and the acceleration arrow both pointing to the centre.
+[phy9-s1.6.b] Every circular-motion problem follows the same recipe. Once you can name which real force points to the centre, the rest is algebra.
+[phy9-s1.6.0] Method: 1. Draw the free-body diagram of the object (the real forces only). 2. Take the direction towards the centre as positive. 3. Add the force components along the radius: net force towards the centre = mv²/r = mrω². 4. Solve for the unknown (a force, v, ω or r).
+[phy9-s1.6.1] Forces along the tangent, or perpendicular to the plane of the circle, must balance (or give the tangential acceleration, which is zero for constant ω).
+[phy9-s1.6.2] Object whirled in a horizontal circle on a string (weight ignored): the tension supplies the centripetal force, T = mv²/r = mrω². The tension is larger for a larger speed or a smaller radius.
+[phy9-s1.6.3] Car on a flat circular bend: friction between the tyres and the road supplies the centripetal force, F = mv²/r. If friction is not enough (wet or icy road, speed too high), the car cannot follow the circle and moves off along the tangent.
+[phy9-s1.6.4] The maximum safe speed on a flat bend satisfies v² = (F_max/m) r, where F_max is the largest friction force available.
+[phy9-s1.6.5] Worked example (sample data): a 1200 kg car takes a flat bend of radius 50 m at 15 m s⁻¹. F = mv²/r = 1200 × 15²/50 = 5400 N, supplied by friction towards the centre.
+[phy9-s1.6.6] In the same example, if the maximum friction force is 7000 N, v_max = √(7000 × 50/1200) = 17 m s⁻¹ (to 2 s.f.).
+[phy9-s1.6.7] Because F = mrω², doubling the rotation rate quadruples the force needed. This is why the tension in a whirled string, or the stress in a spinning flywheel, rises sharply with speed.
+[phy9-s1.7.b] In a vertical circle the weight points down at every position, so it helps the tension at the top and fights it at the bottom. Tracking those directions gives the maximum and minimum tension.
+[phy9-s1.7.0] Take a ball of mass m whirled on a string at constant ω. The weight mg acts down at every point, and the tension T acts along the string towards the centre.
+[phy9-s1.7.1] At the top, both the tension and the weight point towards the centre, so they add: T + mg = mrω². Therefore T = mrω² − mg, the minimum tension.
+[phy9-s1.7.2] At the bottom the tension points up (towards the centre) and the weight points down: T − mg = mrω². Therefore T = mrω² + mg, the maximum tension, so the string is most likely to break at the bottom.
+[phy9-s1.7.3] Worked example (sample data): a 0.50 kg ball on a 0.80 m string at ω = 8.0 rad s⁻¹ (g = 9.8 m s⁻²). mrω² = 0.50 × 0.80 × 8.0² = 25.6 N and mg = 0.50 × 9.8 = 4.9 N.
+[phy9-s1.7.4] In the same example, at the top T = 25.6 − 4.9 = 20.7 N and at the bottom T = 25.6 + 4.9 = 30.5 N. The speed is v = rω = 6.4 m s⁻¹ throughout.
+[phy9-s1.7.5] Diagram: two free-body diagrams of the ball with the centre of the circle labelled. At the top: weight down and tension down. At the bottom: weight down and tension up. No centripetal or centrifugal arrow.
+[phy9-s1.8.b] A swinging pendulum and a roller-coaster in a loop both change speed as they move, so the speed at each point has to be found before the centripetal force can be.
+[phy9-s1.8.0] A pendulum bob does not move at constant ω. The speed at any point comes from conservation of energy, and the centripetal acceleration there is a = v²/r.
+[phy9-s1.8.1] At the lowest point the net upward force provides the centripetal force: T − mg = mv²/r, so T = mg + mv²/r.
+[phy9-s1.8.2] At a point where the string makes an angle θ with the downward vertical, the component of the weight along the string is mg cos θ, so T − mg cos θ = mv²/r.
+[phy9-s1.8.3] Worked example (sample data): a 0.50 kg bob on a 1.0 m string passes the lowest point at 3.0 m s⁻¹. a = v²/r = 9.0 m s⁻² upwards, towards the pivot. T = mg + mv²/r = 4.9 + 0.50 × 9.0/1.0 = 4.9 + 4.5 = 9.4 N.
+[phy9-s1.8.4] A vehicle (such as a roller-coaster car) in a vertical loop: at the bottom the normal reaction N from the track points up and the weight down, so N − mg = mv²/r. Then N > mg, which is why riders feel heavier.
+[phy9-s1.8.5] At the top of the loop both N and the weight point down: N + mg = mv²/r. The track can only push, so N cannot be negative.
+[phy9-s1.8.6] The minimum speed is when N = 0: mg = mv²/r, so v_min = √(rg). Below this speed the car leaves the track.
+[phy9-s1.8.7] Worked example (sample data): for a loop of radius 5.0 m, v_min at the top = √(rg) = √(5.0 × 9.8) = 7.0 m s⁻¹.
+[phy9-s1.9.b] Even someone standing still on the Earth is moving in a circle, because the Earth rotates. The force needed is tiny, but it makes the scale reading slightly smaller than the weight.
+[phy9-s1.9.0] The Earth turns once in about 24 h (T = 86 400 s), so a person on the equator moves in a circle of radius R_E (about 6.4 × 10⁶ m) at speed v = 2πR_E/T.
+[phy9-s1.9.1] The centripetal force towards the Earth's centre is the difference between the weight (down) and the normal reaction N (up, the push of the ground or scale): mg − N = mv²/R_E.
+[phy9-s1.9.2] So N = mg − mv²/R_E, slightly less than mg. A scale reads N, not the weight.
+[phy9-s1.9.3] Worked example (sample data): a 60 kg person (g = 9.8 m s⁻²). v = 2πR_E/T = 465 m s⁻¹ and ω = 2π/T = 7.27 × 10⁻⁵ rad s⁻¹.
+[phy9-s1.9.4] In the same example, the centripetal force = mv²/R_E = 60 × 465²/(6.4 × 10⁶) = 2.0 N.
+[phy9-s1.9.5] Weight = 60 × 9.8 = 588 N, so N = 588 − 2.0 = 586 N, about 0.35 % less than the weight.
+[phy9-s1.9.6] Diagram: a person on the equator with weight mg down towards the centre of the Earth and the normal reaction N up; the Earth's axis and the direction of rotation marked.

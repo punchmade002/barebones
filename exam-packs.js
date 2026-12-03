@@ -5,12 +5,15 @@
 (function () {
   var PACKS = {
     biology: "./biology-exam-questions.js?v=4",
-    history: "./history-exam-questions.js?v=5",
+    history: "./history-exam-questions.js?v=6",
     chemistry: "./chemistry-exam-questions.js?v=3",
-    "home-economics": "./home-economics-exam-questions.js?v=2",
-    geography: "./geography-exam-questions.js?v=4",
+    "home-economics": "./home-economics-exam-questions.js?v=3",
+    geography: "./geography-exam-questions.js?v=5",
     pe: "./pe-exam-questions.js?v=6",
     maths: "./maths-exam-questions.js?v=3",
+    physics: "./physics-exam-questions.js?v=4",
+    economics: "./economics-exam-questions.js?v=4",
+    business: "./business-exam-questions.js?v=1",
   };
   // The rebuilt maths bank (pipeline/MATHS_REBUILD.md) replaces the old text-only maths questions everywhere.
   window.MATHS_BANK_PILOT = true;

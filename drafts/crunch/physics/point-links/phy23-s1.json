@@ -1,0 +1,169 @@
+{
+"phy23-s1.0.b": {"cost": 1, "needs": []},
+"phy23-s1.0.0": {"cost": 1, "needs": [
+ {"id": "phy19-s1.4.0", "strength": "helpful", "why": "emf as energy per charge", "confidence": "high"},
+ {"id": "phy22-s1.2.0", "strength": "helpful", "why": "magnetic field meaning", "confidence": "high"}]},
+"phy23-s1.0.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.0", "strength": "essential", "why": "induced emf definition", "confidence": "high"}]},
+"phy23-s1.0.2": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.0", "strength": "essential", "why": "emf induced by changing flux", "confidence": "high"}]},
+"phy23-s1.0.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.0", "strength": "essential", "why": "emf needs changing flux", "confidence": "high"}]},
+"phy23-s1.0.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.1", "strength": "helpful", "why": "induced current", "confidence": "high"}]},
+"phy23-s1.0.5": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.2", "strength": "essential", "why": "the four ways of inducing emf", "confidence": "high"}]},
+"phy23-s1.1.b": {"cost": 1, "needs": []},
+"phy23-s1.1.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.0", "strength": "helpful", "why": "flux change induces emf", "confidence": "high"}]},
+"phy23-s1.1.1": {"cost": 1, "needs": [
+ {"id": "phy22-s1.9.0", "strength": "helpful", "why": "what a solenoid is", "confidence": "high"}]},
+"phy23-s1.1.2": {"cost": 1, "needs": [
+ {"id": "phy19-s1.8.0", "strength": "helpful", "why": "ammeter measures current", "confidence": "high"}]},
+"phy23-s1.1.3": {"cost": 1, "needs": [
+ {"id": "phy19-s1.8.1", "strength": "helpful", "why": "voltmeter measures p.d.", "confidence": "low"}]},
+"phy23-s1.1.4": {"cost": 1, "needs": []},
+"phy23-s1.1.5": {"cost": 1, "needs": [
+ {"id": "phy22-s1.0.0", "strength": "helpful", "why": "N and S poles of magnet", "confidence": "high"}]},
+"phy23-s1.2.b": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.3", "strength": "helpful", "why": "emf only while flux changes", "confidence": "high"}]},
+"phy23-s1.2.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.1.1", "strength": "essential", "why": "apparatus: coil, galvanometer, magnet", "confidence": "high"},
+ {"id": "phy22-s1.0.0", "strength": "helpful", "why": "N pole of a magnet", "confidence": "high"}]},
+"phy23-s1.2.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.3", "strength": "essential", "why": "no change in flux, no emf", "confidence": "high"}]},
+"phy23-s1.2.2": {"cost": 1, "needs": [
+ {"id": "phy23-s1.2.0", "strength": "essential", "why": "step 1 deflection direction", "confidence": "high"}]},
+"phy23-s1.2.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.2.2", "strength": "essential", "why": "steps 1 to 3 being repeated", "confidence": "high"}]},
+"phy23-s1.2.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.2.0", "strength": "helpful", "why": "magnet moving into coil", "confidence": "high"}]},
+"phy23-s1.2.5": {"cost": 1, "needs": [
+ {"id": "phy23-s1.2.4", "strength": "helpful", "why": "larger deflection means bigger emf", "confidence": "high"}]},
+"phy23-s1.2.6": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.0", "strength": "essential", "why": "emf needs changing flux", "confidence": "high"}]},
+"phy23-s1.3.b": {"cost": 1, "needs": []},
+"phy23-s1.3.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.3", "strength": "essential", "why": "emf only while flux changes", "confidence": "high"},
+ {"id": "phy23-s1.2.2", "strength": "helpful", "why": "reversed deflection observation", "confidence": "high"}]},
+"phy23-s1.3.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.2.4", "strength": "helpful", "why": "faster movement gives larger deflection", "confidence": "high"}]},
+"phy23-s1.3.2": {"cost": 2, "needs": [
+ {"id": "phy23-s1.3.1", "strength": "essential", "why": "factors that affect emf", "confidence": "high"}]},
+"phy23-s1.3.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.3.2", "strength": "essential", "why": "controlling variables", "confidence": "high"}]},
+"phy23-s1.3.4": {"cost": 2, "needs": [
+ {"id": "phy23-s1.3.1", "strength": "essential", "why": "emf depends on turns", "confidence": "high"},
+ {"id": "phy23-s1.1.3", "strength": "helpful", "why": "data-logger use", "confidence": "high"}]},
+"phy23-s1.3.5": {"cost": 1, "needs": [
+ {"id": "phy23-s1.2.4", "strength": "helpful", "why": "speed of magnet affects emf", "confidence": "low"}]},
+"phy23-s1.3.6": {"cost": 1, "needs": [
+ {"id": "phy23-s1.1.2", "strength": "helpful", "why": "galvanometer reading", "confidence": "low"}]},
+"phy23-s1.4.b": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.0", "strength": "helpful", "why": "flux linked with coil", "confidence": "high"}]},
+"phy23-s1.4.0": {"cost": 1, "needs": [
+ {"id": "phy22-s2.8.1", "strength": "essential", "why": "flux density B and tesla", "confidence": "high"}]},
+"phy23-s1.4.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.0", "strength": "essential", "why": "Φ = BA", "confidence": "high"}]},
+"phy23-s1.4.2": {"cost": 1, "needs": [
+ {"id": "phy22-s1.2.2", "strength": "essential", "why": "field lines and their spacing", "confidence": "high"}]},
+"phy23-s1.4.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.0", "strength": "essential", "why": "Φ = BA, perpendicular field", "confidence": "high"}]},
+"phy23-s1.4.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.0", "strength": "essential", "why": "flux through one turn", "confidence": "high"}]},
+"phy23-s1.4.5": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.0", "strength": "essential", "why": "uses Φ = BA", "confidence": "high"}]},
+"phy23-s1.5.b": {"cost": 1, "needs": [
+ {"id": "phy23-s1.3.1", "strength": "helpful", "why": "faster change gives larger emf", "confidence": "high"}]},
+"phy23-s1.5.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.0", "strength": "essential", "why": "magnetic flux", "confidence": "high"},
+ {"id": "phy23-s1.3.1", "strength": "helpful", "why": "emf grows with rate of change", "confidence": "high"}]},
+"phy23-s1.5.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.5.0", "strength": "essential", "why": "rate of change of flux", "confidence": "high"}]},
+"phy23-s1.5.2": {"cost": 2, "needs": [
+ {"id": "phy23-s1.5.0", "strength": "essential", "why": "emf proportional to flux change rate", "confidence": "high"}]},
+"phy23-s1.5.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.5.0", "strength": "helpful", "why": "emf from flux change", "confidence": "high"}]},
+"phy23-s1.5.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.5.0", "strength": "essential", "why": "emf from rate of flux change", "confidence": "high"},
+ {"id": "phy23-s1.4.0", "strength": "helpful", "why": "flux constant in uniform field", "confidence": "high"}]},
+"phy23-s1.6.b": {"cost": 1, "needs": [
+ {"id": "phy23-s1.5.0", "strength": "helpful", "why": "Faraday's law", "confidence": "high"}]},
+"phy23-s1.6.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.5.0", "strength": "essential", "why": "Faraday's law statement", "confidence": "high"}]},
+"phy23-s1.6.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.6.0", "strength": "essential", "why": "E = −ΔΦ/Δt", "confidence": "high"},
+ {"id": "phy23-s1.4.4", "strength": "helpful", "why": "flux linked with N turns", "confidence": "high"}]},
+"phy23-s1.6.2": {"cost": 1, "needs": [
+ {"id": "phy23-s1.6.0", "strength": "essential", "why": "minus sign in the equation", "confidence": "high"},
+ {"id": "phy23-s1.9.0", "strength": "helpful", "why": "Lenz's law statement", "confidence": "high"}]},
+"phy23-s1.6.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.6.0", "strength": "essential", "why": "minus sign in emf equation", "confidence": "high"}]},
+"phy23-s1.6.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.6.1", "strength": "essential", "why": "N multiplies the flux change", "confidence": "high"},
+ {"id": "phy23-s1.4.4", "strength": "essential", "why": "whole-coil flux NΦ", "confidence": "high"}]},
+"phy23-s1.7.b": {"cost": 1, "needs": []},
+"phy23-s1.7.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.0", "strength": "essential", "why": "Φ = BA", "confidence": "high"}]},
+"phy23-s1.7.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.7.0", "strength": "essential", "why": "initial and final flux", "confidence": "high"}]},
+"phy23-s1.7.2": {"cost": 1, "needs": []},
+"phy23-s1.7.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.6.1", "strength": "essential", "why": "E = NΔΦ/Δt", "confidence": "high"}]},
+"phy23-s1.7.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.7.3", "strength": "helpful", "why": "emf found in step 4", "confidence": "high"}]},
+"phy23-s1.7.5": {"cost": 2, "needs": [
+ {"id": "phy23-s1.7.3", "strength": "essential", "why": "uses E = NΔΦ/Δt", "confidence": "high"}]},
+"phy23-s1.8.b": {"cost": 1, "needs": [
+ {"id": "phy23-s1.7.0", "strength": "helpful", "why": "the five-step method", "confidence": "low"}]},
+"phy23-s1.8.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.0", "strength": "helpful", "why": "flux depends on area", "confidence": "high"}]},
+"phy23-s1.8.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.0", "strength": "essential", "why": "Φ = BA", "confidence": "high"},
+ {"id": "phy23-s1.7.2", "strength": "helpful", "why": "time = distance ÷ speed", "confidence": "high"}]},
+"phy23-s1.8.2": {"cost": 1, "needs": [
+ {"id": "phy23-s1.6.1", "strength": "essential", "why": "E = ΔΦ/Δt for one loop", "confidence": "high"},
+ {"id": "phy23-s1.7.4", "strength": "helpful", "why": "I = E/R", "confidence": "high"}]},
+"phy23-s1.8.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.8.2", "strength": "helpful", "why": "same loop example checked", "confidence": "high"},
+ {"id": "phy23-s1.6.0", "strength": "essential", "why": "emf is rate of flux change", "confidence": "high"}]},
+"phy23-s1.8.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.4.3", "strength": "essential", "why": "flux falls to zero when parallel", "confidence": "high"}]},
+"phy23-s1.8.5": {"cost": 1, "needs": [
+ {"id": "phy23-s1.8.4", "strength": "essential", "why": "turning coil data", "confidence": "high"},
+ {"id": "phy23-s1.4.0", "strength": "essential", "why": "Φ = BA", "confidence": "high"}]},
+"phy23-s1.8.6": {"cost": 1, "needs": [
+ {"id": "phy23-s1.8.5", "strength": "essential", "why": "uses the flux change found", "confidence": "high"},
+ {"id": "phy23-s1.6.1", "strength": "essential", "why": "E = NΔΦ/Δt", "confidence": "high"}]},
+"phy23-s1.9.b": {"cost": 1, "needs": [
+ {"id": "phy23-s1.6.2", "strength": "helpful", "why": "minus sign in Faraday's law", "confidence": "high"}]},
+"phy23-s1.9.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.0.0", "strength": "essential", "why": "induced current from changing flux", "confidence": "high"}]},
+"phy23-s1.9.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.9.0", "strength": "essential", "why": "induced current opposes change", "confidence": "high"},
+ {"id": "phy22-s1.0.1", "strength": "helpful", "why": "like poles repel", "confidence": "high"}]},
+"phy23-s1.9.2": {"cost": 1, "needs": [
+ {"id": "phy23-s1.9.1", "strength": "essential", "why": "induced pole opposing motion", "confidence": "high"},
+ {"id": "phy22-s1.0.1", "strength": "helpful", "why": "unlike poles attract", "confidence": "high"}]},
+"phy23-s1.9.3": {"cost": 2, "needs": [
+ {"id": "phy23-s1.9.2", "strength": "essential", "why": "induced current resists the motion", "confidence": "high"},
+ {"id": "phy23-s1.0.5", "strength": "helpful", "why": "kinetic energy becomes electrical", "confidence": "high"}]},
+"phy23-s1.9.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.9.3", "strength": "essential", "why": "conservation of energy argument", "confidence": "high"}]},
+"phy23-s1.9.5": {"cost": 1, "needs": [
+ {"id": "phy23-s1.9.2", "strength": "essential", "why": "pulling magnet away induces attraction", "confidence": "high"}]},
+"phy23-s1.10.b": {"cost": 1, "needs": [
+ {"id": "phy23-s1.9.0", "strength": "helpful", "why": "Lenz's law", "confidence": "high"}]},
+"phy23-s1.10.0": {"cost": 1, "needs": [
+ {"id": "phy23-s1.9.0", "strength": "essential", "why": "opposes the change causing it", "confidence": "high"}]},
+"phy23-s1.10.1": {"cost": 1, "needs": [
+ {"id": "phy23-s1.10.0", "strength": "essential", "why": "step 1 identifies the change", "confidence": "high"},
+ {"id": "phy22-s1.0.1", "strength": "helpful", "why": "like poles repel", "confidence": "high"}]},
+"phy23-s1.10.2": {"cost": 1, "needs": [
+ {"id": "phy23-s1.10.1", "strength": "essential", "why": "pole produced at coil end", "confidence": "high"},
+ {"id": "phy22-s1.9.2", "strength": "essential", "why": "solenoid grip rule links pole and current", "confidence": "high"}]},
+"phy23-s1.10.3": {"cost": 1, "needs": [
+ {"id": "phy23-s1.10.1", "strength": "essential", "why": "induced pole opposes the change", "confidence": "high"}]},
+"phy23-s1.10.4": {"cost": 1, "needs": [
+ {"id": "phy23-s1.10.2", "strength": "essential", "why": "current direction from pole", "confidence": "high"}]}
+}

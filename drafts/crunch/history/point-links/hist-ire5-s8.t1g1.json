@@ -4,39 +4,49 @@
   "needs": []
  },
  "hist-ire5-s8.0.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire5-s8.0.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s4.10.4",
+    "strength": "helpful",
+    "why": "why 1972 was deadliest",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-ire5-s8.0.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s7.0.0",
+    "strength": "helpful",
+    "why": "republicans and loyalists defined",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s8.0.3": {
   "cost": 1,
   "needs": []
  },
  "hist-ire5-s8.0.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s8.0.5": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s7.3.3",
+    "id": "hist-ire5-s7.6.1",
     "strength": "helpful",
-    "why": "the Dublin and Monaghan bombings",
+    "why": "Dublin and Monaghan bombings",
     "confidence": "high"
    }
   ]
- },
- "hist-ire5-s8.0.6": {
-  "cost": 1,
-  "needs": []
  },
  "hist-ire5-s8.1.b": {
   "cost": 1,
@@ -60,21 +70,14 @@
  },
  "hist-ire5-s8.1.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s8.1.2",
-    "strength": "helpful",
-    "why": "companies relocating",
-    "confidence": "low"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s8.1.5": {
   "cost": 1,
   "needs": []
  },
  "hist-ire5-s8.2.b": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s8.2.0": {
@@ -83,60 +86,60 @@
  },
  "hist-ire5-s8.2.1": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire5-s8.2.2": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s4.0.8",
+    "id": "hist-ire5-s8.2.0",
     "strength": "helpful",
-    "why": "the Ulster Defence Regiment",
+    "why": "the manufacturing decline",
     "confidence": "high"
    }
   ]
+ },
+ "hist-ire5-s8.2.2": {
+  "cost": 1,
+  "needs": []
  },
  "hist-ire5-s8.2.3": {
   "cost": 1,
   "needs": []
  },
  "hist-ire5-s8.2.4": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s8.2.3",
+    "id": "hist-ire5-s4.2.7",
     "strength": "helpful",
-    "why": "dependence on British subvention",
+    "why": "formation of the UDR",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.2.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire5-s8.2.6": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s8.2.5",
+    "strength": "essential",
+    "why": "British subvention",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s8.3.b": {
   "cost": 1,
   "needs": []
  },
  "hist-ire5-s8.3.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire5-s8.3.1": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s8.3.0",
-    "strength": "helpful",
-    "why": "the De Lorean factory",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s8.3.2": {
   "cost": 1,
@@ -144,29 +147,29 @@
    {
     "id": "hist-ire5-s8.3.0",
     "strength": "helpful",
-    "why": "the De Lorean company",
+    "why": "the DeLorean company and car",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.3.3": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s8.3.0",
-    "strength": "helpful",
-    "why": "John De Lorean's company",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s8.3.4": {
   "cost": 1,
   "needs": [
    {
     "id": "hist-ire5-s8.3.2",
     "strength": "helpful",
-    "why": "the De Lorean collapse",
+    "why": "the company failure",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire5-s8.3.4": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s8.3.2",
+    "strength": "helpful",
+    "why": "the company collapse",
     "confidence": "high"
    }
   ]
@@ -180,7 +183,7 @@
   "needs": []
  },
  "hist-ire5-s8.4.1": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s8.4.2": {
@@ -189,18 +192,18 @@
    {
     "id": "hist-ire5-s8.4.1",
     "strength": "helpful",
-    "why": "discrimination in employment",
-    "confidence": "low"
+    "why": "employment discrimination against Catholics",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.4.3": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-ire5-s8.4.2",
-    "strength": "helpful",
-    "why": "strengthened the 1976 Act",
+    "strength": "essential",
+    "why": "the 1976 Act and Agency replaced",
     "confidence": "high"
    }
   ]
@@ -211,24 +214,18 @@
  },
  "hist-ire5-s8.4.5": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s8.4.6": {
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s8.4.1",
+    "id": "hist-ire5-s7.1.b",
     "strength": "helpful",
-    "why": "high Catholic unemployment",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire5-s7.0.b",
-    "strength": "helpful",
-    "why": "paramilitary recruitment",
+    "why": "paramilitary recruitment, Provisional IRA",
     "confidence": "low"
    }
   ]
- },
- "hist-ire5-s8.4.6": {
-  "cost": 1,
-  "needs": []
  },
  "hist-ire5-s8.5.b": {
   "cost": 1,
@@ -236,21 +233,28 @@
  },
  "hist-ire5-s8.5.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s4.3.2",
+    "strength": "helpful",
+    "why": "Housing Executive created in 1971",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-ire5-s8.5.1": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.5.0",
+    "id": "hist-ire5-s4.0.2",
     "strength": "helpful",
-    "why": "the Housing Executive",
+    "why": "Catholic housing discrimination complaints",
     "confidence": "high"
    },
    {
-    "id": "hist-ire5-s4.1.2",
+    "id": "hist-ire5-s8.5.0",
     "strength": "helpful",
-    "why": "points system for housing",
+    "why": "the Housing Executive",
     "confidence": "high"
    }
   ]
@@ -267,10 +271,10 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.5.3",
+    "id": "hist-ire5-s8.5.2",
     "strength": "helpful",
-    "why": "separated neighbourhoods",
-    "confidence": "low"
+    "why": "segregation created by intimidation",
+    "confidence": "high"
    }
   ]
  },
@@ -278,9 +282,26 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.5.1",
+    "id": "hist-ire5-s8.5.2",
     "strength": "helpful",
-    "why": "the allocation policy",
+    "why": "segregation by intimidation",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire5-s8.5.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s8.5.1",
+    "strength": "essential",
+    "why": "the Executive allocation policy",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s8.5.2",
+    "strength": "helpful",
+    "why": "families moving from mixed areas",
     "confidence": "high"
    }
   ]
@@ -299,44 +320,37 @@
  },
  "hist-ire5-s8.6.2": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s8.6.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s8.6.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s8.6.5": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.6.1",
+    "id": "hist-ire5-s8.6.4",
     "strength": "helpful",
-    "why": "the integrated education movement",
+    "why": "integrated schools",
     "confidence": "low"
    }
   ]
  },
- "hist-ire5-s8.6.3": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s8.6.1",
-    "strength": "helpful",
-    "why": "integrated schools",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s8.6.4": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s8.6.1",
-    "strength": "helpful",
-    "why": "integrated schools",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s8.6.5": {
-  "cost": 1,
-  "needs": []
- },
  "hist-ire5-s8.6.6": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s8.6.0",
+    "strength": "helpful",
+    "why": "separate school system",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s8.7.b": {
   "cost": 1,
@@ -344,14 +358,7 @@
  },
  "hist-ire5-s8.7.0": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s8.0.3",
-    "strength": "helpful",
-    "why": "gunshot and blast injuries",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s8.7.1": {
   "cost": 1,
@@ -373,13 +380,24 @@
   "cost": 1,
   "needs": []
  },
+ "hist-ire5-s8.8.b": {
+  "cost": 1,
+  "needs": []
+ },
  "hist-ire5-s8.8.0": {
   "cost": 1,
   "needs": []
  },
  "hist-ire5-s8.8.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s8.1.2",
+    "strength": "helpful",
+    "why": "security gates sealing the city centre",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s8.8.2": {
   "cost": 1,
@@ -393,43 +411,47 @@
   "cost": 1,
   "needs": []
  },
+ "hist-ire5-s8.9.b": {
+  "cost": 1,
+  "needs": []
+ },
  "hist-ire5-s8.9.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.1.b",
+    "id": "hist-ire5-s8.2.5",
     "strength": "helpful",
-    "why": "investment and tourism deterred",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire5-s8.2.b",
-    "strength": "helpful",
-    "why": "dependence on public sector",
+    "why": "reliance on public money",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.9.1": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.5.b",
+    "id": "hist-ire5-s8.5.5",
     "strength": "helpful",
     "why": "housing segregation",
     "confidence": "high"
    },
    {
-    "id": "hist-ire5-s8.6.b",
+    "id": "hist-ire5-s8.6.0",
     "strength": "helpful",
-    "why": "segregated schooling",
+    "why": "divided schooling",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.9.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
+   {
+    "id": "hist-ire5-s8.5.0",
+    "strength": "helpful",
+    "why": "the Housing Executive",
+    "confidence": "high"
+   },
    {
     "id": "hist-ire5-s8.4.3",
     "strength": "helpful",
@@ -437,53 +459,63 @@
     "confidence": "high"
    },
    {
-    "id": "hist-ire5-s8.5.0",
+    "id": "hist-ire5-s8.6.5",
     "strength": "helpful",
-    "why": "the Housing Executive",
+    "why": "integrated schools support",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.9.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.4.b",
+    "id": "hist-ire5-s8.4.1",
     "strength": "helpful",
-    "why": "unemployment gap",
+    "why": "Catholic-Protestant unemployment gap",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s8.6.6",
+    "strength": "helpful",
+    "why": "few integrated schools",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.9.4": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.2.3",
-    "strength": "helpful",
+    "id": "hist-ire5-s8.2.5",
+    "strength": "essential",
     "why": "British subvention",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.9.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
     "id": "hist-ire5-s8.4.1",
     "strength": "helpful",
-    "why": "discrimination and deprivation",
-    "confidence": "low"
+    "why": "discrimination and unemployment",
+    "confidence": "high"
    }
   ]
  },
  "hist-ire5-s8.9.6": {
   "cost": 2,
+  "needs": []
+ },
+ "hist-ire5-s8.9.7": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s8.4.b",
+    "id": "hist-ire5-s8.0.4",
     "strength": "helpful",
-    "why": "economic inequality",
+    "why": "where violence was concentrated",
     "confidence": "low"
    }
   ]

@@ -1,0 +1,82 @@
+{
+ "ch5-s1": [
+  {
+   "needs": "ch4-s2",
+   "strength": "helpful",
+   "why": "EU institutions and single market law",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch3-s1",
+   "strength": "helpful",
+   "why": "economic indicators affecting trade",
+   "confidence": "high"
+  }
+ ],
+ "ch5-s4": [
+  {
+   "needs": "ch5-s3",
+   "strength": "helpful",
+   "why": "globalisation context for foreign investment",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch6-s2",
+   "strength": "helpful",
+   "why": "IDA Ireland role in supporting enterprise",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch3-s2",
+   "strength": "helpful",
+   "why": "foreign-owned firms in the Irish economy",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch5-s2",
+   "strength": "helpful",
+   "why": "transnational profit repatriation",
+   "confidence": "high"
+  }
+ ],
+ "ch19-s2": [
+  {
+   "needs": "ch19-s1",
+   "strength": "essential",
+   "why": "employee rights unions protect",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch13-s2",
+   "strength": "helpful",
+   "why": "industrial action and dispute resolution",
+   "confidence": "high"
+  },
+  {
+   "needs": "ch4-s1",
+   "strength": "helpful",
+   "why": "how business influences policy (lobbying)",
+   "confidence": "high"
+  }
+ ],
+ "ch14-s3": [
+  {
+   "needs": "ch14-s1",
+   "strength": "helpful",
+   "why": "induction follows recruitment and selection",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch14-s2",
+   "strength": "helpful",
+   "why": "training as a motivator",
+   "confidence": "low"
+  },
+  {
+   "needs": "ch13-s1",
+   "strength": "helpful",
+   "why": "leadership and management concepts",
+   "confidence": "high"
+  }
+ ]
+}

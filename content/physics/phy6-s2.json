@@ -1,0 +1,374 @@
+{
+  "loId": "phy6-s2",
+  "chapterId": "phy6",
+  "subsection": "2. Modelling collisions",
+  "syllabusRef": "1.2 LA, 1.2.7, 1.2.8",
+  "notes": [
+    {
+      "h": "Why momentum is conserved: derivation from Newton's laws",
+      "b": "The principle of conservation of momentum is not a separate law. It follows from Newton's second and third laws applied to the two bodies in a collision.",
+      "points": [
+        "Newton's third law: when body A exerts a force on body B, body B exerts an equal and opposite force on body A, at the same time. The two forces act on different bodies.",
+        "Newton's second law: F = Δp/Δt = m(v − u)/t, the rate of change of momentum, for a body of constant mass.",
+        "Set-up: body A (mass m_A, velocity u_A before and v_A after) collides with body B (m_B, u_B, v_B). They are in contact for a time t.",
+        "Let F be the force B exerts on A. By the third law, the force A exerts on B is −F at every instant, and it acts for the same time t.",
+        "1. Second law for A: F t = m_A v_A − m_A u_A."
+      ]
+    },
+    {
+      "h": "Deriving conservation of momentum: adding the two equations",
+      "points": [
+        "2. Second law for B: (−F) t = m_B v_B − m_B u_B.",
+        "3. Add the two equations: F t − F t = 0, so (m_A v_A − m_A u_A) + (m_B v_B − m_B u_B) = 0.",
+        "4. Rearrange: m_A u_A + m_B u_B = m_A v_A + m_B v_B.",
+        "5. So the total momentum before equals the total momentum after."
+      ],
+      "tip": "In the derivation, state the equal and opposite forces and the equal times, and don't assume the principle at the start. Write the steps one line at a time.",
+      "b": "Applying Newton's second law to each body and adding the results gives the conservation principle."
+    },
+    {
+      "h": "What the derivation shows",
+      "b": "The derivation also explains what is going on inside a collision, and it shows when the principle can fail.",
+      "points": [
+        "The forces are equal and opposite and act for the same time, so the two impulses are equal and opposite. The changes of momentum are therefore equal and opposite: Δp_A = −Δp_B.",
+        "The collision force F is internal to the system of the two bodies, so it cannot change their total momentum.",
+        "The derivation assumes that only the forces between A and B act, with no resultant external force on the pair, or that its effect over the very short time is negligible. If an external force acts, the total momentum of the pair changes by the external force × time.",
+        "Equal forces do not give equal velocity changes. The lighter body has the greater change of velocity, since Δv = F t/m.",
+        "For example, a lorry and a car in a head-on collision exert equal forces on each other, but the car suffers the greater change of velocity.",
+        "The mass of a large body such as the Earth or a wall makes its change of velocity too small to notice. When a ball bounces, the Earth or wall takes the opposite momentum, so ask which bodies are in the system."
+      ],
+      "tip": "The equal and opposite forces act on different bodies, so they don't cancel and the bodies do accelerate. The forces are equal, but the changes of velocity are not."
+    },
+    {
+      "h": "Verifying Newton's laws with force–time data",
+      "b": "Force sensors can record the force on each body during a collision. Data like this let you check the third law, the second law and conservation of momentum together.",
+      "points": [
+        "Method: force sensors on two trolleys (one on each trolley's bumper) record the force on each trolley against time during the collision on a data logger. The force on A and the force on B are plotted on the same time axis.",
+        "The data show that at every instant the force on B is equal in size and opposite in sign to the force on A, a mirror image about the time axis. Both forces start and stop at the same time. This is the third law, with equal times.",
+        "Impulse: the area under each force–time graph is the impulse. Find it with trapezia (width × mean of the two forces) from a table, by counting squares, or with a triangle. The impulses are equal and opposite.",
+        "Second-law check: each impulse equals the change of momentum of that trolley, m(v − u), using the masses and velocities given with the data. Both should agree within experimental error.",
+        "Conservation check: the changes of momentum are equal and opposite, so the total momentum is unchanged. Compare m_A u_A + m_B u_B with m_A v_A + m_B v_B from the same data.",
+        "Conclusion: equal and opposite forces for equal times (the third law) and impulse = change of momentum (the second law) are verified, and therefore conservation of momentum, within experimental error.",
+        "Diagram: force (N) on the y-axis against time (s) on the x-axis, for A and B on the same axes. A's curve is below the time axis (force opposing its motion) and B's above it (force forwards). They have the same shape and width, so label the equal areas."
+      ],
+      "tip": "For a use the data to verify question, pick values from the table, add the areas with trapezia, compare with m(v − u), and state the percentage difference. Quote the numbers."
+    },
+    {
+      "h": "Worked example: force–time data",
+      "b": "Here is a full verification using sample data, so you can see each step of the method in numbers.",
+      "points": [
+        "Sample data: trolley A of mass 0.400 kg moves at +0.90 m s⁻¹ and hits trolley B of mass 0.300 kg at rest. Contact lasts 0.050 s. After the collision A moves at +0.30 m s⁻¹ and B at +0.80 m s⁻¹.",
+        "Force on A (N) at 0, 0.010, 0.020, 0.030, 0.040, 0.050 s: 0, −4.0, −8.0, −8.0, −4.0, 0. Force on B is +4.1, +7.9, +8.1, +3.9 at 0.010 to 0.040 s, and 0 at the ends.",
+        "Area under A's curve by trapezia = 0.010 × [(0 + 4.0)/2 + (4.0 + 8.0)/2 + (8.0 + 8.0)/2 + (8.0 + 4.0)/2 + (4.0 + 0)/2] = 0.010 × 24 = 0.24 N s, so the impulse on A is −0.24 N s.",
+        "B's area is also 0.24 N s, so the impulse on B is +0.24 N s, equal and opposite to the impulse on A.",
+        "Δp_A = 0.400 × (0.30 − 0.90) = −0.24 kg m s⁻¹ and Δp_B = 0.300 × (0.80 − 0) = +0.24 kg m s⁻¹. These match the impulses, as the second law predicts.",
+        "Momentum before = 0.400 × 0.90 = 0.36 kg m s⁻¹. After = 0.400 × 0.30 + 0.300 × 0.80 = 0.12 + 0.24 = 0.36 kg m s⁻¹. Momentum is conserved.",
+        "KE before = ½ × 0.400 × 0.90² = 0.162 J. KE after = ½ × 0.400 × 0.30² + ½ × 0.300 × 0.80² = 0.018 + 0.096 = 0.114 J. The loss is 0.048 J, so the collision is inelastic."
+      ],
+      "tip": "In real data, equal means equal within experimental error. Give a percentage difference and don't expect exact equality."
+    },
+    {
+      "h": "Types of collision",
+      "b": "Momentum is conserved in every collision with no external force. What differs between types of collision is what happens to kinetic energy, the energy of motion.",
+      "points": [
+        "Elastic collision: the total kinetic energy is the same before and after, with none converted to heat, sound or deformation. The bodies separate after contact, and the relative speed of separation equals the relative speed of approach.",
+        "Hard smooth bodies such as steel balls, or gas molecules, are very nearly elastic, but a collision is exactly elastic only as an idealisation.",
+        "Inelastic collision: the total kinetic energy after is less than before. The lost energy goes to heat, sound and the work of deforming the bodies. Almost all everyday collisions are inelastic.",
+        "Perfectly inelastic collision (coalescing): the bodies stick together and move off with a common velocity. It loses more kinetic energy than any other collision with the same bodies and velocities.",
+        "Explosion (or recoil): the total momentum before is often zero, and the kinetic energy increases because energy stored in a spring, a chemical or muscles is released. Momentum is still conserved.",
+        "Loss (or gain) of kinetic energy = KE before − KE after, with KE = ½mv². It is a scalar, so add the kinetic energies of both bodies.",
+        "A lost energy is not lost from the universe: the total energy is conserved. Say where it went, as heat and sound (and the work of deformation)."
+      ],
+      "tip": "Don't say inelastic means momentum is not conserved. Momentum is conserved; it is the kinetic energy that is lost. Kinetic energy cannot be negative, and the loss can't be negative in a collision."
+    },
+    {
+      "h": "Method for one-dimensional collisions",
+      "b": "A head-on collision happens along one line, so a sign is enough to give direction. A fixed method keeps the signs and the units straight.",
+      "points": [
+        "1. Draw a before and an after sketch with the bodies and their velocities.",
+        "2. Choose a positive direction and give each velocity its sign. Bodies moving the other way are negative.",
+        "3. Write momentum before = momentum after, with each term as mass × velocity, and solve for the unknown velocity.",
+        "4. State the direction (the sign) in words.",
+        "5. If asked, find the kinetic energy before and after, and the loss.",
+        "6. If the contact time is given, the force on a body is F = m(v − u)/t. The forces on the two bodies are equal and opposite, by the third law.",
+        "Use kg and m s⁻¹ throughout. Check the answer: the total momentum after must equal the total before, and the kinetic energy after must be no greater than before. If it is greater, there is a sign or arithmetic error, or the process is an explosion.",
+        "When a body rebounds, its final velocity is negative, and you use this sign in the equation."
+      ],
+      "tip": "Always quote the direction in words. Say that friction on the ice or table is neglected, as an assumption (assume no external force)."
+    },
+    {
+      "h": "Bodies that stick together",
+      "b": "When two bodies stick, the final velocity is common to both, so one equation gives it directly. Kinetic energy, however, cannot be used to find it.",
+      "points": [
+        "Common velocity: (m_A + m_B)v = m_A u_A + m_B u_B, so v = (m_A u_A + m_B u_B)/(m_A + m_B). It is in the direction of the total momentum.",
+        "After sticking, the mass is the sum of both masses. Using only the mass of one body gives a wrong answer.",
+        "Worked example (sample data): a 1500 kg car at 12 m s⁻¹ collides with a stationary 900 kg car and the two lock together. v = (1500 × 12)/(1500 + 900) = 18000/2400 = 7.5 m s⁻¹, in the original direction.",
+        "KE before = ½ × 1500 × 12² = 1.08 × 10⁵ J. KE after = ½ × 2400 × 7.5² = 6.75 × 10⁴ J.",
+        "The loss of kinetic energy is 4.05 × 10⁴ J, which is 37.5 % of the initial kinetic energy. It is lost to heat, sound and deformation of the cars.",
+        "Second example (sample data): A (0.60 kg) at 5.0 m s⁻¹ strikes B (0.40 kg) travelling the same way at 2.0 m s⁻¹ and they stick. v = (0.60 × 5.0 + 0.40 × 2.0)/1.0 = 3.8 m s⁻¹.",
+        "KE before = 7.5 + 0.8 = 8.3 J. KE after = ½ × 1.0 × 3.8² = 7.22 J. The loss is 1.08 J.",
+        "Don't use KE before = KE after to find the final velocity of a sticking collision, because kinetic energy is not conserved when bodies stick."
+      ],
+      "tip": "Questions ask for the loss of kinetic energy and where it went. Work out ½mv² for each stage, subtract, and say heat and sound."
+    },
+    {
+      "h": "Bodies moving towards each other and rebounds",
+      "b": "When bodies move in opposite directions, one velocity is negative, and the total momentum can be positive, negative or zero. A rebound is handled the same way.",
+      "points": [
+        "Give one velocity a negative sign. The total momentum before may be positive, negative or zero, and a rebounding body has a negative final velocity.",
+        "Worked example (sample data): A (0.50 kg) at +4.0 m s⁻¹ collides head-on with B (0.20 kg) at −5.0 m s⁻¹ and A comes to rest.",
+        "Momentum before = 0.50 × 4.0 + 0.20 × (−5.0) = 2.0 − 1.0 = +1.0 kg m s⁻¹.",
+        "After: 0.50 × 0 + 0.20 v_B = 1.0, so v_B = +5.0 m s⁻¹. B reverses and moves in A's original direction at 5.0 m s⁻¹.",
+        "KE before = 4.0 + 2.5 = 6.5 J. KE after = ½ × 0.20 × 5.0² = 2.5 J. The loss is 4.0 J.",
+        "Force during the contact (sample data): A (0.060 kg) at 5.0 m s⁻¹ strikes B (0.100 kg) at rest and rebounds at 1.0 m s⁻¹, with A's initial direction positive and contact time 0.020 s.",
+        "0.060 × 5.0 = 0.060 × (−1.0) + 0.100 v_B, so v_B = (0.30 + 0.060)/0.100 = 3.6 m s⁻¹.",
+        "Force on A = 0.060 × (−1.0 − 5.0)/0.020 = −18 N. Force on B = 0.100 × (3.6 − 0)/0.020 = +18 N. They are equal and opposite. KE before = 0.75 J and after = 0.678 J, a loss of 0.072 J."
+      ],
+      "tip": "Use F = Δp/Δt, the average force, for the force during an impact. Don't use the equations of motion for it. In the exam a body that reverses has its speeds added in Δp, as in F = (mu − mv)/t."
+    },
+    {
+      "h": "Explosions and recoil",
+      "b": "When bodies start together at rest and push apart, the total momentum is zero before, so it must be zero after. The two parts fly apart with equal and opposite momenta.",
+      "points": [
+        "With bodies initially at rest, 0 = m_A v_A + m_B v_B, so v_B = −(m_A/m_B) v_A. The lighter body has the greater speed.",
+        "Examples: a skater who throws a ball and slides back, and a spring-loaded pair of trolleys.",
+        "Worked example (sample data): a skater of mass 60 kg at rest on ice throws a ball of mass 2.0 kg horizontally at 12 m s⁻¹. Momentum before is zero, so 0 = 2.0 × 12 + 60 v.",
+        "Solving gives v = −0.40 m s⁻¹. The skater slides back at 0.40 m s⁻¹, opposite to the ball.",
+        "KE of the ball = ½ × 2.0 × 12² = 144 J. KE of the skater = ½ × 60 × 0.40² = 4.8 J. The total gain of 148.8 J comes from the skater's stored chemical energy. Friction on the ice is neglected.",
+        "Kinetic energy increases in an explosion, because stored energy is released. Momentum is still conserved."
+      ],
+      "tip": "Say that the total momentum before is zero because everything is at rest. Name where the extra kinetic energy came from, such as a spring, a chemical or muscles."
+    },
+    {
+      "h": "Elastic collisions",
+      "b": "In an elastic collision you have two conserved quantities, momentum and kinetic energy, which gives two equations for two unknown velocities.",
+      "points": [
+        "Use both conservation of momentum and conservation of kinetic energy. This is two equations for two unknowns, so show the two-equation method when asked to calculate.",
+        "For body A striking a body B at rest, a derived shortcut gives v_A = (m_A − m_B)u/(m_A + m_B) and v_B = 2m_A u/(m_A + m_B).",
+        "Check (sample data): m_A = 2.0 kg at 3.0 m s⁻¹ strikes m_B = 1.0 kg at rest. v_A = 1.0 m s⁻¹ and v_B = 4.0 m s⁻¹. Momentum: 2.0 × 3.0 = 6.0 = 2.0 × 1.0 + 1.0 × 4.0.",
+        "KE before = ½ × 2.0 × 9.0 = 9.0 J. KE after = 1.0 + 8.0 = 9.0 J. The speed of approach, 3.0 m s⁻¹, equals the speed of separation, 4.0 − 1.0 = 3.0 m s⁻¹.",
+        "Equal masses (sample data): a 0.40 kg body at 2.0 m s⁻¹ strikes an identical body at rest. A stops and B moves off at 2.0 m s⁻¹.",
+        "A heavy body striking a light one at rest sends the light body off faster than the heavy one's speed, up to nearly twice. A light body striking a heavy one at rest rebounds, and the heavy one moves slowly."
+      ],
+      "tip": "Use conservation of kinetic energy only when the collision is elastic. Kinetic energy is not conserved when bodies stick."
+    },
+    {
+      "h": "A collision followed by a swing or rise",
+      "b": "Some problems have two stages: a collision, then a swing or rise. Use a different principle for each stage.",
+      "points": [
+        "1. In the collision, use conservation of momentum to find the speed just after it.",
+        "2. After the collision, use conservation of energy, ½mv² = mgh, to find the height.",
+        "Don't use conservation of kinetic energy across the collision, because it is not conserved when the bodies stick.",
+        "Worked example (sample data): a 0.050 kg body moving at 8.0 m s⁻¹ embeds in a 0.950 kg block hanging at rest from a string. v = (0.050 × 8.0)/1.0 = 0.40 m s⁻¹ just after the collision.",
+        "Then ½mv² = mgh gives h = v²/2g = 0.16/(2 × 9.8) = 8.2 × 10⁻³ m (8.2 mm), using g = 9.8 m s⁻².",
+        "KE just before the collision = ½ × 0.050 × 8.0² = 1.6 J. KE just after = ½ × 1.0 × 0.40² = 0.080 J, so 95 % of the kinetic energy is lost in the collision."
+      ],
+      "tip": "Past questions linked a collision to the speed and height of a hanging sphere and to the force from a contact time. Keep momentum for the collision and energy for the rise."
+    },
+    {
+      "h": "Collisions in two dimensions: method (Higher Level only)",
+      "b": "Momentum is a vector, so when a collision happens in a plane it is conserved in every direction. You apply the principle separately along two perpendicular axes.",
+      "points": [
+        "Components along perpendicular axes do not affect each other, so conservation is applied separately along each axis.",
+        "Choose the x-axis along the initial velocity of the moving body (the parallel component) and the y-axis perpendicular to it. The body at rest has no initial momentum, so before the collision all the momentum is along x and the total along y is zero.",
+        "Resolve each final velocity into components: v_x = v cos θ (parallel) and v_y = v sin θ (perpendicular), with θ measured from the x-axis. If the angle is given from the perpendicular, swap cos and sin.",
+        "Parallel to the original direction: m_A u_A = m_A v_A cos θ_A + m_B v_B cos θ_B.",
+        "Perpendicular: 0 = m_A v_A sin θ_A − m_B v_B sin θ_B, with B on the other side of the x-axis from A.",
+        "Solve the two equations. Combine components for the speed, v = √(v_x² + v_y²), and the direction, tan θ = v_y/v_x. Say the direction as an angle to the original direction, and on which side.",
+        "Kinetic energy is a scalar, so it cannot be split into components. Use the speeds, ½mv². An elastic collision adds kinetic energy before = after to the two momentum equations; an inelastic one has only the two momentum equations.",
+        "Diagram: a before sketch with A moving along +x towards stationary B. An after sketch with A at angle θ_A above the x-axis at speed v_A and B at angle θ_B below the x-axis at speed v_B, with the x and y axes and the components marked."
+      ],
+      "tip": "Add components, not magnitudes of momentum, and draw the sketch first. Don't apply conservation of kinetic energy unless the question says the collision is elastic."
+    },
+    {
+      "h": "Collisions in two dimensions: worked examples (Higher Level only)",
+      "b": "Two worked examples show the method: one inelastic collision with a heavier target, and an elastic collision between equal masses.",
+      "points": [
+        "Example 1 (sample data): A (1.0 kg) moves along +x at 4.0 m s⁻¹ and strikes B (2.0 kg) at rest. After the collision A moves at 2.0 m s⁻¹ at 60° above the x-axis.",
+        "Parallel: 1.0 × 4.0 = 1.0 × 2.0 cos 60° + 2.0 v_Bx, so 4.0 = 1.0 + 2.0 v_Bx and v_Bx = 1.5 m s⁻¹.",
+        "Perpendicular: 0 = 1.0 × 2.0 sin 60° + 2.0 v_By, so v_By = −0.866 m s⁻¹, below the axis.",
+        "Speed of B = √(1.5² + 0.866²) = √3.0 = 1.73 m s⁻¹. tan θ = 0.866/1.5 gives θ = 30° below the x-axis, so A and B leave at 90° to each other.",
+        "KE before = 8.0 J. KE after = ½ × 1.0 × 4.0 + ½ × 2.0 × 3.0 = 2.0 + 3.0 = 5.0 J. The collision is inelastic, with a loss of 3.0 J.",
+        "Example 2 (sample data): a 0.50 kg body at 5.0 m s⁻¹ strikes an identical body at rest, elastic and not head-on. One leaves at 4.0 m s⁻¹ at 36.9° above the x-axis and the other at 3.0 m s⁻¹ at 53.1° below.",
+        "Parallel: 0.50 × 4.0 × cos 36.9° + 0.50 × 3.0 × cos 53.1° = 1.60 + 0.90 = 2.50 = 0.50 × 5.0. Perpendicular: 1.20 − 1.20 = 0. KE before = 6.25 J and after = 4.0 + 2.25 = 6.25 J.",
+        "Two equal masses, one at rest, elastic and not head-on: they leave at right angles. Momentum gives m u⃗ = m v⃗_A + m v⃗_B and energy gives u² = v_A² + v_B², which together make the dot product v⃗_A·v⃗_B = 0."
+      ],
+      "tip": "Know the values cos 60° = 0.5, sin 60° = 0.866, cos 30° = 0.866 and sin 30° = 0.5. Use the 3-4-5 triangle values cos 36.9° = 0.80, sin 36.9° = 0.60, cos 53.1° = 0.60 and sin 53.1° = 0.80."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Collision",
+      "definition": "An interaction in which two bodies exert forces on each other for a short time and change each other's momentum."
+    },
+    {
+      "term": "Direct collision",
+      "definition": "A collision in which the bodies move along the same straight line, so one dimension and a sign for direction are enough."
+    },
+    {
+      "term": "Newton's third law",
+      "definition": "When body A exerts a force on body B, body B exerts an equal and opposite force on A at the same time; the forces act on different bodies."
+    },
+    {
+      "term": "Internal force",
+      "definition": "A force between bodies inside the system, equal and opposite on the two bodies, which cannot change the total momentum."
+    },
+    {
+      "term": "Elastic collision",
+      "definition": "A collision in which total kinetic energy is the same before and after, and the speed of separation equals the speed of approach."
+    },
+    {
+      "term": "Inelastic collision",
+      "definition": "A collision in which total kinetic energy after is less than before, the loss going to heat, sound and deformation."
+    },
+    {
+      "term": "Perfectly inelastic collision",
+      "definition": "A collision in which the bodies stick together and move off with a common velocity, losing the most kinetic energy."
+    },
+    {
+      "term": "Explosion",
+      "definition": "An interaction in which stored energy is released, so total momentum is conserved but kinetic energy increases."
+    },
+    {
+      "term": "Recoil",
+      "definition": "The backward movement of a body when it pushes another body away, such as a skater throwing a ball."
+    },
+    {
+      "term": "Kinetic energy",
+      "definition": "The energy of motion, KE = ½mv²; it is a scalar and is added for both bodies."
+    },
+    {
+      "term": "Loss of kinetic energy",
+      "definition": "KE before − KE after, converted to heat, sound and the work of deforming the bodies."
+    },
+    {
+      "term": "Common velocity",
+      "definition": "The single velocity of bodies that stick together, v = (m_A u_A + m_B u_B)/(m_A + m_B)."
+    },
+    {
+      "term": "Speed of approach and separation",
+      "definition": "The relative speed at which two bodies close before the collision and move apart after it; they are equal in an elastic collision."
+    },
+    {
+      "term": "Impulse on each body",
+      "definition": "The area under that body's force–time graph; in a collision the two impulses are equal and opposite."
+    },
+    {
+      "term": "Trapezium rule for area",
+      "definition": "Finding the area under a graph by adding strips of width × mean of the two heights."
+    },
+    {
+      "term": "Parallel component",
+      "definition": "The part of a vector along the original direction of motion, v cos θ."
+    },
+    {
+      "term": "Perpendicular component",
+      "definition": "The part of a vector at right angles to the original direction of motion, v sin θ."
+    },
+    {
+      "term": "Resolving a vector",
+      "definition": "Splitting a vector into two perpendicular components so each can be handled separately."
+    },
+    {
+      "term": "Collision in two dimensions (Higher Level only)",
+      "definition": "A collision in a plane, solved by conserving momentum separately along two perpendicular axes."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Derive conservation of momentum: key idea",
+      "definition": "By the third law the force on B is −F for the same time t as the force F on A. The impulses are equal and opposite, so the changes of momentum cancel and the total is unchanged."
+    },
+    {
+      "term": "Derivation in five steps",
+      "definition": "1. F t = m_A v_A − m_A u_A. 2. (−F) t = m_B v_B − m_B u_B. 3. Add: the F t terms cancel. 4. Rearrange to m_A u_A + m_B u_B = m_A v_A + m_B v_B. 5. Total momentum before = after."
+    },
+    {
+      "term": "Do equal forces give equal velocity changes?",
+      "definition": "No. The forces are equal, but Δv = F t/m, so the lighter body has the greater change of velocity."
+    },
+    {
+      "term": "What force–time data verify",
+      "definition": "Forces on A and B are equal and opposite and act for the same time (third law). Each impulse equals m(v − u) (second law), so total momentum is conserved."
+    },
+    {
+      "term": "Conserved in each type of collision",
+      "definition": "Momentum is conserved in all collisions with no external force. Kinetic energy is conserved only in an elastic collision, decreases in an inelastic one and increases in an explosion."
+    },
+    {
+      "term": "What happens to the lost kinetic energy",
+      "definition": "It becomes heat, sound and the work of deforming the bodies. Total energy is still conserved."
+    },
+    {
+      "term": "Worked example: two trolleys stick",
+      "definition": "Sample data: 0.60 kg at 5.0 m s⁻¹ and 0.40 kg at 2.0 m s⁻¹, same direction. v = 3.8 m s⁻¹. KE before 8.3 J, after 7.22 J, loss 1.08 J."
+    },
+    {
+      "term": "Common velocity when bodies stick",
+      "definition": "v = (m_A u_A + m_B u_B)/(m_A + m_B). The mass after is the sum of both masses."
+    },
+    {
+      "term": "Recoil speed relation",
+      "definition": "From rest, 0 = m_A v_A + m_B v_B, so v_B = −(m_A/m_B) v_A. The lighter body moves faster."
+    },
+    {
+      "term": "Worked example: skater throws a ball",
+      "definition": "Sample data: 60 kg skater, 2.0 kg ball at 12 m s⁻¹. 0 = 2.0 × 12 + 60 v gives v = −0.40 m s⁻¹, opposite to the ball. Total KE gained 148.8 J."
+    },
+    {
+      "term": "Elastic collision, body at rest",
+      "definition": "v_A = (m_A − m_B)u/(m_A + m_B) and v_B = 2m_A u/(m_A + m_B). With equal masses, A stops and B moves off with A's original velocity."
+    },
+    {
+      "term": "Collision then rise",
+      "definition": "Momentum gives the speed just after the collision, then ½mv² = mgh gives the height. Kinetic energy is not conserved across a sticking collision."
+    },
+    {
+      "term": "Force during a collision",
+      "definition": "F = Δp/Δt = m(v − u)/t for each body. The forces on the two bodies are equal and opposite."
+    },
+    {
+      "term": "Method for a 1D collision",
+      "definition": "Sketch before and after, choose a positive direction, write momentum before = after, solve, state the direction, then find the kinetic energy loss if asked."
+    },
+    {
+      "term": "Two-dimensional collision: the two equations (Higher Level only)",
+      "definition": "Parallel: m_A u_A = m_A v_A cos θ_A + m_B v_B cos θ_B. Perpendicular: 0 = m_A v_A sin θ_A − m_B v_B sin θ_B. Combine with v = √(v_x² + v_y²) and tan θ = v_y/v_x."
+    },
+    {
+      "term": "Equal masses, elastic, not head-on (Higher Level only)",
+      "definition": "One body at rest: the two bodies leave at 90° to each other, and u² = v_A² + v_B²."
+    },
+    {
+      "term": "Two-dimensional collision and kinetic energy (Higher Level only)",
+      "definition": "Kinetic energy is a scalar and cannot be split into components. Use ½mv² with the speeds, and only if the question says the collision is elastic."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 7,
+      "prompt": "A trolley of mass 0.60 kg moving at 5.0 m s⁻¹ collides with a trolley of mass 0.40 kg moving in the same direction at 2.0 m s⁻¹. They stick together. (a) Calculate their common velocity. (b) Calculate the loss of kinetic energy and say what happens to it. (Sample data)",
+      "model": "(a) Momentum before = momentum after, with the original direction positive: 0.60 × 5.0 + 0.40 × 2.0 = (0.60 + 0.40)v. 3.0 + 0.80 = 1.0 v, so v = 3.8 m s⁻¹ in the original direction. (b) KE before = ½ × 0.60 × 5.0² + ½ × 0.40 × 2.0² = 7.5 + 0.8 = 8.3 J. KE after = ½ × 1.0 × 3.8² = 7.22 J. Loss = 8.3 − 7.22 = 1.08 J. This kinetic energy is converted to heat and sound (and the work of deforming the trolleys). The total energy is conserved."
+    },
+    {
+      "marks": 9,
+      "prompt": "Use Newton's second and third laws to show that momentum is conserved in a collision between two bodies A and B.",
+      "model": "Let A (mass m_A, velocity u_A before and v_A after) collide with B (m_B, u_B, v_B), in contact for a time t. Let F be the force B exerts on A. By Newton's third law, the force A exerts on B is −F, equal and opposite at every instant, and it acts for the same time t. Newton's second law says force × time = change of momentum. 1. For A: F t = m_A v_A − m_A u_A. 2. For B: (−F) t = m_B v_B − m_B u_B. 3. Adding: F t − F t = 0, so (m_A v_A − m_A u_A) + (m_B v_B − m_B u_B) = 0. 4. Rearranging: m_A u_A + m_B u_B = m_A v_A + m_B v_B. 5. So the total momentum before equals the total momentum after. This holds provided no resultant external force acts on the pair, so the collision force is internal. The changes of momentum are equal and opposite, Δp_A = −Δp_B."
+    },
+    {
+      "marks": 10,
+      "prompt": "A force sensor on each of two trolleys gives the force against time for a collision. Force on A (N): 0, −6, −12, −6, 0 at 0, 0.005, 0.010, 0.015, 0.020 s; force on B equal and opposite. Trolley A has mass 0.200 kg and moved at +0.50 m s⁻¹ before; B of mass 0.300 kg was at rest. (a) Find the impulse on each trolley. (b) Find the velocity of each after the collision. (c) Say how the data verify Newton's third law and the conservation of momentum. (Sample data)",
+      "model": "(a) The impulse is the area under the force–time graph. Using trapezia, area = 0.005 × [(0 + 6)/2 + (6 + 12)/2 + (12 + 6)/2 + (6 + 0)/2] = 0.005 × (3 + 9 + 9 + 3) = 0.12 N s. The impulse on A is −0.12 N s and on B is +0.12 N s. (b) Impulse = change of momentum. For A: Δp_A = −0.12 kg m s⁻¹, so v_A = 0.50 − 0.12/0.200 = −0.10 m s⁻¹, so A rebounds at 0.10 m s⁻¹. For B: v_B = 0.12/0.300 = +0.40 m s⁻¹. (c) The force on B is equal in size and opposite in direction to the force on A at every instant, and both act for the same time 0.020 s (third law). The impulses are equal and opposite, so the changes of momentum are equal and opposite. Momentum before = 0.200 × 0.50 = 0.100 kg m s⁻¹. After = 0.200 × (−0.10) + 0.300 × 0.40 = −0.020 + 0.120 = 0.100 kg m s⁻¹. They are equal, so momentum is conserved. KE before = ½ × 0.200 × 0.50² = 0.025 J and after = 0.001 + 0.024 = 0.025 J, so this collision is elastic."
+    },
+    {
+      "marks": 8,
+      "prompt": "A boy of mass 50 kg at rest on a skateboard of mass 3.0 kg throws a 1.0 kg ball horizontally at 8.0 m s⁻¹. (a) Find the recoil velocity of the boy and board. (b) Find the kinetic energy gained by the system and say where it came from. (Sample data)",
+      "model": "(a) The system starts at rest, so the total momentum before is zero. Take the ball's direction as positive: 0 = 1.0 × 8.0 + (50 + 3.0)v, so 53v = −8.0 and v = −0.15 m s⁻¹. The boy and board recoil at 0.15 m s⁻¹, opposite to the ball. Friction is neglected. (b) KE of the ball = ½ × 1.0 × 8.0² = 32 J. KE of the boy and board = ½ × 53 × 0.151² = 0.60 J. The total gain is about 32.6 J. It came from the boy's stored chemical (muscle) energy. Momentum is conserved, but the kinetic energy increases because stored energy is released."
+    },
+    {
+      "marks": 10,
+      "prompt": "(Higher Level only) A ball of mass 0.50 kg moving at 6.0 m s⁻¹ strikes a stationary ball of mass 1.5 kg. After the collision the 0.50 kg ball moves at 3.0 m s⁻¹ at 60° to its original direction. (a) Draw a sketch of the situation after the collision. (b) By resolving parallel and perpendicular to the original direction, find the speed and direction of the 1.5 kg ball. (c) Show that the collision is inelastic. (Sample data)",
+      "model": "(a) Sketch: x-axis along the original direction of the 0.50 kg ball. After the collision, the 0.50 kg ball moves at 3.0 m s⁻¹ at 60° above the x-axis, and the 1.5 kg ball moves off below the x-axis. Mark the axes and the components of each velocity. (b) Parallel: 0.50 × 6.0 = 0.50 × 3.0 × cos 60° + 1.5 v_x, so 3.0 = 0.75 + 1.5 v_x and v_x = 1.5 m s⁻¹. Perpendicular: 0 = 0.50 × 3.0 × sin 60° + 1.5 v_y, so v_y = −0.866 m s⁻¹, below the axis. Speed = √(1.5² + 0.866²) = 1.73 m s⁻¹. tan θ = 0.866/1.5, so θ = 30° on the other side of the original line from the 0.50 kg ball. (c) KE before = ½ × 0.50 × 6.0² = 9.0 J. KE after = ½ × 0.50 × 3.0² + ½ × 1.5 × 3.0 = 2.25 + 2.25 = 4.5 J. The kinetic energy after is less than before, so the collision is inelastic."
+    }
+  ]
+}

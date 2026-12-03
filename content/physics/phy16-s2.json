@@ -1,0 +1,354 @@
+{
+  "loId": "phy16-s2",
+  "chapterId": "phy16",
+  "subsection": "2. Interference and the wavelength of light",
+  "syllabusRef": "2.6 LA, 2.6.4",
+  "notes": [
+    {
+      "h": "Superposition, interference and path difference",
+      "b": "When two waves overlap, they add. Whether the result is bigger or smaller depends on how the two waves line up, and the path difference tells you exactly how they line up at any point.",
+      "points": [
+        "The principle of superposition says that when two or more waves meet at a point, the resultant displacement is the sum of the displacements of the individual waves at that point. The waves then separate and carry on unchanged.",
+        "Interference is the superposition of two waves that gives a resultant of larger or smaller amplitude. The pattern it forms is an interference pattern.",
+        "Constructive interference: the waves arrive in phase (crest meets crest, trough meets trough), so the amplitudes add. The result is bright light, loud sound or large ripples.",
+        "Destructive interference: the waves arrive out of phase, in antiphase (crest meets trough), so the amplitudes subtract. If the two amplitudes are equal the resultant is zero, which is total destructive interference.",
+        "Total destructive interference needs two conditions: the waves have the same amplitude, and a crest of one meets a trough of the other (they arrive exactly out of phase).",
+        "Path difference is the difference between the distances travelled by the two waves from their sources to the point where they meet. A path difference of one whole wavelength is a phase difference of 360°, and half a wavelength is 180°.",
+        "For two sources vibrating in phase: constructive interference where the path difference is a whole number of wavelengths, nλ (n = 0, 1, 2 …); destructive interference where it is an odd number of half wavelengths, (n + ½)λ.",
+        "Energy is not lost. At a point of destructive interference it is not destroyed; it is redistributed to the points of constructive interference."
+      ],
+      "tip": "If a question asks about two coherent waves meeting out of phase, the answer is destructive interference. Interference is not refraction or reflection: it is the overlap of waves."
+    },
+    {
+      "h": "Path-difference problems and examples of interference patterns",
+      "b": "To decide what happens at a point, work out the path difference, divide by the wavelength, and see whether you get a whole number or a whole number plus a half.",
+      "points": [
+        "Worked example (sample data): two sources in phase, wavelength 0.50 m. Point P is 3.00 m from S₁ and 4.00 m from S₂. The path difference is 1.00 m = 2λ, so there is constructive interference.",
+        "Point Q is 3.00 m and 3.25 m from the sources. The path difference is 0.25 m = ½λ, so there is destructive interference.",
+        "Point R is 5.00 m and 5.75 m from the sources. The path difference is 0.75 m = 1½λ, so there is destructive interference.",
+        "Ripple tank: two dippers vibrating together give lines of large and nearly flat water along fixed directions.",
+        "Sound: two loudspeakers connected to the same signal generator give loud and quiet places as you walk across in front of them.",
+        "Light: bright and dark fringes (described in the investigation below).",
+        "A stationary wave on a string is also interference: two waves of the same frequency travelling in opposite directions, with permanent destructive interference at the nodes.",
+        "Diagram: two point sources S₁ and S₂ with overlapping circular wavefronts. Mark a line of constructive interference (path difference 0 along the centre line), a line of destructive interference, and a point P with the path lengths S₁P and S₂P labelled."
+      ]
+    },
+    {
+      "h": "Coherence",
+      "b": "A steady interference pattern does not form from just any two sources. The two waves must stay in step with each other, and this idea is called coherence.",
+      "points": [
+        "Two sources are coherent if they emit waves of the same frequency (and wavelength) with a constant phase difference between them. A steady, stationary interference pattern needs coherent sources.",
+        "If the phase difference changed randomly from moment to moment (incoherent sources), the points of constructive and destructive interference would move about too fast to see, and the eye or a screen would show an even brightness.",
+        "Two separate lamps or lasers are not coherent sources of light. Each emits light from many atoms independently, so the phase changes randomly and very rapidly.",
+        "To make coherent sources, use one source and split its wave front into two: two slits lit by the same light, as Young did (double slits). Or drive two dippers, or two loudspeakers, from the same oscillator.",
+        "Monochromatic light is light of a single wavelength (one colour). A clear pattern needs it, because each wavelength makes its own pattern. A laser gives coherent, monochromatic light."
+      ],
+      "tip": "Coherent does not mean the same colour only: it means a constant phase difference, and two separate lamps of the same colour are not coherent. Use monochromatic (one wavelength) and coherent (constant phase difference) in the right places."
+    },
+    {
+      "h": "Investigation: the wave nature of light",
+      "b": "Is light a wave or a stream of particles? Only waves show diffraction and interference, so if light shows both, that is evidence that it is a wave. This investigation is done with primary data, which means measurements and observations you make yourself.",
+      "points": [
+        "Diffraction is the spreading of a wave when it passes through a gap or around an obstacle. It is most noticeable when the width of the gap is about the same size as the wavelength.",
+        "An interference pattern of bright and dark regions cannot be explained by a stream of particles travelling in straight lines, which is why the pattern is evidence for a wave.",
+        "Apparatus (suggested): a laser pointer (below 1 mW), a narrow slit or a fine hair or thin wire in a holder, and a white screen a few metres away, in a dim room.",
+        "Method: shine the laser beam at the narrow slit (or past the hair) on to the screen. Observe a central bright band with alternate dark and bright bands either side. The pattern becomes wider when the slit is narrower.",
+        "What it shows: the light spreads out after the narrow gap (diffraction), and the spread waves overlap and interfere, bright where they reinforce and dark where they cancel. This can only be explained if light behaves as a wave.",
+        "Safety: never look into the laser beam or point it at anyone, keep reflective objects out of the beam, and use a low-power (class 2) laser pointer.",
+        "A ripple tank gives the same behaviour in a system we can see: water waves through a narrow gap spread out, and two dippers give an interference pattern. It is a model for light.",
+        "Diagram: laser pointer; narrow slit (or hair) in a holder; white screen about 2–3 m away. Draw the pattern on the screen, labelled central maximum, bright fringes and dark fringes."
+      ],
+      "tip": "Structure an experiment answer as apparatus, method, observation and conclusion. For why sound diffracts round a doorway but light does not, say that the wavelength of sound is long and the wavelength of light is short."
+    },
+    {
+      "h": "The wavelength of light, and secondary data on patterns",
+      "b": "Why do we hear round corners but not see round them? The answer is wavelength, and the same idea lets you judge data from patterns someone else has recorded.",
+      "points": [
+        "Visible light has wavelengths of about 400 nm (violet) to 700 nm (red), where 1 nm = 10⁻⁹ m. These are tiny, so diffraction of light is seen only through very narrow gaps, a fraction of a millimetre or less.",
+        "Sound has wavelengths of centimetres to metres, about the size of doors and windows, so sound diffracts round corners in everyday life while light does not.",
+        "Secondary data on light patterns include photographs or video of diffraction and interference patterns of light and of water.",
+        "They also include a graph of light intensity against position across a pattern, with a central maximum and alternating minima. A narrower slit, or a longer wavelength, gives a wider pattern.",
+        "Judge the source and the quality of the data: are the units given, are the other variables controlled, and are there enough points?",
+        "Historical note: Thomas Young's experiment of 1801 showed interference of light and supported the wave theory.",
+        "Diagram: a graph of intensity (vertical) against position on the screen (horizontal), with a central high peak and lower peaks and zeros either side."
+      ]
+    },
+    {
+      "h": "Using wave language in answers",
+      "b": "Many exam parts ask you to explain a pattern or say what it shows. A short, ordered answer gets the ideas in, and each one has to be stated.",
+      "points": [
+        "Interference of light can only be seen if three things are true: the sources are coherent, the light is close to monochromatic, and the gaps are narrow enough for the light to spread out and overlap.",
+        "To explain how bright and dark fringes are formed, give three ideas: the light is diffracted at each gap or slit, so the waves spread and overlap; the waves interfere; and there is brightness where the waves arrive in phase (constructive) and darkness where they arrive in antiphase (destructive).",
+        "To say how a result shows that light is a wave, state that it can only be explained by interference, which only waves show.",
+        "Diffraction is the spreading of a wave at a gap or edge and interference is the overlap of waves, and Young's pattern needs both."
+      ],
+      "tip": "The 2025 sample paper has a part that asks for a definition of diffraction. Expect definitions of diffraction, interference, coherence and path difference."
+    },
+    {
+      "h": "Young's slits (Higher Level only)",
+      "b": "Young's double-slit experiment turns the wave nature of light into a measurement. Two narrow slits act as two coherent sources, and the fringes they make tell you the wavelength.",
+      "points": [
+        "Monochromatic light (or a laser) passes through a single narrow slit, then through two very narrow parallel slits close together, on to a screen. Each slit acts as a source of diffracted light, and because both slits are lit by the same wave front, the two sources are coherent.",
+        "Observation: a series of equally spaced bright and dark fringes parallel to the slits, with a bright fringe, the central maximum (n = 0), opposite the midpoint between the slits.",
+        "Explanation: at the central fringe the two paths are equal, so the waves arrive in phase. At a bright fringe the path difference is nλ, and at a dark fringe it is (n + ½)λ.",
+        "Evidence for waves: a stream of particles would give two bright bands behind the slits, not many fringes, so the pattern can only be explained by interference.",
+        "For small angles (d much less than D), the fringe spacing is Δy = λD/d. Here Δy is the distance between adjacent bright (or dark) fringes, D is the distance from the slits to the screen and d is the slit separation.",
+        "Where it comes from: for a point P at distance y from the centre of the screen, the path difference is ≈ d sin θ ≈ dy/D for small θ. Bright fringes need dy/D = nλ, so y = nλD/d and the spacing is λD/d.",
+        "To increase the fringe spacing: move the screen further away (increase D), use slits closer together (decrease d), or use light of longer wavelength (red instead of blue). White light gives a white central fringe with coloured fringes either side, violet nearest the centre and red furthest.",
+        "Diagram: monochromatic source, single slit, double slit (separation d), screen at distance D, with fringes drawn on the screen. Show two rays from the slits to a point P giving the path difference, and mark the central fringe n = 0."
+      ],
+      "tip": "Fringe counting: for N bright fringes there are N − 1 spacings, not N. To find the wavelength, measure across many fringes and divide by the number of spacings."
+    },
+    {
+      "h": "Measuring the wavelength with Young's slits (Higher Level only)",
+      "b": "To find the wavelength of light with double slits, you measure three lengths and use Δy = λD/d rearranged as λ = dΔy/D.",
+      "points": [
+        "Measure D (with a metre stick or tape), d (stated on the slide, or measured), and the distance across several fringes. Divide by the number of fringe spacings to get Δy.",
+        "Worked example (sample data): slits 0.40 mm apart (d = 4.0 × 10⁻⁴ m) and screen D = 1.50 m. The distance from the first to the eleventh bright fringe is 19.8 mm, which is 10 spacings, so Δy = 1.98 mm.",
+        "Then λ = dΔy/D = (4.0 × 10⁻⁴)(1.98 × 10⁻³)/1.50 = 5.28 × 10⁻⁷ m (528 nm).",
+        "The angles here are about 10⁻³ rad, so the small-angle approximation holds. In Young's slits θ is tiny, so Δy = λD/d is valid there only."
+      ],
+      "tip": "Convert mm to m before substituting, and count spacings, not fringes. The formula Δy = λD/d is not printed in the specification, so learn it."
+    },
+    {
+      "h": "The diffraction grating and its spacing (Higher Level only)",
+      "b": "A diffraction grating is like Young's slits with hundreds of slits instead of two. It gives sharp, bright images at large angles that are easy to measure.",
+      "points": [
+        "A diffraction grating is a large number of very narrow, equally spaced parallel slits (or lines) in a transparent piece of glass or plastic. It is described by the number of lines per millimetre.",
+        "The grating spacing d is the distance between adjacent slits: d = 1 mm ÷ (lines per mm) = 1/N, where N is the number of lines per metre.",
+        "Worked example (sample data): 300 lines per mm = 300 000 lines per m, so d = 3.33 × 10⁻⁶ m. 500 lines per mm gives d = 2.00 × 10⁻⁶ m."
+      ]
+    },
+    {
+      "h": "The grating formula nλ = d sin θ (Higher Level only)",
+      "b": "The formula links the angle of each bright image to the wavelength and the grating spacing.",
+      "points": [
+        "The formula is nλ = d sin θ. Here n is the order of the image (0, 1, 2 …), λ is the wavelength, d is the grating spacing, and θ is the angle between the straight-through direction (the zero order, n = 0) and the nth order image.",
+        "The images are bright spots, symmetric on each side of the central spot.",
+        "Where it comes from: light from adjacent slits travels parallel to the nth-order direction at angle θ. The extra distance travelled by light from one slit compared with the next is d sin θ.",
+        "The waves from all the slits reinforce when this path difference equals a whole number of wavelengths, nλ.",
+        "A grating gives sharper, brighter images than two slits because many slits reinforce in the same directions, so the maxima are bright and narrow. The maxima are also widely separated, so the angles are large and easy to measure.",
+        "Diagram: a grating in a holder facing a screen a distance D away; a laser beam arriving at right angles.",
+        "Show a central spot n = 0 and spots n = 1 and n = 2 on each side; the angle θ marked between the straight-through direction and the nth order image."
+      ],
+      "tip": "Take d as the spacing between slits, which is 1 divided by lines per metre, not the number of lines. Put the calculator in degree mode and give the wavelength in metres (nm × 10⁻⁹)."
+    },
+    {
+      "h": "Changing the grating setup and counting the images (Higher Level only)",
+      "b": "Because sin θ depends on λ and d, you can predict how the pattern changes when either one changes. The same formula also sets how many images can be seen.",
+      "points": [
+        "A longer wavelength (red instead of green) gives larger angles, so the images are further apart and fewer can be seen. Red is diffracted more than blue.",
+        "More lines per mm (smaller d) gives larger angles and fewer images. Fewer lines per mm gives smaller angles, with the images closer together and more of them.",
+        "Moving the screen further away increases the distance on the screen but not the angle θ.",
+        "White light gives a white central image and, at each order, a spectrum on each side with violet nearest the centre and red furthest.",
+        "sin θ cannot exceed 1, so n ≤ d/λ. The largest whole number n is the maximum order n_max, and the total number of images is 2n_max + 1 (the central one plus those on both sides).",
+        "If d/λ is not a whole number, take the whole number below it. A grating shows no images other than the central one if λ is larger than d, which is why radio waves (wavelengths of metres) show no diffraction at a grating of micrometre spacing.",
+        "Worked example (sample data): 300 lines per mm (d = 3.33 × 10⁻⁶ m), light of wavelength 650 nm, screen at D = 1.50 m. First order: sin θ = 650 × 10⁻⁹/3.33 × 10⁻⁶ = 0.195, θ = 11.2°, x = 1.50 tan 11.2° = 0.298 m.",
+        "Second order: sin θ = 0.390, θ = 23.0°, x = 1.50 tan 23.0° = 0.635 m. And n_max = 3.33 × 10⁻⁶/650 × 10⁻⁹ = 5.1, so n_max = 5 and the number of images is 2(5) + 1 = 11."
+      ],
+      "tip": "The number of images is 2n_max + 1, not n_max. Do not use tan θ ≈ sin θ for the large angles of a grating."
+    },
+    {
+      "h": "Experiment: setting up and measuring the angles (Higher Level only)",
+      "b": "Set up the grating at right angles to a narrow beam and measure the distance to each spot.",
+      "points": [
+        "Aim: to determine the wavelength of monochromatic light with a diffraction grating, using nλ = d sin θ.",
+        "Apparatus: a laser (or a monochromatic source with a narrow slit and a lens to give a narrow parallel beam), a grating of known lines per mm, a white screen, a metre stick or tape, a clamp and stand, and a darkened room.",
+        "Method: mount the grating at right angles to the beam, and put the screen a distance D (measured from the grating) behind it. Find the central spot (n = 0, the brightest, in line with the beam) and the first and second order spots either side.",
+        "Measure x, the distance from the central spot to each nth-order spot, on the left and on the right. Calculate tan θ = x/D, find θ, and use λ = d sin θ/n.",
+        "Identify the order by counting outward from the central spot, which is the brightest, with the spots symmetric about it; n = 1 is the nearest spot.",
+        "Measure both sides to check that the grating is at right angles, and to average out error. If the angle between the left and right nth-order images is measured, θ is half of it."
+      ]
+    },
+    {
+      "h": "Experiment: results and the wavelength (Higher Level only)",
+      "b": "Turn the measured distances into angles, then find the wavelength from the table or the graph.",
+      "points": [
+        "Results: a table of n, x (or θ left and right), mean θ, sin θ and λ = d sin θ/n.",
+        "The wavelength is the mean over the orders, or comes from a graph of sin θ against n, a straight line through the origin with slope λ/d, so λ = slope × d.",
+        "Diagram: use the grating, screen and laser as for the grating setup, with D measured from the grating to the screen and x marked from the central spot to the nth-order spot."
+      ],
+      "tip": "Use sin θ in the grating formula and tan θ = x/D only to find the angle. The larger angle (higher order) has a smaller percentage uncertainty for the same absolute reading, and more lines per mm gives larger angles and so a more accurate wavelength."
+    },
+    {
+      "h": "Analysing grating data and sources of error (Higher Level only)",
+      "b": "The numbers from a grating experiment turn into a wavelength, and quoting them with a comment on how well they agree is what gives a conclusion.",
+      "points": [
+        "Worked example (sample data): 500 lines per mm, so d = 2.00 × 10⁻⁶ m. Mean angles are 15.35° (n = 1, from 15.4° left and 15.3° right) and 32.05° (n = 2, from 32.0° left and 32.1° right).",
+        "λ₁ = d sin θ/1 = 2.00 × 10⁻⁶ × 0.2647 = 5.29 × 10⁻⁷ m. λ₂ = 2.00 × 10⁻⁶ × 0.5307/2 = 5.31 × 10⁻⁷ m. The mean is 5.3 × 10⁻⁷ m (530 nm).",
+        "Then n_max = d/λ = 2.00 × 10⁻⁶/5.3 × 10⁻⁷ = 3.8, so n_max = 3 and the number of images is 7.",
+        "Secondary data (sample data), 300 lines per mm. n: 1, 2, 3, 4; θ/°: 9.1, 18.5, 28.5, 39.5; sin θ: 0.158, 0.317, 0.477, 0.636. The slope of sin θ against n is 0.636/4 = 0.159, a line through the origin.",
+        "So λ = slope × d = 0.159 × 3.33 × 10⁻⁶ = 5.3 × 10⁻⁷ m. And n_max = 3.33 × 10⁻⁶/5.3 × 10⁻⁷ = 6.3, so n_max = 6. Quote the numbers and say how well the values agree.",
+        "Random errors: judging the centre of each spot, and measuring x. Systematic errors: the grating not perpendicular to the beam, D measured to the wrong point (measure from the grating), a ruler that is not square, and a stated lines per mm that is not exact.",
+        "Improvements: use a long D, use higher orders, average left and right, and repeat. Safety is the same as for the wave nature investigation: never look into the laser beam."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Principle of superposition",
+      "definition": "When two or more waves meet at a point, the resultant displacement is the sum of the displacements of the individual waves at that point."
+    },
+    {
+      "term": "Interference",
+      "definition": "The superposition of two waves that gives a resultant of larger or smaller amplitude, forming an interference pattern."
+    },
+    {
+      "term": "Constructive interference",
+      "definition": "Waves arriving in phase (crest meets crest), so the amplitudes add to give a larger amplitude."
+    },
+    {
+      "term": "Destructive interference",
+      "definition": "Waves arriving in antiphase (crest meets trough), so the amplitudes subtract; if they are equal the resultant is zero."
+    },
+    {
+      "term": "Path difference",
+      "definition": "The difference between the distances travelled by two waves from their sources to the point where they meet."
+    },
+    {
+      "term": "Coherent sources",
+      "definition": "Sources that emit waves of the same frequency with a constant phase difference between them."
+    },
+    {
+      "term": "Monochromatic light",
+      "definition": "Light of a single wavelength, which is one colour."
+    },
+    {
+      "term": "Diffraction",
+      "definition": "The spreading of a wave when it passes through a gap or around an obstacle, most noticeable when the gap is about the size of the wavelength."
+    },
+    {
+      "term": "Interference pattern",
+      "definition": "The pattern of regions of larger and smaller amplitude (bright and dark fringes for light) formed where waves overlap."
+    },
+    {
+      "term": "Young's slits",
+      "definition": "A double-slit experiment in which light through two narrow slits lit by the same wave front gives a pattern of bright and dark fringes (Higher Level only)."
+    },
+    {
+      "term": "Fringe spacing",
+      "definition": "The distance Δy between adjacent bright fringes, Δy = λD/d for double slits at small angles (Higher Level only)."
+    },
+    {
+      "term": "Diffraction grating",
+      "definition": "A large number of very narrow, equally spaced parallel slits in glass or plastic, described by lines per millimetre (Higher Level only)."
+    },
+    {
+      "term": "Grating spacing",
+      "definition": "The distance d between adjacent slits of a grating, d = 1/N where N is the number of lines per metre (Higher Level only)."
+    },
+    {
+      "term": "Order of an image",
+      "definition": "The number n of a bright image from a grating, with n = 0 the central spot in the straight-through direction (Higher Level only)."
+    },
+    {
+      "term": "Grating formula",
+      "definition": "nλ = d sin θ, linking order n, wavelength λ, grating spacing d and the angle θ from the central image to the nth order image (Higher Level only)."
+    },
+    {
+      "term": "Maximum order",
+      "definition": "The largest whole number n with n ≤ d/λ, because sin θ cannot exceed 1; the total number of images is 2n_max + 1 (Higher Level only)."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Condition for constructive and destructive interference (sources in phase)",
+      "definition": "Constructive where the path difference is nλ (n = 0, 1, 2 …); destructive where it is (n + ½)λ."
+    },
+    {
+      "term": "Two conditions for total destructive interference",
+      "definition": "The two waves have the same amplitude, and a crest of one meets a trough of the other so they arrive exactly out of phase."
+    },
+    {
+      "term": "Path difference and phase difference",
+      "definition": "A path difference of one wavelength is a phase difference of 360°; half a wavelength is 180°."
+    },
+    {
+      "term": "Where the energy goes at destructive interference",
+      "definition": "It is not destroyed: it is redistributed to the points of constructive interference."
+    },
+    {
+      "term": "Why two separate lamps are not coherent sources",
+      "definition": "Each emits light from many atoms independently, so the phase changes randomly and very rapidly; split one wave front instead (double slits) or use a laser."
+    },
+    {
+      "term": "Sample data: sound at 4.00 m and 4.60 m from two in-phase loudspeakers, wavelength 0.40 m",
+      "definition": "The path difference is 0.60 m = 1½λ, so there is destructive interference and the sound is quiet."
+    },
+    {
+      "term": "How bright and dark fringes form: three ideas",
+      "definition": "Light is diffracted at each slit and the waves spread and overlap; the waves interfere; bright where they arrive in phase, dark where they arrive in antiphase."
+    },
+    {
+      "term": "Why sound diffracts round a doorway but light does not",
+      "definition": "Sound has a long wavelength, about the size of the doorway; light has a very short wavelength, about 400 nm to 700 nm."
+    },
+    {
+      "term": "Evidence from a laser and a narrow slit that light is a wave",
+      "definition": "A central bright band with alternate dark and bright bands, which can only be explained by diffraction and interference, which only waves show."
+    },
+    {
+      "term": "Young's slits: bright and dark fringe conditions (Higher Level only)",
+      "definition": "Bright where the path difference is nλ, dark where it is (n + ½)λ; the central fringe (n = 0) has equal paths."
+    },
+    {
+      "term": "Young's slits: fringe spacing and wavelength (Higher Level only)",
+      "definition": "Δy = λD/d, so λ = dΔy/D. N bright fringes have N − 1 spacings."
+    },
+    {
+      "term": "Three ways to increase the fringe spacing in Young's experiment (Higher Level only)",
+      "definition": "Increase D by moving the screen further away, decrease d by bringing the slits closer, or use light of longer wavelength."
+    },
+    {
+      "term": "Grating spacing d from lines per mm (Higher Level only)",
+      "definition": "d = 1/N with N in lines per metre; 300 lines per mm = 300 000 lines per m gives d = 3.33 × 10⁻⁶ m."
+    },
+    {
+      "term": "Grating formula: meaning of each symbol (Higher Level only)",
+      "definition": "nλ = d sin θ, where n is the order, λ the wavelength, d the grating spacing and θ the angle from the central image to the nth order image."
+    },
+    {
+      "term": "Derivation of nλ = d sin θ (Higher Level only)",
+      "definition": "Light from adjacent slits travelling at angle θ differs in path by d sin θ; the waves reinforce when that equals nλ."
+    },
+    {
+      "term": "Effects of changes on a grating pattern (Higher Level only)",
+      "definition": "A longer wavelength or more lines per mm gives larger angles, further apart images and fewer images; moving the screen changes x but not θ."
+    },
+    {
+      "term": "Maximum number of images from a grating (Higher Level only)",
+      "definition": "n_max is the largest whole number not above d/λ, and the total number of images is 2n_max + 1."
+    },
+    {
+      "term": "Sample data: 500 lines per mm, mean angles 15.35° (n = 1) and 32.05° (n = 2) (Higher Level only)",
+      "definition": "λ ≈ 5.3 × 10⁻⁷ m (530 nm); n_max = 3, so 7 images."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Two loudspeakers connected to the same signal generator emit sound of wavelength 0.40 m in phase. A listener stands at a point 4.00 m from one loudspeaker and 4.60 m from the other. State and explain whether the sound at that point is loud or quiet.",
+      "model": "The path difference is the difference between the two distances, 4.60 − 4.00 = 0.60 m. Dividing by the wavelength gives 0.60/0.40 = 1.5, so the path difference is 1½λ, an odd number of half wavelengths. The two waves arrive in antiphase (crest meets trough), so there is destructive interference and the sound is quiet. The two loudspeakers are coherent sources because they are driven by the same signal generator, so the pattern is steady. The energy is not lost; it goes to the loud places where there is constructive interference."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain what is meant by coherent sources. Why can two separate torches not be used as coherent sources to produce an interference pattern, and how can coherent sources of light be produced?",
+      "model": "Coherent sources emit waves of the same frequency (and wavelength) with a constant phase difference between them. Two separate torches are not coherent because each emits light from many atoms independently, so the phase difference changes randomly and very rapidly. The points of constructive and destructive interference would then move about too fast to see, and the screen would show an even brightness. Coherent sources of light can be produced by splitting one wave front into two, for example by lighting two slits with the same light, as Young did. A laser gives coherent, monochromatic light."
+    },
+    {
+      "marks": 8,
+      "prompt": "Describe an experiment to show that light behaves as a wave. State what is observed and how it shows that light is a wave.",
+      "model": "Apparatus: a laser pointer (below 1 mW), a narrow slit (or a fine hair or thin wire) in a holder, and a white screen a few metres away, in a dim room. Method: shine the beam of the laser at the narrow slit so that the light falls on the screen. Observation: a central bright band with alternate dark and bright bands either side, and the pattern becomes wider when the slit is made narrower. Conclusion: the light spreads out after the narrow gap (diffraction) and the spread waves overlap and interfere, bright where they arrive in phase and dark where they arrive in antiphase. Only waves undergo diffraction and interference, and a stream of particles travelling in straight lines would not give bright and dark regions, so the pattern is evidence that light is a wave. Safety: never look into the beam or point it at anyone."
+    },
+    {
+      "marks": 10,
+      "prompt": "(Higher Level) A beam of monochromatic light is passed through a diffraction grating with 400 lines per mm. The second-order image is at 28.0° to the straight-through direction. (a) Calculate the wavelength of the light. (b) Calculate the maximum number of images that can be seen. (c) State how the pattern changes if red light replaces the light used.",
+      "model": "(a) The grating spacing is d = 1/(400 000) = 2.50 × 10⁻⁶ m. From nλ = d sin θ, λ = d sin θ/n = 2.50 × 10⁻⁶ × 0.4695/2 = 5.9 × 10⁻⁷ m. (b) The maximum order is n_max = d/λ = 2.50 × 10⁻⁶/5.9 × 10⁻⁷ = 4.3, so n_max = 4 (the whole number below). The number of images is 2n_max + 1 = 9. (c) Red light has a longer wavelength than 5.9 × 10⁻⁷ m, so sin θ is larger for each order, the angles are larger, the images are further apart and fewer images can be seen."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) In a Young's slits experiment the slits are 0.50 mm apart and the screen is 2.00 m away. The distance across 9 bright fringes is 19.2 mm. Calculate the wavelength of the light, and state two changes that would increase the fringe spacing.",
+      "model": "Nine bright fringes have 8 spacings, so the fringe spacing is Δy = 19.2/8 = 2.40 mm. With d = 0.50 mm = 5.0 × 10⁻⁴ m and D = 2.00 m, λ = dΔy/D = (5.0 × 10⁻⁴)(2.40 × 10⁻³)/2.00 = 6.0 × 10⁻⁷ m. The fringe spacing Δy = λD/d increases if the screen is moved further away (increase D), if the slits are brought closer together (decrease d), or if light of a longer wavelength is used."
+    }
+  ]
+}

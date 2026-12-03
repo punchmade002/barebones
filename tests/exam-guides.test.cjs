@@ -20,7 +20,7 @@ const guides = context.EXAM_BREAKDOWN;
 
 // Mirrors inBreakdownSection in app.js
 const inSection = (q, s) => (s.bank
-  ? s.bank.some((b) => b.sectionId === q.sectionId && (!b.numbers || b.numbers.includes(q.questionNumber)))
+  ? s.bank.some((b) => b.sectionId === q.sectionId && (!b.numbers || b.numbers.includes(q.questionNumber)) && (!b.level || b.level === q.level))
   : q.sectionId === s.id);
 
 const toMinutes = (t) => Number(t.split(":")[0]) * 60 + Number(t.split(":")[1]);

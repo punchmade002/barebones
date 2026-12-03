@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Generators, alternating current and uses of induction | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Generators, alternating current and uses of induction. A changing magnetic flux through a coil induces an emf. A generator puts…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/" />
+<meta property="og:title" content="Generators, alternating current and uses of induction | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Generators, alternating current and uses of induction. A changing magnetic flux through a coil induces an emf. A generator puts…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electromagnetic Induction, Generators and Transformers",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Generators, alternating current and uses of induction",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/#notes",
+   "name": "Generators, alternating current and uses of induction: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Generators, alternating current and uses of induction. A changing magnetic flux through a coil induces an emf. A generator puts…",
+   "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Generators, alternating current and uses of induction"
+   },
+   "teaches": [
+    "The generator effect",
+    "The a.c. generator: construction",
+    "The a.c. generator: how it works and its output",
+    "Coil position, emf and frequency",
+    "The d.c. generator",
+    "Comparing the a.c. and d.c. generators",
+    "Alternating current: peak value, frequency and r.m.s. value",
+    "Peak and r.m.s. values (Higher Level only)",
+    "Calculations with r.m.s. values and graphs (Higher Level only)",
+    "Researching uses of induction: method and common principle",
+    "Uses of induction: bicycle dynamo and guitar pickup",
+    "Uses of induction: metal detector and induction hob",
+    "Uses of induction: wireless charging and regenerative braking",
+    "Evaluating the uses of induction"
+   ],
+   "keywords": "Generator effect, Armature, Slip rings, Carbon brushes, Commutator (split ring), Alternating current (a.c.), Direct current (d.c.), Peak value, Frequency, Period, r.m.s. value, Fleming's right-hand rule, Pulsating d.c., Eddy currents, Mutual induction, Regenerative braking, (Higher Level) V_rms and I_rms",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/">Electromagnetic Induction, Generators and Transformers</a></li><li aria-current="page">Generators, alternating current and uses of induction</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electromagnetic Induction, Generators and Transformers</span>Generators, alternating current and uses of induction</h1>
+        <p class="np-meta">14 sections · 17 key terms · Syllabus 3.6.2, 3.6 LA, 3.6.3</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-generator-effect">The generator effect</a></li><li><a href="#the-a-c-generator-construction">The a.c. generator: construction</a></li><li><a href="#the-a-c-generator-how-it-works-and-its-output">The a.c. generator: how it works and its output</a></li><li><a href="#coil-position-emf-and-frequency">Coil position, emf and frequency</a></li><li><a href="#the-d-c-generator">The d.c. generator</a></li><li><a href="#comparing-the-a-c-and-d-c-generators">Comparing the a.c. and d.c. generators</a></li><li><a href="#alternating-current-peak-value-frequency-and-r-m">Alternating current: peak value, frequency and r.m.s. value</a></li><li><a href="#peak-and-r-m-s-values-higher-level-only">Peak and r.m.s. values (Higher Level only)</a></li><li><a href="#calculations-with-r-m-s-values-and-graphs-higher">Calculations with r.m.s. values and graphs (Higher Level only)</a></li><li><a href="#researching-uses-of-induction-method-and-common">Researching uses of induction: method and common principle</a></li><li><a href="#uses-of-induction-bicycle-dynamo-and-guitar-pickup">Uses of induction: bicycle dynamo and guitar pickup</a></li><li><a href="#uses-of-induction-metal-detector-and-induction-hob">Uses of induction: metal detector and induction hob</a></li><li><a href="#uses-of-induction-wireless-charging-and">Uses of induction: wireless charging and regenerative braking</a></li><li><a href="#evaluating-the-uses-of-induction">Evaluating the uses of induction</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="the-generator-effect">
+      <h2>The generator effect</h2>
+      <p class="np-lead">A changing magnetic flux through a coil induces an emf. A generator puts this to work: it uses movement to change the flux, and so turns kinetic energy into electrical energy.</p>
+      <ul>
+        <li>The generator effect is the production of an emf by moving a conductor in a magnetic field, or by moving a magnetic field past a conductor.</li>
+        <li>A generator uses this to convert kinetic (movement) energy into electrical energy. It is the reverse of the motor effect, which converts electrical energy into kinetic energy.</li>
+        <li>A wire moving across magnetic field lines (cutting them) has an emf induced across its ends. The emf is zero if the wire moves parallel to the field lines, because it then cuts none.</li>
+        <li>Fleming's right-hand rule gives the direction of the induced current. Hold the thumb and first two fingers of the right hand at right angles. The first finger points along the field (N to S), the thumb along the motion of the conductor, and the second finger along the induced current.</li>
+        <li>Remember the pair: motors use the left hand and generators use the right hand.</li>
+        <li>Lenz's law applies to a generator. The induced current opposes the motion that causes it, so work has to be done to turn the generator, and the more current drawn, the harder it is to turn. The energy comes from the turning, not from nothing.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-a-c-generator-construction">
+      <h2>The a.c. generator: construction</h2>
+      <p class="np-lead">A simple a.c. generator is a coil that is turned between the poles of a magnet. Each part has a job in changing the flux and carrying the current out.</p>
+      <ul>
+        <li>A rectangular coil of many turns of insulated wire, called the armature, is mounted on a shaft so that it can turn. More turns give a larger emf.</li>
+        <li>A permanent magnet or an electromagnet provides the magnetic field between its N and S poles.</li>
+        <li>Two slip rings are fixed to the shaft, and each is joined to one end of the coil. They turn with the coil.</li>
+        <li>Two carbon brushes press against the slip rings and connect them to the external circuit, so the current can leave the turning coil.</li>
+        <li>Real generators, such as the car alternator and the generators in power stations, are a.c. generators. The Irish mains supply is 230 V a.c. at 50 Hz.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a rectangular coil on a shaft between the N and S poles of a magnet, with two slip rings and two carbon brushes connected to an external load. Label coil, magnet poles, slip rings, brushes, axis of rotation and load.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-a-c-generator-how-it-works-and-its-output">
+      <h2>The a.c. generator: how it works and its output</h2>
+      <p class="np-lead">Turning the coil makes the flux through it change continuously, so an emf is induced all the time. Its direction reverses every half turn.</p>
+      <ul>
+        <li>A source of kinetic energy, such as a turbine, turns the coil in the field. The sides of the coil cut the field lines, so the flux through the coil changes and an emf is induced.</li>
+        <li>Current flows in the external circuit through the slip rings and brushes. The slip rings keep the current alternating; they do not make it direct.</li>
+        <li>When the coil turns at a steady rate, the emf changes continuously in size and direction. The output is alternating current (a.c.), shown on a graph of voltage against time as a sine-shaped curve.</li>
+        <li>Each half turn the current direction reverses, because the sides of the coil swap places and now cut the field the other way.</li>
+        <li>The energy change in an a.c. generator is kinetic energy to electrical energy.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="coil-position-emf-and-frequency">
+      <h2>Coil position, emf and frequency</h2>
+      <p class="np-lead">The emf depends on how fast the flux is changing, not on how much flux there is. This explains where the emf is zero and where it is greatest as the coil turns.</p>
+      <ul>
+        <li>When the plane of the coil is perpendicular to the field, the flux through it is a maximum but its rate of change is zero. The sides move along the field lines, so the emf is zero.</li>
+        <li>When the plane of the coil is parallel to the field, the flux is zero but is changing at its fastest rate, so the emf is a maximum.</li>
+        <li>Every turn, the emf is zero twice and reaches its maximum twice, once in each direction.</li>
+        <li>The frequency f of the a.c. equals the number of complete turns per second of the coil, for a simple one-coil, two-pole generator. The period is T = 1/f. A coil turning 50 times each second gives 50 Hz, which is 3000 revolutions per minute.</li>
+        <li>To convert revolutions per minute to hertz, divide by 60.</li>
+        <li>To raise the emf: turn the coil faster, use a stronger magnet, add more turns or use a coil of larger area. Turning faster also raises the frequency, so both the peak voltage and the frequency increase.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-d-c-generator">
+      <h2>The d.c. generator</h2>
+      <p class="np-lead">If the slip rings are replaced by a split ring, the same machine gives a current that always flows the same way. This is direct current (d.c.).</p>
+      <ul>
+        <li>The d.c. generator has the same coil, magnet and shaft, but one split-ring commutator (a ring cut into two halves, each joined to one end of the coil) presses against two carbon brushes in place of the two slip rings.</li>
+        <li>Every half turn, just as the emf in the coil reverses, each commutator half moves from one brush to the other. The connections to the external circuit swap, so the current there always flows the same way.</li>
+        <li>The output is direct but not steady. It rises from zero to a maximum and falls to zero twice per turn, a pulsating d.c.</li>
+        <li>The voltage inside the coil is still alternating. The commutator changes it into one-directional output.</li>
+        <li>The same split ring is used in the d.c. motor. A d.c. generator is the same machine run backwards.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> the coil and magnet as in the a.c. generator, but with a split-ring commutator touching two carbon brushes. Label coil, magnet poles, commutator, brushes, load and direction of rotation.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="comparing-the-a-c-and-d-c-generators">
+      <h2>Comparing the a.c. and d.c. generators</h2>
+      <p class="np-lead">The two generators are almost the same machine. Only the connection to the outside circuit is different, and this changes the shape of the output.</p>
+      <ul>
+        <li>The a.c. generator uses two slip rings and gives a sine-shaped output that reverses direction every half turn.</li>
+        <li>The d.c. generator uses a split-ring commutator and gives a pulsating output that stays in one direction.</li>
+        <li>Both have the same coil, magnet and brushes, and both convert kinetic energy to electrical energy.</li>
+        <li>Graph for a.c.: voltage in V on the vertical axis and time in s on the horizontal axis. Draw a sine curve that goes above and below the time axis.</li>
+        <li>Graph for d.c. from the generator: the same axes, with a series of humps that all stay above the time axis and fall to zero between them.</li>
+        <li>Steady d.c. from a battery is a horizontal straight line on a voltage–time graph.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="alternating-current-peak-value-frequency-and-r-m">
+      <h2>Alternating current: peak value, frequency and r.m.s. value</h2>
+      <p class="np-lead">Because an a.c. voltage keeps changing, we need a few quantities to describe it. One of them, the r.m.s. value, lets us compare a.c. with d.c.</p>
+      <ul>
+        <li>Alternating current (a.c.) changes direction regularly, and its voltage varies with time as a sine curve. Direct current (d.c.) flows in one direction only.</li>
+        <li>The peak value (V₀ or I₀) is the maximum value of the voltage or current in either direction.</li>
+        <li>The frequency f is the number of complete cycles per second, in hertz (Hz). The period T = 1/f is the time for one cycle. The Irish mains has f = 50 Hz, so T = 1/50 = 0.020 s.</li>
+        <li>The average value of an a.c. over a whole cycle is zero, because the positive and negative halves cancel. So the average cannot describe its heating effect.</li>
+        <li>The r.m.s. (root-mean-square) value is the value of the direct voltage or current that would deliver the same average power to a resistor. This is why an a.c. of r.m.s. 230 V heats a resistor as much as a 230 V d.c.</li>
+        <li>The r.m.s. value is the one quoted for mains and read by a.c. meters. A 230 V supply means 230 V r.m.s.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 31 flashcards on Generators, alternating current and uses of induction are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="peak-and-r-m-s-values-higher-level-only">
+      <h2>Peak and r.m.s. values (Higher Level only)</h2>
+      <p class="np-lead">For a sine wave, the r.m.s. value is a fixed fraction of the peak value. This lets us convert between the two.</p>
+      <ul>
+        <li>For a sinusoidal supply, V_rms = V₀/√2 and I_rms = I₀/√2, where V₀ and I₀ are the peak values. So V_rms = 0.707 V₀.</li>
+        <li>Why this works: 1. The power in a resistor is P = I²R. 2. The current rises and falls, so I² varies between 0 and I₀².</li>
+        <li>3. The average of sine-squared is ½, so the average power is ½I₀²R = (I₀/√2)²R. 4. The direct current giving the same power is I₀/√2, which is defined as I_rms.</li>
+        <li>To find the peak from the r.m.s. value, use V₀ = √2 V_rms. For the Irish 230 V mains, the peak voltage is 230 × √2 = 325 V.</li>
+        <li>Worked example (sample data): a peak voltage of 325 V gives V_rms = 325 ÷ √2 = 230 V.</li>
+        <li>Worked example (sample data): an a.c. with a peak current of 6.0 A has I_rms = 6.0 ÷ √2 = 4.2 A.</li>
+        <li>These formulas are for a sine wave only. Don't apply them to a d.c. supply.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="calculations-with-r-m-s-values-and-graphs-higher">
+      <h2>Calculations with r.m.s. values and graphs (Higher Level only)</h2>
+      <p class="np-lead">Graph questions and power questions use the same r.m.s. formulas. Read the peak and the period from the graph, then calculate.</p>
+      <ul>
+        <li>Reading a graph: read the peak value from the highest point of the current–time or voltage–time graph, then divide by √2 to find the r.m.s. value.</li>
+        <li>Read the period T from the graph, as the time for one complete cycle, and then use f = 1/T.</li>
+        <li>Worked example (sample data): a graph has maximum current 8.0 A and period 0.040 s. The frequency is f = 1 ÷ 0.040 = 25 Hz. The r.m.s. current is I_rms = 8.0 ÷ √2 = 5.7 A.</li>
+        <li>Power in an a.c. circuit uses r.m.s. values: for a resistor, P = I_rms² R = V_rms I_rms.</li>
+        <li>Worked example (sample data): an a.c. of peak current 4.0 A flows through a 50 Ω resistor. I_rms = 4.0 ÷ √2 = 2.83 A.</li>
+        <li>The average power is P = I_rms² R = (2.83)² × 50 = 400 W. Check: ½ × 4.0² × 50 = 400 W.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="researching-uses-of-induction-method-and-common">
+      <h2>Researching uses of induction: method and common principle</h2>
+      <p class="np-lead">This part of the course asks you to investigate how induction is used in everyday technology, using secondary sources (information that others have published). Your conclusion must be supported by evidence.</p>
+      <ul>
+        <li>Research question: how is induced emf used in everyday technology, and why does each application work?</li>
+        <li>Kinds of source: manufacturers' manuals and websites for induction hobs and wireless chargers; an energy agency or a cycling organisation; a university physics department's educational pages; science museum pages; a textbook.</li>
+        <li>Judge a source by who wrote it and why (a seller or an educator), whether it gives a physical explanation, whether two independent sources agree, and its date.</li>
+        <li>Every application has a changing magnetic flux through a conductor, caused by a moving magnet or a changing current in a coil. So an emf is induced, and the induced current opposes the change.</li>
+        <li>For each application, state three things: what changes the flux, what is induced, and what is done with the emf.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="uses-of-induction-bicycle-dynamo-and-guitar-pickup">
+      <h2>Uses of induction: bicycle dynamo and guitar pickup</h2>
+      <p class="np-lead">In both devices a moving magnet or magnetised string changes the flux through a coil, so an a.c. emf is induced.</p>
+      <ul>
+        <li>Bicycle dynamo: a small generator in which the wheel turns a magnet, or a coil, in a hub or in a roller on the tyre. The changing flux through the coil induces an a.c. emf that powers the lamp.</li>
+        <li>The faster the wheel turns, the brighter the lamp, because the emf rises with speed. The lamp dims or goes out when the cyclist stops.</li>
+        <li>Electric guitar pickup: a permanent magnet with a coil wound around it sits below the steel strings. A vibrating steel string is magnetised by the magnet and moves, so the flux through the coil changes at the frequency of the string.</li>
+        <li>An a.c. emf of the same frequency is induced in the coil, and an amplifier turns it into sound.</li>
+        <li>A nylon string would not work, because nylon is not magnetic and so does not change the flux through the coil.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="uses-of-induction-metal-detector-and-induction-hob">
+      <h2>Uses of induction: metal detector and induction hob</h2>
+      <p class="np-lead">Both devices use an alternating current in a coil to make a rapidly changing magnetic field. That field induces currents in a nearby piece of metal.</p>
+      <ul>
+        <li>Metal detector: a transmitter coil carries an alternating current and produces a changing magnetic field. If the field reaches a metal object, the changing flux induces currents in the metal, often called eddy currents (loops of current in the metal itself).</li>
+        <li>These currents make their own changing magnetic field, which changes the signal in the detector's receiver coil. The electronics detect that change and sound an alert.</li>
+        <li>Induction hob: an a.c. in a flat coil below the glass surface makes a rapidly changing magnetic field. This induces large currents in the base of a suitable pan, such as one made of iron or magnetic steel.</li>
+        <li>The resistance of the pan heats it, so the pan, not the hob, is the heat source. The glass stays cooler, and the hob does not heat when no pan is on it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="uses-of-induction-wireless-charging-and">
+      <h2>Uses of induction: wireless charging and regenerative braking</h2>
+      <p class="np-lead">These two applications use induction to move energy without a direct electrical contact, or to recover movement energy that would otherwise be wasted.</p>
+      <ul>
+        <li>Wireless phone charging: an a.c. in a transmitter coil in the charging pad makes a changing magnetic field. An emf is induced in a receiver coil in the phone. This is mutual induction, as in a transformer.</li>
+        <li>The phone's circuit converts the induced emf to d.c. to charge the battery. The coils must be close and aligned so that the flux links both coils.</li>
+        <li>Regenerative braking: in an electric or hybrid vehicle or train, the motor is run as a generator when slowing. The wheels turn the motor and the induced current charges the battery or feeds the supply line.</li>
+        <li>By Lenz's law the induced current opposes the motion, so the vehicle slows. Some kinetic energy is stored as electrical energy instead of all being wasted as heat in friction brakes.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="evaluating-the-uses-of-induction">
+      <h2>Evaluating the uses of induction</h2>
+      <p class="np-lead">A research conclusion weighs benefits against limits and gives evidence for the view taken.</p>
+      <ul>
+        <li>Benefit: induction transfers energy without direct electrical contact, as in the hob and the wireless charger.</li>
+        <li>Benefit: induction changes kinetic energy into electrical energy, as in the dynamo and regenerative braking.</li>
+        <li>Limit: wireless charging and hobs lose some energy as heat.</li>
+        <li>Limit: the dynamo adds drag, because the induced current opposes the motion, so the cyclist must work harder to turn it.</li>
+        <li>A justified conclusion states a view, gives evidence from at least two sources, and says what further information would settle it.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Generator effect</dt><dd>The production of an emf by moving a conductor in a magnetic field, which converts kinetic energy into electrical energy.</dd></div>
+        <div><dt>Armature</dt><dd>The coil of insulated wire on the shaft of a generator that turns in the magnetic field.</dd></div>
+        <div><dt>Slip rings</dt><dd>Two rings fixed to the shaft of an a.c. generator, each joined to one end of the coil, that keep the output alternating.</dd></div>
+        <div><dt>Carbon brushes</dt><dd>Carbon contacts that press on the slip rings or commutator and connect the turning coil to the external circuit.</dd></div>
+        <div><dt>Commutator (split ring)</dt><dd>A ring cut into two halves that reverses the connections every half turn, so a d.c. generator gives current in one direction.</dd></div>
+        <div><dt>Alternating current (a.c.)</dt><dd>A current that changes direction regularly, with its voltage varying with time as a sine curve.</dd></div>
+        <div><dt>Direct current (d.c.)</dt><dd>A current that flows in one direction only.</dd></div>
+        <div><dt>Peak value</dt><dd>The maximum value of the voltage or current in either direction, V₀ or I₀.</dd></div>
+        <div><dt>Frequency</dt><dd>The number of complete cycles per second, in hertz (Hz).</dd></div>
+        <div><dt>Period</dt><dd>The time for one complete cycle, T = 1/f.</dd></div>
+        <div><dt>r.m.s. value</dt><dd>The value of the direct voltage or current that would deliver the same average power to a resistor as the a.c.</dd></div>
+        <div><dt>Fleming's right-hand rule</dt><dd>A rule for the direction of the induced current in a generator: first finger along the field, thumb along the motion, second finger along the current.</dd></div>
+        <div><dt>Pulsating d.c.</dt><dd>The output of a simple d.c. generator: one direction, rising to a maximum and falling to zero twice per turn.</dd></div>
+        <div><dt>Eddy currents</dt><dd>Loops of current induced in a piece of metal by a changing magnetic field, as in a metal detector or an induction hob.</dd></div>
+        <div><dt>Mutual induction</dt><dd>The induction of an emf in one coil by a changing current in a neighbouring coil.</dd></div>
+        <div><dt>Regenerative braking</dt><dd>Braking in which the motor works as a generator and stores some kinetic energy as electrical energy.</dd></div>
+        <div><dt>(Higher Level) V_rms and I_rms</dt><dd>For a sine wave, V_rms = V₀/√2 and I_rms = I₀/√2, where V₀ and I₀ are the peak values.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Draw a labelled diagram of a simple a.c. generator. State the energy change that takes place in it.</p><span class="np-marks">8 marks</span></li>
+        <li><p>Explain how the a.c. generator becomes a d.c. generator and describe the difference in the output.</p><span class="np-marks">6 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/"><span>Previous</span>Flux and the laws of induction</a>
+      <a class="next" href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/"><span>Next</span>Transformers</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/">Electromagnetic Induction, Generators and Transformers</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/">Flux and the laws of induction</a></li>
+          <li aria-current="page"><span>Generators, alternating current and uses of induction</span></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/">Transformers</a></li>
+          <li><a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/">Generation and the National Grid</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>31 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electromagnetic Induction, Generators and Transformers.</h2>
+        <p>Reading is step one. In the app, Electromagnetic Induction, Generators and Transformers becomes 111 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

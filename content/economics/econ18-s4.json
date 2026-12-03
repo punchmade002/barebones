@@ -1,0 +1,272 @@
+{
+  "loId": "econ18-s4",
+  "chapterId": "econ18",
+  "subsection": "4. Exchange rates",
+  "syllabusRef": "5.3.6",
+  "notes": [
+    {
+      "h": "What an exchange rate is",
+      "b": "An exchange rate is a price, and like any price it can rise or fall. The key skill is reading which way it has moved.",
+      "points": [
+        "An exchange rate is the price of one currency in terms of another, for example how many US dollars one euro buys.",
+        "It is quoted as units of the foreign currency per euro. If €1 = £0.90, one euro buys 90 pence, and the number is the price of €1 in the foreign currency.",
+        "Reading a graph or table: if the number of foreign units per euro rises, the euro has appreciated. If it falls, the euro has depreciated. For example, €1 = £0.90 falling to €1 = £0.86 is a depreciation of the euro against sterling.",
+        "Appreciation and depreciation are market-driven changes in a currency's value under a floating system. Revaluation and devaluation are deliberate changes by a government or central bank under a fixed system.",
+        "To compare two currencies the other way round, use the reciprocal. If €1 = £0.90, then £1 = 1 ÷ 0.90 = €1.11.",
+        "The foreign exchange market is where currencies are bought and sold. The spot rate is the rate for immediate exchange."
+      ],
+      "tip": "A fall in the figure is a depreciation of the euro. Do not reverse this when reading a graph. Quote the start and end values."
+    },
+    {
+      "h": "Exchange-rate systems",
+      "b": "Countries manage their currencies in different ways. Ireland has no choice of its own, because it uses the euro.",
+      "points": [
+        "Floating exchange rate: the rate is set by the demand for and supply of the currency in the foreign exchange market, with no government target.",
+        "Fixed exchange rate: the government or central bank sets the rate against another currency (or a basket) and defends it by buying or selling currency and by changing interest rates.",
+        "Managed float: mainly market-driven but with occasional central-bank intervention.",
+        "Floating: it adjusts automatically to trade flows and shocks and needs no large reserves. The drawback is uncertainty and risk for traders and investors.",
+        "Fixed: it gives certainty for trade and investment and discipline on inflation. The drawbacks are that it needs reserves and interest-rate policy aimed at the rate, and the rate can come under speculative attack.",
+        "Ireland uses the euro, which floats against the US dollar, sterling and most other currencies. Within the euro area there are no exchange rates between members. Ireland cannot set its own exchange rate, and the ECB sets monetary policy for the whole area."
+      ],
+      "tip": "Appreciation and depreciation happen under a float. Revaluation and devaluation are government decisions under a fixed rate."
+    },
+    {
+      "h": "How the exchange rate is determined: demand and supply of the euro",
+      "b": "The price of the euro is set where demand for euro meets supply of euro. Knowing who wants euro and who sells it explains every shift.",
+      "points": [
+        "Demand for euro comes from foreign buyers who need euro to buy Irish exports, visit Ireland or invest in Ireland (FDI, shares, deposits), and from speculators expecting the euro to rise.",
+        "Supply of euro comes from Irish residents and firms selling euro to buy foreign currency to pay for imports, holidays abroad and investment abroad, and from speculators expecting the euro to fall.",
+        "The demand curve slopes downward. At a lower price of the euro in dollars, Irish goods are cheaper for US buyers, so more are bought and more euro is demanded.",
+        "The supply curve slopes upward. At a higher price of the euro in dollars, foreign goods are cheaper in euro, so more are imported and more euro is supplied.",
+        "The equilibrium exchange rate is where demand and supply for euro are equal.",
+        "An increase in demand for euro (D₁ to D₂, a shift right) raises the equilibrium price of the euro, so the euro appreciates. A fall in demand (shift left) causes a depreciation.",
+        "An increase in the supply of euro (S₁ to S₂, a shift right) lowers the price of the euro, so it depreciates. A fall in supply (shift left) causes an appreciation.",
+        "Diagram: vertical axis 'Price of the euro (US dollars per €1)', horizontal axis 'Quantity of euro (€ per period)'. Downward D and upward S meet at E, rate e₁. Shift D₁ to D₂ right to a higher rate e₂, labelled 'appreciation'."
+      ],
+      "tip": "The demand for euro curve slopes down and the supply of euro slopes up. Do not use the demand and supply of goods labels."
+    },
+    {
+      "h": "Determinants of the exchange rate",
+      "b": "Anything that changes the demand for or supply of euro changes its price.",
+      "points": [
+        "Trade flows: if foreign demand for Irish exports rises (or Irish demand for imports falls), demand for euro rises and the euro appreciates. The opposite causes depreciation.",
+        "Interest rates: higher rates in the euro area than elsewhere attract foreign savings and raise demand for the euro, so it appreciates. Lower rates have the opposite effect. The ECB sets them for the euro area.",
+        "Inflation: if prices rise faster in the euro area than in other countries, exports become less competitive and imports more attractive. Demand for the euro falls and supply rises, so it depreciates over time.",
+        "Foreign direct investment and other capital flows: net inflows of investment raise demand for the euro; outflows raise supply.",
+        "Speculation: if traders expect the euro to fall they sell it, which can make it fall. Expectations can be self-fulfilling.",
+        "Confidence in the economy and government: a strong growth record, low public debt and political stability attract funds, while weakness or uncertainty drives them away.",
+        "Central bank intervention: buying or selling a currency in the market, mainly under fixed or managed systems. Tourism, other services trade, remittances and aid flows also matter.",
+        "For Ireland, the euro's value against the dollar and sterling depends mainly on euro-area-wide conditions and ECB decisions as well as Irish demand, because Ireland is one of many members."
+      ],
+      "tip": "Interest rates in the euro area are set by the ECB, not by the Irish government."
+    },
+    {
+      "h": "Calculations: converting currencies",
+      "b": "Conversions need the right operation. Multiply to go from euro to foreign currency, and divide to come back.",
+      "points": [
+        "Euro to foreign currency: foreign amount = euro amount × exchange rate (units of foreign currency per €). For example €50 at €1 = $1.10 gives 50 × 1.10 = 55 US dollars.",
+        "Foreign currency to euro: euro amount = foreign amount ÷ exchange rate. For example 100 US dollars at €1 = $1.10 gives 100 ÷ 1.10 = €90.91.",
+        "Price of an export abroad = euro price × the rate. If the euro appreciates from 1.10 to 1.25, a €50 export rises from 55 to 62.50 US dollars for US buyers, with the euro price unchanged.",
+        "Price of an import at home = foreign price ÷ the rate. If the euro appreciates from 1.10 to 1.25, a 100 US dollar import falls from €90.91 to €80.",
+        "Percentage change in the exchange rate = (new − old) ÷ old × 100. From 1.10 to 1.25 is (1.25 − 1.10) ÷ 1.10 × 100 = +13.6%, an appreciation. From 1.10 to 1.00 is −9.1%, a depreciation.",
+        "Depreciation example (sample data): at €1 = $1.00, a €50 export is 50 US dollars (cheaper for buyers) and a 100 US dollar import is €100 (dearer at home).",
+        "Interpretation rule: appreciation makes exports dearer and imports cheaper. Depreciation makes exports cheaper and imports dearer. Say what the answer means."
+      ],
+      "tip": "These rates are sample data, not real rates. Explain your steps and state what the result means."
+    },
+    {
+      "h": "Effects of a euro appreciation on the Irish economy",
+      "b": "A stronger euro helps some groups and hurts others. Trace each effect from the price change to the result.",
+      "points": [
+        "Exports: priced higher in foreign currency, so demand for Irish exports falls and exporters lose competitiveness. The effect on revenue depends on how responsive demand is (PED, price elasticity of demand).",
+        "Imports: cheaper in euro, so imports of raw materials and consumer goods rise. Irish consumers and firms gain purchasing power, but imports are a leakage from the circular flow.",
+        "Inflation: cheaper imports lower costs and prices (less imported inflation). Weaker demand for exports also eases price pressure.",
+        "Tourism: Ireland becomes dearer for visitors from outside the euro area, so fewer visit. Holidays abroad become cheaper for Irish residents, so more go.",
+        "Employment and growth: a fall in exports and tourism reduces output and jobs in those sectors and slows growth.",
+        "Foreign investment: investment in Ireland by foreign firms becomes more costly in their own currency, while Irish firms find it cheaper to invest abroad.",
+        "MNCs: firms with costs in euro and revenue in other currencies see their margins squeezed when the euro rises.",
+        "Balance of payments: the net effect depends on whether the change in export and import volumes outweighs the price change."
+      ],
+      "tip": "Effects of an appreciation to give: cheaper imports and more of them, dearer exports and fewer of them, less tourism, job losses in export sectors, slower growth, and effects on investment. Do not say exports always fall in value."
+    },
+    {
+      "h": "Effects of a euro depreciation on the Irish economy",
+      "b": "A weaker euro reverses the effects above. It helps exporters but raises the cost of living.",
+      "points": [
+        "Exports become cheaper in foreign currency, so demand rises and exporters gain competitiveness. Output and jobs in export sectors rise.",
+        "Imports become dearer in euro, so imported inflation rises and living costs increase, especially for oil, energy and other imported inputs. Fewer imports are bought.",
+        "Tourism: Ireland becomes cheaper for visitors from outside the euro area, so more come. Foreign holidays cost Irish residents more.",
+        "For example, when the dollar depreciated against the euro, one dollar bought less euro, so Ireland became dearer for US tourists and fewer came. Costs rose, visitors switched to cheaper destinations and discretionary spending fell.",
+        "Evaluation: depreciation helps exporters and tourism but raises the cost of living. The gain to exports depends on PED, on other countries' reactions and on how much of the inputs are imported."
+      ],
+      "tip": "A stronger dollar makes Irish exports to the US cheaper, so demand rises, and imports from the US dearer, so demand falls. A weaker dollar does the reverse and made Ireland dearer for US visitors."
+    },
+    {
+      "h": "Sterling, Brexit and Irish firms",
+      "b": "Because the UK is a major trading partner, the euro-sterling rate matters a lot for Irish firms, especially in agri-food.",
+      "points": [
+        "The UK is a major market for Irish exports, especially agri-food, and a major source of imports, so the euro-sterling rate matters.",
+        "Sterling fell after the UK voted to leave the EU in June 2016. Irish exports to the UK became dearer in sterling and imports from the UK cheaper in euro.",
+        "Exporters face exchange-rate risk because the rate can move between a sale and payment. Ways to cope: invoice in euro, hedge (fix a future rate through a forward contract), cut costs or find other markets.",
+        "Reading a euro-sterling graph: identify a period where the number of pence per euro falls (depreciation) or rises (appreciation) and quote the figures."
+      ],
+      "tip": "Graph questions on euro against sterling ask for the direction and the start and end figures, for example 0.90 falling to 0.86 is a depreciation. Give no real rates from memory."
+    },
+    {
+      "h": "Evaluating exchange-rate changes",
+      "b": "A judgement needs both sides and a view on what the size of the effect depends on.",
+      "points": [
+        "Should Ireland worry about an appreciation? Yes, because exports and tourism lose competitiveness and jobs are at risk. No, because imports are cheaper, living standards improve and inflation eases.",
+        "The size of the effect depends on PED for exports and imports, the share of trade outside the euro area and how large and lasting the change is. It also depends on how much firms already hedge and whether exporters sell at prices set in euro or in foreign currency.",
+        "Because Ireland is in the euro, the government cannot depreciate to regain competitiveness. It must work on costs, productivity and quality."
+      ],
+      "tip": "Appreciation is not good and depreciation bad: each helps some groups and hurts others. State a view and say what it depends on."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Exchange rate",
+      "definition": "The price of one currency expressed in terms of another."
+    },
+    {
+      "term": "Appreciation",
+      "definition": "A market-driven rise in the value of a currency under a floating system."
+    },
+    {
+      "term": "Depreciation",
+      "definition": "A market-driven fall in the value of a currency under a floating system."
+    },
+    {
+      "term": "Revaluation",
+      "definition": "A deliberate rise in a currency's value set by the government or central bank under a fixed system."
+    },
+    {
+      "term": "Devaluation",
+      "definition": "A deliberate fall in a currency's value set by the government or central bank under a fixed system."
+    },
+    {
+      "term": "Floating exchange rate",
+      "definition": "A rate set by demand and supply in the foreign exchange market with no government target."
+    },
+    {
+      "term": "Fixed exchange rate",
+      "definition": "A rate set by the government or central bank and defended by buying and selling currency and changing interest rates."
+    },
+    {
+      "term": "Managed float",
+      "definition": "A rate mainly set by the market but with occasional central-bank intervention."
+    },
+    {
+      "term": "Foreign exchange market",
+      "definition": "The market where currencies are bought and sold."
+    },
+    {
+      "term": "Spot rate",
+      "definition": "The exchange rate for immediate exchange."
+    },
+    {
+      "term": "Speculation",
+      "definition": "Buying or selling a currency in the hope of profiting from expected changes in its value."
+    },
+    {
+      "term": "Hedging",
+      "definition": "Fixing a future exchange rate, for example through a forward contract, to remove exchange-rate risk."
+    },
+    {
+      "term": "Exchange-rate risk",
+      "definition": "The risk that the rate moves between a sale and payment, changing the value received."
+    },
+    {
+      "term": "Imported inflation",
+      "definition": "A rise in domestic prices caused by dearer imports."
+    },
+    {
+      "term": "Price elasticity of demand (PED)",
+      "definition": "A measure of how much quantity demanded responds to a change in price."
+    },
+    {
+      "term": "Competitiveness (exchange-rate effect)",
+      "definition": "A weaker euro makes Irish goods cheaper abroad; a stronger euro makes them dearer."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "How to read an exchange rate",
+      "definition": "Quoted as foreign currency per euro; a rise in the number is an appreciation of the euro, a fall is a depreciation."
+    },
+    {
+      "term": "Sample data: €1 = £0.90 to £0.86",
+      "definition": "Pence per euro falls, so the euro has depreciated against sterling."
+    },
+    {
+      "term": "Reciprocal rate",
+      "definition": "If €1 = £0.90, then £1 = 1 ÷ 0.90 = €1.11."
+    },
+    {
+      "term": "Appreciation against revaluation",
+      "definition": "Appreciation is a market movement under a float; revaluation is a government decision under a fixed rate."
+    },
+    {
+      "term": "Diagram of the euro market: axes and curves",
+      "definition": "Price of the euro (US dollars per €1) on the vertical axis, quantity of euro on the horizontal; D slopes down, S slopes up, equilibrium E at rate e₁."
+    },
+    {
+      "term": "Demand for the euro shifts right",
+      "definition": "D₁ to D₂ raises the rate from e₁ to e₂, an appreciation."
+    },
+    {
+      "term": "Determinants of the exchange rate: six",
+      "definition": "Trade flows, interest rates, inflation, FDI and capital flows, speculation, and confidence."
+    },
+    {
+      "term": "Conversion formulas",
+      "definition": "Foreign amount = euro amount × rate; euro amount = foreign amount ÷ rate."
+    },
+    {
+      "term": "Sample data: export price after appreciation",
+      "definition": "At 1.10 a €50 export is 55 US dollars; at 1.25 it is 62.50 US dollars, so dearer for US buyers."
+    },
+    {
+      "term": "Sample data: import price after appreciation",
+      "definition": "At 1.10 a 100 US dollar import is €90.91; at 1.25 it is €80, so cheaper for Irish buyers."
+    },
+    {
+      "term": "Percentage change in the exchange rate",
+      "definition": "(new − old) ÷ old × 100; 1.10 to 1.25 is +13.6%, 1.10 to 1.00 is −9.1%."
+    },
+    {
+      "term": "Effects of euro appreciation: five",
+      "definition": "Dearer exports, cheaper imports, fewer visitors, lower employment and growth in export sectors, and lower imported inflation."
+    },
+    {
+      "term": "Effects of euro depreciation: four",
+      "definition": "Cheaper exports, dearer imports and imported inflation, more visitors, and gains for export sectors."
+    },
+    {
+      "term": "Ways exporters cope with exchange-rate risk",
+      "definition": "Invoice in euro, hedge with a forward contract, cut costs, or find other markets."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "€1 = 1.20 US dollars. An Irish firm exports a machine priced at €5,000 and imports parts priced at 3,000 US dollars. Calculate the dollar price of the machine and the euro cost of the parts. The euro then falls to €1 = 1.00 US dollar: recalculate both and say what has happened to the competitiveness of the Irish exporter.",
+      "model": "At €1 = 1.20 US dollars: machine = 5,000 × 1.20 = 6,000 US dollars. Parts = 3,000 ÷ 1.20 = €2,500. At €1 = 1.00 US dollar: machine = 5,000 × 1.00 = 5,000 US dollars. Parts = 3,000 ÷ 1.00 = €3,000. The euro has depreciated. The machine is cheaper for US buyers, so Irish exports are more competitive, but the imported parts cost more in euro, which raises the exporter's costs."
+    },
+    {
+      "marks": 8,
+      "prompt": "Using a diagram, explain how an increase in foreign demand for Irish goods affects the euro-dollar exchange rate.",
+      "model": "Diagram: price of the euro (US dollars per €1) on the vertical axis and quantity of euro on the horizontal axis. The demand curve D slopes down and the supply curve S slopes up, meeting at equilibrium E at rate e₁. Foreign buyers need euro to buy Irish goods, so demand for euro rises and D shifts right from D₁ to D₂. At the old rate there is now excess demand for euro, so the price of the euro rises to a new equilibrium at a higher rate e₂. The euro has appreciated, which makes Irish exports dearer for US buyers and imports cheaper for Irish buyers."
+    },
+    {
+      "marks": 6,
+      "prompt": "The euro to sterling rate moved from 0.88 to 0.85 over three months. State whether the euro appreciated or depreciated, and give one effect on Irish exporters to the UK.",
+      "model": "The euro depreciated against sterling, because the number of pence per euro fell from 88 to 85, so one euro is now worth less. One effect: Irish exports become cheaper in the UK, so UK demand for them rises and Irish exporters gain competitiveness, especially in agri-food. The effect on revenue depends on how responsive demand is to the price change."
+    },
+    {
+      "marks": 10,
+      "prompt": "Discuss the determinants of the exchange rate and analyse the effect of a euro appreciation on the Irish economy.",
+      "model": "Determinants: trade flows. If foreign demand for Irish exports rises, demand for euro rises and the euro appreciates. Interest rates: higher euro-area rates attract foreign savings, which raises demand for the euro. Investment and capital flows: net inflows of FDI raise demand. Speculation and confidence also matter, and Ireland is one of many members, so euro-area conditions and ECB decisions matter most. Effects of an appreciation: exports are dearer abroad, so demand falls and exporters lose competitiveness, which reduces output and jobs. Imports are cheaper, so consumers gain purchasing power and imported inflation falls, but imports are a leakage. Fewer tourists visit and more Irish people holiday abroad. Evaluation: the size of the effect depends on PED, the share of trade outside the euro area and how long the change lasts. Ireland cannot depreciate to regain competitiveness, so it must work on costs, productivity and quality."
+    }
+  ]
+}

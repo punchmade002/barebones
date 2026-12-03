@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Viruses, Classification and Domains of Life – Viruses | Leaving Cert Biology Notes</title>
-<meta name="description" content="Leaving Cert Biology notes: Viruses, Classification and Domains of Life – Viruses. A virus is a tiny, non-cellular particle. It can reproduce only inside a…" />
+<meta name="description" content="Leaving Cert Biology notes: Viruses, Classification and Domains of Life – Viruses. A virus is far simpler than any cell. It is a tiny, non-cellular particle…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/viruses-classification-and-domains-of-life/viruses/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/viruses-classification-and-domains-of-life/viruses/" />
 <meta property="og:title" content="Viruses, Classification and Domains of Life – Viruses | Leaving Cert Biology Notes" />
-<meta property="og:description" content="Leaving Cert Biology notes: Viruses, Classification and Domains of Life – Viruses. A virus is a tiny, non-cellular particle. It can reproduce only inside a…" />
+<meta property="og:description" content="Leaving Cert Biology notes: Viruses, Classification and Domains of Life – Viruses. A virus is far simpler than any cell. It is a tiny, non-cellular particle…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/viruses-classification-and-domains-of-life/viruses/#notes",
    "name": "Viruses, Classification and Domains of Life – Viruses: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: Viruses, Classification and Domains of Life – Viruses. A virus is a tiny, non-cellular particle. It can reproduce only inside a…",
+   "description": "Leaving Cert Biology notes: Viruses, Classification and Domains of Life – Viruses. A virus is far simpler than any cell. It is a tiny, non-cellular particle…",
    "url": "https://barebones.ie/leaving-cert-biology/viruses-classification-and-domains-of-life/viruses/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -83,16 +83,20 @@
     "name": "Viruses, Classification and Domains of Life – Viruses"
    },
    "teaches": [
-    "Structure of a virus",
-    "Is a virus living? Evidence on each side",
-    "Medical importance",
-    "Economic importance"
+    "What a virus is",
+    "Parts of a virus and what each does",
+    "Size and shapes of viruses, with a diagram",
+    "Is a virus living? Evidence that it is",
+    "Is a virus living? Evidence that it is not, and the conclusion",
+    "Medical importance: viruses that cause disease",
+    "Medical importance: useful roles of viruses",
+    "Economic importance: costs and benefits"
    ],
    "keywords": "Virus, Obligate intracellular parasite, Capsid, Envelope, Host specificity, Bacteriophage, Vaccine, Vector, Antiviral drug",
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/viruses-classification-and-domains-of-life/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -131,59 +135,98 @@
     <article class="np-article">
       <header class="np-head">
         <h1><span class="np-kicker">Leaving Cert Biology · Viruses, Classification and Domains of Life</span>Viruses</h1>
-        <p class="np-meta">4 sections · 9 key terms · Syllabus 1.1.2</p>
+        <p class="np-meta">8 sections · 9 key terms · Syllabus 1.1.2</p>
       </header>
-      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#structure-of-a-virus">Structure of a virus</a></li><li><a href="#is-a-virus-living-evidence-on-each-side">Is a virus living? Evidence on each side</a></li><li><a href="#medical-importance">Medical importance</a></li><li><a href="#economic-importance">Economic importance</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
-    <section class="np-block" id="structure-of-a-virus">
-      <h2>Structure of a virus</h2>
-      <p class="np-lead">A virus is a tiny, non-cellular particle. It can reproduce only inside a living host cell, so it is an obligate intracellular parasite.</p>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-a-virus-is">What a virus is</a></li><li><a href="#parts-of-a-virus-and-what-each-does">Parts of a virus and what each does</a></li><li><a href="#size-and-shapes-of-viruses-with-a-diagram">Size and shapes of viruses, with a diagram</a></li><li><a href="#is-a-virus-living-evidence-that-it-is">Is a virus living? Evidence that it is</a></li><li><a href="#is-a-virus-living-evidence-that-it-is-not-and-the">Is a virus living? Evidence that it is not, and the conclusion</a></li><li><a href="#medical-importance-viruses-that-cause-disease">Medical importance: viruses that cause disease</a></li><li><a href="#medical-importance-useful-roles-of-viruses">Medical importance: useful roles of viruses</a></li><li><a href="#economic-importance-costs-and-benefits">Economic importance: costs and benefits</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="what-a-virus-is">
+      <h2>What a virus is</h2>
+      <p class="np-lead">A virus is far simpler than any cell. It is a tiny, non-cellular particle (not made of cells) built of nucleic acid inside a protein coat, and it cannot do anything much until it gets inside a living cell.</p>
       <ul>
-        <li>Nucleic acid core: either DNA or RNA, never both. It carries the genes (instructions) for making new virus particles, and may be single- or double-stranded.</li>
-        <li>Protein coat (capsid): made of many repeating protein subunits (capsomeres). It protects the nucleic acid. Its proteins attach to specific receptor molecules on the surface of the host cell, which is why each virus infects only particular species and particular cell types (host specificity).</li>
-        <li>Envelope (some viruses only, e.g. influenza virus and HIV): an outer lipid membrane taken from the host cell’s membrane as the virus leaves, studded with viral proteins (spikes) that help the virus attach to and enter new cells.</li>
-        <li>Viruses have no cytoplasm, no ribosomes, no cell membrane of their own and almost no enzymes. They must use the host cell’s ribosomes, enzymes, ATP and raw materials to make copies of themselves; replication is covered in “<a href="/leaving-cert-biology/immunity/viruses-replication/">Viruses: replication</a>”.</li>
-        <li>Size: most viruses are about 20–300 nm across, much smaller than a bacterium (about 1–10 µm). They pass through filters that trap bacteria and can be seen only with an electron microscope.</li>
-        <li>Shapes: rod-shaped or helical (e.g. tobacco mosaic virus); many-sided or polyhedral (e.g. adenovirus); spherical and enveloped (e.g. influenza virus); complex, with a head and tail (bacteriophages, which infect bacteria).</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a bacteriophage labelled head (protein coat), nucleic acid (DNA) inside the head, tail and tail fibres; and an enveloped virus labelled envelope, spike proteins, protein coat and RNA.</li>
+        <li>A virus can reproduce only inside a living host cell (the cell it infects), so it is an obligate intracellular parasite: it must live inside cells and cannot survive and multiply on its own.</li>
+        <li>Viruses have no cytoplasm, no ribosomes (the structures that build proteins), no cell membrane of their own and almost no enzymes.</li>
+        <li>Because of this, a virus must use the host cell's ribosomes, enzymes, ATP (the cell's energy carrier) and raw materials to make copies of itself. There is more on this in Viruses: replication.</li>
       </ul>
     </section>
-    <section class="np-block" id="is-a-virus-living-evidence-on-each-side">
-      <h2>Is a virus living? Evidence on each side</h2>
-      <p class="np-lead">Viruses are hard to classify because they show some features of living things and lack others.</p>
+    <section class="np-block" id="parts-of-a-virus-and-what-each-does">
+      <h2>Parts of a virus and what each does</h2>
+      <p class="np-lead">Every virus has the same basic plan: a core of genetic information wrapped in protein, and in some viruses an extra outer layer. Each part has its own job.</p>
       <ul>
-        <li>Features of living things that viruses show: they contain genetic material (DNA or RNA) using the same genetic code as cells.</li>
+        <li>Nucleic acid core: either DNA or RNA, never both. It carries the genes (instructions) for making new virus particles, and it may be single- or double-stranded.</li>
+        <li>Protein coat (capsid): made of many repeating protein subunits (capsomeres). It protects the nucleic acid inside it.</li>
+        <li>The proteins of the coat attach to specific receptor molecules on the surface of the host cell, a bit like a key fitting a lock. This is why each virus infects only particular species and particular cell types (host specificity).</li>
+        <li>Envelope (some viruses only, e.g. influenza virus and HIV): an outer lipid membrane (a layer of fats) taken from the host cell's membrane as the virus leaves the cell.</li>
+        <li>The envelope is studded with viral proteins called spikes, which help the virus attach to and enter new cells.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="size-and-shapes-of-viruses-with-a-diagram">
+      <h2>Size and shapes of viruses, with a diagram</h2>
+      <p class="np-lead">Viruses are extremely small and come in a few characteristic shapes, which is useful for recognising and naming them.</p>
+      <ul>
+        <li>Size: most viruses are about 20–300 nm across, much smaller than a bacterium (about 1–10 µm). This is why they pass through filters that trap bacteria.</li>
+        <li>Because they are so small, viruses can be seen only with an electron microscope, not with a light microscope.</li>
+        <li>Rod-shaped or helical viruses, e.g. tobacco mosaic virus.</li>
+        <li>Many-sided or polyhedral viruses, e.g. adenovirus.</li>
+        <li>Spherical and enveloped viruses, e.g. influenza virus.</li>
+        <li>Complex viruses with a head and tail: bacteriophages, which are the viruses that infect bacteria.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> draw a bacteriophage and label head (protein coat), nucleic acid (DNA) inside the head, tail, tail fibres. Then draw an enveloped virus and label envelope, spike proteins, protein coat, RNA.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="is-a-virus-living-evidence-that-it-is">
+      <h2>Is a virus living? Evidence that it is</h2>
+      <p class="np-lead">Viruses are hard to classify because they show some features of living things and lack others. First, the features that make them look alive.</p>
+      <ul>
+        <li>They contain genetic material (DNA or RNA) that uses the same genetic code as cells, so their genes are read in the same way.</li>
         <li>They reproduce, making many copies of themselves, but only inside a host cell.</li>
-        <li>They show heredity, passing genes to new viruses, and they mutate and evolve by natural selection. For example, new strains of influenza appear every year, so the flu vaccine is updated.</li>
+        <li>They show heredity, passing genes on to new viruses.</li>
+        <li>They mutate and evolve by natural selection. For example, new strains of influenza appear every year, which is why the flu vaccine is updated.</li>
         <li>Their structure is highly organised.</li>
-        <li>Features of living things that viruses lack: they are not made of cells (they are acellular), so they do not fit the cell theory.</li>
-        <li>They have no metabolism of their own, with no respiration, nutrition or excretion; they do not grow and do not respond to stimuli.</li>
-        <li>They cannot reproduce outside a host cell, and outside a host they are inert particles.</li>
-        <li>Some viruses can be crystallised like a chemical and remain infectious afterwards: Wendell Stanley crystallised tobacco mosaic virus in 1935.</li>
-        <li>Conclusion: viruses are usually described as on the border between living and non-living. Most biologists do not count them as living organisms, so they are not placed in any of the three domains or six kingdoms (see “<a href="/leaving-cert-biology/viruses-classification-and-domains-of-life/classification/">Classification</a>”). Others argue that a virus is alive only while it is inside a host cell, using the cell’s machinery.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 9 flashcards on Viruses are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
-    <section class="np-block" id="medical-importance">
-      <h2>Medical importance</h2>
+    <section class="np-block" id="is-a-virus-living-evidence-that-it-is-not-and-the">
+      <h2>Is a virus living? Evidence that it is not, and the conclusion</h2>
+      <p class="np-lead">Against that evidence, viruses lack many of the features that all cells have. Weighing both sides gives the conclusion examiners expect.</p>
       <ul>
-        <li>Viruses cause many human diseases: common cold (rhinoviruses), influenza (flu), measles, mumps, chickenpox, COVID-19 (caused by SARS-CoV-2), AIDS (caused by HIV, which destroys helper T cells of the immune system) and hepatitis B.</li>
-        <li>Some viruses cause cancer. Human papillomavirus (HPV) causes most cervical cancers, and a vaccine against HPV protects against them; detail is in “Cell Division and Cancer”.</li>
-        <li>Antibiotics do not work against viruses, because antibiotics target structures and processes that viruses do not have, such as bacterial cell walls and ribosomes.</li>
-        <li>Viral infections are treated with antiviral drugs, which are fewer and more specific, and are prevented by vaccination and hygiene; detail is in “Immunity”.</li>
-        <li>Misusing antibiotics for viral infections contributes to antibiotic resistance in bacteria.</li>
-        <li>Useful medical roles: vaccines are made from weakened or inactivated viruses or from viral proteins.</li>
-        <li>Harmless modified viruses are used as vectors to carry genes into human cells in gene therapy and in some vaccines. Some COVID-19 vaccines used a harmless adenovirus to carry the gene for a coronavirus spike protein.</li>
-        <li>Bacteriophages can be used to kill bacteria that are resistant to antibiotics (phage therapy).</li>
+        <li>They are not made of cells (they are acellular), so they do not fit the cell theory, which says living things are made of cells.</li>
+        <li>They have no metabolism (chemical reactions) of their own: no respiration, no nutrition and no excretion.</li>
+        <li>They do not grow and do not respond to stimuli.</li>
+        <li>They cannot reproduce outside a host cell, and outside a host they are inert particles, meaning they do nothing.</li>
+        <li>Some viruses can be crystallised like a chemical and remain infectious afterwards. Wendell Stanley crystallised tobacco mosaic virus in 1935.</li>
+        <li>Conclusion: viruses are usually described as on the border between living and non-living. Most biologists do not count them as living organisms, so they are not placed in any of the three domains or six kingdoms. There is more on this in Classification.</li>
+        <li>Others argue that a virus is alive only while it is inside a host cell, using the cell's machinery.</li>
       </ul>
     </section>
-    <section class="np-block" id="economic-importance">
-      <h2>Economic importance</h2>
+    <section class="np-block" id="medical-importance-viruses-that-cause-disease">
+      <h2>Medical importance: viruses that cause disease</h2>
+      <p class="np-lead">Viruses cause some of the most common and most serious human diseases. Their biology also explains why some usual treatments fail.</p>
+      <ul>
+        <li>Viruses cause many human diseases: common cold (rhinoviruses), influenza (flu), measles, mumps, chickenpox, COVID-19 (caused by SARS-CoV-2), AIDS and hepatitis B.</li>
+        <li>AIDS is caused by HIV, which destroys helper T cells of the immune system (the white blood cells that coordinate the body's defence).</li>
+        <li>Some viruses cause cancer. Human papillomavirus (HPV) causes most cervical cancers, and a vaccine against HPV protects against them. There is more on this in Cell Division and Cancer.</li>
+        <li>Antibiotics do not work against viruses, because antibiotics target structures and processes that viruses do not have, such as bacterial cell walls and ribosomes.</li>
+        <li>Viral infections are treated with antiviral drugs, which are fewer and more specific than antibiotics, and are prevented by vaccination and hygiene.</li>
+        <li>Misusing antibiotics for viral infections contributes to antibiotic resistance in bacteria, since the bacteria are exposed to the drug for no benefit.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="medical-importance-useful-roles-of-viruses">
+      <h2>Medical importance: useful roles of viruses</h2>
+      <p class="np-lead">Although viruses cause disease, scientists have turned their features to medical use. This is one source of the beneficial uses that exam questions ask for.</p>
+      <ul>
+        <li>Vaccines are made from weakened or inactivated viruses or from viral proteins, which train the immune system without causing the disease.</li>
+        <li>Harmless modified viruses are used as vectors (carriers) to deliver genes into human cells, in gene therapy and in some vaccines.</li>
+        <li>For example, some COVID-19 vaccines used a harmless adenovirus to carry the gene for a coronavirus spike protein.</li>
+        <li>Bacteriophages can be used to kill bacteria that are resistant to antibiotics. This is called phage therapy.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="economic-importance-costs-and-benefits">
+      <h2>Economic importance: costs and benefits</h2>
+      <p class="np-lead">Viruses affect money as well as health. They damage farming and cost society a great deal, yet they are also used as tools and in industry.</p>
       <ul>
         <li>Plant viruses reduce crop yields, e.g. tobacco mosaic virus (tobacco, tomatoes), potato viruses, and barley yellow dwarf virus in cereals, which is spread by aphids.</li>
         <li>Animal viruses such as foot-and-mouth disease (cattle, sheep and pigs) and avian influenza (bird flu, poultry) lead to culling of infected herds and flocks, bans on exports and movement restrictions.</li>
         <li>Costs to society: health-care costs, lost working days and, in a pandemic, the closure of businesses, schools and travel, e.g. COVID-19 from 2020.</li>
         <li>Economic benefits: viruses are used as tools in genetic engineering, as vectors that carry genes into cells.</li>
-        <li>Viruses are used in biological control of pests: myxoma virus was released in Australia in 1950 to control rabbits.</li>
+        <li>Viruses are used in biological control of pests (using a living organism to reduce a pest). Myxoma virus was released in Australia in 1950 to control rabbits.</li>
         <li>Vaccine production is a major pharmaceutical industry.</li>
       </ul>
     </section>

@@ -1,0 +1,192 @@
+{
+  "loId": "phy26-s2",
+  "chapterId": "phy26",
+  "subsection": "2. The standard model of matter",
+  "syllabusRef": "4.5.2, 4.5.3, 4.5 LA",
+  "notes": [
+    {
+      "h": "The standard model: what it is",
+      "b": "Matter can be broken down into smaller and smaller parts. The standard model is the current best theory of the smallest parts, which are called fundamental particles, and of the forces between them.",
+      "points": [
+        "A fundamental particle is one that has no known smaller parts. Atoms are made of a nucleus and electrons, and the nucleus is made of protons and neutrons. Protons and neutrons are made of quarks. Electrons and quarks are fundamental.",
+        "The standard model is the current best theory of the fundamental particles of matter and the forces between them, except gravity. It has been tested by many experiments, mostly with particle accelerators.",
+        "There are two families of particles. Fermions are the particles that make up matter (quarks and leptons). Bosons are the particles that carry forces.",
+        "Diagram: a summary table or chart with a block of 6 quarks and 6 leptons labelled 'fermions (matter)' and a block of force carriers labelled 'bosons (forces)'."
+      ],
+      "tip": "A photon is a boson, not a fermion. Protons and neutrons are not fundamental, but electrons are, so don't write that an electron is made of quarks."
+    },
+    {
+      "h": "A model that evolves",
+      "b": "The standard model is not finished. It has been changed as new evidence appeared, and it shows how scientists build and test models.",
+      "points": [
+        "Particle physics shows how a model works: predict a particle or effect, test it in an experiment, and revise the model if the evidence disagrees.",
+        "The model has grown as particles were predicted and then found: the neutrino was proposed in 1930, the positron was found in 1932, the top quark in 1995 and the Higgs boson in 2012.",
+        "It is not complete. Gravity is not part of it.",
+        "There are open questions too, such as why the universe is made of matter and not equal amounts of matter and antimatter."
+      ],
+      "tip": "Gravity is not part of the standard model, and the graviton has not been detected. Don't write that it has."
+    },
+    {
+      "h": "Quarks",
+      "b": "Quarks are the fundamental particles that make up protons and neutrons. They come in six types, and only two of them are found in everyday matter.",
+      "points": [
+        "There are six quarks, in three pairs: up and down, charm and strange, top and bottom.",
+        "Charges are in units of the proton charge e. Up, charm and top have charge +2/3. Down, strange and bottom have charge −1/3.",
+        "Ordinary matter contains only the up and down quarks. The other four are heavier, are produced only in high-energy collisions, and then decay quickly.",
+        "Quarks are never found on their own; they exist in groups. Quarks feel all four fundamental forces, including the strong force.",
+        "A proton is up, up, down (uud): charge +2/3 + 2/3 − 1/3 = +1. A neutron is up, down, down (udd): charge +2/3 − 1/3 − 1/3 = 0.",
+        "Evidence: scattering experiments at accelerators showed that protons have internal structure. The top quark, the heaviest, was found in 1995 at Fermilab (USA)."
+      ],
+      "tip": "When asked for the quark composition of a particle, give the quarks and show the charge sum. The proton is uud and the neutron is udd."
+    },
+    {
+      "h": "Leptons",
+      "b": "Leptons are the other family of matter particles. They are fundamental, and unlike quarks they can exist on their own.",
+      "points": [
+        "There are six leptons, in three pairs: the electron and the electron neutrino, the muon and the muon neutrino, and the tau and the tau neutrino.",
+        "The electron, muon and tau each have charge −1 (in units of e). The muon and tau are much heavier than the electron (the muon is about 207 times as massive) and decay quickly. The three neutrinos have no charge and a very small mass.",
+        "Leptons do not feel the strong force. Charged leptons feel the electromagnetic, weak and gravitational forces; neutrinos feel only the weak and gravitational forces.",
+        "Neutrinos hardly interact with matter, so they are very hard to detect; huge numbers pass through us every second without effect. Pauli proposed the neutrino in 1930 to explain energy and momentum that seemed to go missing in beta decay.",
+        "Everyday matter needs only the up quark, the down quark and the electron (with the electron neutrino in beta decay). The other particles are heavier copies."
+      ],
+      "tip": "Know the leptons other than the electron: the muon and the tau. A neutrino feels only the weak force and gravity, and it is hard to detect because it barely interacts with matter."
+    },
+    {
+      "h": "Hadrons: baryons and mesons",
+      "b": "Quarks are never seen alone, so the particles we see that are made of quarks need a name. These are hadrons, and they come in two kinds.",
+      "points": [
+        "A hadron is any particle made of quarks. Hadrons feel the strong force, and they are not fundamental.",
+        "A baryon is a hadron made of three quarks. The proton and neutron are baryons.",
+        "A meson is a hadron made of one quark and one antiquark (an antiquark is the quark's antiparticle, with the same mass and opposite charge). Pions and kaons are mesons.",
+        "A baryon is made of smaller particles and feels the strong force. A lepton is fundamental and does not feel the strong force."
+      ],
+      "tip": "A proton is a hadron and a baryon because it is made of three quarks. A neutron is a neutral baryon."
+    },
+    {
+      "h": "Matter and antimatter",
+      "b": "Every fundamental particle has a partner called its antiparticle. The two are alike in most ways but opposite in charge, and when they meet they destroy each other.",
+      "points": [
+        "Every fundamental particle has an antiparticle with the same mass and the opposite charge (and other opposite properties). The antiparticle of the electron is the positron (charge +1), of the up quark the anti-up quark (charge −2/3), and of a neutrino an antineutrino.",
+        "A quark and its antiquark have the same mass and the same size of charge, but the sign of the charge is different.",
+        "Antiparticles can be combined. An antiproton is two anti-up and one anti-down quark (charge −2/3 − 2/3 + 1/3 = −1). An antineutron is one anti-up and two anti-down quarks (charge −2/3 + 1/3 + 1/3 = 0).",
+        "A neutral particle can still have a different antiparticle: the neutron (udd) and the antineutron are both neutral but are made of different quarks. The photon is its own antiparticle.",
+        "When a particle meets its antiparticle they annihilate and their mass is converted to energy. There is more on this in the notes on fission, fusion and nuclear power.",
+        "Antimatter was predicted by Dirac in 1928, and Anderson found the positron in 1932.",
+        "The universe is observed to be made almost entirely of matter. Why is an unsolved question, which is part of why the model is incomplete."
+      ],
+      "tip": "Antimatter does not have negative mass: an antiparticle has the same mass as its particle and the opposite charge. The positron is the antielectron, not an antiproton. Neutral does not mean 'no antiparticle'."
+    },
+    {
+      "h": "The four fundamental forces",
+      "b": "All the pushes and pulls in the universe come from four fundamental forces. They differ greatly in strength, range and in which particles feel them.",
+      "points": [
+        "In decreasing order of strength the forces are: strong, electromagnetic, weak and gravitational.",
+        "The strong force holds quarks together in protons and neutrons, and holds the nucleus together. It acts over a very short range, about the size of a nucleus (about 10⁻¹⁵ m).",
+        "The electromagnetic force acts between charged particles and holds electrons in atoms. It has infinite range and follows the inverse square law.",
+        "The weak force is responsible for beta decay (a neutron changing to a proton, or the reverse) and for neutrino interactions. It has a very short range, shorter than the strong force.",
+        "Gravity acts between all masses. It is the weakest force by far, but it has infinite range, is always attractive, follows the inverse square law, and dominates on the scale of planets and stars.",
+        "A proton (made of quarks) feels all four forces. An electron and a positron feel the electromagnetic, weak and gravitational forces but not the strong force. A neutrino feels only the weak and gravitational forces.",
+        "Table: strong (quarks and the nucleus, about 10⁻¹⁵ m, gluon); electromagnetic (charged particles, infinite range, photon); weak (beta decay and neutrinos, shorter than strong, W⁺ W⁻ Z⁰); gravity (all masses, infinite range, graviton)."
+      ],
+      "tip": "Order of strength is strong, electromagnetic, weak, gravitational. If a question says 'in increasing order', reverse it. Electrons and positrons do not feel the strong force."
+    },
+    {
+      "h": "Force carriers: how forces are communicated",
+      "b": "The standard model does not picture a force as acting across empty space. Instead, particles exchange a third particle, and that exchange is the force.",
+      "points": [
+        "A force between two particles is communicated by exchanging a boson, which is a force carrier.",
+        "The photon carries the electromagnetic force. It has no mass and no charge, so the force has infinite range.",
+        "The gluon carries the strong force between quarks.",
+        "The W⁺, W⁻ and Z⁰ bosons carry the weak force. They are very massive, which is why the weak force has such a short range.",
+        "Gravity is thought to be carried by a boson called the graviton. It has not been detected, and gravity is not included in the standard model.",
+        "The Higgs boson, found at the Large Hadron Collider at CERN in 2012, is part of the standard model. It is linked to how particles get their mass."
+      ],
+      "tip": "Link each force to its carrier: electromagnetic to the photon, strong to the gluon, weak to the W and Z bosons, gravity to the graviton (not detected)."
+    },
+    {
+      "h": "Exchange pictures and Feynman-type diagrams",
+      "b": "A simple picture helps to see how exchanging a boson makes a force, and a Feynman-type diagram records what happens in a collision or decay. Both are models, with limits.",
+      "points": [
+        "Simple picture: two skaters throwing a ball to each other are pushed apart, as particles are pushed apart by exchanging a boson. The picture works for repulsion, but it does not explain attraction.",
+        "In a Feynman-type diagram particles are shown as lines and the exchanged boson as a wavy line joining them. Each junction is a vertex, where a boson is emitted or absorbed. State which way time runs on the diagram.",
+        "Example 1: two electrons repel by exchanging a photon (electromagnetic force). Draw two electron lines approaching, a wavy photon line between them, and two electron lines leaving.",
+        "Example 2: beta decay, by the weak force. A down quark in a neutron changes to an up quark and emits a W⁻ boson, and the W⁻ becomes an electron and an electron antineutrino.",
+        "In beta decay the neutron (udd) becomes a proton (uud). Charge is conserved: −1/3 → +2/3 + (−1).",
+        "Diagram: one Feynman-type diagram for each example, with labelled lines for the particles, the wavy line for the boson, and the vertices marked."
+      ],
+      "tip": "Beta particles are electrons, and beta decay is caused by the weak force. In a Feynman-type diagram label every line and say which way time runs."
+    },
+    {
+      "h": "Researching particles and forces from secondary sources",
+      "b": "Both outcomes in this part of the course say 'using secondary sources'. This means you read reports of experiments done by others, rather than doing the experiments yourself.",
+      "points": [
+        "Suggested reliable sources: the websites of particle-physics laboratories and collaborations (CERN), the Particle Data Group, physics institutes and university departments, textbooks, and science news that names the experiment and the scientists.",
+        "Check the date, who is giving the data, and whether the claim matches the experimental evidence.",
+        "Skills to practise: pick out the claim, the evidence and the limits; compare two sources; and note that the model has changed as evidence changed (neutrino 1930, positron 1932, top quark 1995, Higgs boson 2012).",
+        "Technology: accelerators and detectors have led to medical imaging, such as PET, and to the World Wide Web, which was invented at CERN.",
+        "Sustainability: large accelerators are costly, and the research is shared between countries."
+      ],
+      "tip": "Questions may give a short passage and ask you to pull out or explain a point, so practise picking out the claim, the evidence and the limits."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Fundamental particle", "definition": "A particle with no known smaller parts, such as an electron or a quark." },
+    { "term": "Standard model", "definition": "The current best theory of the fundamental particles of matter and the forces between them, apart from gravity." },
+    { "term": "Fermion", "definition": "A particle that makes up matter; quarks and leptons are fermions." },
+    { "term": "Boson", "definition": "A particle that carries a force, such as the photon, the gluon, the W and Z bosons and the Higgs boson." },
+    { "term": "Quark", "definition": "A fundamental particle that makes up protons and neutrons; there are six, with charges of +2/3 or −1/3." },
+    { "term": "Lepton", "definition": "A fundamental particle that does not feel the strong force; the electron, muon and tau and their three neutrinos." },
+    { "term": "Neutrino", "definition": "A lepton with no charge and a very small mass that hardly interacts with matter, proposed by Pauli in 1930." },
+    { "term": "Hadron", "definition": "Any particle made of quarks; hadrons feel the strong force." },
+    { "term": "Baryon", "definition": "A hadron made of three quarks, such as the proton and neutron." },
+    { "term": "Meson", "definition": "A hadron made of one quark and one antiquark, such as the pion and kaon." },
+    { "term": "Antiparticle", "definition": "The partner of a particle, with the same mass and the opposite charge, such as the positron for the electron." },
+    { "term": "Positron", "definition": "The antiparticle of the electron, with charge +1; found by Anderson in 1932." },
+    { "term": "Annihilation", "definition": "What happens when a particle meets its antiparticle: their mass is converted to energy." },
+    { "term": "Strong force", "definition": "The strongest fundamental force, which holds quarks together in protons and neutrons and holds the nucleus together; its range is about 10⁻¹⁵ m." },
+    { "term": "Weak force", "definition": "The fundamental force responsible for beta decay and neutrino interactions, with a very short range." },
+    { "term": "Force carrier", "definition": "A boson that is exchanged between particles to communicate a force." },
+    { "term": "Photon", "definition": "The boson that carries the electromagnetic force; it has no mass and no charge and is its own antiparticle." },
+    { "term": "Gluon", "definition": "The boson that carries the strong force between quarks." },
+    { "term": "Higgs boson", "definition": "A boson in the standard model linked to how particles get their mass, found at the LHC at CERN in 2012." },
+    { "term": "Feynman-type diagram", "definition": "A diagram that shows particles as lines and an exchanged boson as a wavy line, with a vertex where a boson is emitted or absorbed." }
+  ],
+  "factCards": [
+    { "term": "The six quarks and their charges", "definition": "Up, charm and top have charge +2/3; down, strange and bottom have charge −1/3 (in units of e)." },
+    { "term": "Quark composition of a proton and a neutron", "definition": "A proton is uud: +2/3 + 2/3 − 1/3 = +1. A neutron is udd: +2/3 − 1/3 − 1/3 = 0." },
+    { "term": "Quark composition of an antiproton and an antineutron", "definition": "An antiproton is anti-up, anti-up, anti-down (charge −1). An antineutron is anti-up, anti-down, anti-down (charge 0)." },
+    { "term": "The six leptons", "definition": "The electron, muon and tau (each charge −1) and the electron, muon and tau neutrinos (charge 0)." },
+    { "term": "Fermions and bosons", "definition": "Fermions are the matter particles (quarks and leptons); bosons are the force carriers." },
+    { "term": "The four fundamental forces in decreasing order of strength", "definition": "Strong, electromagnetic, weak, gravitational." },
+    { "term": "Forces felt by an electron, a neutrino and a proton", "definition": "An electron feels the electromagnetic, weak and gravitational forces; a neutrino feels only the weak force and gravity; a proton feels all four." },
+    { "term": "Force carriers for each force", "definition": "Photon (electromagnetic), gluon (strong), W⁺ W⁻ Z⁰ (weak), graviton (gravity, not detected)." },
+    { "term": "Why the weak force has a short range", "definition": "Its carriers, the W and Z bosons, are very massive." },
+    { "term": "Why the electromagnetic force has infinite range", "definition": "Its carrier, the photon, has no mass and no charge." },
+    { "term": "Property the same and property different for a quark and its antiquark", "definition": "The mass and the size of the charge are the same; the sign of the charge is different." },
+    { "term": "Beta decay by quarks and the weak force", "definition": "A down quark in a neutron changes to an up quark and emits a W⁻ boson, which becomes an electron and an electron antineutrino; the neutron (udd) becomes a proton (uud)." },
+    { "term": "Two forces that follow the inverse square law", "definition": "The electromagnetic force and gravity." },
+    { "term": "Dates in the evolving standard model", "definition": "Antimatter predicted 1928 (Dirac); neutrino proposed 1930 (Pauli); positron found 1932 (Anderson); top quark found 1995 (Fermilab); Higgs boson found 2012 (CERN)." }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "State the quark composition of a proton and of a neutron, and show that their charges are +1 and 0. State the quark composition of an antiproton.",
+      "model": "A proton is made of two up quarks and one down quark (uud). Its charge is +2/3 + 2/3 − 1/3 = +1. A neutron is made of one up quark and two down quarks (udd). Its charge is +2/3 − 1/3 − 1/3 = 0. An antiproton is made of two anti-up quarks and one anti-down quark, with charge −2/3 − 2/3 + 1/3 = −1."
+    },
+    {
+      "marks": 6,
+      "prompt": "List the four fundamental forces in decreasing order of strength. State which of them an electron, a neutrino and a proton each experience.",
+      "model": "In decreasing order of strength the forces are the strong force, the electromagnetic force, the weak force and gravity. An electron experiences the electromagnetic, weak and gravitational forces, but not the strong force. A neutrino experiences only the weak force and gravity. A proton, which is made of quarks, experiences all four forces."
+    },
+    {
+      "marks": 8,
+      "prompt": "Describe how two electrons repel each other in terms of the standard model. Draw a Feynman-type diagram and label it.",
+      "model": "In the standard model a force is communicated by exchanging a boson, which is a force carrier. Two electrons repel by exchanging a photon, the carrier of the electromagnetic force, which has no mass and no charge. A simple picture is two skaters throwing a ball to each other: they are pushed apart. Diagram: two electron lines approach each other, a wavy line labelled photon joins them between two vertices, and two electron lines leave, moving apart. Each vertex is where a photon is emitted or absorbed. The lines are labelled e⁻ and the diagram states which way time runs."
+    },
+    {
+      "marks": 4,
+      "prompt": "Classify each of the following as a fermion or a boson: an electron, a photon, an up quark, a gluon, a tau neutrino, a W boson.",
+      "model": "Fermions are particles that make up matter: the electron (a lepton), the up quark (a quark) and the tau neutrino (a lepton). Bosons are force carriers: the photon (electromagnetic force), the gluon (strong force) and the W boson (weak force)."
+    }
+  ]
+}

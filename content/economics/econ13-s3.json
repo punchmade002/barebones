@@ -1,0 +1,248 @@
+{
+  "loId": "econ13-s3",
+  "chapterId": "econ13",
+  "subsection": "3. Employment and poverty",
+  "syllabusRef": "4.3.3",
+  "notes": [
+    {
+      "h": "What poverty means",
+      "b": "A job is the usual route out of poverty, but first you need to know what poverty is and how it is judged. There are two ideas, and Irish measures use the second.",
+      "points": [
+        "Poverty is a situation in which a person or household lacks the income or resources to meet needs or to take part in the normal life of society.",
+        "Absolute poverty is lacking the income needed for basic needs (food, shelter, clothing, heating, health care), judged against a fixed standard. It is used mainly for the poorest countries.",
+        "Relative poverty is income so low compared with the typical (median) income in a society that a person cannot take part in the usual activities of that society, even if basic needs are met. It changes as the society's income changes.",
+        "The two differ because a person can be above an absolute line and still be relatively poor in a rich country such as Ireland. Relative poverty is the main idea in the Irish measures.",
+        "Poverty is linked to, but not the same as, inequality. Inequality is the spread of income across everybody, while poverty is about those at the bottom."
+      ],
+      "tip": "At-risk-of-poverty is a relative, income measure. If everyone's income rises with no change in the spread, the rate is unchanged, so it is not a count of people who cannot afford food."
+    },
+    {
+      "h": "How the CSO measures poverty",
+      "b": "Irish poverty figures come from one survey and three different measures. Each answers a slightly different question.",
+      "points": [
+        "The source is the CSO Survey on Income and Living Conditions (SILC), a household survey that gives income, deprivation and poverty measures for Ireland.",
+        "The at-risk-of-poverty rate is the share of the population whose equivalised disposable income is below 60% of the national median. Equivalised means adjusted for household size and composition, and disposable means after tax and welfare transfers.",
+        "Enforced deprivation is the share of people who cannot afford two or more basic items or activities on the CSO's deprivation list, such as being unable to afford to heat the home adequately. Enforced means the lack is because of cost, not choice.",
+        "Consistent poverty means being both below the at-risk-of-poverty line (60% of median income) and experiencing enforced deprivation. It is the stricter measure and the one the Irish government uses for its national poverty target.",
+        "Three measures are used because income alone can miss people with low income but savings, or high costs, while deprivation shows how people actually live. Consistent poverty combines the two.",
+        "Taxes and welfare transfers reduce the at-risk-of-poverty rate compared with market income."
+      ],
+      "tip": "Do not call at-risk-of-poverty consistent poverty. Consistent poverty needs both low income and enforced deprivation. Name the source (CSO SILC) and the measure, and do not quote rates from memory."
+    },
+    {
+      "h": "Employment as the main route out of poverty",
+      "b": "For most working-age households earnings are the main income, so a job is the strongest protection against poverty. This block explains why, and how far the link goes.",
+      "points": [
+        "A job usually raises household income and lifts it over the poverty line. People in employment earn an income, which raises their standard of living and reduces poverty (2024 Higher Level).",
+        "Jobless households, where nobody works, have a far higher risk of poverty than households with at least one earner. This is a consistent feature of CSO and Eurostat data.",
+        "Employment also gives PRSI contributions (entitlement to contributory pensions and benefits), a pension in retirement, skills and confidence, and a route to promotion. Workplace pensions reduce the risk of poverty in retirement.",
+        "Moving people into work helps the economy as well: more tax revenue, less welfare spending and more consumer spending.",
+        "The link is strongest for full-time, stable, adequately paid jobs and for households with several earners. It is weaker when work is part time, low paid or insecure."
+      ],
+      "tip": "Say that employment is necessary but not sufficient. A job reduces the risk of poverty but does not remove it."
+    },
+    {
+      "h": "In-work poverty and low pay",
+      "b": "Some people who have jobs are still poor. This is in-work poverty, and it is why a job alone does not end poverty.",
+      "points": [
+        "In-work poverty (the working poor) means people who are employed but live in households below the poverty line.",
+        "Causes include low hourly pay, too few hours (part-time work or underemployment), and insecure and irregular work such as zero-hours contracts, gig work and temporary contracts. A single earner supporting many dependants, and high housing, childcare and transport costs, also contribute.",
+        "The national minimum wage is the legal floor on pay. The living wage is calculated as what a worker needs for a minimum acceptable standard of living, based on needs not wants, and it is higher than the minimum wage. The law fixes only the minimum wage.",
+        "The Low Pay Commission recommends changes to the minimum wage. The Living Wage Technical Group calculates the living wage.",
+        "Gig and precarious work means short-term or freelance contracts. They are flexible but give low or unpredictable earnings, no sick pay or holiday pay, weak social protection through PRSI, and little job security. Arguments for more regulation and for flexibility both appear in the 2025 Higher Level scheme.",
+        "Zero-hour contracts and work without a contract can be protected by legislation (2019 Higher Level scheme, old course).",
+        "Cost-of-living pressures can push low earners into poverty even when pay rises. High rents, energy costs and food inflation all take a larger share of a low income."
+      ],
+      "tip": "The minimum wage is the legal floor and the living wage is a higher, voluntary benchmark based on needs. Do not give any rates. Use only the poverty argument for the minimum wage here, and leave the price-floor diagram to the labour market notes."
+    },
+    {
+      "h": "The unemployment trap and the poverty trap",
+      "b": "Two traps can stop people moving from welfare into work or earning more. They have different causes, so keep them apart.",
+      "points": [
+        "The unemployment trap arises when the gap between welfare payments and likely take-home pay from a job is small, so there is little financial incentive to take work. A welfare increase may reduce the incentive to work for some, particularly in lower-paid jobs.",
+        "The poverty trap arises when a person earns more and taxes rise while means-tested benefits and services are withdrawn, for example a medical card limit, rent supports and childcare supports. The net gain from extra earnings or hours is very small.",
+        "The loss of benefit acts like a very high marginal tax rate, which is the tax on each extra euro earned.",
+        "Causes of the trap: means-tested payments and services with an income limit; income tax and PRSI on the extra pay; extra costs of work such as childcare and transport; low wages relative to welfare; and housing costs.",
+        "Measures named in the 2019 Higher Level paper (old course): raise the income limit for a medical card, subsidise childcare to make employment worthwhile, and change taxes and credits so employees keep more of their pay.",
+        "The traps reduce labour supply, because some people choose not to work or to work fewer hours. Employers report a skills mismatch, and workers say the gain from work is small.",
+        "Long-term unemployed people are more likely to face the traps, because skills fade and the gap to a well-paid job widens."
+      ],
+      "tip": "The poverty trap is benefits withdrawn as earnings rise. The unemployment trap is benefit close to take-home pay. Both reduce the incentive to work, but for different reasons."
+    },
+    {
+      "h": "Groups at risk of poverty",
+      "b": "Poverty does not fall evenly. Certain groups face more barriers to work or earn less when they do work.",
+      "points": [
+        "Groups at higher risk, from the CSO SILC and Irish studies: jobless households, lone-parent households, people with a disability or long-term illness who cannot work, the long-term unemployed, households with several dependent children, and renters, especially in private rented housing.",
+        "Young people and some migrant workers are more likely to hold low-paid or insecure jobs. Visa rules and language barriers affect migrant workers' employment.",
+        "Older people who rely only on the State pension are exposed. A small pension rise does not protect them from high inflation, so their living standard falls.",
+        "People on fixed incomes are hit hardest by inflation, because rising prices cut the real value of a fixed income and can push households into poverty.",
+        "The groups differ because of barriers to work such as childcare, health, transport, skills and discrimination, and because of lower earnings when working."
+      ]
+    },
+    {
+      "h": "Policies to reduce poverty",
+      "b": "Policy depends on the cause of the poverty: low pay, no work, high costs or family size. Each policy helps one group and has a cost or trade-off.",
+      "points": [
+        "Raise pay at the bottom through the national minimum wage and a move towards a living wage. For: less poverty, fairer income distribution, higher living standards, a work incentive, more spending and growth, and protection of vulnerable workers.",
+        "Against a higher wage floor: higher costs for business, cost-push inflation (inflation caused by rising costs), a risk of fewer jobs, and a deterrent to FDI.",
+        "Welfare and transfers: raising social welfare and pension payments protects those who cannot work. Agree: it protects vulnerable groups, helps with the cost of living and boosts local spending. Disagree: opportunity cost, higher government spending, possible inflation, and a weaker incentive to work.",
+        "In-work supports: tax credits and lower USC rates for low earners. Childcare and family supports: subsidised childcare through the National Childcare Scheme, child benefit and free schoolbooks, which raise participation and lower costs.",
+        "Activation, education and training: retraining and apprenticeships help unemployed people move into work, and education investment helps young people earn more.",
+        "Housing and cost of living: social housing and rent supports so workers spend less on rent, energy credits and fuel allowance, public transport discounts, and a medical card and free GP care.",
+        "Regulation of work: enforce contracts and legislation on zero-hours contracts, and consider the employment status of gig workers.",
+        "Evaluation: the best mix depends on the cause of the poverty. Trade-offs include helping those in poverty now against keeping the work incentive, the cost to the exchequer, and the effect on employment of a higher wage floor."
+      ],
+      "tip": "Give a named point and an explanation, at 2 + 3 or 3 + 3 marks. In for-and-against questions, give one reason each way and state the effect on employees, businesses and government separately."
+    },
+    {
+      "h": "Evaluating the link",
+      "b": "A strong answer judges how far employment really reduces poverty rather than assuming it always does.",
+      "points": [
+        "Employment reduces poverty, but only if it is full time, stable and adequately paid, and if costs of work are low. Otherwise work does not remove poverty.",
+        "Unemployment is a major cause of poverty. Low pay and part-time work are others, and the poverty trap can stop people moving up.",
+        "The burden falls unequally. Policies that raise pay or benefits help low earners but may cost jobs or taxpayers, while the economy gains when people move from welfare into work.",
+        "Name the source and the measure when judging poverty: CSO SILC, and which of at-risk-of-poverty, deprivation or consistent poverty, for a stated period."
+      ],
+      "tip": "Do not say employment always lifts people out of poverty, and do not say benefits always create dependence."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Poverty",
+      "definition": "Lacking the income or resources to meet needs or to take part in the normal life of society."
+    },
+    {
+      "term": "Absolute poverty",
+      "definition": "Lacking the income needed for basic needs, judged against a fixed standard."
+    },
+    {
+      "term": "Relative poverty",
+      "definition": "Income so low compared with the median income in a society that a person cannot take part in its usual activities."
+    },
+    {
+      "term": "Survey on Income and Living Conditions",
+      "definition": "The CSO household survey (SILC) that provides Ireland's income, deprivation and poverty measures."
+    },
+    {
+      "term": "At-risk-of-poverty rate",
+      "definition": "The share of the population whose equivalised disposable income is below 60% of the national median."
+    },
+    {
+      "term": "Equivalised disposable income",
+      "definition": "Income after tax and welfare transfers, adjusted for household size and composition."
+    },
+    {
+      "term": "Enforced deprivation",
+      "definition": "Being unable, because of cost rather than choice, to afford two or more basic items or activities on the CSO's list."
+    },
+    {
+      "term": "Consistent poverty",
+      "definition": "Being both below the at-risk-of-poverty line and experiencing enforced deprivation; the measure used for the national poverty target."
+    },
+    {
+      "term": "In-work poverty",
+      "definition": "Being employed but living in a household below the poverty line; the working poor."
+    },
+    {
+      "term": "National minimum wage",
+      "definition": "The legal floor on hourly pay, which the law fixes."
+    },
+    {
+      "term": "Living wage",
+      "definition": "A rate calculated as what a worker needs for a minimum acceptable standard of living, higher than the minimum wage."
+    },
+    {
+      "term": "Unemployment trap",
+      "definition": "A small gap between welfare payments and likely take-home pay, which gives little incentive to take work."
+    },
+    {
+      "term": "Poverty trap",
+      "definition": "When extra earnings bring higher taxes and the loss of means-tested benefits, so the net gain is very small."
+    },
+    {
+      "term": "Means test",
+      "definition": "A check of income that decides whether a person qualifies for a payment or service."
+    },
+    {
+      "term": "Jobless household",
+      "definition": "A household in which nobody works; it has a far higher risk of poverty."
+    },
+    {
+      "term": "Zero-hours contract",
+      "definition": "A contract that gives no guaranteed hours of work, so earnings are irregular."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "At-risk-of-poverty: definition",
+      "definition": "Equivalised disposable income below 60% of the national median, from CSO SILC. A relative, income-based measure."
+    },
+    {
+      "term": "Consistent poverty: definition",
+      "definition": "Both below the 60% line and experiencing enforced deprivation. It is the measure used for the national poverty target."
+    },
+    {
+      "term": "Absolute vs relative poverty",
+      "definition": "Absolute is judged against a fixed standard of basic needs; relative is judged against the typical income of a society."
+    },
+    {
+      "term": "Five causes of in-work poverty",
+      "definition": "Low hourly pay, too few hours, insecure work, a single earner with many dependants, and high housing, childcare and transport costs."
+    },
+    {
+      "term": "Unemployment trap vs poverty trap",
+      "definition": "Unemployment trap: benefit close to take-home pay. Poverty trap: means-tested benefits withdrawn as earnings rise."
+    },
+    {
+      "term": "Minimum wage vs living wage",
+      "definition": "The minimum wage is the legal floor; the living wage is a higher, voluntary benchmark based on a minimum acceptable standard of living."
+    },
+    {
+      "term": "Groups at higher risk of poverty",
+      "definition": "Jobless households, lone parents, people with a disability or illness, the long-term unemployed, large families, and renters."
+    },
+    {
+      "term": "Four arguments for a higher minimum wage",
+      "definition": "Less poverty, fairer income distribution, higher standard of living, and a stronger incentive to work."
+    },
+    {
+      "term": "Four arguments against a higher minimum wage",
+      "definition": "Higher business costs, cost-push inflation, risk of fewer jobs, and deterrence of FDI."
+    },
+    {
+      "term": "Measures to help the working poor",
+      "definition": "Raise the minimum wage towards a living wage, social housing, tax and credit changes, medical-card limits, childcare subsidies, and legislation on zero-hours contracts."
+    },
+    {
+      "term": "Why gig work can mean poverty",
+      "definition": "Low or unpredictable earnings, no sick or holiday pay, weak PRSI protection and little job security."
+    },
+    {
+      "term": "Named Irish childcare scheme",
+      "definition": "The National Childcare Scheme, which subsidises childcare and so raises participation and lowers costs."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Distinguish between absolute and relative poverty.",
+      "model": "Absolute poverty is lacking the income needed for basic needs such as food, shelter, clothing, heating and health care, judged against a fixed standard. It is used mainly for the poorest countries. Relative poverty is income so low compared with the typical (median) income in a society that a person cannot take part in the usual activities of that society, even if basic needs are met. The two differ because a person in Ireland, a rich country, can be above an absolute line but still be relatively poor, for example a household that can meet its basic needs, including heating, but cannot afford to take part in ordinary social life, such as visiting friends or going on a short holiday. Relative poverty is the main idea in the Irish measures."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain what the at-risk-of-poverty rate and consistent poverty measure.",
+      "model": "Both come from the CSO Survey on Income and Living Conditions (SILC). The at-risk-of-poverty rate is the share of the population whose equivalised disposable income, which is income after tax and welfare transfers adjusted for household size, is below 60% of the national median. It is a relative, income-based measure. Consistent poverty is the stricter measure: a person is both below that 60% line and experiencing enforced deprivation, meaning they cannot afford two or more basic items or activities because of cost, not choice. The Irish government uses consistent poverty for its national poverty target. Income alone can miss people with savings or high costs, so the deprivation test shows how people actually live."
+    },
+    {
+      "marks": 10,
+      "prompt": "Discuss why having a job does not always protect a household from poverty.",
+      "model": "A job usually raises income, because earnings are the main income of most working-age households, so employment reduces the risk of poverty. However, in-work poverty exists, where employed people live in households below the poverty line. Causes include low hourly pay, too few hours through part-time work or underemployment, and insecure work such as zero-hours contracts and gig work, which has unpredictable earnings, no sick pay and weak PRSI protection. A single earner supporting many dependants is another cause. High housing, childcare and transport costs, including high rents, can push low earners into poverty even when pay rises. The poverty trap makes it worse: as earnings rise, taxes rise and means-tested benefits such as a medical card are withdrawn, so the net gain from extra earnings is very small. So employment is necessary but not sufficient. Its protection is strongest for full-time, stable, adequately paid jobs and weakest when work is low paid, part time or insecure."
+    },
+    {
+      "marks": 8,
+      "prompt": "Outline two government policies to reduce poverty among working households and one limitation of each.",
+      "model": "First, raise the national minimum wage towards a living wage, which lifts the pay of low earners, reduces poverty and gives an incentive to work. A limitation is that it raises business costs, which can cause cost-push inflation and fewer jobs. Second, subsidise childcare, as the National Childcare Scheme does, which lowers the cost of working for parents and raises participation. A limitation is that it costs the exchequer, so it must be paid for by taxpayers or by less spending elsewhere."
+    }
+  ]
+}

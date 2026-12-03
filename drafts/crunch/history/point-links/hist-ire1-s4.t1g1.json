@@ -1,17 +1,34 @@
 {
+ "hist-ire1-s4.0.b": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s3.4.0",
+    "strength": "helpful",
+    "why": "the potato blight",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire1-s3.6.b",
+    "strength": "helpful",
+    "why": "government relief response",
+    "confidence": "low"
+   }
+  ]
+ },
  "hist-ire1-s4.0.0": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s3.5.0",
-    "strength": "essential",
+    "id": "hist-ire1-s3.6.0",
+    "strength": "helpful",
     "why": "laissez-faire policy",
     "confidence": "high"
    },
    {
-    "id": "hist-ire1-s3.6.2",
+    "id": "hist-ire1-s3.7.2",
     "strength": "helpful",
-    "why": "Irish property must pay",
+    "why": "Irish property paying for poverty",
     "confidence": "high"
    }
   ]
@@ -24,9 +41,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s3.4.2",
+    "id": "hist-ire1-s3.5.2",
     "strength": "helpful",
-    "why": "local relief committees under Peel",
+    "why": "Peel relief committees",
     "confidence": "high"
    }
   ]
@@ -37,20 +54,31 @@
  },
  "hist-ire1-s4.0.4": {
   "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s3.4.2",
+    "strength": "helpful",
+    "why": "winter of 1846-47",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire1-s4.1.b": {
+  "cost": 1,
   "needs": []
  },
  "hist-ire1-s4.1.0": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire1-s4.1.1": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
     "id": "hist-ire1-s4.1.0",
     "strength": "helpful",
-    "why": "the Quakers",
-    "confidence": "high"
+    "why": "the Quaker relief committees",
+    "confidence": "low"
    }
   ]
  },
@@ -59,8 +87,8 @@
   "needs": [
    {
     "id": "hist-ire1-s4.1.1",
-    "strength": "essential",
-    "why": "the Quaker tour of the west",
+    "strength": "helpful",
+    "why": "Quaker letters and reports",
     "confidence": "high"
    }
   ]
@@ -71,7 +99,7 @@
    {
     "id": "hist-ire1-s4.1.0",
     "strength": "helpful",
-    "why": "the Friends committee",
+    "why": "Central Relief Committee",
     "confidence": "high"
    }
   ]
@@ -81,8 +109,8 @@
   "needs": [
    {
     "id": "hist-ire1-s4.1.0",
-    "strength": "essential",
-    "why": "the Central Relief Committee",
+    "strength": "helpful",
+    "why": "the Committee",
     "confidence": "high"
    }
   ]
@@ -92,12 +120,18 @@
   "needs": []
  },
  "hist-ire1-s4.1.6": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
+   {
+    "id": "hist-ire1-s3.7.0",
+    "strength": "helpful",
+    "why": "government soup kitchens",
+    "confidence": "high"
+   },
    {
     "id": "hist-ire1-s4.1.3",
     "strength": "helpful",
-    "why": "Quaker mass feeding",
+    "why": "Quaker soup kitchens",
     "confidence": "high"
    }
   ]
@@ -108,7 +142,18 @@
    {
     "id": "hist-ire1-s4.1.0",
     "strength": "helpful",
-    "why": "the Central Relief Committee",
+    "why": "Central Relief Committee",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire1-s4.2.b": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s4.1.b",
+    "strength": "helpful",
+    "why": "Quaker relief effort",
     "confidence": "high"
    }
   ]
@@ -133,14 +178,8 @@
   "needs": [
    {
     "id": "hist-ire1-s4.2.0",
-    "strength": "essential",
-    "why": "the British Relief Association",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire1-s3.4.2",
     "strength": "helpful",
-    "why": "Routh's commissariat",
+    "why": "the British Relief Association",
     "confidence": "high"
    }
   ]
@@ -150,8 +189,14 @@
   "needs": [
    {
     "id": "hist-ire1-s4.2.0",
-    "strength": "essential",
+    "strength": "helpful",
     "why": "the British Relief Association",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire1-s3.0.3",
+    "strength": "helpful",
+    "why": "poor law unions",
     "confidence": "high"
    }
   ]
@@ -168,38 +213,21 @@
   "cost": 1,
   "needs": []
  },
+ "hist-ire1-s4.3.b": {
+  "cost": 1,
+  "needs": []
+ },
  "hist-ire1-s4.3.0": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s3.3.6",
-    "strength": "helpful",
-    "why": "clergy dying of fever",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire1-s4.3.1": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s3.3.6",
-    "strength": "helpful",
-    "why": "clergy dying of fever",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire1-s4.3.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s3.3.5",
-    "strength": "helpful",
-    "why": "nursing fever victims",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire1-s4.3.3": {
   "cost": 1,
@@ -210,7 +238,7 @@
   "needs": [
    {
     "id": "hist-ire1-s4.3.3",
-    "strength": "essential",
+    "strength": "helpful",
     "why": "souperism",
     "confidence": "high"
    }
@@ -222,7 +250,13 @@
    {
     "id": "hist-ire1-s4.3.3",
     "strength": "essential",
-    "why": "souperism",
+    "why": "souperism taint",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire1-s4.1.5",
+    "strength": "helpful",
+    "why": "Quakers refusing to proselytise",
     "confidence": "high"
    }
   ]
@@ -238,6 +272,17 @@
    }
   ]
  },
+ "hist-ire1-s4.4.b": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s3.0.3",
+    "strength": "helpful",
+    "why": "the poor rate",
+    "confidence": "high"
+   }
+  ]
+ },
  "hist-ire1-s4.4.0": {
   "cost": 1,
   "needs": []
@@ -246,15 +291,15 @@
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire1-s3.6.3",
-    "strength": "essential",
+    "id": "hist-ire1-s3.7.3",
+    "strength": "helpful",
     "why": "the Gregory clause",
     "confidence": "high"
    },
    {
-    "id": "hist-ire1-s3.6.4",
+    "id": "hist-ire1-s3.7.4",
     "strength": "helpful",
-    "why": "landlords clearing estates",
+    "why": "landlords clearing under rates",
     "confidence": "high"
    }
   ]
@@ -265,8 +310,8 @@
    {
     "id": "hist-ire1-s4.4.1",
     "strength": "helpful",
-    "why": "clearances using the Gregory clause",
-    "confidence": "high"
+    "why": "clearing estates",
+    "confidence": "low"
    }
   ]
  },
@@ -274,16 +319,23 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.4.1",
+    "id": "hist-ire1-s4.4.2",
     "strength": "helpful",
-    "why": "evictions and clearances",
+    "why": "mass evictions",
     "confidence": "high"
    }
   ]
  },
  "hist-ire1-s4.4.4": {
   "cost": 2,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire1-s4.5.4",
+    "strength": "helpful",
+    "why": "assisted emigration",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire1-s4.4.5": {
   "cost": 1,
@@ -291,14 +343,25 @@
    {
     "id": "hist-ire1-s4.4.4",
     "strength": "helpful",
-    "why": "assisted emigration example",
+    "why": "assisted emigration",
     "confidence": "high"
    }
   ]
  },
- "hist-ire1-s4.5.0": {
+ "hist-ire1-s4.5.b": {
   "cost": 1,
   "needs": []
+ },
+ "hist-ire1-s4.5.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s3.4.8",
+    "strength": "helpful",
+    "why": "Famine deaths and emigration",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-ire1-s4.5.1": {
   "cost": 1,
@@ -306,15 +369,22 @@
  },
  "hist-ire1-s4.5.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire1-s3.4.5",
+    "strength": "helpful",
+    "why": "typhus as a Famine killer",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-ire1-s4.5.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.5.1",
+    "id": "hist-ire1-s4.5.2",
     "strength": "helpful",
-    "why": "her 1844 tour",
+    "why": "coffin ships",
     "confidence": "high"
    }
   ]
@@ -323,14 +393,49 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.5.3",
+    "id": "hist-ire1-s4.4.4",
     "strength": "helpful",
-    "why": "her relief work",
+    "why": "Mahon assisted emigration",
     "confidence": "high"
    }
   ]
  },
  "hist-ire1-s4.5.5": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.6.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.6.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.6.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.6.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s3.2.4",
+    "strength": "helpful",
+    "why": "potato dependence before Famine",
+    "confidence": "low"
+   }
+  ]
+ },
+ "hist-ire1-s4.6.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.6.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.6.5": {
   "cost": 1,
   "needs": [
    {
@@ -341,29 +446,26 @@
    }
   ]
  },
- "hist-ire1-s4.5.6": {
+ "hist-ire1-s4.6.6": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.5.1",
+    "id": "hist-ire1-s4.3.3",
     "strength": "helpful",
-    "why": "her Bible reading",
-    "confidence": "high"
+    "why": "suspected Protestant Bible reader",
+    "confidence": "low"
    }
   ]
  },
- "hist-ire1-s4.5.7": {
+ "hist-ire1-s4.6.7": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s4.5.4",
-    "strength": "helpful",
-    "why": "participant and witness",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
- "hist-ire1-s4.6.0": {
+ "hist-ire1-s4.7.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.7.0": {
   "cost": 1,
   "needs": [
    {
@@ -375,114 +477,52 @@
    {
     "id": "hist-ire1-s4.2.3",
     "strength": "helpful",
-    "why": "British Relief Association's feeding children",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire1-s4.6.1": {
-  "cost": 1,
-  "needs": []
- },
- "hist-ire1-s4.6.2": {
-  "cost": 2,
-  "needs": []
- },
- "hist-ire1-s4.6.3": {
-  "cost": 2,
-  "needs": []
- },
- "hist-ire1-s4.6.4": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s4.1.6",
-    "strength": "essential",
-    "why": "Quaker withdrawal from feeding",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire1-s3.6.2",
-    "strength": "helpful",
-    "why": "the Poor Law responsible",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire1-s4.7.0": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s3.3.8",
-    "strength": "helpful",
-    "why": "population fall and deaths",
+    "why": "BRA feeding children",
     "confidence": "high"
    }
   ]
  },
  "hist-ire1-s4.7.1": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s3.0.5",
-    "strength": "helpful",
-    "why": "cottiers",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire1-s4.7.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s3.1.2",
-    "strength": "helpful",
-    "why": "holdings under 5 acres",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire1-s4.7.3": {
   "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire1-s4.4.1",
-    "strength": "helpful",
-    "why": "bankrupt, indebted landlords",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire1-s4.7.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.7.3",
-    "strength": "essential",
-    "why": "the Encumbered Estates Act",
+    "id": "hist-ire1-s4.1.6",
+    "strength": "helpful",
+    "why": "Quaker withdrawal",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire1-s3.7.2",
+    "strength": "helpful",
+    "why": "Poor Law taking over relief",
     "confidence": "high"
    }
   ]
  },
- "hist-ire1-s4.7.5": {
+ "hist-ire1-s4.8.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire1-s3.2.2",
-    "strength": "helpful",
-    "why": "pasture farming profitable",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire1-s4.8.0": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s3.1.2",
+    "id": "hist-ire1-s3.4.8",
     "strength": "helpful",
-    "why": "subdivision of holdings",
-    "confidence": "high"
+    "why": "death and emigration totals",
+    "confidence": "low"
    }
   ]
  },
@@ -490,37 +530,58 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.8.0",
-    "strength": "essential",
-    "why": "single-heir inheritance",
+    "id": "hist-ire1-s3.1.5",
+    "strength": "helpful",
+    "why": "cottiers",
     "confidence": "high"
    }
   ]
  },
  "hist-ire1-s4.8.2": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-ire1-s4.8.1",
-    "strength": "essential",
-    "why": "arranged matches",
+    "id": "hist-ire1-s3.3.2",
+    "strength": "helpful",
+    "why": "clearing smallholders into larger farms",
     "confidence": "high"
    }
   ]
  },
  "hist-ire1-s4.8.3": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire1-s3.3.1",
+    "strength": "helpful",
+    "why": "indebted landlords",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-ire1-s4.8.4": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire1-s4.8.3",
+    "strength": "helpful",
+    "why": "Encumbered Estates sales",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire1-s4.8.5": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire1-s3.3.2",
+    "strength": "helpful",
+    "why": "pasture replacing tillage",
+    "confidence": "high"
+   }
+  ]
  },
- "hist-ire1-s4.8.6": {
+ "hist-ire1-s4.9.b": {
   "cost": 1,
   "needs": []
  },
@@ -528,9 +589,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.1.5",
+    "id": "hist-ire1-s3.2.2",
     "strength": "helpful",
-    "why": "Quaker non-sectarian work",
+    "why": "subdivision of holdings",
     "confidence": "high"
    }
   ]
@@ -539,9 +600,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.0.3",
+    "id": "hist-ire1-s4.9.0",
     "strength": "helpful",
-    "why": "weakest in the west",
+    "why": "whole farm to one son",
     "confidence": "high"
    }
   ]
@@ -550,26 +611,20 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.3.3",
-    "strength": "essential",
-    "why": "souperism",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-ire1-s4.4.1",
-    "strength": "essential",
-    "why": "landlord clearances",
+    "id": "hist-ire1-s4.9.1",
+    "strength": "helpful",
+    "why": "arranged farm marriages",
     "confidence": "high"
    }
   ]
  },
  "hist-ire1-s4.9.3": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s3.3.8",
+    "id": "hist-ire1-s4.5.5",
     "strength": "helpful",
-    "why": "deaths and emigration",
+    "why": "remittances and emigration habit",
     "confidence": "high"
    }
   ]
@@ -578,10 +633,10 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s3.8.6",
-    "strength": "essential",
-    "why": "Mitchel's nationalist view",
-    "confidence": "high"
+    "id": "hist-ire1-s4.8.0",
+    "strength": "helpful",
+    "why": "population fall",
+    "confidence": "low"
    }
   ]
  },
@@ -589,9 +644,95 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire1-s4.7.5",
+    "id": "hist-ire1-s3.1.b",
     "strength": "helpful",
-    "why": "shift to pasture",
+    "why": "landlordism",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire1-s4.9.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.10.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire1-s4.10.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s4.1.b",
+    "strength": "helpful",
+    "why": "Quaker relief",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire1-s4.10.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s4.7.3",
+    "strength": "helpful",
+    "why": "giving fell after 1847",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire1-s4.10.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s4.3.3",
+    "strength": "helpful",
+    "why": "souperism",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire1-s4.4.1",
+    "strength": "helpful",
+    "why": "landlord clearances",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire1-s4.10.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s4.8.0",
+    "strength": "helpful",
+    "why": "population fall",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire1-s4.10.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s3.9.6",
+    "strength": "helpful",
+    "why": "Mitchel quote",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire1-s4.10.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire1-s4.8.2",
+    "strength": "helpful",
+    "why": "consolidation",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire1-s3.3.2",
+    "strength": "helpful",
+    "why": "pre-1845 clearances",
     "confidence": "high"
    }
   ]

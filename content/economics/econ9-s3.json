@@ -1,0 +1,196 @@
+{
+  "loId": "econ9-s3",
+  "chapterId": "econ9",
+  "subsection": "3. The supply of labour",
+  "syllabusRef": "3.2.6, 3.2.7",
+  "notes": [
+    {
+      "h": "What supply of labour means",
+      "b": "Supply of labour is about people's willingness to work, not about how many jobs exist. Each worker is making a choice between earning income and having free time.",
+      "points": [
+        "Supply of labour is the number of workers, or hours of work, that people are willing and able to offer at each wage rate, other things equal.",
+        "A worker chooses between work, which earns income, and leisure, which is time not working. The opportunity cost of an hour of leisure is the wage forgone.",
+        "Individual supply is the hours one person offers. Market supply is the total offered by all workers in an occupation, industry or the economy, so it also depends on how many people are willing to work at all.",
+        "The labour force is the people in work or actively seeking work. The participation rate is the share of the working-age population in the labour force."
+      ],
+      "tip": "Supply of labour is about willingness to work, not the number of jobs available. Do not calculate the participation rate here."
+    },
+    {
+      "h": "Factors that change the supply of labour",
+      "b": "A change in the wage moves us along the supply curve. Everything else on this list shifts the curve.",
+      "points": [
+        "The wage rate: a higher wage attracts more workers and more hours. A higher wage in one occupation also draws workers from other jobs, and a higher wage abroad may draw workers away.",
+        "Size and age structure of the population: more people of working age raises supply, and an ageing population lowers it.",
+        "Migration: immigration raises the supply of labour, and emigration lowers it. The return of emigrants raises it.",
+        "Participation rate: attitudes to work (for example to women working), the availability and cost of childcare, the retirement age and the level of pensions all influence how many people join the labour force.",
+        "Taxes: high marginal tax rates on extra income reduce the reward from extra work, so workers may reduce the hours they offer.",
+        "Social welfare: if welfare payments are generous relative to wages, fewer people may be encouraged to seek work. A generous system also supports those who cannot work."
+      ],
+      "tip": "Name each factor, then give the effect on supply in a sentence or two, such as immigration shifting supply right."
+    },
+    {
+      "h": "More factors, and movement versus shift",
+      "b": "Skills, mobility, rules and job quality also change who is available to work in a job. The test for each is whether it moves us along the curve or shifts it.",
+      "points": [
+        "Education and training: more education and training raises the supply of skilled labour to an occupation, but it takes time.",
+        "Mobility of labour: the greater the occupational and geographic mobility, the larger the supply of labour in a given occupation or area. Better information on vacancies helps.",
+        "Government regulation: a higher minimum wage may encourage more people to seek work, work-visa rules affect the supply from abroad, and rules on working hours and retirement age affect hours supplied.",
+        "Non-monetary rewards: working conditions, hours and flexibility, job security and job satisfaction affect how many people want a particular job at a given wage.",
+        "A change in the wage rate moves us along the supply curve.",
+        "A change in any other factor shifts the curve to the right (more labour supplied at each wage) or to the left (less)."
+      ],
+      "tip": "A higher minimum wage is a motivation to seek work here. As a price floor it is drawn as a wage above equilibrium, and that is covered in the labour market equilibrium notes."
+    },
+    {
+      "h": "The market supply curve for labour",
+      "b": "The market supply curve adds up everyone willing to work in an occupation or the economy. It slopes upward because a higher wage attracts more people.",
+      "points": [
+        "The market supply curve of labour shows the relationship between the wage rate and the quantity of labour supplied. It slopes upward from left to right.",
+        "A higher wage attracts workers from other jobs and areas, and brings people from outside the labour force into work, so the participation rate rises.",
+        "It also draws in migrants and encourages existing workers to offer longer hours.",
+        "A higher wage compensates workers for the opportunity cost of leisure and for the cost of training or moving.",
+        "Sample data: wage (€ per hour) 8, 12, 16, 20, 24 with workers willing to work 100, 160, 220, 280, 340. Each €4 rise brings 60 more workers, a movement along S_L.",
+        "If immigration raises supply by 40 at each wage, the schedule becomes 140, 200, 260, 320, 380, a shift right from S₁ to S₂.",
+        "Diagram: wage rate (€ per hour) on the vertical axis, quantity of labour (number of workers) on the horizontal axis. Draw an upward-sloping curve S_L. Show a wage rise from W₁ to W₂ moving up the curve from L₁ to L₂. Add S₂ to the right for a shift."
+      ],
+      "tip": "For analyse questions, give at least two reasons for the upward slope and label the diagram with the axes and S_L."
+    },
+    {
+      "h": "The individual supply curve and the backward bend",
+      "b": "For one person, a higher wage has two opposite effects on the hours they want to work. Which effect wins decides whether the curve rises or bends back.",
+      "points": [
+        "For one person, supply is the number of hours they are willing to work per week at each wage rate.",
+        "Substitution effect: a higher wage raises the opportunity cost of leisure, because each hour not worked costs more income. So the worker substitutes work for leisure and offers more hours.",
+        "Income effect: a higher wage means the worker earns more for the same hours. Leisure is something people want more of as income rises, so the worker may choose to work fewer hours and enjoy more leisure.",
+        "At low wages the substitution effect is stronger, so the curve slopes upward. Beyond a certain wage, when the worker already earns enough, the income effect is stronger, so hours supplied fall and the curve bends backwards.",
+        "Sample data: wage (€) 10, 15, 20, 25, 30 with hours per week 30, 38, 42, 40, 36. Up to €20 each rise increases hours, so substitution dominates. Above €20 hours fall, so income dominates and the curve bends back after €20.",
+        "Diagram: wage rate (€ per hour) on the vertical axis, hours of work supplied per week on the horizontal axis. Draw a curve that rises, reaches maximum hours at wage W*, then bends back to the left. Mark W* and the maximum hours."
+      ],
+      "tip": "Substitution effect: work replaces leisure (more hours). Income effect: leisure replaces work (fewer hours). Do not reverse them, and do not confuse this income effect with income elasticity of demand."
+    },
+    {
+      "h": "Why the market curve still slopes upward",
+      "b": "The backward bend belongs to one person's hours. The market curve counts workers, and it still normally rises.",
+      "points": [
+        "The bend happens at different wages for different people, so it does not line up across the market.",
+        "A higher wage still attracts new workers to the occupation, so the number of workers supplied to the market keeps rising.",
+        "The backward bend is a feature of an individual's hours, mainly at high wage levels. People who can choose their hours, such as self-employed professionals, may supply fewer hours at a high wage."
+      ],
+      "tip": "The backward bend is on the individual's curve (hours per week), not normally on the market curve (number of workers). A true-or-false question has asked that the bend shows workers substituting leisure for work as wages rise above a certain level."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Supply of labour",
+      "definition": "The number of workers or hours that people are willing and able to offer at each wage rate, other things equal."
+    },
+    {
+      "term": "Leisure",
+      "definition": "Time not spent working; its opportunity cost is the wage forgone."
+    },
+    {
+      "term": "Labour force",
+      "definition": "The people in work or actively seeking work."
+    },
+    {
+      "term": "Participation rate",
+      "definition": "The share of the working-age population in the labour force."
+    },
+    {
+      "term": "Market supply of labour",
+      "definition": "The total labour offered by all workers in an occupation, industry or the economy at each wage."
+    },
+    {
+      "term": "Individual supply of labour",
+      "definition": "The hours one person is willing to work per week at each wage rate."
+    },
+    {
+      "term": "Substitution effect (labour)",
+      "definition": "A higher wage raises the opportunity cost of leisure, so the worker offers more hours."
+    },
+    {
+      "term": "Income effect (labour)",
+      "definition": "A higher wage raises earnings, so the worker may choose more leisure and offer fewer hours."
+    },
+    {
+      "term": "Backward-bending supply curve",
+      "definition": "An individual's supply curve that bends back at high wages, when the income effect outweighs the substitution effect."
+    },
+    {
+      "term": "Marginal tax rate",
+      "definition": "The tax paid on each extra euro earned, which lowers the reward for extra work when high."
+    },
+    {
+      "term": "Immigration",
+      "definition": "People moving into a country to live and work, which raises the supply of labour."
+    },
+    {
+      "term": "Non-monetary rewards",
+      "definition": "Job benefits other than pay, such as flexibility, security and satisfaction."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Factors that shift labour supply",
+      "definition": "Population size and age, migration, participation rate, taxes, welfare, education and training, mobility, regulation and non-monetary rewards."
+    },
+    {
+      "term": "Why the market supply curve slopes up: four",
+      "definition": "A higher wage attracts workers from other jobs, draws people into the labour force, brings in migrants and encourages longer hours."
+    },
+    {
+      "term": "Substitution effect versus income effect",
+      "definition": "Substitution: a higher wage makes leisure dearer, so more hours. Income: a higher wage makes leisure affordable, so fewer hours."
+    },
+    {
+      "term": "Where the individual curve bends back",
+      "definition": "Where the income effect becomes stronger than the substitution effect, at a wage the worker already finds high."
+    },
+    {
+      "term": "Sample data: where the curve bends back",
+      "definition": "Wage €10, 15, 20, 25 gives hours 30, 38, 42, 40; hours peak at €20 so it bends back after €20."
+    },
+    {
+      "term": "Diagram: individual labour supply",
+      "definition": "Wage rate (€ per hour) on the vertical axis, hours per week on the horizontal axis; curve rises to maximum hours at W*, then bends back."
+    },
+    {
+      "term": "Diagram: market labour supply",
+      "definition": "Wage rate (€ per hour) on the vertical axis, quantity of labour on the horizontal axis; upward-sloping S_L, shift from S₁ to S₂ for more immigration."
+    },
+    {
+      "term": "Wage change: movement or shift?",
+      "definition": "A wage change is a movement along the supply curve. Any other factor shifts it."
+    },
+    {
+      "term": "Factors affecting the participation rate",
+      "definition": "Attitudes to work, availability and cost of childcare, the retirement age and the level of pensions."
+    },
+    {
+      "term": "Why the market curve does not bend back",
+      "definition": "The bend occurs at different wages for different people, and a higher wage still attracts new workers to the occupation."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Explain what is meant by a backward-bending supply curve of labour, with the aid of a diagram.",
+      "model": "For one person, supply is the hours they are willing to work per week at each wage. A higher wage has two effects. The substitution effect: the wage raises the opportunity cost of leisure, so the worker substitutes work for leisure and offers more hours. The income effect: the worker earns more for the same hours and may choose more leisure, so fewer hours. At low wages the substitution effect is stronger, so the curve rises. Beyond a certain wage, W*, the income effect is stronger, so hours fall and the curve bends backwards. Diagram: wage rate (€ per hour) on the vertical axis and hours of work supplied per week on the horizontal axis; a curve rising to a maximum of hours at W*, then bending back to the left."
+    },
+    {
+      "marks": 8,
+      "prompt": "Examine two factors, other than the wage rate, that could shift the supply of labour in the Irish economy to the right.",
+      "model": "First, immigration. When more workers move into the country to work, more labour is available at every wage, so the supply curve shifts right from S₁ to S₂. Second, the participation rate. Cheaper and more available childcare, or changed attitudes to work, lead more people to join the labour force, so more labour is supplied at each wage and the curve shifts right. Neither is a change in the wage, so each is a shift of the curve, not a movement along it."
+    },
+    {
+      "marks": 10,
+      "prompt": "With the aid of a labelled diagram, analyse why the market supply curve of labour slopes upward.",
+      "model": "Diagram: wage rate (€ per hour) on the vertical axis, quantity of labour (number of workers) on the horizontal axis, and an upward-sloping curve S_L. A rise in the wage from W₁ to W₂ moves us up the curve from L₁ to L₂. The curve slopes upward because a higher wage attracts workers from other jobs and areas, and brings people from outside the labour force into work, so the participation rate rises. It also draws in migrants and encourages existing workers to offer longer hours. A higher wage compensates workers for the opportunity cost of leisure and for the cost of training or moving. Although individuals may bend back at high wages, this happens at different wages for different people, and a higher wage still attracts new workers, so the market curve keeps rising."
+    },
+    {
+      "marks": 4,
+      "prompt": "A worker supplies 30 hours at a wage of €10, 38 at €15, 42 at €20 and 40 at €25 (sample data). At what wage does the curve begin to bend back? Which effect is dominant above this wage?",
+      "model": "The curve begins to bend back after €20, because hours peak at 42 at €20 and then fall to 40 at €25. Above €20 the income effect is dominant: the worker earns enough that they choose more leisure and fewer hours."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+TARGET phy9-s2: 2. Orbits, Kepler's third law and satellites
+[phy9-s2.0.b] An orbit is what you get when gravity keeps pulling a moving body towards a larger one without ever bringing it down. Planets, moons and satellites all follow orbits.
+[phy9-s2.0.0] An orbit is the path of one body round another under gravity: a planet round the Sun, a moon round a planet, or an artificial satellite round the Earth.
+[phy9-s2.0.1] A satellite is any object that orbits a larger body. The Moon is the Earth's natural satellite; the International Space Station (ISS) and weather satellites are artificial satellites. On this course orbits are treated as circles, which is a good approximation for the planets.
+[phy9-s2.0.2] The force that keeps an orbiting body on its path is the gravitational force of the central body (the Sun or the Earth). It always points towards the centre of the orbit.
+[phy9-s2.0.3] The period T is the time for one complete orbit. The number of orbits in a day is 24 h divided by T, with T in hours. When a question says full orbits, count only whole orbits.
+[phy9-s2.0.4] An orbiting body has constant speed but changing velocity, because its direction of travel keeps changing. It is accelerating towards the centre of the orbit, not moving at constant velocity.
+[phy9-s2.0.5] Worked example (sample data): a space station that orbits once every 90 minutes makes 1440/90 = 16 full orbits in 24 h (1440 minutes).
+[phy9-s2.1.b] Gravity is pulling a satellite all the time, yet it never reaches the ground. The reason is its sideways speed.
+[phy9-s2.1.0] A satellite is falling continuously towards the Earth, but it also has a large velocity at right angles to the pull of gravity. The Earth's surface curves away beneath it as fast as it falls, so it never gets closer.
+[phy9-s2.1.1] Without the sideways velocity the satellite would fall straight down. Without gravity it would move off in a straight line along the tangent (the line touching the orbit at that point).
+[phy9-s2.1.2] Astronauts in orbit appear weightless because they and the spacecraft are in free fall together, with the same acceleration (the acceleration due to gravity at that height). So there is no contact force (normal reaction) between them and the floor.
+[phy9-s2.1.3] Gravity has not disappeared: at the height of the ISS, g is still about 90 % of its value at the Earth's surface. Their mass is unchanged and the gravitational force on them is not zero.
+[phy9-s2.1.4] Diagram: the Earth with a circular orbit round it. A satellite at two points, each with the velocity along the tangent and the gravitational force towards the centre. The orbit radius r marked from the centre of the Earth.
+[phy9-s2.2.b] If gravity alone keeps a satellite on its circle, then the gravitational force is the centripetal force. Setting the two equal gives the speed and period of any circular orbit.
+[phy9-s2.2.0] Condition for a circular orbit: GMm/R² = mv²/R, where M is the mass of the central body, m the mass of the satellite, R the distance between their centres and G the gravitational constant.
+[phy9-s2.2.1] Cancelling m and one R gives v² = GM/R, so the orbital speed is v = √(GM/R). It depends on the central mass and the radius, not on the satellite's mass, so all satellites at the same radius move at the same speed.
+[phy9-s2.2.2] Derivation of T² = 4π²R³/GM: 1. Centripetal force = gravitational force. 2. mv²/R = GMm/R². 3. v² = GM/R.
+[phy9-s2.2.3] 4. The period is circumference over speed, T = 2πR/v, so v = 2πR/T. 5. Substitute: 4π²R²/T² = GM/R. 6. T² = 4π²R³/GM.
+[phy9-s2.2.4] The specification writes this as T² = 4π²R³/GM, with R the radius of the orbit. In terms of angular velocity (ω = 2π/T) it is ω²R³ = GM.
+[phy9-s2.2.5] The centripetal acceleration of the satellite, v²/R = GM/R², equals the acceleration due to gravity at that height, so it does not depend on the satellite's mass.
+[phy9-s2.2.6] R is the distance from the centre of the central body, so R = (radius of the planet) + (height above its surface). Using the height alone is the commonest error. Convert the period to seconds and distances to metres first.
+[phy9-s2.2.7] Unit check: G is in N m² kg⁻² = m³ kg⁻¹ s⁻², so GM is in m³ s⁻², R³/GM is in s², and T² is in s². The formula is dimensionally consistent.
+[phy9-s2.3.b] Once T² = 4π²R³/GM is known, a satellite problem is a matter of choosing the right rearrangement and converting units.
+[phy9-s2.3.0] To find the radius of an orbit of known period: R = (GMT²/4π²)^(1/3). To find the speed: v = 2πR/T (or √(GM/R)).
+[phy9-s2.3.1] To find the mass of the central body: M = 4π²R³/(GT²). This works for any satellite whose period and radius are known: the Moon for the Earth, a moon for its planet.
+[phy9-s2.3.2] Scaling: T² ∝ R³, so T ∝ R^(3/2). Doubling the radius multiplies the period by 2^(3/2) = 2.83 and multiplies the speed by 1/√2 = 0.71. A higher orbit has a longer period and a lower speed.
+[phy9-s2.3.3] Method: 1. Write down which of M, R, T, v, ω is known. 2. Convert to SI units. 3. Choose from T² = 4π²R³/GM, v = 2πR/T, v = √(GM/R) and ω = 2π/T.
+[phy9-s2.3.4] 4. Find R from the Earth's centre, and subtract the Earth's radius to get the height. 5. Give the answer with units and sensible significant figures. If the speed is given instead of the period, use v = √(GM/R) to find R, then T = 2πR/v and ω = v/R.
+[phy9-s2.3.5] Constants: G = 6.67 × 10⁻¹¹ N m² kg⁻², mass of the Earth M_E = 5.97 × 10²⁴ kg, mean radius of the Earth R_E = 6371 km = 6.371 × 10⁶ m. Use the values given in the question, because exam papers use their own roundings.
+[phy9-s2.3.6] Worked example (sample data): a satellite has a period of 6.0 h, so T = 21 600 s. R = (6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 21 600²/4π²)^(1/3) = 1.68 × 10⁷ m.
+[phy9-s2.3.7] Then h = 1.68 × 10⁷ − 6.371 × 10⁶ = 1.04 × 10⁷ m, and v = 2πR/T = 4.87 × 10³ m s⁻¹. Check: √(GM/R) gives the same 4.87 × 10³ m s⁻¹.
+[phy9-s2.4.b] The claim that the Earth's gravity holds the Moon in orbit has to be tested. Newton's test compares two numbers that are calculated in completely different ways.
+[phy9-s2.4.0] Newton's test with the Moon: the Moon moves in a circle of radius R_m = 3.84 × 10⁸ m with period 27.3 days (2.36 × 10⁶ s). Its centripetal acceleration is a = 4π²R_m/T² = 2.7 × 10⁻³ m s⁻².
+[phy9-s2.4.1] If gravity follows an inverse-square law, then at 60 times the Earth's radius (R_m/R_E = 60) g is reduced by 60²: 9.8/3600 = 2.7 × 10⁻³ m s⁻².
+[phy9-s2.4.2] The two values agree to about 1 %. So the force that holds the Moon in orbit is the same gravitational force that makes an apple fall, and gravity is an inverse-square force.
+[phy9-s2.4.3] The orbits of all the planets obey T² ∝ R³ with the same constant for one central body. This is exactly what T² = 4π²R³/GM predicts if gravity provides the centripetal force, so matching data is further evidence.
+[phy9-s2.4.4] The constant T²/R³ = 4π²/GM depends only on the central mass. It is the same for every planet round the Sun, and has a different value for the moons of Jupiter or satellites of the Earth.
+[phy9-s2.4.5] The Earth's force on the Moon is F = GM_E M_m/R_m² = 1.98 × 10²⁰ N, using M_m = 7.35 × 10²² kg for the Moon. The same force acts on the Earth in the opposite direction, by Newton's third law.
+[phy9-s2.4.6] Worked example: the Moon's orbit gives the mass of the Earth, M = 4π²R_m³/(GT_m²) = 6.02 × 10²⁴ kg, which is 0.9 % above the accepted 5.97 × 10²⁴ kg.
+[phy9-s2.5.b] Kepler's third law links the time a planet takes to orbit with the size of its orbit. You can verify it using secondary data, which are periods and radii that other people have already measured.
+[phy9-s2.5.0] Kepler's third law: the square of the period of a planet's orbit is proportional to the cube of its average orbital radius, T² ∝ R³. In other words T²/R³ is the same for all the planets orbiting the Sun.
+[phy9-s2.5.1] Johannes Kepler found it from observation, and Newton's law of gravitation explains it. Only the third law is on the specification. For an elliptical orbit, R is the average distance from the central body.
+[phy9-s2.5.2] Aim: to verify T² ∝ R³, and to find the mass of the central body, using the orbital periods and radii of several planets (about the Sun) or several moons (about one planet).
+[phy9-s2.5.3] Method: 1. Convert each period to seconds and each radius to metres. 2. Calculate T² and R³ for each body. 3. Either calculate T²/R³ for each, which should be constant within error, or plot T² (y-axis, s²) against R³ (x-axis, m³) and draw the line of best fit.
+[phy9-s2.5.4] 4. A straight line through the origin verifies T² ∝ R³. The gradient is 4π²/GM, so the mass of the central body is M = 4π²/(G × gradient).
+[phy9-s2.5.5] Compare with the accepted mass: percentage error = |experimental − accepted|/accepted × 100. Alternatively, plot lg T against lg R: the line is straight with gradient 3/2, because T = kR^(3/2).
+[phy9-s2.5.6] Quote values from the table to make the case, and draw the conclusion from the numbers, not from the graph's shape alone. Example: the ratio T²/R³ is 2.976 × 10⁻¹⁹ s² m⁻³ for Mercury and 2.970 × 10⁻¹⁹ s² m⁻³ for Jupiter, the same within rounding, so T²/R³ is constant.
+[phy9-s2.5.7] Limitations: orbits are treated as circles, the mass of each orbiting body is ignored compared with the central body, the data are rounded, and the data were collected by others, so their uncertainty is unknown. A result within a percent or two of the accepted value is a good verification.
+[phy9-s2.6.b] These are the periods and radii to use as sample data when you practise the verification. In every row R is the mean orbital radius and T the period.
+[phy9-s2.6.0] Planets: Mercury R = 5.79 × 10¹⁰ m, T = 87.97 days. Venus R = 1.082 × 10¹¹ m, T = 224.7 days. Earth R = 1.496 × 10¹¹ m, T = 365.25 days.
+[phy9-s2.6.1] Mars R = 2.279 × 10¹¹ m, T = 687.0 days. Jupiter R = 7.785 × 10¹¹ m, T = 4333 days.
+[phy9-s2.6.2] T²/R³ for these five (in s² m⁻³) is 2.976, 2.975, 2.974, 2.977 and 2.970, all × 10⁻¹⁹: they agree to 0.3 %. The mean is 2.974 × 10⁻¹⁹ s² m⁻³.
+[phy9-s2.6.3] So M_Sun = 4π²/(G × 2.974 × 10⁻¹⁹) = 1.99 × 10³⁰ kg, which is the accepted value.
+[phy9-s2.6.4] Jupiter's moons: Io R = 4.217 × 10⁸ m, T = 1.769 days. Europa R = 6.711 × 10⁸ m, T = 3.551 days. Ganymede R = 1.0704 × 10⁹ m, T = 7.155 days. Callisto R = 1.8827 × 10⁹ m, T = 16.69 days.
+[phy9-s2.6.5] T²/R³ for the four moons is 3.115, 3.114, 3.116 and 3.116, all × 10⁻¹⁶ s² m⁻³. So M_Jupiter = 4π²/(G × 3.115 × 10⁻¹⁶) = 1.90 × 10²⁷ kg, against the accepted 1.898 × 10²⁷ kg. Io alone gives the same, 1.90 × 10²⁷ kg.
+[phy9-s2.6.6] Diagram: a graph with T² (s²) on the y-axis and R³ (m³) on the x-axis; a straight line through the origin with the plotted points scattered closely about it; a gradient triangle marked on the line.
+[phy9-s2.7.b] Satellites that stay close to the Earth go round quickly and see the ground in detail. That makes them the choice for observation.
+[phy9-s2.7.0] Near-Earth (low Earth) orbit is a few hundred kilometres above the Earth's surface; the ISS is at about 400 km, and the Hubble Space Telescope is also in low Earth orbit.
+[phy9-s2.7.1] A satellite there completes an orbit in about 90 minutes at about 7.7 km s⁻¹, about 15 orbits per day.
+[phy9-s2.7.2] Low orbits are used for observing the Earth (images, mapping, weather and environmental monitoring), for space telescopes above the atmosphere, and for crewed space stations.
+[phy9-s2.7.3] Because the satellite is close to the ground, it gives detailed images. But it sees only a small part of the Earth at once and passes over a place for only a short time.
+[phy9-s2.7.4] A polar orbit is a low orbit passing close to the poles. As the Earth turns beneath it, the satellite sees the whole surface over a day or so, which suits mapping and environmental monitoring.
+[phy9-s2.7.5] Qualitative rule: the higher the orbit, the longer the period and the slower the speed. The lower the orbit, the shorter the period and the faster the speed.
+[phy9-s2.8.b] The smallest possible orbit grazes the Earth's surface. Its speed and period set the limit for every real near-Earth orbit.
+[phy9-s2.8.0] The smallest orbit is just above the surface, R ≈ R_E. There the centripetal acceleration is g, so g = v²/R_E and v = √(gR_E) = √(9.8 × 6.371 × 10⁶) = 7.90 × 10³ m s⁻¹, or 7.9 km s⁻¹.
+[phy9-s2.8.1] The period is T = 2π√(R_E/g) = 5.06 × 10³ s = 84 minutes. Real near-Earth orbits are a little higher, so their speed is a little lower and their period a little longer.
+[phy9-s2.8.2] Worked example for the ISS (400 km): R = 6.771 × 10⁶ m, v = √(GM/R) = 7.67 × 10³ m s⁻¹ (7.7 km s⁻¹), T = 2πR/v = 5.55 × 10³ s = 92.5 minutes.
+[phy9-s2.8.3] Orbits per day = 86 400/5.55 × 10³ = 15.6, so 15 full orbits. At that height g = 9.8 × (6371/6771)² = 8.7 m s⁻², which is 89 % of 9.8 m s⁻².
+[phy9-s2.9.b] A geostationary satellite appears to hang motionless in the sky. That is useful for anything that needs to point at a fixed spot, such as communications and weather monitoring.
+[phy9-s2.9.0] A geostationary orbit is directly above the equator, with a period equal to the Earth's period of rotation (24 hours), moving in the same direction as the Earth (west to east). The satellite stays above the same point on the Earth's surface.
+[phy9-s2.9.1] The orbit must be in the plane of the equator because the centre of the orbit must be the centre of the Earth, and only an equatorial orbit keeps the satellite above one point on the surface.
+[phy9-s2.9.2] Only one orbital radius gives a period of 24 h, so all geostationary satellites are at the same height above the surface.
+[phy9-s2.9.3] Uses: communications (television broadcasting and telephone links) and weather monitoring. Meteosat satellites, for example, provide Met Éireann with images.
+[phy9-s2.9.4] Advantages: a fixed dish on the ground can point at the satellite permanently, and one satellite sees the same large area all the time. Limits: a delay in the signal, and poor coverage near the poles.
+[phy9-s2.10.b] The same formulas give the height of a geostationary orbit and show why a satellite with a different period cannot be geostationary.
+[phy9-s2.10.0] Height of a geostationary orbit: R = (GMT²/4π²)^(1/3) with T = 24 h = 86 400 s (the exam uses 24 h). This gives R = 4.2225 × 10⁷ m from the Earth's centre.
+[phy9-s2.10.1] The height above the surface is h = R − R_E = 3.59 × 10⁷ m (about 3.6 × 10⁷ m, or 36 000 km). The speed is about 3.07 × 10³ m s⁻¹ and ω = 7.27 × 10⁻⁵ rad s⁻¹.
+[phy9-s2.10.2] Using the true rotation period of 23 h 56 min instead gives a height of about 3.58 × 10⁷ m.
+[phy9-s2.10.3] Signal delay: the minimum one-way time for a signal from the satellite to the ground directly below is h/c = 3.59 × 10⁷/3.00 × 10⁸ = 0.12 s.
+[phy9-s2.10.4] A satellite with a 12 h period has R = 2.66 × 10⁷ m, h = 2.02 × 10⁷ m and v = 3.87 × 10³ m s⁻¹. Its minimum signal time directly overhead is t = h/c = 0.067 s (c = 3.00 × 10⁸ m s⁻¹).
+[phy9-s2.10.5] Because T² = 4π²R³/GM, a 12 h orbit has a smaller radius than a 24 h orbit, so it cannot be geostationary.
+[phy9-s2.11.b] Between low and geostationary heights sit the navigation satellites. Their different periods mean they move across the sky instead of staying put.
+[phy9-s2.11.0] Medium Earth orbit (MEO) lies between low and geostationary heights. Navigation satellites such as GPS (32 satellites) orbit here with a period of about 12 hours.
+[phy9-s2.11.1] A GPS satellite is not geostationary because its period is not 24 h, so it does not stay above one point; it moves across the sky.
+[phy9-s2.11.2] Because the satellites move, a receiver needs signals from several satellites at once (at least four) to fix its position.
+[phy9-s2.11.3] Summary table. Low Earth: height a few hundred km, period about 90 min, used for imaging and space stations. Medium Earth: about 2 × 10⁴ km, about 12 h, used for navigation. Geostationary: about 3.6 × 10⁴ km, 24 h, used for communications and weather.
+
+CANDIDATES phy9-s1: 1. Centripetal force and circular motion
+[phy9-s1.0.b] An object going round a circle at a steady speed is still accelerating. To see why, you have to keep speed and velocity apart.
+[phy9-s1.0.0] Speed is distance per unit time. Velocity is speed with a direction (a vector, meaning it has both size and direction).
+[phy9-s1.0.1] In uniform circular motion (a circle at constant speed) the speed never changes, but the direction of travel changes at every instant. The velocity is therefore not constant.
+[phy9-s1.0.2] The velocity points along the tangent, the straight line that just touches the circle at the object's position, at right angles to the radius at that point.
+[phy9-s1.0.3] A changing velocity means acceleration, so the object accelerates even though its speed is constant. The rest of this subsection explains in which direction, and what force causes it.
+[phy9-s1.1.b] Describing a circle by distance travelled is awkward, because points at different distances from the centre travel different distances. Angle is a better measure, and the radian is the angle unit that makes the formulas simple.
+[phy9-s1.1.0] The radian: an angle θ at the centre of a circle is θ = s/r, where s is the length of arc and r is the radius. θ is a ratio of two lengths, so it has no dimensions; rad is a unit label, not a physical unit.
+[phy9-s1.1.1] One full turn has arc length s = 2πr, so 2π rad = 360°, and 1 rad ≈ 57.3°. To convert degrees to radians, multiply by π/180.
+[phy9-s1.1.2] Angular velocity ω is the rate of change of angle: ω = θ/t, for constant angular velocity, with θ in radians and t in seconds. Its unit is rad s⁻¹ (often written s⁻¹).
+[phy9-s1.1.3] Every point on a rotating object has the same ω, whatever its distance from the axis, because the whole object turns through the same angle in the same time.
+[phy9-s1.1.4] The period T is the time for one complete revolution. The frequency f is the number of revolutions per second, f = 1/T, measured in hertz (Hz).
+[phy9-s1.1.5] For one revolution θ = 2π and t = T, so ω = 2π/T. In other words T = 2π/ω and ω = 2πf.
+[phy9-s1.1.6] To change revolutions per minute (rev/min) into rad s⁻¹, multiply by 2π and divide by 60. Worked example (sample data): a wheel turning at 300 rev/min has ω = 300 × 2π/60 = 31.4 rad s⁻¹, so T = 2π/ω = 0.200 s and f = 5.00 Hz.
+[phy9-s1.1.7] Diagram: a circle with centre O and radius r; a point P on it; the arc length s and the angle θ at O marked. Second panel: P moving with velocity v along the tangent.
+[phy9-s1.2.b] The speed along the path and the rate of turning are linked through the radius. Deriving the link from the two definitions is a standard exam task.
+[phy9-s1.2.0] In time t the object moves a distance s along the arc, so its linear speed is v = s/t. Its direction is along the tangent and keeps changing.
+[phy9-s1.2.1] Derivation of v = rω, one step at a time:
+[phy9-s1.2.2] 1. From the definition of the radian, θ = s/r, so s = rθ.
+[phy9-s1.2.3] 2. Linear speed is v = s/t, so v = rθ/t.
+[phy9-s1.2.4] 3. Angular velocity is ω = θ/t, so v = rω.
+[phy9-s1.2.5] Two points on the same rotating object have the same ω, but the point farther from the axis has the larger v because it covers a longer arc in the same time. v is in m s⁻¹ when r is in metres and ω in rad s⁻¹.
+[phy9-s1.2.6] Combined with ω = 2π/T this gives v = 2πr/T, which is just the circumference divided by the period.
+[phy9-s1.3.b] Because the velocity keeps changing direction, there must be an acceleration. It always points inwards, which is where its name comes from.
+[phy9-s1.3.0] The acceleration of an object in uniform circular motion is directed towards the centre of the circle, perpendicular to the velocity at every instant. It is called centripetal (centre-seeking) acceleration.
+[phy9-s1.3.1] Its size is a = v²/r. Using v = rω, this becomes a = rω². Its unit is m s⁻².
+[phy9-s1.3.2] Derivation of a = rω²: start with a = v²/r, substitute v = rω, then a = (rω)²/r = rω².
+[phy9-s1.3.3] Why a = v²/r (a short argument). 1. In a small time Δt the velocity turns through a small angle Δθ = ωΔt without changing size.
+[phy9-s1.3.4] 2. The change in velocity has size Δv ≈ vΔθ and points towards the centre.
+[phy9-s1.3.5] 3. So a = Δv/Δt = vω = v²/r.
+[phy9-s1.4.b] An acceleration needs a resultant force. For circular motion that force points to the centre, and its size follows directly from Newton's second law.
+[phy9-s1.4.0] Centripetal force is the force, directed towards the centre of the circle, that is required to keep an object moving in a circle.
+[phy9-s1.4.1] By Newton's second law F = ma, and with a = v²/r the force is F = mv²/r. Using v = rω, F = mrω². Its unit is the newton (N).
+[phy9-s1.4.2] Centripetal force is not a new kind of force. It is the name for the resultant force pointing to the centre, supplied by something real: tension in a string, friction between tyres and road, gravity on a satellite, a normal reaction, or a combination.
+[phy9-s1.4.3] The force is perpendicular to the velocity, so it does no work. It changes the direction of the velocity but not the speed.
+[phy9-s1.4.4] F is proportional to m and to v² (or ω²), and inversely proportional to r for fixed v. Doubling the speed needs four times the force; halving the radius at fixed speed doubles it; at fixed ω, F is proportional to r.
+[phy9-s1.4.5] If the force stops (a string is cut, a ball is released, tyre friction is lost) the object moves off in a straight line along the tangent at the speed it had, by Newton's first law.
+[phy9-s1.4.6] It does not fly outwards or keep circling. A discus or hammer released by an athlete does this.
+[phy9-s1.5.b] A worked example finds the speed, acceleration and force for a ball whirled on a string.
+[phy9-s1.5.0] Worked example (sample data): a 2.5 kg ball on a 0.90 m string is whirled in a horizontal circle at ω = 15 rad s⁻¹. v = rω = 0.90 × 15 = 13.5 m s⁻¹.
+[phy9-s1.5.1] In the same example, a = rω² = 0.90 × 15² = 202.5 m s⁻², towards the centre. F = ma = 2.5 × 202.5 = 506 N, the tension, along the string towards the centre. Check: mv²/r = 2.5 × 13.5²/0.90 = 506 N.
+[phy9-s1.5.2] Diagram: an object on a circular path; the velocity arrow along the tangent; the centripetal force arrow and the acceleration arrow both pointing to the centre.
+[phy9-s1.6.b] Every circular-motion problem follows the same recipe. Once you can name which real force points to the centre, the rest is algebra.
+[phy9-s1.6.0] Method: 1. Draw the free-body diagram of the object (the real forces only). 2. Take the direction towards the centre as positive. 3. Add the force components along the radius: net force towards the centre = mv²/r = mrω². 4. Solve for the unknown (a force, v, ω or r).
+[phy9-s1.6.1] Forces along the tangent, or perpendicular to the plane of the circle, must balance (or give the tangential acceleration, which is zero for constant ω).
+[phy9-s1.6.2] Object whirled in a horizontal circle on a string (weight ignored): the tension supplies the centripetal force, T = mv²/r = mrω². The tension is larger for a larger speed or a smaller radius.
+[phy9-s1.6.3] Car on a flat circular bend: friction between the tyres and the road supplies the centripetal force, F = mv²/r. If friction is not enough (wet or icy road, speed too high), the car cannot follow the circle and moves off along the tangent.
+[phy9-s1.6.4] The maximum safe speed on a flat bend satisfies v² = (F_max/m) r, where F_max is the largest friction force available.
+[phy9-s1.6.5] Worked example (sample data): a 1200 kg car takes a flat bend of radius 50 m at 15 m s⁻¹. F = mv²/r = 1200 × 15²/50 = 5400 N, supplied by friction towards the centre.
+[phy9-s1.6.6] In the same example, if the maximum friction force is 7000 N, v_max = √(7000 × 50/1200) = 17 m s⁻¹ (to 2 s.f.).
+[phy9-s1.6.7] Because F = mrω², doubling the rotation rate quadruples the force needed. This is why the tension in a whirled string, or the stress in a spinning flywheel, rises sharply with speed.
+[phy9-s1.7.b] In a vertical circle the weight points down at every position, so it helps the tension at the top and fights it at the bottom. Tracking those directions gives the maximum and minimum tension.
+[phy9-s1.7.0] Take a ball of mass m whirled on a string at constant ω. The weight mg acts down at every point, and the tension T acts along the string towards the centre.
+[phy9-s1.7.1] At the top, both the tension and the weight point towards the centre, so they add: T + mg = mrω². Therefore T = mrω² − mg, the minimum tension.
+[phy9-s1.7.2] At the bottom the tension points up (towards the centre) and the weight points down: T − mg = mrω². Therefore T = mrω² + mg, the maximum tension, so the string is most likely to break at the bottom.
+[phy9-s1.7.3] Worked example (sample data): a 0.50 kg ball on a 0.80 m string at ω = 8.0 rad s⁻¹ (g = 9.8 m s⁻²). mrω² = 0.50 × 0.80 × 8.0² = 25.6 N and mg = 0.50 × 9.8 = 4.9 N.
+[phy9-s1.7.4] In the same example, at the top T = 25.6 − 4.9 = 20.7 N and at the bottom T = 25.6 + 4.9 = 30.5 N. The speed is v = rω = 6.4 m s⁻¹ throughout.
+[phy9-s1.7.5] Diagram: two free-body diagrams of the ball with the centre of the circle labelled. At the top: weight down and tension down. At the bottom: weight down and tension up. No centripetal or centrifugal arrow.
+[phy9-s1.8.b] A swinging pendulum and a roller-coaster in a loop both change speed as they move, so the speed at each point has to be found before the centripetal force can be.
+[phy9-s1.8.0] A pendulum bob does not move at constant ω. The speed at any point comes from conservation of energy, and the centripetal acceleration there is a = v²/r.
+[phy9-s1.8.1] At the lowest point the net upward force provides the centripetal force: T − mg = mv²/r, so T = mg + mv²/r.
+[phy9-s1.8.2] At a point where the string makes an angle θ with the downward vertical, the component of the weight along the string is mg cos θ, so T − mg cos θ = mv²/r.
+[phy9-s1.8.3] Worked example (sample data): a 0.50 kg bob on a 1.0 m string passes the lowest point at 3.0 m s⁻¹. a = v²/r = 9.0 m s⁻² upwards, towards the pivot. T = mg + mv²/r = 4.9 + 0.50 × 9.0/1.0 = 4.9 + 4.5 = 9.4 N.
+[phy9-s1.8.4] A vehicle (such as a roller-coaster car) in a vertical loop: at the bottom the normal reaction N from the track points up and the weight down, so N − mg = mv²/r. Then N > mg, which is why riders feel heavier.
+[phy9-s1.8.5] At the top of the loop both N and the weight point down: N + mg = mv²/r. The track can only push, so N cannot be negative.
+[phy9-s1.8.6] The minimum speed is when N = 0: mg = mv²/r, so v_min = √(rg). Below this speed the car leaves the track.
+[phy9-s1.8.7] Worked example (sample data): for a loop of radius 5.0 m, v_min at the top = √(rg) = √(5.0 × 9.8) = 7.0 m s⁻¹.
+[phy9-s1.9.b] Even someone standing still on the Earth is moving in a circle, because the Earth rotates. The force needed is tiny, but it makes the scale reading slightly smaller than the weight.
+[phy9-s1.9.0] The Earth turns once in about 24 h (T = 86 400 s), so a person on the equator moves in a circle of radius R_E (about 6.4 × 10⁶ m) at speed v = 2πR_E/T.
+[phy9-s1.9.1] The centripetal force towards the Earth's centre is the difference between the weight (down) and the normal reaction N (up, the push of the ground or scale): mg − N = mv²/R_E.
+[phy9-s1.9.2] So N = mg − mv²/R_E, slightly less than mg. A scale reads N, not the weight.
+[phy9-s1.9.3] Worked example (sample data): a 60 kg person (g = 9.8 m s⁻²). v = 2πR_E/T = 465 m s⁻¹ and ω = 2π/T = 7.27 × 10⁻⁵ rad s⁻¹.
+[phy9-s1.9.4] In the same example, the centripetal force = mv²/R_E = 60 × 465²/(6.4 × 10⁶) = 2.0 N.
+[phy9-s1.9.5] Weight = 60 × 9.8 = 588 N, so N = 588 − 2.0 = 586 N, about 0.35 % less than the weight.
+[phy9-s1.9.6] Diagram: a person on the equator with weight mg down towards the centre of the Earth and the normal reaction N up; the Earth's axis and the direction of rotation marked.
+
+CANDIDATES phy8-s1: 1. Universal gravitation and field strength
+[phy8-s1.0.b] Gravity is not only the force that pulls things to the ground. Newton showed that every body in the universe attracts every other body, and that one rule gives the size of that pull.
+[phy8-s1.0.0] The law: every body attracts every other body with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between them (between their centres, for spheres).
+[phy8-s1.0.1] In symbols, F = Gm₁m₂/r². F is the gravitational force in newtons (N), m₁ and m₂ are the two masses in kg, r is the distance between their centres in m, and G is the universal gravitational constant.
+[phy8-s1.0.2] G = 6.67 × 10⁻¹¹ N m² kg⁻². It is a constant of nature, with the same value everywhere and for all bodies. Use the value the exam or the Formulae and Tables booklet gives.
+[phy8-s1.0.3] The force is always attractive and acts along the straight line joining the two bodies. It never pushes the bodies apart.
+[phy8-s1.0.4] By Newton's third law, each body pulls on the other with an equal force in the opposite direction, whatever the masses. The Earth pulls on you with the same size of force as you pull on the Earth.
+[phy8-s1.0.5] Spheres such as planets and moons act as if all their mass were at their centre. This is why r is the distance between centres, not between surfaces.
+[phy8-s1.0.6] G is very small, so the force between everyday objects is tiny and unnoticeable. Gravity only matters when at least one body is enormous, such as a planet, a moon or the Sun.
+[phy8-s1.0.7] Diagram: two spheres of masses m₁ and m₂ with centres a distance r apart. Draw an equal and opposite force arrow F on each, along the line joining the centres, pointing towards the other sphere.
+[phy8-s1.1.b] The law tells you what happens to the force when the masses or the distance change. The distance matters most, because it is squared.
+[phy8-s1.1.0] The factors that affect the force are the two masses and the distance between them (and the constant G). Doubling one mass doubles F, so doubling both masses makes F four times larger.
+[phy8-s1.1.1] Inverse square means F ∝ 1/r². Doubling the distance makes the force one quarter, tripling it makes the force one ninth, and halving it makes the force four times larger.
+[phy8-s1.1.2] The force gets weaker with distance but never becomes zero, because 1/r² only gets smaller and smaller. The range of gravity is unlimited.
+[phy8-s1.1.3] A graph of F (N) against r (m) is a curve that falls steeply and then flattens out. It never reaches the r-axis.
+[phy8-s1.1.4] A graph of F against 1/r² is a straight line through the origin, because F = (Gm₁m₂) × (1/r²). Its gradient is Gm₁m₂.
+[phy8-s1.1.5] Diagram: graph of F (y-axis, N) against r (x-axis, m), a decreasing curve that never reaches the r-axis. Mark F at r and F/4 at 2r.
+[phy8-s1.2.b] Gravity is one of the fundamental forces of nature. Comparing it with the electric force explains why it dominates for planets but not for atoms.
+[phy8-s1.2.0] The law of gravitation is one of two inverse square laws among the fundamental forces. The other is the electric (electromagnetic) force between charges, given by Coulomb's law.
+[phy8-s1.2.1] Gravity is the weakest of the four fundamental forces, it is always attractive and it has unlimited range.
+[phy8-s1.2.2] Gravity is negligible between sub-atomic particles because their masses are so small, so F = Gm₁m₂/r² gives a tiny force.
+[phy8-s1.2.3] Gravity matters on the scale of planets, stars and galaxies, because the masses are enormous and the force always attracts, so the effects add up.
+[phy8-s1.3.b] A planet pulls on any mass near it, even without touching. Physicists describe this with a field, and measure it with the field strength g.
+[phy8-s1.3.0] A gravitational field is a region of space in which a mass experiences a force because of the mass of another body. It is a field of force.
+[phy8-s1.3.1] Gravitational field strength g at a point is the force per unit mass that acts on a small mass placed at that point: g = F/m.
+[phy8-s1.3.2] The unit of g is N kg⁻¹, which is the same as m s⁻², the acceleration of free fall (falling with gravity as the only force). g is a vector that points towards the centre of the body creating the field.
+[phy8-s1.3.3] Derivation of g = GM/r²: 1. The force on a small mass m at distance r from the centre of a body of mass M is F = GMm/r². 2. By definition g = F/m. 3. So g = GM/r².
+[phy8-s1.3.4] In g = GM/r², M is the mass of the body producing the field (the planet) and r is the distance from the point to the centre of that body. The small mass m cancels, so g does not depend on m.
+[phy8-s1.3.5] Because g is independent of m, all objects at the same place accelerate at the same rate when only gravity acts. A heavier object feels a larger force but has more inertia (resistance to a change in motion), so F = ma with F = mg gives a = g.
+[phy8-s1.3.6] Air resistance is why a feather falls more slowly than a coin in air. In a vacuum they fall together, at the same rate.
+[phy8-s1.4.b] Because g = GM/r² depends on distance and on the mass of the body, it changes with height and differs from planet to planet. Everyday problems can treat it as constant, because near the ground it hardly changes.
+[phy8-s1.4.0] At the surface of a planet of radius R, g = GM/R². For the Earth, g = 9.8 m s⁻², the value used in this course and by the SEC.
+[phy8-s1.4.1] At a height h above the surface the distance from the centre is r = R + h, so g = GM/(R + h)². g is proportional to 1/r², so it falls with height but never reaches zero.
+[phy8-s1.4.2] At a distance of 2R from the centre (a height R above the surface) g is one quarter of the surface value. At 3R it is one ninth. Always measure r from the centre of the planet, not from the surface.
+[phy8-s1.4.3] Near the Earth's surface the field is effectively uniform. Up to about 30 km g changes by only about 0.9%, and over 100 m by about 0.003%, so g can be taken as 9.8 m s⁻² in everyday problems. Further out the field is radial and decreases with distance.
+[phy8-s1.4.4] g on other bodies: g = GM/R² depends on that body's mass and radius. The Moon's surface g is about 1.6 m s⁻², about one sixth of the Earth's, because the Moon has far less mass.
+[phy8-s1.4.5] Ratio reasoning for planets: if M doubles with R the same, g doubles. If R doubles with M the same, g falls to a quarter.
+[phy8-s1.4.6] The model assumes a spherical body with its mass at the centre and no other bodies nearby. The real g at the Earth's surface differs very slightly from GM/R² because the Earth rotates and is not a perfect sphere.
+[phy8-s1.4.7] Diagram: the Earth with field lines as arrows pointing radially inwards, closer together near the surface and further apart far away. Add a small patch of surface with parallel, evenly spaced downward arrows (uniform field).
+[phy8-s1.5.b] Weight and g are linked by W = mg, which explains why an astronaut weighs less on the Moon. It also explains why astronauts in orbit float even though gravity is still acting.
+[phy8-s1.5.0] Weight is the force of gravity on an object, W = mg, in newtons. Mass is the amount of matter in the object, in kg, and is the same everywhere.
+[phy8-s1.5.1] The same object weighs less on the Moon than on Earth, about one sixth as much, but has the same mass. It weighs less because g is smaller there, not because its mass is smaller.
+[phy8-s1.5.2] Astronauts in a space station float not because g is zero but because they and the station are in free fall around the Earth together. There is no normal reaction (the contact force from a surface) on them.
+[phy8-s1.5.3] g is still about 90% of its surface value at the height of the International Space Station, which orbits at roughly 400 km above the Earth. Using the inverse square law, g there is about 8.7 m s⁻².
+[phy8-s1.6.b] Gravity calculations follow the same steps every time. The commonest mistakes are in unit conversion and in using the wrong distance.
+[phy8-s1.6.0] Method: 1. Write the formula. 2. Convert every quantity to kg and m (km to m: multiply by 10³). 3. Substitute. 4. Give the answer with its unit and 2 or 3 significant figures. For height problems, use r = R + h.
+[phy8-s1.6.1] Worked (sample data): two 1.0 kg masses 1.0 m apart. F = 6.67 × 10⁻¹¹ × 1.0 × 1.0 ÷ 1.0² = 6.67 × 10⁻¹¹ N, which shows how small the force between everyday objects is.
+[phy8-s1.6.2] Worked (sample data): masses 2.0 kg and 3.0 kg, centres 0.50 m apart. F = 6.67 × 10⁻¹¹ × 6.0 ÷ 0.25 = 1.6 × 10⁻⁹ N. At 1.0 m the distance is doubled, so the force is one quarter: 4.0 × 10⁻¹⁰ N.
+[phy8-s1.6.3] Worked, Earth and Moon: M = 5.97 × 10²⁴ kg, m = 7.35 × 10²² kg, distance 3.84 × 10⁸ m (centre to centre). F = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ × 7.35 × 10²² ÷ (3.84 × 10⁸)² ≈ 2.0 × 10²⁰ N.
+[phy8-s1.6.4] Worked, g at the Earth's surface: g = GM/R² = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ ÷ (6.371 × 10⁶)² = 9.81 m s⁻². If R is taken as 6.4 × 10⁶ m the answer is 9.7 m s⁻², so the result depends slightly on the data given.
+[phy8-s1.7.b] These examples find g and weight away from the Earth's surface: on the Moon, at a height above the Earth and on a sample planet.
+[phy8-s1.7.0] Worked, g on the Moon: g = 6.67 × 10⁻¹¹ × 7.35 × 10²² ÷ (1.737 × 10⁶)² = 1.6 m s⁻².
+[phy8-s1.7.1] A 60 kg astronaut weighs 60 × 1.62 = 97 N on the Moon and 60 × 9.8 = 588 N on Earth. The mass is 60 kg in both places.
+[phy8-s1.7.2] Worked, 500 km above the Earth: r = 6.371 × 10⁶ + 5.0 × 10⁵ = 6.871 × 10⁶ m, so g = 3.98 × 10¹⁴ ÷ (6.871 × 10⁶)² = 8.43 m s⁻². Here 3.98 × 10¹⁴ m³ s⁻² is GM for the Earth.
+[phy8-s1.7.3] Worked, ratio method: at a height R above the surface r = 2R, so g = 9.8 ÷ 4 = 2.45 m s⁻².
+[phy8-s1.7.4] Worked (sample data): a planet of mass 4.0 × 10²⁴ kg and radius 5.0 × 10⁶ m has g = 6.67 × 10⁻¹¹ × 4.0 × 10²⁴ ÷ (5.0 × 10⁶)² = 10.7 m s⁻².
+[phy8-s1.8.b] A ball thrown upwards comes back down, but a fast enough projectile never returns. Escape velocity is the speed at which the planet's pull can no longer bring it back.
+[phy8-s1.8.0] Escape velocity is the minimum speed at which an object must be projected from the surface of a body so that it escapes the body's gravitational field completely, never to return, with no further propulsion. It just reaches infinite distance with zero speed.
+[phy8-s1.8.1] v_e = √(2GM/r), where M is the mass of the body in kg, r is the distance from its centre in m (R at the surface) and v_e is in m s⁻¹.
+[phy8-s1.8.2] Reasoning, using an energy argument: 1. The energy needed to take a mass m from distance r to infinity is GMm/r (given as a result). 2. Set the kinetic energy at launch equal to this: ½mv² = GMm/r. 3. m cancels, so v² = 2GM/r. 4. v_e = √(2GM/r).
+[phy8-s1.8.3] v_e does not depend on the mass of the escaping object, because m cancels. A heavy rocket and a small probe launched from the same place need the same escape speed, though the heavier one needs more energy. v_e increases with M and decreases with r.
+[phy8-s1.8.4] Scaling: if M doubles, v_e is multiplied by √2. If r doubles, v_e is divided by √2.
+[phy8-s1.9.b] Escape velocity can be found from g and R, and the worked examples show how it changes with the body and the height.
+[phy8-s1.9.0] At the surface GM = gR², so v_e = √(2gR). This gives the escape velocity from g and R without needing G or M.
+[phy8-s1.9.1] Worked, Earth's surface: v_e = √(2 × 3.98 × 10¹⁴ ÷ 6.371 × 10⁶) ≈ 1.12 × 10⁴ m s⁻¹ (about 11.2 km s⁻¹). Worked, Moon's surface: v_e ≈ 2.4 × 10³ m s⁻¹, much smaller because of the Moon's smaller mass.
+[phy8-s1.9.2] Worked, 500 km above the Earth: r = 6.871 × 10⁶ m, so v_e ≈ 1.08 × 10⁴ m s⁻¹, smaller than at the surface because r is larger.
+[phy8-s1.9.3] Worked (sample data): a planet with M = 4.0 × 10²⁴ kg and R = 5.0 × 10⁶ m has v_e ≈ 1.03 × 10⁴ m s⁻¹.

@@ -1,0 +1,340 @@
+{
+  "loId": "phy7-s3",
+  "chapterId": "phy7",
+  "subsection": "3. Conservation of energy",
+  "syllabusRef": "1.4.4, 1.4 LA, 1.4.5",
+  "notes": [
+    {
+      "h": "The principle of conservation of energy",
+      "b": "Energy changes form constantly, but the total never changes. This one principle lets you predict speeds and heights without working out forces.",
+      "points": [
+        "The principle of conservation of energy: energy cannot be created or destroyed. It can only be changed from one form to another, or transferred from one object to another.",
+        "The total amount of energy of an isolated system (one that exchanges nothing with its surroundings) stays constant.",
+        "Energy forms are transformed in everyday devices. The forms are kinetic, gravitational potential, elastic potential, heat, sound, light, electrical, chemical and nuclear. Examples are a falling object, a battery and a bulb, and a wind turbine.",
+        "Work done is the energy transferred. So the work done by the resultant force equals the change in kinetic energy, and the work done in lifting equals the increase in gravitational potential energy."
+      ],
+      "tip": "A statement of the principle needs the idea that energy cannot be created or destroyed. The full statement adds that it is only changed from one form to another."
+    },
+    {
+      "h": "Mechanical energy when nothing is lost",
+      "b": "When only gravity and elastic forces do work, kinetic and potential energy trade places and their sum stays fixed. This is the case most calculations use.",
+      "points": [
+        "Mechanical energy = E_k + E_P (gravitational and elastic). When only gravity and elastic forces do work, with no friction or air resistance, the mechanical energy stays constant.",
+        "So the loss in E_P equals the gain in E_k. In symbols, ½mu² + mgh₁ = ½mv² + mgh₂, where u is the starting speed, v is the final speed, and h₁ and h₂ are the starting and final heights.",
+        "The mass cancels in the frictionless case: mgh = ½mv² gives v = √(2gh).",
+        "This is the same as for free fall from rest through a height h (v² = u² + 2as). The speed depends only on the vertical drop h, not on the mass or the shape of the path.",
+        "A heavier ball therefore does not reach the bottom faster, ignoring air resistance. The speed at a given height is the same whatever the path, though the direction of motion and the time taken do depend on the path."
+      ],
+      "tip": "Use the vertical height h, not the length along a slope. Mass cancels in mgh = ½mv², so you can drop it from the working."
+    },
+    {
+      "h": "When friction or air resistance acts",
+      "b": "In real situations, some mechanical energy always escapes. The energy is not destroyed, though: it changes into a less useful form.",
+      "points": [
+        "When friction or air resistance acts, mechanical energy is not conserved. Some of it is transferred to the surroundings as heat (and sound), so the final kinetic energy is less than the potential energy lost.",
+        "The total energy, including the heat, is still conserved. Energy is never lost; it becomes less useful.",
+        "The loss in mechanical energy equals the work done against the friction force: friction force × distance along the surface.",
+        "Don't apply conservation of mechanical energy when friction or air resistance matters unless you include the energy converted to heat."
+      ],
+      "tip": "Say energy is converted to heat (and sound) in the surroundings. Do not say it is used up or lost."
+    },
+    {
+      "h": "Energy changes in a falling object and a pendulum",
+      "b": "Two simple cases show the exchange between kinetic and potential energy clearly. In both, the energy at the top is all potential and at the bottom all kinetic.",
+      "points": [
+        "A falling or thrown object: on the way up E_k becomes E_P, and on the way down E_P becomes E_k.",
+        "At the highest point v = 0, so all the energy is E_P. Just before landing all the energy is E_k, if the zero of E_P is the ground.",
+        "A pendulum: at the top of the swing all the energy is E_P, because the speed is zero. At the bottom all of it is E_k and the speed is a maximum.",
+        "The bob rises to the same height on the other side if nothing is lost. It eventually stops because of air resistance and friction at the pivot, which turn the energy into heat.",
+        "Diagram: energy bars for a pendulum at the top, middle and bottom. Show E_P, E_k and their sum, which is a horizontal line (conserved). Draw a second version with friction, where the sum falls and an extra bar is labelled heat."
+      ],
+      "tip": "Past Ordinary Level questions asked for the form of energy at the top and at the bottom, and for one energy loss. A sling-shot ride example, with the pod not reaching its top, needed friction or air resistance."
+    },
+    {
+      "h": "Roller coasters, slides, pole vaulting and bouncing",
+      "b": "Because only heights matter, the shape of a track or the path of an athlete does not change the energy accounting.",
+      "points": [
+        "A roller coaster or a slide: the car or person speeds up as it drops and slows as it rises. With no friction, its speed at any point depends on the vertical height lost or gained, not on the track's shape.",
+        "The first hill must be the highest, because energy is lost to friction and air resistance as the car goes round.",
+        "Pole vault and high jump: the kinetic energy of the run-up is changed to elastic potential energy in the pole, then to gravitational potential energy as the athlete rises.",
+        "Some kinetic energy remains at the top, because the athlete is still moving horizontally.",
+        "A mass on a spring or an elastic cord, in words only: gravitational potential energy changes to kinetic energy and then to elastic potential energy when a bungee cord stretches.",
+        "At the lowest point the speed is zero and the elastic energy is a maximum. The total of the three forms stays constant when no energy is lost."
+      ]
+    },
+    {
+      "h": "Energy conversions in power stations, wind and brakes",
+      "b": "The same principle explains how machines produce useful energy and why some of the input is always wasted.",
+      "points": [
+        "A hydroelectric station: the gravitational potential energy of the water in the reservoir changes to kinetic energy as it falls. It then drives a turbine and generator, which give electrical energy. Some energy is lost as heat and sound.",
+        "Worked example (sample data): 1.0 × 10⁶ kg of water falls through 50 m. The gravitational energy released is 1.0 × 10⁶ × 9.8 × 50 = 4.9 × 10⁸ J.",
+        "A wind turbine: the kinetic energy of the wind is partly transferred to the turbine, so the air leaving has less kinetic energy (the wind is slower after it). The rest becomes electrical energy and heat.",
+        "Braking: the kinetic energy of a moving vehicle is changed to heat in the brakes and tyres."
+      ],
+      "tip": "A tick-box on the kinetic energy of the wind after a turbine appeared in the 2025 Higher sample paper, with a justification line. The air is slower after the turbine because it has given up energy."
+    },
+    {
+      "h": "Investigation: aim and variables",
+      "b": "The investigation tests whether the gravitational potential energy a trolley loses rolling down a ramp equals the kinetic energy it gains.",
+      "points": [
+        "Aim: to investigate whether the gravitational potential energy lost by a trolley rolling down a ramp equals the kinetic energy it gains, which tests conservation of energy.",
+        "The independent variable (the one you change) is the vertical height h from which the trolley is released from rest, changed by moving the top of the ramp.",
+        "The dependent variable (the one you measure) is the speed v at the bottom, found from a light gate.",
+        "Control variables: the mass of the trolley, the ramp surface, the width of the card, the position of the light gate at the bottom of the ramp, and the release from rest with no push."
+      ]
+    },
+    {
+      "h": "Investigation: apparatus, diagram and safety",
+      "b": "A light gate and timer measure the speed of the trolley at the bottom, using a card of known width.",
+      "points": [
+        "Apparatus: a runway or ramp with an adjustable slope (books or a stand hold the top end); a low-friction trolley; a card of known width d fixed on top of the trolley so it passes through the light gate.",
+        "Apparatus, continued: a light gate connected to a timer (or data logger) at the bottom; a metre stick; a balance to find the mass m of the trolley and card; and a buffer or sandbox at the end.",
+        "Safety: keep fingers and feet out of the trolley's path, because it can hit them. Use a buffer or a box to stop the trolley and keep the runway secure.",
+        "Keep the floor free of masses and cables, so no one trips.",
+        "Diagram: the inclined ramp with the trolley at the top. Mark the vertical height h of the release point above the bottom with a vertical dashed line, not the distance along the slope.",
+        "Diagram, continued: show the light gate at the bottom with the card passing through, the timer, and the stop buffer. Label m, h, d and the light gate."
+      ]
+    },
+    {
+      "h": "Investigation: method",
+      "b": "The method releases the trolley from several heights and compares the energy lost with the energy gained at each one.",
+      "points": [
+        "1. Measure the mass m of the trolley with a balance and the width d of the card with a ruler.",
+        "2. Set up the ramp with a gentle slope and put the light gate at the bottom.",
+        "3. Measure the vertical height h of the release point above the level of the card at the light gate.",
+        "4. Release the trolley from rest at the marked point, without a push. Read the time t for which the card blocks the light gate.",
+        "5. Calculate the speed at the bottom, v = d/t. This is the average speed over the card width, close to the speed at the gate.",
+        "6. Repeat for the same h at least three times and take the mean t.",
+        "7. Raise the ramp to a new h, keeping the same distance of the gate from the bottom, and repeat for about five heights.",
+        "8. For each h calculate the loss in potential energy mgh and the gain in kinetic energy ½mv²."
+      ]
+    },
+    {
+      "h": "Investigation: results, graph and analysis",
+      "b": "The results table and a graph of v² against h show how closely the trolley's energy is conserved and how much is lost to friction.",
+      "points": [
+        "Table columns: height h (m); time t (s); speed v = d/t (m s⁻¹); v² (m² s⁻²); loss in E_P = mgh (J); gain in E_k = ½mv² (J); (E_k gain ÷ E_P loss) × 100 (%).",
+        "Sample data: m = 0.50 kg and d = 0.050 m. At h = 0.05, 0.10, 0.15, 0.20 and 0.25 m the loss in E_P = mgh is 0.245, 0.490, 0.735, 0.980 and 1.225 J.",
+        "Measured speeds (sample data) are 0.96, 1.36, 1.67, 1.93 and 2.15 m s⁻¹, so v² = 0.92, 1.85, 2.79, 3.72 and 4.62 m² s⁻². The gain in E_k = ½mv² is 0.230, 0.462, 0.697, 0.931 and 1.156 J, which is 94%, 94%, 95%, 95% and 94% of the E_P lost.",
+        "Compare the two energy columns for each h. They would be equal if energy were conserved, and E_k is slightly smaller because of friction and air resistance.",
+        "Plot v² against h. The points lie on a straight line through the origin, since v² = 2gh. If energy is exactly conserved the gradient is 2g = 19.6 m s⁻².",
+        "The sample gradient is (4.62 − 0.92)/(0.25 − 0.05) = 3.70/0.20 = 18.5 m s⁻², which is 94% of 19.6. A gradient slightly smaller than 19.6 shows some mechanical energy goes to heat.",
+        "At h = 0.25 m the energy converted to heat and sound is 1.225 − 1.156 = 0.069 J, about 5.7% of the potential energy lost.",
+        "Diagram: a graph of v² (m² s⁻²) vertical against h (m) horizontal. Show the points, the best-fit line through the origin, and a dashed line of gradient 2g for comparison."
+      ],
+      "tip": "Conclusion wording: within the experimental uncertainty the kinetic energy gained was about 94% of the gravitational potential energy lost. The difference is accounted for by friction and air resistance, so the principle is supported. Add that the total energy including heat is conserved."
+    },
+    {
+      "h": "Investigation: errors and other set-ups",
+      "b": "Every source of error in the ramp experiment either removes energy from the trolley or makes the speed or height reading inaccurate. Each has a matching improvement.",
+      "points": [
+        "Friction takes some energy, so use a low-friction trolley or an air track. The trolley's wheels also turn, which takes a small amount of the energy, so a small part of the energy is in the rotation of the wheels.",
+        "Air resistance also takes energy, so the kinetic energy gained is always slightly less than the potential energy lost.",
+        "The average speed over the card is not the exact speed at the gate. Use a narrower card to get closer to it.",
+        "Measuring h to the wrong point gives errors. Measure vertically from the same reference point to the centre of the card at the gate. Read the metre stick straight on to avoid parallax.",
+        "Timer resolution and reading the mass on the balance also limit accuracy. Improve with more heights, repeated timings and a good best-fit line.",
+        "Other set-ups give the same result. A pendulum bob swinging through a light gate at the bottom (h is the vertical rise of the bob from the lowest point), and a freely falling object timed through a light gate (v² = 2gh, the same relation)."
+      ]
+    },
+    {
+      "h": "Secondary data: testing energy conservation",
+      "b": "Secondary data are data collected by someone else. You test the same claim, that no energy is lost, using their numbers.",
+      "points": [
+        "Check the units and convert them to SI. For each row, calculate mgh and ½mv², or plot v² against h, and compare the numbers. Show the working in a table.",
+        "Calculate the percentage of the energy accounted for. Find the gradient and compare it with 2g = 19.6 m s⁻². Comment on what the difference tells you about friction.",
+        "Judge the quality of the data by the number of readings, the instrument resolution, repeats and the source.",
+        "The claim to test is ΔE_k = −ΔE_P, which says no energy is lost. The data support it if the two columns agree within the uncertainty.",
+        "The data show energy loss if E_k is systematically less than the E_P lost. A shortfall of a similar percentage at each h is a sign of friction or air resistance."
+      ]
+    },
+    {
+      "h": "Applying the principle: method and standard problems",
+      "b": "A fixed method turns any energy question into one equation. Choose the start and end positions, then equate the energies.",
+      "points": [
+        "1. Pick two positions, the start and the end. 2. List the energy forms at each. 3. Write the energy equation: E at the start = E at the end, plus the heat if there is friction.",
+        "4. Cancel the mass where possible. 5. Solve and give the answer with the unit.",
+        "Speed at the bottom of a drop or slope with no friction: ½mv² = mgh, so v = √(2gh). Sample data: a drop of 2.0 m gives v = √(2 × 9.8 × 2.0) = √39.2 = 6.3 m s⁻¹.",
+        "Greatest height of an object thrown upwards at u: ½mu² = mgh, so h = u²/2g. Sample data: u = 12 m s⁻¹ gives h = 12²/(2 × 9.8) = 144/19.6 = 7.3 m. This matches v² = u² + 2as with v = 0 and a = −g.",
+        "Speed of a pendulum bob at the bottom: ½mv² = mgh. Sample data: raised 0.20 m, v = √(2 × 9.8 × 0.20) = √3.92 = 2.0 m s⁻¹.",
+        "With a starting speed: ½mu² + mgh₁ = ½mv² + mgh₂. Sample data: a 0.50 kg stone is thrown horizontally at 6.0 m s⁻¹ from a height of 10 m.",
+        "In the same example, v² = 6.0² + 2 × 9.8 × 10 = 36 + 196 = 232, so v = 15 m s⁻¹ on landing. The speed is the same whatever the angle of throw.",
+        "A past-paper style question found the speed of a slider at the bottom from the height of the platform, using mgh = ½mv²."
+      ],
+      "tip": "Past papers asked for the speed at the bottom of a slide, the greatest height of a thrown object, and the height reached by a pole vaulter from the run-up speed. Show mgh = ½mv² and cancel the mass."
+    },
+    {
+      "h": "Applying the principle with friction",
+      "b": "When friction acts, the energy equation needs an extra term for the energy converted to heat, which is the work done against friction.",
+      "points": [
+        "Initial energy = final energy + work against friction. For example, mgh = ½mv² + F_f × (distance travelled along the slope). So the friction force F_f = (mgh − ½mv²)/distance.",
+        "Worked example (sample data): a block of mass 2.0 kg slides from rest down a rough slope 3.0 m long, with a vertical drop of 1.5 m, and reaches the bottom at 4.0 m s⁻¹.",
+        "E_P lost = 2.0 × 9.8 × 1.5 = 29.4 J. E_k gained = ½ × 2.0 × 4.0² = 16 J.",
+        "Energy converted to heat = 29.4 − 16 = 13.4 J, which is the work done against friction.",
+        "The friction force = 13.4/3.0 = 4.5 N (to 2 s.f.). Here the distance is the length along the slope, 3.0 m, not the height."
+      ]
+    },
+    {
+      "h": "Springs and energy (Higher Level only)",
+      "b": "When a spring is part of the problem, its stored energy ½ks² joins the equation. This is Higher Level only.",
+      "points": [
+        "A spring-loaded launcher: the elastic potential energy ½ks² of a compressed spring becomes the kinetic energy ½mv² of the object on a smooth horizontal surface, so v = s√(k/m).",
+        "Worked example (sample data): a spring with k = 200 N m⁻¹ compressed 0.10 m launches a 0.050 kg ball. ½ks² = ½ × 200 × 0.10² = 1.0 J = ½mv², so v² = 2 × 1.0/0.050 = 40 and v = 6.3 m s⁻¹ (to 2 s.f.).",
+        "A mass dropped onto a spring, or a bungee jump: all the energy at the lowest point is elastic and gravitational, so mgh + ½mu² = ½ks². Solve for the compression or the speed.",
+        "Worked example (sample data): a 0.50 kg ball is dropped from rest 0.80 m above a vertical spring (k = 98 N m⁻¹) and compresses it by s before it stops. Taking the lowest point as the zero, mg(0.80 + s) = ½ks².",
+        "This gives 4.9(0.80 + s) = 49s², so 10s² − s − 0.80 = 0. Then s = (1 + √(1 + 32))/20 = (1 + 5.745)/20 = 0.337 m (3 s.f.)."
+      ]
+    },
+    {
+      "h": "Real-life reasoning with energy",
+      "b": "Examiners also ask why things happen. The answer is usually that energy changes form, and that some becomes heat and sound.",
+      "points": [
+        "The second hill on a roller coaster is lower because some mechanical energy has been turned into heat by friction and air resistance, so the car cannot rise as high as the start.",
+        "A bouncing ball rises to less than its starting height each time, because some energy goes to heat and sound in each impact.",
+        "A car's stopping distance quadruples if its speed doubles, because the kinetic energy to be removed, ½mv², quadruples.",
+        "A perpetual-motion machine cannot work, because it would have to create energy. Some energy is always converted to heat.",
+        "The energy method is simpler than Newton's laws. It uses scalars and only the start and end heights, so the shape of the track and the direction of motion need not be worked out.",
+        "Devices waste energy as heat, so the useful output is less than the input, but the total is conserved. This is the link to sustainability: wasted heat energy is spread into the surroundings."
+      ],
+      "tip": "A student whose pendulum stops swinging has not found energy disappearing. The energy has become heat (and sound) through air resistance and friction at the pivot, and the total is conserved."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Principle of conservation of energy",
+      "definition": "Energy cannot be created or destroyed, only changed from one form to another or transferred from one object to another."
+    },
+    {
+      "term": "Isolated system",
+      "definition": "A system that exchanges nothing with its surroundings, so its total energy stays constant."
+    },
+    {
+      "term": "Mechanical energy",
+      "definition": "The sum of the kinetic energy and the potential energy of an object."
+    },
+    {
+      "term": "Energy transformation",
+      "definition": "A change of energy from one form to another, such as potential energy becoming kinetic energy."
+    },
+    {
+      "term": "Kinetic energy",
+      "definition": "The energy an object has because of its motion, E_k = ½mv²."
+    },
+    {
+      "term": "Gravitational potential energy",
+      "definition": "The energy an object has because of its height above a reference level, E_P = mgh."
+    },
+    {
+      "term": "Friction",
+      "definition": "A force that opposes motion between surfaces in contact, transferring mechanical energy to heat."
+    },
+    {
+      "term": "Air resistance",
+      "definition": "The force of the air opposing the motion of an object through it, which transfers mechanical energy to heat."
+    },
+    {
+      "term": "Light gate",
+      "definition": "A sensor that records the time for which a card on a moving object blocks a beam of light, used to find the object's speed."
+    },
+    {
+      "term": "Reference level",
+      "definition": "The height chosen as zero for gravitational potential energy."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data collected by someone else, such as a textbook, an online data set or another group."
+    },
+    {
+      "term": "Perpetual-motion machine",
+      "definition": "A machine that would keep working forever without an energy supply; it cannot exist because it would create energy."
+    },
+    {
+      "term": "Elastic potential energy (Higher Level only)",
+      "definition": "The energy stored in a stretched or compressed elastic object, E_P = ½ks²."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Statement of the principle of conservation of energy",
+      "definition": "Energy cannot be created or destroyed. It can only be changed from one form to another or transferred from one object to another."
+    },
+    {
+      "term": "Conservation of mechanical energy: equation",
+      "definition": "With no friction or air resistance, ½mu² + mgh₁ = ½mv² + mgh₂. The loss in E_P equals the gain in E_k."
+    },
+    {
+      "term": "Speed at the bottom of a frictionless drop",
+      "definition": "mgh = ½mv² gives v = √(2gh). The mass cancels, so the speed depends only on the vertical drop h."
+    },
+    {
+      "term": "Greatest height of an object thrown up at speed u",
+      "definition": "½mu² = mgh, so h = u²/2g. It matches v² = u² + 2as with v = 0 and a = −g."
+    },
+    {
+      "term": "Where does energy go when friction acts?",
+      "definition": "Mechanical energy is transferred as heat (and sound) to the surroundings. The total energy including the heat is still conserved."
+    },
+    {
+      "term": "Energy loss against friction",
+      "definition": "The loss in mechanical energy equals the work done against friction: friction force × distance along the surface."
+    },
+    {
+      "term": "Pendulum: energy at the top and the bottom",
+      "definition": "At the top all the energy is E_P and the speed is zero. At the bottom all of it is E_k and the speed is a maximum."
+    },
+    {
+      "term": "Energy changes in a hydroelectric station",
+      "definition": "Gravitational potential energy of the water becomes kinetic energy as it falls, then drives a turbine and generator to give electrical energy, with some lost as heat and sound."
+    },
+    {
+      "term": "Ramp investigation: variables",
+      "definition": "Independent: the vertical release height h. Dependent: the speed v at the bottom from a light gate. Controlled: the mass, ramp surface, card width and gate position."
+    },
+    {
+      "term": "Ramp investigation: finding the speed",
+      "definition": "A card of width d blocks the light gate for a time t, so v = d/t. This is the average speed over the card."
+    },
+    {
+      "term": "Ramp investigation: graph and gradient",
+      "definition": "Plot v² against h. The line is straight through the origin, with gradient 2g = 19.6 m s⁻² if energy is conserved. A smaller gradient shows energy lost to heat."
+    },
+    {
+      "term": "Ramp investigation: two reasons the kinetic energy gained is less",
+      "definition": "Friction and air resistance convert some energy to heat and sound. Some energy also goes into the rotation of the trolley's wheels."
+    },
+    {
+      "term": "Steps for applying conservation of energy",
+      "definition": "Pick two positions, list the energy forms at each, write start energy = end energy (plus heat if there is friction), cancel the mass, solve and give the unit."
+    },
+    {
+      "term": "Spring launcher speed (Higher Level only)",
+      "definition": "½ks² = ½mv² on a smooth horizontal surface, so v = s√(k/m)."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "State the principle of conservation of energy. A stone of mass 0.20 kg is dropped from a height of 15 m. Using the principle, calculate its speed just before it hits the ground. Ignore air resistance.",
+      "model": "The principle of conservation of energy states that energy cannot be created or destroyed, only changed from one form to another. With no air resistance the gravitational potential energy lost equals the kinetic energy gained: mgh = ½mv². The mass cancels, so v = √(2gh) = √(2 × 9.8 × 15) = √294 = 17 m s⁻¹."
+    },
+    {
+      "marks": 12,
+      "prompt": "Describe an experiment to investigate whether energy is conserved when a trolley runs down a ramp. Say what you would measure, how you would find the speed at the bottom, and how you would analyse your results. Give two reasons why the kinetic energy gained is less than the potential energy lost.",
+      "model": "Use a ramp whose height can be changed, a low-friction trolley, a light gate and timer at the bottom, a metre stick and a balance. Measure the mass m of the trolley with a balance. Fix a card of known width d on the trolley. Measure the vertical height h of the release point above the card at the light gate. Release the trolley from rest, with no push, and read the time t the card blocks the light gate. Find the speed at the bottom from v = d/t. Repeat three times and take the mean t, then repeat for about five heights. For each height calculate the loss in potential energy mgh and the gain in kinetic energy ½mv², and compare them. Also plot v² against h. The line is straight through the origin, and the gradient is 2g = 19.6 m s⁻² if energy is conserved. The kinetic energy gained is less than the potential energy lost because friction and air resistance convert some energy to heat and sound. Energy is also taken by the rotation of the trolley's wheels. The total energy including the heat is conserved."
+    },
+    {
+      "marks": 8,
+      "prompt": "A skier of mass 70 kg starts from rest at the top of a slope and reaches the bottom 40 m (vertical) below at a speed of 20 m s⁻¹. (a) How much gravitational potential energy is lost? (b) What is the kinetic energy at the bottom? (c) What happened to the rest of the energy, and what does that tell you about the slope?",
+      "model": "(a) The gravitational potential energy lost is mgh = 70 × 9.8 × 40 = 27 440 J. (b) The kinetic energy at the bottom is ½mv² = ½ × 70 × 20² = 14 000 J. (c) The difference is 27 440 − 14 000 = 13 440 J, which is about 49% of the potential energy lost. It was converted to heat and sound by friction and air resistance. So the slope is not frictionless. The total energy including the heat is still conserved."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) A trolley of mass 0.40 kg on a smooth horizontal track is pushed against a spring of spring constant 160 N m⁻¹ and compresses it by 0.050 m. The trolley is then released. Find the speed with which it leaves the spring. State the energy changes.",
+      "model": "The elastic potential energy stored in the spring becomes the kinetic energy of the trolley. ½ks² = ½ × 160 × 0.050² = 0.20 J. Then ½mv² = 0.20 J, so v² = 2 × 0.20/0.40 = 1.0 and v = 1.0 m s⁻¹. The energy changes are elastic potential energy to kinetic energy."
+    },
+    {
+      "marks": 6,
+      "prompt": "A student says that a pendulum bob that stops swinging proves that energy is not conserved. Explain why the student is wrong and say where the energy has gone.",
+      "model": "Energy is conserved. It cannot be created or destroyed, only changed from one form to another. As the bob swings, air resistance and friction at the pivot do work, and the bob's mechanical energy is changed to heat (and sound) in the surroundings. The bob stops because its mechanical energy has all been converted, but the total energy including the heat is unchanged."
+    }
+  ]
+}

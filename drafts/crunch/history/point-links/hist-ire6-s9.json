@@ -9,67 +9,52 @@
 },
 "hist-ire6-s9.0.1": {
 "cost": 1,
+"needs": []
+},
+"hist-ire6-s9.0.2": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s9.0.0",
+"id": "hist-ire6-s1.4.0",
 "strength": "helpful",
-"why": "Irish as national language",
+"why": "Browne health scheme",
 "confidence": "high"
 }
 ]
-},
-"hist-ire6-s9.0.2": {
-"cost": 2,
-"needs": []
 },
 "hist-ire6-s9.0.3": {
 "cost": 1,
-"needs": []
-},
-"hist-ire6-s9.0.4": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s9.0.5": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s9.0.1",
+"id": "hist-ire6-s1.8.1",
 "strength": "helpful",
-"why": "compulsory Irish",
+"why": "1950s emigration",
 "confidence": "high"
 }
 ]
 },
-"hist-ire6-s9.0.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s9.0.1",
-"strength": "essential",
-"why": "compulsory Irish in school and civil service",
-"confidence": "high"
-}
-]
+"hist-ire6-s9.1.b": {
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s9.1.0": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s9.1.1": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s9.1.0",
-"strength": "helpful",
-"why": "campaign for Irish radio",
-"confidence": "high"
-}
-]
+"cost": 2,
+"needs": []
 },
 "hist-ire6-s9.1.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s1.8.1",
+"strength": "helpful",
+"why": "emigration from the Gaeltacht",
+"confidence": "low"
+}
+]
 },
 "hist-ire6-s9.1.3": {
 "cost": 1,
@@ -79,10 +64,32 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s9.0.0",
+"id": "hist-ire6-s9.1.0",
 "strength": "helpful",
-"why": "Irish’s symbolic official status",
-"confidence": "low"
+"why": "compulsory Irish policy",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s9.1.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s9.1.0",
+"strength": "essential",
+"why": "compulsory pass in Irish",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s9.1.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s9.1.5",
+"strength": "essential",
+"why": "the 1973 change",
+"confidence": "high"
 }
 ]
 },
@@ -96,7 +103,14 @@
 },
 "hist-ire6-s9.2.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s9.2.0",
+"strength": "helpful",
+"why": "pirate station before RnaG",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.2.2": {
 "cost": 1,
@@ -104,17 +118,20 @@
 },
 "hist-ire6-s9.2.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s9.1.2",
+"strength": "essential",
+"why": "Gaeltarra Éireann",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.2.4": {
 "cost": 1,
 "needs": []
 },
-"hist-ire6-s9.2.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s9.2.6": {
+"hist-ire6-s9.3.b": {
 "cost": 1,
 "needs": []
 },
@@ -124,37 +141,32 @@
 },
 "hist-ire6-s9.3.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s9.0.2",
-"strength": "helpful",
-"why": "Mise Éire film",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s9.3.2": {
 "cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s9.4.b",
-"strength": "essential",
-"why": "Vatican II changes",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s9.3.1",
-"strength": "helpful",
-"why": "Ó Riada’s music",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s9.3.3": {
 "cost": 2,
 "needs": []
 },
 "hist-ire6-s9.3.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s9.1.4",
+"strength": "helpful",
+"why": "move away from compulsion",
+"confidence": "low"
+}
+]
+},
+"hist-ire6-s9.3.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.3.6": {
 "cost": 1,
 "needs": []
 },
@@ -167,12 +179,32 @@
 "needs": []
 },
 "hist-ire6-s9.4.1": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire6-s9.1.1",
+"strength": "helpful",
+"why": "Gael Linn film Mise Éire",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.4.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s9.5.1",
+"strength": "helpful",
+"why": "Mass in the vernacular",
+"confidence": "high"
+},
+{
+"id": "hist-ire6-s9.4.1",
+"strength": "helpful",
+"why": "Ó Riada",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.4.3": {
 "cost": 2,
@@ -182,60 +214,31 @@
 "cost": 1,
 "needs": []
 },
-"hist-ire6-s9.4.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s9.4.6": {
-"cost": 1,
-"needs": []
-},
 "hist-ire6-s9.5.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s9.4.b",
-"strength": "helpful",
-"why": "Vatican II",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s9.5.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s9.4.0",
-"strength": "helpful",
-"why": "attending the council",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s9.5.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s9.4.3",
+"id": "hist-ire6-s9.5.0",
 "strength": "helpful",
-"why": "ecumenism",
+"why": "the Council itself",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s9.5.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s1.2.b",
-"strength": "essential",
-"why": "the Mother and Child dispute",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s9.5.3": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire6-s9.5.4": {
@@ -244,41 +247,96 @@
 },
 "hist-ire6-s9.5.5": {
 "cost": 1,
-"needs": []
-},
-"hist-ire6-s9.5.6": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s1.2.b",
+"id": "hist-ire6-s9.5.1",
 "strength": "helpful",
-"why": "Mother and Child affair",
-"confidence": "low"
+"why": "loss of Latin Mass",
+"confidence": "high"
 }
 ]
 },
-"hist-ire6-s9.6.0": {
+"hist-ire6-s9.5.6": {
 "cost": 1,
 "needs": []
+},
+"hist-ire6-s9.6.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.6.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s9.0.2",
+"strength": "helpful",
+"why": "Mother and Child dispute",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.6.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s9.5.0",
+"strength": "helpful",
+"why": "Vatican II",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.6.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s9.5.3",
+"strength": "helpful",
+"why": "ecumenism",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.6.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s9.8.1",
+"strength": "helpful",
+"why": "McGahern ban case",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.6.4": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s9.6.5": {
-"cost": 2,
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.6.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.6.7": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.6.8": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s9.6.7",
+"strength": "helpful",
+"why": "the Cooney view",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s9.7.b": {
+"cost": 1,
 "needs": []
 },
 "hist-ire6-s9.7.0": {
@@ -289,29 +347,16 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s9.7.0",
-"strength": "essential",
-"why": "censorship of books",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s9.5.b",
+"id": "hist-ire6-s9.5.0",
 "strength": "helpful",
-"why": "Archbishop of Dublin",
-"confidence": "high"
+"why": "distinct from Vatican II",
+"confidence": "low"
 }
 ]
 },
 "hist-ire6-s9.7.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s9.7.0",
-"strength": "essential",
-"why": "the 1929 and 1946 bans",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s9.7.3": {
 "cost": 1,
@@ -319,16 +364,24 @@
 },
 "hist-ire6-s9.7.4": {
 "cost": 1,
+"needs": []
+},
+"hist-ire6-s9.7.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.7.6": {
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s9.7.0",
-"strength": "helpful",
-"why": "censorship of publications",
-"confidence": "low"
+"id": "hist-ire6-s9.7.5",
+"strength": "essential",
+"why": "the 1983 and 1986 referendums",
+"confidence": "high"
 }
 ]
 },
-"hist-ire6-s9.7.5": {
+"hist-ire6-s9.8.b": {
 "cost": 1,
 "needs": []
 },
@@ -338,11 +391,25 @@
 },
 "hist-ire6-s9.8.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s9.8.0",
+"strength": "helpful",
+"why": "censorship board bans",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.8.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s9.8.0",
+"strength": "essential",
+"why": "the censorship Acts",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s9.8.3": {
 "cost": 1,
@@ -354,7 +421,7 @@
 {
 "id": "hist-ire6-s9.8.2",
 "strength": "helpful",
-"why": "RTÉ’s broadcasting monopoly",
+"why": "1967 relaxation",
 "confidence": "high"
 }
 ]
@@ -363,38 +430,70 @@
 "cost": 1,
 "needs": []
 },
-"hist-ire6-s9.8.6": {
+"hist-ire6-s9.9.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s9.9.0": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s9.4.b",
-"strength": "helpful",
-"why": "Vatican II reforms",
-"confidence": "low"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s9.9.1": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s9.5.b",
-"strength": "helpful",
-"why": "McQuaid’s caution",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s9.9.2": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s9.9.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.9.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.9.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.9.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.10.0": {
 "cost": 2,
 "needs": []
+},
+"hist-ire6-s9.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s9.1.4",
+"strength": "helpful",
+"why": "compulsion debates",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s9.10.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s9.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s9.7.5",
+"strength": "helpful",
+"why": "secular pluralist society",
+"confidence": "high"
+}
+]
 }
 }

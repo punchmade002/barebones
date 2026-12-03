@@ -1,0 +1,339 @@
+{
+  "loId": "phy16-s1",
+  "chapterId": "phy16",
+  "subsection": "1. Stationary waves on strings",
+  "syllabusRef": "2.6.1, 2.6 LA, 2.6.2, 2.6.3",
+  "notes": [
+    {
+      "h": "Superposition and interference",
+      "b": "Waves can pass through each other, and where they overlap they add together. This adding is the idea behind every stationary wave, so it comes first.",
+      "points": [
+        "The principle of superposition says that when two waves meet, the resultant displacement at each point is the sum of the two displacements at that point. The waves then carry on unchanged.",
+        "Interference is the result of this adding. Where a crest meets a crest, or a trough meets a trough, the waves reinforce each other: this is constructive interference, and it gives a bigger amplitude.",
+        "Where a crest meets a trough, the waves cancel each other: this is destructive interference, and it gives a smaller amplitude, or zero if the two waves are equal in size.",
+        "So interference needs no special wave: any two waves that overlap in the same place will show it."
+      ]
+    },
+    {
+      "h": "How a stationary wave forms on a string",
+      "b": "A stationary (standing) wave is a pattern that stays in place instead of travelling along the string. It is made by two waves of the same frequency, wavelength and speed moving along the same string in opposite directions.",
+      "points": [
+        "Start the vibration by plucking or bowing the string, or by driving it with a vibrator. The wave travels to a fixed end, reflects there (and is inverted), and comes back along the string.",
+        "The returning wave meets the incoming wave, and the two interfere. Because the two waves move in opposite directions, the pattern they make does not move along the string.",
+        "Only certain frequencies work. At those frequencies the pattern of the two waves repeats in the same places and builds up into a clear stationary wave.",
+        "At other frequencies the waves do not reinforce each other in a steady way, so the vibration stays small.",
+        "A stationary wave can only form if a whole number of half wavelengths fits on the string: l = nλ/2, where l is the length of the string, λ the wavelength and n = 1, 2, 3 and so on.",
+        "The fixed ends cannot move, so each fixed end is a node (a point of no movement, defined in the next block). This is why a half wavelength must fit a whole number of times."
+      ],
+      "tip": "If asked for the condition for a stationary wave to form, give either of two accepted answers: two waves of the same frequency travelling in opposite directions meet, or a whole number of half wavelengths fits on the string."
+    },
+    {
+      "h": "Nodes and antinodes",
+      "b": "A stationary wave has fixed places where the string never moves and fixed places where it moves most. These have names, and the distances between them depend on the wavelength.",
+      "points": [
+        "A node is a point on the string that never moves (zero displacement at all times). It is a point of permanent destructive interference, because the two waves always arrive there in antiphase (crest meets trough).",
+        "An antinode is a point where the string vibrates with maximum amplitude. It is a point of constructive interference, because the two waves always arrive there in phase.",
+        "The distance between two adjacent nodes, or two adjacent antinodes, is λ/2. The distance from a node to the next antinode is λ/4. Here λ is the wavelength of the two travelling waves.",
+        "Worked example (sample data): waves on a string travel at 400 m s⁻¹, and two adjacent nodes are 0.45 m apart. Then λ/2 = 0.45 m, so λ = 0.90 m and f = v/λ = 400/0.90 = 444 Hz.",
+        "A node has zero amplitude, not zero energy. At a node the string is still, and at an antinode it moves most.",
+        "Diagram: a string fixed at both ends, drawn as two mirror-image curves (the two extreme positions of the vibrating string). Label N at each node, A at each antinode, and mark the distance between adjacent nodes as λ/2."
+      ],
+      "tip": "A common slip is to write that a stationary wave itself travels along the string. The pattern stays put, but the two travelling waves that make it do move."
+    },
+    {
+      "h": "Stationary waves compared with travelling waves",
+      "b": "A stationary wave looks and behaves quite differently from the waves you have met that travel along a string. Examiners can ask for the differences, so they are worth learning as pairs.",
+      "points": [
+        "Amplitude: in a travelling wave every point reaches the same amplitude. In a stationary wave the amplitude varies from zero at the nodes to a maximum at the antinodes.",
+        "Pattern: in a travelling wave the pattern moves along. In a stationary wave the pattern does not move.",
+        "Energy: a travelling wave carries energy along the string. A stationary wave has no net transfer of energy along the string, because the two waves carry energy in opposite directions.",
+        "Phase: all points between two adjacent nodes move in phase (together). Points in neighbouring loops move in antiphase, which means in opposite directions."
+      ]
+    },
+    {
+      "h": "The fundamental frequency and harmonics",
+      "b": "A string fixed at both ends can vibrate in a series of patterns, each with its own frequency. The simplest pattern has the lowest frequency, and the others are whole-number multiples of it.",
+      "points": [
+        "The fundamental frequency f₁ is the lowest frequency at which a stationary wave forms on the string. The string vibrates in one loop: a node at each end and one antinode in the middle.",
+        "In that one loop l = λ/2, so the wavelength of the fundamental is λ = 2l, not l. This is also called the first harmonic.",
+        "Harmonics are the frequencies at which a stationary wave can form on the string. They are whole-number multiples of the fundamental: f₁, 2f₁, 3f₁ and so on.",
+        "The nth harmonic has n loops (n antinodes) and n + 1 nodes, counting the two end nodes. So l = nλₙ/2, λₙ = 2l/n and fₙ = n f₁ for the same string and tension.",
+        "The numbering is simple: the first harmonic is the fundamental, the second harmonic is 2f₁ with two loops, and so on. The older word overtone is not used in the 2025 specification.",
+        "Use v = fₙλₙ to link speed, wavelength and any harmonic. For a given string and tension the wave speed v is the same for every harmonic.",
+        "Worked example (sample data): l = 0.80 m and wave speed 320 m s⁻¹. First harmonic: λ = 1.6 m, so f₁ = 320/1.6 = 200 Hz. Third harmonic: λ₃ = 2(0.80)/3 = 0.533 m, so f₃ = 320/0.533 = 600 Hz = 3 × 200 Hz.",
+        "A real string can vibrate with several harmonics at once. The note heard from a plucked string is dominated by the fundamental."
+      ],
+      "tip": "Learn the definition of a harmonic as a frequency that is a multiple of the fundamental. To answer a question on the third harmonic, draw a node at each end with three antinodes, use λ = 2l/3, then use v = fλ."
+    },
+    {
+      "h": "Drawing the first three harmonics",
+      "b": "Examiners ask for the harmonics as drawings, so it helps to know exactly what each one looks like. Each is the same string, with more loops fitted into the same length.",
+      "points": [
+        "First harmonic: 2 nodes (the two ends) and 1 antinode, with λ = 2l.",
+        "Second harmonic: 3 nodes and 2 antinodes, with λ = l.",
+        "Third harmonic: 4 nodes and 3 antinodes, with λ = 2l/3.",
+        "Each time the harmonic number goes up by one, one more half wavelength fits on the string, so the wavelength gets shorter and the frequency higher.",
+        "Diagram: three separate drawings of the same string, one above the other. Label each with its harmonic number, mark N at every node and A at every antinode, and write the wavelength 2l, l or 2l/3 beside it."
+      ]
+    },
+    {
+      "h": "The string formula f = (1/2l)√(T/μ)",
+      "b": "What decides the fundamental frequency of a string? Three things: how long the vibrating part is, how tightly it is stretched, and how heavy it is. One formula puts all three together.",
+      "points": [
+        "The fundamental frequency of a stretched string is f = (1/2l)√(T/μ). This is the model the specification asks you to verify.",
+        "The symbols: f is the fundamental frequency in Hz (s⁻¹); l is the length of the vibrating part of the string, between the two fixed ends, in m; T is the tension in N; μ is the mass per unit length (linear density) in kg m⁻¹.",
+        "Mass per unit length is μ = (mass of the string)/(length of the string). Weigh a measured length of string to find it: 2.00 m of string with mass 2.0 g gives μ = 2.0 × 10⁻³ kg / 2.00 m = 1.0 × 10⁻³ kg m⁻¹.",
+        "Where it comes from: the speed of a wave on the string is v = √(T/μ), and the fundamental has λ = 2l, so f = v/λ = (1/2l)√(T/μ). Any harmonic is then fₙ = (n/2l)√(T/μ).",
+        "Unit check: T/μ has units N/(kg m⁻¹) = (kg m s⁻²)/(kg m⁻¹) = m² s⁻². Its square root is m s⁻¹, a speed, and dividing by 2l (in m) gives s⁻¹, which is Hz. The 2 has no units.",
+        "The length l is the vibrating length between the two supports, not the whole string. If a string of total length L and mass m vibrates over a shorter distance, use μ = m/L for the whole string and l for the vibrating part."
+      ],
+      "tip": "Unit analysis of v = √(T/μ) has appeared in a 2025 sample paper, so practise showing that T/μ is in m² s⁻². The booklet prints the string formula as f = (1/2l)√(T/μ)."
+    },
+    {
+      "h": "How the frequency changes with tension, length and mass per unit length",
+      "b": "Because the formula is a proportion, you can often answer without a calculator. Change one quantity, keep the others fixed, and read off what happens to the frequency.",
+      "points": [
+        "With the other quantities constant: f ∝ √T, f ∝ 1/l and f ∝ 1/√μ. Equivalently, f² ∝ T.",
+        "Changing one quantity by a factor k: tension × k gives f × √k; length × k gives f ÷ k; mass per unit length × k gives f ÷ √k.",
+        "So four times the tension only doubles f, because f ∝ √T and not T. Half the length doubles f (one octave higher), and four times the mass per unit length halves f.",
+        "Greater tension gives a stronger restoring force, so the wave is faster and the frequency higher. A heavier string (larger μ) has more inertia, so the wave is slower and the frequency lower.",
+        "A shorter string has a shorter wavelength at the fundamental (λ = 2l), so its frequency is higher.",
+        "In everyday terms: tightening a guitar or violin string raises the pitch; pressing a string on a fret shortens l and raises f; bass strings are thicker or wound (larger μ) and have a lower f."
+      ],
+      "tip": "Quote a number when asked how f changes: doubling the tension multiplies f by √2, not 2. The two other factors that the frequency of a string depends on, besides tension, are its length and its mass per unit length."
+    },
+    {
+      "h": "Calculations with the string formula",
+      "b": "Four kinds of calculation come up: find f, find T to tune a string, find μ, and find the effect of a change. Convert grams to kilograms and centimetres to metres before you start.",
+      "points": [
+        "Rearrangements of f = (1/2l)√(T/μ): T = 4l²μf²; μ = T/(4l²f²); l = (1/2f)√(T/μ).",
+        "Worked example (sample data): l = 0.60 m, T = 49 N, μ = 1.0 × 10⁻³ kg m⁻¹. √(T/μ) = √49 000 = 221 m s⁻¹, so f₁ = 221.4/(2 × 0.60) = 184 Hz (3 s.f.).",
+        "Continuing: the second harmonic is 369 Hz and the third harmonic is 553 Hz, because fₙ = n f₁.",
+        "Tuning (sample data): a string at 200 Hz under 16 N is tuned to 300 Hz by changing only the tension. f ∝ √T, so T = 16 × (300/200)² = 16 × 2.25 = 36 N.",
+        "Changing the length (sample data): halving the length of that string at the same tension gives 400 Hz, because f ∝ 1/l.",
+        "For effects of a change, use the proportions rather than recalculating the whole formula."
+      ],
+      "tip": "Write the vibrating length, not the total length, into the formula, and check that μ is in kg m⁻¹ (not kg or kg m⁻³). Convert g to kg and cm to m first."
+    },
+    {
+      "h": "Investigation: aim, variables and apparatus",
+      "b": "Before measuring, decide what you test, what you change and what you keep constant, and set up the sonometer.",
+      "points": [
+        "Aim: to verify f = (1/2l)√(T/μ) by showing that f is proportional to the predicted function of the quantity varied. The model predicts straight-line graphs through the origin: f against √T (or f² against T) with l constant, and f against 1/l with T constant.",
+        "Tension version: the independent variable is T, the dependent variable is f, and l and μ are controlled (same string, same length). Length version: the independent variable is l, the dependent variable is f, and T and μ are controlled.",
+        "Apparatus: a sonometer (a string stretched over two movable bridges on a wooden box), a hanger with weights over a pulley (or a newton balance) to set the tension, tuning forks or a signal generator with a vibrator, small paper riders, a metre stick and a balance."
+      ]
+    },
+    {
+      "h": "Investigation: measuring T, l and f, and detecting resonance",
+      "b": "Each quantity has its own way of being measured, and resonance tells you the string is vibrating at its natural frequency.",
+      "points": [
+        "Measuring tension: T = mg of the weights, including the hanger, with g = 9.8 m s⁻². A 4.0 kg mass gives T = 4.0 × 9.8 = 39 N. Or read the tension directly from the newton balance.",
+        "Measuring length: use the metre stick to measure between the two bridges, at the points where the string leaves them.",
+        "Measuring frequency: it is the frequency of the tuning fork, or the setting on the signal generator, at which the string resonates (its large-amplitude response when the driving frequency equals its own natural frequency).",
+        "Detecting resonance: the paper rider at the midpoint, which is an antinode of the fundamental, is thrown off by the large vibration, and the note is louder.",
+        "A rider placed at a node stays on. At the second harmonic the midpoint is a node, so a rider that falls off at the midpoint shows the fundamental.",
+        "Diagram: the string between two bridges on the sonometer box; a pulley at one end with a hanger of weights giving tension T; the length l marked between the bridges.",
+        "Also show a signal generator connected to a vibrator (or a tuning fork on the box) and a paper rider at the midpoint. Label bridges, string, rider, weights and driver."
+      ],
+      "tip": "Don't just write that the rider shows resonance. Say that the string vibrates with a large amplitude when the driving frequency equals its natural frequency. A verification is not a proof, so say the data are consistent with the model and quote numbers."
+    },
+    {
+      "h": "Investigation: method, graph and conclusion",
+      "b": "Once the apparatus is set up, the method repeats one measurement several times, and the graph turns the model into a straight line. The slope then gives a value you can check.",
+      "points": [
+        "Tension version: fix l (for example 0.65 m) throughout. Start with a small tension, set the driver to a frequency and adjust the tension until the rider at the midpoint falls off. Record T and f, and repeat for at least six frequencies.",
+        "Length version: keep T fixed. For each tuning fork or frequency, slide one bridge until the rider falls off, measure l, and record f and l. Repeat for at least six values.",
+        "Results table: columns for f/Hz and T/N (or l/m), with a column for √T, or f², or 1/l. Repeat readings and average where you can.",
+        "Graphs: plot f against √T (or f² against T), or f against 1/l. Each should be a straight line through the origin. A graph of f against l alone is a curve (a hyperbola) and cannot verify the model directly.",
+        "Using the slope m to find μ: f against √T gives μ = 1/(4l²m²); f² against T gives μ = 1/(4l²m); f against 1/l gives μ = T/(4m²). Say which graph you used, because the m is squared in the first and the third but not in the second.",
+        "Conclusion: the graph is a straight line through the origin, so f ∝ √T (or f ∝ 1/l), as the model predicts. The model is verified if μ from the slope agrees, within the uncertainty, with μ found by weighing a measured length of the string.",
+        "Sources of error: judging when the rider falls (resonance happens over a small range of frequency); a wrong tension reading, such as leaving out the hanger or pulley friction; bridges that are not sharp; a string that is not uniform.",
+        "Improvements: use a signal generator for fine frequency control, repeat and average, use sharp bridges, include the hanger in T, and check μ by weighing. Safety: do not over-tension the string, wear eye protection, put a tray under the weights, and keep the volume low."
+      ],
+      "tip": "Ordinary Level verifies the model with primary data. A graph of f against T is a curve, so plot f against √T or f² against T."
+    },
+    {
+      "h": "Verifying length and frequency with secondary data",
+      "b": "Secondary data are measurements someone else collected, so you cannot change the method. You analyse the numbers, and you also judge how good they are.",
+      "points": [
+        "Judge the data first: are units given, are the other variables stated as controlled, are there enough points, is the scatter sensible, and is an uncertainty or number of significant figures given?",
+        "The relationship to verify is, for a string at fixed tension and mass per unit length, f ∝ 1/l. That means the product f × l is constant. It follows from f = (1/2l)√(T/μ).",
+        "Method: 1. calculate 1/l for each point. 2. Check that f × l is constant within the scatter. 3. Plot f against 1/l.",
+        "4. Draw the line of best fit. 5. Check that it is straight and passes through the origin. 6. Find the slope m, then μ = T/(4m²) if T is known.",
+        "Worked data (sample data), T = 40 N. l/m: 0.90, 0.75, 0.60, 0.50, 0.40, 0.30. f/Hz: 111, 133, 167, 200, 250, 333. So 1/l/m⁻¹ is 1.11, 1.33, 1.67, 2.00, 2.50, 3.33, and f × l ≈ 100 Hz m each time.",
+        "The slope of f against 1/l is 100 Hz m, which matches (1/2)√(T/μ) = (1/2)√40 000 = 100 Hz m. Then μ = T/(4m²) = 40/(4 × 10 000) = 1.0 × 10⁻³ kg m⁻¹.",
+        "A good conclusion quotes the numbers (the constant product, the slope, the line through the origin) and states whether f ∝ 1/l is verified within the scatter.",
+        "Reading data that do not fit: a line that misses the origin suggests a systematic error, such as a wrong length measurement. One point far from the line is an outlier to check, not to throw away without a reason."
+      ],
+      "tip": "The model fits well with no numbers is too vague. Quote the constant f × l, the slope and the origin check, and a curve on a graph of f against l is expected, because f ∝ 1/l is a hyperbola."
+    },
+    {
+      "h": "Verifying the string model with secondary data (Higher Level only)",
+      "b": "At Higher Level you also verify the whole model, f = (1/2l)√(T/μ), from a data set in which the tension is varied. The steps are the same as for length and frequency, with f² against T as the straight line.",
+      "points": [
+        "Take a data set in which T is varied and l and μ are fixed. Calculate √T, or use f², plot the graph, find the slope, and compare it with the prediction of the model.",
+        "Worked data (sample data), l = 0.65 m. T/N: 10, 20, 30, 40, 50, 60. f/Hz: 77, 109, 133, 154, 172, 188. So f²/Hz² is 5 929, 11 881, 17 689, 23 716, 29 584, 35 344.",
+        "The slope of f² against T is (35 344 − 5 929)/(60 − 10) = 588 Hz² N⁻¹, and the graph is a straight line through the origin.",
+        "Then μ = 1/(4l² × slope) = 1/(4 × 0.65² × 588) = 1/994 = 1.0 × 10⁻³ kg m⁻¹. The string's own mass and length (2.0 g in 2.00 m) give 1.0 × 10⁻³ kg m⁻¹, so the two agree within about 1%.",
+        "A model is supported, not proved, when the data agree with its predictions within the uncertainty. Compare μ from the slope with the independent value and give a percentage difference: (difference ÷ independent value) × 100.",
+        "To evaluate a claim from data, pick two points, calculate the frequency the model predicts, compare it with the measured value, and state the size of the difference."
+      ],
+      "tip": "Quote the numbers: the slope, the value of μ from it, the independent value and the percentage difference. Then say the data are consistent with the model, not that they prove it."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Principle of superposition",
+      "definition": "When two waves meet, the resultant displacement at each point is the sum of the displacements of the two waves at that point."
+    },
+    {
+      "term": "Constructive interference",
+      "definition": "Waves meeting in phase (crest with crest), so their amplitudes add to give a larger amplitude."
+    },
+    {
+      "term": "Destructive interference",
+      "definition": "Waves meeting in antiphase (crest with trough), so their amplitudes subtract to give a smaller amplitude, or zero if they are equal."
+    },
+    {
+      "term": "Stationary (standing) wave",
+      "definition": "A wave pattern that stays in place, formed by two waves of the same frequency, wavelength and speed travelling in opposite directions along the same string."
+    },
+    {
+      "term": "Node",
+      "definition": "A point on a stationary wave that never moves, where the two waves always interfere destructively."
+    },
+    {
+      "term": "Antinode",
+      "definition": "A point on a stationary wave where the amplitude is a maximum, where the two waves always interfere constructively."
+    },
+    {
+      "term": "Fundamental frequency",
+      "definition": "The lowest frequency at which a stationary wave forms on a string, with one loop and l = λ/2."
+    },
+    {
+      "term": "Harmonic",
+      "definition": "One of the frequencies at which a stationary wave forms on a string, a whole-number multiple of the fundamental frequency."
+    },
+    {
+      "term": "First harmonic",
+      "definition": "Another name for the fundamental: one loop, two nodes and one antinode."
+    },
+    {
+      "term": "Mass per unit length",
+      "definition": "The mass of a string divided by its length, μ = m/L, measured in kg m⁻¹."
+    },
+    {
+      "term": "Tension",
+      "definition": "The force stretching a string, measured in newtons; for hanging weights it is T = mg."
+    },
+    {
+      "term": "Resonance",
+      "definition": "A large-amplitude vibration produced when the driving frequency equals the natural frequency of the string."
+    },
+    {
+      "term": "Paper rider",
+      "definition": "A small folded piece of paper placed on a string; it falls off at an antinode when the string resonates and stays on at a node."
+    },
+    {
+      "term": "Sonometer",
+      "definition": "A string stretched over two movable bridges on a wooden box, used to investigate how the frequency of a string depends on its tension and length."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Measurements collected by someone else, which you analyse and whose quality you must judge."
+    },
+    {
+      "term": "Mass per unit length from a graph slope",
+      "definition": "From f against √T, μ = 1/(4l²m²); from f² against T, μ = 1/(4l²m); from f against 1/l, μ = T/(4m²)."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Fundamental frequency of a string: the formula",
+      "definition": "f = (1/2l)√(T/μ), where f is in Hz, l is the vibrating length in m, T is the tension in N and μ is the mass per unit length in kg m⁻¹."
+    },
+    {
+      "term": "Wavelength of the fundamental on a string of length l",
+      "definition": "λ = 2l, because one loop is half a wavelength; the distance between adjacent nodes is λ/2."
+    },
+    {
+      "term": "Number of nodes and antinodes in the nth harmonic",
+      "definition": "n antinodes (n loops) and n + 1 nodes, counting the two fixed ends; fₙ = n f₁ and λₙ = 2l/n."
+    },
+    {
+      "term": "Spacing of nodes and antinodes",
+      "definition": "Adjacent nodes (or adjacent antinodes) are λ/2 apart; a node to the next antinode is λ/4."
+    },
+    {
+      "term": "Condition for a stationary wave on a string fixed at both ends",
+      "definition": "A whole number of half wavelengths fits on the string: l = nλ/2 (n = 1, 2, 3 …). Equivalently, two waves of the same frequency travel in opposite directions and meet."
+    },
+    {
+      "term": "Stationary wave versus travelling wave",
+      "definition": "A travelling wave has the same amplitude at every point, the pattern moves and it carries energy along. A stationary wave has amplitude from zero at nodes to a maximum at antinodes, does not move and has no net energy transfer."
+    },
+    {
+      "term": "Proportions for the string frequency",
+      "definition": "f ∝ √T, f ∝ 1/l and f ∝ 1/√μ, and f² ∝ T. Tension × 4 gives f × 2; length × ½ gives f × 2; μ × 4 gives f ÷ 2."
+    },
+    {
+      "term": "Rearrangements of the string formula",
+      "definition": "T = 4l²μf²; μ = T/(4l²f²); l = (1/2f)√(T/μ)."
+    },
+    {
+      "term": "Unit check for v = √(T/μ)",
+      "definition": "T/μ has units N/(kg m⁻¹) = m² s⁻²; its square root is m s⁻¹, a speed. Dividing by 2l (m) gives s⁻¹, which is Hz."
+    },
+    {
+      "term": "Tuning a string (sample data): 200 Hz at 16 N to 300 Hz",
+      "definition": "f ∝ √T, so T = 16 × (300/200)² = 36 N."
+    },
+    {
+      "term": "Detecting resonance on a string",
+      "definition": "A paper rider at the midpoint (an antinode of the fundamental) is thrown off, the amplitude is large and the note is louder; a rider at a node stays on."
+    },
+    {
+      "term": "Graphs that verify the string model",
+      "definition": "f against √T (or f² against T) with l constant, and f against 1/l with T constant, each a straight line through the origin. f against l, or f against T, is a curve."
+    },
+    {
+      "term": "Finding μ from a graph slope m",
+      "definition": "f against √T: μ = 1/(4l²m²). f² against T: μ = 1/(4l²m). f against 1/l: μ = T/(4m²)."
+    },
+    {
+      "term": "Verifying f ∝ 1/l from secondary data",
+      "definition": "Calculate 1/l, check f × l is constant, plot f against 1/l, check the line is straight through the origin, then find μ = T/(4m²)."
+    },
+    {
+      "term": "Sample data: f × l and μ for T = 40 N",
+      "definition": "f × l ≈ 100 Hz m throughout; the slope of f against 1/l is 100 Hz m; μ = 40/(4 × 10 000) = 1.0 × 10⁻³ kg m⁻¹."
+    },
+    {
+      "term": "Percentage difference in a verification (Higher Level)",
+      "definition": "(difference ÷ independent value) × 100, comparing μ from the slope with μ from weighing the string."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "A string of length 0.70 m, mass per unit length 1.2 × 10⁻³ kg m⁻¹, is stretched under a tension of 60 N. Calculate its fundamental frequency, and the frequency of its third harmonic.",
+      "model": "The fundamental frequency of a string is f = (1/2l)√(T/μ), where l is the vibrating length, T the tension and μ the mass per unit length. Substituting: f₁ = (1/(2 × 0.70))√(60/(1.2 × 10⁻³)) = (1/1.4)√50 000 = 223.6/1.4 = 160 Hz (159.7 Hz). The harmonics are whole-number multiples of the fundamental, fₙ = n f₁, so the third harmonic is f₃ = 3 × 159.7 = 479 Hz."
+    },
+    {
+      "marks": 8,
+      "prompt": "Draw a labelled diagram of the apparatus used to investigate how the frequency of a stretched string varies with its tension. Describe how the tension, the length and the frequency are measured and how resonance is detected, and state the graph you would plot and what it should show.",
+      "model": "Diagram: a string stretched between two bridges on a sonometer box, passing over a pulley at one end to a hanger with weights that give the tension T; a signal generator connected to a vibrator (or a tuning fork on the box) driving the string; a paper rider at the midpoint; the vibrating length l marked between the bridges. Tension is T = mg of the weights, including the hanger (g = 9.8 m s⁻²). The length is measured between the two bridges with a metre stick and kept fixed. The frequency is the frequency of the tuning fork or the signal generator setting when the string is in resonance. Resonance is detected because the string vibrates with a large amplitude, the note is louder, and the paper rider at the midpoint (an antinode) is thrown off. Adjust the tension until the rider falls off for each frequency, and record at least six pairs of T and f. Plot f against √T (or f² against T). The model predicts a straight line through the origin, which shows that f is proportional to √T."
+    },
+    {
+      "marks": 6,
+      "prompt": "A guitar string vibrates at 330 Hz. (a) State the effect on the frequency of doubling the tension, with a number. (b) The player presses the string against a fret so that the vibrating length is reduced by one third. Calculate the new frequency. (c) Explain, using the formula, why a thicker string of the same material and length gives a lower note.",
+      "model": "(a) f ∝ √T, so doubling the tension multiplies the frequency by √2: the new frequency is 330 × √2 = 467 Hz. (b) The length becomes two thirds of the original, and f ∝ 1/l, so f = 330 ÷ (2/3) = 495 Hz. (c) In f = (1/2l)√(T/μ), a thicker string has a larger mass per unit length μ, and f ∝ 1/√μ, so the frequency is lower."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) A student records the following data for a string of length 0.50 m: T/N: 8, 16, 24, 32, 40, 48; f/Hz: 89, 126, 155, 179, 200, 219. Using a graph of f² against T, verify that f ∝ √T, and find the mass per unit length. State one assumption.",
+      "model": "Calculate f² for each point: 7 921, 15 876, 24 025, 32 041, 40 000, 47 961 Hz². Plot f² (vertical) against T (horizontal). The points lie on a straight line through the origin, so f² ∝ T, which means f ∝ √T, as the model predicts. The slope is (47 961 − 7 921)/(48 − 8) = 1 001 Hz² N⁻¹. For f² against T the slope is m = 1/(4l²μ), so μ = 1/(4l² × m) = 1/(4 × 0.50² × 1 001) = 1.0 × 10⁻³ kg m⁻¹. The assumption is that the length and the mass per unit length are constant (the string is uniform)."
+    }
+  ]
+}

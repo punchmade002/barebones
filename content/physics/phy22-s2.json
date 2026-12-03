@@ -1,0 +1,389 @@
+{
+  "loId": "phy22-s2",
+  "chapterId": "phy22",
+  "subsection": "2. The motor effect and the DC motor",
+  "syllabusRef": "3.4 LA, 3.5.1, 3.5.2, 3.5 LA, 3.5.3",
+  "notes": [
+    {
+      "h": "The motor effect",
+      "b": "A wire carrying a current is surrounded by its own magnetic field. Place it in another magnetic field and the two fields interact, which pushes the wire. This push is the motor effect, and it is how electric motors work.",
+      "points": [
+        "A current-carrying conductor placed in a magnetic field, with the current not parallel to the field, experiences a force. This is the motor effect, also called the electromagnetic force on a conductor.",
+        "It happens because the current (moving charges) has its own magnetic field, which interacts with the external field. The force is sideways to both the current and the field.",
+        "Model: the circular field of the wire and the uniform field of the magnet add together on one side of the wire, making the field stronger there, and partly cancel on the other side. The wire is pushed from the stronger side towards the weaker side.",
+        "The force reverses if the current is reversed, and it reverses if the field is reversed. If both are reversed, the force is unchanged.",
+        "The force is greatest when the conductor is at right angles to the field, and zero when it is parallel to the field.",
+        "Energy: electrical energy is converted to kinetic energy, the principal conversion in a motor. Some energy also goes to heat in the wire.",
+        "The motor effect is used in the DC motor, and in the moving-coil loudspeaker, which here is only an example of a use."
+      ],
+      "tip": "If asked for factors affecting the size of the force, give the strength of the field (flux density), the current, the length of conductor in the field and the angle between the conductor and the field."
+    },
+    {
+      "h": "What the size of the force depends on",
+      "b": "The force on a conductor is not fixed. Four things control its size, and they explain how to make the force bigger or smaller in an experiment or a device.",
+      "points": [
+        "Magnetic flux density: the strength of the field. A stronger field gives a bigger force.",
+        "Current: a larger current in the conductor gives a bigger force, because more moving charge means a stronger field around the wire.",
+        "Length of conductor in the field: only the part of the wire inside the field feels the force, so a longer length in the field gives a bigger force.",
+        "Angle between the conductor and the field: the force is greatest at right angles and zero when the conductor is parallel to the field.",
+        "Any two or three of these can be asked for. A coil of many turns in the field multiplies the force, because each turn adds its own length of wire in the field."
+      ],
+      "tip": "The length that counts is the length of wire inside the field, not the length of the whole wire."
+    },
+    {
+      "h": "Investigation: showing the motor effect",
+      "b": "A simple demonstration shows that a current in a field gives a force, and that the force depends on the directions of the current and the field.",
+      "points": [
+        "Apparatus: a strip of aluminium foil (or a light wire or a rod on rails) held loosely between the poles of a horseshoe magnet, connected to a low-voltage d.c. supply with a switch.",
+        "Method: close the switch to pass a current through the foil.",
+        "Observation: the foil moves, jumping or being pushed sideways.",
+        "Reverse the current, or turn the magnet over: the movement reverses. Switch the current off: there is no movement.",
+        "Place the foil parallel to the field: there is no movement, because the force is zero when the conductor is parallel to the field.",
+        "Diagram: the foil between the N and S poles of a horseshoe magnet, with the supply and switch in series, the field direction and current direction marked and an arrow for the movement."
+      ],
+      "tip": "In this experiment give the apparatus, the method and what you observe, including what happens when the current is reversed."
+    },
+    {
+      "h": "Investigation: how the force depends on the current",
+      "b": "To test how the force depends on the current, the force must be measured. A balance can do this, because the force on the wire has an equal and opposite force on the magnet.",
+      "points": [
+        "The question: how does the force on a current-carrying conductor depend on the current? With the field and the length in the field fixed, the force should be directly proportional to the current, so a graph of force against current should be a straight line through the origin.",
+        "Apparatus: a pair of identical permanent magnets on a steel yoke, or a U-shaped magnet, placed on an electronic balance. A rigid straight horizontal copper wire is clamped to a stand in the gap between the poles, at right angles to the field and not touching the magnet.",
+        "The wire is connected to a d.c. supply with a variable resistor (or a variable supply), a switch and an ammeter in series. The balance carries only the magnet, not the wire.",
+        "Variables: the independent variable is the current I, read on the ammeter. The dependent variable is the force F. Controlled: the magnets and their field, the length of wire in the field, the right angle, and the position of the wire.",
+        "To test the length instead, use the same current with 1, 2 and 3 identical magnet pairs side by side, which increases the length of conductor in the field, and plot the force against that length.",
+        "Safety: high currents make the wire hot, so switch off between readings and use thick wire and a low-voltage supply. Strong magnets can pinch fingers and damage watches, cards and phones, and must be kept away from pacemakers and electronics. Keep other iron objects away so they are not pulled.",
+        "Diagram: the magnets on the balance, the wire clamped between the poles at right angles to the field, and the circuit with supply, variable resistor, switch and ammeter in series."
+      ]
+    },
+    {
+      "h": "Investigation: method, graph and errors",
+      "b": "The method turns a change in the balance reading into a force, and the graph shows the relationship. Knowing the sources of error is part of the answer.",
+      "points": [
+        "1. Switch the balance on and zero it with the magnet in place and no current.",
+        "2. Switch the current on and read the new mass. The equal and opposite force on the magnet changes the reading by Δm. The force is F = Δm g, with Δm in kg (convert grams) and g = 9.8 m s⁻².",
+        "3. Increase the current in equal steps, for example 1.0 A to 5.0 A, switching off between readings to avoid heating. Take at least five values and repeat each reading and average.",
+        "4. Plot F (y-axis, N) against I (x-axis, A). The graph is a straight line through the origin, so F is directly proportional to I.",
+        "Conclusion: F is directly proportional to I, and to the length of wire in the field. A graph that does not pass through the origin shows a systematic error, such as a zero error on the balance.",
+        "Errors: the balance resolution is small compared with the force (0.01 g is about 1 × 10⁻⁴ N). The field is not uniform near the edges of the poles, so the length in the field is uncertain (systematic). The wire may not be exactly at right angles (systematic).",
+        "More errors: heating changes the wire's resistance and so the current (random and systematic), the balance reading drifts (random), and iron or other magnets nearby disturb the field. To improve, use more turns of wire (a coil multiplies the force), a stronger field and repeats."
+      ],
+      "tip": "State what each axis is, the shape (straight line through the origin) and what it shows. Give two named sources of error with a way to reduce each."
+    },
+    {
+      "h": "Finding the flux density from the graph (Higher Level only)",
+      "b": "The gradient of the force-current graph gives the flux density, which links the experiment to the formula F = BIL.",
+      "points": [
+        "The model being tested is F = BIL, so the gradient of the graph of F against I is BL. Hence B = gradient ÷ L, where L is the length of wire in the field (the width of the pole faces).",
+        "Sample data: the wire in the field has L = 0.050 m. The balance changes Δm (g) for I = 1.0, 2.0, 3.0, 4.0, 5.0 A are 0.31, 0.61, 0.92, 1.22, 1.53 g.",
+        "Force F = Δm g gives 0.0030, 0.0060, 0.0090, 0.0120, 0.0150 N for the same currents.",
+        "The gradient of the line is 0.0030 N A⁻¹.",
+        "B = gradient ÷ L = 0.0030 ÷ 0.050 = 0.060 T.",
+        "The straight line through the origin supports F = BIL, so the graph checks the formula."
+      ],
+      "tip": "Divide the gradient by L, the length of wire in the field, not by the length of the whole wire."
+    },
+    {
+      "h": "Fleming's left-hand rule: the direction of the force",
+      "b": "The force on a current in a field has a definite direction, found with a hand rule. For the motor effect the rule uses the left hand.",
+      "points": [
+        "Hold the left hand with thumb and first two fingers at right angles. First finger points along the magnetic Field (N to S), the seCond finger along the Current (conventional, positive to negative), and the Thumb gives the Thrust (the force) and motion.",
+        "Right-hand version: with the right hand flat, fingers pointing along the field and thumb along the conventional current, the force on the conductor comes out of the palm. It is the equivalent convention.",
+        "The force is perpendicular to both the field and the current. It is never along the wire and never along the field.",
+        "Worked direction example (sample data): the field runs from left to right across the page and the current comes out of the page (a dot). The force on the wire is up the page. Reverse the current (a cross) and the force is down the page.",
+        "Fleming's right-hand rule is a different rule, used for the generator effect, which makes a current by moving a conductor in a field. There is more on this in Electromagnetic Induction, Generators and Transformers.",
+        "Diagram: a side-view of a conductor between N and S poles, with the field lines, the current direction as a dot or cross and the force arrow, all labelled."
+      ],
+      "tip": "Use the left hand for the force on a current (the motor effect). Use conventional current, positive to negative, and field direction N to S, never S to N."
+    },
+    {
+      "h": "The force on a moving charge",
+      "b": "A moving charge is a tiny current, so a charged particle moving in a magnetic field feels a force just as a wire does. This force has a special feature: it never speeds the particle up.",
+      "points": [
+        "A charged particle moving in a magnetic field experiences a force, because a moving charge is a current. A charge at rest, or moving parallel to the field, experiences no magnetic force.",
+        "The direction of the force is perpendicular to both the field and the velocity, found with Fleming's left-hand rule, with the second finger along the motion of a positive charge.",
+        "For a negative charge such as an electron, the conventional current is opposite to its velocity. Point the second finger opposite to the electron's motion; the force is then opposite to that on a positive charge moving the same way.",
+        "Because the force is always perpendicular to the velocity, it does no work. It changes the direction of the velocity but not the speed or the kinetic energy.",
+        "In a uniform field, a charge entering at right angles to the field moves in a circular arc, because the force supplies the centripetal force.",
+        "An electric field is different: it exerts a force along or against the field, so it can speed the charge up. There is more on electron beams in The Electron, the Photoelectric Effect and X-Rays."
+      ],
+      "tip": "The path in a magnetic field is a circle for a charge entering at right angles, not a parabola. The magnetic force cannot change the speed."
+    },
+    {
+      "h": "The tesla and F = BIL (Higher Level only)",
+      "b": "The size of the force on a conductor at right angles to a field is given by a formula that also defines the unit of magnetic flux density, the tesla.",
+      "points": [
+        "F = BIL, for a conductor of length L in a uniform field B, carrying current I at right angles to the field. F is in newtons, B in tesla, I in amperes and L in metres.",
+        "The magnetic flux density B is the force per unit length per unit current on a conductor at right angles to the field: B = F/(IL). Its SI unit is the tesla (T), where 1 T = 1 N A⁻¹ m⁻¹.",
+        "A field of 1 T exerts a force of 1 N on a 1 m length carrying 1 A at right angles. Smaller units: 1 mT = 10⁻³ T and 1 μT = 10⁻⁶ T.",
+        "The force is greatest when the conductor is at right angles to the field. At another angle θ it is F = BIL sin θ. When a question says \"at right angles\" or \"maximum force\", use F = BIL.",
+        "Rearrangements: B = F/(IL), I = F/(BL) and L = F/(BI). Convert units first: cm to m, mA to A, mN or μN to N, mT to T.",
+        "A coil of N turns, each with a length L in the field, has N times the force: F = N BIL, which is used in the motor.",
+        "Diagram: a conductor of length L in a uniform field with B, I and F labelled and the right angles marked."
+      ],
+      "tip": "L is the length of conductor in the field, not the whole wire. Convert cm, mA, μN and mT before substituting."
+    },
+    {
+      "h": "Worked examples with F = BIL (Higher Level only)",
+      "b": "Each example uses sample data and follows the same pattern: choose the form of the formula, convert units, substitute, and state the answer with its unit.",
+      "points": [
+        "(a) Find F, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL = 0.50 × 4.0 × 0.10 = 0.20 N.",
+        "(b) Find B, with F = 0.036 N, I = 2.5 A and L = 12 cm = 0.12 m: B = F/(IL) = 0.036 ÷ (2.5 × 0.12) = 0.12 T.",
+        "(c) A wire of length 15 cm carries 40 mA and the maximum force on it is 90 μN. Convert first: L = 0.15 m, I = 0.040 A, F = 90 × 10⁻⁶ N. Then B = 90 × 10⁻⁶ ÷ (0.040 × 0.15) = 0.015 T.",
+        "(d) At 30° to the field, with B = 0.50 T, I = 4.0 A and L = 0.10 m: F = BIL sin θ = 0.50 × 4.0 × 0.10 × sin 30° = 0.10 N, half the right-angle value."
+      ],
+      "tip": "Write the unit conversion as its own line, then the substitution. This shows the working and avoids power-of-ten slips."
+    },
+    {
+      "h": "Moving charge: the formula F = Bqv (Higher Level only)",
+      "b": "For a single charge the force is given by a formula like F = BIL, with the charge and speed in place of the current and length.",
+      "points": [
+        "F = Bqv, for a charge q moving at speed v at right angles to a field B. F is in newtons, B in tesla, q in coulombs and v in m s⁻¹.",
+        "A charge moving at an angle θ to the field has F = Bqv sin θ. Use F = Bqv when told \"perpendicular\" or \"maximum\".",
+        "Worked example (sample data): an electron at 2.0 × 10⁶ m s⁻¹ at right angles to B = 0.040 T, with e = 1.60 × 10⁻¹⁹ C. F = 0.040 × 1.60 × 10⁻¹⁹ × 2.0 × 10⁶ = 1.28 × 10⁻¹⁴ N.",
+        "Finding v (sample data): a proton (q = 1.60 × 10⁻¹⁹ C) feels a force of 3.2 × 10⁻¹⁶ N at right angles to B = 0.020 T. v = F/(Bq) = 3.2 × 10⁻¹⁶ ÷ (0.020 × 1.60 × 10⁻¹⁹) = 1.0 × 10⁵ m s⁻¹."
+      ],
+      "tip": "Use the data the question gives for e. Write the charge in coulombs and the speed in m s⁻¹ before substituting."
+    },
+    {
+      "h": "Deriving F = Bqv (Higher Level only)",
+      "b": "F = Bqv follows from F = BIL by writing the current as moving charge. Each step is short, so learn the order.",
+      "points": [
+        "1. For a conductor of length L at right angles to the field, F = BIL.",
+        "2. The current is charge per unit time: I = q/t.",
+        "3. The charge moves the length L in time t, so L = vt.",
+        "4. Substituting both into the formula: F = B(q/t)(vt).",
+        "5. The t's cancel: F = Bqv."
+      ],
+      "tip": "Show the starting formula, both substitutions and the final result. Each step is a separate line."
+    },
+    {
+      "h": "Circular path of a charge in a field (Higher Level only)",
+      "b": "A charge entering a uniform field at right angles moves in a circle, because the magnetic force acts as the centripetal force. This gives the radius of the circle.",
+      "points": [
+        "Set the magnetic force equal to the centripetal force: Bqv = mv²/r, so r = mv/(Bq).",
+        "A faster particle or a heavier particle gives a larger circle, because it takes more force to turn it. A stronger field gives a smaller circle.",
+        "Radius of the electron's path (sample data), with m = 9.11 × 10⁻³¹ kg: r = (9.11 × 10⁻³¹ × 2.0 × 10⁶) ÷ (0.040 × 1.60 × 10⁻¹⁹) = 2.85 × 10⁻⁴ m, or 0.29 mm.",
+        "The force does no work, so the kinetic energy and the speed stay constant around the circle."
+      ],
+      "tip": "Explain why the kinetic energy doesn't change: the force is perpendicular to the velocity, so it does no work."
+    },
+    {
+      "h": "The DC motor: parts",
+      "b": "A DC motor turns electrical energy into rotation. Four parts do the job, and each one has a role you may be asked about.",
+      "points": [
+        "Coil (armature): a rectangular coil of insulated wire mounted on an axle so that it can turn.",
+        "Magnets: two permanent magnets (or electromagnets) with opposite poles facing each other, giving a uniform field across the coil.",
+        "Split-ring commutator: a ring cut into two halves, insulated from each other, fixed to the axle and turning with the coil.",
+        "Brushes: two carbon blocks that press on the commutator and connect it to the d.c. supply. They stay still and make a sliding electrical contact with the rotating commutator. Carbon conducts well and is soft and slippery, so it wears the commutator little.",
+        "Diagram: a labelled DC motor with N and S magnets, rectangular coil ABCD with the current direction marked, axle, the two halves of the split ring, two carbon brushes, the d.c. supply, and arrows for the forces on the two sides."
+      ],
+      "tip": "A diagram question wants the coil, magnet, power supply, carbon brushes and commutator, all labelled."
+    },
+    {
+      "h": "The DC motor: why the coil turns",
+      "b": "The coil turns because the two long sides of the coil are pushed in opposite directions at the same moment.",
+      "points": [
+        "The two long sides of the coil carry current in opposite directions, so in the field they feel forces in opposite directions (Fleming's left-hand rule).",
+        "These forces form a turning effect on the coil, and it rotates about the axle. The coil turns because both sides are pushed, not because one side is pushed alone.",
+        "When the coil reaches the vertical position, its plane is at right angles to the field and the forces on the sides act through the axis. They give no turning effect there, and the coil's momentum carries it past this position.",
+        "Energy: electrical energy from the supply is converted to kinetic energy of rotation, plus some heat and sound.",
+        "Torque, moments and couples are not needed. Describe it as a turning effect in words."
+      ],
+      "tip": "Explain the rotation in three points: a current-carrying conductor in a magnetic field, a force on each side, and the resulting rotation."
+    },
+    {
+      "h": "The split-ring commutator",
+      "b": "Without something extra, the coil would stop. The commutator keeps it turning the same way by reversing the current every half-turn.",
+      "points": [
+        "At the vertical position each brush crosses the gap and now touches the other half of the ring, so the current in the coil reverses.",
+        "The force on each side reverses too, so it pushes in the direction that keeps the coil turning the same way.",
+        "Without the commutator, the coil would swing back and settle in the vertical position. The commutator changes the direction of the current in the coil every half-turn so that the turning effect keeps the same sense.",
+        "The commutator reverses the current in the coil, not the supply, and it does not make the motor alternating. The brushes stay fixed; the commutator turns."
+      ],
+      "tip": "Say that the commutator reverses the current in the coil every half-turn, so the turning effect keeps the same direction. The brushes only make the electrical contact."
+    },
+    {
+      "h": "Changing a motor, and real motors",
+      "b": "The speed and the turning effect of a motor, and its direction, can be changed. Real motors improve on the simple design.",
+      "points": [
+        "To make the motor turn faster or give a bigger turning effect: increase the current, use stronger magnets, or use more turns on the coil. A larger coil also increases it.",
+        "A larger current also heats the wire, so it can't be raised without limit.",
+        "To reverse the direction of rotation: reverse the current, or reverse the magnetic poles, but not both.",
+        "Real motors use several coils at different angles and a commutator with several segments, to give a smoother turning effect, and a soft iron core to strengthen the field.",
+        "The DC generator has the same parts but is turned by a mechanical energy source to produce a current. There is more on this in Electromagnetic Induction, Generators and Transformers.",
+        "Motors are used in appliances, vehicles and industrial machines. The main faults of a motor with a commutator are brush wear and sparking at the brushes."
+      ],
+      "tip": "Reversing both the current and the field leaves the direction unchanged. Reverse only one."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Motor effect",
+      "definition": "The force on a current-carrying conductor in a magnetic field, when the current is not parallel to the field."
+    },
+    {
+      "term": "(Higher Level) Magnetic flux density",
+      "definition": "The strength of a magnetic field; the force per unit length per unit current on a conductor at right angles to the field, measured in tesla."
+    },
+    {
+      "term": "Fleming's left-hand rule",
+      "definition": "A rule for the direction of the force on a current in a field: first finger along the field, second finger along the conventional current, thumb along the force."
+    },
+    {
+      "term": "Conventional current",
+      "definition": "Current taken to flow from positive to negative, opposite to the motion of electrons."
+    },
+    {
+      "term": "Uniform field",
+      "definition": "A field with the same strength and direction everywhere in the region."
+    },
+    {
+      "term": "Armature",
+      "definition": "The rotating coil of a motor, mounted on an axle."
+    },
+    {
+      "term": "Split-ring commutator",
+      "definition": "A ring cut into two insulated halves, fixed to the axle, that reverses the current in the coil every half-turn."
+    },
+    {
+      "term": "Carbon brush",
+      "definition": "A fixed carbon block that presses on the commutator and makes the sliding electrical contact with the supply."
+    },
+    {
+      "term": "Turning effect",
+      "definition": "The tendency of a force or pair of forces to turn something, here the coil about its axle."
+    },
+    {
+      "term": "Current balance",
+      "definition": "An arrangement in which a balance reads the force between a current-carrying wire and a magnet, to measure the motor effect."
+    },
+    {
+      "term": "(Higher Level) Tesla (T)",
+      "definition": "The SI unit of magnetic flux density, where 1 T = 1 N A⁻¹ m⁻¹."
+    },
+    {
+      "term": "(Higher Level) F = BIL",
+      "definition": "The force F on a conductor of length L carrying current I at right angles to a field B."
+    },
+    {
+      "term": "(Higher Level) F = Bqv",
+      "definition": "The force F on a charge q moving at speed v at right angles to a field B."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Motor effect: what it is and why it happens",
+      "definition": "A current-carrying conductor in a magnetic field feels a force because the field of the current interacts with the external field; the force is perpendicular to both."
+    },
+    {
+      "term": "Two ways to reverse the force on a wire",
+      "definition": "Reverse the current, or reverse the field. Reversing both leaves the force unchanged."
+    },
+    {
+      "term": "Factors affecting the force on a conductor",
+      "definition": "Magnetic flux density, current, length of conductor in the field, and angle between the conductor and the field."
+    },
+    {
+      "term": "Demonstration of the motor effect",
+      "definition": "Aluminium foil between the poles of a horseshoe magnet, connected to a d.c. supply; closing the switch makes it move, reversing the current reverses the movement."
+    },
+    {
+      "term": "Fleming's left-hand rule: which finger is which",
+      "definition": "First finger = Field (N to S), seCond finger = Current (conventional), Thumb = Thrust (force) and motion."
+    },
+    {
+      "term": "Direction example",
+      "definition": "Field left to right, current out of the page: the force is up the page; reverse the current and it is down the page."
+    },
+    {
+      "term": "Fleming's left hand against right hand",
+      "definition": "Left hand: force on a current (motor effect). Right hand: induced current (generator effect)."
+    },
+    {
+      "term": "(Higher Level) F = BIL: symbols and units",
+      "definition": "F is force in N, B is flux density in T, I is current in A, L is the length of conductor in the field in m, at right angles to the field."
+    },
+    {
+      "term": "(Higher Level) The tesla",
+      "definition": "B = F/(IL), and 1 T = 1 N A⁻¹ m⁻¹: a force of 1 N on 1 m carrying 1 A at right angles."
+    },
+    {
+      "term": "(Higher Level) F = Bqv: symbols and units",
+      "definition": "F is force in N, B is flux density in T, q is charge in C and v is speed in m s⁻¹, for a charge moving at right angles to the field."
+    },
+    {
+      "term": "(Higher Level) Derivation of F = Bqv",
+      "definition": "F = BIL; I = q/t; L = vt; F = B(q/t)(vt); the t's cancel, so F = Bqv."
+    },
+    {
+      "term": "(Higher Level) Radius of a charge's circular path",
+      "definition": "Bqv = mv²/r gives r = mv/(Bq): faster or heavier gives a larger circle, a stronger field a smaller one."
+    },
+    {
+      "term": "Why a magnetic force does not change a charge's speed",
+      "definition": "The force is perpendicular to the velocity, so it does no work; it changes direction but not speed or kinetic energy."
+    },
+    {
+      "term": "Parts of a simple DC motor",
+      "definition": "Rectangular coil on an axle, permanent magnets with opposite poles facing, split-ring commutator, and two carbon brushes connected to the d.c. supply."
+    },
+    {
+      "term": "Why the DC motor coil rotates",
+      "definition": "The two long sides carry current in opposite directions in the field, so they feel opposite forces, and the coil turns."
+    },
+    {
+      "term": "Role of the split-ring commutator",
+      "definition": "It reverses the current in the coil every half-turn so the forces keep the coil turning the same way."
+    },
+    {
+      "term": "Role of the carbon brushes",
+      "definition": "They stay still and make a sliding electrical contact between the supply and the rotating commutator."
+    },
+    {
+      "term": "Ways to speed up a DC motor",
+      "definition": "Increase the current, use stronger magnets, or use more turns on the coil."
+    },
+    {
+      "term": "Energy change in a DC motor",
+      "definition": "Electrical energy to kinetic energy, with some heat and sound."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 4,
+      "prompt": "(Higher Level) A straight wire of length 0.15 m carries a current of 3.0 A at right angles to a uniform magnetic field of flux density 0.20 T. Calculate the force on the wire, and state how the force changes if the current is reversed.",
+      "model": "F = BIL = 0.20 × 3.0 × 0.15 = 0.090 N. If the current is reversed, the force has the same size, 0.090 N, but acts in the opposite direction."
+    },
+    {
+      "marks": 9,
+      "prompt": "Describe a laboratory experiment to show that a current-carrying conductor in a magnetic field experiences a force. State what you observe when the current is reversed.",
+      "model": "Apparatus: a strip of aluminium foil held loosely between the poles of a horseshoe magnet, connected to a low-voltage d.c. supply with a switch. Method: close the switch to pass a current through the foil. Observation: the foil moves, being pushed sideways. When the current is reversed, the foil moves in the opposite direction. With the current off, or with the foil parallel to the field, there is no movement."
+    },
+    {
+      "marks": 8,
+      "prompt": "A current flows out of the page through a wire between the N and S poles of a magnet; the field runs from left to right. State the direction of the force on the wire and name the rule you used. State what happens to the force if both the current and the field are reversed.",
+      "model": "Using Fleming's left-hand rule: first finger along the field (left to right), second finger along the conventional current (out of the page), and the thumb gives the force, which is up the page. If both the current and the field are reversed, the force is unchanged, still up the page, because reversing either one reverses the force and reversing both cancels the change."
+    },
+    {
+      "marks": 12,
+      "prompt": "Draw a labelled diagram of a simple DC motor. Explain why the coil rotates, and explain the role of the split-ring commutator and the carbon brushes.",
+      "model": "Diagram: N and S magnets, a rectangular coil ABCD with the current direction marked, an axle, the two halves of the split ring, two carbon brushes, the d.c. supply and arrows for the opposite forces on the two sides. The coil rotates because the two long sides carry current in opposite directions in the field, so they feel forces in opposite directions (Fleming's left-hand rule) and the coil turns about the axle. At the vertical position the forces act through the axis and give no turning effect, and the momentum carries it past. The split-ring commutator then reverses the current in the coil every half-turn, as each brush crosses the gap to the other half, so the forces keep turning the coil the same way. The carbon brushes stay still and make a sliding electrical contact between the supply and the commutator."
+    },
+    {
+      "marks": 7,
+      "prompt": "(Higher Level) An electron enters a uniform magnetic field of flux density 0.040 T at right angles to the field with a speed of 2.0 × 10⁶ m s⁻¹. Calculate the force on it and the radius of its path. Explain why its kinetic energy does not change.",
+      "model": "F = Bqv = 0.040 × 1.60 × 10⁻¹⁹ × 2.0 × 10⁶ = 1.28 × 10⁻¹⁴ N. The force supplies the centripetal force: Bqv = mv²/r, so r = mv/(Bq) = (9.11 × 10⁻³¹ × 2.0 × 10⁶) ÷ (0.040 × 1.60 × 10⁻¹⁹) = 2.85 × 10⁻⁴ m. The kinetic energy does not change because the force is always perpendicular to the velocity, so it does no work and changes only the direction."
+    },
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) Starting from F = BIL, derive F = Bqv for a charge q moving at speed v at right angles to a field B.",
+      "model": "For a conductor of length L at right angles to the field, F = BIL. The current is charge per unit time, I = q/t. The charge moves the length in time t, so L = vt. Substituting: F = B(q/t)(vt). The t's cancel, so F = Bqv."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) A student measures the force on a wire of length 0.050 m in a magnetic field for several currents and plots force against current. Describe what the graph should look like, how to find the flux density from it, and give two sources of error.",
+      "model": "The graph of force (N) against current (A) should be a straight line through the origin, so the force is directly proportional to the current. The gradient is BL, so B = gradient ÷ L; with L = 0.050 m and a gradient of 0.0030 N A⁻¹ (sample data), B = 0.0030 ÷ 0.050 = 0.060 T. Sources of error: the balance resolution is small compared with the force; the field is not uniform near the edges of the poles, so the length in the field is uncertain; heating changes the current; the wire may not be at right angles to the field."
+    }
+  ]
+}

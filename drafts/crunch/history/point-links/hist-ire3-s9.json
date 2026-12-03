@@ -1,32 +1,32 @@
 {
 "hist-ire3-s9.0.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s8.0.b",
-"strength": "helpful",
-"why": "Irish neutrality in the South",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.0.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s8.0.b",
+"id": "hist-ire3-s3.1.0",
 "strength": "helpful",
-"why": "the South's neutrality",
+"why": "the Government of Ireland Act",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.0.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s8.0.3",
+"strength": "helpful",
+"why": "the Emergency",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s9.0.2": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-ire3-s9.0.3": {
@@ -35,14 +35,7 @@
 },
 "hist-ire3-s9.0.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.7.3",
-"strength": "helpful",
-"why": "Craig as Prime Minister",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.0.5": {
 "cost": 2,
@@ -50,77 +43,84 @@
 {
 "id": "hist-ire3-s9.0.4",
 "strength": "essential",
-"why": "Andrews succeeded Craig",
-"confidence": "high"
-},
-{
-"id": "hist-ire3-s9.4.3",
-"strength": "helpful",
-"why": "criticism over the Blitz",
+"why": "conscription not applied",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.0.6": {
+"cost": 2,
+"needs": []
+},
+"hist-ire3-s9.0.7": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s9.0.5",
-"strength": "helpful",
-"why": "Brooke succeeded Andrews",
+"id": "hist-ire3-s9.0.6",
+"strength": "essential",
+"why": "Tom Williams execution",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.1.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.5.1",
-"strength": "helpful",
-"why": "mass unemployment of the 1920s-30s",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.1.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.5.0",
+"id": "hist-ire3-s3.7.2",
 "strength": "helpful",
-"why": "Harland and Wolff shipbuilding",
+"why": "Craig as Prime Minister",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.1.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s9.1.0",
+"strength": "essential",
+"why": "Andrews as Prime Minister",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s9.1.2": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire3-s9.1.1",
+"strength": "essential",
+"why": "criticism of Andrews",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s9.1.3": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire3-s9.1.2",
+"strength": "helpful",
+"why": "Andrews resigning",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s9.1.4": {
 "cost": 1,
-"needs": []
-},
-"hist-ire3-s9.1.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s9.1.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s9.1.7": {
-"cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s9.1.3",
+"strength": "essential",
+"why": "Brooke as Prime Minister",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s9.2.b": {
 "cost": 1,
@@ -130,9 +130,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s9.1.0",
+"id": "hist-ire3-s3.5.0",
 "strength": "helpful",
-"why": "the shipyard and industry",
+"why": "shipbuilding and linen",
 "confidence": "high"
 }
 ]
@@ -151,29 +151,37 @@
 },
 "hist-ire3-s9.2.4": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s8.5.2",
+"strength": "helpful",
+"why": "compulsory tillage orders",
+"confidence": "low"
+}
+]
 },
 "hist-ire3-s9.2.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.5.4",
+"id": "hist-ire3-s9.2.0",
 "strength": "helpful",
-"why": "Belfast slum housing",
+"why": "war orders end unemployment",
 "confidence": "high"
 }
 ]
 },
+"hist-ire3-s9.2.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.2.7": {
+"cost": 1,
+"needs": []
+},
 "hist-ire3-s9.3.b": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire3-s9.2.b",
-"strength": "helpful",
-"why": "weak civil defence",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire3-s9.3.0": {
 "cost": 1,
@@ -181,15 +189,22 @@
 },
 "hist-ire3-s9.3.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s9.2.1",
+"strength": "helpful",
+"why": "the shipyard",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s9.3.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s9.3.1",
-"strength": "essential",
-"why": "the Easter Tuesday raid",
+"id": "hist-ire3-s9.3.0",
+"strength": "helpful",
+"why": "Belfast in bomber range",
 "confidence": "high"
 }
 ]
@@ -200,61 +215,30 @@
 },
 "hist-ire3-s9.3.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.3.1",
-"strength": "helpful",
-"why": "the raids",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.3.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s9.3.1",
+"id": "hist-ire3-s9.3.2",
 "strength": "helpful",
-"why": "the raids",
+"why": "assumption of safety",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.3.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire3-s9.3.1",
-"strength": "essential",
-"why": "the 15-16 April raid",
-"confidence": "high"
-},
-{
-"id": "hist-ire3-s8.5.7",
-"strength": "helpful",
-"why": "fire brigades went north",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire3-s9.3.7": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s9.3.1",
+"id": "hist-ire3-s3.5.4",
 "strength": "helpful",
-"why": "the raids",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s9.3.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.3.1",
-"strength": "helpful",
-"why": "the raids",
+"why": "slum housing in Belfast",
 "confidence": "high"
 }
 ]
@@ -265,75 +249,34 @@
 },
 "hist-ire3-s9.4.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.3.5",
-"strength": "helpful",
-"why": "people evacuated after raids",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.4.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.4.0",
-"strength": "essential",
-"why": "the evacuees",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.4.2": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire3-s9.4.1",
-"strength": "helpful",
-"why": "condition of evacuees",
+"strength": "essential",
+"why": "the Easter Tuesday raid",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.4.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.0.5",
-"strength": "essential",
-"why": "Andrews resigned 1943",
-"confidence": "high"
-},
-{
-"id": "hist-ire3-s9.3.b",
-"strength": "helpful",
-"why": "the Blitz",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.4.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.4.0",
-"strength": "helpful",
-"why": "evacuation",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.4.5": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.4.0",
-"strength": "helpful",
-"why": "evacuation of refugees",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.5.b": {
 "cost": 1,
@@ -344,25 +287,28 @@
 "needs": []
 },
 "hist-ire3-s9.5.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire3-s9.5.0",
+"id": "hist-ire3-s8.10.3",
 "strength": "helpful",
-"why": "American troops arrival",
+"why": "southern fire brigades went north",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.5.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire3-s8.0.b",
+"strength": "essential",
+"why": "the South was neutral",
+"confidence": "high"
+}
+]
 },
 "hist-ire3-s9.5.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire3-s9.5.4": {
 "cost": 1,
 "needs": []
 },
@@ -372,73 +318,28 @@
 },
 "hist-ire3-s9.6.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.5.3",
-"strength": "helpful",
-"why": "step by step parity policy",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.6.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.3.b",
-"strength": "helpful",
-"why": "the Blitz destroyed housing",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.6.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.4.3",
-"strength": "helpful",
-"why": "discontent with Unionist government",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.6.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.3.5",
-"strength": "helpful",
-"why": "Unionist hold on Stormont",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.6.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s9.6.0",
-"strength": "helpful",
-"why": "wartime reform climate",
+"id": "hist-ire3-s9.1.2",
+"strength": "essential",
+"why": "Andrews ending his premiership",
 "confidence": "high"
-}
-]
-},
-"hist-ire3-s9.6.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.3.2",
-"strength": "helpful",
-"why": "electoral system rules",
-"confidence": "high"
-},
-{
-"id": "hist-ire3-s3.2.4",
-"strength": "helpful",
-"why": "the RUC and policing",
-"confidence": "low"
 }
 ]
 },
@@ -448,69 +349,23 @@
 },
 "hist-ire3-s9.7.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.1.b",
-"strength": "helpful",
-"why": "war contracts and full employment",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.7.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.3.b",
-"strength": "helpful",
-"why": "the Blitz damage",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.7.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.1.0",
-"strength": "helpful",
-"why": "shipbuilding wartime orders",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.7.3": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.4.3",
-"strength": "helpful",
-"why": "civil defence failures",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.7.4": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s9.6.0",
-"strength": "helpful",
-"why": "welfare reform promise",
-"confidence": "high"
-}
-]
-},
-"hist-ire3-s9.7.5": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire3-s3.1.4",
-"strength": "helpful",
-"why": "the border and partition",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire3-s9.8.b": {
 "cost": 1,
@@ -520,20 +375,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s9.1.b",
+"id": "hist-ire3-s9.3.7",
 "strength": "helpful",
-"why": "war production and employment",
+"why": "housing damage",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.8.1": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire3-s9.6.0",
+"id": "hist-ire3-s3.5.3",
 "strength": "helpful",
-"why": "welfare state participation",
+"why": "step by step policy with Britain",
 "confidence": "high"
 }
 ]
@@ -542,10 +397,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s9.3.b",
+"id": "hist-ire3-s3.3.5",
 "strength": "helpful",
-"why": "the Blitz exposed poor preparation",
-"confidence": "high"
+"why": "Unionist domination at Stormont",
+"confidence": "low"
 }
 ]
 },
@@ -553,26 +408,117 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire3-s3.3.5",
-"strength": "helpful",
-"why": "Unionist control of Stormont",
+"id": "hist-ire3-s9.8.2",
+"strength": "essential",
+"why": "Labour win in Belfast West",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.8.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire3-s9.0.0",
+"id": "hist-ire3-s9.8.1",
 "strength": "helpful",
-"why": "unionist loyalty argument",
+"why": "Beveridge and welfare reform",
 "confidence": "high"
 }
 ]
 },
 "hist-ire3-s9.8.5": {
-"cost": 2,
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s3.3.3",
+"strength": "helpful",
+"why": "electoral system changes",
+"confidence": "low"
+}
+]
+},
+"hist-ire3-s9.9.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.9.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.9.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.9.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.9.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s3.3.5",
+"strength": "helpful",
+"why": "Unionist control of Stormont",
+"confidence": "low"
+}
+]
+},
+"hist-ire3-s9.9.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s9.8.1",
+"strength": "helpful",
+"why": "welfare reform promise",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s9.9.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s9.8.1",
+"strength": "helpful",
+"why": "the post-war welfare state",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s9.10.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.10.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire3-s3.4.b",
+"strength": "helpful",
+"why": "discrimination against Catholics",
+"confidence": "high"
+}
+]
+},
+"hist-ire3-s9.10.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire3-s9.10.5": {
+"cost": 1,
 "needs": []
 }
 }

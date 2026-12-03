@@ -20,7 +20,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 # Chapters Crunch Mode leaves alone: PE's physical activity areas serve the Performance Assessment (30%), and the
 # written paper barely asks about them (34 marks in 2022-2026), so they are never scored or hidden.
-LEFT_OUT = {"pe": ("pe-aquatics-", "pe-artistic-aesthetic-movement-", "pe-athletics-", "pe-games-", "pe-personal-exercise-fitness-")}
+LEFT_OUT = {"pe": ("pe-aquatics-", "pe-artistic-aesthetic-movement-", "pe-athletics-", "pe-games-", "pe-personal-exercise-fitness-"),
+            # Business ch0 is the Investigative Study (Business Alive, 40%), not the written paper.
+            "business": ("ch0-",)}
 
 
 def items(subject):

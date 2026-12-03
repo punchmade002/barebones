@@ -9,45 +9,22 @@
  },
  "hist-eur6-s12.0.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s12.0.0",
+    "strength": "helpful",
+    "why": "the Cold War",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.0.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s1.5.0",
-    "strength": "helpful",
-    "why": "Eisenhower presidency",
-    "confidence": "low"
-   }
-  ]
+  "needs": []
  },
  "hist-eur6-s12.0.3": {
   "cost": 1,
   "needs": []
- },
- "hist-eur6-s12.0.4": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.0.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.0.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.0.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.0.1",
-    "strength": "helpful",
-    "why": "Pledge and motto changes",
-    "confidence": "high"
-   }
-  ]
  },
  "hist-eur6-s12.1.b": {
   "cost": 1,
@@ -59,7 +36,14 @@
  },
  "hist-eur6-s12.1.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s12.0.2",
+    "strength": "helpful",
+    "why": "suburbs and the baby boom",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.1.2": {
   "cost": 1,
@@ -67,60 +51,25 @@
  },
  "hist-eur6-s12.1.3": {
   "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.1.4": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.1.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.1.6": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.1.7": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.1.8": {
-  "cost": 2,
-  "needs": []
- },
- "hist-eur6-s12.1.9": {
-  "cost": 2,
-  "needs": []
- },
- "hist-eur6-s12.1.10": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s12.4.0",
+    "id": "hist-eur6-s12.9.b",
     "strength": "helpful",
-    "why": "uses the Moral Majority",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur6-s1.7.2",
-    "strength": "helpful",
-    "why": "uses Watergate",
-    "confidence": "high"
+    "why": "what televangelists are",
+    "confidence": "low"
    }
   ]
  },
- "hist-eur6-s12.1.11": {
-  "cost": 2,
-  "needs": []
- },
- "hist-eur6-s12.1.12": {
-  "cost": 1,
-  "needs": []
- },
  "hist-eur6-s12.2.b": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s12.0.0",
+    "strength": "helpful",
+    "why": "opposition to atheistic communism",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.2.0": {
   "cost": 1,
@@ -128,30 +77,52 @@
  },
  "hist-eur6-s12.2.1": {
   "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.2.2": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.2.3": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s1.5.4",
+    "id": "hist-eur6-s12.2.0",
     "strength": "helpful",
-    "why": "1960 election Kennedy v Nixon",
+    "why": "Pledge and motto changes",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur6-s12.0.0",
+    "strength": "helpful",
+    "why": "the Cold War",
     "confidence": "high"
    }
   ]
  },
- "hist-eur6-s12.2.4": {
+ "hist-eur6-s12.2.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.0.0",
+    "strength": "helpful",
+    "why": "communism as the Cold War enemy",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.2.3": {
   "cost": 1,
   "needs": []
  },
- "hist-eur6-s12.2.5": {
+ "hist-eur6-s12.2.4": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s12.2.3",
+    "strength": "essential",
+    "why": "Eisenhower remark on faith",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur6-s12.2.b",
+    "strength": "essential",
+    "why": "civil religion",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.3.b": {
   "cost": 1,
@@ -159,87 +130,34 @@
  },
  "hist-eur6-s12.3.0": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s1.0.1",
+    "strength": "helpful",
+    "why": "segregation in the South",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.3.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s12.3.0",
+    "strength": "helpful",
+    "why": "Black churches as organising base",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.3.2": {
   "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.3.3": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s12.3.2",
-    "strength": "essential",
-    "why": "uses PTL televangelists",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.3.4": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.3.2",
+    "id": "hist-eur6-s12.3.1",
     "strength": "helpful",
-    "why": "televangelists",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.3.5": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.3.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.3.5",
-    "strength": "helpful",
-    "why": "school prayer ruling Engel",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.3.7": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.3.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s1.7.5",
-    "strength": "helpful",
-    "why": "Carter 1976 election",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.3.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.3.2",
-    "strength": "helpful",
-    "why": "Robertson and Falwell televangelists",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.3.10": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.3.3",
-    "strength": "helpful",
-    "why": "Bakker scandal damaged televangelism",
-    "confidence": "high"
+    "why": "King as a Baptist minister",
+    "confidence": "low"
    }
   ]
  },
@@ -247,110 +165,44 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s12.4.0",
+    "id": "hist-eur6-s12.1.0",
     "strength": "helpful",
-    "why": "Moral Majority",
+    "why": "the 1950s religious revival",
     "confidence": "high"
    }
   ]
  },
  "hist-eur6-s12.4.0": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.3.2",
-    "strength": "helpful",
-    "why": "Falwell as televangelist",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur6-s12.4.1": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.4.0",
-    "strength": "essential",
-    "why": "uses the Moral Majority",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur6-s1.8.0",
-    "strength": "helpful",
-    "why": "Reagan 1980 election",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur6-s12.4.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.4.0",
-    "strength": "essential",
-    "why": "uses the Moral Majority",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur6-s12.3.10",
-    "strength": "helpful",
-    "why": "late 1980s scandals",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur6-s12.4.3": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.4.0",
-    "strength": "helpful",
-    "why": "founding of Moral Majority",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-eur6-s12.4.4": {
   "cost": 2,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.4.0",
-    "strength": "helpful",
-    "why": "Moral Majority and religious right",
-    "confidence": "low"
-   },
-   {
-    "id": "hist-eur6-s1.8.0",
-    "strength": "helpful",
-    "why": "Reagan 1980 campaign",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur6-s12.4.5": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.4.0",
-    "strength": "essential",
-    "why": "uses the Moral Majority",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur6-s12.3.7",
-    "strength": "helpful",
-    "why": "Roe and ERA issues",
-    "confidence": "low"
-   }
-  ]
+  "needs": []
  },
  "hist-eur6-s12.4.6": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s12.4.0",
-    "strength": "essential",
-    "why": "uses the Moral Majority",
+    "id": "hist-eur6-s12.0.0",
+    "strength": "helpful",
+    "why": "Cold War faith against communism",
     "confidence": "high"
    }
   ]
@@ -364,80 +216,91 @@
   "needs": []
  },
  "hist-eur6-s12.5.1": {
-  "cost": 1,
+  "cost": 2,
   "needs": [
    {
-    "id": "hist-eur6-s1.5.4",
+    "id": "hist-eur6-s12.5.0",
     "strength": "helpful",
-    "why": "1960 Kennedy Nixon election",
+    "why": "Graham as presidential adviser",
     "confidence": "high"
    }
   ]
  },
  "hist-eur6-s12.5.2": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur6-s1.9.2",
+    "strength": "helpful",
+    "why": "the Watergate scandal",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur6-s12.11.0",
+    "strength": "helpful",
+    "why": "the Moral Majority",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.5.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s1.0.1",
+    "strength": "helpful",
+    "why": "racial segregation",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-eur6-s12.5.4": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s1.7.2",
+    "id": "hist-eur6-s12.3.1",
     "strength": "helpful",
-    "why": "Watergate burglary",
+    "why": "King and the civil rights movement",
     "confidence": "high"
    }
   ]
  },
  "hist-eur6-s12.5.5": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.4.6",
+    "strength": "helpful",
+    "why": "Graham as Cold War patriot",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-eur6-s12.5.6": {
-  "cost": 1,
-  "needs": []
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.5.1",
+    "strength": "helpful",
+    "why": "closeness to Nixon",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.5.7": {
   "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.5.8": {
-  "cost": 1,
-  "needs": []
- },
- "hist-eur6-s12.5.9": {
-  "cost": 2,
-  "needs": []
- },
- "hist-eur6-s12.5.10": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s1.7.2",
+    "id": "hist-eur6-s12.5.1",
     "strength": "helpful",
-    "why": "Watergate scandal",
-    "confidence": "high"
+    "why": "Graham and Nixon",
+    "confidence": "low"
    }
   ]
- },
- "hist-eur6-s12.5.11": {
-  "cost": 1,
-  "needs": []
  },
  "hist-eur6-s12.6.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.6.0",
-    "strength": "helpful",
-    "why": "GI Bill",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-eur6-s12.6.0": {
   "cost": 1,
@@ -445,19 +308,33 @@
  },
  "hist-eur6-s12.6.1": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s12.1.2",
+    "strength": "helpful",
+    "why": "Norman Vincent Peale",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.6.2": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-eur6-s12.0.3",
+    "strength": "helpful",
+    "why": "separation of church and state",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-eur6-s12.6.3": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s1.6.6",
+    "id": "hist-eur6-s1.7.4",
     "strength": "helpful",
-    "why": "Higher Education Act 1965",
+    "why": "Kennedy-Nixon election of 1960",
     "confidence": "high"
    }
   ]
@@ -468,131 +345,577 @@
  },
  "hist-eur6-s12.6.5": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.6.4",
-    "strength": "essential",
-    "why": "Free Speech Movement at Berkeley",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.6.6": {
-  "cost": 1,
   "needs": []
- },
- "hist-eur6-s12.6.7": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.6.0",
-    "strength": "helpful",
-    "why": "GI Bill",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.6.8": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.6.4",
-    "strength": "helpful",
-    "why": "Free Speech Movement grievances",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.6.9": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.6.5",
-    "strength": "essential",
-    "why": "Sproul Hall sit-in",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-eur6-s12.6.10": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-eur6-s12.6.6",
-    "strength": "helpful",
-    "why": "Kent State killings",
-    "confidence": "high"
-   }
-  ]
  },
  "hist-eur6-s12.7.b": {
   "cost": 1,
   "needs": []
  },
  "hist-eur6-s12.7.0": {
-  "cost": 2,
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.7.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.7.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.7.3": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s12.0.0",
+    "id": "hist-eur6-s12.7.2",
     "strength": "helpful",
-    "why": "religious revival in 1950s",
+    "why": "evangelicalism",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.8.b": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.0.3",
+    "strength": "helpful",
+    "why": "separation of church and state",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.8.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.0.3",
+    "strength": "essential",
+    "why": "separation of church and state",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.8.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.8.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.8.0",
+    "strength": "helpful",
+    "why": "school prayer ruling",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.9.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.9.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.9.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.9.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.9.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.9.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.9.2",
+    "strength": "essential",
+    "why": "the Bakkers and PTL",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.9.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.9.4",
+    "strength": "helpful",
+    "why": "the Bakker scandal",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.10.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.10.0": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-eur6-s12.10.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.10.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s1.9.4",
+    "strength": "helpful",
+    "why": "Jimmy Carter",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.10.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.10.0",
+    "strength": "essential",
+    "why": "abortion and the ERA",
     "confidence": "high"
    },
    {
-    "id": "hist-eur6-s12.1.12",
+    "id": "hist-eur6-s12.10.2",
     "strength": "helpful",
-    "why": "Graham and King",
+    "why": "Carter as born-again evangelical",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.11.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.11.0": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.9.0",
+    "strength": "helpful",
+    "why": "Jerry Falwell",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur6-s12.10.0",
+    "strength": "helpful",
+    "why": "abortion and the ERA",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.11.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.11.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s1.10.0",
+    "strength": "helpful",
+    "why": "Reagan in 1980",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.11.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.11.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.0.3",
+    "strength": "helpful",
+    "why": "separation of church and state",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.11.5": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.9.4",
+    "strength": "helpful",
+    "why": "scandals of the late 1980s",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.11.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.11.0",
+    "strength": "essential",
+    "why": "the Moral Majority",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur6-s12.9.1",
+    "strength": "helpful",
+    "why": "Pat Robertson",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.12.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.12.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.12.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.12.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s1.7.4",
+    "strength": "helpful",
+    "why": "Kennedy-Nixon election of 1960",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.12.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.12.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.13.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.13.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.13.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.13.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.13.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.13.4": {
+  "cost": 2,
+  "needs": []
+ },
+ "hist-eur6-s12.14.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.14.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.14.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s1.9.2",
+    "strength": "helpful",
+    "why": "Watergate break-in",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.14.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.14.1",
+    "strength": "helpful",
+    "why": "the Watergate scandal",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.14.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s1.2.2",
+    "strength": "helpful",
+    "why": "US v Nixon over the tapes",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.15.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.15.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.15.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.15.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.15.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.16.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.16.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.16.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.16.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.16.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.16.4": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.16.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.16.4",
+    "strength": "helpful",
+    "why": "the California university system",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.17.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.17.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.17.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.16.5",
+    "strength": "helpful",
+    "why": "the multiversity",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.17.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.17.0",
+    "strength": "helpful",
+    "why": "the Berkeley movement",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.17.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.17.2",
+    "strength": "helpful",
+    "why": "the Sproul Hall sit-in",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.17.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.17.0",
+    "strength": "helpful",
+    "why": "ban on political activity",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.18.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.18.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.18.1": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.18.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.18.1",
+    "strength": "helpful",
+    "why": "Kent State shootings",
     "confidence": "low"
    }
   ]
  },
- "hist-eur6-s12.7.1": {
-  "cost": 2,
+ "hist-eur6-s12.18.3": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-eur6-s12.4.0",
+    "id": "hist-eur6-s12.18.1",
     "strength": "helpful",
-    "why": "religious right of the 1980s",
-    "confidence": "high"
-   },
-   {
-    "id": "hist-eur6-s12.3.2",
-    "strength": "helpful",
-    "why": "televangelism",
+    "why": "Kent State shootings",
     "confidence": "high"
    }
   ]
  },
- "hist-eur6-s12.7.2": {
+ "hist-eur6-s12.19.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-eur6-s12.19.0": {
   "cost": 2,
   "needs": [
    {
-    "id": "hist-eur6-s12.5.1",
+    "id": "hist-eur6-s12.3.0",
     "strength": "helpful",
-    "why": "Kennedy television debates",
+    "why": "Black churches and civil rights",
     "confidence": "high"
    },
    {
-    "id": "hist-eur6-s12.5.4",
+    "id": "hist-eur6-s12.2.b",
     "strength": "helpful",
-    "why": "Watergate press exposure",
+    "why": "faith against communism",
     "confidence": "high"
    }
   ]
  },
- "hist-eur6-s12.7.3": {
+ "hist-eur6-s12.19.1": {
   "cost": 2,
   "needs": [
    {
-    "id": "hist-eur6-s12.6.0",
+    "id": "hist-eur6-s12.11.b",
     "strength": "helpful",
-    "why": "mass higher education growth",
+    "why": "the religious right",
     "confidence": "high"
    },
    {
-    "id": "hist-eur6-s12.6.6",
+    "id": "hist-eur6-s12.9.4",
     "strength": "helpful",
-    "why": "campus unrest",
+    "why": "the scandals of 1987-88",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.19.2": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.12.2",
+    "strength": "helpful",
+    "why": "Kennedy-Nixon debate",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur6-s12.13.b",
+    "strength": "helpful",
+    "why": "television and Vietnam",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur6-s12.14.b",
+    "strength": "helpful",
+    "why": "media and Watergate",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.19.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.12.3",
+    "strength": "helpful",
+    "why": "the quiz show scandal",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.19.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.16.b",
+    "strength": "helpful",
+    "why": "mass higher education",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.19.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.18.b",
+    "strength": "helpful",
+    "why": "campus protest and unrest",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-eur6-s12.19.6": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-eur6-s12.5.5",
+    "strength": "helpful",
+    "why": "contemporary views of Graham",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-eur6-s12.5.6",
+    "strength": "helpful",
+    "why": "historians on Graham",
     "confidence": "high"
    }
   ]

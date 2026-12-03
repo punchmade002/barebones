@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Leaving Cert Physics: Centripetal force and circular motion Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Centripetal force and circular motion. An object going round a circle at a steady speed is still accelerating. To see why, you…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/centripetal-force-and-circular-motion/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/centripetal-force-and-circular-motion/" />
+<meta property="og:title" content="Leaving Cert Physics: Centripetal force and circular motion Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Centripetal force and circular motion. An object going round a circle at a steady speed is still accelerating. To see why, you…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Circular Motion and Orbits",
+     "item": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Centripetal force and circular motion",
+     "item": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/centripetal-force-and-circular-motion/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/centripetal-force-and-circular-motion/#notes",
+   "name": "Centripetal force and circular motion: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Centripetal force and circular motion. An object going round a circle at a steady speed is still accelerating. To see why, you…",
+   "url": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/centripetal-force-and-circular-motion/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Centripetal force and circular motion"
+   },
+   "teaches": [
+    "Constant speed, changing velocity (Higher Level only)",
+    "Radians, angular velocity and period (Higher Level only)",
+    "Linear speed and angular velocity: v = rω (Higher Level only)",
+    "Centripetal acceleration (Higher Level only)",
+    "Centripetal force: definition and formula (Higher Level only)",
+    "Centripetal force: worked example and diagram (Higher Level only)",
+    "Solving circular-motion problems: strings and bends (Higher Level only)",
+    "Vertical circle at constant angular velocity (Higher Level only)",
+    "Pendulum and vertical loop (Higher Level only)",
+    "A person on the equator (Higher Level only)"
+   ],
+   "keywords": "Uniform circular motion, Radian, Angular velocity, Period, Frequency, Tangent, Linear speed, Centripetal acceleration, Centripetal force, Tension, Normal reaction, Friction, Minimum speed at the top of a loop",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/circular-motion-and-orbits/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/circular-motion-and-orbits/">Circular Motion and Orbits</a></li><li aria-current="page">Centripetal force and circular motion</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Circular Motion and Orbits</span>Centripetal force and circular motion</h1>
+        <p class="np-meta">10 sections · 13 key terms · Syllabus 1.6.1, 1.6 LA, 1.6.2</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#constant-speed-changing-velocity-higher-level-only">Constant speed, changing velocity (Higher Level only)</a></li><li><a href="#radians-angular-velocity-and-period-higher-level">Radians, angular velocity and period (Higher Level only)</a></li><li><a href="#linear-speed-and-angular-velocity-v-r-higher">Linear speed and angular velocity: v = rω (Higher Level only)</a></li><li><a href="#centripetal-acceleration-higher-level-only">Centripetal acceleration (Higher Level only)</a></li><li><a href="#centripetal-force-definition-and-formula-higher">Centripetal force: definition and formula (Higher Level only)</a></li><li><a href="#centripetal-force-worked-example-and-diagram">Centripetal force: worked example and diagram (Higher Level only)</a></li><li><a href="#solving-circular-motion-problems-strings-and">Solving circular-motion problems: strings and bends (Higher Level only)</a></li><li><a href="#vertical-circle-at-constant-angular-velocity">Vertical circle at constant angular velocity (Higher Level only)</a></li><li><a href="#pendulum-and-vertical-loop-higher-level-only">Pendulum and vertical loop (Higher Level only)</a></li><li><a href="#a-person-on-the-equator-higher-level-only">A person on the equator (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="constant-speed-changing-velocity-higher-level-only">
+      <h2>Constant speed, changing velocity (Higher Level only)</h2>
+      <p class="np-lead">An object going round a circle at a steady speed is still accelerating. To see why, you have to keep speed and velocity apart.</p>
+      <ul>
+        <li>Speed is distance per unit time. Velocity is speed with a direction (a vector, meaning it has both size and direction).</li>
+        <li>In uniform circular motion (a circle at constant speed) the speed never changes, but the direction of travel changes at every instant. The velocity is therefore not constant.</li>
+        <li>The velocity points along the tangent, the straight line that just touches the circle at the object's position, at right angles to the radius at that point.</li>
+        <li>A changing velocity means acceleration, so the object accelerates even though its speed is constant. The rest of this subsection explains in which direction, and what force causes it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="radians-angular-velocity-and-period-higher-level">
+      <h2>Radians, angular velocity and period (Higher Level only)</h2>
+      <p class="np-lead">Describing a circle by distance travelled is awkward, because points at different distances from the centre travel different distances. Angle is a better measure, and the radian is the angle unit that makes the formulas simple.</p>
+      <ul>
+        <li>The radian: an angle θ at the centre of a circle is θ = s/r, where s is the length of arc and r is the radius. θ is a ratio of two lengths, so it has no dimensions; rad is a unit label, not a physical unit.</li>
+        <li>One full turn has arc length s = 2πr, so 2π rad = 360°, and 1 rad ≈ 57.3°. To convert degrees to radians, multiply by π/180.</li>
+        <li>Angular velocity ω is the rate of change of angle: ω = θ/t, for constant angular velocity, with θ in radians and t in seconds. Its unit is rad s⁻¹ (often written s⁻¹).</li>
+        <li>Every point on a rotating object has the same ω, whatever its distance from the axis, because the whole object turns through the same angle in the same time.</li>
+        <li>The period T is the time for one complete revolution. The frequency f is the number of revolutions per second, f = 1/T, measured in hertz (Hz).</li>
+        <li>For one revolution θ = 2π and t = T, so ω = 2π/T. In other words T = 2π/ω and ω = 2πf.</li>
+        <li>To change revolutions per minute (rev/min) into rad s⁻¹, multiply by 2π and divide by 60. Worked example (sample data): a wheel turning at 300 rev/min has ω = 300 × 2π/60 = 31.4 rad s⁻¹, so T = 2π/ω = 0.200 s and f = 5.00 Hz.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a circle with centre O and radius r; a point P on it; the arc length s and the angle θ at O marked. Second panel: P moving with velocity v along the tangent.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="linear-speed-and-angular-velocity-v-r-higher">
+      <h2>Linear speed and angular velocity: v = rω (Higher Level only)</h2>
+      <p class="np-lead">The speed along the path and the rate of turning are linked through the radius. Deriving the link from the two definitions is a standard exam task.</p>
+      <ul>
+        <li>In time t the object moves a distance s along the arc, so its linear speed is v = s/t. Its direction is along the tangent and keeps changing.</li>
+        <li>Derivation of v = rω, one step at a time:</li>
+        <li>1. From the definition of the radian, θ = s/r, so s = rθ.</li>
+        <li>2. Linear speed is v = s/t, so v = rθ/t.</li>
+        <li>3. Angular velocity is ω = θ/t, so v = rω.</li>
+        <li>Two points on the same rotating object have the same ω, but the point farther from the axis has the larger v because it covers a longer arc in the same time. v is in m s⁻¹ when r is in metres and ω in rad s⁻¹.</li>
+        <li>Combined with ω = 2π/T this gives v = 2πr/T, which is just the circumference divided by the period.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="centripetal-acceleration-higher-level-only">
+      <h2>Centripetal acceleration (Higher Level only)</h2>
+      <p class="np-lead">Because the velocity keeps changing direction, there must be an acceleration. It always points inwards, which is where its name comes from.</p>
+      <ul>
+        <li>The acceleration of an object in uniform circular motion is directed towards the centre of the circle, perpendicular to the velocity at every instant. It is called centripetal (centre-seeking) acceleration.</li>
+        <li>Its size is a = v²/r. Using v = rω, this becomes a = rω². Its unit is m s⁻².</li>
+        <li>Derivation of a = rω²: start with a = v²/r, substitute v = rω, then a = (rω)²/r = rω².</li>
+        <li>Why a = v²/r (a short argument). 1. In a small time Δt the velocity turns through a small angle Δθ = ωΔt without changing size.</li>
+        <li>2. The change in velocity has size Δv ≈ vΔθ and points towards the centre.</li>
+        <li>3. So a = Δv/Δt = vω = v²/r.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="centripetal-force-definition-and-formula-higher">
+      <h2>Centripetal force: definition and formula (Higher Level only)</h2>
+      <p class="np-lead">An acceleration needs a resultant force. For circular motion that force points to the centre, and its size follows directly from Newton's second law.</p>
+      <ul>
+        <li>Centripetal force is the force, directed towards the centre of the circle, that is required to keep an object moving in a circle.</li>
+        <li>By Newton's second law F = ma, and with a = v²/r the force is F = mv²/r. Using v = rω, F = mrω². Its unit is the newton (N).</li>
+        <li>Centripetal force is not a new kind of force. It is the name for the resultant force pointing to the centre, supplied by something real: tension in a string, friction between tyres and road, gravity on a satellite, a normal reaction, or a combination.</li>
+        <li>The force is perpendicular to the velocity, so it does no work. It changes the direction of the velocity but not the speed.</li>
+        <li>F is proportional to m and to v² (or ω²), and inversely proportional to r for fixed v. Doubling the speed needs four times the force; halving the radius at fixed speed doubles it; at fixed ω, F is proportional to r.</li>
+        <li>If the force stops (a string is cut, a ball is released, tyre friction is lost) the object moves off in a straight line along the tangent at the speed it had, by Newton's first law.</li>
+        <li>It does not fly outwards or keep circling. A discus or hammer released by an athlete does this.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 27 flashcards on Centripetal force and circular motion are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="centripetal-force-worked-example-and-diagram">
+      <h2>Centripetal force: worked example and diagram (Higher Level only)</h2>
+      <p class="np-lead">A worked example finds the speed, acceleration and force for a ball whirled on a string.</p>
+      <ul>
+        <li>Worked example (sample data): a 2.5 kg ball on a 0.90 m string is whirled in a horizontal circle at ω = 15 rad s⁻¹. v = rω = 0.90 × 15 = 13.5 m s⁻¹.</li>
+        <li>In the same example, a = rω² = 0.90 × 15² = 202.5 m s⁻², towards the centre. F = ma = 2.5 × 202.5 = 506 N, the tension, along the string towards the centre. Check: mv²/r = 2.5 × 13.5²/0.90 = 506 N.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> an object on a circular path; the velocity arrow along the tangent; the centripetal force arrow and the acceleration arrow both pointing to the centre.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="solving-circular-motion-problems-strings-and">
+      <h2>Solving circular-motion problems: strings and bends (Higher Level only)</h2>
+      <p class="np-lead">Every circular-motion problem follows the same recipe. Once you can name which real force points to the centre, the rest is algebra.</p>
+      <ul>
+        <li>Method: 1. Draw the free-body diagram of the object (the real forces only). 2. Take the direction towards the centre as positive. 3. Add the force components along the radius: net force towards the centre = mv²/r = mrω². 4. Solve for the unknown (a force, v, ω or r).</li>
+        <li>Forces along the tangent, or perpendicular to the plane of the circle, must balance (or give the tangential acceleration, which is zero for constant ω).</li>
+        <li>Object whirled in a horizontal circle on a string (weight ignored): the tension supplies the centripetal force, T = mv²/r = mrω². The tension is larger for a larger speed or a smaller radius.</li>
+        <li>Car on a flat circular bend: friction between the tyres and the road supplies the centripetal force, F = mv²/r. If friction is not enough (wet or icy road, speed too high), the car cannot follow the circle and moves off along the tangent.</li>
+        <li>The maximum safe speed on a flat bend satisfies v² = (F_max/m) r, where F_max is the largest friction force available.</li>
+        <li>Worked example (sample data): a 1200 kg car takes a flat bend of radius 50 m at 15 m s⁻¹. F = mv²/r = 1200 × 15²/50 = 5400 N, supplied by friction towards the centre.</li>
+        <li>In the same example, if the maximum friction force is 7000 N, v_max = √(7000 × 50/1200) = 17 m s⁻¹ (to 2 s.f.).</li>
+        <li>Because F = mrω², doubling the rotation rate quadruples the force needed. This is why the tension in a whirled string, or the stress in a spinning flywheel, rises sharply with speed.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="vertical-circle-at-constant-angular-velocity">
+      <h2>Vertical circle at constant angular velocity (Higher Level only)</h2>
+      <p class="np-lead">In a vertical circle the weight points down at every position, so it helps the tension at the top and fights it at the bottom. Tracking those directions gives the maximum and minimum tension.</p>
+      <ul>
+        <li>Take a ball of mass m whirled on a string at constant ω. The weight mg acts down at every point, and the tension T acts along the string towards the centre.</li>
+        <li>At the top, both the tension and the weight point towards the centre, so they add: T + mg = mrω². Therefore T = mrω² − mg, the minimum tension.</li>
+        <li>At the bottom the tension points up (towards the centre) and the weight points down: T − mg = mrω². Therefore T = mrω² + mg, the maximum tension, so the string is most likely to break at the bottom.</li>
+        <li>Worked example (sample data): a 0.50 kg ball on a 0.80 m string at ω = 8.0 rad s⁻¹ (g = 9.8 m s⁻²). mrω² = 0.50 × 0.80 × 8.0² = 25.6 N and mg = 0.50 × 9.8 = 4.9 N.</li>
+        <li>In the same example, at the top T = 25.6 − 4.9 = 20.7 N and at the bottom T = 25.6 + 4.9 = 30.5 N. The speed is v = rω = 6.4 m s⁻¹ throughout.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two free-body diagrams of the ball with the centre of the circle labelled. At the top: weight down and tension down. At the bottom: weight down and tension up. No centripetal or centrifugal arrow.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="pendulum-and-vertical-loop-higher-level-only">
+      <h2>Pendulum and vertical loop (Higher Level only)</h2>
+      <p class="np-lead">A swinging pendulum and a roller-coaster in a loop both change speed as they move, so the speed at each point has to be found before the centripetal force can be.</p>
+      <ul>
+        <li>A pendulum bob does not move at constant ω. The speed at any point comes from conservation of energy, and the centripetal acceleration there is a = v²/r.</li>
+        <li>At the lowest point the net upward force provides the centripetal force: T − mg = mv²/r, so T = mg + mv²/r.</li>
+        <li>At a point where the string makes an angle θ with the downward vertical, the component of the weight along the string is mg cos θ, so T − mg cos θ = mv²/r.</li>
+        <li>Worked example (sample data): a 0.50 kg bob on a 1.0 m string passes the lowest point at 3.0 m s⁻¹. a = v²/r = 9.0 m s⁻² upwards, towards the pivot. T = mg + mv²/r = 4.9 + 0.50 × 9.0/1.0 = 4.9 + 4.5 = 9.4 N.</li>
+        <li>A vehicle (such as a roller-coaster car) in a vertical loop: at the bottom the normal reaction N from the track points up and the weight down, so N − mg = mv²/r. Then N &gt; mg, which is why riders feel heavier.</li>
+        <li>At the top of the loop both N and the weight point down: N + mg = mv²/r. The track can only push, so N cannot be negative.</li>
+        <li>The minimum speed is when N = 0: mg = mv²/r, so v_min = √(rg). Below this speed the car leaves the track.</li>
+        <li>Worked example (sample data): for a loop of radius 5.0 m, v_min at the top = √(rg) = √(5.0 × 9.8) = 7.0 m s⁻¹.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="a-person-on-the-equator-higher-level-only">
+      <h2>A person on the equator (Higher Level only)</h2>
+      <p class="np-lead">Even someone standing still on the Earth is moving in a circle, because the Earth rotates. The force needed is tiny, but it makes the scale reading slightly smaller than the weight.</p>
+      <ul>
+        <li>The Earth turns once in about 24 h (T = 86 400 s), so a person on the equator moves in a circle of radius R_E (about 6.4 × 10⁶ m) at speed v = 2πR_E/T.</li>
+        <li>The centripetal force towards the Earth's centre is the difference between the weight (down) and the normal reaction N (up, the push of the ground or scale): mg − N = mv²/R_E.</li>
+        <li>So N = mg − mv²/R_E, slightly less than mg. A scale reads N, not the weight.</li>
+        <li>Worked example (sample data): a 60 kg person (g = 9.8 m s⁻²). v = 2πR_E/T = 465 m s⁻¹ and ω = 2π/T = 7.27 × 10⁻⁵ rad s⁻¹.</li>
+        <li>In the same example, the centripetal force = mv²/R_E = 60 × 465²/(6.4 × 10⁶) = 2.0 N.</li>
+        <li>Weight = 60 × 9.8 = 588 N, so N = 588 − 2.0 = 586 N, about 0.35 % less than the weight.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a person on the equator with weight mg down towards the centre of the Earth and the normal reaction N up; the Earth's axis and the direction of rotation marked.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Uniform circular motion</dt><dd>Motion in a circle at constant speed, in which the velocity still changes because its direction changes.</dd></div>
+        <div><dt>Radian</dt><dd>The angle at the centre of a circle for which the arc length equals the radius; θ = s/r, and 2π rad = 360°.</dd></div>
+        <div><dt>Angular velocity</dt><dd>The rate of change of angle, ω = θ/t, measured in rad s⁻¹.</dd></div>
+        <div><dt>Period</dt><dd>The time T for one complete revolution, so ω = 2π/T.</dd></div>
+        <div><dt>Frequency</dt><dd>The number of revolutions per second, f = 1/T, measured in hertz (Hz).</dd></div>
+        <div><dt>Tangent</dt><dd>The straight line that touches a circle at one point; the velocity of a circling object points along it.</dd></div>
+        <div><dt>Linear speed</dt><dd>The distance moved along the circular path per unit time, v = s/t = rω.</dd></div>
+        <div><dt>Centripetal acceleration</dt><dd>The acceleration of an object in circular motion, directed towards the centre of the circle, of size a = v²/r = rω².</dd></div>
+        <div><dt>Centripetal force</dt><dd>The force, directed towards the centre of the circle, that is required to keep an object moving in a circle: F = mv²/r = mrω².</dd></div>
+        <div><dt>Tension</dt><dd>The pulling force along a string or rope; it supplies the centripetal force on a whirled object.</dd></div>
+        <div><dt>Normal reaction</dt><dd>The push of a surface on an object, at right angles to the surface.</dd></div>
+        <div><dt>Friction</dt><dd>The force between two surfaces in contact that opposes sliding; between tyres and road it supplies the centripetal force on a flat bend.</dd></div>
+        <div><dt>Minimum speed at the top of a loop</dt><dd>The speed v = √(rg) at which the normal reaction falls to zero at the top; below it the car leaves the track.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>(a) Explain what is meant by centripetal force. (b) Derive an expression for the linear velocity of an object moving in a circle of radius r in terms of its angular velocity ω.</p><span class="np-marks">9 marks</span></li>
+        <li><p>A hammer-thrower whirls a ball of mass 3.0 kg in a horizontal circle of radius 1.2 m, making 1.5 revolutions per second just before the release. (a) Calculate the angular velocity. (b) Calculate the speed of the ball when released. (c) Calculate the centripetal force. (d) State where the force comes from and its direction. (e) In what direction does the ball move after release?</p><span class="np-marks">12 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/circular-motion-and-orbits/"><span>Chapter</span>Circular Motion and Orbits</a>
+      <a class="next" href="/leaving-cert-physics/circular-motion-and-orbits/orbits-keplers-third-law-and-satellites/"><span>Next</span>Orbits, Kepler's third law and satellites</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/circular-motion-and-orbits/">Circular Motion and Orbits</a></h2>
+        <ol class="np-sibs">
+          <li aria-current="page"><span>Centripetal force and circular motion</span></li>
+          <li><a href="/leaving-cert-physics/circular-motion-and-orbits/orbits-keplers-third-law-and-satellites/">Orbits, Kepler's third law and satellites</a></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>27 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Circular Motion and Orbits.</h2>
+        <p>Reading is step one. In the app, Circular Motion and Orbits becomes 56 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

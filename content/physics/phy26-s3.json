@@ -1,0 +1,251 @@
+{
+  "loId": "phy26-s3",
+  "chapterId": "phy26",
+  "subsection": "3. Fission, fusion and nuclear power",
+  "syllabusRef": "4.6.1, 4.6 LA, 4.6.2",
+  "notes": [
+    {
+      "h": "Fission and fusion in plain terms, and how a power station works",
+      "b": "Nuclear energy comes from changing nuclei, in two ways: splitting a big one or joining small ones. Every student needs the plain meaning of each, and how a fission power station turns the energy into electricity.",
+      "points": [
+        "Nuclear fission is the splitting of a large nucleus into two smaller nuclei, with the release of energy and neutrons. Nuclear fusion is the joining of two small nuclei into a larger nucleus, with the release of energy.",
+        "Both release energy because the products are more tightly bound per nucleon than the starting nuclei, and the lost mass appears as energy (E = mc²).",
+        "In E = mc² for a reactor, m is the mass lost by the fuel and c is the speed of light, so the fuel loses a tiny mass for a large energy.",
+        "Fission is used in nuclear power stations today. Fusion powers the Sun and other stars, but it has not yet become a practical source of electricity on Earth.",
+        "A nuclear power station uses the heat from a nuclear reaction to make steam. The steam turns a turbine, which turns a generator.",
+        "The energy chain is: nuclear energy → heat → kinetic energy of steam and turbine → electrical energy.",
+        "Nuclear stations lose much of the energy as waste heat, so the overall efficiency is only about one third."
+      ],
+      "tip": "Don't swap the two: fission splits a large nucleus, and fusion joins small ones. For E = mc², say what each letter stands for, and that the mass of the products is less than the mass of the reactants, not that matter disappears."
+    },
+    {
+      "h": "Nuclear fission (Higher Level only)",
+      "b": "In a reactor, fission is not spontaneous. It is set off when a neutron hits a heavy nucleus, and each fission then releases more neutrons.",
+      "points": [
+        "In the usual fission reaction a slow-moving (thermal) neutron is absorbed by a nucleus of uranium-235. The nucleus becomes unstable and splits into two medium-sized nuclei (fission fragments), plus two or three neutrons and a large amount of energy.",
+        "Example equation: ²³⁵₉₂U + ¹₀n → ¹³⁹₅₆Ba + ⁹⁴₃₆Kr + 3 ¹₀n (+ energy). Check: nucleon numbers 235 + 1 = 139 + 94 + 3, and charge 92 = 56 + 36. Other pairs of fragments are also formed, so the split is not always the same.",
+        "About 200 MeV is released for each fission. Most of it is the kinetic energy of the fragments, which becomes heat as they collide with surrounding atoms. The rest is the kinetic energy of the neutrons and gamma radiation.",
+        "Fission in a reactor is not spontaneous: it must be started by a neutron striking the nucleus.",
+        "Fuels: uranium-235 is only a small fraction of natural uranium, so the fuel is enriched to increase it. Plutonium-239 is made in reactors from uranium-238 and also undergoes fission when it absorbs a neutron.",
+        "Fission was discovered in Germany in 1938 by Otto Hahn and Fritz Strassmann. Lise Meitner, with Otto Frisch, explained it as the splitting of the nucleus."
+      ],
+      "tip": "For a fission equation, check that both the top numbers (nucleons) and the bottom numbers (charge) balance. To find the energy released, you need the masses from the Formulae and Tables booklet."
+    },
+    {
+      "h": "Chain reactions: controlled and uncontrolled (Higher Level only)",
+      "b": "Each fission releases neutrons, and those neutrons can cause more fissions. Whether the result is a steady power supply or an explosion depends on how many of them do.",
+      "points": [
+        "In a chain reaction the neutrons released by one fission cause further fissions, which release more neutrons, so the reaction sustains itself.",
+        "If on average exactly one neutron from each fission causes another fission, the chain reaction is steady: it is controlled. If more than one does, the reaction grows rapidly: it is uncontrolled (a nuclear explosion). If fewer than one does, the reaction dies out.",
+        "A critical mass is the smallest mass of fissile material in which a chain reaction can sustain itself, because below it too many neutrons escape.",
+        "In a reactor, the moderator slows the fast neutrons so they are more likely to cause fission, and control rods absorb neutrons to slow or stop the reaction.",
+        "The first self-sustaining nuclear chain reaction, in a reactor using graphite as the moderator, was achieved by Enrico Fermi's team in Chicago in 1942."
+      ],
+      "tip": "A chain reaction is not the same as a nuclear explosion: a controlled chain reaction is steady, an uncontrolled one is not. To say how it is controlled, name the control rods (absorb neutrons) and the moderator (slows neutrons)."
+    },
+    {
+      "h": "Parts of a fission reactor (Higher Level only)",
+      "b": "Each part of a reactor has one job. The moderator and the control rods both act on neutrons but in opposite ways, and this is a common source of mistakes.",
+      "points": [
+        "Fuel rods hold the uranium (or plutonium) fuel in sealed tubes.",
+        "The moderator slows fast neutrons to speeds at which they cause fission, so it increases the rate of fission. Materials used are water, heavy water or graphite.",
+        "Control rods absorb neutrons to control the rate of fission. They are made of boron or cadmium. Pushing them in slows or stops the reaction; pulling them out speeds it up.",
+        "The coolant is a fluid (often water) that carries the heat from the core to make steam. Water can be both moderator and coolant.",
+        "Shielding is thick concrete and other dense material, such as lead, around the reactor. It absorbs radiation to protect workers and the public.",
+        "In short, a moderator slows neutrons and a control rod absorbs them.",
+        "Diagram: a simple nuclear power station. Reactor core with fuel rods, movable control rods and moderator; a coolant loop carrying heat to a steam generator; steam to a turbine and generator; shielding around the core. Label each part."
+      ],
+      "tip": "The moderator slows neutrons and increases the rate of fission; the control rod absorbs neutrons and decreases it. Shielding is a separate part that stops radiation escaping, and it is not the same as waste storage."
+    },
+    {
+      "h": "How nuclear fusion works (Higher Level only)",
+      "b": "Fusion is harder to start than fission, because the nuclei that must join are both positively charged and push each other away.",
+      "points": [
+        "Fusion needs two light nuclei to come close enough for the strong force to bind them. Both nuclei are positively charged, so they repel each other (electrostatic repulsion). To overcome it they must collide at very high speed.",
+        "This needs a very high temperature, about 10⁸ K for the reaction used in reactor designs. At that temperature the atoms are stripped of electrons and the fuel is a plasma (a hot gas of charged particles).",
+        "In the Sun and other stars the core is hot (about 1.5 × 10⁷ K) and dense, and gravity holds the plasma together. Hydrogen nuclei fuse to form helium.",
+        "The reaction used in reactor designs fuses deuterium and tritium (isotopes of hydrogen): ²₁H + ³₁H → ⁴₂He + ¹₀n + 17.6 MeV. Check: 2 + 3 = 4 + 1, and 1 + 1 = 2.",
+        "Worked example (sample data; use the booklet masses in the exam): ²H = 2.0141 u, ³H = 3.0160 u, ⁴He = 4.0026 u, ¹n = 1.0087 u. Reactants 5.0301 u, products 5.0113 u, so Δm = 0.0188 u.",
+        "Energy = 0.0188 × 931.5 = 17.5 MeV (17.6 MeV with more figures)."
+      ],
+      "tip": "If a question asks for the energy from fusing two nuclei, it will give the masses. Write the mass lost, then convert it to MeV, and give the unit asked."
+    },
+    {
+      "h": "Fusion on Earth: confinement and why it is not yet practical (Higher Level only)",
+      "b": "A fusion fuel hot enough to react would melt any container, so fusion on Earth needs a way to hold the plasma away from the walls.",
+      "points": [
+        "The plasma must be held away from the walls long enough for enough fusions to occur. In a tokamak (a doughnut-shaped chamber) strong magnetic fields hold the plasma. In laser fusion a tiny fuel pellet is heated and compressed by lasers.",
+        "Fusion is not a chain reaction. It must be kept hot and confined, and if conditions are lost it stops.",
+        "Why fusion is not yet practical: the energy needed to heat and confine the plasma is hard to exceed with the energy released.",
+        "Tritium is scarce, is radioactive (half-life about 12 years), and has to be made from lithium. The materials of the reactor are damaged by neutrons.",
+        "Diagram: a tokamak. A doughnut-shaped vacuum chamber with a ring of plasma inside, magnetic field coils around it, and a label for the field that confines the plasma."
+      ],
+      "tip": "For why fusion is not yet practical, give a reason with a cause: too much energy is needed to overcome the repulsion between nuclei, or tritium is scarce. Fusion has no chain reaction."
+    },
+    {
+      "h": "Fission and fusion compared (Higher Level only)",
+      "b": "Setting the two reactions side by side shows where each is strong and where it is weak. Compare them point by point: what happens, the fuel, what starts it, the waste and the current use.",
+      "points": [
+        "Fission splits a large nucleus; fusion joins small nuclei. Both release energy by E = mc².",
+        "Fission fuel is uranium-235 or plutonium-239; fusion fuel is deuterium and tritium (hydrogen isotopes).",
+        "Fission needs a neutron to start it and is controlled by control rods. Fusion needs very high temperature and confinement.",
+        "Fission is used in power stations; fusion is not yet.",
+        "Fission produces long-lived radioactive waste, because the fission fragments are radioactive. Fusion's product is helium, which is not radioactive, and the waste is less radioactive.",
+        "Energy per unit mass of fuel (sample data): fission of uranium-235 gives about 200 MeV for about 236 u, so about 0.85 MeV per u.",
+        "Fusion of deuterium and tritium gives 17.6 MeV for about 5 u, so about 3.5 MeV per u. Per unit mass of fuel, fusion releases about four times as much.",
+        "A fusion reactor cannot run away, but a fission reactor can if the control fails."
+      ],
+      "tip": "When asked to distinguish fission and fusion, give a difference for each: what happens to the nuclei, the fuel, the conditions needed, and the waste."
+    },
+    {
+      "h": "Positron–electron annihilation (Higher Level only)",
+      "b": "Matter and antimatter can turn entirely into energy. The simplest case is an electron meeting its antiparticle, the positron, and the energy released can be worked out with E = mc².",
+      "points": [
+        "When a particle meets its antiparticle they annihilate: their mass is entirely converted to energy, in the form of gamma-ray photons.",
+        "Electron–positron annihilation: ⁰₋₁e + ⁰₊₁e → 2γ. Two photons are produced, not one, so that momentum is conserved. For a pair at rest the total momentum is zero, so the two photons travel in opposite directions with equal energy.",
+        "Charge is conserved: the charge before (−1 + 1 = 0) equals the charge after, because photons are neutral. Energy is conserved: the energy of the photons equals the rest-mass energy of the pair, plus any kinetic energy.",
+        "Photon energy for an electron and positron at rest: each photon has energy E = mc², where m is the mass of the electron (or positron).",
+        "With m = 9.11 × 10⁻³¹ kg: E = 8.20 × 10⁻¹⁴ J = 0.51 MeV.",
+        "Frequency f = E ÷ h = 8.20 × 10⁻¹⁴ ÷ 6.63 × 10⁻³⁴ = 1.24 × 10²⁰ Hz."
+      ],
+      "tip": "Annihilation produces two photons, not one, and not electrons. The energy of each photon is mc², so the total is 2mc². Annihilation does not destroy charge or energy; both are conserved."
+    },
+    {
+      "h": "Proton–antiproton annihilation and pair production (Higher Level only)",
+      "b": "The same idea works for heavier particles, and it also works in reverse. A proton is far more massive than an electron, so its annihilation gives far more energetic photons.",
+      "points": [
+        "Proton–antiproton annihilation: ¹₁p + ¹₋₁p̄ → 2γ. Each photon has energy mc², with m the proton mass, 1.673 × 10⁻²⁷ kg: E = 1.51 × 10⁻¹⁰ J (about 940 MeV).",
+        "The wavelength is λ = hc ÷ E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸) ÷ 1.51 × 10⁻¹⁰ = 1.32 × 10⁻¹⁵ m.",
+        "A proton is about 1836 times as massive as an electron, so proton–antiproton annihilation releases about 1836 times as much energy.",
+        "Pair production is the reverse: a high-energy gamma photon can become a particle and its antiparticle. The photon must have at least 2mc²; for an electron and positron this is 1.02 MeV.",
+        "Pair production happens near a nucleus, which takes some momentum. Charge, energy and momentum are conserved."
+      ],
+      "tip": "Proton–antiproton annihilation gives photons about 1836 times more energetic than electron–positron annihilation. Check your units: convert the mass to kg before using E = mc²."
+    },
+    {
+      "h": "Mass converted to energy, and the PET scan (Higher Level only)",
+      "b": "Comparing how much of the mass becomes energy in each process shows why annihilation is the most efficient. Annihilation is also put to work in hospitals.",
+      "points": [
+        "Fraction of mass converted to energy: annihilation 100%, fusion of deuterium and tritium about 0.4%, and fission of uranium-235 about 0.1%.",
+        "A PET (positron emission tomography) scan uses annihilation. A tracer that emits positrons is injected, and each positron annihilates with an electron in the tissue.",
+        "Each annihilation produces two gamma photons that leave in opposite directions. A ring of detectors picks them up, which locates where the tracer collected."
+      ],
+      "tip": "In a PET scan, the two photons leave in opposite directions because momentum is conserved. Use this to explain how the position of the tracer is found."
+    },
+    {
+      "h": "Evaluating evidence from secondary sources",
+      "b": "The syllabus asks you to weigh evidence about nuclear power from sources such as reports and news, not to do experiments yourself. A good answer follows a method.",
+      "points": [
+        "State the issue, then find sources: the International Atomic Energy Agency, national energy agencies and regulators, scientific reports, and news that names its sources.",
+        "Check who wrote each source, when, and what evidence it gives. Then compare the claims, reach a conclusion and justify it.",
+        "Answer shape: state a claim, give a reason from evidence, give a counter-point, then reach a judgement with a reason."
+      ],
+      "tip": "Don't give a one-sided answer; weigh both sides. A question that asks you to suggest or justify wants a judgement with a reason."
+    },
+    {
+      "h": "Fission as a source of electricity: the case for and against",
+      "b": "Fission is already used to make electricity, so there is real evidence on both sides. Weigh the benefits against the costs and risks.",
+      "points": [
+        "For: a very large amount of energy comes from a small mass of fuel. Sample data: complete fission of 1.0 kg of uranium-235 releases about 8 × 10¹³ J, while burning 1.0 kg of coal releases about 3 × 10⁷ J (typical), about three million times less.",
+        "For: no carbon dioxide is produced when the station is running, and the supply is reliable because it does not depend on the weather. The technology is established.",
+        "Against: radioactive waste stays dangerous for a very long time (plutonium-239 has a half-life of about 24 000 years) and must be stored safely.",
+        "Against: there is a risk of an accident, as at Three Mile Island (1979), Chernobyl (1986) and Fukushima Daiichi (2011), where an accident released radioactive material.",
+        "Against: stations cost a lot and take a long time to build, and uranium has to be mined.",
+        "Against: plutonium and enriched uranium can be used in weapons, and the station releases heat into cooling water."
+      ],
+      "tip": "Support each point with evidence, such as the half-life of plutonium-239 or a named accident. Then say which side you find stronger and why."
+    },
+    {
+      "h": "Fusion as a source of electricity: the case for and against, and current research",
+      "b": "Fusion promises a cleaner source of energy, but it has not yet been made to work as a power station. The evidence is about research, not yet about electricity supplied.",
+      "points": [
+        "For: the fuel is plentiful, because deuterium is found in seawater and tritium is made from lithium. No carbon dioxide is produced in operation.",
+        "For: there is no chain reaction, so no meltdown. The waste is much less radioactive and shorter-lived than that of fission.",
+        "Against: the technology is not yet available, and it needs very high temperatures and confinement of the plasma.",
+        "Against: tritium is radioactive and scarce, the reactor structure becomes radioactive from neutrons, and the research cost is very high.",
+        "ITER, an international project being built in southern France (Cadarache), is a tokamak designed to produce more fusion energy than the heating energy put in. JET, a tokamak in the UK, is another experiment.",
+        "The National Ignition Facility in the USA (laser fusion) reported in 2022 that the fusion energy released from a target exceeded the laser energy delivered to it. This is not a net energy gain for a whole power plant."
+      ],
+      "tip": "Don't claim fusion is 'clean and free': it needs a large energy input and produces some radioactive material."
+    },
+    {
+      "h": "Nuclear power in Ireland and the wider themes",
+      "b": "Evaluating nuclear power also means looking at who benefits and who bears the risks. Use these themes to give a balanced judgement.",
+      "points": [
+        "Ireland has no nuclear power station and does not generate electricity from fission. If asked for an Irish view, give the balance of the evidence and then your own justified conclusion.",
+        "Sustainability: carbon dioxide, waste, finite fuel and cost.",
+        "Health: radiation exposure, accident risk, and medical uses such as PET.",
+        "Technology: reactor design and fusion research.",
+        "Ethical factors: who bears the risk of waste and accidents, including future generations; the possibility of weapons; and the cost to taxpayers."
+      ],
+      "tip": "When asked for an ethical factor in choosing fission or fusion, name it and explain it, for example who bears the risk of waste and accidents, including future generations."
+    }
+  ],
+  "keyTerms": [
+    { "term": "Nuclear fission", "definition": "The splitting of a large nucleus into two smaller nuclei, with the release of energy and neutrons." },
+    { "term": "Nuclear fusion", "definition": "The joining of two small nuclei into a larger nucleus, with the release of energy." },
+    { "term": "(Higher Level) Fission fragments", "definition": "The two medium-sized nuclei formed when a nucleus of uranium-235 splits." },
+    { "term": "(Higher Level) Chain reaction", "definition": "A reaction in which the neutrons released by one fission cause further fissions, so the reaction sustains itself." },
+    { "term": "(Higher Level) Controlled chain reaction", "definition": "A steady chain reaction in which on average exactly one neutron from each fission causes another fission." },
+    { "term": "(Higher Level) Uncontrolled chain reaction", "definition": "A chain reaction in which more than one neutron per fission causes another fission, so it grows rapidly." },
+    { "term": "(Higher Level) Critical mass", "definition": "The smallest mass of fissile material in which a chain reaction can sustain itself." },
+    { "term": "(Higher Level) Moderator", "definition": "A material, such as water, heavy water or graphite, that slows fast neutrons so they are more likely to cause fission." },
+    { "term": "(Higher Level) Control rod", "definition": "A rod of boron or cadmium that absorbs neutrons to slow or stop the reaction." },
+    { "term": "(Higher Level) Coolant", "definition": "A fluid, often water, that carries the heat from the reactor core to make steam." },
+    { "term": "(Higher Level) Shielding", "definition": "Thick concrete and other dense material around a reactor that absorbs radiation." },
+    { "term": "(Higher Level) Enriched uranium", "definition": "Uranium in which the fraction of uranium-235 has been increased above the small fraction in natural uranium." },
+    { "term": "(Higher Level) Plasma", "definition": "A hot gas of charged particles, formed when atoms are stripped of electrons at very high temperature." },
+    { "term": "(Higher Level) Tokamak", "definition": "A doughnut-shaped chamber in which strong magnetic fields hold a plasma for fusion." },
+    { "term": "(Higher Level) Annihilation", "definition": "What happens when a particle meets its antiparticle: their mass is entirely converted to energy, in the form of gamma-ray photons." },
+    { "term": "(Higher Level) Pair production", "definition": "The reverse of annihilation, in which a high-energy gamma photon becomes a particle and its antiparticle." },
+    { "term": "(Higher Level) PET scan", "definition": "A medical scan in which positrons from an injected tracer annihilate with electrons, and the two gamma photons produced locate the tracer." },
+    { "term": "Secondary source", "definition": "A report of experiments or evidence done by others, such as a scientific report, an agency website or a news article." }
+  ],
+  "factCards": [
+    { "term": "Energy chain in a nuclear power station", "definition": "Nuclear energy → heat → kinetic energy of steam and turbine → electrical energy; the overall efficiency is only about one third." },
+    { "term": "Why fission and fusion both release energy", "definition": "The products are more tightly bound per nucleon than the starting nuclei, and the lost mass appears as energy (E = mc²)." },
+    { "term": "(Higher Level) Fission of uranium-235: example equation", "definition": "²³⁵₉₂U + ¹₀n → ¹³⁹₅₆Ba + ⁹⁴₃₆Kr + 3 ¹₀n (+ energy); about 200 MeV is released for each fission." },
+    { "term": "(Higher Level) Who discovered and who explained fission", "definition": "Discovered in Germany in 1938 by Otto Hahn and Fritz Strassmann; explained by Lise Meitner with Otto Frisch." },
+    { "term": "(Higher Level) Controlled and uncontrolled chain reactions", "definition": "Exactly one neutron per fission causes another fission: controlled. More than one: uncontrolled. Fewer than one: the reaction dies out." },
+    { "term": "(Higher Level) First self-sustaining chain reaction", "definition": "Achieved by Enrico Fermi's team in Chicago in 1942, using graphite as the moderator." },
+    { "term": "(Higher Level) Moderator and control rod: difference", "definition": "A moderator slows neutrons and increases the rate of fission; a control rod absorbs neutrons and decreases it." },
+    { "term": "(Higher Level) Parts of a fission reactor", "definition": "Fuel rods, moderator, control rods (boron or cadmium), coolant and shielding." },
+    { "term": "(Higher Level) Fuels for fission", "definition": "Uranium-235, which is enriched because it is a small fraction of natural uranium, and plutonium-239, made in reactors from uranium-238." },
+    { "term": "(Higher Level) Why fusion needs a very high temperature", "definition": "The nuclei are both positively charged and repel each other, so they must collide at very high speed; about 10⁸ K is needed in reactor designs." },
+    { "term": "(Higher Level) Deuterium–tritium fusion equation", "definition": "²₁H + ³₁H → ⁴₂He + ¹₀n + 17.6 MeV." },
+    { "term": "(Higher Level) Two ways to confine a fusion plasma", "definition": "In a tokamak, strong magnetic fields hold the plasma; in laser fusion, lasers heat and compress a tiny fuel pellet." },
+    { "term": "(Higher Level) Why fusion is not yet practical", "definition": "The energy needed to heat and confine the plasma is hard to exceed with the energy released; tritium is scarce and radioactive; neutrons damage the materials." },
+    { "term": "(Higher Level) Energy per unit mass of fuel: fission and fusion", "definition": "Fission of uranium-235 gives about 0.85 MeV per u; deuterium–tritium fusion gives about 3.5 MeV per u, about four times as much." },
+    { "term": "(Higher Level) Electron–positron annihilation", "definition": "⁰₋₁e + ⁰₊₁e → 2γ; two photons leave in opposite directions so that momentum is conserved, each with energy mc², which is 0.51 MeV." },
+    { "term": "(Higher Level) Photon energy and frequency from annihilation", "definition": "E = mc² for each photon, with m the particle mass; f = E ÷ h gives 1.24 × 10²⁰ Hz for electron–positron annihilation." },
+    { "term": "(Higher Level) Proton–antiproton and electron–positron annihilation compared", "definition": "A proton is about 1836 times as massive as an electron, so proton–antiproton annihilation releases about 1836 times as much energy." },
+    { "term": "(Higher Level) Pair production: minimum photon energy", "definition": "At least 2mc², which is 1.02 MeV for an electron and positron, and it happens near a nucleus." },
+    { "term": "(Higher Level) Fraction of mass converted to energy", "definition": "Annihilation 100%; deuterium–tritium fusion about 0.4%; uranium-235 fission about 0.1%." },
+    { "term": "Fission: two points for and two against", "definition": "For: a large amount of energy from a small mass of fuel, and no carbon dioxide when running. Against: long-lived radioactive waste, and the risk of an accident." },
+    { "term": "Fusion: two points for and two against", "definition": "For: plentiful fuel, and no chain reaction or meltdown. Against: the technology is not yet available, and tritium is scarce and radioactive." },
+    { "term": "Three accidents named in the evaluation of fission", "definition": "Three Mile Island (USA, 1979), Chernobyl (Ukraine, 1986) and Fukushima Daiichi (Japan, 2011)." },
+    { "term": "Answer shape for evaluating evidence", "definition": "State a claim, give a reason from evidence, give a counter-point, then reach a judgement with a reason." }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) What is meant by nuclear fission? Explain how a chain reaction is controlled in a nuclear reactor, naming the part of the reactor that slows neutrons and the part that absorbs them.",
+      "model": "Nuclear fission is the splitting of a large nucleus into two smaller nuclei, with the release of energy and neutrons. In a reactor a slow-moving neutron is absorbed by a uranium-235 nucleus, which becomes unstable and splits, releasing two or three more neutrons. In a chain reaction these neutrons cause further fissions. The reaction is controlled when on average exactly one neutron from each fission causes another fission, so it is steady. If more than one does, it is uncontrolled. The moderator (water, heavy water or graphite) slows the fast neutrons so they are more likely to cause fission. The control rods (boron or cadmium) absorb neutrons; pushing them in slows or stops the reaction and pulling them out speeds it up."
+    },
+    {
+      "marks": 8,
+      "prompt": "(Higher Level) The fusion of a deuterium nucleus and a tritium nucleus produces a helium-4 nucleus and a neutron. Write the nuclear equation. Using the masses 2.0141 u, 3.0160 u, 4.0026 u and 1.0087 u, calculate the energy released in MeV (1 u = 931.5 MeV). Give one reason why such reactors are not yet in use.",
+      "model": "The equation is ²₁H + ³₁H → ⁴₂He + ¹₀n, with nucleon numbers 2 + 3 = 4 + 1 and charge 1 + 1 = 2. The mass of the reactants is 2.0141 + 3.0160 = 5.0301 u. The mass of the products is 4.0026 + 1.0087 = 5.0113 u. The mass lost is Δm = 5.0301 − 5.0113 = 0.0188 u. The energy released is 0.0188 × 931.5 = 17.5 MeV. Fusion reactors are not yet in use because the energy needed to heat and confine the plasma is hard to exceed with the energy released. Another reason is that tritium is scarce and radioactive."
+    },
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) An electron and a positron, both at rest, annihilate. Write an equation, explain why two photons are produced, and calculate the energy of each photon in MeV (electron mass 9.11 × 10⁻³¹ kg).",
+      "model": "The equation is ⁰₋₁e + ⁰₊₁e → 2γ. Two photons are produced, not one, so that momentum is conserved. For a pair at rest the total momentum is zero, so the two photons travel in opposite directions with equal energy. Charge is conserved because −1 + 1 = 0 and photons are neutral. Each photon has energy E = mc², with m the electron mass: E = 9.11 × 10⁻³¹ × (3.00 × 10⁸)² = 8.20 × 10⁻¹⁴ J. Converting joules to MeV gives 0.51 MeV for each photon."
+    },
+    {
+      "marks": 8,
+      "prompt": "A country with no nuclear power stations is considering building a fission reactor. Give two arguments for and two against, using evidence, and say which you think is stronger.",
+      "model": "For: a very large amount of energy comes from a small mass of fuel; for example, complete fission of 1.0 kg of uranium-235 releases about 8 × 10¹³ J, while 1.0 kg of coal releases about 3 × 10⁷ J. Also, no carbon dioxide is produced when the station is running, and the supply is reliable because it does not depend on the weather. Against: radioactive waste stays dangerous for a very long time, since plutonium-239 has a half-life of about 24 000 years, and must be stored safely. Also, there is a risk of an accident, as at Chernobyl in 1986 and Fukushima Daiichi in 2011. Judgement (one possible answer): the case against is stronger for this country, because it has no nuclear power stations, so the cost and time of building the station and the problem of waste storage would fall on taxpayers and future generations. A different judgement is acceptable if it is justified with a reason."
+    }
+  ]
+}

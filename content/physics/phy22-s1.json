@@ -1,0 +1,383 @@
+{
+ "loId": "phy22-s1",
+ "chapterId": "phy22",
+ "subsection": "1. Magnetic fields and magnets",
+ "syllabusRef": "3.4.1, 3.4 LA, 3.4.2",
+ "notes": [
+  {
+   "h": "Magnets, poles and magnetic materials",
+   "b": "A magnet is an object that pulls on certain metals and on other magnets. Its pull is concentrated at two places called poles, and the poles decide how two magnets behave towards each other.",
+   "points": [
+    "Every magnet has two poles, a north pole (N) and a south pole (S), where its pull is strongest. A freely suspended magnet or a compass needle turns until its N pole points roughly to geographic north, so the N pole is called the north-seeking pole.",
+    "Like poles repel and unlike poles attract. This force acts without contact, so it is a non-contact force.",
+    "Cutting a magnet in two does not separate the poles: you get two smaller magnets, each with its own N and S pole. A single isolated pole (a monopole) is never found.",
+    "Magnetic materials (also called ferrous or ferromagnetic) are iron, nickel, cobalt and alloys such as steel. They are attracted to a magnet and can be magnetised. Steel is an alloy of iron, so a steel nail is attracted.",
+    "Copper, aluminium, plastic, wood and glass are not attracted by an ordinary magnet, so a magnet is not attracted to every metal."
+   ],
+   "tip": "Don't say a magnet attracts all metals. Name iron, nickel, cobalt and steel as the magnetic materials, and note that copper and aluminium are metals that are not attracted."
+  },
+  {
+   "h": "Domains and induced magnetism",
+   "b": "A magnetic material is made of tiny regions that each act as a small magnet. This explains why a piece of iron can be magnetised, why a magnet can lose its strength and why a magnet always attracts unmagnetised iron.",
+   "points": [
+    "A magnetic material contains tiny regions called domains that act as small magnets. In an unmagnetised piece the domains point in random directions, so their effects cancel.",
+    "In a magnetised piece most domains are lined up, so the piece has an N pole and an S pole. Heating or hammering a magnet can disorder the domains and weaken it.",
+    "A magnet attracts an unmagnetised piece of iron because it magnetises the iron (induced magnetism). The end of the iron nearest the magnet becomes the opposite pole, so the pull is always an attraction.",
+    "Attraction therefore does not prove an object is a magnet, because unmagnetised iron is attracted too. Only repulsion proves it, since only a magnet can have a pole that repels another pole.",
+    "To find a magnet's poles, bring the N end of a compass needle near each end: it is attracted to an S pole and repelled by an N pole."
+   ],
+   "tip": "If asked how to tell a magnet from a piece of iron, test for repulsion. Attraction alone doesn't prove it."
+  },
+  {
+   "h": "The magnetic field and field lines",
+   "b": "A magnet acts on objects that are not touching it, so physicists describe the space around it as a field. Field lines are the drawing tool that shows the strength and direction of that field.",
+   "points": [
+    "A magnetic field is the region around a magnet (or a current-carrying conductor) in which a magnetic force is experienced. At each point it has a strength and a direction, so it is a vector field.",
+    "The direction of the field at a point is the direction in which the N pole of a small compass would point there. In other words, it is the direction of the force on a free N pole, so a compass needle's N end points along the field.",
+    "Field lines are a model for drawing the field. The direction of a line is the direction of the field, shown by an arrow. Outside a magnet the lines run from the N pole to the S pole.",
+    "Inside the magnet the lines continue from S to N, so each line is a closed loop. Lines never cross, because the field at one point can have only one direction.",
+    "Lines are closer together where the field is stronger and further apart where it is weaker. The field is strongest at the poles of a bar magnet, where the lines are closest, and weakens with distance from the magnet."
+   ],
+   "tip": "Every field line needs an arrowhead, and none may cross or stop in mid-air. A diagram with no arrows can't show the direction."
+  },
+  {
+   "h": "Drawing the field of a bar magnet and a horseshoe magnet",
+   "b": "Exams often ask for a labelled sketch of a magnetic field. Two patterns are worth knowing exactly: the bar magnet and the U-shaped (horseshoe) magnet.",
+   "points": [
+    "Bar magnet: the lines are smooth curves leaving the N pole and curving round to enter the S pole. They are most crowded at the poles, never cross, and are symmetric about the magnet's axis.",
+    "Diagram: a bar magnet with at least six field lines. Label N and S. Put arrowheads pointing away from N on every line, and draw the lines closest together at the poles.",
+    "Horseshoe magnet: between the two poles the lines are straight, parallel, equally spaced and run from N to S. This is a uniform field, meaning the same strength and direction everywhere in that region.",
+    "A uniform field is the one used to show the force on a current-carrying wire. There is more on this in The motor effect and the DC motor.",
+    "Diagram: a U-shaped magnet with N and S labelled and parallel straight lines with arrows from N to S across the gap."
+   ],
+   "tip": "For a bar magnet, draw at least six lines, label both poles and show the direction. Use smooth curves, not straight strokes or zigzags."
+  },
+  {
+   "h": "Investigation: plotting a field with a compass",
+   "b": "A small plotting compass points along the field, so it can be used to trace a field line one step at a time. The method gives the shape and the direction of the field.",
+   "points": [
+    "Aim: to plot the magnetic field of a bar magnet and find its direction. Apparatus: a bar magnet, a small plotting compass, a sheet of paper and a pencil.",
+    "1. Place the magnet at the centre of the paper and mark its outline and its N and S poles.",
+    "2. Put the compass near the N pole and mark a dot at each end of the needle.",
+    "3. Move the compass so the end of the needle that was the starting end now sits on the last dot, and mark a new dot beside the other end.",
+    "4. Repeat step 3 until you reach the S pole, then join the dots with a smooth line. Repeat from other starting points.",
+    "Observation: smooth curved lines from N to S. The direction of each line is the direction of the needle's N end.",
+    "What it shows: the shape of the field, its direction and that it is strongest at the poles, where the lines are closest. Keep iron objects and other magnets away, because they disturb the compass.",
+    "Diagram: the bar magnet on paper with the compass at one position, the dots marked beside it and the joined line with an arrow."
+   ],
+   "tip": "In a plotting question, name the apparatus and describe the procedure. Add a detail such as joining the dots, lines running from N to S, or lines closest at the poles."
+  },
+  {
+   "h": "Investigation: plotting a field with iron filings",
+   "b": "Iron filings are tiny pieces of iron that become small magnets in a field, so they line up along it. They show the whole pattern at once but not its direction.",
+   "points": [
+    "Aim: to show the shape of the field of a bar magnet quickly. Apparatus: a bar magnet, a sheet of paper or card, and iron filings.",
+    "1. Place the sheet over the magnet and sprinkle iron filings evenly over it.",
+    "2. Tap the sheet gently so the filings can settle into the pattern.",
+    "Observation: the filings line up along the field lines and are densest near the poles, where the field is strongest.",
+    "The pattern shows the shape but not the direction, because a filing has no N or S end you can tell apart. A plotting compass is needed for the direction.",
+    "Safety: do not touch the filings with bare hands and do not breathe them in, because they are sharp and irritating."
+   ],
+   "tip": "If an answer asks for the direction as well as the shape, include a compass. Filings alone show only the shape."
+  },
+  {
+   "h": "The fields of two magnets close together",
+   "b": "When two magnets are near each other their fields overlap. The pattern between them tells you whether they attract or repel.",
+   "points": [
+    "The two fields combine: at each point the resultant field is the vector sum of the field of each magnet.",
+    "Unlike poles facing each other (N and S): the lines run directly from the N pole into the S pole, closely packed in the gap. The magnets attract, and the lines behave like stretched elastic bands pulling the poles together.",
+    "Like poles facing each other (N and N, or S and S): the lines from the two poles bend away from each other and do not meet. The magnets repel.",
+    "Midway between two identical like poles the two fields cancel. This point, where the resultant field is zero, is called a neutral point.",
+    "Diagram (a): N facing S with the lines running across the gap, with arrows from N to S and both poles labelled.",
+    "Diagram (b): N facing N with the lines pushed apart. Mark the neutral point midway between the poles and label the poles."
+   ],
+   "tip": "When drawing two like poles, show the lines bending away from each other and mark the neutral point. Lines that join the poles belong only to unlike poles."
+  },
+  {
+   "h": "The magnetic field of a straight current-carrying wire",
+   "b": "A magnetic field is not only made by magnets: any electric current makes one. Around a long straight wire the field forms circles, and a simple hand rule gives their direction.",
+   "points": [
+    "An electric current (moving charge) produces a magnetic field around it. Hans Christian Ørsted (Oersted) first showed this in 1820, when a compass needle placed near a wire turned as the current was switched on.",
+    "The field around a long straight wire is a set of concentric circles in planes perpendicular to the wire, centred on the wire. It is not lines running out from the wire or parallel to it.",
+    "The field is strongest close to the wire, so the circles are drawn closer together near the wire and further apart further out. A larger current gives a stronger field.",
+    "Direction, right-hand grip rule: grip the wire with the right hand with the thumb pointing in the direction of the conventional current. The fingers then curl in the direction of the field lines.",
+    "Reversing the current reverses the direction of the field circles.",
+    "In a cross-section diagram a dot means current coming out of the page and its circles go anticlockwise. A cross means current going into the page and its circles go clockwise.",
+    "Diagram: a dot or cross at the centre with at least two concentric circles, wider apart further out, with arrowheads and the current direction labelled."
+   ],
+   "tip": "The dot and cross show the direction of the current, not positive and negative charge. Use the right hand for the field made by a current, and don't mix this with Fleming's left-hand rule for the force."
+  },
+  {
+   "h": "Investigation: the field around a straight wire",
+   "b": "Because the field of a current can't be seen, the experiment shows it with iron filings and plotting compasses. It also shows that the field depends on the current.",
+   "points": [
+    "Apparatus: a long straight vertical wire through a hole in a horizontal sheet of card, a low-voltage d.c. supply with a switch and a variable resistor, iron filings and plotting compasses.",
+    "1. Sprinkle filings on the card, switch on a large current for a short time and tap the card.",
+    "2. Place plotting compasses around the wire and note which way each needle points.",
+    "3. Reverse the current and repeat.",
+    "Observation: the filings form concentric circles. The compass needles point round the wire, and they reverse when the current is reversed.",
+    "Safety: a large current heats the wire and the supply quickly, so keep the switch on only briefly.",
+    "There is no field when the current is off. The field exists only while charge flows, so the compass returns to pointing north when the switch is opened.",
+    "Diagram: the vertical wire through the card, the supply with switch and variable resistor in series, and compasses placed around the wire."
+   ],
+   "tip": "In this experiment, state that you reverse the current and that the compass needles reverse too. That shows the field direction depends on the current direction."
+  },
+  {
+   "h": "The magnetic field of a solenoid",
+   "b": "Winding a wire into a long coil adds up the fields of all the turns. The result is a field like that of a bar magnet, but one that can be switched on and off.",
+   "points": [
+    "A solenoid is a long coil of insulated wire whose length is much greater than its diameter. A current in it produces a magnetic field.",
+    "Outside the solenoid the field is like that of a bar magnet. Inside, the field lines are parallel, straight and close together, so the field is strong and nearly uniform. Each line is a closed loop, leaving one end, going round the outside and returning in the other end.",
+    "The ends of the solenoid are poles. Right-hand grip rule for a solenoid: grip it with the right hand with the fingers curling round the coil in the direction of the current. The thumb then points to the N pole, the end where the field lines leave.",
+    "Another way to find the poles: looking at one end, if the current goes anticlockwise round that end it is an N pole, and if clockwise it is an S pole.",
+    "Reversing the current reverses the field and swaps the poles.",
+    "Diagram: a solenoid with a battery or power supply and the current direction marked. Draw the field lines in and around it with arrowheads, parallel straight lines inside, a bar-magnet pattern outside, and the N and S ends labelled."
+   ],
+   "tip": "In a solenoid drawing, put arrows on the field lines and mark the current direction before choosing the N end. Use the right-hand grip rule, with fingers along the current."
+  },
+  {
+   "h": "Strengthening a solenoid and plotting its field",
+   "b": "The strength of a solenoid's field can be changed, and there are exactly three factors to quote. The pattern can be plotted with the same tools as before.",
+   "points": [
+    "Three things make the field of a solenoid stronger: a larger current, more turns of wire for the same length, and a ferrous core (a core of iron).",
+    "A larger current gives a stronger field because a bigger flow of charge makes a bigger magnetic effect. More turns add up the fields of more loops.",
+    "Experiment: plot the field of a solenoid with plotting compasses or iron filings, as for the straight wire, at a safe current. The result shows the bar-magnet shape.",
+    "No formula for the field of a solenoid is needed."
+   ],
+   "tip": "Quote the three factors by name: current, number of turns and a ferrous core. Don't write a formula for the field."
+  },
+  {
+   "h": "The effect of a ferrous core",
+   "b": "Putting iron inside a solenoid greatly strengthens its field. This is what turns a coil into a useful electromagnet.",
+   "points": [
+    "Placing a core of iron (a ferrous core) inside the solenoid makes the field many times stronger than with air alone, for the same current.",
+    "The reason is that the core becomes magnetised by the field of the coil, as its domains line up. The field of the magnetised core then adds to the field of the current.",
+    "A soft iron core is used for an electromagnet because soft iron is easily magnetised and loses almost all its magnetism when the current is switched off. The magnet is temporary. Steel keeps its magnetism, so a steel core would stay magnetised.",
+    "An electromagnet is a solenoid with a soft iron core. A non-magnetic core such as plastic, wood or copper makes no useful difference compared with air.",
+    "Advantages over a permanent magnet: an electromagnet can be switched on and off, its strength can be varied by changing the current, and it can be made much stronger. Disadvantages: it needs a power supply and the coil heats up.",
+    "Diagram: the solenoid with an iron core and the lines running through it, with the N and S ends labelled. A denser pattern of lines than the coil in air shows the stronger field."
+   ],
+   "tip": "Soft iron is for temporary magnets (electromagnets) and steel is for permanent magnets. Don't reverse them."
+  },
+  {
+   "h": "Permanent and temporary magnets",
+   "b": "Magnets differ in how long they keep their magnetism. This depends on the material, and it decides what each type is used for.",
+   "points": [
+    "A permanent magnet keeps its magnetism for a long time without a current. It is made from a magnetically hard material such as steel, alnico, ferrite (ceramic) or neodymium alloy, which is hard to magnetise and hard to demagnetise.",
+    "A temporary magnet is a magnet only while it is in a magnetic field or carrying the current of an electromagnet. It is made from a magnetically soft material such as soft iron, which is easy to magnetise and loses its magnetism easily.",
+    "Material: permanent magnets use steel, alnico, ferrite or neodymium; temporary magnets use soft iron.",
+    "Keeps its magnetism: a permanent magnet does, so it needs no power supply; a temporary magnet does not.",
+    "Can be switched off: a permanent magnet can't be; a temporary electromagnet can, by cutting the current.",
+    "Typical use: permanent magnets in a fridge seal, a compass and a loudspeaker; temporary magnets in a crane and a door lock.",
+    "A permanent magnet can lose its strength if it is heated, hammered or dropped, or placed near a strong opposing field, because these upset the lined-up domains."
+   ],
+   "tip": "For any use of a magnet, say whether it needs to be switched off or varied (electromagnet) or must hold a constant field with no power supply (permanent magnet)."
+  },
+  {
+   "h": "Research brief: how magnets are used (method)",
+   "b": "The syllabus asks you to investigate uses of permanent and temporary magnets using secondary sources, which means information others have already published. The skill is to ask a clear question and judge your sources.",
+   "points": [
+    "The research question: how are permanent and temporary magnets used in real-life situations, and how do their properties (strong or weak field, on or off, hard or soft material) explain the choice of magnet?",
+    "Possible sources: manufacturer data sheets and technical pages, textbooks, university or science-museum pages, hospital and health-service information, standards or engineering bodies, and news reports. News reports are the least reliable for numbers.",
+    "Judge each source by who wrote it, the date, and whether the data come from the manufacturer or an independent source.",
+    "Check whether two sources agree, because the same facts should be found in at least two.",
+    "The three themes to look for in every use are technology, health and sustainability."
+   ],
+   "tip": "Give your reasons when you pick a source. Say who wrote it and whether a second source agrees."
+  },
+  {
+   "h": "Research findings: electromagnets in use",
+   "b": "Electromagnets are chosen where the field must be switched on and off or varied. Three uses show why.",
+   "points": [
+    "Scrapyard crane: a large electromagnet hangs from the crane. With the current on it lifts iron and steel scrap, and switching the current off drops the load where wanted. It does not lift aluminium or copper because these are not magnetic materials.",
+    "Sustainability link: magnetic separators in recycling plants pull steel out of mixed waste.",
+    "Magnetic door lock: a steel plate on the door is held by an electromagnet in the frame while the current flows. Cutting the current releases the door.",
+    "Safety link: the lock releases if the power fails, which is why these locks are used on fire exits.",
+    "MRI scanner: a large superconducting electromagnet produces a very strong field, commonly 1.5 T or 3 T in clinical scanners, which is used with radio waves to make images of soft tissue. No ionising radiation is used.",
+    "Health link: patients with some implants or loose iron objects must not enter the MRI room, because the strong field can pull on them."
+   ],
+   "tip": "For a crane, give the on/off reason: the load is lifted with the current on and released with it off. Name a sustainability or safety link."
+  },
+  {
+   "h": "Research findings: permanent magnets and other uses",
+   "b": "Permanent magnets are chosen where a steady field is needed and no power supply is available or wanted.",
+   "points": [
+    "Fridge door seal: a flexible strip containing a permanent magnet holds the door closed against the steel door frame without a mechanical catch.",
+    "Loudspeaker: a fixed permanent magnet and a coil attached to the cone. The alternating signal current in the coil makes the coil move in the magnet's field (the motor effect), moving the cone to make sound.",
+    "Maglev trains: magnets on the train and track lift and guide it with no contact, so there is no wheel friction or wear. Lifting uses the attraction or repulsion between magnets.",
+    "Electromagnets under the track pull the train up (electromagnetic suspension), while superconducting designs use repulsion. The Shanghai airport maglev line is a working commercial electromagnetic-suspension line.",
+    "Motors and generators use permanent magnets or electromagnets to provide the field. Compasses, transformers and electromagnets are other accepted uses."
+   ],
+   "tip": "Match each use to a property: fridge seal for a constant field with no power, maglev for no friction because there is no contact."
+  },
+  {
+   "h": "Research conclusion: choosing between the two types",
+   "b": "A good research report ends with a justified conclusion, supported by evidence on each side.",
+   "points": [
+    "Technology, health and sustainability are the three themes: all the uses above are technology; MRI is a health use, and strong magnets near pacemakers and implants or swallowed small magnets are health risks; magnetic separation in recycling and the low friction of maglev link to sustainability.",
+    "Conclusion: electromagnets are chosen where the field must be switched or varied (cranes, locks, MRI). Permanent magnets are chosen where a constant field is needed without a power supply (fridge seals, loudspeakers, compasses, many motors).",
+    "Evidence for a permanent magnet: it needs no power and is cheap and compact. Evidence against: it cannot be switched off and cannot be made as strong.",
+    "Evidence for an electromagnet: it can be switched and made stronger. Evidence against: it uses power and heats."
+   ],
+   "tip": "End a comparison with a conclusion that gives your choice and its reason. Add the evidence for and against each type."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Magnetic pole",
+   "definition": "One of the two places on a magnet, called north (N) and south (S), where its pull is strongest."
+  },
+  {
+   "term": "Magnetic field",
+   "definition": "The region around a magnet or a current-carrying conductor in which a magnetic force is experienced."
+  },
+  {
+   "term": "Field line",
+   "definition": "A line drawn to show the direction of a magnetic field, running from N to S outside a magnet, closer together where the field is stronger."
+  },
+  {
+   "term": "Uniform field",
+   "definition": "A field with the same strength and direction everywhere in the region, shown by straight, parallel, equally spaced lines."
+  },
+  {
+   "term": "Neutral point",
+   "definition": "A point between two like poles where the fields cancel and the resultant field is zero."
+  },
+  {
+   "term": "Domain",
+   "definition": "A tiny region of a magnetic material that acts as a small magnet."
+  },
+  {
+   "term": "Induced magnetism",
+   "definition": "The magnetising of a piece of iron by a nearby magnet, so that it is attracted."
+  },
+  {
+   "term": "Ferromagnetic material",
+   "definition": "A material such as iron, nickel, cobalt or steel that is attracted to a magnet and can be magnetised."
+  },
+  {
+   "term": "Right-hand grip rule",
+   "definition": "A rule for the direction of a magnetic field made by a current: for a wire, thumb along the current and fingers along the field; for a solenoid, fingers along the current and thumb to the N pole."
+  },
+  {
+   "term": "Solenoid",
+   "definition": "A long coil of insulated wire, much longer than it is wide, that makes a field like a bar magnet when it carries a current."
+  },
+  {
+   "term": "Electromagnet",
+   "definition": "A solenoid with a soft iron core, a magnet that can be switched on and off."
+  },
+  {
+   "term": "Ferrous core",
+   "definition": "A core of iron placed inside a solenoid, which makes the field much stronger."
+  },
+  {
+   "term": "Permanent magnet",
+   "definition": "A magnet made of a hard material such as steel, alnico, ferrite or neodymium alloy that keeps its magnetism without a current."
+  },
+  {
+   "term": "Temporary magnet",
+   "definition": "A magnet only while in a magnetic field or carrying the current of an electromagnet, made of soft material such as soft iron."
+  },
+  {
+   "term": "Secondary source",
+   "definition": "Information that someone else has already collected and published, such as a textbook or data sheet."
+  }
+ ],
+ "factCards": [
+  {
+   "term": "Rules for drawing field lines",
+   "definition": "Arrowheads show the field direction; outside a magnet the lines run N to S; lines never cross; they are closer together where the field is stronger."
+  },
+  {
+   "term": "Bar magnet field: key features",
+   "definition": "At least six smooth lines from N round to S, crowded at the poles, none crossing, symmetric about the axis, arrowheads pointing away from N."
+  },
+  {
+   "term": "Field between the poles of a U-shaped magnet",
+   "definition": "Straight, parallel, equally spaced lines from N to S: a uniform field."
+  },
+  {
+   "term": "Plotting a field with a compass: method",
+   "definition": "Mark the magnet and poles, place the compass near N and mark a dot at each end of the needle, move it on so one end is on the last dot, repeat to S, join the dots."
+  },
+  {
+   "term": "Plotting a field with iron filings: result",
+   "definition": "Filings line up along the field lines, densest at the poles; they show the shape but not the direction."
+  },
+  {
+   "term": "Two like poles facing: field and force",
+   "definition": "Lines bend away from each other, the magnets repel, and a neutral point lies midway between identical poles where the resultant field is zero."
+  },
+  {
+   "term": "Two unlike poles facing: field and force",
+   "definition": "Lines run from the N pole straight into the S pole, closely packed in the gap, and the magnets attract."
+  },
+  {
+   "term": "Field around a long straight wire",
+   "definition": "Concentric circles in planes perpendicular to the wire, closer together near the wire, stronger with a larger current."
+  },
+  {
+   "term": "Right-hand grip rule for a straight wire",
+   "definition": "Thumb along the conventional current; fingers curl in the direction of the field. Reversing the current reverses the field."
+  },
+  {
+   "term": "Dot and cross diagrams",
+   "definition": "A dot is current out of the page with anticlockwise field circles; a cross is current into the page with clockwise circles."
+  },
+  {
+   "term": "Right-hand grip rule for a solenoid",
+   "definition": "Fingers curl round the coil in the direction of the current; the thumb points to the N pole."
+  },
+  {
+   "term": "Three ways to strengthen a solenoid's field",
+   "definition": "A larger current, more turns of wire for the same length, and a ferrous core."
+  },
+  {
+   "term": "Why a soft iron core is used for an electromagnet",
+   "definition": "Soft iron magnetises easily and loses almost all its magnetism when the current is off, so the magnet is temporary; steel would stay magnetised."
+  },
+  {
+   "term": "Electromagnet against permanent magnet",
+   "definition": "An electromagnet can be switched off, varied and made stronger but needs power and heats; a permanent magnet needs no power but can't be switched off."
+  },
+  {
+   "term": "Permanent against temporary magnet materials",
+   "definition": "Permanent: steel, alnico, ferrite, neodymium (hard). Temporary: soft iron (soft)."
+  },
+  {
+   "term": "How to prove an object is a magnet",
+   "definition": "Show repulsion with a known pole; attraction alone does not prove it, because unmagnetised iron is attracted too."
+  },
+  {
+   "term": "Scrapyard crane electromagnet",
+   "definition": "Current on lifts iron and steel scrap; current off drops it; aluminium and copper are not lifted."
+  },
+  {
+   "term": "Typical MRI scanner field strength",
+   "definition": "Clinical MRI scanners are commonly 1.5 T or 3 T, using a superconducting electromagnet with radio waves and no ionising radiation."
+  }
+ ],
+ "questions": [
+  {
+   "marks": 6,
+   "prompt": "Draw the magnetic field of a bar magnet. Show at least six field lines, label the poles, and show the direction.",
+   "model": "Draw a bar magnet and label its N and S poles. Draw at least six smooth field lines that leave the N pole, curve round and enter the S pole, with arrowheads pointing away from N along each line. The lines are closest together at the poles, where the field is strongest, and they never cross. The field is a region around the magnet where a magnetic force is experienced. Its direction at a point is the direction a small compass N pole points there, and it weakens with distance from the magnet."
+  },
+  {
+   "marks": 9,
+   "prompt": "Describe an experiment to show the shape and direction of the magnetic field around a long straight wire carrying a current.",
+   "model": "Apparatus: a long straight vertical wire through a hole in a horizontal sheet of card, a low-voltage d.c. supply with a switch and a variable resistor, iron filings and plotting compasses. Method: sprinkle iron filings on the card, switch on a large current for a short time and tap the card. Then place plotting compasses around the wire and note their directions. Reverse the current and repeat. Observation: the filings form concentric circles around the wire, and the compass needles point round the wire. They reverse when the current is reversed. The direction follows the right-hand grip rule: thumb along the conventional current, fingers curl along the field. Safety: keep the switch on only briefly because a large current heats the wire."
+  },
+  {
+   "marks": 8,
+   "prompt": "A student makes an electromagnet by winding insulated wire round an iron nail and connecting it to a battery. (a) Draw its magnetic field and label the poles, using the current direction you mark. (b) State three ways to make the electromagnet stronger. (c) Explain why an iron nail rather than a steel nail is used.",
+   "model": "(a) Draw the coil on the nail with the battery and mark the current direction. Draw field lines with arrows: parallel and straight inside, a bar-magnet pattern outside. Using the right-hand grip rule, fingers curl along the current and the thumb points to the N pole, so label that end N and the other S. (b) Increase the current, use more turns of wire, and use a ferrous core. (c) Soft iron is easily magnetised and loses almost all its magnetism when the current is switched off, so the electromagnet is temporary. Steel would keep its magnetism and stay magnetised."
+  },
+  {
+   "marks": 6,
+   "prompt": "Compare the use of an electromagnet with a permanent magnet in (a) a scrapyard crane and (b) a fridge door seal. Explain which type suits each and name one safety or sustainability point.",
+   "model": "(a) A scrapyard crane uses an electromagnet. With the current on it lifts iron and steel scrap, and switching off drops the load where wanted. A permanent magnet could not be switched off, and an electromagnet can be made much stronger. (b) A fridge door seal uses a permanent magnet. It holds the door shut with no power supply and no switching, and is cheap and compact. An electromagnet would need power and would heat. Sustainability point: magnetic separators in recycling plants use the same magnetic attraction to pull steel out of mixed waste."
+  }
+ ]
+}

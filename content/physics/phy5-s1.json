@@ -1,0 +1,360 @@
+{
+  "loId": "phy5-s1",
+  "chapterId": "phy5",
+  "subsection": "1. Density and pressure",
+  "syllabusRef": "1.2.4, 1.2.5; 1.2 LA",
+  "notes": [
+    {
+      "h": "Before you start",
+      "b": "Density and pressure questions are mostly unit questions in disguise. A few conversions and volume formulas come up every time, so have them ready before you start.",
+      "points": [
+        "Mass m is measured in kg. Weight W = mg is a force, measured in N, with g = 9.8 m s⁻². You turn a mass into a weight by multiplying by g.",
+        "Length and volume conversions: 1 m = 100 cm, so 1 m³ = 10⁶ cm³ (1 cm³ = 10⁻⁶ m³). Also 1 litre = 1000 cm³ = 10⁻³ m³, and 1 cm³ = 1 mL.",
+        "Area and mass conversions: 1 m² = 10⁴ cm², so 1 cm² = 10⁻⁴ m². Also 1 kg = 1000 g, and 1 kPa = 1000 Pa.",
+        "Volume formulas: a cuboid (a box shape) has V = l × w × h, a cylinder has V = πr²h, and a sphere has V = (4/3)πr³."
+      ],
+      "tip": "Convert before you substitute. Mixing g with m³, or kg with cm³, gives an answer wrong by a factor of 1000 or 10⁶, and 1 cm² is 10⁻⁴ m², not 10⁻² m²."
+    },
+    {
+      "h": "Density: what it means",
+      "b": "A kilogram of feathers and a kilogram of lead have the same mass but take up very different amounts of space. Density is the quantity that captures this difference.",
+      "points": [
+        "Density is the mass per unit volume of a substance: ρ = m/V, where ρ is the density, m the mass and V the volume. The specification writes the volume as v, but these notes use V so it is not mistaken for velocity.",
+        "Density tells you how much mass is packed into a given volume. Equal volumes of different substances have different masses, and the denser one has the larger mass.",
+        "Density is a property of the substance, not of the size of the sample. A large piece and a small piece of the same substance have different masses but the same density.",
+        "Density is a scalar (it has size but no direction). Its SI unit is kg m⁻³, and g cm⁻³ is also used.",
+        "An object floats in a fluid if its average density is less than the fluid's. There is more on this in Newton's laws and types of force."
+      ],
+      "tip": "Don't confuse mass with density. ρ is the symbol for density, p (lower case) is momentum and P is pressure, so write each one carefully."
+    },
+    {
+      "h": "Units, rearranging and the density of water",
+      "b": "Density questions give you two of the three quantities and ask for the third. The rearrangements and the unit conversion are what you need.",
+      "points": [
+        "Rearranging ρ = m/V gives m = ρV and V = m/ρ. Use m = ρV to find the mass of a quantity of water from its volume, and V = m/ρ to find a volume from a mass.",
+        "The conversion is 1 g cm⁻³ = 1000 kg m⁻³, so 2.7 g cm⁻³ = 2700 kg m⁻³. Use g with cm³ together, or kg with m³ together, never a mixture.",
+        "The density of water is about 1000 kg m⁻³ = 1.0 g cm⁻³. Past papers give 997 kg m⁻³, 0.997 g cm⁻³ or 1.0 × 10³ kg m⁻³ in the question, so use the value the question gives you.",
+        "Seawater was given as 1025 kg m⁻³ in the question in 2025 HL. The exam supplies any density you need, so you don't have to remember one."
+      ],
+      "tip": "Use the density value stated in the question, even if it differs slightly from 1000 kg m⁻³."
+    },
+    {
+      "h": "Density calculations: the method",
+      "b": "Every density calculation follows the same habit. Following it stops the unit slips that cost marks.",
+      "points": [
+        "1. Write the formula, ρ = m/V (or m = ρV, or V = m/ρ).",
+        "2. Convert to consistent units first: cm³ with g, or m³ with kg.",
+        "3. Substitute the numbers, calculate, and give the answer with its unit.",
+        "If the weight is given instead of the mass, find the mass first from m = W/g, then use ρ = m/V.",
+        "For a sphere with a given mass and density, find the volume from V = m/ρ, then the radius from r = ∛(3V/4π), which comes from rearranging V = (4/3)πr³.",
+        "Worked example (sample data): a stone has weight 0.49 N and volume 20 cm³. Its mass is m = W/g = 0.49 ÷ 9.8 = 0.050 kg = 50 g. Then ρ = 50 ÷ 20 = 2.5 g cm⁻³ = 2500 kg m⁻³.",
+        "Worked example (sample data): a solid sphere of mass 0.50 kg has density 8000 kg m⁻³. V = 0.50 ÷ 8000 = 6.25 × 10⁻⁵ m³. Then r = ∛(3 × 6.25 × 10⁻⁵ ÷ 4π) = ∛(1.49 × 10⁻⁵) = 0.0246 m = 2.5 cm."
+      ],
+      "tip": "If the question gives a weight, convert to mass before you use ρ = m/V. If it gives the mass in kg and the volume in cm³, convert one of them first."
+    },
+    {
+      "h": "Worked example: density of a regular solid",
+      "b": "A regular solid has a shape you can measure, so the volume comes from its dimensions.",
+      "points": [
+        "Worked example (sample data): a block 5.0 cm × 4.0 cm × 2.0 cm has mass 108 g. Find its density.",
+        "1. The volume of a cuboid is V = l × w × h = 5.0 × 4.0 × 2.0 = 40 cm³.",
+        "2. The mass and volume are already in g and cm³, so no conversion is needed.",
+        "3. ρ = m/V = 108 ÷ 40 = 2.7 g cm⁻³.",
+        "4. Convert to SI: 2.7 g cm⁻³ = 2700 kg m⁻³."
+      ]
+    },
+    {
+      "h": "Worked example: density of an irregular solid by displacement",
+      "b": "An irregular solid has no formula for its volume, so you find the volume from the water it pushes aside.",
+      "points": [
+        "Worked example (sample data): a stone has mass 54.0 g. A measuring cylinder reads 50 cm³ before and 68 cm³ after the stone is lowered in.",
+        "1. The volume of the stone is the rise in reading, V = 68 − 50 = 18 cm³.",
+        "2. ρ = m/V = 54.0 ÷ 18 = 3.0 g cm⁻³.",
+        "3. In SI units, ρ = 3000 kg m⁻³."
+      ]
+    },
+    {
+      "h": "Worked example: mass or volume from a given density",
+      "b": "When the density is known, you can find the mass of any volume, or the volume of any mass, by rearranging ρ = m/V.",
+      "points": [
+        "Worked example (sample data): find the mass of 2.5 litres of water of density 1000 kg m⁻³.",
+        "1. Convert the volume to m³: 2.5 litres = 2.5 × 10⁻³ m³.",
+        "2. Use m = ρV = 1000 × 2.5 × 10⁻³ = 2.5 kg."
+      ],
+      "tip": "A litre is 10⁻³ m³, so a volume in litres or cm³ must be converted before you use a density in kg m⁻³."
+    },
+    {
+      "h": "Investigation: determining density (aim, variables and apparatus)",
+      "b": "Density is something you measure, not just calculate. You find the mass and the volume separately, using methods that depend on whether the sample is a regular solid, an irregular solid or a liquid.",
+      "points": [
+        "Aim: to determine the density of (a) a regular solid, (b) an irregular solid and (c) a liquid, using primary data (your own measurements). Also to show that for one substance m/V is constant.",
+        "The measured quantities are mass and volume, plus length, width, height or diameter for a regular solid. Use the same balance and measuring instrument throughout, keep the temperature constant, and use pure samples (the same liquid for the liquid graph).",
+        "Apparatus: electronic balance, metre stick or ruler, vernier callipers (more precise than a ruler for small lengths), measuring cylinder, displacement (eureka) can, string, beaker, and the objects and liquid.",
+        "Diagram: a measuring cylinder of water with a solid on a string being lowered in, the level before and after labelled; and a regular block on the balance."
+      ],
+      "tip": "A method that only states ρ = m/V is not enough. Describe how you measure both the mass and the volume, and say how the volume of an irregular solid and of a liquid is found."
+    },
+    {
+      "h": "Investigation: the three methods",
+      "b": "The mass is always found on the balance. What changes is how the volume is found.",
+      "points": [
+        "(a) Regular solid: measure the mass on the balance. Measure the length, width and height with the ruler or callipers (or the diameter for a cylinder or sphere) and calculate the volume. Then ρ = m/V. Repeat with other pieces of the same substance and take the average.",
+        "(b) Irregular solid, by displacement: measure its mass. Half-fill a measuring cylinder with water and read the volume. Tie the solid to a string, lower it in completely and read the new volume.",
+        "The volume of the solid is the final reading minus the first reading. Then ρ = m/V.",
+        "Alternative: use a displacement can and collect the displaced water in a measuring cylinder. For a solid that floats, tie a heavy sinker on, find the volume of the sinker alone and of the two together, and subtract.",
+        "(c) Liquid: measure the mass of an empty beaker. Pour in a measured volume of the liquid and read it at the bottom of the meniscus (the curved surface) with your eye level with it. Measure the new total mass.",
+        "The mass of the liquid is the total minus the empty beaker. Then ρ = m/V. Repeat for several volumes, such as 20, 40, 60, 80 and 100 cm³."
+      ],
+      "tip": "For the irregular solid, say that the volume is the change in reading, and that the solid must be fully under the water."
+    },
+    {
+      "h": "Investigation: the graph, precautions and conclusion",
+      "b": "Plotting mass against volume for several samples gives a better value than one measurement, and it shows that density is constant for a substance.",
+      "points": [
+        "Plot the mass of the liquid (y-axis, g) against the volume (x-axis, cm³). The graph is a straight line through the origin, which shows that mass is proportional to volume for a given substance. The gradient (rise over run) is the density in g cm⁻³.",
+        "Worked example (sample data): volume (cm³) 20, 40, 60, 80, 100 gives mass (g) 18.1, 35.8, 54.3, 71.9, 90.2. The gradient between the first and last points is (90.2 − 18.1) ÷ (100 − 20) = 72.1 ÷ 80 = 0.90 g cm⁻³ = 900 kg m⁻³.",
+        "If you plot the total mass with the beaker instead, the line has an intercept equal to the mass of the beaker, but the gradient is still the density.",
+        "Precautions: zero or tare the balance; read the meniscus at eye level at the bottom of the curve; dry the solid before weighing; avoid splashing and air bubbles clinging to the solid; read measuring cylinders on a level surface; check the callipers for a zero error; repeat and average.",
+        "A zero error on the balance or callipers is a systematic error (the same error every time). Reading the scale and the meniscus gives random error (it varies from reading to reading).",
+        "Conclusion: state the density found with its unit and compare it with the other pieces of the same substance. Safety: wipe up spills, handle glassware carefully and keep the balance dry.",
+        "Diagram: a graph of mass (g) on the y-axis against volume (cm³) on the x-axis, a straight line through the origin, with the gradient triangle drawn on it."
+      ],
+      "tip": "To show that m/V is constant, quote numbers from your table and give the gradient with its unit."
+    },
+    {
+      "h": "Pressure on solids: definition and unit",
+      "b": "A heavy person on snow shoes sinks less than a light person in stilettos. The force matters, but so does the area it is spread over, and pressure combines the two.",
+      "points": [
+        "Pressure is the force acting normally (at right angles) per unit area of the surface: P = F/A, where F is the force in N and A is the area in m² over which it acts.",
+        "The unit is the pascal (Pa), and 1 Pa = 1 N m⁻² (one newton per square metre). Pressure is a scalar. Large pressures are usually given in kPa, where 1 kPa = 1000 Pa.",
+        "For a solid resting on a horizontal surface the force is its weight, so P = mg/A, where A is the area in contact with the ground. Convert mass to weight first.",
+        "If an object stands on several contact points, such as a table on four legs, the area is the total of the areas in contact, and the weight is shared between them."
+      ],
+      "tip": "Say 'force per unit area'. The words 'per unit area' are needed as well as 'force'. In P = F/A, F is the weight in newtons, not the mass in kg."
+    },
+    {
+      "h": "Pressure on solids: why area matters",
+      "b": "The force stays the same when you change the area, so the area alone decides how large the pressure is. This is how you reason about it and where it is used.",
+      "points": [
+        "For the same force, a smaller area gives a greater pressure and a larger area gives a smaller pressure. The force stays the same; only the area changes.",
+        "A box or brick resting on different faces has the same weight on each face, so the pressure is greatest on the smallest face and least on the largest face.",
+        "A small area gives high pressure, so a knife edge, a nail point, a drawing pin and a stiletto heel concentrate force. A large area gives low pressure, so snow shoes, wide tractor tyres, tank tracks and a wide bag strap spread it out.",
+        "A face area in cm² must be divided by 10⁴ to give m², since 1 cm² = 10⁻⁴ m²."
+      ],
+      "tip": "A person who exerts a large force through a small area exerts a large pressure, but the force can be the same in both cases. To get the least pressure, put the face with the greatest area on the ground."
+    },
+    {
+      "h": "Worked examples: pressure on solids",
+      "b": "These examples follow the same steps each time: convert the area to m², find the weight, then divide.",
+      "points": [
+        "Worked example (sample data): a crate of mass 60 kg rests on a floor on a base of 0.50 m × 0.40 m. A = 0.50 × 0.40 = 0.20 m². F = mg = 60 × 9.8 = 588 N.",
+        "In the same example, P = 588 ÷ 0.20 = 2940 Pa (2.94 kPa).",
+        "Worked example (sample data): a brick of mass 2 kg is 20 cm × 9 cm × 6 cm, so its weight is 2 × 9.8 = 19.6 N. On the 20 × 9 = 180 cm² face (0.018 m²), P = 19.6 ÷ 0.018 = 1090 Pa.",
+        "On the 20 × 6 = 120 cm² face (0.012 m²), P = 19.6 ÷ 0.012 = 1630 Pa. On the 9 × 6 = 54 cm² face (0.0054 m²), P = 19.6 ÷ 0.0054 = 3630 Pa. The brick presses least on its largest face.",
+        "Worked example (sample data): a person of mass 60 kg has weight 588 N. All the weight on one heel of area 1.0 cm² = 1.0 × 10⁻⁴ m² gives P = 588 ÷ 1.0 × 10⁻⁴ = 5.9 × 10⁶ Pa.",
+        "The same person standing on a flat shoe of area 150 cm² = 0.015 m² gives P = 588 ÷ 0.015 = 3.9 × 10⁴ Pa. Same force, much smaller pressure."
+      ]
+    },
+    {
+      "h": "Pressure in fluids: properties",
+      "b": "A fluid is a liquid or a gas. Unlike a solid, a fluid presses on every surface it touches, and the pressure changes in a predictable way with depth.",
+      "points": [
+        "A fluid exerts pressure on everything in it and on the walls of its container. At any point in a fluid at rest the pressure acts in all directions, and the force it produces on a surface is at right angles to that surface.",
+        "Pressure in a fluid increases with depth, because a deeper point has more fluid above it pressing down.",
+        "At the same depth in the same fluid the pressure is the same, whatever the shape or width of the container. It depends only on the depth h, the density ρ of the fluid and g, not on the volume of fluid or the area of the base.",
+        "A thin tube and a wide lake of the same depth therefore have the same pressure at the bottom.",
+        "Diagram: a tank of liquid with a point at depth h below the surface and pressure arrows sideways, up and down at that point. Add a second tank of a different shape with the same depth h, labelled 'same pressure at the same depth'."
+      ],
+      "tip": "Don't write that pressure 'acts downwards'. In a fluid it acts in all directions, at right angles to any surface."
+    },
+    {
+      "h": "Deriving P = hρg",
+      "b": "The formula for pressure in a liquid comes from the weight of a column of liquid pressing on its base. Exams may ask you to show the steps.",
+      "points": [
+        "1. Take a vertical column of fluid of cross-sectional area A and height h.",
+        "2. Its volume is Ah, so its mass is ρAh, from m = ρV.",
+        "3. Its weight is ρAhg, and this is the force on the area A at the bottom of the column.",
+        "4. P = F/A = ρAhg/A = hρg.",
+        "The derivation assumes the density is constant throughout the fluid. This is a good approximation for a liquid over any depth met in the course. For air it is not valid over large changes in height, because air gets less dense with height."
+      ]
+    },
+    {
+      "h": "Using P = hρg",
+      "b": "Once you have P = hρg you can find the pressure at any depth in a liquid. The depth is the only thing that changes with position.",
+      "points": [
+        "P = hρg, where P is the pressure due to the fluid (Pa), h the vertical depth below the surface (m), ρ the density of the fluid (kg m⁻³) and g = 9.8 m s⁻².",
+        "Doubling the depth doubles the pressure due to the liquid (P ∝ h). A liquid twice as dense gives twice the pressure at the same depth (P ∝ ρ).",
+        "Worked example (sample data): water of density 1000 kg m⁻³ at depth 20 m gives P = hρg = 20 × 1000 × 9.8 = 1.96 × 10⁵ Pa. At 10 m, P = 9.8 × 10⁴ Pa, half the pressure at 20 m.",
+        "For a liquid open to the air, the atmosphere presses on the surface, so total pressure = atmospheric pressure + hρg.",
+        "Worked example (sample data): the total pressure at 20 m in a lake open to the air, with atmospheric pressure 1.01 × 10⁵ Pa given in the question, is 1.96 × 10⁵ + 1.01 × 10⁵ = 2.97 × 10⁵ Pa.",
+        "Rearranging P = hρg gives g = P/(hρ). Measuring g this way is in Measuring g: four models. For example, at 20 m in water the pressure due to the water is 1.96 × 10⁵ Pa, so g = 1.96 × 10⁵ ÷ (20 × 1000) = 9.8 m s⁻²."
+      ],
+      "tip": "h is the vertical depth below the surface, not the length along a tilted pipe, the width of the container or its total height. Read the question to see whether it wants the pressure due to the water (hρg alone) or the total pressure (add atmospheric)."
+    },
+    {
+      "h": "Atmospheric pressure",
+      "b": "The air is a fluid too, so it also presses on everything in it. We don't notice it, but it is large.",
+      "points": [
+        "Atmospheric pressure is the pressure of the air above you. It exists because the air has weight.",
+        "At sea level it is about 1.0 × 10⁵ Pa. The exam gives the value, for example 101 kPa or 1.01 × 10⁵ Pa.",
+        "It decreases with height, because there is less air above and the air is less dense higher up.",
+        "A barometer is the instrument that measures atmospheric pressure.",
+        "Demonstration that the atmosphere exerts pressure: put a little water in a metal can and heat it so that steam fills the can. Remove the heat and seal the can at once with a tight cap, then let it cool.",
+        "The steam condenses, so the pressure inside falls, and the can is crushed by the atmospheric pressure outside. Removing air from a sealed container with a pump is another accepted way.",
+        "Diagram: a metal can with a cap on a heat source (steam leaving), then the same can sealed and cooling, with arrows showing atmospheric pressure crushing it inwards."
+      ],
+      "tip": "For the experiment, give the apparatus, the procedure and the observation. For the can, the observation is that it collapses."
+    },
+    {
+      "h": "Why pressure in fluids matters",
+      "b": "The rise of pressure with depth has practical consequences, and it is also the reason fluids push upwards on objects.",
+      "points": [
+        "Dams are thicker at the bottom, because the pressure there is greater and the wall has to withstand it.",
+        "A submarine or diver must withstand a pressure that increases with depth.",
+        "The pressure difference between the bottom and top of a submerged object is what produces the upthrust (the upward force of a fluid). The details are in Newton's laws and types of force."
+      ]
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Density",
+      "definition": "The mass per unit volume of a substance, ρ = m/V, measured in kg m⁻³."
+    },
+    {
+      "term": "Mass",
+      "definition": "The amount of matter in an object, measured in kilograms."
+    },
+    {
+      "term": "Volume",
+      "definition": "The amount of space an object or substance takes up, written V in these notes and measured in m³ or cm³."
+    },
+    {
+      "term": "Meniscus",
+      "definition": "The curved surface of a liquid in a measuring cylinder, read at its bottom with the eye level with it."
+    },
+    {
+      "term": "Displacement method",
+      "definition": "Finding the volume of an irregular solid as the rise in water level when it is fully lowered into a measuring cylinder."
+    },
+    {
+      "term": "Pressure",
+      "definition": "The force acting normally (at right angles) per unit area of a surface, P = F/A."
+    },
+    {
+      "term": "Pascal (Pa)",
+      "definition": "The unit of pressure; 1 Pa = 1 N m⁻², one newton per square metre."
+    },
+    {
+      "term": "Fluid",
+      "definition": "A liquid or a gas."
+    },
+    {
+      "term": "Depth",
+      "definition": "The vertical distance h below the surface of a fluid."
+    },
+    {
+      "term": "Atmospheric pressure",
+      "definition": "The pressure of the air above you, caused by the weight of the air; about 1.0 × 10⁵ Pa at sea level."
+    },
+    {
+      "term": "Barometer",
+      "definition": "The instrument that measures atmospheric pressure."
+    },
+    {
+      "term": "Gradient",
+      "definition": "The rise of a graph divided by its run; for mass against volume it is the density."
+    },
+    {
+      "term": "Systematic error",
+      "definition": "An error that is the same in every reading, such as a zero error on a balance or callipers."
+    },
+    {
+      "term": "Random error",
+      "definition": "An error that varies from reading to reading, such as reading a scale or a meniscus."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Density: formula, symbols and units",
+      "definition": "ρ = m/V, where ρ is density in kg m⁻³, m is mass in kg and V is volume in m³; 1 g cm⁻³ = 1000 kg m⁻³."
+    },
+    {
+      "term": "Pressure: formula, symbols and units",
+      "definition": "P = F/A, where P is pressure in Pa (N m⁻²), F is the force in N acting at right angles and A is the area in m²."
+    },
+    {
+      "term": "Pressure in a fluid: formula, symbols and units",
+      "definition": "P = hρg, where P is pressure due to the fluid in Pa, h is vertical depth in m, ρ is fluid density in kg m⁻³ and g = 9.8 m s⁻²."
+    },
+    {
+      "term": "Derive P = hρg: four steps",
+      "definition": "Column of area A and height h; volume Ah so mass ρAh; weight ρAhg is the force on A; P = F/A = ρAhg/A = hρg."
+    },
+    {
+      "term": "Three unit conversions for this topic",
+      "definition": "1 cm³ = 10⁻⁶ m³, 1 cm² = 10⁻⁴ m², and 1 g cm⁻³ = 1000 kg m⁻³; also 1 litre = 10⁻³ m³."
+    },
+    {
+      "term": "Density of an irregular solid: method",
+      "definition": "Find its mass on a balance; find its volume as the rise in a measuring cylinder when it is lowered in on a string; then ρ = m/V."
+    },
+    {
+      "term": "Density of a liquid: method",
+      "definition": "Mass of empty beaker, then mass with a measured volume of liquid; subtract to get the liquid's mass; then ρ = m/V; repeat for several volumes."
+    },
+    {
+      "term": "Graph for the density investigation",
+      "definition": "Mass (g) against volume (cm³) is a straight line through the origin; the gradient is the density in g cm⁻³."
+    },
+    {
+      "term": "Four precautions in the density investigation",
+      "definition": "Zero the balance; read the meniscus at eye level; dry the solid and avoid air bubbles; repeat and average."
+    },
+    {
+      "term": "Why a smaller area gives more pressure",
+      "definition": "For the same force, P = F/A rises as A falls; a brick presses most on its smallest face and least on its largest."
+    },
+    {
+      "term": "Three properties of pressure in a fluid",
+      "definition": "It increases with depth, acts in all directions at right angles to surfaces, and is the same at the same depth whatever the container shape."
+    },
+    {
+      "term": "Total pressure at a depth in an open liquid",
+      "definition": "Total pressure = atmospheric pressure + hρg; use hρg alone if the question asks for the pressure due to the water."
+    },
+    {
+      "term": "Why atmospheric pressure falls with height",
+      "definition": "There is less air above, and the air is less dense."
+    },
+    {
+      "term": "Can-crushing demonstration: three steps",
+      "definition": "Fill the can with steam, seal it at once and let it cool; the steam condenses, the inside pressure falls and atmospheric pressure crushes the can."
+    },
+    {
+      "term": "Doubling depth or density",
+      "definition": "Doubling the depth doubles the pressure due to the liquid, and a liquid twice as dense gives twice the pressure at the same depth."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 7,
+      "prompt": "Describe how you would find the density of an irregular solid, such as a stone, that sinks in water. Say how you would reduce the error in your measurements and give the formula you use.",
+      "model": "Measure the mass of the stone on an electronic balance. Half-fill a measuring cylinder with water and read the volume, with the eye level with the bottom of the meniscus. Tie the stone to a string, lower it in completely and read the new volume. The volume of the stone is the final reading minus the first reading. The density is ρ = m/V, where m is the mass and V the volume. To reduce error, zero the balance, read the meniscus at eye level, dry the stone before weighing, avoid air bubbles clinging to it, and repeat the measurements and take the average."
+    },
+    {
+      "marks": 6,
+      "prompt": "A student measures the mass of different volumes of the same liquid. State what graph she should plot, what shape it will have, and how she obtains the density from it.",
+      "model": "She should plot the mass of the liquid (y-axis, in g) against the volume (x-axis, in cm³). The graph is a straight line through the origin, which shows that the mass is proportional to the volume for one substance. The gradient of the line, the rise divided by the run, is the density, in g cm⁻³."
+    },
+    {
+      "marks": 8,
+      "prompt": "A block of mass 4.0 kg measures 10 cm × 20 cm × 25 cm. (a) Calculate its density in kg m⁻³. (b) Calculate the pressure it exerts on a table when it rests on its smallest face and when it rests on its largest face. Use g = 9.8 m s⁻².",
+      "model": "(a) V = 10 × 20 × 25 = 5000 cm³ = 5.0 × 10⁻³ m³. ρ = m/V = 4.0 ÷ 5.0 × 10⁻³ = 800 kg m⁻³. (b) The weight is F = mg = 4.0 × 9.8 = 39.2 N. The smallest face is 10 × 20 = 200 cm² = 0.020 m², so P = 39.2 ÷ 0.020 = 1960 Pa. The largest face is 20 × 25 = 500 cm² = 0.050 m², so P = 39.2 ÷ 0.050 = 784 Pa."
+    },
+    {
+      "marks": 7,
+      "prompt": "A diver is 12 m below the surface of a lake. The density of the water is 1000 kg m⁻³ and atmospheric pressure is 1.01 × 10⁵ Pa. (a) Calculate the pressure due to the water at the diver's depth. (b) Calculate the total pressure on the diver. (c) State what happens to the pressure due to the water if the diver goes twice as deep.",
+      "model": "(a) P = hρg = 12 × 1000 × 9.8 = 1.18 × 10⁵ Pa (117 600 Pa). (b) The total pressure is the pressure due to the water plus atmospheric pressure: 1.18 × 10⁵ + 1.01 × 10⁵ = 2.19 × 10⁵ Pa. (c) The pressure due to the water doubles, because P is proportional to the depth h."
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+ "econ1-s1": [],
+ "econ1-s2": [
+  {
+   "needs": "econ1-s1",
+   "strength": "helpful",
+   "why": "models and positive/normative framing",
+   "confidence": "low"
+  }
+ ],
+ "econ1-s3": [],
+ "econ10-s1": [
+  {
+   "needs": "econ4-s1",
+   "strength": "essential",
+   "why": "price mechanism and efficient allocation",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ8-s3",
+   "strength": "helpful",
+   "why": "monopoly power as market failure",
+   "confidence": "low"
+  }
+ ],
+ "econ10-s2": [
+  {
+   "needs": "econ10-s1",
+   "strength": "essential",
+   "why": "market failures being corrected",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ7-s2",
+   "strength": "essential",
+   "why": "taxes, subsidies and legislation in markets",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ7-s3",
+   "strength": "helpful",
+   "why": "regulation and its failures",
+   "confidence": "low"
+  }
+ ],
+ "econ11-s1": [
+  {
+   "needs": "econ2-s2",
+   "strength": "helpful",
+   "why": "economic agents households, firms, government",
+   "confidence": "high"
+  }
+ ],
+ "econ11-s2": [
+  {
+   "needs": "econ11-s1",
+   "strength": "essential",
+   "why": "income, output and expenditure flows",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ1-s3",
+   "strength": "helpful",
+   "why": "real versus nominal values",
+   "confidence": "high"
+  }
+ ],
+ "econ11-s3": [
+  {
+   "needs": "econ11-s2",
+   "strength": "essential",
+   "why": "GDP, GNI measures being critiqued",
+   "confidence": "high"
+  }
+ ],
+ "econ11-s4": [
+  {
+   "needs": "econ11-s1",
+   "strength": "essential",
+   "why": "leakages and injections",
+   "confidence": "high"
+  }
+ ],
+ "econ11-s5": [
+  {
+   "needs": "econ11-s2",
+   "strength": "essential",
+   "why": "GDP and national income series",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ1-s3",
+   "strength": "helpful",
+   "why": "percentage change versus points",
+   "confidence": "high"
+  }
+ ],
+ "econ12-s1": [
+  {
+   "needs": "econ11-s1",
+   "strength": "helpful",
+   "why": "government in the circular flow",
+   "confidence": "low"
+  },
+  {
+   "needs": "econ7-s1",
+   "strength": "helpful",
+   "why": "role of government",
+   "confidence": "low"
+  }
+ ],
+ "econ12-s2": [
+  {
+   "needs": "econ12-s1",
+   "strength": "essential",
+   "why": "budget balance, deficits and surpluses",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ11-s5",
+   "strength": "essential",
+   "why": "business cycle phases",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ11-s4",
+   "strength": "helpful",
+   "why": "multiplier effect of spending changes",
+   "confidence": "high"
+  }
+ ],
+ "econ12-s3": [
+  {
+   "needs": "econ12-s2",
+   "strength": "essential",
+   "why": "fiscal policy being constrained",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ12-s1",
+   "strength": "helpful",
+   "why": "deficit and debt measures in EU rules",
+   "confidence": "high"
+  }
+ ],
+ "econ12-s4": [
+  {
+   "needs": "econ12-s1",
+   "strength": "helpful",
+   "why": "government revenue sources",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ7-s2",
+   "strength": "helpful",
+   "why": "direct and indirect taxes",
+   "confidence": "low"
+  }
+ ],
+ "econ13-s1": [
+  {
+   "needs": "econ1-s3",
+   "strength": "helpful",
+   "why": "rate calculations and reading data",
+   "confidence": "low"
+  }
+ ],
+ "econ13-s2": [
+  {
+   "needs": "econ13-s1",
+   "strength": "essential",
+   "why": "unemployment rate and labour force vocabulary",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ11-s5",
+   "strength": "helpful",
+   "why": "cyclical unemployment and business cycle",
+   "confidence": "high"
+  }
+ ],
+ "econ13-s3": [
+  {
+   "needs": "econ13-s2",
+   "strength": "helpful",
+   "why": "unemployment and its effects",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ9-s4",
+   "strength": "helpful",
+   "why": "minimum wage and low pay",
+   "confidence": "low"
+  },
+  {
+   "needs": "econ13-s1",
+   "strength": "helpful",
+   "why": "labour force and participation measures",
+   "confidence": "high"
+  }
+ ],
+ "econ14-s1": [
+  {
+   "needs": "econ1-s3",
+   "strength": "essential",
+   "why": "index numbers and percentage change",
+   "confidence": "high"
+  }
+ ],
+ "econ14-s2": [
+  {
+   "needs": "econ14-s1",
+   "strength": "essential",
+   "why": "inflation and CPI measurement",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ4-s2",
+   "strength": "helpful",
+   "why": "demand and supply shifts drive prices",
+   "confidence": "high"
+  }
+ ],
+ "econ14-s3": [
+  {
+   "needs": "econ14-s1",
+   "strength": "essential",
+   "why": "inflation target and HICP",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ15-s1",
+   "strength": "helpful",
+   "why": "interest rate effects on spending",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ14-s2",
+   "strength": "helpful",
+   "why": "causes of inflation policy responds to",
+   "confidence": "high"
+  }
+ ],
+ "econ15-s1": [
+  {
+   "needs": "econ4-s1",
+   "strength": "essential",
+   "why": "demand, supply and equilibrium price",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ14-s1",
+   "strength": "helpful",
+   "why": "inflation behind real interest rate",
+   "confidence": "high"
+  }
+ ],
+ "econ15-s2": [
+  {
+   "needs": "econ15-s1",
+   "strength": "helpful",
+   "why": "credit demand, interest rates and money",
+   "confidence": "low"
+  }
+ ],
+ "econ15-s3": [
+  {
+   "needs": "econ15-s2",
+   "strength": "helpful",
+   "why": "bank lending and the property bubble",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ7-s3",
+   "strength": "helpful",
+   "why": "regulation and effectiveness",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ14-s3",
+   "strength": "helpful",
+   "why": "Central Bank and ECB roles",
+   "confidence": "low"
+  }
+ ],
+ "econ16-s1": [
+  {
+   "needs": "econ11-s2",
+   "strength": "essential",
+   "why": "GDP, GNI and income per head",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ3-s1",
+   "strength": "helpful",
+   "why": "Lorenz curve and Gini",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ2-s1",
+   "strength": "helpful",
+   "why": "PPF shifts as growth",
+   "confidence": "low"
+  }
+ ],
+ "econ16-s2": [
+  {
+   "needs": "econ16-s1",
+   "strength": "essential",
+   "why": "income, inequality and development profiling",
+   "confidence": "high"
+  }
+ ],
+ "econ16-s3": [
+  {
+   "needs": "econ16-s2",
+   "strength": "helpful",
+   "why": "less-developed country features and HDI",
+   "confidence": "high"
+  }
+ ],
+ "econ17-s1": [
+  {
+   "needs": "econ18-s1",
+   "strength": "helpful",
+   "why": "trade flows and benefits",
+   "confidence": "low"
+  },
+  {
+   "needs": "econ18-s2",
+   "strength": "helpful",
+   "why": "comparative advantage behind trade gains",
+   "confidence": "low"
+  }
+ ],
+ "econ17-s2": [
+  {
+   "needs": "econ17-s1",
+   "strength": "essential",
+   "why": "globalisation context of multinationals",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ11-s2",
+   "strength": "helpful",
+   "why": "GDP versus GNI* distortions",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ1-s3",
+   "strength": "helpful",
+   "why": "percentage change and data reading",
+   "confidence": "low"
+  }
+ ],
+ "econ18-s1": [
+  {
+   "needs": "econ11-s1",
+   "strength": "helpful",
+   "why": "exports and imports in circular flow",
+   "confidence": "low"
+  },
+  {
+   "needs": "econ1-s3",
+   "strength": "helpful",
+   "why": "data calculations",
+   "confidence": "low"
+  }
+ ],
+ "econ18-s2": [
+  {
+   "needs": "econ2-s1",
+   "strength": "essential",
+   "why": "opportunity cost and comparative advantage",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ2-s3",
+   "strength": "essential",
+   "why": "specialisation and its gains",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ18-s1",
+   "strength": "helpful",
+   "why": "Irish trade context",
+   "confidence": "low"
+  }
+ ],
+ "econ18-s3": [
+  {
+   "needs": "econ18-s2",
+   "strength": "essential",
+   "why": "comparative advantage case for free trade",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ7-s2",
+   "strength": "helpful",
+   "why": "tariff works like a tax",
+   "confidence": "low"
+  }
+ ],
+ "econ18-s4": [
+  {
+   "needs": "econ4-s2",
+   "strength": "essential",
+   "why": "demand and supply shifts for currency",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ18-s1",
+   "strength": "helpful",
+   "why": "trade and balance of payments effects",
+   "confidence": "high"
+  }
+ ],
+ "econ18-s5": [
+  {
+   "needs": "econ18-s3",
+   "strength": "helpful",
+   "why": "tariffs, free trade and protection",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ18-s4",
+   "strength": "helpful",
+   "why": "exchange rate systems and IMF",
+   "confidence": "low"
+  }
+ ],
+ "econ2-s1": [],
+ "econ2-s2": [
+  {
+   "needs": "econ2-s1",
+   "strength": "helpful",
+   "why": "choice and scarcity behind incentives",
+   "confidence": "low"
+  }
+ ],
+ "econ2-s3": [
+  {
+   "needs": "econ2-s1",
+   "strength": "helpful",
+   "why": "opportunity cost underlies specialisation and CBA",
+   "confidence": "high"
+  }
+ ],
+ "econ3-s1": [
+  {
+   "needs": "econ11-s2",
+   "strength": "essential",
+   "why": "GDP and GNI as growth indicators",
+   "confidence": "high"
+  }
+ ],
+ "econ3-s2": [
+  {
+   "needs": "econ3-s1",
+   "strength": "essential",
+   "why": "three dimensions of sustainability",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ10-s2",
+   "strength": "helpful",
+   "why": "government policy tools: taxes, regulation, permits",
+   "confidence": "low"
+  }
+ ],
+ "econ4-s1": [
+  {
+   "needs": "econ2-s1",
+   "strength": "helpful",
+   "why": "scarcity and resource allocation",
+   "confidence": "low"
+  }
+ ],
+ "econ4-s2": [
+  {
+   "needs": "econ4-s1",
+   "strength": "essential",
+   "why": "demand and supply curves and equilibrium",
+   "confidence": "high"
+  }
+ ],
+ "econ5-s1": [
+  {
+   "needs": "econ4-s1",
+   "strength": "helpful",
+   "why": "demand and consumer behaviour",
+   "confidence": "high"
+  }
+ ],
+ "econ5-s2": [
+  {
+   "needs": "econ4-s1",
+   "strength": "essential",
+   "why": "demand curve and law of demand",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ1-s3",
+   "strength": "helpful",
+   "why": "percentage change calculations",
+   "confidence": "high"
+  }
+ ],
+ "econ5-s3": [
+  {
+   "needs": "econ5-s2",
+   "strength": "essential",
+   "why": "elasticity method and formulas",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ4-s2",
+   "strength": "helpful",
+   "why": "income as a determinant of demand",
+   "confidence": "low"
+  }
+ ],
+ "econ6-s1": [
+  {
+   "needs": "econ2-s2",
+   "strength": "helpful",
+   "why": "economic agents and incentives",
+   "confidence": "high"
+  }
+ ],
+ "econ6-s2": [],
+ "econ6-s3": [
+  {
+   "needs": "econ6-s2",
+   "strength": "essential",
+   "why": "average, marginal cost and revenue",
+   "confidence": "high"
+  }
+ ],
+ "econ6-s4": [
+  {
+   "needs": "econ6-s2",
+   "strength": "essential",
+   "why": "average cost concept",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s3",
+   "strength": "helpful",
+   "why": "short run versus long run",
+   "confidence": "high"
+  }
+ ],
+ "econ7-s1": [
+  {
+   "needs": "econ2-s2",
+   "strength": "helpful",
+   "why": "economic agents, government role",
+   "confidence": "low"
+  },
+  {
+   "needs": "econ4-s1",
+   "strength": "helpful",
+   "why": "market economy and price mechanism",
+   "confidence": "high"
+  }
+ ],
+ "econ7-s2": [
+  {
+   "needs": "econ4-s1",
+   "strength": "essential",
+   "why": "equilibrium, surplus and shortage",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ4-s2",
+   "strength": "essential",
+   "why": "shifts of supply and demand curves",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ5-s2",
+   "strength": "helpful",
+   "why": "elasticity determines who bears tax",
+   "confidence": "high"
+  }
+ ],
+ "econ7-s3": [
+  {
+   "needs": "econ7-s1",
+   "strength": "helpful",
+   "why": "government role regulating markets",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ10-s1",
+   "strength": "helpful",
+   "why": "market failure reasons for regulation",
+   "confidence": "high"
+  }
+ ],
+ "econ8-s1": [
+  {
+   "needs": "econ4-s1",
+   "strength": "helpful",
+   "why": "markets and price determination",
+   "confidence": "low"
+  },
+  {
+   "needs": "econ6-s2",
+   "strength": "helpful",
+   "why": "revenue and cost ideas in profit",
+   "confidence": "low"
+  }
+ ],
+ "econ8-s2": [
+  {
+   "needs": "econ8-s1",
+   "strength": "essential",
+   "why": "perfect competition features",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s2",
+   "strength": "essential",
+   "why": "MR, MC and AC curves",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s3",
+   "strength": "essential",
+   "why": "profit maximisation, shutdown, long-run entry and exit",
+   "confidence": "high"
+  }
+ ],
+ "econ8-s3": [
+  {
+   "needs": "econ8-s1",
+   "strength": "essential",
+   "why": "monopoly features and barriers to entry",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s2",
+   "strength": "essential",
+   "why": "marginal revenue and marginal cost",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s3",
+   "strength": "essential",
+   "why": "profit maximisation condition MC=MR",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ8-s2",
+   "strength": "helpful",
+   "why": "benchmark for comparing monopoly with perfect competition",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s4",
+   "strength": "helpful",
+   "why": "economies of scale behind natural monopoly",
+   "confidence": "high"
+  }
+ ],
+ "econ8-s4": [
+  {
+   "needs": "econ8-s1",
+   "strength": "essential",
+   "why": "features of monopolistic competition and oligopoly",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s3",
+   "strength": "essential",
+   "why": "profit maximisation and normal profit",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ8-s3",
+   "strength": "helpful",
+   "why": "supernormal profit and downward-sloping demand",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ8-s2",
+   "strength": "helpful",
+   "why": "long-run entry and exit",
+   "confidence": "low"
+  }
+ ],
+ "econ8-s5": [
+  {
+   "needs": "econ8-s1",
+   "strength": "essential",
+   "why": "market structures and market power",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ8-s3",
+   "strength": "helpful",
+   "why": "monopoly harms behind concentration concerns",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ7-s3",
+   "strength": "helpful",
+   "why": "regulators and regulation",
+   "confidence": "low"
+  }
+ ],
+ "econ9-s1": [
+  {
+   "needs": "econ4-s1",
+   "strength": "essential",
+   "why": "demand curve logic",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ4-s2",
+   "strength": "helpful",
+   "why": "movement versus shift of curve",
+   "confidence": "high"
+  }
+ ],
+ "econ9-s2": [
+  {
+   "needs": "econ9-s1",
+   "strength": "essential",
+   "why": "derived demand for labour",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s3",
+   "strength": "essential",
+   "why": "diminishing marginal returns",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ6-s2",
+   "strength": "essential",
+   "why": "marginal revenue and price",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ8-s1",
+   "strength": "helpful",
+   "why": "perfect versus imperfect competition",
+   "confidence": "high"
+  }
+ ],
+ "econ9-s3": [
+  {
+   "needs": "econ9-s1",
+   "strength": "helpful",
+   "why": "factor markets and mobility",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ4-s2",
+   "strength": "helpful",
+   "why": "movement versus shift of supply",
+   "confidence": "low"
+  }
+ ],
+ "econ9-s4": [
+  {
+   "needs": "econ9-s2",
+   "strength": "essential",
+   "why": "demand for labour from MRP",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ9-s3",
+   "strength": "essential",
+   "why": "supply of labour curve",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ7-s2",
+   "strength": "helpful",
+   "why": "price floors and taxes in markets",
+   "confidence": "high"
+  },
+  {
+   "needs": "econ9-s1",
+   "strength": "essential",
+   "why": "derived demand and factor markets",
+   "confidence": "high"
+  }
+ ]
+}

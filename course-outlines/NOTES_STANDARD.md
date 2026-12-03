@@ -172,6 +172,58 @@ at a time**; the build warns about part-written chapters.
 - **Past papers** in the app are from the previous (1999) syllabus. Packages list only the
   question topics that are still on the 2025 specification.
 
+## Subject notes: physics
+
+- **Higher Level only.** As for chemistry: where the package marks an item [HL], put it in its
+  own block whose heading ends with " (Higher Level only)". Don't mark anything the package
+  doesn't mark. Where an outcome is partly bold, the normal part stays in an unmarked block.
+- **Formulas, symbols and units** are plain Unicode: v = u + at, s = ut + ½at², v² = u² + 2as,
+  F = ma, p = mv, ρ = m/V, E = mc², ω, λ, Δ, Ω, μ, m s⁻¹, m s⁻², kg m s⁻¹, N m⁻², J kg⁻¹ K⁻¹,
+  3.0 × 10⁸ m s⁻¹. Never use `$` or LaTeX. Write symbols the way the package writes them, which
+  follows the SEC *Formulae and Tables* booklet; say a formula is "in the Formulae and Tables
+  booklet" only where the package says so.
+- **Calculations** are worked step by step, one step per bullet: the formula, the known
+  quantities with units (convert prefixes such as km, g, ms first), the substitution, the answer
+  with its unit and sensible significant figures. Label invented numbers "sample data". Give
+  every vector its direction.
+- **Derivations** the package lists are written as numbered bullets, one algebraic step each,
+  starting from the definitions they use.
+- **Graphs:** say what goes on each axis (quantity and unit), the shape, and what the gradient
+  and the area under the line mean. Diagram bullets cover graphs as well as apparatus.
+- **Experiments and investigations** use the "Investigation" block type. Every piece of
+  apparatus or circuit gets a "Diagram:" bullet saying what to draw and label (for circuits,
+  the components and where each meter goes).
+- **Past papers** in the app are from the previous syllabus (examined to June 2026). Packages
+  list only the question topics that are still on the 2025 specification, plus what the 2025
+  SEC sample papers show about the new paper.
+
+## Subject notes: economics
+
+- **No Higher Level marking.** The specification marks no outcome as Higher Level only, so no
+  heading gets " (Higher Level only)". Higher Level depth comes from explanation and evaluation.
+- **Diagrams:** every diagram the package names gets a "Diagram:" bullet, last in its block:
+  the axis labels (e.g. "Price (€)", "Quantity"), each curve and its label (D, S, MC, AC, MR,
+  AR), the equilibrium or profit-maximising point, and any shift with its direction (D₁ to D₂).
+  Keep it under 50 words. The block's points explain what the diagram shows.
+- **Calculations** (elasticities, multipliers, national income, index numbers, costs and
+  revenue) are worked step by step, one step per bullet: the formula, the substitution, the
+  answer, then what the answer means (e.g. "PED is −1.8, so demand is price elastic"). Use
+  plain Unicode (Δ, ×, ÷, ≥, %). Label invented numbers "sample data".
+- **Teach the answer shape examiners reward:** define the concept, explain the mechanism (cause
+  then effect, step by step), apply it to a context, then evaluate (limitations, who gains and
+  who loses, what it depends on). Evaluation points are good `tip` and "Comparison / evaluation"
+  material.
+- **Figures that change** (inflation, unemployment, interest rates, tax rates, budget amounts,
+  GDP, GNI*, debt): use only figures in the package's "Checked facts" table, each with its
+  source and period ("CSO, Q2 2026"). Without one, explain how the measure works and leave the
+  number out. Stable definitions and formulas are fine.
+- **Irish and EU context:** name the bodies the package names (CSO, Central Bank of Ireland,
+  ECB, Department of Finance, Irish Fiscal Advisory Council, ESRI, CCPC, ComReg, CRU, Eurostat)
+  rather than generic ones.
+- **Lists examiners ask for** ("three causes of…", "two effects of…") are good fact cards.
+- **Past papers** from 2021 are on the 2019 specification. Earlier papers (2015–2020) were set
+  on the previous syllabus; packages use them only for topics still on the specification.
+
 ## Subject notes: history
 
 - **Scope** comes from `course-outlines/history.md`: each subsection's Syllabus, Case study, Key
@@ -239,6 +291,44 @@ at a time**; the build warns about part-written chapters.
 - **Past papers** are from this syllabus (2004–2026). Use the marking schemes in
   `home-economics-exam-questions.js` as a fact source for what to teach, but write in your own
   words; never copy question or answer wording.
+
+## Subject notes: business
+
+- **Scope** is the subsection's entry in `course-outlines/business.md`: the NCCA Leaving
+  Certificate Business specification, first examined June 2027. Cover every "Syllabus" and
+  "Cover" item. Never teach content only the old 1996 syllabus had (ratios, contract law,
+  household management, the Applied Business Question; the outline's Appendix A4).
+- **Exam source:** the SEC 2025 sample papers, as summarised in the outline's "Exam" lines.
+  Every SEC paper from 1999 to 2026 is the old syllabus: a package may use one only as legacy
+  practice, and only on a topic this specification also has.
+- **No Higher Level only blocks.** The specification marks no outcome Higher Level only, so
+  never end a heading with " (Higher Level only)".
+- **The 7 Ps** are product/service, pricing, promotion, people, packaging, process and place.
+  Never teach "physical evidence" as a P.
+- **Glossary terms:** where the specification's Appendix 2 defines a term (the outline lists
+  them per chapter), the notes and keyTerms define it consistently with that definition. The
+  package quotes it.
+- **Cross-cutting themes:** every subsection includes the ethical, sustainability and digital
+  angle of its topic wherever the package gives one; the written exam assesses applying them.
+- **Real named examples only from the package.** Name Irish firms, agencies, schemes, Acts and
+  news stories only from the package's "Checked facts" table. Where it says "No checked example.
+  Do not name one.", explain the point without a name or use "a sample business".
+- **Figures that change** (tax and grant amounts, interest and inflation rates, the minimum
+  wage, thresholds, prices, market shares, staff numbers): explain how they work and leave the
+  amounts out, unless the package's "Checked facts" gives the figure with its date.
+- **Applied tools** (stakeholder mapping, the power-interest grid, Porter's five forces,
+  force-field analysis, cost-benefit analysis, SWOT, design thinking, the business model
+  canvas) use the "Skills" block type: what the tool is for, the steps numbered, and a worked
+  example from the package or labelled "sample business".
+- **Depth for the command words** (identify, outline, explain, analyse, discuss, evaluate; the
+  specification's Appendix 1): give enough distinct points on each topic to answer at
+  discuss or evaluate depth, three or four developed points, each with its effect on the
+  business or its stakeholders.
+- **Choices the specification sets** (three government policies for three sectors, one EU
+  regulation and one EU directive, a marketing mix for a product and for a service, leadership
+  styles): teach more than one option, as the package lists them.
+- **Cross-references:** refer to another subsection by its subject ("the notes on consumer
+  protection"), never by its id.
 
 ## Worked example (biology)
 

@@ -1,0 +1,285 @@
+{
+ "loId": "phy24-s2",
+ "chapterId": "phy24",
+ "subsection": "2. The photoelectric effect",
+ "syllabusRef": "4.2.1, 4.2 LA, 4.2.2",
+ "notes": [
+  {
+   "h": "What the photoelectric effect is",
+   "b": "Shine the right light on a metal and electrons come out of its surface. This simple observation turned out to be impossible to explain with the wave theory of light, and it led to the photon model.",
+   "points": [
+    "Light is electromagnetic radiation. All of it travels at c = 3.0 × 10⁸ m s⁻¹ in a vacuum, and its frequency f and wavelength λ are linked by c = fλ.",
+    "The photoelectric effect is the emission (ejection) of electrons from the surface of a material, generally a metal, when light of a suitable frequency falls on it. The electrons emitted are called photoelectrons.",
+    "Ultraviolet light is often needed. Visible light is enough for some metals, namely those that hold their electrons less tightly.",
+    "The effect occurs for most metals, and the minimum frequency that works is different for each metal.",
+    "Intensity means the energy arriving per second per unit area, so a brighter light has a greater intensity. Brightness is intensity, and colour is frequency.",
+    "Heinrich Hertz first saw the effect in 1887. Albert Einstein explained it in 1905 and won the Nobel Prize in Physics in 1921 for it."
+   ],
+   "tip": "Define the effect with all its parts: electrons emitted from the surface of a metal when light (electromagnetic radiation) of a suitable frequency falls on it. The particle released is the electron, not a photon."
+  },
+  {
+   "h": "What is observed when intensity and frequency change",
+   "b": "Four observations describe the effect. Each one matters later, because the wave theory gets some of them wrong and the photon model gets them all right.",
+   "points": [
+    "Below a certain frequency, called the threshold frequency, no electrons are emitted, however bright the light. Not fewer electrons: none at all.",
+    "Above the threshold frequency, electrons are emitted at once, with no measurable delay (less than about 10⁻⁹ s), even for very dim light.",
+    "The number of electrons emitted per second (the photocurrent) is proportional to the intensity of the light.",
+    "The maximum kinetic energy of the electrons does not depend on the intensity, but it increases with the frequency."
+   ],
+   "tip": "A brighter light does not give faster electrons: it gives more electrons per second, once the frequency is above the threshold. A higher frequency gives faster electrons, not more. Below the threshold no electrons are emitted however bright the light or however long you wait."
+  },
+  {
+   "h": "Investigation: how intensity and frequency affect photoemission (secondary data)",
+   "b": "The specification asks you to verify the effect using data collected by someone else. The data come from a vacuum photocell, and the aim is to see how intensity and frequency each change the emission.",
+   "points": [
+    "Question: how do the intensity and the frequency of the light affect the photoelectric emission from a metal?",
+    "The data come from a vacuum photocell: a metal cathode in an evacuated tube with a window for the light, an anode, a microammeter and a reversible variable voltage supply. The frequency is chosen with filters or different lamps. The intensity is changed with the distance or the lamp power.",
+    "Diagram: an evacuated tube with a metal cathode facing a window and an anode. Draw the incident light, a microammeter and a variable supply. Label cathode, anode, window, microammeter, variable supply and incident light.",
+    "To find the maximum kinetic energy, reverse the voltage across the photocell until the photocurrent just falls to zero. The stopping voltage Vs then satisfies eVs = the maximum kinetic energy.",
+    "Worked example (sample data): Vs = 0.81 V gives maximum kinetic energy = 1.60 × 10⁻¹⁹ × 0.81 = 1.3 × 10⁻¹⁹ J, which is 0.81 eV."
+   ]
+  },
+  {
+   "h": "Reading the sample data and judging it",
+   "b": "Two sets of sample data, not real measurements, show the effect of intensity and of frequency. Reading them gives the three conclusions the photon model has to explain.",
+   "points": [
+    "Sample data A (frequency fixed at 8.0 × 10¹⁴ Hz, above the threshold): relative intensity 1, 2, 3, 4, 5 gives photocurrent 0.8, 1.6, 2.4, 3.2, 4.0 µA. The maximum kinetic energy is 1.62 × 10⁻¹⁹ J for every intensity.",
+    "Analysis of A: current is proportional to intensity (a straight line through the origin) and the kinetic energy is constant. More intense light ejects more electrons per second, not faster ones.",
+    "Sample data B (the same metal, intensity fixed): frequency in 10¹⁴ Hz, maximum kinetic energy in 10⁻¹⁹ J: 4.0 → no current; 5.0 → no current; 6.0 → 0.30; 7.0 → 0.96; 8.0 → 1.62; 9.0 → 2.29.",
+    "Analysis of B: no electrons are emitted below about 5.5 × 10¹⁴ Hz. Above it the kinetic energy rises in a straight line with frequency. At 4.0 × 10¹⁴ Hz, even ten times the lamp's intensity still gives zero current.",
+    "Conclusions: the effect has a threshold frequency; above it the current is proportional to the intensity; the maximum kinetic energy depends on the frequency and not on the intensity.",
+    "To judge the data, ask for the source and how the voltage and current were measured, whether results were repeated, which metal was used and how clean its surface was (an oxide layer changes the result), and whether another source agrees."
+   ],
+   "tip": "When a question gives a table, state the pattern in the numbers (current doubles when intensity doubles; kinetic energy is unchanged) and then the conclusion that follows."
+  },
+  {
+   "h": "Why the wave theory of light fails",
+   "b": "Before Einstein, light was understood as a wave. That theory makes three predictions about the photoelectric effect, and experiments contradict all three.",
+   "points": [
+    "In the wave theory, light is a continuous wave. Its energy is spread over the wavefront (the whole front of the wave), and the energy it carries depends on the amplitude, which is the intensity. So any frequency should work if the light is bright enough.",
+    "Prediction one: brighter light, a bigger amplitude, should give the electrons more energy and so a greater maximum kinetic energy. Observed: the energy does not depend on the intensity.",
+    "Prediction two: light of any frequency should eject electrons if it is intense enough, or if given time. Observed: below the threshold frequency there is no emission however intense the light.",
+    "Prediction three: a dim light should take time for an electron to collect enough energy. Observed: emission is at once, even in dim light.",
+    "So the wave theory cannot account for the observed dependence on frequency: the threshold, and the kinetic energy rising with frequency."
+   ],
+   "tip": "These three predictions are what the wave theory says and the experiments show it is wrong, so never present them as true. Pair each failure with what is actually observed."
+  },
+  {
+   "h": "The photon model of light",
+   "b": "In 1905 Einstein proposed that light arrives in packets of energy. This one idea explains every observation the wave theory could not.",
+   "points": [
+    "Light consists of packets of energy called photons. Each photon has energy E = hf, where h is the Planck constant, h = 6.63 × 10⁻³⁴ J s, and f is the frequency. So radiation is a stream of photons with wave-like properties.",
+    "Intensity is the number of photons arriving per second (per unit area) for light of one frequency. The frequency decides the energy of each photon.",
+    "An electron absorbs the energy of one photon only, all of it, at once. Electrons do not collect energy from many photons.",
+    "Threshold: an electron is emitted only if the photon's energy is at least the energy needed to escape the metal. Below the threshold frequency no photon is energetic enough, however many arrive.",
+    "No delay: one photon gives its energy to one electron at once. More intensity: doubling the intensity doubles the number of photons, so it doubles the electrons per second.",
+    "Kinetic energy: it depends on the energy of one photon, so on f. Any photon energy above the minimum needed to escape is kinetic energy.",
+    "So photoelectric emission supports the particle model of light. Light also behaves as a wave, in interference and diffraction, so do not say light is just particles."
+   ],
+   "tip": "To outline Einstein's explanation, give three separate statements: light is made of photons, each photon gives all its energy to one electron, and the electron is emitted if that energy is at least the energy needed to escape the metal."
+  },
+  {
+   "h": "Photon energy and counting photons and electrons",
+   "b": "Because each photon has energy hf, you can work out the energy of one photon and count how many arrive or how many electrons leave each second.",
+   "points": [
+    "Photon energy is E = hf, or E = hc/λ when the wavelength is given. Worked example (sample data): f = 7.5 × 10¹⁴ Hz gives E = 6.63 × 10⁻³⁴ × 7.5 × 10¹⁴ = 4.97 × 10⁻¹⁹ J.",
+    "From a wavelength of 400 nm, f = c/λ = 3.0 × 10⁸ ÷ 4.00 × 10⁻⁷ = 7.5 × 10¹⁴ Hz. Convert nm to m by multiplying by 10⁻⁹.",
+    "Photons per second from a beam's power: N per second = P ÷ hf, because P is energy per second and each photon carries hf.",
+    "Worked example (sample data): a 2.0 mW beam of wavelength 400 nm gives 2.0 × 10⁻³ ÷ 4.97 × 10⁻¹⁹ = 4.0 × 10¹⁵ photons per second.",
+    "Electrons per second from a photocurrent: n per second = I ÷ e, because current is charge per second and each electron carries e.",
+    "Worked example (sample data): a photocurrent of 0.16 µA is 1.6 × 10⁻⁷ ÷ 1.60 × 10⁻¹⁹ = 1.0 × 10¹² electrons per second.",
+    "Compared with 4.0 × 10¹⁵ photons per second, about 1 photon in 4000 (0.025%) ejects an electron. Most photons are reflected or absorbed without freeing an electron, so do not say each photon always ejects one."
+   ],
+   "tip": "Convert units first (nm to m, µA to A), write the formula, substitute, and give the answer with its unit."
+  },
+  {
+   "h": "Work function, threshold frequency and the photoelectric equation (Higher Level only)",
+   "b": "The photon model turns into one equation by asking where each photon's energy goes: some frees the electron and the rest becomes its kinetic energy.",
+   "points": [
+    "The work function Φ of a metal is the minimum energy needed to remove an electron from its surface. It is different for each metal and is measured in joules or electronvolts.",
+    "The threshold frequency f₀ is the lowest frequency that causes emission. A photon of frequency f₀ has just enough energy, so Φ = hf₀. The matching threshold wavelength is λ₀ = c/f₀.",
+    "Conservation of energy: the photon's energy goes partly to free the electron and the rest is kinetic energy, so hf = Φ + ½mv²max, that is E = Φ + ½mv²max.",
+    "Electrons freed at the surface keep the most energy. Those from deeper in the metal lose some on the way out, so ½mv²max is the largest value.",
+    "Reading the equation: if hf < Φ there is no emission; if hf = Φ the electrons have zero kinetic energy; if hf > Φ the kinetic energy is hf − Φ. So ½mv²max = hf − hf₀ = h(f − f₀).",
+    "Symbols: h the Planck constant (J s); f the frequency of the incident radiation (Hz); Φ the work function (J); m the electron mass (9.11 × 10⁻³¹ kg); vmax the maximum speed (m s⁻¹).",
+    "Units: 1 eV = 1.60 × 10⁻¹⁹ J. Work functions are often given in eV, so convert to J first by multiplying by 1.60 × 10⁻¹⁹, or convert everything to eV by dividing by 1.60 × 10⁻¹⁹."
+   ],
+   "tip": "The work function is an energy in J or eV, not a frequency or a voltage. Never mix eV and J in one equation. Use f = c/λ when the wavelength is given, and use the equation as written in the specification."
+  },
+  {
+   "h": "Graphs of the photoelectric equation (Higher Level only)",
+   "b": "Plotting maximum kinetic energy against frequency turns the equation into a straight line, and the line shows h, the threshold frequency and the work function at a glance.",
+   "points": [
+    "From ½mv²max = hf − Φ, a graph of maximum kinetic energy (y, in J) against frequency (x, in Hz) is a straight line. Its gradient is h, its intercept on the frequency axis is f₀, and its intercept on the energy axis is −Φ.",
+    "The line begins at f₀, because there is no emission below it. Metals with different Φ give parallel lines with the same gradient h, and the line for a smaller Φ lies to the left.",
+    "Diagram: axes labelled Frequency f (Hz) and Maximum kinetic energy (J). Draw a straight line starting on the f axis at f₀, with a dashed extension below to −Φ. Label gradient = h.",
+    "Graphs for intensity (frequency above f₀): photocurrent against intensity is a straight line through the origin, and maximum kinetic energy against intensity is a horizontal line. Below f₀, photocurrent is zero.",
+    "Analysing sample data B: the points lie on a straight line. The gradient from 6.0 to 9.0 × 10¹⁴ Hz is (2.29 − 0.30) × 10⁻¹⁹ ÷ 3.0 × 10¹⁴ = 6.6 × 10⁻³⁴ J s, equal to the Planck constant h.",
+    "The line meets the frequency axis at f₀ = 5.5 × 10¹⁴ Hz, the threshold frequency. Extended back to zero frequency, it meets the energy axis at −Φ = −3.7 × 10⁻¹⁹ J."
+   ],
+   "tip": "Say what the gradient and each intercept mean, and check that the line is straight before you read values from it."
+  },
+  {
+   "h": "Worked calculations with the photoelectric equation (Higher Level only)",
+   "b": "All four worked examples below use one metal with a work function of 2.30 eV (sample data). Each shows a different question the equation can answer.",
+   "points": [
+    "Threshold: Φ = 2.30 × 1.60 × 10⁻¹⁹ = 3.68 × 10⁻¹⁹ J. f₀ = Φ/h = 3.68 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 5.55 × 10¹⁴ Hz. λ₀ = 3.0 × 10⁸ ÷ 5.55 × 10¹⁴ = 5.4 × 10⁻⁷ m (540 nm, green light).",
+    "Light of wavelength 400 nm: f = c/λ = 7.5 × 10¹⁴ Hz and hf = 4.97 × 10⁻¹⁹ J. So ½mv²max = 4.97 × 10⁻¹⁹ − 3.68 × 10⁻¹⁹ = 1.29 × 10⁻¹⁹ J.",
+    "Then vmax = √(2 × 1.29 × 10⁻¹⁹ ÷ 9.11 × 10⁻³¹) = 5.3 × 10⁵ m s⁻¹. In eV: 1.29 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 0.81 eV.",
+    "Light of wavelength 600 nm: f = 5.0 × 10¹⁴ Hz is below f₀ = 5.55 × 10¹⁴ Hz, and hf = 3.3 × 10⁻¹⁹ J is less than 3.68 × 10⁻¹⁹ J. No electrons are emitted, however intense the light.",
+    "Frequency for electrons of maximum kinetic energy 1.0 × 10⁻¹⁹ J: hf = 3.68 × 10⁻¹⁹ + 1.0 × 10⁻¹⁹ = 4.68 × 10⁻¹⁹ J, so f = 4.68 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 7.06 × 10¹⁴ Hz."
+   ],
+   "tip": "Convert the work function from eV to J before you use the equation, and write the units on each line."
+  },
+  {
+   "h": "Thermionic emission compared with the photoelectric effect",
+   "b": "Both release electrons from a metal, so they are easy to confuse. The difference is where the energy comes from.",
+   "points": [
+    "Both release electrons from a metal surface, and in both an electron must receive enough energy to escape from the metal.",
+    "Thermionic emission: the energy comes from heat, because the metal is heated. The electrons leave over a range of energies that rises with temperature. There is no threshold frequency of light, and it needs no light.",
+    "The photoelectric effect: the energy comes from electromagnetic radiation (photons). The metal need not be hot, there is a threshold frequency, and each electron takes the energy of one photon.",
+    "In one line: thermionic emission is caused by heat, and the photoelectric effect is caused by light (electromagnetic radiation)."
+   ],
+   "tip": "Name the source of the energy for each: heat for thermionic emission, light for the photoelectric effect. Give a statement for each, not one phrase."
+  }
+ ],
+ "keyTerms": [
+  {
+   "term": "Photoelectric effect",
+   "definition": "The emission of electrons from the surface of a material, generally a metal, when light of a suitable frequency falls on it."
+  },
+  {
+   "term": "Photoelectron",
+   "definition": "An electron emitted from a surface by the photoelectric effect."
+  },
+  {
+   "term": "Intensity",
+   "definition": "The energy arriving per second per unit area; for light of one frequency it is proportional to the number of photons arriving per second."
+  },
+  {
+   "term": "Threshold frequency",
+   "definition": "The lowest frequency of light that ejects electrons from a given metal; below it no electrons are emitted, however intense the light."
+  },
+  {
+   "term": "Photocurrent",
+   "definition": "The current produced by the electrons emitted per second in the photoelectric effect; it is proportional to the intensity of the light."
+  },
+  {
+   "term": "Stopping voltage",
+   "definition": "The reverse voltage across a photocell that just reduces the photocurrent to zero, with eVs equal to the maximum kinetic energy."
+  },
+  {
+   "term": "Wave theory of light",
+   "definition": "The model in which light is a continuous wave whose energy depends on its amplitude; it cannot account for the dependence of the photoelectric effect on frequency."
+  },
+  {
+   "term": "Photon",
+   "definition": "A packet of light energy E = hf; an electron absorbs the energy of one photon only."
+  },
+  {
+   "term": "Planck constant (h)",
+   "definition": "The constant in E = hf, equal to 6.63 × 10⁻³⁴ J s."
+  },
+  {
+   "term": "Particle model of light",
+   "definition": "The model in which light consists of photons, supported by the photoelectric effect, alongside its wave behaviour in interference and diffraction."
+  },
+  {
+   "term": "Thermionic emission",
+   "definition": "The emission of electrons from the surface of a hot metal; the energy comes from heat, not light."
+  },
+  {
+   "term": "(Higher Level) Work function (Φ)",
+   "definition": "The minimum energy needed to remove an electron from the surface of a metal, in joules or electronvolts."
+  },
+  {
+   "term": "(Higher Level) Threshold frequency (f₀)",
+   "definition": "The lowest frequency that causes emission, where a photon has just enough energy: Φ = hf₀."
+  },
+  {
+   "term": "(Higher Level) Maximum kinetic energy",
+   "definition": "The largest kinetic energy of the emitted electrons, ½mv²max, from electrons freed at the surface; E = Φ + ½mv²max."
+  }
+ ],
+ "factCards": [
+  {
+   "term": "Photoelectric effect: four observations",
+   "definition": "No emission below the threshold frequency; emission at once above it; photocurrent proportional to intensity; maximum kinetic energy rises with frequency, not intensity."
+  },
+  {
+   "term": "Effect of doubling the intensity (frequency above the threshold)",
+   "definition": "Twice as many electrons are emitted per second, because there are twice as many photons; the maximum kinetic energy is unchanged."
+  },
+  {
+   "term": "Three failures of the wave theory",
+   "definition": "It predicts kinetic energy rising with intensity, emission at any frequency if bright enough, and a delay for dim light; all three are contradicted by experiment."
+  },
+  {
+   "term": "Einstein's explanation in three statements",
+   "definition": "Light is made of photons of energy E = hf; each photon gives all its energy to one electron; the electron is emitted if that energy is at least the energy needed to escape the metal."
+  },
+  {
+   "term": "Photon energy formulas",
+   "definition": "E = hf and E = hc/λ, where h = 6.63 × 10⁻³⁴ J s, c = 3.0 × 10⁸ m s⁻¹ and λ is in metres."
+  },
+  {
+   "term": "Photons per second from a beam",
+   "definition": "N per second = P ÷ hf, where P is the power in W and hf is the energy of one photon in J."
+  },
+  {
+   "term": "Electrons per second from a photocurrent",
+   "definition": "n per second = I ÷ e, where I is the current in A and e = 1.60 × 10⁻¹⁹ C."
+  },
+  {
+   "term": "Stopping voltage method",
+   "definition": "Reverse the voltage across the photocell until the current just falls to zero; then eVs equals the maximum kinetic energy."
+  },
+  {
+   "term": "Photoelectric effect: Hertz and Einstein",
+   "definition": "Hertz first saw the effect in 1887; Einstein explained it in 1905 and won the Nobel Prize in Physics in 1921."
+  },
+  {
+   "term": "Thermionic emission versus the photoelectric effect",
+   "definition": "Thermionic emission is caused by heat and needs no light; the photoelectric effect is caused by light, needs a threshold frequency and uses one photon per electron."
+  },
+  {
+   "term": "(Higher Level) Photoelectric equation: symbols and units",
+   "definition": "hf = Φ + ½mv²max: h the Planck constant (J s), f frequency (Hz), Φ work function (J), m electron mass 9.11 × 10⁻³¹ kg, vmax maximum speed (m s⁻¹)."
+  },
+  {
+   "term": "(Higher Level) Kinetic energy–frequency graph: what it shows",
+   "definition": "A straight line from f₀ on the frequency axis; gradient h; extension to the energy axis meets it at −Φ; a metal with a larger Φ gives a parallel line further right."
+  },
+  {
+   "term": "(Higher Level) Converting a work function in eV",
+   "definition": "Multiply eV by 1.60 × 10⁻¹⁹ to get joules before using hf = Φ + ½mv²max; never mix eV and J in one equation."
+  }
+ ],
+ "questions": [
+  {
+   "marks": 8,
+   "prompt": "(i) What is meant by the photoelectric effect? (ii) State what happens to the number of electrons emitted per second, and to their maximum kinetic energy, when the intensity of light above the threshold frequency is doubled. (iii) Explain why light of frequency below the threshold frequency never ejects electrons, however bright.",
+   "model": "(i) The photoelectric effect is the emission of electrons from the surface of a metal when light (electromagnetic radiation) of a suitable frequency falls on it. (ii) The number of electrons emitted per second doubles, because doubling the intensity doubles the number of photons arriving per second. The maximum kinetic energy is unchanged, because it depends on the energy of one photon, which depends on the frequency. (iii) Each electron takes the energy of one photon only. Below the threshold frequency each photon has too little energy to free an electron, and a brighter light only brings more photons of that same small energy, so no electron is emitted."
+  },
+  {
+   "marks": 9,
+   "prompt": "Outline how the wave theory of light fails to explain the photoelectric effect, and how Einstein's photon model explains it.",
+   "model": "In the wave theory, light is a continuous wave whose energy depends on its amplitude (intensity). It predicts that brighter light should give electrons a greater kinetic energy, but the energy does not depend on intensity. It predicts that any frequency should eject electrons if bright enough, but below the threshold frequency there is no emission however intense the light. It predicts a delay while a dim light gives an electron enough energy, but emission is at once. In Einstein's model, light is made of photons of energy E = hf, and an electron absorbs the energy of one photon, all at once. So there is no delay. Below the threshold frequency no photon has enough energy, however many arrive. Doubling the intensity doubles the photons and so the electrons per second, and the kinetic energy depends on the photon energy, so on the frequency."
+  },
+  {
+   "marks": 12,
+   "prompt": "(Higher Level) A metal has a work function of 2.8 eV. (i) Calculate its threshold frequency. (ii) Ultraviolet light of wavelength 250 nm falls on it. Calculate the maximum kinetic energy of the photoelectrons, in J and in eV, and their maximum speed. (iii) The power of the beam is 1.5 mW and the photocurrent is 0.20 µA. Calculate the number of photons arriving per second and the number of electrons emitted per second.",
+   "model": "(i) Φ = 2.8 × 1.60 × 10⁻¹⁹ = 4.48 × 10⁻¹⁹ J. Φ = hf₀, so f₀ = 4.48 × 10⁻¹⁹ ÷ 6.63 × 10⁻³⁴ = 6.76 × 10¹⁴ Hz. (ii) f = c/λ = 3.0 × 10⁸ ÷ 2.5 × 10⁻⁷ = 1.2 × 10¹⁵ Hz, so hf = 6.63 × 10⁻³⁴ × 1.2 × 10¹⁵ = 7.96 × 10⁻¹⁹ J. Then ½mv²max = hf − Φ = 7.96 × 10⁻¹⁹ − 4.48 × 10⁻¹⁹ = 3.48 × 10⁻¹⁹ J, which is 3.48 × 10⁻¹⁹ ÷ 1.60 × 10⁻¹⁹ = 2.2 eV. vmax = √(2 × 3.48 × 10⁻¹⁹ ÷ 9.11 × 10⁻³¹) = 8.7 × 10⁵ m s⁻¹. (iii) Photons per second = P ÷ hf = 1.5 × 10⁻³ ÷ 7.96 × 10⁻¹⁹ = 1.9 × 10¹⁵. Electrons per second = I ÷ e = 0.20 × 10⁻⁶ ÷ 1.60 × 10⁻¹⁹ = 1.25 × 10¹² (1.3 × 10¹²)."
+  },
+  {
+   "marks": 8,
+   "prompt": "(Higher Level) A graph of maximum kinetic energy of photoelectrons against the frequency of the incident light for a metal is a straight line. (i) What does the gradient represent? (ii) What does the intercept on the frequency axis represent? (iii) How would the graph for a metal with a larger work function differ? (iv) Describe how you would use secondary data in a table to decide whether a metal obeys the photoelectric equation.",
+   "model": "(i) The gradient is the Planck constant h, from ½mv²max = hf − Φ. (ii) The intercept on the frequency axis is the threshold frequency f₀, the lowest frequency at which electrons are emitted. (iii) The line is parallel, with the same gradient h, but shifted to higher frequency, because a larger work function means a larger threshold frequency. (iv) Plot maximum kinetic energy against frequency from the table. If the metal obeys the equation, the points lie on a straight line with a gradient of about 6.63 × 10⁻³⁴ J s, and the line meets the frequency axis at the threshold frequency."
+  },
+  {
+   "marks": 4,
+   "prompt": "State two differences between thermionic emission and the photoelectric effect.",
+   "model": "In thermionic emission the energy that frees the electrons comes from heat, and the metal must be hot; in the photoelectric effect it comes from light (electromagnetic radiation), and the metal need not be hot. Thermionic emission needs no light and has no threshold frequency, while the photoelectric effect has a threshold frequency and each electron takes the energy of one photon."
+  }
+ ]
+}

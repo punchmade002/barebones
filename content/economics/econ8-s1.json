@@ -1,0 +1,268 @@
+{
+  "loId": "econ8-s1",
+  "chapterId": "econ8",
+  "subsection": "1. Market structures and their features",
+  "syllabusRef": "3.1.1, 3.1.2",
+  "notes": [
+    {
+      "h": "Why economists use models and market structures",
+      "b": "Real markets are too complicated to analyse in full. Economists build simplified models so they can see cause and effect, and market structures are models of the competition in a market.",
+      "points": [
+        "A model is a simplified picture of how part of the economy works, built on stated assumptions. It leaves out detail so that cause and effect can be seen. Models change one variable and hold others constant (ceteris paribus).",
+        "A market structure is a model of the type of competition in a market. It describes the features that decide how firms behave: number of firms, type of product, ease of entry, information available and power over price.",
+        "Economists group markets into four structures: perfect competition, monopolistic competition, oligopoly and monopoly. They run from the most competition (perfect competition) to the least (monopoly). The two in between are called imperfect competition.",
+        "Why models help: they make a complex economy manageable, they allow the effect of a change (a new firm, a cost rise) to be predicted and shown on a diagram, and they give a benchmark (perfect competition) for judging real markets.",
+        "Models point to solutions. High concentration and high prices suggest competition policy and regulation, a natural monopoly suggests price regulation, and barriers to entry suggest deregulation or removing the barrier. An over-competitive market of tiny firms may lack the scale to compete with imports or to invest.",
+        "Limits: the assumptions (perfect knowledge, identical goods, rational profit maximisers) are unrealistic, real markets lie between the models, and the conclusions hold only if the assumptions roughly hold. Models cannot capture everything, such as innovation or the behaviour of rivals."
+      ],
+      "tip": "For two reasons economists use models, give a reason and an example of what the model lets you do, and add one limit."
+    },
+    {
+      "h": "The features that classify a market",
+      "b": "Seven features decide which structure a market fits. Check each one in turn and you can classify any market.",
+      "points": [
+        "Number and size of firms: many small firms, many firms, a few large firms, or one firm.",
+        "Type of product: identical (homogeneous) or differentiated, meaning close substitutes that differ in brand, quality, location or service.",
+        "Barriers to entry: obstacles that make it hard or impossible for new firms to enter, such as legal rights, high cost or control of resources. Free entry and exit means there are none.",
+        "Information: whether buyers and sellers know prices, products and profits, which may be perfect, reasonable or limited.",
+        "Control over price: a price taker must accept the market price. A price maker can set price (or quantity, but not both) because it faces a downward-sloping demand curve.",
+        "Competition: price competition (cutting price) or non-price competition (advertising, branding, quality, service, loyalty schemes, guarantees, promotions).",
+        "Profit in the long run: normal profit only (the minimum reward needed to stay in business) in perfect and monopolistic competition, or supernormal profit (profit above normal) possible in monopoly and oligopoly."
+      ],
+      "tip": "To identify a structure in a question, count the firms, check the product, check barriers and check who controls price. Give the structure and one reason."
+    },
+    {
+      "h": "Perfect competition: features and critique",
+      "b": "Perfect competition is the benchmark model, with the most competition possible. Almost no real market matches it, but it shows what an ideal outcome would look like.",
+      "points": [
+        "Features: many buyers, so none can affect price, and many sellers, each a price taker. Goods are homogeneous, so there is no advertising. There is free entry and exit and perfect knowledge of prices, products and profits.",
+        "Firms aim to maximise profit (where MC = MR) and minimise costs. There is no collusion (secret agreements between firms), and supply of factors of production is elastic at existing prices.",
+        "The firm faces a horizontal (perfectly elastic) demand curve at the market price, so D = AR = MR. The firm can sell as much as it likes at that price and nothing at a higher price.",
+        "Realism: very few markets match all the assumptions. The closest are farm produce and open-air markets, such as the outdoor flower market in Stoneybatter, Dublin. Irish milk was once closer to perfect competition.",
+        "Real markets today have brand names, advertising, a few large firms and imperfect information.",
+        "Critique: as a benchmark it shows the best outcome, with a low price, efficiency, normal profit and no waste on advertising. But it assumes away product variety, economies of scale and innovation, so it does not describe most markets."
+      ],
+      "tip": "There is no Irish industry that fully matches perfect competition. Name the SEC's own examples, the Stoneybatter flower market or milk, and say how close they are."
+    },
+    {
+      "h": "Monopoly: features and critique",
+      "b": "A monopoly is the opposite extreme to perfect competition. One firm supplies the whole market and barriers keep rivals out.",
+      "points": [
+        "Features: one seller, so the firm is the industry and the sole supplier. Barriers to entry stop new firms entering.",
+        "The firm is a price maker. It can control price or quantity supplied, but not both, and it faces a downward-sloping demand curve, so to sell more it must cut price.",
+        "The aim is to maximise profit where MC = MR, and supernormal profit can last into the long run because barriers keep new firms out.",
+        "A pure monopoly (one firm and no substitute at all) is rare. Economists speak of monopoly power, a large market share and the ability to set prices. A legal monopoly exists where the law gives one firm the sole right.",
+        "Realism: the model suits utilities and networks, such as an electricity line or a railway. But most monopolies face some competition from substitutes (a railway competes with buses and cars), and technology and regulation can open monopoly markets.",
+        "One example is the plan to end ESB Networks' monopoly on electricity lines."
+      ],
+      "tip": "Monopoly and monopolistic competition are different structures. Monopoly has one firm and barriers, while monopolistic competition has many firms and free entry."
+    },
+    {
+      "h": "Monopolistic competition: features and critique",
+      "b": "Monopolistic competition combines many firms with products that are not identical. It describes everyday markets such as cafés and hairdressers.",
+      "points": [
+        "Features: many buyers and many sellers, and differentiated products that are close substitutes. There are no barriers to entry and exit, and consumers and firms have reasonable knowledge of prices and profits.",
+        "Each firm aims to maximise profit (MC = MR). Because its product is differentiated, it has some control over its own price and faces a downward-sloping demand curve.",
+        "There is heavy non-price competition, such as advertising, branding and special offers like an early bird special.",
+        "Realism: this is the structure of most service industries and is close to everyday experience. The SEC examples are restaurants, takeaways, hair and beauty, coffee shops and gyms.",
+        "Critique: it is realistic about product variety and branding. But free entry is not always true (high rents and licences are barriers), and the simple model does not show how large firms in a differentiated market behave."
+      ],
+      "tip": "Monopolistic competition is closer to perfect competition than to monopoly in the number of firms, but the products are differentiated. For \"explain why\", link each feature to the example."
+    },
+    {
+      "h": "Oligopoly: features and critique",
+      "b": "Oligopoly is the structure of many concentrated Irish markets. Its key feature is not just that there are few firms, but that they depend on each other.",
+      "points": [
+        "A few large firms dominate the market, giving a high concentration ratio (a few firms hold most of the output). Firms are interdependent, so each firm's decision depends on the likely reaction of its rivals.",
+        "There are barriers to entry, such as high start-up costs, brand loyalty, economies of scale and regulation. Products may be identical or differentiated.",
+        "Firms avoid price wars (rounds of price cutting) and prefer non-price competition, so prices tend to be rigid. Collusion, explicit or tacit, is possible, and supernormal profit is possible in the long run.",
+        "Realism: Irish examples include banking, electricity supply, supermarkets, mobile phones, broadband, insurance and health insurance.",
+        "Critique: there is no single model of oligopoly behaviour, because competition, collusion and price leadership all occur. Outcomes are harder to predict than in the other structures.",
+        "The kinked demand curve explains price rigidity but not how the price is set in the first place."
+      ],
+      "tip": "Do not call a market an oligopoly just because it has few firms. Give interdependence as the reason, for example that banking is an oligopoly because a few large firms dominate it."
+    },
+    {
+      "h": "Comparing the four structures",
+      "b": "The structures differ in a small set of features. Read across the rows to see competition fall from perfect competition to monopoly.",
+      "points": [
+        "Number of firms: many (perfect competition); many (monopolistic competition); few (oligopoly); one (monopoly).",
+        "Product: identical; differentiated close substitutes; identical or differentiated; one product with no close substitute.",
+        "Barriers to entry: none; none; significant; very high or complete.",
+        "Control over price: price taker; some; some, but interdependent; price maker.",
+        "Demand curve facing the firm: horizontal; downward-sloping and fairly elastic; downward-sloping (kinked in one model); downward-sloping (the market demand).",
+        "Non-price competition: none; heavy; heavy; little needed.",
+        "Long-run profit: normal; normal; supernormal possible; supernormal possible.",
+        "Efficiency: perfect competition produces at minimum average cost. The other three produce above minimum average cost, and monopolistic competition has excess capacity (spare capacity)."
+      ],
+      "tip": "For a comparison question, pick three or four rows, such as number of firms, barriers, interdependence and long-run profit, and state both structures for each."
+    },
+    {
+      "h": "Price, change over time and Irish examples",
+      "b": "As competition falls, outcomes get worse for consumers, and a market can move between structures over time. Naming Irish examples shows you can apply the models.",
+      "points": [
+        "As competition falls from perfect competition towards monopoly, price tends to rise and output to fall.",
+        "The structure of a market can change. The Irish milk market moved from closer to perfect competition towards differentiated products and a few large sellers, and Irish electricity supply moved from one firm to a few.",
+        "Monopoly examples: Irish Rail, Irish Water and An Post. Monopolistic competition: takeaway outlets, restaurants, hair and beauty, coffee shops and gyms. Oligopoly: banking, electricity supply, supermarkets and health insurance.",
+        "Perfect competition: no Irish industry matches fully. The closest are farm produce and open-air markets.",
+        "Market definition matters. A firm may be a monopoly in a local market (the only shop in a village) and one of many in the national market, so say which market is meant.",
+        "Exam answer shape: state the structure, then give one reason in terms of the features, for example banking is an oligopoly because a few large firms dominate it."
+      ],
+      "tip": "Name the structure and give one reason. Do not state any market shares or numbers of firms for Irish markets."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Model",
+      "definition": "A simplified picture of how part of the economy works, built on stated assumptions."
+    },
+    {
+      "term": "Market structure",
+      "definition": "A model of the type of competition in a market, defined by its number of firms, product, barriers, information and control over price."
+    },
+    {
+      "term": "Ceteris paribus",
+      "definition": "Latin for other things equal; models change one variable and hold the others constant."
+    },
+    {
+      "term": "Perfect competition",
+      "definition": "A market structure with many small price-taking firms, identical goods, free entry and perfect knowledge."
+    },
+    {
+      "term": "Monopoly",
+      "definition": "A market structure with one firm supplying the whole market, protected by barriers to entry."
+    },
+    {
+      "term": "Monopolistic competition",
+      "definition": "A market structure with many firms selling differentiated products, free entry and heavy non-price competition."
+    },
+    {
+      "term": "Oligopoly",
+      "definition": "A market structure dominated by a few large, interdependent firms with barriers to entry."
+    },
+    {
+      "term": "Imperfect competition",
+      "definition": "Market structures between perfect competition and monopoly: monopolistic competition and oligopoly."
+    },
+    {
+      "term": "Homogeneous goods",
+      "definition": "Goods that are identical, so buyers have no reason to prefer one seller's product."
+    },
+    {
+      "term": "Product differentiation",
+      "definition": "Making a product different from close substitutes by brand, quality, location or service."
+    },
+    {
+      "term": "Barriers to entry",
+      "definition": "Obstacles that make it hard or impossible for new firms to enter a market."
+    },
+    {
+      "term": "Price taker",
+      "definition": "A firm that must accept the market price because it is too small to influence it."
+    },
+    {
+      "term": "Price maker",
+      "definition": "A firm that can set its price (or quantity, but not both) because it faces a downward-sloping demand curve."
+    },
+    {
+      "term": "Non-price competition",
+      "definition": "Competing through advertising, branding, quality, service, loyalty schemes or promotions rather than price."
+    },
+    {
+      "term": "Interdependence",
+      "definition": "Each firm's decisions depend on the likely reaction of its rivals, the key feature of oligopoly."
+    },
+    {
+      "term": "Concentration ratio",
+      "definition": "The share of a market's output held by its largest few firms."
+    },
+    {
+      "term": "Collusion",
+      "definition": "Firms co-operating, openly or tacitly, to restrict output and keep prices high."
+    },
+    {
+      "term": "Supernormal profit",
+      "definition": "Profit above the normal profit needed to keep a firm in the industry."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Perfect competition: key assumptions",
+      "definition": "Many buyers and sellers, homogeneous goods, free entry and exit, perfect knowledge, profit maximising and no collusion."
+    },
+    {
+      "term": "Perfect competition: demand curve facing the firm",
+      "definition": "Horizontal at the market price, so D = AR = MR."
+    },
+    {
+      "term": "Monopoly: key features",
+      "definition": "One seller, barriers to entry, price maker, downward-sloping demand, MC = MR and supernormal profit that can last in the long run."
+    },
+    {
+      "term": "Monopolistic competition: key features",
+      "definition": "Many firms, differentiated products, free entry, some price control, heavy non-price competition."
+    },
+    {
+      "term": "Oligopoly: key features",
+      "definition": "A few large firms, interdependence, barriers to entry, price rigidity, non-price competition and possible collusion."
+    },
+    {
+      "term": "Classifying features of a market: list",
+      "definition": "Number of firms, type of product, barriers to entry, information, control over price, type of competition and long-run profit."
+    },
+    {
+      "term": "Irish monopoly examples",
+      "definition": "Irish Rail, Irish Water and An Post."
+    },
+    {
+      "term": "Irish monopolistic competition examples",
+      "definition": "Takeaway outlets, restaurants, hair and beauty, coffee shops and gyms."
+    },
+    {
+      "term": "Irish oligopoly examples",
+      "definition": "Banking, electricity supply, supermarkets, mobile phones, broadband, insurance and health insurance."
+    },
+    {
+      "term": "Perfect competition: closest real examples",
+      "definition": "Farm produce and open-air markets, such as the Stoneybatter flower market in Dublin."
+    },
+    {
+      "term": "Long-run profit in the four structures",
+      "definition": "Normal profit in perfect and monopolistic competition. Supernormal profit possible in monopoly and oligopoly."
+    },
+    {
+      "term": "Why economists use models: reasons",
+      "definition": "They make a complex economy manageable, predict the effect of changes, and give a benchmark to judge real markets."
+    },
+    {
+      "term": "Limits of market structure models",
+      "definition": "Unrealistic assumptions, real markets lie between the models, and they cannot capture innovation or rivals' behaviour."
+    },
+    {
+      "term": "How to identify a market structure in an exam",
+      "definition": "Count the firms, check the product, check barriers and check who controls price; then state the structure with one reason."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Name the market structure of (i) a local bakery in a town with many bakeries, (ii) the national railway network, (iii) a small number of large supermarket chains. Give one reason for each.",
+      "model": "(i) Monopolistic competition, because there are many sellers offering differentiated products (each bakery's bread differs) and entry is free. (ii) Monopoly, because Irish Rail is the sole supplier and barriers such as the high cost of track stop new firms entering. (iii) Oligopoly, because a few large firms dominate the market and are interdependent, so each firm's decisions depend on the likely reaction of its rivals."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain two reasons why economists use models of market structure.",
+      "model": "First, models make a complex economy manageable. A market structure leaves out detail and focuses on features such as the number of firms and barriers, so cause and effect can be seen. Second, models allow the effect of a change to be predicted and shown on a diagram, such as a new firm entering or a rise in costs. They also give a benchmark, perfect competition, against which real markets are judged for efficiency and fairness to consumers. A limit is that the assumptions, such as perfect knowledge and identical goods, are unrealistic, so real markets lie between the models."
+    },
+    {
+      "marks": 6,
+      "prompt": "Outline three assumptions of perfect competition and say why few real markets meet them.",
+      "model": "Three assumptions: there are many buyers and sellers, so each firm is a price taker; goods are homogeneous (identical); and there is free entry and exit with perfect knowledge of prices, products and profits. Few real markets meet them because real markets have brand names, advertising, a few large firms and imperfect information. The closest examples are farm produce and open-air markets such as the flower market in Stoneybatter, Dublin."
+    },
+    {
+      "marks": 8,
+      "prompt": "Compare the features of monopolistic competition and oligopoly.",
+      "model": "Number of firms: monopolistic competition has many firms, while oligopoly has a few large ones. Barriers to entry: there are none in monopolistic competition, but significant barriers in oligopoly. Interdependence: in oligopoly each firm's decisions depend on its rivals' likely reaction, but in monopolistic competition firms are small and largely act independently. Price: oligopoly prices tend to be rigid because firms avoid price wars, while monopolistic competition firms have some control over price through differentiation. Profit: in the long run monopolistic competition earns only normal profit because free entry removes supernormal profit, while oligopoly can keep supernormal profit because barriers stop entry. Both use heavy non-price competition."
+    }
+  ]
+}

@@ -411,71 +411,132 @@
   gap: 0.35rem;
 }
 
-/* The markup tools sit top right, under the zoom and Open PDF controls: the tools on
-   one row, their colours with undo and clear on the next. They're drawn half as big
-   again as the bar's own buttons, to be easy to hit with a pen or a finger. */
+/* Top right, and staying there whether or not the scheme is open: the Marking scheme button,
+   then the markup tools under it. The tools fold into one circle showing the current tool
+   (.is-collapsed) until it's tapped; open, they're the tools on one row, then their colours
+   with undo and clear. */
 .pv-tools {
   position: absolute;
   top: 14px;
   right: 14px;
-  z-index: 2;
+  z-index: 3;
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
   gap: 0.45rem;
-  padding: 0.45rem;
+  pointer-events: none;
+}
+
+.pv-tools > * { pointer-events: auto; }
+
+.pv-tool-panel,
+.pv-dock,
+.pv-scheme-btn {
   border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 36px;
   background: rgba(22, 21, 18, 0.86);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
 
+.pv-tool-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.35rem;
+  border-radius: 28px;
+  transform-origin: top right;
+  animation: pv-unfold 160ms var(--ease);
+}
+
+@keyframes pv-unfold { from { opacity: 0; transform: scale(0.6); } }
+
+.pv-tools.is-collapsed .pv-tool-panel,
+.pv-tools:not(.is-collapsed) .pv-dock { display: none; }
+
+.pv-tools .pv-dock {
+  min-width: 46px;
+  height: 46px;
+  background: var(--accent);
+  color: #fff;
+}
+
+.pv-tools .pv-dock:hover { background: var(--accent); filter: brightness(1.1); }
+
 .pv-tools-row {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.35rem;
 }
 
 .pv-tools .pv-tool,
 .pv-tools .pv-act {
-  min-width: 54px;
-  height: 54px;
-  font-size: 1.65rem;
+  min-width: 40px;
+  height: 40px;
+  font-size: 1.25rem;
 }
 
-.pv-tools svg { width: 30px; height: 30px; }
+.pv-tools svg { width: 22px; height: 22px; }
 
 .pv-scheme-btn {
-  height: 54px;
-  padding: 0 1.2rem;
+  height: 40px;
+  padding: 0 1rem;
   border-radius: var(--r-full);
-  background: var(--desk-3);
   color: var(--desk-ink);
-  font-size: 1.1rem;
+  font-size: 0.9rem;
   font-weight: 650;
   transition: background var(--t) var(--ease), color var(--t) var(--ease);
 }
 
-.pv-scheme-btn:hover { background: rgba(255, 255, 255, 0.12); }
-.pv-scheme-btn[aria-pressed="true"] { background: var(--accent); color: #fff; box-shadow: var(--so); }
+.pv-scheme-btn:hover { background: rgba(60, 58, 52, 0.92); }
+.pv-scheme-btn[aria-pressed="true"] { background: var(--accent); color: #fff; }
 
-/* Paper on the left half, scheme on the right; the paper's controls stay over the paper */
+/* Paper on the left half, scheme on the right, shown just as the paper is: one page fitted to
+   its half, turned with its own arrows. Narrow screens give the scheme the whole stage. */
 .pv-scheme {
   position: absolute;
   top: 0;
   right: 0;
   bottom: 0;
   width: 50%;
+  display: flex;
+  padding: 64px 32px 40px;
   border-left: 1px solid rgba(255, 255, 255, 0.08);
-  background: var(--desk);
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(255, 255, 255, 0.05), transparent 65%),
+    var(--desk);
 }
 
-.pv-scheme iframe { display: block; width: 100%; height: 100%; border: 0; }
+.pv-scheme-page {
+  display: block;
+  flex: none;
+  margin: auto;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3), 0 22px 60px rgba(0, 0, 0, 0.45);
+}
+
+.pv-scheme-label {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+  color: var(--desk-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.paper-viewer.has-scheme .pv-scheme .pv-turn--next { right: 1rem; }
+
+@media (max-width: 900px) {
+  .pv-scheme { width: 100%; border-left: 0; }
+  .paper-viewer.has-scheme .pv-stage-wrap > .pv-turn { display: none; }   /* the paper's, under the scheme */
+}
+
 .paper-viewer.has-scheme .pv-stage { right: 50%; }
-.paper-viewer.has-scheme .pv-tools { right: calc(50% + 14px); }
 .paper-viewer.has-scheme .pv-turn--next { right: calc(50% + 1rem); }
-.pv-tools .pv-act--text { margin-left: auto; padding: 0 1.2rem; font-size: 1.2rem; }
+.pv-tools .pv-act--text { margin-left: auto; padding: 0 1rem; font-size: 0.95rem; }
 
 .pv-toolset {
   display: flex;
@@ -819,22 +880,9 @@ body:has(#paperViewer:not(.hidden)) .timer-widget { display: none; }
   .pv-back span { display: none; }
   .pv-open { display: none; }
 
-  /* No room for a second row or the bigger buttons: one centred strip across the top */
-  .pv-tools {
-    top: 8px;
-    right: auto;
-    left: 50%;
-    flex-direction: row;
-    align-items: center;
-    gap: 0.3rem;
-    max-width: calc(100% - 16px);
-    padding: 0.3rem;
-    border-radius: var(--r-full);
-    overflow-x: auto;
-    scrollbar-width: none;
-    transform: translateX(-50%);
-  }
-
+  .pv-tools { top: 8px; right: 8px; }
+  .pv-tools .pv-dock { min-width: 40px; height: 40px; }
+  .pv-scheme-btn { height: 34px; padding: 0 0.8rem; font-size: 0.8rem; }
   .pv-tools-row { flex: none; gap: 0.3rem; }
   .pv-toolset { gap: 0.1rem; padding: 0.2rem; }
   .pv-tools svg { width: 20px; height: 20px; }

@@ -1,0 +1,276 @@
+{
+  "loId": "econ11-s2",
+  "chapterId": "econ11",
+  "subsection": "2. Measuring national income: GDP, GNP, GNI, GNDI and GNI*",
+  "syllabusRef": "4.1.2",
+  "notes": [
+    {
+      "h": "What national income is and how it is measured",
+      "b": "National income is the headline number for the size of an economy. Several measures of it exist, and for Ireland they give very different answers, so you need to know exactly what each one counts.",
+      "points": [
+        "National income is the total value of the goods and services produced by an economy, or the incomes earned from producing them, in a period (usually a year). It measures the economy's size and, with care, its performance.",
+        "Three methods give the same total in principle: the output method (adding the value of all goods and services produced, counting each only once), the income method (adding wages, rent, interest and profit) and the expenditure method.",
+        "Expenditure method: national income = C + I + G + (X − M), that is, consumption + investment + government spending + exports − imports. This is the form the SEC uses.",
+        "The three methods agree because the circular flow shows output, income and expenditure to be the same flow measured at different points.",
+        "At current market prices means valued at the prices of the year (nominal), including taxes on products and net of subsidies. Real figures remove the effect of price changes."
+      ]
+    },
+    {
+      "h": "Gross domestic product (GDP)",
+      "b": "GDP is the starting point of the chain of measures. It counts output by where it is produced, not by who owns the firm that produces it.",
+      "points": [
+        "GDP is the total value of goods and services produced inside the borders of a country in a period, no matter who owns the firms or factors of production that produce them.",
+        "GDP is a measure of production, not of what residents keep. The other measures are built from it by adding or subtracting items.",
+        "GDP measures the level of economic activity in Ireland, including the output of foreign-owned firms based here. It is the headline measure used internationally, for example by the EU and the IMF."
+      ],
+      "tip": "Do not mix up GDP and GNP: GDP is by location (inside the borders) and GNP is by ownership (Irish-owned factors, wherever they are). GDP is not wrong: it measures production in Ireland correctly, but it is a poor measure of what residents earn."
+    },
+    {
+      "h": "GNP and net factor income from abroad",
+      "b": "GNP moves from where output is produced to who owns the factors that produce it. The link between GDP and GNP is net factor income from abroad, and for Ireland it is large and negative.",
+      "points": [
+        "Net factor income from abroad (NFIA) is income earned abroad by Irish-owned factors of production and sent home (profits, dividends, interest, wages), minus income earned in Ireland by foreign-owned factors and sent to their own countries.",
+        "GNP = GDP ± NFIA. Equivalently, NFIA = GNP − GDP.",
+        "GNP (at current market prices) is the value of goods and services produced by Irish-owned factors of production, in Ireland and elsewhere.",
+        "Ireland's NFIA is negative and large, because multinationals based here send profits home. So GNP is smaller than GDP. Write GDP − €60bn or GDP + (−€60bn), and do not add the size of a negative NFIA.",
+        "For a country with positive NFIA, GNP is larger than GDP, because its residents earn more abroad than foreigners earn at home."
+      ],
+      "tip": "Expect to explain net factor income from abroad as the income of Irish factors abroad minus the income of foreign factors in Ireland. Write the relationship before you substitute."
+    },
+    {
+      "h": "GNI",
+      "b": "GNI adds the EU's flows of subsidies and taxes to GNP. In practice it is close to GNP, and it is the form the CSO and the EU use.",
+      "points": [
+        "GNI (at current market prices) = GNP + EU subsidies − EU taxes. The SEC writes it as GNP at CMP + EU subsidies − EU taxes.",
+        "EU subsidies are payments from the EU to producers, for example farm supports. EU taxes are taxes on production and imports that go to the EU.",
+        "In practice GNP and GNI are close in size. GNI is the form used by the CSO and the EU, and the SEC now uses both terms.",
+        "GNI is built from GNP, not from GDP directly. Find GNP first, then add EU subsidies and subtract EU taxes."
+      ],
+      "tip": "Do not say GNP and GNI are identical in value: they differ by EU subsidies and taxes."
+    },
+    {
+      "h": "GNI* (modified GNI)",
+      "b": "GDP and GNI are heavily distorted for Ireland by multinational activity. The CSO therefore publishes GNI*, which strips out the biggest distortions.",
+      "points": [
+        "GNI* (modified GNI, GNI star) = GNI − adjustments. It is the CSO's measure for Ireland, made because GDP and GNI are heavily distorted by multinational activity.",
+        "The adjustments the SEC lists are the factor income of re-domiciled companies (firms that moved their legal base to Ireland but whose profits belong abroad), depreciation on R&D imports and trade in intellectual property, and depreciation on aircraft leasing.",
+        "These items inflate GDP and GNI without raising what Irish residents earn, so removing them gives a better picture of income in the domestic economy.",
+        "For Ireland GNI* is much smaller than GDP. The gap is the combined effect of NFIA and the adjustments.",
+        "The Department of Finance and others use GNI* for ratios such as debt to national income."
+      ],
+      "tip": "GNI* subtracts adjustments from GNI. It is not GNP minus something else. Do not say GNI* solves every problem: it fixes the multinational distortion but not unpaid work, inequality or the environment."
+    },
+    {
+      "h": "GNDI",
+      "b": "GNDI measures the income actually available to residents to spend or save. It starts from GNI and adds transfers from abroad.",
+      "points": [
+        "GNDI is gross national disposable income = GNI + net current transfers from abroad.",
+        "Net current transfers are current transfers received from abroad minus those paid abroad, such as money sent home by emigrants, foreign aid received and aid sent abroad. They are not payments for goods or factor services.",
+        "EU subsidies and EU taxes are already inside GNI, so they are not added again. Each item is counted once.",
+        "GNDI measures the income available to a country's residents to spend or save. For a country that receives net transfers it is higher than GNI.",
+        "GNDI starts from GNI, not from GNI*. SEC papers have not set a calculation on GNDI, so know the definition and where it sits in the chain."
+      ]
+    },
+    {
+      "h": "The calculation chain",
+      "b": "A chain question gives a table of items and asks for GNP, GNI or GNI*. Work down the chain one step at a time, always writing the relationship first.",
+      "points": [
+        "The chain: GDP → (± NFIA) GNP → (+ EU subsidies − EU taxes) GNI → (− adjustments) GNI*. Separately, GNI → (+ net current transfers from abroad) GNDI.",
+        "Method: (1) write the relationship, (2) substitute, (3) state the answer with units (€bn), (4) say what the answer means.",
+        "Sample data: GDP €300bn, NFIA −€60bn, EU subsidies €2bn, EU taxes €1bn, adjustments €50bn, net current transfers from abroad +€3bn.",
+        "GNP = GDP + NFIA = 300 − 60 = €240bn.",
+        "GNI = GNP + EU subsidies − EU taxes = 240 + 2 − 1 = €241bn.",
+        "GNI* = GNI − adjustments = 241 − 50 = €191bn. GNDI = GNI + net current transfers = 241 + 3 = €244bn.",
+        "Reading the example: GNI* is about 64% of GDP (191 ÷ 300 = 0.64), so GDP gives a much bigger figure than the income of residents.",
+        "NFIA from GNP and GDP, sample data: if GNP is €95bn and GDP is €140bn, NFIA = 95 − 140 = −€45bn. Per capita, sample data: GNI* €191bn ÷ 5 million people = €38,200 per head."
+      ],
+      "tip": "Write the relationship, substitute, and give the answer in €bn. Use GNP in the GNI step, not GDP, and use the SEC form GNP + EU subsidies − EU taxes."
+    },
+    {
+      "h": "Irish national income in 2025: checked figures",
+      "b": "The CSO Annual National Accounts 2025 (published July 2026) give each step of the chain from GDP to GNI*, at current market prices.",
+      "points": [
+        "GDP was €602.4bn. Net factor income from the rest of the world was −€173.0bn, so GNP was €429.4bn (CSO, 2025).",
+        "GNP plus EU subsidies (€1.2bn) minus EU taxes (€0.6bn) gave GNI of €430.0bn.",
+        "GNI minus the factor income of redomiciled companies (€16.3bn), depreciation on R&D imports and trade in intellectual property (€69.4bn) and depreciation on aircraft leasing (€10.3bn) gave GNI* of €334.0bn.",
+        "GNI* was 55.4% of GDP in 2025 (57.2% in 2024): GDP was about 1.8 times the income of the domestic economy.",
+        "The multinational sector produced 50.4% of total value added in 2025 (CSO).",
+        "GDP and GNI*, € billion (CSO): 2021 448.5 and 226.3; 2023 520.8 and 289.1; 2025 602.4 and 334.0."
+      ],
+      "tip": "Give the source and year with any Irish national income figure. To show the distortion, compare GDP with GNI* for the same year rather than quoting either one alone."
+    },
+    {
+      "h": "Real and nominal figures",
+      "b": "A rise in national income can come from more output or from higher prices. Real figures separate the two.",
+      "points": [
+        "Nominal (current price) national income includes price rises. Real national income is adjusted to remove price changes, so it shows the change in output.",
+        "Real = nominal ÷ price index × 100. Sample data: nominal €315bn and a price index of 105 (base 100) give real = 315 ÷ 105 × 100 = €300bn.",
+        "Use real figures to compare years, because nominal figures rise with prices. Use per capita figures to compare countries, because populations differ."
+      ]
+    },
+    {
+      "h": "Which measure is the most accurate for Ireland?",
+      "b": "This is the analysis part of the outcome. A good answer chooses a measure, says what each one counts, explains the Irish distortion and then adds one limit or counter-view.",
+      "points": [
+        "GDP overstates Irish economic performance because much of the output of multinationals based in Ireland belongs to foreign owners. The profits leave and do not raise the incomes of residents.",
+        "Intellectual property (IP) and R&D assets moved to Ireland, aircraft leasing (assets owned here and leased abroad) and re-domiciled companies all raise GDP by large amounts without matching income for residents.",
+        "GNP and GNI are closer to what residents earn, because they subtract the income that flows out to foreign owners. The SEC's model answer called GNI a better indicator of economic welfare than GDP.",
+        "GNI* removes the biggest distortions, so it is the best single indicator of the income of the domestic economy. SEC answers also accept GNP or GNI* as better than GDP.",
+        "Counter-point: GDP is the standard measure for international comparison and for EU and IMF rules, so it is still useful for the level of activity in Ireland and for comparisons with other countries.",
+        "For economic welfare the measure should also be per capita and real, with the limits of all measures in mind.",
+        "Debt and deficit ratios are given against GDP and against GNI*. The ratio against GNI* is higher because GNI* is smaller. The Irish government often refers to GNI*, while GDP is the standard for EU, ECB and IMF comparisons."
+      ],
+      "tip": "A good answer states which measure you choose, says what each counts, explains the multinational profit outflow and compares with GDP. For debt as a percentage of national income, GNI* is the better base because GDP overstates Ireland's capacity to repay. Say which measure a ratio uses."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "National income",
+      "definition": "The total value of the goods and services produced by an economy, or the incomes earned from producing them, in a period, usually a year."
+    },
+    {
+      "term": "Expenditure method",
+      "definition": "Measuring national income as C + I + G + (X − M), consumption plus investment plus government spending plus exports minus imports."
+    },
+    {
+      "term": "At current market prices",
+      "definition": "Valued at the prices of the year (nominal), including taxes on products and net of subsidies."
+    },
+    {
+      "term": "GDP",
+      "definition": "Gross domestic product: the total value of goods and services produced inside a country's borders in a period, whoever owns the factors of production."
+    },
+    {
+      "term": "Net factor income from abroad (NFIA)",
+      "definition": "Income earned abroad by Irish-owned factors and sent home, minus income earned in Ireland by foreign-owned factors and sent to their own countries."
+    },
+    {
+      "term": "GNP",
+      "definition": "Gross national product: GDP ± NFIA, the value of goods and services produced by Irish-owned factors of production, in Ireland and elsewhere."
+    },
+    {
+      "term": "GNI",
+      "definition": "Gross national income: GNP at current market prices + EU subsidies − EU taxes."
+    },
+    {
+      "term": "EU subsidies",
+      "definition": "Payments from the EU to producers, for example farm supports."
+    },
+    {
+      "term": "EU taxes",
+      "definition": "Taxes on production and imports that go to the EU."
+    },
+    {
+      "term": "GNI*",
+      "definition": "Modified GNI: GNI minus adjustments for multinational distortions, the CSO's measure for Ireland."
+    },
+    {
+      "term": "Re-domiciled companies",
+      "definition": "Firms that moved their legal base to Ireland but whose profits belong abroad."
+    },
+    {
+      "term": "GNDI",
+      "definition": "Gross national disposable income: GNI + net current transfers from abroad, the income available to residents to spend or save."
+    },
+    {
+      "term": "Net current transfers from abroad",
+      "definition": "Current transfers received from abroad minus those paid abroad, which are not payments for goods or factor services."
+    },
+    {
+      "term": "Nominal national income",
+      "definition": "National income at current prices, which includes price rises."
+    },
+    {
+      "term": "Real national income",
+      "definition": "National income adjusted to remove the effect of price changes, so it shows the change in output."
+    },
+    {
+      "term": "Per capita",
+      "definition": "Divided by population, giving income per head so countries or years can be compared."
+    },
+    {
+      "term": "Open economy",
+      "definition": "An economy that trades with the rest of the world."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "GNP formula",
+      "definition": "GNP = GDP ± net factor income from abroad. Equivalent: NFIA = GNP − GDP."
+    },
+    {
+      "term": "GNI formula (SEC form)",
+      "definition": "GNI = GNP at current market prices + EU subsidies − EU taxes."
+    },
+    {
+      "term": "GNI* formula",
+      "definition": "GNI* = GNI − adjustments."
+    },
+    {
+      "term": "GNDI formula",
+      "definition": "GNDI = GNI + net current transfers from abroad, with EU subsidies and taxes not counted again."
+    },
+    {
+      "term": "Expenditure method formula",
+      "definition": "National income = C + I + G + (X − M)."
+    },
+    {
+      "term": "The chain of measures in order",
+      "definition": "GDP → GNP (± NFIA) → GNI (+ EU subsidies − EU taxes) → GNI* (− adjustments). GNDI is GNI plus net current transfers from abroad."
+    },
+    {
+      "term": "Three adjustments that give GNI*",
+      "definition": "Factor income of re-domiciled companies, depreciation on R&D imports and trade in intellectual property, and depreciation on aircraft leasing."
+    },
+    {
+      "term": "Why is Ireland's NFIA negative?",
+      "definition": "Multinationals based in Ireland send profits home, so more factor income leaves than arrives. GNP is therefore smaller than GDP."
+    },
+    {
+      "term": "Method for a national income calculation",
+      "definition": "Write the relationship, substitute, state the answer with units (€bn), and say what it means."
+    },
+    {
+      "term": "Real national income formula",
+      "definition": "Real = nominal ÷ price index × 100."
+    },
+    {
+      "term": "Why does GDP overstate Irish economic welfare?",
+      "definition": "Output of foreign-owned firms is counted in GDP, but their profits leave and do not raise residents' incomes."
+    },
+    {
+      "term": "Why might GDP still be used for Ireland?",
+      "definition": "It is the standard for international comparison, EU and IMF rules, and shows the level of activity and tax base from multinationals."
+    },
+    {
+      "term": "Why is a debt ratio against GNI* higher than against GDP?",
+      "definition": "GNI* is smaller than GDP for Ireland, so the same debt is a larger share of it."
+    },
+    {
+      "term": "Sample chain: GDP €300bn, NFIA −€60bn",
+      "definition": "GNP €240bn; with EU subsidies €2bn and taxes €1bn, GNI €241bn; with adjustments €50bn, GNI* €191bn; with transfers +€3bn, GNDI €244bn (sample data)."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 8,
+      "prompt": "Sample data: GDP €500bn; NFIA −€120bn; EU subsidies €3bn; EU taxes €1bn. Calculate GNP and GNI. State the relationships and show your workings.",
+      "model": "GNP = GDP ± NFIA, so GNP = 500 − 120 = €380bn. GNI at current market prices = GNP + EU subsidies − EU taxes, so GNI = 380 + 3 − 1 = €382bn. GNP is below GDP because NFIA is negative: more factor income leaves Ireland than comes in."
+    },
+    {
+      "marks": 6,
+      "prompt": "Sample data: GNI €382bn; adjustments €90bn. Calculate GNI* and explain why the adjustments are made.",
+      "model": "GNI* = GNI − adjustments = 382 − 90 = €292bn. The adjustments cover the factor income of re-domiciled companies, depreciation on R&D imports and trade in intellectual property, and depreciation on aircraft leasing. These items inflate GDP and GNI without raising what Irish residents earn, so removing them gives a better picture of income in the domestic economy."
+    },
+    {
+      "marks": 8,
+      "prompt": "Sample data: GDP €300bn and GNI* €191bn. Explain which figure gives a better picture of what Irish residents earn, and give one limit of your choice.",
+      "model": "GNI* is the more accurate indicator. GDP counts all output inside Ireland, including that of foreign-owned multinationals, but much of their profit belongs to foreign owners and leaves, so it does not raise residents' incomes. Intellectual property and R&D assets, aircraft leasing and re-domiciled companies raise GDP by large amounts without matching income for residents. GNI* removes these distortions, so it shows the income of the domestic economy. On the other side, GDP is the standard measure for international comparison and EU and IMF rules, and it shows the level of activity in Ireland. For welfare, any measure should also be per capita and real, and all of them leave out unpaid work and inequality. Overall GNI* is better for Ireland."
+    },
+    {
+      "marks": 4,
+      "prompt": "Sample data: GDP €300bn and GNP €240bn. Calculate net factor income from abroad and say what its sign tells you about Ireland.",
+      "model": "Net factor income from abroad = GNP − GDP = 240 − 300 = −€60bn. It is the income earned abroad by Irish-owned factors of production and sent home, minus the income earned in Ireland by foreign-owned factors and sent to their own countries. The negative sign means more factor income leaves Ireland than arrives, mainly because multinationals based here send large profits home. This is why GNP is smaller than GDP."
+    }
+  ]
+}

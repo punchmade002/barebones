@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Interference and the wavelength of light | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Interference and the wavelength of light. When two waves overlap, they add. Whether the result is bigger or smaller depends on…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/interference-and-the-wavelength-of-light/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/interference-and-the-wavelength-of-light/" />
+<meta property="og:title" content="Interference and the wavelength of light | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Interference and the wavelength of light. When two waves overlap, they add. Whether the result is bigger or smaller depends on…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Superposition: Stationary Waves and the Wave Nature of Light",
+     "item": "https://barebones.ie/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Interference and the wavelength of light",
+     "item": "https://barebones.ie/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/interference-and-the-wavelength-of-light/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/interference-and-the-wavelength-of-light/#notes",
+   "name": "Interference and the wavelength of light: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Interference and the wavelength of light. When two waves overlap, they add. Whether the result is bigger or smaller depends on…",
+   "url": "https://barebones.ie/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/interference-and-the-wavelength-of-light/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Interference and the wavelength of light"
+   },
+   "teaches": [
+    "Superposition, interference and path difference",
+    "Path-difference problems and examples of interference patterns",
+    "Coherence",
+    "Investigation: the wave nature of light",
+    "The wavelength of light, and secondary data on patterns",
+    "Using wave language in answers",
+    "Young's slits (Higher Level only)",
+    "Measuring the wavelength with Young's slits (Higher Level only)",
+    "The diffraction grating and its spacing (Higher Level only)",
+    "The grating formula nλ = d sin θ (Higher Level only)",
+    "Changing the grating setup and counting the images (Higher Level only)",
+    "Experiment: setting up and measuring the angles (Higher Level only)",
+    "Experiment: results and the wavelength (Higher Level only)",
+    "Analysing grating data and sources of error (Higher Level only)"
+   ],
+   "keywords": "Principle of superposition, Interference, Constructive interference, Destructive interference, Path difference, Coherent sources, Monochromatic light, Diffraction, Interference pattern, Young's slits, Fringe spacing, Diffraction grating, Grating spacing, Order of an image, Grating formula, Maximum order",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/">Superposition: Stationary Waves and the Wave Nature of Light</a></li><li aria-current="page">Interference and the wavelength of light</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Superposition: Stationary Waves and the Wave Nature of Light</span>Interference and the wavelength of light</h1>
+        <p class="np-meta">14 sections · 16 key terms · Syllabus 2.6 LA, 2.6.4</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#superposition-interference-and-path-difference">Superposition, interference and path difference</a></li><li><a href="#path-difference-problems-and-examples-of">Path-difference problems and examples of interference patterns</a></li><li><a href="#coherence">Coherence</a></li><li><a href="#investigation-the-wave-nature-of-light">Investigation: the wave nature of light</a></li><li><a href="#the-wavelength-of-light-and-secondary-data-on">The wavelength of light, and secondary data on patterns</a></li><li><a href="#using-wave-language-in-answers">Using wave language in answers</a></li><li><a href="#youngs-slits-higher-level-only">Young's slits (Higher Level only)</a></li><li><a href="#measuring-the-wavelength-with-youngs-slits-higher">Measuring the wavelength with Young's slits (Higher Level only)</a></li><li><a href="#the-diffraction-grating-and-its-spacing-higher">The diffraction grating and its spacing (Higher Level only)</a></li><li><a href="#the-grating-formula-n-d-sin-higher-level-only">The grating formula nλ = d sin θ (Higher Level only)</a></li><li><a href="#changing-the-grating-setup-and-counting-the">Changing the grating setup and counting the images (Higher Level only)</a></li><li><a href="#experiment-setting-up-and-measuring-the-angles">Experiment: setting up and measuring the angles (Higher Level only)</a></li><li><a href="#experiment-results-and-the-wavelength-higher">Experiment: results and the wavelength (Higher Level only)</a></li><li><a href="#analysing-grating-data-and-sources-of-error">Analysing grating data and sources of error (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="superposition-interference-and-path-difference">
+      <h2>Superposition, interference and path difference</h2>
+      <p class="np-lead">When two waves overlap, they add. Whether the result is bigger or smaller depends on how the two waves line up, and the path difference tells you exactly how they line up at any point.</p>
+      <ul>
+        <li>The principle of superposition says that when two or more waves meet at a point, the resultant displacement is the sum of the displacements of the individual waves at that point. The waves then separate and carry on unchanged.</li>
+        <li>Interference is the superposition of two waves that gives a resultant of larger or smaller amplitude. The pattern it forms is an interference pattern.</li>
+        <li>Constructive interference: the waves arrive in phase (crest meets crest, trough meets trough), so the amplitudes add. The result is bright light, loud sound or large ripples.</li>
+        <li>Destructive interference: the waves arrive out of phase, in antiphase (crest meets trough), so the amplitudes subtract. If the two amplitudes are equal the resultant is zero, which is total destructive interference.</li>
+        <li>Total destructive interference needs two conditions: the waves have the same amplitude, and a crest of one meets a trough of the other (they arrive exactly out of phase).</li>
+        <li>Path difference is the difference between the distances travelled by the two waves from their sources to the point where they meet. A path difference of one whole wavelength is a phase difference of 360°, and half a wavelength is 180°.</li>
+        <li>For two sources vibrating in phase: constructive interference where the path difference is a whole number of wavelengths, nλ (n = 0, 1, 2 …); destructive interference where it is an odd number of half wavelengths, (n + ½)λ.</li>
+        <li>Energy is not lost. At a point of destructive interference it is not destroyed; it is redistributed to the points of constructive interference.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="path-difference-problems-and-examples-of">
+      <h2>Path-difference problems and examples of interference patterns</h2>
+      <p class="np-lead">To decide what happens at a point, work out the path difference, divide by the wavelength, and see whether you get a whole number or a whole number plus a half.</p>
+      <ul>
+        <li>Worked example (sample data): two sources in phase, wavelength 0.50 m. Point P is 3.00 m from S₁ and 4.00 m from S₂. The path difference is 1.00 m = 2λ, so there is constructive interference.</li>
+        <li>Point Q is 3.00 m and 3.25 m from the sources. The path difference is 0.25 m = ½λ, so there is destructive interference.</li>
+        <li>Point R is 5.00 m and 5.75 m from the sources. The path difference is 0.75 m = 1½λ, so there is destructive interference.</li>
+        <li>Ripple tank: two dippers vibrating together give lines of large and nearly flat water along fixed directions.</li>
+        <li>Sound: two loudspeakers connected to the same signal generator give loud and quiet places as you walk across in front of them.</li>
+        <li>Light: bright and dark fringes (described in the investigation below).</li>
+        <li>A stationary wave on a string is also interference: two waves of the same frequency travelling in opposite directions, with permanent destructive interference at the nodes.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> two point sources S₁ and S₂ with overlapping circular wavefronts. Mark a line of constructive interference (path difference 0 along the centre line), a line of destructive interference, and a point P with the path lengths S₁P and S₂P labelled.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="coherence">
+      <h2>Coherence</h2>
+      <p class="np-lead">A steady interference pattern does not form from just any two sources. The two waves must stay in step with each other, and this idea is called coherence.</p>
+      <ul>
+        <li>Two sources are coherent if they emit waves of the same frequency (and wavelength) with a constant phase difference between them. A steady, stationary interference pattern needs coherent sources.</li>
+        <li>If the phase difference changed randomly from moment to moment (incoherent sources), the points of constructive and destructive interference would move about too fast to see, and the eye or a screen would show an even brightness.</li>
+        <li>Two separate lamps or lasers are not coherent sources of light. Each emits light from many atoms independently, so the phase changes randomly and very rapidly.</li>
+        <li>To make coherent sources, use one source and split its wave front into two: two slits lit by the same light, as Young did (double slits). Or drive two dippers, or two loudspeakers, from the same oscillator.</li>
+        <li>Monochromatic light is light of a single wavelength (one colour). A clear pattern needs it, because each wavelength makes its own pattern. A laser gives coherent, monochromatic light.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="investigation-the-wave-nature-of-light">
+      <h2>Investigation: the wave nature of light</h2>
+      <p class="np-lead">Is light a wave or a stream of particles? Only waves show diffraction and interference, so if light shows both, that is evidence that it is a wave. This investigation is done with primary data, which means measurements and observations you make yourself.</p>
+      <ul>
+        <li>Diffraction is the spreading of a wave when it passes through a gap or around an obstacle. It is most noticeable when the width of the gap is about the same size as the wavelength.</li>
+        <li>An interference pattern of bright and dark regions cannot be explained by a stream of particles travelling in straight lines, which is why the pattern is evidence for a wave.</li>
+        <li>Apparatus (suggested): a laser pointer (below 1 mW), a narrow slit or a fine hair or thin wire in a holder, and a white screen a few metres away, in a dim room.</li>
+        <li>Method: shine the laser beam at the narrow slit (or past the hair) on to the screen. Observe a central bright band with alternate dark and bright bands either side. The pattern becomes wider when the slit is narrower.</li>
+        <li>What it shows: the light spreads out after the narrow gap (diffraction), and the spread waves overlap and interfere, bright where they reinforce and dark where they cancel. This can only be explained if light behaves as a wave.</li>
+        <li>Safety: never look into the laser beam or point it at anyone, keep reflective objects out of the beam, and use a low-power (class 2) laser pointer.</li>
+        <li>A ripple tank gives the same behaviour in a system we can see: water waves through a narrow gap spread out, and two dippers give an interference pattern. It is a model for light.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> laser pointer; narrow slit (or hair) in a holder; white screen about 2–3 m away. Draw the pattern on the screen, labelled central maximum, bright fringes and dark fringes.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-wavelength-of-light-and-secondary-data-on">
+      <h2>The wavelength of light, and secondary data on patterns</h2>
+      <p class="np-lead">Why do we hear round corners but not see round them? The answer is wavelength, and the same idea lets you judge data from patterns someone else has recorded.</p>
+      <ul>
+        <li>Visible light has wavelengths of about 400 nm (violet) to 700 nm (red), where 1 nm = 10⁻⁹ m. These are tiny, so diffraction of light is seen only through very narrow gaps, a fraction of a millimetre or less.</li>
+        <li>Sound has wavelengths of centimetres to metres, about the size of doors and windows, so sound diffracts round corners in everyday life while light does not.</li>
+        <li>Secondary data on light patterns include photographs or video of diffraction and interference patterns of light and of water.</li>
+        <li>They also include a graph of light intensity against position across a pattern, with a central maximum and alternating minima. A narrower slit, or a longer wavelength, gives a wider pattern.</li>
+        <li>Judge the source and the quality of the data: are the units given, are the other variables controlled, and are there enough points?</li>
+        <li>Historical note: Thomas Young's experiment of 1801 showed interference of light and supported the wave theory.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a graph of intensity (vertical) against position on the screen (horizontal), with a central high peak and lower peaks and zeros either side.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="using-wave-language-in-answers">
+      <h2>Using wave language in answers</h2>
+      <p class="np-lead">Many exam parts ask you to explain a pattern or say what it shows. A short, ordered answer gets the ideas in, and each one has to be stated.</p>
+      <ul>
+        <li>Interference of light can only be seen if three things are true: the sources are coherent, the light is close to monochromatic, and the gaps are narrow enough for the light to spread out and overlap.</li>
+        <li>To explain how bright and dark fringes are formed, give three ideas: the light is diffracted at each gap or slit, so the waves spread and overlap; the waves interfere; and there is brightness where the waves arrive in phase (constructive) and darkness where they arrive in antiphase (destructive).</li>
+        <li>To say how a result shows that light is a wave, state that it can only be explained by interference, which only waves show.</li>
+        <li>Diffraction is the spreading of a wave at a gap or edge and interference is the overlap of waves, and Young's pattern needs both.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="youngs-slits-higher-level-only">
+      <h2>Young's slits (Higher Level only)</h2>
+      <p class="np-lead">Young's double-slit experiment turns the wave nature of light into a measurement. Two narrow slits act as two coherent sources, and the fringes they make tell you the wavelength.</p>
+      <ul>
+        <li>Monochromatic light (or a laser) passes through a single narrow slit, then through two very narrow parallel slits close together, on to a screen. Each slit acts as a source of diffracted light, and because both slits are lit by the same wave front, the two sources are coherent.</li>
+        <li>Observation: a series of equally spaced bright and dark fringes parallel to the slits, with a bright fringe, the central maximum (n = 0), opposite the midpoint between the slits.</li>
+        <li>Explanation: at the central fringe the two paths are equal, so the waves arrive in phase. At a bright fringe the path difference is nλ, and at a dark fringe it is (n + ½)λ.</li>
+        <li>Evidence for waves: a stream of particles would give two bright bands behind the slits, not many fringes, so the pattern can only be explained by interference.</li>
+        <li>For small angles (d much less than D), the fringe spacing is Δy = λD/d. Here Δy is the distance between adjacent bright (or dark) fringes, D is the distance from the slits to the screen and d is the slit separation.</li>
+        <li>Where it comes from: for a point P at distance y from the centre of the screen, the path difference is ≈ d sin θ ≈ dy/D for small θ. Bright fringes need dy/D = nλ, so y = nλD/d and the spacing is λD/d.</li>
+        <li>To increase the fringe spacing: move the screen further away (increase D), use slits closer together (decrease d), or use light of longer wavelength (red instead of blue). White light gives a white central fringe with coloured fringes either side, violet nearest the centre and red furthest.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> monochromatic source, single slit, double slit (separation d), screen at distance D, with fringes drawn on the screen. Show two rays from the slits to a point P giving the path difference, and mark the central fringe n = 0.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 34 flashcards on Interference and the wavelength of light are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="measuring-the-wavelength-with-youngs-slits-higher">
+      <h2>Measuring the wavelength with Young's slits (Higher Level only)</h2>
+      <p class="np-lead">To find the wavelength of light with double slits, you measure three lengths and use Δy = λD/d rearranged as λ = dΔy/D.</p>
+      <ul>
+        <li>Measure D (with a metre stick or tape), d (stated on the slide, or measured), and the distance across several fringes. Divide by the number of fringe spacings to get Δy.</li>
+        <li>Worked example (sample data): slits 0.40 mm apart (d = 4.0 × 10⁻⁴ m) and screen D = 1.50 m. The distance from the first to the eleventh bright fringe is 19.8 mm, which is 10 spacings, so Δy = 1.98 mm.</li>
+        <li>Then λ = dΔy/D = (4.0 × 10⁻⁴)(1.98 × 10⁻³)/1.50 = 5.28 × 10⁻⁷ m (528 nm).</li>
+        <li>The angles here are about 10⁻³ rad, so the small-angle approximation holds. In Young's slits θ is tiny, so Δy = λD/d is valid there only.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-diffraction-grating-and-its-spacing-higher">
+      <h2>The diffraction grating and its spacing (Higher Level only)</h2>
+      <p class="np-lead">A diffraction grating is like Young's slits with hundreds of slits instead of two. It gives sharp, bright images at large angles that are easy to measure.</p>
+      <ul>
+        <li>A diffraction grating is a large number of very narrow, equally spaced parallel slits (or lines) in a transparent piece of glass or plastic. It is described by the number of lines per millimetre.</li>
+        <li>The grating spacing d is the distance between adjacent slits: d = 1 mm ÷ (lines per mm) = 1/N, where N is the number of lines per metre.</li>
+        <li>Worked example (sample data): 300 lines per mm = 300 000 lines per m, so d = 3.33 × 10⁻⁶ m. 500 lines per mm gives d = 2.00 × 10⁻⁶ m.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-grating-formula-n-d-sin-higher-level-only">
+      <h2>The grating formula nλ = d sin θ (Higher Level only)</h2>
+      <p class="np-lead">The formula links the angle of each bright image to the wavelength and the grating spacing.</p>
+      <ul>
+        <li>The formula is nλ = d sin θ. Here n is the order of the image (0, 1, 2 …), λ is the wavelength, d is the grating spacing, and θ is the angle between the straight-through direction (the zero order, n = 0) and the nth order image.</li>
+        <li>The images are bright spots, symmetric on each side of the central spot.</li>
+        <li>Where it comes from: light from adjacent slits travels parallel to the nth-order direction at angle θ. The extra distance travelled by light from one slit compared with the next is d sin θ.</li>
+        <li>The waves from all the slits reinforce when this path difference equals a whole number of wavelengths, nλ.</li>
+        <li>A grating gives sharper, brighter images than two slits because many slits reinforce in the same directions, so the maxima are bright and narrow. The maxima are also widely separated, so the angles are large and easy to measure.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a grating in a holder facing a screen a distance D away; a laser beam arriving at right angles.</li>
+        <li>Show a central spot n = 0 and spots n = 1 and n = 2 on each side; the angle θ marked between the straight-through direction and the nth order image.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="changing-the-grating-setup-and-counting-the">
+      <h2>Changing the grating setup and counting the images (Higher Level only)</h2>
+      <p class="np-lead">Because sin θ depends on λ and d, you can predict how the pattern changes when either one changes. The same formula also sets how many images can be seen.</p>
+      <ul>
+        <li>A longer wavelength (red instead of green) gives larger angles, so the images are further apart and fewer can be seen. Red is diffracted more than blue.</li>
+        <li>More lines per mm (smaller d) gives larger angles and fewer images. Fewer lines per mm gives smaller angles, with the images closer together and more of them.</li>
+        <li>Moving the screen further away increases the distance on the screen but not the angle θ.</li>
+        <li>White light gives a white central image and, at each order, a spectrum on each side with violet nearest the centre and red furthest.</li>
+        <li>sin θ cannot exceed 1, so n ≤ d/λ. The largest whole number n is the maximum order n_max, and the total number of images is 2n_max + 1 (the central one plus those on both sides).</li>
+        <li>If d/λ is not a whole number, take the whole number below it. A grating shows no images other than the central one if λ is larger than d, which is why radio waves (wavelengths of metres) show no diffraction at a grating of micrometre spacing.</li>
+        <li>Worked example (sample data): 300 lines per mm (d = 3.33 × 10⁻⁶ m), light of wavelength 650 nm, screen at D = 1.50 m. First order: sin θ = 650 × 10⁻⁹/3.33 × 10⁻⁶ = 0.195, θ = 11.2°, x = 1.50 tan 11.2° = 0.298 m.</li>
+        <li>Second order: sin θ = 0.390, θ = 23.0°, x = 1.50 tan 23.0° = 0.635 m. And n_max = 3.33 × 10⁻⁶/650 × 10⁻⁹ = 5.1, so n_max = 5 and the number of images is 2(5) + 1 = 11.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="experiment-setting-up-and-measuring-the-angles">
+      <h2>Experiment: setting up and measuring the angles (Higher Level only)</h2>
+      <p class="np-lead">Set up the grating at right angles to a narrow beam and measure the distance to each spot.</p>
+      <ul>
+        <li>Aim: to determine the wavelength of monochromatic light with a diffraction grating, using nλ = d sin θ.</li>
+        <li>Apparatus: a laser (or a monochromatic source with a narrow slit and a lens to give a narrow parallel beam), a grating of known lines per mm, a white screen, a metre stick or tape, a clamp and stand, and a darkened room.</li>
+        <li>Method: mount the grating at right angles to the beam, and put the screen a distance D (measured from the grating) behind it. Find the central spot (n = 0, the brightest, in line with the beam) and the first and second order spots either side.</li>
+        <li>Measure x, the distance from the central spot to each nth-order spot, on the left and on the right. Calculate tan θ = x/D, find θ, and use λ = d sin θ/n.</li>
+        <li>Identify the order by counting outward from the central spot, which is the brightest, with the spots symmetric about it; n = 1 is the nearest spot.</li>
+        <li>Measure both sides to check that the grating is at right angles, and to average out error. If the angle between the left and right nth-order images is measured, θ is half of it.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="experiment-results-and-the-wavelength-higher">
+      <h2>Experiment: results and the wavelength (Higher Level only)</h2>
+      <p class="np-lead">Turn the measured distances into angles, then find the wavelength from the table or the graph.</p>
+      <ul>
+        <li>Results: a table of n, x (or θ left and right), mean θ, sin θ and λ = d sin θ/n.</li>
+        <li>The wavelength is the mean over the orders, or comes from a graph of sin θ against n, a straight line through the origin with slope λ/d, so λ = slope × d.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> use the grating, screen and laser as for the grating setup, with D measured from the grating to the screen and x marked from the central spot to the nth-order spot.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="analysing-grating-data-and-sources-of-error">
+      <h2>Analysing grating data and sources of error (Higher Level only)</h2>
+      <p class="np-lead">The numbers from a grating experiment turn into a wavelength, and quoting them with a comment on how well they agree is what gives a conclusion.</p>
+      <ul>
+        <li>Worked example (sample data): 500 lines per mm, so d = 2.00 × 10⁻⁶ m. Mean angles are 15.35° (n = 1, from 15.4° left and 15.3° right) and 32.05° (n = 2, from 32.0° left and 32.1° right).</li>
+        <li>λ₁ = d sin θ/1 = 2.00 × 10⁻⁶ × 0.2647 = 5.29 × 10⁻⁷ m. λ₂ = 2.00 × 10⁻⁶ × 0.5307/2 = 5.31 × 10⁻⁷ m. The mean is 5.3 × 10⁻⁷ m (530 nm).</li>
+        <li>Then n_max = d/λ = 2.00 × 10⁻⁶/5.3 × 10⁻⁷ = 3.8, so n_max = 3 and the number of images is 7.</li>
+        <li>Secondary data (sample data), 300 lines per mm. n: 1, 2, 3, 4; θ/°: 9.1, 18.5, 28.5, 39.5; sin θ: 0.158, 0.317, 0.477, 0.636. The slope of sin θ against n is 0.636/4 = 0.159, a line through the origin.</li>
+        <li>So λ = slope × d = 0.159 × 3.33 × 10⁻⁶ = 5.3 × 10⁻⁷ m. And n_max = 3.33 × 10⁻⁶/5.3 × 10⁻⁷ = 6.3, so n_max = 6. Quote the numbers and say how well the values agree.</li>
+        <li>Random errors: judging the centre of each spot, and measuring x. Systematic errors: the grating not perpendicular to the beam, D measured to the wrong point (measure from the grating), a ruler that is not square, and a stated lines per mm that is not exact.</li>
+        <li>Improvements: use a long D, use higher orders, average left and right, and repeat. Safety is the same as for the wave nature investigation: never look into the laser beam.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Principle of superposition</dt><dd>When two or more waves meet at a point, the resultant displacement is the sum of the displacements of the individual waves at that point.</dd></div>
+        <div><dt>Interference</dt><dd>The superposition of two waves that gives a resultant of larger or smaller amplitude, forming an interference pattern.</dd></div>
+        <div><dt>Constructive interference</dt><dd>Waves arriving in phase (crest meets crest), so the amplitudes add to give a larger amplitude.</dd></div>
+        <div><dt>Destructive interference</dt><dd>Waves arriving in antiphase (crest meets trough), so the amplitudes subtract; if they are equal the resultant is zero.</dd></div>
+        <div><dt>Path difference</dt><dd>The difference between the distances travelled by two waves from their sources to the point where they meet.</dd></div>
+        <div><dt>Coherent sources</dt><dd>Sources that emit waves of the same frequency with a constant phase difference between them.</dd></div>
+        <div><dt>Monochromatic light</dt><dd>Light of a single wavelength, which is one colour.</dd></div>
+        <div><dt>Diffraction</dt><dd>The spreading of a wave when it passes through a gap or around an obstacle, most noticeable when the gap is about the size of the wavelength.</dd></div>
+        <div><dt>Interference pattern</dt><dd>The pattern of regions of larger and smaller amplitude (bright and dark fringes for light) formed where waves overlap.</dd></div>
+        <div><dt>Young's slits</dt><dd>A double-slit experiment in which light through two narrow slits lit by the same wave front gives a pattern of bright and dark fringes (Higher Level only).</dd></div>
+        <div><dt>Fringe spacing</dt><dd>The distance Δy between adjacent bright fringes, Δy = λD/d for double slits at small angles (Higher Level only).</dd></div>
+        <div><dt>Diffraction grating</dt><dd>A large number of very narrow, equally spaced parallel slits in glass or plastic, described by lines per millimetre (Higher Level only).</dd></div>
+        <div><dt>Grating spacing</dt><dd>The distance d between adjacent slits of a grating, d = 1/N where N is the number of lines per metre (Higher Level only).</dd></div>
+        <div><dt>Order of an image</dt><dd>The number n of a bright image from a grating, with n = 0 the central spot in the straight-through direction (Higher Level only).</dd></div>
+        <div><dt>Grating formula</dt><dd>nλ = d sin θ, linking order n, wavelength λ, grating spacing d and the angle θ from the central image to the nth order image (Higher Level only).</dd></div>
+        <div><dt>Maximum order</dt><dd>The largest whole number n with n ≤ d/λ, because sin θ cannot exceed 1; the total number of images is 2n_max + 1 (Higher Level only).</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>Two loudspeakers connected to the same signal generator emit sound of wavelength 0.40 m in phase. A listener stands at a point 4.00 m from one loudspeaker and 4.60 m from the other. State and explain whether the sound at that point is loud or quiet.</p><span class="np-marks">6 marks</span></li>
+        <li><p>Explain what is meant by coherent sources. Why can two separate torches not be used as coherent sources to produce an interference pattern, and how can coherent sources of light be produced?</p><span class="np-marks">6 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 5 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/stationary-waves-on-strings/"><span>Previous</span>Stationary waves on strings</a>
+      <a class="next" href="/leaving-cert-physics/static-electricity/"><span>Next chapter</span>Static Electricity</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/">Superposition: Stationary Waves and the Wave Nature of Light</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/stationary-waves-on-strings/">Stationary waves on strings</a></li>
+          <li aria-current="page"><span>Interference and the wavelength of light</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>34 flashcards</strong> for this section and <strong>25 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Superposition: Stationary Waves and the Wave Nature of Light.</h2>
+        <p>Reading is step one. In the app, Superposition: Stationary Waves and the Wave Nature of Light becomes 66 flashcards and 25 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

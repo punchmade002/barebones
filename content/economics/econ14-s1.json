@@ -1,0 +1,277 @@
+{
+  "loId": "econ14-s1",
+  "chapterId": "econ14",
+  "subsection": "1. Inflation and the Consumer Price Index",
+  "syllabusRef": "4.4.1",
+  "notes": [
+    {
+      "h": "Inflation, deflation and disinflation",
+      "b": "These three terms describe what happens to the general price level. They are easy to mix up, so learn the differences.",
+      "points": [
+        "The price level is the average level of prices of goods and services in the economy, measured by a price index (a number that tracks average prices against a base).",
+        "Inflation is a sustained (persistent, continuous) rise in the general level of prices over time, so each unit of money buys less and the value of money falls. A rise in one price is not inflation.",
+        "The inflation rate is the annual percentage change in a price index. The CSO publishes it as a year-on-year change, for example the CPI this month compared with the same month a year earlier. Exam charts show the annual percentage change.",
+        "Deflation is a sustained fall in the general level of prices, so the inflation rate is negative. A rate near zero, such as the 0.1% change quoted in the 2015 Higher Level question (old course), is close to deflation but is not deflation.",
+        "Disinflation is a fall in the rate of inflation while prices are still rising. The 2025 Higher Level scheme calls the fall in the chocolate CPI disinflation: prices still rise, but at a slower rate.",
+        "Price stability means keeping the general price level stable, with very low inflation. The 2021 Ordinary Level scheme defines it as maintaining prices at a constant level, avoiding inflation.",
+        "A nominal value is measured in current money. A real value is adjusted for changes in prices, so it shows purchasing power, which is the amount of goods and services a unit of money buys."
+      ],
+      "tip": "Falling inflation is not falling prices. If inflation falls from 8% to 5%, prices are still rising, so say that it is disinflation, not deflation. A 0% rate is not deflation either, because deflation is negative."
+    },
+    {
+      "h": "How the CSO builds the CPI",
+      "b": "The Consumer Price Index (CPI) is the main Irish measure of inflation. It is built in a fixed series of steps, and exams have asked for the steps in order.",
+      "points": [
+        "The CPI is a composite (weighted) price index that measures the change over time in the prices of the goods and services bought by a typical household. The CSO compiles it.",
+        "Step 1, the basket: choose a list of goods and services that represent typical household spending, such as food, housing and energy, transport, clothing, health, education, and restaurants and hotels. The 2017 Higher Level scheme (old course) calls it the national average family shopping basket.",
+        "Step 2, the weights: use the Household Budget Survey, a survey of what households spend, to find the share of spending on each category. The weight is the percentage of income spent on that category, so heavily bought items count more.",
+        "Step 3, the prices: collect the price of each item regularly (the CSO collects prices monthly) and compare it with the price in the base year.",
+        "Step 4, the base year: choose a representative base year and set its index at 100. Index values above 100 mean prices are higher than in the base year.",
+        "Step 5, the simple price index for each category = (price in the current year ÷ price in the base year) × 100.",
+        "Step 6, multiply each simple index by its weight (as a percentage of spending) and add the results. The sum is the composite price index (the CPI) for the current year."
+      ],
+      "tip": "For a CPI-construction question, give the steps in order: choose a base year, decide the goods, gather prices, find the weights, multiply each simple index by its weight, and add. The 2017 Higher Level question asked for six steps for 8 marks."
+    },
+    {
+      "h": "Calculating a weighted price index",
+      "b": "Use one fixed method. Follow it step by step and show every stage, not just the total.",
+      "points": [
+        "The SEC form: simple price index = (current price ÷ base price) × 100. Weighted result = simple index × weight, where the weight is the percentage of income spent on the item. The current-year price index is the sum of the weighted results. Weights add to 100%.",
+        "Sample data, weight, base price, current price: Housing and energy (40%, €50, €56); Food (30%, €20, €21); Transport (20%, €10, €13); Other (10%, €40, €42).",
+        "Simple indices: 56 ÷ 50 × 100 = 112; 21 ÷ 20 × 100 = 105; 13 ÷ 10 × 100 = 130; 42 ÷ 40 × 100 = 105.",
+        "Weighted results: 112 × 40% = 44.8; 105 × 30% = 31.5; 130 × 20% = 26.0; 105 × 10% = 10.5.",
+        "Sum: 44.8 + 31.5 + 26.0 + 10.5 = 112.8. The price index for the current year is 112.8, so on average prices are 12.8% higher than in the base year.",
+        "Second example (sample data): Food (50%, €40 to €46) has simple index 115 and weighted result 57.5. Transport (30%, €10 to €9) has 90 and 27.0. Other (20%, €50 to €55) has 110 and 22.0. The sum is 106.5, so a fall in transport is outweighed by rises elsewhere.",
+        "Weights matter because a 30% price rise in a category with a 10% weight lifts the index less than a 30% rise in a category with a 40% weight. The index is a weighted average, not a simple average of percentage changes.",
+        "Standard layout: a table with columns for category, weight, base price, current price, the simple index calculation and the weighted result, with a total row for the price index."
+      ],
+      "tip": "Do not average the simple indices; weight them. The weights are applied to the simple price indices, not to prices. The weights are percentages of spending adding to 100, and the base year index is 100, not 0."
+    },
+    {
+      "h": "Inflation rate, real wages and real interest",
+      "b": "Once you have two index values you can find the inflation rate. Then you can compare it with wages or interest rates to see what has happened to purchasing power.",
+      "points": [
+        "Inflation rate = ((price index in the later period − price index in the earlier period) ÷ price index in the earlier period) × 100. Sample data: CPI 106.0 then 112.8 gives (112.8 − 106.0) ÷ 106.0 × 100 = 6.42%.",
+        "This is the same (new − old) ÷ old × 100 form the SEC uses for other percentage changes, such as the 2026 Higher Level scheme on USA GDP and the 2025 Higher Level scheme on RPPI. No inflation-specific form exists.",
+        "Deflation example (sample data): CPI 104.0 falls to 102.5, so (102.5 − 104.0) ÷ 104.0 × 100 = −1.44%. The rate is negative, so this is deflation.",
+        "Disinflation example (sample data): inflation falls from 8.0% to 5.0%. Prices still rise, by 5.0% a year, but more slowly.",
+        "Real wage change = nominal wage change − inflation rate, in percentage terms (2019 Higher Level scheme, old course). Sample data: nominal wages rise 4.0% and inflation is 6.4%, so real wages change by 4.0 − 6.4 = −2.4 percentage points. Workers can buy less.",
+        "The nominal wage is the money wage before adjusting for inflation. The real wage is the money wage adjusted for prices, which shows its purchasing power.",
+        "Real rate of interest = nominal interest rate − inflation rate (2024 Higher Level scheme). Sample data: nominal 3.0% and inflation 5.0% gives 3.0 − 5.0 = −2.0%. A negative real rate means savers lose purchasing power and borrowers gain.",
+        "A percentage-point change differs from a percentage change. Inflation rising from 2% to 4% is a rise of 2 percentage points, while the rate itself has doubled."
+      ],
+      "tip": "A rise in wages smaller than inflation is a fall in real wages. Give a real rate of interest as a negative percentage with the % sign, because the 2024 Higher Level scheme deducts a mark for leaving it out."
+    },
+    {
+      "h": "The HICP and the ECB",
+      "b": "Ireland has two inflation measures. The CPI is the domestic one, and the Harmonised Index of Consumer Prices (HICP) is the one used for euro area comparisons.",
+      "points": [
+        "The HICP is an index built to a common EU method so that inflation can be compared between member states. Eurostat publishes the HICP for the EU and euro area, and the CSO supplies Ireland's.",
+        "The ECB uses it because its price stability aim is defined for the euro area as a whole, so it needs a measure that is comparable across countries.",
+        "Both are weighted price indices but built a little differently, so the two Irish inflation rates differ. One known difference is that the Irish CPI includes mortgage interest costs while the HICP does not. The CSO publishes both.",
+        "The CPI is used for domestic purposes, such as judging whether wages, pensions and welfare keep pace with prices. The HICP is used for comparison between countries and by the ECB."
+      ],
+      "tip": "Do not confuse the CPI with the HICP. The ECB uses the HICP, and the Irish CPI includes mortgage interest costs while the HICP does not. A 2021 Higher Level chart compared Ireland, the UK and the euro area on the HICP."
+    },
+    {
+      "h": "Core inflation",
+      "b": "Headline inflation can jump because of one shock. Core inflation is a second measure that helps show the underlying trend.",
+      "points": [
+        "Headline inflation is the rate for all items in the index.",
+        "Core inflation strips out the most volatile items, usually energy and food, to show the underlying trend. Central banks watch it because energy and food prices swing with world markets and weather.",
+        "Headline inflation can rise because of an energy price shock that may fade. Core inflation shows whether price rises have spread through the economy, for example through wages and services prices."
+      ]
+    },
+    {
+      "h": "Limits of a price index",
+      "b": "The CPI is a useful average, but it is not a perfect measure of any one family's costs. Exams ask for its limitations.",
+      "points": [
+        "Average household: the CPI is based on the average pattern of spending, but an individual's basket differs, for example a non-smoker, a renter or an older person, so their inflation differs.",
+        "Fixed basket and base-year weights: the weights apply to a base year and change slowly, so the index may not reflect current spending patterns.",
+        "Substitution bias: when a price rises, people buy cheaper alternatives, which a fixed basket does not capture, so the index overstates the cost of living.",
+        "Quality change and new products: a higher price may reflect a better product, and new goods enter the index only when the basket is revised.",
+        "Not a cost-of-living index: it measures prices only, not income tax, welfare payments or other items affecting living standards.",
+        "Rural and urban differences: one set of weights covers all households though costs differ by location. The index also covers a limited range of products compared with everything on the market."
+      ],
+      "tip": "Two limits suffice for a short answer and three for a discuss question. Give each as a named limit plus a one-line explanation. The 2017 Higher Level question (old course) asked for three limitations at 4 marks each."
+    },
+    {
+      "h": "Reading inflation data",
+      "b": "Inflation charts show the annual percentage change. A short method turns a chart into a full answer.",
+      "points": [
+        "Method: read the title and units (annual % change); find the highest and lowest months; state the overall trend with two figures and the change in percentage points; say whether prices are still rising when the rate is falling; give a cause if asked.",
+        "Sample data, annual inflation by month, Month 1 to Month 6: 2.0, 2.4, 3.1, 4.5, 4.2, 3.6.",
+        "Reading it: the rate rose from 2.0% to 4.5% between Months 1 and 4, a rise of 2.5 percentage points, then fell to 3.6%. Prices kept rising, but more slowly, which is disinflation.",
+        "When two lines show Ireland and the euro area, say which is higher and by roughly how much. Lower inflation than trading partners helps competitiveness.",
+        "Beware single-month changes. Use a run of months and a named source such as the CSO or Eurostat."
+      ],
+      "tip": "For a trend, give the direction, two quoted figures and the change. For inflation versus disinflation, say that prices still rise. Quote a recent Irish rate only with its month and source."
+    },
+    {
+      "h": "Irish inflation now: checked figures",
+      "b": "The latest CSO Consumer Price Index release is for October 2026 (published 11 November 2026).",
+      "points": [
+        "Annual CPI inflation was 4.3% in October 2026, up from 4.1% in September and the highest since December 2023 (4.6%).",
+        "Excluding energy and unprocessed food, inflation was 3.1%, so energy and food pushed the headline rate up.",
+        "Largest annual rises: housing, water, electricity, gas and other fuels +10.7% (heating oil, electricity, gas, rents and mortgage interest) and transport +9.0% (petrol, diesel and airfares).",
+        "The only fall was in education services (−0.6%).",
+        "Annual average CPI inflation (CSO): 2020 −0.3%, 2021 2.3%, 2022 7.8%, 2023 6.3%, 2024 2.1%, 2025 2.2%."
+      ],
+      "tip": "Quote the month and source with a rate, because inflation changes every month. Before the exam, check that the rate you learned is still the latest."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Price level",
+      "definition": "The average level of prices of goods and services in the economy, measured by a price index."
+    },
+    {
+      "term": "Inflation",
+      "definition": "A sustained rise in the general level of prices over time, so that each unit of money buys less."
+    },
+    {
+      "term": "Inflation rate",
+      "definition": "The annual percentage change in a price index."
+    },
+    {
+      "term": "Deflation",
+      "definition": "A sustained fall in the general level of prices, so the inflation rate is negative."
+    },
+    {
+      "term": "Disinflation",
+      "definition": "A fall in the rate of inflation while prices are still rising, but more slowly."
+    },
+    {
+      "term": "Price stability",
+      "definition": "Keeping the general price level stable, with very low inflation."
+    },
+    {
+      "term": "Nominal value",
+      "definition": "A value measured in current money, not adjusted for price changes."
+    },
+    {
+      "term": "Real value",
+      "definition": "A value adjusted for changes in prices, so it shows purchasing power."
+    },
+    {
+      "term": "Purchasing power",
+      "definition": "The amount of goods and services that a unit of money buys."
+    },
+    {
+      "term": "Consumer Price Index",
+      "definition": "A weighted price index, compiled by the CSO, that measures the change in prices of goods and services bought by a typical household."
+    },
+    {
+      "term": "Base year",
+      "definition": "The year chosen as the starting point of an index, with its index value set at 100."
+    },
+    {
+      "term": "Weight",
+      "definition": "The percentage of household spending on a category, which decides how much that category counts in the index."
+    },
+    {
+      "term": "Household Budget Survey",
+      "definition": "A survey of what households spend, used to find the weights for the CPI."
+    },
+    {
+      "term": "Simple price index",
+      "definition": "(Current price ÷ base price) × 100 for one item or category."
+    },
+    {
+      "term": "Composite price index",
+      "definition": "The sum of the simple indices each multiplied by its weight."
+    },
+    {
+      "term": "Real wage",
+      "definition": "The money wage adjusted for prices, showing its purchasing power."
+    },
+    {
+      "term": "Real rate of interest",
+      "definition": "The nominal interest rate minus the inflation rate."
+    },
+    {
+      "term": "HICP",
+      "definition": "The Harmonised Index of Consumer Prices, an EU index built to a common method so inflation can be compared between countries."
+    },
+    {
+      "term": "Headline inflation",
+      "definition": "The inflation rate for all items in the index."
+    },
+    {
+      "term": "Core inflation",
+      "definition": "Inflation with the most volatile items, usually energy and food, removed to show the underlying trend."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Inflation rate formula",
+      "definition": "((Later index − earlier index) ÷ earlier index) × 100. Sample data: CPI 106.0 to 112.8 gives 6.42%."
+    },
+    {
+      "term": "Simple price index formula",
+      "definition": "(Current price ÷ base price) × 100. The base year index is 100."
+    },
+    {
+      "term": "Weighted price index method",
+      "definition": "Find each simple index, multiply it by its weight (% of spending), then add the weighted results. The weights add to 100%."
+    },
+    {
+      "term": "Sample data: weighted index worked example",
+      "definition": "Weights 40/30/20/10 and simple indices 112/105/130/105 give weighted results 44.8, 31.5, 26.0 and 10.5, total 112.8."
+    },
+    {
+      "term": "Six steps to build the CPI",
+      "definition": "Choose a base year, decide the basket, gather prices, find the weights, multiply each simple index by its weight, and add."
+    },
+    {
+      "term": "Real wage change formula",
+      "definition": "Nominal wage change − inflation rate. Sample data: 4.0% − 6.4% = −2.4 percentage points."
+    },
+    {
+      "term": "Real rate of interest formula",
+      "definition": "Nominal interest rate − inflation rate. Sample data: 3.0% − 5.0% = −2.0%."
+    },
+    {
+      "term": "Inflation vs deflation vs disinflation",
+      "definition": "Inflation: prices rising. Deflation: prices falling, so negative inflation. Disinflation: prices still rising, but more slowly."
+    },
+    {
+      "term": "CPI vs HICP",
+      "definition": "The CPI is for domestic use and includes mortgage interest; the HICP is the EU-harmonised index used by the ECB and excludes mortgage interest."
+    },
+    {
+      "term": "Core vs headline inflation",
+      "definition": "Headline covers all items; core strips out volatile items, usually energy and food, to show the underlying trend."
+    },
+    {
+      "term": "Six limits of the CPI",
+      "definition": "Average household, fixed base-year weights, substitution bias, quality change and new products, not a cost-of-living index, and rural-urban differences."
+    },
+    {
+      "term": "Method for reading an inflation chart",
+      "definition": "Title and units; highest and lowest months; trend with two figures and the change in percentage points; whether prices still rise; the cause."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 10,
+      "prompt": "Using sample data, calculate the price index for the current year (base 100): Housing (45%): base €200, current €210. Food (35%): base €50, current €60. Other (20%): base €30, current €33. Show your workings.",
+      "model": "Simple price index = (current price ÷ base price) × 100. Housing: 210 ÷ 200 × 100 = 105. Food: 60 ÷ 50 × 100 = 120. Other: 33 ÷ 30 × 100 = 110. Weighted result = simple index × weight. Housing: 105 × 45% = 47.25. Food: 120 × 35% = 42.0. Other: 110 × 20% = 22.0. Price index for the current year = sum of the weighted results = 47.25 + 42.0 + 22.0 = 111.25. On average, prices are 11.25% higher than in the base year."
+    },
+    {
+      "marks": 6,
+      "prompt": "A country's price index is 125.0 last year and 130.0 this year. Calculate the inflation rate and explain what it means.",
+      "model": "Inflation rate = ((130.0 − 125.0) ÷ 125.0) × 100 = 5.0 ÷ 125.0 × 100 = 4.0%. This means that prices rose by 4.0% on average over the year, so each unit of money buys less than a year ago."
+    },
+    {
+      "marks": 6,
+      "prompt": "Distinguish between deflation and disinflation. Give one example using inflation rates.",
+      "model": "Deflation is a sustained fall in the general level of prices, so the inflation rate is negative. For example, a price index that falls from 104.0 to 102.5 gives (102.5 − 104.0) ÷ 104.0 × 100 = −1.44%. Disinflation is a fall in the rate of inflation while prices are still rising. For example, if inflation falls from 8.0% to 5.0%, prices still rise by 5.0% a year, but more slowly. So falling inflation is not falling prices."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain two reasons why the CPI may not be an accurate measure of one family's cost of living.",
+      "model": "First, the CPI is based on the average household's pattern of spending, but one family's basket may differ, for example a non-smoker or a renter, so the inflation that family faces differs from the CPI. Second, there is substitution bias: when a price rises, people buy cheaper alternatives, which the fixed basket does not capture, so the index overstates the cost of living. The CPI also measures prices only, not income tax or welfare payments, so it is not a full cost-of-living index."
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "loId": "econ2-s1",
+  "chapterId": "econ2",
+  "subsection": "1. Scarcity, choice and opportunity cost",
+  "syllabusRef": "1.2.1, 1.2.3",
+  "notes": [
+    {
+      "h": "Wants, resources and scarcity",
+      "b": "Economics begins with a mismatch: people want far more than can be produced. This block builds the chain of reasoning from unlimited wants to scarcity.",
+      "points": [
+        "Wants are the goods and services people would like to have. They are unlimited, because as one want is met another appears. Needs are things required to live, such as food and shelter, and wants go beyond them.",
+        "Economic resources are the inputs used to make goods and services. They are limited in supply. The factors of production are covered in \"Factor markets and the demand for labour\".",
+        "Scarcity means resources are limited relative to wants, so there are not enough to produce everything people want. It is the basic economic problem, and every individual, firm, government and nation faces it.",
+        "Scarcity is not the same as rarity. A plentiful good is still scarce in economics if people want more of it than can be produced with the resources available. It exists even for rich people and countries.",
+        "Economic goods are scarce, cost something to produce and have a price. Free goods, such as air in most places, are not scarce and have no price.",
+        "Resources have alternative uses. Land can grow cereals or carry houses, and a worker's time can be spent in many ways, so using a resource for one purpose means not using it for another.",
+        "Scarcity can apply to a single resource. A shortage of qualified, available workers in an industry is scarcity of labour, because the number available is smaller than employers want.",
+        "For a consumer, scarcity means limited income, so they must choose how to spend it. The scarcer a good, the higher the price they must be prepared to pay."
+      ],
+      "tip": "Scarcity is not 'not enough money', and it is not the same as a shortage. A free public service still uses scarce resources, so it has an opportunity cost."
+    },
+    {
+      "h": "Choice and its consequences",
+      "b": "Because of scarcity, every decision means giving something up. Predicting what follows from a choice is a key skill.",
+      "points": [
+        "Because of scarcity, every society, firm and household must decide what to produce, how to produce it and for whom.",
+        "Choosing is making a decision between competing uses of limited resources, and every choice involves giving up something.",
+        "Choices are made at every level. An individual chooses how to spend income and time. A firm chooses what to produce and how to use its capital and workers. The government chooses how to spend taxes, and a country chooses what to produce and trade.",
+        "The chain of reasoning for an answer is: unlimited wants and limited resources lead to scarcity, which forces choice, which creates opportunity cost.",
+        "Predicting consequences means saying what is likely to follow: more of one good and less of another, a change in price, jobs gained or lost, or a benefit now against a cost later.",
+        "For individuals, a household that spends more on housing has less for holidays or savings. For firms, new machinery means less cash for wages or dividends this year but possibly more output later.",
+        "For governments, spending more on one service means less for another, or higher taxes or borrowing. Producing more consumer goods now means fewer capital goods and so slower growth later.",
+        "Say when the effects occur and who gains and who loses. A choice can be reasonable even though it has a cost, if what is chosen is worth more than the next best alternative given up."
+      ],
+      "tip": "Give the chain: wants unlimited, resources limited, so choices must be made. A consumer must choose how to spend limited income. Add one specific example."
+    },
+    {
+      "h": "The production possibility frontier",
+      "b": "The production possibility frontier (PPF) is a model that shows scarcity and choice on one diagram. The PPF has been a regular diagram question since 2022.",
+      "points": [
+        "The PPF shows the maximum combinations of two goods that an economy or firm can produce with all its resources fully and efficiently used, given its technology.",
+        "One good goes on each axis, for example laptops on the vertical axis and tablets on the horizontal axis. The curve is the frontier.",
+        "A point on the frontier is efficient: resources are fully used and the best possible output is made.",
+        "A point inside the frontier is inefficient. Resources are unemployed or underused, so more of one or both goods could be made with the same resources.",
+        "A point outside the frontier is impossible (unattainable) with the present resources and technology.",
+        "Because resources are limited, producing more of one good means producing less of the other. A point on the frontier must be chosen, and that choice is the trade-off.",
+        "The usual PPF is bowed outwards (concave to the origin), which shows increasing opportunity cost, because resources are not equally suited to both goods. A straight-line PPF shows constant opportunity cost, a special case.",
+        "Diagram: PPF for laptops and tablets. Vertical axis 'Laptops (thousands)', horizontal axis 'Tablets (thousands)'. Outward-bowed curve labelled PPF through A (0, 100) to F (100, 0), D (60, 64) efficient, X (40, 60) inside labelled inefficient, Y (60, 80) outside labelled unattainable."
+      ],
+      "tip": "A point inside the frontier is inefficient, not impossible, and a point outside is impossible, not inefficient. Do not reverse them. The PPF is a model: it assumes two goods, full employment on the frontier and fixed technology."
+    },
+    {
+      "h": "Moving along and shifting the PPF",
+      "b": "A move along the PPF is a choice. A shift of the whole PPF is a change in what the economy can produce.",
+      "points": [
+        "The PPF shifts outward when the quantity or quality of resources grows: more workers, more capital, better education, better technology or new discoveries. This allows more of both goods, which is economic growth.",
+        "The PPF shifts inward when productive capacity is lost, such as flood damage to farmland, a war, a shortage of key inputs such as computer chips, or a fall in the labour force.",
+        "Moving from inside the frontier towards it, by using unemployed resources, increases output without any opportunity cost. It is not a shift of the frontier.",
+        "A change of choice along the frontier is not a shift. Draw a shift only when resources or technology change.",
+        "Diagram: same axes. Outward shift to PPF₂ labelled 'more resources or better technology'. Inward shift to PPF₃ labelled 'flood damage or a shortage of inputs'. Arrows from X to the curve show unemployed resources being used."
+      ],
+      "tip": "Show a shortage of inputs or flood damage as an inward shift of the whole curve, and say that capacity has fallen. A point inside the PPF means resources are unemployed or underused."
+    },
+    {
+      "h": "Opportunity cost",
+      "b": "Opportunity cost is the central idea of choice. Learn the definition and have an example ready.",
+      "points": [
+        "Opportunity cost is the cost of the next best alternative given up when a choice is made, also called the cost of foregone alternatives.",
+        "It is measured as the value or amount of the best alternative that is forgone, not as the total of all the alternatives given up.",
+        "It is not the same as the money cost, because it includes what could have been earned or enjoyed instead. Wages given up while studying are an example.",
+        "Every choice has an opportunity cost because resources are scarce, even when no money is paid."
+      ],
+      "tip": "Opportunity cost is the next best alternative only, not every alternative and not the money price. If a question gives the money cost, say what else that money or time would have bought."
+    },
+    {
+      "h": "Calculating opportunity cost on the PPF",
+      "b": "On a PPF the opportunity cost of gaining more of one good is the amount of the other good given up. Follow the same steps each time.",
+      "points": [
+        "Method: opportunity cost of a move = the fall in the other good's output. Per unit gained = amount given up ÷ amount gained.",
+        "Sample data for a firm making laptops and tablets (thousands): A (0 tablets, 100 laptops); B (20, 96); C (40, 84); D (60, 64); E (80, 36); F (100, 0).",
+        "Moving from C (40, 84) to D (60, 64), the firm gains 20 thousand tablets and gives up 84 − 64 = 20 thousand laptops. The opportunity cost is 20 thousand laptops, or 1 laptop per tablet (20 ÷ 20).",
+        "Moving from D to E, the firm gains 20 thousand tablets and gives up 64 − 36 = 28 thousand laptops. That is 28 ÷ 20 = 1.4 laptops per tablet.",
+        "Each further 20 thousand tablets costs more laptops (4, 12, 20, 28, 36 thousand), so the opportunity cost increases.",
+        "Moving from D (60, 64) to F (100, 0), the firm gains 40 thousand tablets and gives up all 64 thousand laptops. The opportunity cost is 64 thousand laptops.",
+        "To test whether a point is inside or outside, compare it with the curve at the same horizontal value. X (40, 60) is below the curve value of 84, so it is inside. Y (60, 80) is above the curve value of 64, so it is outside."
+      ],
+      "tip": "Show the figures given up and say that it is the fall in the other good's output. When the move goes to the end of the curve, the other good falls to zero and all of it is given up."
+    },
+    {
+      "h": "Opportunity cost for individuals, firms and governments",
+      "b": "The same idea applies at every level. Always name the next best alternative, not just any alternative.",
+      "points": [
+        "Individuals: the next best use of time or money. Sample data: a student with three hours who chooses study over a part-time job paying €12 an hour gives up €36 of earnings, if the job is the next best use.",
+        "Firms: the next best use of funds or resources. A firm that spends €200,000 on a machine instead of a new vehicle gives up the vehicle.",
+        "Local government and community: the next best use of land or funds. A council using a site for housing instead of a park gives up the park.",
+        "National government: every item of spending has an opportunity cost in the next best use of the same funds. Spending €50 million on a road might mean a school extension is not built.",
+        "For capital spending, give an example of capital spending forgone, such as a new hospital or school not built.",
+        "Servicing the national debt uses scarce resources for repayments that could have gone to other uses such as health.",
+        "Saving, setting aside a fund or paying off debt also has an opportunity cost: the spending or investment the same money could have funded now.",
+        "Comparative advantage builds on opportunity cost: see \"Competitiveness and comparative advantage\"."
+      ],
+      "tip": "When the spending is capital, the opportunity cost should feature another item of capital spending, such as a hospital or school forgone. For servicing the debt, say that scarce resources are used that could have gone to services such as health."
+    },
+    {
+      "h": "Evaluating an opportunity cost",
+      "b": "Evaluate means weighing what is gained against what is given up and reaching a judgement.",
+      "points": [
+        "Compare the benefits of the chosen option with the benefits of the next best option. Identify who gains and who loses.",
+        "Say whether the benefit of the choice exceeds the opportunity cost, over what time period and with what uncertainty.",
+        "Give a judgement. A project may be worthwhile despite a large opportunity cost if its benefits, such as jobs, growth, lives saved or long-term gains, are greater than the forgone alternative.",
+        "A different value judgement could reverse the verdict, so say what your view depends on."
+      ],
+      "tip": "End an evaluation with a judgement that names the forgone alternative and weighs it against the benefits chosen."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Want",
+      "definition": "A good or service people would like to have, which is unlimited."
+    },
+    {
+      "term": "Need",
+      "definition": "Something required to live, such as food and shelter."
+    },
+    {
+      "term": "Scarcity",
+      "definition": "Resources are limited relative to wants, so choices must be made."
+    },
+    {
+      "term": "Economic resources",
+      "definition": "The inputs used to make goods and services. They are limited in supply."
+    },
+    {
+      "term": "Economic good",
+      "definition": "A good that is scarce, costs something to produce and has a price."
+    },
+    {
+      "term": "Free good",
+      "definition": "A good that is not scarce and has no price, such as air in most places."
+    },
+    {
+      "term": "Choice",
+      "definition": "A decision between competing uses of limited resources, which involves giving something up."
+    },
+    {
+      "term": "Opportunity cost",
+      "definition": "The cost of the next best alternative given up when a choice is made."
+    },
+    {
+      "term": "Production possibility frontier",
+      "definition": "A curve showing the maximum combinations of two goods that can be produced with all resources fully and efficiently used and given technology."
+    },
+    {
+      "term": "Efficient point",
+      "definition": "A point on the PPF, where resources are fully used and output is the best possible."
+    },
+    {
+      "term": "Inefficient point",
+      "definition": "A point inside the PPF, where resources are unemployed or underused."
+    },
+    {
+      "term": "Unattainable point",
+      "definition": "A point outside the PPF, which cannot be produced with present resources and technology."
+    },
+    {
+      "term": "Increasing opportunity cost",
+      "definition": "The rising amount of one good given up for each extra unit of the other, shown by a PPF bowed outwards."
+    },
+    {
+      "term": "Constant opportunity cost",
+      "definition": "A fixed amount given up for each extra unit, shown by a straight-line PPF."
+    },
+    {
+      "term": "Economic growth",
+      "definition": "An outward shift of the PPF caused by more or better resources or technology."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Scarcity: SEC definition",
+      "definition": "Resources are limited, they have alternative uses and wants are unlimited, so choices must be made."
+    },
+    {
+      "term": "Chain of reasoning for scarcity",
+      "definition": "Unlimited wants and limited resources lead to scarcity, which forces choice, which creates opportunity cost."
+    },
+    {
+      "term": "Opportunity cost: standard words",
+      "definition": "The cost of foregone alternatives, or the cost of the next best choice."
+    },
+    {
+      "term": "The three basic economic questions",
+      "definition": "What to produce, how to produce it and for whom."
+    },
+    {
+      "term": "Meaning of a point on, inside and outside the PPF",
+      "definition": "On: efficient. Inside: inefficient, resources unemployed or underused. Outside: impossible with present resources and technology."
+    },
+    {
+      "term": "Why the PPF is bowed outwards",
+      "definition": "Resources are not equally suited to both goods, so each extra unit of one good costs more of the other: increasing opportunity cost."
+    },
+    {
+      "term": "Causes of an outward PPF shift",
+      "definition": "More workers, more capital, better education, better technology or new discoveries."
+    },
+    {
+      "term": "Causes of an inward PPF shift",
+      "definition": "Flood damage to farmland, war, a shortage of key inputs such as computer chips, or a fall in the labour force."
+    },
+    {
+      "term": "Using unemployed resources: shift or move?",
+      "definition": "A move towards the frontier from inside. It increases output with no opportunity cost and is not a shift."
+    },
+    {
+      "term": "PPF opportunity cost method",
+      "definition": "The fall in the other good's output; per unit gained = amount given up ÷ amount gained."
+    },
+    {
+      "term": "PPF example: C to D",
+      "definition": "From C (40, 84) to D (60, 64): gain 20 thousand tablets, give up 20 thousand laptops, so 1 laptop per tablet."
+    },
+    {
+      "term": "PPF example: D to E",
+      "definition": "From D to E: gain 20 thousand tablets, give up 28 thousand laptops, so 1.4 laptops per tablet."
+    },
+    {
+      "term": "Opportunity cost of capital government spending",
+      "definition": "Another item of capital spending forgone, such as a new hospital or school."
+    },
+    {
+      "term": "Opportunity cost of servicing the national debt",
+      "definition": "Scarce resources used for repayments that could have gone to other uses such as health."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Explain the economic concept of scarcity and explain how it forces an individual to make a choice. Use an example.",
+      "model": "Scarcity means that resources are limited relative to wants. Wants are unlimited because as one is met another appears, and resources have alternative uses, so there are not enough resources to produce everything people want. Because of this, choices must be made. An individual has limited income, so for example a student who spends money on a phone cannot also spend it on a holiday. The student must choose between competing uses of the limited income. Unlimited wants and limited resources lead to scarcity, which forces choice."
+    },
+    {
+      "marks": 8,
+      "prompt": "The sample PPF for laptops and tablets (thousands) has points A (0 tablets, 100 laptops); B (20, 96); C (40, 84); D (60, 64); E (80, 36); F (100, 0). (a) Calculate the opportunity cost of moving from point B to point D (3). (b) Identify point X (40, 60) and explain what it shows (3). (c) Show on the diagram the effect of a flood that destroys part of the factory (2).",
+      "model": "(a) From B (20, 96) to D (60, 64) the firm gains 40 thousand tablets and gives up 96 − 64 = 32 thousand laptops. The opportunity cost is 32 thousand laptops. (b) X (40, 60) is inside the frontier, because the curve at 40 is 84 and 60 is less than 84. It shows an inefficient point where resources are unemployed or underused, so more of one or both goods could be made with the same resources, and moving to the frontier would raise output with no opportunity cost. (c) A flood reduces productive capacity, so the whole PPF shifts inward to PPF₃, labelled flood damage or a shortage of inputs."
+    },
+    {
+      "marks": 10,
+      "prompt": "A government has €100 million and can build either a new hospital wing or a new bridge. Evaluate the opportunity cost of building the bridge.",
+      "model": "Opportunity cost is the cost of the next best alternative given up. If the government builds the bridge, the opportunity cost is the hospital wing, which is the next best use of the same funds, not the money itself and not all other alternatives. Both are capital spending. The bridge may bring faster journeys, jobs in construction and growth. The hospital wing may bring more treatment and lives saved. Who gains and who loses differ, since commuters gain from the bridge and patients would gain from the wing. Over time, the bridge may have long-term gains for the economy, but the benefit of health is harder to value and a different value judgement could reverse the verdict. Judgement: the bridge is worthwhile only if its benefits exceed those of the hospital wing, and the decision depends on how the benefits are weighed."
+    },
+    {
+      "marks": 4,
+      "prompt": "Distinguish between a point inside and a point outside a production possibility frontier.",
+      "model": "A point inside the frontier is inefficient: resources are unemployed or underused, so more of one or both goods could be made with the same resources. Moving to the frontier raises output with no opportunity cost. A point outside the frontier is impossible (unattainable) with the present resources and technology, so it could only be reached if the frontier shifts outward through more resources or better technology."
+    }
+  ]
+}

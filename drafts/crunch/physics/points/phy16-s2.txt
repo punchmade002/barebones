@@ -1,0 +1,402 @@
+TARGET phy16-s2: 2. Interference and the wavelength of light
+[phy16-s2.0.b] When two waves overlap, they add. Whether the result is bigger or smaller depends on how the two waves line up, and the path difference tells you exactly how they line up at any point.
+[phy16-s2.0.0] The principle of superposition says that when two or more waves meet at a point, the resultant displacement is the sum of the displacements of the individual waves at that point. The waves then separate and carry on unchanged.
+[phy16-s2.0.1] Interference is the superposition of two waves that gives a resultant of larger or smaller amplitude. The pattern it forms is an interference pattern.
+[phy16-s2.0.2] Constructive interference: the waves arrive in phase (crest meets crest, trough meets trough), so the amplitudes add. The result is bright light, loud sound or large ripples.
+[phy16-s2.0.3] Destructive interference: the waves arrive out of phase, in antiphase (crest meets trough), so the amplitudes subtract. If the two amplitudes are equal the resultant is zero, which is total destructive interference.
+[phy16-s2.0.4] Total destructive interference needs two conditions: the waves have the same amplitude, and a crest of one meets a trough of the other (they arrive exactly out of phase).
+[phy16-s2.0.5] Path difference is the difference between the distances travelled by the two waves from their sources to the point where they meet. A path difference of one whole wavelength is a phase difference of 360°, and half a wavelength is 180°.
+[phy16-s2.0.6] For two sources vibrating in phase: constructive interference where the path difference is a whole number of wavelengths, nλ (n = 0, 1, 2 …); destructive interference where it is an odd number of half wavelengths, (n + ½)λ.
+[phy16-s2.0.7] Energy is not lost. At a point of destructive interference it is not destroyed; it is redistributed to the points of constructive interference.
+[phy16-s2.1.b] To decide what happens at a point, work out the path difference, divide by the wavelength, and see whether you get a whole number or a whole number plus a half.
+[phy16-s2.1.0] Worked example (sample data): two sources in phase, wavelength 0.50 m. Point P is 3.00 m from S₁ and 4.00 m from S₂. The path difference is 1.00 m = 2λ, so there is constructive interference.
+[phy16-s2.1.1] Point Q is 3.00 m and 3.25 m from the sources. The path difference is 0.25 m = ½λ, so there is destructive interference.
+[phy16-s2.1.2] Point R is 5.00 m and 5.75 m from the sources. The path difference is 0.75 m = 1½λ, so there is destructive interference.
+[phy16-s2.1.3] Ripple tank: two dippers vibrating together give lines of large and nearly flat water along fixed directions.
+[phy16-s2.1.4] Sound: two loudspeakers connected to the same signal generator give loud and quiet places as you walk across in front of them.
+[phy16-s2.1.5] Light: bright and dark fringes (described in the investigation below).
+[phy16-s2.1.6] A stationary wave on a string is also interference: two waves of the same frequency travelling in opposite directions, with permanent destructive interference at the nodes.
+[phy16-s2.1.7] Diagram: two point sources S₁ and S₂ with overlapping circular wavefronts. Mark a line of constructive interference (path difference 0 along the centre line), a line of destructive interference, and a point P with the path lengths S₁P and S₂P labelled.
+[phy16-s2.2.b] A steady interference pattern does not form from just any two sources. The two waves must stay in step with each other, and this idea is called coherence.
+[phy16-s2.2.0] Two sources are coherent if they emit waves of the same frequency (and wavelength) with a constant phase difference between them. A steady, stationary interference pattern needs coherent sources.
+[phy16-s2.2.1] If the phase difference changed randomly from moment to moment (incoherent sources), the points of constructive and destructive interference would move about too fast to see, and the eye or a screen would show an even brightness.
+[phy16-s2.2.2] Two separate lamps or lasers are not coherent sources of light. Each emits light from many atoms independently, so the phase changes randomly and very rapidly.
+[phy16-s2.2.3] To make coherent sources, use one source and split its wave front into two: two slits lit by the same light, as Young did (double slits). Or drive two dippers, or two loudspeakers, from the same oscillator.
+[phy16-s2.2.4] Monochromatic light is light of a single wavelength (one colour). A clear pattern needs it, because each wavelength makes its own pattern. A laser gives coherent, monochromatic light.
+[phy16-s2.3.b] Is light a wave or a stream of particles? Only waves show diffraction and interference, so if light shows both, that is evidence that it is a wave. This investigation is done with primary data, which means measurements and observations you make yourself.
+[phy16-s2.3.0] Diffraction is the spreading of a wave when it passes through a gap or around an obstacle. It is most noticeable when the width of the gap is about the same size as the wavelength.
+[phy16-s2.3.1] An interference pattern of bright and dark regions cannot be explained by a stream of particles travelling in straight lines, which is why the pattern is evidence for a wave.
+[phy16-s2.3.2] Apparatus (suggested): a laser pointer (below 1 mW), a narrow slit or a fine hair or thin wire in a holder, and a white screen a few metres away, in a dim room.
+[phy16-s2.3.3] Method: shine the laser beam at the narrow slit (or past the hair) on to the screen. Observe a central bright band with alternate dark and bright bands either side. The pattern becomes wider when the slit is narrower.
+[phy16-s2.3.4] What it shows: the light spreads out after the narrow gap (diffraction), and the spread waves overlap and interfere, bright where they reinforce and dark where they cancel. This can only be explained if light behaves as a wave.
+[phy16-s2.3.5] Safety: never look into the laser beam or point it at anyone, keep reflective objects out of the beam, and use a low-power (class 2) laser pointer.
+[phy16-s2.3.6] A ripple tank gives the same behaviour in a system we can see: water waves through a narrow gap spread out, and two dippers give an interference pattern. It is a model for light.
+[phy16-s2.3.7] Diagram: laser pointer; narrow slit (or hair) in a holder; white screen about 2–3 m away. Draw the pattern on the screen, labelled central maximum, bright fringes and dark fringes.
+[phy16-s2.4.b] Why do we hear round corners but not see round them? The answer is wavelength, and the same idea lets you judge data from patterns someone else has recorded.
+[phy16-s2.4.0] Visible light has wavelengths of about 400 nm (violet) to 700 nm (red), where 1 nm = 10⁻⁹ m. These are tiny, so diffraction of light is seen only through very narrow gaps, a fraction of a millimetre or less.
+[phy16-s2.4.1] Sound has wavelengths of centimetres to metres, about the size of doors and windows, so sound diffracts round corners in everyday life while light does not.
+[phy16-s2.4.2] Secondary data on light patterns include photographs or video of diffraction and interference patterns of light and of water.
+[phy16-s2.4.3] They also include a graph of light intensity against position across a pattern, with a central maximum and alternating minima. A narrower slit, or a longer wavelength, gives a wider pattern.
+[phy16-s2.4.4] Judge the source and the quality of the data: are the units given, are the other variables controlled, and are there enough points?
+[phy16-s2.4.5] Historical note: Thomas Young's experiment of 1801 showed interference of light and supported the wave theory.
+[phy16-s2.4.6] Diagram: a graph of intensity (vertical) against position on the screen (horizontal), with a central high peak and lower peaks and zeros either side.
+[phy16-s2.5.b] Many exam parts ask you to explain a pattern or say what it shows. A short, ordered answer gets the ideas in, and each one has to be stated.
+[phy16-s2.5.0] Interference of light can only be seen if three things are true: the sources are coherent, the light is close to monochromatic, and the gaps are narrow enough for the light to spread out and overlap.
+[phy16-s2.5.1] To explain how bright and dark fringes are formed, give three ideas: the light is diffracted at each gap or slit, so the waves spread and overlap; the waves interfere; and there is brightness where the waves arrive in phase (constructive) and darkness where they arrive in antiphase (destructive).
+[phy16-s2.5.2] To say how a result shows that light is a wave, state that it can only be explained by interference, which only waves show.
+[phy16-s2.5.3] Diffraction is the spreading of a wave at a gap or edge and interference is the overlap of waves, and Young's pattern needs both.
+[phy16-s2.6.b] Young's double-slit experiment turns the wave nature of light into a measurement. Two narrow slits act as two coherent sources, and the fringes they make tell you the wavelength.
+[phy16-s2.6.0] Monochromatic light (or a laser) passes through a single narrow slit, then through two very narrow parallel slits close together, on to a screen. Each slit acts as a source of diffracted light, and because both slits are lit by the same wave front, the two sources are coherent.
+[phy16-s2.6.1] Observation: a series of equally spaced bright and dark fringes parallel to the slits, with a bright fringe, the central maximum (n = 0), opposite the midpoint between the slits.
+[phy16-s2.6.2] Explanation: at the central fringe the two paths are equal, so the waves arrive in phase. At a bright fringe the path difference is nλ, and at a dark fringe it is (n + ½)λ.
+[phy16-s2.6.3] Evidence for waves: a stream of particles would give two bright bands behind the slits, not many fringes, so the pattern can only be explained by interference.
+[phy16-s2.6.4] For small angles (d much less than D), the fringe spacing is Δy = λD/d. Here Δy is the distance between adjacent bright (or dark) fringes, D is the distance from the slits to the screen and d is the slit separation.
+[phy16-s2.6.5] Where it comes from: for a point P at distance y from the centre of the screen, the path difference is ≈ d sin θ ≈ dy/D for small θ. Bright fringes need dy/D = nλ, so y = nλD/d and the spacing is λD/d.
+[phy16-s2.6.6] To increase the fringe spacing: move the screen further away (increase D), use slits closer together (decrease d), or use light of longer wavelength (red instead of blue). White light gives a white central fringe with coloured fringes either side, violet nearest the centre and red furthest.
+[phy16-s2.6.7] Diagram: monochromatic source, single slit, double slit (separation d), screen at distance D, with fringes drawn on the screen. Show two rays from the slits to a point P giving the path difference, and mark the central fringe n = 0.
+[phy16-s2.7.b] To find the wavelength of light with double slits, you measure three lengths and use Δy = λD/d rearranged as λ = dΔy/D.
+[phy16-s2.7.0] Measure D (with a metre stick or tape), d (stated on the slide, or measured), and the distance across several fringes. Divide by the number of fringe spacings to get Δy.
+[phy16-s2.7.1] Worked example (sample data): slits 0.40 mm apart (d = 4.0 × 10⁻⁴ m) and screen D = 1.50 m. The distance from the first to the eleventh bright fringe is 19.8 mm, which is 10 spacings, so Δy = 1.98 mm.
+[phy16-s2.7.2] Then λ = dΔy/D = (4.0 × 10⁻⁴)(1.98 × 10⁻³)/1.50 = 5.28 × 10⁻⁷ m (528 nm).
+[phy16-s2.7.3] The angles here are about 10⁻³ rad, so the small-angle approximation holds. In Young's slits θ is tiny, so Δy = λD/d is valid there only.
+[phy16-s2.8.b] A diffraction grating is like Young's slits with hundreds of slits instead of two. It gives sharp, bright images at large angles that are easy to measure.
+[phy16-s2.8.0] A diffraction grating is a large number of very narrow, equally spaced parallel slits (or lines) in a transparent piece of glass or plastic. It is described by the number of lines per millimetre.
+[phy16-s2.8.1] The grating spacing d is the distance between adjacent slits: d = 1 mm ÷ (lines per mm) = 1/N, where N is the number of lines per metre.
+[phy16-s2.8.2] Worked example (sample data): 300 lines per mm = 300 000 lines per m, so d = 3.33 × 10⁻⁶ m. 500 lines per mm gives d = 2.00 × 10⁻⁶ m.
+[phy16-s2.9.b] The formula links the angle of each bright image to the wavelength and the grating spacing.
+[phy16-s2.9.0] The formula is nλ = d sin θ. Here n is the order of the image (0, 1, 2 …), λ is the wavelength, d is the grating spacing, and θ is the angle between the straight-through direction (the zero order, n = 0) and the nth order image.
+[phy16-s2.9.1] The images are bright spots, symmetric on each side of the central spot.
+[phy16-s2.9.2] Where it comes from: light from adjacent slits travels parallel to the nth-order direction at angle θ. The extra distance travelled by light from one slit compared with the next is d sin θ.
+[phy16-s2.9.3] The waves from all the slits reinforce when this path difference equals a whole number of wavelengths, nλ.
+[phy16-s2.9.4] A grating gives sharper, brighter images than two slits because many slits reinforce in the same directions, so the maxima are bright and narrow. The maxima are also widely separated, so the angles are large and easy to measure.
+[phy16-s2.9.5] Diagram: a grating in a holder facing a screen a distance D away; a laser beam arriving at right angles.
+[phy16-s2.9.6] Show a central spot n = 0 and spots n = 1 and n = 2 on each side; the angle θ marked between the straight-through direction and the nth order image.
+[phy16-s2.10.b] Because sin θ depends on λ and d, you can predict how the pattern changes when either one changes. The same formula also sets how many images can be seen.
+[phy16-s2.10.0] A longer wavelength (red instead of green) gives larger angles, so the images are further apart and fewer can be seen. Red is diffracted more than blue.
+[phy16-s2.10.1] More lines per mm (smaller d) gives larger angles and fewer images. Fewer lines per mm gives smaller angles, with the images closer together and more of them.
+[phy16-s2.10.2] Moving the screen further away increases the distance on the screen but not the angle θ.
+[phy16-s2.10.3] White light gives a white central image and, at each order, a spectrum on each side with violet nearest the centre and red furthest.
+[phy16-s2.10.4] sin θ cannot exceed 1, so n ≤ d/λ. The largest whole number n is the maximum order n_max, and the total number of images is 2n_max + 1 (the central one plus those on both sides).
+[phy16-s2.10.5] If d/λ is not a whole number, take the whole number below it. A grating shows no images other than the central one if λ is larger than d, which is why radio waves (wavelengths of metres) show no diffraction at a grating of micrometre spacing.
+[phy16-s2.10.6] Worked example (sample data): 300 lines per mm (d = 3.33 × 10⁻⁶ m), light of wavelength 650 nm, screen at D = 1.50 m. First order: sin θ = 650 × 10⁻⁹/3.33 × 10⁻⁶ = 0.195, θ = 11.2°, x = 1.50 tan 11.2° = 0.298 m.
+[phy16-s2.10.7] Second order: sin θ = 0.390, θ = 23.0°, x = 1.50 tan 23.0° = 0.635 m. And n_max = 3.33 × 10⁻⁶/650 × 10⁻⁹ = 5.1, so n_max = 5 and the number of images is 2(5) + 1 = 11.
+[phy16-s2.11.b] Set up the grating at right angles to a narrow beam and measure the distance to each spot.
+[phy16-s2.11.0] Aim: to determine the wavelength of monochromatic light with a diffraction grating, using nλ = d sin θ.
+[phy16-s2.11.1] Apparatus: a laser (or a monochromatic source with a narrow slit and a lens to give a narrow parallel beam), a grating of known lines per mm, a white screen, a metre stick or tape, a clamp and stand, and a darkened room.
+[phy16-s2.11.2] Method: mount the grating at right angles to the beam, and put the screen a distance D (measured from the grating) behind it. Find the central spot (n = 0, the brightest, in line with the beam) and the first and second order spots either side.
+[phy16-s2.11.3] Measure x, the distance from the central spot to each nth-order spot, on the left and on the right. Calculate tan θ = x/D, find θ, and use λ = d sin θ/n.
+[phy16-s2.11.4] Identify the order by counting outward from the central spot, which is the brightest, with the spots symmetric about it; n = 1 is the nearest spot.
+[phy16-s2.11.5] Measure both sides to check that the grating is at right angles, and to average out error. If the angle between the left and right nth-order images is measured, θ is half of it.
+[phy16-s2.12.b] Turn the measured distances into angles, then find the wavelength from the table or the graph.
+[phy16-s2.12.0] Results: a table of n, x (or θ left and right), mean θ, sin θ and λ = d sin θ/n.
+[phy16-s2.12.1] The wavelength is the mean over the orders, or comes from a graph of sin θ against n, a straight line through the origin with slope λ/d, so λ = slope × d.
+[phy16-s2.12.2] Diagram: use the grating, screen and laser as for the grating setup, with D measured from the grating to the screen and x marked from the central spot to the nth-order spot.
+[phy16-s2.13.b] The numbers from a grating experiment turn into a wavelength, and quoting them with a comment on how well they agree is what gives a conclusion.
+[phy16-s2.13.0] Worked example (sample data): 500 lines per mm, so d = 2.00 × 10⁻⁶ m. Mean angles are 15.35° (n = 1, from 15.4° left and 15.3° right) and 32.05° (n = 2, from 32.0° left and 32.1° right).
+[phy16-s2.13.1] λ₁ = d sin θ/1 = 2.00 × 10⁻⁶ × 0.2647 = 5.29 × 10⁻⁷ m. λ₂ = 2.00 × 10⁻⁶ × 0.5307/2 = 5.31 × 10⁻⁷ m. The mean is 5.3 × 10⁻⁷ m (530 nm).
+[phy16-s2.13.2] Then n_max = d/λ = 2.00 × 10⁻⁶/5.3 × 10⁻⁷ = 3.8, so n_max = 3 and the number of images is 7.
+[phy16-s2.13.3] Secondary data (sample data), 300 lines per mm. n: 1, 2, 3, 4; θ/°: 9.1, 18.5, 28.5, 39.5; sin θ: 0.158, 0.317, 0.477, 0.636. The slope of sin θ against n is 0.636/4 = 0.159, a line through the origin.
+[phy16-s2.13.4] So λ = slope × d = 0.159 × 3.33 × 10⁻⁶ = 5.3 × 10⁻⁷ m. And n_max = 3.33 × 10⁻⁶/5.3 × 10⁻⁷ = 6.3, so n_max = 6. Quote the numbers and say how well the values agree.
+[phy16-s2.13.5] Random errors: judging the centre of each spot, and measuring x. Systematic errors: the grating not perpendicular to the beam, D measured to the wrong point (measure from the grating), a ruler that is not square, and a stated lines per mm that is not exact.
+[phy16-s2.13.6] Improvements: use a long D, use higher orders, average left and right, and repeat. Safety is the same as for the wave nature investigation: never look into the laser beam.
+
+CANDIDATES phy12-s3: 3. Wave behaviour
+[phy12-s3.0.b] When a wave meets something new, its behaviour changes. These changes follow patterns that only waves show, and that is why light and sound are modelled as waves.
+[phy12-s3.0.0] Waves change when they meet their environment: a barrier, a gap, another medium (material) or another wave. This produces five behaviours: reflection, refraction, diffraction, interference and polarisation.
+[phy12-s3.0.1] Because both light and sound show these behaviours, they are modelled as waves. Each behaviour is evidence for the wave model, and polarisation, which only transverse waves show, shows that light is transverse.
+[phy12-s3.0.2] Reflection: a wave bounces off a surface. Example: an echo of sound, or light from a mirror.
+[phy12-s3.0.3] Refraction: a wave changes speed as it passes into a new medium. Example: light going from air into glass.
+[phy12-s3.0.4] Diffraction: a wave spreads out through a gap or round an obstacle. Example: sound spreading through a doorway.
+[phy12-s3.0.5] Interference: two waves meet and combine. Example: loud and quiet places from two loudspeakers.
+[phy12-s3.0.6] Polarisation: the vibrations of a transverse wave are restricted to one plane. Example: light through a polarising filter.
+[phy12-s3.0.7] Ripple tank (a shallow tank of water): the standard laboratory way to show water waves reflecting from a straight barrier, refracting over a shallower region, diffracting through a gap and interfering from two dippers.
+[phy12-s3.1.b] To show how waves travel we use two kinds of line. Wavefronts show the wave itself, and rays show where it is going.
+[phy12-s3.1.0] A wavefront joins points that are vibrating in step, for example all the crests. A ray is a line showing the direction of travel of the wave and is at right angles to the wavefronts.
+[phy12-s3.1.1] Ray diagrams show how a beam of light travels. Draw straight arrowed lines, mark the normal (the line at 90° to the surface) as a dotted line, and label the angles of incidence and reflection.
+[phy12-s3.1.2] Diagram: draw plane wavefronts as parallel lines, with arrows (rays) at right angles to them.
+[phy12-s3.2.b] Reflection is the easiest wave behaviour to see: it is how mirrors work and how echoes form. Two simple laws describe it exactly.
+[phy12-s3.2.0] Reflection is a wave rebounding (bouncing off) a surface and staying in the same medium. The wave keeps its speed, frequency and wavelength.
+[phy12-s3.2.1] Terms: the incident ray is the ray arriving and the reflected ray is the ray leaving. The normal is the line at 90° to the surface at the point of incidence.
+[phy12-s3.2.2] The angle of incidence i and the angle of reflection r are both measured between the ray and the normal.
+[phy12-s3.2.3] Law 1: the incident ray, the reflected ray and the normal are in the same plane. Law 2: the angle of incidence equals the angle of reflection, i = r.
+[phy12-s3.2.4] A plane mirror image is virtual, the same size as the object, the same distance behind the mirror as the object is in front, and laterally inverted (left and right swapped).
+[phy12-s3.2.5] A virtual image is formed by rays that only appear to come from it, so it cannot be put on a screen.
+[phy12-s3.2.6] Reflection of sound is an echo, from a distant wall or cliff. Other uses are mirrors, periscopes (two plane mirrors) and reflecting road signs. Ultrasound scans use reflection of ultrasound.
+[phy12-s3.2.7] Diagram: a plane mirror with the incident ray, reflected ray and dotted normal, with i and r marked and equal. Also draw an object in front of a plane mirror with its image behind, rays traced back as dotted lines.
+[phy12-s3.3.b] You can check the law i = r with a plane mirror and a protractor. Write the experiment as apparatus, method and result.
+[phy12-s3.3.0] Apparatus: a plane mirror standing on a sheet of paper, a ray box or pins to make an incident ray, and a protractor.
+[phy12-s3.3.1] 1. Stand the mirror upright on the paper and draw a line along its back.
+[phy12-s3.3.2] 2. Send a ray at the mirror with a ray box, or line up pins, and mark points along the incident ray and the reflected ray.
+[phy12-s3.3.3] 3. Remove the mirror and draw the incident and reflected rays and the normal at 90° to the mirror line at the point of incidence.
+[phy12-s3.3.4] 4. Measure i and r from the normal with a protractor, and repeat for several angles.
+[phy12-s3.3.5] Result: r = i each time, which supports the law of reflection.
+[phy12-s3.4.b] Refraction is the change of speed when a wave moves from one medium into another. This subsection only introduces it, and the next chapter develops it.
+[phy12-s3.4.0] Refraction is the change in speed of a wave when it passes from one medium into another, which usually changes its direction as well. A wave entering the new medium along the normal changes speed but not direction.
+[phy12-s3.4.1] In refraction the frequency stays the same, and the speed and wavelength change (v = fλ with f fixed). Light slows down going from air to glass.
+[phy12-s3.4.2] Sample data: light of frequency 5.0 × 10¹⁴ Hz has λ = 6.0 × 10⁻⁷ m in air. In glass, where the speed is lower, f is still 5.0 × 10¹⁴ Hz and λ is smaller.
+[phy12-s3.4.3] The angles are related by n = sin i / sin r, and the experiment and total internal reflection are in the chapter on refraction, lenses and optics.
+[phy12-s3.4.4] Diagram: a ray bending towards the normal on entering glass from air, labelled incident ray, refracted ray, normal, air and glass.
+[phy12-s3.5.b] Waves do not travel only in straight lines. When they pass through a gap or round an obstacle they spread out, and how much they spread depends on the size of the gap.
+[phy12-s3.5.0] Diffraction is the spreading out of a wave as it passes through a gap or around an obstacle.
+[phy12-s3.5.1] The effect is largest when the width of the gap is about the same as the wavelength. A gap much wider than the wavelength gives little spreading.
+[phy12-s3.5.2] Sound has wavelengths of about a metre, so it spreads round a doorway or corner, which is why we hear people in the next room. Sample data: sound of 340 Hz in air (340 m s⁻¹) has λ = 1.0 m, similar to a doorway width.
+[phy12-s3.5.3] Visible light has λ of about 4 × 10⁻⁷ m to 7 × 10⁻⁷ m, far smaller than a doorway, so it does not noticeably diffract. This is why we cannot see round a corner.
+[phy12-s3.5.4] Light diffracts only through gaps of about its own wavelength, such as the slits of a diffraction grating.
+[phy12-s3.5.5] Diffraction is evidence for the wave model, because only waves spread out in this way.
+[phy12-s3.5.6] Diagram: plane wavefronts meeting a wide gap, with little spreading, and a narrow gap about one wavelength wide, with semicircular wavefronts spreading out.
+[phy12-s3.6.b] When two waves meet, they do not bounce off each other. They pass through and add together while they overlap, and the result can be bigger or smaller than either wave.
+[phy12-s3.6.0] Interference happens when two or more waves meet and combine (superposition). The resultant displacement is the sum of the individual displacements.
+[phy12-s3.6.1] Constructive interference: crests meet crests (the waves are in phase, moving together), giving a larger amplitude.
+[phy12-s3.6.2] Destructive interference: a crest meets a trough, giving a smaller amplitude. Total destruction needs waves of the same amplitude and a crest meeting a trough exactly.
+[phy12-s3.6.3] Evidence for the wave model: an alternating pattern of loud and quiet (sound) or bright and dark (light) can only be explained with waves. A particle model does not explain interference.
+[phy12-s3.6.4] Sound demonstration: connect two loudspeakers to the same signal generator and walk along a line in front of them, and the loudness rises and falls. Alternatively, rotate a vibrating tuning fork held near the ear.
+[phy12-s3.6.5] Diagram: two sine waves added, with constructive interference giving a large resultant, labelled crest + crest, and destructive interference giving a flat resultant, labelled crest + trough.
+[phy12-s3.7.b] Polarisation is the one behaviour that only transverse waves can show. It is the strongest evidence that light is transverse.
+[phy12-s3.7.0] Polarisation is restricting the vibrations of a transverse wave to one plane. An unpolarised beam has vibrations in all planes at right angles to its direction of travel.
+[phy12-s3.7.1] Only transverse waves can be polarised. Light can be, so light is transverse. Sound is longitudinal and cannot be polarised.
+[phy12-s3.7.2] Polarising filters (polaroid) pass vibrations only in one plane. Two polaroids with their planes parallel pass light, and as one is rotated the light fades.
+[phy12-s3.7.3] When the planes are at 90° to each other, almost no light passes. Rotating one polaroid once in this way is the demonstration.
+[phy12-s3.7.4] Experiment: the apparatus is a light source and two pieces of polaroid. Look through both and rotate one. The intensity (brightness) decreases to near zero.
+[phy12-s3.7.5] Applications: polarising sunglasses cut glare from reflected light, which is partly polarised. Polarising filters are used on cameras. In stress analysis, transparent plastic models between polarisers show colour patterns where the material is under stress, which checks for defects.
+[phy12-s3.7.6] Diagram: an unpolarised beam with vibrations in several planes passes through a first polaroid (vibrations in one plane only) and then a second polaroid at 90° (no light passes), with the planes of vibration labelled.
+[phy12-s3.8.b] Putting the five behaviours together shows what light and sound really are. The pattern of which ones each shows leads to a firm conclusion.
+[phy12-s3.8.0] Light shows reflection, refraction, diffraction, interference and polarisation.
+[phy12-s3.8.1] Sound shows reflection, refraction, diffraction and interference, but not polarisation.
+[phy12-s3.8.2] Conclusion: light and sound are waves. Light is transverse, because it can be polarised, and sound is longitudinal, because it cannot.
+[phy12-s3.8.3] Behaviours such as interference are not explained by a particle model of light, which the chapter on the wave nature of light develops with Young's experiment.
+
+CANDIDATES phy16-s1: 1. Stationary waves on strings
+[phy16-s1.0.b] Waves can pass through each other, and where they overlap they add together. This adding is the idea behind every stationary wave, so it comes first.
+[phy16-s1.0.0] The principle of superposition says that when two waves meet, the resultant displacement at each point is the sum of the two displacements at that point. The waves then carry on unchanged.
+[phy16-s1.0.1] Interference is the result of this adding. Where a crest meets a crest, or a trough meets a trough, the waves reinforce each other: this is constructive interference, and it gives a bigger amplitude.
+[phy16-s1.0.2] Where a crest meets a trough, the waves cancel each other: this is destructive interference, and it gives a smaller amplitude, or zero if the two waves are equal in size.
+[phy16-s1.0.3] So interference needs no special wave: any two waves that overlap in the same place will show it.
+[phy16-s1.1.b] A stationary (standing) wave is a pattern that stays in place instead of travelling along the string. It is made by two waves of the same frequency, wavelength and speed moving along the same string in opposite directions.
+[phy16-s1.1.0] Start the vibration by plucking or bowing the string, or by driving it with a vibrator. The wave travels to a fixed end, reflects there (and is inverted), and comes back along the string.
+[phy16-s1.1.1] The returning wave meets the incoming wave, and the two interfere. Because the two waves move in opposite directions, the pattern they make does not move along the string.
+[phy16-s1.1.2] Only certain frequencies work. At those frequencies the pattern of the two waves repeats in the same places and builds up into a clear stationary wave.
+[phy16-s1.1.3] At other frequencies the waves do not reinforce each other in a steady way, so the vibration stays small.
+[phy16-s1.1.4] A stationary wave can only form if a whole number of half wavelengths fits on the string: l = nλ/2, where l is the length of the string, λ the wavelength and n = 1, 2, 3 and so on.
+[phy16-s1.1.5] The fixed ends cannot move, so each fixed end is a node (a point of no movement, defined in the next block). This is why a half wavelength must fit a whole number of times.
+[phy16-s1.2.b] A stationary wave has fixed places where the string never moves and fixed places where it moves most. These have names, and the distances between them depend on the wavelength.
+[phy16-s1.2.0] A node is a point on the string that never moves (zero displacement at all times). It is a point of permanent destructive interference, because the two waves always arrive there in antiphase (crest meets trough).
+[phy16-s1.2.1] An antinode is a point where the string vibrates with maximum amplitude. It is a point of constructive interference, because the two waves always arrive there in phase.
+[phy16-s1.2.2] The distance between two adjacent nodes, or two adjacent antinodes, is λ/2. The distance from a node to the next antinode is λ/4. Here λ is the wavelength of the two travelling waves.
+[phy16-s1.2.3] Worked example (sample data): waves on a string travel at 400 m s⁻¹, and two adjacent nodes are 0.45 m apart. Then λ/2 = 0.45 m, so λ = 0.90 m and f = v/λ = 400/0.90 = 444 Hz.
+[phy16-s1.2.4] A node has zero amplitude, not zero energy. At a node the string is still, and at an antinode it moves most.
+[phy16-s1.2.5] Diagram: a string fixed at both ends, drawn as two mirror-image curves (the two extreme positions of the vibrating string). Label N at each node, A at each antinode, and mark the distance between adjacent nodes as λ/2.
+[phy16-s1.3.b] A stationary wave looks and behaves quite differently from the waves you have met that travel along a string. Examiners can ask for the differences, so they are worth learning as pairs.
+[phy16-s1.3.0] Amplitude: in a travelling wave every point reaches the same amplitude. In a stationary wave the amplitude varies from zero at the nodes to a maximum at the antinodes.
+[phy16-s1.3.1] Pattern: in a travelling wave the pattern moves along. In a stationary wave the pattern does not move.
+[phy16-s1.3.2] Energy: a travelling wave carries energy along the string. A stationary wave has no net transfer of energy along the string, because the two waves carry energy in opposite directions.
+[phy16-s1.3.3] Phase: all points between two adjacent nodes move in phase (together). Points in neighbouring loops move in antiphase, which means in opposite directions.
+[phy16-s1.4.b] A string fixed at both ends can vibrate in a series of patterns, each with its own frequency. The simplest pattern has the lowest frequency, and the others are whole-number multiples of it.
+[phy16-s1.4.0] The fundamental frequency f₁ is the lowest frequency at which a stationary wave forms on the string. The string vibrates in one loop: a node at each end and one antinode in the middle.
+[phy16-s1.4.1] In that one loop l = λ/2, so the wavelength of the fundamental is λ = 2l, not l. This is also called the first harmonic.
+[phy16-s1.4.2] Harmonics are the frequencies at which a stationary wave can form on the string. They are whole-number multiples of the fundamental: f₁, 2f₁, 3f₁ and so on.
+[phy16-s1.4.3] The nth harmonic has n loops (n antinodes) and n + 1 nodes, counting the two end nodes. So l = nλₙ/2, λₙ = 2l/n and fₙ = n f₁ for the same string and tension.
+[phy16-s1.4.4] The numbering is simple: the first harmonic is the fundamental, the second harmonic is 2f₁ with two loops, and so on. The older word overtone is not used in the 2025 specification.
+[phy16-s1.4.5] Use v = fₙλₙ to link speed, wavelength and any harmonic. For a given string and tension the wave speed v is the same for every harmonic.
+[phy16-s1.4.6] Worked example (sample data): l = 0.80 m and wave speed 320 m s⁻¹. First harmonic: λ = 1.6 m, so f₁ = 320/1.6 = 200 Hz. Third harmonic: λ₃ = 2(0.80)/3 = 0.533 m, so f₃ = 320/0.533 = 600 Hz = 3 × 200 Hz.
+[phy16-s1.4.7] A real string can vibrate with several harmonics at once. The note heard from a plucked string is dominated by the fundamental.
+[phy16-s1.5.b] Examiners ask for the harmonics as drawings, so it helps to know exactly what each one looks like. Each is the same string, with more loops fitted into the same length.
+[phy16-s1.5.0] First harmonic: 2 nodes (the two ends) and 1 antinode, with λ = 2l.
+[phy16-s1.5.1] Second harmonic: 3 nodes and 2 antinodes, with λ = l.
+[phy16-s1.5.2] Third harmonic: 4 nodes and 3 antinodes, with λ = 2l/3.
+[phy16-s1.5.3] Each time the harmonic number goes up by one, one more half wavelength fits on the string, so the wavelength gets shorter and the frequency higher.
+[phy16-s1.5.4] Diagram: three separate drawings of the same string, one above the other. Label each with its harmonic number, mark N at every node and A at every antinode, and write the wavelength 2l, l or 2l/3 beside it.
+[phy16-s1.6.b] What decides the fundamental frequency of a string? Three things: how long the vibrating part is, how tightly it is stretched, and how heavy it is. One formula puts all three together.
+[phy16-s1.6.0] The fundamental frequency of a stretched string is f = (1/2l)√(T/μ). This is the model the specification asks you to verify.
+[phy16-s1.6.1] The symbols: f is the fundamental frequency in Hz (s⁻¹); l is the length of the vibrating part of the string, between the two fixed ends, in m; T is the tension in N; μ is the mass per unit length (linear density) in kg m⁻¹.
+[phy16-s1.6.2] Mass per unit length is μ = (mass of the string)/(length of the string). Weigh a measured length of string to find it: 2.00 m of string with mass 2.0 g gives μ = 2.0 × 10⁻³ kg / 2.00 m = 1.0 × 10⁻³ kg m⁻¹.
+[phy16-s1.6.3] Where it comes from: the speed of a wave on the string is v = √(T/μ), and the fundamental has λ = 2l, so f = v/λ = (1/2l)√(T/μ). Any harmonic is then fₙ = (n/2l)√(T/μ).
+[phy16-s1.6.4] Unit check: T/μ has units N/(kg m⁻¹) = (kg m s⁻²)/(kg m⁻¹) = m² s⁻². Its square root is m s⁻¹, a speed, and dividing by 2l (in m) gives s⁻¹, which is Hz. The 2 has no units.
+[phy16-s1.6.5] The length l is the vibrating length between the two supports, not the whole string. If a string of total length L and mass m vibrates over a shorter distance, use μ = m/L for the whole string and l for the vibrating part.
+[phy16-s1.7.b] Because the formula is a proportion, you can often answer without a calculator. Change one quantity, keep the others fixed, and read off what happens to the frequency.
+[phy16-s1.7.0] With the other quantities constant: f ∝ √T, f ∝ 1/l and f ∝ 1/√μ. Equivalently, f² ∝ T.
+[phy16-s1.7.1] Changing one quantity by a factor k: tension × k gives f × √k; length × k gives f ÷ k; mass per unit length × k gives f ÷ √k.
+[phy16-s1.7.2] So four times the tension only doubles f, because f ∝ √T and not T. Half the length doubles f (one octave higher), and four times the mass per unit length halves f.
+[phy16-s1.7.3] Greater tension gives a stronger restoring force, so the wave is faster and the frequency higher. A heavier string (larger μ) has more inertia, so the wave is slower and the frequency lower.
+[phy16-s1.7.4] A shorter string has a shorter wavelength at the fundamental (λ = 2l), so its frequency is higher.
+[phy16-s1.7.5] In everyday terms: tightening a guitar or violin string raises the pitch; pressing a string on a fret shortens l and raises f; bass strings are thicker or wound (larger μ) and have a lower f.
+[phy16-s1.8.b] Four kinds of calculation come up: find f, find T to tune a string, find μ, and find the effect of a change. Convert grams to kilograms and centimetres to metres before you start.
+[phy16-s1.8.0] Rearrangements of f = (1/2l)√(T/μ): T = 4l²μf²; μ = T/(4l²f²); l = (1/2f)√(T/μ).
+[phy16-s1.8.1] Worked example (sample data): l = 0.60 m, T = 49 N, μ = 1.0 × 10⁻³ kg m⁻¹. √(T/μ) = √49 000 = 221 m s⁻¹, so f₁ = 221.4/(2 × 0.60) = 184 Hz (3 s.f.).
+[phy16-s1.8.2] Continuing: the second harmonic is 369 Hz and the third harmonic is 553 Hz, because fₙ = n f₁.
+[phy16-s1.8.3] Tuning (sample data): a string at 200 Hz under 16 N is tuned to 300 Hz by changing only the tension. f ∝ √T, so T = 16 × (300/200)² = 16 × 2.25 = 36 N.
+[phy16-s1.8.4] Changing the length (sample data): halving the length of that string at the same tension gives 400 Hz, because f ∝ 1/l.
+[phy16-s1.8.5] For effects of a change, use the proportions rather than recalculating the whole formula.
+[phy16-s1.9.b] Before measuring, decide what you test, what you change and what you keep constant, and set up the sonometer.
+[phy16-s1.9.0] Aim: to verify f = (1/2l)√(T/μ) by showing that f is proportional to the predicted function of the quantity varied. The model predicts straight-line graphs through the origin: f against √T (or f² against T) with l constant, and f against 1/l with T constant.
+[phy16-s1.9.1] Tension version: the independent variable is T, the dependent variable is f, and l and μ are controlled (same string, same length). Length version: the independent variable is l, the dependent variable is f, and T and μ are controlled.
+[phy16-s1.9.2] Apparatus: a sonometer (a string stretched over two movable bridges on a wooden box), a hanger with weights over a pulley (or a newton balance) to set the tension, tuning forks or a signal generator with a vibrator, small paper riders, a metre stick and a balance.
+[phy16-s1.10.b] Each quantity has its own way of being measured, and resonance tells you the string is vibrating at its natural frequency.
+[phy16-s1.10.0] Measuring tension: T = mg of the weights, including the hanger, with g = 9.8 m s⁻². A 4.0 kg mass gives T = 4.0 × 9.8 = 39 N. Or read the tension directly from the newton balance.
+[phy16-s1.10.1] Measuring length: use the metre stick to measure between the two bridges, at the points where the string leaves them.
+[phy16-s1.10.2] Measuring frequency: it is the frequency of the tuning fork, or the setting on the signal generator, at which the string resonates (its large-amplitude response when the driving frequency equals its own natural frequency).
+[phy16-s1.10.3] Detecting resonance: the paper rider at the midpoint, which is an antinode of the fundamental, is thrown off by the large vibration, and the note is louder.
+[phy16-s1.10.4] A rider placed at a node stays on. At the second harmonic the midpoint is a node, so a rider that falls off at the midpoint shows the fundamental.
+[phy16-s1.10.5] Diagram: the string between two bridges on the sonometer box; a pulley at one end with a hanger of weights giving tension T; the length l marked between the bridges.
+[phy16-s1.10.6] Also show a signal generator connected to a vibrator (or a tuning fork on the box) and a paper rider at the midpoint. Label bridges, string, rider, weights and driver.
+[phy16-s1.11.b] Once the apparatus is set up, the method repeats one measurement several times, and the graph turns the model into a straight line. The slope then gives a value you can check.
+[phy16-s1.11.0] Tension version: fix l (for example 0.65 m) throughout. Start with a small tension, set the driver to a frequency and adjust the tension until the rider at the midpoint falls off. Record T and f, and repeat for at least six frequencies.
+[phy16-s1.11.1] Length version: keep T fixed. For each tuning fork or frequency, slide one bridge until the rider falls off, measure l, and record f and l. Repeat for at least six values.
+[phy16-s1.11.2] Results table: columns for f/Hz and T/N (or l/m), with a column for √T, or f², or 1/l. Repeat readings and average where you can.
+[phy16-s1.11.3] Graphs: plot f against √T (or f² against T), or f against 1/l. Each should be a straight line through the origin. A graph of f against l alone is a curve (a hyperbola) and cannot verify the model directly.
+[phy16-s1.11.4] Using the slope m to find μ: f against √T gives μ = 1/(4l²m²); f² against T gives μ = 1/(4l²m); f against 1/l gives μ = T/(4m²). Say which graph you used, because the m is squared in the first and the third but not in the second.
+[phy16-s1.11.5] Conclusion: the graph is a straight line through the origin, so f ∝ √T (or f ∝ 1/l), as the model predicts. The model is verified if μ from the slope agrees, within the uncertainty, with μ found by weighing a measured length of the string.
+[phy16-s1.11.6] Sources of error: judging when the rider falls (resonance happens over a small range of frequency); a wrong tension reading, such as leaving out the hanger or pulley friction; bridges that are not sharp; a string that is not uniform.
+[phy16-s1.11.7] Improvements: use a signal generator for fine frequency control, repeat and average, use sharp bridges, include the hanger in T, and check μ by weighing. Safety: do not over-tension the string, wear eye protection, put a tray under the weights, and keep the volume low.
+[phy16-s1.12.b] Secondary data are measurements someone else collected, so you cannot change the method. You analyse the numbers, and you also judge how good they are.
+[phy16-s1.12.0] Judge the data first: are units given, are the other variables stated as controlled, are there enough points, is the scatter sensible, and is an uncertainty or number of significant figures given?
+[phy16-s1.12.1] The relationship to verify is, for a string at fixed tension and mass per unit length, f ∝ 1/l. That means the product f × l is constant. It follows from f = (1/2l)√(T/μ).
+[phy16-s1.12.2] Method: 1. calculate 1/l for each point. 2. Check that f × l is constant within the scatter. 3. Plot f against 1/l.
+[phy16-s1.12.3] 4. Draw the line of best fit. 5. Check that it is straight and passes through the origin. 6. Find the slope m, then μ = T/(4m²) if T is known.
+[phy16-s1.12.4] Worked data (sample data), T = 40 N. l/m: 0.90, 0.75, 0.60, 0.50, 0.40, 0.30. f/Hz: 111, 133, 167, 200, 250, 333. So 1/l/m⁻¹ is 1.11, 1.33, 1.67, 2.00, 2.50, 3.33, and f × l ≈ 100 Hz m each time.
+[phy16-s1.12.5] The slope of f against 1/l is 100 Hz m, which matches (1/2)√(T/μ) = (1/2)√40 000 = 100 Hz m. Then μ = T/(4m²) = 40/(4 × 10 000) = 1.0 × 10⁻³ kg m⁻¹.
+[phy16-s1.12.6] A good conclusion quotes the numbers (the constant product, the slope, the line through the origin) and states whether f ∝ 1/l is verified within the scatter.
+[phy16-s1.12.7] Reading data that do not fit: a line that misses the origin suggests a systematic error, such as a wrong length measurement. One point far from the line is an outlier to check, not to throw away without a reason.
+[phy16-s1.13.b] At Higher Level you also verify the whole model, f = (1/2l)√(T/μ), from a data set in which the tension is varied. The steps are the same as for length and frequency, with f² against T as the straight line.
+[phy16-s1.13.0] Take a data set in which T is varied and l and μ are fixed. Calculate √T, or use f², plot the graph, find the slope, and compare it with the prediction of the model.
+[phy16-s1.13.1] Worked data (sample data), l = 0.65 m. T/N: 10, 20, 30, 40, 50, 60. f/Hz: 77, 109, 133, 154, 172, 188. So f²/Hz² is 5 929, 11 881, 17 689, 23 716, 29 584, 35 344.
+[phy16-s1.13.2] The slope of f² against T is (35 344 − 5 929)/(60 − 10) = 588 Hz² N⁻¹, and the graph is a straight line through the origin.
+[phy16-s1.13.3] Then μ = 1/(4l² × slope) = 1/(4 × 0.65² × 588) = 1/994 = 1.0 × 10⁻³ kg m⁻¹. The string's own mass and length (2.0 g in 2.00 m) give 1.0 × 10⁻³ kg m⁻¹, so the two agree within about 1%.
+[phy16-s1.13.4] A model is supported, not proved, when the data agree with its predictions within the uncertainty. Compare μ from the slope with the independent value and give a percentage difference: (difference ÷ independent value) × 100.
+[phy16-s1.13.5] To evaluate a claim from data, pick two points, calculate the frequency the model predicts, compare it with the measured value, and state the size of the difference.
+
+CANDIDATES phy14-s1: 1. The electromagnetic spectrum and dispersion
+[phy14-s1.0.b] Light, radio waves and X-rays look very different, but they are all the same kind of wave. Together they make up the electromagnetic (EM) spectrum, and the only real differences between them are wavelength and frequency.
+[phy14-s1.0.0] An electromagnetic wave is a transverse wave (the oscillation is at right angles to the direction of travel) made of oscillating electric and magnetic fields. It carries energy and needs no medium, so it can cross empty space.
+[phy14-s1.0.1] In a vacuum every EM wave travels at the same speed, c = 3.0 × 10⁸ m s⁻¹. In air the speed is almost the same.
+[phy14-s1.0.2] The electromagnetic spectrum is the whole family of EM waves arranged in order of wavelength or frequency. It is continuous, so the bands have no sharp edges and neighbouring bands overlap.
+[phy14-s1.0.3] The specification describes the spectrum as a family of radiation travelling at the speed of light as a stream of photons with wave-like properties. A photon is a packet of EM energy.
+[phy14-s1.0.4] The energy of one photon depends on frequency: E = hf, where h = 6.63 × 10⁻³⁴ J s. Higher frequency means more energy per photon, which is why X-rays are far more damaging than radio waves.
+[phy14-s1.0.5] Because c is fixed, c = fλ holds for every EM wave in a vacuum, so higher frequency means shorter wavelength. Use λ in m, f in Hz and c in m s⁻¹.
+[phy14-s1.1.b] The spectrum is divided into seven named bands. You need to put them in order and know that increasing frequency means decreasing wavelength.
+[phy14-s1.1.0] In order of increasing frequency: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. Radio has the lowest frequency and gamma rays the highest.
+[phy14-s1.1.1] In order of decreasing wavelength the list is the same, because a longer wavelength means a lower frequency. The two orders are not opposite lists of names; they are the same list read with the other quantity.
+[phy14-s1.1.2] Typical wavelengths (textbook values; the edges are not sharp): radio, longer than about 1 m up to kilometres; microwaves, about 1 mm to 1 m; infrared, about 700 nm to 1 mm.
+[phy14-s1.1.3] Visible light is about 400 nm to 700 nm. Ultraviolet is about 10 nm to 400 nm, X-rays about 0.01 nm to 10 nm, and gamma rays are shorter than about 0.01 nm.
+[phy14-s1.1.4] Prefixes: kHz is 10³ Hz, MHz is 10⁶ Hz, GHz is 10⁹ Hz and THz is 10¹² Hz. A nanometre (nm) is 10⁻⁹ m.
+[phy14-s1.2.b] Visible light is a very narrow slice of the spectrum, the only part the human eye detects. Inside it, each colour has its own wavelength and frequency.
+[phy14-s1.2.0] Visible light runs from about 400 nm (violet) to about 700 nm (red). Using f = c/λ, 700 nm gives a frequency of about 4.3 × 10¹⁴ Hz and 400 nm gives about 7.5 × 10¹⁴ Hz.
+[phy14-s1.2.1] From the longest wavelength to the shortest, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.2.2] Red has the longest wavelength and the lowest frequency. Violet has the shortest wavelength and the highest frequency, so a violet photon carries more energy than a red one.
+[phy14-s1.3.b] The bands are the same kind of wave, so they obey the same wave laws. What changes from band to band is how each is made, detected, absorbed and used.
+[phy14-s1.3.0] All EM waves travel at c in a vacuum, carry energy, and can be reflected, refracted, diffracted (spread out round an edge or through a gap), made to interfere and polarised.
+[phy14-s1.3.1] They differ in how they are produced, how they are detected, how materials absorb them, and what they are used for.
+[phy14-s1.3.2] Diffraction is noticeable only when the wavelength is comparable to the size of the gap or obstacle. This is why long radio waves bend round hills and buildings, while light, with a far smaller wavelength, shows no such bending at everyday scales.
+[phy14-s1.4.b] The parts of the spectrum beyond visible light were found one at a time, by people who looked for effects just past the ends of the visible spectrum.
+[phy14-s1.4.0] In 1800 William Herschel found infrared: a thermometer placed beyond the red end of a prism's spectrum warmed up even though no light was visible there.
+[phy14-s1.4.1] In 1801 Johann Ritter found ultraviolet: silver chloride darkened beyond the violet end of the spectrum.
+[phy14-s1.4.2] In the 1860s James Clerk Maxwell showed that light is an electromagnetic wave and predicted that other EM waves should exist.
+[phy14-s1.4.3] In the late 1880s Heinrich Hertz made and detected radio waves, confirming Maxwell's prediction.
+[phy14-s1.5.b] EM waves are made whenever electric charges accelerate or change energy. Different ways of doing this produce different bands.
+[phy14-s1.5.0] Charges oscillating in a conductor, such as alternating current in a radio aerial or transmitter, produce radio waves and microwaves.
+[phy14-s1.5.1] Hot objects emit a spread of wavelengths, and the hotter the object, the shorter the typical wavelength. Warm everyday objects emit infrared, a hot filament glows, and the Sun is hot enough to emit mostly visible light with infrared and ultraviolet.
+[phy14-s1.5.2] Every object above absolute zero emits infrared radiation. The hotter it is, the more it emits and the shorter the typical wavelength.
+[phy14-s1.5.3] Electrons changing energy level inside atoms emit visible and ultraviolet light, and X-rays when the electrons involved are the inner ones.
+[phy14-s1.5.4] Fast electrons suddenly stopped by a metal target produce X-rays.
+[phy14-s1.5.5] Changes in the nucleus (the tiny central part of an atom) produce gamma rays.
+[phy14-s1.6.b] These two bands have the longest wavelengths, and they carry most of our communications. Their sources are mainly electrical circuits.
+[phy14-s1.6.0] Radio waves are made by transmitter aerials, where charges oscillate, and by natural sources such as stars and galaxies, which radio telescopes study. They are detected by an aerial connected to a receiver.
+[phy14-s1.6.1] Uses of radio waves: radio and television broadcasting, radar, communicating with satellites and spacecraft, and mobile and wireless systems at the short-wavelength end. FM radio broadcasts are at about 88 to 108 MHz.
+[phy14-s1.6.2] Radio waves have wavelengths from metres to kilometres, so they diffract round hills and buildings. At everyday levels they are not a hazard.
+[phy14-s1.6.3] Microwaves are made by a magnetron (the device inside a microwave oven) and by transmitter circuits for phones, Wi-Fi, satellites and radar. They are detected by an aerial and receiver. Wi-Fi uses microwaves at about 2.4 GHz.
+[phy14-s1.6.4] Uses of microwaves: microwave ovens, mobile-phone and Wi-Fi signals, satellite communication and radar. In an oven, water molecules in the food absorb the energy and the food heats.
+[phy14-s1.6.5] The hazard of microwaves is that absorption heats body tissue, which is why the oven door is shielded.
+[phy14-s1.7.b] Infrared is the heat radiation given out by anything warm. Visible light is the narrow band our eyes use, and it is also the basis of much technology.
+[phy14-s1.7.0] Infrared sources are all warm objects: people, fires, radiators, the Sun and filament lamps.
+[phy14-s1.7.1] Uses of infrared: heating and cooking (grills, radiant heaters), TV and other remote controls (an infrared remote typically uses a wavelength of about 940 nm), thermal imaging and night vision, forehead thermometers, and weather-satellite images of cloud and temperature.
+[phy14-s1.7.2] Infrared is detected by a thermometer with a blackened bulb (black absorbs radiation well, so the bulb warms), a thermopile, an infrared camera, a digital camera, or heat-sensitive skin. A phone camera shows a remote control's infrared as a white or purple glow.
+[phy14-s1.7.3] The hazard of infrared is its heating effect, which can cause burns.
+[phy14-s1.7.4] Visible light comes from the Sun, flames, filament lamps, LEDs and other hot or luminous objects. Uses include seeing, photography, optical fibres and lasers.
+[phy14-s1.7.5] Visible light is detected by the retina (the light-sensitive layer at the back of the eye), photographic film, light-dependent resistors, photocells and camera sensors.
+[phy14-s1.7.6] The hazard of visible light is that very bright sources, such as the Sun or lasers, can damage the retina.
+[phy14-s1.8.b] Ultraviolet (UV) lies just beyond violet, with a shorter wavelength and a higher frequency. Each UV photon carries more energy than a visible photon, which makes UV both useful and harmful.
+[phy14-s1.8.0] UV sources are the Sun, UV lamps and tubes, electric arcs such as those in welding, and very hot objects.
+[phy14-s1.8.1] Uses: sterilising water and surfaces (UV kills microbes), fluorescent effects such as security marks on notes that detect forgeries, curing dental fillings and glues, sunbeds, and causing the skin to make vitamin D.
+[phy14-s1.8.2] UV is detected by fluorescent materials (which glow when UV falls on them), photographic film, UV-sensitive paper and sensors.
+[phy14-s1.8.3] Hazards: sunburn, skin ageing, skin cancer and eye damage, because UV photons carry enough energy to damage cells.
+[phy14-s1.8.4] UV is partly ionising: the highest-frequency UV can knock electrons out of atoms.
+[phy14-s1.9.b] These two bands have the shortest wavelengths and the highest frequencies, so their photons carry the most energy. They overlap in wavelength, and the difference between them is where they come from.
+[phy14-s1.9.0] X-rays are made when a beam of fast electrons strikes a metal target, and by some hot cosmic objects. They are detected by photographic film, fluorescent screens, digital detectors and a Geiger–Müller tube.
+[phy14-s1.9.1] Uses of X-rays: imaging bones, airport baggage scanners, checking welds and castings for cracks, and treating cancer. They pass through soft tissue but are absorbed more by bone and denser material, which is why bones show up on an X-ray image.
+[phy14-s1.9.2] Gamma rays come from the nucleus of a radioactive atom, from nuclear reactions and from some cosmic events. They are detected by a Geiger–Müller tube or a scintillation detector.
+[phy14-s1.9.3] Uses of gamma rays: sterilising medical equipment, food irradiation, killing cancer cells (radiotherapy), tracing and imaging in medicine, and finding flaws in metal. Cobalt-60 is a gamma-ray source used for sterilising and food irradiation.
+[phy14-s1.9.4] Both X-rays and gamma rays are ionising, so they damage cells. Gamma rays are also highly penetrating, so they are shielded with thick lead or concrete.
+[phy14-s1.9.5] X-rays and gamma rays overlap in wavelength and frequency. The difference is origin: X-rays come from electrons in atoms or electrons being stopped, gamma rays from the nucleus. Penetration and energy depend on the individual ray, not on its name.
+[phy14-s1.10.b] Some radiation carries enough energy per photon to wreck atoms. This is the dividing line between harmless-at-low-levels and dangerous radiation, and it depends on frequency, not brightness.
+[phy14-s1.10.0] Ionising radiation is radiation whose photons carry enough energy to knock electrons out of atoms and molecules, forming ions (charged particles). This can damage living cells and DNA, and can cause cancer.
+[phy14-s1.10.1] Ionising: X-rays, gamma rays and the highest-frequency ultraviolet. Non-ionising: radio waves, microwaves, infrared and visible light. Ionising ability increases with frequency.
+[phy14-s1.10.2] The reason is photon energy, E = hf. One photon must carry enough energy to free an electron, and many weak photons do not add up to one strong one.
+[phy14-s1.10.3] A very powerful beam of low-frequency radiation, such as a powerful microwave source, does not ionise, though it can still heat tissue. A faint X-ray beam does ionise.
+[phy14-s1.10.4] Safety: limit the time exposed, keep your distance and use shielding (lead for X-rays and gamma rays). For UV, use sunscreen, clothing and sunglasses. Medical X-rays are used only when the benefit outweighs the risk.
+[phy14-s1.10.5] Alpha and beta radiation are particles, not EM waves. Only gamma radiation is part of the EM spectrum.
+[phy14-s1.11.b] These are sample data calculations. Each uses c = fλ, with c = 3.0 × 10⁸ m s⁻¹ and everything converted to hertz and metres first.
+[phy14-s1.11.0] Radio at 100 MHz: convert 100 MHz to 1.0 × 10⁸ Hz. Then λ = c/f = 3.0 × 10⁸ ÷ 1.0 × 10⁸ = 3.0 m.
+[phy14-s1.11.1] Wi-Fi at 2.4 GHz: convert to 2.4 × 10⁹ Hz. Then λ = 3.0 × 10⁸ ÷ 2.4 × 10⁹ = 0.125 m, which is about 0.13 m.
+[phy14-s1.11.2] Visible light of wavelength 500 nm: convert to 5.0 × 10⁻⁷ m. Then f = c/λ = 3.0 × 10⁸ ÷ 5.0 × 10⁻⁷ = 6.0 × 10¹⁴ Hz.
+[phy14-s1.11.3] An X-ray of wavelength 0.10 nm: convert to 1.0 × 10⁻¹⁰ m. Then f = 3.0 × 10⁸ ÷ 1.0 × 10⁻¹⁰ = 3.0 × 10¹⁸ Hz.
+[phy14-s1.12.b] Comparing the energy of one visible and one ultraviolet photon shows why higher frequency means more energy per photon. This is sample data, with h = 6.63 × 10⁻³⁴ J s.
+[phy14-s1.12.0] Visible photon, 500 nm: f = 6.0 × 10¹⁴ Hz from the previous block. E = hf = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ = 4.0 × 10⁻¹⁹ J.
+[phy14-s1.12.1] Ultraviolet photon, 300 nm = 3.0 × 10⁻⁷ m: f = 3.0 × 10⁸ ÷ 3.0 × 10⁻⁷ = 1.0 × 10¹⁵ Hz.
+[phy14-s1.12.2] Then E = hf = 6.63 × 10⁻³⁴ × 1.0 × 10¹⁵ = 6.6 × 10⁻¹⁹ J.
+[phy14-s1.12.3] The UV photon carries about 1.7 times as much energy as the visible photon, because its frequency is higher. This is why UV can ionise atoms and damage cells, while ordinary visible light cannot ionise.
+[phy14-s1.13.b] Exams often ask you to categorise: put wavelengths or frequencies in order and name the band for each. A short set of comparisons settles most of them.
+[phy14-s1.13.0] Radio waves have longer wavelengths and lower frequencies than visible light.
+[phy14-s1.13.1] Infrared has a longer wavelength than visible light, and ultraviolet has a shorter wavelength than infrared.
+[phy14-s1.13.2] To order a list, convert everything to the same unit and powers of ten, then match each value to its band using the typical ranges. Name the band beside each value.
+[phy14-s1.14.b] Dispersion is what a prism does to white light. It shows that white light is not a plain colourless beam but a mixture of colours.
+[phy14-s1.14.0] Dispersion is the splitting of white light into its constituent colours (a spectrum) because the different colours (wavelengths) are bent by different amounts when they are refracted.
+[phy14-s1.14.1] It shows that white light is a mixture of all the colours of the spectrum. The prism does not add colour.
+[phy14-s1.14.2] The cause is that the refractive index of a transparent material is slightly different for each wavelength. In glass, violet travels slowest and has the largest refractive index, while red travels fastest and has the smallest.
+[phy14-s1.14.3] So violet is bent most and red least when the light is refracted.
+[phy14-s1.14.4] The frequency of each colour does not change in the glass; its speed and wavelength do.
+[phy14-s1.14.5] In a vacuum all colours travel at c, so there is no dispersion in a vacuum.
+[phy14-s1.15.b] A triangular prism spreads white light into a clear spectrum, but a rectangular glass block does not. The difference comes from whether the two faces are parallel.
+[phy14-s1.15.0] In a triangular prism, white light is refracted towards the base on entering the first face and refracted again on leaving the second face, in the same direction. The spread of colours adds up.
+[phy14-s1.15.1] From least to most deviated, the colours are red, orange, yellow, green, blue, indigo, violet.
+[phy14-s1.15.2] A rectangular glass block has parallel faces, so the second refraction undoes the angular spread of the first. All colours leave parallel to each other and to the incident ray, and only a thin coloured edge appears.
+[phy14-s1.15.3] Diagram: a white ray entering a triangular prism, the two refractions marked at the faces, and a spectrum on a screen with the colours named, red nearest the apex side and violet nearest the base.
+[phy14-s1.16.b] Isaac Newton's work in the 1660s settled an argument about where colour comes from: the glass, or the light itself.
+[phy14-s1.16.0] Newton passed sunlight through a small hole and then a prism, making a spectrum on a screen.
+[phy14-s1.16.1] He passed one colour from that spectrum through a second prism and it was not split further. The prism therefore does not create the colours; they are already in the white light.
+[phy14-s1.16.2] A second, inverted prism can recombine the colours into white light.
+[phy14-s1.16.3] Significance: white light is made up of colours, so it is a mixture.
+[phy14-s1.17.b] A rainbow is dispersion by millions of water droplets. Each droplet acts like a tiny prism that also reflects the light back towards you.
+[phy14-s1.17.0] Sunlight enters a raindrop and is refracted and dispersed. It is internally reflected at the back of the drop and refracted again as it leaves.
+[phy14-s1.17.1] Red is bent least and violet most, so the colours leave at slightly different angles and reach the eye from different parts of the sky.
+[phy14-s1.17.2] To see a rainbow, the Sun must be behind the observer (low in the sky) and the rain, or water droplets, must be in front.
+[phy14-s1.17.3] In the primary bow, red is on the outside and violet on the inside. The light returning to the observer makes an angle of about 42° (red) and 40° (violet) with the line through the observer's shadow (the antisolar point, directly opposite the Sun).
+[phy14-s1.17.4] A fainter secondary bow lies outside the main one, and its colours are reversed.
+[phy14-s1.18.b] A prism and raindrops are not the only things that separate colours. Some use refraction and some use diffraction, and the exam accepts a second technique to cause dispersion.
+[phy14-s1.18.0] Dispersion by refraction occurs in a prism, in water droplets (a rainbow, or a garden hose or spray in sunshine) and in cut glass, crystal chandeliers and diamonds, where it gives coloured flashes. A glass ball lens shows coloured edges because different colours have different refractive indices.
+[phy14-s1.18.1] A diffraction grating or a CD separates colours by diffraction (spreading at narrow gaps or lines), which is a different process from refraction. Do not call it refraction.
+[phy14-s1.18.2] Colours in an oil film or a soap bubble are caused by interference, not by dispersion due to refraction.
+[phy14-s1.19.b] The refractive index tells you how much slower light travels in a material than in a vacuum. Because red and violet have slightly different indices, they travel at slightly different speeds in the same glass. This is sample data.
+[phy14-s1.19.0] n = c₁/c₂, where c₁ is the speed of light in a vacuum and c₂ is the speed in the material. Rearranged, c₂ = c₁/n.
+[phy14-s1.19.1] Take n = 1.50 for red and n = 1.53 for violet, with c₁ = 3.0 × 10⁸ m s⁻¹.
+[phy14-s1.19.2] Red: c₂ = 3.0 × 10⁸ ÷ 1.50 = 2.00 × 10⁸ m s⁻¹.
+[phy14-s1.19.3] Violet: c₂ = 3.0 × 10⁸ ÷ 1.53 = 1.96 × 10⁸ m s⁻¹.
+[phy14-s1.19.4] Difference = 3.0 × 10⁸ ÷ 1.50 − 3.0 × 10⁸ ÷ 1.53 = 3.92 × 10⁶ m s⁻¹, which is 3.9 × 10⁶ m s⁻¹ to two significant figures. Red is faster.
+[phy14-s1.19.5] Use the unrounded working for the difference: subtracting the rounded speeds 2.00 × 10⁸ and 1.96 × 10⁸ would give 4.0 × 10⁶ m s⁻¹.
+[phy14-s1.20.b] This demonstration splits a narrow white beam with a prism to find which colour is bent most. These are its aim, apparatus, variables and diagram.
+[phy14-s1.20.0] Aim: to demonstrate that white light is dispersed by a prism and to find which colour is bent most.
+[phy14-s1.20.1] Apparatus: a white-light source (a ray box with a single slit, or a torch with a card with a thin slit), a glass or perspex 60° prism, a white screen (plain paper on card), a darkened room and a ruler.
+[phy14-s1.20.2] Optional apparatus: a protractor, a second identical prism, and a diffraction grating or CD.
+[phy14-s1.20.3] Variables: independent, the colour (wavelength) of the light; dependent, the angle of deviation or position on the screen; controlled, the angle of incidence, the same prism, the same slit width and the same distance to the screen.
+[phy14-s1.20.4] Diagram: the lamp and slit, the narrow white beam, the prism, the spectrum on the screen with the colours in order and the colour bent most and least marked, and the normal and angle of incidence at the first face.
+[phy14-s1.21.b] You observe and measure the spectrum yourself (primary data). Follow the steps in order.
+[phy14-s1.21.0] 1. Darken the room. 2. Direct a narrow white beam onto one face of the prism at a moderate angle (about 40° to the normal).
+[phy14-s1.21.1] 3. Turn the prism slowly until a spectrum appears clearly on the screen. 4. Move the screen back to widen the spectrum and note the colour order.
+[phy14-s1.21.2] 5. Optionally mark and measure the angle of deviation of the red and violet beams from the original direction. 6. Repeat with a different angle of incidence. 7. Optionally place an inverted second prism to recombine the colours.
+[phy14-s1.21.3] 8. As a second technique, repeat with a diffraction grating or CD and compare the spectrum.
+[phy14-s1.22.b] The results show a band of colours, and the conclusion links them to the refractive index. Safety and error points show you can run the demonstration well.
+[phy14-s1.22.0] Observation: a band of colours from red to violet. Violet is nearest the base of the prism and is deviated most, and red is deviated least.
+[phy14-s1.22.1] If you measure angles, a table of deviation for each colour is enough; there is no required graph. Sample data at about 40° incidence: n = 1.50 (red) gives a deviation of 38.5° and n = 1.53 (violet) gives 41.8°, a spread of 3.3°, with violet deviated more.
+[phy14-s1.22.2] Conclusion: white light is a mixture of colours. The prism bends the colours by different amounts because the refractive index depends on wavelength. Violet is bent most and red least.
+[phy14-s1.22.3] Safety: do not look into the beam or the lamp. The lamp and ray box are hot. Keep stray reflected beams away from eye level and take care with mains safety for the ray box. A glass prism can chip, so handle it by the ends.
+[phy14-s1.22.4] Precautions: a narrow slit gives sharper colours, a dark room improves contrast, keep the screen perpendicular to the beam, and keep the prism fixed once it is set.
+[phy14-s1.22.5] Random errors: judging where each colour begins and ends (the colours merge gradually) and reading the protractor. Systematic errors: a protractor misaligned with the incident beam, or an incident beam not along the marked line.
+[phy14-s1.22.6] Improvements: a longer path to the screen, a narrower slit, marking the spectrum edges with pencil, or a camera against a scale.

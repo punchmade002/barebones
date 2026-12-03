@@ -1,0 +1,394 @@
+{
+  "loId": "phy6-s1",
+  "chapterId": "phy6",
+  "subsection": "1. Momentum and its conservation",
+  "syllabusRef": "1.2 LA, 1.2.6",
+  "notes": [
+    {
+      "h": "Momentum",
+      "b": "Some moving bodies are harder to stop than others. Momentum is the quantity that measures this, and it depends on both how much matter is moving and how fast.",
+      "points": [
+        "The momentum of an object is the product of its mass and its velocity: p = mv, where m is the mass in kg and v is the velocity in m s⁻¹.",
+        "Momentum is a vector (a quantity with a size and a direction). It points in the direction of the velocity, so it must be given with a direction, for example 12 kg m s⁻¹ to the right. A body at rest has zero momentum.",
+        "The unit is kg m s⁻¹. It is the same as the newton second (N s), which is the unit of impulse.",
+        "Momentum measures how hard it is to stop a moving body. Both mass and velocity count, so a slow heavy body and a fast light body can have the same momentum.",
+        "Example (sample data): a 1200 kg body at 15 m s⁻¹ has momentum 1.8 × 10⁴ kg m s⁻¹, while a 0.045 kg body at 30 m s⁻¹ has only 1.35 kg m s⁻¹.",
+        "For motion in a straight line, choose one direction as positive. A velocity that way gives positive momentum, and the opposite way gives negative momentum.",
+        "The total momentum of several bodies is the vector sum, found by adding with signs, so opposite momenta partly or fully cancel. Never add the speeds.",
+        "Example (sample data): body A of 2.0 kg at +3.0 m s⁻¹ has +6.0 kg m s⁻¹ and body B of 1.0 kg at −4.0 m s⁻¹ has −4.0 kg m s⁻¹. The total is +2.0 kg m s⁻¹, in the positive direction."
+      ],
+      "tip": "Momentum is a vector and kinetic energy is a scalar, so add momenta with signs. Two equal masses moving in opposite directions at equal speed have zero total momentum."
+    },
+    {
+      "h": "Change of momentum and converting units",
+      "b": "Forces change momentum, so the key quantity in most calculations is the change in momentum. Before you substitute into p = mv, put everything into SI units.",
+      "points": [
+        "Convert before using p = mv: grams to kg (divide by 1000), cm and mm to m, ms to s (divide by 1000) and km h⁻¹ to m s⁻¹ (divide by 3.6). A momentum worked out in g cm s⁻¹ is not in kg m s⁻¹.",
+        "For a body of constant mass, the change of momentum is Δp = mv − mu, where u is the initial velocity and v the final velocity. It is a vector, so signs matter.",
+        "When a body rebounds, its final velocity has the opposite sign to its initial velocity. The change is then bigger than either momentum alone: its size is m(|u| + |v|), not m(|u| − |v|).",
+        "Example (sample data): a ball of mass 0.15 kg moving at +6.0 m s⁻¹ rebounds at 4.0 m s⁻¹. With u = +6.0 and v = −4.0, Δp = 0.15 × (−4.0 − 6.0) = −1.5 kg m s⁻¹."
+      ],
+      "tip": "Take the sign of Δp carefully for a rebound: Δp = m(v − u) with v negative. Convert g to kg and cm or mm to m first, because past data were given in grams, centimetres and millimetres."
+    },
+    {
+      "h": "Impulse and F = Δp/Δt",
+      "b": "A force changes a body's momentum, and how much it changes it depends on how long the force acts. Impulse is the name for that combination.",
+      "points": [
+        "Newton's second law in momentum form: the rate of change of momentum is proportional to the resultant force and takes place in the direction of the force. With the newton defined so that the constant is 1, F = Δp/Δt = m(v − u)/t for a constant mass.",
+        "Impulse is the product of the force and the time for which it acts: impulse = FΔt. Rearranging F = Δp/Δt gives FΔt = mv − mu, so impulse equals the change of momentum.",
+        "The units agree: 1 N s = 1 kg m s⁻² × s = 1 kg m s⁻¹. Impulse is not a force: it is force × time.",
+        "Calculation method: 1. choose a positive direction. 2. Write u and v with signs. 3. Find Δp = m(v − u). 4. Divide by the contact time to get the average force. 5. State the direction of the force, which is the direction of Δp.",
+        "A negative answer means the force acts opposite to the direction you chose as positive.",
+        "The force found this way is the average (resultant) force over the contact time. In a real impact the force varies, rising to a peak and falling to zero.",
+        "Example (sample data): the 0.15 kg ball with Δp = −1.5 kg m s⁻¹ is in contact with a wall for 0.020 s. F = −1.5/0.020 = −75 N, so the wall pushes on the ball with an average force of 75 N opposite to its initial direction.",
+        "By Newton's third law, the ball pushes on the wall with an equal and opposite 75 N, in the ball's initial direction."
+      ],
+      "tip": "F = Δp/Δt gives the average force on the body whose Δp you used. For a ball hitting a wall, the force on the ball and the force on the wall are equal and opposite."
+    },
+    {
+      "h": "Force–time graphs",
+      "b": "In a real impact the force is not constant, so you cannot just multiply F by t. The force–time graph handles this: the impulse is the area under it.",
+      "points": [
+        "Put force in N on the y-axis and time in s on the x-axis. The area under the graph is the impulse, in N s, because area = force × time.",
+        "Average force = area ÷ time of contact.",
+        "A constant force gives a rectangle, so the area is F × Δt. Example (sample data): a constant 50 N for 0.20 s gives 50 × 0.20 = 10 N s.",
+        "A triangular pulse is found with the area of a triangle, ½ × base × height. A curved pulse is found by counting squares or by adding trapezia (strips with sloping tops) from a table of readings.",
+        "Example (sample data): a force rises from 0 to a peak of 200 N in 0.010 s and falls back to 0 over the next 0.010 s. Impulse = ½ × 0.020 s × 200 N = 2.0 N s.",
+        "The average force for that pulse is 2.0/0.020 = 100 N, which is half the peak force."
+      ],
+      "tip": "State the axes with units, and say that the area gives the impulse. Show the area calculation as a separate line."
+    },
+    {
+      "h": "Making the force smaller or larger",
+      "b": "F = Δp/Δt says that for a given change of momentum, the force depends only on the time. Stretching the time shrinks the force, and many safety devices use this.",
+      "points": [
+        "The same change of momentum over a longer time means a smaller average force, because F = Δp/Δt. Over a shorter time it means a larger force.",
+        "Example (sample data): a ball of mass 0.16 kg moving at 25 m s⁻¹ has momentum 4.0 kg m s⁻¹. Stopped by a hand in 0.010 s, F = 0.16 × 25/0.010 = 400 N.",
+        "Stopped in 0.10 s because the hands are drawn back, F = 0.16 × 25/0.10 = 40 N, ten times smaller for the same change of momentum.",
+        "Uses of a longer stopping time: a cricketer drawing the hands back when catching, a gymnast or high-jumper landing on thick mats, and bending the knees on landing.",
+        "Safety devices work the same way. A seat belt that stretches, an air bag and a car crumple zone lengthen the time of the stop, so the force on the person is smaller. A boxer riding a punch does the same.",
+        "The opposite use: a short contact time with a large Δp gives a large force, for example a hammer or a karate chop on a hard surface.",
+        "The Earth, a wall or a bat takes the opposite change of momentum when it exerts the force. Its mass is so large that its velocity change is too small to notice."
+      ],
+      "tip": "To explain a safety device or catching technique, say that the change in momentum is the same, the time is longer, so the force is smaller. Put in the formula F = Δp/Δt."
+    },
+    {
+      "h": "The principle of conservation of momentum",
+      "b": "In any collision or explosion, momentum is passed between the bodies but the total stays the same, as long as nothing from outside interferes. This is one of the most useful rules in mechanics.",
+      "points": [
+        "Statement: in any interaction (a collision or an explosion) between bodies in a closed system, the total momentum before equals the total momentum after. In short, momentum before = momentum after, or Σp before = Σp after, using the sign convention.",
+        "A closed (isolated) system is one where the bodies exert forces only on each other and no resultant external force acts, such as friction or an outside push. Where an external force acts, the total momentum changes by external force × time.",
+        "Momentum is never created or destroyed, only transferred. In a two-body collision, what one body gains the other loses: Δp_A = −Δp_B, so Δp_A + Δp_B = 0.",
+        "The principle follows from Newton's laws and does not depend on the details of the force during the collision. The derivation is in Modelling collisions.",
+        "For two bodies, with u before and v after, written with signs: m_A u_A + m_B u_B = m_A v_A + m_B v_B."
+      ]
+    },
+    {
+      "h": "Conservation of momentum: special cases and friction",
+      "points": [
+        "The principle applies to all collisions and explosions, whether or not kinetic energy is conserved.",
+        "Special case (a): bodies that stick together move off with a common velocity v, so m_A u_A + m_B u_B = (m_A + m_B)v.",
+        "Special case (b): a body at rest that explodes or is pushed apart has zero total momentum before. The two parts have equal and opposite momenta, m_A v_A = −m_B v_B, so the lighter part moves faster.",
+        "Friction acts on the bodies as an external force, but over the very short time of a collision its impulse is tiny compared with the impulses the colliding bodies exert on each other. This is why the principle still holds in practice."
+      ],
+      "tip": "Don't say the principle holds because there are no forces. It holds because there is no resultant external force; large internal forces act during the collision. There is more on how it follows from Newton's laws in Modelling collisions.",
+      "b": "The principle holds in every collision and explosion, and two special cases show how it is used."
+    },
+    {
+      "h": "Investigation: aim and theory",
+      "b": "To verify the principle you measure the total momentum of two bodies before and after an interaction and see whether the two totals agree within experimental error.",
+      "points": [
+        "Aim: to verify the principle of conservation of momentum by showing that the total momentum of two bodies (trolleys or air-track riders) before they collide, or before they are pushed apart, equals the total momentum after, within experimental error.",
+        "Theory: p = mv for each body.",
+        "Collision (method 1): body A of mass m_A moves with constant velocity u and strikes body B of mass m_B at rest. They stick together and move off with a common velocity v. Prediction: m_A u = (m_A + m_B)v.",
+        "Explosion (method 2): two bodies touch at rest with a light compressed spring between them. When released they move apart. Prediction: 0 = m_A v_A + m_B v_B with signs, so m_A v_A = −m_B v_B.",
+        "Velocity comes from a distance and a time: v = s/t for constant velocity.",
+        "Measured quantities: the masses m_A and m_B, and the velocities u and v (or v_A and v_B).",
+        "Controlled: a horizontal track with friction minimised, the bodies must join (or the spring release is the only interaction), and A must move at constant velocity before the collision."
+      ],
+      "tip": "The investigation can be asked as a data question, with a diagram, how velocity was measured and how external forces were minimised. Learn the aim, the prediction m_A u = (m_A + m_B)v and the explosion version."
+    },
+    {
+      "h": "Apparatus and set-up",
+      "b": "The apparatus has three jobs: let two bodies interact, let you measure their masses, and let you measure their velocities before and after.",
+      "points": [
+        "Two trolleys (or two riders on an air track) of known and variable mass, and a long runway or an air track with a blower (an air supply). Slotted or added masses change the mass.",
+        "A way to make them stick: a pin on one trolley and a piece of cork or plasticine on the other, or Velcro on the facing ends. For an explosion, use a trolley with a spring plunger or a light compressed spring between the two.",
+        "Masses are measured on an electronic balance (to 1 g or better). The trolleys, and any pin, Velcro or cork fitted, are measured separately. The combined mass after sticking is found by adding.",
+        "Timing: a ticker timer and tape (50 Hz), or two light gates with an electronic timer or data logger and a card of known width on the trolley, or a motion sensor and data logger.",
+        "Distances are measured with a metre stick or ruler, and a buffer at the end of the runway stops the trolleys.",
+        "Diagram (collision): the runway or air track, trolley A with the pin or Velcro moving towards trolley B at rest with cork or Velcro, the ticker timer and tape on A or the light gates with the card, the buffer, and an arrow for the direction of motion.",
+        "Diagram (explosion): two trolleys touching with a compressed spring between them (or a spring plunger held by a pin), at rest in the middle of the track, with a light gate or ticker timer at each side and arrows for opposite directions after release."
+      ],
+      "tip": "A labelled diagram is asked for in this experiment. Show two bodies on a track, the way they join or the spring, and the timing device."
+    },
+    {
+      "h": "Minimising external forces and measuring velocity",
+      "b": "The principle only applies when no external force acts, so the experiment must reduce the two main external forces, friction and gravity. Then the velocities have to be measured accurately.",
+      "points": [
+        "Gravity: use a horizontal track, so the weight has no component along the track. A track tilted just enough to balance friction also works.",
+        "Friction: use an air track, where a cushion of air leaves almost no contact friction. On a runway, compensate for friction by raising one end slightly until a trolley given a small push moves down at constant velocity.",
+        "In that case the component of the weight along the slope balances friction. Equal spacing of dots on the ticker tape shows it. You can also clean the wheels and runway and lubricate the axles.",
+        "Ticker timer: it makes a dot every 0.02 s at the mains frequency of 50 Hz. Count n spaces, so the time is n × 0.02 s (6 spaces = 0.12 s, 10 spaces = 0.20 s). Measure the distance s for those spaces: v = s/(n × 0.02).",
+        "Light gates: a card of width d cuts the beam and the timer gives the time t in the beam, so v = d/t. Use one gate before the collision for u and one after for v.",
+        "Motion sensor and data logger: it draws the displacement–time graph of each body. The gradient before the collision is u and after it is v, because the gradient of a displacement–time graph is velocity.",
+        "A must move at constant velocity before the collision, so that the velocity measured is the velocity at the collision and can be used in p = mv. It is checked by equal spacing of dots, or equal times through successive gates."
+      ],
+      "tip": "If asked why A moves at constant velocity, say the velocity measured is then the velocity at the collision, checked by equal spacing of dots (or equal gate times). The 0.12 s or 0.20 s is the time the distance was measured over, not the time of the collision."
+    },
+    {
+      "h": "Method: collision (sticking together)",
+      "b": "In the first method, a moving trolley hits a stationary one and they stick. You measure the masses and the two velocities, then compare the momentum before and after.",
+      "points": [
+        "1. Measure the masses m_A and m_B with the balance.",
+        "2. Set up the runway or air track, compensate for friction, and fix the timer.",
+        "3. Place B at rest in the middle of the runway. Give A a push so that it moves towards B at constant velocity. Release it far enough from B that it has reached constant velocity before it reaches the timer.",
+        "4. A strikes B, they stick together (pin into cork, or Velcro) and move off together.",
+        "5. Find u, the velocity of A before the collision, from the tape or light gate before the collision. Find v, the common velocity after, from the part of the tape after the collision or from the second light gate.",
+        "6. Calculate the momentum before, m_A u (B is at rest), and after, (m_A + m_B)v.",
+        "7. Repeat several times with different velocities and masses (add masses to either trolley) and record all the results in a table.",
+        "Table headings: m_A (kg); m_B (kg); distance before (m); time before (s); u (m s⁻¹); distance after (m); time after (s); v (m s⁻¹); m_A u (kg m s⁻¹); (m_A + m_B)v (kg m s⁻¹); percentage difference."
+      ],
+      "tip": "After the bodies stick, the mass is the sum (m_A + m_B), not the mass of A alone. Use the mass of the whole stuck-together pair with the common velocity."
+    },
+    {
+      "h": "Method: explosion (spring release)",
+      "b": "In the second method the bodies start at rest, so the total momentum before is zero. The principle predicts that the two momenta after must cancel.",
+      "points": [
+        "1. Measure the masses of the two trolleys. Place them touching at rest in the middle of the runway with a compressed light spring between them. A spring plunger is kept compressed by a pin or string until released. The total momentum before is zero.",
+        "2. Release the spring. The trolleys move apart with constant velocity in opposite directions.",
+        "3. Find each velocity: the distance travelled by A in a measured time t_A, and by B in t_B, or the card width ÷ gate time, or from tapes. Take one direction as positive and the other as negative.",
+        "4. Calculate p_A = m_A v_A and p_B = m_B v_B with signs, then the total p_A + p_B. It should be close to zero, with equal sizes in opposite directions.",
+        "5. Repeat with different masses. The lighter trolley moves faster.",
+        "Table headings: m_A (kg); m_B (kg); s_A (m); t_A (s); v_A (m s⁻¹); s_B (m); t_B (s); v_B (m s⁻¹); p_A (kg m s⁻¹); p_B (kg m s⁻¹); p_A + p_B."
+      ],
+      "tip": "For the explosion, say that the total momentum before is zero because both bodies are at rest, and that the masses were measured on a balance."
+    },
+    {
+      "h": "Results, graph and conclusion",
+      "b": "Once you have the numbers, you check how closely the total momentum after matches the total before, and you state a conclusion that quotes the data.",
+      "points": [
+        "For each run, compare the total momentum before with the total after. The percentage difference = (difference ÷ momentum before) × 100.",
+        "Graph (optional, from several runs): plot total momentum after (y-axis, kg m s⁻¹) against total momentum before (x-axis, kg m s⁻¹). A straight line through the origin with gradient 1 verifies the principle.",
+        "Sample data points (p before, p after) from three runs: (0.375, 0.370), (0.300, 0.301) and (0.550, 0.546) kg m s⁻¹, all close to a line of gradient 1 through the origin.",
+        "In the explosion, p_A and p_B are equal in size. A graph of p_B against p_A, with signs, has gradient −1.",
+        "Alternative: a displacement–time graph of each trolley from a motion sensor. The gradient before the collision gives u and the gradient after gives v, and both are used in p = mv.",
+        "Conclusion: within the percentage difference found (a few per cent), the total momentum before equals the total after, so the principle is verified. Quote the numbers from the data.",
+        "Kinetic energy is not conserved when the bodies stick. Sample data: ½ × 0.300 × 1.25² = 0.234 J before and ½ × 0.500 × 0.74² = 0.137 J after, a loss of about 0.097 J as heat, sound and deformation. Momentum is conserved even so."
+      ],
+      "tip": "Momentum is conserved in inelastic collisions too. Kinetic energy is lost to heat, sound and deformation, not momentum, so never say momentum was lost to sound."
+    },
+    {
+      "h": "Precautions, errors and improvements",
+      "b": "No experiment gives exact agreement. You need to know the safety points, which errors are systematic (they push every result the same way) and which are random, and how to improve the result.",
+      "points": [
+        "Safety: keep fingers and feet clear of the trolley path and the pin (a needle point). Catch the trolleys with a buffer so that they do not fall off the end.",
+        "Safety: keep the air-track blower lead clear and hair away. Do not release the spring plunger near the face, and mind falling masses.",
+        "Systematic errors are not reduced by repeating. Examples: friction not fully compensated, so velocity falls between timing positions; the track not horizontal; the trolleys not sticking properly or tilting; the card width or tape distance measured wrongly.",
+        "Other systematic errors: the balance zero not set, the mass of the pin or Velcro not included, and the timer set to the wrong frequency.",
+        "Random errors are reduced by repeating and averaging. Examples: reading the ruler (parallax, the error from viewing the scale at an angle), judging where the dots start and end, a push not exactly along the track, and small variations between runs.",
+        "Measure the velocity as close to the collision as possible. Friction may slowly reduce the velocity, so a velocity measured far from the collision is not the velocity at the collision.",
+        "Improvements: use an air track or compensate friction carefully; use light gates and a data logger instead of ticker tape and a ruler; use a longer measured distance and a card of precise width; repeat several runs and use a graph; use a more accurate balance.",
+        "A small percentage difference does not disprove the principle. Measuring errors cause small differences, and if the differences are random and small, the data are consistent with the principle."
+      ],
+      "tip": "An improvement question can be answered by repeating the runs, reducing parallax, using a more accurate balance, or checking for constant velocity before the collision."
+    },
+    {
+      "h": "Secondary data",
+      "b": "Secondary data are results collected by someone else. You analyse them with exactly the same steps as your own results.",
+      "points": [
+        "Calculate each momentum with p = mv, using masses in kg and velocities in m s⁻¹. Add with signs, compare the totals, find the percentage difference and state whether the data are consistent with the principle.",
+        "If the data give distances and times, such as the distance travelled in 0.20 s before and after the collision, find v = distance ÷ time first. Convert g to kg and cm or mm to m before using p = mv.",
+        "If the data give a displacement–time graph, use the straight section before the collision and the straight section after it, and find the gradient of each. The gradient is the velocity, and a negative gradient means the opposite direction.",
+        "Explosion data: the total momentum before is zero because both bodies are at rest. After the explosion, add the two momenta with signs and compare with zero. The percentage difference is the net momentum compared with the larger of the two momenta.",
+        "Worked example (sample data): m_A = 0.300 kg, m_B = 0.200 kg. A travels 0.250 m in 0.20 s, so u = 1.25 m s⁻¹, and the stuck pair travels 0.148 m in 0.20 s, so v = 0.74 m s⁻¹.",
+        "Momentum before = 0.300 × 1.25 = 0.375 kg m s⁻¹. Momentum after = 0.500 × 0.74 = 0.370 kg m s⁻¹. The difference is 0.005, which is 1.3 % of 0.375.",
+        "Conclusion with numbers: total momentum before 0.375 kg m s⁻¹, after 0.370 kg m s⁻¹, a difference of 1.3 %, so momentum is conserved within experimental error. Name the value, the comparison and the percentage.",
+        "If the totals differ greatly, look for an error in the data: grams used instead of kg, a missing sign, only the mass of one body used after sticking, or a wrong time."
+      ],
+      "tip": "Questions ask you to verify, deduce or evaluate using the numbers in a table or graph. Quote the values, and give a percentage difference."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Momentum",
+      "definition": "The product of an object's mass and its velocity, p = mv, measured in kg m s⁻¹; it is a vector in the direction of the velocity."
+    },
+    {
+      "term": "Vector",
+      "definition": "A quantity that has both a size and a direction, such as momentum, so it needs a sign convention in straight-line problems."
+    },
+    {
+      "term": "Change of momentum",
+      "definition": "Δp = mv − mu for a body of constant mass, where u is the initial velocity and v the final velocity; it is a vector."
+    },
+    {
+      "term": "Impulse",
+      "definition": "The product of the force and the time for which it acts, FΔt, equal to the change of momentum and measured in N s."
+    },
+    {
+      "term": "Newton's second law (momentum form)",
+      "definition": "The rate of change of momentum is proportional to the resultant force and takes place in the direction of the force, F = Δp/Δt."
+    },
+    {
+      "term": "Average force",
+      "definition": "The force found from F = Δp/Δt, or from the area under a force–time graph divided by the time; in a real impact the force varies."
+    },
+    {
+      "term": "Force–time graph",
+      "definition": "A graph of force (N) against time (s) whose area is the impulse."
+    },
+    {
+      "term": "Principle of conservation of momentum",
+      "definition": "In a closed system, the total momentum before an interaction equals the total momentum after it."
+    },
+    {
+      "term": "Closed (isolated) system",
+      "definition": "A set of bodies that exert forces only on each other, with no resultant external force acting on them."
+    },
+    {
+      "term": "External force",
+      "definition": "A force from outside the system, such as friction or an outside push, which changes the total momentum by force × time."
+    },
+    {
+      "term": "Internal force",
+      "definition": "A force that the bodies in the system exert on each other, such as the force during a collision; it does not change the total momentum."
+    },
+    {
+      "term": "Coalescing collision",
+      "definition": "A collision in which the bodies stick together and move off with a common velocity, so m_A u_A + m_B u_B = (m_A + m_B)v."
+    },
+    {
+      "term": "Explosion (recoil)",
+      "definition": "An interaction in which bodies at rest push apart, with total momentum zero before, so the parts have equal and opposite momenta."
+    },
+    {
+      "term": "Ticker timer",
+      "definition": "A device that makes a dot on a tape every 0.02 s at the mains frequency of 50 Hz, used to find velocity from the spacing of the dots."
+    },
+    {
+      "term": "Light gate",
+      "definition": "A sensor with a beam that gives the time a card of known width spends cutting the beam, so v = d/t."
+    },
+    {
+      "term": "Air track",
+      "definition": "A track with a blower so that the riders float on a cushion of air, which almost removes friction."
+    },
+    {
+      "term": "Compensating for friction",
+      "definition": "Raising one end of the runway slightly until a trolley given a small push moves at constant velocity, so the weight component along the slope balances friction."
+    },
+    {
+      "term": "Systematic error",
+      "definition": "An error that shifts every result the same way and is not reduced by repeating, such as uncompensated friction."
+    },
+    {
+      "term": "Random error",
+      "definition": "An error that varies from run to run, such as parallax in reading a ruler, and is reduced by repeating and averaging."
+    },
+    {
+      "term": "Percentage difference",
+      "definition": "The difference between total momentum before and after, divided by the momentum before, multiplied by 100."
+    },
+    {
+      "term": "Secondary data",
+      "definition": "Data collected by someone else, analysed in the same way as your own results."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Momentum: definition, symbol and unit",
+      "definition": "Momentum is mass times velocity, p = mv, where m is in kg and v in m s⁻¹. The unit is kg m s⁻¹, which equals N s."
+    },
+    {
+      "term": "Change of momentum formula",
+      "definition": "Δp = mv − mu for constant mass. For a rebound, v has the opposite sign to u, so the size is m(|u| + |v|)."
+    },
+    {
+      "term": "Impulse and F = Δp/Δt",
+      "definition": "Impulse = FΔt = mv − mu = the change of momentum. F = Δp/Δt = m(v − u)/t, where F is the average resultant force in N and t the contact time in s."
+    },
+    {
+      "term": "Why 1 N s = 1 kg m s⁻¹",
+      "definition": "1 N s = 1 kg m s⁻² × s = 1 kg m s⁻¹, so impulse and momentum have the same unit."
+    },
+    {
+      "term": "Steps for a force from a change of momentum",
+      "definition": "Choose a positive direction, write u and v with signs, find Δp = m(v − u), divide by the time, and state the direction of the force as the direction of Δp."
+    },
+    {
+      "term": "Impulse from a force–time graph",
+      "definition": "The area under the graph of force (N) against time (s) is the impulse in N s. Average force = area ÷ time."
+    },
+    {
+      "term": "Why a longer stopping time reduces force",
+      "definition": "F = Δp/Δt, so for the same Δp a longer time gives a smaller force. Examples: drawing the hands back to catch, landing on mats, a seat belt, an air bag and a crumple zone."
+    },
+    {
+      "term": "Principle of conservation of momentum: statement",
+      "definition": "In any collision or explosion in a closed system (no external force), the total momentum before equals the total momentum after."
+    },
+    {
+      "term": "Equation for two bodies",
+      "definition": "m_A u_A + m_B u_B = m_A v_A + m_B v_B, where u is before and v is after, written with signs."
+    },
+    {
+      "term": "Sticking together and recoil",
+      "definition": "Stick: m_A u_A + m_B u_B = (m_A + m_B)v. Recoil from rest: 0 = m_A v_A + m_B v_B, so the lighter body moves faster."
+    },
+    {
+      "term": "Worked example: trolleys that stick",
+      "definition": "Sample data: 2.0 kg at +1.5 m s⁻¹ strikes 1.0 kg at rest. Before: 3.0 kg m s⁻¹. After: (2.0 + 1.0)v = 3.0, so v = 1.0 m s⁻¹ in the direction of A's motion."
+    },
+    {
+      "term": "Two external forces to minimise in the investigation",
+      "definition": "Friction and gravity. Use an air track or compensate friction with a slight slope, and use a horizontal track."
+    },
+    {
+      "term": "Measuring velocity with a ticker timer",
+      "definition": "One dot every 0.02 s at 50 Hz. For n spaces the time is n × 0.02 s, and v = s/(n × 0.02). Equal spaces between dots mean constant velocity."
+    },
+    {
+      "term": "Measuring velocity with a light gate",
+      "definition": "A card of width d cuts the beam for a time t, so v = d/t. Use one gate before the collision and one after."
+    },
+    {
+      "term": "Why A must have constant velocity before the collision",
+      "definition": "So that the velocity measured is the velocity at the collision and can be used in p = mv. It is checked by equal spacing of dots or equal times through gates."
+    },
+    {
+      "term": "Graph to verify conservation of momentum",
+      "definition": "Total momentum after (y-axis) against total momentum before (x-axis, both in kg m s⁻¹). A straight line through the origin with gradient 1 verifies the principle."
+    },
+    {
+      "term": "Percentage difference in the investigation",
+      "definition": "(difference ÷ momentum before) × 100. Sample data: 0.375 before and 0.370 after gives 0.005, which is 1.3 %."
+    },
+    {
+      "term": "What is lost when bodies stick together",
+      "definition": "Kinetic energy is lost, as heat, sound and deformation. Momentum is conserved even so."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 12,
+      "prompt": "A student verifies the principle of conservation of momentum with two trolleys. (a) Draw a labelled diagram of the apparatus. (b) Describe how the student measured the velocity of the first trolley before the collision and of both trolleys after it. (c) State two external forces that had to be minimised and describe how this was done. (d) Why must the first trolley move with constant velocity before the collision, and how was this checked?",
+      "model": "(a) Diagram: a runway or air track with trolley A (carrying a pin or Velcro) at one end moving towards trolley B (carrying cork or Velcro) at rest on the track. A ticker timer with tape attached to A, or two light gates with a card on A and then on A and B, a buffer at the far end, and an arrow showing the direction of motion. (b) The masses were measured on a balance. With a ticker timer, the dots are made every 0.02 s at 50 Hz, so n spaces take n × 0.02 s. The distance s for those spaces was measured with a ruler and v = s/(n × 0.02). Use the tape before the collision for u and the tape after the collision for the common velocity v. With light gates, a card of width d cuts the beam, the timer gives the time t, and v = d/t, with one gate before and one after the collision. After sticking, the two trolleys move together with a common velocity. (c) The two external forces are friction and gravity. Gravity: use a horizontal track so that the weight has no component along the track. Friction: use an air track, which gives almost no contact friction, or on a runway raise one end slightly until a trolley given a small push moves down at constant velocity, so the component of the weight along the slope balances friction. (d) A must move at constant velocity so that the velocity measured is the velocity at the instant of collision and can be used in p = mv. It was checked by the equal spacing of the dots on the tape, or equal times through successive gates. After the collision, the mass to use is m_A + m_B."
+    },
+    {
+      "marks": 10,
+      "prompt": "Trolley A of mass 250 g, moving at constant velocity, collides with trolley B of mass 150 g at rest and they stick together. A ticker tape shows that A moved 16.8 cm in the 0.12 s before the collision, and the two trolleys moved 10.3 cm in the 0.12 s after it. (a) Calculate the velocity of A before and of the trolleys after the collision. (b) Calculate the total momentum before and after. (c) State and explain whether the principle is verified. (Sample data)",
+      "model": "(a) Convert first: 16.8 cm = 0.168 m, 10.3 cm = 0.103 m, 250 g = 0.250 kg, 150 g = 0.150 kg. v = s/t. u = 0.168/0.12 = 1.40 m s⁻¹. v = 0.103/0.12 = 0.858 m s⁻¹ (0.86 m s⁻¹), in the same direction. (b) Momentum before = m_A u = 0.250 × 1.40 = 0.350 kg m s⁻¹. Momentum after = (m_A + m_B)v = 0.400 × 0.858 = 0.343 kg m s⁻¹. (c) The difference is 0.007 kg m s⁻¹, which is 2 % of 0.350. This is small and within experimental error, so the total momentum before equals the total after within error, and the principle of conservation of momentum is verified."
+    },
+    {
+      "marks": 6,
+      "prompt": "A ball of mass 0.060 kg hits a wall at 20 m s⁻¹ and rebounds along the same line at 15 m s⁻¹. The contact time is 0.010 s. (a) Calculate the change in momentum. (b) Calculate the average force the wall exerts on the ball and say in what direction it acts. (c) State the force the ball exerts on the wall. (Sample data)",
+      "model": "(a) Take the initial direction of the ball as positive, so u = +20 m s⁻¹ and v = −15 m s⁻¹. Δp = m(v − u) = 0.060 × (−15 − 20) = −2.1 kg m s⁻¹, so the change of momentum is 2.1 kg m s⁻¹ away from the wall. (b) F = Δp/Δt = −2.1/0.010 = −210 N. The wall exerts an average force of 210 N on the ball, directed away from the wall, opposite to the initial motion of the ball. (c) By Newton's third law the ball exerts an equal and opposite force on the wall: 210 N, towards the wall."
+    },
+    {
+      "marks": 8,
+      "prompt": "(a) Define momentum and state its unit. (b) State the principle of conservation of momentum. (c) A cricket ball of mass 0.16 kg moving at 25 m s⁻¹ is caught and brought to rest. Calculate the average force if the stop takes (i) 0.010 s, (ii) 0.10 s. (d) Use your answers to explain why a fielder draws the hands back.",
+      "model": "(a) Momentum is the product of mass and velocity, p = mv. Its unit is kg m s⁻¹ (equal to N s). (b) In a closed system, with no external force acting, the total momentum before an interaction equals the total momentum after it. (c) The change of momentum is Δp = 0.16 × (0 − 25) = −4.0 kg m s⁻¹, a size of 4.0 kg m s⁻¹. (i) F = Δp/Δt = 4.0/0.010 = 400 N, opposite to the ball's motion. (ii) F = 4.0/0.10 = 40 N. (d) The change of momentum is the same in both cases. Drawing the hands back makes the stopping time ten times longer, so by F = Δp/Δt the average force on the hands is ten times smaller (40 N instead of 400 N)."
+    }
+  ]
+}

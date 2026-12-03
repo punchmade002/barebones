@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Fuses, circuit breakers and mains safety | Leaving Cert Physics Notes</title>
+<meta name="description" content="Leaving Cert Physics notes: Fuses, circuit breakers and mains safety. The safety devices in this subsection all sit in the wiring that brings mains…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electrical-energy-power-and-safety/fuses-circuit-breakers-and-mains-safety/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electrical-energy-power-and-safety/fuses-circuit-breakers-and-mains-safety/" />
+<meta property="og:title" content="Fuses, circuit breakers and mains safety | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Leaving Cert Physics notes: Fuses, circuit breakers and mains safety. The safety devices in this subsection all sit in the wiring that brings mains…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electrical Energy, Power and Safety",
+     "item": "https://barebones.ie/leaving-cert-physics/electrical-energy-power-and-safety/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Fuses, circuit breakers and mains safety",
+     "item": "https://barebones.ie/leaving-cert-physics/electrical-energy-power-and-safety/fuses-circuit-breakers-and-mains-safety/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electrical-energy-power-and-safety/fuses-circuit-breakers-and-mains-safety/#notes",
+   "name": "Fuses, circuit breakers and mains safety: Leaving Cert Physics notes",
+   "description": "Leaving Cert Physics notes: Fuses, circuit breakers and mains safety. The safety devices in this subsection all sit in the wiring that brings mains…",
+   "url": "https://barebones.ie/leaving-cert-physics/electrical-energy-power-and-safety/fuses-circuit-breakers-and-mains-safety/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Fuses, circuit breakers and mains safety"
+   },
+   "teaches": [
+    "The mains supply and its three wires",
+    "What can go wrong: overload, short circuit and earth fault",
+    "How a fuse works",
+    "Where the fuse goes",
+    "Choosing a fuse rating",
+    "Worked example: fuse ratings for four appliances",
+    "Worked example: the 13 A plug limit",
+    "Circuit breakers and the MCB",
+    "Earthing",
+    "The RCD",
+    "The RCD test button and where an RCD matters",
+    "Summary of safety devices",
+    "Worked example: short-circuit and earth-fault currents",
+    "Worked example: will an RCD trip?"
+   ],
+   "keywords": "Live wire, Neutral wire, Earth wire, Distribution board, Overload, Short circuit, Earth fault, Fuse, Fuse rating, Circuit breaker, MCB, Earthing, Double insulation, RCD, Residual current, Bimetallic strip",
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/electrical-energy-power-and-safety/#notes"
+   },
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li><a href="/leaving-cert-physics/electrical-energy-power-and-safety/">Electrical Energy, Power and Safety</a></li><li aria-current="page">Fuses, circuit breakers and mains safety</li></ol></nav>
+  <div class="np-grid">
+    <article class="np-article">
+      <header class="np-head">
+        <h1><span class="np-kicker">Leaving Cert Physics · Electrical Energy, Power and Safety</span>Fuses, circuit breakers and mains safety</h1>
+        <p class="np-meta">14 sections · 16 key terms · Syllabus 3.3.1, 3.3 LA</p>
+      </header>
+      <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#the-mains-supply-and-its-three-wires">The mains supply and its three wires</a></li><li><a href="#what-can-go-wrong-overload-short-circuit-and">What can go wrong: overload, short circuit and earth fault</a></li><li><a href="#how-a-fuse-works">How a fuse works</a></li><li><a href="#where-the-fuse-goes">Where the fuse goes</a></li><li><a href="#choosing-a-fuse-rating">Choosing a fuse rating</a></li><li><a href="#worked-example-fuse-ratings-for-four-appliances">Worked example: fuse ratings for four appliances</a></li><li><a href="#worked-example-the-13-a-plug-limit">Worked example: the 13 A plug limit</a></li><li><a href="#circuit-breakers-and-the-mcb">Circuit breakers and the MCB</a></li><li><a href="#earthing">Earthing</a></li><li><a href="#the-rcd">The RCD</a></li><li><a href="#the-rcd-test-button-and-where-an-rcd-matters">The RCD test button and where an RCD matters</a></li><li><a href="#summary-of-safety-devices">Summary of safety devices</a></li><li><a href="#worked-example-short-circuit-and-earth-fault">Worked example: short-circuit and earth-fault currents</a></li><li><a href="#worked-example-will-an-rcd-trip">Worked example: will an RCD trip?</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
+    <section class="np-block" id="the-mains-supply-and-its-three-wires">
+      <h2>The mains supply and its three wires</h2>
+      <p class="np-lead">The safety devices in this subsection all sit in the wiring that brings mains electricity to an appliance. To see what each one does, you first need the supply and its three wires.</p>
+      <ul>
+        <li>The mains supply to a home in Ireland is alternating current (a.c., current that keeps reversing direction) at a nominal 230 V. A question may give a different value, such as 220 V, so use the value in the question.</li>
+        <li>The live wire (brown) carries the current from the supply to the appliance and is at the high voltage. The neutral wire (blue) carries the current back to the supply and is at a voltage close to that of Earth.</li>
+        <li>The earth wire (green and yellow stripes) is a safety wire that carries no current in normal use.</li>
+        <li>Household appliances are connected in parallel across the supply. Each appliance then has the full 230 V across it, and each can be switched on and off independently of the others.</li>
+        <li>The distribution board (the consumer unit, or fuse box) divides the supply into separate circuits. The electricity meter measures the energy used in kilowatt-hours.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a three-pin plug as a labelled sketch. Label the live (brown), neutral (blue) and earth (green and yellow) wires, the fuse in the live line, and the cable grip.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="what-can-go-wrong-overload-short-circuit-and">
+      <h2>What can go wrong: overload, short circuit and earth fault</h2>
+      <p class="np-lead">Mains electricity can harm a building through too much current and can harm a person through a fault that makes a metal casing live. Each danger needs its own kind of protection.</p>
+      <ul>
+        <li>Overload: too many appliances, or an appliance drawing too much power, on one circuit makes the total current larger than the cables can carry safely. The cables overheat because of the heating effect (P = I²R), which can melt the insulation and cause a fire.</li>
+        <li>Short circuit: a fault gives the current a path of very low resistance between live and neutral, for example when damaged insulation lets the live wire touch the neutral wire. By I = V/R, a very small resistance gives a very large current, so the wires heat up very quickly.</li>
+        <li>Earth fault: damaged insulation lets the live wire touch the metal casing of an appliance, so the casing becomes live (at the mains voltage).</li>
+        <li>Someone who touches a live casing while standing on the ground gives the current a path through the body to Earth. This is an electric shock, and a current through the body can be dangerous.</li>
+        <li>Damp skin has a lower resistance than dry skin, so more current flows through it at the same voltage.</li>
+        <li>So two kinds of protection are needed: fuses and MCBs protect the wiring and appliance against too much current, and earthing and the RCD protect people against a current that leaks to Earth.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="how-a-fuse-works">
+      <h2>How a fuse works</h2>
+      <p class="np-lead">A fuse is a deliberate weak point in a circuit. When the current gets too big, the fuse melts first and switches the appliance off before the wires can overheat.</p>
+      <ul>
+        <li>A fuse is a short, thin piece of wire (or a strip) of a metal with a low melting point, inside a small cartridge. It is connected in series with the appliance, so all the current to the appliance passes through it.</li>
+        <li>The fuse wire is thinner than the other wires, so its resistance is greater and it heats up more (P = I²R). Up to its rating, the heat it produces is lost to its surroundings as fast as it is made.</li>
+        <li>If the current is greater than its rating, the wire gets hot enough to melt (the fuse &quot;blows&quot;). This breaks the circuit and stops the current, so the appliance is switched off and the wires are saved from overheating and fire.</li>
+        <li>The current rating of a fuse is the largest current it can carry without melting: a 3 A fuse blows when the current is greater than 3 A. A larger overcurrent makes it melt more quickly.</li>
+        <li>A blown fuse must be replaced by a new fuse of the same rating, after the fault is found.</li>
+        <li>A fuse is not a switch and does not detect leakage to Earth: it responds only to a large current in the live wire. Alone it does not reliably protect a person from electric shock.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="where-the-fuse-goes">
+      <h2>Where the fuse goes</h2>
+      <p class="np-lead">A fuse only helps if it cuts the appliance off from the dangerous wire. That is why its position in the circuit matters as well as its rating.</p>
+      <ul>
+        <li>A fuse is fitted in series, in the live wire. When it blows, the appliance is disconnected from the live supply.</li>
+        <li>If the fuse were in the neutral wire, the appliance would still be connected to the live wire after the fuse blew, and its parts would remain at the high voltage. The fuse is never placed in the earth wire.</li>
+        <li>Fuses are used in the three-pin plug of an appliance, where the fuse protects the appliance and its flex (its cable). Ordinary fuses can also be used in the distribution board, where MCBs are now the usual device.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a circuit with a fuse in series in the live line to a heater, a switch, and the neutral line returning. Mark the live, the neutral, the fuse symbol and the direction of the current.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="choosing-a-fuse-rating">
+      <h2>Choosing a fuse rating</h2>
+      <p class="np-lead">A fuse must carry the appliance's normal current without blowing, yet blow if the current becomes too high. The rating is a current in amperes, so the first step is to work out the appliance's normal current.</p>
+      <ul>
+        <li>1. Find the normal current of the appliance, I = P/V, from its power rating and the mains voltage.</li>
+        <li>2. Choose the standard fuse with the smallest rating that is greater than this current. Plug fuses named in past papers are 3 A, 5 A and 13 A.</li>
+        <li>3. The fuse then does not blow in normal use, but it blows if the current becomes too high.</li>
+        <li>If the fuse rating is too low, it blows in normal use. If it is too high, a fault could let a current well above what the appliance's flex can carry flow before the fuse blows, so the flex could overheat and the fuse would not protect it.</li>
+        <li>Never replace a fuse by a wire, foil or a higher-rated fuse, because none of these would melt at the right current.</li>
+        <li>The maximum power through a 13 A plug is P = VI = 13 × 230 = 2990 W, which is about 3.0 kW. An appliance of higher power, such as a cooker, is connected to its own circuit and not through a 13 A plug.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-fuse-ratings-for-four-appliances">
+      <h2>Worked example: fuse ratings for four appliances</h2>
+      <p class="np-lead">Each calculation finds the normal current with I = P/V and then picks the smallest of 3 A, 5 A and 13 A that is above it. The powers are sample data and the supply is 230 V.</p>
+      <ul>
+        <li>A 40 W lamp: I = 40 / 230 = 0.17 A, so a 3 A fuse.</li>
+        <li>A 920 W toaster: I = 920 / 230 = 4.0 A, so a 5 A fuse. A 3 A fuse would blow in normal use.</li>
+        <li>An 1800 W heater: I = 1800 / 230 = 7.8 A, so a 13 A fuse. Both 3 A and 5 A are below 7.8 A.</li>
+        <li>A 2500 W electric fire: I = 2500 / 230 = 10.9 A, so a 13 A fuse.</li>
+        <li>For the 1800 W heater, a 3 A fuse blows as soon as it is switched on, and a 5 A fuse is also too low. The 13 A fuse is the smallest of the three above 7.8 A.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-the-13-a-plug-limit">
+      <h2>Worked example: the 13 A plug limit</h2>
+      <p class="np-lead">The 13 A fuse sets a ceiling on the power an appliance can draw through an ordinary plug. This sample-data example shows an appliance that is just over it.</p>
+      <ul>
+        <li>Maximum power through a 13 A plug on 230 V: P = VI = 13 × 230 = 2990 W, which is about 3.0 kW.</li>
+        <li>Sample data: a 3.2 kW appliance at 230 V would need I = 3200 / 230 = 13.9 A.</li>
+        <li>13.9 A is above 13 A, so it could not be run safely through a 13 A plug fuse.</li>
+      </ul>
+    </section>
+    <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 32 flashcards on Fuses, circuit breakers and mains safety are waiting in the app.</div><a class="btn btn-dark" href="/app/physics/#signup" data-cta="nudge">Test yourself</a></aside>
+    <section class="np-block" id="circuit-breakers-and-the-mcb">
+      <h2>Circuit breakers and the MCB</h2>
+      <p class="np-lead">A circuit breaker does the fuse's job of cutting off a circuit when the current is too high, but it can be switched back on instead of being thrown away. The miniature circuit breaker (MCB) is the version used in the distribution board.</p>
+      <ul>
+        <li>A circuit breaker is an automatic switch that opens (trips) and breaks the circuit when the current is greater than a set value. It does not melt, so after the fault is cleared it is reset by flicking a switch back on, and nothing has to be replaced.</li>
+        <li>A miniature circuit breaker (MCB) is a circuit breaker in the distribution board that protects one circuit of the house, for example the lighting circuit. Each MCB has a current rating chosen to suit the cables in its circuit.</li>
+        <li>In an electromagnetic circuit breaker the current passes through the coil of an electromagnet. Above the rating, the magnetic force pulls a small iron piece (the armature), which releases the latch holding the switch closed, so the contacts spring open and break the circuit.</li>
+        <li>An MCB also has a bimetallic strip (two metals bonded together that expand by different amounts). A moderate overcurrent for a longer time heats the strip, which bends and trips the switch, while the magnetic part acts quickly for a large current such as a short circuit.</li>
+        <li>Advantages of an MCB over a fuse: it can be reset instead of replaced, and it acts more quickly and more accurately at its rating (it is more sensitive to current). The disadvantage is that it costs more than a fuse.</li>
+        <li>Both the fuse and the MCB protect the wiring and appliance from too much current. They respond to the size of the current in the live wire and do not detect a small leakage current to Earth.</li>
+        <li>In this subsection &quot;circuit breaker&quot; means a device that trips and resets. The SEC has called a fuse a type of circuit breaker, and has accepted MCB, RCD and trip switch as circuit breakers in the distribution board, so read the question to see which device is meant.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="earthing">
+      <h2>Earthing</h2>
+      <p class="np-lead">Earthing protects a person from an appliance whose metal casing has become live. It does this in two steps: it keeps the casing safe, and it makes the fuse or MCB operate.</p>
+      <ul>
+        <li>Earthing means connecting the metal casing of an appliance to Earth through the earth wire, which is joined to the earth pin at the plug and to the Earth at the house. It has a very low resistance, and in normal use no current flows in it.</li>
+        <li>If the live wire touches the metal casing, a large current flows through the casing and the low-resistance earth wire to Earth. It is greater than the rating of the fuse or MCB, so the fuse blows (or the MCB trips) and the supply is cut off.</li>
+        <li>Meanwhile the casing stays at a voltage close to that of Earth, so a person touching it receives little or no current. Without the earth wire, the casing would stay live and the person would provide the path to Earth.</li>
+        <li>The earth wire gives the fault current a path of lower resistance than the person's body, so most of the current goes through the earth wire and not through the person.</li>
+        <li>Appliances with a metal casing, such as a washing machine, a cooker, a kettle with a metal body or a metal-cased heater, need an earth wire.</li>
+        <li>A double-insulated appliance is marked with a square within a square. All its metal parts are covered by plastic that cannot become live, so it does not need an earth wire, and its plug often has only two wires (live and neutral).</li>
+        <li>Earthing works together with the fuse or MCB and does not replace them. The earth pin and wire must never be removed.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> an appliance with a metal casing and the live wire touching the casing in a fault. Draw the earth wire from the casing to Earth and the fuse in the live line. Label &quot;fault current&quot;, &quot;casing stays safe&quot; and &quot;fuse blows&quot;.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-rcd">
+      <h2>The RCD</h2>
+      <p class="np-lead">A fuse or MCB cannot detect the small leak of current that passes through a person who touches a live part. The residual current device (RCD) is built to detect exactly that.</p>
+      <ul>
+        <li>An RCD is a safety device in the distribution board (or built into a socket or a plug) that protects people from electric shock and reduces the risk of fire. It is also called an RCB or ELCB.</li>
+        <li>In a healthy circuit, the live current going to the appliance equals the neutral current returning. If some current leaks to Earth, for example through a person touching a live part, the live current is greater than the neutral current. The RCD continuously compares the two.</li>
+        <li>Both wires pass through a coil arrangement on the same iron core. Equal and opposite currents have magnetic effects that cancel, so nothing is detected. If the live current exceeds the neutral current, the difference (the residual current) operates the switch and cuts off the supply.</li>
+        <li>A domestic RCD is rated 30 mA (0.030 A): it trips if the difference between the live and neutral currents is greater than 30 mA.</li>
+        <li>A leakage of a few tens of milliamps through a person is dangerous, but it is far smaller than the rating of any fuse or MCB, so neither would operate. An RCD detects a leakage of this size.</li>
+        <li>A fuse or MCB responds to a large current in the live wire (an overload or short circuit). An RCD responds to a small difference between the live and neutral currents (a leak to Earth).</li>
+        <li>An RCD does not protect against an overload or a short circuit between live and neutral, because the two currents remain equal. So it works with a fuse or MCB, not in place of one.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="the-rcd-test-button-and-where-an-rcd-matters">
+      <h2>The RCD test button and where an RCD matters</h2>
+      <p class="np-lead">An RCD that has silently stopped working gives no protection, so every RCD has a way to check it.</p>
+      <ul>
+        <li>Every RCD has a test button. Pressing it makes a small current flow that bypasses the coil on one side, so the two currents differ, and a working RCD trips. It is used to check that the RCD is working properly.</li>
+        <li>An RCD is specially important where electricity is used near water or outdoors, such as a garden tool or a bathroom.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="summary-of-safety-devices">
+      <h2>Summary of safety devices</h2>
+      <p class="np-lead">Each device guards against a different fault, which is why a home uses several of them together.</p>
+      <ul>
+        <li>Fuse: melts, is found in the plug, protects the wiring and appliance from too much current, and is replaced after use.</li>
+        <li>MCB: trips, is found in the distribution board, protects a circuit's wiring from too much current, and is reset.</li>
+        <li>Earth wire: carries a fault current to Earth, keeps the casing safe and makes the fuse or MCB operate.</li>
+        <li>RCD: compares the live and neutral currents, trips at about 30 mA, protects people from shock, and is reset.</li>
+        <li>Everyday safety: do not overload sockets, replace damaged flexes and plugs, keep appliances away from water, and do not touch a switch with wet hands. Damaged flexes and wrongly wired plugs cause most accidents with appliances.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-short-circuit-and-earth-fault">
+      <h2>Worked example: short-circuit and earth-fault currents</h2>
+      <p class="np-lead">A fault can give the current a path of very low resistance. This sample-data example uses I = V/R to show why the fuse blows almost at once.</p>
+      <ul>
+        <li>Sample data: a fault gives a path of 0.50 Ω between live and neutral on 230 V.</li>
+        <li>I = V/R = 230 / 0.50 = 460 A, far above the 13 A rating, so the fuse blows almost at once. Without a fuse the cable would overheat quickly.</li>
+        <li>Sample data: live touches the casing and the fault path through the earth wire to Earth has a resistance of 0.50 Ω.</li>
+        <li>Fault current I = 230 / 0.50 = 460 A, much greater than 13 A, so the fuse blows and the supply is cut off.</li>
+      </ul>
+    </section>
+    <section class="np-block" id="worked-example-will-an-rcd-trip">
+      <h2>Worked example: will an RCD trip?</h2>
+      <p class="np-lead">The RCD compares the two currents, so the calculation is a subtraction. The trip level is 30 mA, so convert the difference to milliamps.</p>
+      <ul>
+        <li>Sample data: the live current is 8.00 A and the neutral current is 7.95 A.</li>
+        <li>The difference is 8.00 − 7.95 = 0.05 A = 50 mA. This is greater than 30 mA, so the RCD trips.</li>
+        <li>Sample data: now the currents are 8.00 A and 7.99 A. The difference is 0.01 A = 10 mA.</li>
+        <li>10 mA is less than 30 mA, so the RCD does not trip.</li>
+      </ul>
+    </section>
+    <section class="np-terms" id="key-terms">
+      <h2>Key terms</h2>
+      <dl>
+        <div><dt>Live wire</dt><dd>The brown wire that carries current from the supply to the appliance and is at the high voltage.</dd></div>
+        <div><dt>Neutral wire</dt><dd>The blue wire that carries current back to the supply, at a voltage close to that of Earth.</dd></div>
+        <div><dt>Earth wire</dt><dd>The green and yellow safety wire that carries no current in normal use and gives a fault current a low-resistance path to Earth.</dd></div>
+        <div><dt>Distribution board</dt><dd>The consumer unit in a house that divides the supply into separate circuits.</dd></div>
+        <div><dt>Overload</dt><dd>Too many appliances, or an appliance drawing too much power, on one circuit, so the current is larger than the cables can carry safely.</dd></div>
+        <div><dt>Short circuit</dt><dd>A fault that gives the current a path of very low resistance between live and neutral, so the current is very large.</dd></div>
+        <div><dt>Earth fault</dt><dd>A fault in which the live wire touches the metal casing of an appliance, making the casing live.</dd></div>
+        <div><dt>Fuse</dt><dd>A thin wire of low melting point in series in the live wire that melts and breaks the circuit when the current is above its rating.</dd></div>
+        <div><dt>Fuse rating</dt><dd>The largest current a fuse can carry without melting, in amperes.</dd></div>
+        <div><dt>Circuit breaker</dt><dd>An automatic switch that trips and breaks the circuit when the current is above a set value, and can be reset.</dd></div>
+        <div><dt>MCB</dt><dd>A miniature circuit breaker: a resettable device in the distribution board that protects one circuit from too much current.</dd></div>
+        <div><dt>Earthing</dt><dd>Connecting the metal casing of an appliance to Earth through the low-resistance earth wire.</dd></div>
+        <div><dt>Double insulation</dt><dd>Covering all of an appliance's metal parts with plastic that cannot become live, shown by a square within a square, so no earth wire is needed.</dd></div>
+        <div><dt>RCD</dt><dd>A residual current device that cuts off the supply when the live and neutral currents differ by more than its rating.</dd></div>
+        <div><dt>Residual current</dt><dd>The difference between the current in the live wire and the current in the neutral wire, which is the current leaking to Earth.</dd></div>
+        <div><dt>Bimetallic strip</dt><dd>Two metals bonded together that expand by different amounts, so the strip bends when heated.</dd></div>
+      </dl>
+    </section>
+    <section class="np-questions" id="practice-questions">
+      <h2>Practice questions</h2>
+      <ol>
+        <li><p>A toaster is rated 920 W and is used on a 230 V supply. (i) Calculate the current it draws. (ii) Which fuse should be fitted in its plug, 3 A, 5 A or 13 A? Justify your answer. (iii) Describe how the fuse protects the toaster's flex.</p><span class="np-marks">7 marks</span></li>
+        <li><p>The metal casing of a washing machine becomes live because the live wire has come loose inside. Explain how the earth wire and the fuse make the machine safe.</p><span class="np-marks">6 marks</span></li>
+      </ol>
+      <p class="np-locked"><span aria-hidden="true">■</span> Model answers, marking and 4 practice questions for this section are in the app. <a href="/app/physics/#signup" data-cta="answers">See the answers</a></p>
+    </section>
+    <nav class="np-pager" aria-label="Next and previous">
+      <a class="prev" href="/leaving-cert-physics/electrical-energy-power-and-safety/electrical-energy-power-and-the-heating-effect/"><span>Previous</span>Electrical energy, power and the heating effect</a>
+      <a class="next" href="/leaving-cert-physics/magnetism-and-the-motor-effect/"><span>Next chapter</span>Magnetism and the Motor Effect</a>
+    </nav>
+    </article>
+    <aside class="np-side">
+      <div class="np-side-inner">
+        <h2 class="np-label"><a href="/leaving-cert-physics/electrical-energy-power-and-safety/">Electrical Energy, Power and Safety</a></h2>
+        <ol class="np-sibs">
+          <li><a href="/leaving-cert-physics/electrical-energy-power-and-safety/electrical-energy-power-and-the-heating-effect/">Electrical energy, power and the heating effect</a></li>
+          <li aria-current="page"><span>Fuses, circuit breakers and mains safety</span></li>
+        </ol>
+        <div class="np-side-cta">
+          <p><strong>32 flashcards</strong> for this section and <strong>9 past exam questions</strong> for the chapter.</p>
+          <a class="btn btn-primary" href="/app/physics/#signup" data-cta="sidebar">Drill them free</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electrical Energy, Power and Safety.</h2>
+        <p>Reading is step one. In the app, Electrical Energy, Power and Safety becomes 61 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

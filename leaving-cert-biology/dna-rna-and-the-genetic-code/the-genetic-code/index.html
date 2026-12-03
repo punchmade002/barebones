@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Biology: The genetic code Notes | barebones</title>
-<meta name="description" content="Leaving Cert Biology notes: The genetic code. The genetic code is the set of rules by which the sequence of bases in DNA, copied into mRNA, is converted…" />
+<meta name="description" content="Leaving Cert Biology notes: The genetic code. A gene is a stretch of DNA, but a cell needs proteins, which are chains of amino acids. The genetic code is…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/the-genetic-code/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/the-genetic-code/" />
 <meta property="og:title" content="Leaving Cert Biology: The genetic code Notes | barebones" />
-<meta property="og:description" content="Leaving Cert Biology notes: The genetic code. The genetic code is the set of rules by which the sequence of bases in DNA, copied into mRNA, is converted…" />
+<meta property="og:description" content="Leaving Cert Biology notes: The genetic code. A gene is a stretch of DNA, but a cell needs proteins, which are chains of amino acids. The genetic code is…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/the-genetic-code/#notes",
    "name": "The genetic code: Leaving Cert Biology notes",
-   "description": "Leaving Cert Biology notes: The genetic code. The genetic code is the set of rules by which the sequence of bases in DNA, copied into mRNA, is converted…",
+   "description": "Leaving Cert Biology notes: The genetic code. A gene is a stretch of DNA, but a cell needs proteins, which are chains of amino acids. The genetic code is…",
    "url": "https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/the-genetic-code/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -92,7 +92,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-biology/dna-rna-and-the-genetic-code/#notes"
    },
-   "dateModified": "2026-10-30",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -136,45 +136,53 @@
       <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#what-the-genetic-code-is-higher-level-only">What the genetic code is (Higher Level only)</a></li><li><a href="#features-of-the-code-higher-level-only">Features of the code (Higher Level only)</a></li><li><a href="#anticodons-on-trna-higher-level-only">Anticodons on tRNA (Higher Level only)</a></li><li><a href="#decoding-a-sequence-higher-level-only">Decoding a sequence (Higher Level only)</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="what-the-genetic-code-is-higher-level-only">
       <h2>What the genetic code is (Higher Level only)</h2>
+      <p class="np-lead">A gene is a stretch of DNA, but a cell needs proteins, which are chains of amino acids. The genetic code is the translation key between the two, and the cell's machinery reads it to build each protein.</p>
       <ul>
-        <li>The genetic code is the set of rules by which the sequence of bases in DNA, copied into mRNA, is converted into the sequence of amino acids in a protein.</li>
-        <li>The code is read in groups of three bases. A codon is a sequence of three bases on mRNA that codes for one amino acid or for a stop signal. Some textbooks also call the matching three bases on DNA codons, but they are called triplets here.</li>
-        <li>Why three: there are 4 bases but about 20 amino acids. Reading one base at a time gives only 4 combinations, and two at a time gives only 16 (4 × 4), which is not enough. Three at a time gives 64 (4 × 4 × 4), which is more than enough.</li>
-        <li>Of the 64 codons, 61 code for amino acids and 3 are stop codons.</li>
-        <li>The mRNA is read at a ribosome one codon at a time. Transfer RNA molecules bring the matching amino acids, which are joined in order. The process is covered in DNA Replication, Protein Synthesis and Mutations.</li>
+        <li>The genetic code is the set of rules by which the sequence of bases in DNA, copied into mRNA (messenger RNA, the working copy of a gene), is converted into the sequence of amino acids in a protein.</li>
+        <li>The code is read in groups of three bases. A codon is a sequence of three bases on mRNA that codes for one amino acid or for a stop signal. The matching three bases on DNA are called a triplet here, although some textbooks also call these codons.</li>
+        <li>Why three: there are 4 bases but about 20 amino acids. Reading one base at a time gives only 4 combinations, and two at a time gives only 16 (4 × 4), which is not enough.</li>
+        <li>Three bases at a time gives 64 combinations (4 × 4 × 4), which is more than enough to code for about 20 amino acids.</li>
+        <li>Of the 64 codons, 61 code for amino acids and 3 are stop codons, which code for no amino acid and end the message.</li>
+        <li>The code is read by cellular machinery: the mRNA is read at a ribosome (the cell's protein-making structure) one codon at a time. Transfer RNA molecules bring the matching amino acids, which are joined in order. There is more on this in DNA Replication, Protein Synthesis and Mutations.</li>
       </ul>
     </section>
     <section class="np-block" id="features-of-the-code-higher-level-only">
       <h2>Features of the code (Higher Level only)</h2>
+      <p class="np-lead">The code has a set of features that exams ask you to name and explain. Each one tells you something about how a cell reads a gene, or what happens when a base changes.</p>
       <ul>
         <li>Start codon: AUG is the usual signal to start reading a gene's message. It sets where the groups of three begin, and it also codes for the amino acid methionine, so most new proteins begin with methionine.</li>
         <li>Stop codons: UAA, UAG and UGA code for no amino acid. They signal the end of the protein, and the finished chain is released.</li>
-        <li>Non-overlapping and without gaps: the code is read three bases at a time from the start codon, each base belonging to only one codon, with no separators between codons. Adding or removing a single base therefore shifts every codon after it. Frameshift mutations are covered in DNA Replication, Protein Synthesis and Mutations.</li>
-        <li>Degenerate, or redundant: most amino acids have more than one codon. Glycine, for example, is coded by GGU, GGC, GGA and GGG. Often only the third base differs, so some changes in a base still give the same amino acid.</li>
-        <li>Specific, or unambiguous: each codon codes for only one amino acid.</li>
-        <li>Universal: almost all living things, from bacteria to plants and humans, use the same code, with a few minor exceptions, for example in mitochondria, where UGA codes for tryptophan in human mitochondria instead of a stop signal. The shared code is evidence that all life shares a common ancestor, and it allows a human gene to be put into bacteria and read correctly, so that genetically modified bacteria make human insulin (see Genetic Engineering).</li>
+        <li>Non-overlapping and without gaps: the code is read three bases at a time from the start codon, each base belonging to only one codon, with no separators (like commas) between codons. Adding or removing a single base therefore shifts every codon after it, a frameshift mutation.</li>
+        <li>Degenerate, or redundant: most amino acids have more than one codon, because 61 codons code for only 20 amino acids. Glycine, for example, is coded by GGU, GGC, GGA and GGG.</li>
+        <li>Often only the third base differs between codons for the same amino acid, so some changes in a base still give the same amino acid and the protein is unchanged.</li>
+        <li>Specific, or unambiguous: each codon codes for only one amino acid. Degenerate means one amino acid can have several codons, but never the reverse, so the message is read the same way every time.</li>
+        <li>Universal: almost all living things, from bacteria to plants and humans, use the same code, with a few minor exceptions. In mitochondria, for example, UGA codes for tryptophan in humans instead of acting as a stop signal.</li>
+        <li>The shared code is evidence that all life shares a common ancestor. It also allows a human gene to be put into bacteria and read correctly, so that genetically modified bacteria make human insulin. There is more on this in Genetic Engineering.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 8 flashcards on The genetic code are waiting in the app.</div><a class="btn btn-dark" href="/app/biology/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="anticodons-on-trna-higher-level-only">
       <h2>Anticodons on tRNA (Higher Level only)</h2>
+      <p class="np-lead">A codon on mRNA does nothing by itself. Transfer RNA (tRNA) molecules act as adaptors, each reading one codon and delivering the amino acid it codes for.</p>
       <ul>
-        <li>An anticodon is a sequence of three bases on a transfer RNA (tRNA) molecule that is complementary to an mRNA codon.</li>
-        <li>Each tRNA carries one specific amino acid, matching its anticodon. The anticodon pairs with the codon by complementary base pairing (A–U and C–G), so the right amino acid is brought for each codon. For example, the codon AUG pairs with the anticodon UAC, and that tRNA carries methionine.</li>
+        <li>An anticodon is a sequence of three bases on a transfer RNA (tRNA) molecule that is complementary to an mRNA codon. Codons are on mRNA and anticodons are on tRNA, never on DNA.</li>
+        <li>Each tRNA carries one specific amino acid, matching its anticodon. The anticodon pairs with the codon by complementary base pairing (A–U and C–G), so the right amino acid is brought for each codon.</li>
+        <li>For example, the codon AUG pairs with the anticodon UAC, and that tRNA carries methionine.</li>
         <li>No tRNA has an anticodon for a stop codon, so when a stop codon is reached no amino acid is added and the chain ends.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a short strip of mRNA divided into codons, for example AUG | CCU | AAA, with tRNA molecules below, each showing its anticodon paired to a codon and its amino acid attached at the other end; label codon, anticodon, mRNA, tRNA and amino acid. Draw tRNA simply, as a block or a T-shape. Its cloverleaf structure is covered in DNA Replication, Protein Synthesis and Mutations.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a short strip of mRNA divided into codons, for example AUG | CCU | AAA, with tRNA below, each anticodon paired to a codon and its amino acid attached at the other end. Draw tRNA simply, as a block or T-shape. Labels: codon, anticodon, mRNA, tRNA, amino acid.</li>
       </ul>
     </section>
     <section class="np-block" id="decoding-a-sequence-higher-level-only">
       <h2>Decoding a sequence (Higher Level only)</h2>
+      <p class="np-lead">Exam questions give you a DNA or mRNA sequence and a codon table, and ask for the mRNA, the amino acids and the anticodons. Follow the same steps every time and the answer falls out.</p>
       <ul>
         <li>Method: 1. Write the mRNA complementary to the DNA strand being read (A → U, T → A, C → G, G → C).</li>
         <li>2. Split the mRNA into codons, starting from the start codon.</li>
         <li>3. Find each amino acid in the codon table given in the question.</li>
-        <li>4. Stop at a stop codon.</li>
-        <li>5. The anticodons are complementary to the codons.</li>
+        <li>4. Stop at a stop codon, because no amino acid is added after it. 5. The anticodons are complementary to the codons.</li>
         <li>Only AUG and the three stop codons need to be memorised; the other codons come from the codon table given in the question.</li>
-        <li>Worked example: the DNA strand being read is TAC GGA TTT ACT. The mRNA is AUG CCU AAA UGA, which codes for methionine, proline and lysine, then stops. The tRNA anticodons are UAC, GGA and UUU, with none for UGA. The anticodons have the same sequence as the DNA strand being read, with U in place of T.</li>
+        <li>Worked example: the DNA strand being read is TAC GGA TTT ACT. The mRNA is AUG CCU AAA UGA, which codes for methionine, proline and lysine, then stops. The tRNA anticodons are UAC, GGA and UUU, with none for UGA.</li>
+        <li>Notice the anticodons have the same sequence as the DNA strand being read, with U in place of T.</li>
         <li>Counting: each amino acid needs one codon of three bases, so a protein of 100 amino acids needs at least 300 bases of coding mRNA, plus three for the stop codon, giving 303. A stretch of 90 coding bases codes for 30 amino acids.</li>
       </ul>
     </section>
@@ -213,7 +221,7 @@
           <li aria-current="page"><span>The genetic code</span></li>
         </ol>
         <div class="np-side-cta">
-          <p><strong>8 flashcards</strong> for this section and <strong>4 past exam questions</strong> for the chapter.</p>
+          <p><strong>8 flashcards</strong> for this section and <strong>5 past exam questions</strong> for the chapter.</p>
           <a class="btn btn-primary" href="/app/biology/#signup" data-cta="sidebar">Drill them free</a>
         </div>
       </div>
@@ -226,7 +234,7 @@
       <div class="dotfield"></div>
       <div>
         <h2>Now drill DNA, RNA and the Genetic Code.</h2>
-        <p>Reading is step one. In the app, DNA, RNA and the Genetic Code becomes 25 flashcards and 4 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
+        <p>Reading is step one. In the app, DNA, RNA and the Genetic Code becomes 25 flashcards and 5 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Biology students.</p>
       </div>
       <div class="right">
         <a href="/app/biology/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band">Get started free</a>

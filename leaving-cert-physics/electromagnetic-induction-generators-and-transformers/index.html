@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
+<title>Electromagnetic Induction, Generators and Transformers | Leaving Cert Physics Notes</title>
+<meta name="description" content="Free Leaving Cert Physics notes on Electromagnetic Induction, Generators and Transformers: Flux and the laws of induction, Generators, alternating current…" />
+<link rel="canonical" href="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/" />
+<meta name="generator" content="barebones-seo-pages" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="barebones" />
+<meta property="og:locale" content="en_IE" />
+<meta property="og:url" content="https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/" />
+<meta property="og:title" content="Electromagnetic Induction, Generators and Transformers | Leaving Cert Physics Notes" />
+<meta property="og:description" content="Free Leaving Cert Physics notes on Electromagnetic Induction, Generators and Transformers: Flux and the laws of induction, Generators, alternating current…" />
+<meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
+<meta property="og:image:alt" content="barebones logo" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/design_handoff_barebones_landing/styles.css" />
+<link rel="stylesheet" href="/seo-pages.css" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://barebones.ie/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Leaving Cert Notes",
+     "item": "https://barebones.ie/leaving-cert-notes/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Physics",
+     "item": "https://barebones.ie/leaving-cert-physics/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Electromagnetic Induction, Generators and Transformers",
+     "item": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/"
+    }
+   ]
+  },
+  {
+   "@type": "LearningResource",
+   "@id": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/#notes",
+   "name": "Electromagnetic Induction, Generators and Transformers: Leaving Cert Physics notes",
+   "description": "Free Leaving Cert Physics notes on Electromagnetic Induction, Generators and Transformers: Flux and the laws of induction, Generators, alternating current…",
+   "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/",
+   "inLanguage": "en-IE",
+   "learningResourceType": "Revision notes",
+   "educationalLevel": "Leaving Certificate",
+   "isAccessibleForFree": true,
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student"
+   },
+   "about": {
+    "@type": "Thing",
+    "name": "Electromagnetic Induction, Generators and Transformers"
+   },
+   "isPartOf": {
+    "@id": "https://barebones.ie/leaving-cert-physics/#notes"
+   },
+   "hasPart": [
+    {
+     "@type": "LearningResource",
+     "name": "Flux and the laws of induction",
+     "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/"
+    },
+    {
+     "@type": "LearningResource",
+     "name": "Generators, alternating current and uses of induction",
+     "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/"
+    },
+    {
+     "@type": "LearningResource",
+     "name": "Transformers",
+     "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/"
+    },
+    {
+     "@type": "LearningResource",
+     "name": "Generation and the National Grid",
+     "url": "https://barebones.ie/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/"
+    }
+   ],
+   "dateModified": "2026-11-28",
+   "publisher": {
+    "@id": "https://barebones.ie/#org"
+   }
+  }
+ ]
+}</script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="np">
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="barebones home">
+      <img src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" width="166" height="52" />
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="/leaving-cert-notes/">Notes</a>
+      <a href="/#method">Method</a>
+      <a href="/#features">Features</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="/app/physics/#signin" class="btn btn-ghost np-signin auth-out">Sign in</a>
+      <a href="/app/physics/#signup" class="btn btn-primary auth-out">Get started free</a>
+      <a href="/app/physics/" class="btn btn-primary auth-in">Open app</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<div class="wrap np-page">
+  <nav class="np-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/leaving-cert-notes/">Leaving Cert Notes</a></li><li><a href="/leaving-cert-physics/">Physics</a></li><li aria-current="page">Electromagnetic Induction, Generators and Transformers</li></ol></nav>
+  <header class="np-head np-head-wide">
+    <h1><span class="np-kicker">Leaving Cert Physics notes</span>Electromagnetic Induction, Generators and Transformers</h1>
+    <p class="np-standfirst">4 sections of notes on Electromagnetic Induction, Generators and Transformers, written for the Leaving Cert Physics course. Each one has the full notes, key terms and sample exam-style questions.</p>
+  </header>
+  <ol class="np-cards">
+      <li class="np-card">
+        <a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/flux-and-the-laws-of-induction/">
+          <span class="np-num">01</span>
+          <h2>Flux and the laws of induction</h2>
+          <p>A current in a wire produces a magnetic field. Michael Faraday discovered the reverse: a changing magnetic field can produce a current. This effect, called electromagnetic induction, is the basis of…</p>
+          <ul class="np-heads"><li>Electromagnetic induction: making a current from a magnetic field</li><li>Investigation: apparatus for induced emf in a coil</li><li>Investigation: method and observations</li><li>Investigation: conclusions, variables and errors</li><li>Magnetic flux (Higher Level only)</li><li>Faraday's law (Higher Level only)</li></ul>
+          <span class="np-card-meta">12 key terms · Read notes →</span>
+        </a>
+      </li>
+      <li class="np-card">
+        <a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generators-alternating-current-and-uses-of-induction/">
+          <span class="np-num">02</span>
+          <h2>Generators, alternating current and uses of induction</h2>
+          <p>A changing magnetic flux through a coil induces an emf. A generator puts this to work: it uses movement to change the flux, and so turns kinetic energy into electrical energy.</p>
+          <ul class="np-heads"><li>The generator effect</li><li>The a.c. generator: construction</li><li>The a.c. generator: how it works and its output</li><li>Coil position, emf and frequency</li><li>The d.c. generator</li><li>Comparing the a.c. and d.c. generators</li></ul>
+          <span class="np-card-meta">17 key terms · Read notes →</span>
+        </a>
+      </li>
+      <li class="np-card">
+        <a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/transformers/">
+          <span class="np-num">03</span>
+          <h2>Transformers</h2>
+          <p>A transformer changes the size of an alternating voltage. It does this with electromagnetic induction and has no moving parts, so it is cheap, quiet and long-lasting.</p>
+          <ul class="np-heads"><li>What a transformer is and how it is built</li><li>How a transformer works: mutual inductance</li><li>The turns-ratio equation</li><li>Step-up and step-down transformers: worked examples</li><li>Power and current in a transformer</li><li>Efficiency of a transformer and why energy is lost</li></ul>
+          <span class="np-card-meta">13 key terms · Read notes →</span>
+        </a>
+      </li>
+      <li class="np-card">
+        <a href="/leaving-cert-physics/electromagnetic-induction-generators-and-transformers/generation-and-the-national-grid/">
+          <span class="np-num">04</span>
+          <h2>Generation and the National Grid</h2>
+          <p>Electrical energy is made in power stations and used far away, in homes, shops and factories. The National Grid is the network that connects the two.</p>
+          <ul class="np-heads"><li>Electricity from power station to home: the National Grid</li><li>The path of electricity from generator to home</li><li>Why energy is lost in transmission</li><li>Why the grid uses high voltage</li><li>Calculating transmission losses</li><li>Other losses and why a.c. won</li></ul>
+          <span class="np-card-meta">15 key terms · Read notes →</span>
+        </a>
+      </li>
+  </ol>
+  <nav class="np-more" aria-label="Other chapters">
+    <h2 class="np-label">More Leaving Cert Physics notes</h2>
+    <ul><li><a href="/leaving-cert-physics/the-nature-of-science/">The Nature of Science</a></li><li><a href="/leaving-cert-physics/motion-in-a-straight-line/">Motion in a Straight Line</a></li><li><a href="/leaving-cert-physics/vectors-and-scalars/">Vectors and Scalars</a></li><li><a href="/leaving-cert-physics/forces-and-newtons-laws-of-motion/">Forces and Newton's Laws of Motion</a></li><li><a href="/leaving-cert-physics/density-and-pressure/">Density and Pressure</a></li><li><a href="/leaving-cert-physics/momentum-and-collisions/">Momentum and Collisions</a></li><li><a href="/leaving-cert-physics/hookes-law-work-and-energy/">Hooke's Law, Work and Energy</a></li><li><a href="/leaving-cert-physics/gravity/">Gravity</a></li><li><a href="/leaving-cert-physics/circular-motion-and-orbits/">Circular Motion and Orbits</a></li><li><a href="/leaving-cert-physics/temperature-heat-capacity-and-latent-heat/">Temperature, Heat Capacity and Latent Heat</a></li><li><a href="/leaving-cert-physics/heat-transfer-efficiency-and-insulation/">Heat Transfer, Efficiency and Insulation</a></li><li><a href="/leaving-cert-physics/waves-wave-motion-and-resonance/">Waves, Wave Motion and Resonance</a></li><li><a href="/leaving-cert-physics/refraction-lenses-and-optics/">Refraction, Lenses and Optics</a></li><li><a href="/leaving-cert-physics/the-electromagnetic-spectrum/">The Electromagnetic Spectrum</a></li><li><a href="/leaving-cert-physics/sound-ultrasound-and-the-doppler-effect/">Sound, Ultrasound and the Doppler Effect</a></li><li><a href="/leaving-cert-physics/superposition-stationary-waves-and-the-wave-nature-of-light/">Superposition: Stationary Waves and the Wave Nature of Light</a></li><li><a href="/leaving-cert-physics/static-electricity/">Static Electricity</a></li><li><a href="/leaving-cert-physics/electric-fields/">Electric Fields</a></li><li><a href="/leaving-cert-physics/electric-current-potential-difference-and-resistance/">Electric Current, Potential Difference and Resistance</a></li><li><a href="/leaving-cert-physics/semiconductors-and-non-ohmic-conductors/">Semiconductors and Non-Ohmic Conductors</a></li><li><a href="/leaving-cert-physics/electrical-energy-power-and-safety/">Electrical Energy, Power and Safety</a></li><li><a href="/leaving-cert-physics/magnetism-and-the-motor-effect/">Magnetism and the Motor Effect</a></li><li><a href="/leaving-cert-physics/the-electron-the-photoelectric-effect-and-x-rays/">The Electron, the Photoelectric Effect and X-Rays</a></li><li><a href="/leaving-cert-physics/atomic-models-and-radioactivity/">Atomic Models and Radioactivity</a></li><li><a href="/leaving-cert-physics/nuclear-energy-and-particle-physics/">Nuclear Energy and Particle Physics</a></li></ul>
+  </nav>
+</div>
+<section class="np-cta-wrap">
+  <div class="wrap">
+    <div class="cta">
+      <div class="dotfield"></div>
+      <div>
+        <h2>Now drill Electromagnetic Induction, Generators and Transformers.</h2>
+        <p>Reading is step one. In the app, Electromagnetic Induction, Generators and Transformers becomes 111 flashcards and 9 past exam questions marked the way the examiner marks them, with progress saved as you go. Free for Leaving Cert Physics students.</p>
+      </div>
+      <div class="right">
+        <a href="/app/physics/#signup" class="btn btn-primary signup-btn auth-out" data-cta="band-chapter">Get started free</a>
+        <a href="/app/physics/" class="btn btn-primary signup-btn auth-in">Open the app</a>
+        <p class="signin-note auth-out">Already have an account? <a href="/app/physics/#signin">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img class="fwm" src="/design_handoff_barebones_landing/assets/logo-wordmark.png" alt="barebones" />
+        <p class="np-foot-line">The bare-bones way to study for the Leaving Cert.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Notes</h4>
+          <a href="/leaving-cert-biology/">Biology notes</a>
+          <a href="/leaving-cert-chemistry/">Chemistry notes</a>
+          <a href="/leaving-cert-physics/">Physics notes</a>
+          <a href="/leaving-cert-history/">History notes</a>
+          <a href="/leaving-cert-geography/">Geography notes</a>
+          <a href="/leaving-cert-business/">Business notes</a>
+          <a href="/leaving-cert-home-economics/">Home Economics notes</a>
+          <a href="/leaving-cert-pe/">PE notes</a>
+        </div>
+        <div class="foot-col">
+          <h4>Product</h4>
+          <a href="/leaving-cert-points-calculator/">Points calculator</a>
+          <a href="/#method">Method</a>
+          <a href="/#features">Features</a>
+          <a href="/app/physics/#signin" class="auth-out">Sign in</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 barebones. Made in Ireland.</span>
+      <span>Not affiliated with the State Examinations Commission.</span>
+    </div>
+  </div>
+</footer>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+{
+  "loId": "econ5-s3",
+  "chapterId": "econ5",
+  "subsection": "3. Income elasticity of demand and using elasticities",
+  "syllabusRef": "2.2.3",
+  "notes": [
+    {
+      "h": "Income elasticity of demand: the formula",
+      "b": "Price is not the only thing that changes demand. When incomes rise, people buy more of some goods and less of others, and income elasticity of demand measures that response.",
+      "points": [
+        "Income elasticity of demand (YED) measures how responsive the quantity demanded of a good is to a change in consumers' income.",
+        "Formula (the SEC form, as for PED): YED = (ΔQ ÷ ΔY) × ((Y₁ + Y₂) ÷ (Q₁ + Q₂)). Y is income; 1 is the original value and 2 the new value.",
+        "If a question gives the percentage changes directly, YED = % change in quantity demanded ÷ % change in income.",
+        "The price of the good and other determinants are held constant (ceteris paribus, meaning other things being equal), so only the effect of income is measured.",
+        "Unlike with price elasticity of demand (PED), the sign matters and carries meaning, so it is not dropped.",
+        "The SEC marking schemes use this midpoint form for YED, as for PED. The simple percentage form gives a different number, so do not use it when incomes and quantities are given."
+      ],
+      "tip": "Do not drop the sign of YED. Unlike PED, the sign is the answer to 'normal or inferior'."
+    },
+    {
+      "h": "Interpreting YED",
+      "b": "The sign and size of YED tell you what kind of good it is. First the sign separates normal from inferior goods, then the size separates necessities from luxuries.",
+      "points": [
+        "Normal good: YED is positive, so demand rises as income rises.",
+        "Inferior good: YED is negative, so demand falls as income rises, because people switch to better alternatives. Examples (generic only): own-brand basic food or bus travel for some consumers. Whether a good is inferior depends on the consumer and the time.",
+        "A necessity is a normal good with YED between 0 and +1. Demand rises less than proportionately to income, for example basic food.",
+        "A luxury is a normal good with YED greater than +1. Demand rises more than proportionately to income, for example holidays, restaurant meals or fine jewellery.",
+        "YED = 0 would mean no response of quantity demanded to income, so the good is neither normal nor inferior.",
+        "Summary. YED greater than 1: normal, luxury, income elastic. YED between 0 and 1: normal, necessity, income inelastic. YED less than 0: inferior.",
+        "Model sentence: 'YED = +1.91. The good is a normal good and a luxury: quantity demanded rises by a larger percentage than income.'",
+        "Link to the demand curve: a rise in income shifts the demand curve of a normal good to the right and that of an inferior good to the left. There is more on shifts in Changes in demand and supply, and technology."
+      ],
+      "tip": "Normal goods include both necessities and luxuries, so 'normal' does not mean 'luxury'. Inferior does not mean poor quality; it means demand falls as income rises. A necessity has YED between 0 and +1, not negative."
+    },
+    {
+      "h": "Worked YED calculations",
+      "b": "These sample-data examples give one of each type of good. In every answer, show the steps and finish by naming the good and saying what the number means.",
+      "points": [
+        "Luxury (sample data): income rises from €30,000 to €33,000 and quantity demanded rises from 200 to 240. YED = (40 ÷ 3,000) × (63,000 ÷ 440) = +1.91, so it is a normal good and a luxury.",
+        "Inferior (sample data): income rises from €30,000 to €33,000 and quantity demanded falls from 100 to 90. YED = (−10 ÷ 3,000) × (63,000 ÷ 190) = −1.11, so it is an inferior good.",
+        "Necessity (sample data): income rises from €30,000 to €33,000 and quantity demanded rises from 50 to 51.5. YED = (1.5 ÷ 3,000) × (63,000 ÷ 101.5) = +0.31, so it is a normal good and a necessity.",
+        "Steps to show in every answer: the formula, ΔQ and ΔY with their signs, the sums of incomes and quantities, the substitution, the answer with its sign, the classification and the meaning.",
+        "Link to spending data: the share of income spent on a necessity falls as income rises (Engel's law), while the share spent on luxuries rises. There is more on this in Consumers: role, incentives, rationality and Irish spending."
+      ],
+      "tip": "A higher income causes a shift of the demand curve, not a movement along it. A price change causes a movement."
+    },
+    {
+      "h": "Uses of PED by individuals",
+      "b": "Households do not calculate elasticities, but the idea helps them decide when to switch, bargain or wait. This is the individual's side of the 'evaluate' question.",
+      "points": [
+        "Budgeting: where demand is elastic, a consumer can respond to a price rise by switching, so can avoid paying more. Where it is inelastic (necessities, habits) the household has little choice and bears the cost.",
+        "Bargaining and shopping around: knowing that substitutes exist (elastic demand) gives a consumer power to negotiate or switch supplier. Knowing demand is inelastic warns of price rises, for example in energy and rent.",
+        "Timing: waiting for sales is sensible when demand is elastic and substitutes are available.",
+        "Limits: individuals rarely know the numbers, and PED is a market-wide average, not one household's behaviour."
+      ],
+      "tip": "For any 'use' point, give the use, the benefit and then a limit. In an evaluate question, give the limit and a judgement."
+    },
+    {
+      "h": "Uses of PED by firms",
+      "b": "Firms use PED to predict what a price change will do to revenue, so it sits at the centre of pricing decisions. The reasoning from total revenue applies directly.",
+      "points": [
+        "Pricing decisions: if demand is elastic, cutting price raises total revenue (and sales volume). If inelastic, raising price raises total revenue. There is more on this in Price elasticity of demand.",
+        "Discounts, sales and promotions are used where demand is elastic. Premium and brand pricing are used where demand is inelastic.",
+        "Price discrimination means charging a higher price to the group with more inelastic demand and a lower price to the group with more elastic demand, for example peak and off-peak or student and adult tickets. This raises total revenue.",
+        "Forecasting: firms can estimate sales and revenue before changing a price, and judge the risk of a price rise.",
+        "Limits: PED may change over time, competitors may react, and ceteris paribus (other things being equal) rarely holds.",
+        "A firm's aim is profit, so costs and capacity matter as well as revenue, and PED data can be estimated poorly."
+      ],
+      "tip": "A firm with inelastic demand can raise revenue by raising price, but this is not the same as raising profit."
+    },
+    {
+      "h": "Uses of YED by firms",
+      "b": "Because YED links sales to national income, it helps firms plan for booms and recessions (periods when income and output rise or fall).",
+      "points": [
+        "Product planning: firms selling luxuries (YED greater than 1) expect sales to grow strongly in a boom and fall sharply in a recession. They may keep spare capacity, stock and finance accordingly.",
+        "Firms selling necessities (low YED) have stable sales through the business cycle, because people keep buying them.",
+        "Firms selling inferior goods may see sales rise in a recession, as with discount retail, and sales fall in a boom.",
+        "Diversification: a firm may mix goods with different YED to stabilise its revenue across the cycle.",
+        "Forecasting demand: when forecasts of national income growth are available, YED shows how much sales are likely to change.",
+        "Location and market targeting: higher-income markets for luxuries, lower-income markets for inferior goods and value brands.",
+        "Limits: forecasts of income growth can be wrong, tastes change, the YED estimate may be out of date, and other factors affect demand."
+      ],
+      "tip": "Use YED to say what happens to sales in a boom and in a recession. Remember that inferior goods behave in the opposite way to luxuries."
+    },
+    {
+      "h": "Uses of PED and YED by the government",
+      "b": "Governments tax and subsidise goods, so they need to know how consumers will react. The answer depends on whether demand is elastic or inelastic, and there is often a conflict between revenue and behaviour.",
+      "points": [
+        "Indirect taxes: taxing goods with inelastic demand, such as tobacco, alcohol and fuel (taxed by excise duty), raises revenue reliably because quantity falls little. Taxing goods with elastic demand raises less revenue because quantity falls a lot.",
+        "Where a tax is meant to cut consumption (a health or environmental aim), inelastic demand means the tax raises revenue but changes behaviour little. Elastic demand means a bigger change in behaviour but less revenue. The government must choose between the revenue aim and the behaviour aim.",
+        "Distribution: taxes on inelastic necessities fall mainly on lower-income households, so they are regressive. A tax on a luxury (YED greater than 1) falls mainly on higher-income households.",
+        "Subsidies: knowing PED shows how far a subsidy will increase consumption of a good, with a bigger rise where demand is elastic.",
+        "Revenue forecasting: YED helps forecast tax revenue in growth and recession. VAT and excise on luxuries are more volatile, while revenue from necessities is more stable.",
+        "Limits: PED and YED are estimates and change over time. The long-run response is bigger than the short-run one, so a tax may raise less than forecast later.",
+        "People may also avoid or evade a tax, for example through cross-border shopping or illegal trade, and other taxes and prices change at the same time."
+      ],
+      "tip": "Raising tax on an inelastic good raises revenue but does not necessarily change behaviour. Do not claim both a large revenue gain and a large fall in consumption."
+    },
+    {
+      "h": "Evaluating the uses of elasticity",
+      "b": "A top answer ends with a judgement. Elasticities help prediction, but they are estimates, and the judgement is about when they can be trusted and who gains and loses.",
+      "points": [
+        "Elasticities help prediction but are estimates from past data. They assume ceteris paribus (other things being equal) and vary with the price level, time and income level.",
+        "Judgement pattern: elasticities are useful for decisions by individuals, firms and the government, most reliably for large, stable markets and in the short run. They are less reliable for new products, big changes, or periods of change in tastes or technology.",
+        "Who gains and who loses: a price rise on an inelastic good raises the firm's revenue and costs consumers. If the rise comes from a tax, the government gains tax revenue too.",
+        "A price cut on an elastic good gains consumers and the firm. A tax on an inelastic good hits lower-income households hardest.",
+        "Data needed: reliable price, quantity and income data over time (such as Central Statistics Office and firm sales data). Estimates need to control for other factors."
+      ],
+      "tip": "For 'evaluate', give the use, the benefit, the limit and a judgement. Stay with the use of elasticity and leave tax incidence diagrams for other topics."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Income elasticity of demand (YED)",
+      "definition": "A measure of how responsive the quantity demanded of a good is to a change in consumers' income."
+    },
+    {
+      "term": "YED formula",
+      "definition": "YED = (ΔQ ÷ ΔY) × ((Y₁ + Y₂) ÷ (Q₁ + Q₂)), where Y is income: the midpoint form the SEC uses."
+    },
+    {
+      "term": "Normal good",
+      "definition": "A good with positive YED, for which demand rises as income rises."
+    },
+    {
+      "term": "Inferior good",
+      "definition": "A good with negative YED, for which demand falls as income rises because people switch to better alternatives."
+    },
+    {
+      "term": "Necessity",
+      "definition": "A normal good with YED between 0 and +1, for which demand rises less than proportionately to income."
+    },
+    {
+      "term": "Luxury",
+      "definition": "A normal good with YED greater than +1, for which demand rises more than proportionately to income."
+    },
+    {
+      "term": "Income elastic",
+      "definition": "Describes a good with YED greater than 1, so quantity demanded changes by a larger percentage than income."
+    },
+    {
+      "term": "Income inelastic",
+      "definition": "Describes a normal good with YED between 0 and 1, so quantity demanded changes by a smaller percentage than income."
+    },
+    {
+      "term": "Price discrimination",
+      "definition": "Charging a higher price to the group with more inelastic demand and a lower price to the group with more elastic demand."
+    },
+    {
+      "term": "Excise duty",
+      "definition": "An indirect tax on specific goods such as tobacco, alcohol and fuel."
+    },
+    {
+      "term": "Regressive tax",
+      "definition": "A tax that takes a larger share of a low-income household's income than of a high-income household's."
+    },
+    {
+      "term": "Diversification",
+      "definition": "A firm mixing goods with different YED to stabilise revenue across the business cycle."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "YED: the SEC formula",
+      "definition": "YED = (ΔQ ÷ ΔY) × ((Y₁ + Y₂) ÷ (Q₁ + Q₂)), where ΔY = Y₂ − Y₁ is the change in income."
+    },
+    {
+      "term": "YED classification",
+      "definition": "YED greater than 1: normal, luxury, income elastic. 0 to 1: normal, necessity, income inelastic. Less than 0: inferior."
+    },
+    {
+      "term": "YED: why the sign matters",
+      "definition": "Unlike PED, the sign of YED is kept: positive means a normal good and negative means an inferior good."
+    },
+    {
+      "term": "YED worked example: luxury (sample data)",
+      "definition": "Income €30,000 to €33,000, quantity 200 to 240: YED = +1.91, a normal good and a luxury."
+    },
+    {
+      "term": "YED worked example: inferior (sample data)",
+      "definition": "Income €30,000 to €33,000, quantity 100 to 90: YED = −1.11, an inferior good."
+    },
+    {
+      "term": "YED worked example: necessity (sample data)",
+      "definition": "Income €30,000 to €33,000, quantity 50 to 51.5: YED = +0.31, a normal good and a necessity."
+    },
+    {
+      "term": "YED model sentence",
+      "definition": "'YED = +1.91. The good is a normal good and a luxury: quantity demanded rises by a larger percentage than income.'"
+    },
+    {
+      "term": "Income rise and the demand curve",
+      "definition": "A rise in income shifts the demand curve of a normal good to the right and that of an inferior good to the left."
+    },
+    {
+      "term": "Steps to show in every YED answer",
+      "definition": "Formula, ΔQ and ΔY with signs, sums of incomes and quantities, substitute, sign, classification, meaning."
+    },
+    {
+      "term": "Uses of PED by individuals: three",
+      "definition": "Budgeting, bargaining and shopping around, and timing purchases around sales; limit: individuals rarely know the numbers."
+    },
+    {
+      "term": "Uses of PED by firms: four",
+      "definition": "Pricing decisions, discounts versus premium pricing, price discrimination, and forecasting sales and revenue."
+    },
+    {
+      "term": "Uses of YED by firms: four",
+      "definition": "Product planning, expecting stable sales for necessities, diversification, and forecasting demand from income growth."
+    },
+    {
+      "term": "Uses of PED and YED by government: four",
+      "definition": "Choosing goods to tax, weighing revenue against behaviour aims, judging who bears the tax, and forecasting tax revenue."
+    },
+    {
+      "term": "Inelastic demand and an indirect tax",
+      "definition": "The tax raises revenue reliably because quantity falls little, but it changes behaviour little."
+    },
+    {
+      "term": "Luxuries and necessities in a recession",
+      "definition": "Sales of luxuries (YED above 1) fall sharply in a recession; sales of necessities are stable; sales of inferior goods may rise."
+    },
+    {
+      "term": "Limits of elasticity: list",
+      "definition": "Estimates from past data; ceteris paribus rarely holds; they change with time, price and income; forecasts can be wrong; people avoid or evade taxes."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Monthly income rises from €2,000 to €2,400 and quantity demanded of restaurant meals rises from 10 to 13. Calculate YED and classify the good.",
+      "model": "YED = (ΔQ ÷ ΔY) × ((Y₁ + Y₂) ÷ (Q₁ + Q₂)). ΔQ = 13 − 10 = +3 and ΔY = 2,400 − 2,000 = +400. YED = (3 ÷ 400) × ((2,000 + 2,400) ÷ (10 + 13)) = 0.0075 × 191.3 = +1.43. The sign is positive, so it is a normal good, and YED is greater than 1, so it is a luxury (income elastic): quantity demanded rises by a larger percentage than income."
+    },
+    {
+      "marks": 6,
+      "prompt": "Income rises by 10% and quantity demanded of a product falls by 4%. Calculate YED, name the type of good and say what happens to its demand curve.",
+      "model": "YED = % change in quantity demanded ÷ % change in income = −4 ÷ +10 = −0.4. The sign is negative, so it is an inferior good: demand falls as income rises, because people switch to better alternatives. A rise in income shifts the demand curve of an inferior good to the left."
+    },
+    {
+      "marks": 10,
+      "prompt": "Evaluate how a firm can use price elasticity of demand and income elasticity of demand when planning its prices and its output.",
+      "model": "PED: if demand is elastic, cutting price raises total revenue, because the percentage rise in quantity is larger than the percentage fall in price, so discounts and promotions suit elastic goods. If demand is inelastic, raising price raises total revenue, which suits premium and brand pricing. A firm can also forecast sales and revenue before changing a price. YED: a firm selling luxuries (YED above 1) expects sales to grow strongly in a boom and fall sharply in a recession, so it may keep spare capacity, stock and finance accordingly. Necessities have stable sales through the cycle, while inferior goods may sell more in a recession, such as discount retail. A firm may diversify across goods with different YED to stabilise revenue. Limits: PED may change over time, competitors may react, ceteris paribus rarely holds, and a firm aims at profit, so costs matter as well as revenue. Forecasts of income growth can be wrong and tastes change. Judgement: elasticities are useful, most reliably for large, stable markets and in the short run, but they are estimates and less reliable for new products or periods of change."
+    },
+    {
+      "marks": 8,
+      "prompt": "The government wants to raise tax revenue from a good with inelastic demand. Explain why this is likely to succeed and evaluate the effect on lower-income households.",
+      "model": "If demand is inelastic, quantity demanded falls by a smaller percentage than price rises, so a tax raises revenue reliably. Tobacco, alcohol and fuel taxed by excise duty are standard examples. The same reasoning means the tax changes behaviour little, so if the aim is also to cut consumption, the government must choose between the revenue aim and the behaviour aim. Evaluation: taxes on inelastic necessities fall mainly on lower-income households, which makes them regressive, because those households have little choice but to keep buying and so pay a larger share of their income. Limits: the long-run response is bigger than the short-run response, so the tax may raise less than forecast later. People may also avoid or evade the tax, for example through cross-border shopping or illegal trade. Who gains and loses: the government gains revenue, the firm's revenue rises if the price rise passes to consumers, and lower-income consumers lose most."
+    }
+  ]
+}

@@ -1,0 +1,605 @@
+{
+ "econ13-s3.0.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.0.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.0.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.0.0",
+    "strength": "essential",
+    "why": "poverty definition",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.0.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.0.0",
+    "strength": "essential",
+    "why": "poverty definition",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.0.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.0.1",
+    "strength": "essential",
+    "why": "absolute poverty",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.0.2",
+    "strength": "essential",
+    "why": "relative poverty",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.0.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.0.0",
+    "strength": "essential",
+    "why": "poverty definition",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.1.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.1.0": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.1.1": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ13-s3.0.2",
+    "strength": "essential",
+    "why": "relative poverty, median income",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.1.0",
+    "strength": "helpful",
+    "why": "SILC source",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.1.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.0.0",
+    "strength": "helpful",
+    "why": "lacking resources",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.1.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ13-s3.1.1",
+    "strength": "essential",
+    "why": "at-risk-of-poverty line",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.1.2",
+    "strength": "essential",
+    "why": "enforced deprivation",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.1.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.1.1",
+    "strength": "essential",
+    "why": "income-based measure",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.1.2",
+    "strength": "essential",
+    "why": "deprivation measure",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.1.3",
+    "strength": "helpful",
+    "why": "consistent poverty combines both",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.1.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.1.1",
+    "strength": "essential",
+    "why": "at-risk-of-poverty rate",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.2.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.2.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.1.1",
+    "strength": "helpful",
+    "why": "poverty line",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.2.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.1.1",
+    "strength": "helpful",
+    "why": "at-risk-of-poverty risk",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.2.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.2.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s2.5.1",
+    "strength": "helpful",
+    "why": "tax revenue and welfare spending",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.2.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.2.0",
+    "strength": "essential",
+    "why": "job lifts income over line",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.3.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.3.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.1.1",
+    "strength": "essential",
+    "why": "poverty line",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.3.1": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ13-s3.3.0",
+    "strength": "essential",
+    "why": "in-work poverty",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.3.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ9-s4.2.0",
+    "strength": "helpful",
+    "why": "national minimum wage",
+    "confidence": "high"
+   },
+   {
+    "id": "econ9-s4.5.0",
+    "strength": "helpful",
+    "why": "living wage",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.3.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.3.2",
+    "strength": "essential",
+    "why": "minimum and living wage",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.3.4": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ9-s4.11.5",
+    "strength": "helpful",
+    "why": "gig-economy regulation",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.3.1",
+    "strength": "helpful",
+    "why": "insecure work causes",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.3.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.3.1",
+    "strength": "essential",
+    "why": "zero-hours contracts",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.3.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.3.0",
+    "strength": "helpful",
+    "why": "in-work poverty",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.4.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.4.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s2.0.6",
+    "strength": "helpful",
+    "why": "welfare incentive gap",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.4.1": {
+  "cost": 2,
+  "needs": []
+ },
+ "econ13-s3.4.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.4.1",
+    "strength": "essential",
+    "why": "benefit withdrawal in poverty trap",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.4.3": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ13-s3.4.1",
+    "strength": "essential",
+    "why": "poverty trap",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.4.0",
+    "strength": "helpful",
+    "why": "unemployment trap",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.4.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.4.1",
+    "strength": "essential",
+    "why": "poverty trap",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.4.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.4.0",
+    "strength": "essential",
+    "why": "unemployment trap",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.4.1",
+    "strength": "essential",
+    "why": "poverty trap",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s2.2.0",
+    "strength": "helpful",
+    "why": "skills mismatch",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.4.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.4.1",
+    "strength": "helpful",
+    "why": "poverty trap",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.5.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.5.0": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ13-s3.2.1",
+    "strength": "helpful",
+    "why": "jobless households",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.5.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.3.4",
+    "strength": "helpful",
+    "why": "insecure low-paid work",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.5.2": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.5.3": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.5.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.5.0",
+    "strength": "essential",
+    "why": "the at-risk groups",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.6.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.6.0": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ13-s3.3.2",
+    "strength": "essential",
+    "why": "minimum and living wage",
+    "confidence": "high"
+   },
+   {
+    "id": "econ9-s4.4.0",
+    "strength": "helpful",
+    "why": "minimum wage arguments for",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.6.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.6.0",
+    "strength": "essential",
+    "why": "higher wage floor",
+    "confidence": "high"
+   },
+   {
+    "id": "econ9-s4.4.5",
+    "strength": "helpful",
+    "why": "cost-push inflation, FDI",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.6.2": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ13-s3.4.0",
+    "strength": "helpful",
+    "why": "welfare weakens incentive",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.6.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.4.1",
+    "strength": "helpful",
+    "why": "poverty trap supports",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.6.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s2.7.1",
+    "strength": "helpful",
+    "why": "retraining and apprenticeships",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.6.5": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.3.6",
+    "strength": "helpful",
+    "why": "cost-of-living pressures",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.6.6": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.3.4",
+    "strength": "essential",
+    "why": "gig and zero-hours work",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.6.7": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "econ13-s3.6.0",
+    "strength": "helpful",
+    "why": "wage floor trade-off",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.6.2",
+    "strength": "helpful",
+    "why": "welfare incentive trade-off",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.7.b": {
+  "cost": 1,
+  "needs": []
+ },
+ "econ13-s3.7.0": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.2.4",
+    "strength": "essential",
+    "why": "link weaker for poor jobs",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.3.0",
+    "strength": "helpful",
+    "why": "in-work poverty",
+    "confidence": "high"
+   }
+  ]
+ },
+ "econ13-s3.7.1": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.4.1",
+    "strength": "helpful",
+    "why": "poverty trap",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.2.1",
+    "strength": "helpful",
+    "why": "jobless households risk",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.7.2": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.6.7",
+    "strength": "helpful",
+    "why": "policy trade-offs",
+    "confidence": "low"
+   }
+  ]
+ },
+ "econ13-s3.7.3": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "econ13-s3.1.3",
+    "strength": "essential",
+    "why": "the three poverty measures",
+    "confidence": "high"
+   },
+   {
+    "id": "econ13-s3.1.0",
+    "strength": "essential",
+    "why": "SILC source",
+    "confidence": "high"
+   }
+  ]
+ }
+}

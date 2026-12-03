@@ -1,0 +1,295 @@
+{
+  "loId": "phy18-s2",
+  "chapterId": "phy18",
+  "subsection": "2. Electric fields and potential",
+  "syllabusRef": "3.2.2, 3.2 LA, 3.2.3, 3.2.4",
+  "notes": [
+    {
+      "h": "The electric field as a model",
+      "b": "Two charges push or pull on each other across empty space. The electric field is the model physics uses to explain this: the first charge changes the space around it, and the second charge reacts to that change.",
+      "points": [
+        "An electric field is the region of space around a charged object in which another charged object experiences a force. The first charge sets up the field, and the second feels the force from the field at its own position.",
+        "A charge does not feel its own field; it feels the field made by the other charges. Without a second charge there is still a field, because the field belongs to the charge that makes it.",
+        "The electric field is a vector field: at each point it has a size (magnitude) and a direction. By convention, the direction of the field at a point is the direction of the force on a small positive charge placed there.",
+        "A positive charge in the field is pushed in the direction of the field. A negative charge is pushed in the opposite direction to the field, so the force on an electron points against the field arrow.",
+        "The test charge is small so that it does not disturb the field it is measuring; the field is not caused by the test charge.",
+        "Compared with gravity: both are fields of force that act across empty space and have a size and direction at each point.",
+        "Gravitational field strength is force per unit mass (g = F/m) and always points towards the mass. Electric field strength is force per unit charge and points away from positive charges and towards negative charges, so electric forces can push or pull."
+      ],
+      "tip": "Say that the force on a positive charge is in the direction of the field. Don't say that positive charges are repelled by the field, and remember that an electron is pushed the opposite way to the field arrow."
+    },
+    {
+      "h": "Electric field strength",
+      "b": "The field exists everywhere around a charge, but to compare fields you need a number. Electric field strength measures how big the force is per unit of charge at a point.",
+      "points": [
+        "Electric field strength (E) at a point is the force per unit (positive) charge acting on a small charge placed at that point.",
+        "Its unit is the newton per coulomb (N C⁻¹), which is a force divided by a charge. It is also correct to write volt per metre (V m⁻¹), because the two units are the same thing: 1 N C⁻¹ = 1 V m⁻¹.",
+        "E is a vector pointing in the direction of the force on a positive charge.",
+        "The field strength at a point depends on the charges that make the field and on the position, not on the size of the small charge placed there, because the small charge cancels in force divided by charge.",
+        "A larger field strength means a larger force on the same charge."
+      ],
+      "tip": "Field strength is a force per unit charge, not a force: a force is in N, a field strength is in N C⁻¹. When asked to define it, give force per unit charge and explain the symbols."
+    },
+    {
+      "h": "Field strength and the force on a charge (Higher Level only)",
+      "b": "At Higher Level the definition of field strength becomes a formula, and the same formula rearranged gives the force on any charge placed in a known field.",
+      "points": [
+        "Formula: E = F/q. E is the field strength in N C⁻¹, F is the force on the charge in N, and q is the (small test) charge in C.",
+        "Force on a charge in a field: F = qE. The force on a positive charge is in the direction of E; on a negative charge it is opposite to E. This is the form used when finding the force on an electron, which has charge −1.60 × 10⁻¹⁹ C.",
+        "Worked example (sample data): a charge of +2.0 nC feels a force of 3.0 × 10⁻⁵ N at a point. E = F/q = 3.0 × 10⁻⁵/2.0 × 10⁻⁹ = 1.5 × 10⁴ N C⁻¹, in the direction of the force.",
+        "Worked example (sample data): an electron in a field of 2.0 × 10⁴ N C⁻¹. F = qE = 1.60 × 10⁻¹⁹ × 2.0 × 10⁴ = 3.2 × 10⁻¹⁵ N, in the direction opposite to the field."
+      ],
+      "tip": "Give the direction in every answer. For an electron, the force is opposite to the field."
+    },
+    {
+      "h": "The field of a point charge",
+      "b": "The simplest field is the one around a single point charge or a charged sphere. It is the same in every direction, and it gets weaker as you move away.",
+      "points": [
+        "The field of a point charge (or of a charged sphere, outside it) is radial: the field lines point directly away from a positive charge and directly towards a negative charge. The size of the field falls as the distance increases.",
+        "The field strength is inversely proportional to d², so doubling the distance divides E by 4, and it is directly proportional to the charge Q. This follows from Coulomb's law, which is also an inverse square law.",
+        "The direction is away from the sphere or point charge if it is positive, and towards it if it is negative.",
+        "For a charged sphere, d is measured from the centre of the sphere, not from its surface: for a point at a distance x from the surface of a sphere of radius r, d = r + x. A sphere of diameter 10 cm has r = 5 cm.",
+        "Outside the sphere the field is the same as if all the charge were at the centre.",
+        "Fields from more than one charge add as vectors: the field at a point is the vector sum of the fields from each charge there. Two fields in the same direction add; two in opposite directions subtract, and the larger one wins; at right angles they combine as a vector."
+      ],
+      "tip": "For a sphere, the commonest wrong answer is using the distance from the surface alone: use the radius plus the distance from the surface. The field of a point charge goes as 1/d², not 1/d."
+    },
+    {
+      "h": "Calculating the field of a point charge: formula and single charges (Higher Level only)",
+      "b": "Putting Coulomb's law into E = F/q gives a formula for the field of a point charge.",
+      "points": [
+        "Formula: E = (1/4πε₀)(Q/d²). It comes from putting the force from Coulomb's law, F = (1/4πε₀)(Qq/d²), into E = F/q, where the test charge q cancels. Here Q is the charge making the field and d is the distance from it.",
+        "With 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻², the field is E = 8.99 × 10⁹ × Q/d², with Q in coulombs and d in metres. The force on a charge q placed in this field is F = qE, which agrees with Coulomb's law.",
+        "Worked example (sample data): E at 0.20 m from a point charge of +5.0 nC. E = 8.99 × 10⁹ × 5.0 × 10⁻⁹/(0.20)² = 1.1 × 10³ N C⁻¹, directed away from the charge. At 0.40 m the field is a quarter of this: 2.8 × 10² N C⁻¹.",
+        "Worked example (sample data): a metal sphere of diameter 10 cm carries +4.0 µC. For a point 2.0 cm from its surface, d = 5.0 + 2.0 = 7.0 cm = 0.070 m. E = 8.99 × 10⁹ × 4.0 × 10⁻⁶/(0.070)² = 7.3 × 10⁶ N C⁻¹, radially outwards."
+      ],
+      "tip": "Give the answer with a unit and a direction: away from a positive charge, towards a negative one. Use the distance from the centre of a sphere."
+    },
+    {
+      "h": "Finding a charge and the field of two point charges (Higher Level only)",
+      "b": "The same formula lets you find an unknown charge and add the fields of two charges.",
+      "points": [
+        "Finding a charge (sample data): E = 1.5 × 10³ N C⁻¹ at 0.10 m from a point charge.",
+        "Q = E d² × 4πε₀ = 1.5 × 10³ × (0.10)²/8.99 × 10⁹ = 1.7 × 10⁻⁹ C, so about 1.7 nC. Decide the sign from the direction of the field.",
+        "Two point charges: find E from each charge, then add if the fields point the same way and subtract if they point in opposite directions.",
+        "Worked example (sample data): a point X lies between a +2.0 nC and a −2.0 nC charge, each 0.10 m from X.",
+        "Each gives E = 8.99 × 10⁹ × 2.0 × 10⁻⁹/(0.10)² = 1.8 × 10³ N C⁻¹, and both point from + towards − (the same direction), so E = 3.6 × 10³ N C⁻¹ towards the negative charge.",
+        "At a point beyond the two charges the contributions oppose, so you subtract them instead."
+      ]
+    },
+    {
+      "h": "Field lines",
+      "b": "Field lines are a drawing convention that shows both the direction and the relative strength of a field. They are a model, not real lines in space.",
+      "points": [
+        "A field line shows the direction in which a small positive charge would move if it were free to move. Draw an arrowhead on every line, because without one the direction is lost.",
+        "Field lines start on positive charges and end on negative charges. Lines never cross, because the field at a point has only one direction.",
+        "The tangent to a field line at a point gives the direction of the field at that point.",
+        "Closer lines mean a stronger field and lines further apart mean a weaker field. The spacing shows relative strength only.",
+        "Field lines meet the surface of a conductor at right angles in a static situation."
+      ],
+      "tip": "The usual lost mark in a field drawing is the missing arrowhead. In a ranking question, closer lines mean a stronger field."
+    },
+    {
+      "h": "Field patterns to draw: shapes",
+      "b": "Exam questions ask you to draw the field around charges, and each pattern has a recognisable shape.",
+      "points": [
+        "Isolated positive point charge or positively charged sphere: straight radial lines pointing outwards, evenly spaced around it and further apart at larger distances. An isolated negative charge has the same pattern with the arrows pointing inwards.",
+        "Two opposite charges (+ and −): lines curve from the positive charge to the negative charge, close together between the two charges (a stronger field) and spreading out at the sides.",
+        "Two like charges (+ and +, or − and −): lines curve away from each other and do not join. Midway between equal charges the field is zero (a neutral point), where the lines from each are bent away.",
+        "Two oppositely charged parallel plates: straight, parallel, equally spaced lines from the positive plate to the negative plate. This is a uniform field, one with the same size and direction at every point, and the lines bulge outwards slightly at the edges where the field is not uniform.",
+        "A small positive charge near a large charged sphere: the field lines near the surface look straight and parallel but are radial overall."
+      ],
+      "tip": "Marks in a drawing are for the shape (radial or parallel) and the direction (arrowheads). Draw lines from positive to negative and never let them cross."
+    },
+    {
+      "h": "Field patterns to draw: diagrams to sketch",
+      "b": "Each diagram needs arrows showing the direction of the field.",
+      "points": [
+        "Diagram: a small circle marked + with 8 straight lines radiating outwards with arrowheads; a second sketch of − with the arrows pointing inwards.",
+        "Diagram: + and − circles side by side with curved lines running from + to −, arrowheads pointing away from + and towards −.",
+        "Diagram: two + circles with curved lines pushing away from each other, with the neutral point marked midway between them.",
+        "Diagram: two horizontal plates, + on top and − below, with evenly spaced vertical arrows pointing down from the + plate to the − plate, bulging slightly at the edges."
+      ]
+    },
+    {
+      "h": "Investigation: showing an electric field pattern",
+      "b": "You can make a field pattern visible with a simple experiment. Small insulating grains line up along the field lines in an oil bath, which shows the shape of the field between two electrodes.",
+      "points": [
+        "Aim: to show the field pattern between charged electrodes.",
+        "1. Pour castor oil (or another insulating oil) into a shallow dish and sprinkle semolina or grass seeds on top.",
+        "2. Place two metal electrodes in the oil and connect them to a high voltage supply of several kilovolts, which the teacher controls.",
+        "3. Switch on and watch. The seeds line up along the field lines, so the pattern becomes visible.",
+        "Different shaped electrodes (a point and a plate, two points, two parallel plates) give different patterns. The lines run from the positive electrode to the negative one.",
+        "Diagram: a dish of oil with semolina on it, two electrodes labelled + and −, the high voltage supply connected to them, and the seed lines drawn between the electrodes."
+      ],
+      "tip": "A description needs the oil in a dish, semolina or seeds, two electrodes, a high voltage supply, and the seeds lining up along the field lines from positive to negative."
+    },
+    {
+      "h": "Electric potential",
+      "b": "Moving a charge through a field takes work or releases it, just as lifting a mass in gravity does. Electric potential difference measures that energy per unit charge.",
+      "points": [
+        "Electric potential difference (V) between two points is the work done per unit charge in moving a positive charge from one point to the other.",
+        "Its unit is the volt (V), which is the joule per coulomb: 1 V = 1 J C⁻¹. So 1 volt means that 1 joule of work is done in moving 1 coulomb of charge between the two points.",
+        "Moving a positive charge against the direction of the field requires work to be done on it, so it gains electric potential energy and goes to a higher potential. Moving it in the direction of the field, the field does the work and the charge goes to a lower potential.",
+        "Potential is a scalar, so it has no direction. The potential of a point is its potential difference from a chosen zero, which for an isolated charge is a point infinitely far away and in practice is earth. Only differences between points matter in calculations.",
+        "In a uniform field between parallel plates, the potential falls from the positive plate to the negative plate, so the positive plate is at the higher potential.",
+        "Comparison with gravity: raising a mass against gravity gives it gravitational potential energy, and moving a positive charge against the electric field gives it electric potential energy. A higher potential for a positive charge is like a greater height.",
+        "The same relationship is used for circuits: the potential difference across a component is the energy transferred per coulomb passing through it."
+      ],
+      "tip": "Define potential difference as work per unit charge and give the volt. Don't mix it up with field strength: potential difference is a scalar in volts, and field strength is a vector in N C⁻¹."
+    },
+    {
+      "h": "Work and potential difference calculations (Higher Level only)",
+      "b": "At Higher Level the definition of potential difference is written as a formula and used to find the work done on a charge or the potential difference between two points.",
+      "points": [
+        "Formula: V = W/q. V is the potential difference in volts (V), W is the work done in joules (J) and q is the charge in coulombs (C). Rearranged, W = qV and q = W/V.",
+        "Worked example (sample data): 0.60 J of work moves 0.20 C between two points. V = W/q = 0.60/0.20 = 3.0 V.",
+        "Worked example (sample data): the work done moving 3.0 µC through 4.0 V is W = qV = 12 µJ. Equally, 12 µJ for 3.0 µC gives 4.0 V."
+      ],
+      "tip": "Convert µC and nC to coulombs before substituting. Don't mix the V = W/q and E = F/q formulae."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Electric field",
+      "definition": "The region of space around a charged object in which another charged object experiences a force."
+    },
+    {
+      "term": "Electric field strength (E)",
+      "definition": "The force per unit (positive) charge acting on a small charge placed at a point, in N C⁻¹."
+    },
+    {
+      "term": "Field line",
+      "definition": "A line showing the direction in which a small positive charge would move if free to move; closer lines mean a stronger field."
+    },
+    {
+      "term": "Uniform field",
+      "definition": "A field with the same size and direction at every point, shown by equally spaced parallel field lines."
+    },
+    {
+      "term": "Radial field",
+      "definition": "The field of a point charge, with field lines pointing directly away from a positive charge or towards a negative one."
+    },
+    {
+      "term": "Vector field",
+      "definition": "A field with a size and a direction at every point."
+    },
+    {
+      "term": "Test charge",
+      "definition": "A small positive charge placed in a field to find its strength and direction without disturbing it."
+    },
+    {
+      "term": "Neutral point",
+      "definition": "A point where the field is zero, such as midway between two equal like charges."
+    },
+    {
+      "term": "Electric potential difference (V)",
+      "definition": "The work done per unit charge in moving a positive charge from one point to the other, in volts."
+    },
+    {
+      "term": "Volt (V)",
+      "definition": "The unit of potential difference: 1 volt is 1 joule per coulomb."
+    },
+    {
+      "term": "Electric potential energy",
+      "definition": "The energy a charge gains when work is done on it against the field."
+    },
+    {
+      "term": "Scalar",
+      "definition": "A quantity with a size but no direction, such as potential."
+    },
+    {
+      "term": "Vector sum",
+      "definition": "The total found by adding fields with their directions, as when the fields of two charges meet at a point."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "(Higher Level) Definition of electric field strength",
+      "definition": "The force per unit (positive) charge on a small charge at a point, E = F/q, in N C⁻¹."
+    },
+    {
+      "term": "Force on a charge in a field (Higher Level)",
+      "definition": "F = qE. The force on a positive charge is along the field; on a negative charge, opposite to the field."
+    },
+    {
+      "term": "Field strength of a point charge (Higher Level)",
+      "definition": "E = (1/4πε₀)(Q/d²), where Q is the charge in C and d is the distance in m, directed away from a positive charge."
+    },
+    {
+      "term": "Distance for a charged sphere",
+      "definition": "d is measured from the centre: d = r + x for a point a distance x from the surface of a sphere of radius r."
+    },
+    {
+      "term": "Doubling the distance from a point charge",
+      "definition": "The field strength falls to one quarter, because E is inversely proportional to d²."
+    },
+    {
+      "term": "Four rules for field lines",
+      "definition": "Arrowheads on every line; start on positive and end on negative; never cross; closer lines mean a stronger field."
+    },
+    {
+      "term": "Field of a positive point charge",
+      "definition": "Straight radial lines with arrowheads pointing outwards; for a negative charge the arrows point inwards."
+    },
+    {
+      "term": "Field between oppositely charged parallel plates",
+      "definition": "A uniform field: straight, parallel, equally spaced lines from the positive to the negative plate, bulging slightly at the edges."
+    },
+    {
+      "term": "Field of two like charges",
+      "definition": "The lines bend away from each other, and the field is zero at a neutral point midway between equal charges."
+    },
+    {
+      "term": "Apparatus to show a field pattern",
+      "definition": "Oil in a dish, semolina or seeds, two electrodes and a high voltage supply of several kilovolts; the seeds line up along the field lines."
+    },
+    {
+      "term": "Definition of potential difference",
+      "definition": "The work done per unit charge in moving a positive charge between two points; 1 V = 1 J C⁻¹."
+    },
+    {
+      "term": "Potential formula (Higher Level)",
+      "definition": "V = W/q: V in volts, W in joules, q in coulombs; W = qV and q = W/V."
+    },
+    {
+      "term": "Moving a positive charge against the field",
+      "definition": "Work is done on it, so it gains electric potential energy and goes to a higher potential."
+    },
+    {
+      "term": "Units of field strength",
+      "definition": "N C⁻¹, which is the same as V m⁻¹."
+    },
+    {
+      "term": "Direction of the field",
+      "definition": "The direction of the force on a small positive charge placed at the point."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "(Higher Level) Define electric field strength. State its unit. A charge of +3.0 nC feels a force of 6.0 × 10⁻⁶ N in a uniform field. Calculate the field strength.",
+      "model": "Electric field strength is the force per unit (positive) charge on a small charge placed at a point, E = F/q. Its unit is N C⁻¹ (newton per coulomb). E = 6.0 × 10⁻⁶/3.0 × 10⁻⁹ = 2.0 × 10³ N C⁻¹, in the direction of the force."
+    },
+    {
+      "marks": 8,
+      "prompt": "Draw the electric field lines (a) around a positive point charge and (b) between two oppositely charged parallel plates. Explain what the spacing of the lines in each drawing shows.",
+      "model": "(a) Straight radial lines with arrowheads pointing outwards, starting on the positive charge. The lines spread out as the distance increases, so the field is weaker further away. (b) Straight, parallel, equally spaced lines with arrowheads from the positive plate to the negative plate. The equal spacing shows a uniform field, the same strength everywhere between the plates. Closer lines mean a stronger field."
+    },
+    {
+      "marks": 9,
+      "prompt": "A metal sphere of diameter 8.0 cm holds a charge of −5.0 µC. (a) Draw the field around it. (b) Calculate the field strength at a point 2.0 cm from its surface. (c) Calculate the force on a proton placed at that point and say in which direction it moves. (Higher Level)",
+      "model": "(a) Radial lines with arrowheads pointing inwards, towards the sphere, because it is negative. (b) d is measured from the centre: d = 4.0 + 2.0 = 6.0 cm = 0.060 m. E = 8.99 × 10⁹ × 5.0 × 10⁻⁶/(0.060)² = 1.25 × 10⁷ N C⁻¹ towards the sphere. (c) F = qE = 1.60 × 10⁻¹⁹ × 1.25 × 10⁷ = 2.0 × 10⁻¹² N towards the sphere. A proton is positive, so the force is along the field and it moves towards the sphere."
+    },
+    {
+      "marks": 6,
+      "prompt": "Describe how to show the electric field pattern between two charged plates in the laboratory. What does the pattern show?",
+      "model": "Pour castor oil into a shallow dish and sprinkle semolina or grass seeds on top. Place two metal plate electrodes in the oil and connect them to a high voltage supply of several kilovolts. The seeds line up along the field lines. The pattern shows straight, parallel lines from the positive plate to the negative plate, which is a uniform field. A small positive charge would move along these lines in the direction from positive to negative."
+    },
+    {
+      "marks": 6,
+      "prompt": "Define electric potential difference. Calculate the work done by a charge of 2.5 µC moving through a potential difference of 12 V. Say whether a positive charge gains or loses potential energy moving against the field. (Higher Level)",
+      "model": "Electric potential difference is the work done per unit charge in moving a positive charge from one point to the other, V = W/q, with unit the volt (1 V = 1 J C⁻¹). W = qV = 2.5 × 10⁻⁶ × 12 = 3.0 × 10⁻⁵ J. A positive charge moved against the field gains electric potential energy."
+    }
+  ]
+}

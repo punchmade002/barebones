@@ -1,6 +1,6 @@
 {
 "hist-ire1-s5.0.b": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire1-s5.0.0": {
@@ -8,7 +8,7 @@
 "needs": []
 },
 "hist-ire1-s5.0.1": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire1-s5.0.2": {
@@ -16,8 +16,8 @@
 "needs": [
 {
 "id": "hist-ire1-s5.0.1",
-"strength": "helpful",
-"why": "shift to pasture and cattle",
+"strength": "essential",
+"why": "pasture economy",
 "confidence": "high"
 }
 ]
@@ -26,43 +26,20 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s4.7.1",
+"id": "hist-ire1-s4.8.1",
 "strength": "helpful",
-"why": "cottier class lost",
-"confidence": "low"
+"why": "cottiers died or emigrated",
+"confidence": "high"
 }
 ]
 },
 "hist-ire1-s5.0.4": {
 "cost": 1,
-"needs": []
-},
-"hist-ire1-s5.0.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.0.6": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s4.7.3",
+"id": "hist-ire1-s5.0.1",
 "strength": "helpful",
-"why": "Encumbered Estates Act",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s5.0.7": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.0.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s5.0.7",
-"strength": "helpful",
-"why": "no security of tenure",
+"why": "pasture needed fewer hands",
 "confidence": "high"
 }
 ]
@@ -73,45 +50,59 @@
 },
 "hist-ire1-s5.1.0": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire1-s5.0.1",
+"strength": "essential",
+"why": "rising livestock prices",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s5.1.1": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire1-s5.1.0",
-"strength": "helpful",
-"why": "the dowry",
+"strength": "essential",
+"why": "uses stronger farmers",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s5.1.2": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.1.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.1.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s5.1.1",
+"id": "hist-ire1-s4.8.3",
 "strength": "helpful",
-"why": "single-heir inheritance",
+"why": "Encumbered Estates Act sales",
 "confidence": "high"
 }
 ]
+},
+"hist-ire1-s5.1.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.1.2",
+"strength": "essential",
+"why": "buyers at estate sales",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.1.4": {
+"cost": 1,
+"needs": []
 },
 "hist-ire1-s5.1.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.1.3",
-"strength": "essential",
-"why": "late marriage and celibacy",
+"id": "hist-ire1-s5.1.4",
+"strength": "helpful",
+"why": "no legal security of tenure",
 "confidence": "high"
 }
 ]
@@ -126,30 +117,58 @@
 },
 "hist-ire1-s5.2.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire1-s5.2.0",
+"strength": "helpful",
+"why": "bride with a dowry",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s5.2.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire1-s5.2.1",
+"strength": "helpful",
+"why": "land and dowry in marriage",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s5.2.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire1-s5.2.1",
+"strength": "essential",
+"why": "waiting to inherit the farm",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s5.2.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.2.3",
-"strength": "helpful",
-"why": "chain migration prepaid passages",
+"id": "hist-ire1-s5.2.1",
+"strength": "essential",
+"why": "single-heir inheritance",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s5.2.5": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire1-s5.2.3",
+"strength": "essential",
+"why": "late marriage and celibacy",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s5.3.b": {
 "cost": 1,
@@ -168,42 +187,30 @@
 "needs": []
 },
 "hist-ire1-s5.3.3": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s5.3.1",
-"strength": "helpful",
-"why": "the combined education plan",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire1-s5.3.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.3.1",
+"id": "hist-ire1-s5.3.3",
 "strength": "essential",
-"why": "mixed-denomination plan",
+"why": "uses chain migration",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s5.3.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.3.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.3.7": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.3.8": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s5.3.2",
+"strength": "helpful",
+"why": "who emigrated",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s5.4.b": {
 "cost": 1,
@@ -215,55 +222,42 @@
 },
 "hist-ire1-s5.4.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s5.4.0",
-"strength": "essential",
-"why": "the Queen's Colleges",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire1-s5.4.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s5.4.1",
-"strength": "essential",
-"why": "godless colleges",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s5.3.5",
-"strength": "helpful",
-"why": "Cullen",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire1-s5.4.3": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s5.4.2",
+"id": "hist-ire1-s5.4.1",
 "strength": "helpful",
-"why": "Catholic alternative to Queen's Colleges",
+"why": "aim of mixed education",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s5.4.4": {
 "cost": 1,
-"needs": []
-},
-"hist-ire1-s5.4.5": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.4.0",
-"strength": "essential",
-"why": "Queen's College Belfast",
+"id": "hist-ire1-s5.4.1",
+"strength": "helpful",
+"why": "Catholic reaction to plan",
 "confidence": "high"
+}
+]
+},
+"hist-ire1-s5.4.5": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s5.4.4",
+"strength": "helpful",
+"why": "Cullen and Catholic bishops",
+"confidence": "low"
 }
 ]
 },
@@ -276,41 +270,27 @@
 "needs": []
 },
 "hist-ire1-s5.5.1": {
-"cost": 2,
-"needs": []
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.5.0",
+"strength": "essential",
+"why": "Christian Brothers schools",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s5.4.0",
+"strength": "helpful",
+"why": "national school system of 1831",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s5.5.2": {
 "cost": 1,
 "needs": []
 },
 "hist-ire1-s5.5.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.5.4": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s5.0.2",
-"strength": "helpful",
-"why": "live cattle trade to Britain",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s5.5.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.5.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.5.7": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.5.8": {
 "cost": 1,
 "needs": []
 },
@@ -326,47 +306,46 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.5.0",
+"id": "hist-ire1-s5.6.0",
 "strength": "essential",
-"why": "Dublin and Kingstown Railway",
+"why": "uses the Queen's Colleges",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s5.6.2": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.6.3": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.6.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s5.6.3",
+"id": "hist-ire1-s5.6.1",
 "strength": "essential",
-"why": "the Dublin Industrial Exhibition",
+"why": "why colleges were condemned",
 "confidence": "high"
 }
 ]
 },
+"hist-ire1-s5.6.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s5.6.2",
+"strength": "essential",
+"why": "Catholic alternative to Queen's Colleges",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.6.4": {
+"cost": 1,
+"needs": []
+},
 "hist-ire1-s5.6.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.6.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.6.7": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.6.1",
+"id": "hist-ire1-s5.6.0",
 "strength": "helpful",
-"why": "Dargan's railway contracting",
+"why": "uses Queen's College Belfast",
 "confidence": "high"
 }
 ]
@@ -381,65 +360,24 @@
 },
 "hist-ire1-s5.7.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s5.7.0",
-"strength": "helpful",
-"why": "linen industry",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire1-s5.7.2": {
-"cost": 1,
+"cost": 2,
 "needs": []
 },
 "hist-ire1-s5.7.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.6.2",
-"strength": "essential",
-"why": "Dargan's Victoria Channel",
+"id": "hist-ire1-s5.7.2",
+"strength": "helpful",
+"why": "rail links between cities",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s5.7.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s5.6.2",
-"strength": "helpful",
-"why": "Queen's Island created by dredging",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s5.7.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.7.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.7.7": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s5.7.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s5.7.2",
-"strength": "helpful",
-"why": "Belfast population growth",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s5.7.9": {
 "cost": 1,
 "needs": []
 },
@@ -451,15 +389,9 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.0.4",
+"id": "hist-ire1-s5.0.2",
 "strength": "helpful",
-"why": "stronger farmers",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s5.5.b",
-"strength": "helpful",
-"why": "railways",
+"why": "cattle exports to Britain",
 "confidence": "high"
 }
 ]
@@ -468,74 +400,298 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.0.0",
+"id": "hist-ire1-s5.7.1",
 "strength": "helpful",
-"why": "population decline",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s5.2.0",
-"strength": "helpful",
-"why": "continued emigration",
+"why": "railway network growth",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s5.8.2": {
 "cost": 1,
+"needs": []
+},
+"hist-ire1-s5.8.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.8.4": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.3.b",
+"id": "hist-ire1-s5.7.2",
+"strength": "helpful",
+"why": "Killarney line of 1853",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.9.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.9.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.9.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s5.7.0",
+"strength": "essential",
+"why": "Dublin and Kingstown Railway",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.9.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.10.3",
+"strength": "helpful",
+"why": "Harland and Wolff site",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.9.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.9.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.9.3",
+"strength": "essential",
+"why": "uses the Dublin Exhibition",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.9.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.9.6": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.9.3",
+"strength": "helpful",
+"why": "Dargan testimonial and exhibition",
+"confidence": "low"
+}
+]
+},
+"hist-ire1-s5.9.7": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s5.9.1",
+"strength": "helpful",
+"why": "his railway work",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.10.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s5.10.0",
+"strength": "helpful",
+"why": "linen industry demand",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.9.2",
+"strength": "helpful",
+"why": "Dargan Victoria Channel",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.10.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s5.9.2",
+"strength": "helpful",
+"why": "Queen's Island origin",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.10.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.10.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.10.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.11.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.11.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.10.6",
+"strength": "helpful",
+"why": "migrants to Belfast",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.11.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.11.1",
+"strength": "helpful",
+"why": "Catholic migrants in Belfast",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s5.12.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.1.0",
+"strength": "helpful",
+"why": "stronger farmers",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s5.8.0",
+"strength": "helpful",
+"why": "railways opened markets",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.12.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.0.0",
+"strength": "essential",
+"why": "population fall",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s5.3.0",
+"strength": "helpful",
+"why": "continued emigration",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.12.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s5.4.0",
 "strength": "helpful",
 "why": "national school system",
 "confidence": "high"
 }
 ]
 },
-"hist-ire1-s5.8.3": {
+"hist-ire1-s5.12.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.3.7",
+"id": "hist-ire1-s5.5.2",
 "strength": "essential",
-"why": "teaching through English",
+"why": "schooling in English",
 "confidence": "high"
 }
 ]
 },
-"hist-ire1-s5.8.4": {
+"hist-ire1-s5.12.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.7.b",
+"id": "hist-ire1-s5.10.0",
 "strength": "helpful",
 "why": "Belfast industrialisation",
 "confidence": "high"
 }
 ]
 },
-"hist-ire1-s5.8.5": {
+"hist-ire1-s5.12.5": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s5.7.b",
+"id": "hist-ire1-s5.11.0",
 "strength": "helpful",
-"why": "north-east industrialisation",
+"why": "southern industry declined",
 "confidence": "high"
 }
 ]
 },
-"hist-ire1-s5.8.6": {
+"hist-ire1-s5.12.6": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire1-s5.12.0",
+"strength": "helpful",
+"why": "prosperity of stronger farmers",
+"confidence": "high"
 },
-"hist-ire1-s5.8.7": {
+{
+"id": "hist-ire1-s5.8.0",
+"strength": "helpful",
+"why": "railways as improvement",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s5.12.7": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s5.0.b",
+"id": "hist-ire1-s5.1.0",
 "strength": "helpful",
-"why": "commercial farming after the Famine",
+"why": "prosperous farmer class",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s5.3.0",
+"strength": "helpful",
+"why": "emigrant society",
 "confidence": "high"
 }
 ]

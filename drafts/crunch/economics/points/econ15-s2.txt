@@ -1,0 +1,114 @@
+TARGET econ15-s2: 2. Credit creation
+[econ15-s2.0.b] Commercial banks sit between savers and borrowers. Their lending is the starting point for credit creation, because most of the money in an economy exists as bank deposits.
+[econ15-s2.0.0] A commercial bank is a privately owned financial institution that accepts deposits from the public and lends to households, firms and others.
+[econ15-s2.0.1] Banks also provide payment services (current accounts, cards and transfers), foreign exchange, safe custody for valuables and financial advice.
+[econ15-s2.0.2] A bank earns a margin: it charges borrowers a higher interest rate than it pays depositors, and the difference is its income from lending.
+[econ15-s2.0.3] Most of the money in an economy is held as bank deposits, not as notes and coins. So how banks lend affects the amount of money in circulation.
+[econ15-s2.1.b] A bank does not keep all your deposit in a vault. Because depositors rarely all withdraw at the same time, the bank keeps a fraction and lends the rest, and this lending is how credit is created.
+[econ15-s2.1.0] A bank keeps only a fraction of deposits as reserves (cash and liquid assets that can be turned into cash quickly) and lends the rest. This is fractional reserve banking.
+[econ15-s2.1.1] Reserve ratio = reserves ÷ deposits. A 10% reserve ratio means the bank keeps €10 for every €100 deposited. It is a fraction of deposits, not of loans.
+[econ15-s2.1.2] When a bank lends, the borrower spends the money and it ends up deposited, often in another bank. That bank keeps a fraction and lends the rest again. Each round creates new deposits, so deposits and credit grow by a multiple of the original cash deposit.
+[econ15-s2.1.3] Example in sample data: €1,000 is deposited and the reserve ratio is 10%. Round 1: the bank keeps €100 and lends €900. The €900 is spent and redeposited.
+[econ15-s2.1.4] Round 2: the next bank keeps €90 and lends €810. Round 3: it keeps €81 and lends €729. The rounds continue, with total deposits approaching €10,000 and total lending approaching €9,000.
+[econ15-s2.1.5] The reserve ratio is set by regulation (ECB reserve requirement and liquidity rules). Banks must also hold enough cash to meet customers' demand for withdrawals.
+[econ15-s2.2.b] The credit multiplier turns the reserve ratio into one number: how many times the original deposit can grow into total deposits. It gives a maximum, not a prediction.
+[econ15-s2.2.0] Credit multiplier = 1 ÷ reserve ratio, with the ratio as a decimal or fraction (10% = 0.1). Maximum total deposits = initial deposit × credit multiplier. Maximum new lending = maximum total deposits − initial deposit, which is initial deposit × (credit multiplier − 1).
+[econ15-s2.2.1] Worked example 1 in sample data: initial deposit €1,000, reserve ratio 10%. Multiplier = 1 ÷ 0.1 = 10. Maximum total deposits = €1,000 × 10 = €10,000. Maximum new lending = €10,000 − €1,000 = €9,000.
+[econ15-s2.2.2] Worked example 2 in sample data: initial deposit €2,000, reserve ratio 5%. Multiplier = 1 ÷ 0.05 = 20. Total deposits = €40,000. New lending = €38,000.
+[econ15-s2.2.3] A higher reserve ratio means a smaller multiplier and less credit. In example 2, raising the ratio to 20% cuts the multiplier to 5 and maximum total deposits to €10,000, so new lending falls to €8,000.
+[econ15-s2.2.4] A lower reserve ratio means a larger multiplier. New lending is not the same as total deposits, because total deposits include the original deposit.
+[econ15-s2.2.5] The formula gives a maximum. It assumes all money lent is redeposited in the banking system (no cash held outside banks), that banks lend all they can, and that borrowers exist. In practice lending is lower.
+[econ15-s2.2.6] Credit multiplier = 1 ÷ reserve ratio is the standard textbook form. The papers ask about limits and consequences of credit rather than this calculation.
+[econ15-s2.3.b] The multiplier is only an upper limit. In practice a bank can lend only if it has funds, willing borrowers and the confidence to lend, so these limits matter at least as much as the reserve ratio.
+[econ15-s2.3.0] Creditworthy customers: banks lend only to borrowers they expect to repay. In a recession fewer borrowers are creditworthy, so lending falls.
+[econ15-s2.3.1] Cash deposits: the more customers deposit, the more a bank has to lend. A bank that cannot attract deposits has fewer funds.
+[econ15-s2.3.2] Demand for loans: if households and firms are not borrowing (because of uncertainty or high rates), banks cannot lend, whatever their reserves.
+[econ15-s2.3.3] Customers' demand for cash: banks must keep enough cash and liquid assets to meet withdrawals. More cash payments mean fewer funds to lend.
+[econ15-s2.3.4] Expectations: banks that are optimistic about the economy lend more, and those that expect a downturn or defaults lend less.
+[econ15-s2.3.5] Competition in the sector: less competition may mean tighter lending standards, because banks face less pressure to win customers.
+[econ15-s2.4.b] Rules and the cost of funds also limit how much banks can lend. Taken together, they show why the textbook multiplier overstates real lending.
+[econ15-s2.4.0] Rules from the ECB and the Central Bank: the reserve requirement, liquidity ratios, capital requirements (the amount of the bank's own capital held relative to its loans) and ECB interest rates, which set the cost of funds.
+[econ15-s2.4.1] Ability to raise funds on international markets: banks that borrow abroad can lend more when markets are open and less when they close.
+[econ15-s2.4.2] Central Bank mortgage measures are rules limiting the size of a mortgage relative to the buyer's income and the property's value. They are a direct limit on lending for house purchase.
+[econ15-s2.4.3] Evaluation: in practice banks are limited by capital rules, risk and the demand for loans at least as much as by the reserve ratio. So the multiplier is an upper limit, and the multiplier effect also depends on borrowers redepositing the funds.
+[econ15-s2.5.b] Credit creation lets an economy spend and invest more than it could from existing cash alone. When it is controlled, this helps the economy.
+[econ15-s2.5.0] It provides finance for investment, house purchase and consumer spending, so people and firms can act before they have saved the full amount.
+[econ15-s2.5.1] Higher spending raises output and jobs, because firms produce more to meet the demand.
+[econ15-s2.5.2] Firms, especially small firms, can start and expand using borrowed funds, which supports enterprise and growth.
+[econ15-s2.6.b] When credit grows too fast, the benefits turn into risks. The main problems are inflation, bubbles, heavy debt and a banking crisis.
+[econ15-s2.6.0] Inflation: if credit and spending grow faster than the economy's capacity to produce, demand-pull inflation (prices rising because demand exceeds supply) can follow.
+[econ15-s2.6.1] Asset bubbles: easy credit pushes up demand for property or shares and so their prices. This draws in more borrowing on the expectation of further rises, until the bubble bursts.
+[econ15-s2.6.2] Over-indebtedness: households and firms with heavy debt are exposed to higher interest rates or lost income, and defaults rise when asset prices fall.
+[econ15-s2.6.3] Banking crisis and credit crunch: when borrowers default, banks make losses and may fail or stop lending (a credit crunch), which deepens a recession.
+[econ15-s2.6.4] Cost to the State: if the State has to support the banks, national debt rises and other spending is squeezed, which is an opportunity cost.
+[econ15-s2.6.5] Distribution: the gains go to borrowers and asset owners in a boom, while savers and non-owners may lose out through higher prices and house prices.
+[econ15-s2.6.6] Leakage: credit-funded spending can go on imports, which raises imports and affects the balance of payments.
+[econ15-s2.7.b] Ireland's experience in the 2000s is the standard example of credit creation going wrong. Heavy bank lending fed a property bubble that burst and left the State with much higher debt.
+[econ15-s2.7.0] In the 2000s Irish banks lent heavily, especially for property development and mortgages. Some of the funds were raised on international markets.
+[econ15-s2.7.1] House prices rose rapidly, then fell after 2007. Many borrowers and developers could not repay, and the banks made large losses. The cause was excessive risk-taking and reckless property-related lending by Irish-controlled banks.
+[econ15-s2.7.2] The State guaranteed the banks' liabilities in September 2008 and later put capital into the banks, nationalising some. This raised the national debt.
+[econ15-s2.7.3] A recession followed, and an EU–IMF assistance programme ran from late 2010 to the end of 2013.
+[econ15-s2.7.4] Lessons drawn: tighter rules on bank capital and lending, closer supervision, and mortgage limits. The Central Bank's limits on mortgage lending set a loan-to-income limit of 3.5 times gross income from 2015, raised to 4 times for first-time buyers from January 2023.
+[econ15-s2.7.5] Limits on loans relative to income now restrict mortgage lending directly.
+
+CANDIDATES econ15-s1: 1. The money market and interest rates
+[econ15-s1.0.b] Before looking at what sets interest rates, you need to know what money does and what the money market is. In this course the money market is simply the place where funds are borrowed and lent, and the interest rate is its price.
+[econ15-s1.0.0] Money has four functions: a medium of exchange (accepted in payment), a unit of account (a common way of stating prices), a store of value (it keeps its worth until spent) and a standard of deferred payment (the way debts are measured and repaid later).
+[econ15-s1.0.1] The money market, as the course uses the term, is the market in which funds are borrowed and lent. The price of those funds is the interest rate. Strictly, finance textbooks use 'money market' for short-term lending between institutions only.
+[econ15-s1.0.2] Cash funds are money that people, firms and institutions hold or have available to lend, such as savings and deposits. Credit funds are loans: the funds borrowers demand and lenders supply.
+[econ15-s1.0.3] The interest rate is the cost of borrowing and the reward for saving or lending, stated as a percentage of the sum per year. Borrowers pay a higher rate than savers receive, and the gap is the bank's margin (its profit on the difference).
+[econ15-s1.1.b] People hold cash rather than lending it out or buying assets. Economists call this wish to hold money liquidity preference (an idea of J. M. Keynes), and it has three motives.
+[econ15-s1.1.0] Transactions motive: people hold cash for everyday spending. This demand rises with income and prices, because bigger incomes and dearer goods mean more payments to make.
+[econ15-s1.1.1] Precautionary motive: people hold cash for unexpected needs, such as losing a job or a repair bill. It is stronger when the future looks uncertain, because the chance of a sudden need seems greater.
+[econ15-s1.1.2] Speculative motive: people hold cash to buy assets later, when the price of bonds, shares or property is expected to fall. They wait in cash for the cheaper price rather than buying now.
+[econ15-s1.1.3] The opportunity cost of holding cash (the next best use given up) is the interest that could have been earned by saving or investing it. So a higher interest rate reduces the demand for cash, and a lower rate raises it.
+[econ15-s1.2.b] Credit is demanded by anyone who wants to spend more than they have now. The lower the interest rate, the more credit people want, and other changes shift the whole demand curve.
+[econ15-s1.2.0] Three groups demand credit. Households borrow for mortgages, car and personal loans, credit cards and buy now pay later. Firms borrow for investment and working capital (the day-to-day running costs). The government borrows by selling bonds to fund a deficit.
+[econ15-s1.2.1] As the interest rate rises, the quantity of credit demanded falls, because borrowing becomes dearer. This is a movement up the demand curve for credit, caused by a change in the rate itself.
+[econ15-s1.2.2] Demand shifts right (more credit wanted at every rate) with economic growth, which raises incomes and profits, and with higher consumer and business confidence. A growing population raises demand for housing and goods, so more people borrow.
+[econ15-s1.2.3] Demand also shifts right with inflation and cost-of-living pressure (households and firms borrow to cover higher costs), rising asset prices or expected rises (speculative borrowing to buy assets), and easier access to credit such as online applications and faster approval.
+[econ15-s1.2.4] Government incentives, such as tax reliefs or loan schemes for home energy upgrades, and higher government borrowing also shift demand right.
+[econ15-s1.2.5] Demand shifts left in a recession, when uncertainty is high, when households already carry heavy debt, or when asset prices are falling. People then borrow less at every rate, because they expect to repay with difficulty or to gain little.
+[econ15-s1.3.b] Lenders supply credit because they earn interest on it. A higher rate makes lending more profitable, so more credit is supplied, and other changes shift the whole supply curve.
+[econ15-s1.3.0] Credit funds come from the savings and deposits of households and firms, and from funds banks raise from the ECB (the European Central Bank) and on international markets.
+[econ15-s1.3.1] As the interest rate rises, the quantity of credit supplied rises, because lending is more profitable. This is why the supply curve slopes upward.
+[econ15-s1.3.2] Supply shifts right (more credit at every rate) with a higher savings rate, more customer deposits, and ECB policy that makes funds cheaper for banks (a lower base rate). Bank optimism about the economy, easier conditions for raising funds abroad and more competition between lenders also shift it right.
+[econ15-s1.3.3] Supply shifts left when savings fall and when the ECB raises its rate, because funds cost banks more. It also shifts left when banks fear defaults (borrowers failing to repay) and lend less.
+[econ15-s1.3.4] Rules can restrict lending too, such as reserve, liquidity and capital requirements and Central Bank limits on mortgage lending. These set how much a bank may lend from its funds, so they move supply left.
+[econ15-s1.4.b] Demand and supply of credit can be drawn like any other market. Where the two curves cross, the interest rate balances the amount people want to borrow with the amount lenders will supply.
+[econ15-s1.4.0] D, the demand for credit, slopes downward and S, the supply of credit, slopes upward. They cross at the equilibrium point E, which gives the equilibrium interest rate r* and the quantity of credit lent, Q*.
+[econ15-s1.4.1] An increase in demand (D₁ to D₂, to the right) raises the equilibrium rate and the quantity lent. An increase in supply (S₁ to S₂, to the right) lowers the rate and raises the quantity lent.
+[econ15-s1.4.2] Worked example in sample data, credit funds in €m. At 4% demand is 500 and supply is 500, so the equilibrium is 4% and €500m. At 2% demand is 700 and supply 300; at 6% demand is 300 and supply 700.
+[econ15-s1.4.3] Demand then rises by €200m at every rate (D₂). At 4% demand is now 700 against supply of 500, an excess demand of €200m, so lenders can charge more and the rate rises. At 5% demand 600 equals supply 600: new equilibrium 5% and €600m.
+[econ15-s1.4.4] The diagram has limits. Real rates differ by loan, borrower and length of loan. The ECB sets its own policy rate by decision, not through this market. Lenders may also ration credit at a given rate rather than lend to everyone who asks.
+[econ15-s1.4.5] Diagram: vertical axis 'Interest rate (%)', horizontal axis 'Quantity of credit funds (€)'. Draw downward-sloping D and upward-sloping S crossing at E, with r* and Q* marked. Show D₁ to D₂ to the right and the new equilibrium.
+[econ15-s1.5.b] There is no single interest rate. Rates differ by loan, but several factors push them up or down across the whole economy, starting with the ECB.
+[econ15-s1.5.0] The ECB main refinancing rate (also called the base rate) is the rate at which banks borrow from the ECB, so banks' own lending and saving rates move with it. A tracker mortgage follows this rate plus a fixed margin, while each bank sets its own variable rate.
+[econ15-s1.5.1] ECB history: it cut rates in steps from 2008. Its deposit rate first went negative in 2014 and the main refinancing rate reached 0% in March 2016. It raised rates four times in late 2022 to fight inflation, then cut from 2024 as inflation fell.
+[econ15-s1.5.2] Expected inflation: lenders need a rate above inflation to keep the real value of their money, so higher inflation puts upward pressure on rates. The ECB also raises its own rate to bring inflation down.
+[econ15-s1.5.3] Risk of default: riskier borrowers pay a risk premium (extra interest to cover the chance of non-repayment). Lenders charge more when the economy is weak and defaults are likely.
+[econ15-s1.5.4] Term of the loan: a longer loan normally carries a higher rate, because the lender is exposed to uncertainty for longer. A fixed rate is set for an agreed period, while a variable rate can change during it.
+[econ15-s1.5.5] Latest (ECB): two rises in 2026 took the main refinancing rate to 2.65% and the deposit rate to 2.50%, from 16 September 2026.
+[econ15-s1.6.b] Beyond the ECB, the rate also reflects supply and demand, how many lenders compete and how much the government borrows.
+[econ15-s1.6.0] Demand for and supply of credit set the market rate where the two curves meet. A rise in demand pushes rates up and a rise in supply pushes them down.
+[econ15-s1.6.1] Competition between lenders: more lenders compete for customers and push rates down. When lenders leave the market, there is less competition and rates and charges can rise.
+[econ15-s1.6.2] Government borrowing: heavy borrowing competes with others for funds and, if lenders see risk, raises the rate the State must pay. Lenders demanded much higher rates from the Irish State during the 2008 to 2010 crisis.
+[econ15-s1.6.3] Savings rates are lower than borrowing rates, and changes in the ECB rate reach savers and borrowers at different speeds. A borrower on a tracker feels a change at once, but a saver's deposit rate may follow slowly.
+[econ15-s1.7.b] A quoted interest rate says nothing about what the money will buy. The real interest rate takes inflation off, to show the true reward to savers and the true cost to borrowers.
+[econ15-s1.7.0] Real interest rate = nominal interest rate − inflation rate. The nominal rate is the rate as quoted, not adjusted for inflation.
+[econ15-s1.7.1] Worked example in sample data: nominal rate 4%, inflation 2.5%. Real rate = 4% − 2.5% = 1.5%. Savers gain 1.5% in buying power.
+[econ15-s1.7.2] A negative case in sample data: nominal rate 1.5%, inflation 4%. Real rate = 1.5% − 4% = −2.5%. A negative answer is acceptable and means savers lose buying power.
+[econ15-s1.7.3] A positive real rate rewards savers and costs borrowers more. A negative real rate means savers lose purchasing power and borrowers gain, because the debt is worth less in real terms.
+[econ15-s1.7.4] A nominal rate of 3% with inflation of 5% is a negative real rate, so you should not call the nominal rate the real cost. Always show the % sign in the working.
+[econ15-s1.8.b] A change in interest rates works through the choices of households and firms. Here are the main effects of a rise; a fall has the opposite effect.
+[econ15-s1.8.0] Consumption: a rise makes loans and mortgages dearer and raises repayments on variable-rate and tracker mortgages, so disposable income and spending fall. It also rewards saving, which makes spending less attractive. A fall has the opposite effect.
+[econ15-s1.8.1] Saving: higher deposit rates encourage saving, and a cut reduces the reward and so the incentive to save. If rates stay below inflation, saving may not rise even when rates go up.
+[econ15-s1.8.2] Investment: higher borrowing costs mean fewer projects earn the return firms need, so firms invest less. A cut makes borrowing and investment cheaper. Business expectations also matter.
+[econ15-s1.8.3] House prices: higher mortgage rates cut the amount people can afford, which reduces demand and can slow or lower house prices and make it harder to get on the property ladder. Lower rates raise affordability and demand.
+[econ15-s1.8.4] Confidence: consumer and business confidence also move with the rate, because people react to the cost of living and the outlook for the economy.
+[econ15-s1.9.b] Interest rates also affect the exchange rate, the government's debt and the economy as a whole, and a good answer judges how big the effect is.
+[econ15-s1.9.0] Exchange rate: a higher rate in the euro area, other things equal, attracts funds into the euro and raises its value. This makes exports dearer and imports cheaper. Ireland cannot set its own rate, so it takes the ECB's decision.
+[econ15-s1.9.1] Government debt: a higher rate raises the cost of servicing national debt that is refinanced or on variable terms, which uses scarce resources that could go to other spending. It has no effect on debt already fixed at an agreed rate.
+[econ15-s1.9.2] Whole economy: a rise cools demand and so inflation, at the cost of slower growth and possibly higher unemployment. A cut stimulates demand and growth, but can raise inflation and asset prices.
+[econ15-s1.9.3] Evaluation: the effect depends on how many households have variable or tracker mortgages (and feel the change quickly), how indebted households and firms are, confidence, and the time lag before the effect is felt. Energy prices and wage growth may matter more.
+[econ15-s1.9.4] Borrowers lose and savers gain from a rise. The same ECB rate also applies across the whole euro area, whatever each country needs.

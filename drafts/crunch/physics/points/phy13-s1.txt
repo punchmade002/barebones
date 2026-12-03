@@ -1,0 +1,330 @@
+TARGET phy13-s1: 1. Refraction and total internal reflection
+[phy13-s1.0.b] Light does not always travel in a straight line. When it crosses the boundary between two transparent materials it can change direction, and this bending is called refraction.
+[phy13-s1.0.0] Refraction is the change in direction of a ray of light when it passes from one transparent medium (material) into another, for example from air into glass. It happens because the speed of the light changes at the boundary.
+[phy13-s1.0.1] Angles are measured from the normal, the line at 90° to the boundary at the point where the ray meets it. i is the angle of incidence (in the first medium) and r is the angle of refraction (in the second). Never measure from the surface itself.
+[phy13-s1.0.2] Light slows down when it enters a medium that bends it more (a more optically dense one, such as glass or water compared with air). It then bends towards the normal, so r < i.
+[phy13-s1.0.3] Going the other way, from glass or water into air, light speeds up and bends away from the normal, so r > i. The ray is reversible: it follows the same path in the opposite direction.
+[phy13-s1.0.4] A ray travelling along the normal (i = 0°) is not bent. It goes straight on, with only its speed changing.
+[phy13-s1.0.5] At a boundary some light is also reflected. The weak reflected ray obeys angle of reflection = angle of incidence, and most of the light is transmitted unless total internal reflection occurs.
+[phy13-s1.0.6] Diagram: a ray passing from air into glass. Draw the boundary, the normal, the incident ray with i, the refracted ray bent towards the normal with r, and a weak reflected ray.
+[phy13-s1.1.b] Light bends because it changes speed. The wave picture shows how a change of speed turns the ray, and what happens to the frequency and wavelength.
+[phy13-s1.1.0] The frequency of the light does not change at a boundary, because the source sets it. Only the speed and the wavelength change.
+[phy13-s1.1.1] Since v = fλ and f stays the same, a drop in speed means a shorter wavelength in the denser medium, and a rise in speed means a longer wavelength. The wavelength in air is therefore longer than in glass.
+[phy13-s1.1.2] Wavefronts (lines joining points of the wave that are in step) are closer together in the slower medium, because each wavelength is shorter there.
+[phy13-s1.1.3] When a wavefront meets a boundary at an angle, the part that enters the slower medium first slows first. This turns the wavefront, and so the ray turns with it.
+[phy13-s1.1.4] Diagram: a plane wavefront reaching a boundary at an angle, with wavefronts drawn closer together in the second medium. Show the incident ray and the refracted ray, the normal, and the angles i and r.
+[phy13-s1.2.b] Refraction is not only a lab idea. It explains several things you see every day.
+[phy13-s1.2.0] A straw or pencil looks bent where it enters water, because the light from the part under water bends as it leaves the water.
+[phy13-s1.2.1] A pool looks shallower than it is, because rays from the bottom bend away from the normal as they leave the water.
+[phy13-s1.2.2] Objects seen through a glass block are shifted sideways, because the ray is bent when it enters the block and bent back when it leaves.
+[phy13-s1.3.b] The bending of light follows an exact rule. This rule lets you calculate the angle of refraction, or measure how strongly a material bends light.
+[phy13-s1.3.0] The law of refraction (Snell's law) has two parts. The incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane.
+[phy13-s1.3.1] Also, sin i is proportional to sin r (sin i ∝ sin r), so sin i / sin r is a constant for a given pair of media and a given colour of light.
+[phy13-s1.3.2] The refractive index n of a medium, for light going from air into the medium, is n = sin i / sin r. It is a ratio of two sines, so it has no unit.
+[phy13-s1.3.3] A larger n means the light is bent more towards the normal. For all everyday transparent materials in the course, n is greater than 1, because air is taken as 1.
+[phy13-s1.3.4] Typical values of n for light of a typical visible colour: air 1.00, water 1.33, acrylic (Perspex) 1.49, glass about 1.5, diamond 2.42.
+[phy13-s1.3.5] The value of n depends slightly on the colour of the light, so a quoted value is for a stated colour or is a typical value. The effect on white light is dispersion (colours bent by different amounts).
+[phy13-s1.4.b] There are two calculations. Either you find r from n and i, or you find n from i and r. Set the calculator to degree mode and use the sin⁻¹ key to turn a sine back into an angle.
+[phy13-s1.4.0] Finding r: rearrange to sin r = sin i / n. Worked (sample data): air to glass, n = 1.52, i = 50°.
+[phy13-s1.4.1] sin r = sin 50° ÷ 1.52 = 0.766 ÷ 1.52 = 0.504, so r = 30.3°. The ray bends towards the normal, as expected for n > 1.
+[phy13-s1.4.2] Finding n: worked (sample data) for i = 40° and r = 25°. n = sin 40° ÷ sin 25° = 0.643 ÷ 0.423 = 1.52.
+[phy13-s1.4.3] Glass to air: use sin r = n sin i, because the ratio is inverted. Worked (sample data): n = 1.5, i = 30°, so sin r = 1.5 sin 30° = 0.75 and r = 48.6°. The ray bends away from the normal.
+[phy13-s1.4.4] Give the angle to the nearest 0.1° or 1°, and say which side of the normal the ray bends.
+[phy13-s1.5.b] A rectangular glass block has two parallel faces. The second face undoes the bending of the first, which gives a neat result you can use in the experiment.
+[phy13-s1.5.0] A ray that enters and leaves a glass block emerges parallel to its original direction but shifted sideways.
+[phy13-s1.5.1] This is because the angle inside the block at the second face equals r, so the bending at the first face is undone at the second.
+[phy13-s1.5.2] Diagram: a ray through a rectangular glass block. Label the incident ray, the ray in the glass, the emergent ray (parallel to the incident ray), both normals, and the angles i, r, r, i.
+[phy13-s1.6.b] The refractive index can also be written in terms of how fast light travels. A material with a larger n slows light down more.
+[phy13-s1.6.0] n = c₁/c₂, where c₁ is the speed of light in the first medium (the one the light comes from) and c₂ is the speed in the second.
+[phy13-s1.6.1] With the first medium air (or a vacuum), n = c/c₂, where c is the speed of light in a vacuum, 3.0 × 10⁸ m s⁻¹. So the speed in a material is c₂ = c/n. The booklet gives c = 2.998 × 10⁸ m s⁻¹.
+[phy13-s1.6.2] So n = sin i / sin r = c₁/c₂. The larger the refractive index, the slower the light travels in the material. Both formulas apply to a boundary between any two media, though the index of a single material is always quoted relative to air.
+[phy13-s1.6.3] The same factor links wavelengths. With the frequency unchanged, n = λ₁/λ₂, so λ in the medium = λ in air ÷ n. Worked (sample data): 600 nm light in air entering glass of n = 1.5 has λ = 600 ÷ 1.5 = 400 nm.
+[phy13-s1.6.4] Speeds from c₂ = c/n, using c = 3.0 × 10⁸ m s⁻¹: water 3.0 × 10⁸ ÷ 1.33 = 2.26 × 10⁸ m s⁻¹; glass (n = 1.5) 2.0 × 10⁸ m s⁻¹; diamond 3.0 × 10⁸ ÷ 2.42 = 1.24 × 10⁸ m s⁻¹.
+[phy13-s1.6.5] Calculations: the speed in a material from n; n from a measured speed, or from the time taken to cross a known distance; and the difference in speed of two colours when n is different for the two colours.
+[phy13-s1.7.b] Light going from glass or water into air bends away from the normal, so there is a limit to how far it can be tilted before it can no longer escape. Beyond that limit all the light is reflected.
+[phy13-s1.7.0] Going from a denser medium to a less dense one, the ray bends away from the normal. As i increases, r increases faster, and r reaches 90° at one particular angle of incidence.
+[phy13-s1.7.1] The critical angle C is the angle of incidence in the denser medium for which the angle of refraction in the less dense medium is 90°. The refracted ray then travels along the boundary.
+[phy13-s1.7.2] Total internal reflection (TIR) happens when the angle of incidence in the denser medium is greater than C. No light is refracted out, and all of it is reflected back into the denser medium, obeying i = r.
+[phy13-s1.7.3] There are two conditions for TIR. (a) The light travels from a denser to a less dense medium, for example glass to air. (b) The angle of incidence is greater than C.
+[phy13-s1.7.4] At exactly C the refracted ray skims along the surface. For angles of incidence less than C, most light passes out and a weak reflected ray is also present.
+[phy13-s1.7.5] TIR cannot happen for light going from air into glass, because r is always smaller than i that way, so there is no critical angle.
+[phy13-s1.7.6] A larger n gives a smaller C, so the material and the colour of the light both affect the critical angle, because n depends on both.
+[phy13-s1.7.7] Diagram: three rays from a point in glass meeting a glass-air boundary. (a) i < C: refracted ray bending away from the normal plus a weak reflected ray. (b) i = C: refracted ray along the surface. (c) i > C: total internal reflection. Label the normal and the angles.
+[phy13-s1.8.b] TIR reflects light with almost no loss, so it is put to work in devices and also explains some everyday sights.
+[phy13-s1.8.0] Optical fibres use TIR to guide light along a thin strand of glass. There is more on this in Optics in technology and medicine.
+[phy13-s1.8.1] Prisms turn light through 90° or 180° (as in periscopes and binoculars). For glass, C is about 42°, so a 45° angle of incidence on the inner face gives total internal reflection. The ray is turned through 90°, or 180° with two reflections.
+[phy13-s1.8.2] A cut diamond sparkles because its large n gives a small C. Light entering the top face is trapped, totally internally reflected several times, and leaves mainly through the top.
+[phy13-s1.8.3] An air bubble, or a bright underwater surface seen from below, looks silvery because of TIR.
+[phy13-s1.8.4] A lamp under water sends rays in all directions. Rays reaching the surface at less than C leave, and rays at more than C are totally internally reflected back down. So from above, the light comes out of a circular disc.
+[phy13-s1.8.5] A diver looking up sees a bright circular window with the outside world, surrounded by a dark region, which is a mirror of the pool.
+[phy13-s1.9.b] The critical angle follows directly from the law of refraction. Putting r = 90° into the law gives a formula that links C and n.
+[phy13-s1.9.0] n = 1/sin C, where n is the refractive index of the denser material (relative to air) and C is its critical angle. So sin C = 1/n and C = sin⁻¹(1/n).
+[phy13-s1.9.1] Derivation, step 1: light goes from the denser material to air. At the critical angle i = C and r = 90°.
+[phy13-s1.9.2] Step 2: for light going from glass to air the law gives sin r / sin i = n.
+[phy13-s1.9.3] Step 3: substitute, so sin 90° / sin C = n. Since sin 90° = 1, n = 1/sin C.
+[phy13-s1.9.4] Critical angles: water (n = 1.33) 48.8°; glass (n = 1.5) 41.8°; diamond (n = 2.42) 24.4°.
+[phy13-s1.9.5] n from C: worked (sample data) for C = 40°. n = 1/sin 40° = 1/0.643 = 1.56, and the speed in the material is 3.0 × 10⁸ ÷ 1.56 = 1.9 × 10⁸ m s⁻¹.
+[phy13-s1.9.6] Does TIR occur? Compare the angle of incidence with C. Worked (sample data): glass with n = 1.5, C = 41.8°. At i = 45° inside the glass, 45° > C, so TIR occurs. At i = 30° it does not: r = 48.6°.
+[phy13-s1.9.7] Experiment: from the averaged critical angle C found with the semicircular block, calculate n = 1/sin C.
+[phy13-s1.10.b] The rays that escape from a lamp under water all strike the surface at less than C. This sets the size of the bright disc, and a little trigonometry gives its radius and area.
+[phy13-s1.10.0] Rays reaching the surface at exactly C make the edge of the disc. The ray, the vertical from the lamp and the surface form a right-angled triangle, so r = d tan C, where d is the depth of the lamp.
+[phy13-s1.10.1] Worked (sample data): lamp 2.0 m under water of n = 1.33. C = sin⁻¹(1/1.33) = 48.8°.
+[phy13-s1.10.2] Radius of the disc = 2.0 × tan 48.8° = 2.0 × 1.14 = 2.28 m.
+[phy13-s1.10.3] Area = πr² = π × 2.28² = 16.3 m².
+[phy13-s1.10.4] The diver's circular window in the same pool is the same disc, reversed.
+[phy13-s1.11.b] The aim is to test whether sin i is proportional to sin r for light going from air into a transparent block, and to find n for the block's material.
+[phy13-s1.11.0] Independent variable: the angle of incidence i, changed in steps, for example 10°, 20°, … 70°, and not near 0° or 90°. Dependent variable: the angle of refraction r.
+[phy13-s1.11.1] Controlled: the block (the same material and colour of light), the point of incidence, and the wavelength (the same ray box or laser).
+[phy13-s1.11.2] Apparatus: a rectangular glass (or Perspex) block; a ray box with a single slit (or a laser pointer, or optical pins and a pin board); a sheet of plain paper; a protractor; a ruler; a sharp pencil.
+[phy13-s1.11.3] 1. Place the block on the paper and draw round it. 2. Draw the normal at the middle of one long side and mark the point of incidence.
+[phy13-s1.11.4] 3. Send a narrow ray into the block at a measured angle i, marking two points on the incident ray and two on the emergent ray. 4. Remove the block and join the emergent marks to the opposite face.
+[phy13-s1.11.5] 5. Join the point of incidence to the point where the ray left the block (the ray inside the glass). 6. Measure r from the normal at the point of incidence with a protractor.
+[phy13-s1.11.6] 7. Repeat for at least six values of i and tabulate. Table headings: i (°); r (°); sin i; sin r; n = sin i / sin r. Safety: a ray box lamp gets hot, and never look into a laser beam or shine it at anyone's eyes.
+[phy13-s1.11.7] Diagram: plan view of the block on paper, with the ray box and narrow beam, the incident ray at angle i to the normal, the ray in the block, the emergent ray, the normal at the point of incidence, marks along each ray, and the protractor measuring r.
+[phy13-s1.12.b] Plotting the right graph turns the results into a straight line, and the gradient gives n. The graph also shows whether the model holds.
+[phy13-s1.12.0] Plot sin i on the y-axis against sin r on the x-axis. The points lie on a straight line through the origin, which verifies sin i ∝ sin r. The gradient is n.
+[phy13-s1.12.1] A graph of i against r is a curve, so it is not used. (Putting sin r on the y-axis is also accepted; then n = 1/gradient.)
+[phy13-s1.12.2] Worked (sample data): i = 15°, 30°, 45°, 60°, 70°, 80° and r = 10°, 19°, 28°, 35°, 39°, 41°. sin i = 0.259, 0.500, 0.707, 0.866, 0.940, 0.985; sin r = 0.174, 0.326, 0.469, 0.574, 0.629, 0.656.
+[phy13-s1.12.3] Gradient from the end points of the line: (0.985 − 0.259) ÷ (0.656 − 0.174) = 0.726 ÷ 0.482 = 1.51.
+[phy13-s1.12.4] Single values of n: 1.49, 1.54, 1.51, 1.51, 1.49, 1.50, with average 1.51. The graph is a straight line through the origin, so sin i ∝ sin r, and n = 1.5 for this glass.
+[phy13-s1.12.5] Sources of error: the protractor can only be read to about ±1° (or ±0.5°), and the percentage error in r is larger for small angles, so i is not chosen too small. Thick ray lines or pin marks, and an imprecise block outline, also add error.
+[phy13-s1.12.6] Further errors: the normal not exactly 90° to the boundary, pins not lined up by eye, and a beam that is not narrow. Precautions: sight along the pins from far away, use a sharp pencil, keep the block still, and repeat and average.
+[phy13-s1.13.b] A semicircular block lets the ray enter along a radius, so it is not bent at the curved face. The ray can then be tilted at the flat face until total internal reflection appears.
+[phy13-s1.13.0] Apparatus: a semicircular (D-shaped) glass or Perspex block, a ray box with a single slit (or a laser), a sheet of paper, and a protractor.
+[phy13-s1.13.1] 1. Place the block on paper with its flat face towards you and draw round it, marking the centre of the flat face and the normal there.
+[phy13-s1.13.2] 2. Send a narrow ray along a radius towards the centre of the flat face. It enters the curved surface along the normal and is not bent there.
+[phy13-s1.13.3] 3. Increase the angle of incidence i at the flat face until the refracted ray just skims along the flat face (r = 90°).
+[phy13-s1.13.4] 4. Mark the incident ray, remove the block and measure the angle between the incident ray and the normal. This is C.
+[phy13-s1.13.5] 5. Increase i further. The refracted ray disappears and a bright reflected ray remains, which is total internal reflection. 6. Repeat to average C.
+[phy13-s1.13.6] Observed: below C most light emerges, with a weak reflected ray. At C the emerging ray runs along the flat face. Above C there is no emerging ray and the reflected ray is bright.
+[phy13-s1.13.7] Diagram: the semicircular block with its flat side facing the ray box. Show the ray entering along a radius, striking the flat face at the centre, the normal there, the refracted ray along the flat face at C, and the reflected ray.
+[phy13-s1.14.b] Secondary data are results collected by someone else and given to you. You analyse them the same way as your own, then judge how well they support the model.
+[phy13-s1.14.0] Secondary data are tables of i and r (or of sin i and sin r, or of the speed of light in different materials) given in a question. Calculate sin i and sin r, plot, find the gradient, say what the straight line through the origin shows, and state n.
+[phy13-s1.14.1] Judge the data: points close to a straight line through the origin support the model. Calculate n for each pair and see whether the values agree within the uncertainty. A spread of a few percent from reading the protractor is expected.
+[phy13-s1.14.2] An obviously deviating point at small i has the largest percentage error. Compare the value with the accepted n for the material (glass about 1.5), and give the percentage difference.
+[phy13-s1.15.b] A different measurement also gives n. An object under water seems nearer the surface than it is, and the ratio of the two depths is the refractive index.
+[phy13-s1.15.0] Apparent depth is a second model, not printed in the specification. For an object under a transparent medium viewed from directly above, n = real depth ÷ apparent depth. It applies only to rays nearly perpendicular to the surface.
+[phy13-s1.15.1] Method: put a pin or coin at the bottom of a beaker of water. Move a second pin, in a clamp, above the water until it lines up with the image of the first with no parallax (no relative movement when the eye moves).
+[phy13-s1.15.2] The height of this pin above the surface is the apparent depth, and the real depth is measured from the surface to the object.
+[phy13-s1.15.3] A graph of real depth (y) against apparent depth (x) is a straight line through the origin with gradient n. Worked (sample data): a coin at the bottom of a beaker of water, real depth 12.0 cm, appears at 12.0 ÷ 1.33 = 9.0 cm below the surface.
+[phy13-s1.15.4] Why an object under water appears nearer the surface: rays from the object bend away from the normal as they leave the water. The eye extends those rays backwards in straight lines, so the image appears at a shallower depth.
+[phy13-s1.15.5] Diagram: a ray from an object under water leaving the surface and bending away from the normal. Show the dotted backward extension to the apparent position nearer the surface, the normal, and the real depth and apparent depth.
+
+CANDIDATES phy12-s3: 3. Wave behaviour
+[phy12-s3.0.b] When a wave meets something new, its behaviour changes. These changes follow patterns that only waves show, and that is why light and sound are modelled as waves.
+[phy12-s3.0.0] Waves change when they meet their environment: a barrier, a gap, another medium (material) or another wave. This produces five behaviours: reflection, refraction, diffraction, interference and polarisation.
+[phy12-s3.0.1] Because both light and sound show these behaviours, they are modelled as waves. Each behaviour is evidence for the wave model, and polarisation, which only transverse waves show, shows that light is transverse.
+[phy12-s3.0.2] Reflection: a wave bounces off a surface. Example: an echo of sound, or light from a mirror.
+[phy12-s3.0.3] Refraction: a wave changes speed as it passes into a new medium. Example: light going from air into glass.
+[phy12-s3.0.4] Diffraction: a wave spreads out through a gap or round an obstacle. Example: sound spreading through a doorway.
+[phy12-s3.0.5] Interference: two waves meet and combine. Example: loud and quiet places from two loudspeakers.
+[phy12-s3.0.6] Polarisation: the vibrations of a transverse wave are restricted to one plane. Example: light through a polarising filter.
+[phy12-s3.0.7] Ripple tank (a shallow tank of water): the standard laboratory way to show water waves reflecting from a straight barrier, refracting over a shallower region, diffracting through a gap and interfering from two dippers.
+[phy12-s3.1.b] To show how waves travel we use two kinds of line. Wavefronts show the wave itself, and rays show where it is going.
+[phy12-s3.1.0] A wavefront joins points that are vibrating in step, for example all the crests. A ray is a line showing the direction of travel of the wave and is at right angles to the wavefronts.
+[phy12-s3.1.1] Ray diagrams show how a beam of light travels. Draw straight arrowed lines, mark the normal (the line at 90° to the surface) as a dotted line, and label the angles of incidence and reflection.
+[phy12-s3.1.2] Diagram: draw plane wavefronts as parallel lines, with arrows (rays) at right angles to them.
+[phy12-s3.2.b] Reflection is the easiest wave behaviour to see: it is how mirrors work and how echoes form. Two simple laws describe it exactly.
+[phy12-s3.2.0] Reflection is a wave rebounding (bouncing off) a surface and staying in the same medium. The wave keeps its speed, frequency and wavelength.
+[phy12-s3.2.1] Terms: the incident ray is the ray arriving and the reflected ray is the ray leaving. The normal is the line at 90° to the surface at the point of incidence.
+[phy12-s3.2.2] The angle of incidence i and the angle of reflection r are both measured between the ray and the normal.
+[phy12-s3.2.3] Law 1: the incident ray, the reflected ray and the normal are in the same plane. Law 2: the angle of incidence equals the angle of reflection, i = r.
+[phy12-s3.2.4] A plane mirror image is virtual, the same size as the object, the same distance behind the mirror as the object is in front, and laterally inverted (left and right swapped).
+[phy12-s3.2.5] A virtual image is formed by rays that only appear to come from it, so it cannot be put on a screen.
+[phy12-s3.2.6] Reflection of sound is an echo, from a distant wall or cliff. Other uses are mirrors, periscopes (two plane mirrors) and reflecting road signs. Ultrasound scans use reflection of ultrasound.
+[phy12-s3.2.7] Diagram: a plane mirror with the incident ray, reflected ray and dotted normal, with i and r marked and equal. Also draw an object in front of a plane mirror with its image behind, rays traced back as dotted lines.
+[phy12-s3.3.b] You can check the law i = r with a plane mirror and a protractor. Write the experiment as apparatus, method and result.
+[phy12-s3.3.0] Apparatus: a plane mirror standing on a sheet of paper, a ray box or pins to make an incident ray, and a protractor.
+[phy12-s3.3.1] 1. Stand the mirror upright on the paper and draw a line along its back.
+[phy12-s3.3.2] 2. Send a ray at the mirror with a ray box, or line up pins, and mark points along the incident ray and the reflected ray.
+[phy12-s3.3.3] 3. Remove the mirror and draw the incident and reflected rays and the normal at 90° to the mirror line at the point of incidence.
+[phy12-s3.3.4] 4. Measure i and r from the normal with a protractor, and repeat for several angles.
+[phy12-s3.3.5] Result: r = i each time, which supports the law of reflection.
+[phy12-s3.4.b] Refraction is the change of speed when a wave moves from one medium into another. This subsection only introduces it, and the next chapter develops it.
+[phy12-s3.4.0] Refraction is the change in speed of a wave when it passes from one medium into another, which usually changes its direction as well. A wave entering the new medium along the normal changes speed but not direction.
+[phy12-s3.4.1] In refraction the frequency stays the same, and the speed and wavelength change (v = fλ with f fixed). Light slows down going from air to glass.
+[phy12-s3.4.2] Sample data: light of frequency 5.0 × 10¹⁴ Hz has λ = 6.0 × 10⁻⁷ m in air. In glass, where the speed is lower, f is still 5.0 × 10¹⁴ Hz and λ is smaller.
+[phy12-s3.4.3] The angles are related by n = sin i / sin r, and the experiment and total internal reflection are in the chapter on refraction, lenses and optics.
+[phy12-s3.4.4] Diagram: a ray bending towards the normal on entering glass from air, labelled incident ray, refracted ray, normal, air and glass.
+[phy12-s3.5.b] Waves do not travel only in straight lines. When they pass through a gap or round an obstacle they spread out, and how much they spread depends on the size of the gap.
+[phy12-s3.5.0] Diffraction is the spreading out of a wave as it passes through a gap or around an obstacle.
+[phy12-s3.5.1] The effect is largest when the width of the gap is about the same as the wavelength. A gap much wider than the wavelength gives little spreading.
+[phy12-s3.5.2] Sound has wavelengths of about a metre, so it spreads round a doorway or corner, which is why we hear people in the next room. Sample data: sound of 340 Hz in air (340 m s⁻¹) has λ = 1.0 m, similar to a doorway width.
+[phy12-s3.5.3] Visible light has λ of about 4 × 10⁻⁷ m to 7 × 10⁻⁷ m, far smaller than a doorway, so it does not noticeably diffract. This is why we cannot see round a corner.
+[phy12-s3.5.4] Light diffracts only through gaps of about its own wavelength, such as the slits of a diffraction grating.
+[phy12-s3.5.5] Diffraction is evidence for the wave model, because only waves spread out in this way.
+[phy12-s3.5.6] Diagram: plane wavefronts meeting a wide gap, with little spreading, and a narrow gap about one wavelength wide, with semicircular wavefronts spreading out.
+[phy12-s3.6.b] When two waves meet, they do not bounce off each other. They pass through and add together while they overlap, and the result can be bigger or smaller than either wave.
+[phy12-s3.6.0] Interference happens when two or more waves meet and combine (superposition). The resultant displacement is the sum of the individual displacements.
+[phy12-s3.6.1] Constructive interference: crests meet crests (the waves are in phase, moving together), giving a larger amplitude.
+[phy12-s3.6.2] Destructive interference: a crest meets a trough, giving a smaller amplitude. Total destruction needs waves of the same amplitude and a crest meeting a trough exactly.
+[phy12-s3.6.3] Evidence for the wave model: an alternating pattern of loud and quiet (sound) or bright and dark (light) can only be explained with waves. A particle model does not explain interference.
+[phy12-s3.6.4] Sound demonstration: connect two loudspeakers to the same signal generator and walk along a line in front of them, and the loudness rises and falls. Alternatively, rotate a vibrating tuning fork held near the ear.
+[phy12-s3.6.5] Diagram: two sine waves added, with constructive interference giving a large resultant, labelled crest + crest, and destructive interference giving a flat resultant, labelled crest + trough.
+[phy12-s3.7.b] Polarisation is the one behaviour that only transverse waves can show. It is the strongest evidence that light is transverse.
+[phy12-s3.7.0] Polarisation is restricting the vibrations of a transverse wave to one plane. An unpolarised beam has vibrations in all planes at right angles to its direction of travel.
+[phy12-s3.7.1] Only transverse waves can be polarised. Light can be, so light is transverse. Sound is longitudinal and cannot be polarised.
+[phy12-s3.7.2] Polarising filters (polaroid) pass vibrations only in one plane. Two polaroids with their planes parallel pass light, and as one is rotated the light fades.
+[phy12-s3.7.3] When the planes are at 90° to each other, almost no light passes. Rotating one polaroid once in this way is the demonstration.
+[phy12-s3.7.4] Experiment: the apparatus is a light source and two pieces of polaroid. Look through both and rotate one. The intensity (brightness) decreases to near zero.
+[phy12-s3.7.5] Applications: polarising sunglasses cut glare from reflected light, which is partly polarised. Polarising filters are used on cameras. In stress analysis, transparent plastic models between polarisers show colour patterns where the material is under stress, which checks for defects.
+[phy12-s3.7.6] Diagram: an unpolarised beam with vibrations in several planes passes through a first polaroid (vibrations in one plane only) and then a second polaroid at 90° (no light passes), with the planes of vibration labelled.
+[phy12-s3.8.b] Putting the five behaviours together shows what light and sound really are. The pattern of which ones each shows leads to a firm conclusion.
+[phy12-s3.8.0] Light shows reflection, refraction, diffraction, interference and polarisation.
+[phy12-s3.8.1] Sound shows reflection, refraction, diffraction and interference, but not polarisation.
+[phy12-s3.8.2] Conclusion: light and sound are waves. Light is transverse, because it can be polarised, and sound is longitudinal, because it cannot.
+[phy12-s3.8.3] Behaviours such as interference are not explained by a particle model of light, which the chapter on the wave nature of light develops with Young's experiment.
+
+CANDIDATES phy12-s1: 1. Travelling waves and their characteristics
+[phy12-s1.0.b] Physics models many things as waves: a ripple on a pond, a shout, a beam of light. A wave is a way of thinking about a disturbance that moves from place to place while the material it moves through stays where it is.
+[phy12-s1.0.0] A wave is a model for a disturbance (a vibration or oscillation) that travels from one place to another. Each particle of the medium (the material the wave moves through) only vibrates about its rest position, while the disturbance moves on.
+[phy12-s1.0.1] A travelling wave transfers energy from the source to other places without transferring matter. This is the key idea of the whole chapter.
+[phy12-s1.0.2] Evidence: a floating cork or duck on water bobs up and down and stays in about the same place as the ripples pass. In a Mexican wave in a stadium, people move up and down but nobody travels round the stadium.
+[phy12-s1.0.3] A wave is started by a vibrating source, such as a hand shaking a rope, a vibrating tuning fork or a vibrating charge (an electric charge that is shaken back and forth).
+[phy12-s1.0.4] Waves model many things: sound, light, water ripples, waves on a rope or spring, seismic waves (waves from earthquakes) and radio waves. The model lets us make predictions about speed, wavelength and behaviour, in words, diagrams and equations.
+[phy12-s1.1.b] Waves fall into two families depending on whether they need something to travel through. Knowing which family a wave belongs to tells you whether it can cross empty space.
+[phy12-s1.1.0] A mechanical wave needs a material medium (a solid, liquid or gas) to travel through, because the disturbance is passed on from particle to particle. Examples are sound, waves on a rope or spring, water ripples and seismic waves.
+[phy12-s1.1.1] An electromagnetic wave needs no medium and can travel through a vacuum (empty space). It is a disturbance of electric and magnetic fields. Examples are light, radio waves, microwaves and X-rays.
+[phy12-s1.1.2] All electromagnetic waves travel at the same speed in a vacuum. This speed is called c.
+[phy12-s1.1.3] Evidence for the difference: sound cannot cross a vacuum, but light from the Sun and stars reaches us across the vacuum of space.
+[phy12-s1.1.4] Radiation is energy transferred by electromagnetic waves, which need no medium. Sunlight is the example: it reaches the Earth through space.
+[phy12-s1.2.b] Waves also differ in the direction the vibration takes compared with the direction the wave travels. This one comparison sorts every wave into a transverse or a longitudinal type.
+[phy12-s1.2.0] In a transverse wave, the vibration of the particles or fields is at right angles (perpendicular) to the direction in which the wave travels. Examples are waves on a stretched rope, and light and all other electromagnetic waves.
+[phy12-s1.2.1] In a longitudinal wave, the vibration of the particles is parallel to the direction in which the wave travels. Examples are sound and a pushed-and-pulled spring (a slinky).
+[phy12-s1.2.2] A transverse wave is a series of crests (the high points) and troughs (the low points). A longitudinal wave is a series of compressions (particles close together, high pressure) and rarefactions (particles spread apart, low pressure).
+[phy12-s1.2.3] A longitudinal wave always needs a medium. A transverse wave may be mechanical, like a wave on a rope, or electromagnetic, like light.
+[phy12-s1.2.4] Only transverse waves can be polarised (have their vibrations restricted to one plane). This is why the difference matters when you study wave behaviour.
+[phy12-s1.2.5] Optional example: earthquake waves include P waves, which are longitudinal, and S waves, which are transverse.
+[phy12-s1.2.6] Diagram: draw a slinky stretched out twice. In one, a sideways flick gives a transverse pulse, labelled direction of vibration at 90° to direction of travel. In the other, a push-pull gives compressions and rarefactions, with both directions parallel.
+[phy12-s1.3.b] To compare waves, physicists use a small set of measurable quantities. Each has a precise definition and an SI unit, and the definitions are often asked for in exams.
+[phy12-s1.3.0] Rest position (equilibrium position) is where a particle sits when no wave passes. Displacement (s or y) is how far a particle is from its rest position at an instant, in a stated direction: positive above, negative below. Unit m.
+[phy12-s1.3.1] A crest is the point of maximum positive displacement and a trough is the point of maximum negative displacement. These apply to transverse waves.
+[phy12-s1.3.2] Amplitude (A) is the maximum displacement from the rest position. Unit m. It is measured from the rest line to a crest or to a trough, not from crest to trough.
+[phy12-s1.3.3] Wavelength (λ) is the distance between two consecutive crests or two consecutive troughs, or between any two successive points in phase (moving the same way together). Unit m. For a longitudinal wave, it is the distance between two consecutive compressions.
+[phy12-s1.3.4] Time period (T) is the time for one complete wave, one full vibration, to pass a point. Unit s.
+[phy12-s1.3.5] Frequency (f) is the number of complete waves (vibrations) passing a point per second. Unit hertz (Hz), where 1 Hz is 1 wave per second, which is 1 s⁻¹.
+[phy12-s1.3.6] Velocity or speed (v) of the wave is the distance the wave travels per second. Unit m s⁻¹. This is not the speed of a vibrating particle, because each particle only vibrates about its rest position.
+[phy12-s1.3.7] Diagram: a smooth sine curve on a rest line, labelled with crest, trough, rest position, amplitude (rest line to crest), wavelength (crest to next crest) and the direction of travel.
+[phy12-s1.4.b] One wave can be drawn in two different ways, and the two graphs look alike but tell you different things. Knowing which axis is which is how you read the right quantity.
+[phy12-s1.4.0] A displacement–distance graph is a snapshot of the whole wave at one instant. The horizontal axis is distance along the wave (m), so the wavelength is read off it.
+[phy12-s1.4.1] A displacement–time graph follows one particle over time. The horizontal axis is time (s), so the time period is read off it.
+[phy12-s1.4.2] Both graphs have displacement (m) on the vertical axis and both show the same amplitude.
+[phy12-s1.4.3] Reading a wavelength from a time axis is wrong, because a time axis measures seconds, not metres. Always check the label on the horizontal axis first.
+[phy12-s1.4.4] Diagram: the two graphs side by side, with axes labelled Distance (m) or Time (s) and Displacement (m). Mark λ on the first graph and T on the second.
+[phy12-s1.5.b] Frequency, period, wavelength and speed are linked by short equations.
+[phy12-s1.5.0] Frequency and period are inverses: T = 1/f, and f = 1/T. T is in s and f in Hz, so a higher frequency means a shorter time period.
+[phy12-s1.5.1] Sample data: f = 50 Hz gives T = 1/50 = 0.020 s, and T = 0.25 s gives f = 1/0.25 = 4.0 Hz.
+[phy12-s1.5.2] The wave equation is v = fλ, with v in m s⁻¹, f in Hz and λ in m. It holds because in one period T the wave moves forward one wavelength, so v = λ/T = fλ.
+[phy12-s1.5.3] For electromagnetic waves in a vacuum the same equation is written c = fλ, where c is the speed of light.
+[phy12-s1.5.4] Rearrangements are λ = v/f and f = v/λ. Use SI units: convert MHz (× 10⁶), GHz (× 10⁹), km, cm and nm (× 10⁻⁹) to Hz and m before substituting.
+[phy12-s1.6.b] With the equations you can find any one of these quantities from the others, and the speed depends on the medium.
+[phy12-s1.6.0] Sample data, rope wave: f = 2.0 Hz and λ = 0.60 m give v = 2.0 × 0.60 = 1.2 m s⁻¹.
+[phy12-s1.6.1] Sample data, sound: take the speed of sound in air as 340 m s⁻¹. A note of 512 Hz has λ = 340/512 = 0.66 m, and a note of 340 Hz has λ = 1.0 m.
+[phy12-s1.6.2] Speed of light in a vacuum: c = 2.998 × 10⁸ m s⁻¹ in the Formulae and Tables booklet, though calculations often use 3.0 × 10⁸ m s⁻¹. Sample data: a 100 MHz radio wave has λ = 3.0 × 10⁸ / 1.0 × 10⁸ = 3.0 m.
+[phy12-s1.6.3] When the source fixes the frequency and the medium changes, the speed and wavelength change together but the frequency does not. Sample data: a 10 Hz wave at 5.0 m s⁻¹ has λ = 0.50 m, and at 3.0 m s⁻¹ has λ = 0.30 m.
+[phy12-s1.7.b] A wave is mainly a way of moving energy, so it matters how much it carries. The amount depends on how large the vibration is.
+[phy12-s1.7.0] The larger the amplitude, the more energy the wave carries, because a bigger vibration at the source puts in more energy.
+[phy12-s1.7.1] Everyday links: a sound wave of larger amplitude is heard as louder, a light wave of larger amplitude is brighter, and a bigger ocean wave carries more energy. Pitch is linked to frequency, not amplitude.
+[phy12-s1.7.2] At a fixed frequency, the energy carried is proportional to the square of the amplitude, E ∝ A². Doubling the amplitude gives four times the energy and tripling it gives nine times. This result is not printed in the Formulae and Tables booklet.
+[phy12-s1.7.3] Sample data: amplitude 2.0 cm to 4.0 cm gives energy × 4, and amplitude 1.0 cm to 3.0 cm gives energy × 9.
+[phy12-s1.7.4] Changing the amplitude does not change the frequency or the wavelength of the wave.
+[phy12-s1.7.5] As a wave spreads out or is absorbed by the medium, its amplitude falls, and so does the energy it carries per unit area. The frequency stays the same.
+[phy12-s1.8.b] The wave model is useful because it turns a picture into numbers. You can read a graph, calculate, and predict what a wave will do.
+[phy12-s1.8.0] Given a wave graph, read off the amplitude, the wavelength or the period, then calculate the frequency and the speed. This lets you describe and compare waves.
+[phy12-s1.8.1] To model means to make justified predictions, describe phenomena and solve problems using words, diagrams, numbers, graphs and equations. A wave graph with its equation does all of these.
+[phy12-s1.8.2] Radio, television and mobile signals are electromagnetic waves, so the wave model supports technology.
+[phy12-s1.8.3] Ultrasound scanning in medicine uses mechanical waves, so the wave model also supports health.
+[phy12-s1.8.4] Ocean waves carry energy that can be used for power, which links the model to sustainability.
+
+CANDIDATES phy1-s3: 3. Error and analysing data
+[phy1-s3.0.b] No measurement is exact. Stating how uncertain a value is tells the reader how far to trust it, and working out the percentage shows which measurements need improving.
+[phy1-s3.0.0] Every measurement has an uncertainty, because the true value is not known exactly. Write a result as value ± uncertainty, with a unit.
+[phy1-s3.0.1] Resolution is the smallest division an instrument reads. For an analogue scale the reading uncertainty is ± half of the smallest division. For a digital reading it is ± one in the last digit.
+[phy1-s3.0.2] Sample data: a metre stick with 1 mm divisions has a reading uncertainty of ±0.5 mm. A digital balance reading 125.4 g has a reading uncertainty of ±0.1 g.
+[phy1-s3.0.3] Absolute uncertainty has the unit of the measurement (±0.5 mm). Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100.
+[phy1-s3.0.4] The same absolute uncertainty on a smaller measured value gives a larger percentage uncertainty. Sample data: 5.0 cm ± 0.1 cm is 0.1 ÷ 5.0 × 100 = 2%, and 50.0 cm ± 0.1 cm is 0.2%.
+[phy1-s3.0.5] To reduce the percentage uncertainty, measure a larger quantity (a longer distance, a longer time, a larger temperature rise), time many repeats and divide, or use an instrument with finer resolution.
+[phy1-s3.0.6] Sample data: a reaction time of 0.2 s on a time of 2.0 s is 10%, but on a time of 50 s it is 0.4%.
+[phy1-s3.0.7] For repeated readings, take the mean. If the repeats vary more than the reading uncertainty, estimate the uncertainty as half the range, (largest − smallest) ÷ 2.
+[phy1-s3.1.b] Four repeated times are the standard case. The steps below take them from raw readings to a result with its uncertainty.
+[phy1-s3.1.0] Sample data: the repeats are 2.31, 2.28, 2.35 and 2.30 s.
+[phy1-s3.1.1] 1. Mean = (2.31 + 2.28 + 2.35 + 2.30) ÷ 4 = 9.24 ÷ 4 = 2.31 s.
+[phy1-s3.1.2] 2. Half-range = (2.35 − 2.28) ÷ 2 = 0.035 s, which is about 0.04 s.
+[phy1-s3.1.3] 3. The result is 2.31 ± 0.04 s.
+[phy1-s3.1.4] 4. Percentage uncertainty = 0.04 ÷ 2.31 × 100 ≈ 1.7%.
+[phy1-s3.1.5] The mean has the units of the readings, so write 2.31 s, not just 'average'.
+[phy1-s3.2.b] The phrase 'percentage error' is used for two different calculations in exam questions. You must read which one is being asked.
+[phy1-s3.2.0] Percentage uncertainty = (uncertainty ÷ measurement) × 100. It says how precisely a single value is known.
+[phy1-s3.2.1] Percentage difference (or percentage error) between a measured value and an accepted or predicted value = |measured − accepted| ÷ accepted × 100.
+[phy1-s3.2.2] Sample data: measured 9.6 m s⁻² against accepted 9.8 m s⁻² gives |9.6 − 9.8| ÷ 9.8 × 100 = 2.0%.
+[phy1-s3.2.3] Use the meaning the question asks for. If it is unclear, state which one you are calculating.
+[phy1-s3.3.b] Errors fall into two kinds that behave differently, and knowing which is which tells you how to reduce each.
+[phy1-s3.3.0] Random error is unpredictable variation from reading to reading, with scatter above and below the true value. Causes: reaction time, judging when a reading is at its maximum, small changes in conditions and reading a scale slightly differently each time.
+[phy1-s3.3.1] Repeating and averaging reduces random error. It shows up as scatter about the line of best fit.
+[phy1-s3.3.2] Systematic error is a consistent shift of all readings in the same direction by the same amount (or the same proportion). Causes: a zero error on an instrument, a miscalibrated instrument, a consistent parallax error, heat lost to the surroundings in a heating experiment, and friction not allowed for.
+[phy1-s3.3.3] Repeating or averaging does not reduce a systematic error. Reduce it by checking zero errors, calibrating and improving the method.
+[phy1-s3.4.b] Common sources of error, and how to find and describe them in an answer.
+[phy1-s3.4.0] Parallax error comes from reading a scale from an angle, so the pointer appears at a different position against the scale. Avoid it by reading at eye level and placing the pointer close to the scale.
+[phy1-s3.4.1] A zero error is when an instrument does not read zero when it should (a balance, meter or micrometer). Subtract the zero reading from every measurement, or reset the instrument.
+[phy1-s3.4.2] Human reaction time in timing by hand is a mix of random variation and a consistent delay. Reduce its effect by timing for longer or using light gates or sensors.
+[phy1-s3.4.3] To detect a systematic error from a graph, look for a line of best fit that misses the origin when the model says it should pass through it, or for points that lie consistently on one side of the expected line.
+[phy1-s3.4.4] Sample data: a balance reads +0.5 g with nothing on it, so every mass reading is 0.5 g too high, and a graph of measured mass against true mass has an intercept of 0.5 g.
+[phy1-s3.4.5] A full answer on error gives a source, says whether it is random or systematic, says which way it changes the result (too high or too low), and says how to reduce it.
+[phy1-s3.5.b] These four words describe different things, and exams ask you to use each correctly. Accuracy is about the true value, and precision is about the spread.
+[phy1-s3.5.0] Accuracy is how close a measured value is to the true (accepted) value. It is improved by removing systematic error through calibration and zero checks.
+[phy1-s3.5.1] Precision is how close repeated measurements are to each other, which is the spread. It is improved by finer resolution and by reducing random error.
+[phy1-s3.5.2] A set of results can be precise but not accurate, accurate but not precise, both, or neither. Precise values can be inaccurate, because a zero error shifts all of them.
+[phy1-s3.5.3] Repeatability: the same person, using the same equipment and method, gets the same results in repeated trials in a short time.
+[phy1-s3.5.4] Reproducibility: different people, using different equipment or in a different laboratory, get the same results by following the same method. Repeating your own measurement with the same set-up is repeatability, not reproducibility.
+[phy1-s3.5.5] Data are reliable if repeating gives consistent values. An investigation is valid if it measures what it claims to measure and controls other variables.
+[phy1-s3.5.6] To evaluate a set of data, compare with an accepted value (accuracy), compare the spread of repeats (precision), and say whether the repeats were made by one student or several.
+[phy1-s3.6.b] Good data are laid out so a reader can use them, and all valid data are used. Anomalies need care, never quiet deletion.
+[phy1-s3.6.0] A results table has a title, and the quantity and unit in each column heading (for example t/s or t (s)).
+[phy1-s3.6.1] Give readings to the same number of decimal places as the instrument's resolution.
+[phy1-s3.6.2] Put repeats in separate columns with the mean, and put the independent variable in the first column.
+[phy1-s3.6.3] Use all valid data. Don't discard a reading only because it does not fit.
+[phy1-s3.6.4] An anomalous observation (an outlier) is a reading that does not fit the pattern. Identify it on a graph or in a table and check for a cause, such as a misread scale or a disturbance. Repeat the measurement if possible.
+[phy1-s3.6.5] Then either exclude it with a stated reason, or keep it and say it is an outlier. Never remove it silently.
+[phy1-s3.6.6] Sample data: repeats of 2.31, 2.28, 2.35, 2.90 and 2.30 s. The 2.90 s reading is anomalous, about 0.6 s above the rest. If no cause is found, report it and give the mean with it (2.43 s) and without it (2.31 s).
+[phy1-s3.7.b] A graph turns a table into a picture, and the choice of axes, scale and points makes the picture easy to read.
+[phy1-s3.7.0] Put the independent variable on the x-axis (horizontal) and the dependent variable on the y-axis (vertical), or use the choice that gives the straight line the model predicts.
+[phy1-s3.7.1] Label each axis with the quantity and unit.
+[phy1-s3.7.2] Use an easy scale (multiples of 1, 2, 5 or 10 per large square) that spreads the data over more than half the graph paper in each direction.
+[phy1-s3.7.3] Start at zero if the line is to pass through the origin or the intercept is needed.
+[phy1-s3.7.4] Give the graph a title that says what it shows.
+[phy1-s3.8.b] The line you draw through the points, and the error bars that show how far to trust them, make the line easier to trust.
+[phy1-s3.8.0] Plot each point accurately as a small cross or dot. Don't join the dots.
+[phy1-s3.8.1] The line of best fit is a smooth line drawn so the points are scattered about it with roughly equal numbers on either side. Use a ruler for a straight line and draw a curve if the points show a curve.
+[phy1-s3.8.2] It need not pass through any point or the origin unless the model says it should.
+[phy1-s3.8.3] An error bar is a vertical (or horizontal) bar through a point showing its uncertainty. A line of best fit that passes through most of the error bars is consistent with the data. If no straight line can be drawn through the bars, the model does not fit.
+[phy1-s3.9.b] The shape of the line tells you the kind of relationship, and the gradient, intercept and area give quantities from the model.
+[phy1-s3.9.0] A straight line through the origin shows y is directly proportional to x (y = mx), so doubling x doubles y.
+[phy1-s3.9.1] A straight line that does not pass through the origin shows a linear relationship y = mx + c with intercept c, which is not direct proportion.
+[phy1-s3.9.2] The intercept may be a real quantity or a systematic error. If the model says the line should pass through the origin, the offset is a systematic error.
+[phy1-s3.9.3] A curve shows the relationship is not linear (for example y ∝ x² or an inverse). Do not force a straight line through it.
+[phy1-s3.9.4] Gradient: choose two points on the line of best fit (not data points) far apart, and draw the triangle on the graph. Gradient = (y₂ − y₁) ÷ (x₂ − x₁). The unit of the gradient is the unit of y divided by the unit of x.
+[phy1-s3.9.5] What the gradient means depends on the quantities plotted, such as velocity on a displacement–time graph or the spring constant on a force–extension graph. Read it from the model's equation.
+[phy1-s3.9.6] Intercept: the value of y when x = 0, read where the line crosses the y-axis. Its meaning also comes from the model's equation.
+[phy1-s3.9.7] Area under a graph: the area between the line and the x-axis has the unit of y × unit of x, such as displacement from a velocity–time graph or work from a force–displacement graph. Count squares or split it into triangles and rectangles.
+[phy1-s3.10.b] Reading between points is safer than going beyond the data, and a worked example shows a gradient checked against a model.
+[phy1-s3.10.0] Reading between points (interpolation) is safer than reading beyond the data (extrapolation). Don't extend the line beyond the data and state results as certain.
+[phy1-s3.10.1] Sample data for T² against l: l = 0.40, 0.60, 0.80, 1.00 m and T² = 1.61, 2.40, 3.20, 4.00 s².
+[phy1-s3.10.2] For these data the gradient = (4.00 − 1.61) ÷ (1.00 − 0.40) = 3.98 ≈ 4.0 s² m⁻¹.
+[phy1-s3.10.3] The model predicts a gradient of 4π² ÷ g, which is about 4.0 s² m⁻¹ for g = 9.8 m s⁻².
+[phy1-s3.11.b] A straight line is the easiest shape to judge by eye. So when a model gives a curve, you rearrange its equation until a chosen pair of quantities gives a straight line.
+[phy1-s3.11.0] Rearrange the equation into the form y = mx + c. What you plot on each axis then gives a straight line, and the gradient or intercept equals a quantity in the model.
+[phy1-s3.11.1] y = kx²: plot y against x². y = k/x: plot y against 1/x. y = k√x: plot y against √x.
+[phy1-s3.11.2] s = ½at² (motion with constant acceleration from rest): plot s against t². The gradient is ½a, not a.
+[phy1-s3.11.3] v² = u² + 2as: plot v² against s. The gradient is 2a.
+[phy1-s3.11.4] T = 2π√(l/g) gives T² = (4π²/g) l (period of a pendulum, small angle): plot T² against l. The gradient is 4π²/g.
+[phy1-s3.11.5] For a power law y = kxⁿ, plot ln y against ln x. The straight line has gradient n and intercept ln k. This is an extension, and the sample paper has a power-law fit, which a calculator or table of values can do.
+[phy1-s3.11.6] A straight line through the origin on the rearranged graph is the evidence for the model. A curve means the model does not fit, or the wrong quantity was plotted.
+[phy1-s3.12.b] A conclusion answers the original question using the data. It says what the data show, whether that supports the hypothesis, and how far you can trust it.
+[phy1-s3.12.0] State the conclusion in terms of the question or hypothesis: say what the data show (the pattern), then whether this supports the hypothesis or model.
+[phy1-s3.12.1] Justify with numbers from the data. Sample data: s = 0.20, 0.45, 0.80 m at t = 0.64, 0.95, 1.26 s give s/t² = 0.49, 0.50, 0.50 m s⁻², so s/t² is constant to about 3%.
+[phy1-s3.12.2] To verify is to give evidence to support the truth of a statement: show that a ratio or product predicted to be constant is constant within the uncertainty, or that the points fall on the predicted straight line.
+[phy1-s3.12.3] Compare a measured value with an accepted or predicted value using the percentage difference, and compare that with the estimated uncertainty. If the difference is less than the uncertainty, the results agree.
+[phy1-s3.12.4] Sample data: measured 0.50 m s⁻² against predicted 0.52 m s⁻² is a 4% difference. With an uncertainty of about 5% they agree. With about 1% they do not.
+[phy1-s3.12.5] Don't claim more than the data allow. Write 'the results support' rather than 'prove', and state the range of values tested.
+[phy1-s3.12.6] To evaluate, name the main sources of error, say whether each was random or systematic and which way it changed the result, and suggest a specific improvement for each.
+[phy1-s3.12.7] To evaluate a claim from data, test at least two data points against the claim, give the numbers, state the size of the difference and say whether it is within the uncertainty.

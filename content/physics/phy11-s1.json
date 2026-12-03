@@ -1,0 +1,333 @@
+{
+  "loId": "phy11-s1",
+  "chapterId": "phy11",
+  "subsection": "1. The particle model of heat transfer",
+  "syllabusRef": "2.1 LA",
+  "notes": [
+    {
+      "h": "The particle model of solids, liquids and gases",
+      "b": "Everything around you is made of tiny particles that never stop moving. How close they are, and how freely they move, decides whether a substance is a solid, a liquid or a gas, and it also decides how heat travels through it.",
+      "points": [
+        "All matter is made of particles (atoms, molecules or ions) that are always moving. The particle model uses this idea to explain how matter behaves, including how it heats up and cools down.",
+        "In a solid the particles are close together and held in fixed positions by strong forces. They cannot move around, but they vibrate (shake back and forth) about those positions.",
+        "In a liquid the particles are still close together, but they can slide past each other, so they move around within the liquid. This is why a liquid flows and takes the shape of its container.",
+        "In a gas the particles are far apart and move freely at high speed in straight lines between collisions. They collide with each other and with the walls of the container.",
+        "Because gas particles are so far apart, they collide with each other less often than particles in a solid or liquid. This matters later, because it makes gases the poorest conductors of heat."
+      ],
+      "tip": "Say 'the particles move faster' or 'vibrate more', not 'the particles get hotter'. Particles do not themselves get hot, expand or melt when a substance is heated."
+    },
+    {
+      "h": "Temperature, heat and the three ways heat travels",
+      "b": "Moving particles have kinetic energy (energy of motion, ½mv²). The link between that energy and temperature explains why heating things makes them warmer, and why heat moves from place to place.",
+      "points": [
+        "The temperature of a substance is a measure of the average kinetic energy of its particles. Heating a substance makes its particles vibrate more strongly or move faster, so its temperature rises.",
+        "A hot substance does not contain 'hot particles'. Its particles are simply moving faster on average than the particles of a cooler substance.",
+        "Heat is energy transferred because of a temperature difference. It always passes from the hotter object to the colder one, until both are at the same temperature (this state is called thermal equilibrium).",
+        "Heat is energy, not a substance that flows through a fluid. This is why 'heat rises' is the wrong thing to say later in this subsection.",
+        "There are three ways heat is transferred: conduction, convection and radiation. They often act together, so one real situation can involve all three."
+      ],
+      "tip": "Temperature measures the average kinetic energy of the particles. Do not say the particles 'get hot'."
+    },
+    {
+      "h": "Changes of state: what the energy does to the particles",
+      "b": "When a substance melts or boils you keep supplying energy, yet its temperature stays the same. The particle model explains this: the energy is being used for something other than speeding the particles up.",
+      "points": [
+        "Melting (solid to liquid) and boiling (liquid to gas) need energy. Freezing (liquid to solid) and condensing (gas to liquid) release it. Liquid to gas is called vaporisation, and it can happen by boiling or by evaporation.",
+        "Melting: energy supplied to a solid at its melting point is used to overcome some of the forces holding the particles in fixed positions, so they can slide past each other. The particles' potential energy (stored energy due to their positions) increases.",
+        "Boiling: energy supplied at the boiling point is used to separate the particles completely, against the forces between them. For the same mass, vaporising needs much more energy than melting, because the forces are overcome completely and the particles end up far apart.",
+        "The temperature stays constant during a change of state because the energy goes into the potential energy of the particles, not into their average kinetic energy, and temperature measures average kinetic energy. There is more on this in Latent heat and heat problems.",
+        "Condensing and freezing are the reverse. The attractions between the particles form again, and the same energy is released to the surroundings."
+      ],
+      "tip": "If asked why the temperature is constant at a change of state, say the energy goes into potential energy, not average kinetic energy. Do not say 'no energy is being supplied', 'energy is lost' or that the particles 'stop moving'."
+    },
+    {
+      "h": "Evaporation compared with boiling",
+      "b": "Water can turn to vapour well below 100 °C, for example from a puddle on a cool day. That is evaporation, and it is a different process from boiling.",
+      "points": [
+        "Evaporation happens only at the surface of a liquid, and at any temperature below the boiling point. Boiling happens throughout the liquid, at the boiling point, with bubbles of vapour forming inside it.",
+        "In evaporation the most energetic particles escape from the surface. The average kinetic energy of the particles left behind falls, so the liquid cools. This is why sweating cools the body.",
+        "The bubbles in boiling water are bubbles of water vapour (steam). They are not air, and they are not hydrogen and oxygen."
+      ],
+      "tip": "Do not confuse evaporation (surface only, any temperature) with boiling (whole liquid, at the boiling point). The bubbles in boiling water are vapour, not air or hydrogen and oxygen."
+    },
+    {
+      "h": "Conduction: how heat travels through solids",
+      "b": "Hold one end of a spoon in hot soup and the handle soon warms up. The energy has travelled along the spoon, even though the spoon itself has not moved. This is conduction.",
+      "points": [
+        "Conduction is the transfer of heat through a substance, or between substances in contact, with no net movement of the substance itself. It is the main method of heat transfer in solids.",
+        "In a non-metal solid, the particles at the hot end vibrate with larger amplitude (bigger swings). They interact with their neighbours and pass energy on to them, which pass it on in turn, so the extra vibration spreads from the hot end to the cold end.",
+        "The particles stay in their positions during conduction. Only energy moves along the solid, not the particles.",
+        "A metal also contains free (delocalised) electrons, which are not tied to any one atom. Electrons at the hot end gain kinetic energy, move fast through the metal and collide with ions and other electrons, passing energy on much faster than vibrations alone.",
+        "This is why metals are good conductors of heat (and of electricity).",
+        "Conduction cannot happen across a vacuum (empty space), because there are no particles there to pass the energy on."
+      ],
+      "tip": "In conduction the particles do not travel along the solid, only energy does. Write that clearly when asked to explain it in terms of particles."
+    },
+    {
+      "h": "Good and poor conductors, and what affects the rate of conduction",
+      "b": "Materials differ hugely in how fast they let heat through. Engineers choose metals where heat needs to move quickly and insulators where it does not.",
+      "points": [
+        "Metals are good conductors of heat. Among metals, copper conducts heat better than aluminium, and aluminium conducts better than brass or iron (a qualitative order only).",
+        "Poor conductors (insulators) include non-metals such as wood, plastic, glass, paper and polystyrene. Liquids and gases are also poor conductors, with gases the poorest, because their particles are far apart and collide less often.",
+        "Water is a poor conductor. Evidence: a piece of ice held at the bottom of a boiling tube of water, kept down with wire gauze, stays unmelted while the water at the top is heated to boiling.",
+        "Trapped air is a good insulator. Air is a poor conductor, and when it is held in small pockets it cannot circulate, so there is no convection either. This is why wool, feathers, fur, duvets, foam, polystyrene, mineral wool and double glazing insulate.",
+        "The rate of conduction increases with a larger temperature difference between the two ends and with a larger cross-sectional area. It decreases with a longer path (thicker material). It also depends on the material.",
+        "A metal feels colder than wood or carpet at the same temperature because it conducts heat away from your hand faster. Both are at the same temperature, and a thermometer gives the same reading for each.",
+        "Everyday uses: a saucepan base and a kettle element are metal (good conductors), while their handles are plastic or wood (poor conductors), so they do not burn the hand. A metal spoon heats up in hot soup, and a tiled floor feels colder than a carpet."
+      ],
+      "tip": "Metals feel colder than wood at the same temperature because they conduct heat away from your hand faster. They are not at a lower temperature."
+    },
+    {
+      "h": "Investigation: comparing conductors",
+      "b": "To compare metals fairly you need the same heat reaching every strip and a clear sign of how far the heat has travelled. Wax and pins give that sign, and the pin on the best conductor falls off first.",
+      "points": [
+        "Aim: to find which of several metals (copper, aluminium, brass, iron) is the best conductor of heat. The independent variable is the metal, and the dependent variable is the time each pin takes to fall.",
+        "Apparatus: strips or rods of different metals of the same length, width and thickness, joined at one end or arranged to be heated equally at that end.",
+        "Also needed: a heat source (a beaker of hot water, or a Bunsen burner under the joined end), wax, pins, a stopwatch, a heat-proof mat and eye protection.",
+        "Method: 1. Attach a pin with a small, equal dab of wax to each strip, at the same distance from the heated end. 2. Heat all the strips at the same end equally. 3. Time how long each pin takes to fall off.",
+        "Observation and conclusion: the pin on the best conductor falls first, because heat travels along that strip fastest and melts the wax first. The order in which the pins fall shows the order of conduction.",
+        "Fair test: use the same length, width and thickness of strip, the same amount of wax, the pins at the same distance from the heat and the same heat supplied to each. Start the timing together. Only one variable, the metal, changes.",
+        "Safety: hot water or a flame, and hot metal. Wear eye protection, let the metals cool before touching them and keep long hair back.",
+        "Diagram: the strips radiating from a hot-water container (or a heat source under the joined end), with a pin stuck on a dab of wax at the same distance from the hot end of each strip. Label hot water or heat source, each metal, wax and pin."
+      ],
+      "tip": "A fair test changes one thing only. Name the metal as the one independent variable, then list what is kept the same: strip size, amount of wax, pin position and the heat supplied."
+    },
+    {
+      "h": "Convection: heat carried by a moving fluid",
+      "b": "Liquids and gases are fluids, meaning they can flow. In a fluid, heat can be carried along by the movement of the fluid itself. This is convection, and it explains why a kettle heats all its water from a small element at the bottom.",
+      "points": [
+        "Convection is the transfer of heat by the movement of a fluid (a liquid or a gas) from place to place. The moving fluid carries the energy with it. It happens only in fluids, not in solids, and not in a vacuum.",
+        "A fluid heated from below expands, so the same mass takes up more volume and its density falls (ρ = m/V). The less dense warm fluid rises, and cooler, denser fluid moves in to take its place.",
+        "The new fluid is heated in turn and rises. A circulating flow, called a convection current, carries heat up from the source, and the fluid sinks again as it cools at the top.",
+        "Particle explanation: the particles of the heated fluid move faster and move farther apart, so the fluid is less dense and is pushed up by the surrounding cooler fluid. The particles themselves travel with the energy.",
+        "The correct statement is 'hot air rises' (or 'hot water rises'), because it is less dense. 'Heat rises' is wrong, because heat is energy, not a fluid.",
+        "Forced convection is when a fan or pump moves the fluid, for example in a fan oven, a fan heater or central-heating water driven by a pump. It transfers heat faster than natural convection.",
+        "Convection is reduced by trapping the fluid in small pockets (foam, mineral wool, the thin gap of double glazing) so it cannot circulate."
+      ],
+      "tip": "Write 'hot air rises because it is less dense', never 'heat rises'. In convection the fluid itself moves, carrying the energy, and convection cannot happen in solids or in a vacuum."
+    },
+    {
+      "h": "Convection in everyday life",
+      "b": "Once you know that warm fluid rises, many everyday things make sense.",
+      "points": [
+        "A kettle element is placed at the bottom so the heated water rises and circulates, heating all the water.",
+        "In a hot-water cylinder in the home, the hottest water collects at the top. Warm air rising above a radiator carries heat round a room.",
+        "A hot-air balloon rises because the heated air inside is less dense than the cold air outside. Land and sea breezes are also convection currents in the air."
+      ],
+      "tip": "Name the convection current in each example: the heated fluid expands, becomes less dense and rises."
+    },
+    {
+      "h": "Demonstration: convection currents",
+      "b": "A simple demonstration with a coloured crystal lets you watch a convection current in water, and a convection box does the same for air.",
+      "points": [
+        "Demonstration apparatus: a beaker of water, a crystal of potassium permanganate and tweezers, a Bunsen burner or hot plate, a heat-proof mat and eye protection.",
+        "Method: place one crystal at the bottom of the water at one side and let the water settle. Heat the water gently directly under the crystal.",
+        "Observation: a coloured stream rises from the crystal, spreads across the top and sinks down the other side. This shows the water circulating.",
+        "Air version: in a convection box with two chimneys and a candle under one, smoke from a smoking taper held over the chimney without the candle goes down that chimney and up the other, over the candle.",
+        "Safety: potassium permanganate stains and is an oxidising agent. Handle one small crystal with tweezers, wear eye protection and take care with hot glass and the flame.",
+        "Diagram: the beaker with the crystal, the burner under the crystal side, and arrows showing water rising above the heat and falling at the opposite side. Label crystal, heat, rising warm water and falling cool water."
+      ]
+    },
+    {
+      "h": "Radiation: heat that needs no medium",
+      "b": "The Sun's heat reaches us across millions of kilometres of empty space, so it cannot travel by conduction or convection. It travels by radiation.",
+      "points": [
+        "Radiation is the transfer of energy by electromagnetic waves, mainly infra-red radiation for everyday objects. It needs no medium: it travels through a vacuum, which is how heat from the Sun reaches the Earth through space. There is more on this in The electromagnetic spectrum.",
+        "All objects emit radiation. The hotter an object, the more it emits, and the radiation also contains shorter wavelengths as the object gets hotter (qualitative only).",
+        "When radiation falls on an object, some is absorbed (the object warms), some is reflected and some may pass through.",
+        "Dull black surfaces are good absorbers and good emitters of radiation. Shiny or white surfaces are poor absorbers and poor emitters, and they are good reflectors.",
+        "Radiation can be felt without contact, and sideways and below a hot object, where conduction and convection are negligible. This is why you feel the warmth of a fire or the Sun on your face.",
+        "Everyday uses: the shiny surface of an emergency foil blanket reflects body heat back to the person. Light-coloured clothing and roofs help in hot weather, and a thermal-imaging camera makes an image from the infra-red radiation objects emit."
+      ],
+      "tip": "Radiation can cross a vacuum, but conduction and convection cannot. Remember that dark, matt surfaces are good emitters and good absorbers, while shiny surfaces are poor at both."
+    },
+    {
+      "h": "Investigation: absorbing and emitting radiation",
+      "b": "The specification names no radiation experiment, but a simple comparison of a matt black can and a shiny can shows how surface colour affects the energy a surface gives out.",
+      "points": [
+        "Aim: to compare how well a dull black surface and a shiny surface emit radiation. The independent variable is the surface of the can, and the dependent variable is its temperature over time.",
+        "Apparatus: two identical metal cans (one matt black, one shiny), hot water at the same temperature, lids with a thermometer in each, a stopwatch and a graduated cylinder to measure equal volumes.",
+        "Method: 1. Put the same volume of hot water (not boiling, to avoid scalds) at the same starting temperature in each can. 2. Fit the lids and thermometers. 3. Read each temperature every minute for about ten minutes. 4. Plot temperature against time for both.",
+        "Conclusion: the black can cools faster, so a dull black surface is a better emitter than a shiny one.",
+        "Reverse version: place the same two cans of cold water the same distance from a lamp or heater. The black can warms faster, so black is the better absorber.",
+        "Fair test: use the same volume of water, the same starting temperature, the same lids and thermometers, the same position in the room and cans of the same size and shape.",
+        "Diagram: the two cans with water, lids and thermometers. Label black can, shiny can, hot water, thermometer and lid."
+      ],
+      "tip": "A shiny can cools more slowly, which is why a vacuum flask is silvered. Name the same volume of water and the same starting temperature as controlled variables."
+    },
+    {
+      "h": "Comparing conduction, convection and radiation",
+      "b": "The three methods differ in what moves, in the states of matter where they work, and in whether they can cross a vacuum. Past papers have asked you to set them side by side.",
+      "points": [
+        "Conduction: through solids, and between objects in contact. Particles pass energy to their neighbours with no net movement of the substance, so it needs a substance. It cannot cross a vacuum. Example: a metal spoon in tea.",
+        "Convection: in liquids and gases. The fluid moves and carries energy with it, so it needs a fluid. It cannot cross a vacuum. Example: a kettle heating water.",
+        "Radiation: electromagnetic waves (infra-red) carry the energy. It needs no medium and works through a vacuum. Example: the Sun warming the Earth.",
+        "In short, the table is: what moves (energy only, the fluid itself, or waves); which states of matter (mainly solids, liquids and gases, or none needed); can it cross a vacuum (no, no, yes).",
+        "In most real situations more than one method acts together. A radiator heats a room by convection and some radiation, and a fire warms you by radiation while the air above it carries heat by convection."
+      ],
+      "tip": "Exams ask you to distinguish the three methods. Give conduction as no net movement of the medium, convection as the circulation of a fluid and radiation as electromagnetic waves that pass through a vacuum."
+    },
+    {
+      "h": "The vacuum flask: all three methods reduced",
+      "b": "A vacuum flask keeps hot drinks hot and cold drinks cold by attacking all three methods of heat transfer at once. Each feature of its design blocks one or more of them.",
+      "points": [
+        "The flask has two walls (made of glass or steel) with a vacuum between them. There are no particles in the gap, so almost no conduction or convection can cross it.",
+        "The surfaces facing the vacuum are silvered (shiny). Shiny surfaces are poor emitters and reflect radiation back, so little heat is lost by radiation.",
+        "The stopper is made of plastic or cork, which are poor conductors, and it traps air, so little heat is lost by conduction and convection through the top.",
+        "Heat is still lost slowly through the stopper and the points where the two walls join, so the contents do eventually cool.",
+        "Diagram: a cross-section of a vacuum flask showing the double wall, the vacuum between, the silvered surfaces, the stopper and the liquid inside. Label each feature and which method it reduces."
+      ],
+      "tip": "When asked how a flask works, name the method each feature reduces: the vacuum for conduction and convection, the silvering for radiation, and the stopper for conduction and convection."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Particle model",
+      "definition": "The idea that all matter is made of particles (atoms, molecules or ions) that are always moving, used to explain how matter behaves."
+    },
+    {
+      "term": "Temperature",
+      "definition": "A measure of the average kinetic energy of the particles of a substance."
+    },
+    {
+      "term": "Heat",
+      "definition": "Energy transferred because of a temperature difference, always from the hotter object to the colder one."
+    },
+    {
+      "term": "Thermal equilibrium",
+      "definition": "The state in which two objects have reached the same temperature, so there is no further net transfer of heat between them."
+    },
+    {
+      "term": "Conduction",
+      "definition": "The transfer of heat through a substance, or between substances in contact, with no net movement of the substance itself."
+    },
+    {
+      "term": "Free (delocalised) electrons",
+      "definition": "Electrons in a metal that are not tied to any one atom, which carry energy quickly through the metal and make it a good conductor."
+    },
+    {
+      "term": "Conductor",
+      "definition": "A material that lets heat pass through it easily, such as a metal."
+    },
+    {
+      "term": "Insulator",
+      "definition": "A poor conductor of heat, such as wood, plastic, polystyrene, or trapped air."
+    },
+    {
+      "term": "Convection",
+      "definition": "The transfer of heat by the movement of a fluid, which carries the energy with it."
+    },
+    {
+      "term": "Fluid",
+      "definition": "A liquid or a gas, a substance whose particles can flow from place to place."
+    },
+    {
+      "term": "Convection current",
+      "definition": "The circulating flow set up when warm, less dense fluid rises and cooler, denser fluid sinks to take its place."
+    },
+    {
+      "term": "Radiation",
+      "definition": "The transfer of energy by electromagnetic waves, mainly infra-red, which needs no medium and can cross a vacuum."
+    },
+    {
+      "term": "Vacuum",
+      "definition": "A space containing no particles, so heat cannot cross it by conduction or convection."
+    },
+    {
+      "term": "Emitter",
+      "definition": "A surface that gives out radiation; dull black surfaces are good emitters and shiny surfaces are poor emitters."
+    },
+    {
+      "term": "Absorber",
+      "definition": "A surface that takes in radiation and warms up; dull black surfaces are good absorbers and shiny surfaces are poor absorbers."
+    },
+    {
+      "term": "Evaporation",
+      "definition": "The change from liquid to gas at the surface of a liquid, at any temperature below the boiling point, which cools the liquid left behind."
+    },
+    {
+      "term": "Boiling",
+      "definition": "The change from liquid to gas throughout the liquid at the boiling point, with bubbles of vapour forming inside it."
+    },
+    {
+      "term": "Vacuum flask",
+      "definition": "A flask with a double wall enclosing a vacuum, silvered surfaces and a plastic or cork stopper, which reduces conduction, convection and radiation."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Particles in a solid, a liquid and a gas",
+      "definition": "Solid: close together, fixed positions, vibrating. Liquid: close together but sliding past each other. Gas: far apart, moving freely at high speed in straight lines between collisions."
+    },
+    {
+      "term": "Temperature and particle energy",
+      "definition": "Temperature is a measure of the average kinetic energy of the particles. A hotter substance has particles moving faster on average, not 'hot particles'."
+    },
+    {
+      "term": "Why does the temperature stay constant during melting or boiling?",
+      "definition": "The energy supplied goes into the potential energy of the particles (overcoming the forces between them), not into their average kinetic energy."
+    },
+    {
+      "term": "Evaporation versus boiling",
+      "definition": "Evaporation: at the surface only, at any temperature below the boiling point, and the liquid cools. Boiling: throughout the liquid, at the boiling point, with bubbles of vapour."
+    },
+    {
+      "term": "What are the bubbles in boiling water?",
+      "definition": "Bubbles of water vapour (steam), not air, and not hydrogen and oxygen."
+    },
+    {
+      "term": "Conduction in a non-metal solid: particle explanation",
+      "definition": "The particles at the hot end vibrate with larger amplitude and pass energy to their neighbours, so the vibration spreads along the solid. The particles stay in place and only energy moves."
+    },
+    {
+      "term": "Why are metals good conductors of heat?",
+      "definition": "Metals contain free (delocalised) electrons, which gain kinetic energy at the hot end, move fast and pass energy on by collisions, much faster than vibrations alone."
+    },
+    {
+      "term": "Order of metals as conductors of heat",
+      "definition": "Copper conducts better than aluminium, and aluminium conducts better than brass or iron (qualitative order only)."
+    },
+    {
+      "term": "Convection: mechanism in four steps",
+      "definition": "The heated fluid expands and its density falls, it rises, cooler denser fluid moves in to take its place, and a convection current forms."
+    },
+    {
+      "term": "Dull black versus shiny surfaces",
+      "definition": "Dull black surfaces are good absorbers and good emitters of radiation. Shiny or white surfaces are poor absorbers and poor emitters, and good reflectors."
+    },
+    {
+      "term": "Three methods compared: can each cross a vacuum?",
+      "definition": "Conduction: no. Convection: no. Radiation: yes, because it is carried by electromagnetic waves, which need no medium."
+    },
+    {
+      "term": "Vacuum flask: feature and method reduced",
+      "definition": "Vacuum between the walls reduces conduction and convection; silvered surfaces reduce radiation; the plastic or cork stopper reduces conduction and convection through the top."
+    },
+    {
+      "term": "Comparing conductors: fair test variables",
+      "definition": "Same length, width and thickness of strip, same amount of wax, pins at the same distance from the heat, same heat supplied, timing started together. Only the metal changes."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 7,
+      "prompt": "Distinguish between conduction, convection and radiation. Name the method by which heat travels from the Sun to the Earth and say why the other two cannot do it.",
+      "model": "Conduction is the transfer of heat through a substance, or between substances in contact, with no net movement of the substance: the particles pass energy to their neighbours. Convection is the transfer of heat by the movement of a fluid (a liquid or a gas), which carries the energy with it. Radiation is the transfer of energy by electromagnetic waves (mainly infra-red), and it needs no medium. Heat travels from the Sun to the Earth by radiation. Conduction and convection cannot do it because there is a vacuum (no particles) in space. Conduction needs particles to pass the energy on, and convection needs a fluid to carry it, so neither can cross empty space."
+    },
+    {
+      "marks": 12,
+      "prompt": "Describe an experiment to show that copper is a better conductor of heat than iron. Include a labelled diagram, the observation, and two ways of making the test fair.",
+      "model": "Diagram: a strip of copper and a strip of iron, joined at one end or arranged to be heated equally at one end by a heat source (a beaker of hot water or a Bunsen burner), with a pin stuck on a dab of wax at the same distance from the hot end of each strip. Label heat source, copper, iron, wax and pin. Method: attach a pin with an equal dab of wax to each strip at the same distance from the heated end. Heat both strips at the same end equally, and time how long each pin takes to fall off. Observation: the pin on the copper strip falls first, because heat travels along copper faster and melts the wax first. This shows copper is the better conductor. To make the test fair, use strips of the same length, width and thickness, the same amount of wax, the pins at the same distance from the heat, and the same heat for each, so the metal is the only variable. Wear eye protection."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain, in terms of particles, (i) how heat travels along a copper rod heated at one end, and (ii) why the temperature of boiling water stays at 100 °C although it is being heated.",
+      "model": "(i) Copper is a metal, so it contains free (delocalised) electrons. The electrons at the hot end gain kinetic energy, move fast through the metal and collide with ions and other electrons, passing energy on quickly. The ions at the hot end also vibrate more strongly and pass energy to their neighbours. The particles themselves do not travel along the rod, only the energy does. (ii) The energy supplied to boiling water is used to separate the particles completely against the forces between them. This increases the particles' potential energy, not their average kinetic energy. Temperature measures average kinetic energy, so it stays constant until all the water has changed to vapour."
+    },
+    {
+      "marks": 8,
+      "prompt": "Explain how a vacuum flask keeps a hot drink hot, naming the method of heat transfer that each feature reduces.",
+      "model": "A vacuum flask has two walls with a vacuum between them. A vacuum has no particles, so almost no conduction or convection can cross the gap. The surfaces facing the vacuum are silvered (shiny), which makes them poor emitters and good reflectors, so little heat is lost by radiation and radiation is reflected back into the drink. The stopper is made of plastic or cork, which are poor conductors, and it traps air, so little heat is lost by conduction and convection through the top. Heat is still lost slowly through the stopper and the points where the two walls join, so the drink does eventually cool."
+    }
+  ]
+}

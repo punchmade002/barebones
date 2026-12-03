@@ -145,6 +145,15 @@ SUBJECTS = {
         "labels": {"History And Appreciation Of Art": "History and Appreciation of Art",
                    "Imaginative Composition And Still Life": "Imaginative Composition and Still Life"},
     },
+    "economics": {
+        "archiveName": r"^Economics$",
+        # The 2019 specification was first examined 2021; 2015-2020 papers are the previous syllabus,
+        # kept as tagged Old Course practice (the same span as the other banks' older years)
+        "fromYear": 2015,
+        "course": "2019 specification",
+        "firstExamined": 2021,
+        "labels": {"Deferred": "Deferred sitting"},  # the 2022 deferred Higher paper, added by hand
+    },
     "physics": {
         "archiveName": r"^Physics$",
         "fromYear": 2002,  # the previous syllabus, first examined 2002 (as Chemistry)

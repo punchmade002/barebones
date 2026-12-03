@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>/* signed-in state: mirrors the app's own check */(function(){try{var s=localStorage.getItem("bb_has_auth_session")==="1";if(!s){var a=JSON.parse(localStorage.getItem("bare-bones-app-v4")||"null");s=!!(a&&a.session&&a.session.currentUser);}if(s)document.documentElement.classList.add("bb-signed-in");}catch(e){}})();</script>
 <title>Leaving Cert Chemistry: Gas laws and the ideal gas equation Notes</title>
-<meta name="description" content="Leaving Cert Chemistry notes: Gas laws and the ideal gas equation. For a fixed mass of gas at constant temperature, the pressure and volume are linked by…" />
+<meta name="description" content="Leaving Cert Chemistry notes: Gas laws and the ideal gas equation. Gas pressure is the force of the particles hitting the container walls, per unit area…" />
 <link rel="canonical" href="https://barebones.ie/leaving-cert-chemistry/kinetic-theory-of-matter-and-behaviour-of-gases/gas-laws-and-the-ideal-gas-equation/" />
 <meta name="generator" content="barebones-seo-pages" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="en_IE" />
 <meta property="og:url" content="https://barebones.ie/leaving-cert-chemistry/kinetic-theory-of-matter-and-behaviour-of-gases/gas-laws-and-the-ideal-gas-equation/" />
 <meta property="og:title" content="Leaving Cert Chemistry: Gas laws and the ideal gas equation Notes" />
-<meta property="og:description" content="Leaving Cert Chemistry notes: Gas laws and the ideal gas equation. For a fixed mass of gas at constant temperature, the pressure and volume are linked by…" />
+<meta property="og:description" content="Leaving Cert Chemistry notes: Gas laws and the ideal gas equation. Gas pressure is the force of the particles hitting the container walls, per unit area…" />
 <meta property="og:image" content="https://barebones.ie/design_handoff_barebones_landing/assets/logo-bb.png" />
 <meta property="og:image:alt" content="barebones logo" />
 <meta name="twitter:card" content="summary" />
@@ -68,7 +68,7 @@
    "@type": "LearningResource",
    "@id": "https://barebones.ie/leaving-cert-chemistry/kinetic-theory-of-matter-and-behaviour-of-gases/gas-laws-and-the-ideal-gas-equation/#notes",
    "name": "Gas laws and the ideal gas equation: Leaving Cert Chemistry notes",
-   "description": "Leaving Cert Chemistry notes: Gas laws and the ideal gas equation. For a fixed mass of gas at constant temperature, the pressure and volume are linked by…",
+   "description": "Leaving Cert Chemistry notes: Gas laws and the ideal gas equation. Gas pressure is the force of the particles hitting the container walls, per unit area…",
    "url": "https://barebones.ie/leaving-cert-chemistry/kinetic-theory-of-matter-and-behaviour-of-gases/gas-laws-and-the-ideal-gas-equation/",
    "inLanguage": "en-IE",
    "learningResourceType": "Revision notes",
@@ -104,7 +104,7 @@
    "isPartOf": {
     "@id": "https://barebones.ie/leaving-cert-chemistry/kinetic-theory-of-matter-and-behaviour-of-gases/#notes"
    },
-   "dateModified": "2026-11-06",
+   "dateModified": "2026-11-30",
    "publisher": {
     "@id": "https://barebones.ie/#org"
    }
@@ -148,69 +148,73 @@
       <nav class="np-toc" aria-label="On this page"><h2 class="np-label">On this page</h2><ol><li><a href="#boyles-law-constant-temperature">Boyle's law (constant temperature)</a></li><li><a href="#charless-law-constant-pressure">Charles's law (constant pressure)</a></li><li><a href="#the-pressure-law-and-the-combined-gas-law">The pressure law and the combined gas law</a></li><li><a href="#kelvin-and-absolute-zero">Kelvin and absolute zero</a></li><li><a href="#graphs-of-the-gas-laws">Graphs of the gas laws</a></li><li><a href="#the-ideal-gas">The ideal gas</a></li><li><a href="#deviations-of-real-gases-higher-level-only">Deviations of real gases (Higher Level only)</a></li><li><a href="#the-ideal-gas-equation">The ideal gas equation</a></li><li><a href="#converting-units-first">Converting units first</a></li><li><a href="#finding-the-volume-of-a-gas">Finding the volume of a gas</a></li><li><a href="#finding-the-moles-of-a-gas">Finding the moles of a gas</a></li><li><a href="#finding-relative-molecular-mass-from-mass">Finding relative molecular mass from mass</a></li><li><a href="#finding-the-pressure-in-a-sealed-container">Finding the pressure in a sealed container</a></li><li><a href="#checking-answers">Checking answers</a></li><li><a href="#verifying-the-ideal-gas-equation-investigation">Verifying the ideal gas equation (investigation)</a></li><li><a href="#other-ways-to-verify-the-equation">Other ways to verify the equation</a></li><li><a href="#key-terms">Key terms</a></li></ol></nav>
     <section class="np-block" id="boyles-law-constant-temperature">
       <h2>Boyle's law (constant temperature)</h2>
-      <p class="np-lead">For a fixed mass of gas at constant temperature, the pressure and volume are linked by Boyle's law.</p>
+      <p class="np-lead">Gas pressure is the force of the particles hitting the container walls, per unit area. For a fixed mass of gas (a set amount, with none added or lost) at constant temperature, pressure and volume are linked by Boyle's law.</p>
       <ul>
-        <li>Boyle's law: at constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P₁V₁ = P₂V₂.</li>
+        <li>Boyle's law: at constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure (when one doubles, the other halves): P₁V₁ = P₂V₂.</li>
         <li>The law was stated by Robert Boyle in 1662, and Charles's law is named after Jacques Charles.</li>
         <li>Particle explanation: in a smaller volume the particles hit the walls more often, so the pressure rises.</li>
-        <li>Example: 200 cm³ of gas at 100 kPa is compressed to 50 cm³ at the same temperature.</li>
-        <li>Step 1: Rearrange P₁V₁ = P₂V₂ to P₂ = P₁V₁ ÷ V₂.</li>
-        <li>Step 2: P₂ = 100 kPa × 200 cm³ ÷ 50 cm³ = 400 kPa.</li>
+        <li>Example: 200 cm³ of gas at 100 kPa (kilopascals, a unit of pressure) is compressed to 50 cm³ at the same temperature.</li>
+        <li>Step 1: Rearrange P₁V₁ = P₂V₂ to P₂ = P₁V₁ ÷ V₂, because P₂ is the unknown.</li>
+        <li>Step 2: P₂ = 100 kPa × 200 cm³ ÷ 50 cm³ = 400 kPa. The volume fell to a quarter, so the pressure rose four times.</li>
       </ul>
     </section>
     <section class="np-block" id="charless-law-constant-pressure">
       <h2>Charles's law (constant pressure)</h2>
-      <p class="np-lead">For a fixed mass of gas at constant pressure, the volume and temperature are linked by Charles's law.</p>
+      <p class="np-lead">Heating a gas makes it expand if its pressure is held constant. For a fixed mass of gas at constant pressure, volume and temperature are linked by Charles's law.</p>
       <ul>
-        <li>Charles's law: at constant pressure, the volume of a fixed mass of gas is directly proportional to its temperature in kelvin: V₁/T₁ = V₂/T₂.</li>
+        <li>Charles's law: at constant pressure, the volume of a fixed mass of gas is directly proportional to its temperature in kelvin (K, the absolute temperature scale): V₁/T₁ = V₂/T₂.</li>
         <li>Particle explanation: hotter particles move faster and hit the walls harder, so the gas expands to keep the pressure the same.</li>
         <li>Example: 300 cm³ of gas at 27 °C (300 K) is heated to 127 °C (400 K) at constant pressure.</li>
-        <li>Step 1: Rearrange V₁/T₁ = V₂/T₂ to V₂ = V₁ × T₂ ÷ T₁.</li>
+        <li>Step 1: Rearrange V₁/T₁ = V₂/T₂ to V₂ = V₁ × T₂ ÷ T₁, because V₂ is the unknown.</li>
         <li>Step 2: V₂ = 300 cm³ × 400 K ÷ 300 K = 400 cm³.</li>
       </ul>
     </section>
     <section class="np-block" id="the-pressure-law-and-the-combined-gas-law">
       <h2>The pressure law and the combined gas law</h2>
+      <p class="np-lead">A third pair of properties completes the set: pressure and temperature at constant volume. The combined gas law then joins all three relationships into one.</p>
       <ul>
         <li>Pressure law (Gay-Lussac's law): at constant volume, the pressure of a fixed mass of gas is directly proportional to its temperature in kelvin: P₁/T₁ = P₂/T₂.</li>
         <li>Particle explanation: faster particles hit the walls more often and harder, so the pressure rises.</li>
-        <li>Combined gas law: P₁V₁/T₁ = P₂V₂/T₂, for a fixed mass of gas.</li>
+        <li>Combined gas law: P₁V₁/T₁ = P₂V₂/T₂, for a fixed mass of gas. It is useful when pressure, volume and temperature all change together.</li>
       </ul>
     </section>
     <section class="np-block" id="kelvin-and-absolute-zero">
       <h2>Kelvin and absolute zero</h2>
+      <p class="np-lead">The gas laws only work on a temperature scale that starts at the lowest possible temperature. That scale is the kelvin scale.</p>
       <ul>
-        <li>Temperatures in the gas laws must be in kelvin (K), not in °C; using °C gives wrong answers.</li>
+        <li>Temperatures in the gas laws must be in kelvin (K), not in °C; using °C gives wrong answers, because a gas at 0 °C does not have zero volume or pressure.</li>
         <li>Absolute zero (0 K = −273 °C) is the temperature at which, in theory, an ideal gas would have zero volume.</li>
         <li>At absolute zero the particles would stop moving.</li>
       </ul>
     </section>
     <section class="np-block" id="graphs-of-the-gas-laws">
       <h2>Graphs of the gas laws</h2>
+      <p class="np-lead">Plotting the relationships shows them as straight lines, which is the easiest way to see what proportional means.</p>
       <ul>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a graph of V against 1/P, which is a straight line through the origin for Boyle's law, and a graph of V against T in K, which is a straight line through the origin for Charles's law.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a graph of V against 1/P, which is a straight line through the origin for Boyle's law, and a graph of V against T in K, which is a straight line through the origin for Charles's law. Label the axes with their quantities and units.</li>
       </ul>
     </section>
     <section class="np-block" id="the-ideal-gas">
       <h2>The ideal gas</h2>
-      <p class="np-lead">The ideal gas is a model that allows analysis and prediction of how gases behave.</p>
+      <p class="np-lead">The ideal gas is a model that allows analysis and prediction of how gases behave. It is a simplified picture of a gas, built on a set of assumptions.</p>
       <ul>
         <li>An ideal gas is a gas that obeys the gas laws, and PV = nRT, exactly under all conditions.</li>
-        <li>The ideal gas model assumes that the gas particles are in constant random motion.</li>
-        <li>The ideal gas model assumes that the volume of the particles themselves is negligible compared with the volume of the container.</li>
+        <li>The ideal gas model assumes that the gas particles are in constant random motion, so they keep colliding with the walls and each other.</li>
+        <li>The ideal gas model assumes that the volume of the particles themselves is negligible (so small it can be ignored) compared with the volume of the container.</li>
         <li>The ideal gas model assumes that there are no attractive or repulsive forces between the particles.</li>
-        <li>The ideal gas model assumes that collisions are perfectly elastic.</li>
+        <li>The ideal gas model assumes that collisions are perfectly elastic, which means no kinetic energy (energy of movement) is lost in a collision.</li>
         <li>The ideal gas model assumes that the average kinetic energy is proportional to the kelvin temperature.</li>
         <li>No real gas is ideal, but most gases behave nearly ideally at room temperature and pressure, so the model allows useful predictions.</li>
       </ul>
     </section>
     <section class="np-block" id="deviations-of-real-gases-higher-level-only">
       <h2>Deviations of real gases (Higher Level only)</h2>
+      <p class="np-lead">Real gases break the ideal assumptions about particle volume and attractive forces. They deviate most in conditions where those assumptions fail.</p>
       <ul>
         <li>Real gases deviate most from ideal behaviour at high pressure and low temperature, and behave most ideally at low pressure and high temperature.</li>
         <li>At high pressure the particles are squeezed close together, so their own volume is no longer negligible compared with the volume of the gas.</li>
-        <li>At low temperature the particles move slowly, so the attractive forces between them become significant; this is close to the point where the gas condenses.</li>
-        <li>Small, non-polar particles with weak intermolecular forces, such as helium and hydrogen, behave most ideally.</li>
+        <li>At low temperature the particles move slowly, so the attractive forces between them become significant; this is close to the point where the gas condenses (turns into a liquid).</li>
+        <li>Small, non-polar particles (with no charged ends) and weak intermolecular forces (forces between molecules), such as helium and hydrogen, behave most ideally.</li>
         <li>Polar molecules with strong attractions, especially those that hydrogen bond, such as ammonia and water vapour, deviate most.</li>
       </ul>
     </section>
@@ -218,16 +222,16 @@
       <h2>The ideal gas equation</h2>
       <p class="np-lead">The ideal gas equation combines the gas laws into one relationship between pressure, volume, amount and temperature.</p>
       <ul>
-        <li>PV = nRT, where P is pressure in pascals (Pa), V is volume in cubic metres (m³), n is the number of moles, and T is temperature in kelvin (K).</li>
-        <li>R is the gas constant, 8.314 J K⁻¹ mol⁻¹.</li>
-        <li>The equation combines Boyle's law, Charles's law, the pressure law and Avogadro's law into one equation.</li>
+        <li>PV = nRT, where P is pressure in pascals (Pa), V is volume in cubic metres (m³), n is the number of moles (the amount of gas), and T is temperature in kelvin (K).</li>
+        <li>R is the gas constant, 8.314 J K⁻¹ mol⁻¹. It is the same for every gas, and its units match pascals, cubic metres, moles and kelvin.</li>
+        <li>The equation combines Boyle's law, Charles's law, the pressure law and Avogadro's law (equal volumes of gases at the same temperature and pressure hold equal numbers of molecules) into one equation.</li>
         <li>The equation applies exactly only to an ideal gas, but it gives good results for real gases at ordinary conditions.</li>
       </ul>
     </section>
     <aside class="np-nudge"><div><strong>Know this already?</strong> Prove it: 14 flashcards on Gas laws and the ideal gas equation are waiting in the app.</div><a class="btn btn-dark" href="/app/chemistry/#signup" data-cta="nudge">Test yourself</a></aside>
     <section class="np-block" id="converting-units-first">
       <h2>Converting units first</h2>
-      <p class="np-lead">Mixed units are the commonest error, so convert every quantity before substituting into PV = nRT.</p>
+      <p class="np-lead">PV = nRT only works when every quantity is in the units that R uses. Mixed units are the commonest error, so convert every quantity before substituting.</p>
       <ul>
         <li>Pressure: kPa × 1000 = Pa, so 101 kPa = 101 000 Pa.</li>
         <li>Volume: cm³ × 10⁻⁶ = m³, so 250 cm³ = 2.50 × 10⁻⁴ m³.</li>
@@ -237,28 +241,31 @@
     </section>
     <section class="np-block" id="finding-the-volume-of-a-gas">
       <h2>Finding the volume of a gas</h2>
+      <p class="np-lead">When the moles, temperature and pressure are known, rearrange the equation to find the volume. Convert units first.</p>
       <ul>
         <li>Given: 0.50 mol of nitrogen at 27 °C and 100 kPa.</li>
         <li>Step 1: Convert the temperature: 27 °C + 273 = 300 K.</li>
         <li>Step 2: Convert the pressure: 100 kPa = 100 000 Pa.</li>
-        <li>Step 3: Rearrange the equation to V = nRT ÷ P.</li>
+        <li>Step 3: Rearrange the equation to V = nRT ÷ P, because V is the unknown.</li>
         <li>Step 4: V = 0.50 × 8.314 × 300 ÷ 100 000 = 0.0125 m³ (to 3 significant figures).</li>
         <li>Step 5: Convert to litres: 0.0125 m³ × 1000 = 12.5 L.</li>
       </ul>
     </section>
     <section class="np-block" id="finding-the-moles-of-a-gas">
       <h2>Finding the moles of a gas</h2>
+      <p class="np-lead">If the volume, pressure and temperature are measured, the equation gives the amount of gas in moles.</p>
       <ul>
         <li>Given: 600 cm³ of oxygen at 20 °C and 101 kPa.</li>
         <li>Step 1: Convert the volume: 600 cm³ = 6.00 × 10⁻⁴ m³; the temperature is 20 °C + 273 = 293 K.</li>
-        <li>Step 2: Rearrange the equation to n = PV ÷ RT.</li>
+        <li>Step 2: Rearrange the equation to n = PV ÷ RT, because n is the unknown.</li>
         <li>Step 3: n = (101 000 × 6.00 × 10⁻⁴) ÷ (8.314 × 293) = 60.6 ÷ 2436 = 0.0249 mol.</li>
       </ul>
     </section>
     <section class="np-block" id="finding-relative-molecular-mass-from-mass">
       <h2>Finding relative molecular mass from mass</h2>
+      <p class="np-lead">Measuring the mass of a gas as well as its volume, pressure and temperature lets you work out its molar mass, which identifies the gas.</p>
       <ul>
-        <li>Since n = m ÷ M, the molar mass is M = mRT ÷ PV.</li>
+        <li>Since n = m ÷ M (moles = mass ÷ molar mass), the molar mass is M = mRT ÷ PV.</li>
         <li>Given: 1.60 g of a gas occupies 1.20 L at 27 °C and 101 kPa (sample data).</li>
         <li>Step 1: Convert the volume to m³: 1.20 L = 1.20 × 10⁻³ m³; the temperature is 27 °C + 273 = 300 K.</li>
         <li>Step 2: n = PV ÷ RT = (101 000 × 1.20 × 10⁻³) ÷ (8.314 × 300) = 121.2 ÷ 2494 = 0.0486 mol.</li>
@@ -268,15 +275,17 @@
     </section>
     <section class="np-block" id="finding-the-pressure-in-a-sealed-container">
       <h2>Finding the pressure in a sealed container</h2>
+      <p class="np-lead">A fixed amount of gas in a container of known volume exerts a pressure that depends on its temperature. The equation gives that pressure.</p>
       <ul>
         <li>Given: 0.10 mol of gas in a 2.0 L container at 25 °C.</li>
         <li>Step 1: Convert the volume to m³: 2.0 L = 2.0 × 10⁻³ m³; the temperature is 25 °C + 273 = 298 K.</li>
-        <li>Step 2: Rearrange the equation to P = nRT ÷ V.</li>
+        <li>Step 2: Rearrange the equation to P = nRT ÷ V, because P is the unknown.</li>
         <li>Step 3: P = 0.10 × 8.314 × 298 ÷ 2.0 × 10⁻³ = 1.24 × 10⁵ Pa = 124 kPa.</li>
       </ul>
     </section>
     <section class="np-block" id="checking-answers">
       <h2>Checking answers</h2>
+      <p class="np-lead">A quick check catches most arithmetic and unit slips before you hand in the answer.</p>
       <ul>
         <li>Check the units of the answer, and check whether the answer is sensible.</li>
         <li>A mole of gas at room conditions occupies about 24 L, so a volume far from this for one mole signals an error.</li>
@@ -284,22 +293,23 @@
     </section>
     <section class="np-block" id="verifying-the-ideal-gas-equation-investigation">
       <h2>Verifying the ideal gas equation (investigation)</h2>
-      <p class="np-lead">The equation can be verified by comparing a measured gas volume with the volume it predicts.</p>
+      <p class="np-lead">The equation can be verified by comparing a measured gas volume with the volume it predicts. Magnesium reacting with acid gives a known amount of hydrogen gas to test it with.</p>
       <ul>
         <li>Aim: to verify the ideal gas equation by comparing a measured gas volume with the volume it predicts.</li>
-        <li>Step 1: React a weighed piece of magnesium ribbon, e.g. 0.048 g, with excess dilute hydrochloric acid in a flask connected to a gas syringe: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).</li>
+        <li>Step 1: React a weighed piece of magnesium ribbon, e.g. 0.048 g, with excess dilute hydrochloric acid (so all the magnesium reacts) in a flask connected to a gas syringe (a syringe that collects and measures gas volume): Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).</li>
         <li>Step 2: When the reaction stops and the apparatus has cooled to room temperature, record the volume of hydrogen, the room temperature and the atmospheric pressure.</li>
-        <li>Step 3: Moles of hydrogen = moles of magnesium = 0.048 g ÷ 24 g mol⁻¹ = 0.0020 mol, using Ar(Mg) = 24.</li>
+        <li>Step 3: Moles of hydrogen = moles of magnesium, because the equation shows a 1 : 1 ratio: 0.048 g ÷ 24 g mol⁻¹ = 0.0020 mol, using Ar(Mg) = 24.</li>
         <li>Step 4: Predicted volume V = nRT ÷ P = 0.0020 × 8.314 × 293 ÷ 101 000 = 4.82 × 10⁻⁵ m³ = 48.2 cm³ (sample data).</li>
         <li>Step 5: Compare the measured volume with the predicted volume; close agreement verifies the equation for a gas behaving nearly ideally.</li>
-        <li class="np-diagram"><span class="np-tag">Diagram</span> a conical flask containing acid, with the magnesium added, connected by a delivery tube to a gas syringe.</li>
+        <li class="np-diagram"><span class="np-tag">Diagram</span> a conical flask containing acid, with the magnesium added, connected by a delivery tube to a gas syringe. Label the flask, acid, magnesium, delivery tube and gas syringe.</li>
       </ul>
     </section>
     <section class="np-block" id="other-ways-to-verify-the-equation">
       <h2>Other ways to verify the equation</h2>
+      <p class="np-lead">The equation can also be checked by testing one relationship at a time, holding the other quantities constant.</p>
       <ul>
         <li>A gas syringe connected to a pressure sensor shows that PV is constant at constant temperature.</li>
-        <li>A sealed flask in a water bath shows that P/T is constant.</li>
+        <li>A sealed flask in a water bath shows that P/T is constant, because the volume stays fixed while the temperature is changed.</li>
       </ul>
     </section>
     <section class="np-terms" id="key-terms">

@@ -1,19 +1,26 @@
 {
 "hist-ire1-s6.0.b": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-ire1-s6.0.0": {
 "cost": 2,
-"needs": []
-},
-"hist-ire1-s6.0.1": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s2.0.1",
+"id": "hist-ire1-s2.0.2",
 "strength": "helpful",
-"why": "Irish Reform Act 1832",
+"why": "Catholic Emancipation Act 1829",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.0.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s2.0.0",
+"strength": "helpful",
+"why": "Act of Union and Irish MPs",
 "confidence": "high"
 }
 ]
@@ -23,15 +30,8 @@
 "needs": []
 },
 "hist-ire1-s6.0.3": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s6.0.0",
-"strength": "helpful",
-"why": "county franchise",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire1-s6.0.4": {
 "cost": 1,
@@ -39,24 +39,24 @@
 {
 "id": "hist-ire1-s6.0.3",
 "strength": "essential",
-"why": "1850 Act franchise",
+"why": "uses the 1850 Franchise Act",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.0.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire1-s6.0.4",
 "strength": "helpful",
-"why": "enlarged county electorate",
+"why": "enlarged county electorate of tenant farmers",
 "confidence": "high"
 },
 {
-"id": "hist-ire1-s6.2.0",
+"id": "hist-ire1-s6.3.0",
 "strength": "essential",
-"why": "Tenant League",
+"why": "uses the Tenant League",
 "confidence": "high"
 }
 ]
@@ -75,14 +75,8 @@
 {
 "id": "hist-ire1-s6.1.0",
 "strength": "essential",
-"why": "Orange Order",
+"why": "the Orange Order dissolved then revived",
 "confidence": "high"
-},
-{
-"id": "hist-ire1-s2.0.5",
-"strength": "helpful",
-"why": "1836 dissolution",
-"confidence": "low"
 }
 ]
 },
@@ -90,9 +84,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s6.1.0",
+"id": "hist-ire1-s6.1.1",
 "strength": "helpful",
-"why": "Orange Order",
+"why": "Orange marches by 1849",
 "confidence": "high"
 }
 ]
@@ -103,7 +97,7 @@
 {
 "id": "hist-ire1-s6.1.2",
 "strength": "essential",
-"why": "Dolly's Brae clash",
+"why": "fighting at Dolly's Brae",
 "confidence": "high"
 }
 ]
@@ -114,7 +108,7 @@
 {
 "id": "hist-ire1-s6.1.2",
 "strength": "essential",
-"why": "Dolly's Brae and Roden",
+"why": "Lord Roden and Dolly's Brae",
 "confidence": "high"
 }
 ]
@@ -125,33 +119,7 @@
 {
 "id": "hist-ire1-s6.1.2",
 "strength": "helpful",
-"why": "Orange marches",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.1.6": {
-"cost": 1,
-"needs": []
-},
-"hist-ire1-s6.1.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.1.6",
-"strength": "essential",
-"why": "papal aggression",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.1.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.1.7",
-"strength": "essential",
-"why": "Ecclesiastical Titles Act",
+"why": "clashes like Dolly's Brae",
 "confidence": "high"
 }
 ]
@@ -162,14 +130,7 @@
 },
 "hist-ire1-s6.2.0": {
 "cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s2.5.0",
-"strength": "helpful",
-"why": "Duffy and Young Ireland",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire1-s6.2.1": {
 "cost": 1,
@@ -177,7 +138,7 @@
 {
 "id": "hist-ire1-s6.2.0",
 "strength": "essential",
-"why": "Tenant League",
+"why": "territorial titles restored by Pius IX",
 "confidence": "high"
 }
 ]
@@ -186,16 +147,10 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.2.0",
+"id": "hist-ire1-s6.2.1",
 "strength": "essential",
-"why": "Tenant League",
+"why": "the Ecclesiastical Titles Act",
 "confidence": "high"
-},
-{
-"id": "hist-ire1-s5.4.2",
-"strength": "helpful",
-"why": "Cullen",
-"confidence": "low"
 }
 ]
 },
@@ -203,77 +158,15 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.2.0",
-"strength": "helpful",
-"why": "Tenant League",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.0.5",
-"strength": "helpful",
-"why": "larger tenant electorate",
-"confidence": "low"
-}
-]
-},
-"hist-ire1-s6.2.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s6.2.3",
+"id": "hist-ire1-s6.2.1",
 "strength": "essential",
-"why": "Independent Irish Party pledge",
+"why": "the Ecclesiastical Titles Act 1851",
 "confidence": "high"
-}
-]
 },
-"hist-ire1-s6.2.5": {
-"cost": 1,
-"needs": [
 {
-"id": "hist-ire1-s6.2.4",
+"id": "hist-ire1-s6.9.2",
 "strength": "essential",
-"why": "Keogh and Sadleir",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.2.0",
-"strength": "helpful",
-"why": "Duffy and Lucas",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.2.6": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s6.2.4",
-"strength": "essential",
-"why": "Keogh and Sadleir",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.2.5",
-"strength": "helpful",
-"why": "party fracture",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.2.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.2.5",
-"strength": "helpful",
-"why": "party collapse",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.3.0",
-"strength": "helpful",
-"why": "Fenianism",
+"why": "the Irish Church Act 1869",
 "confidence": "high"
 }
 ]
@@ -284,7 +177,14 @@
 },
 "hist-ire1-s6.3.0": {
 "cost": 2,
-"needs": []
+"needs": [
+{
+"id": "hist-ire1-s2.7.0",
+"strength": "helpful",
+"why": "Duffy, co-founder of The Nation",
+"confidence": "low"
+}
+]
 },
 "hist-ire1-s6.3.1": {
 "cost": 1,
@@ -292,31 +192,19 @@
 {
 "id": "hist-ire1-s6.3.0",
 "strength": "helpful",
-"why": "IRB",
+"why": "the demands of the Tenant League",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.3.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s2.6.5",
+"id": "hist-ire1-s6.3.0",
 "strength": "essential",
-"why": "1848 rising",
+"why": "supporters of the Tenant League",
 "confidence": "high"
-},
-{
-"id": "hist-ire1-s6.2.7",
-"strength": "helpful",
-"why": "disillusion with parliament",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s4.8.5",
-"strength": "helpful",
-"why": "Famine bitterness",
-"confidence": "low"
 }
 ]
 },
@@ -325,43 +213,31 @@
 "needs": [
 {
 "id": "hist-ire1-s6.3.0",
-"strength": "essential",
-"why": "the IRB",
+"strength": "helpful",
+"why": "Tenant League MPs of 1852",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.3.4": {
-"cost": 1,
+"cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s6.3.0",
-"strength": "helpful",
-"why": "the IRB",
+"id": "hist-ire1-s6.3.3",
+"strength": "essential",
+"why": "the pledge of independent opposition",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.3.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.3.0",
-"strength": "helpful",
-"why": "Fenian strength",
+"id": "hist-ire1-s6.3.4",
+"strength": "essential",
+"why": "Keogh and Sadleir taking office",
 "confidence": "high"
-},
-{
-"id": "hist-ire1-s2.6.7",
-"strength": "helpful",
-"why": "MacManus 1848 rebel",
-"confidence": "low"
-},
-{
-"id": "hist-ire1-s6.4.11",
-"strength": "helpful",
-"why": "Cullen opposed Fenians",
-"confidence": "low"
 }
 ]
 },
@@ -369,9 +245,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s6.3.0",
+"id": "hist-ire1-s6.3.4",
 "strength": "helpful",
-"why": "Fenian movement",
+"why": "Sadleir and Keogh",
 "confidence": "high"
 }
 ]
@@ -380,9 +256,15 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.3.1",
+"id": "hist-ire1-s6.3.5",
+"strength": "essential",
+"why": "MPs seen as betrayers",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s6.4.b",
 "strength": "helpful",
-"why": "Fenian Brotherhood",
+"why": "turning towards Fenianism",
 "confidence": "high"
 }
 ]
@@ -392,51 +274,44 @@
 "needs": []
 },
 "hist-ire1-s6.4.0": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s6.3.6",
-"strength": "essential",
-"why": "Irish People",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.4.1": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.4.0",
-"strength": "essential",
-"why": "Stephens arrested",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.4.2": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s2.6.4",
-"strength": "helpful",
-"why": "habeas corpus suspension",
-"confidence": "low"
-}
-]
-},
-"hist-ire1-s6.4.3": {
 "cost": 1,
 "needs": [
 {
 "id": "hist-ire1-s6.4.1",
 "strength": "helpful",
-"why": "Stephens escape",
+"why": "the IRB",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.4.1": {
+"cost": 2,
+"needs": []
+},
+"hist-ire1-s6.4.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s6.4.1",
+"strength": "helpful",
+"why": "the IRB founded the same year",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.4.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s2.9.b",
+"strength": "helpful",
+"why": "the failed 1848 rising",
 "confidence": "high"
 },
 {
-"id": "hist-ire1-s6.3.1",
+"id": "hist-ire1-s6.3.7",
 "strength": "helpful",
-"why": "American Fenians",
+"why": "disillusion after Independent Irish Party",
 "confidence": "high"
 }
 ]
@@ -445,9 +320,9 @@
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s6.4.3",
-"strength": "helpful",
-"why": "Stephens postponed rising",
+"id": "hist-ire1-s6.4.1",
+"strength": "essential",
+"why": "the IRB and Stephens",
 "confidence": "high"
 }
 ]
@@ -456,97 +331,39 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.4.4",
-"strength": "essential",
-"why": "1867 rising",
+"id": "hist-ire1-s2.9.2",
+"strength": "helpful",
+"why": "MacManus sentenced after 1848",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.4.6": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.3.0",
-"strength": "helpful",
-"why": "Fenians",
+"id": "hist-ire1-s6.4.1",
+"strength": "essential",
+"why": "Luby and the IRB",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.4.7": {
 "cost": 1,
+"needs": []
+},
+"hist-ire1-s6.5.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s6.5.0": {
+"cost": 1,
 "needs": [
 {
 "id": "hist-ire1-s6.4.6",
 "strength": "essential",
-"why": "Manchester rescue",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.4.8": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.4.7",
-"strength": "helpful",
-"why": "Fenian actions in England",
-"confidence": "low"
-}
-]
-},
-"hist-ire1-s6.4.9": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.4.8",
-"strength": "essential",
-"why": "Clerkenwell",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.4.10": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.3.1",
-"strength": "essential",
-"why": "American Fenians",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.4.11": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.3.0",
-"strength": "helpful",
-"why": "Fenianism",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.5.b": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.3.0",
-"strength": "helpful",
-"why": "the IRB",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.5.0": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s2.6.5",
-"strength": "essential",
-"why": "Ballingarry rising",
+"why": "the Irish People newspaper",
 "confidence": "high"
 }
 ]
@@ -555,94 +372,53 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.3.0",
+"id": "hist-ire1-s6.5.0",
 "strength": "essential",
-"why": "the IRB",
+"why": "arrest of Stephens",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.5.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.3.1",
-"strength": "essential",
-"why": "Fenian Brotherhood",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire1-s6.5.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.3.6",
-"strength": "essential",
-"why": "Irish People",
+"id": "hist-ire1-s6.5.1",
+"strength": "helpful",
+"why": "Stephens escaped, then went abroad",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.5.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.4.1",
-"strength": "essential",
-"why": "Stephens escape",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.4.3",
+"id": "hist-ire1-s6.5.3",
 "strength": "helpful",
-"why": "postponed rising",
+"why": "the postponed rising",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.5.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s6.4.3",
-"strength": "essential",
-"why": "American leaders removed him",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.5.6": {
 "cost": 1,
-"needs": []
-},
-"hist-ire1-s6.5.7": {
-"cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s6.4.4",
-"strength": "helpful",
-"why": "failed rising",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.4.3",
-"strength": "helpful",
-"why": "indecision",
+"id": "hist-ire1-s6.5.4",
+"strength": "essential",
+"why": "the 1867 rising",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.6.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.3.6",
-"strength": "helpful",
-"why": "Irish People",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire1-s6.6.0": {
 "cost": 1,
@@ -652,117 +428,83 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.3.6",
+"id": "hist-ire1-s6.6.0",
 "strength": "essential",
-"why": "Irish People",
+"why": "the Manchester rescue and Brett",
 "confidence": "high"
-},
-{
-"id": "hist-ire1-s2.5.0",
-"strength": "helpful",
-"why": "The Nation",
-"confidence": "low"
 }
 ]
 },
 "hist-ire1-s6.6.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s6.4.0",
-"strength": "essential",
-"why": "Irish People arrests",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire1-s6.6.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire1-s6.6.2",
+"strength": "essential",
+"why": "the Clerkenwell bombing",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s6.6.4": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.3.0",
-"strength": "essential",
-"why": "the IRB",
+"id": "hist-ire1-s6.4.2",
+"strength": "helpful",
+"why": "American Fenians, the Fenian Brotherhood",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.6.5": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.4.11",
-"strength": "essential",
-"why": "bishops condemned Fenianism",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.6.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.6.2",
-"strength": "helpful",
-"why": "prison endurance",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.6.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.6.3",
-"strength": "helpful",
-"why": "his novels",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire1-s6.7.b": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.4.8",
+"id": "hist-ire1-s6.4.1",
 "strength": "helpful",
-"why": "Fenian scare",
+"why": "Stephens founded the IRB",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.7.0": {
-"cost": 1,
-"needs": []
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s2.9.0",
+"strength": "essential",
+"why": "the 1848 rising at Ballingarry",
+"confidence": "high"
+}
+]
 },
 "hist-ire1-s6.7.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.4.7",
+"id": "hist-ire1-s6.4.1",
 "strength": "essential",
-"why": "Manchester executions",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.4.8",
-"strength": "essential",
-"why": "Clerkenwell explosion",
+"why": "the IRB founded in 1858",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.7.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.7.0",
-"strength": "helpful",
-"why": "Gladstone mission",
+"id": "hist-ire1-s6.4.2",
+"strength": "essential",
+"why": "the Fenian Brotherhood in America",
 "confidence": "high"
 }
 ]
@@ -771,27 +513,39 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.7.2",
+"id": "hist-ire1-s6.4.6",
 "strength": "essential",
-"why": "Irish Church Act",
+"why": "the Irish People",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s6.4.4",
+"strength": "helpful",
+"why": "army recruitment and circles",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.7.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.7.0",
-"strength": "helpful",
-"why": "Gladstone",
+"id": "hist-ire1-s6.5.0",
+"strength": "essential",
+"why": "arrests of 1865",
 "confidence": "high"
 },
 {
-"id": "hist-ire1-s6.2.1",
+"id": "hist-ire1-s6.5.1",
 "strength": "helpful",
-"why": "tenant right demand",
-"confidence": "low"
+"why": "escape from Richmond",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s6.5.3",
+"strength": "essential",
+"why": "failed to deliver the rising",
+"confidence": "high"
 }
 ]
 },
@@ -799,55 +553,31 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.7.4",
+"id": "hist-ire1-s6.5.3",
 "strength": "essential",
-"why": "Land Act 1870",
+"why": "Stephens deposed in 1866",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.7.6": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.7.4",
-"strength": "essential",
-"why": "Land Act 1870",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire1-s6.7.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire1-s6.7.4",
-"strength": "essential",
-"why": "Land Act 1870",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.7.5",
-"strength": "helpful",
-"why": "compensation for disturbance",
-"confidence": "high"
-}
-]
-},
-"hist-ire1-s6.7.8": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire1-s6.3.0",
+"id": "hist-ire1-s6.5.3",
 "strength": "helpful",
-"why": "Fenian prisoners",
-"confidence": "low"
+"why": "the rising he failed to lead",
+"confidence": "high"
 },
 {
-"id": "hist-ire1-s6.6.2",
+"id": "hist-ire1-s6.4.1",
 "strength": "helpful",
-"why": "Kickham release",
-"confidence": "low"
+"why": "the IRB he founded",
+"confidence": "high"
 }
 ]
 },
@@ -856,126 +586,282 @@
 "needs": []
 },
 "hist-ire1-s6.8.0": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s6.3.0",
-"strength": "essential",
-"why": "IRB organisation",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.3.3",
-"strength": "helpful",
-"why": "organisation in circles",
-"confidence": "low"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire1-s6.8.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.4.4",
+"id": "hist-ire1-s2.7.0",
 "strength": "essential",
-"why": "1867 failure",
+"why": "The Nation, Young Ireland newspaper",
 "confidence": "high"
 },
 {
-"id": "hist-ire1-s6.4.5",
-"strength": "helpful",
-"why": "informers",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.5.5",
-"strength": "helpful",
-"why": "Stephens split",
-"confidence": "low"
-},
-{
-"id": "hist-ire1-s6.4.11",
-"strength": "helpful",
-"why": "Church condemned",
+"id": "hist-ire1-s6.4.6",
+"strength": "essential",
+"why": "the Irish People",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.8.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.4.7",
-"strength": "helpful",
-"why": "Manchester martyrs",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.4.11",
-"strength": "helpful",
-"why": "bishops feared it",
+"id": "hist-ire1-s6.5.0",
+"strength": "essential",
+"why": "arrest of Irish People editors",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.8.3": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire1-s6.7.1",
-"strength": "essential",
-"why": "Gladstone reforms prompted",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.4.7",
-"strength": "helpful",
-"why": "Manchester executions",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire1-s6.8.4": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.7.2",
-"strength": "essential",
-"why": "disestablishment",
-"confidence": "high"
-},
-{
-"id": "hist-ire1-s6.7.4",
-"strength": "essential",
-"why": "Land Act",
+"id": "hist-ire1-s6.4.1",
+"strength": "helpful",
+"why": "the IRB",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.8.5": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.7.7",
+"id": "hist-ire1-s6.6.5",
 "strength": "essential",
-"why": "Land Act eviction failure",
+"why": "bishops condemned Fenianism",
 "confidence": "high"
 }
 ]
 },
 "hist-ire1-s6.8.6": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire1-s6.8.3",
+"id": "hist-ire1-s6.8.2",
 "strength": "helpful",
-"why": "Fenianism forced reform",
+"why": "his imprisonment",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.8.7": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s6.9.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s6.9.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s6.9.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s6.6.1",
+"strength": "essential",
+"why": "the Manchester executions",
 "confidence": "high"
 },
 {
-"id": "hist-ire1-s6.8.5",
+"id": "hist-ire1-s6.6.2",
+"strength": "essential",
+"why": "Clerkenwell",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.9.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s2.0.1",
+"strength": "essential",
+"why": "Church of Ireland as established church",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.9.3": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s6.9.2",
+"strength": "essential",
+"why": "disestablishment of the Church of Ireland",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.9.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s6.5.0",
 "strength": "helpful",
-"why": "reform limits",
+"why": "Fenian prisoners arrested in 1865",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s6.6.1",
+"strength": "helpful",
+"why": "Manchester Fenians",
+"confidence": "low"
+}
+]
+},
+"hist-ire1-s6.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s6.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s6.10.1": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s6.10.0",
+"strength": "helpful",
+"why": "the Irish Land Act 1870",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.10.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s6.10.0",
+"strength": "helpful",
+"why": "the Irish Land Act 1870",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.10.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s6.10.1",
+"strength": "helpful",
+"why": "compensation provisions that fell short",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.10.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s6.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire1-s6.11.0": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s6.4.0",
+"strength": "helpful",
+"why": "physical force republicanism",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.11.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s6.5.5",
+"strength": "essential",
+"why": "failure of the 1867 rising",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s6.6.5",
+"strength": "helpful",
+"why": "Church condemnation of Fenians",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.11.2": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s6.6.5",
+"strength": "helpful",
+"why": "Church view of Fenianism",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.11.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s6.9.1",
+"strength": "essential",
+"why": "Manchester and Clerkenwell prompting reform",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s6.9.2",
+"strength": "helpful",
+"why": "Gladstone's reforms",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.11.4": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s6.9.2",
+"strength": "essential",
+"why": "disestablishment",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.11.5": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire1-s6.10.3",
+"strength": "essential",
+"why": "Land Act failing to stop evictions",
+"confidence": "high"
+}
+]
+},
+"hist-ire1-s6.11.6": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire1-s6.11.3",
+"strength": "helpful",
+"why": "Fenian push for reform",
+"confidence": "high"
+},
+{
+"id": "hist-ire1-s6.11.5",
+"strength": "helpful",
+"why": "limits of reform",
 "confidence": "high"
 }
 ]

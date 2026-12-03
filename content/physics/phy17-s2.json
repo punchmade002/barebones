@@ -1,0 +1,315 @@
+{
+  "loId": "phy17-s2",
+  "chapterId": "phy17",
+  "subsection": "2. Conductors, insulators and static phenomena",
+  "syllabusRef": "3.1.2–3.1.3, 3.1 LA, 3.1.4",
+  "notes": [
+    {
+      "h": "Conductors and insulators",
+      "b": "Materials differ in how easily charge moves through them. This one property decides where charge goes when you add it to an object, and how the object can be used.",
+      "points": [
+        "A conductor is a material that lets electric charge move through it easily. In a metal the charge carriers are the free electrons, the outer electrons that are not tied to one atom.",
+        "An insulator is a material that does not let charge move through it easily, because its electrons are bound to their atoms. Charge put on an insulator stays where it was put.",
+        "Conductors include metals (copper, aluminium, iron, steel, silver, gold, brass) and graphite, a form of carbon. Insulators include plastics (polythene, PVC, perspex), rubber, glass, dry wood, dry paper, dry air, cloth such as silk and wool, ceramic and porcelain.",
+        "The classification is a matter of degree: materials are very good conductors, very good insulators or in between. Silicon and germanium are semiconductors, which lie between the two.",
+        "Conditions matter. Wet paper or wood and damp air conduct better than the dry versions, because water with impurities conducts. This is why charge leaks away on humid days.",
+        "The human body conducts well enough to earth charge, so a person touching a conductor earths it."
+      ],
+      "tip": "Wood and paper count as insulators only when they are dry. Wet wood, wet paper and damp air conduct. Name one good conductor (a metal such as copper) and one good insulator (a plastic, dry paper or dry wood) when asked."
+    },
+    {
+      "h": "Investigation: setting up the conductor and insulator test",
+      "b": "A simple circuit can sort materials into conductors and insulators. If a material lets current through, a lamp lights; if not, it stays off.",
+      "points": [
+        "Question: which materials in a set are conductors and which are insulators? The independent variable is the material; the observation is whether the lamp lights, or the reading of an ammeter.",
+        "Apparatus: a cell or battery of low voltage (for example 3 V to 6 V), a filament lamp or LED with a series resistor, or an ammeter, and connecting leads with crocodile clips.",
+        "Test materials of similar size: a copper wire, an iron nail, an aluminium strip, a graphite (pencil) lead, a plastic ruler, a rubber, a glass rod, a dry wood splint, a paper strip and a piece of cloth.",
+        "Method: connect the cell, lamp and two leads in series, leaving a gap between two crocodile clips. Clip the test material across the gap and record whether the lamp lights or whether the ammeter reads a current.",
+        "Repeat for each material and record the results in a table (material, lamp on or off, class).",
+        "Keep constant the voltage, the same lamp, the length and size of each sample, and the clips' contact with the sample (clean the surfaces).",
+        "Safety: use only a low-voltage battery, never the mains. Don't short-circuit the cell by connecting the two clips together directly, and keep a lamp or LED in the circuit so wires don't get hot. Dispose of sharp material safely.",
+        "Diagram: draw a cell, a lamp (or ammeter) and two crocodile clips in series, with a gap between the clips and a box for the material under test. Label 'cell', 'lamp', 'clips', 'test material'."
+      ],
+      "tip": "Include a safety point such as a low-voltage supply, and say how you will get a reliable result: clean contacts and the same size of sample each time."
+    },
+    {
+      "h": "Investigation: results, static-charge check and errors for the conductor test",
+      "b": "The results sort the materials, a static-charge test gives a second way to check, and the sources of error show how reliable the result is.",
+      "points": [
+        "Results and conclusion: materials that light the lamp or give a reading are conductors; materials that don't are insulators. A dim lamp or very small current means a poor conductor (a partial conductor); a bright lamp means a good conductor.",
+        "Sample data for a results table: copper wire (lamp bright, conductor), iron nail (bright, conductor), pencil lead (dim, poor conductor), plastic ruler (off, insulator), rubber (off, insulator), glass rod (off, insulator).",
+        "Static-charge check as an alternative: rub a sample while holding it in the hand. An insulator such as a plastic ruler picks up small pieces of paper afterwards.",
+        "A metal rod held in the hand does not pick up paper, because the charge leaks away through the hand and body to earth. A metal rod with an insulating handle can be charged.",
+        "Sources of error: poor contact between clip and sample (dirt, oxide), samples that are damp or dirty, and a lamp too dim to show a small current, where a meter is more reliable.",
+        "'No light' does not mean a perfect insulator, because the current may just be too small to see."
+      ]
+    },
+    {
+      "h": "Behaviour of conductors",
+      "b": "In a conductor the free electrons can move, so charge does not stay where it is put. This explains how conductors are charged, discharged and used.",
+      "points": [
+        "Free electrons can move in a conductor, so charge put on any part of it spreads over its whole surface almost at once.",
+        "A conductor can be charged by induction: its free electrons separate when a charged object is brought near, and the conductor stays neutral overall.",
+        "A conductor held in the hand, or touching the ground, loses its charge through the body to the Earth. To keep charge on a conductor, mount it on an insulating stand.",
+        "A conductor can be discharged by earthing. A neutral conductor touched by a charged one shares the charge.",
+        "Conductors are used where charge must be carried away or moved: earthing wires, the metal rod of a lightning conductor and anti-static straps."
+      ],
+      "tip": "Don't say that conductors cannot be charged. They can be, if they are insulated from the hand and the ground."
+    },
+    {
+      "h": "Behaviour of insulators",
+      "b": "In an insulator the electrons are bound, so charge cannot travel through the material. Insulators are the materials most easily charged by friction, and they are used to keep charge and current where they belong.",
+      "points": [
+        "In an insulator the bound electrons do not move through the material, so charge put on one spot stays on that spot. It stays where it was rubbed, and an insulator can hold different charges on different parts at the same time.",
+        "An insulator can be charged by friction and keeps its charge until it leaks away through damp air, or touches a conductor or the earth.",
+        "An insulator held in the hand can still be charged, because the charge cannot move away through it.",
+        "A neutral insulator near a charged object is polarised: its atoms are slightly distorted, with no free charge movement. So it is still attracted to a charged object.",
+        "Insulators are used to stop charge or current going where it is not wanted: plastic coatings on wires, insulating stands in experiments, rubber handles and the rubber sole of a shoe."
+      ],
+      "tip": "Don't say insulators are unable to be charged: they are the materials most easily charged by friction."
+    },
+    {
+      "h": "Distribution of charge on conductors",
+      "b": "Like charges repel, and in a conductor they are free to move. So extra charge pushes itself as far apart as it can, which sets where it ends up.",
+      "points": [
+        "Excess charge on a charged conductor sits on its outer surface. There is no excess charge inside the material of a solid conductor. For a hollow conductor there is none on the inside surface either, when nothing charged is inside.",
+        "The reason is that like charges repel each other and are free to move in a conductor. They move as far apart as they can, to the outer surface, and stop moving when the repulsion on each charge is balanced.",
+        "On an isolated sphere the charge is spread evenly over the surface, with the same amount on each part.",
+        "On a conductor that is not spherical the charge is not even. It is most concentrated where the surface is most sharply curved, at a point or edge, and least where the surface is flat or gently curved.",
+        "On a pear-shaped body the charge is greatest at the narrow, pointed end.",
+        "Diagram: draw (i) a circle with '+' signs evenly spaced around the outside and nothing inside; (ii) a pear-shaped outline with '+' signs close together at the narrow end and widely spaced along the broad end. Label 'charge on outer surface only' and 'more charge at the point'."
+      ],
+      "tip": "On a pointed conductor say that the charge is more concentrated at the point (more charge per unit area), not that there is more charge overall. Draw charge throughout the outside surface with the concentration at the pointed end. Explain with like charges repelling, not with field lines."
+    },
+    {
+      "h": "Showing that charge sits on the outside of a conductor",
+      "b": "A simple experiment with a hollow metal container shows where the charge is, and a car shows why it matters.",
+      "points": [
+        "Experiment to show the charge is on the outside: charge an insulated hollow metal container, for example a metal can on an insulating stand.",
+        "Touch a small metal ball on an insulating handle to the inside wall, then test the ball with a charge detector, for example a charge sensor connected to a data logger. No charge is found.",
+        "Touch the ball to the outside wall and test it again: charge is found. The conclusion is that the charge is on the outside surface only.",
+        "A person inside a metal car is protected from a lightning strike because the car's metal body carries the charge around the outside."
+      ]
+    },
+    {
+      "h": "Distribution of charge on insulators",
+      "b": "Charge on an insulator cannot move, so it does not spread out or head for the surface and points as it does on a conductor. It stays where it was deposited.",
+      "points": [
+        "Excess charge on an insulator cannot move, so it stays where it was deposited, on the surface in the area rubbed or touched. It does not spread evenly. A rod rubbed at one end is charged only at that end.",
+        "Charge on an insulator can be unevenly distributed and in patches, for example a plastic comb or ruler charged on one side.",
+        "In contrast, charge on a conductor moves freely and goes to the outside surface and the sharpest points, while charge on an insulator stays put."
+      ],
+      "tip": "Charge on an insulator stays where it was put and is not spread out. Charge on a conductor is on the outside surface."
+    },
+    {
+      "h": "Point discharge",
+      "b": "Charge piles up at a sharp point, and that makes a pointed conductor lose its charge into the air. This is point discharge, and it is the idea behind the lightning conductor.",
+      "points": [
+        "Charge concentrates at a sharp point. Near the point the electric field is very strong and the air molecules there are ionised: the strong field pulls electrons off the air molecules, giving positive and negative ions.",
+        "Ions of the opposite sign to the point's charge are attracted to the point and neutralise its charge. Ions of the same sign are repelled from the point and move away. The net effect is that the conductor loses its charge gradually into the air.",
+        "Demonstration (a teacher demonstration, because it needs a high-voltage supply): place a lit candle in front of a sharp point on a charged conductor. The flame is blown away from the point, whichever sign the point has.",
+        "The repelled ions form a stream, the electric wind, that pushes the air and blows the flame away.",
+        "In point discharge it is ions in the air that move, and in a metal it is free electrons that move."
+      ],
+      "tip": "To explain point discharge, say that charge accumulates at the point, the air near it is ionised, opposite charges are attracted and like charges are repelled. The demonstration to describe is a flame blown away from a charged point."
+    },
+    {
+      "h": "Lightning and the lightning conductor",
+      "b": "Lightning is static electricity on a huge scale. A lightning conductor uses point discharge and an earth connection to protect a building.",
+      "points": [
+        "In a thunderstorm the parts of a cloud become charged, typically with the base negative, and a very large charge builds up. The cloud induces the opposite charge on the ground and on tall objects beneath it.",
+        "When the air breaks down, a huge charge is discharged in a very short time as lightning, releasing a large amount of energy.",
+        "A lightning conductor is a pointed metal rod fixed to the top of a building and connected by a thick metal strip or cable to the ground (earthed). Its function is to protect the building and the people inside.",
+        "Charge induced on the building escapes gradually from the point as point discharge, which lowers the chance of a strike. If lightning does strike, the thick conductor carries the charge safely to earth instead of through the building.",
+        "The power in a lightning flash is P = E ÷ t, the energy released divided by the time it takes.",
+        "Diagram: draw a building with a pointed rod on the roof, joined by a thick conductor to a plate buried in the ground, and a charged cloud above with the negative base marked.",
+        "On the diagram show + charge on the rod and its point, with arrows for discharge, and label 'pointed metal rod', 'thick conductor', 'earth' and 'charged cloud'."
+      ],
+      "tip": "Say that a lightning conductor protects a building by point discharge, which reduces the charge, and by giving the charge a path to earth. Don't write that it only attracts the lightning."
+    },
+    {
+      "h": "Static electricity in everyday life: hazards",
+      "b": "Charge produced by friction can be a nuisance or a danger. Knowing where it comes from shows how to prevent it.",
+      "points": [
+        "Refuelling: fuel flowing through the hose and nozzle gains charge by friction. The vehicle or container can build up charge, and a spark may ignite fuel vapour, which is a fire hazard.",
+        "This risk is reduced by earthing the equipment, bonding the nozzle to the tank so the charge cannot build up, and letting the fuel flow slowly.",
+        "Dust on screens: a screen can become charged, for example when wiped, and it attracts dust and small light particles from the air, as a charged object attracts neutral objects. An anti-static cloth or spray removes the charge.",
+        "Electrostatic discharge (ESD) damage: a person can build up charge by walking on a carpet or wearing synthetic clothing. When they touch a component, a spark may pass and destroy sensitive parts, such as the thin layers inside microchips.",
+        "Anti-static wrist straps and mats earth the person, and anti-static packaging stops charge building up.",
+        "Everyday shocks and clinging: the small shock from a door handle or car door, hair standing up after combing and clothes clinging after tumble drying are all charge produced by friction and then moving or neutralising."
+      ],
+      "tip": "Dust and sparks in refuelling are static problems, not electric-current problems. Explain them with charge built up by friction."
+    },
+    {
+      "h": "Static electricity in everyday life: uses",
+      "b": "Static charge can also do useful work. Each use below relies on the same ideas: like charges repel, and charged objects attract neutral ones.",
+      "points": [
+        "Electrostatic spraying, for example paint on a car body: the droplets of paint are all given the same charge, so they repel one another and spread into a fine mist.",
+        "The object is earthed (or oppositely charged) and attracts the droplets, so the coating is even, goes round the object and less paint is wasted.",
+        "Photocopier (simplified): a drum coated with a light-sensitive material is charged. Light reflected from the white parts of the page discharges those parts. The toner, a charged powder, sticks only to the parts still charged, is transferred to the paper and is fixed by heat.",
+        "Electrostatic precipitator: dust particles in waste gases are given a charge and attracted to earthed plates, where they are collected before the gases leave a chimney."
+      ]
+    },
+    {
+      "h": "Solving problems on static electricity",
+      "b": "Problems on static charge use the same few relationships: counting electrons, sharing charge, and the power and current in a discharge. Convert prefixes before you substitute.",
+      "points": [
+        "Convert prefixes first: µC = 10⁻⁶ C, nC = 10⁻⁹ C, ms = 10⁻³ s, GJ = 10⁹ J.",
+        "Counting charges: Q = ne and n = Q/e, with e = 1.6 × 10⁻¹⁹ C. Sample data: a charge of −3.2 × 10⁻⁹ C gives n = 3.2 × 10⁻⁹ ÷ 1.6 × 10⁻¹⁹ = 2.0 × 10¹⁰ electrons gained.",
+        "Sharing charge: two identical conducting spheres each end with half of the total charge, with signs.",
+        "Sample data: sphere A (+5.0 nC) and sphere B (−1.0 nC) touch and are separated. The total is +4.0 nC, so each sphere has +2.0 nC. If B had been neutral, each would have +2.5 nC.",
+        "Power of a discharge: P = E ÷ t, the energy released divided by the time.",
+        "Sample data: a flash releases 2.4 GJ in 0.6 ms. E = 2.4 × 10⁹ J and t = 0.6 × 10⁻³ = 6 × 10⁻⁴ s, so P = 2.4 × 10⁹ ÷ 6 × 10⁻⁴ = 4 × 10¹² W.",
+        "Average current in a discharge: I = Q ÷ t. Sample data: a flash transfers 6.0 C in 0.20 ms. I = 6.0 ÷ 2.0 × 10⁻⁴ = 3.0 × 10⁴ A.",
+        "Reasoning questions ask which way electrons move (to or from the Earth, or from the cloud), which part of a conductor holds most charge, why an earthed metal object cannot hold charge, why charge leaks away in humid air, and which of two materials will be a conductor."
+      ],
+      "tip": "Convert the units first, then substitute. In the lightning power question the unit conversion comes before the formula."
+    }
+  ],
+  "keyTerms": [
+    {
+      "term": "Conductor",
+      "definition": "A material that lets electric charge move through it easily; in a metal the charge carriers are free electrons."
+    },
+    {
+      "term": "Insulator",
+      "definition": "A material that does not let charge move through it easily, because its electrons are bound to their atoms."
+    },
+    {
+      "term": "Partial conductor",
+      "definition": "A material that conducts poorly, giving a dim lamp or a very small current in a test circuit."
+    },
+    {
+      "term": "Semiconductor",
+      "definition": "A material, such as silicon or germanium, whose ability to conduct lies between a conductor and an insulator."
+    },
+    {
+      "term": "Charge detector",
+      "definition": "A device, for example a charge sensor connected to a data logger, used to test whether an object carries charge."
+    },
+    {
+      "term": "Charge distribution",
+      "definition": "How the excess charge on an object is spread over it."
+    },
+    {
+      "term": "Polarised insulator",
+      "definition": "A neutral insulator whose atoms are slightly distorted near a charged object, with no free charge movement."
+    },
+    {
+      "term": "Point discharge",
+      "definition": "The gradual loss of charge from a sharp point into the air, as ionised air molecules are attracted to or repelled from the point."
+    },
+    {
+      "term": "Ionised air",
+      "definition": "Air whose molecules have had electrons pulled off by a strong field, giving positive and negative ions."
+    },
+    {
+      "term": "Electric wind",
+      "definition": "The stream of repelled ions leaving a charged point, which is strong enough to blow a candle flame away."
+    },
+    {
+      "term": "Lightning conductor",
+      "definition": "A pointed metal rod on top of a building, connected by a thick conductor to earth, that protects the building by point discharge and by carrying charge safely to earth."
+    },
+    {
+      "term": "Lightning",
+      "definition": "A huge, very rapid discharge of charge between a charged cloud and the ground, releasing a large amount of energy."
+    },
+    {
+      "term": "Electrostatic discharge (ESD)",
+      "definition": "A spark when built-up charge passes to or from an object, which can destroy sensitive electronic parts."
+    },
+    {
+      "term": "Electrostatic spraying",
+      "definition": "Spraying droplets that all carry the same charge onto an earthed object, so they spread into a fine mist and coat evenly."
+    },
+    {
+      "term": "Electrostatic precipitator",
+      "definition": "A device that charges dust particles in waste gases and collects them on earthed plates."
+    },
+    {
+      "term": "Anti-static strap",
+      "definition": "A strap that earths a person so charge cannot build up on them and damage electronic components."
+    }
+  ],
+  "factCards": [
+    {
+      "term": "Where does the charge sit on a charged conductor?",
+      "definition": "On the outer surface only, because like charges repel and are free to move, so they move as far apart as they can."
+    },
+    {
+      "term": "Charge on a pear-shaped conductor",
+      "definition": "Spread over the outside, most concentrated at the narrow, pointed end and least where the surface is broad or flat."
+    },
+    {
+      "term": "Conductor versus insulator: charge",
+      "definition": "On a conductor, charge moves freely to the outside surface and sharpest points. On an insulator, charge stays where it was put."
+    },
+    {
+      "term": "Point discharge: three steps",
+      "definition": "Charge concentrates at a point; the strong field ionises the air; ions of opposite sign neutralise the point's charge while same-sign ions are repelled, so the charge leaks away."
+    },
+    {
+      "term": "How to show point discharge",
+      "definition": "Place a lit candle in front of a sharp point on a charged conductor; the flame is blown away from the point by the stream of repelled ions."
+    },
+    {
+      "term": "Function of a lightning conductor",
+      "definition": "It protects a building by point discharge, which reduces the charge, and by giving charge a thick conducting path to earth if lightning strikes."
+    },
+    {
+      "term": "Power of a discharge: formula",
+      "definition": "P = E ÷ t, where P is power in watts (W), E is energy in joules (J) and t is time in seconds (s)."
+    },
+    {
+      "term": "Sample data: 2.4 GJ released in 0.6 ms",
+      "definition": "P = 2.4 × 10⁹ ÷ 6 × 10⁻⁴ = 4 × 10¹² W."
+    },
+    {
+      "term": "Average current in a discharge: formula",
+      "definition": "I = Q ÷ t, where I is current in amperes (A), Q is charge in coulombs (C) and t is time in seconds (s). Sample data: 6.0 C in 0.20 ms gives 3.0 × 10⁴ A."
+    },
+    {
+      "term": "Sample data: spheres of +5.0 nC and −1.0 nC touch",
+      "definition": "The total is +4.0 nC, so each sphere has +2.0 nC. With a neutral second sphere, each has +2.5 nC."
+    },
+    {
+      "term": "Dry versus wet materials",
+      "definition": "Dry wood, paper and air are insulators; wet wood, wet paper and damp air conduct, because water with impurities conducts."
+    },
+    {
+      "term": "Refuelling hazard and reduction",
+      "definition": "Fuel gains charge by friction and a spark can ignite the vapour. Earth the equipment, bond the nozzle to the tank and let the fuel flow slowly."
+    },
+    {
+      "term": "Why electrostatic spraying coats evenly",
+      "definition": "The droplets carry the same charge so they repel into a fine mist, and the earthed object attracts them, so paint goes round the object with little wasted."
+    },
+    {
+      "term": "How to protect electronics from ESD",
+      "definition": "Use anti-static wrist straps and mats that earth the person, and anti-static packaging that stops charge building up."
+    }
+  ],
+  "questions": [
+    {
+      "marks": 6,
+      "prompt": "Describe an experiment to classify a set of materials as conductors or insulators. Include a circuit diagram.",
+      "model": "Connect a low-voltage cell, a lamp and two leads with crocodile clips in series, leaving a gap between the clips. Diagram: cell, lamp and two clips in series with a gap labelled 'test material'. Clip each material across the gap in turn: a copper wire, an iron nail, a pencil lead, a plastic ruler, a rubber and a glass rod, all of similar size. Record whether the lamp lights, or the ammeter reading, in a table. Materials that light the lamp are conductors; materials that leave it off are insulators; a dim lamp means a poor conductor. Keep the voltage, the lamp and the size of the samples the same, and clean the contacts. Safety: use only a low-voltage battery, never the mains, and don't connect the two clips together."
+    },
+    {
+      "marks": 6,
+      "prompt": "(i) Draw a diagram to show the distribution of charge on a charged pear-shaped metal body. (ii) Explain why the charge is on the outside and why it is not evenly distributed.",
+      "model": "(i) Draw a pear-shaped outline with '+' signs all around the outside surface and none inside. Space them close together at the narrow, pointed end and far apart along the broad end. Label 'charge on outer surface only' and 'more charge at the point'. (ii) Like charges repel each other and are free to move in a conductor, so they move as far apart as they can, to the outer surface, and stop when the repulsion on each is balanced. On a pear-shaped body the charge is not even: it is most concentrated where the surface is most sharply curved, at the pointed end, and least where the surface is gently curved."
+    },
+    {
+      "marks": 6,
+      "prompt": "Explain how point discharge occurs, and how a lightning conductor protects a building.",
+      "model": "Charge concentrates at a sharp point. Near the point the electric field is very strong, so the air molecules there are ionised, giving positive and negative ions. Ions of the opposite sign to the point's charge are attracted to the point and neutralise its charge; ions of the same sign are repelled and move away. The conductor loses its charge gradually into the air. This is point discharge. A lightning conductor is a pointed metal rod on top of the building, joined by a thick metal strip to the ground. Charge induced on the building escapes gradually from the point by point discharge, which lowers the chance of a strike. If lightning does strike, the thick conductor carries the charge safely to earth instead of through the building."
+    },
+    {
+      "marks": 4,
+      "prompt": "A lightning flash releases 1.8 GJ of energy in 0.4 ms. Calculate the power of the discharge. Explain one hazard of static electricity when refuelling a vehicle and how it is reduced.",
+      "model": "Convert first: E = 1.8 GJ = 1.8 × 10⁹ J and t = 0.4 ms = 4 × 10⁻⁴ s. P = E ÷ t = 1.8 × 10⁹ ÷ 4 × 10⁻⁴ = 4.5 × 10¹² W. Hazard: fuel flowing through the hose and nozzle gains charge by friction, so the vehicle or container can build up charge, and a spark may ignite fuel vapour. This is reduced by earthing the equipment, bonding the nozzle to the tank so the charge cannot build up, and letting the fuel flow slowly."
+    }
+  ]
+}

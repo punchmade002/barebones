@@ -4,20 +4,27 @@
 "needs": []
 },
 "hist-ire6-s3.0.0": {
-"cost": 2,
+"cost": 1,
 "needs": []
 },
 "hist-ire6-s3.0.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s2.3.b",
+"strength": "helpful",
+"why": "uses the Programme for Economic Expansion",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s3.0.2": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s2.2.b",
+"id": "hist-ire6-s1.0.3",
 "strength": "helpful",
-"why": "First Programme for growth",
+"why": "uses Catholic Church influence on social policy",
 "confidence": "high"
 }
 ]
@@ -26,86 +33,43 @@
 "cost": 1,
 "needs": []
 },
-"hist-ire6-s3.0.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.0.3",
-"strength": "essential",
-"why": "the OECD-assisted survey",
-"confidence": "high"
-}
-]
-},
-"hist-ire6-s3.0.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.0.4",
-"strength": "essential",
-"why": "Investment in Education report",
-"confidence": "high"
-}
-]
-},
 "hist-ire6-s3.1.b": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s2.0.0",
+"strength": "helpful",
+"why": "uses economic planning after 1958",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s3.1.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.0.5",
-"strength": "helpful",
-"why": "report’s recommended expansion",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s3.1.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.1.0",
-"strength": "essential",
-"why": "comprehensive schools",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s3.1.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.0.0",
-"strength": "helpful",
-"why": "fee-charging secondary schools",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s3.1.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.1.2",
-"strength": "essential",
-"why": "O’Malley’s free education announcement",
+"id": "hist-ire6-s2.3.b",
+"strength": "helpful",
+"why": "uses planning for economic growth",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s3.1.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.1.2",
-"strength": "essential",
-"why": "the free education announcement",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s3.1.5": {
 "cost": 1,
@@ -113,47 +77,33 @@
 {
 "id": "hist-ire6-s3.1.4",
 "strength": "essential",
-"why": "the free education scheme",
+"why": "uses the OECD-assisted survey",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s3.1.6": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.1.2",
-"strength": "helpful",
-"why": "O’Malley as minister",
-"confidence": "high"
-}
-]
+"needs": []
 },
-"hist-ire6-s3.1.7": {
+"hist-ire6-s3.2.b": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.0.0",
-"strength": "helpful",
-"why": "leaving at 14, Primary Certificate",
-"confidence": "low"
-}
-]
+"needs": []
 },
 "hist-ire6-s3.2.0": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.1.0",
-"strength": "helpful",
-"why": "comprehensive schools",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s3.2.1": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s3.2.0",
+"strength": "helpful",
+"why": "uses comprehensive schools",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s3.2.2": {
 "cost": 1,
@@ -161,22 +111,34 @@
 },
 "hist-ire6-s3.2.3": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s3.2.2",
+"strength": "helpful",
+"why": "uses O'Malley's free education announcement",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s3.2.4": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s3.2.5": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.1.4",
-"strength": "helpful",
-"why": "free second-level expansion",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.2.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.2.7": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.3.b": {
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s3.3.0": {
 "cost": 1,
@@ -184,49 +146,20 @@
 },
 "hist-ire6-s3.3.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.3.0",
-"strength": "essential",
-"why": "the 1971 curriculum",
-"confidence": "high"
-}
-]
-},
-"hist-ire6-s3.3.2": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.3.0",
-"strength": "helpful",
-"why": "the 1971 curriculum",
-"confidence": "high"
-}
-]
-},
-"hist-ire6-s3.3.3": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.3.0",
-"strength": "helpful",
-"why": "the 1971 curriculum",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s3.4.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s3.4.0": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s1.2.7",
-"strength": "essential",
-"why": "replaced Mother and Child Scheme",
-"confidence": "high"
+"id": "hist-ire6-s3.1.1",
+"strength": "helpful",
+"why": "uses vocational schools",
+"confidence": "low"
 }
 ]
 },
@@ -243,48 +176,12 @@
 "needs": []
 },
 "hist-ire6-s3.4.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.4.1",
-"strength": "helpful",
-"why": "old county health authorities",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s3.4.5": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.4.3",
-"strength": "helpful",
-"why": "hospital services reform",
-"confidence": "low"
-}
-]
-},
-"hist-ire6-s3.4.6": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.4.0",
-"strength": "helpful",
-"why": "means-tested eligibility",
-"confidence": "high"
-}
-]
-},
-"hist-ire6-s3.4.7": {
-"cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s1.1.7",
-"strength": "helpful",
-"why": "Hospitals Sweepstake funding",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s3.5.b": {
 "cost": 1,
@@ -300,29 +197,14 @@
 },
 "hist-ire6-s3.5.2": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.5.1",
-"strength": "helpful",
-"why": "the single social insurance system",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s3.5.3": {
 "cost": 1,
 "needs": []
 },
-"hist-ire6-s3.5.4": {
+"hist-ire6-s3.6.b": {
 "cost": 1,
-"needs": []
-},
-"hist-ire6-s3.5.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s3.5.6": {
-"cost": 2,
 "needs": []
 },
 "hist-ire6-s3.6.0": {
@@ -333,141 +215,110 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.6.0",
+"id": "hist-ire6-s3.1.5",
 "strength": "helpful",
-"why": "local authority housing",
+"why": "uses the Investment in Education report",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s3.6.2": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.6.0",
-"strength": "helpful",
-"why": "local authority flats",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s3.6.3": {
 "cost": 1,
-"needs": []
-},
-"hist-ire6-s3.6.4": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s3.6.5": {
-"cost": 1,
-"needs": []
-},
-"hist-ire6-s3.6.6": {
-"cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.6.4",
-"strength": "essential",
-"why": "rural electrification",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s3.6.5",
+"id": "hist-ire6-s3.2.2",
 "strength": "helpful",
-"why": "group water schemes",
+"why": "uses free second-level education announcement",
 "confidence": "high"
 }
 ]
 },
-"hist-ire6-s3.7.0": {
+"hist-ire6-s3.6.4": {
+"cost": 2,
+"needs": []
+},
+"hist-ire6-s3.7.b": {
 "cost": 1,
 "needs": []
+},
+"hist-ire6-s3.7.0": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s3.4.0",
+"strength": "helpful",
+"why": "uses community schools",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s3.7.1": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.0.4",
-"strength": "essential",
-"why": "Investment in Education",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s3.1.0",
-"strength": "essential",
-"why": "comprehensive schools",
+"id": "hist-ire6-s3.2.6",
+"strength": "helpful",
+"why": "uses enrolment rise after free education",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s3.7.2": {
 "cost": 1,
-"needs": []
+"needs": [
+{
+"id": "hist-ire6-s3.1.1",
+"strength": "helpful",
+"why": "uses the vocational tradition",
+"confidence": "high"
+}
+]
 },
 "hist-ire6-s3.7.3": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.1.2",
-"strength": "essential",
-"why": "free second-level education",
+"id": "hist-ire6-s3.2.2",
+"strength": "helpful",
+"why": "uses free second-level education",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s3.7.4": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.7.1",
-"strength": "helpful",
-"why": "Hillery’s groundwork",
-"confidence": "high"
+"cost": 1,
+"needs": []
 },
-{
-"id": "hist-ire6-s3.7.3",
-"strength": "helpful",
-"why": "O’Malley’s announcement",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s3.8.3",
-"strength": "helpful",
-"why": "costs remaining after free fees",
-"confidence": "high"
-}
-]
+"hist-ire6-s3.8.b": {
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s3.8.0": {
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.2.0",
-"strength": "helpful",
-"why": "comprehensive and community schools",
+"id": "hist-ire6-s1.4.b",
+"strength": "essential",
+"why": "uses the Mother and Child Scheme",
 "confidence": "high"
 }
 ]
 },
 "hist-ire6-s3.8.1": {
 "cost": 1,
-"needs": [
-{
-"id": "hist-ire6-s3.1.5",
-"strength": "helpful",
-"why": "enrolment rise after 1967",
-"confidence": "high"
-}
-]
+"needs": []
 },
 "hist-ire6-s3.8.2": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.0.0",
+"id": "hist-ire6-s3.0.3",
 "strength": "helpful",
-"why": "secondary versus vocational schools",
+"why": "uses means-tested provision",
 "confidence": "high"
 }
 ]
@@ -476,76 +327,179 @@
 "cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.1.4",
-"strength": "essential",
-"why": "free second-level scheme",
-"confidence": "high"
+"id": "hist-ire6-s3.8.0",
+"strength": "helpful",
+"why": "uses free hospital care eligibility by income",
+"confidence": "low"
 }
 ]
 },
-"hist-ire6-s3.8.4": {
+"hist-ire6-s3.9.b": {
 "cost": 1,
 "needs": []
 },
 "hist-ire6-s3.9.0": {
-"cost": 2,
-"needs": [
-{
-"id": "hist-ire6-s3.1.4",
-"strength": "helpful",
-"why": "free post-primary education",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s3.4.4",
-"strength": "helpful",
-"why": "health board structure",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s3.5.4",
-"strength": "helpful",
-"why": "lone mothers’ payments",
-"confidence": "high"
-}
-]
+"cost": 1,
+"needs": []
 },
 "hist-ire6-s3.9.1": {
-"cost": 2,
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.4.2",
+"id": "hist-ire6-s3.8.1",
 "strength": "helpful",
-"why": "the VHI",
-"confidence": "high"
-},
-{
-"id": "hist-ire6-s3.6.2",
-"strength": "helpful",
-"why": "Ballymun’s problems",
-"confidence": "high"
+"why": "uses county-run dispensary health system",
+"confidence": "low"
 }
 ]
 },
 "hist-ire6-s3.9.2": {
 "cost": 1,
+"needs": []
+},
+"hist-ire6-s3.9.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.10.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.10.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.10.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.10.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.10.3": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.10.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.10.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.10.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.11.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.11.0": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.11.1": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.11.2": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.11.3": {
+"cost": 1,
 "needs": [
 {
-"id": "hist-ire6-s3.8.0",
-"strength": "helpful",
-"why": "churches keeping school control",
+"id": "hist-ire6-s3.11.2",
+"strength": "essential",
+"why": "uses Ballymun estate",
 "confidence": "high"
 }
 ]
 },
-"hist-ire6-s3.9.3": {
+"hist-ire6-s3.11.4": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.11.5": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.11.6": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.11.7": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s3.11.5",
+"strength": "helpful",
+"why": "uses rural electrification",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s3.12.b": {
+"cost": 1,
+"needs": []
+},
+"hist-ire6-s3.12.0": {
 "cost": 2,
 "needs": [
 {
-"id": "hist-ire6-s3.7.4",
+"id": "hist-ire6-s3.2.2",
 "strength": "helpful",
-"why": "historians’ view of the reforms",
-"confidence": "low"
+"why": "uses free post-primary education",
+"confidence": "high"
+},
+{
+"id": "hist-ire6-s3.9.1",
+"strength": "helpful",
+"why": "uses health board structure",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s3.12.1": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire6-s3.8.3",
+"strength": "helpful",
+"why": "uses the VHI",
+"confidence": "high"
+},
+{
+"id": "hist-ire6-s3.11.3",
+"strength": "helpful",
+"why": "uses Ballymun problems",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s3.12.2": {
+"cost": 1,
+"needs": [
+{
+"id": "hist-ire6-s3.7.0",
+"strength": "helpful",
+"why": "uses church control of schools",
+"confidence": "high"
+}
+]
+},
+"hist-ire6-s3.12.3": {
+"cost": 2,
+"needs": [
+{
+"id": "hist-ire6-s3.1.6",
+"strength": "helpful",
+"why": "uses education as economic investment",
+"confidence": "high"
 }
 ]
 }

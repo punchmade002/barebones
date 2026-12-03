@@ -8,11 +8,11 @@
   "needs": []
  },
  "hist-ire5-s9.0.1": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s9.0.2": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s9.0.3": {
@@ -27,19 +27,16 @@
   "cost": 1,
   "needs": []
  },
+ "hist-ire5-s9.0.6": {
+  "cost": 1,
+  "needs": []
+ },
  "hist-ire5-s9.1.b": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s9.0.2",
-    "strength": "helpful",
-    "why": "unionist identity",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s9.1.0": {
-  "cost": 1,
+  "cost": 2,
   "needs": []
  },
  "hist-ire5-s9.1.1": {
@@ -58,38 +55,27 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.1.1",
+    "id": "hist-ire5-s2.0.0",
     "strength": "helpful",
-    "why": "Orange parades",
+    "why": "uses Ulster Unionist Party and Stormont",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s9.1.5": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire5-s9.1.6": {
-  "cost": 1,
   "needs": [
    {
     "id": "hist-ire5-s9.1.1",
     "strength": "helpful",
-    "why": "12 July parades",
+    "why": "uses the Twelfth parades",
     "confidence": "high"
    }
   ]
  },
- "hist-ire5-s9.1.7": {
+ "hist-ire5-s9.1.6": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s9.1.b",
-    "strength": "helpful",
-    "why": "Orange Order",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s9.2.b": {
   "cost": 1,
@@ -105,8 +91,14 @@
    {
     "id": "hist-ire5-s9.2.0",
     "strength": "helpful",
-    "why": "the GAA",
+    "why": "uses the GAA",
     "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s4.0.4",
+    "strength": "helpful",
+    "why": "uses RUC",
+    "confidence": "low"
    }
   ]
  },
@@ -116,7 +108,7 @@
    {
     "id": "hist-ire5-s9.1.b",
     "strength": "helpful",
-    "why": "Orange Order parallel",
+    "why": "paralleled the Orange Order",
     "confidence": "high"
    }
   ]
@@ -131,11 +123,14 @@
  },
  "hist-ire5-s9.2.5": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire5-s9.2.6": {
-  "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s2.0.0",
+    "strength": "helpful",
+    "why": "uses Stormont government",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s9.3.b": {
   "cost": 1,
@@ -151,7 +146,14 @@
  },
  "hist-ire5-s9.3.2": {
   "cost": 2,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s9.3.1",
+    "strength": "helpful",
+    "why": "compared with Corrymeela",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s9.3.3": {
   "cost": 1,
@@ -161,18 +163,28 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.3.b",
+    "id": "hist-ire5-s9.3.3",
     "strength": "helpful",
-    "why": "ecumenism",
+    "why": "contrast with Ballymascanlon",
     "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s4.4.0",
+    "strength": "helpful",
+    "why": "uses the IRA",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire5-s9.3.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire5-s9.3.6": {
+  "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s9.4.b": {
   "cost": 1,
   "needs": []
  },
@@ -180,15 +192,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.3.b",
-    "strength": "essential",
-    "why": "ecumenism",
-    "confidence": "high"
-   },
-   {
     "id": "hist-ire5-s9.5.0",
     "strength": "helpful",
-    "why": "Paisley and Free Presbyterians",
+    "why": "Paisley and Free Presbyterian Church",
     "confidence": "high"
    }
   ]
@@ -197,50 +203,57 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.3.b",
-    "strength": "essential",
-    "why": "joint ecumenical initiatives",
+    "id": "hist-ire5-s9.4.0",
+    "strength": "helpful",
+    "why": "Paisley hostility to church contacts",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s9.4.2": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s9.3.b",
-    "strength": "helpful",
-    "why": "ecumenism",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s9.4.3": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s9.0.5",
+    "strength": "helpful",
+    "why": "uses separation of communities",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s9.4.4": {
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s9.3.b",
-    "strength": "essential",
-    "why": "ecumenism",
+    "id": "hist-ire5-s9.4.3",
+    "strength": "helpful",
+    "why": "mixed marriage disapproval",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s9.4.5": {
   "cost": 1,
-  "needs": []
- },
- "hist-ire5-s9.4.6": {
-  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.5.0",
+    "id": "hist-ire5-s9.0.6",
     "strength": "helpful",
-    "why": "Paisley",
+    "why": "uses sectarianism",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s9.4.6": {
+  "cost": 2,
+  "needs": [
+   {
+    "id": "hist-ire5-s9.3.b",
+    "strength": "helpful",
+    "why": "what ecumenism achieved",
     "confidence": "high"
    }
   ]
@@ -249,9 +262,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.3.b",
+    "id": "hist-ire5-s9.4.0",
     "strength": "helpful",
-    "why": "ecumenism",
+    "why": "Paisley opposed ecumenism",
     "confidence": "high"
    }
   ]
@@ -264,9 +277,9 @@
   "cost": 2,
   "needs": [
    {
-    "id": "hist-ire5-s9.5.0",
+    "id": "hist-ire5-s2.0.0",
     "strength": "helpful",
-    "why": "Paisley",
+    "why": "uses Stormont",
     "confidence": "high"
    }
   ]
@@ -275,9 +288,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.3.b",
-    "strength": "essential",
-    "why": "ecumenism",
+    "id": "hist-ire5-s9.4.1",
+    "strength": "helpful",
+    "why": "same 1966 march",
     "confidence": "high"
    }
   ]
@@ -286,9 +299,9 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s4.7.4",
+    "id": "hist-ire5-s9.3.5",
     "strength": "helpful",
-    "why": "1974 power-sharing executive",
+    "why": "Pope John Paul II",
     "confidence": "low"
    }
   ]
@@ -298,28 +311,10 @@
   "needs": []
  },
  "hist-ire5-s9.5.5": {
-  "cost": 2,
-  "needs": [
-   {
-    "id": "hist-ire5-s9.3.b",
-    "strength": "helpful",
-    "why": "ecumenism",
-    "confidence": "high"
-   }
-  ]
+  "cost": 1,
+  "needs": []
  },
  "hist-ire5-s9.5.6": {
-  "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s9.5.0",
-    "strength": "helpful",
-    "why": "Paisley",
-    "confidence": "high"
-   }
-  ]
- },
- "hist-ire5-s9.5.7": {
   "cost": 1,
   "needs": []
  },
@@ -328,7 +323,7 @@
   "needs": []
  },
  "hist-ire5-s9.6.0": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire5-s9.6.1": {
@@ -337,7 +332,14 @@
  },
  "hist-ire5-s9.6.2": {
   "cost": 2,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s9.6.1",
+    "strength": "helpful",
+    "why": "North among his collections",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s9.6.3": {
   "cost": 2,
@@ -345,33 +347,47 @@
  },
  "hist-ire5-s9.6.4": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s9.7.0",
+    "strength": "helpful",
+    "why": "Field Day company",
+    "confidence": "high"
+   }
+  ]
  },
  "hist-ire5-s9.6.5": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
     "id": "hist-ire5-s9.6.2",
     "strength": "essential",
-    "why": "argument about North",
+    "why": "criticises the collection North",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s9.6.6": {
-  "cost": 2,
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.6.b",
+    "id": "hist-ire5-s9.7.0",
     "strength": "helpful",
-    "why": "Heaney as Troubles poet",
+    "why": "Field Day pamphlet",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s9.6.7": {
   "cost": 1,
-  "needs": []
+  "needs": [
+   {
+    "id": "hist-ire5-s9.6.2",
+    "strength": "helpful",
+    "why": "his Troubles poetry",
+    "confidence": "low"
+   }
+  ]
  },
  "hist-ire5-s9.7.b": {
   "cost": 1,
@@ -393,7 +409,7 @@
   ]
  },
  "hist-ire5-s9.7.2": {
-  "cost": 2,
+  "cost": 1,
   "needs": []
  },
  "hist-ire5-s9.7.3": {
@@ -408,21 +424,25 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.7.0",
-    "strength": "essential",
-    "why": "Field Day",
-    "confidence": "high"
+    "id": "hist-ire5-s4.2.1",
+    "strength": "helpful",
+    "why": "Free Derry barricades",
+    "confidence": "low"
    }
   ]
  },
  "hist-ire5-s9.7.6": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s9.7.7": {
+  "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s4.0.1",
-    "strength": "helpful",
-    "why": "Free Derry",
-    "confidence": "low"
+    "id": "hist-ire5-s9.7.0",
+    "strength": "essential",
+    "why": "criticises Field Day",
+    "confidence": "high"
    }
   ]
  },
@@ -438,29 +458,40 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.8.0",
+    "id": "hist-ire5-s9.0.4",
     "strength": "helpful",
-    "why": "Cultural Traditions Group",
+    "why": "cultural traditions defined",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s9.8.2": {
   "cost": 1,
+  "needs": []
+ },
+ "hist-ire5-s9.8.3": {
+  "cost": 1,
   "needs": [
    {
     "id": "hist-ire5-s9.8.1",
     "strength": "helpful",
-    "why": "equal recognition purpose",
+    "why": "Cultural Heritage themes",
     "confidence": "high"
    }
   ]
  },
- "hist-ire5-s9.8.3": {
-  "cost": 1,
-  "needs": []
- },
  "hist-ire5-s9.8.4": {
+  "cost": 1,
+  "needs": [
+   {
+    "id": "hist-ire5-s9.8.1",
+    "strength": "helpful",
+    "why": "equal recognition of traditions",
+    "confidence": "high"
+   }
+  ]
+ },
+ "hist-ire5-s9.9.b": {
   "cost": 1,
   "needs": []
  },
@@ -468,9 +499,21 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.3.b",
+    "id": "hist-ire5-s9.3.1",
     "strength": "helpful",
-    "why": "ecumenism",
+    "why": "Corrymeela",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s9.3.3",
+    "strength": "helpful",
+    "why": "Ballymascanlon",
+    "confidence": "high"
+   },
+   {
+    "id": "hist-ire5-s9.3.4",
+    "strength": "helpful",
+    "why": "Feakle",
     "confidence": "high"
    }
   ]
@@ -481,7 +524,7 @@
    {
     "id": "hist-ire5-s9.4.0",
     "strength": "essential",
-    "why": "hardline opposition to ecumenism",
+    "why": "Paisley hardline opposition",
     "confidence": "high"
    }
   ]
@@ -492,11 +535,11 @@
    {
     "id": "hist-ire5-s9.6.b",
     "strength": "helpful",
-    "why": "Heaney",
+    "why": "Heaney poetry",
     "confidence": "high"
    },
    {
-    "id": "hist-ire5-s9.7.b",
+    "id": "hist-ire5-s9.7.0",
     "strength": "helpful",
     "why": "Field Day",
     "confidence": "high"
@@ -507,31 +550,24 @@
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.7.b",
+    "id": "hist-ire5-s9.6.b",
     "strength": "helpful",
-    "why": "cultural initiatives",
+    "why": "uses Heaney",
     "confidence": "high"
    }
   ]
  },
  "hist-ire5-s9.9.4": {
   "cost": 1,
-  "needs": [
-   {
-    "id": "hist-ire5-s9.0.2",
-    "strength": "essential",
-    "why": "unionist identity",
-    "confidence": "high"
-   }
-  ]
+  "needs": []
  },
  "hist-ire5-s9.9.5": {
   "cost": 1,
   "needs": [
    {
-    "id": "hist-ire5-s9.0.3",
-    "strength": "essential",
-    "why": "nationalist identity",
+    "id": "hist-ire5-s9.0.0",
+    "strength": "helpful",
+    "why": "nationalists and united Ireland",
     "confidence": "high"
    }
   ]
