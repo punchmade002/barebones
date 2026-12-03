@@ -413,15 +413,6 @@ function bindEvents() {
     els.profileMenu.classList.add("hidden");
     showOnboarding(user, { editing: true });
   });
-  const pricingDialog = document.getElementById("pricingDialog");
-  document.getElementById("openPricing").addEventListener("click", () => {
-    els.profileMenu.classList.add("hidden");
-    pricingDialog.showModal();
-  });
-  // close on × or a click on the backdrop (the dialog itself, outside its content)
-  pricingDialog.addEventListener("click", (event) => {
-    if (event.target === pricingDialog || event.target.closest("[data-close-pricing]")) pricingDialog.close();
-  });
   els.closeSubjectChoices.addEventListener("click", () => showProfilePane("main"));
   bindFeedback();
   bindUsageStats();
