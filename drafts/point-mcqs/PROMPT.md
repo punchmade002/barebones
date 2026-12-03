@@ -38,6 +38,17 @@ For every ID, write one multiple-choice question that tests the POINT.
     - Three or more details: make the wrong versions recur, so that on each detail at least one wrong
       version appears in as many options as the right one. Check: going detail by detail and picking
       the most common version must not rebuild `a`.
+  - **Every option must make sense on its own.** Read each wrong answer alone: it must be a coherent
+    claim a confused student could believe. A crossed option must not contradict itself. If two
+    details depend on each other (one implies the other, or "so"/"because" joins them), crossing
+    them gives options a student can rule out by logic alone ("non-endospermic seeds keep their
+    endosperm", "one-to-one promotion through TV adverts"). Then don't cross them. Either change
+    the linked pair together to a different coherent wrong pair, or test one detail with three
+    different wrong values.
+  - Nothing in the stem may rule an option out. If the stem says "set up beside it", no option may
+    say "in the fridge". If the stem asks about critical feedback, no option may be about praise. A
+    clause that is the same in all four options tests nothing: move it into the stem.
+- The stem asks about exactly the details the options vary, and nothing else.
 
 Example. POINT: "Plates move a few centimetres a year; the Atlantic is widening by about 2.5 cm a year,
 roughly the rate a fingernail grows."

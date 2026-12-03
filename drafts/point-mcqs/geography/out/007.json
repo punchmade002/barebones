@@ -9,12 +9,12 @@
   ]
  },
  "geo-mapwork-s1.1.1": {
-  "q": "What are eastings on an OS map: which lines, where are they numbered, which way do they increase, and when are they read?",
-  "a": "Eastings are the vertical lines, numbered along the top and bottom and increasing eastward; read them first.",
+  "q": "What are eastings on an OS map: which lines, where are they numbered, and when are they read?",
+  "a": "Eastings are the vertical lines, numbered along the top and bottom; read them first.",
   "d": [
-   "Eastings are the vertical lines, numbered along the top and bottom and increasing eastward; read them second.",
-   "Eastings are the horizontal lines, numbered up the sides and increasing northward; read them first.",
-   "Eastings are the horizontal lines, numbered up the sides and increasing northward; read them second."
+   "Eastings are the vertical lines, numbered along the top and bottom; read them second.",
+   "Eastings are the horizontal lines, numbered up the sides; read them first.",
+   "Eastings are the horizontal lines, numbered up the sides; read them second."
   ]
  },
  "geo-mapwork-s1.1.2": {

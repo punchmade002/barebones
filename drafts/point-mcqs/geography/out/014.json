@@ -1,127 +1,227 @@
 {
-"geo-option-culture-identity-s2.2.2": {"q": "What is the Organisation internationale de la Francophonie, and what does it show about a colonial language?",
- "a": "Founded in 1970, it links French-speaking states, showing how a colonial language can keep a group of countries connected.",
- "d": ["Founded in 1970, it links English-speaking states, showing how a colonial language can keep a group of countries connected.",
-       "Founded in 1990, it links French-speaking states, showing how a colonial language can keep a group of countries connected.",
-       "Founded in 1990, it links English-speaking states, showing how a colonial language can keep a group of countries connected."]},
-"geo-option-culture-identity-s2.2.b": {"q": "How does power affect which languages spread, and what happens to smaller languages?",
- "a": "The language of the rulers or the wealthy tends to spread, and smaller languages lose ground.",
- "d": ["The language of the rulers or the wealthy tends to spread, and smaller languages gain ground.",
-       "The language of the rulers or the wealthy tends to fade, and smaller languages lose ground.",
-       "The language of the rulers or the wealthy tends to fade, and smaller languages gain ground."]},
-"geo-option-culture-identity-s2.3.0": {"q": "What do the Irish place-name elements baile, cill, dún, inis and cluain each mean?",
- "a": "Baile is townland or homestead, cill is church, dún is fort, inis is island and cluain is meadow.",
- "d": ["Baile is church, cill is townland or homestead, dún is fort, inis is meadow and cluain is island.",
-       "Baile is townland or homestead, cill is fort, dún is church, inis is meadow and cluain is island.",
-       "Baile is church, cill is townland or homestead, dún is fort, inis is island and cluain is meadow."]},
-"geo-option-culture-identity-s2.3.1": {"q": "Which older Irish names do Clonmel, Kilkenny, Dundalk and Ennis come from?",
- "a": "Clonmel from Cluain Meala, Kilkenny from Cill Chainnigh, Dundalk from Dún Dealgan and Ennis from Inis.",
- "d": ["Clonmel from Cill Meala, Kilkenny from Cluain Chainnigh, Dundalk from Dún Dealgan and Ennis from Inis.",
-       "Clonmel from Cluain Meala, Kilkenny from Cill Chainnigh, Dundalk from Inis Dealgan and Ennis from Dún.",
-       "Clonmel from Cill Meala, Kilkenny from Cluain Chainnigh, Dundalk from Inis Dealgan and Ennis from Dún."]},
-"geo-option-culture-identity-s2.3.b": {"q": "What do place names preserve about language, and what does reading them let you trace?",
- "a": "They preserve the language once spoken in an area long after it was replaced, so they trace its linguistic history.",
- "d": ["They preserve the language once spoken in an area long after it was replaced, so they trace its farming history.",
-       "They preserve the language once spoken in an area only while it is still spoken, so they trace its linguistic history.",
-       "They preserve the language once spoken in an area only while it is still spoken, so they trace its farming history."]},
-"geo-option-culture-identity-s2.4.0": {"q": "How can language affect the unity of a state, and which country shows a language border dividing it?",
- "a": "A shared national language can unite a state, but language borders can divide it, as in Belgium.",
- "d": ["A shared national language can unite a state, but language borders can divide it, as in Canada.",
-       "A shared national language can divide a state, but language borders can unite it, as in Belgium.",
-       "A shared national language can divide a state, but language borders can unite it, as in Canada."]},
-"geo-option-culture-identity-s2.4.1": {"q": "In which four places is French spoken, linking them through one language?",
- "a": "France, Wallonia in Belgium, western Switzerland and Quebec in Canada.",
- "d": ["France, Flanders in Belgium, western Switzerland and Ontario in Canada.",
-       "France, Wallonia in Belgium, eastern Switzerland and Ontario in Canada.",
-       "France, Flanders in Belgium, eastern Switzerland and Quebec in Canada."]},
-"geo-option-culture-identity-s2.4.2": {"q": "Which language is spoken in two neighbouring states, showing that a language community can be split between them?",
- "a": "Basque, spoken in both Spain and France, so its community is split between two states.",
- "d": ["Basque, spoken in both France and Italy, so its community is split between two states.",
-       "Breton, spoken in both Spain and France, so its community is split between two states.",
-       "Breton, spoken in both France and Italy, so its community is split between two states."]},
-"geo-option-culture-identity-s2.4.b": {"q": "What can language do to people, and how does it relate to state borders?",
- "a": "Language can bind people together or split them apart, and it pays no attention to state borders.",
- "d": ["Language can bind people together or split them apart, and it follows state borders closely.",
-       "Language mostly binds people together and rarely splits them, and it pays no attention to state borders.",
-       "Language mostly binds people together and rarely splits them, and it follows state borders closely."]},
-"geo-option-culture-identity-s2.5.0": {"q": "What is a language family, and how is it divided?",
- "a": "A set of languages descended from a common ancestor; each family divides into branches, and each branch contains languages.",
- "d": ["A set of languages descended from a common ancestor; each family divides into languages, and each language contains branches.",
-       "A set of languages spoken in a common region; each family divides into branches, and each branch contains languages.",
-       "A set of languages spoken in a common region; each family divides into languages, and each language contains branches."]},
-"geo-option-culture-identity-s2.5.1": {"q": "What is a dialect, and how does its size compare with a language?",
- "a": "A regional variety of a single language, so it is smaller than a language.",
- "d": ["A regional variety of a whole language family, so it is larger than a language.",
-       "A written standard of a single language, so it is smaller than a language.",
-       "A written standard of a whole language family, so it is larger than a language."]},
-"geo-option-culture-identity-s2.5.2": {"q": "Roughly how many languages are spoken in the world today?",
- "a": "About 7,000 languages are spoken in the world today.",
- "d": ["About 700 languages are spoken in the world today.",
-       "About 70,000 languages are spoken in the world today.",
-       "About 2,500 languages are spoken in the world today."]},
-"geo-option-culture-identity-s2.5.b": {"q": "On what basis are languages grouped, in what order, and what does this show?",
- "a": "By descent, from the largest unit to the smallest, so languages that look different can be shown to be related.",
- "d": ["By descent, from the smallest unit to the largest, so languages that look different can be shown to be related.",
-       "By number of speakers, from the largest unit to the smallest, so languages that look different can be shown to be related.",
-       "By number of speakers, from the smallest unit to the largest, so languages that look different can be shown to be related."]},
-"geo-option-culture-identity-s2.6.0": {"q": "How much of the world speaks Indo-European, the largest family, and which regions does it cover?",
- "a": "Nearly half the world's people speak it, across Europe, the Americas, Iran and South Asia.",
- "d": ["Nearly half the world's people speak it, across Europe, the Americas, Iran and East Asia.",
-       "About a quarter of the world's people speak it, across Europe, the Americas, Iran and South Asia.",
-       "About a quarter of the world's people speak it, across Europe, the Americas, Iran and East Asia."]},
-"geo-option-culture-identity-s2.6.1": {"q": "Which languages are listed in the Sino-Tibetan family?",
- "a": "Mandarin and other Chinese languages, Tibetan and Burmese.",
- "d": ["Mandarin and other Chinese languages, Tibetan and Tamil.",
-       "Mandarin and other Chinese languages, Malay and Burmese.",
-       "Mandarin and other Chinese languages, Malay and Tamil."]},
-"geo-option-culture-identity-s2.6.2": {"q": "Which languages are listed in the Afro-Asiatic family?",
- "a": "Arabic, Hebrew, Amharic and Hausa.",
- "d": ["Arabic, Hebrew, Swahili and Hausa.",
-       "Arabic, Hebrew, Amharic and Yoruba.",
-       "Arabic, Hebrew, Swahili and Yoruba."]},
-"geo-option-culture-identity-s2.6.3": {"q": "Which area does the Niger-Congo family cover, and which languages are examples?",
- "a": "Most of sub-Saharan Africa, for example Swahili, Yoruba and Zulu.",
- "d": ["Most of North Africa, for example Swahili, Yoruba and Zulu.",
-       "Most of sub-Saharan Africa, for example Arabic, Hausa and Amharic.",
-       "Most of North Africa, for example Arabic, Hausa and Amharic."]},
-"geo-option-culture-identity-s2.6.4": {"q": "Which languages are listed in the Austronesian family?",
- "a": "Malay/Indonesian, Filipino, Malagasy, Māori and Hawaiian.",
- "d": ["Malay/Indonesian, Tamil, Malagasy, Māori and Hawaiian.",
-       "Malay/Indonesian, Filipino, Malagasy, Zulu and Hawaiian.",
-       "Malay/Indonesian, Tamil, Malagasy, Zulu and Hawaiian."]},
-"geo-option-culture-identity-s2.6.5": {"q": "Where is the Dravidian family spoken, and which languages are examples?",
- "a": "Southern India, for example Tamil and Telugu.",
- "d": ["Northern India, for example Tamil and Telugu.",
-       "Southern India, for example Hindi and Punjabi.",
-       "Northern India, for example Hindi and Punjabi."]},
-"geo-option-culture-identity-s2.6.6": {"q": "Which two families are named as further families beyond the main ones listed?",
- "a": "Turkic and Uralic are further families.",
- "d": ["Turkic and Slavic are further families.",
-       "Celtic and Uralic are further families.",
-       "Celtic and Slavic are further families."]},
-"geo-option-culture-identity-s2.6.b": {"q": "How do the world's languages fall into families, and what should you know about each family?",
- "a": "They fall into a small number of large families; know each family's main languages and the regions where it is spoken.",
- "d": ["They fall into a large number of small families; know each family's main languages and the regions where it is spoken.",
-       "They fall into a small number of large families; know each family's total speakers and the date when it first split.",
-       "They fall into a large number of small families; know each family's total speakers and the date when it first split."]},
-"geo-option-culture-identity-s2.7.0": {"q": "Which language has the most native speakers, meaning those who learned it as a first language?",
- "a": "Mandarin Chinese has the most native speakers.",
- "d": ["English has the most native speakers.",
-       "Spanish has the most native speakers.",
-       "Hindi has the most native speakers."]},
-"geo-option-culture-identity-s2.7.1": {"q": "Which language has the most speakers in total when second-language speakers are counted, and about how many?",
- "a": "English, with about 1.5 billion speakers in total.",
- "d": ["English, with about 700 million speakers in total.",
-       "Mandarin Chinese, with about 1.5 billion speakers in total.",
-       "Mandarin Chinese, with about 700 million speakers in total."]},
-"geo-option-culture-identity-s2.7.2": {"q": "Which language has the second-most native speakers, and which other language is noted as very widely spoken?",
- "a": "Spanish has the second-most native speakers, and Hindi is also very widely spoken.",
- "d": ["English has the second-most native speakers, and Hindi is also very widely spoken.",
-       "Spanish has the second-most native speakers, and Hausa is also very widely spoken.",
-       "English has the second-most native speakers, and Hausa is also very widely spoken."]},
-"geo-option-culture-identity-s2.7.3": {"q": "Which holy book is Arabic the language of, and where is it an official language?",
- "a": "The Qur'an; it is official in over 20 states of the Middle East and North Africa.",
- "d": ["The Torah; it is official in over 20 states of sub-Saharan Africa.",
-       "The Qur'an; it is official in about 5 states of sub-Saharan Africa.",
-       "The Torah; it is official in about 5 states of the Middle East and North Africa."]}
+ "geo-option-culture-identity-s2.2.2": {
+  "q": "What is the Organisation internationale de la Francophonie, and what does it show about a colonial language?",
+  "a": "Founded in 1970, it links French-speaking states, showing how a colonial language can keep a group of countries connected.",
+  "d": [
+   "Founded in 1970, it links English-speaking states, showing how a colonial language can keep a group of countries connected.",
+   "Founded in 1990, it links French-speaking states, showing how a colonial language can keep a group of countries connected.",
+   "Founded in 1990, it links English-speaking states, showing how a colonial language can keep a group of countries connected."
+  ]
+ },
+ "geo-option-culture-identity-s2.2.b": {
+  "q": "How does power affect which languages spread, and what happens to smaller languages?",
+  "a": "The language of the rulers or the wealthy tends to spread, and smaller languages lose ground.",
+  "d": [
+   "The language of the rulers or the wealthy tends to spread, and smaller languages gain ground.",
+   "The language of the rulers or the wealthy tends to fade, and smaller languages lose ground.",
+   "The language of the rulers or the wealthy tends to fade, and smaller languages gain ground."
+  ]
+ },
+ "geo-option-culture-identity-s2.3.0": {
+  "q": "What do the Irish place-name elements baile, cill, dún, inis and cluain each mean?",
+  "a": "Baile is townland or homestead, cill is church, dún is fort, inis is island and cluain is meadow.",
+  "d": [
+   "Baile is church, cill is townland or homestead, dún is fort, inis is meadow and cluain is island.",
+   "Baile is townland or homestead, cill is fort, dún is church, inis is meadow and cluain is island.",
+   "Baile is church, cill is townland or homestead, dún is fort, inis is island and cluain is meadow."
+  ]
+ },
+ "geo-option-culture-identity-s2.3.1": {
+  "q": "Which older Irish names do Clonmel, Kilkenny, Dundalk and Ennis come from?",
+  "a": "Clonmel from Cluain Meala, Kilkenny from Cill Chainnigh, Dundalk from Dún Dealgan and Ennis from Inis.",
+  "d": [
+   "Clonmel from Cill Meala, Kilkenny from Cluain Chainnigh, Dundalk from Dún Dealgan and Ennis from Inis.",
+   "Clonmel from Cluain Meala, Kilkenny from Cill Chainnigh, Dundalk from Inis Dealgan and Ennis from Dún.",
+   "Clonmel from Cill Meala, Kilkenny from Cluain Chainnigh, Dundalk from Inis Dealgan and Ennis from Dún."
+  ]
+ },
+ "geo-option-culture-identity-s2.3.b": {
+  "q": "What do place names preserve about language, and what does reading them let you trace?",
+  "a": "They preserve the language once spoken in an area long after it was replaced, so they trace its linguistic history.",
+  "d": [
+   "They preserve the language once spoken in an area long after it was replaced, so they trace its farming history.",
+   "They preserve the language once spoken in an area only while it is still spoken, so they trace its linguistic history.",
+   "They preserve the language once spoken in an area only while it is still spoken, so they trace its farming history."
+  ]
+ },
+ "geo-option-culture-identity-s2.4.0": {
+  "q": "How can language affect the unity of a state, and which country shows a language border dividing it?",
+  "a": "A shared national language can unite a state, but language borders can divide it, as in Belgium.",
+  "d": [
+   "A shared national language can unite a state, but language borders can divide it, as in Canada.",
+   "A shared national language can divide a state, but language borders can unite it, as in Belgium.",
+   "A shared national language can divide a state, but language borders can unite it, as in Canada."
+  ]
+ },
+ "geo-option-culture-identity-s2.4.1": {
+  "q": "In which four places is French spoken, linking them through one language?",
+  "a": "France, Wallonia in Belgium, western Switzerland and Quebec in Canada.",
+  "d": [
+   "France, Flanders in Belgium, western Switzerland and Ontario in Canada.",
+   "France, Wallonia in Belgium, eastern Switzerland and Ontario in Canada.",
+   "France, Flanders in Belgium, eastern Switzerland and Quebec in Canada."
+  ]
+ },
+ "geo-option-culture-identity-s2.4.2": {
+  "q": "Which language is spoken in two neighbouring states, showing that a language community can be split between them?",
+  "a": "Basque, spoken in both Spain and France, so its community is split between two states.",
+  "d": [
+   "Basque, spoken in both France and Italy, so its community is split between two states.",
+   "Breton, spoken in both Spain and France, so its community is split between two states.",
+   "Breton, spoken in both France and Italy, so its community is split between two states."
+  ]
+ },
+ "geo-option-culture-identity-s2.4.b": {
+  "q": "What can language do to people, and how does it relate to state borders?",
+  "a": "Language can bind people together or split them apart, and it pays no attention to state borders.",
+  "d": [
+   "Language can bind people together or split them apart, and it follows state borders closely.",
+   "Language mostly binds people together and rarely splits them, and it pays no attention to state borders.",
+   "Language mostly binds people together and rarely splits them, and it follows state borders closely."
+  ]
+ },
+ "geo-option-culture-identity-s2.5.0": {
+  "q": "What is a language family, and how is it divided?",
+  "a": "A set of languages descended from a common ancestor; each family divides into branches, and each branch contains languages.",
+  "d": [
+   "A set of languages descended from a common ancestor; each family divides into languages, and each language contains branches.",
+   "A set of languages spoken in a common region; each family divides into branches, and each branch contains languages.",
+   "A set of languages spoken in a common region; each family divides into languages, and each language contains branches."
+  ]
+ },
+ "geo-option-culture-identity-s2.5.1": {
+  "q": "What is a dialect, and how does its size compare with a language?",
+  "a": "A regional variety of a single language, so it is smaller than a language.",
+  "d": [
+   "A regional variety of a whole language family, so it is larger than a language.",
+   "A written standard of a single language, so it is smaller than a language.",
+   "A written standard of a whole language family, so it is larger than a language."
+  ]
+ },
+ "geo-option-culture-identity-s2.5.2": {
+  "q": "Roughly how many languages are spoken in the world today?",
+  "a": "About 7,000 languages are spoken in the world today.",
+  "d": [
+   "About 700 languages are spoken in the world today.",
+   "About 70,000 languages are spoken in the world today.",
+   "About 2,500 languages are spoken in the world today."
+  ]
+ },
+ "geo-option-culture-identity-s2.5.b": {
+  "q": "On what basis are languages grouped into families, and what does that grouping show?",
+  "a": "By descent from a common ancestor, which shows how languages that look different are related.",
+  "d": [
+   "By number of speakers, which shows how widely each language is used across the world.",
+   "By region of the world, which shows where each language is spoken today.",
+   "By alphabet and writing system, which shows how languages that look different are related."
+  ]
+ },
+ "geo-option-culture-identity-s2.6.0": {
+  "q": "How much of the world speaks Indo-European, the largest family, and which regions does it cover?",
+  "a": "Nearly half the world's people speak it, across Europe, the Americas, Iran and South Asia.",
+  "d": [
+   "Nearly half the world's people speak it, across Europe, the Americas, Iran and East Asia.",
+   "About a quarter of the world's people speak it, across Europe, the Americas, Iran and South Asia.",
+   "About a quarter of the world's people speak it, across Europe, the Americas, Iran and East Asia."
+  ]
+ },
+ "geo-option-culture-identity-s2.6.1": {
+  "q": "Which languages are listed in the Sino-Tibetan family?",
+  "a": "Mandarin and other Chinese languages, Tibetan and Burmese.",
+  "d": [
+   "Mandarin and other Chinese languages, Tibetan and Tamil.",
+   "Mandarin and other Chinese languages, Malay and Burmese.",
+   "Mandarin and other Chinese languages, Malay and Tamil."
+  ]
+ },
+ "geo-option-culture-identity-s2.6.2": {
+  "q": "Which languages are listed in the Afro-Asiatic family?",
+  "a": "Arabic, Hebrew, Amharic and Hausa.",
+  "d": [
+   "Arabic, Hebrew, Swahili and Hausa.",
+   "Arabic, Hebrew, Amharic and Yoruba.",
+   "Arabic, Hebrew, Swahili and Yoruba."
+  ]
+ },
+ "geo-option-culture-identity-s2.6.3": {
+  "q": "Which area does the Niger-Congo family cover, and which languages are examples?",
+  "a": "Most of sub-Saharan Africa, for example Swahili, Yoruba and Zulu.",
+  "d": [
+   "Most of North Africa, for example Swahili, Yoruba and Zulu.",
+   "Most of sub-Saharan Africa, for example Arabic, Hausa and Amharic.",
+   "Most of North Africa, for example Arabic, Hausa and Amharic."
+  ]
+ },
+ "geo-option-culture-identity-s2.6.4": {
+  "q": "Which languages are listed in the Austronesian family?",
+  "a": "Malay/Indonesian, Filipino, Malagasy, Māori and Hawaiian.",
+  "d": [
+   "Malay/Indonesian, Tamil, Malagasy, Māori and Hawaiian.",
+   "Malay/Indonesian, Filipino, Malagasy, Zulu and Hawaiian.",
+   "Malay/Indonesian, Tamil, Malagasy, Zulu and Hawaiian."
+  ]
+ },
+ "geo-option-culture-identity-s2.6.5": {
+  "q": "Where is the Dravidian family spoken, and which languages are examples?",
+  "a": "Southern India, for example Tamil and Telugu.",
+  "d": [
+   "Northern India, for example Tamil and Telugu.",
+   "Southern India, for example Hindi and Punjabi.",
+   "Northern India, for example Hindi and Punjabi."
+  ]
+ },
+ "geo-option-culture-identity-s2.6.6": {
+  "q": "Which two families are named as further families beyond the main ones listed?",
+  "a": "Turkic and Uralic are further families.",
+  "d": [
+   "Turkic and Slavic are further families.",
+   "Celtic and Uralic are further families.",
+   "Celtic and Slavic are further families."
+  ]
+ },
+ "geo-option-culture-identity-s2.6.b": {
+  "q": "How do the world's languages fall into families, and what should you know about each family?",
+  "a": "They fall into a small number of large families; know each family's main languages and the regions where it is spoken.",
+  "d": [
+   "They fall into a large number of small families; know each family's main languages and the regions where it is spoken.",
+   "They fall into a small number of large families; know each family's total speakers and the date when it first split.",
+   "They fall into a large number of small families; know each family's total speakers and the date when it first split."
+  ]
+ },
+ "geo-option-culture-identity-s2.7.0": {
+  "q": "Which language has the most native speakers, meaning those who learned it as a first language?",
+  "a": "Mandarin Chinese has the most native speakers.",
+  "d": [
+   "English has the most native speakers.",
+   "Spanish has the most native speakers.",
+   "Hindi has the most native speakers."
+  ]
+ },
+ "geo-option-culture-identity-s2.7.1": {
+  "q": "Which language has the most speakers in total when second-language speakers are counted, and about how many?",
+  "a": "English, with about 1.5 billion speakers in total.",
+  "d": [
+   "English, with about 700 million speakers in total.",
+   "Mandarin Chinese, with about 1.5 billion speakers in total.",
+   "Mandarin Chinese, with about 700 million speakers in total."
+  ]
+ },
+ "geo-option-culture-identity-s2.7.2": {
+  "q": "Which language has the second-most native speakers, and which other language is noted as very widely spoken?",
+  "a": "Spanish has the second-most native speakers, and Hindi is also very widely spoken.",
+  "d": [
+   "English has the second-most native speakers, and Hindi is also very widely spoken.",
+   "Spanish has the second-most native speakers, and Hausa is also very widely spoken.",
+   "English has the second-most native speakers, and Hausa is also very widely spoken."
+  ]
+ },
+ "geo-option-culture-identity-s2.7.3": {
+  "q": "Which holy book is Arabic the language of, and where is it an official language?",
+  "a": "The Qur'an; it is official in over 20 states of the Middle East and North Africa.",
+  "d": [
+   "The Torah; it is official in over 20 states of sub-Saharan Africa.",
+   "The Qur'an; it is official in about 5 states of sub-Saharan Africa.",
+   "The Torah; it is official in about 5 states of the Middle East and North Africa."
+  ]
+ }
 }

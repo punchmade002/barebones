@@ -1,127 +1,227 @@
 {
-"chem12-s1.6.b": {"q": "Why is hydrochloric acid with sodium hydroxide the simplest titration, and what is its mole ratio?",
-  "a": "Both ionise fully in water, a strong acid and a strong base, so the mole ratio is 1 : 1.",
-  "d": ["Both ionise fully in water, a strong acid and a strong base, so the mole ratio is 1 : 2.",
-        "Only the acid ionises fully in water, a strong acid and a weak base, so the mole ratio is 1 : 1.",
-        "Only the acid ionises fully in water, a strong acid and a weak base, so the mole ratio is 1 : 2."]},
-"chem12-s1.7.0": {"q": "What is the equation for sodium carbonate reacting with hydrochloric acid, and what is the Na₂CO₃ : HCl mole ratio?",
+ "chem12-s1.6.b": {
+  "q": "Why is hydrochloric acid with sodium hydroxide the simplest titration, and what is its mole ratio?",
+  "a": "Both are strong and ionise fully in water, and the mole ratio is 1 : 1.",
+  "d": [
+   "Both are strong and ionise fully in water, and the mole ratio is 1 : 2.",
+   "Both are weak and ionise partly in water, and the mole ratio is 1 : 1.",
+   "Both are weak and ionise partly in water, and the mole ratio is 1 : 2."
+  ]
+ },
+ "chem12-s1.7.0": {
+  "q": "What is the equation for sodium carbonate reacting with hydrochloric acid, and what is the Na₂CO₃ : HCl mole ratio?",
   "a": "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g), so Na₂CO₃ : HCl is 1 : 2.",
-  "d": ["Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g), so Na₂CO₃ : HCl is 1 : 1.",
-        "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g), so Na₂CO₃ : HCl is 2 : 1.",
-        "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g), so Na₂CO₃ : HCl is 1 : 4."]},
-"chem12-s1.7.1": {"q": "What colour change does methyl orange show when hydrochloric acid is added to sodium carbonate?",
+  "d": [
+   "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g), so Na₂CO₃ : HCl is 1 : 1.",
+   "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g), so Na₂CO₃ : HCl is 2 : 1.",
+   "Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g), so Na₂CO₃ : HCl is 1 : 4."
+  ]
+ },
+ "chem12-s1.7.1": {
+  "q": "What colour change does methyl orange show when hydrochloric acid is added to sodium carbonate?",
   "a": "Yellow in the sodium carbonate, turning orange-red at the end point as acid is added.",
-  "d": ["Yellow in the sodium carbonate, turning colourless at the end point as acid is added.",
-        "Pink in the sodium carbonate, turning orange-red at the end point as acid is added.",
-        "Pink in the sodium carbonate, turning colourless at the end point as acid is added."]},
-"chem12-s1.7.2": {"q": "Why is phenolphthalein unsuitable for titrating sodium carbonate with hydrochloric acid?",
+  "d": [
+   "Yellow in the sodium carbonate, turning colourless at the end point as acid is added.",
+   "Pink in the sodium carbonate, turning orange-red at the end point as acid is added.",
+   "Pink in the sodium carbonate, turning colourless at the end point as acid is added."
+  ]
+ },
+ "chem12-s1.7.2": {
+  "q": "Why is phenolphthalein unsuitable for titrating sodium carbonate with hydrochloric acid?",
   "a": "It changes colour in alkaline solution, before the end point.",
-  "d": ["It changes colour in alkaline solution, after the end point.",
-        "It changes colour in acidic solution, before the end point.",
-        "It changes colour in acidic solution, after the end point."]},
-"chem12-s1.7.3": {"q": "In the sample data, what volume of HCl neutralised 25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃?",
+  "d": [
+   "It changes colour in alkaline solution, after the end point.",
+   "It changes colour in acidic solution, before the end point.",
+   "It changes colour in acidic solution, after the end point."
+  ]
+ },
+ "chem12-s1.7.3": {
+  "q": "In the sample data, what volume of HCl neutralised 25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃?",
   "a": "25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃ needs 23.8 cm³ of HCl.",
-  "d": ["25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃ needs 32.8 cm³ of HCl.",
-        "25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃ needs 11.9 cm³ of HCl.",
-        "25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃ needs 47.6 cm³ of HCl."]},
-"chem12-s1.7.4": {"q": "How many moles of Na₂CO₃ are in 25.0 cm³ of 0.0500 mol L⁻¹ solution?",
+  "d": [
+   "25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃ needs 32.8 cm³ of HCl.",
+   "25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃ needs 11.9 cm³ of HCl.",
+   "25.0 cm³ of 0.0500 mol L⁻¹ Na₂CO₃ needs 47.6 cm³ of HCl."
+  ]
+ },
+ "chem12-s1.7.4": {
+  "q": "How many moles of Na₂CO₃ are in 25.0 cm³ of 0.0500 mol L⁻¹ solution?",
   "a": "Moles Na₂CO₃ = 0.0500 × 0.0250 = 1.25 × 10⁻³ mol.",
-  "d": ["Moles Na₂CO₃ = 0.0500 × 25.0 = 1.25 mol.",
-        "Moles Na₂CO₃ = 0.0500 ÷ 0.0250 = 2.00 mol.",
-        "Moles Na₂CO₃ = 0.0500 × 0.0238 = 1.19 × 10⁻³ mol."]},
-"chem12-s1.7.5": {"q": "How many moles of HCl reacted with 1.25 × 10⁻³ mol Na₂CO₃, and why?",
+  "d": [
+   "Moles Na₂CO₃ = 0.0500 × 25.0 = 1.25 mol.",
+   "Moles Na₂CO₃ = 0.0500 ÷ 0.0250 = 2.00 mol.",
+   "Moles Na₂CO₃ = 0.0500 × 0.0238 = 1.19 × 10⁻³ mol."
+  ]
+ },
+ "chem12-s1.7.5": {
+  "q": "How many moles of HCl reacted with 1.25 × 10⁻³ mol Na₂CO₃, and why?",
   "a": "Moles HCl = 2 × 1.25 × 10⁻³ = 2.50 × 10⁻³ mol, because the mole ratio is 1 : 2.",
-  "d": ["Moles HCl = 1 × 1.25 × 10⁻³ = 1.25 × 10⁻³ mol, because the mole ratio is 1 : 1.",
-        "Moles HCl = 1.25 × 10⁻³ ÷ 2 = 6.25 × 10⁻⁴ mol, because the mole ratio is 2 : 1.",
-        "Moles HCl = 4 × 1.25 × 10⁻³ = 5.00 × 10⁻³ mol, because the mole ratio is 1 : 4."]},
-"chem12-s1.7.6": {"q": "How is the concentration of the HCl worked out from its moles and the 23.8 cm³ titre?",
+  "d": [
+   "Moles HCl = 1 × 1.25 × 10⁻³ = 1.25 × 10⁻³ mol, because the mole ratio is 1 : 1.",
+   "Moles HCl = 1.25 × 10⁻³ ÷ 2 = 6.25 × 10⁻⁴ mol, because the mole ratio is 2 : 1.",
+   "Moles HCl = 4 × 1.25 × 10⁻³ = 5.00 × 10⁻³ mol, because the mole ratio is 1 : 4."
+  ]
+ },
+ "chem12-s1.7.6": {
+  "q": "How is the concentration of the HCl worked out from its moles and the 23.8 cm³ titre?",
   "a": "Concentration of HCl = 2.50 × 10⁻³ mol ÷ 0.0238 L = 0.105 mol L⁻¹.",
-  "d": ["Concentration of HCl = 1.25 × 10⁻³ mol ÷ 0.0238 L = 0.0525 mol L⁻¹.",
-        "Concentration of HCl = 2.50 × 10⁻³ mol ÷ 0.0250 L = 0.100 mol L⁻¹.",
-        "Concentration of HCl = 2.50 × 10⁻³ mol × 0.0238 L = 5.95 × 10⁻⁵ mol L⁻¹."]},
-"chem12-s1.7.7": {"q": "How is ammonia, a weak base, titrated with hydrochloric acid, and what is the equation?",
+  "d": [
+   "Concentration of HCl = 1.25 × 10⁻³ mol ÷ 0.0238 L = 0.0525 mol L⁻¹.",
+   "Concentration of HCl = 2.50 × 10⁻³ mol ÷ 0.0250 L = 0.100 mol L⁻¹.",
+   "Concentration of HCl = 2.50 × 10⁻³ mol × 0.0238 L = 5.95 × 10⁻⁵ mol L⁻¹."
+  ]
+ },
+ "chem12-s1.7.7": {
+  "q": "How is ammonia, a weak base, titrated with hydrochloric acid, and what is the equation?",
   "a": "In the same way, using methyl orange: NH₃(aq) + HCl(aq) → NH₄Cl(aq).",
-  "d": ["In the same way, using methyl orange: NH₃(aq) + HCl(aq) → NH₄Cl(aq) + H₂O(l).",
-        "In the same way, using phenolphthalein: NH₃(aq) + HCl(aq) → NH₄Cl(aq).",
-        "In the same way, using phenolphthalein: NH₃(aq) + HCl(aq) → NH₄Cl(aq) + H₂O(l)."]},
-"chem12-s1.7.b": {"q": "Which substance is the primary standard for standardising hydrochloric acid, and what kind of base is it?",
+  "d": [
+   "In the same way, using methyl orange: NH₃(aq) + HCl(aq) → NH₄Cl(aq) + H₂O(l).",
+   "In the same way, using phenolphthalein: NH₃(aq) + HCl(aq) → NH₄Cl(aq).",
+   "In the same way, using phenolphthalein: NH₃(aq) + HCl(aq) → NH₄Cl(aq) + H₂O(l)."
+  ]
+ },
+ "chem12-s1.7.b": {
+  "q": "Which substance is the primary standard for standardising hydrochloric acid, and what kind of base is it?",
   "a": "Sodium carbonate, a weak base that ionises only partly, so the mole ratio is not 1 : 1 and the equation must be used.",
-  "d": ["Sodium carbonate, a strong base that ionises fully, so the mole ratio is not 1 : 1 and the equation must be used.",
-        "Sodium hydroxide, a weak base that ionises only partly, so the mole ratio is not 1 : 1 and the equation must be used.",
-        "Sodium hydroxide, a strong base that ionises fully, so the mole ratio is not 1 : 1 and the equation must be used."]},
-"chem12-s1.8.1": {"q": "What safety rule applies when measuring solution with a pipette, and why?",
+  "d": [
+   "Sodium carbonate, a strong base that ionises fully, so the mole ratio is not 1 : 1 and the equation must be used.",
+   "Sodium hydroxide, a weak base that ionises only partly, so the mole ratio is not 1 : 1 and the equation must be used.",
+   "Sodium hydroxide, a strong base that ionises fully, so the mole ratio is not 1 : 1 and the equation must be used."
+  ]
+ },
+ "chem12-s1.8.1": {
+  "q": "What safety rule applies when measuring solution with a pipette, and why?",
   "a": "Use a pipette filler, never the mouth, so that no solution is swallowed.",
-  "d": ["Use a pipette filler, never the mouth, so that no solution drips onto the bench.",
-        "Use a measuring cylinder, never the pipette, so that no solution is swallowed.",
-        "Use a measuring cylinder, never the pipette, so that no solution drips onto the bench."]},
-"chem12-s1.8.2": {"q": "How should a burette be filled safely, and why?",
+  "d": [
+   "Use a pipette filler, never the mouth, so that no solution drips onto the bench.",
+   "Use a measuring cylinder, never the pipette, so that no solution is swallowed.",
+   "Use a measuring cylinder, never the pipette, so that no solution drips onto the bench."
+  ]
+ },
+ "chem12-s1.8.2": {
+  "q": "How should a burette be filled safely, and why?",
   "a": "Below eye level, for example by lowering it or removing it from the stand, so that no solution spills towards your face.",
-  "d": ["Below eye level, for example by lowering it or removing it from the stand, so that the meniscus can be read at once.",
-        "Above eye level, for example by raising the clamp on the stand, so that no solution spills towards your face.",
-        "Above eye level, for example by raising the clamp on the stand, so that the meniscus can be read at once."]},
-"chem12-s1.8.b": {"q": "What harm can the titration solutions cause, and how often do the precautions apply?",
+  "d": [
+   "Below eye level, for example by lowering it or removing it from the stand, so that the meniscus can be read at once.",
+   "Above eye level, for example by raising the clamp on the stand, so that no solution spills towards your face.",
+   "Above eye level, for example by raising the clamp on the stand, so that the meniscus can be read at once."
+  ]
+ },
+ "chem12-s1.8.b": {
+  "q": "What harm can the titration solutions cause, and how often do the precautions apply?",
   "a": "They can harm skin and eyes, so a few precautions apply every time.",
-  "d": ["They can harm skin and eyes, so a few precautions apply only with concentrated solutions.",
-        "They can harm lungs and throat, so a few precautions apply every time.",
-        "They can harm lungs and throat, so a few precautions apply only with concentrated solutions."]},
-"chem12-s2.0.6": {"q": "Where on a pH curve does the equivalence point lie?",
+  "d": [
+   "They can harm skin and eyes, so a few precautions apply only with concentrated solutions.",
+   "They can harm lungs and throat, so a few precautions apply every time.",
+   "They can harm lungs and throat, so a few precautions apply only with concentrated solutions."
+  ]
+ },
+ "chem12-s2.0.6": {
+  "q": "Where on a pH curve does the equivalence point lie?",
   "a": "It is the midpoint of the steep, vertical section of the curve.",
-  "d": ["It is the bottom of the steep, vertical section of the curve.",
-        "It is the top of the steep, vertical section of the curve.",
-        "It is the midpoint of the flat section at the end of the curve."]},
-"chem12-s2.1.5": {"q": "What does the pH curve for ethanoic acid titrated with ammonia look like through the equivalence point?",
+  "d": [
+   "It is the bottom of the steep, vertical section of the curve.",
+   "It is the top of the steep, vertical section of the curve.",
+   "It is the midpoint of the flat section at the end of the curve."
+  ]
+ },
+ "chem12-s2.1.5": {
+  "q": "What does the pH curve for ethanoic acid titrated with ammonia look like through the equivalence point?",
   "a": "It has no steep section; the pH changes gradually through the equivalence point, at about pH 7.",
-  "d": ["It has no steep section; the pH changes gradually through the equivalence point, at about pH 8.7.",
-        "It has a short steep section; the pH jumps sharply through the equivalence point, at about pH 7.",
-        "It has a short steep section; the pH jumps sharply through the equivalence point, at about pH 8.7."]},
-"chem12-s2.2.0": {"q": "When is an indicator suitable for a titration, judging from the pH curve?",
+  "d": [
+   "It has no steep section; the pH changes gradually through the equivalence point, at about pH 8.7.",
+   "It has a short steep section; the pH jumps sharply through the equivalence point, at about pH 7.",
+   "It has a short steep section; the pH jumps sharply through the equivalence point, at about pH 8.7."
+  ]
+ },
+ "chem12-s2.2.0": {
+  "q": "When is an indicator suitable for a titration, judging from the pH curve?",
   "a": "Its colour-change range lies completely within the steep section, so one drop at the equivalence point changes its colour.",
-  "d": ["Its colour-change range lies completely within the steep section, so the colour fades gradually over several cm³ of added solution.",
-        "Its colour-change range is centred on pH 7, so one drop at the equivalence point changes its colour.",
-        "Its colour-change range is centred on pH 7, so the colour fades gradually over several cm³ of added solution."]},
-"chem12-s2.3.0": {"q": "Why is no indicator suitable for a weak acid–weak base titration?",
+  "d": [
+   "Its colour-change range lies completely within the steep section, so the colour fades gradually over several cm³ of added solution.",
+   "Its colour-change range is centred on pH 7, so one drop at the equivalence point changes its colour.",
+   "Its colour-change range is centred on pH 7, so the colour fades gradually over several cm³ of added solution."
+  ]
+ },
+ "chem12-s2.3.0": {
+  "q": "Why is no indicator suitable for a weak acid–weak base titration?",
   "a": "Because the curve has no steep section, no indicator changes colour sharply at the equivalence point and the end point is unclear.",
-  "d": ["Because the curve has no steep section, only methyl orange changes colour sharply at the equivalence point and the end point is early.",
-        "Because the curve has two steep sections, no indicator changes colour sharply at the equivalence point and the end point is unclear.",
-        "Because the curve has two steep sections, only methyl orange changes colour sharply at the equivalence point and the end point is early."]},
-"chem12-s2.4.1": {"q": "What equilibrium does an indicator HIn, a weak acid, set up in water?",
+  "d": [
+   "Because the curve has no steep section, every indicator changes colour well before the equivalence point and the end point is early.",
+   "Because the curve has only a tiny steep section, no indicator changes colour sharply at the equivalence point and the end point is unclear.",
+   "Because the curve has only a tiny steep section, every indicator changes colour well before the equivalence point and the end point is early."
+  ]
+ },
+ "chem12-s2.4.1": {
+  "q": "What equilibrium does an indicator HIn, a weak acid, set up in water?",
   "a": "HIn(aq) ⇌ H⁺(aq) + In⁻(aq)",
-  "d": ["HIn(aq) ⇌ OH⁻(aq) + In⁻(aq)",
-        "H₂In(aq) ⇌ H⁺(aq) + HIn⁻(aq)",
-        "H₂In(aq) ⇌ OH⁻(aq) + HIn⁻(aq)"]},
-"chem12-s2.4.2": {"q": "What does Le Châtelier's principle say happens when a system at equilibrium is disturbed?",
+  "d": [
+   "HIn(aq) ⇌ OH⁻(aq) + In⁻(aq)",
+   "H₂In(aq) ⇌ H⁺(aq) + HIn⁻(aq)",
+   "H₂In(aq) ⇌ OH⁻(aq) + HIn⁻(aq)"
+  ]
+ },
+ "chem12-s2.4.2": {
+  "q": "What does Le Châtelier's principle say happens when a system at equilibrium is disturbed?",
   "a": "If a system at equilibrium is disturbed, it shifts to oppose the change.",
-  "d": ["If a system at equilibrium is disturbed, it shifts to reinforce the change.",
-        "If a system at equilibrium is disturbed, it stops reacting until the change is removed.",
-        "If a system at equilibrium is disturbed, it shifts to the side with more moles of gas."]},
-"chem12-s2.4.3": {"q": "What happens to the equilibrium of the indicator HIn when acid is added, and which form is mostly seen?",
+  "d": [
+   "If a system at equilibrium is disturbed, it shifts to reinforce the change.",
+   "If a system at equilibrium is disturbed, it stops reacting until the change is removed.",
+   "If a system at equilibrium is disturbed, it shifts to the side with more moles of gas."
+  ]
+ },
+ "chem12-s2.4.3": {
+  "q": "What happens to the equilibrium of the indicator HIn when acid is added, and which form is mostly seen?",
   "a": "Adding acid increases [H⁺], so the equilibrium shifts to the left: most of the indicator is HIn, and its colour is seen.",
-  "d": ["Adding acid increases [H⁺], so the equilibrium shifts to the left: most of the indicator is In⁻, and its colour is seen.",
-        "Adding acid increases [H⁺], so the equilibrium shifts to the right: most of the indicator is HIn, and its colour is seen.",
-        "Adding acid increases [H⁺], so the equilibrium shifts to the right: most of the indicator is In⁻, and its colour is seen."]},
-"chem17-s1.0.0": {"q": "How is rate of reaction defined?",
+  "d": [
+   "Adding acid increases [H⁺], so the equilibrium shifts to the left: most of the indicator is In⁻, and its colour is seen.",
+   "Adding acid increases [H⁺], so the equilibrium shifts to the right: most of the indicator is HIn, and its colour is seen.",
+   "Adding acid increases [H⁺], so the equilibrium shifts to the right: most of the indicator is In⁻, and its colour is seen."
+  ]
+ },
+ "chem17-s1.0.0": {
+  "q": "How is rate of reaction defined?",
   "a": "The change in concentration of a reactant or a product per unit time.",
-  "d": ["The change in concentration of the solvent or the catalyst per unit time.",
-        "The change in temperature of a reactant or a product per unit time.",
-        "The change in temperature of the solvent or the catalyst per unit time."]},
-"chem17-s1.0.1": {"q": "What units is rate given in when concentration is measured?",
+  "d": [
+   "The change in concentration of the solvent or the catalyst per unit time.",
+   "The change in temperature of a reactant or a product per unit time.",
+   "The change in temperature of the solvent or the catalyst per unit time."
+  ]
+ },
+ "chem17-s1.0.1": {
+  "q": "What units is rate given in when concentration is measured?",
   "a": "mol L⁻¹ s⁻¹ or mol L⁻¹ min⁻¹, that is, moles per litre changing each second or each minute.",
-  "d": ["mol s⁻¹ or mol min⁻¹, that is, moles changing each second or each minute.",
-        "g L⁻¹ s⁻¹ or g L⁻¹ min⁻¹, that is, grams per litre changing each second or each minute.",
-        "L mol⁻¹ s⁻¹ or L mol⁻¹ min⁻¹, that is, litres per mole changing each second or each minute."]},
-"chem17-s1.0.2": {"q": "When a quantity other than concentration is followed, how is rate expressed, with what examples?",
+  "d": [
+   "mol s⁻¹ or mol min⁻¹, that is, moles changing each second or each minute.",
+   "g L⁻¹ s⁻¹ or g L⁻¹ min⁻¹, that is, grams per litre changing each second or each minute.",
+   "L mol⁻¹ s⁻¹ or L mol⁻¹ min⁻¹, that is, litres per mole changing each second or each minute."
+  ]
+ },
+ "chem17-s1.0.2": {
+  "q": "When a quantity other than concentration is followed, how is rate expressed, with what examples?",
   "a": "That quantity per unit time, such as cm³ of gas per minute (cm³ min⁻¹) or grams of mass lost per second (g s⁻¹).",
-  "d": ["That quantity per unit volume, such as cm³ of gas per litre (cm³ L⁻¹) or grams of mass lost per litre (g L⁻¹).",
-        "That quantity per unit area, such as cm³ of gas per cm² (cm³ cm⁻²) or grams of mass lost per cm² (g cm⁻²).",
-        "That quantity per unit mass, such as cm³ of gas per gram (cm³ g⁻¹) or grams of mass lost per gram (g g⁻¹)."]},
-"chem17-s1.0.3": {"q": "How can rate be followed, and how are the reactant and product changes linked?",
+  "d": [
+   "That quantity per unit volume, such as cm³ of gas per litre (cm³ L⁻¹) or grams of mass lost per litre (g L⁻¹).",
+   "That quantity per unit area, such as cm³ of gas per cm² (cm³ cm⁻²) or grams of mass lost per cm² (g cm⁻²).",
+   "That quantity per unit mass, such as cm³ of gas per gram (cm³ g⁻¹) or grams of mass lost per gram (g g⁻¹)."
+  ]
+ },
+ "chem17-s1.0.3": {
+  "q": "How can rate be followed, and how are the reactant and product changes linked?",
   "a": "By the disappearance of a reactant or the appearance of a product, linked by the mole ratio in the balanced equation.",
-  "d": ["By the disappearance of a product or the appearance of a reactant, linked by the mole ratio in the balanced equation.",
-        "By the disappearance of a reactant or the appearance of a product, linked by equal moles at every stage of the reaction.",
-        "By the disappearance of a product or the appearance of a reactant, linked by equal moles at every stage of the reaction."]},
-"chem17-s1.0.4": {"q": "In 2H₂O₂(aq) → 2H₂O(l) + O₂(g), how do the rates of H₂O₂ loss and O₂ formation compare, and why?",
+  "d": [
+   "By the disappearance of a product or the appearance of a reactant, linked by the mole ratio in the balanced equation.",
+   "By the disappearance of a reactant or the appearance of a product, linked by equal moles at every stage of the reaction.",
+   "By the disappearance of a product or the appearance of a reactant, linked by equal moles at every stage of the reaction."
+  ]
+ },
+ "chem17-s1.0.4": {
+  "q": "In 2H₂O₂(aq) → 2H₂O(l) + O₂(g), how do the rates of H₂O₂ loss and O₂ formation compare, and why?",
   "a": "H₂O₂ is used up twice as fast, in moles, as O₂ is formed, because the equation shows 2 mol H₂O₂ for every 1 mol O₂.",
-  "d": ["H₂O₂ is used up half as fast, in moles, as O₂ is formed, because the equation shows 1 mol H₂O₂ for every 2 mol O₂.",
-        "H₂O₂ is used up at the same rate, in moles, as O₂ is formed, because the equation shows 2 mol H₂O₂ for every 2 mol O₂.",
-        "H₂O₂ is used up four times as fast, in moles, as O₂ is formed, because the equation shows 4 mol H₂O₂ for every 1 mol O₂."]}
+  "d": [
+   "H₂O₂ is used up half as fast, in moles, as O₂ is formed, because the equation shows 1 mol H₂O₂ for every 2 mol O₂.",
+   "H₂O₂ is used up at the same rate, in moles, as O₂ is formed, because the equation shows 2 mol H₂O₂ for every 2 mol O₂.",
+   "H₂O₂ is used up four times as fast, in moles, as O₂ is formed, because the equation shows 4 mol H₂O₂ for every 1 mol O₂."
+  ]
+ }
 }

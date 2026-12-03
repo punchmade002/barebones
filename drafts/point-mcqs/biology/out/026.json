@@ -1,127 +1,227 @@
 {
-"bio24-s3.1.2": {"q": "What is the plumule of a seed embryo, and what will it grow into?",
- "a": "The embryonic shoot, which will grow into the stem and leaves of the new plant.",
- "d": ["The embryonic shoot, which will grow into the first root of the new plant.",
-       "The embryonic root, which will grow into the stem and leaves of the new plant.",
-       "The embryonic root, which will grow into the first root of the new plant."]},
-"bio24-s3.1.3": {"q": "What is the radicle, what does it grow into, and which seed structure does it point towards?",
- "a": "The embryonic root, which grows into the first root of the new plant and points towards the micropyle.",
- "d": ["The embryonic root, which grows into the stem and leaves of the new plant and points towards the hilum.",
-       "The embryonic shoot, which grows into the first root of the new plant and points towards the hilum.",
-       "The embryonic shoot, which grows into the stem and leaves of the new plant and points towards the micropyle."]},
-"bio24-s3.1.4": {"q": "What is a cotyledon, and what two roles can it play in feeding the embryo?",
- "a": "A seed leaf that is part of the embryo; in some seeds it absorbs and stores food, in others it passes food from the endosperm to the embryo.",
- "d": ["A seed leaf that is part of the embryo; in some seeds it absorbs and stores water, in others it passes water from the testa to the embryo.",
-       "A seed leaf that is part of the endosperm; in some seeds it absorbs and stores food, in others it passes food from the endosperm to the embryo.",
-       "A seed leaf that is part of the endosperm; in some seeds it absorbs and stores water, in others it passes water from the testa to the embryo."]},
-"bio24-s3.1.5": {"q": "What is the endosperm, how is it formed, and what does it mainly supply to the seedling before its leaves can photosynthesise?",
- "a": "A food store outside the embryo, formed by double fertilisation, supplying mainly starch to the seedling until its leaves can photosynthesise.",
- "d": ["A food store outside the embryo, formed by double fertilisation, supplying mainly oils to the seedling until its leaves can photosynthesise.",
-       "A food store outside the embryo, formed from the integuments of the ovule, supplying mainly starch to the seedling until its leaves can photosynthesise.",
-       "A food store outside the embryo, formed from the integuments of the ovule, supplying mainly oils to the seedling until its leaves can photosynthesise."]},
-"bio24-s3.1.6": {"q": "What are the micropyle and the hilum on a seed?",
- "a": "Micropyle: a tiny pore in the testa where the pollen tube entered; hilum: the scar where the seed was attached inside the fruit.",
- "d": ["Micropyle: the scar where the seed was attached inside the fruit; hilum: a tiny pore in the testa where the pollen tube entered.",
-       "Micropyle: a tiny pore in the cotyledon where the pollen tube entered; hilum: the scar where the seed was attached inside the fruit.",
-       "Micropyle: the scar where the seed was attached inside the fruit; hilum: a tiny pore in the cotyledon where the pollen tube entered."]},
-"bio24-s3.1.7": {"q": "Which main food is stored in cereal grains, and which in peas?",
- "a": "Starch is stored in cereal grains, and protein is stored in peas.",
- "d": ["Oils are stored in cereal grains, and protein is stored in peas.",
-       "Starch is stored in cereal grains, and oils are stored in peas.",
-       "Oils are stored in cereal grains, and oils are stored in peas."]},
-"bio24-s3.1.b": {"q": "What are the three jobs that the parts of a seed carry out?",
- "a": "Protect the embryo, be the embryo, or feed the embryo.",
- "d": ["Anchor the seed, be the embryo, or make pollen.",
-       "Protect the embryo, absorb water, or make pollen.",
-       "Anchor the seed, absorb water, or feed the embryo."]},
-"bio24-s3.2.0": {"q": "How many cotyledons do monocotyledons and dicotyledons have, and where do the names come from?",
- "a": "Monocotyledons have one cotyledon and dicotyledons have two; the names come from the number of cotyledons.",
- "d": ["Monocotyledons have two cotyledons and dicotyledons have one; the names come from the number of cotyledons.",
-       "Monocotyledons have one cotyledon and dicotyledons have two; the names come from the number of embryos.",
-       "Monocotyledons have two cotyledons and dicotyledons have one; the names come from the number of embryos."]},
-"bio24-s3.2.1": {"q": "How do endospermic and non-endospermic seeds differ in where their food is kept when mature?",
- "a": "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the cotyledons, which hold the food.",
- "d": ["Non-endospermic seeds keep the endosperm as the food store; in endospermic seeds the endosperm was absorbed into the cotyledons, which hold the food.",
-       "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the plumule, which holds the food.",
-       "Non-endospermic seeds keep the endosperm as the food store; in endospermic seeds the endosperm was absorbed into the plumule, which holds the food."]},
-"bio24-s3.2.2": {"q": "In maize, how many cotyledons are there, where is the food stored, and what does the cotyledon do with it?",
- "a": "One cotyledon; a large endosperm is the food store; the cotyledon passes food from the endosperm to the embryo.",
- "d": ["One cotyledon; a large cotyledon is the food store; the cotyledon passes food from the embryo to the endosperm.",
-       "Two cotyledons; a large endosperm is the food store; the cotyledon passes food from the embryo to the endosperm.",
-       "Two cotyledons; a large cotyledon is the food store; the cotyledon passes food from the endosperm to the embryo."]},
-"bio24-s3.2.3": {"q": "Why is a maize grain strictly a fruit, and why are two parts labelled together on its diagram?",
- "a": "Its thin fruit wall is fused to the testa, so the fruit wall and testa are labelled together.",
- "d": ["Its thick fruit wall is fused to the testa, so the fruit wall and testa are labelled together.",
-       "Its thin fruit wall is fused to the endosperm, so the fruit wall and endosperm are labelled together.",
-       "Its thick fruit wall is fused to the endosperm, so the fruit wall and endosperm are labelled together."]},
-"bio24-s3.2.4": {"q": "In a mature broad bean seed, how many cotyledons are there, and where is the food stored?",
- "a": "Two large cotyledons store the food, and there is no endosperm in the mature seed.",
- "d": ["One large cotyledon stores the food, and there is no endosperm in the mature seed.",
-       "Two large cotyledons pass on the food, and a large endosperm stores it in the mature seed.",
-       "One large cotyledon passes on the food, and a large endosperm stores it in the mature seed."]},
-"bio24-s3.2.5": {"q": "Which labels belong on a diagram of a broad bean seed opened with one cotyledon removed?",
- "a": "Testa, micropyle, hilum, cotyledon, plumule and radicle.",
- "d": ["Testa, micropyle, endosperm, cotyledon, plumule and radicle.",
-       "Testa, micropyle, hilum, fruit wall, plumule and radicle.",
-       "Testa, micropyle, endosperm, fruit wall, plumule and radicle."]},
-"bio24-s3.2.6": {"q": "Which labels belong on a vertical section of a maize grain?",
- "a": "Fruit wall and testa (fused), endosperm, cotyledon, plumule and radicle.",
- "d": ["Fruit wall and testa (separate), endosperm, cotyledon, plumule and radicle.",
-       "Fruit wall and testa (fused), endosperm, two cotyledons, plumule and radicle.",
-       "Fruit wall and testa (separate), endosperm, two cotyledons, plumule and radicle."]},
-"bio24-s3.2.b": {"q": "How are flowering plants split into two groups by their seeds, and how else do seeds differ, as maize and broad bean show?",
- "a": "Plants split by the number of cotyledons in the embryo, and seeds differ in where the food is kept when mature.",
- "d": ["Plants split by the number of cotyledons in the embryo, and seeds differ in how many embryos they hold when mature.",
-       "Plants split by the number of plumules in the embryo, and seeds differ in where the food is kept when mature.",
-       "Plants split by the number of plumules in the embryo, and seeds differ in how many embryos they hold when mature."]},
-"bio24-s3.3.0": {"q": "What is a growth regulator, and which kinds do developing seeds mainly make?",
- "a": "A chemical made in small amounts in one part of a plant that controls growth elsewhere; developing seeds mainly make auxins and gibberellins.",
- "d": ["A chemical made in large amounts in one part of a plant that controls growth elsewhere; developing seeds mainly make auxins and gibberellins.",
-       "A chemical made in small amounts in one part of a plant that controls growth elsewhere; developing seeds mainly make auxins and ethene.",
-       "A chemical made in large amounts in one part of a plant that controls growth elsewhere; developing seeds mainly make auxins and ethene."]},
-"bio24-s3.3.1": {"q": "After fertilisation, what do developing seeds release, which cells does it act on, and what does it make them do?",
- "a": "Growth regulators, which stimulate the cells of the ovary wall (or the receptacle in some fruits) to divide and enlarge.",
- "d": ["Growth regulators, which stimulate the cells of the ovary wall (or the receptacle in some fruits) to stop dividing and ripen.",
-       "Growth regulators, which stimulate the cells of the testa (or the hilum in some fruits) to divide and enlarge.",
-       "Growth regulators, which stimulate the cells of the testa (or the hilum in some fruits) to stop dividing and ripen."]},
-"bio24-s3.3.2": {"q": "What usually happens to a flower that has no fertilised seeds, and why?",
- "a": "It withers and falls without forming a fruit, because no growth regulators are released to start fruit growth.",
- "d": ["It withers but stays on the plant without forming a fruit, because no growth regulators are released to start fruit growth.",
-       "It withers and falls without forming a fruit, because the ovary wall cannot absorb water to start fruit growth.",
-       "It withers but stays on the plant without forming a fruit, because the ovary wall cannot absorb water to start fruit growth."]},
-"bio24-s3.3.3": {"q": "In a strawberry, what is the fleshy part, and what are the pips on its surface?",
- "a": "The fleshy part is the swollen receptacle, and the pips are tiny dry fruits (achenes), each with one seed.",
- "d": ["The fleshy part is the swollen receptacle, and the pips are tiny dry fruits (achenes), each with many seeds.",
-       "The fleshy part is the swollen ovary wall, and the pips are tiny dry fruits (achenes), each with one seed.",
-       "The fleshy part is the swollen ovary wall, and the pips are tiny dry fruits (achenes), each with many seeds."]},
-"bio24-s3.3.4": {"q": "What did Nitsch's strawberry experiments show when pips were removed, when auxin was applied, and when one strip was de-seeded?",
- "a": "Removing the pips stopped receptacle growth, auxin restored it, and a strawberry with one strip de-seeded grew only where seeds remained.",
- "d": ["Removing the pips stopped receptacle growth, auxin had no effect on it, and a strawberry with one strip de-seeded grew only in that strip.",
-       "Removing the pips increased receptacle growth, auxin returned it to normal, and a strawberry with one strip de-seeded grew only in that strip.",
-       "Removing the pips increased receptacle growth, auxin had no effect on it, and a strawberry with one strip de-seeded grew only where seeds remained."]},
-"bio24-s3.3.5": {"q": "How do the number and spread of fertilised seeds affect fruit size and shape, and why does that matter to growers?",
- "a": "Few or unevenly spread seeds give small or misshapen fruit, so good pollination matters to growers.",
- "d": ["Many or evenly spread seeds give small or misshapen fruit, so good pollination matters to growers.",
-       "Few or unevenly spread seeds give small or misshapen fruit, so good seed dispersal matters to growers.",
-       "Many or evenly spread seeds give small or misshapen fruit, so good seed dispersal matters to growers."]},
-"bio24-s3.3.6": {"q": "How are seedless fruits (parthenocarpy) produced by growers, and which regulator makes seedless grapes larger?",
- "a": "Unpollinated flowers are sprayed with auxins (e.g. tomatoes) or gibberellins, and gibberellins make seedless grapes larger.",
- "d": ["Pollinated flowers are sprayed with auxins (e.g. tomatoes) or gibberellins, and gibberellins make seedless grapes larger.",
-       "Unpollinated flowers are sprayed with auxins (e.g. tomatoes) or gibberellins, and auxins make seedless grapes larger.",
-       "Pollinated flowers are sprayed with auxins (e.g. tomatoes) or gibberellins, and auxins make seedless grapes larger."]},
-"bio24-s3.3.7": {"q": "Why do cultivated bananas form fruit without seeds, and how many chromosome sets do they have?",
- "a": "They are sterile triploid plants, with three sets of chromosomes, so no seeds form.",
- "d": ["They are sterile tetraploid plants, with four sets of chromosomes, so no seeds form.",
-       "They are fertile triploid plants, with three sets of chromosomes, left unpollinated, so no seeds form.",
-       "They are fertile tetraploid plants, with four sets of chromosomes, left unpollinated, so no seeds form."]},
-"bio24-s3.3.b": {"q": "What signals a flower to swell into a fruit, and how is that signal sent?",
- "a": "The developing seeds inside send it, using chemical messengers called growth regulators.",
- "d": ["The mature leaves nearby send it, using chemical messengers called growth regulators.",
-       "The developing seeds inside send it, using mechanical pressure on the ovary wall.",
-       "The mature leaves nearby send it, using mechanical pressure on the ovary wall."]},
-"bio24-s3.4.0": {"q": "How is a seed's embryo formed, where do its genes come from, and what does this give the species?",
- "a": "By sexual reproduction, with half its genes from each parent, so seeds give genetic variation within the species.",
- "d": ["By sexual reproduction, with all its genes from the female parent, so seeds give genetic variation within the species.",
-       "By mitosis of the parent's body cells, with half its genes from each parent, so seeds give genetic variation within the species.",
-       "By mitosis of the parent's body cells, with all its genes from one parent, so seeds give genetic variation within the species."]}
+ "bio24-s3.1.2": {
+  "q": "What is the plumule of a seed embryo, and what will it grow into?",
+  "a": "The embryonic shoot, which will grow into the stem and leaves of the new plant.",
+  "d": [
+   "The embryonic shoot, which will grow into the first root of the new plant.",
+   "The embryonic root, which will grow into the stem and leaves of the new plant.",
+   "The embryonic root, which will grow into the first root of the new plant."
+  ]
+ },
+ "bio24-s3.1.3": {
+  "q": "What is the radicle, what does it grow into, and which seed structure does it point towards?",
+  "a": "The embryonic root, which grows into the first root of the new plant and points towards the micropyle.",
+  "d": [
+   "The embryonic root, which grows into the stem and leaves of the new plant and points towards the hilum.",
+   "The embryonic shoot, which grows into the first root of the new plant and points towards the hilum.",
+   "The embryonic shoot, which grows into the stem and leaves of the new plant and points towards the micropyle."
+  ]
+ },
+ "bio24-s3.1.4": {
+  "q": "What is a cotyledon, and what two roles can it play in feeding the embryo?",
+  "a": "A seed leaf that is part of the embryo; in some seeds it absorbs and stores food, in others it passes food from the endosperm to the embryo.",
+  "d": [
+   "A seed leaf that is part of the embryo; in some seeds it absorbs and stores water, in others it passes water from the testa to the embryo.",
+   "A seed leaf that is part of the endosperm; in some seeds it absorbs and stores food, in others it passes food from the endosperm to the embryo.",
+   "A seed leaf that is part of the endosperm; in some seeds it absorbs and stores water, in others it passes water from the testa to the embryo."
+  ]
+ },
+ "bio24-s3.1.5": {
+  "q": "What is the endosperm, how is it formed, and what does it mainly supply to the seedling before its leaves can photosynthesise?",
+  "a": "A food store outside the embryo, formed by double fertilisation, supplying mainly starch to the seedling until its leaves can photosynthesise.",
+  "d": [
+   "A food store outside the embryo, formed by double fertilisation, supplying mainly oils to the seedling until its leaves can photosynthesise.",
+   "A food store outside the embryo, formed from the integuments of the ovule, supplying mainly starch to the seedling until its leaves can photosynthesise.",
+   "A food store outside the embryo, formed from the integuments of the ovule, supplying mainly oils to the seedling until its leaves can photosynthesise."
+  ]
+ },
+ "bio24-s3.1.6": {
+  "q": "What are the micropyle and the hilum on a seed?",
+  "a": "Micropyle: a tiny pore in the testa where the pollen tube entered; hilum: the scar where the seed was attached inside the fruit.",
+  "d": [
+   "Micropyle: the scar where the seed was attached inside the fruit; hilum: a tiny pore in the testa where the pollen tube entered.",
+   "Micropyle: a tiny pore in the cotyledon where the pollen tube entered; hilum: the scar where the seed was attached inside the fruit.",
+   "Micropyle: the scar where the seed was attached inside the fruit; hilum: a tiny pore in the cotyledon where the pollen tube entered."
+  ]
+ },
+ "bio24-s3.1.7": {
+  "q": "Which main food is stored in cereal grains, and which in peas?",
+  "a": "Starch is stored in cereal grains, and protein is stored in peas.",
+  "d": [
+   "Oils are stored in cereal grains, and protein is stored in peas.",
+   "Starch is stored in cereal grains, and oils are stored in peas.",
+   "Oils are stored in cereal grains, and oils are stored in peas."
+  ]
+ },
+ "bio24-s3.1.b": {
+  "q": "What are the three jobs that the parts of a seed carry out?",
+  "a": "Protect the embryo, be the embryo, or feed the embryo.",
+  "d": [
+   "Anchor the seed, be the embryo, or make pollen.",
+   "Protect the embryo, absorb water, or make pollen.",
+   "Anchor the seed, absorb water, or feed the embryo."
+  ]
+ },
+ "bio24-s3.2.0": {
+  "q": "How many cotyledons do monocotyledons and dicotyledons have, and where do the names come from?",
+  "a": "Monocotyledons have one cotyledon and dicotyledons have two; the names come from the number of cotyledons.",
+  "d": [
+   "Monocotyledons have two cotyledons and dicotyledons have one; the names come from the number of cotyledons.",
+   "Monocotyledons have one cotyledon and dicotyledons have two; the names come from the number of embryos.",
+   "Monocotyledons have two cotyledons and dicotyledons have one; the names come from the number of embryos."
+  ]
+ },
+ "bio24-s3.2.1": {
+  "q": "How do endospermic and non-endospermic seeds differ in where their food is kept when mature, and when does the change happen?",
+  "a": "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the cotyledons as the seed developed, so the cotyledons hold the food.",
+  "d": [
+   "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the testa as the seed developed, so the testa holds the food.",
+   "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the cotyledons as the seed germinated, so the cotyledons hold the food.",
+   "Endospermic seeds keep the endosperm as the food store; in non-endospermic seeds the endosperm was absorbed into the testa as the seed germinated, so the testa holds the food."
+  ]
+ },
+ "bio24-s3.2.2": {
+  "q": "In maize, how many cotyledons are there, where is the food stored, and what does the cotyledon do with it?",
+  "a": "One cotyledon; a large endosperm is the food store; the cotyledon passes food from the endosperm to the embryo.",
+  "d": [
+   "One cotyledon; a large cotyledon is the food store; the cotyledon passes food from the embryo to the endosperm.",
+   "Two cotyledons; a large endosperm is the food store; the cotyledon passes food from the embryo to the endosperm.",
+   "Two cotyledons; a large cotyledon is the food store; the cotyledon passes food from the endosperm to the embryo."
+  ]
+ },
+ "bio24-s3.2.3": {
+  "q": "Why is a maize grain strictly a fruit, and why are two parts labelled together on its diagram?",
+  "a": "Its thin fruit wall is fused to the testa, so the fruit wall and testa are labelled together.",
+  "d": [
+   "Its thick fruit wall is fused to the testa, so the fruit wall and testa are labelled together.",
+   "Its thin fruit wall is fused to the endosperm, so the fruit wall and endosperm are labelled together.",
+   "Its thick fruit wall is fused to the endosperm, so the fruit wall and endosperm are labelled together."
+  ]
+ },
+ "bio24-s3.2.4": {
+  "q": "In a mature broad bean seed, how many cotyledons are there, and where is the food stored?",
+  "a": "Two large cotyledons store the food, and there is no endosperm in the mature seed.",
+  "d": [
+   "One large cotyledon stores the food, and there is no endosperm in the mature seed.",
+   "Two large cotyledons pass on the food, and a large endosperm stores it in the mature seed.",
+   "One large cotyledon passes on the food, and a large endosperm stores it in the mature seed."
+  ]
+ },
+ "bio24-s3.2.5": {
+  "q": "Which labels belong on a diagram of a broad bean seed opened with one cotyledon removed?",
+  "a": "Testa, micropyle, hilum, cotyledon, plumule and radicle.",
+  "d": [
+   "Testa, micropyle, endosperm, cotyledon, plumule and radicle.",
+   "Testa, micropyle, hilum, fruit wall, plumule and radicle.",
+   "Testa, micropyle, endosperm, fruit wall, plumule and radicle."
+  ]
+ },
+ "bio24-s3.2.6": {
+  "q": "Which labels belong on a vertical section of a maize grain?",
+  "a": "Fruit wall and testa (fused), endosperm, cotyledon, plumule and radicle.",
+  "d": [
+   "Fruit wall and testa (separate), endosperm, cotyledon, plumule and radicle.",
+   "Fruit wall and testa (fused), endosperm, two cotyledons, plumule and radicle.",
+   "Fruit wall and testa (separate), endosperm, two cotyledons, plumule and radicle."
+  ]
+ },
+ "bio24-s3.2.b": {
+  "q": "How are flowering plants split into two groups by their seeds, and how else do seeds differ, as maize and broad bean show?",
+  "a": "Plants split by the number of cotyledons in the embryo, and seeds differ in where the food is kept when mature.",
+  "d": [
+   "Plants split by the number of cotyledons in the embryo, and seeds differ in how many embryos they hold when mature.",
+   "Plants split by the number of plumules in the embryo, and seeds differ in where the food is kept when mature.",
+   "Plants split by the number of plumules in the embryo, and seeds differ in how many embryos they hold when mature."
+  ]
+ },
+ "bio24-s3.3.0": {
+  "q": "What is a growth regulator, and which kinds do developing seeds mainly make?",
+  "a": "A chemical made in small amounts in one part of a plant that controls growth elsewhere; developing seeds mainly make auxins and gibberellins.",
+  "d": [
+   "A chemical made in large amounts in one part of a plant that controls growth elsewhere; developing seeds mainly make auxins and gibberellins.",
+   "A chemical made in small amounts in one part of a plant that controls growth elsewhere; developing seeds mainly make auxins and ethene.",
+   "A chemical made in large amounts in one part of a plant that controls growth elsewhere; developing seeds mainly make auxins and ethene."
+  ]
+ },
+ "bio24-s3.3.1": {
+  "q": "After fertilisation, what do developing seeds release, which cells does it act on, and what does it make them do?",
+  "a": "Growth regulators, which stimulate the cells of the ovary wall (or the receptacle in some fruits) to divide and enlarge.",
+  "d": [
+   "Growth regulators, which stimulate the cells of the ovary wall (or the receptacle in some fruits) to stop dividing and ripen.",
+   "Growth regulators, which stimulate the cells of the testa (or the hilum in some fruits) to divide and enlarge.",
+   "Growth regulators, which stimulate the cells of the testa (or the hilum in some fruits) to stop dividing and ripen."
+  ]
+ },
+ "bio24-s3.3.2": {
+  "q": "What usually happens to a flower that has no fertilised seeds, and why?",
+  "a": "It withers and falls without forming a fruit, because no growth regulators are released to start fruit growth.",
+  "d": [
+   "It withers but stays on the plant without forming a fruit, because no growth regulators are released to start fruit growth.",
+   "It withers and falls without forming a fruit, because the ovary wall cannot absorb water to start fruit growth.",
+   "It withers but stays on the plant without forming a fruit, because the ovary wall cannot absorb water to start fruit growth."
+  ]
+ },
+ "bio24-s3.3.3": {
+  "q": "In a strawberry, what is the fleshy part, and what are the pips on its surface?",
+  "a": "The fleshy part is the swollen receptacle, and the pips are tiny dry fruits (achenes), each with one seed.",
+  "d": [
+   "The fleshy part is the swollen receptacle, and the pips are tiny dry fruits (achenes), each with many seeds.",
+   "The fleshy part is the swollen ovary wall, and the pips are tiny dry fruits (achenes), each with one seed.",
+   "The fleshy part is the swollen ovary wall, and the pips are tiny dry fruits (achenes), each with many seeds."
+  ]
+ },
+ "bio24-s3.3.4": {
+  "q": "What did Nitsch's strawberry experiments show when pips were removed, when auxin was applied, and when one strip was de-seeded?",
+  "a": "Removing the pips stopped receptacle growth, auxin restored it, and a strawberry with one strip de-seeded grew only where seeds remained.",
+  "d": [
+   "Removing the pips stopped receptacle growth, auxin had no effect on it, and a strawberry with one strip de-seeded grew only in that strip.",
+   "Removing the pips increased receptacle growth, auxin returned it to normal, and a strawberry with one strip de-seeded grew only in that strip.",
+   "Removing the pips increased receptacle growth, auxin had no effect on it, and a strawberry with one strip de-seeded grew only where seeds remained."
+  ]
+ },
+ "bio24-s3.3.5": {
+  "q": "How do the number and spread of fertilised seeds affect fruit size and shape, and why does that matter to growers?",
+  "a": "Few or unevenly spread seeds give small or misshapen fruit, so good pollination matters to growers.",
+  "d": [
+   "Many or evenly spread seeds give small or misshapen fruit, so good pollination matters to growers.",
+   "Few or unevenly spread seeds give small or misshapen fruit, so good seed dispersal matters to growers.",
+   "Many or evenly spread seeds give small or misshapen fruit, so good seed dispersal matters to growers."
+  ]
+ },
+ "bio24-s3.3.6": {
+  "q": "How are seedless fruits (parthenocarpy) produced by growers, and which regulator makes seedless grapes larger?",
+  "a": "Unpollinated flowers are sprayed with auxins (e.g. tomatoes) or gibberellins, and gibberellins make seedless grapes larger.",
+  "d": [
+   "Pollinated flowers are sprayed with auxins (e.g. tomatoes) or gibberellins, and gibberellins make seedless grapes larger.",
+   "Unpollinated flowers are sprayed with auxins (e.g. tomatoes) or gibberellins, and auxins make seedless grapes larger.",
+   "Pollinated flowers are sprayed with auxins (e.g. tomatoes) or gibberellins, and auxins make seedless grapes larger."
+  ]
+ },
+ "bio24-s3.3.7": {
+  "q": "Why do cultivated bananas form fruit without seeds, and how many chromosome sets do they have?",
+  "a": "They are sterile triploid plants, with three sets of chromosomes, so no seeds form.",
+  "d": [
+   "They are sterile tetraploid plants, with four sets of chromosomes, so no seeds form.",
+   "They are fertile triploid plants, with three sets of chromosomes, left unpollinated, so no seeds form.",
+   "They are fertile tetraploid plants, with four sets of chromosomes, left unpollinated, so no seeds form."
+  ]
+ },
+ "bio24-s3.3.b": {
+  "q": "What signals a flower to swell into a fruit, and how is that signal sent?",
+  "a": "The developing seeds inside send it, using chemical messengers called growth regulators.",
+  "d": [
+   "The mature leaves nearby send it, using chemical messengers called growth regulators.",
+   "The developing seeds inside send it, using mechanical pressure on the ovary wall.",
+   "The mature leaves nearby send it, using mechanical pressure on the ovary wall."
+  ]
+ },
+ "bio24-s3.4.0": {
+  "q": "How is a seed's embryo formed, where do its genes come from, and what does this give the species?",
+  "a": "By sexual reproduction, with half its genes from each parent, so seeds give genetic variation within the species.",
+  "d": [
+   "By sexual reproduction, with all its genes from the female parent, so seeds give genetic variation within the species.",
+   "By mitosis of the parent's body cells, with half its genes from each parent, so seeds give genetic variation within the species.",
+   "By mitosis of the parent's body cells, with all its genes from one parent, so seeds give genetic variation within the species."
+  ]
+ }
 }

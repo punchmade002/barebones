@@ -1,127 +1,227 @@
 {
-"chem17-s1.3.b": {"q": "How does the rate of a reaction change as it proceeds, and what does the shape of its graph show?",
- "a": "The rate falls as the reaction goes on, shown by a curve that becomes less steep.",
- "d": ["The rate rises as the reaction goes on, shown by a curve that becomes less steep.",
-       "The rate falls as the reaction goes on, shown by a curve that becomes steeper.",
-       "The rate rises as the reaction goes on, shown by a curve that becomes steeper."]},
-"chem17-s1.4.0": {"q": "Why does industry want reactions to be fast?",
- "a": "So that products are made quickly and economically.",
- "d": ["So that products are made quickly and in smaller batches.",
-       "So that products are made safely and economically.",
-       "So that products are made safely and in smaller batches."]},
-"chem17-s1.4.1": {"q": "Why is food kept in a fridge, in terms of the rate of the reactions that spoil it?",
- "a": "The reactions that spoil it are slower at low temperature.",
- "d": ["The reactions that spoil it are faster at low temperature.",
-       "The reactions that spoil it are slower at low pressure.",
-       "The reactions that spoil it are faster at low pressure."]},
-"chem17-s1.4.2": {"q": "What controls the rates of reactions in the body, and what kind of substance is it?",
- "a": "Enzymes, which are biological catalysts.",
- "d": ["Hormones, which are biological catalysts.",
-       "Enzymes, which are biological inhibitors.",
-       "Hormones, which are biological inhibitors."]},
-"chem17-s1.4.b": {"q": "In which three settings is controlling how fast a reaction goes useful?",
- "a": "Industry, the kitchen and the body.",
- "d": ["Industry, the laboratory and the environment.",
-       "Agriculture, the kitchen and the environment.",
-       "Agriculture, the laboratory and the body."]},
-"chem17-s1.5.0": {"q": "What must the reacting particles do for a reaction to happen?",
- "a": "They must collide with one another, whether they are atoms, molecules or ions.",
- "d": ["They must dissolve in one another, whether they are atoms, molecules or ions.",
-       "They must break into single atoms first, whether they are molecules or ions.",
-       "They must reach the same temperature, whether they are atoms, molecules or ions."]},
-"chem17-s1.5.1": {"q": "What happens in most collisions between reacting particles?",
- "a": "Most do not lead to reaction, and the particles just bounce apart.",
- "d": ["Most do not lead to reaction, and the particles just stick together.",
-       "Most lead to reaction, and the particles just bounce apart.",
-       "Most lead to reaction, and the particles just stick together."]},
-"chem17-s1.5.2": {"q": "When does a collision lead to reaction, and why must the particles have that energy?",
- "a": "Only if they collide with at least the activation energy, so that bonds can begin to break.",
- "d": ["Only if they collide with at least the activation energy, so that bonds can begin to form.",
-       "Only if they collide with at least the bond energy, so that bonds can begin to break.",
-       "Only if they collide with at least the bond energy, so that bonds can begin to form."]},
-"chem17-s1.5.3": {"q": "What is activation energy (Ea)?",
- "a": "The minimum energy that colliding particles must have for a reaction to occur.",
- "d": ["The average energy that colliding particles have when a reaction occurs.",
-       "The maximum energy that colliding particles can have if a reaction is to occur.",
-       "The minimum energy that must be released when colliding particles react."]},
-"chem17-s1.5.4": {"q": "What is an effective collision?",
- "a": "A collision that results in the formation of products.",
- "d": ["A collision that results in the reactants gaining energy.",
-       "A collision that results in the breaking of every bond.",
-       "A collision that involves particles moving faster than average."]},
-"chem17-s1.5.5": {"q": "What does the rate of a reaction depend on, and what raises it?",
- "a": "The number of effective collisions per second; raising the collisions per second, or the fraction with energy at or above Ea, raises it.",
- "d": ["The number of effective collisions per second; raising the collisions per second, or the fraction with energy at or below Ea, raises it.",
-       "The number of total collisions per second; raising the collisions per second, or the fraction with energy at or above Ea, raises it.",
-       "The number of total collisions per second; raising the collisions per second, or the fraction with energy at or below Ea, raises it."]},
-"chem17-s1.5.b": {"q": "What does collision theory explain, and what is it the idea behind?",
- "a": "What has to happen at the level of particles for a reaction to occur; it is the idea behind every factor that changes rate.",
- "d": ["What has to happen at the level of particles for a reaction to occur; it is the idea behind only the effect of temperature on rate.",
-       "What has to happen at the level of the whole mixture for a reaction to occur; it is the idea behind every factor that changes rate.",
-       "What has to happen at the level of the whole mixture for a reaction to occur; it is the idea behind only the effect of temperature on rate."]},
-"chem17-s1.6.0": {"q": "Which fast reaction between two solutions gives a white precipitate, and how quickly?",
- "a": "Silver nitrate with sodium chloride gives a white precipitate of silver chloride instantly.",
- "d": ["Silver nitrate with sodium chloride gives a white precipitate of silver chloride within a few minutes.",
-       "Magnesium nitrate with sodium chloride gives a white precipitate of magnesium chloride instantly.",
-       "Magnesium nitrate with sodium chloride gives a white precipitate of magnesium chloride within a few minutes."]},
-"chem17-s1.6.1": {"q": "What is the ionic equation for silver nitrate reacting with sodium chloride in solution?",
- "a": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
- "d": ["Ag⁺(aq) + Cl⁻(aq) → AgCl(aq)",
-       "Ag⁺(aq) + NO₃⁻(aq) → AgNO₃(s)",
-       "Na⁺(aq) + Cl⁻(aq) → NaCl(s)"]},
-"chem17-s1.6.2": {"q": "Besides the silver chloride precipitation, which three reactions are given as fast examples?",
- "a": "Neutralisation of an acid by an alkali, the explosion of a hydrogen–oxygen mixture when ignited, and burning magnesium.",
- "d": ["Neutralisation of an acid by an alkali, the rusting of iron in moist air, and burning magnesium.",
-       "Fermentation of glucose by yeast, the explosion of a hydrogen–oxygen mixture when ignited, and burning magnesium.",
-       "Fermentation of glucose by yeast, the rusting of iron in moist air, and burning magnesium."]},
-"chem17-s1.6.3": {"q": "Which reaction is given as a slow example, and how long does it take?",
- "a": "Rusting of iron, which takes days to years.",
- "d": ["Rusting of iron, which takes minutes to hours.",
-       "Neutralisation of an acid by an alkali, which takes days to years.",
-       "Neutralisation of an acid by an alkali, which takes minutes to hours."]},
-"chem17-s1.6.4": {"q": "What does the fermentation of glucose by yeast make, and how long does it take?",
- "a": "It makes ethanol and takes days to complete.",
- "d": ["It makes ethanol and takes minutes to complete.",
-       "It makes ethanoic acid and takes days to complete.",
-       "It makes ethanoic acid and takes minutes to complete."]},
-"chem17-s1.6.5": {"q": "What does a hydrogen and oxygen mixture do at room temperature with no spark or catalyst, compared with when ignited?",
- "a": "It shows no detectable reaction, even though it explodes when ignited.",
- "d": ["It shows no detectable reaction, even though it burns slowly when ignited.",
-       "It reacts slowly to form water, even though it explodes when ignited.",
-       "It reacts slowly to form water, even though it burns slowly when ignited."]},
-"chem17-s1.6.b": {"q": "How fast do reactions range, and what does the syllabus ask for?",
- "a": "They range from instantaneous to almost undetectable; the syllabus asks for examples of both.",
- "d": ["They range from a few seconds to a few minutes; the syllabus asks for examples of both.",
-       "They range from instantaneous to almost undetectable; the syllabus asks for examples of fast ones only.",
-       "They range from a few seconds to a few minutes; the syllabus asks for examples of fast ones only."]},
-"chem17-s1.7.0": {"q": "Why are reactions between oppositely charged ions in solution usually very fast?",
- "a": "The ions are already free and attract each other, so no bonds need to be broken before they combine.",
- "d": ["The ions are already free and attract each other, so only weak bonds need to be broken before they combine.",
-       "The ions are held in a lattice and attract each other, so no bonds need to be broken before they combine.",
-       "The ions are held in a lattice and attract each other, so only weak bonds need to be broken before they combine."]},
-"chem17-s1.7.1": {"q": "How high is the activation energy for reactions between oppositely charged ions, and why?",
- "a": "Very low, because no bonds need to be broken before the ions combine.",
- "d": ["Very low, because covalent bonds must be broken before the ions combine.",
-       "Very high, because no bonds need to be broken before the ions combine.",
-       "Very high, because covalent bonds must be broken before the ions combine."]},
-"chem17-s1.7.2": {"q": "Why are reactions between covalent molecules usually slower, and what does that do to the activation energy?",
- "a": "Covalent bonds must be broken before new bonds can form, so the activation energy is higher.",
- "d": ["Covalent bonds must be broken before new bonds can form, so the activation energy is lower.",
-       "New bonds must form before covalent bonds can be broken, so the activation energy is higher.",
-       "New bonds must form before covalent bonds can be broken, so the activation energy is lower."]},
-"chem17-s1.7.3": {"q": "Why is a reaction with a high activation energy slow at room temperature, and how fast is one with a low activation energy?",
- "a": "Few collisions have enough energy to react; a reaction with a low activation energy is fast.",
- "d": ["Few collisions have enough energy to react; a reaction with a low activation energy is slow.",
-       "Few particles ever collide with each other; a reaction with a low activation energy is fast.",
-       "Few particles ever collide with each other; a reaction with a low activation energy is slow."]},
-"chem17-s1.7.b": {"q": "What decides whether a reaction is fast or slow, and what does that in turn depend on?",
- "a": "Its activation energy, which depends on whether bonds must be broken first.",
- "d": ["Its activation energy, which depends on how much heat is released.",
-       "Its enthalpy change, which depends on whether bonds must be broken first.",
-       "Its enthalpy change, which depends on how much heat is released."]},
-"chem17-s1.8.0": {"q": "What does increasing the concentration of a reactant in solution increase?",
- "a": "The number of reactant particles per unit volume of solution.",
- "d": ["The average kinetic energy of the reactant particles in solution.",
-       "The activation energy needed by the reactant particles in solution.",
-       "The total volume taken up by the reactant particles in solution."]}
+ "chem17-s1.3.b": {
+  "q": "How does the rate of a reaction change as it proceeds, and what does the shape of its graph show?",
+  "a": "The rate falls as the reaction goes on, shown by a curve that becomes less steep.",
+  "d": [
+   "The rate rises as the reaction goes on, shown by a curve that becomes less steep.",
+   "The rate falls as the reaction goes on, shown by a curve that becomes steeper.",
+   "The rate rises as the reaction goes on, shown by a curve that becomes steeper."
+  ]
+ },
+ "chem17-s1.4.0": {
+  "q": "Why does industry want reactions to be fast?",
+  "a": "So that products are made quickly and economically.",
+  "d": [
+   "So that products are made quickly and in smaller batches.",
+   "So that products are made safely and economically.",
+   "So that products are made safely and in smaller batches."
+  ]
+ },
+ "chem17-s1.4.1": {
+  "q": "Why is food kept in a fridge, in terms of the rate of the reactions that spoil it?",
+  "a": "The reactions that spoil it are slower at low temperature.",
+  "d": [
+   "The reactions that spoil it are faster at low temperature.",
+   "The reactions that spoil it are slower at low pressure.",
+   "The reactions that spoil it are faster at low pressure."
+  ]
+ },
+ "chem17-s1.4.2": {
+  "q": "What controls the rates of reactions in the body, and what kind of substance is it?",
+  "a": "Enzymes, which are biological catalysts.",
+  "d": [
+   "Hormones, which are biological catalysts.",
+   "Enzymes, which are biological inhibitors.",
+   "Hormones, which are biological inhibitors."
+  ]
+ },
+ "chem17-s1.4.b": {
+  "q": "In which three settings is controlling how fast a reaction goes useful?",
+  "a": "Industry, the kitchen and the body.",
+  "d": [
+   "Industry, the laboratory and the environment.",
+   "Agriculture, the kitchen and the environment.",
+   "Agriculture, the laboratory and the body."
+  ]
+ },
+ "chem17-s1.5.0": {
+  "q": "What must the reacting particles do for a reaction to happen?",
+  "a": "They must collide with one another, whether they are atoms, molecules or ions.",
+  "d": [
+   "They must dissolve in one another, whether they are atoms, molecules or ions.",
+   "They must break into single atoms first, whether they are molecules or ions.",
+   "They must reach the same temperature, whether they are atoms, molecules or ions."
+  ]
+ },
+ "chem17-s1.5.1": {
+  "q": "What happens in most collisions between reacting particles?",
+  "a": "Most do not lead to reaction, and the particles just bounce apart.",
+  "d": [
+   "Most do not lead to reaction, and the particles just stick together.",
+   "Most lead to reaction, and the particles just bounce apart.",
+   "Most lead to reaction, and the particles just stick together."
+  ]
+ },
+ "chem17-s1.5.2": {
+  "q": "When does a collision lead to reaction, and why must the particles have that energy?",
+  "a": "Only if they collide with at least the activation energy, so that bonds can begin to break.",
+  "d": [
+   "Only if they collide with at least the activation energy, so that bonds can begin to form.",
+   "Only if they collide with at least the bond energy, so that bonds can begin to break.",
+   "Only if they collide with at least the bond energy, so that bonds can begin to form."
+  ]
+ },
+ "chem17-s1.5.3": {
+  "q": "What is activation energy (Ea)?",
+  "a": "The minimum energy that colliding particles must have for a reaction to occur.",
+  "d": [
+   "The average energy that colliding particles have when a reaction occurs.",
+   "The maximum energy that colliding particles can have if a reaction is to occur.",
+   "The minimum energy that must be released when colliding particles react."
+  ]
+ },
+ "chem17-s1.5.4": {
+  "q": "What is an effective collision?",
+  "a": "A collision that results in the formation of products.",
+  "d": [
+   "A collision that results in the reactants gaining energy.",
+   "A collision that results in the breaking of every bond.",
+   "A collision that involves particles moving faster than average."
+  ]
+ },
+ "chem17-s1.5.5": {
+  "q": "What does the rate of a reaction depend on, and what raises it?",
+  "a": "The number of effective collisions per second; raising the collisions per second, or the fraction with energy at or above Ea, raises it.",
+  "d": [
+   "The number of effective collisions per second; raising the collisions per second, or the fraction with energy at or below Ea, raises it.",
+   "The number of total collisions per second; raising the collisions per second, or the fraction with energy at or above Ea, raises it.",
+   "The number of total collisions per second; raising the collisions per second, or the fraction with energy at or below Ea, raises it."
+  ]
+ },
+ "chem17-s1.5.b": {
+  "q": "What does collision theory explain, and what is it the idea behind?",
+  "a": "What has to happen at the level of particles for a reaction to occur; it is the idea behind every factor that changes rate.",
+  "d": [
+   "What has to happen at the level of particles for a reaction to occur; it is the idea behind only the effect of temperature on rate.",
+   "What has to happen at the level of the whole mixture for a reaction to occur; it is the idea behind every factor that changes rate.",
+   "What has to happen at the level of the whole mixture for a reaction to occur; it is the idea behind only the effect of temperature on rate."
+  ]
+ },
+ "chem17-s1.6.0": {
+  "q": "Which fast reaction between two solutions gives a white precipitate, and how quickly?",
+  "a": "Silver nitrate with sodium chloride gives a white precipitate of silver chloride instantly.",
+  "d": [
+   "Silver nitrate with sodium chloride gives a white precipitate of silver chloride within a few minutes.",
+   "Magnesium nitrate with sodium chloride gives a white precipitate of magnesium chloride instantly.",
+   "Magnesium nitrate with sodium chloride gives a white precipitate of magnesium chloride within a few minutes."
+  ]
+ },
+ "chem17-s1.6.1": {
+  "q": "What is the ionic equation for silver nitrate reacting with sodium chloride in solution?",
+  "a": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)",
+  "d": [
+   "Ag⁺(aq) + Cl⁻(aq) → AgCl(aq)",
+   "Ag⁺(aq) + NO₃⁻(aq) → AgNO₃(s)",
+   "Na⁺(aq) + Cl⁻(aq) → NaCl(s)"
+  ]
+ },
+ "chem17-s1.6.2": {
+  "q": "Besides the silver chloride precipitation, which three reactions are given as fast examples?",
+  "a": "Neutralisation of an acid by an alkali, the explosion of a hydrogen–oxygen mixture when ignited, and burning magnesium.",
+  "d": [
+   "Neutralisation of an acid by an alkali, the rusting of iron in moist air, and burning magnesium.",
+   "Fermentation of glucose by yeast, the explosion of a hydrogen–oxygen mixture when ignited, and burning magnesium.",
+   "Fermentation of glucose by yeast, the rusting of iron in moist air, and burning magnesium."
+  ]
+ },
+ "chem17-s1.6.3": {
+  "q": "Which reaction is given as a slow example, and how long does it take?",
+  "a": "Rusting of iron, which takes days to years.",
+  "d": [
+   "Rusting of iron, which takes minutes to hours.",
+   "Neutralisation of an acid by an alkali, which takes days to years.",
+   "Neutralisation of an acid by an alkali, which takes minutes to hours."
+  ]
+ },
+ "chem17-s1.6.4": {
+  "q": "What does the fermentation of glucose by yeast make, and how long does it take?",
+  "a": "It makes ethanol and takes days to complete.",
+  "d": [
+   "It makes ethanol and takes minutes to complete.",
+   "It makes ethanoic acid and takes days to complete.",
+   "It makes ethanoic acid and takes minutes to complete."
+  ]
+ },
+ "chem17-s1.6.5": {
+  "q": "What does a hydrogen and oxygen mixture do at room temperature with no spark or catalyst, compared with when ignited?",
+  "a": "It shows no detectable reaction, even though it explodes when ignited.",
+  "d": [
+   "It shows no detectable reaction, even though it burns slowly when ignited.",
+   "It reacts slowly to form water, even though it explodes when ignited.",
+   "It reacts slowly to form water, even though it burns slowly when ignited."
+  ]
+ },
+ "chem17-s1.6.b": {
+  "q": "How fast do reactions range, and what does the syllabus ask for?",
+  "a": "They range from instantaneous to almost undetectable; the syllabus asks for examples of both.",
+  "d": [
+   "They range from a few seconds to a few minutes; the syllabus asks for examples of both.",
+   "They range from instantaneous to almost undetectable; the syllabus asks for examples of fast ones only.",
+   "They range from a few seconds to a few minutes; the syllabus asks for examples of fast ones only."
+  ]
+ },
+ "chem17-s1.7.0": {
+  "q": "Why are reactions between oppositely charged ions in solution usually very fast?",
+  "a": "The ions are already free and attract each other, so no bonds need to be broken before they combine.",
+  "d": [
+   "The ions are already free and attract each other, so only weak bonds need to be broken before they combine.",
+   "The ions are held in a lattice and attract each other, so no bonds need to be broken before they combine.",
+   "The ions are held in a lattice and attract each other, so only weak bonds need to be broken before they combine."
+  ]
+ },
+ "chem17-s1.7.1": {
+  "q": "How high is the activation energy for reactions between oppositely charged ions, and why?",
+  "a": "Very low, because no bonds need to be broken before the ions combine.",
+  "d": [
+   "Very low, because covalent bonds must be broken before the ions combine.",
+   "Very high, because no bonds need to be broken before the ions combine.",
+   "Very high, because covalent bonds must be broken before the ions combine."
+  ]
+ },
+ "chem17-s1.7.2": {
+  "q": "Why are reactions between covalent molecules usually slower, and what is the energy consequence?",
+  "a": "Covalent bonds must be broken before new bonds can form, so the activation energy is higher.",
+  "d": [
+   "Covalent bonds must be broken before new bonds can form, so the enthalpy change is more positive.",
+   "The molecules carry no charge and do not attract each other, so the activation energy is higher.",
+   "The molecules carry no charge and do not attract each other, so the enthalpy change is more positive."
+  ]
+ },
+ "chem17-s1.7.3": {
+  "q": "Why is a reaction with a high activation energy slow at room temperature, and how fast is one with a low activation energy?",
+  "a": "Few collisions have enough energy to react; a reaction with a low activation energy is fast.",
+  "d": [
+   "Few collisions have enough energy to react; a reaction with a low activation energy is slow.",
+   "Few particles ever collide with each other; a reaction with a low activation energy is fast.",
+   "Few particles ever collide with each other; a reaction with a low activation energy is slow."
+  ]
+ },
+ "chem17-s1.7.b": {
+  "q": "What decides whether a reaction is fast or slow, and what does that in turn depend on?",
+  "a": "Its activation energy, which depends on whether bonds must be broken first.",
+  "d": [
+   "Its activation energy, which depends on how much heat is released.",
+   "Its enthalpy change, which depends on whether bonds must be broken first.",
+   "Its enthalpy change, which depends on how much heat is released."
+  ]
+ },
+ "chem17-s1.8.0": {
+  "q": "What does increasing the concentration of a reactant in solution increase?",
+  "a": "The number of reactant particles per unit volume of solution.",
+  "d": [
+   "The average kinetic energy of the reactant particles in solution.",
+   "The activation energy needed by the reactant particles in solution.",
+   "The total volume taken up by the reactant particles in solution."
+  ]
+ }
 }

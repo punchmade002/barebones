@@ -48,9 +48,9 @@
   "q": "Which sector is large in a core region, and what does it include?",
   "a": "A large tertiary sector, including finance, company headquarters and high-tech industry.",
   "d": [
-   "A large tertiary sector, including farming, fishing, forestry and mining.",
-   "A large primary sector, including finance, company headquarters and high-tech industry.",
-   "A large primary sector, including farming, fishing, forestry and mining."
+   "A large primary sector, including farming, fishing, forestry, mining and quarrying work.",
+   "A large secondary sector, including heavy engineering, steelmaking, shipbuilding and textile mills.",
+   "A large secondary sector, including food processing, car assembly, clothing and furniture making."
   ]
  },
  "geo-region-concept-s4.1.2": {
@@ -183,12 +183,12 @@
   ]
  },
  "geo-region-concept-s4.3.4": {
-  "q": "Which migration affects a peripheral region's young adults, and what does it do to its population?",
+  "q": "Which migration pattern affects a peripheral region, and what does it do to its population?",
   "a": "Net out-migration of young adults, so the people left behind are older and rural populations fall.",
   "d": [
-   "Net out-migration of young adults, so the people left behind are younger and rural populations rise.",
-   "Net in-migration of young adults, so the people left behind are older and rural populations fall.",
-   "Net in-migration of young adults, so the people left behind are younger and rural populations rise."
+   "Net in-migration of young adults, so the people who live there are younger and rural populations rise.",
+   "Net in-migration of older adults, so the people who live there are older and rural populations rise.",
+   "Net out-migration of older adults, so the people left behind are younger and rural populations fall."
   ]
  },
  "geo-region-concept-s4.3.5": {
