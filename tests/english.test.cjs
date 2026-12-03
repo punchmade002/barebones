@@ -8,7 +8,7 @@ const root = path.resolve(__dirname, "..");
 const context = { escapeHtml: (s) => s, crypto: globalThis.crypto, TextEncoder };
 context.window = context;
 vm.createContext(context);
-for (const file of ["english-course.js", "english-poems.js", "english-bank.js", "english.js"]) {
+for (const file of ["english-course.js", "english-quotes.js", "english-poems.js", "english-bank.js", "english.js"]) {
   vm.runInContext(fs.readFileSync(path.join(root, file), "utf8"), context);
 }
 const { ENGLISH_COURSE: course, ENGLISH_BANK: bank, ENGLISH_QUOTES: quotes, ENGLISH_POEMS: poems, English } = context;

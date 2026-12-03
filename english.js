@@ -5,7 +5,9 @@
   const COURSE = window.ENGLISH_COURSE;
   const BANK = window.ENGLISH_BANK;
   const esc = (s) => escapeHtml(String(s ?? ""));
-  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, draft: null, editingCopy: false, matches: {} };
+  const ui = { source: "", adding: false, practice: null, qTab: "single", mode: "", reading: "", sel: null, draft: null, editingCopy: false, matches: {}, picking: false };
+  // How many quotes to learn: 4 a poem (5 is ideal), 12 for the single text, 10 for each comparative text
+  const TARGET = { poem: 4, poemIdeal: 5, "Single text": 12, Comparative: 10 };
   // Full poem text, where the poem is public domain (english-poems.js)
   const poemText = (srcId, title) => window.ENGLISH_POEMS?.[srcId]?.[title];
 
@@ -108,7 +110,7 @@
   const chip = (pressed, onclick, label, meta = "") =>
     `<button type="button" class="exam-type-chip" aria-pressed="${pressed}" onclick="${onclick}">${esc(label)}${meta ? ` <span>${esc(meta)}</span>` : ""}</button>`;
 
-  function courseHtml() {
+  function courseHtml(lead = "") {
     const m = mine(), lvl = level();
     const texts = COURSE.singleTexts.filter((t) => t.levels.includes(lvl));
     const poets = poetsAtLevel();
@@ -125,6 +127,7 @@
       ? `<p class="eng-warn">At Higher Level you must answer on a Shakespeare play: Othello (single text or comparative) or Macbeth (comparative).</p>` : "";
     return `
       <div class="section-card eng eng-course">
+        ${lead ? `<p class="eng-lead">${esc(lead)}</p>` : ""}
         <p class="field-hint">${COURSE.year} ${lvl === "higher" ? "Higher" : "Ordinary"} Level course. Change your level in your study plan.</p>
         <h2>Single text</h2>
         <p class="field-hint">Paper 2 Section I, 60 marks. Every prescribed text is on the paper with two questions.</p>
@@ -139,25 +142,57 @@
         <h2>Comparative texts</h2>
         <p class="field-hint">Paper 2 Section II, 70 marks. Pick the three your class studies (not your single text). Modes: ${esc(COURSE.modes[lvl].join(", "))}.</p>
         ${warn}${groups}
-        <p class="eng-next"><a class="button-primary" href="${location.pathname}#quotes">Learn quotes</a> <a class="button-secondary" href="${location.pathname}#questions">Past questions</a></p>
+        <p class="eng-next"><a class="button-primary" href="${location.pathname}#quotes" onclick="English.donePicking()">Learn quotes</a> <a class="button-secondary" href="${location.pathname}#questions" onclick="English.donePicking()">Past questions</a></p>
       </div>`;
   }
 
   // ── Quotes ──────────────────────────────────
   function quotesHtml() {
     const list = sources();
-    if (!list.length) return emptyHtml("Pick your texts and poets first, and their quotes show up here.");
-    if (!list.some((s) => s.id === ui.source)) ui.source = list[0].id;
+    if (!list.length || ui.picking) return emptyHtml("Pick your texts and poets, and their quotes show up here.");
+    if (ui.source !== "overview" && !list.some((s) => s.id === ui.source)) ui.source = "overview";
     const src = list.find((s) => s.id === ui.source);
     // The wrapper keeps the panel grid from squashing the scrolling tab bar to nothing
-    const tabs = `<div><div class="exam-views eng-tabs" role="tablist" aria-label="Quote sources">${list.map((s) => `
+    const tabs = `<div><div class="exam-views eng-tabs" role="tablist" aria-label="Quote sources">${[{ id: "overview", title: "Overview" }, ...list].map((s) => `
       <button type="button" role="tab" class="exam-view ${s.id === ui.source ? "active" : ""}" aria-selected="${s.id === ui.source}" onclick="English.source('${s.id}')">${esc(s.title)}</button>`).join("")}</div></div>`;
     let body;
-    if (ui.practice) body = practiceHtml(src);
+    if (!src) body = overviewHtml(list);
+    else if (ui.practice) body = practiceHtml(src);
     else if (ui.adding) body = addFormHtml(src);
     else if (ui.reading) body = poemHtml(src);
     else body = quoteListHtml(src);
     return `${tabs}<div class="section-card eng">${body}</div>`;
+  }
+
+  // Progress against the recommended number of quotes, for every text and poet picked
+  function overviewHtml(list) {
+    const learned = mine().learned;
+    const rows = list.map((src) => {
+      const qs = quotesFor(src.id), done = qs.filter((q) => learned[q.id]).length;
+      let target, note;
+      if (src.poems) {
+        const per = src.poems.map((t) => qs.filter((q) => q.work === t && learned[q.id]).length);
+        const ready = per.filter((n) => n >= TARGET.poem).length;
+        target = src.poems.length * TARGET.poem;
+        note = `${ready} of ${src.poems.length} poems have ${TARGET.poem}+ learned`;
+      } else {
+        target = TARGET[src.kind];
+        note = `${qs.length} saved`;
+      }
+      const pct = Math.min(100, Math.round((done / target) * 100));
+      return `
+        <li><button type="button" class="eng-ov-row" onclick="English.source('${src.id}')">
+          <span class="eng-ov-name"><strong>${esc(src.title)}</strong><span class="field-hint">${esc(src.kind)} · ${esc(note)}</span></span>
+          <span class="eng-ov-count">${done} / ${target}</span>
+          <span class="eng-ov-bar" aria-hidden="true"><span style="width:${pct}%"></span></span>
+        </button></li>`;
+    }).join("");
+    return `
+      <header class="eng-quotes-head"><div><h2>Your quotes</h2>
+        <p class="field-hint">Learn ${TARGET["Single text"]} quotes for your single text, ${TARGET.Comparative} for each comparative text, and ${TARGET.poem} for each poem (${TARGET.poemIdeal} is ideal).</p></div>
+        <div class="eng-actions"><button type="button" class="button-secondary" onclick="location.hash = 'course'">Change course</button></div>
+      </header>
+      <ul class="eng-ov">${rows}</ul>`;
   }
 
   function quoteListHtml(src) {
@@ -165,7 +200,9 @@
     const done = qs.filter((q) => learned[q.id]).length;
     const head = `
       <header class="eng-quotes-head">
-        <div><h2>${esc(src.title)}</h2><p class="field-hint">${qs.length ? `${done} of ${qs.length} learned` : "No quotes yet"}</p></div>
+        <div><h2>${esc(src.title)}</h2><p class="field-hint">${src.poems
+          ? `${done} learned. Aim for ${TARGET.poem} quotes a poem, ${TARGET.poemIdeal} is ideal.`
+          : `${done} of ${TARGET[src.kind]} recommended quotes learned${qs.length ? `, ${qs.length} saved` : ""}.`}</p></div>
         <div class="eng-actions">
           ${qs.length ? `<button type="button" class="button-primary" onclick="English.practise()">Practise</button>` : ""}
           <button type="button" class="button-secondary" onclick="English.adding(true)">+ Add quote</button>
@@ -174,12 +211,16 @@
     const poems = !src.poems ? "" : `
       <p class="field-hint">Open a poem, then tap the first and last word of a quote to save it, word for word.</p>
       <div class="exam-type-chips">${src.poems.map((t, i) => `<button type="button" class="exam-type-chip" onclick="English.read(${i})">${esc(t)}</button>`).join("")}</div>`;
-    if (!qs.length) return `${head}${poems}<p class="field-hint">Add the quotes from your class notes. You'll be tested by typing them out.</p>`;
+    // No starter quotes means the text is still in copyright (public-domain ones all have them)
+    const locked = !window.ENGLISH_QUOTES.some((q) => q.source === src.id)
+      ? `<p class="eng-copyright">Quotes can't be preloaded for ${esc(src.title)} because of copyright law. Add your own and we'll help you learn them.</p>` : "";
+    if (!qs.length) return `${head}${locked}${poems}`;
     // Group by poem / scene, in the order the course lists them
     const order = src.poems || [];
     const works = [...new Set(qs.map((q) => q.work || ""))].sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
-    return head + poems + works.map((w) => `
-      ${w ? `<h3 class="eng-work">${esc(w)}</h3>` : ""}
+    return head + locked + poems + works.map((w) => `
+      ${w ? `<h3 class="eng-work">${esc(w)}${src.poems ? (() => { const n = qs.filter((q) => q.work === w && learned[q.id]).length;
+        return ` <span class="${n >= TARGET.poem ? "is-done" : ""}">${n} of ${TARGET.poem} learned${n >= TARGET.poemIdeal ? ", ideal" : ""}</span>`; })() : ""}</h3>` : ""}
       <ul class="eng-quote-list">${qs.filter((q) => (q.work || "") === w).map((q) => `
         <li class="${learned[q.id] ? "is-learned" : ""}">
           <blockquote>${esc(q.text)}</blockquote>
@@ -310,6 +351,7 @@
   const qItem = (year, body) => `<li><span class="eng-year">${year}</span><div class="eng-q">${body}</div></li>`;
 
   function questionsHtml() {
+    if (ui.picking) return courseHtml("Pick your texts and poets to see their past questions.");
     const m = mine(), lvl = level();
     const tabs = [["single", "Single text"], ["comparative", "Comparative"], ["poetry", "Poetry"]];
     const nav = `<div class="exam-views" role="tablist" aria-label="Paper 2 sections">${tabs.map(([id, label]) => `
@@ -350,9 +392,8 @@
     return `${nav}<div class="section-card eng">${note}${body}</div>`;
   }
 
-  const emptyHtml = (msg) => `
-    <div class="section-card eng"><p>${esc(msg)}</p>
-      <p class="eng-next"><a class="button-primary" href="${location.pathname}#course">Choose your course</a></p></div>`;
+  // Nothing picked yet: show the picker right here rather than sending the student to Your course
+  const emptyHtml = (msg) => { ui.picking = true; return courseHtml(msg); };
 
   // ── Actions (called from inline handlers) ───
   const SECTIONS = new Set(["course", "quotes", "questions"]);
@@ -371,6 +412,7 @@
     SECTIONS, html, checkQuote, matchLines,
     pick(id) { const m = mine(); m.single = m.single === id ? "" : id; m.comparative = m.comparative.filter((c) => c !== m.single); save(); },
     toggle(key, id) { const m = mine(); m[key] = m[key].includes(id) ? m[key].filter((x) => x !== id) : [...m[key], id]; save(); },
+    donePicking() { ui.picking = false; redraw(); },
     source(id) { ui.source = id; ui.adding = false; ui.practice = null; ui.reading = ""; redraw(); },
     adding(on) { ui.adding = on; if (!on) ui.draft = null; redraw(); },
     read(i) {
