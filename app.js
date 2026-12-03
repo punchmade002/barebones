@@ -413,7 +413,7 @@ function bindEvents() {
   document.querySelectorAll("[data-password-toggle]").forEach((button) => {
     button.addEventListener("click", () => togglePasswordVisibility(button));
   });
-  [els.signUpPasswordConfirm, els.legacyPasswordConfirm, els.newPasswordConfirm].forEach((input) => {
+  [els.signUpPasswordConfirm, els.legacyPasswordConfirm, els.newPasswordConfirm, els.signUpEmail, els.legacyEmail].forEach((input) => {
     input.addEventListener("input", () => input.setCustomValidity(""));
   });
   els.signInForm.addEventListener("submit", handleSignIn);
@@ -1120,8 +1120,10 @@ function welcomeName(user) {
 async function handleSignUp(event) {
   event.preventDefault();
   if (isLocalTourPreview) return startTourPreview(els.signUpUsername.value);
+  els.signUpEmail.setCustomValidity(""); // let a repeat submit past the typo hint
   if (!els.signUpForm.reportValidity()) return;
   if (!passwordsMatch(els.signUpPassword, els.signUpPasswordConfirm)) return;
+  if (!(await emailLooksDeliverable(els.signUpEmail))) return;
   const username = accountAuth.normalizeUsername(els.signUpUsername.value);
   localStorage.setItem(pendingAuthUsernameKey, username);
   localStorage.setItem(
@@ -1152,8 +1154,10 @@ async function handleSignUp(event) {
 
 async function handleLegacySetup(event) {
   event.preventDefault();
+  els.legacyEmail.setCustomValidity(""); // let a repeat submit past the typo hint
   if (!els.legacySetupForm.reportValidity()) return;
   if (!passwordsMatch(els.legacyPassword, els.legacyPasswordConfirm)) return;
+  if (!(await emailLooksDeliverable(els.legacyEmail))) return;
   const current = getCurrentUser();
   if (!current || current.authUserId) {
     showAuthMode("signup");
@@ -1416,6 +1420,23 @@ function togglePasswordVisibility(button) {
   input.type = reveal ? "text" : "password";
   button.textContent = reveal ? "Hide" : "Show";
   button.setAttribute("aria-label", reveal ? "Hide password" : "Show password");
+}
+
+// Stops typo'd addresses before Supabase emails a dead inbox. A second submit of the
+// same address skips the typo hint, in case a real domain looks like a misspelling.
+async function emailLooksDeliverable(input) {
+  const email = String(input.value || "").trim().toLowerCase();
+  const suggestion = accountAuth.emailTypoSuggestion(email);
+  let problem = "";
+  if (suggestion && input.dataset.typoWarned !== email) {
+    input.dataset.typoWarned = email;
+    problem = `Did you mean ${suggestion}? If ${email} is right, press the button again.`;
+  } else if (!(await accountAuth.emailDomainAcceptsMail(email))) {
+    problem = `${email.split("@")[1]} can't receive email. Check the address for typos.`;
+  }
+  input.setCustomValidity(problem);
+  if (problem) input.reportValidity();
+  return !problem;
 }
 
 function passwordsMatch(password, confirmation) {

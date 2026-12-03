@@ -76,6 +76,51 @@
     return String(value || "").trim().toLowerCase();
   }
 
+  // Real inbox domains; anything a couple of letters off one is almost always a typo.
+  const commonEmailDomains = [
+    "gmail.com", "googlemail.com", "hotmail.com", "hotmail.co.uk", "outlook.com", "outlook.ie",
+    "live.com", "live.ie", "msn.com", "icloud.com", "me.com", "mac.com", "yahoo.com", "yahoo.ie",
+    "yahoo.co.uk", "ymail.com", "mail.com", "eircom.net", "proton.me", "protonmail.com",
+  ];
+
+  function editDistance(a, b) {
+    let previous = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i += 1) {
+      const row = [i];
+      for (let j = 1; j <= b.length; j += 1) {
+        row[j] = Math.min(previous[j] + 1, row[j - 1] + 1, previous[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      }
+      previous = row;
+    }
+    return previous[b.length];
+  }
+
+  // "jo@gmial.com" -> "jo@gmail.com"; null when the domain is fine or not near a known one.
+  function emailTypoSuggestion(email) {
+    const [local, domain = ""] = String(email || "").trim().toLowerCase().split("@");
+    if (!domain || commonEmailDomains.includes(domain)) return null;
+    const match = commonEmailDomains.find((known) => editDistance(domain, known) <= 2);
+    return match ? `${local}@${match}` : null;
+  }
+
+  // Only the domain (e.g. "gmail.com") goes to Cloudflare DNS. Fails open if it can't be reached.
+  async function emailDomainAcceptsMail(email) {
+    const domain = String(email || "").trim().toLowerCase().split("@")[1];
+    if (!domain) return false;
+    try {
+      const response = await window.fetch(
+        `https://cloudflare-dns.com/dns-query?name=${encodeURIComponent(domain)}&type=MX`,
+        { headers: { accept: "application/dns-json" } }
+      );
+      const result = await response.json();
+      if (result.Status === 3) return false; // domain doesn't exist
+      if (result.Status !== 0) return true;
+      return (result.Answer || []).some((record) => record.type === 15 && record.data !== "0 .");
+    } catch {
+      return true;
+    }
+  }
+
   // Email links land on app.html beside the page they came from; a subject page
   // (/app/<subject>/) sits one folder below it.
   function redirectUrl() {
@@ -397,6 +442,8 @@
     },
     getSession: () => session,
     normalizeUsername,
+    emailTypoSuggestion,
+    emailDomainAcceptsMail,
     isUsernameAvailable,
     signUp,
     resendConfirmation,

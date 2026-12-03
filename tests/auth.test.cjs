@@ -4,7 +4,7 @@ const path = require("node:path");
 const test = require("node:test");
 const vm = require("node:vm");
 
-function loadAuthHarness({ hash = "", rpcErrors = {}, pathname = "/study/app.html" } = {}) {
+function loadAuthHarness({ hash = "", rpcErrors = {}, pathname = "/study/app.html", fetch } = {}) {
   const calls = [];
   let usernameAvailable = true;
   const session = {
@@ -66,6 +66,7 @@ function loadAuthHarness({ hash = "", rpcErrors = {}, pathname = "/study/app.htm
 
   const storage = new Map();
   const window = {
+    fetch,
     BAREBONES_AUTH_CONFIG: {
       supabaseUrl: "https://project-ref.supabase.co",
       supabasePublishableKey: "sb_publishable_test_key_that_is_long_enough",
@@ -240,4 +241,27 @@ test("abandoned unconfirmed sign-ups release their username", () => {
   assert.match(sql, /function public\.username_claimable\(candidate text, candidate_email text\)/i);
   assert.match(sql, /grant execute on function public\.username_claimable\(text, text\) to anon, authenticated/i);
   assert.match(sql, /delete from auth\.users[\s\S]*email_confirmed_at is null[\s\S]*interval '24 hours'/i);
+});
+
+test("email checks catch domain typos and domains that can't receive mail", async () => {
+  const dns = {
+    "gmail.com": { Status: 0, Answer: [{ type: 15, data: "5 gmail-smtp-in.l.google.com." }] },
+    "nope.invalid": { Status: 3 },
+    "parked.ie": { Status: 0 },
+    "nullmx.ie": { Status: 0, Answer: [{ type: 15, data: "0 ." }] },
+  };
+  const fetch = async (url) => ({ json: async () => dns[new URL(url).searchParams.get("name")] });
+  const { auth } = loadAuthHarness({ fetch });
+
+  assert.equal(auth.emailTypoSuggestion("Jo@gmial.com"), "jo@gmail.com");
+  assert.equal(auth.emailTypoSuggestion("jo@hotmail.con"), "jo@hotmail.com");
+  assert.equal(auth.emailTypoSuggestion("jo@gmail.com"), null);
+  assert.equal(auth.emailTypoSuggestion("jo@ymail.com"), null);
+  assert.equal(auth.emailTypoSuggestion("jo@stcolmans.ie"), null);
+
+  assert.equal(await auth.emailDomainAcceptsMail("jo@gmail.com"), true);
+  assert.equal(await auth.emailDomainAcceptsMail("jo@nope.invalid"), false);
+  assert.equal(await auth.emailDomainAcceptsMail("jo@parked.ie"), false);
+  assert.equal(await auth.emailDomainAcceptsMail("jo@nullmx.ie"), false);
+  assert.equal(await loadAuthHarness().auth.emailDomainAcceptsMail("jo@gmail.com"), true); // no fetch: fails open
 });
